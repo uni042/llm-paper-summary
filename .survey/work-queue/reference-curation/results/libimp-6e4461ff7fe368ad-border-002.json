@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6e4461ff7fe368ad-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2511.03586",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2511.03586",
+    "identity_tokens": [
+      "arXiv:2511.03586"
+    ],
+    "reason": "異種アーキテクチャ向けMLライブラリ・カーネルの自動生成（PerfDojo/PerfLLM）であり、カーネル最適化として関連するが、対象はML全般でLLM推論への直接の貢献は要旨上不明瞭。",
+    "first_checked_at": "2026-11-28T22:34:46+00:00",
+    "last_checked_at": "2026-11-28T22:34:46+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "PerfDojo: Automated ML Library Generation for Heterogeneous Architectures"
+  },
+  "processed_at": "2026-11-28T22:34:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6e4461ff7fe3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

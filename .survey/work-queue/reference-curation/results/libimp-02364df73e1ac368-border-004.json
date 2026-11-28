@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-02364df73e1ac368-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2510.15596",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2510.15596",
+    "identity_tokens": [
+      "arXiv:2510.15596"
+    ],
+    "reason": "64K GPU規模の大規模分散学習について、演算子遅延分布を合成する統計的性能モデルPRISMで実行時間変動を予測する。分散基盤の性能モデリングではあるが対象は学習であり、LLM推論・サービングへの直接の貢献は示されていない。",
+    "first_checked_at": "2026-11-28T22:34:45+00:00",
+    "last_checked_at": "2026-11-28T22:34:45+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "PRISM: Probabilistic Runtime Insights and Scalable Performance Modeling for Large-Scale Distributed Training"
+  },
+  "processed_at": "2026-11-28T22:34:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-02364df73e1a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-af9b039bf3664581-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1177/15589250241268870",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1177/15589250241268870",
+    "identity_tokens": [
+      "DOI:10.1177/15589250241268870"
+    ],
+    "reason": "タイトル自体がポリマーの固有粘度予測という材料・化学分野の時系列予測モデルを明示しており、LLM推論システムに関する主題は含まれていない。",
+    "first_checked_at": "2026-11-28T22:34:46+00:00",
+    "last_checked_at": "2026-11-28T22:34:46+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Data-driven three-stage polymer intrinsic viscosity prediction model with long sequence time series data"
+  },
+  "processed_at": "2026-11-28T22:34:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-af9b039bf366",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

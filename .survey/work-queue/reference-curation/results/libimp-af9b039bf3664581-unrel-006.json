@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-af9b039bf3664581-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.3389/fmicb.2024.1485748",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.3389/fmicb.2024.1485748",
+    "identity_tokens": [
+      "DOI:10.3389/fmicb.2024.1485748"
+    ],
+    "reason": "タイトル自体がSARS-CoV-2の変異と進化の解析というウイルス学・微生物学の主題を明示しており、LLM推論システムとは分野が異なる。",
+    "first_checked_at": "2026-11-28T22:34:46+00:00",
+    "last_checked_at": "2026-11-28T22:34:46+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Variation and evolution analysis of SARS-CoV-2 using self-game sequence optimization"
+  },
+  "processed_at": "2026-11-28T22:34:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-af9b039bf366",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

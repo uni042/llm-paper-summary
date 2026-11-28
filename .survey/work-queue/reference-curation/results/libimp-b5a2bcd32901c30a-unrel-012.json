@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b5a2bcd32901c30a-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2502.11150",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2502.11150",
+    "identity_tokens": [
+      "arXiv:2502.11150"
+    ],
+    "reason": "タイトルが視線追跡による可読性評価手法の認知評価を明示し、HCI・評価研究でありLLM推論システムとは対象外。",
+    "first_checked_at": "2026-11-28T22:34:46+00:00",
+    "last_checked_at": "2026-11-28T22:34:46+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Eye Tracking Based Cognitive Evaluation of Automatic Readability Assessment Methods"
+  },
+  "processed_at": "2026-11-28T22:34:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b5a2bcd32901",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

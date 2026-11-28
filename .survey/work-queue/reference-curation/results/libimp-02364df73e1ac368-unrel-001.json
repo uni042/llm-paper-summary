@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-02364df73e1ac368-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2507.04397",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2507.04397",
+    "identity_tokens": [
+      "arXiv:2507.04397"
+    ],
+    "reason": "光学・SAR画像レジストレーション向けにState Space Model（Mamba）と多専門家融合で特徴抽出を行う手法であり、対象は画像位置合わせの精度向上である。LLM推論・サービング・デコード等の推論システムへの直接の技術的貢献は一次要旨にない。",
+    "first_checked_at": "2026-11-28T22:34:45+00:00",
+    "last_checked_at": "2026-11-28T22:34:45+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Multi-Expert Learning Framework With the State Space Model for Optical and SAR Image Registration"
+  },
+  "processed_at": "2026-11-28T22:34:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-02364df73e1a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

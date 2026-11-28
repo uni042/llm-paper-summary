@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-11-28T22:30:12+00:00",
-  "record_count": 10094,
+  "updated_at": "2026-11-28T22:34:47+00:00",
+  "record_count": 10117,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -154392,6 +154392,352 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Shared Latent Space by Both Languages for Non-Autoregressive Neural Machine Translation"
+    },
+    "DOI:10.1145/3583780.3615206": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3583780.3615206",
+      "identity_tokens": [
+        "DOI:10.1145/3583780.3615206"
+      ],
+      "reason": "推薦システムの多行動系列モデリングにFlash Attentionを導入しメモリ使用量と学習速度を改善するFATHを提案するが、主目的は推薦性能であり対象も学習過程である。注意機構の効率化要素はあるもののLLM推論システムとの関連は薄い。",
+      "first_checked_at": "2026-11-28T22:34:44+00:00",
+      "last_checked_at": "2026-11-28T22:34:44+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Flash Attention Transformer for Multi-Behaviour Recommendation"
+    },
+    "arXiv:2510.15596": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.15596",
+      "identity_tokens": [
+        "arXiv:2510.15596"
+      ],
+      "reason": "64K GPU規模の大規模分散学習について、演算子遅延分布を合成する統計的性能モデルPRISMで実行時間変動を予測する。分散基盤の性能モデリングではあるが対象は学習であり、LLM推論・サービングへの直接の貢献は示されていない。",
+      "first_checked_at": "2026-11-28T22:34:45+00:00",
+      "last_checked_at": "2026-11-28T22:34:45+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PRISM: Probabilistic Runtime Insights and Scalable Performance Modeling for Large-Scale Distributed Training"
+    },
+    "DOI:10.1109/iceca66444.2025.11382960": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iceca66444.2025.11382960",
+      "identity_tokens": [
+        "DOI:10.1109/iceca66444.2025.11382960"
+      ],
+      "reason": "OpenLLaMA-3Bのパーソナリティ発達タスク向け微調整にLoRA/QLoRAと4ビット量子化、RAGを組み合わせる応用研究である。量子化は微調整時のメモリ削減手段として使われるに過ぎず、推論システム自体への貢献は主目的ではない。",
+      "first_checked_at": "2026-11-28T22:34:45+00:00",
+      "last_checked_at": "2026-11-28T22:34:45+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Fine-Tuning Large Language Models for Personality Development"
+    },
+    "DOI:10.18653/v1/2025.findings-ijcnlp.12": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2025.findings-ijcnlp.12",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2025.findings-ijcnlp.12"
+      ],
+      "reason": "量子化で生じるSLMの安全性低下に対し、オンデバイスでリアルタイムにプロンプトをフィルタするLiteLMGuardを提案し遅延約135ms等を測る。オンデバイス量子化モデル運用に隣接するが、主たる貢献はガードレールによる安全性であり推論機構そのものではない。",
+      "first_checked_at": "2026-11-28T22:34:45+00:00",
+      "last_checked_at": "2026-11-28T22:34:45+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LiteLMGuard: Seamless and Lightweight On-Device Guardrails for Small Language Models against Quantization Vulnerabilities"
+    },
+    "DOI:10.48550/arxiv.2212.12842": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arxiv.2212.12842",
+      "identity_tokens": [
+        "DOI:10.48550/arxiv.2212.12842",
+        "arXiv:2212.12842"
+      ],
+      "reason": "モバイルSoC 60個からなるSoCクラスタをエッジサーバとして構築し、動画変換と深層学習推論を含むベンチマークでスループット・遅延・電力を計測する。エッジ推論計測の要素はあるが主対象はクラウドゲーミング等の汎用エッジワークロードでありLLM推論との関連は薄い。",
+      "first_checked_at": "2026-11-28T22:34:45+00:00",
+      "last_checked_at": "2026-11-28T22:34:45+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SoC-Cluster as an Edge Server: an Application-driven Measurement Study"
+    },
+    "arXiv:2502.00340": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2502.00340",
+      "identity_tokens": [
+        "arXiv:2502.00340"
+      ],
+      "reason": "CentrifugeはLLM学習時のトークンフィルタリングを疎性対応ライブラリで高速化する学習システムであり、推論・サービングではなく学習効率が主目的のため、推論システムとの関連は限定的である。",
+      "first_checked_at": "2026-11-28T22:34:45+00:00",
+      "last_checked_at": "2026-11-28T22:34:45+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Unlocking Full Efficiency of Token Filtering in Large Language Model Training"
+    },
+    "arXiv:2505.05619": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.05619",
+      "identity_tokens": [
+        "arXiv:2505.05619"
+      ],
+      "reason": "LiteLMGuardは量子化した小型言語モデルの有害応答リスクに対するオンデバイスのプロンプトフィルタリングであり、対象は安全性ガードであって推論高速化やサービング機構そのものではない。",
+      "first_checked_at": "2026-11-28T22:34:45+00:00",
+      "last_checked_at": "2026-11-28T22:34:45+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LiteLMGuard: Seamless and Lightweight On-Device Prompt Filtering for Safeguarding Small Language Models against Quantization-induced Risks and Vulnerabilities"
+    },
+    "arXiv:2508.00544": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2508.00544",
+      "identity_tokens": [
+        "arXiv:2508.00544"
+      ],
+      "reason": "PaPaformerは事前学習した並列パスを組み合わせるデコーダ型言語モデルの学習アーキテクチャで、学習時間の短縮が主眼であり、推論時の実行・サービングへの直接の貢献は一次要旨で具体化されていない。",
+      "first_checked_at": "2026-11-28T22:34:45+00:00",
+      "last_checked_at": "2026-11-28T22:34:45+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PaPaformer: Language Model from Pre-trained Parallel Paths"
+    },
+    "arXiv:2509.23381": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.23381",
+      "identity_tokens": [
+        "arXiv:2509.23381"
+      ],
+      "reason": "Guard Vectorはガードレールモデルのタスクベクトル合成とストリーミング対応の接頭辞学習による安全分類手法であり、推論基盤の効率化ではなくLLMガードレールの多言語拡張が主目的である。",
+      "first_checked_at": "2026-11-28T22:34:45+00:00",
+      "last_checked_at": "2026-11-28T22:34:45+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Guard Vector: Beyond English LLM Guardrails with Task-Vector Composition and Streaming-Aware Prefix SFT"
+    },
+    "arXiv:2311.17943": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2311.17943",
+      "identity_tokens": [
+        "arXiv:2311.17943"
+      ],
+      "reason": "LayerCollapseは全結合層の深さを削減する汎用ニューラルネットの構造化プルーニングであり、Transformer圧縮に触れるもののLLM推論システムに特化した実行機構や評価は一次要旨で明確でない。",
+      "first_checked_at": "2026-11-28T22:34:45+00:00",
+      "last_checked_at": "2026-11-28T22:34:45+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LayerCollapse: Adaptive compression of neural networks"
+    },
+    "arXiv:2305.06404": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2305.06404",
+      "identity_tokens": [
+        "arXiv:2305.06404"
+      ],
+      "reason": "8ビット化とLoRAでBLOOMを文類似度向けにファインチューニングする埋め込みモデル構築が主目的で、量子化は学習側の手段にとどまり、LLM推論システムへの直接貢献は薄い。",
+      "first_checked_at": "2026-11-28T22:34:45+00:00",
+      "last_checked_at": "2026-11-28T22:34:45+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LACoS-BLOOM: Low-rank Adaptation with Contrastive objective on 8 bits Siamese-BLOOM"
+    },
+    "arXiv:2502.14429": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2502.14429",
+      "identity_tokens": [
+        "arXiv:2502.14429"
+      ],
+      "reason": "Early-Exit COMETは機械翻訳の品質推定モデル内部の早期終了で評価計算を約半減させるが、対象は特定の評価モデルであり、汎用のLLM推論・サービング機構ではない。",
+      "first_checked_at": "2026-11-28T22:34:45+00:00",
+      "last_checked_at": "2026-11-28T22:34:45+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Early-Exit and Instant Confidence Translation Quality Estimation"
+    },
+    "arXiv:2505.22202": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.22202",
+      "identity_tokens": [
+        "arXiv:2505.22202"
+      ],
+      "reason": "文埋め込み予測による潜在推論でCoT比で推論FLOPsを半減させるが、主貢献は推論表現のモデリング手法であり、推論システム機構としての具体性は限定的。",
+      "first_checked_at": "2026-11-28T22:34:45+00:00",
+      "last_checked_at": "2026-11-28T22:34:45+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Latent Reasoning via Sentence Embedding Prediction"
+    },
+    "arXiv:2511.21475": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.21475",
+      "identity_tokens": [
+        "arXiv:2511.21475"
+      ],
+      "reason": "モバイル上の画像→動画拡散生成を対象に、ステップ蒸留やモバイル向け注意最適化でオンデバイス推論を高速化するが、対象はLLMではなく拡散モデル応用である。",
+      "first_checked_at": "2026-11-28T22:34:45+00:00",
+      "last_checked_at": "2026-11-28T22:34:45+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MobileI2V: Fast and High-Resolution Image-to-Video on Mobile Devices"
+    },
+    "arXiv:2510.08601": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.08601",
+      "identity_tokens": [
+        "arXiv:2510.08601"
+      ],
+      "reason": "エッジLLM向け長期記憶アーキテクチャでグラフ記憶のコミット・想起機構を提案するが、評価は対話記憶の質が中心で、推論処理そのものの効率機構としては間接的。",
+      "first_checked_at": "2026-11-28T22:34:45+00:00",
+      "last_checked_at": "2026-11-28T22:34:45+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Mnemosyne: An Unsupervised, Human-Inspired Long-Term Memory Architecture for Edge-Based LLMs"
+    },
+    "arXiv:2303.14409": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2303.14409",
+      "identity_tokens": [
+        "arXiv:2303.14409"
+      ],
+      "reason": "少数ショットで大規模ビジョンモデルを圧縮・特化し推論を最大3倍高速化するが、対象はビジョンモデルのタスク特化圧縮でありLLM推論ではない。",
+      "first_checked_at": "2026-11-28T22:34:45+00:00",
+      "last_checked_at": "2026-11-28T22:34:45+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Vision Models Can Be Efficiently Specialized via Few-Shot Task-Aware Compression"
+    },
+    "DOI:10.1109/tpami.2025.3527498": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tpami.2025.3527498",
+      "identity_tokens": [
+        "DOI:10.1109/tpami.2025.3527498"
+      ],
+      "reason": "潜在重み量子化により整数化学習のメモリを削減する量子化方式だが、目的は推論ではなく学習・ファインチューニング側の効率化である。",
+      "first_checked_at": "2026-11-28T22:34:45+00:00",
+      "last_checked_at": "2026-11-28T22:34:45+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Latent Weight Quantization for Integerized Training of Deep Neural Networks"
+    },
+    "DOI:10.1109/wacv61041.2025.00929": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/wacv61041.2025.00929",
+      "identity_tokens": [
+        "DOI:10.1109/wacv61041.2025.00929"
+      ],
+      "reason": "バンディットで注目パッチを選択しViTの注意計算を削減する機構だが、対象はビジョンTransformerの学習・推論でありLLM推論システムではない。",
+      "first_checked_at": "2026-11-28T22:34:45+00:00",
+      "last_checked_at": "2026-11-28T22:34:45+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Bandit-based Attention Mechanism in Vision Transformers"
+    },
+    "arXiv:2510.11221": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.11221",
+      "identity_tokens": [
+        "arXiv:2510.11221"
+      ],
+      "reason": "Webエージェント向けにコストを考慮してLLMを選択するクエリ特化ルータWebRouterであり、LLM利用コスト最適化として関連するが、主題はWeb自動化エージェントの応用であり推論サービング機構ではない。",
+      "first_checked_at": "2026-11-28T22:34:45+00:00",
+      "last_checked_at": "2026-11-28T22:34:45+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "WebRouter: Query-specific Router via Variational Information Bottleneck for Cost-sensitive Web Agent"
+    },
+    "arXiv:2511.03586": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.03586",
+      "identity_tokens": [
+        "arXiv:2511.03586"
+      ],
+      "reason": "異種アーキテクチャ向けMLライブラリ・カーネルの自動生成（PerfDojo/PerfLLM）であり、カーネル最適化として関連するが、対象はML全般でLLM推論への直接の貢献は要旨上不明瞭。",
+      "first_checked_at": "2026-11-28T22:34:46+00:00",
+      "last_checked_at": "2026-11-28T22:34:46+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PerfDojo: Automated ML Library Generation for Heterogeneous Architectures"
+    },
+    "arXiv:2501.17466": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2501.17466",
+      "identity_tokens": [
+        "arXiv:2501.17466"
+      ],
+      "reason": "DRAM内処理（PUD）のための動的ビット精度・適応的データ表現によるハードウェアフレームワークProteusであり、低精度演算基盤として関連するが、LLM推論への適用や評価は要旨に示されず関連は薄い。",
+      "first_checked_at": "2026-11-28T22:34:46+00:00",
+      "last_checked_at": "2026-11-28T22:34:46+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Proteus: Enabling High-Performance Processing-Using-DRAM with Dynamic Bit-Precision, Adaptive Data Representation, and Flexible Arithmetic"
+    },
+    "arXiv:2505.01892": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.01892",
+      "identity_tokens": [
+        "arXiv:2505.01892"
+      ],
+      "reason": "ONNX Optimizerの正しさを差分テストで検証するDiTOXであり、推論向けモデル最適化基盤の検証として関連するが、貢献は障害検出・局所化のテスト手法であり推論システム自体の改善ではない。",
+      "first_checked_at": "2026-11-28T22:34:46+00:00",
+      "last_checked_at": "2026-11-28T22:34:46+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "DiTOX: Fault Detection and Localization in the ONNX Optimizer"
+    },
+    "DOI:10.1109/access.2022.3169419": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/access.2022.3169419",
+      "identity_tokens": [
+        "DOI:10.1109/access.2022.3169419"
+      ],
+      "reason": "非自己回帰デコーダの長さ調整で機械翻訳のデコードを高速化するが、対象は翻訳モデル特化のデコーディング手法であり、汎用LLM推論システムではない。",
+      "first_checked_at": "2026-11-28T22:34:47+00:00",
+      "last_checked_at": "2026-11-28T22:34:47+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Non-Autoregressive Neural Machine Translation Model With Iterative Length Update of Target Sentence"
     }
   }
 }

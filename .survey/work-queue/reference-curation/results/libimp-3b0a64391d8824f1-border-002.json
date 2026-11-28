@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3b0a64391d8824f1-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2502.14429",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2502.14429",
+    "identity_tokens": [
+      "arXiv:2502.14429"
+    ],
+    "reason": "Early-Exit COMETは機械翻訳の品質推定モデル内部の早期終了で評価計算を約半減させるが、対象は特定の評価モデルであり、汎用のLLM推論・サービング機構ではない。",
+    "first_checked_at": "2026-11-28T22:34:45+00:00",
+    "last_checked_at": "2026-11-28T22:34:45+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Early-Exit and Instant Confidence Translation Quality Estimation"
+  },
+  "processed_at": "2026-11-28T22:34:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3b0a64391d88",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

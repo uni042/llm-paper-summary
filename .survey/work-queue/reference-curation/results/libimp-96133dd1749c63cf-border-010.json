@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-96133dd1749c63cf-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2501.17466",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2501.17466",
+    "identity_tokens": [
+      "arXiv:2501.17466"
+    ],
+    "reason": "DRAM内処理（PUD）のための動的ビット精度・適応的データ表現によるハードウェアフレームワークProteusであり、低精度演算基盤として関連するが、LLM推論への適用や評価は要旨に示されず関連は薄い。",
+    "first_checked_at": "2026-11-28T22:34:46+00:00",
+    "last_checked_at": "2026-11-28T22:34:46+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Proteus: Enabling High-Performance Processing-Using-DRAM with Dynamic Bit-Precision, Adaptive Data Representation, and Flexible Arithmetic"
+  },
+  "processed_at": "2026-11-28T22:34:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-96133dd1749c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

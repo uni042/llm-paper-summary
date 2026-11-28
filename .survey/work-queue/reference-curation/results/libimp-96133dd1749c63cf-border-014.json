@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-96133dd1749c63cf-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2505.01892",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2505.01892",
+    "identity_tokens": [
+      "arXiv:2505.01892"
+    ],
+    "reason": "ONNX Optimizerの正しさを差分テストで検証するDiTOXであり、推論向けモデル最適化基盤の検証として関連するが、貢献は障害検出・局所化のテスト手法であり推論システム自体の改善ではない。",
+    "first_checked_at": "2026-11-28T22:34:46+00:00",
+    "last_checked_at": "2026-11-28T22:34:46+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "DiTOX: Fault Detection and Localization in the ONNX Optimizer"
+  },
+  "processed_at": "2026-11-28T22:34:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-96133dd1749c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

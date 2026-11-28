@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-02364df73e1ac368-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2102.07635",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2102.07635",
+    "identity_tokens": [
+      "arXiv:2102.07635"
+    ],
+    "reason": "配達サービスの顧客自由記述を半教師あり知識蒸留（RoBERTaからALBERTへ）で取引カテゴリへ分類する業務応用である。蒸留は分類器の小型化手段であり、LLM推論システムへの直接の技術的貢献は一次要旨に示されていない。",
+    "first_checked_at": "2026-11-28T22:34:45+00:00",
+    "last_checked_at": "2026-11-28T22:34:45+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Improved Customer Transaction Classification using Semi-Supervised Knowledge Distillation"
+  },
+  "processed_at": "2026-11-28T22:34:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-02364df73e1a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

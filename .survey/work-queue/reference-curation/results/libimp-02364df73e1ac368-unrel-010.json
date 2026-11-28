@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-02364df73e1ac368-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2004.02199",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2004.02199",
+    "identity_tokens": [
+      "arXiv:2004.02199"
+    ],
+    "reason": "ニューラル機械翻訳の学習過程の内部動態をLoss Change Allocationの近似で解釈する分析研究であり、対象は学習ダイナミクスである。推論・デコード・サービング等の推論システムへの直接の技術的貢献は一次要旨にない。",
+    "first_checked_at": "2026-11-28T22:34:45+00:00",
+    "last_checked_at": "2026-11-28T22:34:45+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Understanding Learning Dynamics for Neural Machine Translation"
+  },
+  "processed_at": "2026-11-28T22:34:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-02364df73e1a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

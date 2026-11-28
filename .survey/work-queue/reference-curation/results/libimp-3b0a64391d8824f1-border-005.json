@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3b0a64391d8824f1-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2511.21475",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2511.21475",
+    "identity_tokens": [
+      "arXiv:2511.21475"
+    ],
+    "reason": "モバイル上の画像→動画拡散生成を対象に、ステップ蒸留やモバイル向け注意最適化でオンデバイス推論を高速化するが、対象はLLMではなく拡散モデル応用である。",
+    "first_checked_at": "2026-11-28T22:34:45+00:00",
+    "last_checked_at": "2026-11-28T22:34:45+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "MobileI2V: Fast and High-Resolution Image-to-Video on Mobile Devices"
+  },
+  "processed_at": "2026-11-28T22:34:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3b0a64391d88",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
