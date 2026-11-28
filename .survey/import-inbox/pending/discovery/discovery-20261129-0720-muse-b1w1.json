@@ -1,0 +1,181 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "reference_main_sha": "eb81f142ae97f5a605e338ff949c4fc70318d8c5",
+ "run_key": "muse-20261129-b1w1",
+ "record_count": 10,
+ "origin": "discovery_worklist",
+ "records": [
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.18653/v1/2025.findings-emnlp.914",
+   "identity_tokens": [
+    "DOI:10.18653/v1/2025.findings-emnlp.914"
+   ],
+   "title": "FAEDKV: Infinite-Window Fourier Transform for Unbiased KV Cache Compression",
+   "reason": "長文脈LLMのKVキャッシュ肥大に対し、周波数領域へのInfinite-Window Fourier Transformで全トークンの寄与を均等化する学習不要のKVキャッシュ圧縮FAEDKVを提案し、LongBenchで既存手法比最大22%改善と位置非依存の検索精度を示しており、KVキャッシュ圧縮への直接貢献が確認できる。",
+   "source_url": "https://doi.org/10.18653/v1/2025.findings-emnlp.914",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T07:20:00+09:00",
+   "last_checked_at": "2026-11-29T07:20:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 2
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "SemanticScholar:8f75ea35c30c188795ffc64afefbc4bf5c531fa4",
+   "identity_tokens": [
+    "SemanticScholar:8f75ea35c30c188795ffc64afefbc4bf5c531fa4"
+   ],
+   "title": "Dynamic Expert Quantization for Scalable Mixture-of-Experts Inference",
+   "reason": "単一GPUのHBM制約下でのMoE推論に対し、ルータ痕跡から専門家のhotnessを推定して高精度常駐集合をオンラインで配分する混合精度サービングDynaExqを提案し、Qwen3-MoEで静的PTQより精度を上げつつオフロード系比最大2.73倍のスループットを示しており、MoE推論・量子化への直接貢献が確認できる。",
+   "source_url": "https://www.semanticscholar.org/paper/8f75ea35c30c188795ffc64afefbc4bf5c531fa4",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T07:20:00+09:00",
+   "last_checked_at": "2026-11-29T07:20:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 6
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.18653/v1/2024.acl-long.270",
+   "identity_tokens": [
+    "DOI:10.18653/v1/2024.acl-long.270"
+   ],
+   "title": "RelayAttention for Efficient Large Language Model Serving with Long System Prompts",
+   "reason": "長いシステムプロンプトを共有するLLMサービングで、バッチ内各リクエストがシステムプロンプトのKVをDRAMから繰り返し読む冗長性を、因果注意の数理的再定式化によりバッチで1回だけ読むRelayAttentionで除去し、vLLM統合で実測改善を示しており、サービング・注意計算への直接貢献が確認できる。",
+   "source_url": "https://doi.org/10.18653/v1/2024.acl-long.270",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T07:20:00+09:00",
+   "last_checked_at": "2026-11-29T07:20:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 6
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1109/ICCD58817.2023.00068",
+   "identity_tokens": [
+    "DOI:10.1109/ICCD58817.2023.00068"
+   ],
+   "title": "Hardware-Software Co-Design for Content-Based Sparse Attention",
+   "reason": "事前学習大規模モデルの推論で二次複雑性によりボトルネックとなる注意機構に対し、内容相関の小さい関係を省くハードウェア適性の高いコンテンツベース疎性と専用ハードウェアの協調設計を提案し、V100比平均63倍高速化・505倍省エネを無精度損失で示しており、注意加速への直接貢献が確認できる。",
+   "source_url": "https://doi.org/10.1109/ICCD58817.2023.00068",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T07:20:00+09:00",
+   "last_checked_at": "2026-11-29T07:20:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 69
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2510.10676",
+   "identity_tokens": [
+    "arXiv:2510.10676"
+   ],
+   "title": "Bhasha-Rupantarika: Algorithm-Hardware Co-design approach for Multilingual Neural Machine Translation",
+   "reason": "多言語ニューラル機械翻訳システムを対象にFP4までの低精度量子化とFPGA協調設計でモデルサイズ・推論速度の改善を示すが、対象は翻訳専用モデルのIoT展開であり、LLM推論システム一般への貢献は限定的で応用主目的のためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2510.10676",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T07:20:00+09:00",
+   "last_checked_at": "2026-11-29T07:20:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 8
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/NCA67271.2025.00035",
+   "identity_tokens": [
+    "DOI:10.1109/NCA67271.2025.00035"
+   ],
+   "title": "ELTO: Energy-Latency Trade-off Optimization for Machine Learning Inference with Dynamic Batching",
+   "reason": "Triton Server上でバッチサイズとリクエスト率に対する遅延・エネルギーをプロファイルし回帰予測とコスト最適化で動的バッチングのバッチサイズを選ぶELTOを提案するが、評価はResNet系ビジョンモデルの汎用MLサービングであり、LLM推論への直接適用は示されていないためborderlineとする。",
+   "source_url": "https://doi.org/10.1109/NCA67271.2025.00035",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T07:20:00+09:00",
+   "last_checked_at": "2026-11-29T07:20:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 27
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2311.15402",
+   "identity_tokens": [
+    "arXiv:2311.15402"
+   ],
+   "title": "Learning Section Weights for Multi-Label Document Classification",
+   "reason": "要旨は複数セクションを持つ文書のマルチラベル分類でセクション重みを学習しF1を改善する手法であり、推論・サービング・デコード等の推論システムへの技術的貢献は含まれない。",
+   "source_url": "https://arxiv.org/abs/2311.15402",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T07:20:00+09:00",
+   "last_checked_at": "2026-11-29T07:20:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 18
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.21203/rs.3.rs-2963881/v1",
+   "identity_tokens": [
+    "DOI:10.21203/rs.3.rs-2963881/v1"
+   ],
+   "title": "CELL-E: A Text-To-Image Transformer for Protein Localization Prediction",
+   "reason": "要旨はアミノ酸配列からタンパク質の細胞内局在分布画像を生成するCELL-Eというタンパク質予測モデルであり、Transformerは応用モデルとして使われるだけで推論システムへの貢献はない。",
+   "source_url": "https://doi.org/10.21203/rs.3.rs-2963881/v1",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T07:20:00+09:00",
+   "last_checked_at": "2026-11-29T07:20:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 43
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:db1f7706ed9cdca2a3f9f5572076dba87d8f673b",
+   "identity_tokens": [
+    "SemanticScholar:db1f7706ed9cdca2a3f9f5572076dba87d8f673b"
+   ],
+   "title": "Do Large Language Models Need Statistical Foundations?",
+   "reason": "要旨はLLMの開発・応用に統計学の基礎的貢献が必要かを論じる立場表明であり、整合性・評価・不確実性定量化等の研究領域を挙げるのみで、推論システムの機構や計測への具体的な貢献はない。",
+   "source_url": "https://www.semanticscholar.org/paper/db1f7706ed9cdca2a3f9f5572076dba87d8f673b",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T07:20:00+09:00",
+   "last_checked_at": "2026-11-29T07:20:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 46
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1080/10618600.2025.2572324",
+   "identity_tokens": [
+    "DOI:10.1080/10618600.2025.2572324"
+   ],
+   "title": "Efficient Quantization Mean Estimation for Distributed Learning",
+   "reason": "要旨の量子化は分散平均推定における通信用相関量子化の分散低減理論であり、モデル量子化やLLM推論とは無関係で、推論システムへの貢献は確認できない。",
+   "source_url": "https://doi.org/10.1080/10618600.2025.2572324",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T07:20:00+09:00",
+   "last_checked_at": "2026-11-29T07:20:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 68
+  }
+ ]
+}
