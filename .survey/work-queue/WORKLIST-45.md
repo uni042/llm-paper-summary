@@ -1,7 +1,7 @@
 # Scheduled worker :45 worklist
 
 Worker: `scheduled-chat-45`  
-Generated: `2026-11-28T13:08:03+00:00`
+Generated: `2026-11-28T14:45:14+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -153,12 +153,12 @@ ready総数: **400** / 未claim総数: **400** / このworker向け: **133**
 
 ## リスト入り判定待ち Discovery候補
 
-未判定総数: **122235** / このworker向け: **500**
-事前選別: **quarantine** / 暫定隔離 **33295** / 監査再投入 **0** / 機械規則適用後 **118586** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
+未判定総数: **122236** / このworker向け: **500**
+事前選別: **quarantine** / 暫定隔離 **33295** / 監査再投入 **0** / 機械規則適用後 **118587** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
 
 | # | priority | 系統内引用最多 | 系統内引用合計 | identity | title | published | venue | 全被引用 | 参照関係 | 系統候補 | source |
 |---:|---:|---:|---:|---|---|---|---|---:|---:|---|---|
-| 1 | 16 | 12 | 16 | arXiv:2505.20776 | SpecExtend: A Drop-in Enhancement for Speculative Decoding of Long Sequences | 2025-05-27 | Annual Meeting of the Association for Computational Linguistics | 6 | 1 |  | [source](https://arxiv.org/abs/2505.20776) |
+| 1 | 16 | 12 | 16 | arXiv:2505.20776 | SpecExtend: A Drop-in Enhancement for Speculative Decoding of Long Sequences | 2025-05-27 | Annual Meeting of the Association for Computational Linguistics | 6 | 16 | 99-other-inference-systems, KV cache memory management / streaming inference / attention sinks / length extrapolation, Speculative Decoding, survey-speculative-decoding, 投機的デコード / 分布保存型デコード高速化, 投機的復号 / EAGLE, 投機的復号 / 無損失復号高速化, 正確な注意計算 / 入出力指向注意 / GPUカーネル最適化 / FlashAttention, 注意カーネル最適化 / 入出力認識アルゴリズム / 長文脈 / GPUメモリ階層 | [source](https://arxiv.org/abs/2505.20776) |
 | 2 | 29 | 6 | 25 | arXiv:2410.03960 | SwiftKV: Fast Prefill-Optimized Inference with Knowledge-Preserving Model Transformation | 2024-10-04 | Conference on Empirical Methods in Natural Language Processing | 19 | 26 | 07-kv-cache-optimization-compression, Conditional Computation, KV Cache Optimization / Compression, KV cache compression / cross-layer state merging, KV cache quantization / long-context inference / activation compression, LLM Serving / Scheduling / Disaggregation, Offload / Hierarchical Memory, Speculative Decoding, inference-systems, large-scale LLM inference / tensor partitioning / TPU serving / KV-cache memory efficiency, long-context inference / dynamic sparse attention / prefill acceleration, survey-speculative-decoding, 投機的復号 / 無損失復号高速化, 注意カーネル最適化 / 入出力認識アルゴリズム / 長文脈 / GPUメモリ階層 | [source](https://arxiv.org/abs/2410.03960) |
 | 3 | 1 | 6 | 6 | SemanticScholar:7a1ad871ad53bf6dc201101f7d2f59e1ebc2f61c | T WIN KV: A C OMPOSABLE R EPAIR P ASS FOR KV C ACHE E VICTION VIA P AIRWISE K EY R EDUNDANCY |  |  | 1 | 6 | KV cache memory management / streaming inference / attention sinks / length extrapolation, KV-cache compression / attention-based token selection / long-context inference, kv-cache-optimization-compression | [source](https://www.semanticscholar.org/paper/7a1ad871ad53bf6dc201101f7d2f59e1ebc2f61c) |
 | 4 | 10 | 3 | 3 | DOI:10.1109/MM.2025.3575361 | Splitwise: Efficient Generative LLM Inference Using Phase Splitting | 2025-07-01 | IEEE Micro | 0 | 3 | LLM Serving / Scheduling / Disaggregation, LLM serving scheduling / chunked prefill / iteration-level scheduling / pipeline parallelism | [source](https://doi.org/10.1109/MM.2025.3575361) |
