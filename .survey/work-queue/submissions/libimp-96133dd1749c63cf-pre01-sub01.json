@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Learning to Compress Contexts for Efficient Knowledge-based Visual Question Answering",
+      "source_url": "https://arxiv.org/abs/2409.07331",
+      "year": 2024,
+      "published": "2024-09-11",
+      "venue": "arXiv.org",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Multimodal large language models (MLLMs) have demonstrated great performance on visual question answering (VQA). When it comes to knowledge-based Visual Question Answering (KB-VQA), MLLMs may lack the specialized domain knowledge needed to answer questions, necessitating the retrieval of necessary information from external knowledge sources. Previous works like Retrival-Augmented VQA-v2 (RAVQA-v2) focus on utilizing as much input information, such as image-based textual descriptions and retrieved knowledge, as possible to improve performance, but they all overlook the issue that with the number of input tokens increasing, inference efficiency significantly decreases, which contradicts the demands of practical applications. To address this issue, we propose \\textbf{R}etrieval-\\textbf{A}ugmented MLLMs with Compressed Contexts (RACC). RACC learns to compress and aggregate retrieved knowledge for a given image-question pair, generating a compact modulation in the form of Key-Value (KV) cache to adapt the downstream frozen MLLM, thereby achieving effective and efficient inference. RACC achieves a state-of-the-art (SOTA) performance of 63.92\\% on OK-VQA. Moreover, it significantly reduces inference latency by 22.0\\%-59.7\\% compared to the prominent RAVQA-v2. Abundant experiments show RACC's broad applicability. It is compatible with various off-the-shelf MLLMs and can also handle different knowledge sources including textual and multimodal documents.",
+      "identifiers": [
+        "SemanticScholar:e832d80243cfa11e800f0084304c2659d0eeaf15"
+      ],
+      "semantic_scholar_id": "e832d80243cfa11e800f0084304c2659d0eeaf15",
+      "canonical_id": "arXiv:2409.07331",
+      "arxiv_id": "2409.07331",
+      "doi": "10.48550/arXiv.2409.07331",
+      "authors": [
+        "Wei-Xi Weng",
+        "Jie-Ming Zhu",
+        "Xiaojun Meng",
+        "Hao Zhang",
+        "Rui Zhang",
+        "Chun Yuan"
+      ],
+      "priority": 2,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 2,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 808,
+        "matched_prestigious_venue": null
+      },
+      "reason": "MLLMのKB-VQAで検索知識等の入力トークン増大による推論効率低下に対し、検索コンテキストを学習により圧縮・集約するRACCを提案し、コンテキスト圧縮による推論効率化へ直接貢献する。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-96133dd1749c",
+    "round": "libimp-96133dd1749c63cf-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-96133dd1749c63cf-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-96133dd1749c63cf-pre01.json",
+    "receipt": "sha256:9b45cb2e19209e50cdf89b8cfc0696f102aab08e16af388e04f9f528e0db030b"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-96133dd1749c",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

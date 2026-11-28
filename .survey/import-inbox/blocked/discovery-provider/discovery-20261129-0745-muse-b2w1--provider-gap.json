@@ -1,0 +1,69 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261129-b2w1::provider-gap",
+  "reference_main_sha": "eb81f142ae97f5a605e338ff949c4fc70318d8c5",
+  "record_count": 3,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2512.00083",
+      "identity_tokens": [
+        "arXiv:2512.00083"
+      ],
+      "title": "LLaMCAT: Optimizing Large Language Model Inference with Cache Arbitration and Throttling",
+      "reason": "LLaMCATはLLM推論時のラストレベルキャッシュを対象に、MSHRと負荷分散を意識したキャッシュ調停とスレッドスロットリングで帯域要求とキャッシュ競合を抑える具体的な推論メモリ最適化を提案している。",
+      "source_url": "https://arxiv.org/abs/2512.00083",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:45:00+09:00",
+      "last_checked_at": "2026-11-29T07:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 454
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2509.17072",
+      "identity_tokens": [
+        "arXiv:2509.17072"
+      ],
+      "title": "SnipSnap: A Joint Compression Format and Dataflow Co-Optimization Framework for Efficient Sparse LLM Accelerator Design",
+      "reason": "SnipSnapは疎なLLM推論アクセラレータ向けに圧縮フォーマットとデータフローを共同最適化し、階層的圧縮符号化と適応的圧縮エンジンで効率的な推論実行を狙う具体的な設計枠組みを提案している。",
+      "source_url": "https://arxiv.org/abs/2509.17072",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:45:00+09:00",
+      "last_checked_at": "2026-11-29T07:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 466
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/PIMRC62392.2025.11274878",
+      "identity_tokens": [
+        "DOI:10.1109/PIMRC62392.2025.11274878"
+      ],
+      "title": "Think Fast, Infer Smart: A Hybrid Distributed LLMs Inference at the Wireless Edge",
+      "reason": "無線エッジでの分散LLM推論を対象に、prefillとdecodeの計算・通信特性の違いを踏まえた協調推論フレームワークを提案し、低遅延なエッジ推論のスケーラビリティ改善を狙う具体的な分散推論手法である。",
+      "source_url": "https://doi.org/10.1109/PIMRC62392.2025.11274878",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:45:00+09:00",
+      "last_checked_at": "2026-11-29T07:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 20
+    }
+  ],
+  "parent_run_key": "muse-20261129-b2w1",
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261129-0745-muse-b2w1.json",
+  "provider_gap_ids": [
+    "DOI:10.1109/pimrc62392.2025.11274878",
+    "arXiv:2509.17072",
+    "arXiv:2512.00083"
+  ]
+}

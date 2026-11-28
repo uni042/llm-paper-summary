@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Benchmark GELU in Secure Multi-Party Computation",
+      "source_url": "https://doi.org/10.1109/GLOBECOM52923.2024.10901297",
+      "year": 2024,
+      "published": "2024-12-08",
+      "venue": "Global Communications Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": null,
+      "identifiers": [
+        "SemanticScholar:b98416eedf3dab16ed8742f46a47a9807253d4aa"
+      ],
+      "semantic_scholar_id": "b98416eedf3dab16ed8742f46a47a9807253d4aa",
+      "doi": "10.1109/GLOBECOM52923.2024.10901297",
+      "canonical_id": "DOI:10.1109/GLOBECOM52923.2024.10901297",
+      "authors": [
+        "Rui Zhang",
+        "Hong-Wei Li",
+        "Meng Hao",
+        "Han-Xiao Chen",
+        "Dongxiao Liu",
+        "Yuan Zhang",
+        "Dianhua Tang"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 720,
+        "matched_prestigious_venue": null
+      },
+      "reason": "一次要旨ではTransformer型LLMのオンライン推論サービスにおける秘密計算推論で支配的コストとなるGELUの既存セキュア実装を体系的にベンチマークし安全なLLM推論のボトルネックを具体的に扱っており、LLM推論コストへの直接の技術的貢献が確認できるため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-d839dfc16ae1",
+    "round": "libimp-d839dfc16ae16016-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-d839dfc16ae16016-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-d839dfc16ae16016-pre01.json",
+    "receipt": "sha256:549de58cf2c0e957aca9768f5612c6dc6cc45fce7e0a143bf4c04bbd32ab6487"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-d839dfc16ae1",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

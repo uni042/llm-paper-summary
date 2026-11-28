@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "To Exit or Not to Exit: Cost-Effective Early-Exit Architecture Based on Markov Decision Process",
+      "source_url": "https://doi.org/10.3390/math12142263",
+      "year": 2024,
+      "published": "2024-07-19",
+      "venue": "Mathematics",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Recently, studies on early-exit mechanisms have emerged to reduce the computational cost during the inference process of deep learning models. However, most existing early-exit architectures simply determine early exiting based only on a target confidence level in the prediction, without any consideration of the computational cost. Such an early-exit criterion fails to balance accuracy and cost, making it difficult to use in various environments. To address this problem, we propose a novel, cost-effective early-exit architecture in which an early-exit criterion is designed based on the Markov decision process (MDP). Since the early-exit decisions within an early-exit model are sequential, we model them as an MDP problem to maximize accuracy as much as possible while minimizing the computational cost. Then, we develop a cost-effective early-exit algorithm using reinforcement learning that solves the MDP problem. For each input sample, the algorithm dynamically makes early-exit decisions considering the relative importance of accuracy and computational cost in a given environment, thereby balancing the trade-off between accuracy and cost regardless of the environment. Consequently, it can be used in various environments, even in a resource-constrained environment. Through extensive experiments, we demonstrate that our proposed architecture can effectively balance the trade-off in different environments, while the existing architectures fail to do so since they focus only on reducing their cost while preventing the degradation of accuracy.",
+      "identifiers": [
+        "SemanticScholar:0586024459d7bbf87bd42021408042ee48075467"
+      ],
+      "semantic_scholar_id": "0586024459d7bbf87bd42021408042ee48075467",
+      "doi": "10.3390/math12142263",
+      "canonical_id": "DOI:10.3390/math12142263",
+      "authors": [
+        "Kyu-Sik Kim",
+        "Hyun-Suk Lee"
+      ],
+      "priority": 2,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 2,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 862,
+        "matched_prestigious_venue": null
+      },
+      "reason": "深層学習モデルの推論コスト削減のための早期終了（early-exit）判定をマルコフ決定過程として定式化し、精度と計算コストのトレードオフを環境に応じて動的に制御する強化学習アルゴリズムを提案しており、推論時計算削減の具体的な機構が要旨で確認できるため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "ADMIRE: ADaptive method to enhance Multiple Image REsolutions in text-rich multi-image understanding",
+      "source_url": "https://doi.org/10.1145/3711896.3737187",
+      "year": 2025,
+      "published": "2025-08-03",
+      "venue": "Knowledge Discovery and Data Mining",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Recent advancements in multi-image understanding have been significant, yet methods that treat all images equally face challenges when handling dense visual OCR information and ultra-long sequences. This results in difficulty focusing on the relevant pages, leading to redundancy and limited effectiveness. To address these issues, we propose an effcient and effective method that enhances multi-image document understanding by dynamically adjusting image resolutions based on attention from large visual language models. This approach enhances both performance and efficiency without modifying the underlying model architecture. Firstly, we propose Text-Guided Key Image Selector to focus on important images. Secondly, we sort visual information by importance score, adaptively increasing the tokens for important images while compressing or dropping the tokens for less important or irrelevant visual inputs. Experimental results across four open datasets and one closed industry dataset, using two mainstream models, demonstrate the efficacy of our approach. We achieve state-of-the-art performance for OCR-free methods, with scores of 82.78 on MP-DocVQA and 56.05 on DUDE (a 7.42-point improvement), using the Qwen2vl-7B model. Despite a slight increase in inference time, our model still shows notable improvements of 4.78 points on MP-DocVQA and 3.28 points on DUDE. Our code will be publicly available for noncommercial use at https://github.com/Alipay-Med/admire.git",
+      "identifiers": [
+        "SemanticScholar:c0f63cbd9a0a9c417dd09fa6e514477fc1a82529"
+      ],
+      "semantic_scholar_id": "c0f63cbd9a0a9c417dd09fa6e514477fc1a82529",
+      "doi": "10.1145/3711896.3737187",
+      "canonical_id": "DOI:10.1145/3711896.3737187",
+      "authors": [
+        "Qi-Peng Zhu",
+        "Xiong Wang",
+        "Zhi-Hong Lu",
+        "Jiang-Wei Lao",
+        "Congyun Jin",
+        "Jie Chen",
+        "Yingzhe Peng",
+        "Qi Zhu",
+        "Lianzhen Zhong",
+        "Jia-Jia Liu",
+        "Peng Wei",
+        "Jian Wang"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 482,
+        "matched_prestigious_venue": null
+      },
+      "reason": "LVLMの注意に基づき画像解像度を動的に調整し、重要画像へ視覚トークンを厚く配分しつつ不要な視覚トークンを圧縮・除去することで、モデル構造を変えずにマルチ画像理解の性能と推論効率を同時に高める具体的な推論時トークン削減手法が要旨で確認できるため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Vanishing Contributions: A Unified Framework for Smooth and Iterative Model Compression",
+      "source_url": "https://arxiv.org/abs/2510.09696",
+      "year": 2025,
+      "published": "2025-10-09",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The increasing scale of Deep Neural Networks (DNNs) introduces the need for compression techniques such as pruning, quantization, and low-rank decomposition. While these methods are very effective at reducing memory, computation, and energy consumption, they may introduce severe accuracy degradation, which is often mitigated by using iterative, gradual compression. However, different compression techniques require distinct iterative approaches, and some result in unstable, discontinuous model fine-tuning. We introduce Vanishing Contributions (VCON), a unified framework for the smooth, iterative transition of DNNs into a compressed form. Rather than replacing the original network directly with its compressed version, VCON executes both in parallel during fine-tuning. The contribution of the original (uncompressed) model is progressively reduced, while that of the compressed model is gradually increased. This affine combination allows the network to slowly adapt, improving stability and mitigating accuracy degradation. We evaluate VCON on computer vision and natural language processing benchmarks, using multiple compression strategies. In most settings, our framework improves accuracy over post-shot and iterative baselines. Typical gains exceed 1%, while some configuration exhibits improvements above 15%. VCON is thus compatible with existing compression techniques and consistently improves performance across diverse tasks.",
+      "identifiers": [
+        "SemanticScholar:e36741b6f9eda9da8df99f46049ce5de94bd0349"
+      ],
+      "semantic_scholar_id": "e36741b6f9eda9da8df99f46049ce5de94bd0349",
+      "canonical_id": "arXiv:2510.09696",
+      "arxiv_id": "2510.09696",
+      "authors": [
+        "Lorenzo Nikiforos",
+        "Luciano Prono",
+        "Charalampos Antoniadis",
+        "Fabio Pareschi",
+        "R. Rovatti",
+        "G. Setti"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 415,
+        "matched_prestigious_venue": null
+      },
+      "reason": "剪定・量子化・低ランク分解といった異なる圧縮手法へ統一的に適用できる、圧縮モデルと元モデルを並行実行しながら寄与を滑らかに移行させる圧縮フレームワークVCONを提案し、CVとNLPベンチマークで圧縮時の精度劣化緩和を示しており、モデル圧縮の具体的機構が要旨で確認できるため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-973f1f43bfad",
+    "round": "libimp-973f1f43bfad9351-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 3,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-973f1f43bfad9351-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-973f1f43bfad9351-pre01.json",
+    "receipt": "sha256:757faf684cfd7f42fc6e643d34c62f77f9f1af0f369467e98aa4acd2d84a7098"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-973f1f43bfad",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

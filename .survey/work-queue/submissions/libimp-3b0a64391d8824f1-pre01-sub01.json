@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "A 28nm 49.7TOPS/W Sparse Transformer Processor with Random-Projection-Based Speculation, Multi-Stationary Dataflow, and Redundant Partial Product Elimination",
+      "source_url": "https://doi.org/10.1109/A-SSCC58667.2023.10347953",
+      "year": 2023,
+      "published": "2023-11-05",
+      "venue": "International Symposium on Security in Computing and Communications",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Transformer models have shown remarkable performance in various fields with significant accuracy improvement compared to traditional artificial intelligence models [1], [2]. However, the high computational and memory complexity of Transformer models limits their deployment on power-constrained edge devices. Dynamic sparse attention (DSA) is a feasible method to improve throughput and energy efficiency by predicting significant attention computation during inference and then skipping insignificant ones [3], [4]. Although a high sparsity ratio has the potential for significant energy savings, realizing high energy efficiency via DSA is challenging due to three factors, as shown in Fig. 1. Firstly, traditional processors apply single-stage sparsity speculation method, which incurs low speculation benefits in DSA due to a dilemma: the sparsity speculation of attention relies on computing the entire QK matrix [3], which already accounts for 30-48.9% of attention block computation. Secondly, DSA introduces dynamic sparse data distribution and matrix sizes for the input/weight/output (IWO), resulting in redundant memory access when computing with traditional single X-stationary dataflow (X stands for I/W/O) [4]–[6]. Each of the IWO matrices can be the ideal stationary object to achieve minimum memory access. Finally, the attention scores computed after DSA speculation usually have similar significance, involving several identical partial products and sums (PP and PS), which have no contribution since adding the same value to each input of softmax does not affect its outputs.",
+      "identifiers": [
+        "SemanticScholar:cc0def8a7bf96f1c0d419e0710a6098e1ece5720"
+      ],
+      "semantic_scholar_id": "cc0def8a7bf96f1c0d419e0710a6098e1ece5720",
+      "doi": "10.1109/A-SSCC58667.2023.10347953",
+      "canonical_id": "DOI:10.1109/A-SSCC58667.2023.10347953",
+      "authors": [
+        "Yu-Bin Qin",
+        "Yang Wang",
+        "Dazheng Deng",
+        "Xiao-Long Yang",
+        "Zhi-Ren Zhao",
+        "Yang Zhou",
+        "Yuanqi Fan",
+        "Jingchuan Wei",
+        "Tianbao Chen",
+        "Lei-Bo Liu",
+        "Shao-Jun Wei",
+        "Yang Hu",
+        "Shou-Yi Yin"
+      ],
+      "priority": 4,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 4,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1119,
+        "matched_prestigious_venue": null
+      },
+      "reason": "動的疎注意の推論を対象に、ランダム射影ベースの投機や多定常データフローを備えた28nm疎Transformerプロセッサを実装しており、エッジでのTransformer推論高速化への直接のハードウェア貢献が具体的。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Understanding Serverless Inference in Mobile-Edge Networks: A Benchmark Approach",
+      "source_url": "https://doi.org/10.1109/TCC.2024.3521657",
+      "year": 2025,
+      "published": "2025-01-01",
+      "venue": "IEEE Transactions on Cloud Computing",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Although the emerging serverless paradigm has the potential to become a dominant way of deploying cloud-service tasks across millions of mobile and IoT devices, the overhead characteristics of executing these tasks on such a volume of mobile devices remain largely unclear. To address this issue, this paper conducts a deep analysis based on the OpenFaaS platform—a popular open-source serverless platform for mobile edge environments—to investigate the overhead of performing deep learning inference tasks on mobile devices. To thoroughly evaluate the inference overhead, we develop a performance benchmark, named <italic>ESBench</italic>, whereby a set of comprehensive experiments are conducted with respect to a bunch of simulated mobile devices associated with an edge cluster. Our investigation reveals that the performance of deep learning inference tasks is significantly influenced by the model size and resource contention in mobile devices, leading to up to <inline-formula><tex-math notation=\"LaTeX\">$3\\times$</tex-math><alternatives><mml:math><mml:mrow><mml:mn>3</mml:mn><mml:mo>×</mml:mo></mml:mrow></mml:math><inline-graphic xlink:href=\"wang-ieq1-3521657.gif\"/></alternatives></inline-formula> degradation in performance. Moreover, we observe that the network environment can negatively impact the performance of mobile inference, increasing the CPU overhead under poor network conditions. Based on our findings, we further propose some recommendations for designing efficient serverless platforms and resource management strategies as well as for deploying serverless computing in the mobile edge environment.",
+      "identifiers": [
+        "SemanticScholar:d0ae0fa7d03283e0bf5533ba33e1ab3c420d43d3"
+      ],
+      "semantic_scholar_id": "d0ae0fa7d03283e0bf5533ba33e1ab3c420d43d3",
+      "doi": "10.1109/TCC.2024.3521657",
+      "canonical_id": "DOI:10.1109/TCC.2024.3521657",
+      "authors": [
+        "Junhong Chen",
+        "Yan-Ying Lin",
+        "Shi-Jie Peng",
+        "Shuai-Peng Wu",
+        "K. Kent",
+        "Hao Dai",
+        "Ke Ye",
+        "Yang Wang"
+      ],
+      "priority": 4,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 4,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 696,
+        "matched_prestigious_venue": null
+      },
+      "reason": "モバイルエッジのサーバレス環境で深層学習推論のオーバーヘッドをベンチマークESBenchで計測・分析しており、推論基盤の計測としての直接貢献が具体的。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "OPASCA: Outer Product-Based Accelerator With Unified Architecture for Sparse Convolution and Attention",
+      "source_url": "https://doi.org/10.1109/TCAD.2024.3483092",
+      "year": 2025,
+      "published": "2025-04-01",
+      "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Vision transformer (ViT)-based models have achieved state-of-the-art accuracy in many computer vision tasks, but their attention mechanism is more computation and communication intensive than convolutional neural networks (CNNs). To adapt ViT-based models for resource-constrained edge computing platforms, techniques, such as network sparsity and convolution-attention combination, have been proposed to reduce processing costs without compromising accuracy. Therefore, specific hardware designs able to handle sparsity in both convolution and attention operations are required to accelerate the processing speed. In view of this, this work proposes OPASCA, an accelerator featuring a unified hardware architecture that supports irregular activation and weight sparsity in both operations. Specifically, this target is achieved with the following contributions: 1) we employ outer product dataflow to efficiently handle sparse weights and input neurons, supporting both convolution and attention computing with minimal hardware overhead; 2) we design a hierarchical butterfly network to route the output neurons to the accumulation buffers, minimizing the conflicts among outer product results and reducing the hardware overhead of accumulation banks; and 3) we propose a novel encoding scheme that achieves more compact sparse inputs and enhances multiplier utilization. Evaluations on VGG-16, ViT, BoTNet, and Conformer models show that OPASCA outperforms state-of-the-art accelerators by $1.60 \\times -2.08 \\times $ on sparse convolution tasks and by $1.18 \\times -1.70 \\times $ on sparse attention tasks in term of performance. It also reduces DRAM access to 19%–86% and energy consumption to 36%–92% of those of the counterpart designs.",
+      "identifiers": [
+        "SemanticScholar:de161eec49c454f4ea248c1f50a3362f6375ca5c"
+      ],
+      "semantic_scholar_id": "de161eec49c454f4ea248c1f50a3362f6375ca5c",
+      "doi": "10.1109/TCAD.2024.3483092",
+      "canonical_id": "DOI:10.1109/TCAD.2024.3483092",
+      "authors": [
+        "Qimin Zhou",
+        "Hui Xu",
+        "Jingyu Li",
+        "Tuo Ma",
+        "Chang-Lin Chen"
+      ],
+      "priority": 4,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 4,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 606,
+        "matched_prestigious_venue": null
+      },
+      "reason": "疎な畳み込みと注意の両方を処理する統一アーキテクチャのアクセラレータOPASCAを設計し、疎注意タスクで性能・DRAMアクセス・エネルギーで優位を示しており、注意計算の推論高速化への直接貢献が具体的。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Serving Transformer Models via Joint Requst Scheduling and Batching in the Network Edge",
+      "source_url": "https://doi.org/10.1109/TSUSC.2025.3528105",
+      "year": 2025,
+      "published": "2025-07-01",
+      "venue": "IEEE Transactions on Sustainable Computing",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Transformers have dominated the field of natural language processing, attributed to their capability to handle sequential input data. There is a surge of work on computational and networking optimizations, aimed at improving the training efficiency of Transformers. However, transformer inference, a cornerstone of myriad AI services, remains relatively underexplored. With the challenge of variable-length inputs, conventional methods adopt padding schemes, resulting in computational waste. Moreover, works on transformer inference often overlook the integration between request scheduling and batching, which play pivotal roles in inference systems. To address these challenges, we introduce TCB, a comprehensive Transformer inference system that integrates a ConcatBatching scheme to reduce computational redundancy by concatenating requests. In addition, we present an online request batching algorithm, designed to augment the throughput of scheduled requests. Consider a muiti-server case, we further introduce a joint request assignment and batching scheduling policy to fully utilize resources on servers while ensuring quality-of-service of inference. Extensive experiments demonstrate that our proposed methods can significantly outperform existing works.",
+      "identifiers": [
+        "SemanticScholar:1008e203b2a112f98bc1f630c4d654a2242a6868"
+      ],
+      "semantic_scholar_id": "1008e203b2a112f98bc1f630c4d654a2242a6868",
+      "doi": "10.1109/TSUSC.2025.3528105",
+      "canonical_id": "DOI:10.1109/TSUSC.2025.3528105",
+      "authors": [
+        "Bo-Qian Fu",
+        "Fa-Hao Chen",
+        "Peng Li",
+        "De-Ze Zeng"
+      ],
+      "priority": 4,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 4,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 515,
+        "matched_prestigious_venue": null
+      },
+      "reason": "ネットワークエッジでのTransformer推論システムTCBを提案し、リクエスト連結バッチングとオンラインスケジューリングでスループットとQoSを改善しており、推論サービングへの直接の技術的貢献が具体的。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Exploring the Potential of Flexible 8-bit Format: Design and Algorithm",
+      "source_url": "https://arxiv.org/abs/2310.13513",
+      "year": 2023,
+      "published": "2023-10-20",
+      "venue": "arXiv.org",
+      "citation_count": 3,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Neural network quantization is widely used to reduce model inference complexity in real-world deployments. However, traditional integer quantization suffers from accuracy degradation when adapting to various dynamic ranges. Recent research has focused on a new 8-bit format, FP8, with hardware support for both training and inference of neural networks but lacks guidance for hardware design. In this paper, we analyze the benefits of using FP8 quantization and provide a comprehensive comparison of FP8 with INT quantization. Then we propose a flexible mixed-precision quantization framework that supports various number systems, enabling optimal selection of the most appropriate quantization format for different neural network architectures. Experimental results demonstrate that our proposed framework achieves competitive performance compared to full precision on various tasks, including image classification, object detection, segmentation, and natural language understanding. Our work furnishes critical insights into the tangible benefits and feasibility of employing FP8 quantization, paving the way for heightened neural network efficiency in tangible scenarios. Our code is available in the supplementary material.",
+      "identifiers": [
+        "SemanticScholar:6ef8751c06a70ca7aaec6cc421752437cb2ca197"
+      ],
+      "semantic_scholar_id": "6ef8751c06a70ca7aaec6cc421752437cb2ca197",
+      "canonical_id": "arXiv:2310.13513",
+      "arxiv_id": "2310.13513",
+      "doi": "10.48550/arXiv.2310.13513",
+      "authors": [
+        "Zhuoyi Zhang",
+        "Yunchen Zhang",
+        "Gong-Lei Shi",
+        "Yu-Jiong Shen",
+        "Ruihao Gong",
+        "Xiao Xia",
+        "Qi Zhang",
+        "Le-Wei Lu",
+        "Xiang-Long Liu"
+      ],
+      "priority": 3,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 3,
+        "citation_count": 3,
+        "total": 3,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1135,
+        "matched_prestigious_venue": null
+      },
+      "reason": "FP8とINTの比較分析に基づき、ニューラルネットの推論複雑度を下げる柔軟な混合精度量子化フレームワークと8ビット形式の設計指針を提示しており、量子化による推論効率化への直接の技術的貢献が具体的。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-3b0a64391d88",
+    "round": "libimp-3b0a64391d8824f1-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 6,
+    "round_submission_count": 2,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-3b0a64391d8824f1-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-3b0a64391d8824f1-pre01.json",
+    "receipt": "sha256:ce7f5050195439ef41e3df5d44a3f6524c5023620d1ec802b5e4427c9e6d7148"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-3b0a64391d88",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
