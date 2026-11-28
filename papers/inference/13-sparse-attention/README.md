@@ -23,7 +23,7 @@
 - [11-llm-serving-scheduling-disaggregation](../11-llm-serving-scheduling-disaggregation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（268本）
+## 自動生成の論文一覧（269本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/13-sparse-attention/)
 
@@ -41,7 +41,7 @@
   前世代GLM-4.5の3550億/320億活性と比較すると、総容量を増やしながら毎トークンの計算増加を限定する設計である。論文は長系列の注意計算で約1.5〜2倍の削減効果を述べるが、これは全システムの要求処理率が一律2倍になるという意味ではない。
 
 - **2026-03 · [IndexCache: Accelerating Sparse Attention via Cross-Layer Index Reuse](2026-2603.12201-indexcache-cross-layer-index-reuse.md)**  
-  実装：✓ ・ リポジトリ内被引用：35  
+  実装：✓ ・ リポジトリ内被引用：36  
   各層で繰り返す疎注意のトークン選択を一部の層だけで計算し、後続層に再利用する。30B DSAモデルの200K文脈でインデクサ計算を75%削減し、プリフィルを1.82倍、デコードを1.48倍高速化した。
 
 - **2026-08 · [On the Design of Qwen3.8-Next Architecture: Evaluation, Efficiency, and Training Stability](2026-2608.30320-on-the-design-of-qwen3-8-next-architecture-evaluation-efficiency-and-tra.md)**  
@@ -385,6 +385,10 @@
 - **2026-11 · [Factorized Context Attention: From Emulated to Native Grid Probing](2026-2611.32423-factorized-context-attention-from-emulated-to-native-grid-probing.md)**  
   実装：[✓](https://github.com/mohammad2012191/FCA) ・ リポジトリ内被引用：0  
   グリッドプロービングのアテンションパターンを、入力の一度だけの符号化と階段型位置割り当てでモデル内部のブロック疎アテンションとして実行し、長文テキストで単一パス比9〜14ポイントの精度とウィンドウの4倍までの到達範囲を、再符号化なしに得た学習なしの長文脈の読み方。
+
+- **2026-11 · [EarlySelectKV: Anticipatory KV Selection via Cross-Layer Query Proxies](2026-2611.01715-earlyselectkv-anticipatory-kv-selection-via-cross-layer-query-proxies.md)**  
+  実装：[✓](https://github.com/sea-with-sakura/EarlySelectKV) ・ リポジトリ内被引用：0  
+  前層の隠れ状態と次層クエリ射影（またはSVD低ランク射影）から次層用の代理クエリを先行計算し、CPU側K要約ルーティングを注意計算前に重ねてスループットを最大12.4%向上させつつ疎KV選択精度を保つ学習不要手法。
 
 - **2026-11 · [DTS: Delta-Based Tile Scoring for Efficient Long-Context Sparse Attention](2026-2611.25938-dts-delta-based-tile-scoring-for-efficient-long-context-sparse-attention.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "637630be359643203809b07ba7c2e13b2aa5b839",
+  "base_commit": "2ccfc98fd5c41508f6ab3ffa1173065638d85641",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -703,6 +703,7 @@
     "2026-2602.15379-flashmem-supporting-modern-dnn-workloads-on-mobile-with-gpu-memory-hierarchy-optimizations.json",
     "2026-2602.15521-expertweaver-unlocking-the-inherent-moe-in-dense-llms-with-glu-activation-patterns.json",
     "2026-2602.15563-1-bit-wonder-improving-qat-performance-in-the-low-bit-regime-through-k-means-quantization.json",
+    "2026-2602.17254-trivance-latency-optimal-allreduce-by-shortcutting-multiport-networks.json",
     "2026-2602.18846-duet-vlm-dual-stage-unified-efficient-token-reduction-for-vlm-training-and-inference.json",
     "2026-2602.19762-hexagon-mlir-an-ai-compilation-stack-for-qualcomm-s-neural-processing-units-npus.json",
     "2026-2602.19870-apet-approximation-error-guided-token-compression-for-efficient-vlms.json",
@@ -848,6 +849,7 @@
     "2026-2604.22281-docprune-efficient-document-question-answering-via-background-question-and-comprehension-aware-token-pruning.json",
     "2026-2604.22577-quantclaw-precision-where-it-matters-for-openclaw.json",
     "2026-2604.22583-adaptive-head-budgeting-for-efficient-multi-head-attention.json",
+    "2026-2604.22881-mtserve-efficient-serving-for-generative-recommendation-models-with-hier.json",
     "2026-2604.23108-mixture-of-heterogeneous-grouped-experts-for-language-modeling.json",
     "2026-2604.23717-headrouter-dynamic-head-weight-routing-for-task-adaptive-audio-token-pruning.json",
     "2026-2604.23994-when-to-commit-towards-variable-size-self-contained-blocks-for-discrete-diffusion-language-models.json",
@@ -1710,6 +1712,7 @@
     "2026-2611.01182-fast-and-exact-relative-position-attention-via-structure-aware-kernels.json",
     "2026-2611.01450-cipherflow-compiling-ai-programs-for-efficient-cryptographically-secure-inference.json",
     "2026-2611.01617-seeing-what-matters-verifying-what-pays-load-adaptive-speculative-decoding-for-vision-language-models.json",
+    "2026-2611.01715-earlyselectkv-anticipatory-kv-selection-via-cross-layer-query-proxies.json",
     "2026-2611.01735-cacheweave-learning-to-recompute-for-efficient-position-independent-kv-caching.json",
     "2026-2611.01859-apto-self-adaptive-cpu-gpu-hybrid-moe-inference-on-shared-pcs.json",
     "2026-2611.01864-quantizing-recurrent-language-models-is-easier-than-you-think.json",
@@ -56981,6 +56984,33 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2602.17254": {
+      "order": [
+        "2026-11-28T17:51:53+00:00",
+        "2026-2602.17254-trivance-latency-optimal-allreduce-by-shortcutting-multiport-networks.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2604.22881": {
+      "order": [
+        "2026-11-28T17:52:40+00:00",
+        "2026-2604.22881-mtserve-efficient-serving-for-generative-recommendation-models-with-hier.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.01715": {
+      "order": [
+        "2026-11-28T17:53:28+00:00",
+        "2026-2611.01715-earlyselectkv-anticipatory-kv-selection-via-cross-layer-query-proxies.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -71254,6 +71284,15 @@
     "arxiv:2608.00026": [
       "papers/inference/19-inference-evaluation-benchmarking/2026-2608.00026-request-level-energy-attribution-for-batched-llm-serving.md",
       "papers/inference/19-inference-evaluation-benchmarking/2026-2608.00026-request-level-energy-attribution-for-batched-llm-serving.md"
+    ],
+    "arxiv:2602.17254": [
+      "papers/inference/99-other-inference-systems/2026-2602.17254-trivance-latency-optimal-allreduce-by-shortcutting-multiport-networks.md"
+    ],
+    "arxiv:2604.22881": [
+      "papers/inference/10-kv-cache-offload-recomputation/2026-2604.22881-mtserve-efficient-serving-for-generative-recommendation-models-with-hier.md"
+    ],
+    "arxiv:2611.01715": [
+      "papers/inference/13-sparse-attention/2026-2611.01715-earlyselectkv-anticipatory-kv-selection-via-cross-layer-query-proxies.md"
     ]
   }
 }
