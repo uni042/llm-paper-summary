@@ -1,0 +1,49 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261129-b2w4::chunk-0002-of-0002",
+  "reference_main_sha": "eb81f142ae97f5a605e338ff949c4fc70318d8c5",
+  "record_count": 2,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/SANER64311.2025.00045",
+      "identity_tokens": [
+        "DOI:10.1109/SANER64311.2025.00045"
+      ],
+      "title": "SpeedGen: Enhancing Code Efficiency through Large Language Model-Based Performance Optimization",
+      "reason": "LLMを使ってコードの実行性能を自動最適化するソフトウェア工学ツールであり、LLM推論システム自体への貢献はない。",
+      "source_url": "https://doi.org/10.1109/SANER64311.2025.00045",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:45:00+09:00",
+      "last_checked_at": "2026-11-29T07:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 37
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ACCESS.2022.3169419",
+      "identity_tokens": [
+        "DOI:10.1109/ACCESS.2022.3169419"
+      ],
+      "title": "A Non-Autoregressive Neural Machine Translation Model With Iterative Length Update of Target Sentence",
+      "reason": "非自己回帰デコーダの長さ調整で機械翻訳のデコードを高速化するが、対象は翻訳モデル特化のデコーディング手法であり、汎用LLM推論システムではない。",
+      "source_url": "https://doi.org/10.1109/ACCESS.2022.3169419",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:45:00+09:00",
+      "last_checked_at": "2026-11-29T07:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 253
+    }
+  ],
+  "parent_run_key": "muse-20261129-b2w4",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 22
+}

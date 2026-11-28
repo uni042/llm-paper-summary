@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "reference_main_sha": "eb81f142ae97f5a605e338ff949c4fc70318d8c5",
+  "run_key": "muse-20261129-b2w2::chunk-0001-of-0002",
+  "record_count": 20,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.63317/2xvcrwukhuh8",
+      "identity_tokens": [
+        "DOI:10.63317/2xvcrwukhuh8"
+      ],
+      "title": "ORTicket: Let One Robust BERT Ticket Transfer across Different Tasks",
+      "reason": "頑健なBERTサブネットワーク（チケット）のタスク間転移による敵対的防御ORTicketであり、貢献は敵対的学習の転移による頑健性で、LLM推論システムへの直接貢献はない。",
+      "source_url": "https://doi.org/10.63317/2xvcrwukhuh8",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:45:00+09:00",
+      "last_checked_at": "2026-11-29T07:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 295
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2211.00106",
+      "identity_tokens": [
+        "arXiv:2211.00106"
+      ],
+      "title": "Data-Efficient Cross-Lingual Transfer with Language-Specific Subnetworks",
+      "reason": "言語固有サブネットワークによる多言語モデルのファインチューニング時クロスリンガル転移の改善であり、学習手法で推論システムへの直接貢献はない。",
+      "source_url": "https://arxiv.org/abs/2211.00106",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:45:00+09:00",
+      "last_checked_at": "2026-11-29T07:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 297
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2305.07016",
+      "identity_tokens": [
+        "arXiv:2305.07016"
+      ],
+      "title": "A General-Purpose Multilingual Document Encoder",
+      "reason": "多言語文書エンコーダの事前学習（階層型Transformerと対照学習）であり、表現学習が主題で推論システムへの直接貢献はない。",
+      "source_url": "https://arxiv.org/abs/2305.07016",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:45:00+09:00",
+      "last_checked_at": "2026-11-29T07:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 298
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2308.02123",
+      "identity_tokens": [
+        "arXiv:2308.02123"
+      ],
+      "title": "Eva: A General Vectorized Approximation Framework for Second-order Optimization",
+      "reason": "二階最適化のメモリ・時間効率化フレームワークEvaであり、学習用オプティマイザが主題で推論システムではない。",
+      "source_url": "https://arxiv.org/abs/2308.02123",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:45:00+09:00",
+      "last_checked_at": "2026-11-29T07:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 298
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2402.04325",
+      "identity_tokens": [
+        "arXiv:2402.04325"
+      ],
+      "title": "Enhance DNN Adversarial Robustness and Efficiency via Injecting Noise to Non-Essential Neurons",
+      "reason": "非本質ニューロンへのノイズ注入によるDNNの敵対的頑健性向上が主題であり、効率への言及は副次的で、LLM推論システムへの直接貢献はない。",
+      "source_url": "https://arxiv.org/abs/2402.04325",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:45:00+09:00",
+      "last_checked_at": "2026-11-29T07:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 299
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2408.17377",
+      "identity_tokens": [
+        "arXiv:2408.17377"
+      ],
+      "title": "NDP: Next Distribution Prediction as a More Broad Target",
+      "reason": "次トークン予測を次分布予測へ拡張する学習パラダイムの提案であり、学習目的の変更が主題で推論システムへの直接貢献はない。",
+      "source_url": "https://arxiv.org/abs/2408.17377",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:45:00+09:00",
+      "last_checked_at": "2026-11-29T07:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 300
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2409.07331",
+      "identity_tokens": [
+        "arXiv:2409.07331"
+      ],
+      "title": "Learning to Compress Contexts for Efficient Knowledge-based Visual Question Answering",
+      "reason": "MLLMのKB-VQAで検索知識等の入力トークン増大による推論効率低下に対し、検索コンテキストを学習により圧縮・集約するRACCを提案し、コンテキスト圧縮による推論効率化へ直接貢献する。",
+      "source_url": "https://arxiv.org/abs/2409.07331",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:45:00+09:00",
+      "last_checked_at": "2026-11-29T07:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 300
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2409.17898",
+      "identity_tokens": [
+        "arXiv:2409.17898"
+      ],
+      "title": "MC-SEMamba: A Simple Multi-channel Extension of SEMamba",
+      "reason": "Mambaベース音声強調SEMambaのマルチチャネル拡張であり、音声強調タスクのモデル改良で、LLM推論システムへの直接貢献はない。",
+      "source_url": "https://arxiv.org/abs/2409.17898",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:45:00+09:00",
+      "last_checked_at": "2026-11-29T07:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 300
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2410.01820",
+      "identity_tokens": [
+        "arXiv:2410.01820"
+      ],
+      "title": "PixelBytes: Catching Unified Representation for Multimodal Generation",
+      "reason": "テキスト・音声・ピクセル画像等を統一表現で扱うマルチモーダル生成の技術報告であり、生成モデルの表現学習で推論システムへの直接貢献はない。",
+      "source_url": "https://arxiv.org/abs/2410.01820",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:45:00+09:00",
+      "last_checked_at": "2026-11-29T07:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 301
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2411.12508",
+      "identity_tokens": [
+        "arXiv:2411.12508"
+      ],
+      "title": "Probe-Me-Not: Protecting Pre-trained Encoders from Malicious Probing",
+      "reason": "事前学習エンコーダの悪意あるプロービングを防ぐEncoderLockであり、モデルの利用認可・保護が主題で推論システムへの直接貢献はない。",
+      "source_url": "https://arxiv.org/abs/2411.12508",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:45:00+09:00",
+      "last_checked_at": "2026-11-29T07:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 301
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2501.17466",
+      "identity_tokens": [
+        "arXiv:2501.17466"
+      ],
+      "title": "Proteus: Enabling High-Performance Processing-Using-DRAM with Dynamic Bit-Precision, Adaptive Data Representation, and Flexible Arithmetic",
+      "reason": "DRAM内処理（PUD）のための動的ビット精度・適応的データ表現によるハードウェアフレームワークProteusであり、低精度演算基盤として関連するが、LLM推論への適用や評価は要旨に示されず関連は薄い。",
+      "source_url": "https://arxiv.org/abs/2501.17466",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:45:00+09:00",
+      "last_checked_at": "2026-11-29T07:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 302
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.20393",
+      "identity_tokens": [
+        "arXiv:2502.20393"
+      ],
+      "title": "Walking the Web of Concept-Class Relationships in Incrementally Trained Interpretable Models",
+      "reason": "漸進学習される解釈可能モデルの概念‐クラス関係の保持に関する研究であり、解釈可能性・継続学習が主題で推論システムへの直接貢献はない。",
+      "source_url": "https://arxiv.org/abs/2502.20393",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:45:00+09:00",
+      "last_checked_at": "2026-11-29T07:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 303
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.10017",
+      "identity_tokens": [
+        "arXiv:2503.10017"
+      ],
+      "title": "Speedy MASt3R",
+      "reason": "3Dビジョンの画像マッチングモデルMASt3Rの推論高速化であり、対象は視覚モデルのマッチング処理でLLM推論システムへの直接貢献はない。",
+      "source_url": "https://arxiv.org/abs/2503.10017",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:45:00+09:00",
+      "last_checked_at": "2026-11-29T07:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 303
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.10233",
+      "identity_tokens": [
+        "arXiv:2503.10233"
+      ],
+      "title": "ARLED: Leveraging LED-Based ARMAN Model for Abstractive Summarization of Persian Long Documents",
+      "reason": "LEDベースモデルによるペルシャ語長文文書の抽象的要約であり、要約タスクのモデル応用で推論システムへの直接貢献はない。",
+      "source_url": "https://arxiv.org/abs/2503.10233",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:45:00+09:00",
+      "last_checked_at": "2026-11-29T07:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 304
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.01892",
+      "identity_tokens": [
+        "arXiv:2505.01892"
+      ],
+      "title": "DiTOX: Fault Detection and Localization in the ONNX Optimizer",
+      "reason": "ONNX Optimizerの正しさを差分テストで検証するDiTOXであり、推論向けモデル最適化基盤の検証として関連するが、貢献は障害検出・局所化のテスト手法であり推論システム自体の改善ではない。",
+      "source_url": "https://arxiv.org/abs/2505.01892",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:45:00+09:00",
+      "last_checked_at": "2026-11-29T07:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 304
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.10493",
+      "identity_tokens": [
+        "arXiv:2505.10493"
+      ],
+      "title": "DACL-RAG: Data Augmentation Strategy With Curriculum Learning for Retrieval-Augmented Generation",
+      "reason": "カリキュラム学習によるデータ拡張でRAGの学習データ品質問題に対処するDACL-RAGであり、RAGの学習手法で推論システムへの直接貢献はない。",
+      "source_url": "https://arxiv.org/abs/2505.10493",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:45:00+09:00",
+      "last_checked_at": "2026-11-29T07:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 305
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2508.10836",
+      "identity_tokens": [
+        "arXiv:2508.10836"
+      ],
+      "title": "SoK: Data Minimization in Machine Learning",
+      "reason": "機械学習におけるデータ最小化原則のSoK（体系化）であり、プライバシー・規制の整理が主題で、LLM推論システムへの直接貢献はない。",
+      "source_url": "https://arxiv.org/abs/2508.10836",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:45:00+09:00",
+      "last_checked_at": "2026-11-29T07:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 307
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.01167",
+      "identity_tokens": [
+        "arXiv:2509.01167"
+      ],
+      "title": "TempCore: Are Video QA Benchmarks Temporally Grounded?",
+      "reason": "Video QAベンチマークの時間的根拠を診断するFrame Selection Sensitivityと評価サブセットTempCoreの提案であり、ベンチマーク診断が主題で推論システムへの直接貢献はない。",
+      "source_url": "https://arxiv.org/abs/2509.01167",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:45:00+09:00",
+      "last_checked_at": "2026-11-29T07:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 307
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.01178",
+      "identity_tokens": [
+        "arXiv:2509.01178"
+      ],
+      "title": "Efficient and High-Accuracy Secure Two-Party Protocols for a Class of Functions with Real-number Inputs",
+      "reason": "実数入力を持つ関数群に対する安全な二者間プロトコルの効率・精度改善であり、暗号プロトコルが主題でLLM推論システムへの直接貢献はない。",
+      "source_url": "https://arxiv.org/abs/2509.01178",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:45:00+09:00",
+      "last_checked_at": "2026-11-29T07:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 308
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.16539",
+      "identity_tokens": [
+        "arXiv:2509.16539"
+      ],
+      "title": "Long document summarization using page specific target text alignment and distilling page importance",
+      "reason": "ページ単位のターゲット整合とページ重要度蒸留による長文要約モデルPTSであり、要約タスクのモデル改良で推論システムへの直接貢献はない。",
+      "source_url": "https://arxiv.org/abs/2509.16539",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:45:00+09:00",
+      "last_checked_at": "2026-11-29T07:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 308
+    }
+  ],
+  "parent_run_key": "muse-20261129-b2w2",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 25
+}
