@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261129-b1w8::chunk-0001-of-0003",
+  "reference_main_sha": "eb81f142ae97f5a605e338ff949c4fc70318d8c5",
+  "record_count": 20,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2310.05829",
+      "identity_tokens": [
+        "arXiv:2310.05829"
+      ],
+      "title": "USTEP: Spatio-Temporal Predictive Learning Under a Unified View",
+      "reason": "時空間予測学習の再帰型・非再帰型モデリングを統一的に論じる自己教師あり学習の研究であり、LLMの推論・サービング機構への貢献はない。",
+      "source_url": "https://arxiv.org/abs/2310.05829",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 328
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2402.09725",
+      "identity_tokens": [
+        "arXiv:2402.09725"
+      ],
+      "title": "Improving Non-autoregressive Machine Translation with Error Exposure and Consistency Regularization",
+      "reason": "非自己回帰機械翻訳の学習時と推論時の分布乖離を誤り露出と整合性正則化で抑える学習手法であり、非自己回帰デコードには関連するが対象は翻訳モデルの学習であり推論システムの機構ではない。",
+      "source_url": "https://arxiv.org/abs/2402.09725",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 328
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2407.08196",
+      "identity_tokens": [
+        "arXiv:2407.08196"
+      ],
+      "title": "SoupLM: Model Integration in Large Language and Multi-Modal Models",
+      "reason": "LLaMA系の派生モデル群をスープ戦略で単一のマルチモーダルLLMへ統合するモデル統合の研究であり、推論の高速化やサービングへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2407.08196",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 329
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2410.09298",
+      "identity_tokens": [
+        "arXiv:2410.09298"
+      ],
+      "title": "DeepOSets: Non-Autoregressive In-Context Learning with Permutation-Invariance Inductive Bias",
+      "reason": "順列不変性の帰納バイアスを持つ非自己回帰アーキテクチャDeepOSetsで文脈内学習が創発することを示す基礎研究であり、LLM推論システムの技術ではない。",
+      "source_url": "https://arxiv.org/abs/2410.09298",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 329
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.12979",
+      "identity_tokens": [
+        "arXiv:2410.12979"
+      ],
+      "title": "BlabberSeg: Real-Time Embedded Open-Vocabulary Aerial Segmentation",
+      "reason": "CLIPSegのプロンプト・モデル特徴再利用で計算量を削減しJetson上でリアルタイム航空セグメンテーションを実現する最適化だが、対象はUAV向け視覚言語セグメンテーション応用でありLLM推論そのものではない。",
+      "source_url": "https://arxiv.org/abs/2410.12979",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 329
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2411.15438",
+      "identity_tokens": [
+        "arXiv:2411.15438"
+      ],
+      "title": "Efficient Ternary Weight Embedding Model: Bridging Scalability and Performance",
+      "reason": "事前学習済み埋め込みモデルの線形層を三値重み化するファインチューニング枠組みで量子化・圧縮には直接関わるが、対象は検索・推薦向け埋め込みモデルでありLLM推論ではない。",
+      "source_url": "https://arxiv.org/abs/2411.15438",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 330
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2411.16729",
+      "identity_tokens": [
+        "arXiv:2411.16729"
+      ],
+      "title": "DiM-Gestor: Co-Speech Gesture Generation with Adaptive Layer Normalization Mamba-2",
+      "reason": "Mamba-2を用いた音声駆動の同時発話ジェスチャ生成モデルであり、仮想人生成という応用が目的でLLM推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2411.16729",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 330
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.08601",
+      "identity_tokens": [
+        "arXiv:2503.08601"
+      ],
+      "title": "LiSu: A Dataset and Method for LiDAR Surface Normal Estimation",
+      "reason": "LiDAR点群の表面法線推定のための合成データセットと手法の提案であり、自動運転向け3D知覚の研究でLLM推論とは無関係である。",
+      "source_url": "https://arxiv.org/abs/2503.08601",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 331
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.11346",
+      "identity_tokens": [
+        "arXiv:2503.11346"
+      ],
+      "title": "AIstorian lets AI be a historian: A KG-powered multi-agent system for accurate biography generation",
+      "reason": "知識グラフ駆動RAGとマルチエージェントで歴史人物の伝記生成を行う応用システムであり、LLM推論・サービングの機構への貢献はない。",
+      "source_url": "https://arxiv.org/abs/2503.11346",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 332
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.12935",
+      "identity_tokens": [
+        "arXiv:2503.12935"
+      ],
+      "title": "L2HCount:Generalizing Crowd Counting from Low to High Crowd Density via Density Simulation",
+      "reason": "低密度シーンから高密度シーンへ汎化する群衆カウントの学習枠組みであり、画像認識タスクの研究でLLM推論とは無関係である。",
+      "source_url": "https://arxiv.org/abs/2503.12935",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 332
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.22841",
+      "identity_tokens": [
+        "arXiv:2503.22841"
+      ],
+      "title": "GmNet: Revisiting Gating Mechanisms From A Frequency View",
+      "reason": "ゲーティング機構の働きを周波数の観点から理論的に分析する研究であり、LLM推論システムの実装・最適化への貢献はない。",
+      "source_url": "https://arxiv.org/abs/2503.22841",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 332
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2504.09639",
+      "identity_tokens": [
+        "arXiv:2504.09639"
+      ],
+      "title": "Leveraging Reasoning Model Answers to Enhance Non-Reasoning Model Capability",
+      "reason": "推論モデルの回答を教師データとして非推論モデルをSFTで強化する学習手法の検討であり、推論システムではなくモデル学習の研究である。",
+      "source_url": "https://arxiv.org/abs/2504.09639",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 333
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.16942",
+      "identity_tokens": [
+        "arXiv:2505.16942"
+      ],
+      "title": "Efficient All-Pairs Correlation Volume Sampling for Optical Flow Estimation",
+      "reason": "光学フロー推定における全ペア相関ボリュームのサンプリングをメモリ・計算効率化するアルゴリズムだが、対象はRAFT系の画像処理演算子でありLLM推論ではない。",
+      "source_url": "https://arxiv.org/abs/2505.16942",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 333
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.21421",
+      "identity_tokens": [
+        "arXiv:2505.21421"
+      ],
+      "title": "A Physics-Augmented GraphGPS Framework for the Reconstruction of 3D Riemann Problems from Sparse Data",
+      "reason": "物理情報付きGraphGPSで疎データから3Dリーマン問題を再構成する流体力学の逆問題研究であり、LLM推論とは無関係である。",
+      "source_url": "https://arxiv.org/abs/2505.21421",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 333
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.23863",
+      "identity_tokens": [
+        "arXiv:2505.23863"
+      ],
+      "title": "PhyxMamba: Chaotic System Reconstruction from Short Context Observations with Generative State-Space Models",
+      "reason": "生成状態空間モデルで短い観測からカオス力学系を再構成する科学計算の研究であり、Mamba系モデルの応用先は物理系解析でLLM推論ではない。",
+      "source_url": "https://arxiv.org/abs/2505.23863",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 334
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.01712",
+      "identity_tokens": [
+        "arXiv:2506.01712"
+      ],
+      "title": "A Vertical Approach to Designing and Managing Sustainable Heterogeneous Edge Data Centers",
+      "reason": "AI計算向けエッジデータセンターの設計・運用を炭素排出の観点から垂直統合する手法論であり、推論基盤に隣接はするがLLM推論・サービングの具体的機構は扱っていない。",
+      "source_url": "https://arxiv.org/abs/2506.01712",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 334
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.19874",
+      "identity_tokens": [
+        "arXiv:2506.19874"
+      ],
+      "title": "Towards Provable (In)Secure Model Weight Release Schemes",
+      "reason": "モデル重みの安全な公開スキームに暗号学的なセキュリティ定義を与えTaylorMLPの脆弱性を示す研究であり、推論システムの技術ではない。",
+      "source_url": "https://arxiv.org/abs/2506.19874",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 334
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2507.06738",
+      "identity_tokens": [
+        "arXiv:2507.06738"
+      ],
+      "title": "DIFFUMA: High-Fidelity Spatio-Temporal Video Prediction via Dual-Path Mamba and Diffusion Enhancement",
+      "reason": "Mambaと拡散モデルによる時空間ビデオ予測と半導体ダイシング工程のデータセット構築であり、産業画像応用でLLM推論とは無関係である。",
+      "source_url": "https://arxiv.org/abs/2507.06738",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 335
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2507.11978",
+      "identity_tokens": [
+        "arXiv:2507.11978"
+      ],
+      "title": "NineToothed: A Triton-Based High-Level Domain-Specific Language for Machine Learning",
+      "reason": "Triton上に逐次セマンティクスで高性能カーネルを書けるDSL NineToothedを提案しカーネル開発基盤には関わるが、対象は機械学習全般のプログラミングモデルでありLLM推論カーネルの具体的貢献は要旨で確認できない。",
+      "source_url": "https://arxiv.org/abs/2507.11978",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 335
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2508.14556",
+      "identity_tokens": [
+        "arXiv:2508.14556"
+      ],
+      "title": "Mamba2 Meets Silence: Robust Vocal Source Separation for Sparse Regions",
+      "reason": "Mamba2とバンド分割によるボーカル音源分離モデルであり、音楽信号処理の応用が目的でLLM推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2508.14556",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 335
+    }
+  ],
+  "parent_run_key": "muse-20261129-b1w8",
+  "chunk_index": 1,
+  "chunk_count": 3,
+  "source_record_count": 44
+}

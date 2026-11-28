@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261129-b1w7::chunk-0001-of-0002",
+  "reference_main_sha": "eb81f142ae97f5a605e338ff949c4fc70318d8c5",
+  "record_count": 20,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/FUZZ-IEEE55066.2022.9882595",
+      "identity_tokens": [
+        "DOI:10.1109/FUZZ-IEEE55066.2022.9882595"
+      ],
+      "title": "A Study on the Best Way to Compress Natural Language Processing Models",
+      "reason": "既存の最先端モデル圧縮手法を複数のNLPモデルへ適用し、低性能ハードウェア上での効率・簡素さ・環境負荷を比較評価した研究であり、圧縮と推論コストには関係するが新規の圧縮・推論機構の提案ではなく適用評価に留まるため。",
+      "source_url": "https://doi.org/10.1109/FUZZ-IEEE55066.2022.9882595",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 313
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/Forge66646.2025.00013",
+      "identity_tokens": [
+        "DOI:10.1109/Forge66646.2025.00013"
+      ],
+      "title": "HyRACC: A Hybrid Retrieval-Augmented Framework for More Efficient Code Completion",
+      "reason": "ブロックレベルとトークンレベルのハイブリッドDBと2段階検索でコード補完RAGの検索コスト・応答速度・ストレージを改善するが、貢献の中心は補完精度と検索側の最適化であり、LLM推論・サービング機構そのものではないため。",
+      "source_url": "https://doi.org/10.1109/Forge66646.2025.00013",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 313
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ICASSPW62465.2024.10626175",
+      "identity_tokens": [
+        "DOI:10.1109/ICASSPW62465.2024.10626175"
+      ],
+      "title": "Edge-Optimized Model for Multimedia Classification using Linguistic Metadata",
+      "reason": "テキスト埋め込みモデルの低ランク因子分解とLSTMの共同最適化で消費者向けTV上のリアルタイム推論を示すが、対象は17クラスのマルチメディア分類という特定タスクのエッジ実装であり、LLM推論システムとしての貢献は限定的なため。",
+      "source_url": "https://doi.org/10.1109/ICASSPW62465.2024.10626175",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 314
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICTAI66417.2025.00200",
+      "identity_tokens": [
+        "DOI:10.1109/ICTAI66417.2025.00200"
+      ],
+      "title": "Domain Adaptive Document Reranking for Retrieval Augmented Generation",
+      "reason": "MoEパラダイムでRAG用リランカーをドメイン適応ファインチューニングしQAの回答精度を上げる研究であり、MoEは学習手法として使われ、推論・サービングの効率化機構への直接貢献は要旨に認められないため。",
+      "source_url": "https://doi.org/10.1109/ICTAI66417.2025.00200",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 314
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/IJCNN55064.2022.9892283",
+      "identity_tokens": [
+        "DOI:10.1109/IJCNN55064.2022.9892283"
+      ],
+      "title": "LordBERT: Embedding Long Text by Segment Ordering with BERT",
+      "reason": "BERTの長文処理の二次計算量に対し入力をセグメント分割し順序付けして埋め込む長文表現モデルであり、貢献は文書埋め込みの表現学習であって推論システムの高速化機構ではないため。",
+      "source_url": "https://doi.org/10.1109/IJCNN55064.2022.9892283",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 315
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/TON.2026.3678315",
+      "identity_tokens": [
+        "DOI:10.1109/TON.2026.3678315"
+      ],
+      "title": "ARION: Aggregated Routing for In-Order Optimized Network Load Balancing in Data Centers",
+      "reason": "リーフ・スパイン型データセンタネットワーク向けにフロー集約とリンク利用率で輻輳回避ルーティングを行う分散負荷分散アルゴリズムであり、対象は汎用DCネットワークであってLLM分散推論やサービングへの直接貢献は要旨に認められないため。",
+      "source_url": "https://doi.org/10.1109/TON.2026.3678315",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 315
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/WSC63780.2024.10838953",
+      "identity_tokens": [
+        "DOI:10.1109/WSC63780.2024.10838953"
+      ],
+      "title": "Perceiving Copulas for Multimodal Time Series Forecasting",
+      "reason": "Perceiverとコピュラベース注意でマルチモーダル時系列のCDFを予測する予測モデルであり、計算資源の削減は時系列予測タスク内の工夫であってLLM推論システムへの直接貢献は要旨に認められないため。",
+      "source_url": "https://doi.org/10.1109/WSC63780.2024.10838953",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 316
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3447545.3451185",
+      "identity_tokens": [
+        "DOI:10.1145/3447545.3451185"
+      ],
+      "title": "GradeML: Towards Holistic Performance Analysis for Machine Learning Workflows",
+      "reason": "MLワークフロー全体の性能解析ツールの必要性を論じるビジョン論文であり、計測という観点では推論基盤にも関係しうるが、具体的なシステム実装や推論サービング計測の貢献は要旨上示されず、学習ワークフロー中心のため。",
+      "source_url": "https://doi.org/10.1145/3447545.3451185",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 316
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3493700.3493722",
+      "identity_tokens": [
+        "DOI:10.1145/3493700.3493722"
+      ],
+      "title": "Enhanced Text Classification using Proxy Labels and Knowledge Distillation",
+      "reason": "集荷・配送サービスのテキスト分類をプロキシラベルと知識蒸留で改善する応用研究であり、蒸留は分類器の学習手法として用いられ、LLM推論・圧縮システムへの直接貢献は要旨に認められないため。",
+      "source_url": "https://doi.org/10.1145/3493700.3493722",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 317
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3711896.3737187",
+      "identity_tokens": [
+        "DOI:10.1145/3711896.3737187"
+      ],
+      "title": "ADMIRE: ADaptive method to enhance Multiple Image REsolutions in text-rich multi-image understanding",
+      "reason": "LVLMの注意に基づき画像解像度を動的に調整し、重要画像へ視覚トークンを厚く配分しつつ不要な視覚トークンを圧縮・除去することで、モデル構造を変えずにマルチ画像理解の性能と推論効率を同時に高める具体的な推論時トークン削減手法が要旨で確認できるため。",
+      "source_url": "https://doi.org/10.1145/3711896.3737187",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 317
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1360/ssi-2025-0245",
+      "identity_tokens": [
+        "DOI:10.1360/ssi-2025-0245"
+      ],
+      "title": "Context-aware embodied intelligence: from environmental understanding to autonomous decision-making",
+      "reason": "環境理解から自律的意思決定までを扱う文脈認識型の身体性知能（embodied intelligence）の研究動向レビューであり、ロボティクス寄りの総説であってLLM推論システムへの直接貢献は要旨に認められないため。",
+      "source_url": "https://doi.org/10.1360/ssi-2025-0245",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 318
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.14428/esann/2023.es2023-3",
+      "identity_tokens": [
+        "DOI:10.14428/esann/2023.es2023-3"
+      ],
+      "title": "Green Machine Learning",
+      "reason": "計算コストを増やさず環境負荷と包摂性に配慮するグリーン機械学習の考え方を論じる論考であり、推論効率の具体的技術やシステムへの貢献は要旨に認められないため。",
+      "source_url": "https://doi.org/10.14428/esann/2023.es2023-3",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 318
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.3390/math12142263",
+      "identity_tokens": [
+        "DOI:10.3390/math12142263"
+      ],
+      "title": "To Exit or Not to Exit: Cost-Effective Early-Exit Architecture Based on Markov Decision Process",
+      "reason": "深層学習モデルの推論コスト削減のための早期終了（early-exit）判定をマルコフ決定過程として定式化し、精度と計算コストのトレードオフを環境に応じて動的に制御する強化学習アルゴリズムを提案しており、推論時計算削減の具体的な機構が要旨で確認できるため。",
+      "source_url": "https://doi.org/10.3390/math12142263",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 319
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.4108/airo.5962",
+      "identity_tokens": [
+        "DOI:10.4108/airo.5962"
+      ],
+      "title": "Mapping Generative Artificial Intelligence (GAI's) Exciting Future: From Gemini to Q* and Beyond",
+      "reason": "MoEとマルチモーダル学習がAGIへ果たす役割を論じソーシャルネットワーク分析等で展望を描く探索的論考であり、MoE推論やサービングの具体的技術貢献は要旨に認められないため。",
+      "source_url": "https://doi.org/10.4108/airo.5962",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 319
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2402.17682",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2402.17682"
+      ],
+      "title": "NextLevelBERT: Investigating Masked Language Modeling with Higher-Level Representations for Long Documents",
+      "reason": "テキストチャンクの埋め込みをマスク予測する階層型マスク言語モデルで長文文書ベクトルを得る事前学習手法であり、貢献は長文表現学習であって推論システムの高速化機構ではないため。",
+      "source_url": "https://doi.org/10.48550/arXiv.2402.17682",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 320
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2403.12231",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2403.12231"
+      ],
+      "title": "Edge-Disjoint Spanning Trees on Star-Product Networks",
+      "reason": "スタープロダクトネットワーク上の辺素な全域木に関するグラフ理論・ネットワークトポロジの研究であり、LLM推論や分散推論基盤への直接貢献は要旨に認められないため。",
+      "source_url": "https://doi.org/10.48550/arXiv.2403.12231",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 320
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2502.15132",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2502.15132"
+      ],
+      "title": "CoT-ICL Lab: A Petri Dish for Studying Chain-of-Thought Learning from In-Context Demonstrations",
+      "reason": "合成トークン化データセットでChain-of-Thoughtのin-context学習の遷移を系統的に調べる学習科学的な実験基盤であり、推論システムやデコード高速化への直接貢献は要旨に認められないため。",
+      "source_url": "https://doi.org/10.48550/arXiv.2502.15132",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 321
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2505.23868",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2505.23868"
+      ],
+      "title": "Noise-Robustness Through Noise: Asymmetric LoRA Adaption with Poisoning Expert",
+      "reason": "非対称LoRAに毒性エキスパートを組み込みノイズデータへの頑健性を高めるパラメータ効率ファインチューニング手法であり、推論時にエキスパートをマスクする要素はあるものの貢献の中心は学習時のノイズ耐性であって推論システムではないため。",
+      "source_url": "https://doi.org/10.48550/arXiv.2505.23868",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 321
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.48550/arXiv.2510.09696",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2510.09696"
+      ],
+      "title": "Vanishing Contributions: A Unified Approach to Smoothly Transition Neural Models into Compressed Form",
+      "reason": "剪定・量子化・低ランク分解といった異なる圧縮手法へ統一的に適用できる、圧縮モデルと元モデルを並行実行しながら寄与を滑らかに移行させる圧縮フレームワークVCONを提案し、CVとNLPベンチマークで圧縮時の精度劣化緩和を示しており、モデル圧縮の具体的機構が要旨で確認できるため。",
+      "source_url": "https://doi.org/10.48550/arXiv.2510.09696",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 321
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.5220/0012266100003636",
+      "identity_tokens": [
+        "DOI:10.5220/0012266100003636"
+      ],
+      "title": "A Semi-Automatic Light-Weight Approach Towards Data Generation for a Domain-Specific FAQ Chatbot Using Human-in-the-Loop",
+      "reason": "ドメイン固有FAQチャットボット向けに人間参加型で学習データを半自動生成する手法と人事ユースケースでの検証であり、LongT5の推論利用は付随的で、LLM推論システムへの直接貢献は要旨に認められないため。",
+      "source_url": "https://doi.org/10.5220/0012266100003636",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 322
+    }
+  ],
+  "parent_run_key": "muse-20261129-b1w7",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 23
+}

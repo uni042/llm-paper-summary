@@ -1,0 +1,66 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261129-b1w7::chunk-0002-of-0002",
+  "reference_main_sha": "eb81f142ae97f5a605e338ff949c4fc70318d8c5",
+  "record_count": 3,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.63317/52w4nffqging",
+      "identity_tokens": [
+        "DOI:10.63317/52w4nffqging"
+      ],
+      "title": "Context-Aware Non-Autoregressive Document-Level Translation with Sentence-Aligned Connectionist Temporal Classification",
+      "reason": "文位置を固定するSA-CTC損失と階層的注意で文書レベル機械翻訳を非自己回帰化し並列デコードを実現するが、貢献の中心は翻訳品質のモデリングであり、推論システムとしてのデコード高速化機構の評価は要旨上限定的なため。",
+      "source_url": "https://doi.org/10.63317/52w4nffqging",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 322
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2205.10873",
+      "identity_tokens": [
+        "arXiv:2205.10873"
+      ],
+      "title": "Dynamic Query Selection for Fast Visual Perceiver",
+      "reason": "Perceiverの潜在クエリ数Qを推論時に削減して推論時間を短縮する動的クエリ選択を提案し推論効率化の機構は具体的だが、対象は視覚PerceiverアーキテクチャでありLLM推論への直接の適用は要旨に示されていないため。",
+      "source_url": "https://arxiv.org/abs/2205.10873",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 327
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2305.03511",
+      "identity_tokens": [
+        "arXiv:2305.03511"
+      ],
+      "title": "Shared Latent Space by Both Languages for Non-Autoregressive Neural Machine Translation",
+      "reason": "非自己回帰機械翻訳（NAT）の潜在変数モデリングで翻訳品質を改善する研究であり、NAT自体は並列デコードによる高速化と関係するものの、貢献の中心は潜在変数の推定品質であって推論・デコード機構そのものではないため。",
+      "source_url": "https://arxiv.org/abs/2305.03511",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 327
+    }
+  ],
+  "parent_run_key": "muse-20261129-b1w7",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 23
+}
