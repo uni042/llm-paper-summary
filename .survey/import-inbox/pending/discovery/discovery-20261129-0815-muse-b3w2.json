@@ -1,0 +1,657 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "reference_main_sha": "eb81f142ae97f5a605e338ff949c4fc70318d8c5",
+ "run_key": "muse-20261129-b3w2",
+ "origin": "discovery_worklist",
+ "record_count": 38,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2501.13919",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2501.13919"
+   ],
+   "title": "Temporal Preference Optimization for Long-Form Video Understanding",
+   "reason": "Temporal Preference Optimization is a post-training preference-learning method that improves temporal grounding of video large multimodal models on long-form video benchmarks. It changes training data and objectives for video understanding accuracy, and offers no LLM inference, serving, decoding, KV-cache, or systems contribution.",
+   "source_url": "https://doi.org/10.48550/arXiv.2501.13919",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 245
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2001.09309",
+   "identity_tokens": [
+    "arXiv:2001.09309"
+   ],
+   "title": "Further Boosting BERT-based Models by Duplicating Existing Layers: Some Intriguing Phenomena inside BERT",
+   "reason": "The paper analyses BERT hidden layers and boosts downstream NLP accuracy by duplicating existing BERT layers before fine-tuning. It is a model-analysis and architecture-modification study for encoder accuracy, with no inference-system, serving, scheduling, or decoding contribution for LLM deployment.",
+   "source_url": "https://arxiv.org/abs/2001.09309",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 246
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2007.08772",
+   "identity_tokens": [
+    "arXiv:2007.08772"
+   ],
+   "title": "Task-Level Curriculum Learning for Non-Autoregressive Neural Machine Translation",
+   "reason": "Task-level curriculum learning gradually shifts training from autoregressive to non-autoregressive translation to close the accuracy gap of NAT, whose appeal is faster parallel decoding. The decoding paradigm is relevant to inference, but the concrete contribution is a training curriculum, not a decoding or serving mechanism, so it stays borderline.",
+   "source_url": "https://arxiv.org/abs/2007.08772",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 246
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2103.15532",
+   "identity_tokens": [
+    "arXiv:2103.15532"
+   ],
+   "title": "Learning On Heterogeneous Graphs Using High-Order Relations",
+   "reason": "The work learns heterogeneous-graph representations by decomposing relation types and applying attention over relation neighbours for vertex classification. It is a graph representation-learning method with no connection to LLM inference, model serving, or inference hardware.",
+   "source_url": "https://arxiv.org/abs/2103.15532",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 246
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2104.11897",
+   "identity_tokens": [
+    "arXiv:2104.11897"
+   ],
+   "title": "Modeling Coverage for Non-Autoregressive Neural Machine Translation",
+   "reason": "Coverage-NAT adds token-level coverage refinement and sentence-level coverage agreement to non-autoregressive translation decoding to reduce over- and under-translation. It touches the decoding process of NAT, but the aim is translation quality rather than inference speed, memory, or serving efficiency, so it is borderline rather than a core inference-system contribution.",
+   "source_url": "https://arxiv.org/abs/2104.11897",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 247
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2111.00429",
+   "identity_tokens": [
+    "arXiv:2111.00429"
+   ],
+   "title": "Enhancing Top-N Item Recommendations by Peer Collaboration",
+   "reason": "PCRec improves top-N recommendation accuracy by peer collaboration that reactivates redundant weights in recommender DNNs during training while keeping inference size unchanged. The primary purpose is recommender-system accuracy, not LLM inference or serving, and there is no inference-system mechanism.",
+   "source_url": "https://arxiv.org/abs/2111.00429",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 247
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2207.07656",
+   "identity_tokens": [
+    "arXiv:2207.07656"
+   ],
+   "title": "FLOWGEN: Fast and slow graph generation",
+   "reason": "FLOWGEN routes graph generation between fast and slow modules of different sizes according to step difficulty and reports faster large-graph generation. The domain is graph generation modelling, not LLM inference; the speed claim concerns a generative graph model itself, with no transferable LLM serving or decoding technique described.",
+   "source_url": "https://arxiv.org/abs/2207.07656",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 247
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2212.05773",
+   "identity_tokens": [
+    "arXiv:2212.05773"
+   ],
+   "title": "A Survey on Natural Language Processing for Programming",
+   "reason": "This is a systematic survey of NLP for programming covering tasks, datasets, models, and evaluation for code understanding and generation. It proposes no inference, serving, compression, or systems technique and is a literature review of an application area, so it is unrelated to LLM inference systems.",
+   "source_url": "https://arxiv.org/abs/2212.05773",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 248
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2404.00648",
+   "identity_tokens": [
+    "arXiv:2404.00648"
+   ],
+   "title": "SpiralMLP: A Lightweight Vision MLP Architecture",
+   "reason": "SpiralMLP proposes a spiral fully-connected token-mixing layer for vision MLP backbones evaluated on ImageNet, COCO, and ADE20K. It is a computer-vision architecture paper; its linear complexity is for image feature mixing and it makes no LLM inference or serving contribution.",
+   "source_url": "https://arxiv.org/abs/2404.00648",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 248
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2407.13534",
+   "identity_tokens": [
+    "arXiv:2407.13534"
+   ],
+   "title": "Accurate Mapping of RNNs on Neuromorphic Hardware with Adaptive Spiking Neurons",
+   "reason": "The paper maps rate-based RNNs onto Intel Loihi neuromorphic hardware with an adaptive spiking neuron model and reports low-power audio classification with 3-bit weights. It is inference-hardware work, but for RNN-to-SNN conversion on neuromorphic chips rather than LLM inference, so the relevance is indirect and borderline.",
+   "source_url": "https://arxiv.org/abs/2407.13534",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 248
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2408.04916",
+   "identity_tokens": [
+    "arXiv:2408.04916"
+   ],
+   "title": "PTrajM: Efficient and Semantic-rich Trajectory Learning with Pretrained Trajectory-Mamba",
+   "reason": "PTrajM uses a Trajectory-Mamba backbone and travel-purpose-aware pretraining to learn vehicle trajectory embeddings for downstream mobility applications. Mamba is used as an application model for trajectory semantics, with no LLM inference, serving, or systems contribution.",
+   "source_url": "https://arxiv.org/abs/2408.04916",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 249
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2410.10315",
+   "identity_tokens": [
+    "arXiv:2410.10315"
+   ],
+   "title": "EasyRAG: Efficient Retrieval-Augmented Generation Framework for Automated Network Operations",
+   "reason": "EasyRAG is a retrieval-augmented generation framework for automated network operations that includes a plug-and-play inference-acceleration scheme reducing RAG latency across retrieval, reranking, and generation. The acceleration is a secondary component of an application RAG pipeline rather than a general LLM serving system, so it is borderline.",
+   "source_url": "https://arxiv.org/abs/2410.10315",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 249
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2410.20791",
+   "identity_tokens": [
+    "arXiv:2410.20791"
+   ],
+   "title": "From Cool Demos to Production-Ready FMware: Core Challenges and a Technology Roadmap",
+   "reason": "This roadmap paper synthesises challenges in productionising foundation-model software, including deployment, scalability, memory management, and observability, from industry and community experience. It is relevant context for LLM serving infrastructure, but it is a thematic synthesis without a concrete technical system or measured inference contribution, hence borderline.",
+   "source_url": "https://arxiv.org/abs/2410.20791",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 249
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2503.00162",
+   "identity_tokens": [
+    "arXiv:2503.00162"
+   ],
+   "title": "PreMind: Multi-Agent Video Understanding for Advanced Indexing of Presentation-style Videos",
+   "reason": "PreMind is a multi-agent multimodal framework that segments and indexes presentation-style lecture videos for downstream question answering. Its contribution is video understanding and indexing quality using large models as components, not any LLM inference, decoding, or serving mechanism.",
+   "source_url": "https://arxiv.org/abs/2503.00162",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 250
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.00357",
+   "identity_tokens": [
+    "arXiv:2509.00357"
+   ],
+   "title": "SurgLLM: A Versatile Large Multimodal Model with Spatial Focus and Temporal Awareness for Surgical Video Understanding",
+   "reason": "SurgLLM is a large multimodal model tailored to surgical video understanding, with instrument-centric pretraining and temporal tuning for captioning and VQA in computer-assisted surgery. It is a medical application model whose primary purpose is surgical video understanding, with no inference-system contribution.",
+   "source_url": "https://arxiv.org/abs/2509.00357",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 251
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.22009",
+   "identity_tokens": [
+    "arXiv:2509.22009"
+   ],
+   "title": "GraphSearch: An Agentic Deep Searching Workflow for Graph Retrieval-Augmented Generation",
+   "reason": "GraphSearch proposes an agentic dual-channel retrieval workflow for graph retrieval-augmented generation that improves multi-hop answer accuracy and generation quality. The contribution is retrieval and reasoning workflow design for accuracy, not inference efficiency, serving, decoding, or LLM systems infrastructure.",
+   "source_url": "https://arxiv.org/abs/2509.22009",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 252
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.22860",
+   "identity_tokens": [
+    "arXiv:2509.22860"
+   ],
+   "title": "Ringleader ASGD: The First Asynchronous SGD with Optimal Time Complexity under Data Heterogeneity",
+   "reason": "Ringleader ASGD proves optimal time complexity for asynchronous stochastic gradient descent under data heterogeneity and varying worker speeds. This is distributed training optimisation theory for federated and parallel learning, not inference; no LLM serving or decoding contribution is made.",
+   "source_url": "https://arxiv.org/abs/2509.22860",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 252
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2009.10622",
+   "identity_tokens": [
+    "arXiv:2009.10622"
+   ],
+   "title": "Non-asymptotic oracle inequalities for the Lasso in high-dimensional mixture of experts",
+   "reason": "The paper derives non-asymptotic oracle inequalities for Lasso estimation in high-dimensional softmax-gated Gaussian mixture-of-experts models. Despite the MoE name, it is statistical estimation theory for a classical MoE regression model, with no neural MoE inference, routing system, or serving contribution.",
+   "source_url": "https://arxiv.org/abs/2009.10622",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 449
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2505.09498",
+   "identity_tokens": [
+    "arXiv:2505.09498"
+   ],
+   "title": "Flash-VL 2B: Optimizing Vision-Language Model Performance for Ultra-Low Latency and High Throughput",
+   "reason": "Flash-VL 2B directly optimises vision-language model inference for ultra-low latency and high throughput, combining tailored architecture choices, token compression, and an implicit semantic stitching image-processing technique, and validates speed and accuracy across 11 VLM benchmarks for resource-constrained and large-scale real-time deployment. This is a concrete model-inference optimisation contribution.",
+   "source_url": "https://arxiv.org/abs/2505.09498",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 464
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2410.02682",
+   "identity_tokens": [
+    "arXiv:2410.02682"
+   ],
+   "title": "EinDecomp: Decomposition of Declaratively-Specified Machine Learning and Numerical Computations for Parallel Execution",
+   "reason": "EinDecomp automatically decomposes declaratively specified tensor computations, expressed in extended Einstein summation notation, into tensor-relational forms for parallel execution across multiple devices, generalising data and model parallelism. It is relevant to distributed execution infrastructure, but it targets general ML and numerical tensor programs rather than LLM inference specifically, so it is borderline.",
+   "source_url": "https://arxiv.org/abs/2410.02682",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 473
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2502.16747",
+   "identity_tokens": [
+    "arXiv:2502.16747"
+   ],
+   "title": "SQLong: Enhanced NL2SQL for Longer Contexts with LLMs",
+   "reason": "SQLong augments NL2SQL training data by extending database schemas to simulate long-context scenarios, improving LLM fine-tuning performance on Spider and BIRD. It is a data-augmentation method for a downstream task, not a long-context inference, KV-cache, or serving technique.",
+   "source_url": "https://arxiv.org/abs/2502.16747",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 485
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2503.00461",
+   "identity_tokens": [
+    "arXiv:2503.00461"
+   ],
+   "title": "Leveraging Compute-in-Memory for Efficient Generative Model Inference in TPUs",
+   "reason": "The work integrates digital compute-in-memory into a TPU matrix-multiply unit, models the architecture, and explores design choices that yield up to 44.2 percent and 33.8 percent performance improvement for LLM and diffusion-transformer inference and a 27.3x MXU energy reduction versus TPUv4i. This is a direct hardware contribution to generative-model and LLM inference efficiency.",
+   "source_url": "https://arxiv.org/abs/2503.00461",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 494
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2508.09664",
+   "identity_tokens": [
+    "arXiv:2508.09664"
+   ],
+   "title": "Multimodal Fusion And Sparse Attention-based Alignment Model for Long Sequential Recommendation",
+   "reason": "MUFASA combines multimodal fusion and sparse attention-based alignment for long sequential recommendation, improving recommendation accuracy and online A/B metrics at Pinterest-style scale. The sparse attention serves recommendation modelling, and there is no LLM inference or serving-system contribution.",
+   "source_url": "https://arxiv.org/abs/2508.09664",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 60
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2412.04861",
+   "identity_tokens": [
+    "arXiv:2412.04861"
+   ],
+   "title": "MSECG: Incorporating Mamba for Robust and Efficient ECG Super-Resolution",
+   "reason": "MSECG combines a recurrent Mamba model with convolutions to reconstruct high-resolution ECG signals from low-rate sampling for wearable cardiovascular monitoring, evaluated on PTB-XL with noise stress data. It is a biomedical signal super-resolution application with no LLM inference relevance.",
+   "source_url": "https://arxiv.org/abs/2412.04861",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 250
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.04386",
+   "identity_tokens": [
+    "arXiv:2510.04386"
+   ],
+   "title": "SSM-CGM: Interpretable State-Space Forecasting Model of Continuous Glucose Monitoring for Personalized Diabetes Management",
+   "reason": "SSM-CGM is a Mamba-based state-space forecasting model for continuous glucose monitoring that improves short-term glucose prediction and interpretability for personalised diabetes management. The state-space model is used as a clinical forecasting application, not as an LLM inference technique.",
+   "source_url": "https://arxiv.org/abs/2510.04386",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 252
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2406.18848",
+   "identity_tokens": [
+    "arXiv:2406.18848"
+   ],
+   "title": "Temporally Multi-Scale Sparse Self-Attention for Physical Activity Data Imputation",
+   "reason": "The paper imputes missing wearable step-count data with a domain-informed temporally multi-scale sparse self-attention model trained on millions of hourly observations. Although it uses sparse attention, the primary purpose is health sensor data imputation, and there is no LLM inference or serving contribution.",
+   "source_url": "https://arxiv.org/abs/2406.18848",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 60
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/IPDPSW66978.2025.00031",
+   "identity_tokens": [
+    "DOI:10.1109/IPDPSW66978.2025.00031"
+   ],
+   "title": "SpMM-Bench: Performance Characterization of Sparse Formats for Sparse-Dense Matrix Multiplication",
+   "reason": "SpMM-Bench is a benchmark suite characterising how sparse formats such as COO, CSR, ELLPACK, and BCSR perform for sparse-dense matrix multiplication across Arm, x86, and GPU platforms. Sparse kernels underlie compressed-model inference, but the study is general-purpose sparse linear algebra for ML, simulation, and graph analytics with no LLM workload, so it is borderline.",
+   "source_url": "https://doi.org/10.1109/IPDPSW66978.2025.00031",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 243
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/TCSI.2024.3524307",
+   "identity_tokens": [
+    "DOI:10.1109/TCSI.2024.3524307"
+   ],
+   "title": "A Reconfigurable Floating-Point Division and Square Root Architecture for High-Precision Softmax",
+   "reason": "The paper proposes a reconfigurable floating-point division and square-root hardware unit motivated by high-precision softmax in self-attention, achieving large power and area reductions in CMOS and FPGA implementations. It is a low-level arithmetic component for general-purpose computation rather than an LLM inference system or attention kernel as a whole, so relevance is partial and borderline.",
+   "source_url": "https://doi.org/10.1109/TCSI.2024.3524307",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 243
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.3390/s25041026",
+   "identity_tokens": [
+    "DOI:10.3390/s25041026"
+   ],
+   "title": "SSM-Net: Enhancing Compressed Sensing Image Reconstruction with Mamba Architecture and Fast Iterative Shrinking Threshold Algorithm Optimization",
+   "reason": "SSM-Net combines Mamba state-space modelling with FISTA-inspired momentum for compressed-sensing image reconstruction, with sampling, initial, and deep reconstruction modules evaluated on image benchmarks. It is an image reconstruction application; the mention of reduced reconstruction time does not make it an LLM inference contribution.",
+   "source_url": "https://doi.org/10.3390/s25041026",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 244
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/BIBM62325.2024.10822374",
+   "identity_tokens": [
+    "DOI:10.1109/BIBM62325.2024.10822374"
+   ],
+   "title": "Medical Document Embedding Enhancement with Heterogeneous Mixture-of-Experts",
+   "reason": "Med-MoE-Embed augments a pretrained embedding backbone with a heterogeneous mixture-of-experts to improve medical text embeddings that retrieval-augmented generation depends on in the medical domain. The MoE is used for embedding quality in a biomedical application, not for MoE inference systems, routing efficiency, or LLM serving.",
+   "source_url": "https://doi.org/10.1109/BIBM62325.2024.10822374",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 444
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1145/3746027.3754894",
+   "identity_tokens": [
+    "DOI:10.1145/3746027.3754894"
+   ],
+   "title": "Outlier-Aware Model Merging for Efficient Multitask Inference",
+   "reason": "OA-Merge merges multiple fine-tuned models into one model for efficient multitask inference, using activation-outlier-aware hybrid low-rank and sparse decomposition of task vectors and adaptive compression-resource allocation across layers, evaluated on ViT, RoBERTa, and Qwen. The compression-for-single-model-inference angle is relevant, but the primary contribution is merging accuracy rather than an inference system, so it is borderline.",
+   "source_url": "https://doi.org/10.1145/3746027.3754894",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 10
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1145/3688612",
+   "identity_tokens": [
+    "DOI:10.1145/3688612"
+   ],
+   "title": "Mentor: A Memory-Efficient Sparse-dense Matrix Multiplication Accelerator Based on Column-Wise Product",
+   "reason": "Mentor is a memory-efficient sparse-dense matrix multiplication accelerator based on column-wise product, motivated by SpMM being a bottleneck in high-performance and deep-learning applications. It is generic DL accelerator hardware rather than an LLM inference design with LLM workloads, so its relevance to LLM inference systems is indirect and borderline.",
+   "source_url": "https://doi.org/10.1145/3688612",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 59
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1038/s44287-025-00211-4",
+   "identity_tokens": [
+    "DOI:10.1038/s44287-025-00211-4"
+   ],
+   "title": "Extended reality technologies for applications in the metaverse",
+   "reason": "This Review overviews extended-reality technologies for the metaverse, including motion sensing, eye tracking, 3D mapping, digital humans, and displays, across healthcare, education, retail, and manufacturing. It is an XR technology review with no LLM inference, serving, or model-systems contribution.",
+   "source_url": "https://doi.org/10.1038/s44287-025-00211-4",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 234
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/TON.2026.3666721",
+   "identity_tokens": [
+    "DOI:10.1109/TON.2026.3666721"
+   ],
+   "title": "Toward Robust Multi-Tab Website Fingerprinting",
+   "reason": "ARES formulates multi-tab website fingerprinting over encrypted and Tor traffic as multi-label classification with Transformer-based traffic-pattern models, evaluated on large-scale browsing datasets. It is a network security and traffic-analysis attack paper; its Transformer use does not concern LLM inference systems.",
+   "source_url": "https://doi.org/10.1109/TON.2026.3666721",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 235
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1145/3544497.3544501",
+   "identity_tokens": [
+    "DOI:10.1145/3544497.3544501"
+   ],
+   "title": "Moneo",
+   "reason": "Moneo is a non-intrusive fine-grained monitor for cloud AI infrastructure, deployed on Azure, that collects architecture-level metrics without instrumenting tenant workloads and analyses large-scale distributed AI workloads including MoE training. Infrastructure measurement is in scope for inference platforms, but the focus is monitoring of training-oriented AI infrastructure rather than LLM inference itself, so it is borderline.",
+   "source_url": "https://doi.org/10.1145/3544497.3544501",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 235
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1145/3627673.3679071",
+   "identity_tokens": [
+    "DOI:10.1145/3627673.3679071"
+   ],
+   "title": "Towards Real-Time and Personalized Code Generation",
+   "reason": "SpeCoder accelerates server-side LLM code generation using speculative sampling to lower latency in SaaS deployments, combined with supervised fine-tuning for personalisation. Speculative decoding applied to reduce serving latency of code generation is a direct LLM inference and serving contribution, so it qualifies as accept.",
+   "source_url": "https://doi.org/10.1145/3627673.3679071",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 236
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3643694",
+   "identity_tokens": [
+    "DOI:10.1145/3643694"
+   ],
+   "title": "The Necessity of Machine Learning Theory in Mitigating AI Risk",
+   "reason": "This article argues that a fundamental mathematical theory of deep learning is a prerequisite for mitigating AI risk as society adopts AI widely. It is a position and theory essay about AI safety, with no technical contribution to LLM inference, serving, decoding, or systems measurement.",
+   "source_url": "https://doi.org/10.1145/3643694",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 236
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:03bf74dfc38e44152b25bc94783d6d4dec11e4b1",
+   "identity_tokens": [
+    "SemanticScholar:03bf74dfc38e44152b25bc94783d6d4dec11e4b1"
+   ],
+   "title": "Discourse-Aware Prompt Design for Text Generation",
+   "reason": "The paper improves prefix-tuning for conditional text generation with hierarchical blocking of prefix parameters and sparse attention over prefixes to simulate discourse structure, matching full fine-tuning quality on generation tasks. It is an efficient fine-tuning method for generation quality, not an inference, decoding, or serving-system contribution.",
+   "source_url": "https://www.semanticscholar.org/paper/03bf74dfc38e44152b25bc94783d6d4dec11e4b1",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 245
+  }
+ ]
+}
