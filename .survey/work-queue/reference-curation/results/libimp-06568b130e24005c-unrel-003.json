@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-06568b130e24005c-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2509.02471",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2509.02471",
+    "identity_tokens": [
+      "arXiv:2509.02471"
+    ],
+    "reason": "デュアルブランチMambaによる産業機器の異常音検出フレームワークであり、音響信号の応用タスクでLLM推論とは無関係である。",
+    "first_checked_at": "2026-11-28T22:30:10+00:00",
+    "last_checked_at": "2026-11-28T22:30:10+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "ESTM: An Enhanced Dual-Branch Spectral-Temporal Mamba for Anomalous Sound Detection"
+  },
+  "processed_at": "2026-11-28T22:30:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-06568b130e24",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

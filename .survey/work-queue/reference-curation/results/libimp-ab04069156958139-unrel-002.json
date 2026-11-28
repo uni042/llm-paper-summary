@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ab04069156958139-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2507.11834",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2507.11834",
+    "identity_tokens": [
+      "arXiv:2507.11834"
+    ],
+    "reason": "脱スタイル化学習とMoEで画像対応点の外れ値除去を行うCorrMoEであり、コンピュータビジョンの対応付けタスクでLLM推論とは無関係である。",
+    "first_checked_at": "2026-11-28T22:30:11+00:00",
+    "last_checked_at": "2026-11-28T22:30:11+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "CorrMoE: Mixture of Experts with De-stylization Learning for Cross-Scene and Cross-Domain Correspondence Pruning"
+  },
+  "processed_at": "2026-11-28T22:30:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ab0406915695",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

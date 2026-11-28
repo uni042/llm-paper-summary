@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-973f1f43bfad9351-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1145/3493700.3493722",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1145/3493700.3493722",
+    "identity_tokens": [
+      "DOI:10.1145/3493700.3493722"
+    ],
+    "reason": "集荷・配送サービスのテキスト分類をプロキシラベルと知識蒸留で改善する応用研究であり、蒸留は分類器の学習手法として用いられ、LLM推論・圧縮システムへの直接貢献は要旨に認められないため。",
+    "first_checked_at": "2026-11-28T22:30:11+00:00",
+    "last_checked_at": "2026-11-28T22:30:11+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Enhanced Text Classification using Proxy Labels and Knowledge Distillation"
+  },
+  "processed_at": "2026-11-28T22:30:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-973f1f43bfad",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

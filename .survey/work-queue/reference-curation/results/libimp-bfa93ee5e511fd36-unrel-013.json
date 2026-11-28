@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bfa93ee5e511fd36-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:01a795b7133f56eb75a0e9187ab615598a5bc295",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:01a795b7133f56eb75a0e9187ab615598a5bc295",
+    "identity_tokens": [
+      "SemanticScholar:01a795b7133f56eb75a0e9187ab615598a5bc295"
+    ],
+    "reason": "タイトルが示す対象はLHC検出器の生データからのヒッグス粒子分類という素粒子実験ドメインであり、LLM推論システムの主題ではない。",
+    "first_checked_at": "2026-11-28T22:30:11+00:00",
+    "last_checked_at": "2026-11-28T22:30:11+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Hits to Higgs: Reconstruction-Free Higgs Classification from Raw LHC Detector Data Using Higgsformers"
+  },
+  "processed_at": "2026-11-28T22:30:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bfa93ee5e511",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

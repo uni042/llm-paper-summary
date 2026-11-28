@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-fc8a19a2e743ffd5-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2205.10873",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2205.10873",
+    "identity_tokens": [
+      "arXiv:2205.10873"
+    ],
+    "reason": "Perceiverの潜在クエリ数Qを推論時に削減して推論時間を短縮する動的クエリ選択を提案し推論効率化の機構は具体的だが、対象は視覚PerceiverアーキテクチャでありLLM推論への直接の適用は要旨に示されていないため。",
+    "first_checked_at": "2026-11-28T22:30:12+00:00",
+    "last_checked_at": "2026-11-28T22:30:12+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Dynamic Query Selection for Fast Visual Perceiver"
+  },
+  "processed_at": "2026-11-28T22:30:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-fc8a19a2e743",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
