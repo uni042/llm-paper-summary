@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-66272b4ea7495156-border-011",
+  "operation": "mark_borderline",
+  "canonical_id": "DOI:10.1145/3712285.3759862",
+  "reason": "GPU Direct StorageのI/Oスタックを再設計したPhoenixは、phony bufferを排しGPUメモリをページ表へ直接マッピングしてI/O経路のソフトウェア overheadを70.3%削減し、KVキャッシュ向け小サイズI/Oを2.29倍・チェックポイント読込を4.11倍高速化するが、主題は学習・推論共通のストレージI/O基盤でありLLMサービング固有の機構ではないため関連は中程度に留まる。",
+  "title": "Phoenix: A Refactored I/O Stack for GPU Direct Storage without Phony Buffers",
+  "identity_tokens": [
+    "DOI:10.1145/3712285.3759862"
+  ],
+  "linked_from": [
+    "worker-worklist discovery_review"
+  ],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-66272b4ea749",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
