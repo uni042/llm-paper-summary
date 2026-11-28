@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-290b4a8d4293e9ad-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.63317/2tt6z9mkkfk7",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.63317/2tt6z9mkkfk7",
+    "identity_tokens": [
+      "DOI:10.63317/2tt6z9mkkfk7"
+    ],
+    "reason": "タイトル自体がヘイトスピーチとその対象検出のための注釈付きデータセット構築を明示しており、NLP応用データセットの提供が主題であることが明白で、LLM推論システムの技術要素を含まないため、要旨取得前にタイトル段階で対象外と判定した。",
+    "first_checked_at": "2026-11-28T23:00:07+00:00",
+    "last_checked_at": "2026-11-28T23:00:07+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "JL-Hate: An Annotated Dataset for Joint Learning of Hate Speech and Target Detection"
+  },
+  "processed_at": "2026-11-28T23:00:07+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-290b4a8d4293",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2fb6103c7c0010af-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2506.02791",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2506.02791",
+    "identity_tokens": [
+      "arXiv:2506.02791"
+    ],
+    "reason": "コードインテリジェンスにおける事前学習・LLM評価のデータ汚染が性能を過大評価するかを細粒度に実証した研究であり、評価汚染の分析が主内容で、推論・サービング・圧縮等の推論システム技術への貢献はない。",
+    "first_checked_at": "2026-11-28T23:00:07+00:00",
+    "last_checked_at": "2026-11-28T23:00:07+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Contamination Means Overestimation? A Fine-Grained Empirical Study in Code Intelligence"
+  },
+  "processed_at": "2026-11-28T23:00:07+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2fb6103c7c00",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

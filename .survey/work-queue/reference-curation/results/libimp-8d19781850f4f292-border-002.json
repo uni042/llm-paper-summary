@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8d19781850f4f292-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:a855f3790d017d789719af0d3403a43f6920c816",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:a855f3790d017d789719af0d3403a43f6920c816",
+    "identity_tokens": [
+      "SemanticScholar:a855f3790d017d789719af0d3403a43f6920c816"
+    ],
+    "reason": "クラス平均を用いる早期終了（E2CM）機構は推論時間削減を狙う動的推論技術だが、評価対象はMobileNetV3やResNet等の画像分類CNNに限られ、LLMやトランスフォーマ推論での検証も推論システムとしての実装詳細も一次要旨に示されていないため、機構の転用可能性のみが残る境界例とする。",
+    "first_checked_at": "2026-11-28T23:00:08+00:00",
+    "last_checked_at": "2026-11-28T23:00:08+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Class Means as an Early Exit Decision Mechanism"
+  },
+  "processed_at": "2026-11-28T23:00:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8d19781850f4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

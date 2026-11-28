@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-11-28T22:34:47+00:00",
-  "record_count": 10117,
+  "updated_at": "2026-11-28T23:00:09+00:00",
+  "record_count": 10155,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -154738,6 +154738,576 @@
       ],
       "borderline_recheck_count": 0,
       "title": "A Non-Autoregressive Neural Machine Translation Model With Iterative Length Update of Target Sentence"
+    },
+    "arXiv:2108.01377": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2108.01377",
+      "identity_tokens": [
+        "arXiv:2108.01377"
+      ],
+      "reason": "マルチヘッド注意のヘッド重要度を入力依存で動的に計算するDHICMを提案し冗長ヘッドのpruning方向を示すが、要旨の評価はNMTの翻訳性能（特に低資源条件）中心で、推論時の計算削減量や遅延改善の実測が示されず、推論システムへの関連は間接的である。",
+      "first_checked_at": "2026-11-28T23:00:07+00:00",
+      "last_checked_at": "2026-11-28T23:00:07+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Dynamic Head Importance Computation Mechanism for Neural Machine Translation"
+    },
+    "arXiv:2511.10786": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.10786",
+      "identity_tokens": [
+        "arXiv:2511.10786"
+      ],
+      "reason": "構造化行列乗算に対する低ランク双線形スキームをFlip Graph探索で発見し漸近計算量の乗算因子を改善する理論的成果であり、行列演算カーネルと無関係ではないが、機械学習推論への適用や推論システム上での実測は要旨に示されておらず関連は薄い。",
+      "first_checked_at": "2026-11-28T23:00:07+00:00",
+      "last_checked_at": "2026-11-28T23:00:07+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Faster Algorithms for Structured Matrix Multiplication via Flip Graph Search"
+    },
+    "arXiv:2411.16205": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2411.16205",
+      "identity_tokens": [
+        "arXiv:2411.16205"
+      ],
+      "reason": "マルチヘッド機構で複数表現空間の専門家へ注意するMH-MoEの新実装を提示し、sparse MoEとFLOPs・パラメータ同等を保ち言語モデル品質の改善とBitNet等の1-bit LLMとの互換を示すが、要旨はモデル品質中心で推論時の専門家実行・ルーティング・サービング効率の機構や実測は示されておらず、MoE推論への関連は間接的である。",
+      "first_checked_at": "2026-11-28T23:00:07+00:00",
+      "last_checked_at": "2026-11-28T23:00:07+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MH-MoE: Multi-Head Mixture-of-Experts"
+    },
+    "DOI:10.1145/3458336.3465289": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3458336.3465289",
+      "identity_tokens": [
+        "DOI:10.1145/3458336.3465289"
+      ],
+      "reason": "大規模DNNの学習をコモディティなマルチGPUサーバで可能にするため、GPUメモリ不足に対する計算スケジューリングとデータ移動の再考を提唱する論文であり、メモリ制約下のモデル実行基盤と無関係ではないが、対象は学習（training）の資源制約であって推論・サービングの機構や実測は要旨に示されていないため関連は間接的である。",
+      "first_checked_at": "2026-11-28T23:00:07+00:00",
+      "last_checked_at": "2026-11-28T23:00:07+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Doing more with less: training large DNN models on commodity servers for the masses"
+    },
+    "arXiv:2506.04788": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.04788",
+      "identity_tokens": [
+        "arXiv:2506.04788"
+      ],
+      "reason": "MLLMにおけるモダリティ統合戦略をLLM中心に分類したサーベイで、125モデルの統合機構・表現学習・学習パラダイムを整理するが、主題はマルチモーダル融合のアーキテクチャと学習であり、推論時の実行・サービング・効率化機構への直接の貢献は示されていないため関連は薄い。",
+      "first_checked_at": "2026-11-28T23:00:07+00:00",
+      "last_checked_at": "2026-11-28T23:00:07+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Towards LLM-Centric Multimodal Fusion: A Survey on Integration Strategies and Techniques"
+    },
+    "arXiv:2007.08772": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2007.08772",
+      "identity_tokens": [
+        "arXiv:2007.08772"
+      ],
+      "reason": "Task-level curriculum learning gradually shifts training from autoregressive to non-autoregressive translation to close the accuracy gap of NAT, whose appeal is faster parallel decoding. The decoding paradigm is relevant to inference, but the concrete contribution is a training curriculum, not a decoding or serving mechanism, so it stays borderline.",
+      "first_checked_at": "2026-11-28T23:00:08+00:00",
+      "last_checked_at": "2026-11-28T23:00:08+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Task-Level Curriculum Learning for Non-Autoregressive Neural Machine Translation"
+    },
+    "arXiv:2104.11897": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2104.11897",
+      "identity_tokens": [
+        "arXiv:2104.11897"
+      ],
+      "reason": "Coverage-NAT adds token-level coverage refinement and sentence-level coverage agreement to non-autoregressive translation decoding to reduce over- and under-translation. It touches the decoding process of NAT, but the aim is translation quality rather than inference speed, memory, or serving efficiency, so it is borderline rather than a core inference-system contribution.",
+      "first_checked_at": "2026-11-28T23:00:08+00:00",
+      "last_checked_at": "2026-11-28T23:00:08+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Modeling Coverage for Non-Autoregressive Neural Machine Translation"
+    },
+    "arXiv:2407.13534": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.13534",
+      "identity_tokens": [
+        "arXiv:2407.13534"
+      ],
+      "reason": "The paper maps rate-based RNNs onto Intel Loihi neuromorphic hardware with an adaptive spiking neuron model and reports low-power audio classification with 3-bit weights. It is inference-hardware work, but for RNN-to-SNN conversion on neuromorphic chips rather than LLM inference, so the relevance is indirect and borderline.",
+      "first_checked_at": "2026-11-28T23:00:08+00:00",
+      "last_checked_at": "2026-11-28T23:00:08+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Accurate Mapping of RNNs on Neuromorphic Hardware with Adaptive Spiking Neurons"
+    },
+    "arXiv:2410.10315": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.10315",
+      "identity_tokens": [
+        "arXiv:2410.10315"
+      ],
+      "reason": "EasyRAG is a retrieval-augmented generation framework for automated network operations that includes a plug-and-play inference-acceleration scheme reducing RAG latency across retrieval, reranking, and generation. The acceleration is a secondary component of an application RAG pipeline rather than a general LLM serving system, so it is borderline.",
+      "first_checked_at": "2026-11-28T23:00:08+00:00",
+      "last_checked_at": "2026-11-28T23:00:08+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "EasyRAG: Efficient Retrieval-Augmented Generation Framework for Automated Network Operations"
+    },
+    "arXiv:2410.20791": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.20791",
+      "identity_tokens": [
+        "arXiv:2410.20791"
+      ],
+      "reason": "This roadmap paper synthesises challenges in productionising foundation-model software, including deployment, scalability, memory management, and observability, from industry and community experience. It is relevant context for LLM serving infrastructure, but it is a thematic synthesis without a concrete technical system or measured inference contribution, hence borderline.",
+      "first_checked_at": "2026-11-28T23:00:08+00:00",
+      "last_checked_at": "2026-11-28T23:00:08+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "From Cool Demos to Production-Ready FMware: Core Challenges and a Technology Roadmap"
+    },
+    "arXiv:2410.02682": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.02682",
+      "identity_tokens": [
+        "arXiv:2410.02682"
+      ],
+      "reason": "EinDecomp automatically decomposes declaratively specified tensor computations, expressed in extended Einstein summation notation, into tensor-relational forms for parallel execution across multiple devices, generalising data and model parallelism. It is relevant to distributed execution infrastructure, but it targets general ML and numerical tensor programs rather than LLM inference specifically, so it is borderline.",
+      "first_checked_at": "2026-11-28T23:00:08+00:00",
+      "last_checked_at": "2026-11-28T23:00:08+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "EinDecomp: Decomposition of Declaratively-Specified Machine Learning and Numerical Computations for Parallel Execution"
+    },
+    "arXiv:2204.07674": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2204.07674",
+      "identity_tokens": [
+        "arXiv:2204.07674"
+      ],
+      "reason": "大規模事前学習言語モデルの圧縮枠組みである知識蒸留に対し、中間層表現の対照学習を用いたデータ拡張CILDAを提案しGLUEで既存KDを上回るが、貢献の中心は蒸留学習時の拡張データ品質と精度であり、圧縮後モデルの推論実行機構や推論コスト削減の実測は示されていないため関連は間接的である。",
+      "first_checked_at": "2026-11-28T23:00:08+00:00",
+      "last_checked_at": "2026-11-28T23:00:08+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CILDA: Contrastive Data Augmentation Using Intermediate Layer Knowledge Distillation"
+    },
+    "arXiv:2510.23856": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.23856",
+      "identity_tokens": [
+        "arXiv:2510.23856"
+      ],
+      "reason": "IBMの汎用エージェントを企業本番環境へ展開した実践報告で、フレームワーク断片化や評価標準化の課題と事業効果を論じるが、要旨に示されるのはエージェント展開の運用・評価面であり、LLM推論・サービングの実行機構への直接の技術的貢献は不明瞭であるため関連は薄い。",
+      "first_checked_at": "2026-11-28T23:00:08+00:00",
+      "last_checked_at": "2026-11-28T23:00:08+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "From Benchmarks to Business Impact: Deploying IBM Generalist Agent in Enterprise Production"
+    },
+    "DOI:10.1145/3712285.3759862": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3712285.3759862",
+      "identity_tokens": [
+        "DOI:10.1145/3712285.3759862"
+      ],
+      "reason": "GPU Direct StorageのI/Oスタックを再設計したPhoenixは、phony bufferを排しGPUメモリをページ表へ直接マッピングしてI/O経路のソフトウェア overheadを70.3%削減し、KVキャッシュ向け小サイズI/Oを2.29倍・チェックポイント読込を4.11倍高速化するが、主題は学習・推論共通のストレージI/O基盤でありLLMサービング固有の機構ではないため関連は中程度に留まる。",
+      "first_checked_at": "2026-11-28T23:00:08+00:00",
+      "last_checked_at": "2026-11-28T23:00:08+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Phoenix: A Refactored I/O Stack for GPU Direct Storage without Phony Buffers"
+    },
+    "arXiv:2401.16492": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2401.16492",
+      "identity_tokens": [
+        "arXiv:2401.16492"
+      ],
+      "reason": "分散深層学習ジョブの通信遅延感受度に基づく近接集約を行うGPUクラスタスケジューラを提案し、学習ジョブ全体のmakespan等を改善するが、対象は学習ワークロードのクラスタスケジューリングであり、推論サービングのスケジューリングやLLM推論実行への直接の貢献は示されていないため関連は間接的である。",
+      "first_checked_at": "2026-11-28T23:00:08+00:00",
+      "last_checked_at": "2026-11-28T23:00:08+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "GPU Cluster Scheduling for Network-Sensitive Deep Learning"
+    },
+    "arXiv:2608.01343": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.01343",
+      "identity_tokens": [
+        "arXiv:2608.01343"
+      ],
+      "reason": "低ビット量子化で生じる値局所性を利用したデルタ計算によるビジョントランスフォーマの低電力加速を提案するが、対象は画像系ViTのハードウェア加速に限られ、LLM推論での評価や言語モデル特有のデコード特性への対応は一次要旨に示されていないため、トランスフォーマ加速の転用可能性のみで境界例とする。",
+      "first_checked_at": "2026-11-28T23:00:08+00:00",
+      "last_checked_at": "2026-11-28T23:00:08+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "DeVIT: Low-Power Vision Transformer Acceleration Using Delta Computation"
+    },
+    "DOI:10.1016/j.cviu.2025.104326": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1016/j.cviu.2025.104326",
+      "identity_tokens": [
+        "DOI:10.1016/j.cviu.2025.104326"
+      ],
+      "reason": "事前学習済みビジョントランスフォーマの注意ヘッドとMLPニューロンを重要度代理スコアで選択・剪定するEffiSelecViTはモデル圧縮技術ではあるが、評価はDeiTやSwin等の画像分類ViTに限られ、LLM推論への適用や推論時挙動の検証が一次情報に示されていないため境界例とする。",
+      "first_checked_at": "2026-11-28T23:00:08+00:00",
+      "last_checked_at": "2026-11-28T23:00:08+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Efficient feature selection for pre-trained vision transformers"
+    },
+    "SemanticScholar:55570f2c50f0196f3132e509ccb5085977934f22": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:55570f2c50f0196f3132e509ccb5085977934f22",
+      "identity_tokens": [
+        "SemanticScholar:55570f2c50f0196f3132e509ccb5085977934f22"
+      ],
+      "reason": "RAG会話アシスタントにおいて検索文のクラスタリングと並び替えでプロンプト内配置を工夫し応答品質を最大54％改善する研究であり、LLMプロンプト構成に触れるものの、目的は応答品質であって推論効率・スループット・資源管理の機構提案ではないため境界例とする。",
+      "first_checked_at": "2026-11-28T23:00:08+00:00",
+      "last_checked_at": "2026-11-28T23:00:08+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Improving RAG Systems via Sentence Clustering and Reordering"
+    },
+    "arXiv:2511.05385": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.05385",
+      "identity_tokens": [
+        "arXiv:2511.05385"
+      ],
+      "reason": "エージェント型RAGのトークン効率化として検索コンテンツ圧縮と推論ステップ削減を行うTeaRAGを提案し、LLM入力トークン削減という推論コスト面の接点はあるものの、貢献の中心はRAG応用フレームワークの精度と効率の両立であり、推論エンジンやサービング機構そのものではないため境界例とする。",
+      "first_checked_at": "2026-11-28T23:00:08+00:00",
+      "last_checked_at": "2026-11-28T23:00:08+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "TeaRAG: A Token-Efficient Agentic Retrieval-Augmented Generation Framework"
+    },
+    "SemanticScholar:a855f3790d017d789719af0d3403a43f6920c816": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:a855f3790d017d789719af0d3403a43f6920c816",
+      "identity_tokens": [
+        "SemanticScholar:a855f3790d017d789719af0d3403a43f6920c816"
+      ],
+      "reason": "クラス平均を用いる早期終了（E2CM）機構は推論時間削減を狙う動的推論技術だが、評価対象はMobileNetV3やResNet等の画像分類CNNに限られ、LLMやトランスフォーマ推論での検証も推論システムとしての実装詳細も一次要旨に示されていないため、機構の転用可能性のみが残る境界例とする。",
+      "first_checked_at": "2026-11-28T23:00:08+00:00",
+      "last_checked_at": "2026-11-28T23:00:08+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Class Means as an Early Exit Decision Mechanism"
+    },
+    "arXiv:2004.03227": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2004.03227",
+      "identity_tokens": [
+        "arXiv:2004.03227"
+      ],
+      "reason": "非自己回帰機械翻訳は単一フォワードパスによる高速デコードを前提とするが、本論文の貢献はCTCモデルのビームサーチ採点へ特徴を加えて流暢さを改善する品質面の工夫であり、デコード機構やサービング効率そのものの新規提案ではないため、デコード関連ではあるが境界例とする。",
+      "first_checked_at": "2026-11-28T23:00:08+00:00",
+      "last_checked_at": "2026-11-28T23:00:08+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Improving Fluency of Non-Autoregressive Machine Translation"
+    },
+    "arXiv:2408.04981": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2408.04981",
+      "identity_tokens": [
+        "arXiv:2408.04981"
+      ],
+      "reason": "密検索における近似k近傍探索の早期終了戦略で最大5倍の高速化を示すが、対象は埋め込み検索インデックスのクエリ処理効率であり、LLMの生成推論・サービング機構とは処理対象が異なる。検索基盤として隣接はするものの直接のLLM推論貢献ではないため境界例とする。",
+      "first_checked_at": "2026-11-28T23:00:08+00:00",
+      "last_checked_at": "2026-11-28T23:00:08+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Early Exit Strategies for Approximate k-NN Search in Dense Retrieval"
+    },
+    "arXiv:2510.08072": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.08072",
+      "identity_tokens": [
+        "arXiv:2510.08072"
+      ],
+      "reason": "スケールアップシステムにおける集合通信ボトルネックに対し、再構成可能なフォトニック相互接続の理論枠組みと研究ビジョンを提示する論文で、分散推論基盤とも関係しうる通信トピックではあるが、一次要旨は理論と展望が中心でLLM推論への具体的な機構や評価が示されていないため境界例とする。",
+      "first_checked_at": "2026-11-28T23:00:08+00:00",
+      "last_checked_at": "2026-11-28T23:00:08+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "When Light Bends to the Collective Will: A Theory and Vision for Adaptive Photonic Scale-up Domains"
+    },
+    "arXiv:2512.01127": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.01127",
+      "identity_tokens": [
+        "arXiv:2512.01127"
+      ],
+      "reason": "テストタイムスケーリングにおける多様性崩壊に対し、推論時計算を推論モードへ割り当てるMode-Conditioningを提案するが、主眼は推論品質とサンプリング多様性の改善であり、レイテンシやスループット等の推論システム機構の最適化ではないため、テストタイム計算の配分という接点のみで境界例とする。",
+      "first_checked_at": "2026-11-28T23:00:08+00:00",
+      "last_checked_at": "2026-11-28T23:00:08+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Mode-Conditioning Unlocks Superior Test-Time Scaling"
+    },
+    "DOI:10.23919/cnsm59352.2023.10327894": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.23919/cnsm59352.2023.10327894",
+      "identity_tokens": [
+        "DOI:10.23919/cnsm59352.2023.10327894"
+      ],
+      "reason": "リソース設定とユーザーワークロードを変化させた際のDNNサービング応答時間を分類器と回帰器で予測し、応答時間目標を満たすリソース配分を支援する性能モデリング手法であり、推論基盤の計測に触れるが対象は一般DNNでLLM推論に特化した機構ではないため境界とする。",
+      "first_checked_at": "2026-11-28T23:00:08+00:00",
+      "last_checked_at": "2026-11-28T23:00:08+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Predicting the Performance of DNNs to Support Efficient Resource Allocation"
+    },
+    "DOI:10.1109/iccmc65190.2025.11140923": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iccmc65190.2025.11140923",
+      "identity_tokens": [
+        "DOI:10.1109/iccmc65190.2025.11140923"
+      ],
+      "reason": "エネルギー効率の良いLLMに関するレビューであり、プルーニング・量子化・ハードウェア加速など推論効率に関わる戦略を整理し統一指標を提案するが、一次情報としての新たな推論機構の提案ではなく既存手法の総説であるため境界とする。",
+      "first_checked_at": "2026-11-28T23:00:08+00:00",
+      "last_checked_at": "2026-11-28T23:00:08+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Toward Sustainable AI: A Review of Energy-Efficient Large Language Models"
+    },
+    "DOI:10.1109/icassp49660.2025.10890791": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icassp49660.2025.10890791",
+      "identity_tokens": [
+        "DOI:10.1109/icassp49660.2025.10890791"
+      ],
+      "reason": "Whisper等の大規模Seq2Seq音声モデルに対し、逆伝播や再学習なしで層別プルーニングと混合スパース配分により約60%のパラメータ削減を行う圧縮手法であり、モデル圧縮の機構は推論効率と関わるが対象が音声認識モデルでLLMではないため境界とする。",
+      "first_checked_at": "2026-11-28T23:00:08+00:00",
+      "last_checked_at": "2026-11-28T23:00:08+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Efficient Pruning for Large-Scale Seq2Seq Speech Models without Back-Propagation"
+    },
+    "DOI:10.1109/ipdpsw66978.2025.00031": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ipdpsw66978.2025.00031",
+      "identity_tokens": [
+        "DOI:10.1109/ipdpsw66978.2025.00031"
+      ],
+      "reason": "SpMM-Bench is a benchmark suite characterising how sparse formats such as COO, CSR, ELLPACK, and BCSR perform for sparse-dense matrix multiplication across Arm, x86, and GPU platforms. Sparse kernels underlie compressed-model inference, but the study is general-purpose sparse linear algebra for ML, simulation, and graph analytics with no LLM workload, so it is borderline.",
+      "first_checked_at": "2026-11-28T23:00:09+00:00",
+      "last_checked_at": "2026-11-28T23:00:09+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SpMM-Bench: Performance Characterization of Sparse Formats for Sparse-Dense Matrix Multiplication"
+    },
+    "DOI:10.1109/tcsi.2024.3524307": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tcsi.2024.3524307",
+      "identity_tokens": [
+        "DOI:10.1109/tcsi.2024.3524307"
+      ],
+      "reason": "The paper proposes a reconfigurable floating-point division and square-root hardware unit motivated by high-precision softmax in self-attention, achieving large power and area reductions in CMOS and FPGA implementations. It is a low-level arithmetic component for general-purpose computation rather than an LLM inference system or attention kernel as a whole, so relevance is partial and borderline.",
+      "first_checked_at": "2026-11-28T23:00:09+00:00",
+      "last_checked_at": "2026-11-28T23:00:09+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Reconfigurable Floating-Point Division and Square Root Architecture for High-Precision Softmax"
+    },
+    "DOI:10.1145/3746027.3754894": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3746027.3754894",
+      "identity_tokens": [
+        "DOI:10.1145/3746027.3754894"
+      ],
+      "reason": "OA-Merge merges multiple fine-tuned models into one model for efficient multitask inference, using activation-outlier-aware hybrid low-rank and sparse decomposition of task vectors and adaptive compression-resource allocation across layers, evaluated on ViT, RoBERTa, and Qwen. The compression-for-single-model-inference angle is relevant, but the primary contribution is merging accuracy rather than an inference system, so it is borderline.",
+      "first_checked_at": "2026-11-28T23:00:09+00:00",
+      "last_checked_at": "2026-11-28T23:00:09+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Outlier-Aware Model Merging for Efficient Multitask Inference"
+    },
+    "DOI:10.1145/3688612": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3688612",
+      "identity_tokens": [
+        "DOI:10.1145/3688612"
+      ],
+      "reason": "Mentor is a memory-efficient sparse-dense matrix multiplication accelerator based on column-wise product, motivated by SpMM being a bottleneck in high-performance and deep-learning applications. It is generic DL accelerator hardware rather than an LLM inference design with LLM workloads, so its relevance to LLM inference systems is indirect and borderline.",
+      "first_checked_at": "2026-11-28T23:00:09+00:00",
+      "last_checked_at": "2026-11-28T23:00:09+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Mentor: A Memory-Efficient Sparse-dense Matrix Multiplication Accelerator Based on Column-Wise Product"
+    },
+    "DOI:10.1145/3544497.3544501": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3544497.3544501",
+      "identity_tokens": [
+        "DOI:10.1145/3544497.3544501"
+      ],
+      "reason": "Moneo is a non-intrusive fine-grained monitor for cloud AI infrastructure, deployed on Azure, that collects architecture-level metrics without instrumenting tenant workloads and analyses large-scale distributed AI workloads including MoE training. Infrastructure measurement is in scope for inference platforms, but the focus is monitoring of training-oriented AI infrastructure rather than LLM inference itself, so it is borderline.",
+      "first_checked_at": "2026-11-28T23:00:09+00:00",
+      "last_checked_at": "2026-11-28T23:00:09+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Moneo"
+    },
+    "arXiv:2503.15633": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.15633",
+      "identity_tokens": [
+        "arXiv:2503.15633"
+      ],
+      "reason": "音声対話モデルMoshiへ視覚入力を軽量アダプタで付与するMoshiVisの提案で、推論時のリアルタイム遅延制約には言及するものの、主たる貢献はマルチモーダル対話能力とパラメータ効率的微調整であり、推論システム自体の機構提案としては関連が薄い。",
+      "first_checked_at": "2026-11-28T23:00:09+00:00",
+      "last_checked_at": "2026-11-28T23:00:09+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Vision-Speech Models: Teaching Speech Models to Converse about Images"
+    },
+    "arXiv:2510.05145": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.05145",
+      "identity_tokens": [
+        "arXiv:2510.05145"
+      ],
+      "reason": "深掘り調査エージェントの逐次推論を木構造タスクへ分解し、適応的リソース配分・冗長経路の剪定・投機的実行で最大5倍高速化するParallelResearchの提案で、推論時オーケストレーションの要素を含むが、主目的はリサーチエージェント応用の高速化でありLLM推論基盤そのものの機構ではないため境界とする。",
+      "first_checked_at": "2026-11-28T23:00:09+00:00",
+      "last_checked_at": "2026-11-28T23:00:09+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Efficient Tree-Structured Deep Research with Adaptive Resource Allocation"
+    },
+    "arXiv:2510.15244": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.15244",
+      "identity_tokens": [
+        "arXiv:2510.15244"
+      ],
+      "reason": "離散拡散言語モデルをプランナー、自己回帰モデルを実行役とするハイブリッド推論アーキテクチャで、潜在空間通信により生成トークン数を大幅に削減し計算節約を示すが、主たる狙いは推論精度とアーキテクチャ協調であり、デコード高速化の機構提案としては位置づけが間接的であるため境界とする。",
+      "first_checked_at": "2026-11-28T23:00:09+00:00",
+      "last_checked_at": "2026-11-28T23:00:09+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Planner and Executor: Collaboration between Discrete Diffusion And Autoregressive Models in Reasoning"
+    },
+    "arXiv:2505.15414": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.15414",
+      "identity_tokens": [
+        "arXiv:2505.15414"
+      ],
+      "reason": "学習済みVision TransformerのMLP活性化パターンをクラスタリングしてMoE型サブネットワークを抽出し、MACsとモデルサイズを削減する手法であり、MoE化による効率化の機構は推論効率と関わるが、対象が画像認識用ViTでLLM推論ではないため境界とする。",
+      "first_checked_at": "2026-11-28T23:00:09+00:00",
+      "last_checked_at": "2026-11-28T23:00:09+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Efficient Data Driven Mixture-of-Expert Extraction from Trained Networks"
+    },
+    "arXiv:2505.01459": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.01459",
+      "identity_tokens": [
+        "arXiv:2505.01459"
+      ],
+      "reason": "xLSTMとMoEを組み合わせエントロピー認識ルーティングで効率的言語モデリングを目指すアーキテクチャMoxEの提案であり、MoE推論と関わるルーティング機構を含むが、主たる評価は言語モデルとしての学習・アーキテクチャ設計であり推論システムとしての実証は示されていないため境界とする。",
+      "first_checked_at": "2026-11-28T23:00:09+00:00",
+      "last_checked_at": "2026-11-28T23:00:09+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MoxE: Mixture of xLSTM Experts with Entropy-Aware Routing for Efficient Language Modeling"
+    },
+    "arXiv:2510.18279": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.18279",
+      "identity_tokens": [
+        "arXiv:2510.18279"
+      ],
+      "reason": "長文テキストを画像としてマルチモーダルLLMへ入力しデコーダトークン数を半減させる入力圧縮の研究で、トークン効率という推論コスト面の知見はあるが、提案は入力表現の置換にとどまり、推論システムの実行機構・スケジューリング・メモリ管理への貢献ではないため境界例とする。",
+      "first_checked_at": "2026-11-28T23:00:09+00:00",
+      "last_checked_at": "2026-11-28T23:00:09+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Text or Pixels? It Takes Half: On the Token Efficiency of Visual Text Inputs in Multimodal LLMs"
     }
   }
 }

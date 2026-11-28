@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8d19781850f4f292-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2512.01127",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2512.01127",
+    "identity_tokens": [
+      "arXiv:2512.01127"
+    ],
+    "reason": "テストタイムスケーリングにおける多様性崩壊に対し、推論時計算を推論モードへ割り当てるMode-Conditioningを提案するが、主眼は推論品質とサンプリング多様性の改善であり、レイテンシやスループット等の推論システム機構の最適化ではないため、テストタイム計算の配分という接点のみで境界例とする。",
+    "first_checked_at": "2026-11-28T23:00:08+00:00",
+    "last_checked_at": "2026-11-28T23:00:08+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Mode-Conditioning Unlocks Superior Test-Time Scaling"
+  },
+  "processed_at": "2026-11-28T23:00:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8d19781850f4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

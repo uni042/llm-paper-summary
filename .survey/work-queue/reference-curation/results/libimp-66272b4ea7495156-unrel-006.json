@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-66272b4ea7495156-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2411.08753",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2411.08753",
+    "identity_tokens": [
+      "arXiv:2411.08753"
+    ],
+    "reason": "多視点の指導動画で最適視点を言語により弱教師ありで選択する手法であり、動画理解の視点選択が主目的で、LLM推論システムへの直接の貢献はない。",
+    "first_checked_at": "2026-11-28T23:00:08+00:00",
+    "last_checked_at": "2026-11-28T23:00:08+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Which Viewpoint Shows it Best? Language for Weakly Supervising View Selection in Multi-view Instructional Videos"
+  },
+  "processed_at": "2026-11-28T23:00:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-66272b4ea749",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

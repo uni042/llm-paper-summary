@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-90b7f321bfb9bf19-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.23919/jsc.2024.0010",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.23919/jsc.2024.0010",
+    "identity_tokens": [
+      "DOI:10.23919/jsc.2024.0010"
+    ],
+    "reason": "ソーシャルメディア長文文書を対象に、スペクトル動的セグメンテーションとBART書き換えを組み合わせた3段階要約パイプラインの提案であり、要約タスク自体が主目的でLLM推論システムへの貢献はない。",
+    "first_checked_at": "2026-11-28T23:00:08+00:00",
+    "last_checked_at": "2026-11-28T23:00:08+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Segmented Summarization and Refinement: A Pipeline for Long-Document Analysis on Social Media"
+  },
+  "processed_at": "2026-11-28T23:00:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-90b7f321bfb9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

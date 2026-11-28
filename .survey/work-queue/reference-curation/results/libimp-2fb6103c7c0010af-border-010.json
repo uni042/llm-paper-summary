@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2fb6103c7c0010af-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2511.10786",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2511.10786",
+    "identity_tokens": [
+      "arXiv:2511.10786"
+    ],
+    "reason": "構造化行列乗算に対する低ランク双線形スキームをFlip Graph探索で発見し漸近計算量の乗算因子を改善する理論的成果であり、行列演算カーネルと無関係ではないが、機械学習推論への適用や推論システム上での実測は要旨に示されておらず関連は薄い。",
+    "first_checked_at": "2026-11-28T23:00:07+00:00",
+    "last_checked_at": "2026-11-28T23:00:07+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Faster Algorithms for Structured Matrix Multiplication via Flip Graph Search"
+  },
+  "processed_at": "2026-11-28T23:00:07+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2fb6103c7c00",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

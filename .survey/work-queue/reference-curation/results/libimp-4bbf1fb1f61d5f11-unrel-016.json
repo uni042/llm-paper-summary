@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4bbf1fb1f61d5f11-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1007/s12243-025-01134-9",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1007/s12243-025-01134-9",
+    "identity_tokens": [
+      "DOI:10.1007/s12243-025-01134-9"
+    ],
+    "reason": "タイトルがサイバーセキュリティ・デジタルフォレンジクス・倫理的ハッキングにおけるLLMの応用・限界・課題を扱う総説であることを明示しており、応用ドメインのサーベイであって推論システムの機構を主題としないためタイトル段階で対象外と判定した。",
+    "first_checked_at": "2026-11-28T23:00:07+00:00",
+    "last_checked_at": "2026-11-28T23:00:07+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Large language models: applications, limitations, challenges, and recommendations in cybersecurity, digital forensics, and ethical hacking"
+  },
+  "processed_at": "2026-11-28T23:00:07+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4bbf1fb1f61d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2ec3f040fecf2a81-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2109.04572",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2109.04572",
+    "identity_tokens": [
+      "arXiv:2109.04572"
+    ],
+    "reason": "タイトル自体が大規模都市データを用いた環境大気汚染の解明を主題として明示しており、LLM推論システムとは異なる環境データ分析の応用論文であることがタイトルから明白であるため、要旨を確認するまでもなく対象外と判定した。",
+    "first_checked_at": "2026-11-28T23:00:07+00:00",
+    "last_checked_at": "2026-11-28T23:00:07+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Deciphering Environmental Air Pollution with Large Scale City Data"
+  },
+  "processed_at": "2026-11-28T23:00:07+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2ec3f040fecf",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

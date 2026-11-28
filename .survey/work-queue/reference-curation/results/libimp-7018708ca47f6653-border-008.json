@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7018708ca47f6653-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:55570f2c50f0196f3132e509ccb5085977934f22",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:55570f2c50f0196f3132e509ccb5085977934f22",
+    "identity_tokens": [
+      "SemanticScholar:55570f2c50f0196f3132e509ccb5085977934f22"
+    ],
+    "reason": "RAG会話アシスタントにおいて検索文のクラスタリングと並び替えでプロンプト内配置を工夫し応答品質を最大54％改善する研究であり、LLMプロンプト構成に触れるものの、目的は応答品質であって推論効率・スループット・資源管理の機構提案ではないため境界例とする。",
+    "first_checked_at": "2026-11-28T23:00:08+00:00",
+    "last_checked_at": "2026-11-28T23:00:08+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Improving RAG Systems via Sentence Clustering and Reordering"
+  },
+  "processed_at": "2026-11-28T23:00:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7018708ca47f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

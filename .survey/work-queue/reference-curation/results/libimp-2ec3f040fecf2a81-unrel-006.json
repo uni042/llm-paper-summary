@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2ec3f040fecf2a81-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2410.07981",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2410.07981",
+    "identity_tokens": [
+      "arXiv:2410.07981"
+    ],
+    "reason": "タイトル自体がマルチモーダル分子表現学習を主題として明示しており、創薬・化学分野の分子モデリング応用であることがタイトルから明白で、LLM推論システムへの関連は認められないため対象外と判定した。",
+    "first_checked_at": "2026-11-28T23:00:07+00:00",
+    "last_checked_at": "2026-11-28T23:00:07+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "MolMix: A Simple Yet Effective Baseline for Multimodal Molecular Representation Learning"
+  },
+  "processed_at": "2026-11-28T23:00:07+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2ec3f040fecf",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

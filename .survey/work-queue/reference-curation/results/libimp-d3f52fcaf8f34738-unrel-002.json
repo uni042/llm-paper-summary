@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d3f52fcaf8f34738-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2511.11500",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2511.11500",
+    "identity_tokens": [
+      "arXiv:2511.11500"
+    ],
+    "reason": "検証可能報酬による強化学習へ棄権を組み込むReinforced Hesitationにより、答えない判断を学習させる信頼性研究であり、主題は学習報酬設計とハルシネーション抑制であって推論システムの実行機構に関する貢献ではないため対象外である。",
+    "first_checked_at": "2026-11-28T23:00:09+00:00",
+    "last_checked_at": "2026-11-28T23:00:09+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Honesty over Accuracy: Trustworthy Language Models through Reinforced Hesitation"
+  },
+  "processed_at": "2026-11-28T23:00:09+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d3f52fcaf8f3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

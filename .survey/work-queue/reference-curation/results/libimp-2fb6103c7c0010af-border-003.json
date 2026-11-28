@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2fb6103c7c0010af-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2108.01377",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2108.01377",
+    "identity_tokens": [
+      "arXiv:2108.01377"
+    ],
+    "reason": "マルチヘッド注意のヘッド重要度を入力依存で動的に計算するDHICMを提案し冗長ヘッドのpruning方向を示すが、要旨の評価はNMTの翻訳性能（特に低資源条件）中心で、推論時の計算削減量や遅延改善の実測が示されず、推論システムへの関連は間接的である。",
+    "first_checked_at": "2026-11-28T23:00:07+00:00",
+    "last_checked_at": "2026-11-28T23:00:07+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "A Dynamic Head Importance Computation Mechanism for Neural Machine Translation"
+  },
+  "processed_at": "2026-11-28T23:00:07+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2fb6103c7c00",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

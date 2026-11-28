@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c917b3aab1880a11-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2505.15414",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2505.15414",
+    "identity_tokens": [
+      "arXiv:2505.15414"
+    ],
+    "reason": "学習済みVision TransformerのMLP活性化パターンをクラスタリングしてMoE型サブネットワークを抽出し、MACsとモデルサイズを削減する手法であり、MoE化による効率化の機構は推論効率と関わるが、対象が画像認識用ViTでLLM推論ではないため境界とする。",
+    "first_checked_at": "2026-11-28T23:00:09+00:00",
+    "last_checked_at": "2026-11-28T23:00:09+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Efficient Data Driven Mixture-of-Expert Extraction from Trained Networks"
+  },
+  "processed_at": "2026-11-28T23:00:09+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c917b3aab188",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

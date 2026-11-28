@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8d19781850f4f292-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.7717/peerj-cs.1103",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.7717/peerj-cs.1103",
+    "identity_tokens": [
+      "DOI:10.7717/peerj-cs.1103"
+    ],
+    "reason": "抽出的テキスト要約で達成可能なROUGEスコアの上限を貪欲法や遺伝的アルゴリズム等の組合せ最適化で求める研究であり、要約品質の理論的上限の分析が主題で、LLM推論システムの実行・配信・最適化に関する貢献はないため対象外である。",
+    "first_checked_at": "2026-11-28T23:00:08+00:00",
+    "last_checked_at": "2026-11-28T23:00:08+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Reaching for upper bound ROUGE score of extractive summarization methods"
+  },
+  "processed_at": "2026-11-28T23:00:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8d19781850f4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

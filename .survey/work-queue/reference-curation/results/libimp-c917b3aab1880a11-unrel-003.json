@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c917b3aab1880a11-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2312.17180",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2312.17180",
+    "identity_tokens": [
+      "arXiv:2312.17180"
+    ],
+    "reason": "シンクロトロンビームラインの操作を自然言語で行う仮想科学コンパニオンVISIONのプロトタイプ報告であり、オープンソース言語モデルの応用事例であって、推論サービングやデコード最適化といった推論システム技術の提案ではない。",
+    "first_checked_at": "2026-11-28T23:00:09+00:00",
+    "last_checked_at": "2026-11-28T23:00:09+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Virtual Scientific Companion for Synchrotron Beamlines: A Prototype"
+  },
+  "processed_at": "2026-11-28T23:00:09+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c917b3aab188",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

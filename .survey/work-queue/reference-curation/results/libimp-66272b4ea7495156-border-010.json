@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-66272b4ea7495156-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2510.23856",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2510.23856",
+    "identity_tokens": [
+      "arXiv:2510.23856"
+    ],
+    "reason": "IBMの汎用エージェントを企業本番環境へ展開した実践報告で、フレームワーク断片化や評価標準化の課題と事業効果を論じるが、要旨に示されるのはエージェント展開の運用・評価面であり、LLM推論・サービングの実行機構への直接の技術的貢献は不明瞭であるため関連は薄い。",
+    "first_checked_at": "2026-11-28T23:00:08+00:00",
+    "last_checked_at": "2026-11-28T23:00:08+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "From Benchmarks to Business Impact: Deploying IBM Generalist Agent in Enterprise Production"
+  },
+  "processed_at": "2026-11-28T23:00:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-66272b4ea749",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

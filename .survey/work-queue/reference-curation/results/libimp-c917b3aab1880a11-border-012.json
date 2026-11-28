@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c917b3aab1880a11-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2510.15244",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2510.15244",
+    "identity_tokens": [
+      "arXiv:2510.15244"
+    ],
+    "reason": "離散拡散言語モデルをプランナー、自己回帰モデルを実行役とするハイブリッド推論アーキテクチャで、潜在空間通信により生成トークン数を大幅に削減し計算節約を示すが、主たる狙いは推論精度とアーキテクチャ協調であり、デコード高速化の機構提案としては位置づけが間接的であるため境界とする。",
+    "first_checked_at": "2026-11-28T23:00:09+00:00",
+    "last_checked_at": "2026-11-28T23:00:09+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Planner and Executor: Collaboration between Discrete Diffusion And Autoregressive Models in Reasoning"
+  },
+  "processed_at": "2026-11-28T23:00:09+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c917b3aab188",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

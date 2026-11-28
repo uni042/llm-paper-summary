@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8d19781850f4f292-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2004.03227",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2004.03227",
+    "identity_tokens": [
+      "arXiv:2004.03227"
+    ],
+    "reason": "非自己回帰機械翻訳は単一フォワードパスによる高速デコードを前提とするが、本論文の貢献はCTCモデルのビームサーチ採点へ特徴を加えて流暢さを改善する品質面の工夫であり、デコード機構やサービング効率そのものの新規提案ではないため、デコード関連ではあるが境界例とする。",
+    "first_checked_at": "2026-11-28T23:00:08+00:00",
+    "last_checked_at": "2026-11-28T23:00:08+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Improving Fluency of Non-Autoregressive Machine Translation"
+  },
+  "processed_at": "2026-11-28T23:00:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8d19781850f4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

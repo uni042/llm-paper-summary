@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c917b3aab1880a11-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1184/r1/8175407.v1",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1184/r1/8175407.v1",
+    "identity_tokens": [
+      "DOI:10.1184/r1/8175407.v1"
+    ],
+    "reason": "共有計算環境における分散機械学習学習システム（FlexRR、Proteus、PipeDream）をケーススタディとする学位論文であり、いずれも学習時の作業分散・弾性・パイプライン並列が対象で、推論サービングへの貢献は含まれていない。",
+    "first_checked_at": "2026-11-28T23:00:09+00:00",
+    "last_checked_at": "2026-11-28T23:00:09+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Improving ML Applications in Shared Computing Environments"
+  },
+  "processed_at": "2026-11-28T23:00:09+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c917b3aab188",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

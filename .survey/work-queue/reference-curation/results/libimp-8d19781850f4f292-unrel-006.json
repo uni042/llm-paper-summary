@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8d19781850f4f292-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2503.01256",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2503.01256",
+    "identity_tokens": [
+      "arXiv:2503.01256"
+    ],
+    "reason": "表形式分類向けPrior-Fitted Networksを弱学習器としてブースティングし大規模データへ拡張するBoostPFNの提案であり、学習時メモリと訓練高速化を含む主題は表データ学習アルゴリズムであって、LLM推論の実行機構とは無関係であるため対象外である。",
+    "first_checked_at": "2026-11-28T23:00:08+00:00",
+    "last_checked_at": "2026-11-28T23:00:08+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Prior-Fitted Networks Scale to Larger Datasets When Treated as Weak Learners"
+  },
+  "processed_at": "2026-11-28T23:00:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8d19781850f4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

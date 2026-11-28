@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7018708ca47f6653-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2405.02350",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2405.02350",
+    "identity_tokens": [
+      "arXiv:2405.02350"
+    ],
+    "reason": "モデルの構成性に関する神経記号的な定義と表現力・サンプル複雑性の理論分析を行う論文であり、言語モデルの振る舞いに関する基礎理論であって、推論の実行・高速化・サービングに関する技術的貢献はないため対象外である。",
+    "first_checked_at": "2026-11-28T23:00:08+00:00",
+    "last_checked_at": "2026-11-28T23:00:08+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "What makes Models Compositional? A Theoretical View: With Supplement"
+  },
+  "processed_at": "2026-11-28T23:00:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7018708ca47f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
