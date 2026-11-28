@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "PRIMATE: Processing in Memory Acceleration for Dynamic Token-pruning Transformers",
+      "source_url": "https://doi.org/10.1109/ASP-DAC58780.2024.10473968",
+      "year": 2024,
+      "published": "2024-01-22",
+      "venue": "Asia and South Pacific Design Automation Conference",
+      "citation_count": 6,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Attention-based models such as Transformers represent the state of the art for various machine learning (ML) tasks. Their superior performance is often overshadowed by the substantial memory requirements and low data reuse opportunities. Processing in Memory (PIM) is a promising solution to accelerate Transformer models due to its massive parallelism, low data movement costs, and high memory bandwidth utilization. Existing PIM accelerators lack the support for algorithmic optimizations like dynamic token pruning that can significantly improve the efficiency of Transformers. We identify two challenges to enabling dynamic token pruning on PIM-based architectures: the lack of an in-memory top-k token selection mechanism and the memory underutilization problem from pruning. To address these challenges, we propose PRIMATE, a software-hardware co-design PIM framework based on High Bandwidth Memory (HBM). We initiate minor hardware modifications to conventional HBM to enable Transformer model computation and top-k selection. For software, we introduce a pipelined mapping scheme and an optimization framework for maximum throughput and efficiency. PRIMATE achieves $30.6\\times$ improvement in throughput, $29.5\\times$ improvement in space efficiency, and $4.3\\times$ better energy efficiency compared to the current state-of-the-art PIM accelerator for Transformers.",
+      "identifiers": [
+        "SemanticScholar:9d9a20e31f666c8a57d83be70b672202e948cc38"
+      ],
+      "semantic_scholar_id": "9d9a20e31f666c8a57d83be70b672202e948cc38",
+      "doi": "10.1109/ASP-DAC58780.2024.10473968",
+      "canonical_id": "DOI:10.1109/ASP-DAC58780.2024.10473968",
+      "authors": [
+        "Yue Pan",
+        "Min-Xuan Zhou",
+        "Chonghan Lee",
+        "Zhe-Yu Li",
+        "Rishika Kushwah",
+        "V. Narayanan",
+        "T. Rosing"
+      ],
+      "priority": 6,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 6,
+        "citation_count": 6,
+        "total": 6,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1041,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Transformerの動的トークンpruningをHBMベースProcessing-in-Memory上で実現するPRIMATEを提案し、in-memory top-kトークン選択機構とpruningによるメモリ未利用の解消、パイプライン化マッピングによりスループット30.6倍・空間効率29.5倍・エネルギー効率4.3倍を実測しており、Transformer推論加速ハードウェアへの直接の技術的貢献が具体的である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-2fb6103c7c00",
+    "round": "libimp-2fb6103c7c0010af-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-2fb6103c7c0010af-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-2fb6103c7c0010af-pre01.json",
+    "receipt": "sha256:5d9ecd4ba154db4fa9f99a5e1c229d6910eb512ddc7ae74e38dd993e754c1c9d"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-2fb6103c7c00",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "A Unified and Resource-Aware Framework for Adaptive Inference Acceleration on Edge and Embedded Platforms",
+      "source_url": "https://doi.org/10.3390/electronics14112188",
+      "year": 2025,
+      "published": "2025-05-28",
+      "venue": "Electronics",
+      "citation_count": 10,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Efficient and scalable inference is essential for deploying large-scale generative models across diverse hardware platforms, especially in real-time or resource-constrained scenarios. To address this, we propose a novel unified and resource-aware inference optimization framework that uniquely integrates three complementary techniques: sensitivity-aware mixed-precision quantization, heterogeneous sparse attention for reducing attention complexity, and capacity-aware dynamic expert routing for input-adaptive computation. This framework distinctively achieves fine-grained adaptivity by dynamically adjusting computation paths based on token complexity and hardware conditions, offering substantial performance gains and execution flexibility across diverse platforms, including edge devices like Jetson Orin. Implemented using PyTorch 1.13 and ONNX Runtime, our framework demonstrates significant reductions in inference latency and memory usage, alongside substantial throughput improvements in language and image generation tasks, outperforming existing baselines even under constrained GPU environments. Qualitative analyses reveal its fine-grained adaptivity, while robustness tests confirm stable behavior under resource fluctuation and input noise, offering an interpretable optimization approach suitable for heterogeneous deployments. Future work will explore reinforcement-based routing and multimodal inference.",
+      "identifiers": [
+        "SemanticScholar:76cd0e3b08156e899db749746cbf99a5dc32c5de"
+      ],
+      "semantic_scholar_id": "76cd0e3b08156e899db749746cbf99a5dc32c5de",
+      "doi": "10.3390/electronics14112188",
+      "canonical_id": "DOI:10.3390/electronics14112188",
+      "authors": [
+        "Yi-Yang Wang",
+        "Jing Zhao"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 10,
+        "citation_count": 10,
+        "total": 10,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 549,
+        "matched_prestigious_venue": null
+      },
+      "reason": "感度考慮型混合精度量子化、異種スパースアテンション、容量考慮型動的エキスパートルーティングを統合した資源認識型の適応推論加速フレームワークをエッジ／組み込み基盤向けに提案しており、生成モデル推論の量子化・注意・MoEルーティングを束ねた直接の推論最適化貢献である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Insights into resource utilization of code small language models serving with runtime engines and execution providers",
+      "source_url": "https://arxiv.org/abs/2412.15441",
+      "year": 2024,
+      "published": "2024-12-19",
+      "venue": "Journal of Systems and Software",
+      "citation_count": 9,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The rapid growth of language models, particularly in code generation, requires substantial computational resources, raising concerns about energy consumption and environmental impact. Optimizing language models inference resource utilization is crucial, and Small Language Models (SLMs) offer a promising solution to reduce resource demands. Our goal is to analyze the impact of deep learning serving configurations, defined as combinations of runtime engines and execution providers, on resource utilization, in terms of energy consumption, execution time, and computing-resource utilization from the point of view of software engineers conducting inference in the context of code generation SLMs. We conducted a technology-oriented, multi-stage experimental pipeline using twelve code generation SLMs to investigate energy consumption, execution time, and computing-resource utilization across the configurations. Significant differences emerged across configurations. CUDA execution provider configurations outperformed CPU execution provider configurations in both energy consumption and execution time. Among the configurations, TORCH paired with CUDA demonstrated the greatest energy efficiency, achieving energy savings from 37.99% up to 89.16% compared to other serving configurations. Similarly, optimized runtime engines like ONNX with the CPU execution provider achieved from 8.98% up to 72.04% energy savings within CPU-based configurations. Also, TORCH paired with CUDA exhibited efficient computing-resource utilization. Serving configuration choice significantly impacts resource utilization. While further research is needed, we recommend the above configurations best suited to software engineers'requirements for enhancing serving resource utilization efficiency.",
+      "identifiers": [
+        "SemanticScholar:afa3cd64db61e9487749e536c0ce5776bf862e1a"
+      ],
+      "semantic_scholar_id": "afa3cd64db61e9487749e536c0ce5776bf862e1a",
+      "canonical_id": "arXiv:2412.15441",
+      "arxiv_id": "2412.15441",
+      "doi": "10.1016/j.jss.2025.112574",
+      "authors": [
+        "Francisco Durán",
+        "Matias Martinez",
+        "P. Lago",
+        "Silverio Martínez-Fernández"
+      ],
+      "priority": 9,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 9,
+        "citation_count": 9,
+        "total": 9,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 709,
+        "matched_prestigious_venue": null
+      },
+      "reason": "コード生成用小規模言語モデルのサービングについて、ランタイムエンジンと実行プロバイダの組み合わせがエネルギー消費・実行時間・資源利用率へ与える影響を実測分析した研究であり、推論基盤の計測・サービング構成比較というサーベイ対象の計測系貢献に該当する。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Answer Fast: Accelerating BERT on the Tensor Streaming Processor",
+      "source_url": "https://arxiv.org/abs/2206.11062",
+      "year": 2022,
+      "published": "2022-06-22",
+      "venue": "IEEE International Conference on Application-Specific Systems, Architectures, and Processors",
+      "citation_count": 8,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Transformers have become a predominant machine learning workload, they are not only the de-facto standard for natural language processing tasks, but they are also being deployed in other domains such as vision and speech recognition. Many of the transformer-based applications are real-time systems such as machine translation and web search. These real time systems often come with strict end-to-end inference latency requirements. Unfortunately, while the majority of the transformer computation comes from matrix multiplications, transformers also include several non-linear components that tend to become the bottleneck during an inference. In this work, we accelerate the inference of BERT models on the tensor streaming processor. By carefully fusing all the nonlinear components with the matrix multiplication components, we are able to efficiently utilize the on-chip matrix multiplication units resulting in a deterministic tail latency of 130 μs for a batch-1 inference through BERT-base, which is 6× faster than the current state-of-the-art.",
+      "identifiers": [
+        "SemanticScholar:f69af31d3f794285c17d2c39b91d93285ef1195f"
+      ],
+      "semantic_scholar_id": "f69af31d3f794285c17d2c39b91d93285ef1195f",
+      "canonical_id": "arXiv:2206.11062",
+      "arxiv_id": "2206.11062",
+      "doi": "10.1109/ASAP54787.2022.00022",
+      "authors": [
+        "I. Ahmed",
+        "Sahil Parmar",
+        "Matthew Boyd",
+        "Michael Beidler",
+        "Kris Kang",
+        "Bill Liu",
+        "Kyle Roach",
+        "John Kim",
+        "D. Abts"
+      ],
+      "priority": 8,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 8,
+        "citation_count": 8,
+        "total": 8,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1620,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Tensor Streaming Processor上でBERT推論を高速化し、非線形演算子を行列積へ融合することでバッチ1推論のテールレイテンシ130マイクロ秒を達成する内容であり、トランスフォーマ推論のハードウェア加速という直接の推論システム貢献が一次要旨で具体的に示されている。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "EdgeTran: Device-Aware Co-Search of Transformers for Efficient Inference on Mobile Edge Platforms",
+      "source_url": "https://doi.org/10.1109/TMC.2023.3328287",
+      "year": 2024,
+      "published": "2024-06-01",
+      "venue": "IEEE Transactions on Mobile Computing",
+      "citation_count": 8,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Automated design of efficient transformer models has recently attracted significant attention from industry and academia. However, most works only focus on certain metrics while searching for the best-performing transformer architecture. Furthermore, running traditional, complex, and large transformer models on low-compute edge platforms is a challenging problem. In this work, we propose a framework, called ProTran, to profile the hardware performance measures for a design space of transformer architectures and a diverse set of edge devices. We use this profiler in conjunction with the proposed co-search technique to obtain the best-performing models that have high accuracy on the given task and minimize latency, energy consumption, and peak power draw to enable edge deployment. We refer to our framework for co-optimizing accuracy and hardware performance measures as EdgeTran. It searches for the best transformer model and edge device pair. Finally, we propose GPTran, a multi-stage block-level grow-and-prune post-processing step that further improves accuracy in a hardware-aware manner. The obtained transformer model is 2.8× smaller and has a 0.8% higher GLUE score than the baseline (BERT-Base). Inference with it on the selected edge device enables 15.0% lower latency, 10.0× lower energy, and 10.8× lower peak power draw compared to an off-the-shelf GPU.",
+      "identifiers": [
+        "SemanticScholar:295364abf15c24b4ccc11f62882160f51fe915eb"
+      ],
+      "semantic_scholar_id": "295364abf15c24b4ccc11f62882160f51fe915eb",
+      "doi": "10.1109/TMC.2023.3328287",
+      "canonical_id": "DOI:10.1109/TMC.2023.3328287",
+      "authors": [
+        "Shikhar Tuli",
+        "N. K. Jha"
+      ],
+      "priority": 8,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 8,
+        "citation_count": 8,
+        "total": 8,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 910,
+        "matched_prestigious_venue": null
+      },
+      "reason": "モバイルエッジデバイス向けにトランスフォーマアーキテクチャとハードウェア性能を協調探索するEdgeTran／ProTranを提案し、実デバイス上での推論性能を最適化する研究であり、オンデバイス推論の設計探索という推論システム上の直接貢献が要旨から確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-8d19781850f4",
+    "round": "libimp-8d19781850f4f292-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 4,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-8d19781850f4f292-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-8d19781850f4f292-pre01.json",
+    "receipt": "sha256:4530b9857fba36ac9c6b59c2e83e6e4b1c3f1cdc253e53186e3181b2b7ab75ef"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-8d19781850f4",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

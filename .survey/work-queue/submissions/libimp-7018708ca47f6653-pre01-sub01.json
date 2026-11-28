@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "CoFRIS: Coordinated Frequency and Resource Scaling for GPU Inference Servers",
+      "source_url": "https://doi.org/10.1145/3634769.3634808",
+      "year": 2023,
+      "published": "2023-10-28",
+      "venue": "International Green and Sustainable Computing Conference",
+      "citation_count": 8,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Data centers have a variety of metrics that they must adhere to. Not only do they have to meet the rate of incoming requests, but each request also has a service level objective (SLO) that they must satisfy. However, the average latency of a single request typically is much faster than the tail latency of the SLO. This creates a latency slack gap between the average and tail latencies. This latency slack can be exploited to reduce power by slowing down requests through a variety of techniques, such as frequency and resource scaling. However, we show that in an inference server context, frequency alone cannot slow down a request far enough, leaving slack left to be explored. To make up this slack, we propose CoFRIS, a coordinated frequency and resource scaling effort for GPU inference servers. CoFRISdynamically configures the GPU frequency and active resources to minimize power while meeting variable throughput and latency demands. We evaluate CoFRISwith compute unit (CU) level power gating and improve power consumption by 28% over no frequency or resource scaling, 13% improvement over using only frequency scaling, and 5% over using only CU resource scaling.",
+      "identifiers": [
+        "SemanticScholar:ef71c751adf11623bf517d19393a5b46ac33f1a1"
+      ],
+      "semantic_scholar_id": "ef71c751adf11623bf517d19393a5b46ac33f1a1",
+      "doi": "10.1145/3634769.3634808",
+      "canonical_id": "DOI:10.1145/3634769.3634808",
+      "authors": [
+        "Marcus Chow",
+        "Daniel Wong"
+      ],
+      "priority": 8,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 8,
+        "citation_count": 8,
+        "total": 8,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1127,
+        "matched_prestigious_venue": null
+      },
+      "reason": "GPU推論サーバにおけるレイテンシスラックを利用し、周波数スケーリングとリソーススケーリングを協調させてSLOを満たしながら消費電力を削減するCoFRISを提案する一次要旨であり、推論サービングの資源管理そのものが技術的貢献であるためLLM推論システムの対象に直接該当する。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-7018708ca47f",
+    "round": "libimp-7018708ca47f6653-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-7018708ca47f6653-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-7018708ca47f6653-pre01.json",
+    "receipt": "sha256:423f2f0b6159206ee3d7d3ce622b3dfb74f5d6e51bbe7a43091ed8d63be74531"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-7018708ca47f",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

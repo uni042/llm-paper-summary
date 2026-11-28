@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Paged Attention Meets FlexAttention: Unlocking Long-Context Efficiency in Deployed Inference",
+      "source_url": "https://arxiv.org/abs/2506.07311",
+      "year": 2025,
+      "published": "2025-06-08",
+      "venue": "arXiv.org",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large Language Models (LLMs) encounter severe memory inefficiencies during long-context inference due to conventional handling of key-value (KV) caches. In this work, we introduce a novel integration of PagedAttention with PyTorch's FlexAttention, addressing internal fragmentation and inefficiencies associated with monolithic KV cache allocations. Implemented within IBM's Foundation Model Stack (FMS), our fused attention kernel efficiently gathers scattered KV data. Our benchmarks on an NVIDIA L4 GPU (24GB) demonstrate significantly reduced inference latency, growing only linearly (~2x) with sequence length from 128 to 2048 tokens when utilizing a global KV cache, compared to exponential latency increases without caching. While peak memory usage remains largely unchanged for single-step evaluations (dominated by model weights and activations), paged attention causes minimal incremental memory usage, observable only at sequence lengths exceeding 2048 tokens due to its power-of-two cache allocations. We open-source the full implementation and discuss its implications for future long-context model deployment.",
+      "identifiers": [
+        "SemanticScholar:0c6cac355ae100337fb4461a0f196d11eb4a61b0"
+      ],
+      "semantic_scholar_id": "0c6cac355ae100337fb4461a0f196d11eb4a61b0",
+      "canonical_id": "arXiv:2506.07311",
+      "arxiv_id": "2506.07311",
+      "doi": "10.48550/arXiv.2506.07311",
+      "authors": [
+        "Thomas T. Joshi",
+        "H. Saini",
+        "Neil Dhillon",
+        "Antoni Viros I. Martin",
+        "K. El Maghraoui"
+      ],
+      "priority": 4,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 4,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 538,
+        "matched_prestigious_venue": null
+      },
+      "reason": "PagedAttentionとPyTorch FlexAttentionを統合し、断片化したKVキャッシュを効率的に収集する融合アテンションカーネルをIBM Foundation Model Stackへ実装した研究であり、長文脈推論における遅延の線形化など実運用推論での計測結果を伴う、KVキャッシュ管理と注意カーネルへの直接の技術的貢献である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-c917b3aab188",
+    "round": "libimp-c917b3aab1880a11-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-c917b3aab1880a11-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-c917b3aab1880a11-pre01.json",
+    "receipt": "sha256:84813673f7cdefa766eff5fe7aedfe43f9e0c1f089977635f274f767be538dd1"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-c917b3aab188",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
