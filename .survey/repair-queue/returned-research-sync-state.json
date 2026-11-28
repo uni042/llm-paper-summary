@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "843a49f14cd8a3a6c68221ba5d9bfe788f3e6925",
+  "base_commit": "926bdbe0f0cc7041655a80b11e66ca0d6e726ac7",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -558,6 +558,7 @@
     "2025-2512.20839-input-adaptive-visual-preprocessing-for-efficient-fast-vision-language-model-inference.json",
     "2025-2512.20861-memory-efficient-acceleration-of-block-low-rank-foundation-models-on-resource-constrained-gpus.json",
     "2025-2512.21309-a-plan-reuse-mechanism-for-llm-driven-agent.json",
+    "2025-2512.22066-prefill-vs-decode-bottlenecks-sram-frequency-tradeoffs-and-the-memory-ba.json",
     "2025-2512.22402-efficient-multi-model-orchestration-for-self-hosted-large-language-models.json",
     "2025-2512.22925-argus-token-aware-distributed-llm-inference-optimization.json",
     "2025-2512.23029-viability-and-performance-of-a-private-llm-server-for-smbs-a-benchmark-analysis-of-qwen3-30b-on-consumer-grade-hardware.json",
@@ -812,6 +813,7 @@
     "2026-2604.09742-efficient-matrix-implementation-for-rotary-position-embedding.json",
     "2026-2604.09752-a-io-adaptive-inference-orchestration-for-memory-bound-npus.json",
     "2026-2604.09975-encformer-secure-and-efficient-transformer-inference-over-encrypted-data.json",
+    "2026-2604.10187-wavetune-wave-aware-bilinear-modeling-for-efficient-gpu-kernel-auto-tuni.json",
     "2026-2604.10567-early-decisions-matter-proximity-bias-and-initial-trajectory-shaping.json",
     "2026-2604.10898-zoomr-memory-efficient-reasoning-through-multi-granularity-key-value-retrieval.json",
     "2026-2604.11080-respinquant-efficient-layer-wise-llm-quantization-via-subspace-residual-rotation-approximation.json",
@@ -919,6 +921,7 @@
     "2026-2605.22269-mukv-multi-grained-kv-cache-compression-for-long-streaming-video.json",
     "2026-2605.22428-exploiting-multicast-for-accelerating-collective-communication.json",
     "2026-2605.23057-requestrouter-request-boundary-routing-for-efficient-single-gpu-llm-inference.json",
+    "2026-2605.23296-parallel-context-compaction-for-long-horizon-llm-agent-serving.json",
     "2026-2605.23914-vinelm-trie-based-fine-grained-control-for-agentic-workflows.json",
     "2026-2605.24019-mgvq-synergizing-multi-dimensional-sensitivity-aware-and-gradient-hessian-fusion-for-vector-quantization.json",
     "2026-2605.24217-identifying-and-mitigating-systemic-measurement-bias-in-production-llm-inference-benchmarks.json",
@@ -1094,6 +1097,7 @@
     "2026-2607.28418-wide-boosting-adaptive-llm-inference-via-token-level-dynamic-width-pruning.json",
     "2026-2607.28824-characterizing-llm-kernel-access-and-memory-interaction-in-multi-partition-numa-gpus.json",
     "2026-2607.29575-slim-saturation-aware-lightweight-performance-modeling-for-llm-serving.json",
+    "2026-2608.00026-request-level-energy-attribution-for-batched-llm-serving.json",
     "2026-2608.00311-sedem-selective-decompression-of-hidden-state-memories-for-long-context-question-answering.json",
     "2026-2608.00573-trimmoe-a-communication-aware-and-adaptive-depth-framework-for-distributed-edge-inference.json",
     "2026-2608.00867-nuna-characterizing-and-mitigating-non-uniform-network-access-in-multi-die-gpu-scale-up-systems.json",
@@ -56941,6 +56945,42 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2512.22066": {
+      "order": [
+        "2026-11-28T17:44:48+00:00",
+        "2025-2512.22066-prefill-vs-decode-bottlenecks-sram-frequency-tradeoffs-and-the-memory-ba.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2604.10187": {
+      "order": [
+        "2026-11-28T17:45:39+00:00",
+        "2026-2604.10187-wavetune-wave-aware-bilinear-modeling-for-efficient-gpu-kernel-auto-tuni.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2605.23296": {
+      "order": [
+        "2026-11-28T17:46:30+00:00",
+        "2026-2605.23296-parallel-context-compaction-for-long-horizon-llm-agent-serving.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2608.00026": {
+      "order": [
+        "2026-11-28T17:47:21+00:00",
+        "2026-2608.00026-request-level-energy-attribution-for-batched-llm-serving.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -71198,6 +71238,18 @@
     "arxiv:2603.11873": [
       "papers/inference/09-kernel-runtime-compilation/2026-2603.11873-adafuse-accelerating-dynamic-adapter-inference-via-token-level-pre-gatin.md",
       "papers/inference/09-kernel-runtime-compilation/2026-2603.11873-adafuse-accelerating-dynamic-adapter-inference-via-token-level-pre-gatin.md"
+    ],
+    "arxiv:2512.22066": [
+      "papers/inference/99-other-inference-systems/2025-2512.22066-prefill-vs-decode-bottlenecks-sram-frequency-tradeoffs-and-the-memory-ba.md"
+    ],
+    "arxiv:2604.10187": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2604.10187-wavetune-wave-aware-bilinear-modeling-for-efficient-gpu-kernel-auto-tuni.md"
+    ],
+    "arxiv:2605.23296": [
+      "papers/inference/14-agentic-inference-serving-runtime/2026-2605.23296-parallel-context-compaction-for-long-horizon-llm-agent-serving.md"
+    ],
+    "arxiv:2608.00026": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2608.00026-request-level-energy-attribution-for-batched-llm-serving.md"
     ]
   }
 }

@@ -24,7 +24,7 @@
 - [10-kv-cache-offload-recomputation](../10-kv-cache-offload-recomputation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（115本）
+## 自動生成の論文一覧（116本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/14-agentic-inference-serving-runtime/)
 
@@ -164,6 +164,10 @@
 - **2026-05 · [Stateful Inference for Low-Latency Multi-Agent Tool Calling](2026-2605.26289-stateful-inference-for-low-latency-multi-agent-tool-calling.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   本論文は、複数のエージェントが道具呼出し（tool calling）を繰り返す大規模言語モデル（LLM）推論で、各ターンの会話履歴がほぼ前ターンの接頭辞になっている点を利用する推論サーバー設計を提案する。
+
+- **2026-05 · [Parallel Context Compaction for Long-Horizon LLM Agent Serving](2026-2605.23296-parallel-context-compaction-for-long-horizon-llm-agent-serving.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  長期LLMエージェントの逐次コンテキスト要約が入力長・指示不感かつ高遅延・高ばらつきである問題を実測解明し、プレフィックスKV共有と対象末尾XML配置を用いた並列ブロック圧縮により要約量・精度の制御性と最大2.13倍の圧縮スループット向上を達成する研究。
 
 - **2026-05 · [Energy per Successful Goal: Goal-Level Energy Accounting for Agentic AI Systems](2026-2605.22883-energy-per-successful-goal-goal-level-energy-accounting-for-agentic-ai-s.md)**  
   実装：✓ ・ リポジトリ内被引用：1  

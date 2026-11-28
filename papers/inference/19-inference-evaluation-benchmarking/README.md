@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（295本）
+## 自動生成の論文一覧（296本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -530,6 +530,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   ブロック内の位置は任意順で確定できるように見えるが、既存の並列サンプリング方式をそのまま移植すると、先の位置だけを確定して前方の未確定位置を残し、コードや推論の構造を壊す場合がある。
 
+- **2026-07 · [Request-Level Energy Attribution for Batched LLM Serving](2026-2608.00026-request-level-energy-attribution-for-batched-llm-serving.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  バッチ化LLMサービングの消費電力を各リクエストへ割り当てる枠組みJouleShareを提案し、vLLM全部分集合再生による実測Shapley値を正解としてプリフィル・デコード分離特徴量の軽量校正器JCalibを学習することで、トークン比例配分の大きな誤配分（L1誤差0.44〜0.46）を0.12〜0.18へ削減する研究。
+
 - **2026-07 · [PartRep: Learning What to Repeat for Decoder-only LLMs](2026-2607.01792-partrep-learning-what-to-repeat-for-decoder-only-llms.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   プロンプトを全部繰り返す代わりに、負の対数尤度が高い情報密度の高いトークンだけを初期層ゲートで選んで繰り返し、全繰り返しの精度利得をKVキャッシュ59.4パーセントで近似する選択的拡張。
@@ -880,13 +884,13 @@
   実装：✓ ・ リポジトリ内被引用：8  
   端末で簡単な要求を処理し、必要な時だけクラウドを呼ぶ方式は自然だが、呼出し回数が増えれば往復遅延が支配的になる。
 
+- **2025-11 · [From Prompts to Power: Measuring the Energy Footprint of LLM Inference](2025-2511.05597-from-prompts-to-power-measuring-the-energy-footprint-of-llm-inference.md)**  
+  実装：✓ ・ リポジトリ内被引用：5  
+  本サーベイとの接点は、LLM推論サービング（serving）の省エネルギー化、モデル・GPUの配置選択、バッチ処理、KVキャッシュ容量、量子化・実行方式の設計判断である。
+
 - **2025-09 · [MCBP: A Memory-Compute Efficient LLM Inference Accelerator Leveraging Bit-Slice-enabled Sparsity and Repetitiveness](2025-2509.10372-mcbp-a-memory-compute-efficient-llm-inference-accelerator-leveraging-bit.md)**  
   実装：✓ ・ リポジトリ内被引用：5  
   重みをビットの層へ分解して見える重複と疎さを3つの滞留へ効かせる専用加速器で、A100比9.43倍の高速化と31.1倍のエネルギー効率をシミュレーション評価で示した。
-
-- **2025-11 · [From Prompts to Power: Measuring the Energy Footprint of LLM Inference](2025-2511.05597-from-prompts-to-power-measuring-the-energy-footprint-of-llm-inference.md)**  
-  実装：✓ ・ リポジトリ内被引用：4  
-  本サーベイとの接点は、LLM推論サービング（serving）の省エネルギー化、モデル・GPUの配置選択、バッチ処理、KVキャッシュ容量、量子化・実行方式の設計判断である。
 
 - **2025-10 · [Not All Bits Are Equal: Scale-Dependent Memory Optimization Strategies for Reasoning Models](2025-2510.10964-not-all-bits-are-equal-scale-dependent-memory-optimization-strategies-fo.md)**  
   実装：[✓](https://github.com/krafton-ai/not-all-bits-are-equal) ・ リポジトリ内被引用：4  
