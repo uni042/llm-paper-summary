@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261129-b3w1::chunk-0001-of-0002",
+  "reference_main_sha": "eb81f142ae97f5a605e338ff949c4fc70318d8c5",
+  "record_count": 20,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2305.17384",
+      "identity_tokens": [
+        "arXiv:2305.17384"
+      ],
+      "title": "WELL: Applying bug detectors to bug localization via weakly supervised learning",
+      "reason": "弱教師あり学習でバグ検出データからバグ位置特定モデル（CodeBERT微調整）を学習するソフトウェア工学の手法であり、LLMの推論・サービング・デコード等の推論システムへの技術的貢献は要旨に示されていない。",
+      "source_url": "https://arxiv.org/abs/2305.17384",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T08:15:00+09:00",
+      "last_checked_at": "2026-11-29T08:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 262
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2307.08705",
+      "identity_tokens": [
+        "arXiv:2307.08705"
+      ],
+      "title": "Exploring Automated Code Evaluation Systems and Resources for Code Analysis: A Comprehensive Survey",
+      "reason": "自動コード評価システム（オンラインジャッジ等）とそのリソース利用に関する包括的サーベイであり、対象はプログラミング教育・競技・採用等の応用領域で、LLM推論システムの機構や計測への直接の貢献はない。",
+      "source_url": "https://arxiv.org/abs/2307.08705",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T08:15:00+09:00",
+      "last_checked_at": "2026-11-29T08:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 262
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2312.17180",
+      "identity_tokens": [
+        "arXiv:2312.17180"
+      ],
+      "title": "Virtual Scientific Companion for Synchrotron Beamlines: A Prototype",
+      "reason": "シンクロトロンビームラインの操作を自然言語で行う仮想科学コンパニオンVISIONのプロトタイプ報告であり、オープンソース言語モデルの応用事例であって、推論サービングやデコード最適化といった推論システム技術の提案ではない。",
+      "source_url": "https://arxiv.org/abs/2312.17180",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T08:15:00+09:00",
+      "last_checked_at": "2026-11-29T08:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 262
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2408.12948",
+      "identity_tokens": [
+        "arXiv:2408.12948"
+      ],
+      "title": "E-code: Mastering Efficient Code Generation through Pretrained Models and Expert Encoder Group",
+      "reason": "競技プログラミング水準のコード効率最適化を目的とした言語モデルE-code（Expert Encoder Group）の提案であり、対象は効率的なコードの生成そのもので、LLM推論の実行基盤・KVキャッシュ・デコード機構への貢献ではない。",
+      "source_url": "https://arxiv.org/abs/2408.12948",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T08:15:00+09:00",
+      "last_checked_at": "2026-11-29T08:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 263
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2411.00759",
+      "identity_tokens": [
+        "arXiv:2411.00759"
+      ],
+      "title": "Minibatch Optimal Transport and Perplexity Bound Estimation in Discrete Flow Matching",
+      "reason": "離散フローマッチングにおけるミニバッチ最適輸送とパープレキシティ上界の理論的提案であり、生成モデリングの学習・評価理論が主眼で、LLM推論システムの実行時機構への直接の貢献は示されていない。",
+      "source_url": "https://arxiv.org/abs/2411.00759",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T08:15:00+09:00",
+      "last_checked_at": "2026-11-29T08:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 264
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.15633",
+      "identity_tokens": [
+        "arXiv:2503.15633"
+      ],
+      "title": "Vision-Speech Models: Teaching Speech Models to Converse about Images",
+      "reason": "音声対話モデルMoshiへ視覚入力を軽量アダプタで付与するMoshiVisの提案で、推論時のリアルタイム遅延制約には言及するものの、主たる貢献はマルチモーダル対話能力とパラメータ効率的微調整であり、推論システム自体の機構提案としては関連が薄い。",
+      "source_url": "https://arxiv.org/abs/2503.15633",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T08:15:00+09:00",
+      "last_checked_at": "2026-11-29T08:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 264
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2508.15610",
+      "identity_tokens": [
+        "arXiv:2508.15610"
+      ],
+      "title": "Transduction is All You Need for Structured Data Workflows",
+      "reason": "LLMベースの構造化データワークフローを型付き変換（transduction）で構築するエージェントフレームワークAgenticsの提案であり、データラングリングやtext-to-SQL等の応用構築が主目的で、推論サービングやデコードの機構への貢献はない。",
+      "source_url": "https://arxiv.org/abs/2508.15610",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T08:15:00+09:00",
+      "last_checked_at": "2026-11-29T08:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 266
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2508.21421",
+      "identity_tokens": [
+        "arXiv:2508.21421"
+      ],
+      "title": "Rethinking Layer-wise Model Merging through Chain of Merges",
+      "reason": "層ごとのモデルマージにおける共変量シフトを逐次回帰で抑えるChain of Mergesの提案であり、対象はモデル統合の品質であって、推論時の実行機構・メモリ管理・スケジューリングへの直接の貢献は示されていない。",
+      "source_url": "https://arxiv.org/abs/2508.21421",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T08:15:00+09:00",
+      "last_checked_at": "2026-11-29T08:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 266
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.05145",
+      "identity_tokens": [
+        "arXiv:2510.05145"
+      ],
+      "title": "Efficient Tree-Structured Deep Research with Adaptive Resource Allocation",
+      "reason": "深掘り調査エージェントの逐次推論を木構造タスクへ分解し、適応的リソース配分・冗長経路の剪定・投機的実行で最大5倍高速化するParallelResearchの提案で、推論時オーケストレーションの要素を含むが、主目的はリサーチエージェント応用の高速化でありLLM推論基盤そのものの機構ではないため境界とする。",
+      "source_url": "https://arxiv.org/abs/2510.05145",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T08:15:00+09:00",
+      "last_checked_at": "2026-11-29T08:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 267
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.07761",
+      "identity_tokens": [
+        "arXiv:2510.07761"
+      ],
+      "title": "Test-Time Reasoners Are Strategic Multiple-Choice Test-Takers",
+      "reason": "多肢選択問題におけるテスト時推論モデルの振る舞い（選択肢のみ入力での成功要因）を分析した評価研究であり、推論システムの実行機構や効率化手法の提案ではなく、推論モデルの能力分析に留まる。",
+      "source_url": "https://arxiv.org/abs/2510.07761",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T08:15:00+09:00",
+      "last_checked_at": "2026-11-29T08:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 267
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.09009",
+      "identity_tokens": [
+        "arXiv:2510.09009"
+      ],
+      "title": "Promptimizer: User-Led Prompt Optimization for Personal Content Classification",
+      "reason": "個人向けコンテンツ分類のためのユーザー主導プロンプト最適化PromptimizerとYouTubeクリエイター向けツールPuffinのHCI研究であり、LLM推論の実行基盤・デコード・サービングへの技術的貢献はない。",
+      "source_url": "https://arxiv.org/abs/2510.09009",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T08:15:00+09:00",
+      "last_checked_at": "2026-11-29T08:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 267
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.15244",
+      "identity_tokens": [
+        "arXiv:2510.15244"
+      ],
+      "title": "Planner and Executor: Collaboration between Discrete Diffusion And Autoregressive Models in Reasoning",
+      "reason": "離散拡散言語モデルをプランナー、自己回帰モデルを実行役とするハイブリッド推論アーキテクチャで、潜在空間通信により生成トークン数を大幅に削減し計算節約を示すが、主たる狙いは推論精度とアーキテクチャ協調であり、デコード高速化の機構提案としては位置づけが間接的であるため境界とする。",
+      "source_url": "https://arxiv.org/abs/2510.15244",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T08:15:00+09:00",
+      "last_checked_at": "2026-11-29T08:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 268
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.21978",
+      "identity_tokens": [
+        "arXiv:2510.21978"
+      ],
+      "title": "Beyond Reasoning Gains: Mitigating General Capabilities Forgetting in Large Reasoning Models",
+      "reason": "検証可能報酬による強化学習（RLVR）で生じる汎用能力の忘却を、リプレイと目的の動的重み付け（RECAP）で抑える事後学習手法の提案であり、学習段階の研究であってLLM推論システムへの貢献ではない。",
+      "source_url": "https://arxiv.org/abs/2510.21978",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T08:15:00+09:00",
+      "last_checked_at": "2026-11-29T08:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 268
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2308.10252",
+      "identity_tokens": [
+        "arXiv:2308.10252"
+      ],
+      "title": "LMTuner: An user-friendly and highly-integrable Training Framework for fine-tuning Large Language Models",
+      "reason": "LLM微調整のための統合学習フレームワークLMTunerの提案であり、DeepSpeedやLoRA/QLoRAによる学習の使いやすさが主眼で、推論モジュールを含むものの推論サービングやデコード最適化の技術的貢献は示されていない。",
+      "source_url": "https://arxiv.org/abs/2308.10252",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T08:15:00+09:00",
+      "last_checked_at": "2026-11-29T08:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 404
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.15414",
+      "identity_tokens": [
+        "arXiv:2505.15414"
+      ],
+      "title": "Efficient Data Driven Mixture-of-Expert Extraction from Trained Networks",
+      "reason": "学習済みVision TransformerのMLP活性化パターンをクラスタリングしてMoE型サブネットワークを抽出し、MACsとモデルサイズを削減する手法であり、MoE化による効率化の機構は推論効率と関わるが、対象が画像認識用ViTでLLM推論ではないため境界とする。",
+      "source_url": "https://arxiv.org/abs/2505.15414",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T08:15:00+09:00",
+      "last_checked_at": "2026-11-29T08:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 420
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.01459",
+      "identity_tokens": [
+        "arXiv:2505.01459"
+      ],
+      "title": "MoxE: Mixture of xLSTM Experts with Entropy-Aware Routing for Efficient Language Modeling",
+      "reason": "xLSTMとMoEを組み合わせエントロピー認識ルーティングで効率的言語モデリングを目指すアーキテクチャMoxEの提案であり、MoE推論と関わるルーティング機構を含むが、主たる評価は言語モデルとしての学習・アーキテクチャ設計であり推論システムとしての実証は示されていないため境界とする。",
+      "source_url": "https://arxiv.org/abs/2505.01459",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T08:15:00+09:00",
+      "last_checked_at": "2026-11-29T08:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 433
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2506.07311",
+      "identity_tokens": [
+        "arXiv:2506.07311"
+      ],
+      "title": "Paged Attention Meets FlexAttention: Unlocking Long-Context Efficiency in Deployed Inference",
+      "reason": "PagedAttentionとPyTorch FlexAttentionを統合し、断片化したKVキャッシュを効率的に収集する融合アテンションカーネルをIBM Foundation Model Stackへ実装した研究であり、長文脈推論における遅延の線形化など実運用推論での計測結果を伴う、KVキャッシュ管理と注意カーネルへの直接の技術的貢献である。",
+      "source_url": "https://arxiv.org/abs/2506.07311",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T08:15:00+09:00",
+      "last_checked_at": "2026-11-29T08:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 474
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.13996",
+      "identity_tokens": [
+        "arXiv:2506.13996"
+      ],
+      "title": "Arctic Long Sequence Training: Scalable And Efficient Training For Multi-Million Token Sequences",
+      "reason": "数百万トークン級シーケンスの学習を単一・複数GPUメモリ最適化で可能にするArctic Long Sequence Trainingの提案であり、対象は学習基盤であって推論サービングやデコードの機構ではない。",
+      "source_url": "https://arxiv.org/abs/2506.13996",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T08:15:00+09:00",
+      "last_checked_at": "2026-11-29T08:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 474
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2212.03013",
+      "identity_tokens": [
+        "arXiv:2212.03013"
+      ],
+      "title": "Document-Level Abstractive Summarization",
+      "reason": "文書レベル抽象型要約において効率的Transformerや検索拡張チャンク処理を用いる手法の検討であり、主目的は要約タスクの品質とメモリ消費の改善で、LLM推論システムの機構への直接の貢献とは言えない。",
+      "source_url": "https://arxiv.org/abs/2212.03013",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T08:15:00+09:00",
+      "last_checked_at": "2026-11-29T08:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 261
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1184/R1/8175407.V1",
+      "identity_tokens": [
+        "DOI:10.1184/R1/8175407.V1"
+      ],
+      "title": "Improving ML Applications in Shared Computing Environments",
+      "reason": "共有計算環境における分散機械学習学習システム（FlexRR、Proteus、PipeDream）をケーススタディとする学位論文であり、いずれも学習時の作業分散・弾性・パイプライン並列が対象で、推論サービングへの貢献は含まれていない。",
+      "source_url": "https://doi.org/10.1184/R1/8175407.V1",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T08:15:00+09:00",
+      "last_checked_at": "2026-11-29T08:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 256
+    }
+  ],
+  "parent_run_key": "muse-20261129-b3w1",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 31
+}
