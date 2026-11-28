@@ -1,0 +1,640 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261129-b3w3",
+ "reference_main_sha": "eb81f142ae97f5a605e338ff949c4fc70318d8c5",
+ "record_count": 37,
+ "origin": "discovery_worklist",
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.3390/app152212150",
+   "identity_tokens": [
+    "DOI:10.3390/app152212150"
+   ],
+   "title": "Neural Methods for Programming: A Comprehensive Survey and Future Directions",
+   "reason": "コード生成・翻訳・クローン検出などプログラミング課題向けニューラル手法250本超を整理したコードインテリジェンスのサーベイであり、Code LLMの進化にも触れるが、推論・サービング・デコード等の推論システム技術への直接の貢献は要旨に示されていない。",
+   "source_url": "https://doi.org/10.3390/app152212150",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 236
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.63317/2car2ps9wtkj",
+   "identity_tokens": [
+    "DOI:10.63317/2car2ps9wtkj"
+   ],
+   "title": "FQuAD2.0: French Question Answering and Learning When You Don’t Know",
+   "reason": "フランス語読解QAデータセットFQuAD2.0の構築論文で、回答不能な敵対的質問17,000件超を追加しCamemBERTのfine-tuningで評価したものであり、LLM推論システムや推論効率化の技術的貢献はない。",
+   "source_url": "https://doi.org/10.63317/2car2ps9wtkj",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 237
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2108.01377",
+   "identity_tokens": [
+    "arXiv:2108.01377"
+   ],
+   "title": "A Dynamic Head Importance Computation Mechanism for Neural Machine Translation",
+   "reason": "マルチヘッド注意のヘッド重要度を入力依存で動的に計算するDHICMを提案し冗長ヘッドのpruning方向を示すが、要旨の評価はNMTの翻訳性能（特に低資源条件）中心で、推論時の計算削減量や遅延改善の実測が示されず、推論システムへの関連は間接的である。",
+   "source_url": "https://arxiv.org/abs/2108.01377",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 238
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2412.03255",
+   "identity_tokens": [
+    "arXiv:2412.03255"
+   ],
+   "title": "DynamicControl: Adaptive Condition Selection for Improved Text-to-Image Generation",
+   "reason": "テキストから画像生成のControlNet系モデルで制御条件を適応的に選択するDynamicControlの提案であり、対象は拡散モデルの画像生成制御であって、LLM推論・サービング技術への直接の貢献はない。",
+   "source_url": "https://arxiv.org/abs/2412.03255",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 239
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2505.15173",
+   "identity_tokens": [
+    "arXiv:2505.15173"
+   ],
+   "title": "AvatarShield: Visual Reinforcement Learning for Human-Centric Synthetic Video Detection",
+   "reason": "人間中心の合成動画（発話・ジェスチャ・全身動作）の検出を行うAvatarShieldの視覚強化学習手法であり、生成動画の真偽判定が主目的で、LLM推論システムへの直接の貢献はない。",
+   "source_url": "https://arxiv.org/abs/2505.15173",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 239
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2506.02791",
+   "identity_tokens": [
+    "arXiv:2506.02791"
+   ],
+   "title": "Contamination Means Overestimation? A Fine-Grained Empirical Study in Code Intelligence",
+   "reason": "コードインテリジェンスにおける事前学習・LLM評価のデータ汚染が性能を過大評価するかを細粒度に実証した研究であり、評価汚染の分析が主内容で、推論・サービング・圧縮等の推論システム技術への貢献はない。",
+   "source_url": "https://arxiv.org/abs/2506.02791",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 240
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2506.22056",
+   "identity_tokens": [
+    "arXiv:2506.22056"
+   ],
+   "title": "Universal Retrieval for Multimodal Trajectory Modeling",
+   "reason": "GUI環境のエージェント向けにマルチモーダルな軌跡データをモデル化するUniversal Retrievalの表現学習手法であり、軌跡レベルの検索・表現が主題で、LLM推論システムの実行効率やサービング機構への直接の貢献はない。",
+   "source_url": "https://arxiv.org/abs/2506.22056",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 240
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2508.11531",
+   "identity_tokens": [
+    "arXiv:2508.11531"
+   ],
+   "title": "Multi-State Tracker: Enhancing Efficient Object Tracking via Multi-State Specialization and Interaction",
+   "reason": "単層特徴の表現力を補う多状態の特殊化と相互作用で効率的な物体追跡を行うMulti-State Trackerの提案であり、視覚物体追跡が主目的で、LLM推論システムへの直接の貢献はない。",
+   "source_url": "https://arxiv.org/abs/2508.11531",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 240
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.23258",
+   "identity_tokens": [
+    "arXiv:2509.23258"
+   ],
+   "title": "OracleGS: Grounding Generative Priors for Sparse-View Gaussian Splatting",
+   "reason": "疎視点からのGaussian Splattingによる新規視点合成で生成事前分布を接地するOracleGSの提案であり、3D再構成・レンダリングが主題で、LLM推論システムへの直接の貢献はない。",
+   "source_url": "https://arxiv.org/abs/2509.23258",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 241
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2511.10786",
+   "identity_tokens": [
+    "arXiv:2511.10786"
+   ],
+   "title": "Faster Algorithms for Structured Matrix Multiplication via Flip Graph Search",
+   "reason": "構造化行列乗算に対する低ランク双線形スキームをFlip Graph探索で発見し漸近計算量の乗算因子を改善する理論的成果であり、行列演算カーネルと無関係ではないが、機械学習推論への適用や推論システム上での実測は要旨に示されておらず関連は薄い。",
+   "source_url": "https://arxiv.org/abs/2511.10786",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 241
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2511.14366",
+   "identity_tokens": [
+    "arXiv:2511.14366"
+   ],
+   "title": "ATLAS: A High-Difficulty, Multidisciplinary Benchmark for Frontier Scientific Reasoning",
+   "reason": "フロンティアLLMの科学的推論を測る高難度・学際ベンチマークATLASの提案であり、モデルの推論能力評価が主内容で、推論システム（実行・サービング）の技術的貢献はない。なお題目の推論はreasoningであり推論システムのinferenceではない。",
+   "source_url": "https://arxiv.org/abs/2511.14366",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 241
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2511.18838",
+   "identity_tokens": [
+    "arXiv:2511.18838"
+   ],
+   "title": "FVAR: Visual Autoregressive Modeling via Next Focus Prediction",
+   "reason": "視覚自己回帰モデルの次スケール予測に代えてNext Focus Predictionを導入するFVARの提案であり、画像生成モデルの品質改善が主題で、LLM推論システムのサービングや実行効率への直接の貢献はない。",
+   "source_url": "https://arxiv.org/abs/2511.18838",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 242
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2407.10389",
+   "identity_tokens": [
+    "arXiv:2407.10389"
+   ],
+   "title": "Boost Your NeRF: A Model-Agnostic Mixture of Experts Framework for High Quality and Efficient Rendering",
+   "reason": "NeRFのレンダリング品質と効率を高めるモデル非依存のMixture of Expertsフレームワークであり、MoEはレンダリングモデル内部の構成要素に過ぎず、対象はニューラルレンダリングであってLLMのMoE推論やサービングへの直接の貢献はない。",
+   "source_url": "https://arxiv.org/abs/2407.10389",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 444
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2411.16205",
+   "identity_tokens": [
+    "arXiv:2411.16205"
+   ],
+   "title": "MH-MoE: Multi-Head Mixture-of-Experts",
+   "reason": "マルチヘッド機構で複数表現空間の専門家へ注意するMH-MoEの新実装を提示し、sparse MoEとFLOPs・パラメータ同等を保ち言語モデル品質の改善とBitNet等の1-bit LLMとの互換を示すが、要旨はモデル品質中心で推論時の専門家実行・ルーティング・サービング効率の機構や実測は示されておらず、MoE推論への関連は間接的である。",
+   "source_url": "https://arxiv.org/abs/2411.16205",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 448
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1109/ASP-DAC58780.2024.10473968",
+   "identity_tokens": [
+    "DOI:10.1109/ASP-DAC58780.2024.10473968"
+   ],
+   "title": "PRIMATE: Processing in Memory Acceleration for Dynamic Token-pruning Transformers",
+   "reason": "Transformerの動的トークンpruningをHBMベースProcessing-in-Memory上で実現するPRIMATEを提案し、in-memory top-kトークン選択機構とpruningによるメモリ未利用の解消、パイプライン化マッピングによりスループット30.6倍・空間効率29.5倍・エネルギー効率4.3倍を実測しており、Transformer推論加速ハードウェアへの直接の技術的貢献が具体的である。",
+   "source_url": "https://doi.org/10.1109/ASP-DAC58780.2024.10473968",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 454
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1145/3458336.3465289",
+   "identity_tokens": [
+    "DOI:10.1145/3458336.3465289"
+   ],
+   "title": "Doing more with less: training large DNN models on commodity servers for the masses",
+   "reason": "大規模DNNの学習をコモディティなマルチGPUサーバで可能にするため、GPUメモリ不足に対する計算スケジューリングとデータ移動の再考を提唱する論文であり、メモリ制約下のモデル実行基盤と無関係ではないが、対象は学習（training）の資源制約であって推論・サービングの機構や実測は要旨に示されていないため関連は間接的である。",
+   "source_url": "https://doi.org/10.1145/3458336.3465289",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 473
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2506.04788",
+   "identity_tokens": [
+    "arXiv:2506.04788"
+   ],
+   "title": "Towards LLM-Centric Multimodal Fusion: A Survey on Integration Strategies and Techniques",
+   "reason": "MLLMにおけるモダリティ統合戦略をLLM中心に分類したサーベイで、125モデルの統合機構・表現学習・学習パラダイムを整理するが、主題はマルチモーダル融合のアーキテクチャと学習であり、推論時の実行・サービング・効率化機構への直接の貢献は示されていないため関連は薄い。",
+   "source_url": "https://arxiv.org/abs/2506.04788",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 484
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2503.21335",
+   "identity_tokens": [
+    "arXiv:2503.21335"
+   ],
+   "title": "A Low-Power Streaming Speech Enhancement Accelerator for Edge Devices",
+   "reason": "Transformer系音声強調モデルをドメイン・ストリーミング配慮のpruning等で93.9%圧縮し、40nmで8.08mWの低消費電力アクセラレータを実装した論文であり、対象は音声強調専用ハードウェアで、LLM推論システムへの直接の貢献はない。",
+   "source_url": "https://arxiv.org/abs/2503.21335",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 31
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2501.14183",
+   "identity_tokens": [
+    "arXiv:2501.14183"
+   ],
+   "title": "VarDrop: Enhancing Training Efficiency by Reducing Variate Redundancy in Periodic Time Series Forecasting",
+   "reason": "周期時系列予測で変量トークン化の冗長性を削るVarDropにより学習効率を高める手法であり、自己注意の二次コストへの言及はあるが対象は時系列予測モデルの学習であって、LLM推論システムへの直接の貢献はない。",
+   "source_url": "https://arxiv.org/abs/2501.14183",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 59
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2104.02242",
+   "identity_tokens": [
+    "arXiv:2104.02242"
+   ],
+   "title": "hBERT + BiasCorp - Fighting Racism on the Web",
+   "reason": "オンライン上の人種差別対策としてBERT系モデルとBiasCorpデータセットを公開する短報であり、ヘイト対策のNLP応用が主目的で、LLM推論システムへの直接の貢献はない。",
+   "source_url": "https://arxiv.org/abs/2104.02242",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 229
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2203.04007",
+   "identity_tokens": [
+    "arXiv:2203.04007"
+   ],
+   "title": "DuMLP-Pin: A Dual-MLP-dot-product Permutation-invariant Network for Set Feature Extraction",
+   "reason": "点集合等の順序不変特徴抽出のためのDual-MLPドット積ネットワークDuMLP-Pinの提案であり、集合データの表現学習が主題で、LLM推論システムへの直接の貢献はない。",
+   "source_url": "https://arxiv.org/abs/2203.04007",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 229
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2204.07674",
+   "identity_tokens": [
+    "arXiv:2204.07674"
+   ],
+   "title": "CILDA: Contrastive Data Augmentation Using Intermediate Layer Knowledge Distillation",
+   "reason": "大規模事前学習言語モデルの圧縮枠組みである知識蒸留に対し、中間層表現の対照学習を用いたデータ拡張CILDAを提案しGLUEで既存KDを上回るが、貢献の中心は蒸留学習時の拡張データ品質と精度であり、圧縮後モデルの推論実行機構や推論コスト削減の実測は示されていないため関連は間接的である。",
+   "source_url": "https://arxiv.org/abs/2204.07674",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 229
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2402.14359",
+   "identity_tokens": [
+    "arXiv:2402.14359"
+   ],
+   "title": "Rethinking Scientific Summarization Evaluation: Grounding Explainable Metrics on Facet-aware Benchmark",
+   "reason": "科学論文コーパスでの事前学習・LLM要約をfacet-awareベンチマークで評価する研究であり、要約評価指標の分析が主内容で、推論システムの実行・サービング技術への直接の貢献はない。",
+   "source_url": "https://arxiv.org/abs/2402.14359",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 230
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2408.07694",
+   "identity_tokens": [
+    "arXiv:2408.07694"
+   ],
+   "title": "End-to-end Semantic-centric Video-based Multimodal Affective Computing",
+   "reason": "発話動画を対象とするマルチモーダル感情コンピューティングのend-to-end手法であり、人間の感情理解という応用が主目的で、LLM推論システムへの直接の貢献はない。",
+   "source_url": "https://arxiv.org/abs/2408.07694",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 230
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2410.12673",
+   "identity_tokens": [
+    "arXiv:2410.12673"
+   ],
+   "title": "MambaBEV: A BEV-Based 3D Detection Model with Mamba2",
+   "reason": "自動運転のBEV知覚における3D物体検出へMamba2を適用したMambaBEVの提案であり、検出精度の改善が主題で、LLM推論システムへの直接の貢献はない。",
+   "source_url": "https://arxiv.org/abs/2410.12673",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 231
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2411.08753",
+   "identity_tokens": [
+    "arXiv:2411.08753"
+   ],
+   "title": "Which Viewpoint Shows it Best? Language for Weakly Supervising View Selection in Multi-view Instructional Videos",
+   "reason": "多視点の指導動画で最適視点を言語により弱教師ありで選択する手法であり、動画理解の視点選択が主目的で、LLM推論システムへの直接の貢献はない。",
+   "source_url": "https://arxiv.org/abs/2411.08753",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 232
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2411.10947",
+   "identity_tokens": [
+    "arXiv:2411.10947"
+   ],
+   "title": "Direct and Explicit 3D Generation from a Single Image",
+   "reason": "単一画像から多視点深度・RGBと3D Gaussian特徴で明示的な表面形状とテクスチャを直接生成する3D生成フレームワークであり、3Dコンテンツ生成が主題で、LLM推論システムへの直接の貢献はない。",
+   "source_url": "https://arxiv.org/abs/2411.10947",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 232
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2412.11685",
+   "identity_tokens": [
+    "arXiv:2412.11685"
+   ],
+   "title": "Ultra-High-Definition Dynamic Multi-Exposure Image Fusion via Infinite Pixel Learning",
+   "reason": "超高解像度の動的多重露光画像融合をInfinite Pixel Learningで効率化する手法であり、画像融合処理が主目的で、LLM推論システムへの直接の貢献はない。",
+   "source_url": "https://arxiv.org/abs/2412.11685",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 232
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2508.18834",
+   "identity_tokens": [
+    "arXiv:2508.18834"
+   ],
+   "title": "Boosting Micro-Expression Analysis via Prior-Guided Video-Level Regression",
+   "reason": "微表情解析を事前知識誘導の動画レベル回帰で改善する手法であり、表情認識という応用が主目的で、LLM推論システムへの直接の貢献はない。",
+   "source_url": "https://arxiv.org/abs/2508.18834",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 233
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2510.23856",
+   "identity_tokens": [
+    "arXiv:2510.23856"
+   ],
+   "title": "From Benchmarks to Business Impact: Deploying IBM Generalist Agent in Enterprise Production",
+   "reason": "IBMの汎用エージェントを企業本番環境へ展開した実践報告で、フレームワーク断片化や評価標準化の課題と事業効果を論じるが、要旨に示されるのはエージェント展開の運用・評価面であり、LLM推論・サービングの実行機構への直接の技術的貢献は不明瞭であるため関連は薄い。",
+   "source_url": "https://arxiv.org/abs/2510.23856",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 233
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2403.15069",
+   "identity_tokens": [
+    "arXiv:2403.15069"
+   ],
+   "title": "Allspark: Workload Orchestration for Visual Transformers on Processing In-Memory Systems",
+   "reason": "視覚Transformerの推論を3D積層DRAMベースPIMシステムへ配置するワークロード編成Allsparkを提案し、計算分岐の細粒度分割とデータ局所性を高めたレイアウト、ILPによるスケジューリングと2段階配置で推論遅延を最小化し、各種ViTで1.2〜24倍の推論高速化と大幅なエネルギー削減を実測しており、Transformer推論システムへの直接の技術的貢献が具体的である。",
+   "source_url": "https://arxiv.org/abs/2403.15069",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 412
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1145/3712285.3759862",
+   "identity_tokens": [
+    "DOI:10.1145/3712285.3759862"
+   ],
+   "title": "Phoenix: A Refactored I/O Stack for GPU Direct Storage without Phony Buffers",
+   "reason": "GPU Direct StorageのI/Oスタックを再設計したPhoenixは、phony bufferを排しGPUメモリをページ表へ直接マッピングしてI/O経路のソフトウェア overheadを70.3%削減し、KVキャッシュ向け小サイズI/Oを2.29倍・チェックポイント読込を4.11倍高速化するが、主題は学習・推論共通のストレージI/O基盤でありLLMサービング固有の機構ではないため関連は中程度に留まる。",
+   "source_url": "https://doi.org/10.1145/3712285.3759862",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 417
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2401.16492",
+   "identity_tokens": [
+    "arXiv:2401.16492"
+   ],
+   "title": "GPU Cluster Scheduling for Network-Sensitive Deep Learning",
+   "reason": "分散深層学習ジョブの通信遅延感受度に基づく近接集約を行うGPUクラスタスケジューラを提案し、学習ジョブ全体のmakespan等を改善するが、対象は学習ワークロードのクラスタスケジューリングであり、推論サービングのスケジューリングやLLM推論実行への直接の貢献は示されていないため関連は間接的である。",
+   "source_url": "https://arxiv.org/abs/2401.16492",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 469
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2409.04249",
+   "identity_tokens": [
+    "arXiv:2409.04249"
+   ],
+   "title": "Hermes: Memory-Efficient Pipeline Inference for Large Models on Edge Devices",
+   "reason": "大規模Transformerモデルのエッジ展開におけるメモリ課題に対し、動的メモリ管理と並列モデル読込を備えたメモリ効率パイプライン実行機構PIPELOADと、その実装フレームワークHermesを提案し、GPT系モデルで推論速度2.58倍・メモリ消費90.3%削減を実測しており、エッジデバイス上の大規模モデル推論システムへの直接の技術的貢献が具体的である。",
+   "source_url": "https://arxiv.org/abs/2409.04249",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 9
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/IALP63756.2024.10661187",
+   "identity_tokens": [
+    "DOI:10.1109/IALP63756.2024.10661187"
+   ],
+   "title": "MambaGAN: Mamba based Metric GAN for Monaural Speech Enhancement",
+   "reason": "単チャネル音声強調のためにMambaベースのMambaFormerとODConvをGANへ組み込んだMambaGANの提案であり、音声強調の品質（PESQ）改善が主目的で、LLM推論システムへの直接の貢献はない。",
+   "source_url": "https://doi.org/10.1109/IALP63756.2024.10661187",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 228
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2311.12630",
+   "identity_tokens": [
+    "arXiv:2311.12630"
+   ],
+   "title": "Hierarchical Joint Graph Learning and Multivariate Time Series Forecasting",
+   "reason": "多変量時系列の長期依存と変量間相互作用を階層的ジョイントグラフ学習でモデル化する予測手法であり、時系列予測が主題で、LLM推論システムへの直接の貢献はない。",
+   "source_url": "https://arxiv.org/abs/2311.12630",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 238
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.36227/techrxiv.175735299.97215847/v3",
+   "identity_tokens": [
+    "DOI:10.36227/techrxiv.175735299.97215847/v3"
+   ],
+   "title": "Responsible Agentic Reasoning and AI Agents: A Critical Survey",
+   "reason": "LLMベースエージェントの推論過程へ公平性・プライバシー・説明責任等の責任あるAI原則を組み込む枠組みを論じたサーベイであり、対象はエージェントの推論（reasoning）の信頼性・ガバナンスで、推論システム（inference）の実行技術への直接の貢献はない。",
+   "source_url": "https://doi.org/10.36227/techrxiv.175735299.97215847/v3",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T08:15:00+09:00",
+   "last_checked_at": "2026-11-29T08:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 228
+  }
+ ]
+}
