@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8b213b8b9ea18778-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.19282",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.19282",
+    "identity_tokens": [
+      "arXiv:2605.19282",
+      "id:arXiv:2605.19282",
+      "url:https://arxiv.org/abs/2605.19282"
+    ],
+    "reason": "Muon最適化器のNewton-Schulz直交化がVLAおよびRLVR学習で生じるスペクトル劣化を解析・改善する研究であり、学習システム基盤（メモリ・分散並列）そのものではないがLLM強化学習の最適化研究として保留。",
+    "first_checked_at": "2026-11-28T17:35:51+00:00",
+    "last_checked_at": "2026-11-28T17:35:51+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md",
+      "papers/inference/15-inference-simulation-emulation/2024-2409.12514-tinyvla-towards-fast-data-efficient-vision-language-action-models-for-ro.md",
+      "papers/inference/21-static-structured-pruning/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md",
+      "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Rethinking Muon Beyond Pretraining: Spectral Failures and High-Pass Remedies for VLA and RLVR"
+  },
+  "processed_at": "2026-11-28T17:35:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8b213b8b9ea1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

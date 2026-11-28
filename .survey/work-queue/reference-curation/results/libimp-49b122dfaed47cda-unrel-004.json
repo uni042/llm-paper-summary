@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-49b122dfaed47cda-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.15037",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.15037",
+    "identity_tokens": [
+      "arXiv:2604.15037",
+      "id:arXiv:2604.15037",
+      "url:https://arxiv.org/abs/2604.15037"
+    ],
+    "reason": "音声エージェントの能動的介入・監視推論能力を評価するProVoice-Benchデータセット研究であり、推論・学習システムの効率評価ではない。",
+    "first_checked_at": "2026-11-28T17:35:51+00:00",
+    "last_checked_at": "2026-11-28T17:35:51+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2025-2503.20215-qwen2-5-omni-technical-report.md",
+      "papers/inference/99-other-inference-systems/2025-2509.17765-qwen3-omni-technical-report.md"
+    ],
+    "title": "From Reactive to Proactive: Assessing the Proactivity of Voice Agents via ProVoice-Bench"
+  },
+  "processed_at": "2026-11-28T17:35:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-49b122dfaed4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

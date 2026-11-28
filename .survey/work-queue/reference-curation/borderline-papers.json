@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-11-28T08:55:38+00:00",
-  "record_count": 10028,
+  "updated_at": "2026-11-28T17:35:52+00:00",
+  "record_count": 10031,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -136376,22 +136376,6 @@
       "borderline_recheck_count": 0,
       "title": "FuseFlow: A Fusion-Centric Compilation Framework for Sparse Deep Learning on Streaming Dataflow"
     },
-    "arXiv:2611.30704": {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2611.30704",
-      "identity_tokens": [
-        "arXiv:2611.30704"
-      ],
-      "reason": "自己回帰画像生成における生成順序が自己投機的デコード効率に与える影響を分析し順序最適化で高速化する内容で、投機的デコードの知見は含むが対象は画像生成であり、LLM推論への直接適用は示されていないため保留とする。",
-      "first_checked_at": "2026-11-24T22:37:44+00:00",
-      "last_checked_at": "2026-11-26T19:40:23+00:00",
-      "linked_from": [
-        "arxiv_api_latest_search",
-        "latest_search arxiv api"
-      ],
-      "borderline_recheck_count": 0,
-      "title": "Speculate in the Right Order: Efficient Self-Speculative Decoding for Autoregressive Image Generation"
-    },
     "arXiv:2611.30328": {
       "classification": "borderline",
       "canonical_id": "arXiv:2611.30328",
@@ -148036,21 +148020,6 @@
       "borderline_recheck_count": 0,
       "title": "Whisfusion: Parallel ASR Decoding with Masked Diffusion"
     },
-    "arXiv:2611.32855": {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2611.32855",
-      "identity_tokens": [
-        "arXiv:2611.32855"
-      ],
-      "reason": "Semantic ID生成推薦のtop-K検索をツリー注意で一括採点し厳密性を証明付きで保証するSIDECARは投機的実行の機構を使うが、対象は推薦システムの検索精度と呼び出し回数であり、LLM推論システム自体への貢献は間接的で応用が主目的であるため境界とした。",
-      "first_checked_at": "2026-11-26T11:38:28+00:00",
-      "last_checked_at": "2026-11-26T11:38:28+00:00",
-      "linked_from": [
-        "arxiv_api_latest_search"
-      ],
-      "borderline_recheck_count": 0,
-      "title": "Speculative Decoding for Semantic-ID-Based Generative Recommendations"
-    },
     "arXiv:2611.32736": {
       "classification": "borderline",
       "canonical_id": "arXiv:2611.32736",
@@ -150471,11 +150440,13 @@
       "classification": "borderline",
       "canonical_id": "arXiv:2611.34241",
       "identity_tokens": [
-        "arXiv:2611.34241"
+        "arXiv:2611.34241",
+        "id:arXiv:2611.34241",
+        "url:https://arxiv.org/abs/2611.34241"
       ],
-      "reason": "音声トークン言語モデルのTTSシステムでMLA重み吸収によるKVキャッシュ4分の1化やCUDAグラフデコードによる低遅延化を含むが、主目的はTTSの品質と実運用性能であり、LLMサービング一般への貢献は限定的なため保留とする。",
+      "reason": "音声合成TTS特化の自己回帰言語モデル研究だが、軽量NARドラフトによる並列予測（12トークン/ステップ）、MLA重み吸収によるKVキャッシュ1/4化、CUDA Graph対応多項サンプラなどLLM推論高速化機構を複数含むため本文要確認で保留。",
       "first_checked_at": "2026-11-26T19:40:22+00:00",
-      "last_checked_at": "2026-11-26T19:40:22+00:00",
+      "last_checked_at": "2026-11-28T17:35:51+00:00",
       "linked_from": [
         "arxiv_api_latest_search"
       ],
@@ -150623,31 +150594,18 @@
       "classification": "borderline",
       "canonical_id": "arXiv:2611.33741",
       "identity_tokens": [
-        "arXiv:2611.33741"
+        "arXiv:2611.33741",
+        "id:arXiv:2611.33741",
+        "url:https://arxiv.org/abs/2611.33741"
       ],
-      "reason": "本番LLM APIの応答に検証可能な証明を付けるFlashProve-Nextで、FlashAttentionや接頭辞キャッシングを含むネイティブサービングを変更しない設計を採るが、主たる貢献はゼロ知識証明による検証可能性であり推論性能の機構ではないため保留とする。",
+      "reason": "bf16/fp8/mxfp4、FlashAttention、CUDA Graph、バッチ処理、プリフィックスキャッシュを備えた本番LLM APIの推論結果に対しゼロ知識証明で実行正当性を検証する研究であり、推論高速化ではないが本番サービング互換プロトコルとして境界領域のため保留。",
       "first_checked_at": "2026-11-26T19:40:24+00:00",
-      "last_checked_at": "2026-11-26T19:40:24+00:00",
+      "last_checked_at": "2026-11-28T17:35:51+00:00",
       "linked_from": [
         "arxiv_api_latest_search"
       ],
       "borderline_recheck_count": 0,
       "title": "FlashProve-Next: Verifiable Inference for Production LLM APIs"
-    },
-    "arXiv:2611.33985": {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2611.33985",
-      "identity_tokens": [
-        "arXiv:2611.33985"
-      ],
-      "reason": "3次元分子生成の八分木自己回帰モデルに投機的ツリーデコードとFlashAttention-2ベースの推測機構を組み込む内容で、デコード高速化の要素はあるが主目的は薬剤様分子の生成品質と速度であり、LLM推論への直接貢献は薄いため保留とする。",
-      "first_checked_at": "2026-11-26T19:40:24+00:00",
-      "last_checked_at": "2026-11-26T19:40:24+00:00",
-      "linked_from": [
-        "arxiv_api_latest_search"
-      ],
-      "borderline_recheck_count": 0,
-      "title": "MolGPAO: Molecular Generative Pre-trained Autoregressive Octree with Speculative Decoding and Sub-Millisecond Seam Healing for 3D Molecules"
     },
     "DOI:10.18653/v1/2026.findings-acl.1148": {
       "classification": "borderline",
@@ -153372,6 +153330,122 @@
       ],
       "borderline_recheck_count": 0,
       "title": "KOSMOS: Self-scheduling Persistent Kernels for Communication-Compute Overlap"
+    },
+    "arXiv:2602.18695": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.18695",
+      "identity_tokens": [
+        "arXiv:2602.18695",
+        "id:arXiv:2602.18695",
+        "url:https://arxiv.org/abs/2602.18695"
+      ],
+      "reason": "挿入型マスク拡散モデルでデータ依存の挿入・アンマスク順序を学習するLoFlexMDMを提案しているが、推論NFE・遅延削減の実証と自然言語LLMへの適用範囲を本文で要確認のため保留。",
+      "first_checked_at": "2026-11-28T17:35:51+00:00",
+      "last_checked_at": "2026-11-28T17:35:51+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2512.17065-xlm-a-python-package-for-non-autoregressive-language-models.md",
+        "papers/inference/99-other-inference-systems/2026-2406.03736-your-absorbing-discrete-diffusion-secretly-models-the-conditional-distri.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Insertion Based Sequence Generation with Learnable Order Dynamics"
+    },
+    "arXiv:2604.23069": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.23069",
+      "identity_tokens": [
+        "arXiv:2604.23069",
+        "id:arXiv:2604.23069",
+        "url:https://arxiv.org/abs/2604.23069"
+      ],
+      "reason": "LLMエージェントの対話履歴を推論ステップ間の因果・論理依存グラフとして構築し選択的にコンテキスト要約する手法で入力長削減に関わるが、推論ランタイムやKV再利用との接続を本文で確認したいため保留。",
+      "first_checked_at": "2026-11-28T17:35:51+00:00",
+      "last_checked_at": "2026-11-28T17:35:51+00:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2025-2510.00615-acon-optimizing-context-compression-for-long-horizon-llm-agents.md",
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md",
+        "papers/inference/99-other-inference-systems/2023-2304.08467-learning-to-compress-prompts-with-gist-tokens.md",
+        "papers/inference/99-other-inference-systems/2023-2310.06201-compressing-context-to-enhance-inference-efficiency-of-large-language-mo.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ContextWeaver: Selective and Dependency-Structured Memory Construction for LLM Agents"
+    },
+    "arXiv:2609.19334": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.19334",
+      "identity_tokens": [
+        "arXiv:2609.19334",
+        "id:arXiv:2609.19334",
+        "url:https://arxiv.org/abs/2609.19334"
+      ],
+      "reason": "全二重音声対話フロントエンドとツール実行用テキストバックエンドLLMを分離し、軽量なプリフィル反復注入で低遅延ターンテイキングを維持する構成だが、音声特化のため汎用LLMサービングとの境界として保留。",
+      "first_checked_at": "2026-11-28T17:35:51+00:00",
+      "last_checked_at": "2026-11-28T17:35:51+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2410.00037-moshi-a-speech-text-foundation-model-for-real-time-dialogue.md",
+        "papers/inference/99-other-inference-systems/2025-2509.17765-qwen3-omni-technical-report.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A frontend-backend architecture for tool calls in full-duplex speech models"
+    },
+    "arXiv:2609.23986": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.23986",
+      "identity_tokens": [
+        "arXiv:2609.23986",
+        "id:arXiv:2609.23986",
+        "url:https://arxiv.org/abs/2609.23986"
+      ],
+      "reason": "高コストな自己回帰LLM生成をエージェント記憶操作のクリティカルパスから外すSystem-One制御プレーンを提案しており推論コスト削減に関わるが、実サービング遅延・KV連携の評価密度を本文で確認する必要があるため保留。",
+      "first_checked_at": "2026-11-28T17:35:51+00:00",
+      "last_checked_at": "2026-11-28T17:35:51+00:00",
+      "linked_from": [
+        "papers/inference/05-speculative-decoding-moe/2022-2211.17192-speculative-decoding.md",
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md",
+        "papers/inference/99-other-inference-systems/2023-2305.05176-frugalgpt-how-to-use-large-language-models-while-reducing-cost-and-impro.md",
+        "papers/inference/99-other-inference-systems/2026-2601.02553-simplemem-efficient-lifelong-memory-for-llm-agents.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Jev-Mem: System-One-Controlled Agentic Memory for Efficient AI Agents"
+    },
+    "arXiv:2605.19282": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.19282",
+      "identity_tokens": [
+        "arXiv:2605.19282",
+        "id:arXiv:2605.19282",
+        "url:https://arxiv.org/abs/2605.19282"
+      ],
+      "reason": "Muon最適化器のNewton-Schulz直交化がVLAおよびRLVR学習で生じるスペクトル劣化を解析・改善する研究であり、学習システム基盤（メモリ・分散並列）そのものではないがLLM強化学習の最適化研究として保留。",
+      "first_checked_at": "2026-11-28T17:35:51+00:00",
+      "last_checked_at": "2026-11-28T17:35:51+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md",
+        "papers/inference/15-inference-simulation-emulation/2024-2409.12514-tinyvla-towards-fast-data-efficient-vision-language-action-models-for-ro.md",
+        "papers/inference/21-static-structured-pruning/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md",
+        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Rethinking Muon Beyond Pretraining: Spectral Failures and High-Pass Remedies for VLA and RLVR"
+    },
+    "arXiv:2607.28312": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.28312",
+      "identity_tokens": [
+        "arXiv:2607.28312",
+        "id:arXiv:2607.28312",
+        "url:https://arxiv.org/abs/2607.28312"
+      ],
+      "reason": "ストリーミング動画理解の有界メモリ管理向けに凍結Video-LLM特徴から潜在物体アンカーを抽出・維持する学習不要枠組みだが、推論システム・KV管理の計算効率評価より視覚表現手法が主体の可能性があり保留。",
+      "first_checked_at": "2026-11-28T17:35:51+00:00",
+      "last_checked_at": "2026-11-28T17:35:51+00:00",
+      "linked_from": [
+        "papers/inference/01-offload-hierarchical-memory/2026-2603.02096-fluxmem-adaptive-hierarchical-memory-for-streaming-video-understanding.md",
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2406.11816-videollm-online-online-video-large-language-model-for-streaming-video.md",
+        "papers/inference/99-other-inference-systems/2024-2410.17434-longvu-spatiotemporal-adaptive-compression-for-long-video-language-under.md",
+        "papers/inference/99-other-inference-systems/2025-2510.18269-streamingtom-streaming-token-compression-for-efficient-video-understandi.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ObjectStream: Latent Objects as Memory Anchors for Streaming Video Understanding"
     }
   }
 }

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8b213b8b9ea18778-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.34241",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.34241",
+    "identity_tokens": [
+      "arXiv:2611.34241",
+      "id:arXiv:2611.34241",
+      "url:https://arxiv.org/abs/2611.34241"
+    ],
+    "reason": "音声合成TTS特化の自己回帰言語モデル研究だが、軽量NARドラフトによる並列予測（12トークン/ステップ）、MLA重み吸収によるKVキャッシュ1/4化、CUDA Graph対応多項サンプラなどLLM推論高速化機構を複数含むため本文要確認で保留。",
+    "first_checked_at": "2026-11-26T19:40:22+00:00",
+    "last_checked_at": "2026-11-28T17:35:51+00:00",
+    "linked_from": [
+      "arxiv_api_latest_search"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "TigerTTS: Draft-Guided Multi-Frame Parallel Speech-Token Language Model for Fast and Robust Text-to-Speech"
+  },
+  "processed_at": "2026-11-28T17:35:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8b213b8b9ea1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

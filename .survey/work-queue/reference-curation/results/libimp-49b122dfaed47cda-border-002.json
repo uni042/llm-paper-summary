@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-49b122dfaed47cda-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.18695",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.18695",
+    "identity_tokens": [
+      "arXiv:2602.18695",
+      "id:arXiv:2602.18695",
+      "url:https://arxiv.org/abs/2602.18695"
+    ],
+    "reason": "挿入型マスク拡散モデルでデータ依存の挿入・アンマスク順序を学習するLoFlexMDMを提案しているが、推論NFE・遅延削減の実証と自然言語LLMへの適用範囲を本文で要確認のため保留。",
+    "first_checked_at": "2026-11-28T17:35:51+00:00",
+    "last_checked_at": "2026-11-28T17:35:51+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2025-2512.17065-xlm-a-python-package-for-non-autoregressive-language-models.md",
+      "papers/inference/99-other-inference-systems/2026-2406.03736-your-absorbing-discrete-diffusion-secretly-models-the-conditional-distri.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Insertion Based Sequence Generation with Learnable Order Dynamics"
+  },
+  "processed_at": "2026-11-28T17:35:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-49b122dfaed4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

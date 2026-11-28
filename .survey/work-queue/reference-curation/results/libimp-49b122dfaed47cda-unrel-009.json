@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-49b122dfaed47cda-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2608.09682",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2608.09682",
+    "identity_tokens": [
+      "arXiv:2608.09682",
+      "id:arXiv:2608.09682",
+      "url:https://arxiv.org/abs/2608.09682"
+    ],
+    "reason": "ツール拡張VLMの視覚推論において返却画像よりツール呼出しテキスト足場が精度に寄与することを検証した研究であり、LLM推論・学習システム最適化ではない。",
+    "first_checked_at": "2026-11-28T17:35:51+00:00",
+    "last_checked_at": "2026-11-28T17:35:51+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2312.07104-sglang-efficient-execution-structured-language-model-programs.md",
+      "papers/inference/19-inference-evaluation-benchmarking/2025-2501.03895-llava-mini-efficient-image-and-video-large-multimodal-models-with-one-vi.md",
+      "papers/inference/99-other-inference-systems/2024-2403.06764-an-image-is-worth-1-2-tokens-after-layer-2-plug-and-play-inference-accel.md",
+      "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+    ],
+    "title": "Thinking With Tools, Not With Pixels: Tool Calls as Text Scaffolds for Visual Reasoning"
+  },
+  "processed_at": "2026-11-28T17:35:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-49b122dfaed4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

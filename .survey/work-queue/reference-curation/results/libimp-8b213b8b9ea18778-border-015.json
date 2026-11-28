@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8b213b8b9ea18778-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2607.28312",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2607.28312",
+    "identity_tokens": [
+      "arXiv:2607.28312",
+      "id:arXiv:2607.28312",
+      "url:https://arxiv.org/abs/2607.28312"
+    ],
+    "reason": "ストリーミング動画理解の有界メモリ管理向けに凍結Video-LLM特徴から潜在物体アンカーを抽出・維持する学習不要枠組みだが、推論システム・KV管理の計算効率評価より視覚表現手法が主体の可能性があり保留。",
+    "first_checked_at": "2026-11-28T17:35:51+00:00",
+    "last_checked_at": "2026-11-28T17:35:51+00:00",
+    "linked_from": [
+      "papers/inference/01-offload-hierarchical-memory/2026-2603.02096-fluxmem-adaptive-hierarchical-memory-for-streaming-video-understanding.md",
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2406.11816-videollm-online-online-video-large-language-model-for-streaming-video.md",
+      "papers/inference/99-other-inference-systems/2024-2410.17434-longvu-spatiotemporal-adaptive-compression-for-long-video-language-under.md",
+      "papers/inference/99-other-inference-systems/2025-2510.18269-streamingtom-streaming-token-compression-for-efficient-video-understandi.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "ObjectStream: Latent Objects as Memory Anchors for Streaming Video Understanding"
+  },
+  "processed_at": "2026-11-28T17:35:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8b213b8b9ea1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
