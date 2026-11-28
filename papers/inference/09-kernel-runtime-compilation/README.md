@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（375本）
+## 自動生成の論文一覧（376本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -889,6 +889,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-03 · [Compiling Code LLMs into Lightweight Executables](2026-2603.29813-compiling-code-llms-into-lightweight-executables.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ブロック単位のコードブック量子化と、行列ベクトル積をBLASへ置き換えるLLVMパスを組み合わせ、7B級コードモデルを一般的なノートPCで最大10.5倍速く、6.4倍小さいメモリで動かす枠組み。
+
+- **2026-03 · [AdaFuse: Accelerating Dynamic Adapter Inference via Token-Level Pre-Gating and Fused Kernel Optimization](2026-2603.11873-adafuse-accelerating-dynamic-adapter-inference-via-token-level-pre-gatin.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  MoE型動的LoRAアダプタの推論遅延が細かいCUDAカーネル起動の連鎖で2.5〜10倍に悪化する問題に対し、先頭層での一括事前ゲーティングと単一融合カーネルSGMMによる差分重み統合を協調設計し、精度を維持したままデコード遅延を2.4倍以上削減する手法。
 
 - **2026-02 · [Xami: Expert-Aware Adaptive Compression for Mixture-of-Experts on Sparse Tensor Cores](2026-ed5f0e8fb57d-xami-expert-aware-adaptive-compression-for-mixture-of-experts-on-sparse-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

@@ -35,10 +35,15 @@
   "selection_reason": "Puzzleを推論向け神経アーキテクチャ探索としてgpt-oss-120Bへ適用し、MoEエキスパート剪定・窓注意への置換・FP8 KVキャッシュ量子化を組み合わせて88B化し、8×H100で最大1.63倍のスループットとリクエスト単位効率1.29倍を示しており、MoE推論とKVキャッシュの最適化に直接貢献する。",
   "semantic_scholar_id": "172b7a007e4f426b02a27b90c5c42f5abb6e6908",
   "source_url": "https://arxiv.org/abs/2602.11937",
-  "status": "ready",
+  "status": "superseded",
   "title": "Extending Puzzle for Mixture-of-Experts Reasoning Models with Application to GPT-OSS Acceleration",
   "type": "research",
   "venue": "arXiv.org",
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-11-28T17:42:52+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/02-adaptive-expert-computation-compression/2026-2602.11937-extending-puzzle-for-mixture-of-experts-reasoning-models-with-applicatio.md",
+  "represented_canonical_id": "arXiv:2602.11937",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

@@ -35,10 +35,15 @@
   "selection_reason": "MoEとLoRA等の動的アダプタを併用したLLM推論で、断片化した逐次CUDAカーネル起動のオーバーヘッドによりデコードが2.5倍以上遅くなる問題に対し、トークンレベルの事前ゲーティングと融合カーネル最適化でアダプタ推論を高速化するAdaFuseを提案する。推論カーネル／実行時への直接貢献である。",
   "semantic_scholar_id": "3e5e70b28b6aa866a3cd9c0651e157a99965edfe",
   "source_url": "https://arxiv.org/abs/2603.11873",
-  "status": "ready",
+  "status": "superseded",
   "title": "AdaFuse: Accelerating Dynamic Adapter Inference via Token-Level Pre-Gating and Fused Kernel Optimization",
   "type": "research",
   "venue": "AAAI Conference on Artificial Intelligence",
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-11-28T17:42:52+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/09-kernel-runtime-compilation/2026-2603.11873-adafuse-accelerating-dynamic-adapter-inference-via-token-level-pre-gatin.md",
+  "represented_canonical_id": "arXiv:2603.11873",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }
