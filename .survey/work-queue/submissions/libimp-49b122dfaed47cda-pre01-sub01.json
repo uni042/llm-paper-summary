@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "StepCache: Step-Level Reuse with Lightweight Verification and Selective Patching for LLM Serving",
+      "source_url": "https://arxiv.org/abs/2603.28795",
+      "year": 2026,
+      "published": "2026-03-24",
+      "venue": "arXiv.org",
+      "citation_count": 7,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "We address LLM serving workloads where repeated requests share a common solution structure but differ in localized constraints, such as output schema, variable names, or numeric constants. Prior caching approaches typically reuse either full responses (semantic caching) or model-internal KV/prefix states, which are respectively brittle under partial changes or tightly coupled to specific backends. We present StepCache, a backend-agnostic step-level reuse layer that segments outputs into ordered steps, retrieves the best-matching cached request, verifies steps using lightweight task-aware checks, and regenerates only failing regions via selective patching. StepCache additionally supports strict structured-output enforcement for JSON, including single-step extraction, required-key constraints, and one-shot repair, as well as conservative skip-reuse fallbacks for semantic changes. For linear equations, StepCache promotes verification into correction via a bounded repair loop with a deterministic fallback that guarantees correctness when the backend model fails. In a CPU-only perturbation-heavy micro-benchmark on math and JSON variants, averaged over three seeds, StepCache reduces mean latency from 2.13 s to 0.67 s, median latency from 2.42 s to 0.01 s, and p95 latency from 3.38 s to 3.30 s. It also reduces total token usage from 36.1k to 27.3k and improves end-to-end correctness from 72.5% to 100% under task-specific checks and a stitched-output integrity check. Across requests, 79.7% take the reuse-only fast path, 5.4% require patching, and 14.9% trigger skip-reuse.",
+      "identifiers": [
+        "SemanticScholar:d56d1eed94c0dfff16ed144f1311bacb07cb068c"
+      ],
+      "semantic_scholar_id": "d56d1eed94c0dfff16ed144f1311bacb07cb068c",
+      "canonical_id": "arXiv:2603.28795",
+      "arxiv_id": "2603.28795",
+      "doi": "10.48550/arXiv.2603.28795",
+      "authors": [
+        "Azam Nouri"
+      ],
+      "priority": 107,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 7,
+        "citation_count": 7,
+        "total": 107,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 249,
+        "matched_prestigious_venue": null
+      },
+      "reason": "共通解法構造を持つ反復LLMサービング要求に対し、出力を順序付きステップへ分割し軽量検証と部分再生成（selective patching）を行うバックエンド非依存の再利用キャッシュ層を提案しており、LLMサービング系統に合致。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "title": "Computation-bandwidth-memory trade-offs: a unified paradigm for AI infrastructure",
+      "source_url": "https://arxiv.org/abs/2601.11577",
+      "year": 2025,
+      "published": "2025-12-30",
+      "venue": "Vicinagearth",
+      "citation_count": 6,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large-scale artificial intelligence (AI) models are fundamentally transforming industries and redefining the paradigm of human–machine collaboration. While the technological revolution signals a new era of machine intelligence, the continued scaling of these models has exposed significant limitations in contemporary hardware architectures, manifesting as constraints on computational efficiency, interconnection bandwidth, and memory capacity. These three dimensions are inseparably intertwined, such that advances along any single axis often exacerbate bottlenecks in the others, rendering isolated optimizations increasingly ineffective. Achieving an optimal balance among them to maximize system efficiency therefore remains a central challenge in the design of scalable AI systems. To address this challenge, we introduce Computation-Bandwidth-Memory Trade-offs, termed the AI Trinity, a unified paradigm that positions computation, bandwidth, and memory as coequal pillars for next-generation AI infrastructure. Inspired by the device-edge-cloud collaboration principle from the AI Flow framework, we formulate AI Trinity as a resource-theoretic view of the computation-bandwidth-memory bottlenecks in distributed AI systems. Within this framework, AI Trinity identifies three fundamental trade-offs: (1) More Computation→\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\rightarrow$$\\end{document}Less Bandwidth, wherein computational resources are exploited to reduce data transmission under limited bandwidth conditions, (2) More Bandwidth→\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\rightarrow$$\\end{document}Less Memory, which exploits abundant communication capacity to populate or refresh memory when local storage resources are constrained, and (3) More Memory→\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\rightarrow$$\\end{document}Less Computation, whereby storage capacity are utilized to mitigate redundant computation when computational costs are prohibitive. We illustrate its effectiveness through representative system designs spanning edge–cloud communication, large-scale distributed training, and model inference. The innovations embodied in AI Trinity advance a new paradigm for scalable AI infrastructure, providing both a conceptual foundation and practical guidance for a broad range of application scenarios.",
+      "identifiers": [
+        "SemanticScholar:26ce84c10392af44eeab7aec004e3ce20f43287d"
+      ],
+      "semantic_scholar_id": "26ce84c10392af44eeab7aec004e3ce20f43287d",
+      "canonical_id": "arXiv:2601.11577",
+      "arxiv_id": "2601.11577",
+      "doi": "10.1007/s44336-026-00041-4",
+      "authors": [
+        "Yuan-Kai Fan",
+        "Qi-Zhen Weng",
+        "Xue-Long Li"
+      ],
+      "priority": 106,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 6,
+        "citation_count": 6,
+        "total": 106,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 333,
+        "matched_prestigious_venue": null
+      },
+      "reason": "大規模AI基盤において計算・帯域・メモリの相互依存トレードオフ（AI Trinity）を統一的に定式化しシステム設計指針を示す基盤研究であり、メモリ・帯域律速のLLM推論・学習システム領域に合致。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "title": "Does the Same Token Mean the Same State? MoE Routing as Signal for Reasoning Control",
+      "source_url": "https://arxiv.org/abs/2606.22798",
+      "year": 2026,
+      "published": "2026-06-22",
+      "venue": "arXiv.org",
+      "citation_count": 3,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "In sparse Mixture-of-Experts language models, does the same token id imply the same router state and the same experts producing it? Holding the emitted token id fixed at repeated anchors, we find it does not: the experts that produce it still separate task context, trajectory history, and reasoning-effort mode. This residual structure supports test-time control: near \\emph{boundary} anchors (the final-response transition) and \\emph{delimiter} anchors (which open the answer, e.g.\\ \\texttt{\\textbackslash boxed\\{} or code fences), routing neighborhoods already align with final-answer basins at a marker-only readout and strongest when the routing is read at the answer opening. We operationalize this as \\textbf{RAD} (Routing Agreement Decoding), an answer-string-free multi-rollout selector: it locates a fixed anchor, represents each rollout by its anchor-window MoE routing states, and returns the densest Weighted-Jaccard $K$-NN route-basin center, without parsing, normalizing, executing, or voting over answer strings. Across 10 sparse-MoE configurations (gpt-oss, Qwen3-MoE) and 6 datasets spanning math, GPQA, and code, RAD is on par with Majority where string voting is well-posed, with small positive paired deltas (RAD $73.9$ / RAD+DC $74.2$ vs.\\ Majority $73.6$). Like majority voting, RAD is not a verifier: a dense \\emph{wrong} basin can still win. Its value is the interface: the same selector gives direct pass@1 on code, where exact-string voting is ill-defined, and the same routing-density principle, re-anchored to the agentic boundary, improves best-of-16 patch selection on SWE-bench Verified over random, where patches have no answer string to vote on.",
+      "identifiers": [
+        "SemanticScholar:e7d6c33cd01331b66d455de8acc3fab494bd592d"
+      ],
+      "semantic_scholar_id": "e7d6c33cd01331b66d455de8acc3fab494bd592d",
+      "canonical_id": "arXiv:2606.22798",
+      "arxiv_id": "2606.22798",
+      "doi": "10.48550/arXiv.2606.22798",
+      "authors": [
+        "Kang Chen",
+        "Minshen Yu",
+        "Junjie Nian",
+        "Yao-Ning Wang",
+        "Yi-Xin Cao",
+        "Yu-Gang Jiang"
+      ],
+      "priority": 103,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 3,
+        "citation_count": 3,
+        "total": 103,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 159,
+        "matched_prestigious_venue": null
+      },
+      "reason": "疎MoE言語モデルにおいて同一出力トークンでも選ばれるエキスパート集合が文脈や推論労力モードを分離することを示し、境界アンカーでのルーティング信号をテスト時推論制御に活用する研究であり、MoE適応計算・研究仮説に直結。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "worklist_discovery_review"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-49b122dfaed4",
+    "round": "libimp-49b122dfaed47cda-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 3,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-49b122dfaed47cda-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-49b122dfaed47cda-pre01.json",
+    "receipt": "sha256:09f898f9ba1982030cce0002240b774c6a8f67ce05e3caac76c2ae132eefcd22"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-49b122dfaed4",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
