@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c4926361d5f263a6-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2511.06741",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2511.06741",
+    "identity_tokens": [
+      "arXiv:2511.06741"
+    ],
+    "reason": "Otterは広角少数ショット行動認識へのRWKV拡張であり、映像認識の応用でLLM推論とは無関係である。",
+    "first_checked_at": "2026-11-28T22:28:43+00:00",
+    "last_checked_at": "2026-11-28T22:28:43+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Otter: Mitigating Background Distractions of Wide-Angle Few-Shot Action Recognition with Enhanced RWKV"
+  },
+  "processed_at": "2026-11-28T22:28:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c4926361d5f2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

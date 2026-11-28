@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-45fcace8c58049a3-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:26a2a15c16c78f586169e4768720187c1ef14f8a",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:26a2a15c16c78f586169e4768720187c1ef14f8a",
+    "identity_tokens": [
+      "SemanticScholar:26a2a15c16c78f586169e4768720187c1ef14f8a"
+    ],
+    "reason": "UPopは視覚言語Transformerの統一的・段階的プルーニングで2倍圧縮とFLOPs削減を示すが、対象は判別・生成を含む視覚言語タスク一般でLLMサービング推論への直接適用ではないためborderlineとする。",
+    "first_checked_at": "2026-11-28T22:28:42+00:00",
+    "last_checked_at": "2026-11-28T22:28:42+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "UP OP : U NIFIED AND P ROGRESSIVE P RUNING FOR C OMPRESSING V ISION -L ANGUAGE T RANSFORMERS"
+  },
+  "processed_at": "2026-11-28T22:28:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-45fcace8c580",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

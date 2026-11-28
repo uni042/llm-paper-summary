@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-45fcace8c58049a3-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:58ac9429b9c7ad810d2bef2b764c1a0a7f3d1916",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:58ac9429b9c7ad810d2bef2b764c1a0a7f3d1916",
+    "identity_tokens": [
+      "SemanticScholar:58ac9429b9c7ad810d2bef2b764c1a0a7f3d1916"
+    ],
+    "reason": "Tritonオートチューナの費用を計測し並列コンパイル等でチューニング時間を短縮するカーネル基盤の研究だが、LLM推論カーネル実行そのものではなくビルド時チューニングが主対象のためborderlineとする。",
+    "first_checked_at": "2026-11-28T22:28:42+00:00",
+    "last_checked_at": "2026-11-28T22:28:42+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Towards Cost-Efficient Autotuners for Machine Learning Systems: Characterizing Autotuning Costs in OpenAI’s Triton"
+  },
+  "processed_at": "2026-11-28T22:28:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-45fcace8c580",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

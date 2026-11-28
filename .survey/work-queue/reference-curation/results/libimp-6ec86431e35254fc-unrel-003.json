@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6ec86431e35254fc-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2311.15402",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2311.15402",
+    "identity_tokens": [
+      "arXiv:2311.15402"
+    ],
+    "reason": "要旨は複数セクションを持つ文書のマルチラベル分類でセクション重みを学習しF1を改善する手法であり、推論・サービング・デコード等の推論システムへの技術的貢献は含まれない。",
+    "first_checked_at": "2026-11-28T22:28:42+00:00",
+    "last_checked_at": "2026-11-28T22:28:42+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Learning Section Weights for Multi-Label Document Classification"
+  },
+  "processed_at": "2026-11-28T22:28:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6ec86431e352",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

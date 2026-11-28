@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d839dfc16ae16016-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/icicr65456.2025.00153",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/icicr65456.2025.00153",
+    "identity_tokens": [
+      "DOI:10.1109/icicr65456.2025.00153"
+    ],
+    "reason": "一次要旨はLIFニューロンやSTDP学習則を組み込んだスパイキング版RWKVで生物学的妥当性と効率を狙うアーキテクチャ研究であり、学習則を含む脳型モデルの提案が主眼でLLM推論システムへの貢献は確認できないため。",
+    "first_checked_at": "2026-11-28T22:28:43+00:00",
+    "last_checked_at": "2026-11-28T22:28:43+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "BioRWKV: RWKV Large Model Inspired by Biological Brain Inspired"
+  },
+  "processed_at": "2026-11-28T22:28:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d839dfc16ae1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

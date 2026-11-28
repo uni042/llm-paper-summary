@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c4926361d5f263a6-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2511.15367",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2511.15367",
+    "identity_tokens": [
+      "arXiv:2511.15367"
+    ],
+    "reason": "DAREはスパースDNN向け行列処理ユニットのISA拡張と runahead プリフェッチで性能・電力効率を上げるハードウェアだが、汎用DNN向けでありLLM推論への直接適用は確認できない。",
+    "first_checked_at": "2026-11-28T22:28:43+00:00",
+    "last_checked_at": "2026-11-28T22:28:43+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "DARE: An Irregularity-Tolerant Matrix Processing Unit with a Densifying ISA and Filtered Runahead Execution"
+  },
+  "processed_at": "2026-11-28T22:28:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c4926361d5f2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

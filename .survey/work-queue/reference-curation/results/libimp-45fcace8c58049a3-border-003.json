@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-45fcace8c58049a3-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:2bfce5188832e590f907c8f07228bbc34fa19c7e",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:2bfce5188832e590f907c8f07228bbc34fa19c7e",
+    "identity_tokens": [
+      "SemanticScholar:2bfce5188832e590f907c8f07228bbc34fa19c7e"
+    ],
+    "reason": "Glancing Transformerは非自己回帰の単一パス並列生成で翻訳の高速化を狙うが、貢献の中心は機械翻訳向けの学習方式でありLLMデコード基盤への直接の仕組みではないためborderlineとする。",
+    "first_checked_at": "2026-11-28T22:28:42+00:00",
+    "last_checked_at": "2026-11-28T22:28:42+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "N ON - ITERATIVE P ARALLEL T EXT G ENERATION VIA G LANCING T RANSFORMER"
+  },
+  "processed_at": "2026-11-28T22:28:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-45fcace8c580",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

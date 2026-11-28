@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-45fcace8c58049a3-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:fea216036cf34284050c162882dbdeace49be8f2",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:fea216036cf34284050c162882dbdeace49be8f2",
+    "identity_tokens": [
+      "SemanticScholar:fea216036cf34284050c162882dbdeace49be8f2"
+    ],
+    "reason": "行列計算による決定木の拡張と解釈可能性の向上を論じる研究で、注意機構との統合への言及も決定木側の理論でありLLM推論への貢献はないため対象外である。",
+    "first_checked_at": "2026-11-28T22:28:42+00:00",
+    "last_checked_at": "2026-11-28T22:28:42+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Decision Machines: Enhanced Decision Trees"
+  },
+  "processed_at": "2026-11-28T22:28:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-45fcace8c580",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

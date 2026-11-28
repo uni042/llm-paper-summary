@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-86603aaca34b5457-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:962047973d2ecc791de30a1bc779be977ffa9a9c",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:962047973d2ecc791de30a1bc779be977ffa9a9c",
+    "identity_tokens": [
+      "SemanticScholar:962047973d2ecc791de30a1bc779be977ffa9a9c"
+    ],
+    "reason": "タイトル自体が医用視覚インコンテキスト学習を明示する医療画像応用の研究であり、LLM推論システムの対象範囲外であることがタイトルから明白であるため除外する。",
+    "first_checked_at": "2026-11-28T22:28:42+00:00",
+    "last_checked_at": "2026-11-28T22:28:42+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "RandP: Effective and Efficient Medical Visual In-Context Learning via a Retrieve-and-Propagate Module for Prompt-Query Fusion"
+  },
+  "processed_at": "2026-11-28T22:28:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-86603aaca34b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

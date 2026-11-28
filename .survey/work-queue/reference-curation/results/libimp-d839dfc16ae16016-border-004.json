@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d839dfc16ae16016-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.18653/2026.realm-1.18",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.18653/2026.realm-1.18",
+    "identity_tokens": [
+      "DOI:10.18653/2026.realm-1.18"
+    ],
+    "reason": "一次要旨では128K〜10Mトークンのエージェント軌跡・会話を対象にクエリ非依存の分割と階層検索を固定読み取り予算で監査しているが、対象は長期記憶の証拠アクセス評価であり推論時のKVキャッシュ管理やサービング機構そのものの提案ではないため。",
+    "first_checked_at": "2026-11-28T22:28:43+00:00",
+    "last_checked_at": "2026-11-28T22:28:43+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Do Query-Agnostic Memory Structures Earn Their Budget? A 10M-Token Audit with Exact Read Limits"
+  },
+  "processed_at": "2026-11-28T22:28:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d839dfc16ae1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

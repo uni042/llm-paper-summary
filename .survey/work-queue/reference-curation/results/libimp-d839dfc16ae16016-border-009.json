@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d839dfc16ae16016-border-009",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/iccad66269.2025.11240851",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/iccad66269.2025.11240851",
+    "identity_tokens": [
+      "DOI:10.1109/iccad66269.2025.11240851"
+    ],
+    "reason": "一次要旨ではアナログPIM上のNN推論精度を誤差注入ロバストネス指標でビット・クロスバー単位シミュレーションより高速に評価する手法が示され推論基盤の計測に触れるが、対象は汎用NNのアナログPIM評価でありLLM推論への適用は確認できないため。",
+    "first_checked_at": "2026-11-28T22:28:43+00:00",
+    "last_checked_at": "2026-11-28T22:28:43+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "How Do Errors Impact NN Accuracy on Non-Ideal Analog PIM? Fast Evaluation via an Error-Injected Robustness Metric"
+  },
+  "processed_at": "2026-11-28T22:28:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d839dfc16ae1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c4926361d5f263a6-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2511.06991",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2511.06991",
+    "identity_tokens": [
+      "arXiv:2511.06991"
+    ],
+    "reason": "CoLMはクライアント・サーバ型に大規模モデルの出力を集約・共有して各クライアントが生成を refine する協調枠組みで配置形態には関連するが、遅延・スループット等のサービング貢献は要旨にない。",
+    "first_checked_at": "2026-11-28T22:28:43+00:00",
+    "last_checked_at": "2026-11-28T22:28:43+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "CoLM: Collaborative Large Models via A Client-Server Paradigm"
+  },
+  "processed_at": "2026-11-28T22:28:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c4926361d5f2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

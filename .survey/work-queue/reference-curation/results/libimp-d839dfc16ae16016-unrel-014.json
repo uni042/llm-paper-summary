@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d839dfc16ae16016-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/icme59968.2025.11210122",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/icme59968.2025.11210122",
+    "identity_tokens": [
+      "DOI:10.1109/icme59968.2025.11210122"
+    ],
+    "reason": "一次要旨はカテゴリ不確実性の較正等を用いて異種モデル間で知識を移す汎用知識蒸留手法であり、効率的な学生モデルへの移転が目的の学習手法でLLMの圧縮・量子化や推論展開への具体的な適用は確認できないため。",
+    "first_checked_at": "2026-11-28T22:28:43+00:00",
+    "last_checked_at": "2026-11-28T22:28:43+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Knowledge Calibration Distillation"
+  },
+  "processed_at": "2026-11-28T22:28:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d839dfc16ae1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

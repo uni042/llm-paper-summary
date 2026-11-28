@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6ec86431e35254fc-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:db1f7706ed9cdca2a3f9f5572076dba87d8f673b",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:db1f7706ed9cdca2a3f9f5572076dba87d8f673b",
+    "identity_tokens": [
+      "SemanticScholar:db1f7706ed9cdca2a3f9f5572076dba87d8f673b"
+    ],
+    "reason": "要旨はLLMの開発・応用に統計学の基礎的貢献が必要かを論じる立場表明であり、整合性・評価・不確実性定量化等の研究領域を挙げるのみで、推論システムの機構や計測への具体的な貢献はない。",
+    "first_checked_at": "2026-11-28T22:28:42+00:00",
+    "last_checked_at": "2026-11-28T22:28:42+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Do Large Language Models Need Statistical Foundations?"
+  },
+  "processed_at": "2026-11-28T22:28:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6ec86431e352",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
