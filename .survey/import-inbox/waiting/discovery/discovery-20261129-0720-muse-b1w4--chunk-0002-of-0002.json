@@ -1,0 +1,66 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261129-b1w4::chunk-0002-of-0002",
+  "reference_main_sha": "eb81f142ae97f5a605e338ff949c4fc70318d8c5",
+  "record_count": 3,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2010.07279",
+      "identity_tokens": [
+        "arXiv:2010.07279"
+      ],
+      "title": "Dissecting the components and factors of Neural Text Generation",
+      "reason": "ニューラルテキスト生成のモデル構成要素をタスク非依存に整理したサーベイであり、デコードやサービングの推論システム技術を提案するものではないため対象外である。",
+      "source_url": "https://arxiv.org/abs/2010.07279",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 385
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2210.09787",
+      "identity_tokens": [
+        "arXiv:2210.09787"
+      ],
+      "title": "CPS-MEBR: Click Feedback-Aware Web Page Summarization for Multi-Embedding-Based Retrieval",
+      "reason": "クリックフィードバックを用いたWebページ要約と多埋め込み検索の枠組みであり、対象はWeb検索の検索側処理でLLM推論とは無関係であるため対象外である。",
+      "source_url": "https://arxiv.org/abs/2210.09787",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 386
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2101.11347",
+      "identity_tokens": [
+        "arXiv:2101.11347"
+      ],
+      "title": "Decision Machines: Congruent Decision Trees",
+      "reason": "決定木を二値ベクトル空間へ埋め込み行列計算で走査するDecision Machinesの提案であり、注意との合同性も決定木理論の範囲でLLM推論への貢献はないため対象外である。",
+      "source_url": "https://arxiv.org/abs/2101.11347",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T07:20:00+09:00",
+      "last_checked_at": "2026-11-29T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 385
+    }
+  ],
+  "parent_run_key": "muse-20261129-b1w4",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 23
+}
