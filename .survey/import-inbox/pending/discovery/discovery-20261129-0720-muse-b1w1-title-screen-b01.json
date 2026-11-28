@@ -1,0 +1,28 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "reference_main_sha": "eb81f142ae97f5a605e338ff949c4fc70318d8c5",
+ "run_key": "muse-20261129-b1w1-title-screen-b01",
+ "record_count": 1,
+ "origin": "discovery_worklist_title_sweep",
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:3a6d77209df337ff52ce8f45a43010ec7533634c",
+   "identity_tokens": [
+    "SemanticScholar:3a6d77209df337ff52ce8f45a43010ec7533634c"
+   ],
+   "title": "Computers in Biology and Medicine",
+   "reason": "タイトル自体が生物学・医学分野の学術誌名『Computers in Biology and Medicine』であり、LLM推論システムの技術要素はタイトルに一切含まれず、明白な対象外分野のためタイトル走査でunrelatedとする。",
+   "source_url": "https://www.semanticscholar.org/paper/3a6d77209df337ff52ce8f45a43010ec7533634c",
+   "body_check": "title_screen_only; abstract_not_read; body_not_read",
+   "first_checked_at": "2026-11-29T07:20:00+09:00",
+   "last_checked_at": "2026-11-29T07:20:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 15
+  }
+ ]
+}
