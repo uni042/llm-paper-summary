@@ -33,7 +33,7 @@
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（30本）
+## 自動生成の論文一覧（32本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/23-model-routing-cascades/)
 
@@ -57,6 +57,10 @@
 - **2026-03 · [Robust Batch-Level Query Routing for Large Language Models under Cost and Capacity Constraints](2026-2603.26796-robust-batch-level-query-routing-for-large-language-models-under-cost-an.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   バッチ全体の割当てを整数線形計画で解いて費用と容量を直接守る経路選択の枠組みで、敵対的なバッチ構成では問い単位の方式より最大24パーセント高い精度を示した。
+
+- **2026-01 · [Models Under SCOPE: Scalable and Controllable Routing via Pre-hoc Reasoning](2026-2601.22323-models-under-scope-scalable-and-controllable-routing-via-pre-hoc-reasoni.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  250問のアンカー行動指紋を検索し、GRPO強化学習した4B推定器で実行前に各モデルの正誤とトークン消費を推論予測することで、未知モデルへの無学習適応と予算制御可能なモデルルーティングを実現し最大+25.7%精度向上または95.1%コスト削減を達成する手法。
 
 ### 直近12か月・未被引用（2025-12〜2026-11）
 
@@ -99,6 +103,10 @@
 - **2026-02 · [MentorCollab: Large-to-Small Inference-Time Mentorship for Concise Reasoning in Language Models](2026-2602.05307-mentorcollab-large-to-small-inference-time-mentorship-for-concise-reason.md)**  
   実装：[✓](https://github.com/haojinw0027/Mentorcollab) ・ リポジトリ内被引用：0  
   大型推論モデルは複雑な問題を解ける反面、解答までの思考列が長く、生成トークンの費用が増える。大型モデルが出力するトークンを小型モデルへ逐次注入する従来の協調方式では、大型モデルの「考え直し」「前段階への後戻り」まで取り込んでしまい、小型モデルの簡潔さを損なう場合がある。メンター由来のトークンが最終生成列に占める割合は平均18.4%と記述される。
+
+- **2026-02 · [Accuracy-Delay Trade-Off in LLM Offloading via Token-Level Uncertainty](2026-2602.07958-accuracy-delay-trade-off-in-llm-offloading-via-token-level-uncertainty.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  端末SLMの先頭トークン確率マージンから測る不確実性と無線干渉・サーバー帯域分割遅延を同時に最適化し、2段階貪欲法（GOA）でマルチユーザー環境におけるLLMオフロードの精度と平均遅延を両立させる制御手法。
 
 ### 2年前（2024-12〜2025-11）
 
@@ -151,7 +159,7 @@
 ### 4年前（2022-12〜2023-11）
 
 - **2023-05 · [FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance](2023-2305.05176-frugalgpt-how-to-use-large-language-models-while-reducing-cost-and-impro.md)**  
-  実装：[✓](https://github.com/stanford-futuredata/FrugalGPT) ・ リポジトリ内被引用：133  
+  実装：[✓](https://github.com/stanford-futuredata/FrugalGPT) ・ リポジトリ内被引用：134  
   FrugalGPTは、価格・正確さ・誤答の種類が異なる複数の大規模言語モデル（LLM）を、予算を超えずに組み合わせる推論時のサービス選択方式である。
 
 - **2023-11 · [Routing to the Expert: Efficient Reward-guided Ensemble of Large Language Models](2023-2311.08692-routing-to-the-expert-efficient-reward-guided-ensemble-of-large-language.md)**  

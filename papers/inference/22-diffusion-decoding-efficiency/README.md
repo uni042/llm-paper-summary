@@ -29,7 +29,7 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（44本）
+## 自動生成の論文一覧（45本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/22-diffusion-decoding-efficiency/)
 
@@ -183,6 +183,10 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
 - **2026-02 · [Prism: Efficient Test-Time Scaling via Hierarchical Search and Self-Verification for Discrete Diffusion Language Models](2026-2602.01842-prism-efficient-test-time-scaling-via-hierarchical-search-and-self-verif.md)**  
   実装：[✓](https://github.com/viiika/Prism) ・ リポジトリ内被引用：0  
   Prismは、階層的軌跡探索（Hierarchical Trajectory Search; HTS）、部分再マスクによる局所分岐（Local Branching via Partial Remasking）、自己検証フィードバック（Self-Verified Feedback; SVF）を統合する。
+
+- **2026-02 · [Improving Variable-Length Generation in Diffusion Language Models via Length Regularization](2026-2602.07546-improving-variable-length-generation-in-diffusion-language-models-via-le.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  マスク長依存の対数確信度バイアス k log L を指数探索プロービングで除去した指標 CL(L) を用い、推論中に残長を双方向微調整することで追加学習なしに可変長穴埋め（HumanEval-Infilling +13.4pt）と汎用推論精度を両立させる手法。
 
 - **2026-01 · [Plan, Verify and Fill: A Structured Parallel Decoding Approach for Diffusion Language Models](2026-2601.12247-plan-verify-and-fill-a-structured-parallel-decoding-approach-for-diffusi.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

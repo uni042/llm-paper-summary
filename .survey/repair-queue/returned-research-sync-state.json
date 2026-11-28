@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "4dc03fb78ce56785e80c0aed465c265069b48c7a",
+  "base_commit": "a8722a89b2ba10b99746183ab07857205fc749de",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -644,6 +644,7 @@
     "2026-2601.21623-lamp-look-ahead-mixed-precision-inference-of-large-language-models.json",
     "2026-2601.21684-do-not-waste-your-rollouts-recycling-search-experience-for-efficient-test-time-scaling.json",
     "2026-2601.22132-pay-for-hints-not-answers-llm-shepherding-for-cost-efficient-inference.json",
+    "2026-2601.22323-models-under-scope-scalable-and-controllable-routing-via-pre-hoc-reasoni.json",
     "2026-2601.22563-eugens-efficient-unified-and-general-dense-layers.json",
     "2026-2601.22617-entrocut-entropy-guided-adaptive-truncation-for-efficient-chain-of-thought-reasoning-in-small-scale-large-reasoning-models.json",
     "2026-2601.22787-float8-2bits-entropy-coding-enables-data-free-model-compression.json",
@@ -677,7 +678,9 @@
     "2026-2602.07306-parallel-track-transformers-enabling-fast-gpu-inference-with-reduced-synchronization.json",
     "2026-2602.07375-efficient-post-training-pruning-of-large-language-models-with-statistical-correction.json",
     "2026-2602.07465-on-the-importance-of-a-multi-scale-calibration-for-quantization.json",
+    "2026-2602.07546-improving-variable-length-generation-in-diffusion-language-models-via-le.json",
     "2026-2602.07849-lqa-a-lightweight-quantized-adaptive-framework-for-vision-language-models-on-the-edge.json",
+    "2026-2602.07958-accuracy-delay-trade-off-in-llm-offloading-via-token-level-uncertainty.json",
     "2026-2602.08005-residualkv-residual-based-kv-cache-compression-for-efficient-long-context-inference.json",
     "2026-2602.08798-cryptogen-secure-transformer-generation-with-encrypted-kv-cache-reuse.json",
     "2026-2602.08948-corefine-confidence-guided-self-refinement-for-adaptive-test-time-compute.json",
@@ -837,6 +840,7 @@
     "2026-2604.17068-stability-weighted-decoding-for-diffusion-language-models.json",
     "2026-2604.17182-layer-wise-moe-routing-locality-under-shared-prefix-code-generation-token-identity-decomposition-and-compile-equivalent.json",
     "2026-2604.17228-revisiting-auxiliary-losses-for-conditional-depth-routing-an-empirical-study.json",
+    "2026-2604.17297-crisp-compressing-redundancy-in-chain-of-thought-via-intrinsic-saliency.json",
     "2026-2604.17627-slo-guard-crash-aware-budget-consistent-autotuning-for-slo-constrained-llm-servi.json",
     "2026-2604.17709-deinfer-efficient-parallel-inferencing-for-decomposed-large-language-models.json",
     "2026-2604.18995-r2-dllm-accelerating-diffusion-large-language-models-via-spatio-temporal-redundancy-reduction.json",
@@ -898,6 +902,7 @@
     "2026-2605.10980-leap-unlocking-dllm-parallelism-via-lookahead-early-convergence-token-detection.json",
     "2026-2605.11301-latentrouter-can-we-choose-the-right-multimodal-large-language-model-before-seeing-its-answer.json",
     "2026-2605.11317-soma-efficient-multi-turn-llm-serving-via-small-language-model.json",
+    "2026-2605.11381-kairos-a-scalable-serving-system-for-physical-ai.json",
     "2026-2605.11577-bitlm-unlocking-multi-token-language-generation-with-bitwise-continuous-diffusion.json",
     "2026-2605.12056-omnirefine-alignment-aware-cooperative-compression-for-efficient-omnimodal-large-language-models.json",
     "2026-2605.12193-bfla-block-filtered-long-context-attention-mechanism.json",
@@ -57011,6 +57016,51 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2601.22323": {
+      "order": [
+        "2026-11-28T18:02:07+00:00",
+        "2026-2601.22323-models-under-scope-scalable-and-controllable-routing-via-pre-hoc-reasoni.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2602.07546": {
+      "order": [
+        "2026-11-28T18:03:04+00:00",
+        "2026-2602.07546-improving-variable-length-generation-in-diffusion-language-models-via-le.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2602.07958": {
+      "order": [
+        "2026-11-28T18:04:00+00:00",
+        "2026-2602.07958-accuracy-delay-trade-off-in-llm-offloading-via-token-level-uncertainty.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2604.17297": {
+      "order": [
+        "2026-11-28T18:04:56+00:00",
+        "2026-2604.17297-crisp-compressing-redundancy-in-chain-of-thought-via-intrinsic-saliency.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2605.11381": {
+      "order": [
+        "2026-11-28T18:05:52+00:00",
+        "2026-2605.11381-kairos-a-scalable-serving-system-for-physical-ai.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -71296,6 +71346,21 @@
     "arxiv:2611.01715": [
       "papers/inference/13-sparse-attention/2026-2611.01715-earlyselectkv-anticipatory-kv-selection-via-cross-layer-query-proxies.md",
       "papers/inference/13-sparse-attention/2026-2611.01715-earlyselectkv-anticipatory-kv-selection-via-cross-layer-query-proxies.md"
+    ],
+    "arxiv:2601.22323": [
+      "papers/inference/23-model-routing-cascades/2026-2601.22323-models-under-scope-scalable-and-controllable-routing-via-pre-hoc-reasoni.md"
+    ],
+    "arxiv:2602.07546": [
+      "papers/inference/22-diffusion-decoding-efficiency/2026-2602.07546-improving-variable-length-generation-in-diffusion-language-models-via-le.md"
+    ],
+    "arxiv:2602.07958": [
+      "papers/inference/23-model-routing-cascades/2026-2602.07958-accuracy-delay-trade-off-in-llm-offloading-via-token-level-uncertainty.md"
+    ],
+    "arxiv:2604.17297": [
+      "papers/inference/99-other-inference-systems/2026-2604.17297-crisp-compressing-redundancy-in-chain-of-thought-via-intrinsic-saliency-.md"
+    ],
+    "arxiv:2605.11381": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2605.11381-kairos-a-scalable-serving-system-for-physical-ai.md"
     ]
   }
 }

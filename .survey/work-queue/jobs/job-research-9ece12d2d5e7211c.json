@@ -35,10 +35,15 @@
   "selection_reason": "拡散型LLMは固定長キャンバス前提のため生成長が未知だと信頼度比較に長さ由来バイアスが生じる問題に対し、LR-DLLMは生成長を明示変数として扱い長さ正則化でバイアスを補正し、推論時に生成スパンを動的に伸縮できるようにする推論フレームワークであり、拡散型LLMのデコード機構に直接貢献する。",
   "semantic_scholar_id": "ebbed4965cfaa5f08bb788bfa797df7fedbb074a",
   "source_url": "https://arxiv.org/abs/2602.07546",
-  "status": "ready",
+  "status": "superseded",
   "title": "Improving Variable-Length Generation in Diffusion Language Models via Length Regularization",
   "type": "research",
   "venue": "arXiv.org",
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-11-28T18:07:22+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/22-diffusion-decoding-efficiency/2026-2602.07546-improving-variable-length-generation-in-diffusion-language-models-via-le.md",
+  "represented_canonical_id": "arXiv:2602.07546",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }
