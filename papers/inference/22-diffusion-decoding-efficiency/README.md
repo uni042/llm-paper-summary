@@ -29,7 +29,7 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（45本）
+## 自動生成の論文一覧（46本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/22-diffusion-decoding-efficiency/)
 
@@ -73,6 +73,10 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
 - **2026-08 · [Speculative Correction: Draft-then-Refine Decoding for Diffusion Language Models](2026-2608.02625-speculative-correction-draft-then-refine-decoding-for-diffusion-language.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   投機的 Correctionは、拡散言語モデル（Diffusion Language モデル、DLM）が持つ双方向の修正能力を、実際の文章生成へ生かすための二段階復号方式である。flash–flashではGSM8Kの正答率を0.848から0.899へ改善し、同じ問題集合のモデル実行時間を18.77秒から15.96秒へ短縮した。
+
+- **2026-06 · [Supportive Token Revealing for Fast Diffusion Language Model Decoding](2026-2606.04236-supportive-token-revealing-for-fast-diffusion-language-model-decoding.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  離散拡散言語モデルの並列復号において進行速度と注意支援の不足を軽量ゲートで検知し、劣モジュラ施設配置被覆最大化で文脈の要となるアンカー位置を選んで事前開示することでNFE削減と精度・速度の同時改善を図る後付け無学習モジュール。
 
 - **2026-06 · [Multi-Token Residual Prediction](2026-2605.18817-multi-token-residual-prediction.md)**  
   実装：[✓](https://github.com/heavyball-research/multi-token-residual-prediction) ・ リポジトリ内被引用：1  

@@ -25,7 +25,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（407本）
+## 自動生成の論文一覧（408本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/16-weight-quantization-compression/)
 
@@ -775,6 +775,10 @@
 - **2026-03 · [DAQ: Delta-Aware Quantization for Post-Training LLM Weight Compression](2026-2603.22324-daq-delta-aware-quantization-for-post-training-llm-weight-compression.md)**  
   実装：[✓](https://github.com/Tencent/AngelSlim) ・ リポジトリ内被引用：0  
   量子化の目的を重み再構成から、学習後微調整の更新の方向の保存へ変える方式。データなしでスケールを探索し、微調整で得た振る舞いを保ったままFP8へ圧縮する。
+
+- **2026-03 · [APreQEL: Adaptive Mixed Precision Quantization For Edge LLMs](2026-2603.23575-apreqel-adaptive-mixed-precision-quantization-for-edge-llms.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  注意機構とFFNを分離した報酬−罰則コサイン類似度で層重要度を測り、llama.cpp一様量子化実測値の線形近似×TOPSIS多基準分析でメモリ・遅延・精度の重み別層毎混合量子化を決めるエッジLLM向け最適化手法（Hypervolume +8.4〜9.3%）。
 
 - **2026-02 · [Two-Stage Grid Optimization for Group-wise Quantization of LLMs](2026-2602.02126-two-stage-grid-optimization-for-group-wise-quantization-of-llms.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1617,7 +1621,7 @@
 ### 5年前（2021-12〜2022-11）
 
 - **2022-10 · [GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers](2022-2210.17323-gptq.md)**  
-  実装：[✓](https://github.com/IST-DASLab/gptq) ・ リポジトリ内被引用：857  
+  実装：[✓](https://github.com/IST-DASLab/gptq) ・ リポジトリ内被引用：858  
   二次情報に基づく誤差補償をGPU向けに再設計し、175B級LLMを数時間で3〜4bit化して単一A100実行と約3.24倍の生成高速化を実現した基礎的GPTQ研究。
 
 - **2022-11 · [SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models](2022-2211.10438-smoothquant-accurate-and-efficient-post-training-quantization-for-large-language-models.md)**  

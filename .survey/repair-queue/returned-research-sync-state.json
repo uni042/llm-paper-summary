@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "e1d171f2e48bb87f8700df60fb42eb33dad7b09f",
+  "base_commit": "80d0cda5da836f44c84fed292a3348412317ad42",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -768,6 +768,7 @@
     "2026-2603.22911-forestprune-high-ratio-visual-token-compression-for-video-mllms.json",
     "2026-2603.23198-sparser-faster-lighter-transformer-language-models.json",
     "2026-2603.23516-msa-memory-sparse-attention-for-efficient-end-to-end-memory-model-scaling-to-100m-tokens.json",
+    "2026-2603.23575-apreqel-adaptive-mixed-precision-quantization-for-edge-llms.json",
     "2026-2603.24680-rediprune-relevance-diversity-pre-projection-token-pruning-for-efficient-multimodal-llms.json",
     "2026-2603.24787-relope-from-hidden-state-probing-to-a-decision-module-for-multimodal-llm-routing.json",
     "2026-2603.25340-large-language-model-as-token-compressor-and-decompressor.json",
@@ -810,6 +811,7 @@
     "2026-2604.07526-from-llm-to-silicon-rl-driven-asic-architecture-exploration-for-on-device-ai-inference.json",
     "2026-2604.07716-breaking-the-kv-cache-bottleneck-fan-duality-model-achieves-o-1-decode-memory-with-superior-associative-recall.json",
     "2026-2604.08964-breaking-block-boundaries-anchor-based-history-stable-decoding-for-diffusion-large-language-models.json",
+    "2026-2604.09150-think-less-know-more-state-aware-reasoning-compression-with-knowledge-gu.json",
     "2026-2604.09377-task-aware-llm-routing-with-multi-level-task-profile-guided-data-synthesis-for-cold-start.json",
     "2026-2604.09558-vtc-dnn-compilation-with-virtual-tensors-for-data-movement-elimination.json",
     "2026-2604.09595-why-smaller-is-slower-dimensional-misalignment-in-compressed-llms.json",
@@ -921,6 +923,7 @@
     "2026-2605.18331-prune-update-and-trim-robust-structured-pruning-for-large-language-models.json",
     "2026-2605.18597-latent-action-reparameterization-for-efficient-agent-inference.json",
     "2026-2605.18697-poppy-opportunistically-exploiting-parallelism-in-python-agentic-workflows.json",
+    "2026-2605.18796-ucci-calibrated-uncertainty-for-cost-optimal-llm-cascade-routing.json",
     "2026-2605.18853-inar-vl-input-aware-routing-for-edgecloud-visionlanguage-inference.json",
     "2026-2605.19260-aquaui-visual-token-reduction-for-gui-agents-with-adaptive-quadtrees.json",
     "2026-2605.19322-dynatok-temporally-adaptive-and-positional-bias-aware-token-compression-for-video-llms.json",
@@ -961,6 +964,7 @@
     "2026-2606.03014-mosaic-efficient-mixture-of-agent-scheduling-via-adaptive-aggregation-and-inference-concurrency.json",
     "2026-2606.03569-when-attention-collapses-stage-aware-visual-token-pruning-from-structure-to-semantics.json",
     "2026-2606.03965-agentic-chain-of-thought-steering-for-efficient-and-controllable-llm-reasoning.json",
+    "2026-2606.04236-supportive-token-revealing-for-fast-diffusion-language-model-decoding.json",
     "2026-2606.04402-not-all-errors-are-equal-consequence-aware-reasoning-compute-allocation.json",
     "2026-2606.04594-ekka-automated-diagnosis-of-silent-errors-in-llm-inference.json",
     "2026-2606.04945-star-quant-state-time-consistent-post-training-quantization-for-diffusion-large-language-models.json",
@@ -57061,6 +57065,42 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2603.23575": {
+      "order": [
+        "2026-11-28T18:09:59+00:00",
+        "2026-2603.23575-apreqel-adaptive-mixed-precision-quantization-for-edge-llms.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2604.09150": {
+      "order": [
+        "2026-11-28T18:11:18+00:00",
+        "2026-2604.09150-think-less-know-more-state-aware-reasoning-compression-with-knowledge-gu.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2605.18796": {
+      "order": [
+        "2026-11-28T18:12:37+00:00",
+        "2026-2605.18796-ucci-calibrated-uncertainty-for-cost-optimal-llm-cascade-routing.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2606.04236": {
+      "order": [
+        "2026-11-28T18:13:57+00:00",
+        "2026-2606.04236-supportive-token-revealing-for-fast-diffusion-language-model-decoding.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -71366,6 +71406,18 @@
     "arxiv:2605.11381": [
       "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2605.11381-kairos-a-scalable-serving-system-for-physical-ai.md",
       "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2605.11381-kairos-a-scalable-serving-system-for-physical-ai.md"
+    ],
+    "arxiv:2603.23575": [
+      "papers/inference/16-weight-quantization-compression/2026-2603.23575-apreqel-adaptive-mixed-precision-quantization-for-edge-llms.md"
+    ],
+    "arxiv:2604.09150": [
+      "papers/inference/99-other-inference-systems/2026-2604.09150-think-less-know-more-state-aware-reasoning-compression-with-knowledge-gu.md"
+    ],
+    "arxiv:2605.18796": [
+      "papers/inference/23-model-routing-cascades/2026-2605.18796-ucci-calibrated-uncertainty-for-cost-optimal-llm-cascade-routing.md"
+    ],
+    "arxiv:2606.04236": [
+      "papers/inference/22-diffusion-decoding-efficiency/2026-2606.04236-supportive-token-revealing-for-fast-diffusion-language-model-decoding.md"
     ]
   }
 }
