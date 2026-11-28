@@ -2,7 +2,7 @@
 
 主要LLMフレームワークで起きた、**推論速度・学習速度・memory使用量・GPU間通信・offload方式を実質的に変える更新**を、このページから追えるように継続管理する。
 
-- フレームワーク差分の最終確認: **2026-11-28**
+- フレームワーク差分の最終確認: **2026-11-29**
 - 用語・可読性の最終監査: **2026-09-07**
 
 この2つは分けて扱う。2026-10-02の差分確認で、TensorRT Edge-LLMとvLLM-Omniを独立した継続監視対象へ追加した。TensorRT-LLM / vLLM本体とは別ページで、edge / physical-AI推論とomni-modality multi-stage serving固有の主要更新を追跡する。
@@ -68,6 +68,12 @@
 ---
 
 ## 最新更新
+
+### 2026-11-29 — llama.cpp開発ビルド b12842まで
+
+- **llama.cpp開発ビルド b12819〜b12842（2026-11-28 UTC）**: Inkling 2のNVFP4 pass-through、CUDAのADD_ID修正とmma Flash Attention調整、HIPのRDNA3.5向けWMMA MMQ、Vulkan coopmat2 GDN最適化、ggmlのCONCAT backward等。正式版はv1.1.0のまま、速度倍率は未公表。[llama.cpp](inference-engines/llama-cpp/)
+- **モデル新規公開は0件**。vLLM v0.34.0 / SGLang v0.5.23 / TensorRT-LLM v1.3.0（v1.4.0rc4は公開候補版）/ Ollama v0.40.19 / LMDeploy v0.18.0 / vLLM-Omni v0.34.0 / MLX v0.32.5 / LightLLM v1.2.0 / ExLlamaV2 v0.3.2 / DeepSpeed v0.20.1 / ROCm 7.14.0 が引き続き最新正式版。
+
 
 ### 2026-11-28 — Ollama v0.40.19（正式版）／ llama.cpp開発ビルド b12818まで
 

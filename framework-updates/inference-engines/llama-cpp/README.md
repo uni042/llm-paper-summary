@@ -100,6 +100,18 @@ b11888からb11912までの差分を追加。すべてpre-release開発ビルド
 
 一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b11901 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11905 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11909 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11910 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11912
 
+## 2026-11-28 — llama.cpp b12819〜b12842（開発ビルド）
+
+b12818の続き。開発ビルドは b12842（2026-11-28 21:59 UTC）まで進んだ。いずれもpre-releaseの開発ビルドであり正式版ではない。番号の範囲であって全番号にreleaseがある意味ではない。重要変更だけを拾う（b12818→b12842の差分は24 commit）。
+
+- **Inkling 2: NVFP4 pass-throughに対応**（PR #33062）。あわせてembedding後にtauを展開するよう変更（PR #33186）。特定architecture向けの量子化経路の拡張で、速度倍率は公表されていない。
+- **CUDA: ADD_IDの65,535 token超でのlaunchを修正**（PR #33162）、**mma Flash Attentionのncols2選択を一貫化**（PR #32626）、CUDA 13向けdp4a MMQのcompiler hintを修正（PR #33064）。いずれもbackend別の修正・調整であり、一般モデルの速度向上を示さない。
+- **HIP: RDNA3.5向けfew-row MMQへWMMAを適用**（PR #32224）、**sum reductionのddp経路を実装**（PR #32215）。**Vulkan: coopmat2 GDNをさらに最適化**（PR #32860）。**Metal: ADD chain fusionをbatch sizeから独立化**（PR #33217）。backend別の変更であり、速度倍率は公表されていない。
+- **ggml: CONCATのbackward passを追加**（PR #32151）。**WebGPU: CONV_TRANSPOSE_1Dに対応**（PR #32719）。**tensor parallelism: dataを単一deviceへ割り当て可能に**（PR #32983）。
+- その他、unicode tokenizationの高速化（PR #33164、倍率は公表されていない）、chatでのKimi K2 Horizonの思考中tool call許可（PR #32993）を含む。
+
+一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b12842 ; https://github.com/ggml-org/llama.cpp/compare/b12818...b12842
+
 ## 2026-11-27 — llama.cpp b12792〜b12818（開発ビルド）
 
 b12791の続き。開発ビルドは b12818（2026-11-27 20:43 UTC）まで進んだ。いずれもpre-releaseの開発ビルドであり正式版ではない。番号の範囲であって全番号にreleaseがある意味ではない。重要変更だけを拾う（b12791→b12818の差分は27 commit）。
