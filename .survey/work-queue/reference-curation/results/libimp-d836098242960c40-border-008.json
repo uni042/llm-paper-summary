@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d836098242960c40-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2601.00457",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2601.00457",
+    "identity_tokens": [
+      "arXiv:2601.00457"
+    ],
+    "reason": "MoEの幾何正則化が重み空間と活性化空間の重なりに与える影響を分析する研究で、MoE機構の理解には関連するが推論システムへの具体的機構や効率改善は示されない",
+    "first_checked_at": "2026-11-29T04:38:56+00:00",
+    "last_checked_at": "2026-11-29T04:38:56+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Geometric Regularization in Mixture-of-Experts: The Disconnect Between Weights and Activations"
+  },
+  "processed_at": "2026-11-29T04:38:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d83609824296",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

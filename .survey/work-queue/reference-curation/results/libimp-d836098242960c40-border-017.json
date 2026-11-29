@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d836098242960c40-border-017",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.26770",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.26770",
+    "identity_tokens": [
+      "arXiv:2603.26770"
+    ],
+    "reason": "橋梁損傷評価という応用を目的にLLaVA-1.5-7Bの量子化レベルを比較しQ5_K_Mの品質・速度トレードオフを示すが、主目的は損傷評価応用であり量子化機構自体の新規貢献はない",
+    "first_checked_at": "2026-11-29T04:38:56+00:00",
+    "last_checked_at": "2026-11-29T04:38:56+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Quantized Vision-Language Models for Damage Assessment: A Comparative Study of LLaVA-1.5-7B Quantization Levels"
+  },
+  "processed_at": "2026-11-29T04:38:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d83609824296",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-11-29T04:32:09+00:00",
-  "record_count": 10324,
+  "updated_at": "2026-11-29T04:38:57+00:00",
+  "record_count": 10343,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -157846,6 +157846,292 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Multilinear Mixture of Experts: Scalable Expert Specialization through Factorization"
+    },
+    "DOI:10.1109/eiecs63941.2024.10800533": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/eiecs63941.2024.10800533",
+      "identity_tokens": [
+        "DOI:10.1109/eiecs63941.2024.10800533"
+      ],
+      "reason": "データ効率とモデル圧縮を統合するSECでモデルサイズ67.6%圧縮と推論速度50%改善を主張するが、制御機構は学習過程に組み込まれ推論システムへの具体的適用が不明瞭である",
+      "first_checked_at": "2026-11-29T04:38:54+00:00",
+      "last_checked_at": "2026-11-29T04:38:54+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Synergized Data Efficiency and Compression (SEC) Optimization for Large Language Models"
+    },
+    "DOI:10.1007/978-3-030-60450-9_32": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1007/978-3-030-60450-9_32",
+      "identity_tokens": [
+        "DOI:10.1007/978-3-030-60450-9_32"
+      ],
+      "reason": "非自己回帰機械翻訳（NAT）にdistortion modelで語順情報を与え推論効率と精度ギャップの改善を狙うが、対象は機械翻訳モデルのデコードであり、LLM推論システムへの直接の適用・機構は要旨では不明瞭である。",
+      "first_checked_at": "2026-11-29T04:38:55+00:00",
+      "last_checked_at": "2026-11-29T04:38:55+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Non-autoregressive Neural Machine Translation with Distortion Model"
+    },
+    "DOI:10.1109/cipae60493.2023.00125": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/cipae60493.2023.00125",
+      "identity_tokens": [
+        "DOI:10.1109/cipae60493.2023.00125"
+      ],
+      "reason": "EU-BERTはmulti-exit（早期終了）でBERT推論を高速化するが、対象タスクは固有表現認識（NER）であり、生成LLMの推論・サービングへの直接貢献は限定的である。",
+      "first_checked_at": "2026-11-29T04:38:55+00:00",
+      "last_checked_at": "2026-11-29T04:38:55+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "EU-BERT: Efficient Unified Named Entity Recognition via Multi-exit BERT"
+    },
+    "DOI:10.1109/icc45855.2022.9838729": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icc45855.2022.9838729",
+      "identity_tokens": [
+        "DOI:10.1109/icc45855.2022.9838729"
+      ],
+      "reason": "MoneoはクラウドAIインフラの非侵入型細粒度モニタリングで計測基盤として関連するが、要旨の主対象は大規模分散学習のワークロードであり、推論基盤の計測への直接適用は確認できない。",
+      "first_checked_at": "2026-11-29T04:38:55+00:00",
+      "last_checked_at": "2026-11-29T04:38:55+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Moneo: Non-intrusive Fine-grained Monitor for AI Infrastructure"
+    },
+    "DOI:10.1609/aaai.v37i11.26631": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1609/aaai.v37i11.26631",
+      "identity_tokens": [
+        "DOI:10.1609/aaai.v37i11.26631"
+      ],
+      "reason": "CAEGは長入力要約のextract-generate枠組みで文脈情報を保持するが、長文脈処理との関連はあるものの、KVキャッシュ等の推論システム機構ではなく要約手法そのものが貢献である。",
+      "first_checked_at": "2026-11-29T04:38:55+00:00",
+      "last_checked_at": "2026-11-29T04:38:55+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Preserve Context Information for Extract-Generate Long-Input Summarization Framework"
+    },
+    "DOI:10.1109/access.2025.3634621": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/access.2025.3634621",
+      "identity_tokens": [
+        "DOI:10.1109/access.2025.3634621"
+      ],
+      "reason": "CIDERはスマートホーム意図推論をオンデバイスsLLMで実行する枠組みだが、貢献の中心はオントロジ知識グラフによる文脈付与であり、推論効率化や実行機構への直接貢献は要旨で確認できない。",
+      "first_checked_at": "2026-11-29T04:38:55+00:00",
+      "last_checked_at": "2026-11-29T04:38:55+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "On-Device Intent Reasoning for Smart Home Agents Via Ontology-Augmented sLLMs"
+    },
+    "arXiv:2511.06237": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.06237",
+      "identity_tokens": [
+        "arXiv:2511.06237"
+      ],
+      "reason": "LLMの継続学習向けにSubExpertsとサブルーティングで容量を因子化するMoSEを提案するが、目的は安定性-可塑性の両立であり推論時の実行効率への貢献はabstractで確認できない",
+      "first_checked_at": "2026-11-29T04:38:56+00:00",
+      "last_checked_at": "2026-11-29T04:38:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Mixtures of SubExperts for Large Language Continual Learning"
+    },
+    "arXiv:2502.05602": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2502.05602",
+      "identity_tokens": [
+        "arXiv:2502.05602"
+      ],
+      "reason": "MoE Vision Transformer向けFPGAアクセラレータUbiMoEでストリーミング注意カーネル等を最適化するが、対象は画像ViTでありLLM推論への直接適用はabstractで確認できない",
+      "first_checked_at": "2026-11-29T04:38:56+00:00",
+      "last_checked_at": "2026-11-29T04:38:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "UbiMoE: A Ubiquitous Mixture-of-Experts Vision Transformer Accelerator With Hybrid Computation Pattern on FPGA"
+    },
+    "DOI:10.1049/ein2.70038": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1049/ein2.70038",
+      "identity_tokens": [
+        "DOI:10.1049/ein2.70038"
+      ],
+      "reason": "vLLMによるQwen3-8Bサービングを対象にサービング可視情報からGPUボード電力を回帰予測する計測研究だが、サービング自体の効率改善機構は示されず関連は薄い",
+      "first_checked_at": "2026-11-29T04:38:56+00:00",
+      "last_checked_at": "2026-11-29T04:38:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "GPU Power Modelling for LLM Serving With Serving‐Visible Information"
+    },
+    "arXiv:2503.21227": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.21227",
+      "identity_tokens": [
+        "arXiv:2503.21227"
+      ],
+      "reason": "大規模視覚言語モデルの継続学習向けにprobe専門家と確率的タスクロケータで専門家を拡張するLLaVA-CMoEだが、主目的は破滅的忘却の回避であり推論実行効率への貢献は不明瞭である",
+      "first_checked_at": "2026-11-29T04:38:56+00:00",
+      "last_checked_at": "2026-11-29T04:38:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LLaVA-CMoE: Towards Continual Mixture of Experts for Large Vision-Language Models"
+    },
+    "DOI:10.48550/arxiv.2306.08586": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arxiv.2306.08586",
+      "identity_tokens": [
+        "DOI:10.48550/arxiv.2306.08586",
+        "arXiv:2306.08586"
+      ],
+      "reason": "推論コストとデータ異質性を動機に連合学習下でMoEのゲーティングと専門家を動的編成するDDOMEを提案するが、成果は連合学習の精度改善であり推論システムへの直接貢献は薄い",
+      "first_checked_at": "2026-11-29T04:38:56+00:00",
+      "last_checked_at": "2026-11-29T04:38:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Fed-ZERO: Efficient Zero-shot Personalization with Federated Mixture of Experts"
+    },
+    "arXiv:2509.09748": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.09748",
+      "identity_tokens": [
+        "arXiv:2509.09748"
+      ],
+      "reason": "DiTベースTTSの推論を進捗キャリブレーションによるTemporal/Branch Skippingで訓練不要に圧縮しFLOPs75.4%削減を示すが、対象は音声合成DiTでありLLM推論への直接貢献ではない",
+      "first_checked_at": "2026-11-29T04:38:56+00:00",
+      "last_checked_at": "2026-11-29T04:38:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "DiTReducio: A Training-Free Acceleration for DiT-Based TTS via Progressive Calibration"
+    },
+    "arXiv:2601.00457": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.00457",
+      "identity_tokens": [
+        "arXiv:2601.00457"
+      ],
+      "reason": "MoEの幾何正則化が重み空間と活性化空間の重なりに与える影響を分析する研究で、MoE機構の理解には関連するが推論システムへの具体的機構や効率改善は示されない",
+      "first_checked_at": "2026-11-29T04:38:56+00:00",
+      "last_checked_at": "2026-11-29T04:38:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Geometric Regularization in Mixture-of-Experts: The Disconnect Between Weights and Activations"
+    },
+    "arXiv:2602.01466": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.01466",
+      "identity_tokens": [
+        "arXiv:2602.01466"
+      ],
+      "reason": "多項ロジスティックMoEにおけるsigmoidゲートの標本複雑性と収束を理論解析する研究で、LLM MoEのルーティングには関連するが推論実行への直接貢献は確認できない",
+      "first_checked_at": "2026-11-29T04:38:56+00:00",
+      "last_checked_at": "2026-11-29T04:38:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Rethinking Multinomial Logistic Mixture of Experts with Sigmoid Gating Function"
+    },
+    "arXiv:2603.26770": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.26770",
+      "identity_tokens": [
+        "arXiv:2603.26770"
+      ],
+      "reason": "橋梁損傷評価という応用を目的にLLaVA-1.5-7Bの量子化レベルを比較しQ5_K_Mの品質・速度トレードオフを示すが、主目的は損傷評価応用であり量子化機構自体の新規貢献はない",
+      "first_checked_at": "2026-11-29T04:38:56+00:00",
+      "last_checked_at": "2026-11-29T04:38:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Quantized Vision-Language Models for Damage Assessment: A Comparative Study of LLaVA-1.5-7B Quantization Levels"
+    },
+    "DOI:10.1007/s10489-024-06065-x": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1007/s10489-024-06065-x",
+      "identity_tokens": [
+        "DOI:10.1007/s10489-024-06065-x"
+      ],
+      "reason": "グラフTransformerの全対注意を膨張畳み込みによるキー・バリュー射影で線形計算量化し推論時間とGPUメモリを削減するProformerの提案で、注意機構の効率化という関連要素はあるものの対象はGNNのグラフ学習であり、LLM推論への直接貢献はabstractから確認できないためborderlineとする。",
+      "first_checked_at": "2026-11-29T04:38:56+00:00",
+      "last_checked_at": "2026-11-29T04:38:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Proformer: a scalable graph transformer with linear complexity"
+    },
+    "arXiv:2611.01263": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.01263",
+      "identity_tokens": [
+        "arXiv:2611.01263"
+      ],
+      "reason": "StreamClarify is a training-free grounded streaming video QA framework whose temporal-pyramid KV cache maintains bounded visual context; the KV cache is a supporting component of a video-QA application, so the inference contribution is indirect.",
+      "first_checked_at": "2026-11-29T04:38:56+00:00",
+      "last_checked_at": "2026-11-29T04:38:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "StreamClarify: Proactive Clarification for Grounded Streaming Video Question Answering"
+    },
+    "arXiv:2410.13694": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.13694",
+      "identity_tokens": [
+        "arXiv:2410.13694"
+      ],
+      "reason": "Explores frame and token selection for visual context representation in video MLLMs under a fixed visual context window; token-budget design is inference-adjacent, but the work is a representation design-space study without a serving or decoding mechanism.",
+      "first_checked_at": "2026-11-29T04:38:56+00:00",
+      "last_checked_at": "2026-11-29T04:38:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Exploring the Design Space of Visual Context Representation in Video MLLMs"
+    },
+    "arXiv:2502.15761": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2502.15761",
+      "identity_tokens": [
+        "arXiv:2502.15761"
+      ],
+      "reason": "AIvaluateXR benchmarks 17 LLMs deployed on four XR devices, measuring processing speed, memory, and battery for on-device inference; it is an on-device inference measurement framework only, with no new inference technique.",
+      "first_checked_at": "2026-11-29T04:38:56+00:00",
+      "last_checked_at": "2026-11-29T04:38:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "AIvaluateXR: An Evaluation Framework for On-Device AI in XR With Benchmarking Results"
     }
   }
 }
