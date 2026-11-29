@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-11-29 13:00:58 JST**
+> 自動生成: **2026-11-29 13:09:10 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -13,9 +13,9 @@
 |---|---:|
 | 収録候補論文数 | **1844** |
 | 未claim Research job | **1844** |
-| 直近24hのResearch処理完了 | **80** |
+| 直近24hのResearch処理完了 | **78** |
 | 最終Research処理完了 | **11-29 03:02:30 JST** |
-| 最終Discovery探索完了 | **11-29 12:55:00 JST** |
+| 最終Discovery探索完了 | **11-29 13:05:00 JST** |
 | 整合性異常 | **0** |
 
 ## 16KB未満論文サマリーの再監査
@@ -116,14 +116,14 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **11-29 11:11:50 JST（1時間49分前）** |
+| 最終maintenance完了 | **11-29 13:02:12 JST（6分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
 | health errors / warnings | **0 / 0** |
 | metadata | **passed** |
 | metadata incomplete | **0** |
-| GC削除件数 | **85** |
+| GC削除件数 | **17** |
 | queue snapshot repaired | **true** |
 | index repairs | **0** |
 | quality regressions | **0** |
@@ -137,18 +137,18 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 | 指標 | 現在値 |
 |---|---:|
 | 直近6hのResearch完了 | **0** |
-| 直近6hのDiscovery run | **88** |
-| 直近6hのDiscovery本文確認・分類 | **1095** |
+| 直近6hのDiscovery run | **96** |
+| 直近6hのDiscovery本文確認・分類 | **1207** |
 | 最終Research完了 | **11-29 03:02:30 JST** |
-| 最終Discovery完了 | **11-29 12:55:00 JST** |
+| 最終Discovery完了 | **11-29 13:05:00 JST** |
 
 ### 最新Library-first run
 
 - Research: **11-29 03:02:30 JST** / worker — / run antigravity-20261129-0233-r01 / 成果 **18件**
   - evidence: .survey/import-inbox/results/research/2026-2603.23575-apreqel-adaptive-mixed-precision-quantization-for-edge-llms.json
-- Discovery: **11-29 12:55:00 JST** / worker muse / run muse-20261129-c3w1::chunk-0002-of-0002
-  - 本文確認・分類 **16件** / accept **1件** / unrelated+borderline **15件**
-  - evidence: .survey/import-inbox/waiting/discovery/discovery-20261129-1255-muse-c3w1--chunk-0002-of-0002.json
+- Discovery: **11-29 13:05:00 JST** / worker muse / run muse-20261129-c4w1-title-screen-b01
+  - 本文確認・分類 **5件** / accept **0件** / unrelated+borderline **5件**
+  - evidence: .survey/import-inbox/pending/discovery/discovery-20261129-1305-muse-c4w1-title-screen-b01.json
 
 ### Codex探索成果の反映状況
 
