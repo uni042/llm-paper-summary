@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（143本）
+## 自動生成の論文一覧（144本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -269,6 +269,10 @@
 - **2026-05 · [Intelligence Delivery Network: Toward an Internet Architecture for the AI Age](2026-2605.13235-intelligence-delivery-network-toward-an-internet-architecture-for-the-ai.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   提案のIntelligence Delivery Network（IDN）は、CDNが人気コンテンツを需要の近くへ配置する発想を、AIの「能力」へ拡張する。
+
+- **2026-05 · [EdgeServing: Deadline-Aware Multi-DNN Serving at the Edge](2026-2605.05527-edgeserving-deadline-aware-multi-dnn-serving-at-the-edge.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  時分割排他GPU実行と早期脱出モデルをオフライン遅延表で結び、実行後に他全キューへ波及する待機切迫度を予測した全キュー安定度スコア最小化によってSLO違反率1%未満を保つエッジ向け多DNNサービング基盤EdgeServingを提案した。
 
 - **2026-05 · [E3-Agent: An Executable and Evolving Agent for Resource Management of Edge Generative Inference](2026-2605.27428-e3-agent-an-executable-and-evolving-agent-for-resource-management-of-edg.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -591,7 +595,7 @@
 ### 7年前（2019-12〜2020-11）
 
 - **2020-11 · [EdgeBERT: Sentence-Level Energy Optimizations for Latency-Aware Multi-Task NLP Inference](2020-2011.14203-edgebert-sentence-level-energy-optimizations-for-latency-aware-multi-tas.md)**  
-  実装：✓ ・ リポジトリ内被引用：21  
+  実装：✓ ・ リポジトリ内被引用：22  
   EdgeBERTは、資源制約の厳しい端末上で、自然言語分類を決められた応答時間内に実行しながら消費エネルギーを最小化するための、アルゴリズムと回路の共同設計である。これらは別々の比較であり、同一実行条件の速度改善倍率でも、LLMのトークン生成性能でもない（原著要旨、§8.2）。
 
 - **2020-07 · [HAT: Hardware-Aware Transformers for Efficient Natural Language Processing](2020-2005.14187-hat-hardware-aware-transformers-for-efficient-natural-language-processin.md)**  

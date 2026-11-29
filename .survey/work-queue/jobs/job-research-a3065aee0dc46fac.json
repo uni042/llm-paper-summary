@@ -35,10 +35,15 @@
   "selection_reason": "EdgeServingはエッジ単一GPU上での複数DNNサービングに対し、時間分割GPU共有と早期終了推論を組み合わせ、モデル・終了点・バッチサイズを一体で選ぶ期限考慮スケジューリングでSLO違反率とP95遅延を改善しており、サービングのスケジューリングへの直接貢献がabstractで確認できる。",
   "semantic_scholar_id": "547717e0a74bc44758c78e3f208aa0245c15a968",
   "source_url": "https://arxiv.org/abs/2605.05527",
-  "status": "ready",
+  "status": "superseded",
   "title": "EdgeServing: Deadline-Aware Multi-DNN Serving at the Edge",
   "type": "research",
   "venue": "International Conference on Computer Communications and Networks",
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-11-29T18:25:27+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/08-edge-on-device-llm-systems/2026-2605.05527-edgeserving-deadline-aware-multi-dnn-serving-at-the-edge.md",
+  "represented_canonical_id": "arXiv:2605.05527",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

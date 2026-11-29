@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "8ef4cdc6db7ab1f7c84dfffc9dede4758aeb4f0e",
+  "base_commit": "e19a2dd875297c146a2b027990064cddab82be72",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -792,6 +792,7 @@
     "2026-2603.26557-memboost-a-memory-boosted-framework-for-cost-aware-llm-inference.json",
     "2026-2603.26603-sustainability-is-not-linear-quantifying-performance-energy-and-privacy-trade-offs-in-on-device-intelligence.json",
     "2026-2603.26796-robust-batch-level-query-routing-for-large-language-models-under-cost-and-capacity-constraints.json",
+    "2026-2603.27299-from-inference-routing-to-agent-orchestration-declarative-policy-compila.json",
     "2026-2603.28795-stepcache-step-level-reuse-with-lightweight-verification-and-selective-p.json",
     "2026-2603.29437-segpruner-semantic-geometric-visual-token-pruner-for-3d-question-answering.json",
     "2026-2603.29813-compiling-code-llms-into-lightweight-executables.json",
@@ -894,6 +895,7 @@
     "2026-2605.04215-predict-then-diffuse-adaptive-response-length-for-compute-budgeted-inference-in-diffusion-llms.json",
     "2026-2605.04450-when-kv-meets-embeddings-dynamic-gpu-memory-allocation-for-accelerating-generative.json",
     "2026-2605.05225-macs-modality-aware-capacity-scaling-for-efficient-multimodal-moe-inference.json",
+    "2026-2605.05527-edgeserving-deadline-aware-multi-dnn-serving-at-the-edge.json",
     "2026-2605.05699-when-quantization-is-free-an-int4-kv-cache-that-outruns-fp16-on-apple-silicon.json",
     "2026-2605.06052-xtramac-an-efficient-mac-architecture-for-mixed-precision-llm-inference-on-fpga.json",
     "2026-2605.06055-relay-buffer-independent-communication-over-pooled-hbm-for-efficient-moe-inference-on-ascend.json",
@@ -1097,6 +1099,7 @@
     "2026-2607.19368-spectral-lsh-sub-quadratic-prompt-compression-via-krylov-projected-locality-sensitive-hashing.json",
     "2026-2607.19456-moa-structured-decode-attention-dnf-derivation-kv-cache-accumulation-gqa-mqa-and-openacc-kernel.json",
     "2026-2607.19686-multi-mask-diffusion-language-models-for-few-step-generation.json",
+    "2026-2607.20129-cusum-shaped-inference-time-monitoring-and-targeted-re-decoding-for-quan.json",
     "2026-2607.20467-dc-leap-training-free-acceleration-of-dllms-via-draft-guided-contiguous-leaping-decoding.json",
     "2026-2607.20507-cachespec-finding-the-sweet-spot-for-small-models-in-large-language-models.json",
     "2026-2607.21076-c-ptq-fisher-weighted-channel-wise-sensitivity-for-post-training-quantization-of-mllms.json",
@@ -1107,6 +1110,7 @@
     "2026-2607.22583-multi-objective-structured-pruning-of-llms-for-latency-and-model-size-optimization.json",
     "2026-2607.22586-mm-shiftkv-decode-aware-prefill-stage-kv-selection-for-multimodal-large-language-models.json",
     "2026-2607.22587-trisp-tri-signal-structured-pruning-for-large-language-models.json",
+    "2026-2607.22595-origami-an-llm-serving-system-with-first-class-interpretability-apps.json",
     "2026-2607.22602-deeplook-uncertainty-guided-branching-with-lookahead-confidence.json",
     "2026-2607.22720-causalgate-causal-importance-distillation-for-transformer-module-pruning.json",
     "2026-2607.22726-pca-persistence-aware-compression-and-aggregation-for-fast-video-large-language-models.json",
@@ -57281,6 +57285,42 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2603.27299": {
+      "order": [
+        "2026-11-29T18:20:04+00:00",
+        "2026-2603.27299-from-inference-routing-to-agent-orchestration-declarative-policy-compila.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2605.05527": {
+      "order": [
+        "2026-11-29T18:21:13+00:00",
+        "2026-2605.05527-edgeserving-deadline-aware-multi-dnn-serving-at-the-edge.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2607.20129": {
+      "order": [
+        "2026-11-29T18:22:23+00:00",
+        "2026-2607.20129-cusum-shaped-inference-time-monitoring-and-targeted-re-decoding-for-quan.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2607.22595": {
+      "order": [
+        "2026-11-29T18:23:33+00:00",
+        "2026-2607.22595-origami-an-llm-serving-system-with-first-class-interpretability-apps.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -71674,6 +71714,18 @@
     "arxiv:2603.19571": [
       "papers/inference/99-other-inference-systems/2026-2603.19571-curvestream-boosting-streaming-video-understanding-in-mllms-via-curvatur.md",
       "papers/inference/99-other-inference-systems/2026-2603.19571-curvestream-boosting-streaming-video-understanding-in-mllms-via-curvatur.md"
+    ],
+    "arxiv:2603.27299": [
+      "papers/inference/14-agentic-inference-serving-runtime/2026-2603.27299-from-inference-routing-to-agent-orchestration-declarative-policy-compila.md"
+    ],
+    "arxiv:2605.05527": [
+      "papers/inference/08-edge-on-device-llm-systems/2026-2605.05527-edgeserving-deadline-aware-multi-dnn-serving-at-the-edge.md"
+    ],
+    "arxiv:2607.20129": [
+      "papers/inference/99-other-inference-systems/2026-2607.20129-cusum-shaped-inference-time-monitoring-and-targeted-re-decoding-for-quan.md"
+    ],
+    "arxiv:2607.22595": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2607.22595-origami-an-llm-serving-system-with-first-class-interpretability-apps.md"
     ]
   }
 }

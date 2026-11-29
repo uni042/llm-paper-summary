@@ -24,7 +24,7 @@
 - [10-kv-cache-offload-recomputation](../10-kv-cache-offload-recomputation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（117本）
+## 自動生成の論文一覧（118本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/14-agentic-inference-serving-runtime/)
 
@@ -394,6 +394,10 @@
 - **2026-04 · [CascadeDebate: Multi-Agent Deliberation for Cost-Aware LLM Cascades](2026-2604.12262-cascadedebate-multi-agent-deliberation-for-cost-aware-llm-cascades.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   本論文は、問い合わせを小型LLMから大型LLMへ段階的に委譲するカスケード（cascade）に、必要なときだけ複数エージェントの討論（multi-agent deliberation）を挿入するCascadeDebateを提案する。Llama-3.2のMedQAでは標準カスケード68.20%に対し提案法86.44%を報告する。
+
+- **2026-03 · [From Inference Routing to Agent Orchestration: Declarative Policy Compilation with Cross-Layer Verification](2026-2603.27299-from-inference-routing-to-agent-orchestration-declarative-policy-compila.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  非チューリング完全なSemantic Router DSL（.sr）を推論ゲートウェイ・LangGraph/OpenClaw・MCP/A2A境界・Kubernetes/NETCONFへ同時コンパイルし、層間の設定乖離をコンパイラ不変条件として防ぐ検証基盤を提案した。
 
 - **2026-02 · [Search More, Think Less: Rethinking Long-Horizon Agentic Search for Efficiency and Generalization](2026-2602.22675-search-more-think-less-rethinking-long-horizon-agentic-search-for-effici.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
