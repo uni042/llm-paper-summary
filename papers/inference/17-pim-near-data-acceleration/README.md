@@ -24,7 +24,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（43本）
+## 自動生成の論文一覧（44本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/17-pim-near-data-acceleration/)
 
@@ -202,6 +202,10 @@
 - **2024-10 · [A Survey: Collaborative Hardware and Software Design in the Era of Large Language Models](2024-2410.07265-a-survey-collaborative-hardware-and-software-design-in-the-era-of-large-.md)**  
   実装：✓ ・ リポジトリ内被引用：3  
   LLM学習・推論を対象に、演算融合、KVメモリ管理、連続バッチ、事前入力と復号の分離、MoE、注意近似、投機的復号、量子化・疎性、PIM/CIMなどをアルゴリズムとハードウェアの協調設計という軸で整理する2024年のレビュー。
+
+- **2024-04 · [Efficient Sparse Processing-in-Memory Architecture (ESPIM) for Machine Learning Inference](2024-2404.04708-efficient-sparse-processing-in-memory-architecture-espim-for-machine-lea.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  疎な行列ベクトル積をメモリ内処理で実行するための配置・スケジューリング・プリフェッチ・スイッチ簡素化を提案し、密なメモリ内処理比で平均二倍の高速化と大幅な省エネルギーをシミュレーションで示した研究。
 
 ### 4年前（2022-12〜2023-11）
 

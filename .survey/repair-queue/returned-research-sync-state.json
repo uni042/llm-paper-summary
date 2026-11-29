@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "dcbe3bf0ee45a9d04777e5c8155e123ce9e7e728",
+  "base_commit": "90f758d274b9b32f305f857d1718c9a1a7929981",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -124,12 +124,14 @@
     "2022-2207.05022-sti-turbocharge-nlp-inference-at-the-edge-via-elastic-pipelining.json",
     "2022-2209.09130-samp-a-model-inference-toolkit-of-post-training-quantization-for-text-processing-via-self-adaptive-mixed-precision.json",
     "2022-2210.17114-quala-minilm-a-quantized-length-adaptive-minilm.json",
+    "2022-2211.07715-fast-distilbert-on-cpus.json",
     "2022-2212.07634-gradient-based-intra-attention-pruning-on-pre-trained-language-models.json",
     "2022-51ecca33c669-dtqatten-leveraging-dynamic-token-based-quantization-for-efficient-attention-architecture.json",
     "2023-2301.10448-pre-computed-memory-or-on-the-fly-encoding-a-hybrid-approach-to-retrieval-augmentation-makes-the-most-of-your-compute.json",
     "2023-2302.06117-the-framework-tax-disparities-between-inference-efficiency-in-research-and-deployment.json",
     "2023-2302.11180-disco-distributed-inference-with-sparse-communications.json",
     "2023-2302.14705-acceltran-a-sparsity-aware-accelerator-for-dynamic-inference-with-transformers.json",
+    "2023-2303.09184-block-wise-bit-compression-of-transformer-based-models.json",
     "2023-2304.02721-to-asymmetry-and-beyond-structured-pruning-of-sequence-to-sequence-models-for-improved-inference-efficiency.json",
     "2023-2304.11520-processing-natural-language-on-embedded-devices-how-well-do-transformer-models-perform.json",
     "2023-2305.02440-cheaply-evaluating-inference-efficiency-metrics-for-autoregressive-transformer-apis.json",
@@ -150,6 +152,7 @@
     "2023-2310.10054-nash-a-simple-unified-framework-of-structured-pruning-for-accelerating-encoder-decoder-language-models.json",
     "2023-2310.12818-boosting-inference-efficiency-unleashing-the-power-of-parameter-shared-pre-trained-language-models.json",
     "2023-2310.13315-zero-shot-sharpness-aware-quantization-for-pre-trained-language-models.json",
+    "2023-2310.13513-exploring-the-potential-of-flexible-8-bit-format-design-and-algorithm.json",
     "2023-2311.01305-aweq-post-training-quantization-with-activation-weight-equalization-for-large-language-models.json",
     "2023-2311.02772-attention-or-convolution-transformer-encoders-in-audio-language-models-for-inference-efficiency.json",
     "2023-2311.15269-tessel-boosting-distributed-execution-of-large-dnn-models-via-flexible-schedule-search.json",
@@ -176,6 +179,7 @@
     "2024-2403.07921-merino-entropy-driven-design-for-generative-language-models-on-iot-devices.json",
     "2024-2403.10799-toward-adaptive-large-language-models-structured-pruning-via-hybrid-grained-weight-importance-assessment.json",
     "2024-2403.12688-seven-pruning-transformer-model-by-reserving-sentinels.json",
+    "2024-2404.04708-efficient-sparse-processing-in-memory-architecture-espim-for-machine-learning-inference.json",
     "2024-2404.05843-softmax-attention-with-constant-cost-per-token.json",
     "2024-2404.06709-cqil-inference-latency-optimization-with-concurrent-computation-of-quasi-independent-layers.json",
     "2024-2404.10896-from-a-lossless-1-5-1-compression-algorithm-for-llama2-7b-weights-to-variable-precision-variable-range-compressed-numeri.json",
@@ -205,6 +209,7 @@
     "2024-2406.15524-rethinking-pruning-large-language-models-benefits-and-pitfalls-of-reconstruction-error-minimization.json",
     "2024-2406.17415-layer-wise-quantization-a-pragmatic-and-effective-method-for-quantizing-llms-beyond-integer-bit-levels.json",
     "2024-2406.18002-decoding-with-limited-teacher-supervision-requires-understanding-when-to-trust-the-teacher.json",
+    "2024-2406.18173-uio-llms-unbiased-incremental-optimization-for-long-context-llms.json",
     "2024-2407.00029-distributed-inference-performance-optimization-for-llms-on-cpus.json",
     "2024-2407.02328-efficient-sparse-attention-needs-adaptive-token-release.json",
     "2024-2407.04147-an-adaptive-language-agnostic-pruning-method-for-greener-language-models-for-code.json",
@@ -57371,6 +57376,78 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2211.07715": {
+      "order": [
+        "2026-11-29T22:29:47+00:00",
+        "2022-2211.07715-fast-distilbert-on-cpus.json"
+      ],
+      "status": "blocked_quality",
+      "result": {
+        "schema_version": 1,
+        "artifact_type": "research",
+        "status": "blocked_quality",
+        "source_sha256": "023d99cc17e686138c3d79952711df542fdc540611d9cb400f6f48e9dee6aa3b",
+        "normalized_source_sha256": null,
+        "japanese_normalized": false,
+        "blocked_path": ".survey/import-inbox/blocked/research/2022-2211.07715-fast-distilbert-on-cpus.md",
+        "canonical_id": "arXiv:2211.07715",
+        "worker_completed_at": "2026-11-30T07:40:00+09:00",
+        "worker_run_key": "muse-20261130-b1-w4",
+        "quality_metrics": {
+          "quality_gate_version": "2026-10-07-v1",
+          "body_chars": 4094,
+          "body_paragraphs": 21,
+          "method_chars": 1735,
+          "method_paragraphs": 5,
+          "evaluation_chars": 498,
+          "limitation_chars": 275,
+          "insufficiency_flags": [
+            "評価説明量 498 < 500"
+          ]
+        },
+        "failures": [
+          "説明不足トリガー: 評価説明量 498 < 500"
+        ],
+        "processed_at": "2026-11-29T22:29:47+00:00"
+      },
+      "return_count": 1
+    },
+    "arXiv:2303.09184": {
+      "order": [
+        "2026-11-29T22:31:29+00:00",
+        "2023-2303.09184-block-wise-bit-compression-of-transformer-based-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2310.13513": {
+      "order": [
+        "2026-11-29T22:33:09+00:00",
+        "2023-2310.13513-exploring-the-potential-of-flexible-8-bit-format-design-and-algorithm.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2404.04708": {
+      "order": [
+        "2026-11-29T22:34:49+00:00",
+        "2024-2404.04708-efficient-sparse-processing-in-memory-architecture-espim-for-machine-learning-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2406.18173": {
+      "order": [
+        "2026-11-29T22:36:28+00:00",
+        "2024-2406.18173-uio-llms-unbiased-incremental-optimization-for-long-context-llms.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -71800,6 +71877,18 @@
     "arxiv:2512.16855": [
       "papers/inference/08-edge-on-device-llm-systems/2025-2512.16855-toggle-temporal-logic-guided-large-language-model-compression-for-edge.md",
       "papers/inference/08-edge-on-device-llm-systems/2025-2512.16855-toggle-temporal-logic-guided-large-language-model-compression-for-edge.md"
+    ],
+    "arxiv:2303.09184": [
+      "papers/inference/19-inference-evaluation-benchmarking/2023-2303.09184-block-wise-bit-compression-of-transformer-based-models.md"
+    ],
+    "arxiv:2310.13513": [
+      "papers/inference/99-other-inference-systems/2023-2310.13513-exploring-the-potential-of-flexible-8-bit-format-design-and-algorithm.md"
+    ],
+    "arxiv:2404.04708": [
+      "papers/inference/17-pim-near-data-acceleration/2024-2404.04708-efficient-sparse-processing-in-memory-architecture-espim-for-machine-lea.md"
+    ],
+    "arxiv:2406.18173": [
+      "papers/inference/99-other-inference-systems/2024-2406.18173-uio-llms-unbiased-incremental-optimization-for-long-context-llms.md"
     ]
   }
 }

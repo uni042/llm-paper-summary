@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（870本）
+## 自動生成の論文一覧（872本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -3102,6 +3102,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   大規模言語モデルのメモリと通信の問題は重みだけではない。既存のGPTQやAWQは主に重み、1-bit Adamや1-bit LAMBは主に学習勾配を対象にしており、各テンソル種別に異なる圧縮手法を組み合わせる必要がある。原著は重み約25GBとKV約7.2GBを4つのメモリ約8GBの装置へ分割し、長文脈推論を成立させる構成を示す。
 
+- **2024-06 · [UIO-LLMs: Unbiased Incremental Optimization for Long-Context LLMs](2024-2406.18173-uio-llms-unbiased-incremental-optimization-for-long-context-llms.md)**  
+  実装：[✓](https://github.com/wenhaoli-xmu/UIO-LLMs) ・ リポジトリ内被引用：0  
+  文脈区間を特殊トークンの活性値へ圧縮してキャッシュとして引き継ぐ長文脈化を、偏りのない増分最適化で学習し、追加パラメータ二パーセントで文脈を十万トークンまで広げた研究。
+
 - **2024-06 · [Retaining Key Information under High Compression Ratios: Query-Guided Compressor for LLMs](2024-2406.02376-retaining-key-information-under-high-compression-ratios-query-guided-com.md)**  
   実装：[✓](https://github.com/DeepLearnXMU/QGC) ・ リポジトリ内被引用：0  
   問い合わせと文書を一緒に符号化し、関連度で重み付けしたnグラムプーリングと見直し層で重要情報を残す文脈圧縮器で、高い圧縮率でも質問応答の精度を保ち、圧縮率とスループットを従来の文脈圧縮より大きく改善する方式。
@@ -3275,6 +3279,10 @@
 - **2023-11 · [Tessel: Boosting Distributed Execution of Large DNN Models via Flexible Schedule Search](2023-2311.15269-tessel-boosting-distributed-execution-of-large-dnn-models-via-flexible-s.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   演算子配置を入力に、繰り返し部分であるリピーテンドの構築と前後の時間最適な補完という二段階探索で分散実行スケジュールを自動生成し、学習で最大5.5倍、推論でも遅延とスループットの改善を得るスケジュール探索システム。
+
+- **2023-10 · [Exploring the Potential of Flexible 8-bit Format: Design and Algorithm](2023-2310.13513-exploring-the-potential-of-flexible-8-bit-format-design-and-algorithm.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  非正規数を備えた4種のFP8形式と整数形式を層ごとに混ぜて選ぶ混合量子化を設計し、分解能ベースの高速選択でINT8の精度劣化をほぼ全精度水準まで回復させた研究。
 
 - **2023-09 · [Understanding the Impact of Post-Training Quantization on Large Language Models](2023-2309.05210-understanding-the-impact-of-post-training-quantization-on-large-language.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

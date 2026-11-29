@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（297本）
+## 自動生成の論文一覧（298本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -1187,6 +1187,10 @@
 - **2023-05 · [A Quantitative Review on Language Model Efficiency Research](2023-2306.01768-a-quantitative-review-on-language-model-efficiency-research.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   本論文は、新しい高速化アルゴリズムや推論カーネルを提案する研究ではなく、既存の効率的言語モデル研究が公開した評価表を出典とともに集め直し、論文間で比較できる範囲と比較できない範囲を調べるメタ分析である。
+
+- **2023-03 · [Block-wise Bit-Compression of Transformer-based Models](2023-2303.09184-block-wise-bit-compression-of-transformer-based-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  重み・中間結果・非線形演算まで含めたトランスフォーマ全体を、ブロック単位のシフト量子化と参照表で再学習なしに低ビット化し、精度低下一パーセント未満を多くの課題で示した研究。
 
 ### 5年前（2021-12〜2022-11）
 
