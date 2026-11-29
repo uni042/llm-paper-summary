@@ -1,0 +1,484 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-b4b1819e7fe904d0-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-b4b1819e7fe9",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1016/j.neunet.2026.109014",
+    "DOI:10.1145/3725536.3725539",
+    "DOI:10.1145/3795866.3844455",
+    "DOI:10.18653/v1/2025.findings-emnlp.393",
+    "DOI:10.3390/electronics15173865"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 5,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "4b7aa0815597d7cb4774c7d1909bc7fc93d1bd0f",
+  "raw_search_result_count": 5,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 5,
+  "provider_progress": {
+    "requested_count": 5,
+    "status_counts": {
+      "allowed": 5,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-11-29T04:37:21.506587+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1016/j.neunet.2026.109014",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1145/3725536.3725539",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1145/3795866.3844455",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.18653/v1/2025.findings-emnlp.393",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.3390/electronics15173865",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Optimizing speculative decoding via dynamic multi-path and dual-stream networks",
+      "source_url": "https://doi.org/10.1016/j.neunet.2026.109014",
+      "year": 2026,
+      "published": "2026-04-01",
+      "venue": "Neural Networks",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The Transformer architecture widely adopted in the large language models (LLMs) suffers from limited inference efficiency due to the inherently sequential nature of autoregressive token generation. To address this issue, speculative decoding (SD) has been proposed to accelerate LLM inference by employing small speculative models (SSMs) to generate candidate tokens that are subsequently verified by the target LLM. However, the SD methods is often constrained by the key challenges: the low acceptance rate of tokens predicted by SSMs. To overcome the limitation, this paper proposes a Dual-Stream Network Architecture (DSNA), the architecture introduces two parallel processing streams that simultaneously model word sequences and feature sequences. The outputs of these two streams are progressively fused in subsequent stages to enhance the quality of candidate predictions. Furthermore, a dynamic multi-path decoding (DMPD) mechanism is introduced to leverage the enriched representations produced by the dual-stream architecture. This mechanism allows multiple candidate token paths to be evaluated simultaneously, enabling the model to accept multiple tokens within a single forward propagation step during the inference process. Extensive experiments show that our proposed the method consistently outperforms the state-of-the-art SD approaches, achieving significant improvements in both inference throughput and generation accuracy across multiple benchmarks.",
+      "identifiers": [
+        "SemanticScholar:d4573e4309ac1c1ee36603d2c3402f97453e3a0d"
+      ],
+      "semantic_scholar_id": "d4573e4309ac1c1ee36603d2c3402f97453e3a0d",
+      "doi": "10.1016/j.neunet.2026.109014",
+      "canonical_id": "DOI:10.1016/j.neunet.2026.109014",
+      "authors": [
+        "Yong Yang",
+        "Ting-Ting Yang",
+        "Shao-Shuai Gao",
+        "Jia-Hong Ning",
+        "Ling-Zheng Kong"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 242,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Offloaded Reasoning: Efficient Inference for Large Language Models via Modular Reasoning and Refinement",
+      "source_url": "https://doi.org/10.18653/v1/2025.findings-emnlp.393",
+      "year": 2025,
+      "published": null,
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": ",",
+      "identifiers": [
+        "SemanticScholar:6f61e70ccde95e4c65b446fa091889832984ea89"
+      ],
+      "semantic_scholar_id": "6f61e70ccde95e4c65b446fa091889832984ea89",
+      "doi": "10.18653/v1/2025.findings-emnlp.393",
+      "canonical_id": "DOI:10.18653/v1/2025.findings-emnlp.393",
+      "authors": [
+        "Ishan Jindal",
+        "J. Taneja",
+        "Chandana Badrinath",
+        "Vikas Kapur",
+        "S. Sharma"
+      ],
+      "priority": 14,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 14,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 516,
+        "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+      }
+    },
+    {
+      "title": "MorphCloud-LLM: Elastic Spot-Instance-Aware LLM Serving with Transparent Preemption Recovery and Speculative Decoding Continuity",
+      "source_url": "https://doi.org/10.3390/electronics15173865",
+      "year": 2026,
+      "published": "2026-08-27",
+      "venue": "Electronics",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Serving large language models (LLMs) on cloud spot and preemptible instances reduces costs by 60 to 90 percent compared to on-demand pricing, but unpredictable instance preemptions cause request failures, KV-cache state loss, and degraded user experience. We present MorphCloud-LLM, an elastic LLM serving system designed to achieve the reliability properties of on-demand serving at spot-instance pricing. MorphCloud-LLM integrates three synergistic components: (1) an asynchronous incremental KV-cache checkpointing engine that streams only delta state to disaggregated persistent storage with less than 3% throughput overhead, enabling sub-second KV-cache delta streaming and reconstruction for KV-cache sizes up to 32 GB on replacement instances (total end-to-end migration latency: 1390 ms); (2) a gradient-boosted preemption prediction model trained on spot market telemetry that achieves 89% recall at a 30-s prediction horizon, providing sufficient lead time for proactive migration before forced eviction; and (3) a speculative decoding continuity engine that offloads draft model token generation to on-demand fallback nodes during migration windows, bounding the user-visible interruption to a sub-second buffering pause. MorphCloud-LLM is deployed and evaluated on AWS and GCP using LLaMA-70B and Mixtral-8x7B across 521 trace-injected preemption events, achieving up to 76% cost reduction under active-serving accounting (69.8% for LLaMA-70B; 67% including warm standby fallback capacity) with only 2.1% p99 latency overhead and zero dropped requests. Extensive ablation studies confirm the contribution of each component to overall system resilience. Note that preemption events are reproduced via a trace-driven simulation framework built on empirical AWS and GCP spot interruption traces rather than fully uncontrolled live production preemptions. Production generalizability under uncontrolled preemption—including simultaneous multi-node failures, network congestion, storage contention, and replacement-instance scarcity remains subject to future validation in sustained live deployments.",
+      "identifiers": [
+        "SemanticScholar:438e27ef4132360e0fa9b2c1426babaddb9446f4"
+      ],
+      "semantic_scholar_id": "438e27ef4132360e0fa9b2c1426babaddb9446f4",
+      "doi": "10.3390/electronics15173865",
+      "canonical_id": "DOI:10.3390/electronics15173865",
+      "authors": [
+        "Hassan Jari"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 94,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "CFMoE: Cache-Friendly Mixture of Experts Model Serving System on Edge Devices",
+      "source_url": "https://doi.org/10.1145/3795866.3844455",
+      "year": 2026,
+      "published": "2026-10-26",
+      "venue": "Proceedings of the 32nd Annual International Conference on Mobile Computing and Networking",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Deploying large language models (LLMs) on edge devices has garnered significant attention due to their inherent privacy and security benefits. However, the enormous parameter scale of modern LLMs poses fundamental challenges for resource-constrained edge devices. Mixture-of-Experts (MoE) models emerge as a promising solution by dynamically activating only a subset of experts during inference, and thus enhance computational efficiency. Nevertheless, the runtime uncertainty in expert activation still leads to high memory demands during inference. To address this, prior works concentrate on either compressing or offloading experts, all striving around the tradeoffs among the model precision, memory consumption, and serving throughput, and thus form an “impossible triangle”. To reconciliate the impossible triangle, we propose CFMoE, a Cache-Friendly MoE serving system that holistically integrates optimizations spanning the model architecture, fine-tuning strategy, and inference engine. The key insight behind CFMoE is that the edge-deployed MoE serving system needs to strengthen and leverage the locality of expert routing in order to break through the theoretical caching ceiling caused by the inherent load-balancing constraints in MoE models. Specifically, CFMoE integrates three novel techniques: 1) locality-aware expert routing mechanism, 2) data-aware elastic fine-tuning strategy, and 3) prefill-decoding disaggregated caching management. Evaluation results from state-of-the-art MoE models demonstrate that CFMoE significantly reduces memory usage by 32.9% on average without decreasing serving throughput or degrading model precision.",
+      "identifiers": [
+        "SemanticScholar:cb51b0b815a04e2db3b3618e28bb0051e93851b7"
+      ],
+      "semantic_scholar_id": "cb51b0b815a04e2db3b3618e28bb0051e93851b7",
+      "doi": "10.1145/3795866.3844455",
+      "canonical_id": "DOI:10.1145/3795866.3844455",
+      "authors": [
+        "Hao-Yu Zhang",
+        "Hong-Yi Wang",
+        "Jian-Wei Zheng",
+        "Yu Li",
+        "Tian-Yang Jiang",
+        "Zhen-Hua Li",
+        "Ning Jia"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 34,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Aristos: Pipelining One-sided Communication in Distributed Mixture of Experts",
+      "source_url": "https://doi.org/10.1145/3725536.3725539",
+      "year": 2025,
+      "published": "2025-03-18",
+      "venue": "Sigmetrics Performance Evaluation Review",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "We propose Aristos, a communication-optimal, distributed algorithm that uses asynchronous communication interleaved with computation to specifically tackle the communication overhead of Distributed Mixture-of-Experts (DMoE) transformer models. DMoE, as implemented today, entails frequent synchronous All-to-All communication operations that scale linearly per step with a model's number of layers. Thus, we first seek clarification on how All-to-All bottlenecks DMoE and whether the interconnector communication algorithm is at fault. We investigate more than 21k All-to-All CUDA kernels and empirically confirm that their runtimes exhibit a significant long-tail distribution in both multi-node and single-node settings, respectively. We argue that this phenomenon is a shortcoming of the global barrier necessitated by the synchronous implementation of All-to-All in state-of-the-art collective libraries. We use these empirical insights to motivate Aristos, which obviates the global barrier, instead favoring asynchronous communication that yields native support for pipelining. Aristos also exposes tunable hyperparameters that navigate the trade-off between faster performance and reduced token dropping.",
+      "identifiers": [
+        "SemanticScholar:662df7bc607e4bbfeac75f7950657165adba30d7"
+      ],
+      "semantic_scholar_id": "662df7bc607e4bbfeac75f7950657165adba30d7",
+      "doi": "10.1145/3725536.3725539",
+      "canonical_id": "DOI:10.1145/3725536.3725539",
+      "authors": [
+        "Osayamen Jonathan Aimuyo"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 621,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.1016/j.neunet.2026.109014",
+      "identity_tokens": [
+        "id:DOI:10.1016/j.neunet.2026.109014",
+        "id:SemanticScholar:d4573e4309ac1c1ee36603d2c3402f97453e3a0d",
+        "title:optimizing speculative decoding via dynamic multipath and dualstream networks",
+        "url:https://doi.org/10.1016/j.neunet.2026.109014"
+      ],
+      "record": {
+        "title": "Optimizing speculative decoding via dynamic multi-path and dual-stream networks",
+        "source_url": "https://doi.org/10.1016/j.neunet.2026.109014",
+        "year": 2026,
+        "published": "2026-04-01",
+        "venue": "Neural Networks",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "The Transformer architecture widely adopted in the large language models (LLMs) suffers from limited inference efficiency due to the inherently sequential nature of autoregressive token generation. To address this issue, speculative decoding (SD) has been proposed to accelerate LLM inference by employing small speculative models (SSMs) to generate candidate tokens that are subsequently verified by the target LLM. However, the SD methods is often constrained by the key challenges: the low acceptance rate of tokens predicted by SSMs. To overcome the limitation, this paper proposes a Dual-Stream Network Architecture (DSNA), the architecture introduces two parallel processing streams that simultaneously model word sequences and feature sequences. The outputs of these two streams are progressively fused in subsequent stages to enhance the quality of candidate predictions. Furthermore, a dynamic multi-path decoding (DMPD) mechanism is introduced to leverage the enriched representations produced by the dual-stream architecture. This mechanism allows multiple candidate token paths to be evaluated simultaneously, enabling the model to accept multiple tokens within a single forward propagation step during the inference process. Extensive experiments show that our proposed the method consistently outperforms the state-of-the-art SD approaches, achieving significant improvements in both inference throughput and generation accuracy across multiple benchmarks.",
+        "identifiers": [
+          "SemanticScholar:d4573e4309ac1c1ee36603d2c3402f97453e3a0d"
+        ],
+        "semantic_scholar_id": "d4573e4309ac1c1ee36603d2c3402f97453e3a0d",
+        "doi": "10.1016/j.neunet.2026.109014",
+        "canonical_id": "DOI:10.1016/j.neunet.2026.109014",
+        "authors": [
+          "Yong Yang",
+          "Ting-Ting Yang",
+          "Shao-Shuai Gao",
+          "Jia-Hong Ning",
+          "Ling-Zheng Kong"
+        ],
+        "priority": 101,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 101,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 242,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.18653/v1/2025.findings-emnlp.393",
+      "identity_tokens": [
+        "id:DOI:10.18653/v1/2025.findings-emnlp.393",
+        "id:SemanticScholar:6f61e70ccde95e4c65b446fa091889832984ea89",
+        "title:offloaded reasoning efficient inference for large language models via modular reasoning and refinement",
+        "url:https://doi.org/10.18653/v1/2025.findings-emnlp.393"
+      ],
+      "record": {
+        "title": "Offloaded Reasoning: Efficient Inference for Large Language Models via Modular Reasoning and Refinement",
+        "source_url": "https://doi.org/10.18653/v1/2025.findings-emnlp.393",
+        "year": 2025,
+        "published": null,
+        "venue": "Conference on Empirical Methods in Natural Language Processing",
+        "citation_count": 4,
+        "citation_count_source": "semantic_scholar",
+        "abstract": ",",
+        "identifiers": [
+          "SemanticScholar:6f61e70ccde95e4c65b446fa091889832984ea89"
+        ],
+        "semantic_scholar_id": "6f61e70ccde95e4c65b446fa091889832984ea89",
+        "doi": "10.18653/v1/2025.findings-emnlp.393",
+        "canonical_id": "DOI:10.18653/v1/2025.findings-emnlp.393",
+        "authors": [
+          "Ishan Jindal",
+          "J. Taneja",
+          "Chandana Badrinath",
+          "Vikas Kapur",
+          "S. Sharma"
+        ],
+        "priority": 14,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 10,
+          "citations": 4,
+          "citation_count": 4,
+          "total": 14,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 516,
+          "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.3390/electronics15173865",
+      "identity_tokens": [
+        "id:DOI:10.3390/electronics15173865",
+        "id:SemanticScholar:438e27ef4132360e0fa9b2c1426babaddb9446f4",
+        "title:morphcloudllm elastic spotinstanceaware llm serving with transparent preemption recovery and speculative decoding continuity",
+        "url:https://doi.org/10.3390/electronics15173865"
+      ],
+      "record": {
+        "title": "MorphCloud-LLM: Elastic Spot-Instance-Aware LLM Serving with Transparent Preemption Recovery and Speculative Decoding Continuity",
+        "source_url": "https://doi.org/10.3390/electronics15173865",
+        "year": 2026,
+        "published": "2026-08-27",
+        "venue": "Electronics",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Serving large language models (LLMs) on cloud spot and preemptible instances reduces costs by 60 to 90 percent compared to on-demand pricing, but unpredictable instance preemptions cause request failures, KV-cache state loss, and degraded user experience. We present MorphCloud-LLM, an elastic LLM serving system designed to achieve the reliability properties of on-demand serving at spot-instance pricing. MorphCloud-LLM integrates three synergistic components: (1) an asynchronous incremental KV-cache checkpointing engine that streams only delta state to disaggregated persistent storage with less than 3% throughput overhead, enabling sub-second KV-cache delta streaming and reconstruction for KV-cache sizes up to 32 GB on replacement instances (total end-to-end migration latency: 1390 ms); (2) a gradient-boosted preemption prediction model trained on spot market telemetry that achieves 89% recall at a 30-s prediction horizon, providing sufficient lead time for proactive migration before forced eviction; and (3) a speculative decoding continuity engine that offloads draft model token generation to on-demand fallback nodes during migration windows, bounding the user-visible interruption to a sub-second buffering pause. MorphCloud-LLM is deployed and evaluated on AWS and GCP using LLaMA-70B and Mixtral-8x7B across 521 trace-injected preemption events, achieving up to 76% cost reduction under active-serving accounting (69.8% for LLaMA-70B; 67% including warm standby fallback capacity) with only 2.1% p99 latency overhead and zero dropped requests. Extensive ablation studies confirm the contribution of each component to overall system resilience. Note that preemption events are reproduced via a trace-driven simulation framework built on empirical AWS and GCP spot interruption traces rather than fully uncontrolled live production preemptions. Production generalizability under uncontrolled preemption—including simultaneous multi-node failures, network congestion, storage contention, and replacement-instance scarcity remains subject to future validation in sustained live deployments.",
+        "identifiers": [
+          "SemanticScholar:438e27ef4132360e0fa9b2c1426babaddb9446f4"
+        ],
+        "semantic_scholar_id": "438e27ef4132360e0fa9b2c1426babaddb9446f4",
+        "doi": "10.3390/electronics15173865",
+        "canonical_id": "DOI:10.3390/electronics15173865",
+        "authors": [
+          "Hassan Jari"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 94,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1145/3795866.3844455",
+      "identity_tokens": [
+        "id:DOI:10.1145/3795866.3844455",
+        "id:SemanticScholar:cb51b0b815a04e2db3b3618e28bb0051e93851b7",
+        "title:cfmoe cachefriendly mixture of experts model serving system on edge devices",
+        "url:https://doi.org/10.1145/3795866.3844455"
+      ],
+      "record": {
+        "title": "CFMoE: Cache-Friendly Mixture of Experts Model Serving System on Edge Devices",
+        "source_url": "https://doi.org/10.1145/3795866.3844455",
+        "year": 2026,
+        "published": "2026-10-26",
+        "venue": "Proceedings of the 32nd Annual International Conference on Mobile Computing and Networking",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Deploying large language models (LLMs) on edge devices has garnered significant attention due to their inherent privacy and security benefits. However, the enormous parameter scale of modern LLMs poses fundamental challenges for resource-constrained edge devices. Mixture-of-Experts (MoE) models emerge as a promising solution by dynamically activating only a subset of experts during inference, and thus enhance computational efficiency. Nevertheless, the runtime uncertainty in expert activation still leads to high memory demands during inference. To address this, prior works concentrate on either compressing or offloading experts, all striving around the tradeoffs among the model precision, memory consumption, and serving throughput, and thus form an “impossible triangle”. To reconciliate the impossible triangle, we propose CFMoE, a Cache-Friendly MoE serving system that holistically integrates optimizations spanning the model architecture, fine-tuning strategy, and inference engine. The key insight behind CFMoE is that the edge-deployed MoE serving system needs to strengthen and leverage the locality of expert routing in order to break through the theoretical caching ceiling caused by the inherent load-balancing constraints in MoE models. Specifically, CFMoE integrates three novel techniques: 1) locality-aware expert routing mechanism, 2) data-aware elastic fine-tuning strategy, and 3) prefill-decoding disaggregated caching management. Evaluation results from state-of-the-art MoE models demonstrate that CFMoE significantly reduces memory usage by 32.9% on average without decreasing serving throughput or degrading model precision.",
+        "identifiers": [
+          "SemanticScholar:cb51b0b815a04e2db3b3618e28bb0051e93851b7"
+        ],
+        "semantic_scholar_id": "cb51b0b815a04e2db3b3618e28bb0051e93851b7",
+        "doi": "10.1145/3795866.3844455",
+        "canonical_id": "DOI:10.1145/3795866.3844455",
+        "authors": [
+          "Hao-Yu Zhang",
+          "Hong-Yi Wang",
+          "Jian-Wei Zheng",
+          "Yu Li",
+          "Tian-Yang Jiang",
+          "Zhen-Hua Li",
+          "Ning Jia"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 34,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1145/3725536.3725539",
+      "identity_tokens": [
+        "id:DOI:10.1145/3725536.3725539",
+        "id:SemanticScholar:662df7bc607e4bbfeac75f7950657165adba30d7",
+        "title:aristos pipelining onesided communication in distributed mixture of experts",
+        "url:https://doi.org/10.1145/3725536.3725539"
+      ],
+      "record": {
+        "title": "Aristos: Pipelining One-sided Communication in Distributed Mixture of Experts",
+        "source_url": "https://doi.org/10.1145/3725536.3725539",
+        "year": 2025,
+        "published": "2025-03-18",
+        "venue": "Sigmetrics Performance Evaluation Review",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "We propose Aristos, a communication-optimal, distributed algorithm that uses asynchronous communication interleaved with computation to specifically tackle the communication overhead of Distributed Mixture-of-Experts (DMoE) transformer models. DMoE, as implemented today, entails frequent synchronous All-to-All communication operations that scale linearly per step with a model's number of layers. Thus, we first seek clarification on how All-to-All bottlenecks DMoE and whether the interconnector communication algorithm is at fault. We investigate more than 21k All-to-All CUDA kernels and empirically confirm that their runtimes exhibit a significant long-tail distribution in both multi-node and single-node settings, respectively. We argue that this phenomenon is a shortcoming of the global barrier necessitated by the synchronous implementation of All-to-All in state-of-the-art collective libraries. We use these empirical insights to motivate Aristos, which obviates the global barrier, instead favoring asynchronous communication that yields native support for pipelining. Aristos also exposes tunable hyperparameters that navigate the trade-off between faster performance and reduced token dropping.",
+        "identifiers": [
+          "SemanticScholar:662df7bc607e4bbfeac75f7950657165adba30d7"
+        ],
+        "semantic_scholar_id": "662df7bc607e4bbfeac75f7950657165adba30d7",
+        "doi": "10.1145/3725536.3725539",
+        "canonical_id": "DOI:10.1145/3725536.3725539",
+        "authors": [
+          "Osayamen Jonathan Aimuyo"
+        ],
+        "priority": 0,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 0,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 621,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:1ce1a8952f838c583217d0c4a345b4d256592460b9d4d2ab3262274ab30c58cf",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

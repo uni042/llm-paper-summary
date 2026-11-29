@@ -1,0 +1,237 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-8c67ef96b5ac786b-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-8c67ef96b5ac",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2602.07215",
+    "arXiv:2608.01169"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 2,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "4b7aa0815597d7cb4774c7d1909bc7fc93d1bd0f",
+  "raw_search_result_count": 2,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 2,
+  "provider_progress": {
+    "requested_count": 2,
+    "status_counts": {
+      "allowed": 2,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-11-29T04:37:14.952403+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2602.07215",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2608.01169",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Multi-Agentic AI for Fairness-Aware and Accelerated Multi-modal Large Model Inference in Real-world Mobile Edge Networks",
+      "source_url": "https://arxiv.org/abs/2602.07215",
+      "year": 2026,
+      "published": "2026-02-06",
+      "venue": "IEEE Transactions on Mobile Computing",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Generative AI (GenAI) has transformed applications in natural language processing and content creation, yet centralized inference remains hindered by high latency, limited customizability, and privacy concerns. Deploying large models (LMs) in mobile edge networks emerges as a promising solution. However, it also poses new challenges, including heterogeneous multi-modal LMs with diverse resource demands and inference speeds, varied prompt/output modalities that complicate orchestration, and resource-limited infrastructure ill-suited for concurrent LM execution. In response, we propose a Multi-Agentic AI framework for latency- and fairness-aware multi-modal LM inference in mobile edge networks. Our solution includes a long-term Global Planning Agent, a short-term Prompt Scheduling Agent, and multiple on-node LM Deployment Agents, all powered by foundation language models. These agents cooperatively optimize prompt routing and LM deployment through natural language reasoning over runtime telemetry and historical experience. To evaluate its performance, we further develop a city-wide testbed that supports network monitoring, containerized LM deployment, intra-server resource management, and inter-server communications. Experiments demonstrate that our solution reduces average end-to-end latency by 42.9% compared with a state-of-the-art online-learning baseline and by 80.6% compared with the full-activation baseline, while maintaining a mean service-type Jain's index of 0.925. Moreover, our solution adapts quickly without fine-tuning, offering a generalizable solution for optimizing GenAI services in edge environments.",
+      "identifiers": [
+        "SemanticScholar:ac4d3c8b683e933fe79e049dd85c3b0d3f6e08d8"
+      ],
+      "semantic_scholar_id": "ac4d3c8b683e933fe79e049dd85c3b0d3f6e08d8",
+      "canonical_id": "arXiv:2602.07215",
+      "arxiv_id": "2602.07215",
+      "doi": "10.48550/arXiv.2602.07215",
+      "authors": [
+        "Hai-Yuan Li",
+        "Hari Madhukumar",
+        "Shuang-Yi Yan",
+        "Yu-Lei Wu",
+        "D. Simeonidou"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 296,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Think in Sets for Streaming Video Token Compression",
+      "source_url": "https://arxiv.org/abs/2608.01169",
+      "year": 2026,
+      "published": "2026-08-02",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Streaming VideoLLMs process frames causally while visual tokens grow continuously, making compression essential for controlling prefilling latency and memory. Existing training-free methods independently rank tokens, ignoring marginal-gain interactions among retained tokens. We argue that streaming video token compression should instead be formulated as set selection, where each candidate is valued by what it adds beyond the tokens already retained. Unlike existing set-wise methods designed for offline tasks, streaming makes causal, frame-by-frame pruning decisions, so modeling cross-frame interactions requires an explicit historical reference. This creates a reference-set dilemma: the reference must adequately represent previously conveyed content while remaining bounded for real-time inference. We introduce NovaCov, to our knowledge the first training-free, plug-and-play set-wise token compressor designed for streaming video. NovaCov maintains a capacity-bounded, recency-weighted Historical Reference Bank and optimizes a dual-branch submodular coverage objective that preserves representative current-frame content while prioritizing information insufficiently covered by history. Both branches are facility-location functions, so greedy selection retains the classical (1-1/e) approximation guarantee. Across streaming and offline benchmarks, NovaCov outperforms existing training-free compression methods, retaining 99.6% of ReKV accuracy while reducing LLM prefilling latency by 46%.",
+      "identifiers": [
+        "SemanticScholar:c6ada7a46f6ef2dd751bdb4d0d91542c826ab637"
+      ],
+      "semantic_scholar_id": "c6ada7a46f6ef2dd751bdb4d0d91542c826ab637",
+      "canonical_id": "arXiv:2608.01169",
+      "arxiv_id": "2608.01169",
+      "doi": "10.48550/arXiv.2608.01169",
+      "authors": [
+        "Moxu Duan",
+        "Jingwen Fu",
+        "Yu-Wang Wang"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 119,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2602.07215",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2602.07215",
+        "id:SemanticScholar:ac4d3c8b683e933fe79e049dd85c3b0d3f6e08d8",
+        "id:arXiv:2602.07215",
+        "title:multiagentic ai for fairnessaware and accelerated multimodal large model inference in realworld mobile edge networks",
+        "url:https://arxiv.org/abs/2602.07215"
+      ],
+      "record": {
+        "title": "Multi-Agentic AI for Fairness-Aware and Accelerated Multi-modal Large Model Inference in Real-world Mobile Edge Networks",
+        "source_url": "https://arxiv.org/abs/2602.07215",
+        "year": 2026,
+        "published": "2026-02-06",
+        "venue": "IEEE Transactions on Mobile Computing",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Generative AI (GenAI) has transformed applications in natural language processing and content creation, yet centralized inference remains hindered by high latency, limited customizability, and privacy concerns. Deploying large models (LMs) in mobile edge networks emerges as a promising solution. However, it also poses new challenges, including heterogeneous multi-modal LMs with diverse resource demands and inference speeds, varied prompt/output modalities that complicate orchestration, and resource-limited infrastructure ill-suited for concurrent LM execution. In response, we propose a Multi-Agentic AI framework for latency- and fairness-aware multi-modal LM inference in mobile edge networks. Our solution includes a long-term Global Planning Agent, a short-term Prompt Scheduling Agent, and multiple on-node LM Deployment Agents, all powered by foundation language models. These agents cooperatively optimize prompt routing and LM deployment through natural language reasoning over runtime telemetry and historical experience. To evaluate its performance, we further develop a city-wide testbed that supports network monitoring, containerized LM deployment, intra-server resource management, and inter-server communications. Experiments demonstrate that our solution reduces average end-to-end latency by 42.9% compared with a state-of-the-art online-learning baseline and by 80.6% compared with the full-activation baseline, while maintaining a mean service-type Jain's index of 0.925. Moreover, our solution adapts quickly without fine-tuning, offering a generalizable solution for optimizing GenAI services in edge environments.",
+        "identifiers": [
+          "SemanticScholar:ac4d3c8b683e933fe79e049dd85c3b0d3f6e08d8"
+        ],
+        "semantic_scholar_id": "ac4d3c8b683e933fe79e049dd85c3b0d3f6e08d8",
+        "canonical_id": "arXiv:2602.07215",
+        "arxiv_id": "2602.07215",
+        "doi": "10.48550/arXiv.2602.07215",
+        "authors": [
+          "Hai-Yuan Li",
+          "Hari Madhukumar",
+          "Shuang-Yi Yan",
+          "Yu-Lei Wu",
+          "D. Simeonidou"
+        ],
+        "priority": 101,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 101,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 296,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2608.01169",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2608.01169",
+        "id:SemanticScholar:c6ada7a46f6ef2dd751bdb4d0d91542c826ab637",
+        "id:arXiv:2608.01169",
+        "title:think in sets for streaming video token compression",
+        "url:https://arxiv.org/abs/2608.01169"
+      ],
+      "record": {
+        "title": "Think in Sets for Streaming Video Token Compression",
+        "source_url": "https://arxiv.org/abs/2608.01169",
+        "year": 2026,
+        "published": "2026-08-02",
+        "venue": "arXiv.org",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Streaming VideoLLMs process frames causally while visual tokens grow continuously, making compression essential for controlling prefilling latency and memory. Existing training-free methods independently rank tokens, ignoring marginal-gain interactions among retained tokens. We argue that streaming video token compression should instead be formulated as set selection, where each candidate is valued by what it adds beyond the tokens already retained. Unlike existing set-wise methods designed for offline tasks, streaming makes causal, frame-by-frame pruning decisions, so modeling cross-frame interactions requires an explicit historical reference. This creates a reference-set dilemma: the reference must adequately represent previously conveyed content while remaining bounded for real-time inference. We introduce NovaCov, to our knowledge the first training-free, plug-and-play set-wise token compressor designed for streaming video. NovaCov maintains a capacity-bounded, recency-weighted Historical Reference Bank and optimizes a dual-branch submodular coverage objective that preserves representative current-frame content while prioritizing information insufficiently covered by history. Both branches are facility-location functions, so greedy selection retains the classical (1-1/e) approximation guarantee. Across streaming and offline benchmarks, NovaCov outperforms existing training-free compression methods, retaining 99.6% of ReKV accuracy while reducing LLM prefilling latency by 46%.",
+        "identifiers": [
+          "SemanticScholar:c6ada7a46f6ef2dd751bdb4d0d91542c826ab637"
+        ],
+        "semantic_scholar_id": "c6ada7a46f6ef2dd751bdb4d0d91542c826ab637",
+        "canonical_id": "arXiv:2608.01169",
+        "arxiv_id": "2608.01169",
+        "doi": "10.48550/arXiv.2608.01169",
+        "authors": [
+          "Moxu Duan",
+          "Jingwen Fu",
+          "Yu-Wang Wang"
+        ],
+        "priority": 101,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 101,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 119,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:ce43792fed77903fe530065dd6e9247dde8acd4cf50fa096a8ffd9934ff425c6",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

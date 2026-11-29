@@ -1,0 +1,343 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-89d9366e2df1ba9e-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-89d9366e2df1",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/tcad.2025.3574235",
+    "DOI:10.1109/tcad.2025.3624278",
+    "DOI:10.1145/3820171.3806875",
+    "SemanticScholar:f4f9ff1fb8fc987e0bbcbf1ae60546a09a74788d",
+    "arXiv:2605.05527"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 5,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": false,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "4b7aa0815597d7cb4774c7d1909bc7fc93d1bd0f",
+  "raw_search_result_count": 5,
+  "retrieval_duplicate_filtered_count": 2,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 3,
+  "provider_progress": {
+    "requested_count": 5,
+    "status_counts": {
+      "allowed": 3,
+      "filtered_by_snapshot": 2,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-11-29T04:37:29.449389+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/tcad.2025.3574235",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1109/tcad.2025.3624278",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1145/3820171.3806875",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "title:sageserve optimizing llm serving on cloud data centers with forecast aware autoscaling"
+    },
+    {
+      "requested_id": "SemanticScholar:f4f9ff1fb8fc987e0bbcbf1ae60546a09a74788d",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "title:alpaserve statistical multiplexing with model parallelism for deep learning serving"
+    },
+    {
+      "requested_id": "arXiv:2605.05527",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "MARCA-v2: Mamba Accelerator With Complementary State-Space Model Sparsity and Reconfigurable Architecture",
+      "source_url": "https://doi.org/10.1109/TCAD.2025.3624278",
+      "year": 2026,
+      "published": "2026-06-01",
+      "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+      "citation_count": 6,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models (LLMs) with a state-space model (SSM), especially Mamba, have demonstrated remarkable capabilities in various domains. Compared to Transformers, Mamba reduces the quadratic computational complexity and achieves a higher algorithm performance. Current research on Mamba focuses primarily on integrating it with various application scenarios. However, there is limited research on optimizing for Mamba processing. Therefore, we profile the processing carefully and identify three main challenges in Mamba computations: 1) Large memory access overhead of element-wise operations in the SSM. Based on the MARCA architecture, the time proportion of the SSM is still the bottleneck when the sequence length reaches 2048, accounting for 62.52% of the total runtime. In the SSM, the memory access overhead of element-wise operations accounts for 97.17%, leading to consuming 96.56% of the time. 2) Inefficient sparse element-wise (Sp-EW) execution on MARCA architecture. SOTA architectures like MARCA propose a reconfigurable reduction tree to accelerate dense element-wise operations but lack effective sparse support for sparse execution. When 30% of the element-wise operations are skipped, these skipped operations are still mapped to the PE array and trigger redundant execution cycles, incurring <inline-formula> <tex-math notation=\"LaTeX\">$1.43\\times $ </tex-math></inline-formula> performance gap with the ideal. 3) Large-area overhead for the nonlinear function unit. Exponential function and SiLU are two main nonlinear functions in the SSM. Previous methods designed a specific unit for acceleration, leading to 38% and 18% area overheads of the PE. In response to these challenges, we propose a new Mamba accelerator with complementary SSM sparsity and reconfigurable architecture, MARCA-v2, based on MARCA, to support fast and energy-efficient Mamba computations. Three novel techniques are as follows: 1) Complementary SSM sparsity with column-wise granularity. We first profile the numerical distributions of activations in the SSM and propose a column-wise complementary static sparsity for SSM computation. To further enable lightweight and hardware-friendly sparse computation, we propose a <inline-formula> <tex-math notation=\"LaTeX\">$\\delta $ </tex-math></inline-formula>-bitmap encoding scheme for compressed storage and introduce two abstractions for Sp-EW operations. 2) Lightweight Sp-EW architecture. Based on the hardware-friendly sparsity algorithm and MARCA architecture, we design and integrate a lightweight metadata processing unit (Meta-PU) into the existing pipeline, which decodes the sparsity metadata and dynamically generates control signals to guide PE arrays. The overall architecture can efficiently support both dense and sparse operations, maximizing speed and energy efficiency. 3) Reusable nonlinear function unit based on reconfigurable PE arrays. We decompose the exponential function and SiLU into several element-wise operations. Thus, the reconfigurable PEs are fully reused to execute nonlinear functions with negligible accuracy loss. We conduct extensive experiments on Mamba model families with different sizes. Experimental results show that in the prefill stage, MARCA-v2 achieve 1.77–<inline-formula> <tex-math notation=\"LaTeX\">$10.87\\times $ </tex-math></inline-formula>, 1.03–<inline-formula> <tex-math notation=\"LaTeX\">$1.08\\times $ </tex-math></inline-formula>, and 4.78–<inline-formula> <tex-math notation=\"LaTeX\">$9.10\\times $ </tex-math></inline-formula> speedup, and 8.29–<inline-formula> <tex-math notation=\"LaTeX\">$33.47\\times $ </tex-math></inline-formula>/1.03-<inline-formula> <tex-math notation=\"LaTeX\">$1.08\\times $ </tex-math></inline-formula>/4.78–<inline-formula> <tex-math notation=\"LaTeX\">$9.10\\times $ </tex-math></inline-formula> energy efficiency improvement compared with Mamba–GPU, MARCA, and Spada, respec-tively. In the decode stage, MARCA-v2 achieve 0.88–<inline-formula> <tex-math notation=\"LaTeX\">$7.65\\times $ </tex-math></inline-formula>/ 1.00–<inline-formula> <tex-math notation=\"LaTeX\">$1.01\\times $ </tex-math></inline-formula>/1.19–<inline-formula> <tex-math notation=\"LaTeX\">$1.64\\times $ </tex-math></inline-formula> speedup and 3.11–<inline-formula> <tex-math notation=\"LaTeX\">$27.01\\times $ </tex-math></inline-formula>/1.00–<inline-formula> <tex-math notation=\"LaTeX\">$1.01\\times $ </tex-math></inline-formula>/ 1.19–<inline-formula> <tex-math notation=\"LaTeX\">$1.64\\times $ </tex-math></inline-formula> energy efficiency improvement compared with Mamba–GPU, MARCA, and Spada, respectively.",
+      "identifiers": [
+        "SemanticScholar:436c760cba2141aac90eb20278af08d5b7fe2b4d"
+      ],
+      "semantic_scholar_id": "436c760cba2141aac90eb20278af08d5b7fe2b4d",
+      "doi": "10.1109/TCAD.2025.3624278",
+      "canonical_id": "DOI:10.1109/TCAD.2025.3624278",
+      "authors": [
+        "Jin-Hao Li",
+        "Shan Huang",
+        "Jia-Ming Xu",
+        "Jun Liu",
+        "Ning-Yi Xu",
+        "Guo-Hao Dai"
+      ],
+      "priority": 106,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 6,
+        "citation_count": 6,
+        "total": 106,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 181,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Throughput Maximization for Transformer Inference on Processing Near-Memory Architectures",
+      "source_url": "https://doi.org/10.1109/TCAD.2025.3574235",
+      "year": 2026,
+      "published": "2026-01-01",
+      "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The advent of Transformers has revolutionized fields, such as computer vision and natural language processing. However, their memory-intensive nature creates significant hurdles for conventional computing platforms, such as CPUs and GPUs. Processing near-memory (PNM) architecture has arisen as a promising solution to mitigate the memory wall problem. However, efficiently deploying Transformer models on PNM architecture remains a cutting-edge challenge.To address the practical demands of cloud and edge computing, we propose a novel mapping framework called <monospace>Energon</monospace>, which aims to facilitate high-throughput inference of encoder-based Transformers on PNM-based neural network (NN) accelerators, catering to both nonlatency-sensitive and latency-bounded scenarios. First, <monospace>Energon</monospace> introduces a novel pipeline parallelism strategy based on an XY-aligned layout, which offers an enhanced flexibility in pipeline layout compared to existing pipeline parallelism approaches, while adapting to the fine-grained partitioning scheme tailored for Transformers to achieve efficient mass parallelism. Second, <monospace>Energon</monospace> formulates the mapping optimization problems using dynamic programming and integer linear programming, respectively, to jointly optimize network partitioning and pipeline layout construction for a globally optimal mapping solution. Experimental results demonstrate that <monospace>Energon</monospace> significantly improves the inference throughput of encoder-based Transformers on PNM accelerators, outperforming state-of-the-art mapping frameworks by <inline-formula> <tex-math notation=\"LaTeX\">$1.1\\times $ </tex-math></inline-formula> to <inline-formula> <tex-math notation=\"LaTeX\">$2.3\\times $ </tex-math></inline-formula>. Under user-defined latency bounds, it enhances the inference throughput by an average of 43% and up to 123%.",
+      "identifiers": [
+        "SemanticScholar:19fbf43b393f219c820f84019d7210d1f71c702e"
+      ],
+      "semantic_scholar_id": "19fbf43b393f219c820f84019d7210d1f71c702e",
+      "doi": "10.1109/TCAD.2025.3574235",
+      "canonical_id": "DOI:10.1109/TCAD.2025.3574235",
+      "authors": [
+        "Mengke Ge",
+        "Yingjian Zhong",
+        "Song Chen",
+        "Yi Kang"
+      ],
+      "priority": 104,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 104,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 332,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "EdgeServing: Deadline-Aware Multi-DNN Serving at the Edge",
+      "source_url": "https://arxiv.org/abs/2605.05527",
+      "year": 2026,
+      "published": "2026-05-07",
+      "venue": "International Conference on Computer Communications and Networks",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "As edge computing expands, serving multiple deep neural network (DNN) models on a single shared GPU has become a common yet challenging scenario, where each scheduling decision affects the tail latency of all concurrent queues. Existing schedulers rely on local heuristics and fail to capture this global impact, while GPU spatial-sharing approaches sacrifice latency predictability. In this paper, we propose EdgeServing, a deadline-aware multi-DNN serving system for edge devices. EdgeServing adopts time-division GPU sharing with early-exit inference for high inference predictability, and introduces a stability score to quantify how each candidate scheduling decision impacts the future queue status. At runtime, it cohesively selects the model, exit point, and batch size to minimize predicted system-wide SLO impact. Experimental results on multiple hardware platforms show that EdgeServing consistently outperforms representative baselines in both SLO violation ratio and P95 latency, enabled by early-exit mechanism, which expands the scheduling action space under tight latency constraints.",
+      "identifiers": [
+        "SemanticScholar:547717e0a74bc44758c78e3f208aa0245c15a968"
+      ],
+      "semantic_scholar_id": "547717e0a74bc44758c78e3f208aa0245c15a968",
+      "canonical_id": "arXiv:2605.05527",
+      "arxiv_id": "2605.05527",
+      "doi": "10.1109/ICCCN69946.2026.11662711",
+      "authors": [
+        "Jia-He Cao",
+        "Xiao-Meng Li",
+        "Qiang Liu",
+        "Tao Han",
+        "Ning Zhang",
+        "Weisong Shi"
+      ],
+      "priority": 102,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 102,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 206,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.1109/tcad.2025.3624278",
+      "identity_tokens": [
+        "id:DOI:10.1109/tcad.2025.3624278",
+        "id:SemanticScholar:436c760cba2141aac90eb20278af08d5b7fe2b4d",
+        "title:marcav2 mamba accelerator with complementary statespace model sparsity and reconfigurable architecture",
+        "url:https://doi.org/10.1109/TCAD.2025.3624278"
+      ],
+      "record": {
+        "title": "MARCA-v2: Mamba Accelerator With Complementary State-Space Model Sparsity and Reconfigurable Architecture",
+        "source_url": "https://doi.org/10.1109/TCAD.2025.3624278",
+        "year": 2026,
+        "published": "2026-06-01",
+        "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+        "citation_count": 6,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large language models (LLMs) with a state-space model (SSM), especially Mamba, have demonstrated remarkable capabilities in various domains. Compared to Transformers, Mamba reduces the quadratic computational complexity and achieves a higher algorithm performance. Current research on Mamba focuses primarily on integrating it with various application scenarios. However, there is limited research on optimizing for Mamba processing. Therefore, we profile the processing carefully and identify three main challenges in Mamba computations: 1) Large memory access overhead of element-wise operations in the SSM. Based on the MARCA architecture, the time proportion of the SSM is still the bottleneck when the sequence length reaches 2048, accounting for 62.52% of the total runtime. In the SSM, the memory access overhead of element-wise operations accounts for 97.17%, leading to consuming 96.56% of the time. 2) Inefficient sparse element-wise (Sp-EW) execution on MARCA architecture. SOTA architectures like MARCA propose a reconfigurable reduction tree to accelerate dense element-wise operations but lack effective sparse support for sparse execution. When 30% of the element-wise operations are skipped, these skipped operations are still mapped to the PE array and trigger redundant execution cycles, incurring <inline-formula> <tex-math notation=\"LaTeX\">$1.43\\times $ </tex-math></inline-formula> performance gap with the ideal. 3) Large-area overhead for the nonlinear function unit. Exponential function and SiLU are two main nonlinear functions in the SSM. Previous methods designed a specific unit for acceleration, leading to 38% and 18% area overheads of the PE. In response to these challenges, we propose a new Mamba accelerator with complementary SSM sparsity and reconfigurable architecture, MARCA-v2, based on MARCA, to support fast and energy-efficient Mamba computations. Three novel techniques are as follows: 1) Complementary SSM sparsity with column-wise granularity. We first profile the numerical distributions of activations in the SSM and propose a column-wise complementary static sparsity for SSM computation. To further enable lightweight and hardware-friendly sparse computation, we propose a <inline-formula> <tex-math notation=\"LaTeX\">$\\delta $ </tex-math></inline-formula>-bitmap encoding scheme for compressed storage and introduce two abstractions for Sp-EW operations. 2) Lightweight Sp-EW architecture. Based on the hardware-friendly sparsity algorithm and MARCA architecture, we design and integrate a lightweight metadata processing unit (Meta-PU) into the existing pipeline, which decodes the sparsity metadata and dynamically generates control signals to guide PE arrays. The overall architecture can efficiently support both dense and sparse operations, maximizing speed and energy efficiency. 3) Reusable nonlinear function unit based on reconfigurable PE arrays. We decompose the exponential function and SiLU into several element-wise operations. Thus, the reconfigurable PEs are fully reused to execute nonlinear functions with negligible accuracy loss. We conduct extensive experiments on Mamba model families with different sizes. Experimental results show that in the prefill stage, MARCA-v2 achieve 1.77–<inline-formula> <tex-math notation=\"LaTeX\">$10.87\\times $ </tex-math></inline-formula>, 1.03–<inline-formula> <tex-math notation=\"LaTeX\">$1.08\\times $ </tex-math></inline-formula>, and 4.78–<inline-formula> <tex-math notation=\"LaTeX\">$9.10\\times $ </tex-math></inline-formula> speedup, and 8.29–<inline-formula> <tex-math notation=\"LaTeX\">$33.47\\times $ </tex-math></inline-formula>/1.03-<inline-formula> <tex-math notation=\"LaTeX\">$1.08\\times $ </tex-math></inline-formula>/4.78–<inline-formula> <tex-math notation=\"LaTeX\">$9.10\\times $ </tex-math></inline-formula> energy efficiency improvement compared with Mamba–GPU, MARCA, and Spada, respec-tively. In the decode stage, MARCA-v2 achieve 0.88–<inline-formula> <tex-math notation=\"LaTeX\">$7.65\\times $ </tex-math></inline-formula>/ 1.00–<inline-formula> <tex-math notation=\"LaTeX\">$1.01\\times $ </tex-math></inline-formula>/1.19–<inline-formula> <tex-math notation=\"LaTeX\">$1.64\\times $ </tex-math></inline-formula> speedup and 3.11–<inline-formula> <tex-math notation=\"LaTeX\">$27.01\\times $ </tex-math></inline-formula>/1.00–<inline-formula> <tex-math notation=\"LaTeX\">$1.01\\times $ </tex-math></inline-formula>/ 1.19–<inline-formula> <tex-math notation=\"LaTeX\">$1.64\\times $ </tex-math></inline-formula> energy efficiency improvement compared with Mamba–GPU, MARCA, and Spada, respectively.",
+        "identifiers": [
+          "SemanticScholar:436c760cba2141aac90eb20278af08d5b7fe2b4d"
+        ],
+        "semantic_scholar_id": "436c760cba2141aac90eb20278af08d5b7fe2b4d",
+        "doi": "10.1109/TCAD.2025.3624278",
+        "canonical_id": "DOI:10.1109/TCAD.2025.3624278",
+        "authors": [
+          "Jin-Hao Li",
+          "Shan Huang",
+          "Jia-Ming Xu",
+          "Jun Liu",
+          "Ning-Yi Xu",
+          "Guo-Hao Dai"
+        ],
+        "priority": 106,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 6,
+          "citation_count": 6,
+          "total": 106,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 181,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/tcad.2025.3574235",
+      "identity_tokens": [
+        "id:DOI:10.1109/tcad.2025.3574235",
+        "id:SemanticScholar:19fbf43b393f219c820f84019d7210d1f71c702e",
+        "title:throughput maximization for transformer inference on processing nearmemory architectures",
+        "url:https://doi.org/10.1109/TCAD.2025.3574235"
+      ],
+      "record": {
+        "title": "Throughput Maximization for Transformer Inference on Processing Near-Memory Architectures",
+        "source_url": "https://doi.org/10.1109/TCAD.2025.3574235",
+        "year": 2026,
+        "published": "2026-01-01",
+        "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+        "citation_count": 4,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "The advent of Transformers has revolutionized fields, such as computer vision and natural language processing. However, their memory-intensive nature creates significant hurdles for conventional computing platforms, such as CPUs and GPUs. Processing near-memory (PNM) architecture has arisen as a promising solution to mitigate the memory wall problem. However, efficiently deploying Transformer models on PNM architecture remains a cutting-edge challenge.To address the practical demands of cloud and edge computing, we propose a novel mapping framework called <monospace>Energon</monospace>, which aims to facilitate high-throughput inference of encoder-based Transformers on PNM-based neural network (NN) accelerators, catering to both nonlatency-sensitive and latency-bounded scenarios. First, <monospace>Energon</monospace> introduces a novel pipeline parallelism strategy based on an XY-aligned layout, which offers an enhanced flexibility in pipeline layout compared to existing pipeline parallelism approaches, while adapting to the fine-grained partitioning scheme tailored for Transformers to achieve efficient mass parallelism. Second, <monospace>Energon</monospace> formulates the mapping optimization problems using dynamic programming and integer linear programming, respectively, to jointly optimize network partitioning and pipeline layout construction for a globally optimal mapping solution. Experimental results demonstrate that <monospace>Energon</monospace> significantly improves the inference throughput of encoder-based Transformers on PNM accelerators, outperforming state-of-the-art mapping frameworks by <inline-formula> <tex-math notation=\"LaTeX\">$1.1\\times $ </tex-math></inline-formula> to <inline-formula> <tex-math notation=\"LaTeX\">$2.3\\times $ </tex-math></inline-formula>. Under user-defined latency bounds, it enhances the inference throughput by an average of 43% and up to 123%.",
+        "identifiers": [
+          "SemanticScholar:19fbf43b393f219c820f84019d7210d1f71c702e"
+        ],
+        "semantic_scholar_id": "19fbf43b393f219c820f84019d7210d1f71c702e",
+        "doi": "10.1109/TCAD.2025.3574235",
+        "canonical_id": "DOI:10.1109/TCAD.2025.3574235",
+        "authors": [
+          "Mengke Ge",
+          "Yingjian Zhong",
+          "Song Chen",
+          "Yi Kang"
+        ],
+        "priority": 104,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 4,
+          "citation_count": 4,
+          "total": 104,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 332,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2605.05527",
+      "identity_tokens": [
+        "id:DOI:10.1109/icccn69946.2026.11662711",
+        "id:SemanticScholar:547717e0a74bc44758c78e3f208aa0245c15a968",
+        "id:arXiv:2605.05527",
+        "title:edgeserving deadlineaware multidnn serving at the edge",
+        "url:https://arxiv.org/abs/2605.05527"
+      ],
+      "record": {
+        "title": "EdgeServing: Deadline-Aware Multi-DNN Serving at the Edge",
+        "source_url": "https://arxiv.org/abs/2605.05527",
+        "year": 2026,
+        "published": "2026-05-07",
+        "venue": "International Conference on Computer Communications and Networks",
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "As edge computing expands, serving multiple deep neural network (DNN) models on a single shared GPU has become a common yet challenging scenario, where each scheduling decision affects the tail latency of all concurrent queues. Existing schedulers rely on local heuristics and fail to capture this global impact, while GPU spatial-sharing approaches sacrifice latency predictability. In this paper, we propose EdgeServing, a deadline-aware multi-DNN serving system for edge devices. EdgeServing adopts time-division GPU sharing with early-exit inference for high inference predictability, and introduces a stability score to quantify how each candidate scheduling decision impacts the future queue status. At runtime, it cohesively selects the model, exit point, and batch size to minimize predicted system-wide SLO impact. Experimental results on multiple hardware platforms show that EdgeServing consistently outperforms representative baselines in both SLO violation ratio and P95 latency, enabled by early-exit mechanism, which expands the scheduling action space under tight latency constraints.",
+        "identifiers": [
+          "SemanticScholar:547717e0a74bc44758c78e3f208aa0245c15a968"
+        ],
+        "semantic_scholar_id": "547717e0a74bc44758c78e3f208aa0245c15a968",
+        "canonical_id": "arXiv:2605.05527",
+        "arxiv_id": "2605.05527",
+        "doi": "10.1109/ICCCN69946.2026.11662711",
+        "authors": [
+          "Jia-He Cao",
+          "Xiao-Meng Li",
+          "Qiang Liu",
+          "Tao Han",
+          "Ning Zhang",
+          "Weisong Shi"
+        ],
+        "priority": 102,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 102,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 206,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:7f13169957e897446be69487f6dc27b54b79afe9bf8461686636b02b0cd6d0e8",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

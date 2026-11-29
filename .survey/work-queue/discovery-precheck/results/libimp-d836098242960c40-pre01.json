@@ -1,0 +1,236 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-d836098242960c40-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-d83609824296",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/2575-8411.2026.00081",
+    "arXiv:2602.14302"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 2,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "4b7aa0815597d7cb4774c7d1909bc7fc93d1bd0f",
+  "raw_search_result_count": 2,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 2,
+  "provider_progress": {
+    "requested_count": 2,
+    "status_counts": {
+      "allowed": 2,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-11-29T04:37:32.171591+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/2575-8411.2026.00081",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2602.14302",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Floe: Federated Specialization for Real-Time LLM–SLM Inference",
+      "source_url": "https://arxiv.org/abs/2602.14302",
+      "year": 2026,
+      "published": "2026-02-15",
+      "venue": "IEEE Transactions on Parallel and Distributed Systems",
+      "citation_count": 8,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Deploying large language models (LLMs) in real-time systems is challenging due to their high resource demands and privacy concerns. We propose Floe a hybrid federated learning framework designed for latency-sensitive, resource-constrained environments. Floe combines a cloud-based black-box LLM with lightweight small language models (SLMs) on edge devices to enable low-latency, privacy-preserving inference. Personal data and fine-tuning remain on-device, while the cloud LLM contributes general knowledge without exposing proprietary weights. A heterogeneity-aware LoRA adaptation strategy ensures efficient edge deployment across diverse hardware, and a logit-level fusion mechanism enables real-time coordination between edge and cloud models. Experiments demonstrate that Floe enhances user privacy and personalization, while significantly improving model performance and reducing inference latency on edge devices under real-time constraints, compared to baseline approaches.",
+      "identifiers": [
+        "SemanticScholar:4ea276269bfe04a05e5353641c73aba8f700f51a"
+      ],
+      "semantic_scholar_id": "4ea276269bfe04a05e5353641c73aba8f700f51a",
+      "canonical_id": "arXiv:2602.14302",
+      "arxiv_id": "2602.14302",
+      "doi": "10.1109/TPDS.2026.3665358",
+      "authors": [
+        "Chun-Lin Tian",
+        "Ka-Hou Tam",
+        "Yebo Wu",
+        "Shuai Zhong",
+        "Li Li",
+        "N. Lane",
+        "Cheng-Zhong Xu"
+      ],
+      "priority": 108,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 8,
+        "citation_count": 8,
+        "total": 108,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 287,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Batchmon: Exploiting Serverless Functions for Cost-Effective, SLO-Driven Batch Inference Serving",
+      "source_url": "https://doi.org/10.1109/2575-8411.2026.00081",
+      "year": 2026,
+      "published": "2026-06-01",
+      "venue": "IEEE International Conference on Distributed Computing Systems",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Batch inference is still an understudied area in deep learning. Distinct from online inference, batch inference processes large collections of input data to generate predictions under more flexible service-level objectives (SLOs), often within time windows spanning several minutes. Due to its increasing popularity, all big cloud vendors offer dedicated batch inference services. However, these commercial offerings typically rely on GPU-powered virtual machines (VMs) to serve batch workloads, which strive to handle unpredictable demand. This research first analyzes a production-grade batch inference workload, revealing that batch jobs follow a heavy-tailed distribution, with frequent small jobs (“mice”) and rare large jobs (“elephants”), bursts of activity, and unpredictable arrivals. These properties make proactive provisioning infeasible and GPU over-provisioning economically nonviable. To solve this problem, we propose Batchmon, an SLO-driven batch inference platform for the public cloud. In particular, Batchmon adopts a hybrid strategy: dedicated GPUs serve mice jobs efficiently, while the requests in elephants are split between GPUs and serverless functions. A novel performance-driven, fine-grained provisioning algorithm ensures that serverless resources meet target SLOs. We prototype Batchmon atop AWS Lambda. Our evaluation shows the superior performance of Batchmon over popular inference services such as SageMaker. Across several models, Batchmon reduces job completion time violations by 24-61 times at a lower cost, achieving highly efficient, cost-effective batch inference.",
+      "identifiers": [
+        "SemanticScholar:d66bc5a25d61466a661baf2233112ed1e1257dee"
+      ],
+      "semantic_scholar_id": "d66bc5a25d61466a661baf2233112ed1e1257dee",
+      "doi": "10.1109/2575-8411.2026.00081",
+      "canonical_id": "DOI:10.1109/2575-8411.2026.00081",
+      "authors": [
+        "Josep Calero-Santo",
+        "M. Sánchez-Artigas"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 181,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2602.14302",
+      "identity_tokens": [
+        "id:DOI:10.1109/tpds.2026.3665358",
+        "id:SemanticScholar:4ea276269bfe04a05e5353641c73aba8f700f51a",
+        "id:arXiv:2602.14302",
+        "title:floe federated specialization for realtime llmslm inference",
+        "url:https://arxiv.org/abs/2602.14302"
+      ],
+      "record": {
+        "title": "Floe: Federated Specialization for Real-Time LLM–SLM Inference",
+        "source_url": "https://arxiv.org/abs/2602.14302",
+        "year": 2026,
+        "published": "2026-02-15",
+        "venue": "IEEE Transactions on Parallel and Distributed Systems",
+        "citation_count": 8,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Deploying large language models (LLMs) in real-time systems is challenging due to their high resource demands and privacy concerns. We propose Floe a hybrid federated learning framework designed for latency-sensitive, resource-constrained environments. Floe combines a cloud-based black-box LLM with lightweight small language models (SLMs) on edge devices to enable low-latency, privacy-preserving inference. Personal data and fine-tuning remain on-device, while the cloud LLM contributes general knowledge without exposing proprietary weights. A heterogeneity-aware LoRA adaptation strategy ensures efficient edge deployment across diverse hardware, and a logit-level fusion mechanism enables real-time coordination between edge and cloud models. Experiments demonstrate that Floe enhances user privacy and personalization, while significantly improving model performance and reducing inference latency on edge devices under real-time constraints, compared to baseline approaches.",
+        "identifiers": [
+          "SemanticScholar:4ea276269bfe04a05e5353641c73aba8f700f51a"
+        ],
+        "semantic_scholar_id": "4ea276269bfe04a05e5353641c73aba8f700f51a",
+        "canonical_id": "arXiv:2602.14302",
+        "arxiv_id": "2602.14302",
+        "doi": "10.1109/TPDS.2026.3665358",
+        "authors": [
+          "Chun-Lin Tian",
+          "Ka-Hou Tam",
+          "Yebo Wu",
+          "Shuai Zhong",
+          "Li Li",
+          "N. Lane",
+          "Cheng-Zhong Xu"
+        ],
+        "priority": 108,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 8,
+          "citation_count": 8,
+          "total": 108,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 287,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/2575-8411.2026.00081",
+      "identity_tokens": [
+        "id:DOI:10.1109/2575-8411.2026.00081",
+        "id:SemanticScholar:d66bc5a25d61466a661baf2233112ed1e1257dee",
+        "title:batchmon exploiting serverless functions for costeffective slodriven batch inference serving",
+        "url:https://doi.org/10.1109/2575-8411.2026.00081"
+      ],
+      "record": {
+        "title": "Batchmon: Exploiting Serverless Functions for Cost-Effective, SLO-Driven Batch Inference Serving",
+        "source_url": "https://doi.org/10.1109/2575-8411.2026.00081",
+        "year": 2026,
+        "published": "2026-06-01",
+        "venue": "IEEE International Conference on Distributed Computing Systems",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Batch inference is still an understudied area in deep learning. Distinct from online inference, batch inference processes large collections of input data to generate predictions under more flexible service-level objectives (SLOs), often within time windows spanning several minutes. Due to its increasing popularity, all big cloud vendors offer dedicated batch inference services. However, these commercial offerings typically rely on GPU-powered virtual machines (VMs) to serve batch workloads, which strive to handle unpredictable demand. This research first analyzes a production-grade batch inference workload, revealing that batch jobs follow a heavy-tailed distribution, with frequent small jobs (“mice”) and rare large jobs (“elephants”), bursts of activity, and unpredictable arrivals. These properties make proactive provisioning infeasible and GPU over-provisioning economically nonviable. To solve this problem, we propose Batchmon, an SLO-driven batch inference platform for the public cloud. In particular, Batchmon adopts a hybrid strategy: dedicated GPUs serve mice jobs efficiently, while the requests in elephants are split between GPUs and serverless functions. A novel performance-driven, fine-grained provisioning algorithm ensures that serverless resources meet target SLOs. We prototype Batchmon atop AWS Lambda. Our evaluation shows the superior performance of Batchmon over popular inference services such as SageMaker. Across several models, Batchmon reduces job completion time violations by 24-61 times at a lower cost, achieving highly efficient, cost-effective batch inference.",
+        "identifiers": [
+          "SemanticScholar:d66bc5a25d61466a661baf2233112ed1e1257dee"
+        ],
+        "semantic_scholar_id": "d66bc5a25d61466a661baf2233112ed1e1257dee",
+        "doi": "10.1109/2575-8411.2026.00081",
+        "canonical_id": "DOI:10.1109/2575-8411.2026.00081",
+        "authors": [
+          "Josep Calero-Santo",
+          "M. Sánchez-Artigas"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 181,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:5c92a26aebc83db21afc3800eaa7753b770238fb9e3f617e8fb920496ae96758",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
