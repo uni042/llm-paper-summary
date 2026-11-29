@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "af7e7666592b0ed24c4556ef0d3a301ab1abff8a",
+  "base_commit": "c08e30fe9279e9085557e6414c6de569908542ff",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -1219,6 +1219,7 @@
     "2026-2608.20359-self-speculation-for-faster-reasoning-models.json",
     "2026-2608.20397-nexus-depth-adaptive-kv-cache-splicing-and-retrieval-decoupled-tool-routing-for-agentic-llms-on-unified-memory.json",
     "2026-2608.20427-bf1-a-causal-dyadic-sparse-attention-retrofit-for-efficient-long-context-transformers.json",
+    "2026-2608.20473-aggregating-visual-information-with-optimal-transport-for-videolm-token-compression.json",
     "2026-2608.20711-asmevo-agentic-assembly-level-optimization-of-amd-gpu-kernels-with-functional-equivalence-verification.json",
     "2026-2608.21142-coec-calibrated-orthogonal-equivalence-compensation-for-structured-pruning-of-large-language-models.json",
     "2026-2608.21362-kvboost-chunk-level-key-value-cache-reuse-with-deviation-guided-recomputation-for-efficient-large-language-model-inferen.json",
@@ -1229,11 +1230,13 @@
     "2026-2608.23921-hap-head-adaptive-visual-token-pruning-via-cross-modal-alignment.json",
     "2026-2608.24004-agentspec-speculative-decoding-for-batch-inference-of-llm-agents.json",
     "2026-2608.24590-is-discrete-difficulty-sufficient-leveraging-continuous-difficulty-for-efficient-self-consistency-in-llms.json",
+    "2026-2608.24658-parason-revealing-subtask-and-trial-parallelism-in-llm-reasoning.json",
     "2026-2608.25068-shift-llm-distribution-shift-correction-in-depth-pruned-llms.json",
     "2026-2608.25115-less-can-be-more-relieving-rag-bottlenecks-via-evidence-frontloading-and-pressure-adaptive-budgeting.json",
     "2026-2608.25332-not-all-attention-heads-contribute-to-critical-visual-token-selection-head-aware-pruning-matters-more.json",
     "2026-2608.25542-reflection-steering-disentangling-reflection-from-reasoning-in-activation-space-for-token-efficient-inference.json",
     "2026-2608.26574-dependency-aware-revocable-decoding-for-efficient-diffusion-large-language-model-inference.json",
+    "2026-2608.26575-benchmarking-confidential-computing-performance-on-nvidia-blackwell-gpus.json",
     "2026-2608.26806-multi-image-visual-token-pruning-in-large-visual-language-models.json",
     "2026-2608.26926-a-layer-importance-metric-for-quantization-accounting-for-the-speed-quality-trade-off-in-autoregressive-models.json",
     "2026-2608.27128-small-frequency-corrections-can-change-what-survives-kv-cache-compression.json",
@@ -1241,6 +1244,7 @@
     "2026-2608.27875-hyquant-hybrid-precision-quantization-for-llm-attention.json",
     "2026-2608.27963-saber-stability-aware-early-exit-for-llm-reasoning-via-adversarial-branch-probing.json",
     "2026-2608.28003-a-method-for-layer-bit-width-allocation-in-llm-quantization-via-performance-maximization-under-a-quality-degradation-constraint.json",
+    "2026-2608.28008-visual-token-coding-for-video-multimodal-large-language-models.json",
     "2026-2608.28044-characterization-of-request-and-token-energy-costs-for-llm-inference.json",
     "2026-2608.28726-pro-router-token-aware-progressive-model-routing-with-adaptive-edge-cloud-collaboration-for-efficient-multimodal-llm-inf.json",
     "2026-2608.28859-the-halt-vector-internalizing-a-causal-steering-intervention-for-efficient-reasoning.json",
@@ -1255,6 +1259,7 @@
     "2026-2609.00643-revise-validity-guided-recovery-for-online-revisions-in-agent-workflows.json",
     "2026-2609.00667-from-saliency-to-discriminability-rank-preserving-visual-token-pruning-for-vlm-rerankers.json",
     "2026-2609.01004-sinkpruner-sink-free-visual-token-pruning-for-multimodal-large-language-models.json",
+    "2026-2609.01084-hardware-acceleration-of-block-diffusion-llm-for-edge-devices.json",
     "2026-2609.01224-s2prune-spatially-structured-visual-token-pruning-for-multimodal-large-language-models.json",
     "2026-2609.01925-crisp-cliff-aware-input-adaptive-sparse-prefilling-with-structural-mass-motivated-routing.json",
     "2026-2609.02780-shallowstream-index-shallow-then-answer-deep-for-streaming-video-understanding.json",
@@ -57725,6 +57730,51 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2608.20473": {
+      "order": [
+        "2026-11-29T23:30:42+00:00",
+        "2026-2608.20473-aggregating-visual-information-with-optimal-transport-for-videolm-token-compression.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2608.24658": {
+      "order": [
+        "2026-11-29T23:32:02+00:00",
+        "2026-2608.24658-parason-revealing-subtask-and-trial-parallelism-in-llm-reasoning.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2608.26575": {
+      "order": [
+        "2026-11-29T23:33:23+00:00",
+        "2026-2608.26575-benchmarking-confidential-computing-performance-on-nvidia-blackwell-gpus.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2608.28008": {
+      "order": [
+        "2026-11-29T23:34:43+00:00",
+        "2026-2608.28008-visual-token-coding-for-video-multimodal-large-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2609.01084": {
+      "order": [
+        "2026-11-29T23:36:04+00:00",
+        "2026-2609.01084-hardware-acceleration-of-block-diffusion-llm-for-edge-devices.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -72266,6 +72316,21 @@
     "arxiv:2610.08527": [
       "papers/inference/99-other-inference-systems/2026-2610.08527-phba-prefix-state-hybrid-block-attention.md",
       "papers/inference/99-other-inference-systems/2026-2610.08527-phba-prefix-state-hybrid-block-attention.md"
+    ],
+    "arxiv:2608.20473": [
+      "papers/inference/99-other-inference-systems/2026-2608.20473-aggregating-visual-information-with-optimal-transport-for-videolm-token-.md"
+    ],
+    "arxiv:2608.24658": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2608.24658-parason-revealing-subtask-and-trial-parallelism-in-llm-reasoning.md"
+    ],
+    "arxiv:2608.26575": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2608.26575-benchmarking-confidential-computing-performance-on-nvidia-blackwell-gpus.md"
+    ],
+    "arxiv:2608.28008": [
+      "papers/inference/99-other-inference-systems/2026-2608.28008-visual-token-coding-for-video-multimodal-large-language-models.md"
+    ],
+    "arxiv:2609.01084": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2609.01084-hardware-acceleration-of-block-diffusion-llm-for-edge-devices.md"
     ]
   }
 }

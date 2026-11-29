@@ -104,6 +104,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：✓ ・ リポジトリ内被引用：1  
   全セッションのKVを高帯域メモリ（High Bandwidth メモリ; HBM）に残せば容量が不足し、CPUメモリなどへ退避すると復帰時の転送待ちが増える。Qwen3-Coder-30B-A3Bを用いたエージェント作業のトレースで、HBM単独の165セッションに対してHBF追加構成は3900セッションを保持する（約23.6倍）。
 
+- **2026-07 · [LLMET: Enabling Cross-Layer Evaluation of Emerging M3D Memories for Energy-Efficient LLM Serving](2026-2607.26491-llmet-m3d-memory-energy-efficient-serving.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  LLMETは、LLMのタイル配置とメモリ階層転送を回路レベルのSRAM・M3D特性へ接続し、L2容量を増やす利益とアクセス費が釣り合う省エネ設計点を探索する。
+
 - **2026-05 · [MoE-Hub: Taming Software Complexity for Seamless MoE Overlap with Hardware-Accelerated Communication on Multi-GPU Systems](2026-2605.05888-moe-hub-taming-software-complexity-for-seamless-moe-overlap-with-hardwar.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   提案方式は、ルータが決めた論理宛先だけでトークン行を送信できるst.rowsp命令と、受信側で実際の格納行を割り当てるアドレス割当装置（Address Allocation Unit; AAU）を導入する。
@@ -261,10 +265,6 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2026-08 · [Augmented Backpressure for Decentralized Management of Agentic Networks](2026-2608.00914-augmented-backpressure-for-decentralized-management-of-agentic-networks.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   実行状態を待ち行列と一緒に制御対象へ入れた拡張背圧を提案し、安定負荷の拡大と遅延の大幅削減をシミュレーションで、実システムでも有効スループットの改善を示した。
-
-- **2026-07 · [LLMET: Enabling Cross-Layer Evaluation of Emerging M3D Memories for Energy-Efficient LLM Serving](2026-2607.26491-llmet-m3d-memory-energy-efficient-serving.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  LLMETは、LLMのタイル配置とメモリ階層転送を回路レベルのSRAM・M3D特性へ接続し、L2容量を増やす利益とアクセス費が釣り合う省エネ設計点を探索する。
 
 - **2026-07 · [Learning to Compress: Energy-Aware Large Language Model Serving via Adaptive KV Caching](2026-30a04bed718a-learning-to-compress-energy-aware-large-language-model-serving-via-adapt.md)**  
   実装：[✓](https://github.com/cybsbbb/LLM_energy_optimization_rl) ・ リポジトリ内被引用：0  

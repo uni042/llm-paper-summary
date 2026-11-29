@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（303本）
+## 自動生成の論文一覧（305本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -119,6 +119,10 @@
 - **2026-08 · [Dependency-Aware Revocable Decoding for Efficient Diffusion Large Language Model Inference](2026-2608.26574-dependency-aware-revocable-decoding-for-efficient-diffusion-large-langua.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   復号済みトークンを候補と確定へ分け、候補を信頼度の高い文脈だけで検証して検証文脈の汚染を断つ取消可能復号で、Saber比2.71倍の高速化と品質改善を両立した。
+
+- **2026-08 · [Benchmarking Confidential Computing Performance on NVIDIA Blackwell GPUs](2026-2608.26575-benchmarking-confidential-computing-performance-on-nvidia-blackwell-gpus.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  機密実行環境での推論の性能税を対照実験で測り、正しく構成すれば1〜3%だが未修正の推論基盤では30〜40%になること、その主因が暗号ではなくカーネル投入ごとの固定費と暗号化集合通信の2軸であることを特定した計測研究。
 
 - **2026-06 · [NLL-Guided Full-Attention Layer Selection for Training-Free Sliding-Window Adaptation](2026-2606.27791-nll-guided-full-attention-layer-selection-for-training-free-sliding-wind.md)**  
   実装：[✓](https://gitlab.com/fars-a/nll-guided-swaa-layer-selection) ・ リポジトリ内被引用：1  
@@ -481,6 +485,10 @@
 - **2026-08 · [Pro-Router: Token-Aware Progressive Model Routing with Adaptive Edge-Cloud Collaboration for Efficient Multimodal LLM Inference](2026-2608.28726-pro-router-token-aware-progressive-model-routing-with-adaptive-edge-clou.md)**  
   実装：[✓](https://github.com/xinyuangui2/pro-router) ・ リポジトリ内被引用：0  
   プロンプトの事前スコアと小モデル自身のトークン分布から読む自信で二段に振り分け、実測レートで配分を決めるエッジ・クラウド協調により、最高のルーティング精度と既存比75パーセント超のスループット向上を両立する研究。
+
+- **2026-08 · [Parason: Revealing Subtask and Trial Parallelism in LLM Reasoning](2026-2608.24658-parason-revealing-subtask-and-trial-parallelism-in-llm-reasoning.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  推論過程の分析で、試行を並べる並列性が難問では並列化可能計算の65.5%を占めることを示し、文法で表した並列軌跡の学習と遅延込みの強化学習により、推論基盤上で平均約1.7倍の高速化を実現した研究。
 
 - **2026-08 · [PaDoc: Layout-Grounded Parallel Decoding for Document Parsing](2026-2608.06146-padoc-layout-grounded-parallel-decoding-for-document-parsing.md)**  
   実装：[✓](https://github.com/Longin-Yu/Padoc) ・ リポジトリ内被引用：0  

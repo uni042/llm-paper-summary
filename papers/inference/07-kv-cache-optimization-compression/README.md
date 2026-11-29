@@ -16,7 +16,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 方向は異なるが、いずれも**KV cacheがdecode時のmemory容量やmemory bandwidthのボトルネックになることを直接緩和する**研究として扱う。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（738本）
+## 自動生成の論文一覧（739本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/07-kv-cache-optimization-compression/)
 
@@ -1602,6 +1602,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-09 · [HeadGuard: Selective Head Protection for Low-Bit VLM KV-Cache Quantization](2026-2609.35800-headguard-selective-head-protection-for-low-bit-vlm-kv-cache-quantizatio.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   キャッシュを一様に2～3ビットへ量子化すると容量は小さくなるが、視覚情報に強く依存するヘッドの表現まで丸められ、画像質問応答や選択問題の正答率が急落する場合がある。
+
+- **2026-09 · [Hardware Acceleration of Block-Diffusion LLM for Edge Devices](2026-2609.01084-hardware-acceleration-of-block-diffusion-llm-for-edge-devices.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  ブロック拡散LLMの精緻化が毎ステップ読み直すKVとFFN重みの交通を、精度タグつき広帯域LPDDRと精度階層つきKV・FFN方針の協調設計で減らし、モデル化評価でエネルギー最大3.96倍削減と遅延最大4.44倍高速化、品質低下1ポイント未満を示した研究。
 
 - **2026-09 · [GrowPage: On-Demand KV Budgeting for Efficient LLM Reasoning Serving](2026-2609.03494-growpage-on-demand-kv-budgeting-for-efficient-llm-reasoning-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
