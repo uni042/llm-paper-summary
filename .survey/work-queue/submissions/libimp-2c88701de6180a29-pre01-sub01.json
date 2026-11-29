@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Hardware Acceleration of Block-Diffusion LLM for Edge Devices",
+      "source_url": "https://arxiv.org/abs/2609.01084",
+      "year": 2026,
+      "published": "2026-09-01",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Single-stream (batch-one) edge inference cannot amortize weight traffic across requests. Full-attention diffusion LLMs recompute the entire sequence at every step; native block diffusion makes completed blocks immutable and exactly cacheable, yet refinement still streams prefix KV and FFN weights. We co-design WIFiV-LPDDR, a wide-I/O LPDDR system for precision-tagged reads, BRQ-KV for a canonical low-rank-plus-INT8-residual prefix with query-dependent per-entry precision, and DAT-FFN for drift-mapped canonical replacement, adjacent-stage-corrected low-bit delta, or cached-state carry while keeping live activations unquantized. Both map to an input-stationary mixed-precision systolic array. For the evaluated 1.5B/7B models on modeled Jetson-class platforms, the full stack provides arithmetic-mean energy-reduction factors of 3.79x/3.96x and arithmetic-mean latency speedups of 2.88x/4.44x at the reported DAT-FFN settings; every corresponding compressed model-benchmark score drops by less than one absolute percentage point from its baseline.",
+      "identifiers": [
+        "SemanticScholar:cc8a22f8b1d31a4040633183a06ee57f9148f9c4"
+      ],
+      "semantic_scholar_id": "cc8a22f8b1d31a4040633183a06ee57f9148f9c4",
+      "canonical_id": "arXiv:2609.01084",
+      "arxiv_id": "2609.01084",
+      "doi": "10.48550/arXiv.2609.01084",
+      "authors": [
+        "Wei-Hsing Huang",
+        "Kiseok Lee",
+        "Ming-Yen Lee",
+        "Wei-Yu Sun",
+        "Cheng-Jhih Shih",
+        "Gayatri Tanksali",
+        "Arpit Khandelwal",
+        "Pin-Jun Chen",
+        "Y. Lin",
+        "Shi-Meng Yu"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 89,
+        "matched_prestigious_venue": null
+      },
+      "reason": "エッジデバイス向けブロック拡散LLMに対し、低ランクとINT8残差によるKV表現BRQ-KVや広帯域LPDDRとの協調設計で帯域と遅延を削減するハードウェア高速化を提案するためacceptとする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "HeadSkip: Characterizing and Accelerating ‘Small’ Language Models on Edge CPUs",
+      "source_url": "https://doi.org/10.1109/ISPASS69572.2026.00053",
+      "year": 2026,
+      "published": "2026-04-26",
+      "venue": "IEEE International Symposium on Performance Analysis of Systems and Software",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Recent years have seen a surge in the popularity of large language models. Such models are typically run in datacenters using high-end GPUs. However, due to latency and privacy concerns, companies have proposed ‘small’ language models (SLMs), designed to run locally on edge devices. We characterize two notable SLMs (i.e., Gemma 3 and Qwen3) on an edge CPU and find that the final layer accounts for up to $31.5 \\%$ of the total SLM inference runtime. This final layer maps the output of the last decoder block to a specific token in the model’s vocabulary. Therefore, this layer’s runtime scales with the vocabulary size, which can be very large even for SLMs (e.g., 262k tokens for Gemma 3). Building on this observation, we present HeadSkip, two complimentary techniques to speed-up the final layer. First, we execute the final layer in chunks in order from most frequently to least frequently seen tokens. As we run, we check the logit output for tokens in a chunk and if any exceed a pre-set threshold, we output the token with the largest logit and skip executing the rest of the layer, obtaining a significant speedup. We perform this re-ordering statically based on the frequency of words in English. However, this does not capture words which are generally rare but may appear frequently in some contexts. For such words, a static order may still execute most of the layer until we check this ‘infrequent’ token, diminishing our speedup gains. To avoid this, HeadSkip also caches tokens which appear in the current context. This helps us achieve even greater speed-ups (up to $45 \\%$) on modern SLMs, when evaluated on two edge CPUs.",
+      "identifiers": [
+        "SemanticScholar:117549e31438a202cc9f5bdb8feca059816583fe"
+      ],
+      "semantic_scholar_id": "117549e31438a202cc9f5bdb8feca059816583fe",
+      "doi": "10.1109/ISPASS69572.2026.00053",
+      "canonical_id": "DOI:10.1109/ISPASS69572.2026.00053",
+      "authors": [
+        "Ian Sartor",
+        "Karthik Ganesan",
+        "Anh Nguyen",
+        "Andreas Moshovos"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 217,
+        "matched_prestigious_venue": null
+      },
+      "reason": "エッジCPU上の小型言語モデルで最終層が推論時間の最大31.5%を占めることを実測し、頻度順チャンク実行等で同層を高速化するHeadSkipを提案する直接の推論高速化であるためacceptとする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Dense2MoE: Pushing the Pareto Frontier of On-Device LLMs via Unified Pruning and Upcycling",
+      "source_url": "https://arxiv.org/abs/2605.26496",
+      "year": 2026,
+      "published": "2026-05-26",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The Mixture of Experts MoE architecture is highly promising for resource constrained on device deployments yet training these models from scratch incurs prohibitive costs Current methods attempt to alleviate this by upcycling dense models into MoEs however they often introduce parameter redundancy that degrades inference efficiency Alternatively standard layer pruning mitigates redundancy but inevitably compromises model accuracy To resolve this dilemma we propose Dense2MoE a novel framework that unifies pruning and upcycling through Layer Fusion UpCycling LF UC Guided by hardware Roofline theory Dense2MoE systematically overcomes the inference memory wall by pruning bandwidth heavy attention modules from redundant layers while repurposing their Multi Layer Perceptrons MLPs into MoE experts This structural innovation preserves the models core capabilities and strictly limits active parameters via selective token routing With a modest continual pre training budget Dense2MoE efficiently converts publicly available dense LLMs into on device ready MoE models Extensive experiments demonstrate that Dense2MoE significantly advances the Pareto frontier for on device inference latency versus model accuracy outperforming dense baselines state of the art compression and standard upcycling methods",
+      "identifiers": [
+        "SemanticScholar:67688c1bfff164baac5283c5c34b67bda705189c"
+      ],
+      "semantic_scholar_id": "67688c1bfff164baac5283c5c34b67bda705189c",
+      "canonical_id": "arXiv:2605.26496",
+      "arxiv_id": "2605.26496",
+      "doi": "10.48550/arXiv.2605.26496",
+      "authors": [
+        "Feng-Fa Li",
+        "H. Ji",
+        "Yi-Feng Ding",
+        "Lei Ren",
+        "Chenhan Wei"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 187,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Roofline理論に基づく層融合アップサイクリングで帯域律速な注意モジュールを剪定しオンデバイスLLMの推論メモリ壁を越えるDense2MoEを提案し、推論効率のPareto改善を狙うためacceptとする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "EBC-LLM: Expert-Bank Compression Via Cluster-Shared Rotation and Runtime-Aligned Structured Payloads",
+      "source_url": "https://doi.org/10.1109/IVMSP68335.2026.11618864",
+      "year": 2026,
+      "published": "2026-06-01",
+      "venue": "Image, Video, and Multidimensional Signal Processing Workshop",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The unique strength of the Mixture-of-Experts (MoE) lies in its ability to scale the model through the use of only a small number of experts per token from many available feedforward experts; yet unlike standard dense transformer models, an MoE model must keep all experts in memory during inference, resulting in extremely large memory usage even on consumergrade machines. In this paper, we present EBC-LLM as a novel off-line model compression approach for reducing the number of experts without compromising the routed mixture output, the aggregated output of the top- $K$ experts. The proposed approach is based on a combination of linearisation of non-linear MoE experts via ridge regression and clustering the experts while jointly learning the cluster-shared orthogonal transformation to ensure block-diagonal structure. Subsequently, the linearised representation is compressed into a series of runtime-aligned structured matrices: TopK-block core, low-rank term and sparse greedy residual term. The experiments are conducted on 5 existing models using their real routing dataset. End-to-end evaluation in terms of perplexity, hidden state comparison and a strong baseline based on SVD approximation, w.r.t. the real non-linear expert output is reported. In the case of Mixtral-8x7B, EBC-LLM achieves a 4.42× compression factor (77.4% reduction in memory usage) while maintaining a routed mixture relative error of 5.5% and perplexity growth of only 1.53. The memory analysis provides further insight into the dominance of orthogonal bases when considering small hidden sizes, while the ablation study demonstrates the importance of clustering, low rank residual, and core layers. The proposed SVD baseline, which performs against the true non-linear MLP outputs, is unable to achieve any success (relative error $\\approx 100 \\%$).",
+      "identifiers": [
+        "SemanticScholar:8750d826d5c4c89fc1a4b7865569f47e63d1759e"
+      ],
+      "semantic_scholar_id": "8750d826d5c4c89fc1a4b7865569f47e63d1759e",
+      "doi": "10.1109/IVMSP68335.2026.11618864",
+      "canonical_id": "DOI:10.1109/IVMSP68335.2026.11618864",
+      "authors": [
+        "Daniyar Kuzekov",
+        "Li Yang",
+        "E. Kuruoǧlu",
+        "Wai-Kin Chan"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 181,
+        "matched_prestigious_venue": null
+      },
+      "reason": "MoE推論時に全専門家をメモリ保持しなければならない問題に対し、専門家の線形化とクラスタ共有回転で専門家バンクを圧縮するEBC-LLMを提案し、推論メモリ削減へ直接作用するためacceptとする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "How Far Can PIMs Replace GPUs in Energy-Efficient Multi-Turn Agent Serving?",
+      "source_url": "https://doi.org/10.1109/IISWC71020.2026.00065",
+      "year": 2026,
+      "published": "2026-09-01",
+      "venue": "IEEE International Symposium on Workload Characterization",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Multi-turn agent workloads reuse an expanding context across turns, allowing prefix caching to reduce redundant prefill. The resulting decode-heavy execution is well suited to Processing-In-Memory (PIM), but replacing GPUs with PIM also reduces prefill compute and GPU memory for reusable KVs.We characterize GPU-to-PIM replacement across six agent workloads using a disaggregated serving model. Our results show that decode share alone does not determine how many GPUs can be replaced. The replacement limit instead depends on fresh-prefill volume and the live-session KV working set across tool gaps. We further evaluate Session-KV residency, which retains reusable KVs on PIM to avoid recomputing GPU-evicted prefixes. Session-KV residency reduces energy by up to 78% and latency by up to 67% relative to the same GPU-PIM configuration without residency. These results call for provisioning GPU-PIM pools via fresh-prefill volume and live-session KV working set rather than by decode share alone.",
+      "identifiers": [
+        "SemanticScholar:525c10fcf9e714eb620d766891cf4559b0ea1f82"
+      ],
+      "semantic_scholar_id": "525c10fcf9e714eb620d766891cf4559b0ea1f82",
+      "doi": "10.1109/IISWC71020.2026.00065",
+      "canonical_id": "DOI:10.1109/IISWC71020.2026.00065",
+      "authors": [
+        "Junwha Hong",
+        "Guseul Heo",
+        "Hyunsu Ye",
+        "Jongse Park",
+        "Olivia Hsu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 89,
+        "matched_prestigious_venue": null
+      },
+      "reason": "マルチターンエージェントサービングでGPUをPIMへ置換できる範囲を特性評価し、再利用KVをPIMに常駐させるSession-KV residencyでエネルギー最大78%と遅延最大67%の削減を示すためacceptとする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-2c88701de618",
+    "round": "libimp-2c88701de6180a29-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 7,
+    "round_submission_count": 2,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-2c88701de6180a29-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-2c88701de6180a29-pre01.json",
+    "receipt": "sha256:f06e710b72e6ffe3b2665037deed54947486f2e7384cf03e555aa532e566a91c"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-2c88701de618",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

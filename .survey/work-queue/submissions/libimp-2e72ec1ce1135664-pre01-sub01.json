@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "M3DKV: Monolithic 3D Gain Cell Memory Enabled Efficient KV Cache & Processing",
+      "source_url": "https://doi.org/10.1109/ASP-DAC66049.2026.11420572",
+      "year": 2026,
+      "published": "2026-01-19",
+      "venue": "Asia and South Pacific Design Automation Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Transformer-based generative large language models (LLMs) have revolutionized natural language processing, yet their quadratic growth in computational complexity in context length creates severe inference bottlenecks. While LLM keyvalue cache (KV cache) enhances decoding efficiency, prolonged contexts infer frequent KV cache reloads that exacerbate memory bandwidth constraints. To address this hardware challenge, we propose M3DKV-a monolithic three-dimensional (3D) gain cell near-memory computing accelerator featuring back-end-of-line (BEOL) cache layers for in-situ KV matrix buffering and computation and a front-end-of-line (FEOL) base layer for full selfattention operations. Through optimized 3D data organization, inter-layer dataflow management, and intelligent computation scheduling, our design achieves $0.29 \\mathrm{~TB} / \\mathrm{s} /$ core on-die bandwidth while demonstrating $97.03 \\times / 268.01 \\times$ speedup over GPU/CPU in the decoding stage and $1.72 \\times-262.16 \\times$ better area efficiency per parameter versus state-of-the-art accelerators.",
+      "identifiers": [
+        "SemanticScholar:ec2386fa5837d0c3b9e7b49a1441b3ca001db4dd"
+      ],
+      "semantic_scholar_id": "ec2386fa5837d0c3b9e7b49a1441b3ca001db4dd",
+      "doi": "10.1109/ASP-DAC66049.2026.11420572",
+      "canonical_id": "DOI:10.1109/ASP-DAC66049.2026.11420572",
+      "authors": [
+        "Jia-Qi Yang",
+        "Yan-Bo Su",
+        "Yi-Han Fu",
+        "Jian Tang",
+        "Bo-Nan Yan"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 314,
+        "matched_prestigious_venue": null
+      },
+      "reason": "モノリシック3Dゲインセルメモリ上にKVキャッシュを保持し近メモリで注意計算を行うM3DKVアクセラレータを提案し、長文脈デコードのKV再読込と帯域制約へ直接対処するためacceptとする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "MoEA: A Mixture of Experts Accelerator with Direct Token Access and Dynamic Expert Scheduling",
+      "source_url": "https://doi.org/10.1109/ASP-DAC66049.2026.11420669",
+      "year": 2026,
+      "published": "2026-01-19",
+      "venue": "Asia and South Pacific Design Automation Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Transformer-based large language models (LLMs) have achieved widespread adoption, but their growing model sizes impose substantial computational costs. Mixture-of-Experts (MoE) mechanism alleviates this by sparsely activating a subset of experts for each token. However, it still faces two critical challenges: (1) token rearrangement incurs non-trivial overhead of off-chip data movement, and (2) static execution flow fails to exploit inter-expert token reuse. In this paper, we present MoEA, a specialized accelerator designed to address the inefficiencies in MoE inference. MoEA introduces two key innovations: a Direct Token Access mechanism that leverages a hardware-managed metadata queue to eliminate off-chip token rearrangement, and a Dynamic Expert Scheduler that captures inter-expert token reuse patterns and optimizes expert execution order to maximize token reuse. Evaluations on representative MoE benchmarks show that MoEA reduces off-chip memory access by 12.06% and achieves $259.24 \\times, 9.63 \\times$ and $1.16 \\times$ speedups over CPU, GPU and EdgeMoE accelerator, respectively.",
+      "identifiers": [
+        "SemanticScholar:5a79f54b04df350f5fcf13ddbf01af7e442a0aff"
+      ],
+      "semantic_scholar_id": "5a79f54b04df350f5fcf13ddbf01af7e442a0aff",
+      "doi": "10.1109/ASP-DAC66049.2026.11420669",
+      "canonical_id": "DOI:10.1109/ASP-DAC66049.2026.11420669",
+      "authors": [
+        "Zifeng Zhao",
+        "Jie-Wen Zheng",
+        "Tian-Xin Xie",
+        "Xinghao Zhu",
+        "Gengsheng Chen"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 314,
+        "matched_prestigious_venue": null
+      },
+      "reason": "直接トークンアクセスでオフチップのトークン再配置を省き、動的専門家スケジューラで専門家間のトークン再利用を最適化するMoE推論専用アクセラレータMoEAを提案するためacceptとする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Cross-Platform Fused MoE Dispatch in Triton: Portable Expert Routing Without CUDA",
+      "source_url": "https://arxiv.org/abs/2605.23911",
+      "year": 2026,
+      "published": "2026-04-07",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Mixture-of-Experts (MoE) architectures power the majority of frontier large language models, but their inference is bottlenecked by irregular memory access patterns and expert routing overhead. Existing optimized MoE kernels (Megablocks, Tutel, FasterMoE) are implemented in CUDA and locked to NVIDIA hardware. We present TritonMoE, a fused MoE dispatch kernel written entirely in OpenAI Triton that performs the complete forward pass -- router scoring, token permutation, expert GEMMs, and weighted output combination -- using only portable Triton primitives. Our key optimization is a fused gate+up GEMM kernel that computes both SwiGLU projections from shared L2-cached input tiles with in-register SiLU activation, eliminating 35% of global memory traffic. On an NVIDIA A100, TritonMoE achieves 89-131% of the throughput of the CUDA-optimized Megablocks at inference batch sizes (<= 512 tokens) across Mixtral-8x7B, DeepSeek-V3, and Qwen2-MoE configurations. All 162 correctness tests pass on both NVIDIA A100 and AMD MI300X with zero code changes, validating cross-platform portability. We additionally characterize sensitivity to routing imbalance under Zipfian-skewed expert assignments and identify the regime -- 64+ experts under extreme skew -- where our fixed-tile scheduling underperforms Megablocks'block-sparse layout, motivating dynamic block-to-expert assignment as future work. Code is available at https://github.com/bassrehab/triton-kernels.",
+      "identifiers": [
+        "SemanticScholar:3877da0c1dd52fd53f6ebdf255d1c1dde79694cb"
+      ],
+      "semantic_scholar_id": "3877da0c1dd52fd53f6ebdf255d1c1dde79694cb",
+      "canonical_id": "arXiv:2605.23911",
+      "arxiv_id": "2605.23911",
+      "doi": "10.48550/arXiv.2605.23911",
+      "authors": [
+        "Subhadip Mitra"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 236,
+        "matched_prestigious_venue": null
+      },
+      "reason": "ルータ採点からトークン順列・専門家GEMM・出力結合までをTritonで融合した可搬なMoEディスパッチカーネルを実装し、推論バッチでのスループットをCUDA最適化実装と比較して示す直接のMoE推論カーネル貢献であるためacceptとする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "TAILOR: Token-Aware Partitioning and Routing for Edge–Cloud Transformer Inference",
+      "source_url": "https://doi.org/10.1109/IWQoS70441.2026.11661040",
+      "year": 2026,
+      "published": "2026-06-01",
+      "venue": "International Workshop on Quality of Service",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models (LLMs) are increasingly deployed in collaborative edge–cloud environments to reduce latency and cloud cost. However, autoregressive transformer inference exhibits strong token-level variability: output lengths are unknown at request arrival, KV-cache memory grows during decoding, and long-tailed requests can trigger out-of-memory (OOM) failures on memory-constrained edge devices. Existing static partitioning methods collapse this token-dependent cost surface into a single layer-to-device mapping, which either underutilizes edge resources or causes high-latency cloud fallback for long outputs. This paper presents TAILOR, a token-aware inference framework that jointly optimizes offline partitioning and online routing for autoregressive transformer serving. TAILOR builds token-length buckets, generates memory-feasible partitioning strategies along the latency–memory trade-off frontier, selects a compact subset under edge capacity constraints, and routes each request according to predicted output length and device availability. Experiments with GPT-2 models on a heterogeneous edge–cloud testbed show that TAILOR reduces end-to-end latency by up to $22.2 \\%$, improves throughput by up to 28.5%, and lowers OOM-induced fallback by up to 73.1% compared with static partitioning baselines, demonstrating robust inference under long-tailed token workloads.",
+      "identifiers": [
+        "SemanticScholar:25775c44caaed9d8b41e2e813e1ffc3225ab1df2"
+      ],
+      "semantic_scholar_id": "25775c44caaed9d8b41e2e813e1ffc3225ab1df2",
+      "doi": "10.1109/IWQoS70441.2026.11661040",
+      "canonical_id": "DOI:10.1109/IWQoS70441.2026.11661040",
+      "authors": [
+        "Xiao-Yao Huang",
+        "Remington R. Liu",
+        "Jie Wu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 181,
+        "matched_prestigious_venue": null
+      },
+      "reason": "トークン長バケットとKVキャッシュ増大を踏まえたメモリ可行な分割・ルーティングでエッジ・クラウド協調の自己回帰Transformer推論を最適化するTAILORを提案するためacceptとする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Latency-Aware Edge LLM Inference via Model Preloading and Semantic Knowledge Reuse",
+      "source_url": "https://doi.org/10.1109/ISWCS69382.2026.11714111",
+      "year": 2026,
+      "published": "2026-08-01",
+      "venue": "International Symposium on Wireless Communication Systems",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Deploying large language models (LLMs) at the network edge requires low-latency inference despite limited GPU memory and frequent model switching. Conventional caching strategies are ineffective because semantically similar queries may differ significantly in surface form. To address this issue, we propose a unified framework that integrates adaptive LLM preloading with semantic-aware knowledge reuse. Specifically, we model semantic knowledge reuse as a three-stage mechanism, namely complete hit, partial refinement, and missing hit, and characterize the latency of each stage through an embeddingbased retrieval framework. We further formulate two separable latency-reduction problems for threshold optimization and preloading optimization, which can be efficiently solved via onedimensional grid search and linear programming, respectively. Simulation results show that the proposed approach significantly reduces service latency and improves scalability compared with both direct inference and cache-only baselines under constrained GPU memory.",
+      "identifiers": [
+        "SemanticScholar:d859cda36b6e21f49cd62cf01aa08f4783a4c8be"
+      ],
+      "semantic_scholar_id": "d859cda36b6e21f49cd62cf01aa08f4783a4c8be",
+      "doi": "10.1109/ISWCS69382.2026.11714111",
+      "canonical_id": "DOI:10.1109/ISWCS69382.2026.11714111",
+      "authors": [
+        "Sai Wang",
+        "Chang-Sheng You",
+        "Xiao-Yang Li",
+        "Yi Gong"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 120,
+        "matched_prestigious_venue": null
+      },
+      "reason": "ネットワークエッジでの低遅延LLM推論に向け、モデルの適応的プリロードと意味的知識再利用を統合し遅延を定式化して最適化する枠組みを提案するため、エッジサービングへの直接貢献としてacceptとする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-2e72ec1ce113",
+    "round": "libimp-2e72ec1ce1135664-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 7,
+    "round_submission_count": 2,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-2e72ec1ce1135664-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-2e72ec1ce1135664-pre01.json",
+    "receipt": "sha256:2be82759fc1d2abf69e8bda1d862f0e483e320a53561cfe9a6da85092e58a841"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-2e72ec1ce113",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

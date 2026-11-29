@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261129-c3w2::chunk-0001-of-0002",
+  "reference_main_sha": "bb9f00a79b6e56928890ee014bcf4d522a456bd3",
+  "record_count": 20,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2502.12123",
+      "identity_tokens": [
+        "arXiv:2502.12123"
+      ],
+      "title": "On the Query Complexity of Verifier-Assisted Language Generation",
+      "reason": "検証者支援付き言語生成のクエリ複雑性を理論的に解析し、トークン単位棄却サンプリング等への検証者の効果を示すが、対象は制約付き生成の理論枠組みであり、推論システムの実装・効率機構の具体的な提案ではないため保留寄り。",
+      "source_url": "https://arxiv.org/abs/2502.12123",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 117
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.22765",
+      "identity_tokens": [
+        "arXiv:2505.22765"
+      ],
+      "title": "StressTest: Can YOUR Speech LM Handle the Stress?",
+      "reason": "音声言語モデルの文ストレス理解を測るベンチマークStressTestと学習データ生成が中心で、対象は音声LMの能力評価であり、LLM推論・デコード機構への直接貢献はない。",
+      "source_url": "https://arxiv.org/abs/2505.22765",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 118
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2406.04984",
+      "identity_tokens": [
+        "arXiv:2406.04984"
+      ],
+      "title": "MEFT: Memory-Efficient Fine-Tuning through Sparse Adapter",
+      "reason": "疎なアダプタとCPUメモリ活用でLLMのファインチューニングを省メモリ化するMEFTであり、対象は学習（PEFT）の効率化であって推論効率化への具体的適用はabstractで確認できない。",
+      "source_url": "https://arxiv.org/abs/2406.04984",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 492
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2405.19893",
+      "identity_tokens": [
+        "arXiv:2405.19893"
+      ],
+      "title": "Similarity is Not All You Need: Endowing Retrieval Augmented Generation with Multi Layered Thoughts",
+      "reason": "類似度以外の多層思考でRAGの検索・生成品質を高めるMetRagであり、対象はRAGの精度向上であって推論サービングやデコードの効率機構ではない。",
+      "source_url": "https://arxiv.org/abs/2405.19893",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 115
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.08533",
+      "identity_tokens": [
+        "arXiv:2503.08533"
+      ],
+      "title": "ESPnet-SDS: Unified Toolkit and Demo for Spoken Dialogue Systems",
+      "reason": "音声対話システムの統一Webインターフェース用ツールキットとデモ（ESPnet-SDS）の紹介であり、遅延等の自動評価は比較用機能にとどまり、LLM推論システムへの直接貢献はない。",
+      "source_url": "https://arxiv.org/abs/2503.08533",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 115
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.19754",
+      "identity_tokens": [
+        "arXiv:2505.19754"
+      ],
+      "title": "NeuSym-RAG: Hybrid Neural Symbolic Retrieval with Multiview Structuring for PDF Question Answering",
+      "reason": "ニューラル・記号検索と多視点チャンキングでPDF質問応答を行うNeuSym-RAGであり、対象は文書QA応用の検索精度であって推論システムの効率機構ではない。",
+      "source_url": "https://arxiv.org/abs/2505.19754",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 116
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.23451",
+      "identity_tokens": [
+        "arXiv:2510.23451"
+      ],
+      "title": "Omni-Reward: Towards Generalist Omni-Modal Reward Modeling with Free-Form Preferences",
+      "reason": "自由形式選好に対応するオムニモーダル報酬モデルとそのベンチマーク・学習データ（Omni-Reward）が中心で、対象は報酬モデリングと選好学習であり推論システムへの直接貢献はない。",
+      "source_url": "https://arxiv.org/abs/2510.23451",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 116
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2404.16356",
+      "identity_tokens": [
+        "arXiv:2404.16356"
+      ],
+      "title": "Integration of Mixture of Experts and Multimodal Generative AI in Internet of Vehicles: A Survey",
+      "reason": "MoEによる分散・協調実行とマルチモーダル生成AIの車両インターネット（IoV）への統合を論じるサーベイで、MoEの分散実行には触れるが主目的はIoV応用であり、LLM推論システムへの貢献は薄い。",
+      "source_url": "https://arxiv.org/abs/2404.16356",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 442
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2503.19877",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2503.19877"
+      ],
+      "title": "Scaling Evaluation-time Compute with Reasoning Models as Process Evaluators",
+      "reason": "推論モデルをプロセス評価者として使う際の評価時計算量のスケーリングを調べる研究で、対象は生成品質の評価能力であり、推論サービングやデコード効率の機構ではない。",
+      "source_url": "https://doi.org/10.48550/arXiv.2503.19877",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 111
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:9638f8863eb1d69ad004b3af1892ee8a63afd49b",
+      "identity_tokens": [
+        "SemanticScholar:9638f8863eb1d69ad004b3af1892ee8a63afd49b"
+      ],
+      "title": "TX-Ray: Quantifying and Explaining Model-Knowledge Transfer in (Un-)Supervised NLP",
+      "reason": "モデル知識伝達ではなくモデル確信度（sureness）による信頼定量化と視覚的知識発見を扱い、学習データ削減の事例が中心で、LLM推論システムへの直接貢献はない。",
+      "source_url": "https://www.semanticscholar.org/paper/9638f8863eb1d69ad004b3af1892ee8a63afd49b",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 112
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2106.08595",
+      "identity_tokens": [
+        "arXiv:2106.08595"
+      ],
+      "title": "Multi-Speaker ASR Combining Non-Autoregressive Conformer CTC and Conditional Speaker Chain",
+      "reason": "非自己回帰Conformer CTCと条件付き話者チェーンで複数話者ASRの推論計算量を削減するが、対象は音声認識モデルの並列デコードであり、LLM推論システムへの直接貢献は限定的。",
+      "source_url": "https://arxiv.org/abs/2106.08595",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 112
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2205.10828",
+      "identity_tokens": [
+        "arXiv:2205.10828"
+      ],
+      "title": "What Do Compressed Multilingual Machine Translation Models Forget?",
+      "reason": "多言語機械翻訳モデルの圧縮が忘却やバイアスに与える影響を分析する研究で、圧縮で推論時間が下がることは前提だが、提案は圧縮手法や推論機構ではなく影響評価であるため保留寄り。",
+      "source_url": "https://arxiv.org/abs/2205.10828",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 112
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2306.03208",
+      "identity_tokens": [
+        "arXiv:2306.03208"
+      ],
+      "title": "NLU on Data Diets: Dynamic Data Subset Selection for NLP Classification Tasks",
+      "reason": "NLU分類のファインチューニング中に不要な学習例を動的に除くデータダイエットであり、対象は学習時間の削減であって推論への具体的適用は確認できない。",
+      "source_url": "https://arxiv.org/abs/2306.03208",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 113
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2312.10771",
+      "identity_tokens": [
+        "arXiv:2312.10771"
+      ],
+      "title": "kNN-ICL: Compositional Task-Oriented Parsing Generalization with Nearest Neighbor In-Context Learning",
+      "reason": "k近傍のインコンテキスト学習でタスク指向意味解析の汎化を行うkNN-ICLであり、対象は意味解析応用のプロンプト設計であって推論システムの効率機構ではない。",
+      "source_url": "https://arxiv.org/abs/2312.10771",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 113
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2411.10979",
+      "identity_tokens": [
+        "arXiv:2411.10979"
+      ],
+      "title": "VidComposition: Can MLLMs Analyze Compositions in Compiled Videos?",
+      "reason": "編集動画の構成理解をMLLMに問うベンチマークVidCompositionの構築と能力評価が中心で、推論・デコード機構への直接貢献はない。",
+      "source_url": "https://arxiv.org/abs/2411.10979",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 113
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2412.08160",
+      "identity_tokens": [
+        "arXiv:2412.08160"
+      ],
+      "title": "DG-Mamba: Robust and Efficient Dynamic Graph Structure Learning with Selective State Space Models",
+      "reason": "選択的状態空間モデルで動的グラフ構造学習を効率化するDG-Mambaであり、対象はグラフ学習応用であってLLM推論システムへの直接貢献はない。",
+      "source_url": "https://arxiv.org/abs/2412.08160",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 114
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2507.12399",
+      "identity_tokens": [
+        "arXiv:2507.12399"
+      ],
+      "title": "ROC-n-reroll: How verifier imperfection affects test-time scaling",
+      "reason": "検証者の不完全さがBest-of-Nや棄却サンプリング等のテスト時スケーリングに与える影響をROC曲線で理論解析するが、対象は理論的特性付けであり推論システムの具体的な効率機構の提案ではないため保留寄り。",
+      "source_url": "https://arxiv.org/abs/2507.12399",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 114
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2505.16162",
+      "identity_tokens": [
+        "arXiv:2505.16162"
+      ],
+      "title": "KNN-SSD: Enabling Dynamic Self-Speculative Decoding via Nearest Neighbor Layer Set Optimization",
+      "reason": "層スキップ型自己投機的デコードのドメイン感度を、k近傍探索で入力ドメインごとにスキップ層集合を最適化するKNN-SSDで緩和し、LLM推論の高速化を図る投機的デコードへの直接貢献がabstractで確認できる。",
+      "source_url": "https://arxiv.org/abs/2505.16162",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 1
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2301.11503",
+      "identity_tokens": [
+        "arXiv:2301.11503"
+      ],
+      "title": "Candidate Soups: Fusing Candidate Results Improves Translation Quality for Non-Autoregressive Translation",
+      "reason": "非自己回帰翻訳の候補を融合して高速な推論速度を保ちつつ翻訳品質を上げるCandidate Soupsだが、対象は機械翻訳モデルのデコード手法であり、LLM推論システムへの直接貢献は限定的。",
+      "source_url": "https://arxiv.org/abs/2301.11503",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 109
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2305.17358",
+      "identity_tokens": [
+        "arXiv:2305.17358"
+      ],
+      "title": "CTC-based Non-autoregressive Speech Translation",
+      "reason": "CTCを導入した非自己回帰音声翻訳で低遅延生成を目指すが、対象は音声翻訳モデルの生成方式であり、LLM推論・サービングへの直接貢献は限定的。",
+      "source_url": "https://arxiv.org/abs/2305.17358",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 109
+    }
+  ],
+  "parent_run_key": "muse-20261129-c3w2",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 36
+}

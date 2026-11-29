@@ -1,0 +1,287 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261129-c3w1::chunk-0002-of-0002",
+  "reference_main_sha": "bb9f00a79b6e56928890ee014bcf4d522a456bd3",
+  "record_count": 16,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2411.15432",
+      "identity_tokens": [
+        "arXiv:2411.15432"
+      ],
+      "title": "Lifelong Knowledge Editing for Vision Language Models with Low-Rank Mixture-of-Experts",
+      "reason": "低ランクMoEを使う視覚言語モデルの生涯知識編集LiveEditであり、対象はモデル編集であってMoE推論の実行効率ではない。",
+      "source_url": "https://arxiv.org/abs/2411.15432",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 442
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2406.01561",
+      "identity_tokens": [
+        "arXiv:2406.01561"
+      ],
+      "title": "Guided Score identity Distillation for Data-Free One-Step Text-to-Image Generation",
+      "reason": "テキスト画像拡散モデルをデータフリーで1ステップ生成へ蒸留する手法であり、対象は画像拡散モデルでLLM推論ではない。",
+      "source_url": "https://arxiv.org/abs/2406.01561",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 120
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2504.20091",
+      "identity_tokens": [
+        "arXiv:2504.20091"
+      ],
+      "title": "VideoMultiAgents: A Multi-Agent Framework for Video Question Answering",
+      "reason": "VideoMultiAgentsは視覚・シーングラフ・テキストの専門エージェントを組む動画質問応答フレームワークであり、推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2504.20091",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 121
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.01125",
+      "identity_tokens": [
+        "arXiv:2602.01125"
+      ],
+      "title": "Long-range Modeling and Processing of Multimodal Event Sequences",
+      "reason": "時間点過程へLLMを組み込むマルチモーダル事象系列モデリングであり、対象は事象系列の生成・推論応用でLLM推論基盤ではない。",
+      "source_url": "https://arxiv.org/abs/2602.01125",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 121
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.20900",
+      "identity_tokens": [
+        "arXiv:2606.20900"
+      ],
+      "title": "Storyline Trees: Hierarchical Representations for Long-Form Narratives",
+      "reason": "長編物語を階層的なストーリーラインツリーで表現する手法であり、長文文脈の内容構造化が主で推論システムへの直接貢献はない。",
+      "source_url": "https://arxiv.org/abs/2606.20900",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 122
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2609.07406",
+      "identity_tokens": [
+        "arXiv:2609.07406"
+      ],
+      "title": "Think Wider: Mitigating Latent Rank Collapse in Implicit Chain-of-Thought Reasoning",
+      "reason": "暗黙的Chain-of-Thoughtの潜在状態のランク崩壊をWIDERで抑え、明示的CoTが増やすデコード長・レイテンシ・コンテキストコストを潜在推論で削減するもので、LLMデコード効率への直接貢献がabstractで具体的に確認できる。",
+      "source_url": "https://arxiv.org/abs/2609.07406",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 122
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.00959",
+      "identity_tokens": [
+        "arXiv:2603.00959"
+      ],
+      "title": "DANMP: Accelerating Multi-Scale Deformable Attention Using Near-Memory-Processing Architecture",
+      "reason": "DANMPはマルチスケール変形可能注意をニアメモリ処理で加速するハードウェア手法で注意カーネル加速と関わるが、対象は視覚タスクのMSDAttnでありLLMの注意推論への適用は示されない。",
+      "source_url": "https://arxiv.org/abs/2603.00959",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 407
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3637528.3671873",
+      "identity_tokens": [
+        "DOI:10.1145/3637528.3671873"
+      ],
+      "title": "Efficient Mixture of Experts based on Large Language Models for Low-Resource Data Preprocessing",
+      "reason": "MELDはMoE型LLMを低リソースなデータ前処理タスクの解法として使う応用であり、MoE推論機構そのものへの貢献ではない。",
+      "source_url": "https://doi.org/10.1145/3637528.3671873",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 410
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.16932",
+      "identity_tokens": [
+        "arXiv:2510.16932"
+      ],
+      "title": "Prompt-MII: Meta-Learning Instruction Induction for LLMs",
+      "reason": "Prompt-MIIはin-context learningの長い文脈による推論コストを、事例を コンパクトな指示へ圧縮することで下げる狙いだが、システム機構ではなくプロンプト帰納のメタ学習であり推論基盤への直接貢献は薄い。",
+      "source_url": "https://arxiv.org/abs/2510.16932",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 419
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.18653/v1/2024.emnlp-main.50",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2024.emnlp-main.50"
+      ],
+      "title": "Integrating Plutchik’s Theory with Mixture of Experts for Enhancing Emotion Classification",
+      "reason": "プルチックの感情理論に基づくラベリングとMoE分類器による感情分類の研究であり、応用分類タスクで推論システムへの貢献はない。",
+      "source_url": "https://doi.org/10.18653/v1/2024.emnlp-main.50",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 446
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.05267",
+      "identity_tokens": [
+        "arXiv:2604.05267"
+      ],
+      "title": "Do Domain-specific Experts exist in MoE-based LLMs?",
+      "reason": "MoE型LLMにドメイン特化エキスパートが存在するかを分析する研究でMoE推論の解釈には関わるが、ルーティングや実行効率を変える機構の提案はabstractにない。",
+      "source_url": "https://arxiv.org/abs/2604.05267",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 470
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2402.12317",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2402.12317"
+      ],
+      "title": "ARKS: Active Retrieval in Knowledge Soup for Code Generation",
+      "reason": "ARKS/EVORは知識ベースとクエリを同期進化させる検索拡張コード生成パイプラインであり、応用側のRAG手法で推論基盤への貢献はない。",
+      "source_url": "https://doi.org/10.48550/arXiv.2402.12317",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 118
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.02267",
+      "identity_tokens": [
+        "arXiv:2506.02267"
+      ],
+      "title": "TransAct V2: Lifelong User Action Sequence Modeling on Pinterest Recommendation",
+      "reason": "TransAct V2はPinterest推薦のCTR予測で長系列モデルの効率的サービング基盤にも触れるが、対象は推薦モデルでありLLM推論サービングへの直接の機構貢献は不明瞭。",
+      "source_url": "https://arxiv.org/abs/2506.02267",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 119
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2511.07250",
+      "identity_tokens": [
+        "arXiv:2511.07250"
+      ],
+      "title": "MVU-Eval: Towards Multi-Video Understanding Evaluation for Multimodal LLMs",
+      "reason": "MVU-EvalはマルチモーダルLLMの複数動画理解を測る評価ベンチマークであり、能力評価のみで推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2511.07250",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 500
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2211.10147",
+      "identity_tokens": [
+        "arXiv:2211.10147"
+      ],
+      "title": "FiE: Building a Global Probability Space by Leveraging Early Fusion in Encoder for Open-Domain Question Answering",
+      "reason": "FiEは生成型QAの自己回帰デコーダによる推論の遅さを動機にエンコーダ側の早期融合で代替するが、貢献の中心はオープンドメインQAのモデル構造でありLLM推論システムへの適用範囲は限定的。",
+      "source_url": "https://arxiv.org/abs/2211.10147",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 116
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2407.11480",
+      "identity_tokens": [
+        "arXiv:2407.11480"
+      ],
+      "title": "AIGC for Industrial Time Series: From Deep-Generative Models to Large-Generative Models",
+      "reason": "産業時系列向けAIGCの生成モデルを概観する総説であり、対象は産業データ生成でLLM推論システムへの具体貢献はない。",
+      "source_url": "https://arxiv.org/abs/2407.11480",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 117
+    }
+  ],
+  "parent_run_key": "muse-20261129-c3w1",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 36
+}

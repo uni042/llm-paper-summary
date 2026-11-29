@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Atleus: Accelerating Transformers on the Edge Enabled by 3D Heterogeneous Manycore Architectures",
+      "source_url": "https://arxiv.org/abs/2501.09588",
+      "year": 2025,
+      "published": "2025-01-16",
+      "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+      "citation_count": 16,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Transformer architectures have become the standard neural network model for various machine learning (ML) applications, including natural language processing and computer vision. However, the compute and memory requirements introduced by transformer models make them challenging to adopt for edge applications. Furthermore, fine-tuning pretrained transformers (e.g., foundation models) is a common task to enhance the model’s predictive performance on specific tasks/applications. Existing transformer accelerators are oblivious to complexities introduced by fine-tuning. In this article, we propose the design of a three-dimensional (3D) heterogeneous architecture referred to as Atleus that incorporates heterogeneous computing resources specifically optimized to accelerate transformer models for the dual purposes of fine-tuning and inference. Specifically, Atleus utilizes nonvolatile memory and systolic array for accelerating transformer computational kernels using an integrated 3D platform. Moreover, we design a suitable NoC to achieve high performance and energy efficiency. Finally, Atleus adopts an effective quantization scheme to support model compression. Experimental results demonstrate that Atleus outperforms existing state-of-the-art by up to $56\\times $ and $64.5\\times $ in terms of performance and energy efficiency, respectively.",
+      "identifiers": [
+        "SemanticScholar:4a19477a21a8dc2f1a264a299666052ad2067126"
+      ],
+      "semantic_scholar_id": "4a19477a21a8dc2f1a264a299666052ad2067126",
+      "canonical_id": "arXiv:2501.09588",
+      "arxiv_id": "2501.09588",
+      "doi": "10.1109/TCAD.2025.3531255",
+      "authors": [
+        "Pratyush Dhingra",
+        "J. Doppa",
+        "P. Pande"
+      ],
+      "priority": 16,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 16,
+        "citation_count": 16,
+        "total": 16,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 682,
+        "matched_prestigious_venue": null
+      },
+      "reason": "3Dヘテロジニアス多コアアーキテクチャAtleusによるエッジ向けTransformerアクセラレータ設計で、エッジでのTransformer推論高速化への直接貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-e36b4356a453",
+    "round": "libimp-e36b4356a453743b-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-e36b4356a453743b-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-e36b4356a453743b-pre01.json",
+    "receipt": "sha256:0d2c63415a6c322603adc90f77a26bc2ab0b45c240d433b1b6c37a41ebfac3e8"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-e36b4356a453",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

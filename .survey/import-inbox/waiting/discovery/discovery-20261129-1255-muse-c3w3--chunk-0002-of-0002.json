@@ -1,0 +1,270 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261129-c3w3::chunk-0002-of-0002",
+  "reference_main_sha": "bb9f00a79b6e56928890ee014bcf4d522a456bd3",
+  "record_count": 15,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2205.14333",
+      "identity_tokens": [
+        "arXiv:2205.14333"
+      ],
+      "title": "One Reference Is Not Enough: Diverse Distillation with Reference Selection for Non-Autoregressive Translation",
+      "reason": "DDRSは多様な参照を生成・選択するシーケンスレベル蒸留で非自己回帰翻訳の多様性問題を緩和するが、貢献は蒸留データの学習側にありデコード実行機構の変更は伴わないため境界とする。",
+      "source_url": "https://arxiv.org/abs/2205.14333",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 100
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2302.02596",
+      "identity_tokens": [
+        "arXiv:2302.02596"
+      ],
+      "title": "Ten Lessons We Have Learned in the New \"Sparseland\": A Short Handbook for Sparse Neural Network Researchers",
+      "reason": "スパースNN研究の混乱を整理するハンドブック記事で、スパース性は推論効率と関わるものの新規の機構や実測はなく、LLM推論への具体的適用も示されていない。",
+      "source_url": "https://arxiv.org/abs/2302.02596",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 418
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2501.18739",
+      "identity_tokens": [
+        "arXiv:2501.18739"
+      ],
+      "title": "Beyond Message Passing: Neural Graph Pattern Machine",
+      "reason": "Neural Graph Pattern Machineはメッセージパッシングを介さず部分構造パターンから学ぶGNNであり、対象はグラフ学習の表現力でLLM推論とは無関係である。",
+      "source_url": "https://arxiv.org/abs/2501.18739",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 100
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2412.00833",
+      "identity_tokens": [
+        "arXiv:2412.00833"
+      ],
+      "title": "AlignMamba: Enhancing Multimodal Mamba with Local and Global Cross-Modal Alignment",
+      "reason": "AlignMambaはマルチモーダル融合のクロスモーダルアラインメントを最適輸送とMMDで改善する表現学習手法であり、Mambaの線形計算量は背景に過ぎずLLM推論システムの提案ではない。",
+      "source_url": "https://arxiv.org/abs/2412.00833",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 99
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2212.09233",
+      "identity_tokens": [
+        "arXiv:2212.09233"
+      ],
+      "title": "OASum: Large-Scale Open Domain Aspect-based Summarization",
+      "reason": "OASumはWikipediaから構築した大規模な観点ベース要約データセットとベンチマークであり、要約生成のデータ資源であって推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2212.09233",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 99
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.03642",
+      "identity_tokens": [
+        "arXiv:2506.03642"
+      ],
+      "title": "Spatial Understanding from Videos: Structured Prompts Meet Simulation Data",
+      "reason": "SpatialMindの構造化プロンプトとシミュレーションQAデータでVLMの3次元空間理解を高める研究であり、対象は空間推論能力で推論効率やサービングではない。",
+      "source_url": "https://arxiv.org/abs/2506.03642",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 99
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2307.10780",
+      "identity_tokens": [
+        "arXiv:2307.10780"
+      ],
+      "title": "Learned Thresholds Token Merging and Pruning for Vision Transformers",
+      "reason": "LTMPは学習済み閾値でVision Transformerのトークン統合と枝刈りを動的に行い二次計算量を下げるが、対象は画像分類用ViTの推論削減でありLLM推論への適用は確認できない。",
+      "source_url": "https://arxiv.org/abs/2307.10780",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 457
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2304.03986",
+      "identity_tokens": [
+        "arXiv:2304.03986"
+      ],
+      "title": "SwiftTron: An Efficient Hardware Accelerator for Quantized Transformers",
+      "reason": "SwiftTronは量子化Transformer専用のハードウェアアクセラレータで、Attention・Softmax・GELU・LayerNorm等の演算を固定小数点量子化で実行し資源制約エッジでのTransformer推論を効率化する、量子化と推論ハードウェアへの直接貢献である。",
+      "source_url": "https://arxiv.org/abs/2304.03986",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 413
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2210.10253",
+      "identity_tokens": [
+        "arXiv:2210.10253"
+      ],
+      "title": "On the Adversarial Robustness of Mixture of Experts",
+      "reason": "スパースMoEの敵対的ロバスト性をLipschitz定数の理論で解析する研究であり、MoEのパラメータ効率は前提に過ぎず推論実行やサービングへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2210.10253",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 441
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2412.01199",
+      "identity_tokens": [
+        "arXiv:2412.01199"
+      ],
+      "title": "TinyFusion: Diffusion Transformers Learned Shallow",
+      "reason": "TinyFusionは拡散Transformerの深さ枝刈りを微分可能サンプリングで学習し推論オーバーヘッド削減を狙うが、対象は画像生成モデルの圧縮でありLLM推論システムではないため境界とする。",
+      "source_url": "https://arxiv.org/abs/2412.01199",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 478
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2507.20849",
+      "identity_tokens": [
+        "arXiv:2507.20849"
+      ],
+      "title": "Latent Inter-User Difference Modeling for LLM Personalization",
+      "reason": "DEPはユーザー間差分を潜在埋め込みのソフトプロンプトでモデル化するLLMパーソナライゼーション手法であり、対象は出力の個別化で推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2507.20849",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 499
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2305.01628",
+      "identity_tokens": [
+        "arXiv:2305.01628"
+      ],
+      "title": "The Benefits of Bad Advice: Autocontrastive Decoding across Model Layers",
+      "reason": "Autocontrastive Decodingは推論時に上位層と下位層の次トークン予測の対比で退化を抑えるデコード手法だが、目的は生成品質の改善であり推論速度やサービング効率の機構・実測は要旨に示されていない。",
+      "source_url": "https://arxiv.org/abs/2305.01628",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 30
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2402.12550",
+      "identity_tokens": [
+        "arXiv:2402.12550"
+      ],
+      "title": "Multilinear Mixture of Experts: Scalable Expert Specialization through Factorization",
+      "reason": "Multilinear MoEは重みテンソルを因数分解したまま計算して専門家特化の推論時コスト増を避けるMoE層だが、評価対象は視覚モデル中心でLLMのMoE推論やサービングでの実測は示されていない。",
+      "source_url": "https://arxiv.org/abs/2402.12550",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 441
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.18653/v1/2025.naacl-tutorial.5",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2025.naacl-tutorial.5"
+      ],
+      "title": "Adaptation of Large Language Models",
+      "reason": "LLMのドメイン・タスク適応技法を概観するチュートリアルであり、展開コストへの言及は背景に過ぎず、推論・サービングの具体的な機構提案はない。",
+      "source_url": "https://doi.org/10.18653/v1/2025.naacl-tutorial.5",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 33
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/s11390-025-4802-8",
+      "identity_tokens": [
+        "DOI:10.1007/s11390-025-4802-8"
+      ],
+      "title": "Multimodal Agent AI: A Survey of Recent Advances and Future Directions",
+      "reason": "マルチモーダルエージェントAIの近年の進展と将来方向を扱うサーベイであり、対象はエージェントの相互作用と応用でLLM推論システムの技術ではない。",
+      "source_url": "https://doi.org/10.1007/s11390-025-4802-8",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:55:00+09:00",
+      "last_checked_at": "2026-11-29T12:55:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 96
+    }
+  ],
+  "parent_run_key": "muse-20261129-c3w3",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 35
+}

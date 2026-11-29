@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "SAL-PIM: A Subarray-Level Processing-in-Memory Architecture With LUT-Based Linear Interpolation for Transformer-Based Text Generation",
+      "source_url": "https://doi.org/10.1109/TC.2025.3576935",
+      "year": 2025,
+      "published": "2025-09-01",
+      "venue": "IEEE transactions on computers",
+      "citation_count": 11,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Text generation is a compelling sub-field of natural language processing, aiming to generate human-readable text from input words. Although many deep learning models have been proposed, the recent emergence of transformer-based large language models advances its academic research and industry development, showing remarkable qualitative results in text generation. In particular, the decoder-only generative models, such as generative pre-trained transformer (GPT), are widely used for text generation, with two major computational stages: summarization and generation. Unlike the summarization stage, which can process the input tokens in parallel, the generation stage is difficult to accelerate due to its sequential generation of output tokens through iteration. Moreover, each iteration requires reading a whole model with little data reuse opportunity. Therefore, the workload of transformer-based text generation is severely memory-bound, making the external memory bandwidth system bottleneck. In this paper, we propose a subarray-level processing-in-memory (PIM) architecture named SAL-PIM, the first HBM-based PIM architecture for the end-to-end acceleration of transformer-based text generation. With optimized data mapping schemes for different operations, SAL-PIM utilizes higher internal bandwidth by integrating multiple subarray-level arithmetic logic units (S-ALUs) next to memory subarrays. To minimize the area overhead for S-ALU, it uses shared MACs leveraging slow clock frequency of commands for the same bank. In addition, a few subarrays in the bank are used as look-up tables (LUTs) to handle non-linear functions in PIM, supporting multiple addressing to select sections for linear interpolation. Lastly, the channel-level arithmetic logic unit (C-ALU) is added in the buffer die of HBM to perform the accumulation and reduce-sum operations of data across multiple banks, completing end-to-end inference on PIM. To validate the SAL-PIM architecture, we built a cycle-accurate simulator based on Ramulator. We also implemented the SAL-PIM’s logic units in 28-nm CMOS technology and scaled the results to DRAM technology to verify its feasibility. We measured the end-to-end latency of SAL-PIM when it runs various text generation workloads on the GPT-2 medium model (with 345 million parameters), in which the input and output token numbers vary from 32 to 128 and from 1 to 256, respectively. As a result, with 4.81% area overhead, SAL-PIM achieves up to 4.72× speedup (1.83× on average) over the Nvidia Titan RTX GPU running Faster Transformer Framework.",
+      "identifiers": [
+        "SemanticScholar:a5314f3a1ff37d572d8e0d5bf4a7558cc0da8a91"
+      ],
+      "semantic_scholar_id": "a5314f3a1ff37d572d8e0d5bf4a7558cc0da8a91",
+      "doi": "10.1109/TC.2025.3576935",
+      "canonical_id": "DOI:10.1109/TC.2025.3576935",
+      "authors": [
+        "Won-Ok Han",
+        "Hyunjun Cho",
+        "Donghyuk Kim",
+        "Joo-Young Kim"
+      ],
+      "priority": 11,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 11,
+        "citation_count": 11,
+        "total": 11,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 454,
+        "matched_prestigious_venue": null
+      },
+      "reason": "HBMベースのprocessing-in-memoryアーキテクチャSAL-PIMが、逐次生成段階がメモリ帯域律速となるTransformerテキスト生成デコードをサブアレイレベル処理とLUT線形補間でエンドツーエンドに高速化する推論ハードウェアの直接貢献であるため",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-17e4bf577657",
+    "round": "libimp-17e4bf5776579d68-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-17e4bf5776579d68-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-17e4bf5776579d68-pre01.json",
+    "receipt": "sha256:054ccf1733050594e46fb66bfb1747840d608766d5f956b9a418504b6c33d260"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-17e4bf577657",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

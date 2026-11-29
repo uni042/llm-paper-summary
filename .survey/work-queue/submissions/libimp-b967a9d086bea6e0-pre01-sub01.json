@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "CATP: Cross-Attention Token Pruning for Accuracy Preserved Multimodal Model Inference",
+      "source_url": "https://arxiv.org/abs/2404.08567",
+      "year": 2024,
+      "published": "2024-04-02",
+      "venue": "Conference on Algebraic Informatics",
+      "citation_count": 13,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "In response to the growing interest in large multimodal models, we introduce Cross-Attention Token Pruning (CATP), an accuracy-preserved token pruning method. Our approach leverages cross-attention layers in multimodal models, exemplified by BLIP-2, to extract valuable information to determine token importance. CATP employs a refined voting strategy across model heads and layers. In evaluations, CATP achieves up to 12.1 X higher accuracy than existing token pruning methods, addressing the trade-off between computational efficiency and model precision.",
+      "identifiers": [
+        "SemanticScholar:a30d6760b41aa391c4137e26b4222f9ee412b6e1"
+      ],
+      "semantic_scholar_id": "a30d6760b41aa391c4137e26b4222f9ee412b6e1",
+      "canonical_id": "arXiv:2404.08567",
+      "arxiv_id": "2404.08567",
+      "doi": "10.1109/CAI64502.2025.00191",
+      "authors": [
+        "Ru-Qi Liao",
+        "Chu-Qing Zhao",
+        "Jin Li",
+        "Weiqi Feng",
+        "Yi Lyu",
+        "Bin Chen",
+        "Hao-Chen Yang"
+      ],
+      "priority": 13,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 13,
+        "citation_count": 13,
+        "total": 13,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 971,
+        "matched_prestigious_venue": null
+      },
+      "reason": "マルチモーダルモデルのcross-attention層の投票でトークン重要度を決めるCATPが、精度を保ちながら推論時のトークンプルーニングで計算量を削減する、推論効率化を目的とした直接の手法であるため",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Optimizing Foundation Model Inference on a Many-Tiny-Core Open-Source RISC-V Platform",
+      "source_url": "https://arxiv.org/abs/2405.19284",
+      "year": 2024,
+      "published": "2024-05-29",
+      "venue": "IEEE Transactions on Circuits and Systems for Artificial Intelligence",
+      "citation_count": 12,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Transformer-based foundation models have become crucial for various domains, most notably natural language processing (NLP) or computer vision (CV). These models are predominantly deployed on high-performance GPUs or hardwired accelerators with highly customized, proprietary instruction sets. Until now, limited attention has been given to RISC-V-based general-purpose platforms. In our work, we present the first inference results of transformer models on an open-source many-tiny-core RISC-V platform implementing distributed Softmax primitives and leveraging ISA extensions for SIMD floating-point operand streaming and instruction repetition, as well as specialized DMA engines to minimize costly main memory accesses and to tolerate their latency. We focus on two foundational transformer topologies, encoder-only and decoder-only models. For encoder-only models, we demonstrate a speedup of up to 12.8<inline-formula><tex-math notation=\"LaTeX\">$\\times$</tex-math></inline-formula> between the most optimized implementation and the baseline version. We reach over 79% FPU utilization and 294 GFLOPS/W, outperforming State-of-the-Art (SoA) accelerators by more than 2<inline-formula><tex-math notation=\"LaTeX\">$\\times$</tex-math></inline-formula> utilizing the HW platform while achieving comparable throughput per computational unit. For decoder-only topologies, we achieve 16.1<inline-formula><tex-math notation=\"LaTeX\">$\\times$</tex-math></inline-formula> speedup in the Non-Autoregressive (NAR) mode and up to 35.6<inline-formula><tex-math notation=\"LaTeX\">$\\times$</tex-math></inline-formula> speedup in the Autoregressive (AR) mode compared to the baseline implementation. Compared to the best SoA dedicated accelerator, we achieve 2.04<inline-formula><tex-math notation=\"LaTeX\">$\\times$</tex-math></inline-formula> higher FPU utilization.",
+      "identifiers": [
+        "SemanticScholar:178ffe44cd3ec01b1fb46d682cf506976f160299"
+      ],
+      "semantic_scholar_id": "178ffe44cd3ec01b1fb46d682cf506976f160299",
+      "canonical_id": "arXiv:2405.19284",
+      "arxiv_id": "2405.19284",
+      "doi": "10.1109/TCASAI.2024.3459412",
+      "authors": [
+        "Viviane Potocnik",
+        "Luca Colagrande",
+        "Tim Fischer",
+        "Luca Bertaccini",
+        "Daniele Jahier Pagliari",
+        "A. Burrello",
+        "L. Benini"
+      ],
+      "priority": 12,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 12,
+        "citation_count": 12,
+        "total": 12,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 914,
+        "matched_prestigious_venue": null
+      },
+      "reason": "多数の小コアを持つオープンソースRISC-Vプラットフォーム上で、分散SoftmaxプリミティブとSIMDオペランドストリーミング等のISA拡張・専用DMAによりTransformer基盤モデルのエンドツーエンド推論を最適化した直接の推論実行貢献であるため",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-b967a9d086be",
+    "round": "libimp-b967a9d086bea6e0-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-b967a9d086bea6e0-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-b967a9d086bea6e0-pre01.json",
+    "receipt": "sha256:9f583dfe378381a4d069f8c89814fadf5a49e03350e238f7e46041fc443c9cd8"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-b967a9d086be",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

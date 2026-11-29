@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "EdgeCIM: A Hardware-Software Co-Design for CIM-Based Acceleration of Small Language Models",
+      "source_url": "https://arxiv.org/abs/2604.11512",
+      "year": 2026,
+      "published": "2026-04-13",
+      "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The growing demand for deploying Small Language Models (SLMs) on edge devices, including laptops, smartphones, automotive and robotic computing platforms, and high-performance embedded systems, has exposed fundamental inefficiencies in existing accelerators. While GPUs handle prefill workloads efficiently, the autoregressive decoding phase is dominated by GEMV operations that are inherently memory-bound, resulting in poor utilization and prohibitive energy costs at the edge. In this work, we present EdgeCIM, a hardware-software co-design framework for accelerating autoregressive decoding of SLMs on edge devices in latency-critical applications. At its core is a CIM macro, implemented in 65 nm, coupled with a tile-based mapping strategy that balances pipeline stages, maximizing parallelism while alleviating DRAM bandwidth bottlenecks. Our simulator enables design space exploration of SLMs up to 4B parameters, identifying hardware configurations that optimize latency and energy according to a configurable objective function. On LLaMA3.2 3B (INT4), EdgeCIM achieves 1.76x and 3.21x higher throughput than NVIDIA Jetson AGX Orin and Orin Nano Super operating in MAXN mode, respectively, and 7.07x higher throughput than Qualcomm's Snapdragon-X Elite. Extensive benchmarks on TinyLLaMA 1.1B, LLaMA3.2 (1B, 3B), Phi 3.5 mini 3.8B, Qwen2.5 (0.5B, 1.5B, 3B), SmolLM2 1.7B, SmolLM3 3B, and Qwen3 (0.6B, 1.7B, 4B) reveal that our accelerator, at INT4 precision, achieves on average 336.4 tokens/s and 173 tokens/J. These results establish EdgeCIM as a compelling solution towards real-time, energy-efficient, latency-critical SLM inference at the edge.",
+      "identifiers": [
+        "SemanticScholar:6770e67ccb46e0d368d89056f9064bcc2a37998a"
+      ],
+      "semantic_scholar_id": "6770e67ccb46e0d368d89056f9064bcc2a37998a",
+      "canonical_id": "arXiv:2604.11512",
+      "arxiv_id": "2604.11512",
+      "doi": "10.48550/arXiv.2604.11512",
+      "authors": [
+        "Jinane Bazzi",
+        "Mariam Rakka",
+        "Fadi J. Kurdahi",
+        "M. Fouda",
+        "A. Eltawil"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 230,
+        "matched_prestigious_venue": null
+      },
+      "reason": "エッジ向け小規模言語モデルの自己回帰デコードを加速するCIMハードウェア・ソフトウェア協調設計EdgeCIMを提案し、デコードのGEMVボトルネックへの直接貢献である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Linear transformer: ReLU-based linear attention for O(n) complexity",
+      "source_url": "https://doi.org/10.1117/12.3116015",
+      "year": 2026,
+      "published": "2026-04-17",
+      "venue": "International Conference on Computer Vision, Algorithms, and Communication",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Transformer architecture is a dominant foundation for NLP, vision, and multimodal learning, but their standard softmax self-attention forms an n × n similarity matrix, causing O(n2) time and memory growth with sequence length and limiting long-context training and generation. This paper introduces a ReLU-based true linear attention operator that replaces only the score-and-normalization step inside the multihead attention sublayer while keeping projections, residual Add and Norm blocks, the FFN, and training/inference procedures unchanged. The method rewrites query–key interactions via a decomposable, softmax-free feature mapping and reorders computation into two linear stages: a query-independent key– value aggregation followed by a per-query linear readout. This avoids materializing the attention matrix and guarantees strict O(n) runtime and activation memory. FLOPs analysis under standardized settings shows lower compute than kernel-based linearized attention while matching baseline parameter counts. GPU benchmarks further confirm stable latency scaling and the ability to process sequence lengths that cause out-of-memory failures for quadratic attention. The proposed operator therefore improves extensibility and deployability for long-sequence modeling without changing the surrounding Transformer architecture.",
+      "identifiers": [
+        "SemanticScholar:2644681738f96b224cf6ba9d02ec5ff1ff0c67e0"
+      ],
+      "semantic_scholar_id": "2644681738f96b224cf6ba9d02ec5ff1ff0c67e0",
+      "doi": "10.1117/12.3116015",
+      "canonical_id": "DOI:10.1117/12.3116015",
+      "authors": [
+        "Yujie Zhu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 226,
+        "matched_prestigious_venue": null
+      },
+      "reason": "ReLUベースの真の線形注意演算子でO(n)時間・メモリを実現し、GPUベンチマークで長系列推論の遅延安定性を示す注意機構そのものの効率化である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-0fff201ca839",
+    "round": "libimp-0fff201ca839a45d-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-0fff201ca839a45d-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-0fff201ca839a45d-pre01.json",
+    "receipt": "sha256:c71854246ddf9b6a90be8432b753ccd1c96b909cf85874967bbf34bc16207969"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-0fff201ca839",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
