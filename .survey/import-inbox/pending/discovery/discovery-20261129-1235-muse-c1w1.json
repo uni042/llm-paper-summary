@@ -1,0 +1,555 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261129-c1w1",
+ "reference_main_sha": "bb9f00a79b6e56928890ee014bcf4d522a456bd3",
+ "record_count": 32,
+ "origin": "discovery_worklist",
+ "records": [
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2611.01704",
+   "identity_tokens": [
+    "arXiv:2611.01704"
+   ],
+   "title": "MatMoE: Matryoshka Mixture-of-Experts with Dynamic Mixed-Precision Quantization for Efficient Inference",
+   "reason": "Matryoshka PTQで専門家ごとにビット幅をデコードステップとシステム利用率に応じて動的に変えるMoE推論向け混合精度量子化を提案し、エッジ展開のレイテンシ制約へ適応する直接の推論効率化であるため",
+   "source_url": "https://arxiv.org/abs/2611.01704",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:35:00+09:00",
+   "last_checked_at": "2026-11-29T12:35:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 18
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2607.20481",
+   "identity_tokens": [
+    "arXiv:2607.20481"
+   ],
+   "title": "Routing Without Training: Controllable-Ratio LLM Offloading via Reliability Gating",
+   "reason": "ローカルLLMのサンプル間一致を信号にクラウドへオフロードする学習不要ルーティングCARGOを提案するが、対象はモデル選択と協調比率の制御であり推論実行機構そのものへの貢献は間接的であるため",
+   "source_url": "https://arxiv.org/abs/2607.20481",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:35:00+09:00",
+   "last_checked_at": "2026-11-29T12:35:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 19
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2611.07496",
+   "identity_tokens": [
+    "arXiv:2611.07496"
+   ],
+   "title": "ZYFA: Speed and Accuracy of FP8 FlashAttention on AMD CDNA4",
+   "reason": "AMD CDNA4上でFP8行列演算とsoftmaxの重ね合わせや数値精度対策を施したFlashAttentionプリフィルカーネルZYFAを実装しMI355Xでの達成スループットを示す注意カーネルの直接貢献であるため",
+   "source_url": "https://arxiv.org/abs/2611.07496",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:35:00+09:00",
+   "last_checked_at": "2026-11-29T12:35:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 19
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1007/s44443-026-01313-1",
+   "identity_tokens": [
+    "DOI:10.1007/s44443-026-01313-1"
+   ],
+   "title": "SATIN: a sparse attention application-specific instruction-set processor with custom mixed-precision extensions for energy-efficient edge inference of transformer large language models",
+   "reason": "疎性と混合精度をビット幅連続体として統一し、重要度信号でKVキャッシュのフェッチ深さまで制御するスパース注意ASIP SATINを提案し、エッジLLM推論のエネルギー効率を狙うハードウェア貢献であるため",
+   "source_url": "https://doi.org/10.1007/s44443-026-01313-1",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:35:00+09:00",
+   "last_checked_at": "2026-11-29T12:35:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 20
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.37394/23205.2026.25.21",
+   "identity_tokens": [
+    "DOI:10.37394/23205.2026.25.21"
+   ],
+   "title": "Inference-Time Compute Allocation in LLMs: Dynamic Depth and Token Selection for Efficient Problem Solving",
+   "reason": "層深さとトークン選択を入力に応じて動的に行い性能劣化の上限を保証するD2TS-LLMを提案し、エッジや遅延敏感クラウドでのLLM推論時計算配分を直接扱うため",
+   "source_url": "https://doi.org/10.37394/23205.2026.25.21",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:35:00+09:00",
+   "last_checked_at": "2026-11-29T12:35:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 22
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2606.25349",
+   "identity_tokens": [
+    "arXiv:2606.25349"
+   ],
+   "title": "General Linear-Layer Algorithms for Privacy-Preserving Transformer Inference",
+   "reason": "FHE/MPCハイブリッド型プライバシー保護Transformer推論で線形層の符号化に依存しない汎用アルゴリズム群を設計し、鍵切替やリング変換の通信・計算コスト削減を狙う推論システム貢献であるため",
+   "source_url": "https://arxiv.org/abs/2606.25349",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:35:00+09:00",
+   "last_checked_at": "2026-11-29T12:35:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 22
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2608.00481",
+   "identity_tokens": [
+    "arXiv:2608.00481"
+   ],
+   "title": "F-WANDA: Fisher-Reweighted Post-Training Pruning for Sustainable Deployment of Large Language Models",
+   "reason": "WANDAの保持予算をFisher情報で再配分するワンショット学習後プルーニングF-WANDAによりLLM圧縮の品質とプルーニングコストを両立させ、持続可能な展開向けモデル圧縮として直接寄与するため",
+   "source_url": "https://arxiv.org/abs/2608.00481",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:35:00+09:00",
+   "last_checked_at": "2026-11-29T12:35:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 23
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.38035/dit.v4i1.3623",
+   "identity_tokens": [
+    "DOI:10.38035/dit.v4i1.3623"
+   ],
+   "title": "Evolution and Adaptation of Large Language Models for Bahasa Indonesia",
+   "reason": "インドネシア語向けにIndoBERTからデコーダ型LLMへの発展と語彙適応・言語適応事前学習を評価する言語適応の研究であり、推論システムへの技術的貢献は確認できないため",
+   "source_url": "https://doi.org/10.38035/dit.v4i1.3623",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:35:00+09:00",
+   "last_checked_at": "2026-11-29T12:35:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 29
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2608.13571",
+   "identity_tokens": [
+    "arXiv:2608.13571"
+   ],
+   "title": "Not All Tokens Are Equal: Inflation-Aware Routing for Agentic LLM Systems",
+   "reason": "エージェントの再試行で膨らむトークンインフレを測りCoT Branching Entropyで予測してモデル層間ルーティングするInflationAgentを提案するが、扱うのはワークフローコストの計測とモデル選択で推論機構の改良ではないため",
+   "source_url": "https://arxiv.org/abs/2608.13571",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:35:00+09:00",
+   "last_checked_at": "2026-11-29T12:35:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 29
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1111/exsy.70251",
+   "identity_tokens": [
+    "DOI:10.1111/exsy.70251"
+   ],
+   "title": "Integrating Retrieval Augmentation and Decoding Intervention for Automated Program Repair",
+   "reason": "検索拡張とデコード介入を出力層で統合する自動プログラム修復手法RADI-PRであり、対象は欠陥修正タスクの精度であって推論効率やサービング機構への貢献ではないため",
+   "source_url": "https://doi.org/10.1111/exsy.70251",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:35:00+09:00",
+   "last_checked_at": "2026-11-29T12:35:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 51
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.54536/ajiri.v5i3.8311",
+   "identity_tokens": [
+    "DOI:10.54536/ajiri.v5i3.8311"
+   ],
+   "title": "Architectural Foundations for Latency-Aware Scalability in AI-Enhanced Enterprise Systems",
+   "reason": "AIコンポーネントを含む企業システムの遅延予算とスケーラビリティを論じるアーキテクチャ論であり、LLM推論に固有の機構や計測可能な推論システム貢献が abstract から確認できないため",
+   "source_url": "https://doi.org/10.54536/ajiri.v5i3.8311",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:35:00+09:00",
+   "last_checked_at": "2026-11-29T12:35:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 52
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2602.05909",
+   "identity_tokens": [
+    "arXiv:2602.05909"
+   ],
+   "title": "CLIP-Map: Structured Matrix Mapping for Parameter-Efficient CLIP Compression",
+   "reason": "Kronecker因子分解した学習可能行列で事前学習重みを写像するCLIP圧縮CLIP-Mapを提案するが、対象はCLIPのパラメータ効率圧縮でありLLM推論への適用は示されていないため",
+   "source_url": "https://arxiv.org/abs/2602.05909",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:35:00+09:00",
+   "last_checked_at": "2026-11-29T12:35:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 52
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.14077",
+   "identity_tokens": [
+    "arXiv:2603.14077"
+   ],
+   "title": "Enhancing Eye Feature Estimation from Event Data Streams through Adaptive Inference State Space Modeling",
+   "reason": "イベントデータストリームからの眼特徴推定に信号対雑音比で重みを適応させる状態空間モデルAISSMを提案する視覚センシング応用であり、LLM推論とは無関係であるため",
+   "source_url": "https://arxiv.org/abs/2603.14077",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:35:00+09:00",
+   "last_checked_at": "2026-11-29T12:35:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 53
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.26799",
+   "identity_tokens": [
+    "arXiv:2604.26799"
+   ],
+   "title": "MesonGS++: Post-training Compression of 3D Gaussian Splatting with Hyperparameter Searching",
+   "reason": "3D Gaussian Splattingのプルーニング・量子化・エントロピー符号化をサイズ認識で最適化するMesonGS++であり、対象は3D表現の保存圧縮でLLM推論ではないため",
+   "source_url": "https://arxiv.org/abs/2604.26799",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:35:00+09:00",
+   "last_checked_at": "2026-11-29T12:35:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 53
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.28781",
+   "identity_tokens": [
+    "arXiv:2606.28781"
+   ],
+   "title": "HyphaeDB: A Living Knowledge Topology for Agent-First Memory",
+   "reason": "HNSWグラフをエージェント間知識伝播の通信基盤とみなすエージェントメモリ基盤HyphaeDBであり、LLMの推論・サービング効率への貢献は確認できないため",
+   "source_url": "https://arxiv.org/abs/2606.28781",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:35:00+09:00",
+   "last_checked_at": "2026-11-29T12:35:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 53
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.01707",
+   "identity_tokens": [
+    "arXiv:2608.01707"
+   ],
+   "title": "On Topology's Role in ML Training Performance",
+   "reason": "fat-tree Closとtorusのトポロジが集合通信完了時間へ与える影響を解析する研究で対象はML学習ワークロードであり、推論システムは扱っていないため",
+   "source_url": "https://arxiv.org/abs/2608.01707",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:35:00+09:00",
+   "last_checked_at": "2026-11-29T12:35:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 54
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2609.00817",
+   "identity_tokens": [
+    "arXiv:2609.00817"
+   ],
+   "title": "Characterizing the Scalability and Performance of Large-Scale AI Training Under Multi-Tenancy",
+   "reason": "最大2400GPUでのAI学習の並列化戦略・相互接続・マルチテナンシー干渉を特性評価する研究であり、対象は学習性能で推論サービングではないため",
+   "source_url": "https://arxiv.org/abs/2609.00817",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:35:00+09:00",
+   "last_checked_at": "2026-11-29T12:35:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 54
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2609.34147",
+   "identity_tokens": [
+    "arXiv:2609.34147"
+   ],
+   "title": "SPEAR-Gen: Generation-Aware Pre-training for Unified Speech Representations",
+   "reason": "音声理解と生成を単一表現で担うSPEAR-Genの生成認識型事前学習を提案する音声表現学習であり、LLM推論システムへの貢献はないため",
+   "source_url": "https://arxiv.org/abs/2609.34147",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:35:00+09:00",
+   "last_checked_at": "2026-11-29T12:35:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 54
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.02502",
+   "identity_tokens": [
+    "arXiv:2610.02502"
+   ],
+   "title": "RAPID: Row-Parallel Arithmetic Processing in DRAM",
+   "reason": "DRAM内演算の行指向・ワード並列化を可能にするBROADを提案する汎用PUMアーキテクチャであり、メモリ内計算として関連するがLLM推論への適用や評価は abstract で確認できないため",
+   "source_url": "https://arxiv.org/abs/2610.02502",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:35:00+09:00",
+   "last_checked_at": "2026-11-29T12:35:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 55
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.07100",
+   "identity_tokens": [
+    "arXiv:2610.07100"
+   ],
+   "title": "When to Remember, When to Abstain: Category-Conditioned Retention for Reliable Agent Memory",
+   "reason": "永続エージェントメモリの保持判断を主張カテゴリ別の信頼度閾値で制御する信頼性研究であり、対象は記憶内容の正しさで推論システムではないため",
+   "source_url": "https://arxiv.org/abs/2610.07100",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:35:00+09:00",
+   "last_checked_at": "2026-11-29T12:35:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 55
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.08255",
+   "identity_tokens": [
+    "arXiv:2610.08255"
+   ],
+   "title": "HE-OFT: Privacy-Preserving One-Shot Federated Fine-Tuning under Homomorphic Encryption",
+   "reason": "同型暗号下で訓練済みモデルを誰にも渡さないワンショット連合ファインチューニングHE-OFTを提案する学習プロトコルであり、推論ではなく訓練側の技術であるため",
+   "source_url": "https://arxiv.org/abs/2610.08255",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:35:00+09:00",
+   "last_checked_at": "2026-11-29T12:35:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 55
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.13395",
+   "identity_tokens": [
+    "arXiv:2610.13395"
+   ],
+   "title": "ProgramGym: Scaling Training Environments for Long-Horizon Program Reproduction Agents",
+   "reason": "リポジトリから検証可能な訓練環境を構築するProgramGymは長期間プログラム再現エージェントの訓練基盤であり、LLM推論システムへの貢献はないため",
+   "source_url": "https://arxiv.org/abs/2610.13395",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:35:00+09:00",
+   "last_checked_at": "2026-11-29T12:35:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 56
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.18484",
+   "identity_tokens": [
+    "arXiv:2610.18484"
+   ],
+   "title": "ReTerm: Recovery Training for Self-Improving Terminal Agents",
+   "reason": "失敗タスクからの自己回復をSFTとGRPOで学習するターミナルエージェントReTermの訓練手法であり、推論効率ではなくエージェントのタスク遂行学習が対象であるため",
+   "source_url": "https://arxiv.org/abs/2610.18484",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:35:00+09:00",
+   "last_checked_at": "2026-11-29T12:35:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 56
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.25373",
+   "identity_tokens": [
+    "arXiv:2610.25373"
+   ],
+   "title": "MemDerive: A Diagnostic Benchmark for Agent Memory over Evolving Data",
+   "reason": "進化する履歴から導出状態を問うエージェントメモリ診断ベンチマークMemDeriveであり、評価対象はメモリの状態追跡であって推論システム機構ではないため",
+   "source_url": "https://arxiv.org/abs/2610.25373",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:35:00+09:00",
+   "last_checked_at": "2026-11-29T12:35:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 56
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.30989",
+   "identity_tokens": [
+    "arXiv:2610.30989"
+   ],
+   "title": "ColaBench: Evaluating Memory-Guided Knowledge Acquisition in Personal Agents",
+   "reason": "個人エージェントの長期履歴を用いた知識獲得を評価する合成ベンチマークColaBenchであり、推論システムへの技術的貢献は含まれないため",
+   "source_url": "https://arxiv.org/abs/2610.30989",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:35:00+09:00",
+   "last_checked_at": "2026-11-29T12:35:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 57
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.39790",
+   "identity_tokens": [
+    "arXiv:2610.39790"
+   ],
+   "title": "Long-Term Agent Memory through Complementary Curation and Consolidation",
+   "reason": "エピソード記憶と構造化関係記憶を統合・圧縮する長期対話エージェントのメモリアーキテクチャの実証研究であり、LLM推論・サービングの効率化機構ではないため",
+   "source_url": "https://arxiv.org/abs/2610.39790",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:35:00+09:00",
+   "last_checked_at": "2026-11-29T12:35:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 57
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2611.10049",
+   "identity_tokens": [
+    "arXiv:2611.10049"
+   ],
+   "title": "LoRazor: Trimming Adapter Execution for Efficient Multi-LoRA Serving",
+   "reason": "複数LoRAサービングでアダプタを生成途中に早期解放しアクティブ行対応GPUカーネルと組み合わせるLoRazorを提案し、マルチLoRA推論のスループットを直接改善するため",
+   "source_url": "https://arxiv.org/abs/2611.10049",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:35:00+09:00",
+   "last_checked_at": "2026-11-29T12:35:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 57
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2611.10832",
+   "identity_tokens": [
+    "arXiv:2611.10832"
+   ],
+   "title": "Firepool: Brokering Warm GPU Capacity for Agentic and RL Workloads at LinkedIn",
+   "reason": "LinkedInで短時間GPUジョブ向けにウォームなpodを仲介するFirepoolを報告するが、対象はエージェント実行とRLワークロードのGPU容量ブローカリングでありLLM推論サービング自体の機構ではないため",
+   "source_url": "https://arxiv.org/abs/2611.10832",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:35:00+09:00",
+   "last_checked_at": "2026-11-29T12:35:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 58
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:79dd9e62f0e3ba35ce54d98b32750933e91a972a",
+   "identity_tokens": [
+    "SemanticScholar:79dd9e62f0e3ba35ce54d98b32750933e91a972a"
+   ],
+   "title": "Representations and Computations in Transformers that Support Generalization on Structured Tasks",
+   "reason": "コピーやソート等の構造化タスクでTransformerが汎化する際の注意ヘッドとトークン表現の役割を解明する表現・計算の理論研究であり、推論システムへの技術的貢献はないため",
+   "source_url": "https://www.semanticscholar.org/paper/79dd9e62f0e3ba35ce54d98b32750933e91a972a",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:35:00+09:00",
+   "last_checked_at": "2026-11-29T12:35:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 35
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1007/s10515-024-00451-y",
+   "identity_tokens": [
+    "DOI:10.1007/s10515-024-00451-y"
+   ],
+   "title": "Rethinking AI code generation: a one-shot correction approach based on user feedback",
+   "reason": "ユーザーフィードバックによるワンショット修正でコード生成モデルの出力を直す手法の提案であり、対象はコード生成タスクの対話的修正であって推論システムではないため",
+   "source_url": "https://doi.org/10.1007/s10515-024-00451-y",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:35:00+09:00",
+   "last_checked_at": "2026-11-29T12:35:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 153
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1007/s10586-026-06370-9",
+   "identity_tokens": [
+    "DOI:10.1007/s10586-026-06370-9"
+   ],
+   "title": "ScaleBench: a scalable and affordable benchmark for evaluating AI clusters",
+   "reason": "大規模AIクラスタの公平な比較とボトルネック発見のためのベンチマークScaleBenchを提案するが、対象はAIクラスタ全般の計測でありLLM推論に特化した機構や評価は確認できないため",
+   "source_url": "https://doi.org/10.1007/s10586-026-06370-9",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:35:00+09:00",
+   "last_checked_at": "2026-11-29T12:35:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 154
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1007/s10664-025-10762-7",
+   "identity_tokens": [
+    "DOI:10.1007/s10664-025-10762-7"
+   ],
+   "title": "Repository-level code completion with adaptive segmentation and fused retrieval",
+   "reason": "適応的セグメンテーションと融合検索によるリポジトリレベルコード補完の精度改善が目的であり、検索拡張は補完タスクの入力構築であって推論システムへの貢献ではないため",
+   "source_url": "https://doi.org/10.1007/s10664-025-10762-7",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:35:00+09:00",
+   "last_checked_at": "2026-11-29T12:35:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 154
+  }
+ ]
+}
