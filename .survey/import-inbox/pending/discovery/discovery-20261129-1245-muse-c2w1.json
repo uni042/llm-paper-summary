@@ -1,0 +1,776 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261129-c2w1",
+ "reference_main_sha": "bb9f00a79b6e56928890ee014bcf4d522a456bd3",
+ "record_count": 45,
+ "origin": "discovery_worklist",
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.16911",
+   "identity_tokens": [
+    "arXiv:2610.16911"
+   ],
+   "title": "Audit tools of the trade: Automated Auditor Elicitation Can Be Sensitive to the Context the Auditor Is Given",
+   "reason": "自動AI監査者への文脈付与が監査挙動に与える影響の研究であり、LLM推論・サービング機構への貢献はない。",
+   "source_url": "https://arxiv.org/abs/2610.16911",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 205
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.17224",
+   "identity_tokens": [
+    "arXiv:2610.17224"
+   ],
+   "title": "CodeLift: Your Test Suite Is Secretly a Dense SWE Curriculum",
+   "reason": "テスト合格率報酬を較正するSWEエージェント向け強化学習手法であり、推論システムへの直接貢献はない。",
+   "source_url": "https://arxiv.org/abs/2610.17224",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 206
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.18499",
+   "identity_tokens": [
+    "arXiv:2610.18499"
+   ],
+   "title": "EgoOmniWorld: Unifying Egocentric Understanding via Ego-Action-World Interactions",
+   "reason": "一人称視点ビデオ理解のベンチマーク構築が主題であり、LLM推論機構への貢献はない。",
+   "source_url": "https://arxiv.org/abs/2610.18499",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 206
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.19362",
+   "identity_tokens": [
+    "arXiv:2610.19362"
+   ],
+   "title": "Tail Competition Explains Scaling in Best-of-N Sampling for Verifiable Problems",
+   "reason": "Best-of-Nサンプリングのスケーリングを極値理論で解析する推論時計算の理論研究であり、サービングやデコード機構そのものの提案ではないため保留。",
+   "source_url": "https://arxiv.org/abs/2610.19362",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 206
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.20174",
+   "identity_tokens": [
+    "arXiv:2610.20174"
+   ],
+   "title": "RM-OPD: On-Policy Distillation for Generative Reward Models",
+   "reason": "生成型報酬モデルのオンポリシー蒸留による学習手法であり、推論効率・サービングへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2610.20174",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 207
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.20935",
+   "identity_tokens": [
+    "arXiv:2610.20935"
+   ],
+   "title": "RAC: A Relational Agent Contract for Constraint-Governed Engineering Tasks",
+   "reason": "制約付き工学タスク向けエージェント契約（観測・行動・検証の枠組み）であり、LLM推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2610.20935",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 207
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.21614",
+   "identity_tokens": [
+    "arXiv:2610.21614"
+   ],
+   "title": "Qwen-Audio-Jev: A Unified Interface for Audio Decisions",
+   "reason": "自己回帰生成を専用決定ヘッドで置き換え音声判断の遅延削減を狙うが、主目的は音声理解タスクの応用であり推論機構の一般性が限定的なため保留。",
+   "source_url": "https://arxiv.org/abs/2610.21614",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 207
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.22380",
+   "identity_tokens": [
+    "arXiv:2610.22380"
+   ],
+   "title": "Trust but Verify: Designing Region-Inhomogeneous Forward Dynamics for Discrete Diffusion",
+   "reason": "離散拡散言語モデルの前方過程設計と推論時サンプラーを提案するが、生成品質の改善が主眼で推論効率・サービングへの直接貢献は限定的なため保留。",
+   "source_url": "https://arxiv.org/abs/2610.22380",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 208
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.22984",
+   "identity_tokens": [
+    "arXiv:2610.22984"
+   ],
+   "title": "Self-Evolving Agents Can Repair Failures but Struggle to Generalize from Them",
+   "reason": "失敗経験のみから自己進化するLLMエージェントの実証研究であり、推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2610.22984",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 208
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.24177",
+   "identity_tokens": [
+    "arXiv:2610.24177"
+   ],
+   "title": "Self-Improving Video-to-Action Models",
+   "reason": "ビデオ生成計画に追従するvideo-to-actionモデルを自己教師ありで学ぶロボティクス研究であり、LLM推論への貢献はない。",
+   "source_url": "https://arxiv.org/abs/2610.24177",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 209
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.24378",
+   "identity_tokens": [
+    "arXiv:2610.24378"
+   ],
+   "title": "PACE-Mem: Prefix-Aware Complementary Evidence for Multimodal Agents",
+   "reason": "マルチモーダルエージェントの長期記憶から文脈へ入れる証拠を選択する検索手法であり、推論コストへの関係は間接的で主目的は回答品質のため保留。",
+   "source_url": "https://arxiv.org/abs/2610.24378",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 209
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.24899",
+   "identity_tokens": [
+    "arXiv:2610.24899"
+   ],
+   "title": "HybridResearcher: Bridging the Structured-Unstructured Boundary for Deep Research Agents",
+   "reason": "構造化・非構造化ソースを跨ぐ深掘り調査エージェントの学習手法であり、推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2610.24899",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 209
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.25447",
+   "identity_tokens": [
+    "arXiv:2610.25447"
+   ],
+   "title": "Enhanced Masked Diffusion Unlearning",
+   "reason": "マスク拡散言語モデル向け機械アンラーニング手法の改良であり、推論・サービングへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2610.25447",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 210
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.25959",
+   "identity_tokens": [
+    "arXiv:2610.25959"
+   ],
+   "title": "EmbodiedWorld-200K: Toward Embodied World Agents via Embodied-Planning Dataset and Interactive World Models",
+   "reason": "身体性エージェント向けの大規模計画データセットと対話型ワールドモデルの公開であり、LLM推論機構への貢献はない。",
+   "source_url": "https://arxiv.org/abs/2610.25959",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 210
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.26826",
+   "identity_tokens": [
+    "arXiv:2610.26826"
+   ],
+   "title": "RefCraft: Benchmarking Visual-Reference-Conditioned Agentic Generation through Web Development",
+   "reason": "視覚参照を用いるWeb開発エージェント生成のベンチマークであり、推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2610.26826",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 210
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.27371",
+   "identity_tokens": [
+    "arXiv:2610.27371"
+   ],
+   "title": "M3D-FLOW: A Monolithic 3-D-Stackable Processing-Near-DRAM Architecture for Generative Normalizing Flow Applications",
+   "reason": "正規化フロー（画像生成）向けの3D積層PNMアーキテクチャであり、対象ワークロードがLLM推論ではない。",
+   "source_url": "https://arxiv.org/abs/2610.27371",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 211
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.28405",
+   "identity_tokens": [
+    "arXiv:2610.28405"
+   ],
+   "title": "DIVE: Benchmarking Full-Duplex Interaction with Visual Engagement in Continuous Streams",
+   "reason": "連続マルチモーダルストリームでの全二重対話を測るMLLMベンチマークであり、推論機構への貢献はない。",
+   "source_url": "https://arxiv.org/abs/2610.28405",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 211
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.28483",
+   "identity_tokens": [
+    "arXiv:2610.28483"
+   ],
+   "title": "Exploring Temporal Context-Aware Physical Grounding in Latent World Models",
+   "reason": "JEPA系潜在ワールドモデルへ時間文脈集約と行動計画を組み込む学習研究であり、LLM推論への貢献はない。",
+   "source_url": "https://arxiv.org/abs/2610.28483",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 211
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.29332",
+   "identity_tokens": [
+    "arXiv:2610.29332"
+   ],
+   "title": "Do Coding Agents Understand Why Systems Crash---and Why They Don't?",
+   "reason": "コーディングエージェントがシステムクラッシュを予測できるかの評価研究であり、推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2610.29332",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 212
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.30790",
+   "identity_tokens": [
+    "arXiv:2610.30790"
+   ],
+   "title": "Agentic Knowledge-Model Co-Evolution via Consistency Regularization",
+   "reason": "経験から知識とモデルを共進化させるエージェント学習フレームワークであり、推論効率への直接貢献はない。",
+   "source_url": "https://arxiv.org/abs/2610.30790",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 213
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.31692",
+   "identity_tokens": [
+    "arXiv:2610.31692"
+   ],
+   "title": "Chaos and bifurcations in continuous language-model feedback",
+   "reason": "言語モデルの自己フィードバックループを力学系として解析する研究であり、推論機構の提案ではない。",
+   "source_url": "https://arxiv.org/abs/2610.31692",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 213
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.33753",
+   "identity_tokens": [
+    "arXiv:2610.33753"
+   ],
+   "title": "Ring-0 by Default: Agents as Operating Systems (AaOS)",
+   "reason": "LLMエージェントをOSとして捉える分析・ポジション論文であり、推論システムの機構提案はない。",
+   "source_url": "https://arxiv.org/abs/2610.33753",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 214
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.34609",
+   "identity_tokens": [
+    "arXiv:2610.34609"
+   ],
+   "title": "Audio-R1: Audio Reasoning through Reinforcement Learning on Self-Supervised Tasks",
+   "reason": "音声自己教師ありタスクを報酬に使う音声言語モデルのRLポストトレーニングであり、推論への貢献はない。",
+   "source_url": "https://arxiv.org/abs/2610.34609",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 214
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.34890",
+   "identity_tokens": [
+    "arXiv:2610.34890"
+   ],
+   "title": "AIPC: Evidence-Guided Agent Workflows for PyTorch Project Deployment",
+   "reason": "PyTorch推論プロジェクトをNPUへ移植・最適化するエージェントワークフローであり、対象は推論デプロイ工程の自動化で推論システム自体の機構ではないため保留。",
+   "source_url": "https://arxiv.org/abs/2610.34890",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 214
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.37666",
+   "identity_tokens": [
+    "arXiv:2610.37666"
+   ],
+   "title": "ThinkWorld: World Imagination Reinforces Chain-of-Dynamics Reasoning",
+   "reason": "人手ビデオからVLAモデルの行動推論を学ぶロボティクス研究であり、LLM推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2610.37666",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 215
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.41390",
+   "identity_tokens": [
+    "arXiv:2610.41390"
+   ],
+   "title": "Hierarchical Dual-Graph Retrieval for Long-form Audio Reasoning",
+   "reason": "長尺音声推論向け階層グラフRAGで全音声処理より低コストを謳うが、主眼は検索による推論精度でありサービング機構への貢献は間接的なため保留。",
+   "source_url": "https://arxiv.org/abs/2610.41390",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 215
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2611.02017",
+   "identity_tokens": [
+    "arXiv:2611.02017"
+   ],
+   "title": "Switch-SWE: Do Coding Agents Hold Focus When Switching Between Unfinished Tasks?",
+   "reason": "未完了タスク切替時のコーディングエージェントの集中維持を測るベンチマークであり、推論への貢献はない。",
+   "source_url": "https://arxiv.org/abs/2611.02017",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 216
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2611.03852",
+   "identity_tokens": [
+    "arXiv:2611.03852"
+   ],
+   "title": "Why Pay for Long Reasoning When Rewrite Do Trick? Causal Effects of Reasoning History Compaction on Future Generation and Agent Cost",
+   "reason": "推論履歴を圧縮して後続生成トークンとエージェントコストを減らす推論時介入だが、機構は履歴書き換えでありサービング／KV等のシステム貢献は間接的なため保留。",
+   "source_url": "https://arxiv.org/abs/2611.03852",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 216
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2611.04141",
+   "identity_tokens": [
+    "arXiv:2611.04141"
+   ],
+   "title": "Where Do Distilled Students Store Thinking?",
+   "reason": "蒸留生徒のLoRAアダプタが推論様式をどこに保持するかの解釈可能性研究であり、推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2611.04141",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 216
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2611.07593",
+   "identity_tokens": [
+    "arXiv:2611.07593"
+   ],
+   "title": "TACT-KV: Tri-Axis Cosine Transform for Compressing Volumetric KV Caches in Medical VLMs",
+   "reason": "3D医療VLMの体積KVキャッシュに対し3軸DCT・層別ビット配分・量子化によるKVキャッシュ圧縮法TACT-KVを提案し、KVキャッシュ圧縮そのものが具体的貢献である。",
+   "source_url": "https://arxiv.org/abs/2611.07593",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 217
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2611.08367",
+   "identity_tokens": [
+    "arXiv:2611.08367"
+   ],
+   "title": "CascadeFilter: Cost-Efficient Semantic Filtering with Joint Threshold Selection",
+   "reason": "小モデルからオラクルへ段階的に回す意味フィルタリングでLLM推論コストを最小化するが、主目的はデータ分析演算の実行であり推論システム一般への貢献は限定的なため保留。",
+   "source_url": "https://arxiv.org/abs/2611.08367",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 217
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2611.11780",
+   "identity_tokens": [
+    "arXiv:2611.11780"
+   ],
+   "title": "Planners Exploit Deterministic Error: Dithered Low-Bit World Models",
+   "reason": "低ビット量子化したワールドモデルをプランナが悪用する現象とディザリング対策を示すが、対象はロボット制御用ワールドモデルでLLM推論ではないため保留。",
+   "source_url": "https://arxiv.org/abs/2611.11780",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 217
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2611.16301",
+   "identity_tokens": [
+    "arXiv:2611.16301"
+   ],
+   "title": "LoCoJAX: Host-Local Coordination for Small-Model RL on TPUs",
+   "reason": "小モデルRLのロールアウト／学習をTPUホストローカルに協調させる基盤で、デコード重みワークロードの計測を含むが主目的はRL学習スループットのため保留。",
+   "source_url": "https://arxiv.org/abs/2611.16301",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 218
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.03508",
+   "identity_tokens": [
+    "arXiv:2603.03508"
+   ],
+   "title": "Raising Bars, Not Parameters: LilMoo Compact Language Model for Hindi",
+   "reason": "ヒンディー語小規模言語モデルをゼロから学習する研究であり、推論・サービングへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2603.03508",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 406
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2608.13076",
+   "identity_tokens": [
+    "arXiv:2608.13076"
+   ],
+   "title": "SPADE: Speculative Decoding for Precise and Low Cost Distributed Edge Cloud Inference",
+   "reason": "エッジのドラフトモデルとクラウドの検証モデルを跨ぐ投機的デコードによる分散エッジクラウド推論フレームワークSPADEを提案し、推論遅延とクラウドコスト削減が具体的貢献である。",
+   "source_url": "https://arxiv.org/abs/2608.13076",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 409
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2401.05031",
+   "identity_tokens": [
+    "arXiv:2401.05031"
+   ],
+   "title": "OTAS: An Elastic Transformer Serving System via Token Adaptation",
+   "reason": "トークン適応とSLO別バッチングにより負荷変動へ弾力的に対応するTransformerサービングシステムOTASを提案し、サービング機構そのものが貢献である。",
+   "source_url": "https://arxiv.org/abs/2401.05031",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 409
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2601.12150",
+   "identity_tokens": [
+    "arXiv:2601.12150"
+   ],
+   "title": "Enhanced Diagnostic Performance Via Large-Resolution Inference Optimization for Pathology Foundation Models",
+   "reason": "病理全スライド画像推論で注意をスパース化しトークンを間引く高速化だが、対象は病理画像基盤モデルでありLLM推論ではないため保留。",
+   "source_url": "https://arxiv.org/abs/2601.12150",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 410
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2512.08814",
+   "identity_tokens": [
+    "arXiv:2512.08814"
+   ],
+   "title": "Ask, Answer, and Detect: Role-Playing LLMs for Personality Detection with Question-Conditioned Mixture-of-Experts",
+   "reason": "質問条件付きMoEは性格検出応用の構成要素であり、MoE推論やサービングへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2512.08814",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 411
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1145/3767295.3769346",
+   "identity_tokens": [
+    "DOI:10.1145/3767295.3769346"
+   ],
+   "title": "TailorLLM: Collaborative End-Cloud Inference of Large and Small Language Models Based on Low-Rank Adaptation",
+   "reason": "低ランク適応に基づくタスク単位のエンド・クラウド協調LLM推論TailorLLMを提案し、端末側アダプタ管理による遅延とクラウドコストの最適化が具体的貢献である。",
+   "source_url": "https://doi.org/10.1145/3767295.3769346",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 412
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1109/CCGrid68966.2026.00022",
+   "identity_tokens": [
+    "DOI:10.1109/CCGrid68966.2026.00022"
+   ],
+   "title": "EmbdC: Error-Bounded Lossy Video Embedding Compression for On-Device LLM Inference",
+   "reason": "分割DNN型のオンデバイスVideo LLM推論で埋め込みを誤差有界に圧縮するEmbdCを提案し、圧縮率21.91倍とTTFT 3.68倍改善を示すオンデバイス推論への直接貢献である。",
+   "source_url": "https://doi.org/10.1109/CCGrid68966.2026.00022",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 414
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1117/12.3116015",
+   "identity_tokens": [
+    "DOI:10.1117/12.3116015"
+   ],
+   "title": "Linear transformer: ReLU-based linear attention for O(n) complexity",
+   "reason": "ReLUベースの真の線形注意演算子でO(n)時間・メモリを実現し、GPUベンチマークで長系列推論の遅延安定性を示す注意機構そのものの効率化である。",
+   "source_url": "https://doi.org/10.1117/12.3116015",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 414
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2604.11512",
+   "identity_tokens": [
+    "arXiv:2604.11512"
+   ],
+   "title": "EdgeCIM: A Hardware-Software Co-Design for CIM-Based Acceleration of Small Language Models",
+   "reason": "エッジ向け小規模言語モデルの自己回帰デコードを加速するCIMハードウェア・ソフトウェア協調設計EdgeCIMを提案し、デコードのGEMVボトルネックへの直接貢献である。",
+   "source_url": "https://arxiv.org/abs/2604.11512",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 414
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.3103/S1060992X25601733",
+   "identity_tokens": [
+    "DOI:10.3103/S1060992X25601733"
+   ],
+   "title": "Memory Stream: Enhancing Information Flow in Recurrent Memory Transformers for Efficient Long-Context Training",
+   "reason": "再帰メモリTransformerへ層別メモリ状態を導入する長文脈アーキテクチャだが、評価と主眼は効率的学習（カリキュラム不要化）であり推論への直接貢献は限定的なため保留。",
+   "source_url": "https://doi.org/10.3103/S1060992X25601733",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 415
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2603.05727",
+   "identity_tokens": [
+    "arXiv:2603.05727"
+   ],
+   "title": "Structured Multidimensional Representation Learning for Large Language Models",
+   "reason": "埋め込み空間のスペクトル分解でエンコーダのパラメータを削減するTensor Transformerだが、主眼は表現学習アーキテクチャであり推論効率の具体的検証が薄いため保留。",
+   "source_url": "https://arxiv.org/abs/2603.05727",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 420
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.15953",
+   "identity_tokens": [
+    "arXiv:2603.15953"
+   ],
+   "title": "A Family of LLMs Liberated from Static Vocabularies",
+   "reason": "静的語彙を持たないバイトレベルLLMファミリの提案であり、トークナイゼーション変更が主題で推論・サービングへの直接貢献は示されていない。",
+   "source_url": "https://arxiv.org/abs/2603.15953",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T12:45:00+09:00",
+   "last_checked_at": "2026-11-29T12:45:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 420
+  }
+ ]
+}
