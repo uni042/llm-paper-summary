@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-aa9a28bbb7dd79db-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.18105",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.18105",
+    "identity_tokens": [
+      "arXiv:2604.18105"
+    ],
+    "reason": "NIM4-ASRはLLMベース音声認識の実運用向けにエンコーダとLLMの役割分担と多段学習を再設計し省資源配備と幻覚抑制を狙うフレームワークであり、効率化の工夫はあるが対象は音声認識モデルの学習・適応が中心でLLM推論機構の貢献が薄いため境界に分類する",
+    "first_checked_at": "2026-11-29T22:15:10+00:00",
+    "last_checked_at": "2026-11-29T22:15:10+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "NIM4-ASR: Towards Efficient, Robust, and Customizable Real-Time LLM-Based ASR"
+  },
+  "processed_at": "2026-11-29T22:15:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-aa9a28bbb7dd",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

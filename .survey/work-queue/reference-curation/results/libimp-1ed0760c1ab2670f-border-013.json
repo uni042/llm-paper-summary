@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1ed0760c1ab2670f-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.11776",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.11776",
+    "identity_tokens": [
+      "arXiv:2610.11776"
+    ],
+    "reason": "対話履歴をパラメータへ符号化する個人化言語モデルのため、証拠を直接プールする経路と連想状態を逐次更新する経路を融合して履歴条件付きLoRAアダプタを作るDPPMを提案するが、主目的は個人化の精度であり推論文脈の削減は副次的であるため",
+    "first_checked_at": "2026-11-29T22:15:09+00:00",
+    "last_checked_at": "2026-11-29T22:15:09+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "DPPM: Dual-Path Parametric Memory for Personalized Language Models"
+  },
+  "processed_at": "2026-11-29T22:15:09+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1ed0760c1ab2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

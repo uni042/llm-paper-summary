@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1ed0760c1ab2670f-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2607.05969",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2607.05969",
+    "identity_tokens": [
+      "arXiv:2607.05969"
+    ],
+    "reason": "層ごとの隠れ状態として知識断片を保持する潜在記憶で、更新時の位置符号化のずれと対象断片の追跡不能による性能劣化に対し、中間層の注意密度を追跡信号に断片の並べ替えと除去を行うMemDefragを提案するが、対象は長期記憶パラダイムであり通常の推論実行系とは距離があるため",
+    "first_checked_at": "2026-11-29T22:15:09+00:00",
+    "last_checked_at": "2026-11-29T22:15:09+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "MemDefrag: Latent Memory Defragmentation for Large Language Models"
+  },
+  "processed_at": "2026-11-29T22:15:09+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1ed0760c1ab2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

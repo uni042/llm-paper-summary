@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cbe430fbc9d728b9-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2511.02302",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2511.02302",
+    "identity_tokens": [
+      "arXiv:2511.02302"
+    ],
+    "reason": "FP8-Flow-MoEは671B級MoEの学習データフローをFP8中心にして二重量子化誤差とキャスト回数を減らす学習レシピであり、abstractで確認できる効果は学習スループットと学習時メモリ削減のみで、推論への具体的適用が示されていないため対象外とする",
+    "first_checked_at": "2026-11-29T22:15:10+00:00",
+    "last_checked_at": "2026-11-29T22:15:10+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "FP8-Flow-MoE: A Casting-Free FP8 Recipe without Double Quantization Error"
+  },
+  "processed_at": "2026-11-29T22:15:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cbe430fbc9d7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

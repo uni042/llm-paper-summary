@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cbe430fbc9d728b9-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2512.22174",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2512.22174",
+    "identity_tokens": [
+      "arXiv:2512.22174"
+    ],
+    "reason": "BitFlipScopeはデプロイ済みLLMのビット反転故障を参照モデルとの差分解析や残差経路摂動で局所化し復旧につなげる信頼性フレームワークであり、推論運用に隣接するが目的は故障診断であって推論効率化の機構ではないため境界に分類する",
+    "first_checked_at": "2026-11-29T22:15:10+00:00",
+    "last_checked_at": "2026-11-29T22:15:10+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "BitFlipScope: Scalable Fault Localization and Recovery for Bit-Flip Corruptions in LLMs"
+  },
+  "processed_at": "2026-11-29T22:15:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cbe430fbc9d7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-aa9a28bbb7dd79db-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2401.15269",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2401.15269",
+    "identity_tokens": [
+      "arXiv:2401.15269",
+      "id:arXiv:2401.15269",
+      "url:https://arxiv.org/abs/2401.15269"
+    ],
+    "reason": "Self-BioRAGは生物医学テキスト向けに84k件の生医指導データで学習し反省トークンで検索と自己反省を行う医療RAGフレームワークであり、主目的は医療質問応答の精度向上というドメイン応用で推論システムへの機構的貢献が確認できないため対象外とする",
+    "first_checked_at": "2026-11-29T17:35:10+00:00",
+    "last_checked_at": "2026-11-29T22:15:10+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md",
+      "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md",
+      "papers/training/01-training-offload-memory-systems/2019-1910.02054-zero.md",
+      "worker-worklist discovery_review"
+    ],
+    "title": "Improving medical reasoning through retrieval and self-reflection with retrieval-augmented large language models"
+  },
+  "processed_at": "2026-11-29T22:15:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-aa9a28bbb7dd",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

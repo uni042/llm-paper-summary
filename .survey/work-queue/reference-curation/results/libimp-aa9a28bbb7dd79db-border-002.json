@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-aa9a28bbb7dd79db-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/ispass64960.2025.00018",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/ispass64960.2025.00018",
+    "identity_tokens": [
+      "DOI:10.1109/ispass64960.2025.00018"
+    ],
+    "reason": "ConCCLはGPU上の計算・通信同時実行の干渉を特性評価しスケジュール優先付けと計算資源分割、DMAエンジン活用で改善する汎用MLランタイム研究であり、学習と推論の両方を対象とするがLLM推論特化の機構ではなく汎用GPU最適化のため境界に分類する",
+    "first_checked_at": "2026-11-29T22:15:10+00:00",
+    "last_checked_at": "2026-11-29T22:15:10+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "ConCCL: Optimizing ML Concurrent Computation and Communication with GPU DMA Engines"
+  },
+  "processed_at": "2026-11-29T22:15:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-aa9a28bbb7dd",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

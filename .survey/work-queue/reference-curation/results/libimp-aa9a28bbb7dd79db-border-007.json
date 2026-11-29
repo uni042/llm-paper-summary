@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-aa9a28bbb7dd79db-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.03478",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.03478",
+    "identity_tokens": [
+      "arXiv:2602.03478"
+    ],
+    "reason": "LLMルータが緩い予算下で高価な強モデルを選好し過払いになる現象を分析し、同等効用なら低コストモデルを優先するEquiRouterを提案する研究であり、推論コスト配分というサービング層の主題だが機構はモデル選択ポリシーで実行系の貢献が薄いため境界に分類する",
+    "first_checked_at": "2026-11-29T22:15:10+00:00",
+    "last_checked_at": "2026-11-29T22:15:10+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "When LLM Routers Overpay: The Cost of Strong-Model Preference"
+  },
+  "processed_at": "2026-11-29T22:15:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-aa9a28bbb7dd",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

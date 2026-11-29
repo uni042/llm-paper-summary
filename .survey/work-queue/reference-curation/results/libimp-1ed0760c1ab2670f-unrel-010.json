@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1ed0760c1ab2670f-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2605.11235",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2605.11235",
+    "identity_tokens": [
+      "arXiv:2605.11235"
+    ],
+    "reason": "強化学習微調整のカリキュラム判断を、プロンプト内報酬分散の予測としてモデル内部へ取り込むMETISにより学習配分を決める微調整手法であり、対象が学習過程で推論実行系の機構ではないため",
+    "first_checked_at": "2026-11-29T22:15:09+00:00",
+    "last_checked_at": "2026-11-29T22:15:09+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Internalizing Curriculum Judgment for LLM Reinforcement Fine-Tuning"
+  },
+  "processed_at": "2026-11-29T22:15:09+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1ed0760c1ab2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

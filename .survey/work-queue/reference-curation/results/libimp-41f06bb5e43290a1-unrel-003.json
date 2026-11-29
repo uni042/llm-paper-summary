@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-41f06bb5e43290a1-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/icc52391.2025.11161984",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/icc52391.2025.11161984",
+    "identity_tokens": [
+      "DOI:10.1109/icc52391.2025.11161984"
+    ],
+    "reason": "MobileNetV3による到来角推定というIoT向け信号処理応用を対象に、ブロックごとの寄与度に応じた構造化プルーニングでモデルを圧縮した事例であり、LLM推論システムへの技術的貢献はないため",
+    "first_checked_at": "2026-11-29T22:15:09+00:00",
+    "last_checked_at": "2026-11-29T22:15:09+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Structured Nonuniform Pruning for Tiny Angle-of-Arrival Deep Learning Models"
+  },
+  "processed_at": "2026-11-29T22:15:09+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-41f06bb5e432",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

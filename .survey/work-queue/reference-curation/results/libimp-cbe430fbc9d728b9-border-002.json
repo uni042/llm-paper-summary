@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cbe430fbc9d728b9-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2409.12468",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2409.12468",
+    "identity_tokens": [
+      "arXiv:2409.12468"
+    ],
+    "reason": "FaviCompはRAGで取得した証拠を対象モデルにとって馴染み深い形へ学習不要で圧縮し精度を最大28.1%改善する手法であり、推論時コンテキスト圧縮として推論効率に隣接するが主たる効果主張はQA精度であり計算削減の機構が主貢献ではないため境界に分類する",
+    "first_checked_at": "2026-11-29T22:15:10+00:00",
+    "last_checked_at": "2026-11-29T22:15:10+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Familiarity-aware Evidence Compression for Retrieval Augmented Generation"
+  },
+  "processed_at": "2026-11-29T22:15:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cbe430fbc9d7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

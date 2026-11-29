@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-41f06bb5e43290a1-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.19847",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.19847",
+    "identity_tokens": [
+      "arXiv:2606.19847"
+    ],
+    "reason": "複数セッションにまたがるLLMエージェントの長期記憶を、価値の高い原子的事実の抽出と階層的イベント構造・時間プロファイルで保持するAtomMemを提案するが、対象はエージェントの記憶表現と検索であり推論実行系の効率化機構ではないため",
+    "first_checked_at": "2026-11-29T22:15:09+00:00",
+    "last_checked_at": "2026-11-29T22:15:09+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "AtomMem: Building Simple and Effective Memory System for LLM Agents via Atomic Facts"
+  },
+  "processed_at": "2026-11-29T22:15:09+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-41f06bb5e432",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8cd814a808940243-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2607.26228",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2607.26228",
+    "identity_tokens": [
+      "arXiv:2607.26228"
+    ],
+    "reason": "V-Steerは指示階層違反を直すためキャッシュ済みVベクトルを推論時に乗算編集する学習不要手法で、KVキャッシュ操作という推論機構を使うものの目的は安全性・指示優先順位の回復であり推論効率への貢献ではないため境界に分類する",
+    "first_checked_at": "2026-11-29T22:15:10+00:00",
+    "last_checked_at": "2026-11-29T22:15:10+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Steering Instruction Hierarchies at Inference Time"
+  },
+  "processed_at": "2026-11-29T22:15:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8cd814a80894",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

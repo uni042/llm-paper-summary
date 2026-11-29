@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-41f06bb5e43290a1-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2410.16029",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2410.16029",
+    "identity_tokens": [
+      "arXiv:2410.16029"
+    ],
+    "reason": "GaLoreの低ランク勾配へ経験的Fisher情報行列の逆行列をWoodbury恒等式で適用して収束を速める学習・微調整専用の最適化手法であり、推論効率への具体的な適用がabstractで確認できないため",
+    "first_checked_at": "2026-11-29T22:15:09+00:00",
+    "last_checked_at": "2026-11-29T22:15:09+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Natural GaLore: Accelerating GaLore for memory-efficient LLM Training and Fine-tuning"
+  },
+  "processed_at": "2026-11-29T22:15:09+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-41f06bb5e432",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-41f06bb5e43290a1-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2607.29032",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2607.29032",
+    "identity_tokens": [
+      "arXiv:2607.29032"
+    ],
+    "reason": "凍結したLLMの過去の隠れ状態を軽量なゲーティングで現在の隠れ状態へ介入させる推論時パラメトリック記憶モジュールTransMemを提案し再符号化を避けるが、主目的はエージェントの証拠活用という能力面であり推論系の効率機構としては間接的であるため",
+    "first_checked_at": "2026-11-29T22:15:09+00:00",
+    "last_checked_at": "2026-11-29T22:15:09+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "TransMem: Transforming Hidden States into Memory for Large Language Models"
+  },
+  "processed_at": "2026-11-29T22:15:09+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-41f06bb5e432",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
