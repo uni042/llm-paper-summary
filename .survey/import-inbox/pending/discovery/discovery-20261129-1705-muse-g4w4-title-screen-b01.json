@@ -1,0 +1,79 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261129-g4w4-title-screen",
+ "reference_main_sha": "07c763cb0180245bc50805f3c3c94139bcb8f7ba",
+ "record_count": 4,
+ "origin": "discovery_worklist_title_sweep",
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2311.06025",
+   "identity_tokens": [
+    "arXiv:2311.06025"
+   ],
+   "title": "ChiMed-GPT: A Chinese Medical Large Language Model with Full Training Regime and Better Alignment to Human Preferences",
+   "reason": "中国語医療LLMの学習レジームと人間選好への整合を扱う医療ドメインのモデル構築論文であり、タイトル自体にLLM推論システムへの技術要素が一切示されていないためタイトル走査で対象外とする",
+   "source_url": "https://arxiv.org/abs/2311.06025",
+   "body_check": "title_screen_only; abstract_not_read; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 423
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2601.17641",
+   "identity_tokens": [
+    "arXiv:2601.17641"
+   ],
+   "title": "RPNT: Robust Pre-trained Neural Transformer - A Pathway for Generalized Motor Decoding",
+   "reason": "運動デコーディング（脳信号からの運動復号）という生体信号処理応用を目的とする事前学習Transformerの汎化研究であり、タイトルにLLM推論の技術要素語がなく明白な異分野応用のためタイトル走査で対象外とする",
+   "source_url": "https://arxiv.org/abs/2601.17641",
+   "body_check": "title_screen_only; abstract_not_read; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 435
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2401.06199",
+   "identity_tokens": [
+    "arXiv:2401.06199"
+   ],
+   "title": "xTrimoPGLM: Unified 100B-Scale Pre-trained Transformer for Deciphering the Language of Protein",
+   "reason": "タンパク質の言語を解読するための100B規模タンパク質Transformerの事前学習モデルであり、対象はバイオインフォマティクス応用でタイトルに推論システムの技術要素が示されていないためタイトル走査で対象外とする",
+   "source_url": "https://arxiv.org/abs/2401.06199",
+   "body_check": "title_screen_only; abstract_not_read; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 487
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.12666",
+   "identity_tokens": [
+    "arXiv:2603.12666"
+   ],
+   "title": "RetroReasoner: A Reasoning LLM for Strategic Retrosynthesis Prediction",
+   "reason": "戦略的逆合成予測という化学分野の応用タスク向け推論LLMの構築であり、タイトル自体が化学応用を明示しLLM推論基盤への技術要素を含まないためタイトル走査で対象外とする",
+   "source_url": "https://arxiv.org/abs/2603.12666",
+   "body_check": "title_screen_only; abstract_not_read; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 499
+  }
+ ]
+}
