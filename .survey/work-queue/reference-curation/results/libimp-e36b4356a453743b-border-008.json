@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e36b4356a453743b-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2501.06246",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2501.06246",
+    "identity_tokens": [
+      "arXiv:2501.06246"
+    ],
+    "reason": "トークン化を分割被覆問題として定式化しNP困難性と貪欲法GreedTokを示す理論研究で、LLM処理の基礎ではあるが推論効率への直接貢献はabstractに示されない。",
+    "first_checked_at": "2026-11-29T03:47:21+00:00",
+    "last_checked_at": "2026-11-29T03:47:21+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "A Partition Cover Approach to Tokenization"
+  },
+  "processed_at": "2026-11-29T03:47:21+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e36b4356a453",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

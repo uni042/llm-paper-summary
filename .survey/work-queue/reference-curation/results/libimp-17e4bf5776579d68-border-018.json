@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-17e4bf5776579d68-border-018",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.14778/3749646.3749647",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.14778/3749646.3749647",
+    "identity_tokens": [
+      "DOI:10.14778/3749646.3749647"
+    ],
+    "reason": "非構造化文書からの属性抽出でLLMと非LLM戦略を予算制約下で組み合わせトークンコストと品質を両立させるシステムだが、主目的は文書抽出応用であり推論機構の提案ではないため",
+    "first_checked_at": "2026-11-29T03:47:20+00:00",
+    "last_checked_at": "2026-11-29T03:47:20+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Doctopus: Budget-aware Structural Table Extraction from Unstructured Documents"
+  },
+  "processed_at": "2026-11-29T03:47:20+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-17e4bf577657",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

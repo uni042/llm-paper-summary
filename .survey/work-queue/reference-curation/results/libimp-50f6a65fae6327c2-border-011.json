@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-50f6a65fae6327c2-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.24378",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.24378",
+    "identity_tokens": [
+      "arXiv:2610.24378"
+    ],
+    "reason": "マルチモーダルエージェントの長期記憶から文脈へ入れる証拠を選択する検索手法であり、推論コストへの関係は間接的で主目的は回答品質のため保留。",
+    "first_checked_at": "2026-11-29T03:47:20+00:00",
+    "last_checked_at": "2026-11-29T03:47:20+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "PACE-Mem: Prefix-Aware Complementary Evidence for Multimodal Agents"
+  },
+  "processed_at": "2026-11-29T03:47:20+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-50f6a65fae63",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

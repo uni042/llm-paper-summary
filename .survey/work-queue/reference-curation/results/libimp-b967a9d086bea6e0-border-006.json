@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b967a9d086bea6e0-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2410.04140",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2410.04140",
+    "identity_tokens": [
+      "arXiv:2410.04140"
+    ],
+    "reason": "動的教師モデルで教師と生徒の性能ギャップを保つ知識蒸留GPDを提案するが、対象はモデルの学習・圧縮過程であり推論時の実行機構への直接貢献は示されないため",
+    "first_checked_at": "2026-11-29T03:47:21+00:00",
+    "last_checked_at": "2026-11-29T03:47:21+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Gap Preserving Distillation by Building Bidirectional Mappings with A Dynamic Teacher"
+  },
+  "processed_at": "2026-11-29T03:47:21+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b967a9d086be",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

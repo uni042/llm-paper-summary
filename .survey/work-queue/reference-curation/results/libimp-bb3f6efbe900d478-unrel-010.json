@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bb3f6efbe900d478-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:62de3b39d861bd6c70cee8ade20f7fb232c882cb",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:62de3b39d861bd6c70cee8ade20f7fb232c882cb",
+    "identity_tokens": [
+      "SemanticScholar:62de3b39d861bd6c70cee8ade20f7fb232c882cb"
+    ],
+    "reason": "メタヒューリスティクスによるDNN自動設計（NAS・ハイパーパラメータ最適化）のサーベイであり、対象は学習・設計側の最適化でLLM推論とは無関係。",
+    "first_checked_at": "2026-11-29T03:47:21+00:00",
+    "last_checked_at": "2026-11-29T03:47:21+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Optimization of deep neural networks: a survey and unified taxonomy"
+  },
+  "processed_at": "2026-11-29T03:47:21+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bb3f6efbe900",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

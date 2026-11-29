@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b967a9d086bea6e0-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2210.03999",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2210.03999",
+    "identity_tokens": [
+      "arXiv:2210.03999"
+    ],
+    "reason": "非自己回帰機械翻訳の順序非依存交差エントロピーをn-gramフレーズ単位へ拡張した学習損失の提案であり、デコード手順や推論実行の変更は伴わないため",
+    "first_checked_at": "2026-11-29T03:47:21+00:00",
+    "last_checked_at": "2026-11-29T03:47:21+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "ngram-OAXE: Phrase-Based Order-Agnostic Cross Entropy for Non-Autoregressive Machine Translation"
+  },
+  "processed_at": "2026-11-29T03:47:21+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b967a9d086be",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

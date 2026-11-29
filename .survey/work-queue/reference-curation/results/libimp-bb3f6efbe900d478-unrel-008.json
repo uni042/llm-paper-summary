@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bb3f6efbe900d478-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2504.04220",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2504.04220",
+    "identity_tokens": [
+      "arXiv:2504.04220"
+    ],
+    "reason": "LLMエージェントによる関数レベルコード生成フレームワークの汎化性能を測る実証研究で、応用側の評価であり推論機構への貢献はない。",
+    "first_checked_at": "2026-11-29T03:47:21+00:00",
+    "last_checked_at": "2026-11-29T03:47:21+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "AdaCoder: An Adaptive Planning and Multi-Agent Framework for Function-Level Code Generation"
+  },
+  "processed_at": "2026-11-29T03:47:21+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bb3f6efbe900",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
