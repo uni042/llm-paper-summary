@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Fine-Grained Energy Prediction For Parallellized LLM Inference With PIE-P",
+      "source_url": "https://arxiv.org/abs/2512.12801",
+      "year": 2025,
+      "published": "2025-12-14",
+      "venue": "arXiv.org",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "With the widespread adoption of Large Language Models (LLMs), energy costs of running LLMs is quickly becoming a critical concern. However, precisely measuring the energy consumption of LLMs is often infeasible because hardware-based power monitors are not always accessible and software-based energy measurement tools are not accurate. While various prediction techniques have been developed to estimate LLM energy consumption, these approaches are limited to single-GPU environments and thus are not applicable to modern LLM inference which is typically parallelized across multiple GPUs. In this work, we remedy this gap and introduce PIE-P, a fine-grained energy prediction framework for multi-GPU inference, including tensor, pipeline, and data parallelism. Predicting the energy under parallelized inference is complicated by the non-determinism in inter-GPU communication, additional communication overheads, and difficulties in isolating energy during the communication/synchronization phase. We develop a scalable prediction framework that addresses these issues via precise sampling, fine-grained modeling of inter-GPU communication, and careful accounting of parallelization overhead. Our evaluation results show that PIE-P yields accurate and fine-grained energy predictions across parallelism strategies, significantly outperforming baselines.",
+      "identifiers": [
+        "SemanticScholar:536a6b8bc970d95a63472d6e97aa923a1b6f97c7"
+      ],
+      "semantic_scholar_id": "536a6b8bc970d95a63472d6e97aa923a1b6f97c7",
+      "canonical_id": "arXiv:2512.12801",
+      "arxiv_id": "2512.12801",
+      "doi": "10.48550/arXiv.2512.12801",
+      "authors": [
+        "Anurag Dutt",
+        "Younggeun Choi",
+        "Avirup Sil",
+        "Anshul Gandhi",
+        "Aruna Balasubramanian",
+        "Niranjan Balasubramanian"
+      ],
+      "priority": 102,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 102,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 350,
+        "matched_prestigious_venue": null
+      },
+      "reason": "テンソル・パイプライン・データ並列を組み合わせた複数GPU並列LLM推論のエネルギー消費を、GPU間通信の非決定性まで扱って細粒度に予測するPIE-Pを提案しており、推論基盤の計測・予測という対象範囲に直接該当するため",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_worklist"
+    },
+    {
+      "title": "ExQuant: Global Expert Ranking-Guided Mixed-Precision Quantization for Efficient MoE Inference",
+      "source_url": "https://doi.org/10.1145/3770743.3803906",
+      "year": 2026,
+      "published": "2026-07-26",
+      "venue": "Design Automation Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Mixture-of-Experts (MoE) large language models (LLMs) leverage dynamic routing and sparse activation to improve efficiency and scalability, achieving high performance with reduced computational cost. However, their complex architecture and large memory footprint pose significant challenges for deployment, particularly on resource-constrained hardware. Post-training quantization (PTQ) is a widely used technique to reduce model size and memory usage. Existing PTQ approaches for MoE models are predominantly layer-wise and task-agnostic, optimizing reconstruction error independently within each layer. As a result, they ignore cross-layer differences in expert importance and fail to leverage task-specific signals, causing pivotal experts to be over-compressed, rarely activated experts to be over-provisioned, and overall accuracy to degrade. To overcome these limitations, we propose ExQuant, a PTQ framework for MoE LLMs that enables global, expert-level mixed-precision quantization. ExQuant first constructs a Globally Comparable Expert Importance Metric by integrating expert routing frequency and post-ablation performance. Based on this metric, it assigns tiered bit-widths to experts and employs a precision-aware load balancing strategy to dynamically schedule computation across processing elements, fully exploiting slack between low- and high-precision workloads. Experiments demonstrate that ExQuant significantly reduces memory footprint, improves inference efficiency, and achieves 2.87 – 5.93% accuracy improvement over existing MoE quantization methods.",
+      "identifiers": [
+        "SemanticScholar:41c86d971c897091dda7e02fa202f730ad5a6f54"
+      ],
+      "semantic_scholar_id": "41c86d971c897091dda7e02fa202f730ad5a6f54",
+      "doi": "10.1145/3770743.3803906",
+      "canonical_id": "DOI:10.1145/3770743.3803906",
+      "authors": [
+        "Chen-Yang Guan",
+        "Fang-Xin Liu",
+        "Jun-Jie Wang",
+        "Ning Yang",
+        "Hai-Bing Guan"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 126,
+        "matched_prestigious_venue": null
+      },
+      "reason": "MoE向け事後量子化で層ごとの再構成誤差最適化が専門家の重要度の差を無視する問題に対し、全層の専門家ランキングに基づく混合精度割り当てで重要専門家を保護しMoE推論のメモリと精度を両立させる直接の量子化貢献であるため",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_worklist"
+    },
+    {
+      "title": "NPUGen: NPU as KV Generator for Stable Long-Context Mobile LLM Inference",
+      "source_url": "https://doi.org/10.1145/3795866.3844480",
+      "year": 2026,
+      "published": "2026-10-26",
+      "venue": "Proceedings of the 32nd Annual International Conference on Mobile Computing and Networking",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "As on-device large language model (LLM) applications like mobile agents become increasingly popular, long-context inference has become a key challenge. The key-value (KV) cache is the foundation of efficient autoregressive decoding, but its memory footprint grows rapidly with context length, often exceeding the memory limits of mobile devices. Existing KV cache management methods, such as compression and storage offloading, often lead to performance degradation or unpredictable stall latency. We find that in the prevalent CPU/GPU-decoding mobile pipelines, the NPU remains largely idle during decoding and can recompute missing KV cache more efficiently than storage offloading. We therefore propose NPUGen, whose KV recomputation engine generates missing KV cache on the idle NPU via a prefill-like forward pass, avoiding unstable storage I/O, CPU intervention, and unnecessary data movement. NPUGen further introduces a hidden-state anchor mechanism that eliminates redundant prefix recomputation, and turns KV recomputation into a schedulable background service to cope with resource contention and guarantee foreground QoS. Experiments on smartphones with Qualcomm SoCs across multiple long-context tasks show that NPUGen significantly reduces decoding latency and fluctuations, providing fast and stable long-context inference on resource-constrained mobile devices.",
+      "identifiers": [
+        "SemanticScholar:984f08b450b7292086a6153bf2af212521c33f42"
+      ],
+      "semantic_scholar_id": "984f08b450b7292086a6153bf2af212521c33f42",
+      "doi": "10.1145/3795866.3844480",
+      "canonical_id": "DOI:10.1145/3795866.3844480",
+      "authors": [
+        "Kun Wang",
+        "Jia-Ni Cao",
+        "Zhen-Jiang Li"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 34,
+        "matched_prestigious_venue": null
+      },
+      "reason": "モバイル長文脈推論でKVキャッシュが端末メモリを圧迫する問題に対し、デコード中に遊休となるNPUで欠落KVを再計算するKV生成エンジンを提案し、ストレージオフロードの不安定な遅延を避けるオンデバイス推論機構であるため",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_worklist"
+    },
+    {
+      "title": "vExpert: Virtualizing Expert Storage for Adaptive Load Balancing in Distributed MoE Inference",
+      "source_url": "https://arxiv.org/abs/2611.06057",
+      "year": 2026,
+      "published": "2026-11-04",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Mixture-of-Experts (MoE) models have become prevailing, yet their distributed deployment suffers from severe dynamic load imbalance due to the conflict between static expert placement and inherent routing dynamism. While host DRAM offers capacity to avoid static device storage for load balancing, we identify existing offloading works fundamentally fail in distributed inference due to two overlooked challenges: (1) coupled performance impacts of runtime Host-to-Device transfers due to load dynamism and shared PCIe topology; (2) system-level memory overhead incurred by DRAM usage at scale. In this paper, we propose vExpert that shifts DRAM offloading paradigm from partial residency to full redundancy through virtualized expert storage. We pioneer the first systematic performance model that jointly captures H2D latency, PCIe contention, and load imbalance, building a lightweight allocator to dynamically map physical experts to virtual slots runtime. A novel disaggregated manager is designed to reduce memory overhead in multi-process environments. Evaluated on DeepSeek-V3.1 within an 8-node H100 cluster, vExpert improves load balance ratio by up to 55% and achieves 1.2$\\times$ end-to-end speedup.",
+      "identifiers": [
+        "SemanticScholar:12d8f086d8c1305a74e8cf928756a4234ae6c229"
+      ],
+      "semantic_scholar_id": "12d8f086d8c1305a74e8cf928756a4234ae6c229",
+      "canonical_id": "arXiv:2611.06057",
+      "arxiv_id": "2611.06057",
+      "authors": [
+        "Wen-Xun Wang",
+        "Xiu-Hong Li",
+        "Yi-Da Wang",
+        "Chen Tang",
+        "Zong-Le Huang",
+        "Ke Hong",
+        "Yu Wang",
+        "Yong-Pan Liu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 25,
+        "matched_prestigious_venue": null
+      },
+      "reason": "分散MoE推論で静的専門家配置と動的ルーティングの不一致による負荷不均衡に対し、ホストDRAM上の専門家ストレージを仮想化して全面冗長化し、PCIe競合まで含む性能モデルで配置を決める専門家オフロード機構であるため",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_worklist"
+    },
+    {
+      "title": "Distributed on-Device LLM Inference with Over-the-Air Computation",
+      "source_url": "https://arxiv.org/abs/2502.12559",
+      "year": 2025,
+      "published": "2025-02-18",
+      "venue": "ICC 2025 - IEEE International Conference on Communications",
+      "citation_count": 8,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models (LLMs) have achieved remarkable success across various artificial intelligence tasks. However, their enormous sizes and computational demands pose significant challenges for the deployment on edge devices. To address this issue, we present a distributed on-device LLM inference framework based on tensor parallelism, which partitions neural network tensors (e.g., weight matrices) of LLMs among multiple edge devices for collaborative inference. Nevertheless, tensor parallelism involves frequent all-reduce operations to aggregate intermediate layer outputs across participating devices during inference, resulting in substantial communication overhead. To mitigate this bottleneck, we propose an over-the-air computation method that leverages the analog superposition property of wireless multipleaccess channels to facilitate fast all-reduce operations. To minimize the average transmission mean-squared error, we investigate joint model assignment and transceiver optimization, which can be formulated as a mixed-timescale stochastic non-convex optimization problem. Then, we develop a mixed-timescale algorithm leveraging semidefinite relaxation and stochastic successive convex approximation methods. Comprehensive simulation results will show that the proposed approach significantly reduces inference latency while improving accuracy. This makes distributed ondevice LLM inference practical for resource-constrained edge devices.",
+      "identifiers": [
+        "SemanticScholar:4ca13bd692a7b48839056685e5b944461a64e3d6"
+      ],
+      "semantic_scholar_id": "4ca13bd692a7b48839056685e5b944461a64e3d6",
+      "canonical_id": "arXiv:2502.12559",
+      "arxiv_id": "2502.12559",
+      "doi": "10.1109/ICC52391.2025.11161391",
+      "authors": [
+        "Kai Zhang",
+        "Heng-Tao He",
+        "Sheng-Hui Song",
+        "Jun Zhang",
+        "K. Letaief"
+      ],
+      "priority": 8,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 8,
+        "citation_count": 8,
+        "total": 8,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 649,
+        "matched_prestigious_venue": null
+      },
+      "reason": "複数エッジデバイスへテンソル並列でLLMを分割配置する分散オンデバイス推論で、層ごとのall-reduce通信がボトルネックとなる問題に無線チャネルの重ね合わせによるover-the-air計算を適用し集約を高速化する推論方式であるため",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_worklist"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-41f06bb5e432",
+    "round": "libimp-41f06bb5e43290a1-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 6,
+    "round_submission_count": 2,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-41f06bb5e43290a1-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-41f06bb5e43290a1-pre01.json",
+    "receipt": "sha256:0a61c46c17ba829c457db583dd2b1f17904e4bdd15df8c0294022537af7ea4d9"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-41f06bb5e432",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
