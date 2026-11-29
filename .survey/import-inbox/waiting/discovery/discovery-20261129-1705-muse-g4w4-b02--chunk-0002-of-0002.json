@@ -1,0 +1,100 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261129-g4w4-b02::chunk-0002-of-0002",
+  "reference_main_sha": "07c763cb0180245bc50805f3c3c94139bcb8f7ba",
+  "record_count": 5,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2305.18382",
+      "identity_tokens": [
+        "arXiv:2305.18382"
+      ],
+      "title": "Adaptive Sparsity Level during Training for Efficient Time Series Forecasting with Transformers",
+      "reason": "Transformerによる時系列予測の学習中にスパース度を適応させる手法であり、対象は時系列予測モデルの学習効率と予測タスクであってLLM推論システムとは無関係である",
+      "source_url": "https://arxiv.org/abs/2305.18382",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 449
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.11922",
+      "identity_tokens": [
+        "arXiv:2505.11922"
+      ],
+      "title": "Enhancing Complex Instruction Following for Large Language Models with Mixture-of-Contexts Fine-tuning",
+      "reason": "複合制約を含む指示への追従性をMixture-of-Contexts微調整で高める研究であり、対象はSFTによる能力改善であって推論時の計算・メモリ・サービングへの貢献はない",
+      "source_url": "https://arxiv.org/abs/2505.11922",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 450
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ACCESS.2023.3328855",
+      "identity_tokens": [
+        "DOI:10.1109/ACCESS.2023.3328855"
+      ],
+      "title": "Transformer With Linear-Window Attention for Feature Matching",
+      "reason": "特徴マッチングという画像処理タスク向けに線形ウィンドウアテンションを持つTransformerを提案する研究であり、対象はビジョン応用であってLLM推論システムへの貢献はない",
+      "source_url": "https://doi.org/10.1109/ACCESS.2023.3328855",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 451
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/ECIE65947.2025.11086814",
+      "identity_tokens": [
+        "DOI:10.1109/ECIE65947.2025.11086814"
+      ],
+      "title": "ETDH: Efficient Transformer Inference with Dynamic Head Selection in Collaborative Edge Environments",
+      "reason": "協調エッジ環境でTransformer推論の動的ヘッド選択を行い計算コストと遅延を下げるETDHの提案であり、エッジ推論の実行時最適化への直接の貢献がabstractで確認できる",
+      "source_url": "https://doi.org/10.1109/ECIE65947.2025.11086814",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 452
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.08727",
+      "identity_tokens": [
+        "arXiv:2506.08727"
+      ],
+      "title": "Breaking the ICE: Exploring promises and challenges of benchmarks for Inference Carbon & Energy estimation for LLMs",
+      "reason": "LLM推論のカーボン・エネルギー推定ベンチマークの可能性と課題を検討する研究であり、推論基盤の計測には当たるが提案はベンチマーク方法論の議論が中心で実行機構の貢献はないため境界とする",
+      "source_url": "https://arxiv.org/abs/2506.08727",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 453
+    }
+  ],
+  "parent_run_key": "muse-20261129-g4w4-b02",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 25
+}

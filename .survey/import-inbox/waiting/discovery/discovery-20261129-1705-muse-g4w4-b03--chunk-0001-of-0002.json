@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261129-g4w4-b03::chunk-0001-of-0002",
+  "reference_main_sha": "07c763cb0180245bc50805f3c3c94139bcb8f7ba",
+  "record_count": 20,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/HPCC67675.2025.00058",
+      "identity_tokens": [
+        "DOI:10.1109/HPCC67675.2025.00058"
+      ],
+      "title": "HeadTile: A Scalable and Efficient Accelerator for Large Language Model Inference with 3D Memory Integration",
+      "reason": "プリフィルとデコードの特性差を踏まえ3Dメモリ統合でLLM推論を高速化するスケーラブルなアクセラレータHeadTileの提案であり、推論ハードウェアとメモリ階層への直接の貢献が確認できる",
+      "source_url": "https://doi.org/10.1109/HPCC67675.2025.00058",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 454
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/MIND67540.2025.11351573",
+      "identity_tokens": [
+        "DOI:10.1109/MIND67540.2025.11351573"
+      ],
+      "title": "Hierarchical Subspace Adaptation for Efficient Fine-Tuning of Large Language Models",
+      "reason": "LLMのパラメータ効率微調整を階層部分空間適応で改善する手法であり、対象は適応学習のパラメータ効率であって推論時の実行効率への具体的適用は確認できない",
+      "source_url": "https://doi.org/10.1109/MIND67540.2025.11351573",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 455
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2307.14988",
+      "identity_tokens": [
+        "arXiv:2307.14988"
+      ],
+      "title": "Incrementally-Computable Neural Networks: Efficient Inference for Dynamic Inputs",
+      "reason": "動的入力に対して前回計算を増分再利用し推論を効率化するニューラルネットワーク手法であり、推論効率化そのものが主題だが対象は一般のNNとセンサ等の動的入力でLLM推論への適用は示されていないため境界とする",
+      "source_url": "https://arxiv.org/abs/2307.14988",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 456
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:1805.08079",
+      "identity_tokens": [
+        "arXiv:1805.08079"
+      ],
+      "title": "Faster Neural Network Training with Approximate Tensor Operations",
+      "reason": "行列積等のテンソル演算へ標本ベース近似を適用してニューラルネットワークの学習を高速化する手法であり、対象は学習の高速化であって推論への具体的適用は確認できない凍結範囲に当たる",
+      "source_url": "https://arxiv.org/abs/1805.08079",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 458
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.18653/v1/2025.emnlp-main.1074",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2025.emnlp-main.1074"
+      ],
+      "title": "DCP: Dual-Cue Pruning for Efficient Large Vision-Language Models",
+      "reason": "大規模視覚言語モデルの視覚トークン数が招く計算コストに対し、視覚とテキスト双方の手がかりでプルーニングするDCPを提案しており、LVLM推論のトークン削減への直接の貢献が確認できる",
+      "source_url": "https://doi.org/10.18653/v1/2025.emnlp-main.1074",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 459
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/TCE.2026.3688916",
+      "identity_tokens": [
+        "DOI:10.1109/TCE.2026.3688916"
+      ],
+      "title": "An Energy-Efficient FPGA-Based Transformer Accelerator for AIoT Consumer Electronics Using Dual-Side Diagonal Sparsity",
+      "reason": "AIoTコンシューマ機器向けに二側対角スパース性を用いるFPGAベースTransformerアクセラレータの提案であり、オンデバイス推論ハードウェアのエネルギー効率への直接の貢献が確認できる",
+      "source_url": "https://doi.org/10.1109/TCE.2026.3688916",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 460
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.18445",
+      "identity_tokens": [
+        "arXiv:2512.18445"
+      ],
+      "title": "On the Universality of Transformer Architectures; How Much Attention Is Enough?",
+      "reason": "Transformerアーキテクチャの普遍性、すなわちどれだけのアテンションで十分かを理論的に検討する研究であり、対象は表現力の理論であって推論システムの効率化への具体的適用はない",
+      "source_url": "https://arxiv.org/abs/2512.18445",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 461
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.20612",
+      "identity_tokens": [
+        "arXiv:2512.20612"
+      ],
+      "title": "Making Large Language Models Efficient Dense Retrievers",
+      "reason": "LLMを稠密検索器として使う際の層冗長性を利用し効率的な検索器を作る研究であり、推論の計算効率には関わるが目的は検索タスクのモデル効率化で汎用推論システムへの貢献は薄いため境界とする",
+      "source_url": "https://arxiv.org/abs/2512.20612",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 465
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.23668",
+      "identity_tokens": [
+        "arXiv:2603.23668"
+      ],
+      "title": "Energy Efficient Software Hardware CoDesign for Machine Learning: From TinyML to Large Language Models",
+      "reason": "TinyMLからLLMまでを対象にデータ移動とメモリ挙動の観点からエネルギー効率のソフト・ハード協調設計を論じる研究であり、推論効率と関連は深いが広範な総説的検討で特定機構の提案が不明瞭なため境界とする",
+      "source_url": "https://arxiv.org/abs/2603.23668",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 466
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.24722",
+      "identity_tokens": [
+        "arXiv:2505.24722"
+      ],
+      "title": "HELM: Hyperbolic Large Language Models via Mixture-of-Curvature Experts",
+      "reason": "双曲幾何の曲率エキスパート混合でLLMの意味階層表現を高めるHELMのアーキテクチャ研究であり、対象はモデルの表現能力であって推論時の効率や実行システムへの貢献はない",
+      "source_url": "https://arxiv.org/abs/2505.24722",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 467
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2308.12050",
+      "identity_tokens": [
+        "arXiv:2308.12050"
+      ],
+      "title": "Aligning Language Models with Offline Learning from Human Feedback",
+      "reason": "オフラインの人間フィードバック学習で言語モデルを人間の選好へ整合させる手法の研究であり、対象はアライメント学習であって推論システムの技術的貢献はない",
+      "source_url": "https://arxiv.org/abs/2308.12050",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 468
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/ICONICA70605.2026.11736551",
+      "identity_tokens": [
+        "DOI:10.1109/ICONICA70605.2026.11736551"
+      ],
+      "title": "An Empirical Evaluation of Locally Deployed LLMs Under Concurrent Load",
+      "reason": "vLLM等で構築したローカル配備LLMシステムを同時負荷下で実測評価する研究であり、推論サービング基盤の性能計測としてスループットや負荷特性への知見が推論運用へ直接関わるため対象内とする",
+      "source_url": "https://doi.org/10.1109/ICONICA70605.2026.11736551",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 469
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.05978",
+      "identity_tokens": [
+        "arXiv:2610.05978"
+      ],
+      "title": "Byte Language Models: Scaling, Emergent Abstractions, and Information Allocation",
+      "reason": "トークナイザなしでバイト列を直接モデル化する言語モデルのスケーリングと情報配分を検討する研究であり、対象はモデルアーキテクチャの基礎検討であって推論システムへの貢献は確認できない",
+      "source_url": "https://arxiv.org/abs/2610.05978",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 470
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2506.16691",
+      "identity_tokens": [
+        "arXiv:2506.16691"
+      ],
+      "title": "LaVi: Efficient Large Vision-Language Models via Internal Feature Modulation",
+      "reason": "大規模視覚言語モデルの視覚・言語統合の非効率と長文コンテキスト負担を内部特徴変調で緩和するLaViの提案であり、LVLM推論の計算効率への直接の貢献がabstractで確認できる",
+      "source_url": "https://arxiv.org/abs/2506.16691",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 471
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2508.06524",
+      "identity_tokens": [
+        "arXiv:2508.06524"
+      ],
+      "title": "CarbonScaling: Extending Neural Scaling Laws for Carbon Footprint in Large Language Models",
+      "reason": "LLMの神経スケーリング則へ炭素排出の観点を拡張するCarbonScalingの研究であり、対象は大規模学習の計算予算と持続可能性の関係であって推論システムの技術的貢献はない",
+      "source_url": "https://arxiv.org/abs/2508.06524",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 472
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2508.13382",
+      "identity_tokens": [
+        "arXiv:2508.13382"
+      ],
+      "title": "Datarus-R1: An Adaptive Multi-Step Reasoning LLM for Automated Data Analysis",
+      "reason": "データ分析タスク向けにQwen2.5-14Bを微調整した推論モデルの構築であり、対象はデータ分析という応用能力であって推論システムの効率化や実行機構への貢献はない",
+      "source_url": "https://arxiv.org/abs/2508.13382",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 473
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.09530",
+      "identity_tokens": [
+        "arXiv:2605.09530"
+      ],
+      "title": "MemPrivacy: Privacy-Preserving Personalized Memory Management for Edge-Cloud Agents",
+      "reason": "エッジ・クラウドエージェントのパーソナライズドメモリをプライバシを保ちつつ管理するMemPrivacyの研究であり、エージェントのメモリ管理には関わるが対象は個人情報保護機構で推論性能への貢献は薄いため境界とする",
+      "source_url": "https://arxiv.org/abs/2605.09530",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 474
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.02158",
+      "identity_tokens": [
+        "arXiv:2607.02158"
+      ],
+      "title": "Efficient PEFT Methods with Adaptive Checkpointing for Vision Models and VLMs on Resource Constrained Consumer-GPUs",
+      "reason": "資源制約GPU上で視覚モデルとVLMを微調整する際のPEFT手法と適応的チェックポイントを比較する研究であり、対象は微調整のメモリ効率であって推論実行への適用は確認できない",
+      "source_url": "https://arxiv.org/abs/2607.02158",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 475
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/systems13090797",
+      "identity_tokens": [
+        "DOI:10.3390/systems13090797"
+      ],
+      "title": "Performance and Efficiency Gains of NPU-Based Servers over GPUs for AI Model Inference",
+      "reason": "AIモデル推論向けにGPUサーバとNPUサーバを低遅延・高スループット・エネルギー効率の観点で実測比較する研究であり、推論基盤の計測には当たるがハードウェア比較評価に留まり機構提案がないため境界とする",
+      "source_url": "https://doi.org/10.3390/systems13090797",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 476
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3797248.3815411",
+      "identity_tokens": [
+        "DOI:10.1145/3797248.3815411"
+      ],
+      "title": "Energy and Carbon Footprint of Vision-Language-Action Model Inference for Edge Robotic Systems",
+      "reason": "エッジロボット上の視覚言語行動モデル推論のエネルギーと二酸化炭素排出を分析する研究であり、推論の効率計測には関わるが対象はロボット応用の実測分析で汎用推論システムへの貢献は薄いため境界とする",
+      "source_url": "https://doi.org/10.1145/3797248.3815411",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 477
+    }
+  ],
+  "parent_run_key": "muse-20261129-g4w4-b03",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 25
+}

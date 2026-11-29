@@ -1,0 +1,100 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261129-g4w4-b03::chunk-0002-of-0002",
+  "reference_main_sha": "07c763cb0180245bc50805f3c3c94139bcb8f7ba",
+  "record_count": 5,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.22455",
+      "identity_tokens": [
+        "arXiv:2602.22455"
+      ],
+      "title": "Exploring Multimodal LMMs for Online Episodic Memory Question Answering on the Edge",
+      "reason": "ウェアラブル支援向けにエピソード記憶QAをエッジ上のマルチモーダルLLMでリアルタイム実行する実現可能性を検討する研究であり、エッジ推論の実装検討ではあるが特定応用の検証に留まるため境界とする",
+      "source_url": "https://arxiv.org/abs/2602.22455",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 478
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.04569",
+      "identity_tokens": [
+        "arXiv:2608.04569"
+      ],
+      "title": "Relevant but Incomplete: Referential Dangling as a Paradigm-Level Failure Mode in Hard Prompt Compression",
+      "reason": "ハードプロンプト圧縮が依存関係のある証拠ペアを分断する構造的失敗モードを指摘する分析であり、プロンプト圧縮という推論コスト削減手法の限界を示すが改善機構の提案ではなく分析が主体のため境界とする",
+      "source_url": "https://arxiv.org/abs/2608.04569",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 479
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2609.22335",
+      "identity_tokens": [
+        "arXiv:2609.22335"
+      ],
+      "title": "KerColle: Unlocking Fine-Grained GPU Concurrency in Vision-Language-Action Models",
+      "reason": "視覚言語モデル部と行動ヘッド部を分離し細粒度GPU並行性を解放してVLAモデル推論のスループットを高めるKerColleの提案であり、推論実行の並行化への直接の貢献が確認できる",
+      "source_url": "https://arxiv.org/abs/2609.22335",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 480
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.10469",
+      "identity_tokens": [
+        "arXiv:2611.10469"
+      ],
+      "title": "Hibana: Fast Agentic Inference on Unified-Memory Devices",
+      "reason": "統合メモリデバイス上でvLLMやSGLangの不足を補いエージェント推論を高速化するHibanaの提案であり、オンデバイス推論エンジンの実行機構への直接の貢献がabstractで具体的に確認できる",
+      "source_url": "https://arxiv.org/abs/2611.10469",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 481
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2105.12920",
+      "identity_tokens": [
+        "arXiv:2105.12920"
+      ],
+      "title": "Search Spaces for Neural Model Training",
+      "reason": "ニューラルモデルの学習に必要な重み数と推論に必要な重み数の差を探索空間の観点から理解しようとする研究であり、対象は学習の基礎理論であって推論システムへの具体的適用はない",
+      "source_url": "https://arxiv.org/abs/2105.12920",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 482
+    }
+  ],
+  "parent_run_key": "muse-20261129-g4w4-b03",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 25
+}
