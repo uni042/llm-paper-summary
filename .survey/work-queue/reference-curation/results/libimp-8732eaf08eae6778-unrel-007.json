@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8732eaf08eae6778-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.23451",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.23451",
+    "identity_tokens": [
+      "arXiv:2510.23451"
+    ],
+    "reason": "自由形式選好に対応するオムニモーダル報酬モデルとそのベンチマーク・学習データ（Omni-Reward）が中心で、対象は報酬モデリングと選好学習であり推論システムへの直接貢献はない。",
+    "first_checked_at": "2026-11-29T03:50:49+00:00",
+    "last_checked_at": "2026-11-29T03:50:49+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Omni-Reward: Towards Generalist Omni-Modal Reward Modeling with Free-Form Preferences"
+  },
+  "processed_at": "2026-11-29T03:50:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8732eaf08eae",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

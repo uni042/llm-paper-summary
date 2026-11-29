@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-401743692ff7426c-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2506.02267",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2506.02267",
+    "identity_tokens": [
+      "arXiv:2506.02267"
+    ],
+    "reason": "TransAct V2はPinterest推薦のCTR予測で長系列モデルの効率的サービング基盤にも触れるが、対象は推薦モデルでありLLM推論サービングへの直接の機構貢献は不明瞭。",
+    "first_checked_at": "2026-11-29T03:50:49+00:00",
+    "last_checked_at": "2026-11-29T03:50:49+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "TransAct V2: Lifelong User Action Sequence Modeling on Pinterest Recommendation"
+  },
+  "processed_at": "2026-11-29T03:50:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-401743692ff7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

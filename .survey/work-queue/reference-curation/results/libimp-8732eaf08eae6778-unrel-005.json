@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8732eaf08eae6778-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2503.08533",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2503.08533",
+    "identity_tokens": [
+      "arXiv:2503.08533"
+    ],
+    "reason": "音声対話システムの統一Webインターフェース用ツールキットとデモ（ESPnet-SDS）の紹介であり、遅延等の自動評価は比較用機能にとどまり、LLM推論システムへの直接貢献はない。",
+    "first_checked_at": "2026-11-29T03:50:49+00:00",
+    "last_checked_at": "2026-11-29T03:50:49+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "ESPnet-SDS: Unified Toolkit and Demo for Spoken Dialogue Systems"
+  },
+  "processed_at": "2026-11-29T03:50:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8732eaf08eae",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

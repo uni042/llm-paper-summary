@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8732eaf08eae6778-border-019",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2305.17358",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2305.17358",
+    "identity_tokens": [
+      "arXiv:2305.17358"
+    ],
+    "reason": "CTCを導入した非自己回帰音声翻訳で低遅延生成を目指すが、対象は音声翻訳モデルの生成方式であり、LLM推論・サービングへの直接貢献は限定的。",
+    "first_checked_at": "2026-11-29T03:50:49+00:00",
+    "last_checked_at": "2026-11-29T03:50:49+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "CTC-based Non-autoregressive Speech Translation"
+  },
+  "processed_at": "2026-11-29T03:50:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8732eaf08eae",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

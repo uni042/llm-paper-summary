@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1b0f99d6ba86f116-unrel-017",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2403.18241",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2403.18241",
+    "identity_tokens": [
+      "arXiv:2403.18241"
+    ],
+    "reason": "NeuSDFusionは2D平面表現を使う3D形状補完・生成モデルであり、LLM推論とは無関係の3D生成応用。",
+    "first_checked_at": "2026-11-29T03:50:49+00:00",
+    "last_checked_at": "2026-11-29T03:50:49+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "NeuSDFusion: A Spatial-Aware Generative Model for 3D Shape Completion, Reconstruction, and Generation"
+  },
+  "processed_at": "2026-11-29T03:50:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1b0f99d6ba86",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

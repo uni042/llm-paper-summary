@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1b0f99d6ba86f116-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2305.04940",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2305.04940",
+    "identity_tokens": [
+      "arXiv:2305.04940"
+    ],
+    "reason": "EarlyBIRDは事前学習Transformerの初期層表現でコード分類を効率化するが、対象はCodeBERTによる脆弱性検出等の分類タスクであり、LLMサービングやデコードへの機構的貢献は不明瞭。",
+    "first_checked_at": "2026-11-29T03:50:49+00:00",
+    "last_checked_at": "2026-11-29T03:50:49+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "The EarlyBIRD Catches the Bug: On Exploiting Early Layers of Encoder Models for More Efficient Code Classification"
+  },
+  "processed_at": "2026-11-29T03:50:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1b0f99d6ba86",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

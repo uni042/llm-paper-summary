@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8732eaf08eae6778-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:9638f8863eb1d69ad004b3af1892ee8a63afd49b",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:9638f8863eb1d69ad004b3af1892ee8a63afd49b",
+    "identity_tokens": [
+      "SemanticScholar:9638f8863eb1d69ad004b3af1892ee8a63afd49b"
+    ],
+    "reason": "モデル知識伝達ではなくモデル確信度（sureness）による信頼定量化と視覚的知識発見を扱い、学習データ削減の事例が中心で、LLM推論システムへの直接貢献はない。",
+    "first_checked_at": "2026-11-29T03:50:50+00:00",
+    "last_checked_at": "2026-11-29T03:50:50+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "TX-Ray: Quantifying and Explaining Model-Knowledge Transfer in (Un-)Supervised NLP"
+  },
+  "processed_at": "2026-11-29T03:50:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8732eaf08eae",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

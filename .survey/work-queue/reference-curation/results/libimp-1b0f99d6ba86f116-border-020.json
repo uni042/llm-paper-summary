@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1b0f99d6ba86f116-border-020",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2509.22101",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2509.22101",
+    "identity_tokens": [
+      "arXiv:2509.22101"
+    ],
+    "reason": "数値クレーム検証向けのテスト時スケーリング手法で推論時計算の使い方には関わるが、主目的は事実検証の精度であり、推論システム側の機構や効率改善はabstractで確認できない。",
+    "first_checked_at": "2026-11-29T03:50:49+00:00",
+    "last_checked_at": "2026-11-29T03:50:49+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Think Right, Not More: Test-Time Scaling for Numerical Claim Verification"
+  },
+  "processed_at": "2026-11-29T03:50:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1b0f99d6ba86",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

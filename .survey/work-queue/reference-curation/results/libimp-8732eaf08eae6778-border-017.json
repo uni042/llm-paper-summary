@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8732eaf08eae6778-border-017",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2507.12399",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2507.12399",
+    "identity_tokens": [
+      "arXiv:2507.12399"
+    ],
+    "reason": "検証者の不完全さがBest-of-Nや棄却サンプリング等のテスト時スケーリングに与える影響をROC曲線で理論解析するが、対象は理論的特性付けであり推論システムの具体的な効率機構の提案ではないため保留寄り。",
+    "first_checked_at": "2026-11-29T03:50:49+00:00",
+    "last_checked_at": "2026-11-29T03:50:49+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "ROC-n-reroll: How verifier imperfection affects test-time scaling"
+  },
+  "processed_at": "2026-11-29T03:50:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8732eaf08eae",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
