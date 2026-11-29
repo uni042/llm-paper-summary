@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f8459be2c2eefd85-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2607.04383",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2607.04383",
+    "identity_tokens": [
+      "arXiv:2607.04383"
+    ],
+    "reason": "Auto-AEGはオープンボキャブラリ音響イベントグラウンディングのための学習データ自動構築パイプラインであり、データ構築と微調整が中心で推論システムではない",
+    "first_checked_at": "2026-11-29T03:35:12+00:00",
+    "last_checked_at": "2026-11-29T03:35:12+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Auto-AEG: Scalable Data Construction for Open-Vocabulary Audio Event Grounding"
+  },
+  "processed_at": "2026-11-29T03:35:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f8459be2c2ee",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

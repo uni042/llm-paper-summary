@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-436e3d9e5b206827-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.25373",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.25373",
+    "identity_tokens": [
+      "arXiv:2610.25373"
+    ],
+    "reason": "進化する履歴から導出状態を問うエージェントメモリ診断ベンチマークMemDeriveであり、評価対象はメモリの状態追跡であって推論システム機構ではないため",
+    "first_checked_at": "2026-11-29T03:35:10+00:00",
+    "last_checked_at": "2026-11-29T03:35:10+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "MemDerive: A Diagnostic Benchmark for Agent Memory over Evolving Data"
+  },
+  "processed_at": "2026-11-29T03:35:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-436e3d9e5b20",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

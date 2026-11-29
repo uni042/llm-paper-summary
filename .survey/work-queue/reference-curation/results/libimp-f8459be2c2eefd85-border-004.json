@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f8459be2c2eefd85-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.06245",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.06245",
+    "identity_tokens": [
+      "arXiv:2606.06245"
+    ],
+    "reason": "MPCoTはVLA方策の行動デコード前に報酬誘導の多経路潜在推論を行うテスト時拡張だが、対象はロボット制御ポリシーでありLLM推論システムへの直接貢献は限定的",
+    "first_checked_at": "2026-11-29T03:35:12+00:00",
+    "last_checked_at": "2026-11-29T03:35:12+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "MPCoT: Reward-Guided Multi-Path Latent Reasoning for Test-Time Scalable Vision-Language-Action"
+  },
+  "processed_at": "2026-11-29T03:35:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f8459be2c2ee",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a2fa207b2c79a746-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1145/3832783.3837451",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1145/3832783.3837451",
+    "identity_tokens": [
+      "DOI:10.1145/3832783.3837451"
+    ],
+    "reason": "abstractはリポジトリレベルの課題解決を行うLLMエージェント枠組みPrismが多様な修復候補の生成・統合でSWE-benchのPass@1を上げるもので、エージェント応用の精度向上であり推論システムへの貢献はないためunrelatedとする。",
+    "first_checked_at": "2026-11-29T03:35:11+00:00",
+    "last_checked_at": "2026-11-29T03:35:11+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Prism: A Multi-solution Reasoning and Synthesis Framework for Repository-Level Issue Resolution"
+  },
+  "processed_at": "2026-11-29T03:35:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a2fa207b2c79",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

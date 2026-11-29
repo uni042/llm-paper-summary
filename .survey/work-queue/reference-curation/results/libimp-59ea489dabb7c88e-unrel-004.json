@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-59ea489dabb7c88e-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/asp-dac66049.2026.11420559",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/asp-dac66049.2026.11420559",
+    "identity_tokens": [
+      "DOI:10.1109/asp-dac66049.2026.11420559"
+    ],
+    "reason": "タイトル自体がLiDARによるモーションキャプチャシステムという計測応用LiveHPS-Liteを明示しており、LLM推論の技術要素語を含まないためタイトル走査でunrelatedとする。",
+    "first_checked_at": "2026-11-29T03:35:10+00:00",
+    "last_checked_at": "2026-11-29T03:35:10+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "LiveHPS-Lite: A Lightweight LiDAR-based Motion Capture System for Edge Applications"
+  },
+  "processed_at": "2026-11-29T03:35:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-59ea489dabb7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

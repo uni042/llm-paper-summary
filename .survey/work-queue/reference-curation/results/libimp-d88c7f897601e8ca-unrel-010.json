@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d88c7f897601e8ca-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.23989",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.23989",
+    "identity_tokens": [
+      "arXiv:2604.23989"
+    ],
+    "reason": "マルチターン程序修正手法Scattered Forest Searchを版空間観点から理論解析した研究であり、解析対象はプログラム修正の探索で推論システム機構ではない",
+    "first_checked_at": "2026-11-29T03:35:12+00:00",
+    "last_checked_at": "2026-11-29T03:35:12+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Understanding Scattered Forest Search: A Version-Space Perspective on Multi-Turn Program Correction"
+  },
+  "processed_at": "2026-11-29T03:35:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d88c7f897601",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

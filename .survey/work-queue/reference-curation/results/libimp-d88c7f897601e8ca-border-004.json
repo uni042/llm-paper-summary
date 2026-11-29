@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d88c7f897601e8ca-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.08783",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.08783",
+    "identity_tokens": [
+      "arXiv:2604.08783"
+    ],
+    "reason": "BEACONは自動変調分類CNN向けの利益考慮型早期終了で、推論時計算削減の考え方は含むが対象はLLMではなくIoT上の信号分類モデルであり、LLM推論への直接貢献はない",
+    "first_checked_at": "2026-11-29T03:35:11+00:00",
+    "last_checked_at": "2026-11-29T03:35:11+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "BEACON: Benefit-Aware Early-Exit for Automatic Modulation Classification via Recoverability Prediction"
+  },
+  "processed_at": "2026-11-29T03:35:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d88c7f897601",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

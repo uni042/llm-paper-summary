@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-89d527c610536513-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.05343",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.05343",
+    "identity_tokens": [
+      "arXiv:2610.05343"
+    ],
+    "reason": "MemStrataは24,000トークンの証拠上限下で出典付きスパンによる会話記憶検索をローカル量子化モデルで読み解くが、中心はLongMemEval等の精度と評価方法であり推論システムの効率機構は副次的。",
+    "first_checked_at": "2026-11-29T03:35:10+00:00",
+    "last_checked_at": "2026-11-29T03:35:10+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "MemStrata: 95% and 90.91% Source-Aware Accuracy on LongMemEval-500 and LoCoMo-1540 with a Local Qwen 3.8 27B Q4_K_M Reader"
+  },
+  "processed_at": "2026-11-29T03:35:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-89d527c61053",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

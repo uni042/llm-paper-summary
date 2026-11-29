@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b2e8eaab934ae98d-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.30288",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.30288",
+    "identity_tokens": [
+      "arXiv:2609.30288"
+    ],
+    "reason": "マスク言語モデルで注意を低ランクボトルネック自己符号化器の混合モジュールへ置換しFLOPsを約1.9分の1にするが、評価は事前学習済みBERT系が中心でLLM推論時への適用効果は未確認。",
+    "first_checked_at": "2026-11-29T03:35:11+00:00",
+    "last_checked_at": "2026-11-29T03:35:11+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Manifold Projection and Iterative Autoencoder Refinement for Masked Language Modeling"
+  },
+  "processed_at": "2026-11-29T03:35:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b2e8eaab934a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d88c7f897601e8ca-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.11615",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.11615",
+    "identity_tokens": [
+      "arXiv:2604.11615"
+    ],
+    "reason": "CUTEv2はCPU向け行列拡張アーキテクチャでLlama3でも高速化を示すが、ResNetやBERTを含む汎用AIワークロード向けハードウェア設計であり、LLM推論専用の機構としての貢献は限定的",
+    "first_checked_at": "2026-11-29T03:35:11+00:00",
+    "last_checked_at": "2026-11-29T03:35:11+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "CUTEv2: Unified and Configurable Matrix Extension for Diverse CPU Architectures with Minimal Design Overhead"
+  },
+  "processed_at": "2026-11-29T03:35:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d88c7f897601",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

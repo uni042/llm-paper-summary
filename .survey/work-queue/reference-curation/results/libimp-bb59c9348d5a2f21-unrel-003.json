@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bb59c9348d5a2f21-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2608.14107",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2608.14107",
+    "identity_tokens": [
+      "arXiv:2608.14107"
+    ],
+    "reason": "稠密検索向けに潜在推論軌跡を検索目的で接地させる表現学習であり、検索精度の改善が主題で、LLM推論システムの実行効率への直接貢献はない。",
+    "first_checked_at": "2026-11-29T03:35:11+00:00",
+    "last_checked_at": "2026-11-29T03:35:11+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Retrieval Grounding Latent Reasoning for Dense Retrieval"
+  },
+  "processed_at": "2026-11-29T03:35:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bb59c9348d5a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

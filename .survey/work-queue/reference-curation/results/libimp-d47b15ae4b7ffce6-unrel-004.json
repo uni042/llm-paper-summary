@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d47b15ae4b7ffce6-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1111/exsy.70251",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1111/exsy.70251",
+    "identity_tokens": [
+      "DOI:10.1111/exsy.70251"
+    ],
+    "reason": "検索拡張とデコード介入を出力層で統合する自動プログラム修復手法RADI-PRであり、対象は欠陥修正タスクの精度であって推論効率やサービング機構への貢献ではないため",
+    "first_checked_at": "2026-11-29T03:35:11+00:00",
+    "last_checked_at": "2026-11-29T03:35:11+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Integrating Retrieval Augmentation and Decoding Intervention for Automated Program Repair"
+  },
+  "processed_at": "2026-11-29T03:35:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d47b15ae4b7f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
