@@ -1,0 +1,300 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261129-g2w2-b04",
+ "reference_main_sha": "07c763cb0180245bc50805f3c3c94139bcb8f7ba",
+ "record_count": 17,
+ "origin": "discovery_worklist",
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1117/12.3033037",
+   "identity_tokens": [
+    "DOI:10.1117/12.3033037"
+   ],
+   "title": "An efficient parallel optimization method for large model based on cloud computing",
+   "reason": "クラウド上でデータ・パイプライン・テンソルスライスの3次元並列を組み合わせる大規模モデル向け並列最適化を提案するが、abstractが汎用的で学習と推論のどちらの機構か判別できないため境界とする。",
+   "source_url": "https://doi.org/10.1117/12.3033037",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 486
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2303.06147",
+   "identity_tokens": [
+    "arXiv:2303.06147"
+   ],
+   "title": "Exphormer: Sparse Transformers for Graphs",
+   "reason": "仮想グローバルノードとエクスパンダグラフによるスパース注意でグラフTransformerを線形計算量化するExphormerであり、対象はグラフ学習でLLM推論への適用は示されていない。",
+   "source_url": "https://arxiv.org/abs/2303.06147",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 487
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2512.22245",
+   "identity_tokens": [
+    "arXiv:2512.22245"
+   ],
+   "title": "Calibrating LLM Judges: Linear Probes for Fast and Reliable Uncertainty Estimation",
+   "reason": "LLM審査者の隠れ状態へ線形プローブを適用し不確実性推定を高速化する研究であり、対象は評価者の校正という能力評価の周辺手法で推論システムの実行効率への貢献とは言えない。",
+   "source_url": "https://arxiv.org/abs/2512.22245",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 488
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.03985",
+   "identity_tokens": [
+    "arXiv:2603.03985"
+   ],
+   "title": "RIVER: A Real-Time Interaction Benchmark for Video LLMs",
+   "reason": "オンライン動画理解を測るRIVERベンチマークの提案であり、対象はビデオLLMの能力評価で推論システムの機構や計測基盤への技術的貢献はない。",
+   "source_url": "https://arxiv.org/abs/2603.03985",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 489
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.14147",
+   "identity_tokens": [
+    "arXiv:2602.14147"
+   ],
+   "title": "LaViDa-R1: Advancing Reasoning for Unified Multimodal Diffusion Language Models",
+   "reason": "マルチモーダル拡散言語モデルにSFTと多タスク強化学習を統合した事後学習LaViDa-R1の提案であり、対象は推論能力の学習で推論システムの効率化ではない。",
+   "source_url": "https://arxiv.org/abs/2602.14147",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 490
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.27937",
+   "identity_tokens": [
+    "arXiv:2607.27937"
+   ],
+   "title": "From Scoring to Acting: Outcome-Verified Comparative Self-Distillation for LLM Agents",
+   "reason": "LLMエージェントの自己蒸留で環境結果により検証した教師監督を用いる学習手法の提案であり、対象はエージェント能力の内在化という学習過程で推論実行への貢献は示されていない。",
+   "source_url": "https://arxiv.org/abs/2607.27937",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 491
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2602.00250",
+   "identity_tokens": [
+    "arXiv:2602.00250"
+   ],
+   "title": "TABES: Trajectory-Aware Backward-on-Entropy Steering for Masked Diffusion Models",
+   "reason": "マスク拡散モデルのサンプリングでエントロピーへの逆伝播により無限ホライズンの先読みを1回の逆伝播で近似する推論時ステアリングを提案し並列デコードの品質改善に触れるが、LLMサービングではなく拡散生成のサンプリング手法のため境界とする。",
+   "source_url": "https://arxiv.org/abs/2602.00250",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 492
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.08590",
+   "identity_tokens": [
+    "arXiv:2604.08590"
+   ],
+   "title": "AlphaLab: Autonomous Multi-Agent Research Across Optimization Domains with Frontier LLMs",
+   "reason": "frontier LLMのエージェント能力で実験サイクル全体を自動化するAlphaLabの報告であり、対象は研究自動化の応用でLLM推論システムへの技術的貢献はない。",
+   "source_url": "https://arxiv.org/abs/2604.08590",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 493
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.07810",
+   "identity_tokens": [
+    "arXiv:2606.07810"
+   ],
+   "title": "SLMJury: Can Small Language Models Judge as Well as Large Ones?",
+   "reason": "小規模言語モデルがLLM審査者として使えるかを10ベンチマークで比較したSLMJuryの評価研究であり、対象は審査能力の評価で推論システムの機構への貢献はない。",
+   "source_url": "https://arxiv.org/abs/2606.07810",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 494
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2205.14022",
+   "identity_tokens": [
+    "arXiv:2205.14022"
+   ],
+   "title": "Future Transformer for Long-term Action Anticipation",
+   "reason": "動画から数分先の行動系列を予測するFuture Transformerの提案であり、対象は行動予測タスクでLLM推論システムとは無関係である。",
+   "source_url": "https://arxiv.org/abs/2205.14022",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 495
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.02641",
+   "identity_tokens": [
+    "arXiv:2605.02641"
+   ],
+   "title": "Mamoda2.5: Enhancing Unified Multimodal Model with DiT-MoE",
+   "reason": "DiTに細粒度MoEを組み合わせた統一マルチモーダルモデルMamoda2.5の生成性能報告であり、対象はモデルの学習と生成能力で推論時のMoE実行機構への貢献は示されていない。",
+   "source_url": "https://arxiv.org/abs/2605.02641",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 496
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.22156",
+   "identity_tokens": [
+    "arXiv:2605.22156"
+   ],
+   "title": "One-Way Policy Optimization for Self-Evolving LLMs",
+   "reason": "検証可能報酬による強化学習で参照方策の制約を片方向化するOWPOの提案であり、対象は自己進化LLMの学習最適化で推論効率への適用は確認できない。",
+   "source_url": "https://arxiv.org/abs/2605.22156",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 497
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2512.23329",
+   "identity_tokens": [
+    "arXiv:2512.23329"
+   ],
+   "title": "Deep learning for pedestrians: backpropagation in Transformers",
+   "reason": "Transformerの逆伝播をベクトル化して手計算で導出する教育用文書であり、対象は学習原理の解説で推論システムへの技術的貢献はない。",
+   "source_url": "https://arxiv.org/abs/2512.23329",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 498
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.20008",
+   "identity_tokens": [
+    "arXiv:2602.20008"
+   ],
+   "title": "TokenUNet: A new case for transformers integration in efficient and interpretable 3D UNets for brain imaging segmentation",
+   "reason": "脳画像セグメンテーション向けにTokenLearner等を組み込んだ3D UNetの提案であり、対象は医療画像応用でLLM推論システムとは無関係である。",
+   "source_url": "https://arxiv.org/abs/2602.20008",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 499
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.23355",
+   "identity_tokens": [
+    "arXiv:2603.23355"
+   ],
+   "title": "Off-Policy Value-Based Reinforcement Learning for Large Language Models",
+   "reason": "LLM強化学習のサンプル効率を上げるオフポリシー価値ベース手法ReValの提案であり、対象は長ホライズンタスクの学習効率で推論システムへの貢献は示されていない。",
+   "source_url": "https://arxiv.org/abs/2603.23355",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 500
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.15199",
+   "identity_tokens": [
+    "arXiv:2606.15199"
+   ],
+   "title": "CogGuard: Cognitive and Operational Profiling for Proactive Warning in Edge Intelligent Services",
+   "reason": "エッジインテリジェントサービスで対象者のタスク完遂を予測し事前警告するCogGuardの提案であり、LLMはプロファイル構築に使う応用側の仕組みで推論システムへの貢献は示されていない。",
+   "source_url": "https://arxiv.org/abs/2606.15199",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 7
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2512.13438",
+   "identity_tokens": [
+    "arXiv:2512.13438"
+   ],
+   "title": "From User Interface to Agent Interface: Efficiency Optimization of UI Representations for LLM Agents",
+   "reason": "LLMエージェントのUI表現を自動生成プログラムで変換しトークン効率と完全性を両立させる最適化であり、エージェント推論の入力コスト削減には関連するが主対象はUI表現の生成手法のため境界とする。",
+   "source_url": "https://arxiv.org/abs/2512.13438",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 8
+  }
+ ]
+}
