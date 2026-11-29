@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-11-29T08:09:58+00:00",
-  "record_count": 19340,
+  "updated_at": "2026-11-29T08:11:07+00:00",
+  "record_count": 19350,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -276099,6 +276099,146 @@
         "worker-worklist discovery_review"
       ],
       "title": "On the link between conscious function and general intelligence in humans and machines"
+    },
+    "arXiv:2105.12920": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2105.12920",
+      "identity_tokens": [
+        "arXiv:2105.12920"
+      ],
+      "reason": "ニューラルモデルの学習に必要な重み数と推論に必要な重み数の差を探索空間の観点から理解しようとする研究であり、対象は学習の基礎理論であって推論システムへの具体的適用はない",
+      "first_checked_at": "2026-11-29T08:11:06+00:00",
+      "last_checked_at": "2026-11-29T08:11:06+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "title": "Search Spaces for Neural Model Training"
+    },
+    "DOI:10.1109/mind67540.2025.11351573": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/mind67540.2025.11351573",
+      "identity_tokens": [
+        "DOI:10.1109/mind67540.2025.11351573"
+      ],
+      "reason": "LLMのパラメータ効率微調整を階層部分空間適応で改善する手法であり、対象は適応学習のパラメータ効率であって推論時の実行効率への具体的適用は確認できない",
+      "first_checked_at": "2026-11-29T08:11:07+00:00",
+      "last_checked_at": "2026-11-29T08:11:07+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "title": "Hierarchical Subspace Adaptation for Efficient Fine-Tuning of Large Language Models"
+    },
+    "arXiv:1805.08079": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:1805.08079",
+      "identity_tokens": [
+        "arXiv:1805.08079"
+      ],
+      "reason": "行列積等のテンソル演算へ標本ベース近似を適用してニューラルネットワークの学習を高速化する手法であり、対象は学習の高速化であって推論への具体的適用は確認できない凍結範囲に当たる",
+      "first_checked_at": "2026-11-29T08:11:07+00:00",
+      "last_checked_at": "2026-11-29T08:11:07+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "title": "Faster Neural Network Training with Approximate Tensor Operations"
+    },
+    "arXiv:2512.18445": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.18445",
+      "identity_tokens": [
+        "arXiv:2512.18445"
+      ],
+      "reason": "Transformerアーキテクチャの普遍性、すなわちどれだけのアテンションで十分かを理論的に検討する研究であり、対象は表現力の理論であって推論システムの効率化への具体的適用はない",
+      "first_checked_at": "2026-11-29T08:11:07+00:00",
+      "last_checked_at": "2026-11-29T08:11:07+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "title": "On the Universality of Transformer Architectures; How Much Attention Is Enough?"
+    },
+    "arXiv:2505.24722": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.24722",
+      "identity_tokens": [
+        "arXiv:2505.24722"
+      ],
+      "reason": "双曲幾何の曲率エキスパート混合でLLMの意味階層表現を高めるHELMのアーキテクチャ研究であり、対象はモデルの表現能力であって推論時の効率や実行システムへの貢献はない",
+      "first_checked_at": "2026-11-29T08:11:07+00:00",
+      "last_checked_at": "2026-11-29T08:11:07+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "title": "HELM: Hyperbolic Large Language Models via Mixture-of-Curvature Experts"
+    },
+    "arXiv:2308.12050": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2308.12050",
+      "identity_tokens": [
+        "arXiv:2308.12050"
+      ],
+      "reason": "オフラインの人間フィードバック学習で言語モデルを人間の選好へ整合させる手法の研究であり、対象はアライメント学習であって推論システムの技術的貢献はない",
+      "first_checked_at": "2026-11-29T08:11:07+00:00",
+      "last_checked_at": "2026-11-29T08:11:07+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "title": "Aligning Language Models with Offline Learning from Human Feedback"
+    },
+    "arXiv:2610.05978": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.05978",
+      "identity_tokens": [
+        "arXiv:2610.05978"
+      ],
+      "reason": "トークナイザなしでバイト列を直接モデル化する言語モデルのスケーリングと情報配分を検討する研究であり、対象はモデルアーキテクチャの基礎検討であって推論システムへの貢献は確認できない",
+      "first_checked_at": "2026-11-29T08:11:07+00:00",
+      "last_checked_at": "2026-11-29T08:11:07+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "title": "Byte Language Models: Scaling, Emergent Abstractions, and Information Allocation"
+    },
+    "arXiv:2508.06524": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2508.06524",
+      "identity_tokens": [
+        "arXiv:2508.06524"
+      ],
+      "reason": "LLMの神経スケーリング則へ炭素排出の観点を拡張するCarbonScalingの研究であり、対象は大規模学習の計算予算と持続可能性の関係であって推論システムの技術的貢献はない",
+      "first_checked_at": "2026-11-29T08:11:07+00:00",
+      "last_checked_at": "2026-11-29T08:11:07+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "title": "CarbonScaling: Extending Neural Scaling Laws for Carbon Footprint in Large Language Models"
+    },
+    "arXiv:2508.13382": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2508.13382",
+      "identity_tokens": [
+        "arXiv:2508.13382"
+      ],
+      "reason": "データ分析タスク向けにQwen2.5-14Bを微調整した推論モデルの構築であり、対象はデータ分析という応用能力であって推論システムの効率化や実行機構への貢献はない",
+      "first_checked_at": "2026-11-29T08:11:07+00:00",
+      "last_checked_at": "2026-11-29T08:11:07+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "title": "Datarus-R1: An Adaptive Multi-Step Reasoning LLM for Automated Data Analysis"
+    },
+    "arXiv:2607.02158": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.02158",
+      "identity_tokens": [
+        "arXiv:2607.02158"
+      ],
+      "reason": "資源制約GPU上で視覚モデルとVLMを微調整する際のPEFT手法と適応的チェックポイントを比較する研究であり、対象は微調整のメモリ効率であって推論実行への適用は確認できない",
+      "first_checked_at": "2026-11-29T08:11:07+00:00",
+      "last_checked_at": "2026-11-29T08:11:07+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "title": "Efficient PEFT Methods with Adaptive Checkpointing for Vision Models and VLMs on Resource Constrained Consumer-GPUs"
     }
   }
 }

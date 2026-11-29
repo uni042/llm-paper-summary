@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-11-29T08:09:58+00:00",
-  "record_count": 10426,
+  "updated_at": "2026-11-29T08:11:07+00:00",
+  "record_count": 10434,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -159379,6 +159379,126 @@
       ],
       "borderline_recheck_count": 0,
       "title": "A Survey on Sparsity Exploration in Transformer-Based Accelerators"
+    },
+    "arXiv:2602.22455": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.22455",
+      "identity_tokens": [
+        "arXiv:2602.22455"
+      ],
+      "reason": "ウェアラブル支援向けにエピソード記憶QAをエッジ上のマルチモーダルLLMでリアルタイム実行する実現可能性を検討する研究であり、エッジ推論の実装検討ではあるが特定応用の検証に留まるため境界とする",
+      "first_checked_at": "2026-11-29T08:11:05+00:00",
+      "last_checked_at": "2026-11-29T08:11:05+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Exploring Multimodal LMMs for Online Episodic Memory Question Answering on the Edge"
+    },
+    "arXiv:2608.04569": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.04569",
+      "identity_tokens": [
+        "arXiv:2608.04569"
+      ],
+      "reason": "ハードプロンプト圧縮が依存関係のある証拠ペアを分断する構造的失敗モードを指摘する分析であり、プロンプト圧縮という推論コスト削減手法の限界を示すが改善機構の提案ではなく分析が主体のため境界とする",
+      "first_checked_at": "2026-11-29T08:11:06+00:00",
+      "last_checked_at": "2026-11-29T08:11:06+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Relevant but Incomplete: Referential Dangling as a Paradigm-Level Failure Mode in Hard Prompt Compression"
+    },
+    "arXiv:2307.14988": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2307.14988",
+      "identity_tokens": [
+        "arXiv:2307.14988"
+      ],
+      "reason": "動的入力に対して前回計算を増分再利用し推論を効率化するニューラルネットワーク手法であり、推論効率化そのものが主題だが対象は一般のNNとセンサ等の動的入力でLLM推論への適用は示されていないため境界とする",
+      "first_checked_at": "2026-11-29T08:11:07+00:00",
+      "last_checked_at": "2026-11-29T08:11:07+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Incrementally-Computable Neural Networks: Efficient Inference for Dynamic Inputs"
+    },
+    "arXiv:2512.20612": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.20612",
+      "identity_tokens": [
+        "arXiv:2512.20612"
+      ],
+      "reason": "LLMを稠密検索器として使う際の層冗長性を利用し効率的な検索器を作る研究であり、推論の計算効率には関わるが目的は検索タスクのモデル効率化で汎用推論システムへの貢献は薄いため境界とする",
+      "first_checked_at": "2026-11-29T08:11:07+00:00",
+      "last_checked_at": "2026-11-29T08:11:07+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Making Large Language Models Efficient Dense Retrievers"
+    },
+    "arXiv:2603.23668": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.23668",
+      "identity_tokens": [
+        "arXiv:2603.23668"
+      ],
+      "reason": "TinyMLからLLMまでを対象にデータ移動とメモリ挙動の観点からエネルギー効率のソフト・ハード協調設計を論じる研究であり、推論効率と関連は深いが広範な総説的検討で特定機構の提案が不明瞭なため境界とする",
+      "first_checked_at": "2026-11-29T08:11:07+00:00",
+      "last_checked_at": "2026-11-29T08:11:07+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Energy Efficient Software Hardware CoDesign for Machine Learning: From TinyML to Large Language Models"
+    },
+    "arXiv:2605.09530": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.09530",
+      "identity_tokens": [
+        "arXiv:2605.09530"
+      ],
+      "reason": "エッジ・クラウドエージェントのパーソナライズドメモリをプライバシを保ちつつ管理するMemPrivacyの研究であり、エージェントのメモリ管理には関わるが対象は個人情報保護機構で推論性能への貢献は薄いため境界とする",
+      "first_checked_at": "2026-11-29T08:11:07+00:00",
+      "last_checked_at": "2026-11-29T08:11:07+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MemPrivacy: Privacy-Preserving Personalized Memory Management for Edge-Cloud Agents"
+    },
+    "DOI:10.3390/systems13090797": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/systems13090797",
+      "identity_tokens": [
+        "DOI:10.3390/systems13090797"
+      ],
+      "reason": "AIモデル推論向けにGPUサーバとNPUサーバを低遅延・高スループット・エネルギー効率の観点で実測比較する研究であり、推論基盤の計測には当たるがハードウェア比較評価に留まり機構提案がないため境界とする",
+      "first_checked_at": "2026-11-29T08:11:07+00:00",
+      "last_checked_at": "2026-11-29T08:11:07+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Performance and Efficiency Gains of NPU-Based Servers over GPUs for AI Model Inference"
+    },
+    "DOI:10.1145/3797248.3815411": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3797248.3815411",
+      "identity_tokens": [
+        "DOI:10.1145/3797248.3815411"
+      ],
+      "reason": "エッジロボット上の視覚言語行動モデル推論のエネルギーと二酸化炭素排出を分析する研究であり、推論の効率計測には関わるが対象はロボット応用の実測分析で汎用推論システムへの貢献は薄いため境界とする",
+      "first_checked_at": "2026-11-29T08:11:07+00:00",
+      "last_checked_at": "2026-11-29T08:11:07+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Energy and Carbon Footprint of Vision-Language-Action Model Inference for Edge Robotic Systems"
     }
   }
 }
