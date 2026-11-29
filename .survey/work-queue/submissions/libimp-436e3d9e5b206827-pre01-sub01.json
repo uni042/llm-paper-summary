@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "LoRazor: Trimming Adapter Execution for Efficient Multi-LoRA Serving",
+      "source_url": "https://arxiv.org/abs/2611.10049",
+      "year": 2026,
+      "published": "2026-11-05",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "LoRA offers a parameter-efficient adaptation strategy, supporting multi-user workloads via customized adapters on a shared backbone. However, serving concurrent requests with different adapters introduces substantial computation and memory-management overhead. We ask the research question: Do all requests need their adapters throughout the whole generation process? Our motivational study reveals that employing LoRA adapters at every decoding step is unnecessary, releasing them early has limited impact on accuracy while substantially accelerating generation. Although skipping adapters early offers theoretical workload reduction, translating these computational savings into concrete throughput gains requires tailored GPU kernels. We present LoRazor, a multi-LoRA serving framework that combines early adapter release with active-row aware GPU kernels. LoRazor determines when to permanently release a request's adapter and continue decoding with the backbone alone. By dynamically resizing LoRA kernel launches as adapters are released, LoRazor trims idle GPU blocks. Across two backbones and four tasks, LoRazor achieves up to 3.02x request throughput and 2.53x output-token throughput over vLLM multi-LoRA, with a mean relative task-accuracy decrease of 2.89%.",
+      "identifiers": [
+        "SemanticScholar:1998650c36a33b072f99f23b01fce172bb3321f7"
+      ],
+      "semantic_scholar_id": "1998650c36a33b072f99f23b01fce172bb3321f7",
+      "canonical_id": "arXiv:2611.10049",
+      "arxiv_id": "2611.10049",
+      "authors": [
+        "Xiang Li",
+        "Peng-Cheng Wang",
+        "Azam Ikram",
+        "S. Bagchi"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 24,
+        "matched_prestigious_venue": null
+      },
+      "reason": "複数LoRAサービングでアダプタを生成途中に早期解放しアクティブ行対応GPUカーネルと組み合わせるLoRazorを提案し、マルチLoRA推論のスループットを直接改善するため",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-436e3d9e5b20",
+    "round": "libimp-436e3d9e5b206827-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-436e3d9e5b206827-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-436e3d9e5b206827-pre01.json",
+    "receipt": "sha256:a92d3d9df13e03b26d7c0381f964d474dda91f9a53ab103e83bb6e0e923f29c9"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-436e3d9e5b20",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
