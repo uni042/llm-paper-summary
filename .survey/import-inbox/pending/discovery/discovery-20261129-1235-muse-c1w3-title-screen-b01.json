@@ -1,0 +1,28 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261129-c1w3-title-screen-b01",
+ "reference_main_sha": "bb9f00a79b6e56928890ee014bcf4d522a456bd3",
+ "record_count": 1,
+ "origin": "discovery_worklist_title_sweep",
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.21626",
+   "identity_tokens": [
+    "arXiv:2603.21626"
+   ],
+   "title": "PGR-Net: Prior-Guided ROI Reasoning Network for Brain Tumor MRI Segmentation",
+   "reason": "タイトル自体が脳腫瘍MRIセグメンテーションという疾病診断応用を明示し、attentionや量子化等の技術要素語を含まないため、タイトル先行走査で対象外と判定した",
+   "source_url": "https://arxiv.org/abs/2603.21626",
+   "body_check": "title_screen_only; abstract_not_read; body_not_read",
+   "first_checked_at": "2026-11-29T12:35:00+09:00",
+   "last_checked_at": "2026-11-29T12:35:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 178
+  }
+ ]
+}
