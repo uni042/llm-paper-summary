@@ -1,0 +1,45 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261130-k4-b01",
+ "reference_main_sha": "501ce4eaa615991d830cd558e9011bea2f427505",
+ "record_count": 2,
+ "origin": "discovery_worklist",
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:1912.00982",
+   "identity_tokens": [
+    "arXiv:1912.00982"
+   ],
+   "title": "TX-Ray: Quantifying and Explaining Model-Knowledge Transfer in (Un-)Supervised NLP",
+   "reason": "事前学習から転移・適応の過程でNLPモデル内部の知識がどう移るかをニューロンの特徴選好分布で可視化・定量化する解釈可能性の分析手法であり、推論の高速化やメモリ削減といった推論システムへの直接貢献はないため",
+   "source_url": "https://arxiv.org/abs/1912.00982",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-30T07:05:00+09:00",
+   "last_checked_at": "2026-11-30T07:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 48
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:ade48fb2d22fc7c65e34d1283a0d917094606ca5",
+   "identity_tokens": [
+    "SemanticScholar:ade48fb2d22fc7c65e34d1283a0d917094606ca5"
+   ],
+   "title": "SmartMage: Dynamic Modality Orchestration for 3D Scene Understanding",
+   "reason": "3Dシーン理解向けマルチモーダルLLMで、クエリ依存のモダリティ選択ルーティングとモダリティ認識ゲーティング専門家により理解精度を高めることが目的であり、LLM推論システムの実行効率への直接の技術的貢献はabstractから確認できないため",
+   "source_url": "https://www.semanticscholar.org/paper/ade48fb2d22fc7c65e34d1283a0d917094606ca5",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-30T07:05:00+09:00",
+   "last_checked_at": "2026-11-30T07:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 73
+  }
+ ]
+}
