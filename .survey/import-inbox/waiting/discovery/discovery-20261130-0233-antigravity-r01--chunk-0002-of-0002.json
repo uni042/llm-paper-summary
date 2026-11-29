@@ -1,0 +1,415 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "antigravity-local",
+  "run_key": "antigravity-20261130-0233-r01::chunk-0002-of-0002",
+  "reference_main_sha": "d1988089756d56efe85e9c682bba4766d4bf7886",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.06130",
+      "identity_tokens": [
+        "id:arXiv:2605.06130",
+        "url:https://arxiv.org/abs/2605.06130"
+      ],
+      "title": "Skill1: Unified Evolution of Skill-Augmented Agents via Reinforcement Learning",
+      "reason": "Skill1 co-evolves agent skill library selection, utilization, and distillation via RL task-outcome signals; agent learning algorithm rather than LLM serving or training runtime.",
+      "source_url": "https://arxiv.org/abs/2605.06130",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:33:00+00:00",
+      "last_checked_at": "2026-11-29T17:33:00+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2504.19413-mem0-building-production-ready-ai-agents-with-scalable-long-term-memory.md",
+        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md",
+        "papers/inference/99-other-inference-systems/2026-2601.02553-simplemem-efficient-lifelong-memory-for-llm-agents.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2405.12609",
+      "identity_tokens": [
+        "id:arXiv:2405.12609",
+        "url:https://arxiv.org/abs/2405.12609"
+      ],
+      "title": "Mamba in Speech: Towards an Alternative to Self-Attention",
+      "reason": "Applies bidirectional Mamba to speech recognition and speech enhancement (eess.AS); speech signal processing application rather than LLM/VLM systems.",
+      "source_url": "https://arxiv.org/abs/2405.12609",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:33:00+00:00",
+      "last_checked_at": "2026-11-29T17:33:00+00:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2024-2403.19887-jamba-a-hybrid-transformer-mamba-language-model.md",
+        "papers/inference/19-inference-evaluation-benchmarking/2021-2111.00396-efficiently-modeling-long-sequences-with-structured-state-spaces.md",
+        "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.08816",
+      "identity_tokens": [
+        "id:arXiv:2601.08816",
+        "url:https://arxiv.org/abs/2601.08816"
+      ],
+      "title": "MemRec: Collaborative Memory-Augmented Agentic Recommender System",
+      "reason": "MemRec decouples collaborative memory retrieval for LLM-based recommender systems (cs.IR); recommender systems application rather than LLM serving/training infrastructure.",
+      "source_url": "https://arxiv.org/abs/2601.08816",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:33:00+00:00",
+      "last_checked_at": "2026-11-29T17:33:00+00:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2025-2508.19828-memory-r1-enhancing-large-language-model-agents-to-manage-and-utilize-me.md",
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md",
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2501.13956-zep-a-temporal-knowledge-graph-architecture-for-agent-memory.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2604.10739",
+      "identity_tokens": [
+        "id:arXiv:2604.10739",
+        "url:https://arxiv.org/abs/2604.10739"
+      ],
+      "title": "When More Thinking Hurts: Overthinking in LLM Test-Time Compute Scaling",
+      "reason": "Systematically analyzes diminishing marginal returns and overthinking in LLM test-time compute scaling, proposing a cost-aware early-stopping framework that cuts inference compute while preserving accuracy.",
+      "source_url": "https://arxiv.org/abs/2604.10739",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:33:00+00:00",
+      "last_checked_at": "2026-11-29T17:33:00+00:00",
+      "linked_from": [
+        "papers/inference/05-speculative-decoding-moe/2022-2211.17192-speculative-decoding.md",
+        "papers/inference/19-inference-evaluation-benchmarking/2025-2503.16419-stop-overthinking-a-survey-on-efficient-reasoning-for-large-language-mod.md",
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.13572",
+      "identity_tokens": [
+        "id:arXiv:2601.13572",
+        "url:https://arxiv.org/abs/2601.13572"
+      ],
+      "title": "Behavior Knowledge Merge in Reinforced Agentic Models",
+      "reason": "Proposes behavior-aware weight merging for sparse on-policy RL agentic task vectors; post-training model consolidation method without runtime inference or distributed training system changes.",
+      "source_url": "https://arxiv.org/abs/2601.13572",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:33:00+00:00",
+      "last_checked_at": "2026-11-29T17:33:00+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md",
+        "papers/inference/99-other-inference-systems/2022-2203.07814-competition-level-code-generation-with-alphacode.md",
+        "papers/inference/99-other-inference-systems/2024-2411.10606-amoeballm-constructing-any-shape-large-language-models-for-efficient-and.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2403.12494",
+      "identity_tokens": [
+        "id:arXiv:2403.12494",
+        "url:https://arxiv.org/abs/2403.12494"
+      ],
+      "title": "Task-Customized Mixture of Adapters for General Image Fusion",
+      "reason": "TC-MoA uses task-customized mixture of adapters for multi-source image fusion (cs.CV); low-level vision fusion rather than LLM/MoE inference or training systems.",
+      "source_url": "https://arxiv.org/abs/2403.12494",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:33:00+00:00",
+      "last_checked_at": "2026-11-29T17:33:00+00:00",
+      "linked_from": [
+        "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md",
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md",
+        "papers/training/02-distributed-heterogeneous-moe-training/2020-2006.16668-gshard.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.09021",
+      "identity_tokens": [
+        "id:arXiv:2602.09021",
+        "url:https://arxiv.org/abs/2602.09021"
+      ],
+      "title": "χ0: Resource-Aware Robust Manipulation via Taming Distributional Inconsistencies",
+      "reason": "chi0 uses model arithmetic weight merging to improve robustness in long-horizon robotic manipulation (cs.RO); robotics control rather than LLM systems.",
+      "source_url": "https://arxiv.org/abs/2602.09021",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:33:00+00:00",
+      "last_checked_at": "2026-11-29T17:33:00+00:00",
+      "linked_from": [
+        "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md",
+        "papers/inference/21-static-structured-pruning/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md",
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md",
+        "papers/inference/99-other-inference-systems/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2601.08079",
+      "identity_tokens": [
+        "id:arXiv:2601.08079",
+        "url:https://arxiv.org/abs/2601.08079"
+      ],
+      "title": "MemoBrain: Executive Memory as an Agentic Brain for Reasoning",
+      "reason": "MemoBrain introduces an asynchronous dependency-aware executive memory co-pilot for tool-augmented agents that prunes invalid steps and folds completed traces to stay within bounded working context.",
+      "source_url": "https://arxiv.org/abs/2601.08079",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:33:00+00:00",
+      "last_checked_at": "2026-11-29T17:33:00+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2505.22101-memos-an-operating-system-for-memory-augmented-generation-mag-in-large-l.md",
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md",
+        "papers/inference/99-other-inference-systems/2025-dfdc64e55769-boosting-long-context-information-seeking-via-query-guided-activation-re.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.06395",
+      "identity_tokens": [
+        "id:arXiv:2601.06395",
+        "url:https://arxiv.org/abs/2601.06395"
+      ],
+      "title": "AfriqueLLM: How Data Mixing and Model Architecture Impact Continued Pre-training for African Languages",
+      "reason": "AfriqueLLM studies continued pre-training data mixtures on 26B tokens across 20 African languages; multilingual CPT data recipe rather than training/inference systems.",
+      "source_url": "https://arxiv.org/abs/2601.06395",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:33:00+00:00",
+      "last_checked_at": "2026-11-29T17:33:00+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md",
+        "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md",
+        "papers/inference/99-other-inference-systems/2024-2407.08608-flashattention-3-fast-and-accurate-attention-with-asynchrony-and-low-pre.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.25444",
+      "identity_tokens": [
+        "id:arXiv:2604.25444",
+        "url:https://arxiv.org/abs/2604.25444"
+      ],
+      "title": "One Refiner to Unlock Them All: Inference-Time Reasoning Elicitation via Reinforcement Query Refinement",
+      "reason": "ReQueR trains an RL query-refiner policy to decompose ambiguous queries for frozen LLMs at inference time; targets reasoning elicitation via extra pre-processing rather than serving/system efficiency.",
+      "source_url": "https://arxiv.org/abs/2604.25444",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:33:00+00:00",
+      "last_checked_at": "2026-11-29T17:33:00+00:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2026-2604.02967-foe-forest-of-errors-makes-the-first-solution-the-best-in-large-reasonin.md",
+        "papers/inference/19-inference-evaluation-benchmarking/2026-2604.02972-neureasoner-towards-explainable-controllable-and-unified-reasoning-via-m.md",
+        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2604.11753",
+      "identity_tokens": [
+        "id:arXiv:2604.11753",
+        "url:https://arxiv.org/abs/2604.11753"
+      ],
+      "title": "Agentic Aggregation for Parallel Scaling of Long-Horizon Agentic Tasks",
+      "reason": "AggAgent treats parallel long-horizon agentic rollouts as an inspectable environment to synthesize candidate solutions without overflowing the context window or paying full concatenation token costs.",
+      "source_url": "https://arxiv.org/abs/2604.11753",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:33:00+00:00",
+      "last_checked_at": "2026-11-29T17:33:00+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md",
+        "papers/inference/13-sparse-attention/2026-2602.15763-glm-5-from-vibe-coding-to-agentic-engineering.md",
+        "papers/inference/99-other-inference-systems/2025-2512.24601-recursive-language-models.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2601.12307",
+      "identity_tokens": [
+        "id:arXiv:2601.12307",
+        "url:https://arxiv.org/abs/2601.12307"
+      ],
+      "title": "Rethinking the Value of Multi-Agent Workflow: A Strong Single Agent Baseline",
+      "reason": "Demonstrates across seven benchmarks that a single multi-turn agent matches homogeneous and optimized heterogeneous multi-agent workflows while gaining major serving efficiency from KV-cache reuse.",
+      "source_url": "https://arxiv.org/abs/2601.12307",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:33:00+00:00",
+      "last_checked_at": "2026-11-29T17:33:00+00:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2023-2309.17453-streamingllm.md",
+        "papers/inference/19-inference-evaluation-benchmarking/2025-2511.20639-latent-collaboration-in-multi-agent-systems.md",
+        "papers/inference/99-other-inference-systems/2023-2310.02170-a-dynamic-llm-powered-agent-network-for-task-oriented-agent-collaboratio.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.08561",
+      "identity_tokens": [
+        "id:arXiv:2603.08561",
+        "url:https://arxiv.org/abs/2603.08561"
+      ],
+      "title": "RetroAgent: From Solving to Evolving via Retrospective Dual Intrinsic Feedback",
+      "reason": "RetroAgent augments online RL agents with hindsight numerical and language intrinsic feedback for multi-episode exploration; RL reward formulation rather than LLM systems.",
+      "source_url": "https://arxiv.org/abs/2603.08561",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:33:00+00:00",
+      "last_checked_at": "2026-11-29T17:33:00+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2504.19413-mem0-building-production-ready-ai-agents-with-scalable-long-term-memory.md",
+        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md",
+        "papers/inference/99-other-inference-systems/2026-2601.02553-simplemem-efficient-lifelong-memory-for-llm-agents.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.06094",
+      "identity_tokens": [
+        "id:arXiv:2605.06094",
+        "url:https://arxiv.org/abs/2605.06094"
+      ],
+      "title": "VISD: Enhancing Video Reasoning via Structured Self-Distillation",
+      "reason": "VISD introduces structured self-distillation using a video-aware judge to improve RLVR credit assignment for VideoLLMs (cs.CV); RL training supervision rather than inference/training systems.",
+      "source_url": "https://arxiv.org/abs/2605.06094",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:33:00+00:00",
+      "last_checked_at": "2026-11-29T17:33:00+00:00",
+      "linked_from": [
+        "papers/inference/12-moe-parallelism-communication/2024-2408.10188-longvila-scaling-long-context-visual-language-models-for-long-videos.md",
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2411.02327-ppllava-varied-video-sequence-understanding-with-prompt-guidance.md",
+        "papers/inference/99-other-inference-systems/2024-2409.12961-oryx-mllm-on-demand-spatial-temporal-understanding-at-arbitrary-resoluti.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.11909",
+      "identity_tokens": [
+        "id:arXiv:2602.11909",
+        "url:https://arxiv.org/abs/2602.11909"
+      ],
+      "title": "Echo: Towards Advanced Audio Comprehension via Audio-Interleaved Reasoning",
+      "reason": "Echo trains Large Audio Language Models for audio-interleaved reasoning via two-stage SFT and RL (cs.SD); multimodal audio reasoning rather than inference/training systems.",
+      "source_url": "https://arxiv.org/abs/2602.11909",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:33:00+00:00",
+      "last_checked_at": "2026-11-29T17:33:00+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md",
+        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md",
+        "papers/inference/99-other-inference-systems/2025-2503.20215-qwen2-5-omni-technical-report.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.14602",
+      "identity_tokens": [
+        "id:arXiv:2603.14602",
+        "url:https://arxiv.org/abs/2603.14602"
+      ],
+      "title": "PA3: Policy-Aware Agent Alignment through Chain-of-Thought",
+      "reason": "PA3 uses GRPO alignment so assistants recall business policies during CoT instead of stuffing full policies into prompts, lowering prompt tokens and latency; relies on policy-recall alignment rather than system-level KV/serving optimization.",
+      "source_url": "https://arxiv.org/abs/2603.14602",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:33:00+00:00",
+      "last_checked_at": "2026-11-29T17:33:00+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md",
+        "papers/inference/99-other-inference-systems/2023-2310.06839-longllmlingua-accelerating-and-enhancing-llms-in-long-context-scenarios-.md",
+        "papers/inference/99-other-inference-systems/2024-2412.13171-compressed-chain-of-thought-efficient-reasoning-through-dense-representa.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.03293",
+      "identity_tokens": [
+        "id:arXiv:2603.03293",
+        "url:https://arxiv.org/abs/2603.03293"
+      ],
+      "title": "SE-Search: Self-Evolving Search Agent via Memory and Dense Reward",
+      "reason": "SE-Search trains a self-evolving RAG search agent with memory purification, atomic query training, and dense rewards; RAG search strategy rather than LLM systems.",
+      "source_url": "https://arxiv.org/abs/2603.03293",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:33:00+00:00",
+      "last_checked_at": "2026-11-29T17:33:00+00:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2025-2508.19828-memory-r1-enhancing-large-language-model-agents-to-manage-and-utilize-me.md",
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md",
+        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2601.21582",
+      "identity_tokens": [
+        "id:arXiv:2601.21582",
+        "url:https://arxiv.org/abs/2601.21582"
+      ],
+      "title": "Depth-Recurrent Attention Mixture (Dreamer): Giving Latent Reasoning the Attention it Deserves",
+      "reason": "Dreamer combines sequence, depth, and sparse expert attention in a depth-recurrent architecture benchmarked under FLOP-, parameter-, and memory-matched controls achieving 2-8x fewer training tokens.",
+      "source_url": "https://arxiv.org/abs/2601.21582",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:33:00+00:00",
+      "last_checked_at": "2026-11-29T17:33:00+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2025-2502.05171-scaling-up-test-time-compute-with-latent-reasoning-a-recurrent-depth-app.md",
+        "papers/inference/99-other-inference-systems/2023-2305.13245-gqa.md",
+        "papers/inference/99-other-inference-systems/2023-2310.07096-sparse-universal-transformer.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2607.15689",
+      "identity_tokens": [
+        "id:arXiv:2607.15689",
+        "url:https://arxiv.org/abs/2607.15689"
+      ],
+      "title": "Efficient Frame Selection for Long Videos at Test Time with Attention-Based MLLM Selectors",
+      "reason": "DAFS uses cross-modal attention in a lightweight 2B MLLM selector for training-free, budget-aware long-video frame selection at test time without autoregressive decoding.",
+      "source_url": "https://arxiv.org/abs/2607.15689",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:33:00+00:00",
+      "last_checked_at": "2026-11-29T17:33:00+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2508.18265-internvl3-5-advancing-open-source-multimodal-models-in-versatility-reaso.md",
+        "papers/inference/12-moe-parallelism-communication/2024-2408.10188-longvila-scaling-long-context-visual-language-models-for-long-videos.md",
+        "papers/inference/99-other-inference-systems/2024-2410.17434-longvu-spatiotemporal-adaptive-compression-for-long-video-language-under.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2605.25421",
+      "identity_tokens": [
+        "id:arXiv:2605.25421",
+        "url:https://arxiv.org/abs/2605.25421"
+      ],
+      "title": "HyLaT: Efficient Multi-Agent Communication via Hybrid Latent-Text Protocol",
+      "reason": "HyLaT introduces a hybrid latent-text multi-agent communication protocol with two-stage co-training to transmit cognitive states in latent space while keeping critical tokens interpretable, reducing multi-agent communication overhead.",
+      "source_url": "https://arxiv.org/abs/2605.25421",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:33:00+00:00",
+      "last_checked_at": "2026-11-29T17:33:00+00:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2025-2510.03215-cache-to-cache-direct-semantic-communication-between-large-language-mode.md",
+        "papers/inference/19-inference-evaluation-benchmarking/2025-2511.20639-latent-collaboration-in-multi-agent-systems.md",
+        "papers/inference/99-other-inference-systems/2025-2502.21074-codi-compressing-chain-of-thought-into-continuous-space-via-self-distill.md"
+      ],
+      "origin": "worklist_discovery_review"
+    }
+  ],
+  "parent_run_key": "antigravity-20261130-0233-r01",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 40
+}
