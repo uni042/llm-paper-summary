@@ -1,0 +1,231 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-c90833b4ca56e505-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-c90833b4ca56",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1145/3770743.3803906",
+    "DOI:10.1145/3795866.3844480"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 2,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "6a0340352bc11848c51b5a7d1d81459768ac76b4",
+  "raw_search_result_count": 2,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 2,
+  "provider_progress": {
+    "requested_count": 2,
+    "status_counts": {
+      "allowed": 2,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-11-29T22:17:18.172447+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1145/3770743.3803906",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1145/3795866.3844480",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "ExQuant: Global Expert Ranking-Guided Mixed-Precision Quantization for Efficient MoE Inference",
+      "source_url": "https://doi.org/10.1145/3770743.3803906",
+      "year": 2026,
+      "published": "2026-07-26",
+      "venue": "Design Automation Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Mixture-of-Experts (MoE) large language models (LLMs) leverage dynamic routing and sparse activation to improve efficiency and scalability, achieving high performance with reduced computational cost. However, their complex architecture and large memory footprint pose significant challenges for deployment, particularly on resource-constrained hardware. Post-training quantization (PTQ) is a widely used technique to reduce model size and memory usage. Existing PTQ approaches for MoE models are predominantly layer-wise and task-agnostic, optimizing reconstruction error independently within each layer. As a result, they ignore cross-layer differences in expert importance and fail to leverage task-specific signals, causing pivotal experts to be over-compressed, rarely activated experts to be over-provisioned, and overall accuracy to degrade. To overcome these limitations, we propose ExQuant, a PTQ framework for MoE LLMs that enables global, expert-level mixed-precision quantization. ExQuant first constructs a Globally Comparable Expert Importance Metric by integrating expert routing frequency and post-ablation performance. Based on this metric, it assigns tiered bit-widths to experts and employs a precision-aware load balancing strategy to dynamically schedule computation across processing elements, fully exploiting slack between low- and high-precision workloads. Experiments demonstrate that ExQuant significantly reduces memory footprint, improves inference efficiency, and achieves 2.87 – 5.93% accuracy improvement over existing MoE quantization methods.",
+      "identifiers": [
+        "SemanticScholar:41c86d971c897091dda7e02fa202f730ad5a6f54"
+      ],
+      "semantic_scholar_id": "41c86d971c897091dda7e02fa202f730ad5a6f54",
+      "doi": "10.1145/3770743.3803906",
+      "canonical_id": "DOI:10.1145/3770743.3803906",
+      "authors": [
+        "Chen-Yang Guan",
+        "Fang-Xin Liu",
+        "Jun-Jie Wang",
+        "Ning Yang",
+        "Hai-Bing Guan"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 126,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "NPUGen: NPU as KV Generator for Stable Long-Context Mobile LLM Inference",
+      "source_url": "https://doi.org/10.1145/3795866.3844480",
+      "year": 2026,
+      "published": "2026-10-26",
+      "venue": "Proceedings of the 32nd Annual International Conference on Mobile Computing and Networking",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "As on-device large language model (LLM) applications like mobile agents become increasingly popular, long-context inference has become a key challenge. The key-value (KV) cache is the foundation of efficient autoregressive decoding, but its memory footprint grows rapidly with context length, often exceeding the memory limits of mobile devices. Existing KV cache management methods, such as compression and storage offloading, often lead to performance degradation or unpredictable stall latency. We find that in the prevalent CPU/GPU-decoding mobile pipelines, the NPU remains largely idle during decoding and can recompute missing KV cache more efficiently than storage offloading. We therefore propose NPUGen, whose KV recomputation engine generates missing KV cache on the idle NPU via a prefill-like forward pass, avoiding unstable storage I/O, CPU intervention, and unnecessary data movement. NPUGen further introduces a hidden-state anchor mechanism that eliminates redundant prefix recomputation, and turns KV recomputation into a schedulable background service to cope with resource contention and guarantee foreground QoS. Experiments on smartphones with Qualcomm SoCs across multiple long-context tasks show that NPUGen significantly reduces decoding latency and fluctuations, providing fast and stable long-context inference on resource-constrained mobile devices.",
+      "identifiers": [
+        "SemanticScholar:984f08b450b7292086a6153bf2af212521c33f42"
+      ],
+      "semantic_scholar_id": "984f08b450b7292086a6153bf2af212521c33f42",
+      "doi": "10.1145/3795866.3844480",
+      "canonical_id": "DOI:10.1145/3795866.3844480",
+      "authors": [
+        "Kun Wang",
+        "Jia-Ni Cao",
+        "Zhen-Jiang Li"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 34,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.1145/3770743.3803906",
+      "identity_tokens": [
+        "id:DOI:10.1145/3770743.3803906",
+        "id:SemanticScholar:41c86d971c897091dda7e02fa202f730ad5a6f54",
+        "title:exquant global expert rankingguided mixedprecision quantization for efficient moe inference",
+        "url:https://doi.org/10.1145/3770743.3803906"
+      ],
+      "record": {
+        "title": "ExQuant: Global Expert Ranking-Guided Mixed-Precision Quantization for Efficient MoE Inference",
+        "source_url": "https://doi.org/10.1145/3770743.3803906",
+        "year": 2026,
+        "published": "2026-07-26",
+        "venue": "Design Automation Conference",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Mixture-of-Experts (MoE) large language models (LLMs) leverage dynamic routing and sparse activation to improve efficiency and scalability, achieving high performance with reduced computational cost. However, their complex architecture and large memory footprint pose significant challenges for deployment, particularly on resource-constrained hardware. Post-training quantization (PTQ) is a widely used technique to reduce model size and memory usage. Existing PTQ approaches for MoE models are predominantly layer-wise and task-agnostic, optimizing reconstruction error independently within each layer. As a result, they ignore cross-layer differences in expert importance and fail to leverage task-specific signals, causing pivotal experts to be over-compressed, rarely activated experts to be over-provisioned, and overall accuracy to degrade. To overcome these limitations, we propose ExQuant, a PTQ framework for MoE LLMs that enables global, expert-level mixed-precision quantization. ExQuant first constructs a Globally Comparable Expert Importance Metric by integrating expert routing frequency and post-ablation performance. Based on this metric, it assigns tiered bit-widths to experts and employs a precision-aware load balancing strategy to dynamically schedule computation across processing elements, fully exploiting slack between low- and high-precision workloads. Experiments demonstrate that ExQuant significantly reduces memory footprint, improves inference efficiency, and achieves 2.87 – 5.93% accuracy improvement over existing MoE quantization methods.",
+        "identifiers": [
+          "SemanticScholar:41c86d971c897091dda7e02fa202f730ad5a6f54"
+        ],
+        "semantic_scholar_id": "41c86d971c897091dda7e02fa202f730ad5a6f54",
+        "doi": "10.1145/3770743.3803906",
+        "canonical_id": "DOI:10.1145/3770743.3803906",
+        "authors": [
+          "Chen-Yang Guan",
+          "Fang-Xin Liu",
+          "Jun-Jie Wang",
+          "Ning Yang",
+          "Hai-Bing Guan"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 126,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1145/3795866.3844480",
+      "identity_tokens": [
+        "id:DOI:10.1145/3795866.3844480",
+        "id:SemanticScholar:984f08b450b7292086a6153bf2af212521c33f42",
+        "title:npugen npu as kv generator for stable longcontext mobile llm inference",
+        "url:https://doi.org/10.1145/3795866.3844480"
+      ],
+      "record": {
+        "title": "NPUGen: NPU as KV Generator for Stable Long-Context Mobile LLM Inference",
+        "source_url": "https://doi.org/10.1145/3795866.3844480",
+        "year": 2026,
+        "published": "2026-10-26",
+        "venue": "Proceedings of the 32nd Annual International Conference on Mobile Computing and Networking",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "As on-device large language model (LLM) applications like mobile agents become increasingly popular, long-context inference has become a key challenge. The key-value (KV) cache is the foundation of efficient autoregressive decoding, but its memory footprint grows rapidly with context length, often exceeding the memory limits of mobile devices. Existing KV cache management methods, such as compression and storage offloading, often lead to performance degradation or unpredictable stall latency. We find that in the prevalent CPU/GPU-decoding mobile pipelines, the NPU remains largely idle during decoding and can recompute missing KV cache more efficiently than storage offloading. We therefore propose NPUGen, whose KV recomputation engine generates missing KV cache on the idle NPU via a prefill-like forward pass, avoiding unstable storage I/O, CPU intervention, and unnecessary data movement. NPUGen further introduces a hidden-state anchor mechanism that eliminates redundant prefix recomputation, and turns KV recomputation into a schedulable background service to cope with resource contention and guarantee foreground QoS. Experiments on smartphones with Qualcomm SoCs across multiple long-context tasks show that NPUGen significantly reduces decoding latency and fluctuations, providing fast and stable long-context inference on resource-constrained mobile devices.",
+        "identifiers": [
+          "SemanticScholar:984f08b450b7292086a6153bf2af212521c33f42"
+        ],
+        "semantic_scholar_id": "984f08b450b7292086a6153bf2af212521c33f42",
+        "doi": "10.1145/3795866.3844480",
+        "canonical_id": "DOI:10.1145/3795866.3844480",
+        "authors": [
+          "Kun Wang",
+          "Jia-Ni Cao",
+          "Zhen-Jiang Li"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 34,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:4fae0b86b1cd918a735b2e65a5689cc77cada86ebd180e99b59faddb8c2b5ed0",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

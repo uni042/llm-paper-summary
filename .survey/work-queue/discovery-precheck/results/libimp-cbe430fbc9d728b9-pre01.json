@@ -1,0 +1,237 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-cbe430fbc9d728b9-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-cbe430fbc9d7",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/iacis65746.2025.11211334",
+    "DOI:10.1145/3770743.3803914"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 2,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "6a0340352bc11848c51b5a7d1d81459768ac76b4",
+  "raw_search_result_count": 2,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 2,
+  "provider_progress": {
+    "requested_count": 2,
+    "status_counts": {
+      "allowed": 2,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-11-29T22:17:18.170679+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/iacis65746.2025.11211334",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1145/3770743.3803914",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "FreeBit: Unleashing the Performance Potential of Low-Bit LLMs through PIM",
+      "source_url": "https://doi.org/10.1145/3770743.3803914",
+      "year": 2026,
+      "published": "2026-07-26",
+      "venue": "Design Automation Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Low-bit large language models (LLMs) use quantization to compress weights to 1/2/4 bits, significantly shrinking model size while preserving accuracy. Existing work leverages the reduced precision to cut computation. However, roofline analysis on the NVIDIA A100 shows limited inference speedup even with a 6.7× reduction in computation. This limitation is caused by insufficient memory bandwidth. Processing-in-memory (PIM) provides a promising solution for the memory bottleneck by integrating compute near data. To support efficient low-bit LLM inference, PIM should be carefully designed with joint software and hardware optimizations. This paper presents FreeBit, a PIM-based architecture that unleashes the performance potential of low-bit LLMs. The goal is to better exploit PIM for low-bit LLMs through hardware-software co-design. At the hardware level, a lookup-table (LUT)-centric architecture is designed to support quantized computation and minimize redundant computation. A sparsity-aware memory optimization is introduced to optimize memory access and leverage PIM bandwidth. At the software level, a static-dynamic decoupled scheduling strategy is presented to exploit PIM parallelism. We evaluate the proposed FreeBit using a set of extensive experiments. Experimental results show that FreeBit effectively reduces redundant computation and memory access, and delivers notable performance improvements over representative baselines.",
+      "identifiers": [
+        "SemanticScholar:780ebd45d9001b0cce26b6fe2923c681be48d8a6"
+      ],
+      "semantic_scholar_id": "780ebd45d9001b0cce26b6fe2923c681be48d8a6",
+      "doi": "10.1145/3770743.3803914",
+      "canonical_id": "DOI:10.1145/3770743.3803914",
+      "authors": [
+        "Jia-Xian Chen",
+        "Hao-Ran Duan",
+        "Zhen-Xuan Ou",
+        "Qin Chen",
+        "Shang-Yu Wu",
+        "Ke-Cheng Huang",
+        "Rui Mao",
+        "Yi Wang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 126,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Using Deep Learning Methods to Achieve Efficient Deployment and Resource Scheduling Optimization of Deepseek Large Models in Linux Systems",
+      "source_url": "https://doi.org/10.1109/IACIS65746.2025.11211334",
+      "year": 2025,
+      "published": "2025-08-22",
+      "venue": "2025 2nd International Conference on Intelligent Algorithms for Computational Intelligence Systems (IACIS)",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Facing critical challenges in deploying billionparameter Deepseek models on Linux clusters-including inefficient resource utilization under heterogeneous workloads, delayed scheduling for bursty requests, and communication bottlenecks in distributed setups-this study proposes a deep learning-driven optimization framework. First, an LSTM-GRU hybrid network dynamically predicts GPU memory and CPU load fluctuations, enabling proactive resource allocation. Next, a reinforcement learning-based scheduler (PPO algorithm) intelligently allocates tasks by optimizing real-time node states and balancing latency-resource trade-offs. Finally, a GCNadaptive model sharding technique minimizes communication overhead by partitioning computational graphs according to topological dependencies and hardware constraints. Experiments on a $\\mathbf{6 4}$-node A100 cluster demonstrate that this framework achieves $\\mathbf{8 1. 3 \\%}$ GPU utilization ($\\mathbf{5. 6 \\%}$ higher than LSTM baselines), reduces average inference latency by 24.3 % at $\\mathbf{1 0 0}$ concurrent requests, and cuts communication volume by 33.1 % at scale. The results confirm significant improvements in resource efficiency, responsiveness, and parallel performance for large-model deployment in Linux environments.",
+      "identifiers": [
+        "SemanticScholar:7a6ee5433bba7c06b2efcecb29a3d586ee87dd1e"
+      ],
+      "semantic_scholar_id": "7a6ee5433bba7c06b2efcecb29a3d586ee87dd1e",
+      "doi": "10.1109/IACIS65746.2025.11211334",
+      "canonical_id": "DOI:10.1109/IACIS65746.2025.11211334",
+      "authors": [
+        "Guanhua Zhou",
+        "Zhenhua Wen",
+        "Xirong Zhou"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 464,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.1145/3770743.3803914",
+      "identity_tokens": [
+        "id:DOI:10.1145/3770743.3803914",
+        "id:SemanticScholar:780ebd45d9001b0cce26b6fe2923c681be48d8a6",
+        "title:freebit unleashing the performance potential of lowbit llms through pim",
+        "url:https://doi.org/10.1145/3770743.3803914"
+      ],
+      "record": {
+        "title": "FreeBit: Unleashing the Performance Potential of Low-Bit LLMs through PIM",
+        "source_url": "https://doi.org/10.1145/3770743.3803914",
+        "year": 2026,
+        "published": "2026-07-26",
+        "venue": "Design Automation Conference",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Low-bit large language models (LLMs) use quantization to compress weights to 1/2/4 bits, significantly shrinking model size while preserving accuracy. Existing work leverages the reduced precision to cut computation. However, roofline analysis on the NVIDIA A100 shows limited inference speedup even with a 6.7× reduction in computation. This limitation is caused by insufficient memory bandwidth. Processing-in-memory (PIM) provides a promising solution for the memory bottleneck by integrating compute near data. To support efficient low-bit LLM inference, PIM should be carefully designed with joint software and hardware optimizations. This paper presents FreeBit, a PIM-based architecture that unleashes the performance potential of low-bit LLMs. The goal is to better exploit PIM for low-bit LLMs through hardware-software co-design. At the hardware level, a lookup-table (LUT)-centric architecture is designed to support quantized computation and minimize redundant computation. A sparsity-aware memory optimization is introduced to optimize memory access and leverage PIM bandwidth. At the software level, a static-dynamic decoupled scheduling strategy is presented to exploit PIM parallelism. We evaluate the proposed FreeBit using a set of extensive experiments. Experimental results show that FreeBit effectively reduces redundant computation and memory access, and delivers notable performance improvements over representative baselines.",
+        "identifiers": [
+          "SemanticScholar:780ebd45d9001b0cce26b6fe2923c681be48d8a6"
+        ],
+        "semantic_scholar_id": "780ebd45d9001b0cce26b6fe2923c681be48d8a6",
+        "doi": "10.1145/3770743.3803914",
+        "canonical_id": "DOI:10.1145/3770743.3803914",
+        "authors": [
+          "Jia-Xian Chen",
+          "Hao-Ran Duan",
+          "Zhen-Xuan Ou",
+          "Qin Chen",
+          "Shang-Yu Wu",
+          "Ke-Cheng Huang",
+          "Rui Mao",
+          "Yi Wang"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 126,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/iacis65746.2025.11211334",
+      "identity_tokens": [
+        "id:DOI:10.1109/iacis65746.2025.11211334",
+        "id:SemanticScholar:7a6ee5433bba7c06b2efcecb29a3d586ee87dd1e",
+        "title:using deep learning methods to achieve efficient deployment and resource scheduling optimization of deepseek large models in linux systems",
+        "url:https://doi.org/10.1109/IACIS65746.2025.11211334"
+      ],
+      "record": {
+        "title": "Using Deep Learning Methods to Achieve Efficient Deployment and Resource Scheduling Optimization of Deepseek Large Models in Linux Systems",
+        "source_url": "https://doi.org/10.1109/IACIS65746.2025.11211334",
+        "year": 2025,
+        "published": "2025-08-22",
+        "venue": "2025 2nd International Conference on Intelligent Algorithms for Computational Intelligence Systems (IACIS)",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Facing critical challenges in deploying billionparameter Deepseek models on Linux clusters-including inefficient resource utilization under heterogeneous workloads, delayed scheduling for bursty requests, and communication bottlenecks in distributed setups-this study proposes a deep learning-driven optimization framework. First, an LSTM-GRU hybrid network dynamically predicts GPU memory and CPU load fluctuations, enabling proactive resource allocation. Next, a reinforcement learning-based scheduler (PPO algorithm) intelligently allocates tasks by optimizing real-time node states and balancing latency-resource trade-offs. Finally, a GCNadaptive model sharding technique minimizes communication overhead by partitioning computational graphs according to topological dependencies and hardware constraints. Experiments on a $\\mathbf{6 4}$-node A100 cluster demonstrate that this framework achieves $\\mathbf{8 1. 3 \\%}$ GPU utilization ($\\mathbf{5. 6 \\%}$ higher than LSTM baselines), reduces average inference latency by 24.3 % at $\\mathbf{1 0 0}$ concurrent requests, and cuts communication volume by 33.1 % at scale. The results confirm significant improvements in resource efficiency, responsiveness, and parallel performance for large-model deployment in Linux environments.",
+        "identifiers": [
+          "SemanticScholar:7a6ee5433bba7c06b2efcecb29a3d586ee87dd1e"
+        ],
+        "semantic_scholar_id": "7a6ee5433bba7c06b2efcecb29a3d586ee87dd1e",
+        "doi": "10.1109/IACIS65746.2025.11211334",
+        "canonical_id": "DOI:10.1109/IACIS65746.2025.11211334",
+        "authors": [
+          "Guanhua Zhou",
+          "Zhenhua Wen",
+          "Xirong Zhou"
+        ],
+        "priority": 1,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 1,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 464,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:2fda3f9590544dbbe0b640fe5d540ad060dcc264208dd5938381a53ab3ddbbb5",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
