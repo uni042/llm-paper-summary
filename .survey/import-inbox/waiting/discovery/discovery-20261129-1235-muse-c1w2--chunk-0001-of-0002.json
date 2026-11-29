@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261129-c1w2::chunk-0001-of-0002",
+  "reference_main_sha": "bb9f00a79b6e56928890ee014bcf4d522a456bd3",
+  "record_count": 20,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/2575-8411.2026.00131",
+      "identity_tokens": [
+        "DOI:10.1109/2575-8411.2026.00131"
+      ],
+      "title": "Optimizing Wide-Area Collective Communication via Flow-Dependency-Aware Rate Allocation",
+      "reason": "abstractは複数データセンターにまたがる大規模分散学習を対象とし、Ring-AllReduce等の集合通信のフロー依存を考慮したWAN帯域割当てで学習時の集合通信完了時間を短縮するもので、推論サービングへの適用はabstractで確認できない学習専用の高速化であるためunrelatedとする。",
+      "source_url": "https://doi.org/10.1109/2575-8411.2026.00131",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 157
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICDE65706.2026.00311",
+      "identity_tokens": [
+        "DOI:10.1109/ICDE65706.2026.00311"
+      ],
+      "title": "Data-Centric Foundations of Agentic AI",
+      "reason": "abstractはエージェントAIのデータ中心基盤を扱うチュートリアルで、データ抽出・融合、記憶、多エージェント協調等のデータ管理観点の概説であり、LLM推論・サービングの実行機構への技術的貢献は示されていないためunrelatedとする。",
+      "source_url": "https://doi.org/10.1109/ICDE65706.2026.00311",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 158
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ISCAS66217.2026.11561919",
+      "identity_tokens": [
+        "DOI:10.1109/ISCAS66217.2026.11561919"
+      ],
+      "title": "Efficient Top-k Sorter through Runtime Lane Selection of Priority Queues on a Directed Ring",
+      "reason": "abstractは推薦・データマイニング・機械学習一般向けのTop-kソータ回路DirRing-TopKを提案し優先度キューのリング接続でスループットを上げるもので、LLMデコードのサンプリング等推論処理への適用はabstractで確認できない汎用ハードウェアであるためunrelatedとする。",
+      "source_url": "https://doi.org/10.1109/ISCAS66217.2026.11561919",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 159
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/LRA.2026.3734886",
+      "identity_tokens": [
+        "DOI:10.1109/LRA.2026.3734886"
+      ],
+      "title": "LiveVLN: Reducing Stop-and-Go Loops in Vision-Language Navigation",
+      "reason": "abstractはVLMナビゲータのsense-inference-executionループのブロッキングを、複数ステップ行動の継続実行と観測処理の重ね合わせで解消し待機時間を最大77.7%削減する実行時枠組みLiveVLNを示すが、対象は視覚言語ナビゲーション応用の運行継続性でありLLMサービング機構自体の貢献は限定的なためborderlineとする。",
+      "source_url": "https://doi.org/10.1109/LRA.2026.3734886",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 160
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/WACVW68408.2026.00142",
+      "identity_tokens": [
+        "DOI:10.1109/WACVW68408.2026.00142"
+      ],
+      "title": "Stabilizing Intrinsic Explanations: A Geometric Perspective on Concept Leakage",
+      "reason": "abstractは概念ベースモデルのConcept Leakageを概念多様体の曲率という幾何的観点で解釈し入力・潜在レベルの摂動学習で安定化する解釈可能性の研究で、推論効率やサービング機構への貢献はないためunrelatedとする。",
+      "source_url": "https://doi.org/10.1109/WACVW68408.2026.00142",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 163
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1117/12.3092176",
+      "identity_tokens": [
+        "DOI:10.1117/12.3092176"
+      ],
+      "title": "Multistage screening and hierarchical encoding-based abstractive summarization model",
+      "reason": "abstractは文書要約の品質向上を目的に多段階スクリーニングと階層符号化を行うMSHEを提案し内容カバレッジや意味的一貫性を改善するもので、生成推論の高速化・メモリ削減等の推論システム貢献は示されていないためunrelatedとする。",
+      "source_url": "https://doi.org/10.1117/12.3092176",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 163
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1117/12.3114829",
+      "identity_tokens": [
+        "DOI:10.1117/12.3114829"
+      ],
+      "title": "Deep-VISTA: residualizing visualized text embeddings with multilayer dense integration for universal multimodal retrieval",
+      "reason": "abstractは視覚表現をテキスト埋め込み空間へ整列させるマルチモーダル検索モデルDeep-VISTAに残差密接続を加えて細粒度検索精度を上げるもので、検索モデル自体の精度研究でありLLM推論システムへの貢献はないためunrelatedとする。",
+      "source_url": "https://doi.org/10.1117/12.3114829",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 164
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3767295.3769356",
+      "identity_tokens": [
+        "DOI:10.1145/3767295.3769356"
+      ],
+      "title": "LightDSA: Enabling Efficient DSA Through Hardware-Aware Transparent Optimization",
+      "reason": "abstractにおけるDSAはIntel CPUのData Streaming Acceleratorを指し、データストリーミング操作の内部機構分析とRedisでの高速化を示す汎用データ移動ライブラリLightDSAで、LLMの注意機構や推論処理との関係はabstractにないためunrelatedとする。",
+      "source_url": "https://doi.org/10.1145/3767295.3769356",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 164
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3805712.3809870",
+      "identity_tokens": [
+        "DOI:10.1145/3805712.3809870"
+      ],
+      "title": "Latent Retrieval Augmented Generation",
+      "reason": "abstractは文書を極小の潜在表現へ圧縮し推論時にLLMの隠れ状態へ直接融合するLatent RAGを提案し、パラメトリックRAG比でストレージを大幅に削減し推論コストにも触れるが、主目的は知識注入の表現パラダイムでありサービング・デコード機構の提案ではないためborderlineとする。",
+      "source_url": "https://doi.org/10.1145/3805712.3809870",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 165
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3830082",
+      "identity_tokens": [
+        "DOI:10.1145/3830082"
+      ],
+      "title": "Fragment: Efficient DNN Checkpoint with Relaxed Model Consistency",
+      "reason": "abstractはDNN学習のチェックポイント作成をモデル整合性を緩和し断片化することで高速化するFragmentを提案するもので、対象は学習時の耐障害処理であり推論への具体的適用が確認できない学習専用高速化のためunrelatedとする。",
+      "source_url": "https://doi.org/10.1145/3830082",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 165
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3832783.3837451",
+      "identity_tokens": [
+        "DOI:10.1145/3832783.3837451"
+      ],
+      "title": "Prism: A Multi-solution Reasoning and Synthesis Framework for Repository-Level Issue Resolution",
+      "reason": "abstractはリポジトリレベルの課題解決を行うLLMエージェント枠組みPrismが多様な修復候補の生成・統合でSWE-benchのPass@1を上げるもので、エージェント応用の精度向上であり推論システムへの貢献はないためunrelatedとする。",
+      "source_url": "https://doi.org/10.1145/3832783.3837451",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 166
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1609/aaai.v40i38.40511",
+      "identity_tokens": [
+        "DOI:10.1609/aaai.v40i38.40511"
+      ],
+      "title": "RetroLM: Retrieval-Augmented KVs for Long-Context Processing",
+      "reason": "abstractはLLMのKVキャッシュを連続ページへ分割し、取得したKVページ単位で符号化・デコードを行うKVレベル検索拡張RetroLMを具体的に示し、文脈の再符号化コストを省いて長文脈処理を効率化する直接のKVキャッシュ機構であるためacceptとする。",
+      "source_url": "https://doi.org/10.1609/aaai.v40i38.40511",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 166
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2025.findings-emnlp.921",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2025.findings-emnlp.921"
+      ],
+      "title": "Semantic Contribution-Aware Adaptive Retrieval for Black-Box Models",
+      "reason": "abstractはブラックボックスLLM向けに今後の文の意味的重要度から検索タイミングとクエリ構成を適応させるSCAARを提案するが、狙いは長文生成の事実性・精度であり、検索回数の適応が推論コストへ与える機構的な貢献はabstractでは限定的なためborderlineとする。",
+      "source_url": "https://doi.org/10.18653/v1/2025.findings-emnlp.921",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 166
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.18653/v1/2026.findings-acl.1350",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.findings-acl.1350"
+      ],
+      "title": "TRM-Planner: Offline Target Planning and Distillation for Tiny Recursive Models",
+      "reason": "abstractはTiny Recursive Modelの学習を教師キャッシュ蒸留で改善するTRM-Plannerで、生徒側の推論時は変更なしと明記されており、推論システムへの貢献ではなく学習レシピの研究であるためunrelatedとする。",
+      "source_url": "https://doi.org/10.18653/v1/2026.findings-acl.1350",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 167
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.23919/DATE69613.2026.11539282",
+      "identity_tokens": [
+        "DOI:10.23919/DATE69613.2026.11539282"
+      ],
+      "title": "XTree on EquiMesh: Topology and Algorithm Co-Design for Collective Communication",
+      "reason": "abstractはチップ・チップレット向けメッシュ相互接続EquiMeshと集合通信アルゴリズムXTreeの協調設計でAllGather/AllReduceの実効帯域を上げるが、対象は相互接続ハードウェア一般であり分散LLM推論への適用はabstractで具体化されていないためborderlineとする。",
+      "source_url": "https://doi.org/10.23919/DATE69613.2026.11539282",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 167
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.26599/bdma.2025.9020084",
+      "identity_tokens": [
+        "DOI:10.26599/bdma.2025.9020084"
+      ],
+      "title": "You Only Forward Once: Prediction and Rationalization in a Single Forward Pass",
+      "reason": "abstractは事前学習言語モデルの根拠抽出を単一フォワードパスで予測と同時に行うYOFOを提案する解釈可能性の研究で、注意マスク削除等の工夫も説明生成が目的であり推論高速化の機構ではないためunrelatedとする。",
+      "source_url": "https://doi.org/10.26599/bdma.2025.9020084",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 167
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2504.15037",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2504.15037"
+      ],
+      "title": "A Call for New Recipes to Enhance Spatial Reasoning in MLLMs",
+      "reason": "abstractはMLLMの空間推論能力の限界と改善方向を論じるポジションペーパーで、能力評価・学習方法論の議論に留まり推論システムへの技術的貢献はないためunrelatedとする。",
+      "source_url": "https://doi.org/10.48550/arXiv.2504.15037",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 168
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arXiv.2605.17415",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2605.17415"
+      ],
+      "title": "IVF-TQ: Calibration-Free Streaming Vector Search via a Codebook-Free Residual Layer",
+      "reason": "abstractはストリーミングコーパス向けANN索引IVF-TQが、学習済みコードブックを持たないデータ非依存の残差スカラー量子化層でPQの再学習なしにリコール劣化を防ぐことを示すが、対象はベクトル検索索引そのものでLLM推論処理への直接適用は示されていないためborderlineとする。",
+      "source_url": "https://doi.org/10.48550/arXiv.2605.17415",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 169
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2412.09058",
+      "identity_tokens": [
+        "arXiv:2412.09058"
+      ],
+      "title": "EmbedGenius: Towards Automated Software Development for Generic Embedded IoT Systems",
+      "reason": "abstractはLLMの推論能力を使って組み込みIoT開発を自動化するプラットフォームEmbedGeniusのコード生成精度とタスク成功率を示すもので、LLM応用の開発支援であり推論システムへの貢献はないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2412.09058",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 170
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.23342",
+      "identity_tokens": [
+        "arXiv:2506.23342"
+      ],
+      "title": "ATGen: A Framework for Active Text Generation",
+      "reason": "abstractはテキスト生成タスクへ能動学習を適用する枠組みATGenで、人手アノテーションとLLMエージェントによる自動注釈のコスト削減が目的であり、学習データ収集の効率化であって推論機構の研究ではないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2506.23342",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 171
+    }
+  ],
+  "parent_run_key": "muse-20261129-c1w2",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 21
+}

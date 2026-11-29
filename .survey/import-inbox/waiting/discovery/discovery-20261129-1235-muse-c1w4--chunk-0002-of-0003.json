@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "reference_main_sha": "bb9f00a79b6e56928890ee014bcf4d522a456bd3",
+  "run_key": "muse-20261129-c1w4::chunk-0002-of-0003",
+  "origin": "discovery_worklist",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.23486",
+      "identity_tokens": [
+        "arXiv:2609.23486"
+      ],
+      "title": "Cognitive Action Reasoning for Proactive Robots from Human-Centered Multimodal Observations",
+      "reason": "人間中心環境でロボットが取るべき行動をマルチモーダル観測から決めるProRoboという認知的意思決定の定式化とデータの論文で、ロボット応用が主題でありLLM推論システムではない。",
+      "source_url": "https://arxiv.org/abs/2609.23486",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 196
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.25678",
+      "identity_tokens": [
+        "arXiv:2609.25678"
+      ],
+      "title": "Toolcompass: Guiding Tool Trialing, Not Suppressing It",
+      "reason": "LLMエージェントのツール試行を関数クラスの分布で誘導する事後学習フレームワークToolCompassであり、学習手法が主題で推論サービングへの具体的適用は示されていない。",
+      "source_url": "https://arxiv.org/abs/2609.25678",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 197
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2609.26052",
+      "identity_tokens": [
+        "arXiv:2609.26052"
+      ],
+      "title": "Optimizing Denoising Trajectories in dLLMs: A Lightweight Evolutionary Heuristic Approach",
+      "reason": "拡散LLMの推論時に必要なデノイジング・スケジューラを、注意パターン分析に基づく複数ヒューリスティクスと393パラメータの進化的最適化で設計し、LLaDAやDreamで既存スケジューラを上回る、推論時デコード制御への直接貢献である。",
+      "source_url": "https://arxiv.org/abs/2609.26052",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 197
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.27822",
+      "identity_tokens": [
+        "arXiv:2609.27822"
+      ],
+      "title": "What Confidence Routing Is Actually Doing: Auditing Routing, Calibration, and Commitment in Multi-Agent Deliberation",
+      "reason": "複数エージェント討論で最高信頼度の発言者を選ぶプロトコルをルーティング・較正・コミットメントの観点で監査する研究であり、対象は対話進行の分析であってモデルサービングのルーティングではない。",
+      "source_url": "https://arxiv.org/abs/2609.27822",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 197
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2609.29219",
+      "identity_tokens": [
+        "arXiv:2609.29219"
+      ],
+      "title": "Schedules Are Solvable Symbols: Tuning-Free Compilation of Tile Programs on Dataflow Architectures",
+      "reason": "データフローアーキテクチャ向けにタイルプログラムを記号的にコンパイルするLoomが、Tenstorrent上でGEMMに加えFlash AttentionとFlash Decodeでベンダ最適化ライブラリに匹敵以上を示し、注意・デコードカーネルのコンパイルへの直接貢献である。",
+      "source_url": "https://arxiv.org/abs/2609.29219",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 198
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.30288",
+      "identity_tokens": [
+        "arXiv:2609.30288"
+      ],
+      "title": "Manifold Projection and Iterative Autoencoder Refinement for Masked Language Modeling",
+      "reason": "マスク言語モデルで注意を低ランクボトルネック自己符号化器の混合モジュールへ置換しFLOPsを約1.9分の1にするが、評価は事前学習済みBERT系が中心でLLM推論時への適用効果は未確認。",
+      "source_url": "https://arxiv.org/abs/2609.30288",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 198
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.32917",
+      "identity_tokens": [
+        "arXiv:2609.32917"
+      ],
+      "title": "Planner-as-Router: Joint Plan-Time Model Routing for Cost-Efficient Multi-Agent Workflows",
+      "reason": "Planner-as-Routerは計画段階でサブタスクごとにモデル規模層を割り当て全フロンティア比でコスト44%削減を示すが、対象はエージェント業務ワークフローの費用配分でありサービングシステム機構の貢献は薄い。",
+      "source_url": "https://arxiv.org/abs/2609.32917",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 198
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.34030",
+      "identity_tokens": [
+        "arXiv:2609.34030"
+      ],
+      "title": "Uncovering shortcut learning in audio classifiers by discovering recurring concepts in temporal explanations",
+      "reason": "音声分類器の時間的説明から反復概念を発見してショートカット学習を暴くパイプラインであり、音声分類の解釈性が主題でLLM推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2609.34030",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 199
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.34326",
+      "identity_tokens": [
+        "arXiv:2609.34326"
+      ],
+      "title": "Routing Without Embeddings: Fast And Interpretable Routing With Regular Expressions",
+      "reason": "REGEXROUTEは疎自己符号化器由来の正規表現特徴でLLMルータの神経エンコーダを置き換え推論時のエンコードを不要にして低レイテンシを示すが、ルーティング精度の研究が中心でサービング機構としての統合検証は薄い。",
+      "source_url": "https://arxiv.org/abs/2609.34326",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 199
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.34563",
+      "identity_tokens": [
+        "arXiv:2609.34563"
+      ],
+      "title": "Rethinking Latent Visual Reasoning: Grounding Latent Reasoning in Visual Evidence",
+      "reason": "マルチモーダルモデルの潜在視覚推論を視覚証拠へ接地させるGRPO学習の研究であり、学習時の潜在トークン監督が主題で推論システムへの貢献は確認できない。",
+      "source_url": "https://arxiv.org/abs/2609.34563",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 199
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.35501",
+      "identity_tokens": [
+        "arXiv:2609.35501"
+      ],
+      "title": "SRHarness: A Harness for Agentic Symbolic Regression",
+      "reason": "記号回帰エージェント向けに科学的アクションと永続状態を備えた実行ハーネスSRHarnessの論文で、科学探索という応用ドメイン専用であり汎用のLLM推論基盤ではない。",
+      "source_url": "https://arxiv.org/abs/2609.35501",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 200
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.35775",
+      "identity_tokens": [
+        "arXiv:2609.35775"
+      ],
+      "title": "SPECTRA: On-Device Cognitive Perturbation and Trajectory Analysis for Autonomous Edge-Cloud GUI Grounding",
+      "reason": "SPECTRAはエッジ側GUIエージェントがプリフィル段階の潜在ドリフトでクラウド委譲要否を判定しデコードを回避するエッジ-クラウド連携だが、主目的はGUIグラウンディング精度の維持であり推論基盤としての評価は限られる。",
+      "source_url": "https://arxiv.org/abs/2609.35775",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 200
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.35924",
+      "identity_tokens": [
+        "arXiv:2609.35924"
+      ],
+      "title": "Grab a Coffee: Future-Aware Guidance for Discrete Diffusion with Compiled Objectives",
+      "reason": "COFFEEは離散拡散生成の推論時に列挙を避けて列レベル目的で誘導する枠組みだが、狙いは生成の制御性と品質であり推論効率やサービングへの貢献は示されていない。",
+      "source_url": "https://arxiv.org/abs/2609.35924",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 200
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.39150",
+      "identity_tokens": [
+        "arXiv:2609.39150"
+      ],
+      "title": "OP-CAD: On-Policy Clean-Audio Distillation for Robust Audio-Visual Reasoning",
+      "reason": "騒音下の音響・視覚推論の頑健性をクリーン音声蒸留で高めるOP-CADの論文で、マルチモーダル理解の学習手法が主題であり推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2609.39150",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 201
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.39392",
+      "identity_tokens": [
+        "arXiv:2609.39392"
+      ],
+      "title": "Experimental Experience Modeling for Autonomous Research",
+      "reason": "自律研究エージェントが実験経験を再利用して実験選択の費用を抑えるEEMの論文で、研究自動化の意思決定が主題でありLLM推論システムの技術ではない。",
+      "source_url": "https://arxiv.org/abs/2609.39392",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 201
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.00526",
+      "identity_tokens": [
+        "arXiv:2610.00526"
+      ],
+      "title": "Rules Amortize, Pairings Don't: Linguistic Structure Determines What Latent Task Representations Can Replace In-Context Learning",
+      "reason": "文脈内学習を潜在タスク表現へ償却しゼロショット推論コストで再現できる言語操作とできない操作をGPT-2規模で示すが、小規模な言語学実験であり実サービングへの機構的貢献は不明瞭。",
+      "source_url": "https://arxiv.org/abs/2610.00526",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 201
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.04826",
+      "identity_tokens": [
+        "arXiv:2610.04826"
+      ],
+      "title": "EchoChat: Structured Cognitive Reasoning in Empathetic Spoken Dialogue",
+      "reason": "共感的音声対話で感情認識と潜在的心状態推論を構造化するEchoChatの論文で、対話の共感品質が主題であり推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2610.04826",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 202
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.04902",
+      "identity_tokens": [
+        "arXiv:2610.04902"
+      ],
+      "title": "Self-Evaluating Recursive Agents",
+      "reason": "再帰エージェントが自作ルーブリックで子タスクを評価できるよう学習するSERAの論文で、エージェント学習が主題であり推論サービングへの具体的適用は示されていない。",
+      "source_url": "https://arxiv.org/abs/2610.04902",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 202
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.04933",
+      "identity_tokens": [
+        "arXiv:2610.04933"
+      ],
+      "title": "DiVeR: Decision-Critical Verifier Learning for VLA Test-Time Scaling",
+      "reason": "ロボットVLA方策の推論時スケーリングで検証器が候補行動を選ぶDiVeRの論文だが、対象はロボット制御の行動選択でありLLM推論システムのデコードやサービングではない。",
+      "source_url": "https://arxiv.org/abs/2610.04933",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 202
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.05161",
+      "identity_tokens": [
+        "arXiv:2610.05161"
+      ],
+      "title": "Beyond Instruction Following: Learning Grounded Skill-Following with Skill Contracts",
+      "reason": "専門家のスキル契約に従ってエージェントが複数段階を実行するよう学習させる研究であり、手続き実行の学習が主題で推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2610.05161",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 203
+    }
+  ],
+  "parent_run_key": "muse-20261129-c1w4",
+  "chunk_index": 2,
+  "chunk_count": 3,
+  "source_record_count": 46
+}

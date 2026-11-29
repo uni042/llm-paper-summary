@@ -1,0 +1,32 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261129-c1w2::chunk-0002-of-0002",
+  "reference_main_sha": "bb9f00a79b6e56928890ee014bcf4d522a456bd3",
+  "record_count": 1,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.04153",
+      "identity_tokens": [
+        "arXiv:2510.04153"
+      ],
+      "title": "ObCLIP: Oblivious CLoud-Device Hybrid Image Generation with Privacy Preservation",
+      "reason": "abstractは拡散モデル画像生成を、クラウド大モデルで初期のノイズ除去ステップのみ行い端末小モデルで残りを完遂するクラウド・デバイスハイブリッド生成ObCLIPにキャッシュ加速を組み合わせるが、対象はLLMではなく拡散モデルのプライバシー保護付き生成であり推論分割の関連性に留まるためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2510.04153",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 171
+    }
+  ],
+  "parent_run_key": "muse-20261129-c1w2",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 21
+}

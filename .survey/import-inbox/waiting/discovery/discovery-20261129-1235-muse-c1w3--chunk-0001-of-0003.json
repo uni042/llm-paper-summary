@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261129-c1w3::chunk-0001-of-0003",
+  "reference_main_sha": "bb9f00a79b6e56928890ee014bcf4d522a456bd3",
+  "record_count": 20,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.15778",
+      "identity_tokens": [
+        "arXiv:2512.15778"
+      ],
+      "title": "COBRA: Catastrophic Bit-flip Reliability Analysis of State-Space Models",
+      "reason": "Mamba系SSMへのビット反転攻撃フレームワークRAMBOによる脆弱性分析であり、デプロイ済みモデルの信頼性には関係するが、推論高速化や防御機構の提案はなく推論システムへの技術的貢献は薄い",
+      "source_url": "https://arxiv.org/abs/2512.15778",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 172
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.20513",
+      "identity_tokens": [
+        "arXiv:2512.20513"
+      ],
+      "title": "Recurrent Off-Policy Deep Reinforcement Learning Doesn't Have to be Slow",
+      "reason": "RISEは画像ベースのオフポリシー強化学習におけるリカレントモデルの計算負荷を下げる学習手法であり、LLM推論やサービングとは無関係",
+      "source_url": "https://arxiv.org/abs/2512.20513",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 172
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.05538",
+      "identity_tokens": [
+        "arXiv:2601.05538"
+      ],
+      "title": "DIFF-MF: A Difference-Driven Channel-Spatial State Space Model for Multi-Modal Image Fusion",
+      "reason": "DIFF-MFは赤外・可視画像融合のための状態空間モデルであり、マルチモーダル画像融合という画像処理応用が目的でLLM推論への貢献はない",
+      "source_url": "https://arxiv.org/abs/2601.05538",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 173
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.15676",
+      "identity_tokens": [
+        "arXiv:2601.15676"
+      ],
+      "title": "Bridging the Perception Gap: A Lightweight Coarse-to-Fine Architecture for Edge Audio Systems",
+      "reason": "CoFi-Agentはエッジ上の7B Audio-LLMとクラウドの条件付きオフロードを組み合わせるが、主目的は音声知覚精度の改善であり、汎用的な推論サービング機構としての貢献は限定的",
+      "source_url": "https://arxiv.org/abs/2601.15676",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 173
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2601.18832",
+      "identity_tokens": [
+        "arXiv:2601.18832"
+      ],
+      "title": "The Geometric Reasoner: Manifold-Informed Latent Foresight Search for Long-Context Reasoning",
+      "reason": "Geometric Reasonerはチャンク境界ごとにKVキャッシュをリセットしてメモリをチャンク長に対して線形に抑えつつ潜在 foresight 探索を行う訓練不要の枠組みで、Qwen3-8Bでオーバーヘッド1.1〜1.3倍程度に抑えた長文脈推論時のメモリ管理機構が具体的に示されている",
+      "source_url": "https://arxiv.org/abs/2601.18832",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 173
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.21376",
+      "identity_tokens": [
+        "arXiv:2601.21376"
+      ],
+      "title": "Towards Geometry-Aware and Motion-Guided Video Human Mesh Recovery",
+      "reason": "HMRMambaは動画からの3D人体メッシュ復元にSSMを応用したコンピュータビジョン手法であり、LLM推論システムとは無関係",
+      "source_url": "https://arxiv.org/abs/2601.21376",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 174
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.06093",
+      "identity_tokens": [
+        "arXiv:2602.06093"
+      ],
+      "title": "NanoNet: Parameter-Efficient Learning with Label-Scarce Supervision for Lightweight Text Mining Model",
+      "reason": "NanoNetはラベル不足下での軽量テキストマイニングモデルの学習戦略であり、高速推論な小型モデルを志向するものの、貢献の中心は半教師あり学習であり推論システム機構ではない",
+      "source_url": "https://arxiv.org/abs/2602.06093",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 174
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.06498",
+      "identity_tokens": [
+        "arXiv:2602.06498"
+      ],
+      "title": "Emulating Heterogeneous Client Execution in Federated Learning",
+      "reason": "異種クライアント実行をエミュレーションする連合学習の評価フレームワークであり、学習の評価環境が対象でLLM推論への適用は確認できない",
+      "source_url": "https://arxiv.org/abs/2602.06498",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 174
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.09038",
+      "identity_tokens": [
+        "arXiv:2602.09038"
+      ],
+      "title": "Scaling GraphLLM with Bilevel-Optimized Sparse Querying",
+      "reason": "BOSQはテキスト属性グラフのノードタスクでLLMへの説明生成クエリを二段階最適化で間引いてコストを下げるが、LLM呼び出し回数の削減という応用層の工夫であり推論エンジン側の機構ではない",
+      "source_url": "https://arxiv.org/abs/2602.09038",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 175
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.12302",
+      "identity_tokens": [
+        "arXiv:2602.12302"
+      ],
+      "title": "Grandes Modelos de Linguagem Multimodais (MLLMs): Da Teoria à Prática",
+      "reason": "マルチモーダルLLMの基礎とLangChain等による実装を概説する教科書的章であり、推論システムへの新規の技術的貢献はない",
+      "source_url": "https://arxiv.org/abs/2602.12302",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 175
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.14158",
+      "identity_tokens": [
+        "arXiv:2602.14158"
+      ],
+      "title": "A Multi-Agent Framework for Medical AI: Leveraging Fine-Tuned GPT, LLaMA, and DeepSeek R1 for Evidence-Based and Bias-Aware Clinical Query Processing",
+      "reason": "微調整したGPT・LLaMA・DeepSeek R1を組み合わせる医療質問応答のマルチエージェント応用であり、臨床QAという応用が主目的で推論システムへの貢献はない",
+      "source_url": "https://arxiv.org/abs/2602.14158",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 175
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.15228",
+      "identity_tokens": [
+        "arXiv:2602.15228"
+      ],
+      "title": "An Empirical Study on the Effects of System Prompts in Instruction-Tuned Models for Code Generation",
+      "reason": "コード生成におけるシステムプロンプトの影響を実証評価した研究であり、モデル能力の評価のみで推論システムへの技術的貢献はない",
+      "source_url": "https://arxiv.org/abs/2602.15228",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 176
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.19604",
+      "identity_tokens": [
+        "arXiv:2602.19604"
+      ],
+      "title": "Efficient Multi-Party Secure Comparison over Different Domains with Preprocessing Assistance",
+      "reason": "前処理支援付きマルチパーティ安全比較プロトコルという暗号技術の研究であり、LLM推論とは無関係",
+      "source_url": "https://arxiv.org/abs/2602.19604",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 176
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.22417",
+      "identity_tokens": [
+        "arXiv:2602.22417"
+      ],
+      "title": "Absorbing Discrete Diffusion for Speech Enhancement",
+      "reason": "吸収型離散拡散とニューラル音声コーデックによる音声強調手法であり、音声処理応用でLLM推論への貢献はない",
+      "source_url": "https://arxiv.org/abs/2602.22417",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 176
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.10538",
+      "identity_tokens": [
+        "arXiv:2603.10538"
+      ],
+      "title": "DSFlash: Comprehensive Panoptic Scene Graph Generation in Realtime",
+      "reason": "DSFlashはパノプティックシーングラフ生成を実時間化するビジョンモデルであり、対象は画像理解の高速化でLLM推論システムではない",
+      "source_url": "https://arxiv.org/abs/2603.10538",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 177
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.11545",
+      "identity_tokens": [
+        "arXiv:2603.11545"
+      ],
+      "title": "One Supervisor, Many Modalities: Adaptive Tool Orchestration for Autonomous Queries",
+      "reason": "RouteLLM等を用いるマルチモーダル問い合わせのツール編成フレームワークで、応答時間削減をうたうものの中心はエージェントのタスク分解とルーティングであり、LLM推論機構への貢献は間接的",
+      "source_url": "https://arxiv.org/abs/2603.11545",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 177
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.15195",
+      "identity_tokens": [
+        "arXiv:2603.15195"
+      ],
+      "title": "Massive Redundancy in Gradient Transport Enables Sparse Online Learning",
+      "reason": "実時間リカレント学習の勾配輸送に冗長性があることを示すオンライン学習の研究であり、学習高速化が対象で推論への具体的適用は確認できない",
+      "source_url": "https://arxiv.org/abs/2603.15195",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 177
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.20116",
+      "identity_tokens": [
+        "arXiv:2603.20116"
+      ],
+      "title": "Chain-of-Adaptation: Surgical Vision-Language Adaptation with Reinforcement Learning",
+      "reason": "外科領域の視覚言語モデルを強化学習で適応させる手法であり、医療応用へのドメイン適応が主目的で推論システムへの貢献はない",
+      "source_url": "https://arxiv.org/abs/2603.20116",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 178
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.21978",
+      "identity_tokens": [
+        "arXiv:2603.21978"
+      ],
+      "title": "GeoFusion-CAD: Structure-Aware Diffusion with Geometric State Space for Parametric 3D Design",
+      "reason": "GeoFusion-CADは状態空間拡散によるパラメトリックCADプログラム生成であり、3D設計生成という応用でLLM推論とは無関係",
+      "source_url": "https://arxiv.org/abs/2603.21978",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 178
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.26801",
+      "identity_tokens": [
+        "arXiv:2603.26801"
+      ],
+      "title": "Sparse-by-Design Cross-Modality Prediction: L0-Gated Representations for Reliable and Efficient Learning",
+      "reason": "L0ゲーティングによる表現スパース化をグラフ・言語・表形式に統一適用する学習手法で、精度と効率のトレードオフを扱うものの、LLM推論時の機構として具体化されておらず貢献は薄い",
+      "source_url": "https://arxiv.org/abs/2603.26801",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 179
+    }
+  ],
+  "parent_run_key": "muse-20261129-c1w3",
+  "chunk_index": 1,
+  "chunk_count": 3,
+  "source_record_count": 49
+}

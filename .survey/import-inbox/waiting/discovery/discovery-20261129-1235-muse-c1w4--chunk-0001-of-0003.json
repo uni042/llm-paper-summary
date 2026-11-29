@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "reference_main_sha": "bb9f00a79b6e56928890ee014bcf4d522a456bd3",
+  "run_key": "muse-20261129-c1w4::chunk-0001-of-0003",
+  "origin": "discovery_worklist",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.15830",
+      "identity_tokens": [
+        "arXiv:2607.15830"
+      ],
+      "title": "RTL-Sequencer: Towards Scalable RTL Timing Prediction with the Sequence-based Paradigm",
+      "reason": "RTLタイミング予測をシーケンスモデルで解く設計自動化の論文で、対象は回路の論理コーン線形化であり、LLM推論・サービングへの適用や貢献はabstractに示されていない。",
+      "source_url": "https://arxiv.org/abs/2607.15830",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 189
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.23700",
+      "identity_tokens": [
+        "arXiv:2607.23700"
+      ],
+      "title": "Offline-Online Curriculum RL for Multimodal Reasoning",
+      "reason": "マルチモーダル推論の段階的重要度を用いるオフライン-オンライン・カリキュラム強化学習であり、学習手法が主題で、推論時のデコードやサービング効率への貢献は確認できない。",
+      "source_url": "https://arxiv.org/abs/2607.23700",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 190
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.14107",
+      "identity_tokens": [
+        "arXiv:2608.14107"
+      ],
+      "title": "Retrieval Grounding Latent Reasoning for Dense Retrieval",
+      "reason": "稠密検索向けに潜在推論軌跡を検索目的で接地させる表現学習であり、検索精度の改善が主題で、LLM推論システムの実行効率への直接貢献はない。",
+      "source_url": "https://arxiv.org/abs/2608.14107",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 190
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.14580",
+      "identity_tokens": [
+        "arXiv:2608.14580"
+      ],
+      "title": "OGX: An Open-Source, Vendor-Neutral Generative AI Application Server",
+      "reason": "OGXは推論エンジン等を差し替え可能な生成AIアプリケーションサーバでサービング基盤に近いが、abstractの中心は主要ラボAPI互換とエージェント編成であり、推論性能やスケジューリング機構の技術的貢献は不明瞭。",
+      "source_url": "https://arxiv.org/abs/2608.14580",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 191
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.15058",
+      "identity_tokens": [
+        "arXiv:2608.15058"
+      ],
+      "title": "MEDR: Query-Independent Frame Selection via Multi-Signal Event Modeling and Dynamic Rescoring",
+      "reason": "MEDRは長尺動画MLLMの視覚トークン予算下でクエリ非依存フレーム選択を行い再利用性を上げるが、主目的は動画理解の情報カバレッジであり、推論システムとしてのスループットやメモリ機構の評価は薄い。",
+      "source_url": "https://arxiv.org/abs/2608.15058",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 191
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.17852",
+      "identity_tokens": [
+        "arXiv:2608.17852"
+      ],
+      "title": "UniVerse: Benchmarking and Enhancing LALMs on Culturally Inclusive Low-Resource Music Understanding",
+      "reason": "低リソース民俗音楽理解における大規模音声言語モデルのベンチマークと強化が主題で、音楽理解という応用評価であり推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2608.17852",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 191
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.20845",
+      "identity_tokens": [
+        "arXiv:2608.20845"
+      ],
+      "title": "RAG Deserves an Index: Why Ingest-Time Compilation Beats Query-Time Interpretation",
+      "reason": "取り込み時意味コンパイルによりクエリ時の読解トークンを16.3kから約2.2kへ減らすRAG設計を提案するが、成果の中心は検索基盤と主張表現であり、LLMサービング機構そのものの貢献は限定的。",
+      "source_url": "https://arxiv.org/abs/2608.20845",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 192
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.24068",
+      "identity_tokens": [
+        "arXiv:2608.24068"
+      ],
+      "title": "Representation learning in diffusion and flow-based model: an application aspect",
+      "reason": "拡散・フロー生成モデルにおける表現学習と応用のサーベイであり、生成モデルの表現が主題で、LLM推論・デコード・サービングの技術は扱われていない。",
+      "source_url": "https://arxiv.org/abs/2608.24068",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 192
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.24160",
+      "identity_tokens": [
+        "arXiv:2608.24160"
+      ],
+      "title": "OmniJudge or OmniBias? Diagnosing Multimodal Judges through Balanced, Decoupled Lenses",
+      "reason": "テキストから画像・動画・音声生成を判定するマルチモーダルJudgeの偏りを診断するベンチマークD3-Omniの論文で、能力評価のみであり推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2608.24160",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 192
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2608.26575",
+      "identity_tokens": [
+        "arXiv:2608.26575"
+      ],
+      "title": "Benchmarking Confidential Computing Performance on NVIDIA Blackwell GPUs",
+      "reason": "NVIDIA Blackwell B200とIntel TDXによる機密コンピューティング下でLLM推論を実行した際のスループットオーバーヘッドを対照実験で計測し、正しく構成すれば1〜3%程度と具体的に示す推論基盤計測である。",
+      "source_url": "https://arxiv.org/abs/2608.26575",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 193
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.26859",
+      "identity_tokens": [
+        "arXiv:2608.26859"
+      ],
+      "title": "A Geometry-Driven, Framework-Agnostic Optimization for Object Pose Estimation",
+      "reason": "主軸アライメントによる回転表現で物体姿勢推定をデータ中心に最適化するコンピュータビジョン手法であり、LLM推論との接続はabstractにない。",
+      "source_url": "https://arxiv.org/abs/2608.26859",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 193
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.01867",
+      "identity_tokens": [
+        "arXiv:2609.01867"
+      ],
+      "title": "Thinking effort aligns between humans and reasoning models in abductive reasoning",
+      "reason": "人間と推論モデルの思考努力の整合をアブダクション課題で調べる認知モデリング研究であり、モデルの能力・行動分析であって推論システム技術ではない。",
+      "source_url": "https://arxiv.org/abs/2609.01867",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 193
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.04253",
+      "identity_tokens": [
+        "arXiv:2609.04253"
+      ],
+      "title": "AVENUE: Audio-Video EditiNg Understanding and Evaluation",
+      "reason": "音声・動画編集の理解と評価のためのベンチマークAVENUEの論文で、編集モデルの評価設計が主題であり推論効率への貢献はない。",
+      "source_url": "https://arxiv.org/abs/2609.04253",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 194
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.06504",
+      "identity_tokens": [
+        "arXiv:2609.06504"
+      ],
+      "title": "CAM: Question Answering on Entity-Centric Videos with Continuous Extraction and Adaptive Querying",
+      "reason": "CAMは長尺動画QAでMLLMの限られたコンテキスト窓に収めるため継続的抽出と適応的検索による記憶機構を提案するが、主目的はQA精度であり推論システムの効率機構としての検証は薄い。",
+      "source_url": "https://arxiv.org/abs/2609.06504",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 194
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.09187",
+      "identity_tokens": [
+        "arXiv:2609.09187"
+      ],
+      "title": "AgenticGen: Reward-Guided Agentic Video Generation for Advertising",
+      "reason": "広告動画生成を戦略選択と下書き生成に分解しオンライン業務指標で最適化するAgenticGenの論文で、広告応用が主目的でありLLM推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2609.09187",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 194
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.14775",
+      "identity_tokens": [
+        "arXiv:2609.14775"
+      ],
+      "title": "CATS: A Carbon-Aware Task Simulator for Reducing AI Data Center Emissions",
+      "reason": "CATSはAI推論タスクを対象に炭素強度に応じた空間・時間シフトをシミュレータで評価しCO2削減を示すが、実サービングのスケジューラ実装ではなくシミュレーションとデータセットが中心。",
+      "source_url": "https://arxiv.org/abs/2609.14775",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 195
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.15668",
+      "identity_tokens": [
+        "arXiv:2609.15668"
+      ],
+      "title": "Circuit-MLLM: Topological Logic-Guided Latent-Space Visual Reasoning for Circuit Schematic Understanding",
+      "reason": "回路図理解のために位相論理で潜在空間視覚推論を行うCircuit-MLLMの論文で、回路解析という応用ドメインが主題であり推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2609.15668",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 195
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.17709",
+      "identity_tokens": [
+        "arXiv:2609.17709"
+      ],
+      "title": "One Size Does Not Fit All! Dynamic Retriever and Generator Selection for RAG",
+      "reason": "RAGでクエリ複雑度に応じて検索器と生成器の強さを動的に選ぶ分析であり推論コスト配分に関連するが、サービング機構の提案ではなく相互作用の系統的分析が中心。",
+      "source_url": "https://arxiv.org/abs/2609.17709",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 195
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2609.19947",
+      "identity_tokens": [
+        "arXiv:2609.19947"
+      ],
+      "title": "Not All AI Agents Are Equal: Characterizing Resource and Performance Dynamics",
+      "reason": "LLMエージェントのサービングにおけるレイテンシとCPU・ディスクI/O・メモリの資源干渉を実測で特性化し、CPU-awareなツール受付制御とタスク-awareなCPU割当てでレイテンシを最大約5.4倍改善・平均32%削減する具体的サービング最適化を示す。",
+      "source_url": "https://arxiv.org/abs/2609.19947",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 196
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.22237",
+      "identity_tokens": [
+        "arXiv:2609.22237"
+      ],
+      "title": "Not All Ranks Are Equal: Budget-Aware LoRA Merging Across Tasks",
+      "reason": "LoRAマージで推論時のアダプタ交換オーバーヘッド回避を狙いランク予算をSVDのNet Utilityで配分するが、中心はマージ後のタスク精度の回復であり推論実行機構の貢献は間接的。",
+      "source_url": "https://arxiv.org/abs/2609.22237",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:35:00+09:00",
+      "last_checked_at": "2026-11-29T12:35:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 196
+    }
+  ],
+  "parent_run_key": "muse-20261129-c1w4",
+  "chunk_index": 1,
+  "chunk_count": 3,
+  "source_record_count": 46
+}
