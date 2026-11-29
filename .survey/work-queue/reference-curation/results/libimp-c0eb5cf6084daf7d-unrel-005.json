@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c0eb5cf6084daf7d-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1364/jocn.579324",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1364/jocn.579324",
+    "identity_tokens": [
+      "DOI:10.1364/jocn.579324"
+    ],
+    "reason": "データセンタ間LLM学習の光ネットワーク向けタスク配置とトラフィック交互配置CrossOpticの研究で、対象は学習トラフィックのネットワーク最適化であり、推論システムへの貢献は確認できない。",
+    "first_checked_at": "2026-11-29T08:09:57+00:00",
+    "last_checked_at": "2026-11-29T08:09:57+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Task placement and traffic interleaving for cross-datacenter LLM training over optical networks"
+  },
+  "processed_at": "2026-11-29T08:09:57+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c0eb5cf6084d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cab63a3491b0e1da-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2207.03691",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2207.03691",
+    "identity_tokens": [
+      "arXiv:2207.03691"
+    ],
+    "reason": "座標ベース陰的ニューラル表現の取得をMixture-of-Expert学習で効率化する視覚信号表現の研究であり、対象は画像・信号の表現学習であってLLMやその推論システムとは無関係である",
+    "first_checked_at": "2026-11-29T08:09:58+00:00",
+    "last_checked_at": "2026-11-29T08:09:58+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Neural Implicit Dictionary Learning via Mixture-of-Expert Training"
+  },
+  "processed_at": "2026-11-29T08:09:58+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cab63a3491b0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c0eb5cf6084daf7d-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2505.12311",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2505.12311",
+    "identity_tokens": [
+      "arXiv:2505.12311"
+    ],
+    "reason": "自動運転の軌跡計画へ明示的MoEと相互作用指向最適化を導入するEMoE-Plannerの研究で、対象は運転計画タスクであり、推論システムへの貢献はない。",
+    "first_checked_at": "2026-11-29T08:09:57+00:00",
+    "last_checked_at": "2026-11-29T08:09:57+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Scene-Adaptive Motion Planning with Explicit Mixture of Experts and Interaction-Oriented Optimization"
+  },
+  "processed_at": "2026-11-29T08:09:57+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c0eb5cf6084d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

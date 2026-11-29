@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a18d057b9edb96ed-unrel-020",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/ijcnn64981.2025.11227920",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/ijcnn64981.2025.11227920",
+    "identity_tokens": [
+      "DOI:10.1109/ijcnn64981.2025.11227920"
+    ],
+    "reason": "ターボファンエンジンの残存寿命推定へMoE枠組みを適用する研究で、対象は航空機エンジンの状態監視であり、LLM推論システムとは無関係である。",
+    "first_checked_at": "2026-11-29T08:09:57+00:00",
+    "last_checked_at": "2026-11-29T08:09:57+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "MoE-FTR: A Mixture of Experts Framework for Turbofan engines Remaining Useful Life estimation"
+  },
+  "processed_at": "2026-11-29T08:09:57+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a18d057b9edb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

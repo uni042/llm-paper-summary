@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bb53c2308a7ce207-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1145/3542929.3563460",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1145/3542929.3563460",
+    "identity_tokens": [
+      "DOI:10.1145/3542929.3563460"
+    ],
+    "reason": "基盤モデルのファインチューニング作業負荷に特化したGPUクラスタスケジューラであり、対象は学習側のジョブ配置効率であってLLMの推論・サービング・デコードへの技術的貢献はabstractに確認できない",
+    "first_checked_at": "2026-11-29T08:09:57+00:00",
+    "last_checked_at": "2026-11-29T08:09:57+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Titan: a scheduler for foundation model fine-tuning workloads"
+  },
+  "processed_at": "2026-11-29T08:09:57+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bb53c2308a7c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

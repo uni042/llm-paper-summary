@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-11-29T08:08:31+00:00",
-  "record_count": 10406,
+  "updated_at": "2026-11-29T08:09:58+00:00",
+  "record_count": 10426,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -159079,6 +159079,306 @@
       ],
       "borderline_recheck_count": 0,
       "title": "A full-stack search technique for domain optimized deep learning accelerators"
+    },
+    "arXiv:2506.08727": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.08727",
+      "identity_tokens": [
+        "arXiv:2506.08727"
+      ],
+      "reason": "LLM推論のカーボン・エネルギー推定ベンチマークの可能性と課題を検討する研究であり、推論基盤の計測には当たるが提案はベンチマーク方法論の議論が中心で実行機構の貢献はないため境界とする",
+      "first_checked_at": "2026-11-29T08:09:55+00:00",
+      "last_checked_at": "2026-11-29T08:09:55+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Breaking the ICE: Exploring promises and challenges of benchmarks for Inference Carbon & Energy estimation for LLMs"
+    },
+    "arXiv:2301.04761": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2301.04761",
+      "identity_tokens": [
+        "arXiv:2301.04761"
+      ],
+      "reason": "マスク言語モデルの事前学習と推論の双方を高速化する狭幅TransformerエンコーダNarrowBERTの提案であり、推論加速は含むが主眼は事前学習コストと小規模エンコーダであり現代LLM推論への貢献は薄いため境界とする",
+      "first_checked_at": "2026-11-29T08:09:56+00:00",
+      "last_checked_at": "2026-11-29T08:09:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "NarrowBERT: Accelerating Masked Language Model Pretraining and Inference"
+    },
+    "arXiv:2505.13255": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.13255",
+      "identity_tokens": [
+        "arXiv:2505.13255"
+      ],
+      "reason": "ロボット基盤モデルのポリシに対するコントラスティブデコーディングの研究であり、デコード手法ではあるが対象はロボット制御ポリシの行動生成でLLM推論システムの効率化への適用は確認できないため境界とする",
+      "first_checked_at": "2026-11-29T08:09:56+00:00",
+      "last_checked_at": "2026-11-29T08:09:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Policy Contrastive Decoding for Robotic Foundation Models"
+    },
+    "arXiv:2505.23841": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.23841",
+      "identity_tokens": [
+        "arXiv:2505.23841"
+      ],
+      "reason": "知識グラフRAGで取得コンテキストのスコア歪度に基づきLLMルーティングを行い推論コストを下げるSkewRouteの提案であり、推論コストには関わるが中身はRAGのモデル選択であり推論実行機構への貢献は間接的なため境界とする",
+      "first_checked_at": "2026-11-29T08:09:56+00:00",
+      "last_checked_at": "2026-11-29T08:09:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SkewRoute: Training-Free LLM Routing for Knowledge Graph Retrieval-Augmented Generation via Score Skewness of Retrieved Context"
+    },
+    "arXiv:2603.06492": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.06492",
+      "identity_tokens": [
+        "arXiv:2603.06492"
+      ],
+      "reason": "Transformerの線形層へ非線形低ランク分枝を加えるNOBLEのアーキテクチャ拡張であり、パラメータ効率には関わるが推論時の計算・メモリ削減の具体的な機構や評価がabstractでは不明瞭なため境界とする",
+      "first_checked_at": "2026-11-29T08:09:56+00:00",
+      "last_checked_at": "2026-11-29T08:09:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "NOBLE: Accelerating Transformers with Nonlinear Low-Rank Branches"
+    },
+    "arXiv:2604.22935": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.22935",
+      "identity_tokens": [
+        "arXiv:2604.22935"
+      ],
+      "reason": "eFPGAを用いたエッジLLM推論に対するアーキテクチャおよびハードウェア面の対策を扱う研究であり、推論ハードウェアには直接関わるが主眼はセキュリティ対策で効率機構の具体性がabstractでは不明瞭なため境界とする",
+      "first_checked_at": "2026-11-29T08:09:56+00:00",
+      "last_checked_at": "2026-11-29T08:09:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Secure eFPGA-Enabled Edge LLM Inference: Architectural and Hardware Countermeasures"
+    },
+    "arXiv:2610.02462": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.02462",
+      "identity_tokens": [
+        "arXiv:2610.02462"
+      ],
+      "reason": "プルーニング等のLLM圧縮で同等の資源削減でも能力損失が異なる現象を能力スケーリングダウン則として体系化する研究であり、圧縮選択には役立つが推論機構の提案ではなく実証則の提示のため境界とする",
+      "first_checked_at": "2026-11-29T08:09:56+00:00",
+      "last_checked_at": "2026-11-29T08:09:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Capability Scaling-Down Laws for LLM Compression"
+    },
+    "arXiv:2610.22273": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.22273",
+      "identity_tokens": [
+        "arXiv:2610.22273"
+      ],
+      "reason": "将来のクエリを先読みして長文コンテキストのワークスペースを整備するLibrarianエージェントの研究であり、推論時の検索ボトルネックには触れるが中身はエージェントの情報整備であり推論システム機構は薄いため境界とする",
+      "first_checked_at": "2026-11-29T08:09:56+00:00",
+      "last_checked_at": "2026-11-29T08:09:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Librarian Agents: Training LLMs to Curate Long-Context Workspaces that Anticipate Future Queries"
+    },
+    "DOI:10.1109/icccs69761.2026.11613281": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icccs69761.2026.11613281",
+      "identity_tokens": [
+        "DOI:10.1109/icccs69761.2026.11613281"
+      ],
+      "reason": "UAV協調エッジ網におけるLLM推論結果の鮮度を平均情報年齢（AAoI）で評価する性能解析であり、推論配置には関わるが提案は評価指標とネットワーク解析が中心で推論システム機構の貢献は薄い",
+      "first_checked_at": "2026-11-29T08:09:57+00:00",
+      "last_checked_at": "2026-11-29T08:09:57+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Performance Analysis of UAV Collaborative AoI-Aware Inference LLM"
+    },
+    "arXiv:2608.00008": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.00008",
+      "identity_tokens": [
+        "arXiv:2608.00008"
+      ],
+      "reason": "コンシューマGPU上で18種のローカルLLMの消費電力を実測する予備的ベンチマークであり、推論基盤の計測には当たるが単一GPUでの電力測定に留まりシステム機構の提案がないため境界とする",
+      "first_checked_at": "2026-11-29T08:09:57+00:00",
+      "last_checked_at": "2026-11-29T08:09:57+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Energy Efficiency of Locally Deployed LLMs: A Preliminary Quantitative GPU Power Benchmark on Consumer Hardware"
+    },
+    "DOI:10.1145/3731599.3767377": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3731599.3767377",
+      "identity_tokens": [
+        "DOI:10.1145/3731599.3767377"
+      ],
+      "reason": "GPUメモリ制約下のMoEサービングで非活性エキスパートのオフロードを前提に、エキスパートごとの圧縮誤差感度を分析する研究であり、MoE推論には関連するが主眼は感度分析で機構提案が不明瞭なため境界とする",
+      "first_checked_at": "2026-11-29T08:09:57+00:00",
+      "last_checked_at": "2026-11-29T08:09:57+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Compression Error Sensitivity Analysis for Different Experts in MoE Model Inference"
+    },
+    "DOI:10.3390/fi16110385": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/fi16110385",
+      "identity_tokens": [
+        "DOI:10.3390/fi16110385"
+      ],
+      "reason": "コンピュータ用語理解タスク向けにTransformer系事前学習言語モデルを加速・圧縮する研究であり、モデル圧縮自体は推論効率と関わるが目的が特定NLPタスクの理解性能であり推論システムへの貢献は薄い",
+      "first_checked_at": "2026-11-29T08:09:57+00:00",
+      "last_checked_at": "2026-11-29T08:09:57+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Accelerating and Compressing Transformer-Based PLMs for Enhanced Comprehension of Computer Terminology"
+    },
+    "arXiv:2601.09028": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.09028",
+      "identity_tokens": [
+        "arXiv:2601.09028"
+      ],
+      "reason": "RAGにおける文書品質をデコーディングへ組み込むOpenDecoderの研究であり、デコード過程には触れるが狙いは検索文書の有用性に基づく生成品質の改善で、推論効率や実行機構への貢献は確認できないため境界とする",
+      "first_checked_at": "2026-11-29T08:09:57+00:00",
+      "last_checked_at": "2026-11-29T08:09:57+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "OpenDecoder: Open Large Language Model Decoding to Incorporate Document Quality in RAG"
+    },
+    "arXiv:2603.04028": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.04028",
+      "identity_tokens": [
+        "arXiv:2603.04028"
+      ],
+      "reason": "分散LLM推論ネットワークにおける出力品質をProof of Qualityで評価し報酬配分に使う多次元品質スコア枠組みであり、分散推論の運用には関わるが中身は品質検証とインセンティブ機構で推論実行の貢献は薄い",
+      "first_checked_at": "2026-11-29T08:09:57+00:00",
+      "last_checked_at": "2026-11-29T08:09:57+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Multi-Dimensional Quality Scoring Framework for Decentralized LLM Inference with Proof of Quality"
+    },
+    "arXiv:2604.15794": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.15794",
+      "identity_tokens": [
+        "arXiv:2604.15794"
+      ],
+      "reason": "量子化やプルーニング、SFTによる壊滅的忘却で劣化したLLM性能を自己蒸留で回復させる手法であり、圧縮モデルには関連するが提案自体は学習側の性能回復機構で推論実行への直接の貢献は薄いため境界とする",
+      "first_checked_at": "2026-11-29T08:09:57+00:00",
+      "last_checked_at": "2026-11-29T08:09:57+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Self-Distillation as a Performance Recovery Mechanism for LLMs: Counteracting Compression and Catastrophic Forgetting"
+    },
+    "DOI:10.1145/3508396.3512869": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3508396.3512869",
+      "identity_tokens": [
+        "DOI:10.1145/3508396.3512869"
+      ],
+      "reason": "モバイルデバイス上でのVision Transformer推論効率を初めて体系的に計測した研究で、オンデバイスTransformer推論の計測として関連はあるが対象はViTであり、LLM推論のメモリやデコード特性は扱われていないため境界とする。",
+      "first_checked_at": "2026-11-29T08:09:57+00:00",
+      "last_checked_at": "2026-11-29T08:09:57+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Towards efficient vision transformer inference: a first study of transformers on mobile devices"
+    },
+    "arXiv:2608.01285": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.01285",
+      "identity_tokens": [
+        "arXiv:2608.01285"
+      ],
+      "reason": "LLMエージェントの長期記憶について、証拠が十分な時点で深い探索を止める証拠条件付き段階実行を提案し推論コストとレイテンシの削減を論点にするが、対象はエージェントの記憶アクセス方策でありサービング機構としての具体性は限られるため境界とする。",
+      "first_checked_at": "2026-11-29T08:09:57+00:00",
+      "last_checked_at": "2026-11-29T08:09:57+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Stop When Memory Suffices: Evidence-Conditioned Progressive Execution for LLM Agents"
+    },
+    "arXiv:2304.11267": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2304.11267",
+      "identity_tokens": [
+        "arXiv:2304.11267"
+      ],
+      "reason": "10億パラメータ超の大規模拡散モデルを端末上で動かすためGPU特性に合わせた最適化でオンデバイス高速化を図る研究で、オンデバイス推論最適化の手法論は関連するが対象は拡散モデルでありLLM推論への直接の適用は確認できないため境界とする。",
+      "first_checked_at": "2026-11-29T08:09:57+00:00",
+      "last_checked_at": "2026-11-29T08:09:57+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Speed Is All You Need: On-Device Acceleration of Large Diffusion Models via GPU-Aware Optimizations"
+    },
+    "arXiv:2606.11196": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.11196",
+      "identity_tokens": [
+        "arXiv:2606.11196"
+      ],
+      "reason": "分散LLM推論ネットワークのProof of Quality向けに参照なしで品質を採点する判定モデル群とその品質・コスト比較を行う枠組みであり、分散推論の運用評価には関わるが推論実行機構の提案ではないため境界とする",
+      "first_checked_at": "2026-11-29T08:09:58+00:00",
+      "last_checked_at": "2026-11-29T08:09:58+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PoQ-Judge: A Multi-Architecture Evaluation Framework for Cost-Aware Proof-of-Quality in Decentralized LLM Inference"
+    },
+    "DOI:10.3390/electronics12102299": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/electronics12102299",
+      "identity_tokens": [
+        "DOI:10.3390/electronics12102299"
+      ],
+      "reason": "Transformerベースアクセラレータにおけるスパース性活用を概観するサーベイであり、推論アクセラレータと関連はあるが新規機構の提案ではなく学習と推論を広く扱う総説のため境界とする",
+      "first_checked_at": "2026-11-29T08:09:58+00:00",
+      "last_checked_at": "2026-11-29T08:09:58+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Survey on Sparsity Exploration in Transformer-Based Accelerators"
     }
   }
 }

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a18d057b9edb96ed-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.05960",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.05960",
+    "identity_tokens": [
+      "arXiv:2604.05960"
+    ],
+    "reason": "走査電子顕微鏡画像解析向けのMoE基盤モデルを構築する研究で、対象は材料科学の画像解析であり、LLM推論システムとは無関係である。",
+    "first_checked_at": "2026-11-29T08:09:57+00:00",
+    "last_checked_at": "2026-11-29T08:09:57+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "A Mixture of Experts Foundation Model for Scanning Electron Microscopy Image Analysis"
+  },
+  "processed_at": "2026-11-29T08:09:57+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a18d057b9edb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
