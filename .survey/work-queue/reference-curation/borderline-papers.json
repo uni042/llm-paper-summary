@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-11-29T08:11:07+00:00",
-  "record_count": 10434,
+  "updated_at": "2026-11-29T08:40:16+00:00",
+  "record_count": 10448,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -159499,6 +159499,216 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Energy and Carbon Footprint of Vision-Language-Action Model Inference for Edge Robotic Systems"
+    },
+    "SemanticScholar:dbc7850576e208768a4fc2f7168f67750cfdc23e": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:dbc7850576e208768a4fc2f7168f67750cfdc23e",
+      "identity_tokens": [
+        "SemanticScholar:dbc7850576e208768a4fc2f7168f67750cfdc23e"
+      ],
+      "reason": "VirtualFlowは仮想ノード処理で深層学習モデルの実行をハードウェアから分離しバッチ分割でメモリ要求を下げる実行系だが、要旨の主眼は学習の再現性・資源弾力性・異種学習でありLLM推論への直接適用は示されないため",
+      "first_checked_at": "2026-11-29T08:40:14+00:00",
+      "last_checked_at": "2026-11-29T08:40:14+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "VirtualFlow: Decoupling Deep Learning Model Execution from Underlying Hardware"
+    },
+    "SemanticScholar:776a4486464871dad491d390585694baf2b5fea4": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:776a4486464871dad491d390585694baf2b5fea4",
+      "identity_tokens": [
+        "SemanticScholar:776a4486464871dad491d390585694baf2b5fea4"
+      ],
+      "reason": "hard retrieval attentionで注意確率と値列の行列積を単一トークン検索へ置換しデコードを1.43倍高速化する注意機構の効率化だが、対象は機械翻訳用TransformerでありLLM推論システムとしての評価ではないため",
+      "first_checked_at": "2026-11-29T08:40:15+00:00",
+      "last_checked_at": "2026-11-29T08:40:15+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Learning Hard Retrieval Cross Attention for Transformer"
+    },
+    "arXiv:2604.07030": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.07030",
+      "identity_tokens": [
+        "arXiv:2604.07030"
+      ],
+      "reason": "abstractはMoEのルーティング動態と専門家特化を小規模で定量測定するテストベッドの提案であり、MoEそのものには関連するが、対象は学習時のルーティング課題と評価基盤で、推論サービングやデコード効率への直接の機構的貢献は確認できないため",
+      "first_checked_at": "2026-11-29T08:40:15+00:00",
+      "last_checked_at": "2026-11-29T08:40:15+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MoE Routing Testbed: Studying Expert Specialization and Routing Behavior at Small Scale"
+    },
+    "DOI:10.1109/netsoft64993.2025.11080575": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/netsoft64993.2025.11080575",
+      "identity_tokens": [
+        "DOI:10.1109/netsoft64993.2025.11080575"
+      ],
+      "reason": "データセンタネットワークにおけるAIワークロードのpacking／spreading配置戦略がスループットや混雑へ与える影響の分析であり、推論基盤への関連はあるがLLM推論システム自体への直接の機構的貢献は薄いため保留寄りの境界判定。",
+      "first_checked_at": "2026-11-29T08:40:15+00:00",
+      "last_checked_at": "2026-11-29T08:40:15+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Evaluating the Network Effects of Orchestration Strategies for AI Workloads in Modern Data Centers"
+    },
+    "DOI:10.23919/date69613.2026.11539726": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.23919/date69613.2026.11539726",
+      "identity_tokens": [
+        "DOI:10.23919/date69613.2026.11539726"
+      ],
+      "reason": "ViTやCNN、GNN、NLPモデルにまたがるマルチモーダルAIのエンドツーエンド推論を対象としたFPGAアクセラレータRIFTで、単一ビットストリームのまま実行エンジンを切り替えトークン枝刈りも行うが、対象はLLMに限らない汎用マルチモーダル推論であり、LLM推論システムへの貢献は間接的である。",
+      "first_checked_at": "2026-11-29T08:40:15+00:00",
+      "last_checked_at": "2026-11-29T08:40:15+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "RIFT: A Single-Bitstream, Runtime-Adaptive FPGA-Based Accelerator for Multimodal AI"
+    },
+    "DOI:10.1145/3731569.3764846": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3731569.3764846",
+      "identity_tokens": [
+        "DOI:10.1145/3731569.3764846"
+      ],
+      "reason": "大規模システムの資源割り当てを線形・混合整数計画として繰り返し解く際の応答性を対象に、前ラウンドの計算を活かす継続的最適化COpterを提案しGPUクラスタスケジューリング等で評価しているが、LLM推論やサービング固有の機構ではなく汎用最適化手法のため境界領域である。",
+      "first_checked_at": "2026-11-29T08:40:15+00:00",
+      "last_checked_at": "2026-11-29T08:40:15+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "COpter: Efficient Large-Scale Resource-Allocation via Continual Optimization"
+    },
+    "DOI:10.1145/3675249.3675344": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3675249.3675344",
+      "identity_tokens": [
+        "DOI:10.1145/3675249.3675344"
+      ],
+      "reason": "電力作業チケットのリスク予測という特定応用を対象に、Memcachedへ高頻度応答を保持しsimhashとコサイン類似度で類似リクエストへ再利用してLLM応答を高速化する方式であり、推論応答キャッシュとしての関連はあるが、汎用の推論基盤機構としての新規性や評価は限定的である。",
+      "first_checked_at": "2026-11-29T08:40:15+00:00",
+      "last_checked_at": "2026-11-29T08:40:15+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Memcached Cache-Based Approach to Fast Response for Large Language Models in Power Systems"
+    },
+    "DOI:10.1109/iwqos65803.2025.11143526": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iwqos65803.2025.11143526",
+      "identity_tokens": [
+        "DOI:10.1109/iwqos65803.2025.11143526"
+      ],
+      "reason": "エッジ推論システムにおけるモデル配置とオンラインサービスリクエスト予測の統合を掲げ、配置効率と予測精度の改善を報告するが、abstractでは予測・意思決定を結ぶ具体的な機構や資源管理の詳細が不明瞭であり、推論システムへの貢献の強さを確認できない。",
+      "first_checked_at": "2026-11-29T08:40:15+00:00",
+      "last_checked_at": "2026-11-29T08:40:15+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Bridging the Prediction-Decision Gap: Enhancing Model Deployment and Online Service Request Forecasting in Edge Inference Systems"
+    },
+    "DOI:10.1109/ijcnn64981.2025.11229352": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ijcnn64981.2025.11229352",
+      "identity_tokens": [
+        "DOI:10.1109/ijcnn64981.2025.11229352"
+      ],
+      "reason": "検索拡張大規模モデルのベクトルデータベース品質を、否定的に一致するコンテキストも学習信号として使うNDICで改善しQA精度を上げる研究であり、検索付き推論との関連はあるが、貢献の中心はデータ品質と学習過程で推論システム機構への寄与は間接的である。",
+      "first_checked_at": "2026-11-29T08:40:15+00:00",
+      "last_checked_at": "2026-11-29T08:40:15+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Enhancing Vector Data Quality through Negative Learning for Retrieval-augmented Large Models"
+    },
+    "DOI:10.18653/v1/2022.wmt-1.11": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2022.wmt-1.11",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2022.wmt-1.11"
+      ],
+      "reason": "非自己回帰機械翻訳の多言語化をCTC型とIMPUTERで実証的に調べ、言語間転移や教師モデルの影響、スケーリング則を分析した研究であり、非自己回帰デコードは推論効率と関わるが、本論文の主眼は翻訳品質と転移の分析でサービング機構の提案ではない。",
+      "first_checked_at": "2026-11-29T08:40:15+00:00",
+      "last_checked_at": "2026-11-29T08:40:15+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Exploring the Benefits and Limitations of Multilinguality for Non-autoregressive Machine Translation"
+    },
+    "arXiv:2510.27182": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.27182",
+      "identity_tokens": [
+        "arXiv:2510.27182"
+      ],
+      "reason": "FaaSとIaaS間でMLモデル分割を動的にオフロードしSLOを満たしつつコストを最適化するSERFLOWの枠組みであり、ML推論サービングには関わるが対象は汎用ML推論でLLM固有の実行機構への貢献は薄いため境界とする",
+      "first_checked_at": "2026-11-29T08:40:16+00:00",
+      "last_checked_at": "2026-11-29T08:40:16+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SERFLOW: A Cross-Service Cost Optimization Framework for SLO-Aware Dynamic ML Inference"
+    },
+    "DOI:10.1109/miot.2025.3608631": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/miot.2025.3608631",
+      "identity_tokens": [
+        "DOI:10.1109/miot.2025.3608631"
+      ],
+      "reason": "オフラインIoT向けに小規模言語モデルをエッジで動かす展望を論じる記事であり、オンデバイス推論と関連はあるが具体的な推論機構の提案ではなく概説的性格が強いため境界とする",
+      "first_checked_at": "2026-11-29T08:40:16+00:00",
+      "last_checked_at": "2026-11-29T08:40:16+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "From Cloud to Edge: Enabling Offline IoT With Small-Scale Language Models"
+    },
+    "DOI:10.55056/jec.1047": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.55056/jec.1047",
+      "identity_tokens": [
+        "DOI:10.55056/jec.1047"
+      ],
+      "reason": "資源制約エッジ上で量子化済みLLMをPythonとRustのAPIで実行した際の遅延を比較する性能分析であり、推論ランタイムの計測には当たるが小規模モデルの実測比較に留まり機構提案がないため境界とする",
+      "first_checked_at": "2026-11-29T08:40:16+00:00",
+      "last_checked_at": "2026-11-29T08:40:16+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Performance analysis of localised large language models in resource-constrained edge for Python and Rust APIs"
+    },
+    "arXiv:2610.07853": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.07853",
+      "identity_tokens": [
+        "arXiv:2610.07853"
+      ],
+      "reason": "三値言語モデルのbf16キャスト経由のエクスポートで低学習率の変更が巻き戻る問題を監査した研究であり、量子化モデルの配備正確性には関わるが推論実行機構の提案ではなく監査報告のため境界とする",
+      "first_checked_at": "2026-11-29T08:40:16+00:00",
+      "last_checked_at": "2026-11-29T08:40:16+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Lost in the bf16 Cast: Exporting Ternary Language Models Can Revert Most Low-Learning-Rate Code Changes"
     }
   }
 }
