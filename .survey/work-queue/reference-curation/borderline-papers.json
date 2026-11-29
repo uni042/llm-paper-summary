@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-11-29T08:40:16+00:00",
-  "record_count": 10448,
+  "updated_at": "2026-11-29T17:35:10+00:00",
+  "record_count": 10455,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -150444,9 +150444,9 @@
         "id:arXiv:2611.34241",
         "url:https://arxiv.org/abs/2611.34241"
       ],
-      "reason": "音声合成TTS特化の自己回帰言語モデル研究だが、軽量NARドラフトによる並列予測（12トークン/ステップ）、MLA重み吸収によるKVキャッシュ1/4化、CUDA Graph対応多項サンプラなどLLM推論高速化機構を複数含むため本文要確認で保留。",
+      "reason": "Speech-token TTS language model using MLA weight absorption for 4x KV reduction and CUDA Graphs (cs.SD); leverages LLM inference techniques, but specialized to text-to-speech synthesis rather than general LLM/VLM systems.",
       "first_checked_at": "2026-11-26T19:40:22+00:00",
-      "last_checked_at": "2026-11-28T17:35:51+00:00",
+      "last_checked_at": "2026-11-29T17:35:10+00:00",
       "linked_from": [
         "arxiv_api_latest_search"
       ],
@@ -150598,9 +150598,9 @@
         "id:arXiv:2611.33741",
         "url:https://arxiv.org/abs/2611.33741"
       ],
-      "reason": "bf16/fp8/mxfp4、FlashAttention、CUDA Graph、バッチ処理、プリフィックスキャッシュを備えた本番LLM APIの推論結果に対しゼロ知識証明で実行正当性を検証する研究であり、推論高速化ではないが本番サービング互換プロトコルとして境界領域のため保留。",
+      "reason": "Zero-knowledge verifiable inference proofs compatible with bf16/fp8/mxfp4, FlashAttention, CUDA graphs, batching, and prefix caching (cs.CR); integrates with production LLM serving, but primary contribution is cryptographic verification.",
       "first_checked_at": "2026-11-26T19:40:24+00:00",
-      "last_checked_at": "2026-11-28T17:35:51+00:00",
+      "last_checked_at": "2026-11-29T17:35:10+00:00",
       "linked_from": [
         "arxiv_api_latest_search"
       ],
@@ -159709,6 +159709,135 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Lost in the bf16 Cast: Exporting Ternary Language Models Can Revert Most Low-Learning-Rate Code Changes"
+    },
+    "arXiv:2601.13572": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.13572",
+      "identity_tokens": [
+        "arXiv:2601.13572",
+        "id:arXiv:2601.13572",
+        "url:https://arxiv.org/abs/2601.13572"
+      ],
+      "reason": "Proposes behavior-aware weight merging for sparse on-policy RL agentic task vectors; post-training model consolidation method without runtime inference or distributed training system changes.",
+      "first_checked_at": "2026-11-29T17:35:09+00:00",
+      "last_checked_at": "2026-11-29T17:35:09+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md",
+        "papers/inference/99-other-inference-systems/2022-2203.07814-competition-level-code-generation-with-alphacode.md",
+        "papers/inference/99-other-inference-systems/2024-2411.10606-amoeballm-constructing-any-shape-large-language-models-for-efficient-and.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Behavior Knowledge Merge in Reinforced Agentic Models"
+    },
+    "arXiv:2604.25444": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.25444",
+      "identity_tokens": [
+        "arXiv:2604.25444",
+        "id:arXiv:2604.25444",
+        "url:https://arxiv.org/abs/2604.25444"
+      ],
+      "reason": "ReQueR trains an RL query-refiner policy to decompose ambiguous queries for frozen LLMs at inference time; targets reasoning elicitation via extra pre-processing rather than serving/system efficiency.",
+      "first_checked_at": "2026-11-29T17:35:10+00:00",
+      "last_checked_at": "2026-11-29T17:35:10+00:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2026-2604.02967-foe-forest-of-errors-makes-the-first-solution-the-best-in-large-reasonin.md",
+        "papers/inference/19-inference-evaluation-benchmarking/2026-2604.02972-neureasoner-towards-explainable-controllable-and-unified-reasoning-via-m.md",
+        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "One Refiner to Unlock Them All: Inference-Time Reasoning Elicitation via Reinforcement Query Refinement"
+    },
+    "arXiv:2603.14602": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.14602",
+      "identity_tokens": [
+        "arXiv:2603.14602",
+        "id:arXiv:2603.14602",
+        "url:https://arxiv.org/abs/2603.14602"
+      ],
+      "reason": "PA3 uses GRPO alignment so assistants recall business policies during CoT instead of stuffing full policies into prompts, lowering prompt tokens and latency; relies on policy-recall alignment rather than system-level KV/serving optimization.",
+      "first_checked_at": "2026-11-29T17:35:10+00:00",
+      "last_checked_at": "2026-11-29T17:35:10+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md",
+        "papers/inference/99-other-inference-systems/2023-2310.06839-longllmlingua-accelerating-and-enhancing-llms-in-long-context-scenarios-.md",
+        "papers/inference/99-other-inference-systems/2024-2412.13171-compressed-chain-of-thought-efficient-reasoning-through-dense-representa.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PA3: Policy-Aware Agent Alignment through Chain-of-Thought"
+    },
+    "arXiv:2611.34278": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.34278",
+      "identity_tokens": [
+        "arXiv:2611.34278",
+        "id:arXiv:2611.34278",
+        "url:https://arxiv.org/abs/2611.34278"
+      ],
+      "reason": "Analyzes prompt-injection and safety-alignment vulnerabilities of cross-model KV-cache latent handoff in multi-agent systems (cs.CR); touches KV transfer mechanics, but primary focus is adversarial security rather than inference efficiency.",
+      "first_checked_at": "2026-11-29T17:35:10+00:00",
+      "last_checked_at": "2026-11-29T17:35:10+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Latent-in-the-Middle: On the Security of Cross-Model Latent Communication in Multi-Agent Systems"
+    },
+    "arXiv:2106.12672": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2106.12672",
+      "identity_tokens": [
+        "arXiv:2106.12672",
+        "id:arXiv:2106.12672",
+        "url:https://arxiv.org/abs/2106.12672"
+      ],
+      "reason": "Charformer introduces gradient-based subword tokenization (GBST) for byte-level Transformers on GLUE and multilingual text; reduces sequence length upstream, but targets representation learning rather than LLM serving/training systems.",
+      "first_checked_at": "2026-11-29T17:35:10+00:00",
+      "last_checked_at": "2026-11-29T17:35:10+00:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2020-2007.14062-big-bird-transformers-for-longer-sequences.md",
+        "papers/inference/99-other-inference-systems/2020-2006.03236-funnel-transformer-filtering-out-sequential-redundancy-for-efficient-lan.md",
+        "papers/inference/99-other-inference-systems/2020-2009.14794-rethinking-attention-with-performers.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Charformer: Fast Character Transformers via Gradient-based Subword Tokenization"
+    },
+    "arXiv:2503.08026": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.08026",
+      "identity_tokens": [
+        "arXiv:2503.08026",
+        "id:arXiv:2503.08026",
+        "url:https://arxiv.org/abs/2503.08026"
+      ],
+      "reason": "Reflective Memory Management (RMM) manages prospective/retrospective external memory for long-term personalized dialogue agents; relates to agent memory, though focused on dialogue quality rather than KV/serving system efficiency.",
+      "first_checked_at": "2026-11-29T17:35:10+00:00",
+      "last_checked_at": "2026-11-29T17:35:10+00:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2024-2412.10319-scbench-a-kv-cache-centric-analysis-of-long-context-methods.md",
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2504.19413-mem0-building-production-ready-ai-agents-with-scalable-long-term-memory.md",
+        "papers/inference/99-other-inference-systems/2023-2310.01889-ring-attention-blockwise-transformers.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "In Prospect and Retrospect: Reflective Memory Management for Long-term Personalized Dialogue Agents"
+    },
+    "arXiv:2309.12314": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2309.12314",
+      "identity_tokens": [
+        "arXiv:2309.12314",
+        "id:arXiv:2309.12314",
+        "url:https://arxiv.org/abs/2309.12314"
+      ],
+      "reason": "TinyCLIP distills CLIP ViT-B/32 by 50% using affinity mimicking and weight inheritance (cs.CV); model compression study, but focused on dual-encoder CLIP retrieval rather than autoregressive LLM/VLM inference.",
+      "first_checked_at": "2026-11-29T17:35:10+00:00",
+      "last_checked_at": "2026-11-29T17:35:10+00:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2019-1910.04732-structured-pruning-of-large-language-models.md",
+        "papers/inference/99-other-inference-systems/2020-2002.11985-compressing-large-scale-transformer-based-models-a-case-study-on-bert.md",
+        "papers/inference/99-other-inference-systems/2022-2204.00408-structured-pruning-learns-compact-and-accurate-models.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "TinyCLIP: CLIP Distillation via Affinity Mimicking and Weight Inheritance"
     }
   }
 }

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ee3a770bf1060e72-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.34241",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.34241",
+    "identity_tokens": [
+      "arXiv:2611.34241",
+      "id:arXiv:2611.34241",
+      "url:https://arxiv.org/abs/2611.34241"
+    ],
+    "reason": "Speech-token TTS language model using MLA weight absorption for 4x KV reduction and CUDA Graphs (cs.SD); leverages LLM inference techniques, but specialized to text-to-speech synthesis rather than general LLM/VLM systems.",
+    "first_checked_at": "2026-11-26T19:40:22+00:00",
+    "last_checked_at": "2026-11-29T17:35:10+00:00",
+    "linked_from": [
+      "arxiv_api_latest_search"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "TigerTTS: Draft-Guided Multi-Frame Parallel Speech-Token Language Model for Fast and Robust Text-to-Speech"
+  },
+  "processed_at": "2026-11-29T17:35:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ee3a770bf106",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

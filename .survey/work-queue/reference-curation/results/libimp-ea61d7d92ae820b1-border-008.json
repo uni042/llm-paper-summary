@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ea61d7d92ae820b1-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.25444",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.25444",
+    "identity_tokens": [
+      "arXiv:2604.25444",
+      "id:arXiv:2604.25444",
+      "url:https://arxiv.org/abs/2604.25444"
+    ],
+    "reason": "ReQueR trains an RL query-refiner policy to decompose ambiguous queries for frozen LLMs at inference time; targets reasoning elicitation via extra pre-processing rather than serving/system efficiency.",
+    "first_checked_at": "2026-11-29T17:35:10+00:00",
+    "last_checked_at": "2026-11-29T17:35:10+00:00",
+    "linked_from": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2604.02967-foe-forest-of-errors-makes-the-first-solution-the-best-in-large-reasonin.md",
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2604.02972-neureasoner-towards-explainable-controllable-and-unified-reasoning-via-m.md",
+      "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "One Refiner to Unlock Them All: Inference-Time Reasoning Elicitation via Reinforcement Query Refinement"
+  },
+  "processed_at": "2026-11-29T17:35:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ea61d7d92ae8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ea61d7d92ae820b1-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2603.03293",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2603.03293",
+    "identity_tokens": [
+      "arXiv:2603.03293",
+      "id:arXiv:2603.03293",
+      "url:https://arxiv.org/abs/2603.03293"
+    ],
+    "reason": "SE-Search trains a self-evolving RAG search agent with memory purification, atomic query training, and dense rewards; RAG search strategy rather than LLM systems.",
+    "first_checked_at": "2026-11-29T17:35:10+00:00",
+    "last_checked_at": "2026-11-29T17:35:10+00:00",
+    "linked_from": [
+      "papers/inference/09-kernel-runtime-compilation/2025-2508.19828-memory-r1-enhancing-large-language-model-agents-to-manage-and-utilize-me.md",
+      "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md",
+      "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+    ],
+    "title": "SE-Search: Self-Evolving Search Agent via Memory and Dense Reward"
+  },
+  "processed_at": "2026-11-29T17:35:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ea61d7d92ae8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

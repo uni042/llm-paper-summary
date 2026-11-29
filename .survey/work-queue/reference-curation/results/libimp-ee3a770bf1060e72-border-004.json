@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ee3a770bf1060e72-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.33741",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.33741",
+    "identity_tokens": [
+      "arXiv:2611.33741",
+      "id:arXiv:2611.33741",
+      "url:https://arxiv.org/abs/2611.33741"
+    ],
+    "reason": "Zero-knowledge verifiable inference proofs compatible with bf16/fp8/mxfp4, FlashAttention, CUDA graphs, batching, and prefix caching (cs.CR); integrates with production LLM serving, but primary contribution is cryptographic verification.",
+    "first_checked_at": "2026-11-26T19:40:24+00:00",
+    "last_checked_at": "2026-11-29T17:35:10+00:00",
+    "linked_from": [
+      "arxiv_api_latest_search"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "FlashProve-Next: Verifiable Inference for Production LLM APIs"
+  },
+  "processed_at": "2026-11-29T17:35:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ee3a770bf106",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ee3a770bf1060e72-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2505.18719",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2505.18719",
+    "identity_tokens": [
+      "arXiv:2505.18719",
+      "id:arXiv:2505.18719",
+      "url:https://arxiv.org/abs/2505.18719"
+    ],
+    "reason": "VLA-RL applies online reinforcement learning to Vision-Language-Action models for robotic manipulation (cs.RO); robotics policy training rather than LLM inference/training infrastructure.",
+    "first_checked_at": "2026-11-29T17:35:10+00:00",
+    "last_checked_at": "2026-11-29T17:35:10+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md",
+      "papers/inference/15-inference-simulation-emulation/2017-1712.05889-ray-a-distributed-framework-for-emerging-ai-applications.md",
+      "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+    ],
+    "title": "VLA-RL: Towards Masterful and General Robotic Manipulation with Scalable Reinforcement Learning"
+  },
+  "processed_at": "2026-11-29T17:35:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ee3a770bf106",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

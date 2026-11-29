@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ee3a770bf1060e72-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2210.02186",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2210.02186",
+    "identity_tokens": [
+      "arXiv:2210.02186",
+      "id:arXiv:2210.02186",
+      "url:https://arxiv.org/abs/2210.02186"
+    ],
+    "reason": "TimesNet transforms 1D time series into 2D tensors for general time-series forecasting, anomaly detection, and action recognition; unrelated to LLM/VLM inference or training systems.",
+    "first_checked_at": "2026-11-29T17:35:10+00:00",
+    "last_checked_at": "2026-11-29T17:35:10+00:00",
+    "linked_from": [
+      "papers/inference/19-inference-evaluation-benchmarking/2021-2111.00396-efficiently-modeling-long-sequences-with-structured-state-spaces.md",
+      "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md",
+      "papers/inference/99-other-inference-systems/2022-2202.06258-flowformer-linearizing-transformers-with-conservation-flows.md"
+    ],
+    "title": "TimesNet: Temporal 2D-Variation Modeling for General Time Series Analysis"
+  },
+  "processed_at": "2026-11-29T17:35:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ee3a770bf106",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
