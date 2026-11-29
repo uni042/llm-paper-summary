@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "70fad2675ff75f25971baa1b7e65813a10122f6c",
+  "base_commit": "530b79d6317a19d673c6ee125c1f3f5a6cc1f9a7",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -545,11 +545,13 @@
     "2025-2512.11411-sliced-relu-attention-quasi-linear-contextual-expressivity-via-sorting.json",
     "2025-2512.11534-hfs-holistic-query-aware-frame-selection-for-efficient-video-understanding.json",
     "2025-2512.12560-streamingassistant-efficient-visual-token-pruning-for-accelerating-online-video-understanding.json",
+    "2025-2512.12701-efficient-vision-language-reasoning-via-adaptive-token-pruning.json",
     "2025-2512.13494-skipcat-rank-maximized-low-rank-compression-of-large-language-models-via-shared-projection-and-block-skipping.json",
     "2025-2512.13586-refusion-a-diffusion-large-language-model-with-parallel-autoregressive-decoding.json",
     "2025-2512.14052-hypervl-an-efficient-and-dynamic-multimodal-large-language-model-for-edge-devices.json",
     "2025-2512.15973-dynamic-rank-reinforcement-learning-for-adaptive-low-rank-multi-head-self-attention.json",
     "2025-2512.16238-trustworthy-and-controllable-professional-knowledge-utilization-in-large-language-models.json",
+    "2025-2512.16349-collaborative-edge-to-server-inference-for-vision-language-models.json",
     "2025-2512.17108-atom-efficient-on-device-video-language-pipelines-through-modular-reuse.json",
     "2025-2512.19443-d2pruner-debiased-importance-and-structural-diversity-for-mllm-token-pruning.json",
     "2025-2512.20184-reaching-agreement-among-reasoning-llm-agents.json",
@@ -565,6 +567,7 @@
     "2025-2512.23029-viability-and-performance-of-a-private-llm-server-for-smbs-a-benchmark-analysis-of-qwen3-30b-on-consumer-grade-hardware.json",
     "2025-2512.23049-accelerating-language-model-workflows-with-prompt-choreography.json",
     "2025-2512.23310-splitwise-collaborative-edgecloud-inference-for-llms-via-lyapunov-assisted-drl.json",
+    "2025-2601.11577-computation-bandwidth-memory-trade-offs-a-unified-paradigm-for-ai-infras.json",
     "2025-2601.14260-end-to-end-transformer-acceleration-through-processing-in-memory-architectures.json",
     "2025-350ca60c84cd-resource-multiplexing-in-tuning-and-serving-large-language-models.json",
     "2025-39681c9463ae-mppq-enhancing-post-training-quantization-for-llms-via-mixed-supervision-proxy-rounding-and-pre-searching.json",
@@ -689,6 +692,7 @@
     "2026-2602.08798-cryptogen-secure-transformer-generation-with-encrypted-kv-cache-reuse.json",
     "2026-2602.08948-corefine-confidence-guided-self-refinement-for-adaptive-test-time-compute.json",
     "2026-2602.09555-adaptive-test-time-compute-allocation-for-block-diffusion-language-models-in-complex-reasoning.json",
+    "2026-2602.09805-beyond-accuracy-decomposing-the-reasoning-efficiency-of-llms.json",
     "2026-2602.10021-decoupled-reasoning-with-implicit-fact-tokens-drift-a-dual-model-framework-for-efficient-long-context-inference.json",
     "2026-2602.10238-learning-to-evict-from-key-value-cache.json",
     "2026-2602.10254-area-efficient-in-memory-computing-for-mixture-of-experts-via-multiplexing-and-caching.json",
@@ -766,6 +770,7 @@
     "2026-2603.17946-care-covariance-aware-and-rank-enhanced-decomposition-for-enabling-multi-head-latent-attention.json",
     "2026-2603.18037-adapting-methods-for-domain-specific-japanese-small-lms-scale-architecture-and-quantization.json",
     "2026-2603.19296-ttq-activation-aware-test-time-quantization-to-accelerate-llm-inference-on-the-fly.json",
+    "2026-2603.19571-curvestream-boosting-streaming-video-understanding-in-mllms-via-curvatur.json",
     "2026-2603.20275-understanding-pruning-regimes-in-vision-language-models-through-domain-aware-layer-selection.json",
     "2026-2603.20492-ae-llm-adaptive-efficiency-optimization-for-large-language-models.json",
     "2026-2603.20991-structural-sensitivity-in-compressed-transformers-relative-error-propagation-and-layer-removal.json",
@@ -57231,6 +57236,51 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2512.12701": {
+      "order": [
+        "2026-11-29T18:08:12+00:00",
+        "2025-2512.12701-efficient-vision-language-reasoning-via-adaptive-token-pruning.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2512.16349": {
+      "order": [
+        "2026-11-29T18:09:51+00:00",
+        "2025-2512.16349-collaborative-edge-to-server-inference-for-vision-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2601.11577": {
+      "order": [
+        "2026-11-29T18:11:31+00:00",
+        "2025-2601.11577-computation-bandwidth-memory-trade-offs-a-unified-paradigm-for-ai-infras.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2602.09805": {
+      "order": [
+        "2026-11-29T18:13:11+00:00",
+        "2026-2602.09805-beyond-accuracy-decomposing-the-reasoning-efficiency-of-llms.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2603.19571": {
+      "order": [
+        "2026-11-29T18:14:51+00:00",
+        "2026-2603.19571-curvestream-boosting-streaming-video-understanding-in-mllms-via-curvatur.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -71604,6 +71654,21 @@
     "arxiv:2603.01875": [
       "papers/inference/99-other-inference-systems/2026-2603.01875-kdflow-a-user-friendly-and-efficient-knowledge-distillation-framework-fo.md",
       "papers/inference/99-other-inference-systems/2026-2603.01875-kdflow-a-user-friendly-and-efficient-knowledge-distillation-framework-fo.md"
+    ],
+    "arxiv:2512.12701": [
+      "papers/inference/08-edge-on-device-llm-systems/2025-2512.12701-efficient-vision-language-reasoning-via-adaptive-token-pruning.md"
+    ],
+    "arxiv:2512.16349": [
+      "papers/inference/08-edge-on-device-llm-systems/2025-2512.16349-collaborative-edge-to-server-inference-for-vision-language-models.md"
+    ],
+    "arxiv:2601.11577": [
+      "papers/inference/99-other-inference-systems/2025-2601.11577-computation-bandwidth-memory-trade-offs-a-unified-paradigm-for-ai-infras.md"
+    ],
+    "arxiv:2602.09805": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2602.09805-beyond-accuracy-decomposing-the-reasoning-efficiency-of-llms.md"
+    ],
+    "arxiv:2603.19571": [
+      "papers/inference/99-other-inference-systems/2026-2603.19571-curvestream-boosting-streaming-video-understanding-in-mllms-via-curvatur.md"
     ]
   }
 }

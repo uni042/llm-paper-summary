@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（141本）
+## 自動生成の論文一覧（143本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -345,6 +345,14 @@
 - **2025-12 · [Input-Adaptive Visual Preprocessing for Efficient Fast Vision-Language Model Inference](2025-2512.20839-input-adaptive-visual-preprocessing-for-efficient-fast-vision-language-m.md)**  
   実装：[✓](https://github.com/kmdavidds/mlfastlm) ・ リポジトリ内被引用：0  
   画像の複雑さに応じて解像度と切り抜きを変える前処理をFastVLMの前に置き、モデル無変更で視覚トークンを55パーセント超、画像あたり推論時間を50パーセント超減らす軽量な効率化。
+
+- **2025-12 · [Efficient Vision-Language Reasoning via Adaptive Token Pruning](2025-2512.12701-efficient-vision-language-reasoning-via-adaptive-token-pruning.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  ViTとLLMの境界でCLS自己注意による物体顕著度とCLIPテキスト・パッチ間類似度を重みαで統合し、再学習もモデル内部改変もなしに重要視覚トークン上位K個だけを通す適応型トークン枝刈りATPの設計と予備評価を示した。
+
+- **2025-12 · [Collaborative Edge-to-Server Inference for Vision-Language Models](2025-2512.16349-collaborative-edge-to-server-inference-for-vision-language-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  縮小画像でVLM初期推論した際に出力最小エントロピーが高い場合だけ注意マップ由来の局所領域クロップを端末へ追加要求し、二段階のエントロピー比較（δ=0.1）で誤劣化も防ぐエッジ・サーバ協調VLM推論基盤を提案した。
 
 - **2025-12 · [AutoNeural: Co-Designing Vision-Language Models for NPU Inference](2025-2512.02924-autoneural-co-designing-vision-language-models-for-npu-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

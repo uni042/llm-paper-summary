@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（296本）
+## 自動生成の論文一覧（297本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -762,6 +762,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   推論トレース全体の信頼度の動態を小さなConv1Dコントローラで読み、停止・再検討・別方針を選ぶ適応型の自己洗練により、512サンプルの多数決と同等以上の精度を約190分の1のトークンで達成した研究。
 
+- **2026-02 · [Beyond Accuracy: Decomposing the Reasoning Efficiency of LLMs](2026-2602.09805-beyond-accuracy-decomposing-the-reasoning-efficiency-of-llms.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  1,000生成トークンあたりの正答数 E0 を完了率・完了後正答率・作業量正規化発話オーバーヘッド・圧縮密度へと正確分解し、推論LLMの「論理不足」「打ち切り」「冗長」「反復崩壊」を切り分ける3層評価プロトコルを提案した。
+
 - **2026-02 · [Architecture-Aware LLM Inference Optimization on AMD Instinct GPUs: A Comprehensive Benchmark and Deployment Study](2026-2603.10031-architecture-aware-llm-inference-optimization-on-amd-instinct-gpus-a-com.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   MI325X 8台で2350億から1兆パラメータの4モデルを実測し、注意機構ごとにブロック大きさ・カーネル・KV方針・並列度を変える必要があること、テキストでは密モデル毎秒15,944トークンと活性37億の専門家混合モデル毎秒15,343トークンがほぼ並ぶこと、全モデルが同時約500件で帯域律速に飽和することを示した。
@@ -913,7 +917,7 @@
   公平な2-GPU基準と複数KV転送階層・DVFSでプリフィル/デコード分離を再評価し、性能・省電力の優位が条件依存であることを示す。
 
 - **2025-11 · [OckBench: Measuring the Efficiency of LLM Reasoning](2025-2511.05722-ockbench-measuring-the-efficiency-of-llm-reasoning.md)**  
-  実装：[✓](https://github.com/OckBench/OckBench) ・ リポジトリ内被引用：2  
+  実装：[✓](https://github.com/OckBench/OckBench) ・ リポジトリ内被引用：3  
   従来の正答率だけではこの差が見えず、ハードウェアの処理量だけではモデル自身がどれほど冗長に推論するかを分離できない。
 
 - **2024-12 · [A Survey of RWKV](2024-2412.14847-a-survey-of-rwkv.md)**  
