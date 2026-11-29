@@ -1,0 +1,704 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-ea61d7d92ae820b1-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-ea61d7d92ae8",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2601.08079",
+    "arXiv:2601.12307",
+    "arXiv:2601.21582",
+    "arXiv:2604.10739",
+    "arXiv:2604.11753",
+    "arXiv:2605.25421",
+    "arXiv:2607.15689"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 7,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "764278086045760a9ab7d28f1c2bb569271fc53e",
+  "raw_search_result_count": 7,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 7,
+  "provider_progress": {
+    "requested_count": 7,
+    "status_counts": {
+      "allowed": 7,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-11-29T17:37:11.242265+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2601.08079",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2601.12307",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2601.21582",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2604.10739",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2604.11753",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2605.25421",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2607.15689",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "When More Thinking Hurts: Overthinking in LLM Test-Time Compute Scaling",
+      "source_url": "https://arxiv.org/abs/2604.10739",
+      "year": 2026,
+      "published": "2026-04-12",
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "citation_count": 26,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Scaling test-time compute through extended chains of thought has become a dominant paradigm for improving large language model reasoning. However, existing research implicitly assumes that longer thinking always yields better results. This assumption remains largely unexamined. We systematically investigate how the marginal utility of additional reasoning tokens changes as compute budgets increase. We find that marginal returns diminish substantially at higher budgets and that models exhibit ``overthinking'', where extended reasoning is associated with abandoning previously correct answers. Furthermore, we show that optimal thinking length varies across problem difficulty, suggesting that uniform compute allocation is suboptimal. Our cost-aware evaluation framework reveals that stopping at moderate budgets can reduce computation significantly while maintaining comparable accuracy.",
+      "identifiers": [
+        "SemanticScholar:32a56cfa1105c39edbd216ea24a0bedac4206b22"
+      ],
+      "semantic_scholar_id": "32a56cfa1105c39edbd216ea24a0bedac4206b22",
+      "canonical_id": "arXiv:2604.10739",
+      "arxiv_id": "2604.10739",
+      "doi": "10.48550/arXiv.2604.10739",
+      "authors": [
+        "Shuran Zhou",
+        "Rui Ling",
+        "Junan Chen",
+        "Xin Wang",
+        "Tao Fan",
+        "Hao Wang"
+      ],
+      "priority": 136,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 10,
+        "citations": 26,
+        "citation_count": 26,
+        "total": 136,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 231,
+        "matched_prestigious_venue": "Association for Computational Linguistics"
+      }
+    },
+    {
+      "title": "Rethinking the Value of Multi-Agent Workflow: A Strong Single Agent Baseline",
+      "source_url": "https://arxiv.org/abs/2601.12307",
+      "year": 2026,
+      "published": "2026-01-18",
+      "venue": "arXiv.org",
+      "citation_count": 25,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Recent advances in LLM-based multi-agent systems (MAS) show that workflows composed of multiple LLM agents with distinct roles, tools, and communication patterns can outperform single-LLM baselines on complex tasks. However, most frameworks are homogeneous, where all agents share the same base LLM and differ only in prompts, tools, and positions in the workflow. This raises the question of whether such workflows can be simulated by a single agent through multi-turn conversations. We investigate this across seven benchmarks spanning coding, mathematics, general question answering, domain-specific reasoning, and real-world planning and tool use. Our results show that a single agent can reach the performance of homogeneous workflows with an efficiency advantage from KV cache reuse, and can even match the performance of an automatically optimized heterogeneous workflow. Building on this finding, we propose \\textbf{OneFlow}, an algorithm that automatically tailors workflows for single-agent execution, reducing inference costs compared to existing automatic multi-agent design frameworks without trading off accuracy. These results position the single-LLM implementation of multi-agent workflows as a strong baseline for MAS research. We also note that single-LLM methods cannot capture heterogeneous workflows due to the lack of KV cache sharing across different LLMs, highlighting future opportunities in developing \\textit{truly} heterogeneous multi-agent systems.",
+      "identifiers": [
+        "SemanticScholar:a68e5e3ff83ce1a7452e3a28fb016635f9a07a36"
+      ],
+      "semantic_scholar_id": "a68e5e3ff83ce1a7452e3a28fb016635f9a07a36",
+      "canonical_id": "arXiv:2601.12307",
+      "arxiv_id": "2601.12307",
+      "doi": "10.48550/arXiv.2601.12307",
+      "authors": [
+        "Jiawei Xu",
+        "Arief Koesdwiady",
+        "Si-Song Bei",
+        "Yan Han",
+        "Bai-Xiang Huang",
+        "Da-Kuo Wang",
+        "Yu-Tong Chen",
+        "Z. Wang",
+        "Peihao Wang",
+        "Pan Li",
+        "Ying Ding"
+      ],
+      "priority": 125,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 25,
+        "citation_count": 25,
+        "total": 125,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 315,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "MemoBrain: Executive Memory as an Agentic Brain for Reasoning",
+      "source_url": "https://arxiv.org/abs/2601.08079",
+      "year": 2026,
+      "published": "2026-01-12",
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "citation_count": 15,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Complex reasoning in tool-augmented agent frameworks is inherently long-horizon, causing reasoning traces and transient tool artifacts to accumulate and strain the bounded working context of large language models. Without explicit memory mechanisms, such accumulation disrupts logical continuity and undermines task alignment. This positions memory not as an auxiliary efficiency concern, but as a core component for sustaining coherent, goal-directed reasoning over long horizons. We propose MemoBrain, an executive memory model for tool-augmented agents that constructs a dependency-aware memory over reasoning steps, capturing salient intermediate states and their logical relations. Operating as a co-pilot alongside the reasoning agent, MemoBrain organizes reasoning progress without blocking execution and actively manages the working context. Specifically, it prunes invalid steps, folds completed sub-trajectories, and preserves a compact, high-salience reasoning backbone under a fixed context budget. Together, these mechanisms enable explicit cognitive control over reasoning trajectories rather than passive context accumulation. We evaluate MemoBrain on challenging long-horizon benchmarks, including GAIA, WebWalker, and BrowseComp-Plus, demonstrating consistent improvements over strong baselines.",
+      "identifiers": [
+        "SemanticScholar:b731d8f739b3c3b730b8259ef08be9944737d8ef"
+      ],
+      "semantic_scholar_id": "b731d8f739b3c3b730b8259ef08be9944737d8ef",
+      "canonical_id": "arXiv:2601.08079",
+      "arxiv_id": "2601.08079",
+      "doi": "10.48550/arXiv.2601.08079",
+      "authors": [
+        "Hong-Jin Qian",
+        "Zhao Cao",
+        "Zheng Liu"
+      ],
+      "priority": 125,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 10,
+        "citations": 15,
+        "citation_count": 15,
+        "total": 125,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 321,
+        "matched_prestigious_venue": "Association for Computational Linguistics"
+      }
+    },
+    {
+      "title": "Agentic Aggregation for Parallel Scaling of Long-Horizon Agentic Tasks",
+      "source_url": "https://arxiv.org/abs/2604.11753",
+      "year": 2026,
+      "published": "2026-04-13",
+      "venue": "arXiv.org",
+      "citation_count": 23,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "We study parallel test-time scaling for long-horizon agentic tasks such as agentic search and deep research, where multiple rollouts are generated in parallel and aggregated into a final response. While such scaling has proven effective for chain-of-thought reasoning, agentic tasks pose unique challenges: trajectories are long, multi-turn, and tool-augmented, and outputs are often open-ended. Aggregating only final answers discards rich information from trajectories, while concatenating all trajectories exceeds the model's context window. To address this, we propose AggAgent, an aggregation agent that treats parallel trajectories as an environment. We equip it with lightweight tools to inspect candidate solutions and search across trajectories, enabling it to navigate and synthesize information on demand. Across six benchmarks and three model families (GLM-4.7, Qwen3.5, MiniMax-M2.5), AggAgent outperforms all existing aggregation methods-by up to 5.3% absolute on average and 10.3% on two deep research tasks-while adding minimal overhead, as the aggregation cost remains bounded by a single agentic rollout. Our findings establish agentic aggregation as an effective and cost-efficient approach to parallel test-time scaling.",
+      "identifiers": [
+        "SemanticScholar:8af3b35420ceb85b157bfdacdfcff8a619926f2d"
+      ],
+      "semantic_scholar_id": "8af3b35420ceb85b157bfdacdfcff8a619926f2d",
+      "canonical_id": "arXiv:2604.11753",
+      "arxiv_id": "2604.11753",
+      "doi": "10.48550/arXiv.2604.11753",
+      "authors": [
+        "Yoonsang Lee",
+        "Howard Yen",
+        "Xi Ye",
+        "Dan-Qi Chen"
+      ],
+      "priority": 123,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 23,
+        "citation_count": 23,
+        "total": 123,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 230,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Efficient Frame Selection for Long Videos at Test Time with Attention-Based MLLM Selectors",
+      "source_url": "https://arxiv.org/abs/2607.15689",
+      "year": 2026,
+      "published": "2026-07-17",
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "citation_count": 10,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Understanding long videos with multimodal large language models (MLLMs) requires selecting a compact set of frames from thousands of candidates, yet identifying the right frames seemingly requires understanding the video first. We resolve this circular dependency with a simple observation: cross-modal attention at validation-selected extraction layers in MLLMs already provides query-relevant frame evidence without requiring autoregressive generation. We exploit this property to build DAFS (Dynamic Attention-based Budget-aware Frame Selection), a training-free frame selector. A lightweight MLLM selector, even with only 2B parameters, can extract frame-level evidence by converting selected-layer attention into relevance scores through query-conditioned aggregation. This enables cross-frame comparison without autoregressive decoding. To handle the selector's own context constraint, we formulate the joint allocation of candidate pool size and per-frame token budget as a discrete optimization problem solved by dynamic programming. Under a 32-frame budget, our selector improves over uniform sampling by up to 6.4 points on Video-MME and outperforms prior training-based selectors under matched frame budgets, while generalizing across selector and answerer backbones, and across tasks, without retraining.",
+      "identifiers": [
+        "SemanticScholar:9a560cbb0a9b45ffa31b7cfa97e5c1ad9efbb97f"
+      ],
+      "semantic_scholar_id": "9a560cbb0a9b45ffa31b7cfa97e5c1ad9efbb97f",
+      "canonical_id": "arXiv:2607.15689",
+      "arxiv_id": "2607.15689",
+      "doi": "10.48550/arXiv.2607.15689",
+      "authors": [
+        "Yi-Lin Wang",
+        "Xiang-Xi Zheng",
+        "Dong-Xing Mao",
+        "Lin-Jie Li",
+        "Zheng-Yuan Yang",
+        "Ping Yu",
+        "Rui Yan",
+        "Yuan Yao",
+        "A. Wang"
+      ],
+      "priority": 120,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 10,
+        "citations": 10,
+        "citation_count": 10,
+        "total": 120,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 135,
+        "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+      }
+    },
+    {
+      "title": "Depth-Recurrent Attention Mixture (Dreamer): Giving Latent Reasoning the Attention it Deserves",
+      "source_url": "https://arxiv.org/abs/2601.21582",
+      "year": 2026,
+      "published": "2026-01-29",
+      "venue": null,
+      "citation_count": 16,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Depth-recurrence facilitates latent reasoning by sharing parameters across depths. However, prior work lacks combined FLOP-, parameter-, and memory-matched baselines, underutilizes depth-recurrence due to partially fixed layer stacks, and ignores the bottleneck of constant hidden-sizes that restricts many-step latent reasoning. To address this, we introduce a modular framework of depth-recurrent attention mixtures (Dreamer), combining sequence attention, depth attention, and sparse expert attention. It alleviates the hidden-size bottleneck through attention along depth, decouples scaling dimensions, and allows depth-recurrent models to scale efficiently and effectively. Across language reasoning benchmarks, our models require 2 to 8x fewer training tokens for the same accuracy as FLOP-, parameter-, and memory-matched SOTA, and outperform ca. 2x larger SOTA models with the same training tokens. We further present insights into knowledge usage across depths, e.g., showing 2 to 11x larger expert selection diversity than SOTA MoEs.",
+      "identifiers": [
+        "SemanticScholar:db062ab0cda2c01c7df37c16b1adc63d6c7bbbb8"
+      ],
+      "semantic_scholar_id": "db062ab0cda2c01c7df37c16b1adc63d6c7bbbb8",
+      "canonical_id": "arXiv:2601.21582",
+      "arxiv_id": "2601.21582",
+      "authors": [
+        "Jonas Knupp",
+        "J. Metzen",
+        "Jeremias Bohn",
+        "G. Groh",
+        "K. Kersting"
+      ],
+      "priority": 116,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 16,
+        "citation_count": 16,
+        "total": 116,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 304,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "HyLaT: Efficient Multi-Agent Communication via Hybrid Latent-Text Protocol",
+      "source_url": "https://arxiv.org/abs/2605.25421",
+      "year": 2026,
+      "published": "2026-05-25",
+      "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Communication protocol design is a central challenge in large language model-based multi-agent systems. Existing single-channel approaches face an inherent communication trilemma: text-based methods are interpretable but verbose, while latent-space methods are efficient but opaque and limited to unidirectional workflows. Inspired by multi-channel communication theory, we propose HyLaT, a hybrid latent-text communication protocol that transmits elaborate cognitive signals through a latent channel for efficiency, while expressing concise critical signals in natural language to preserve interpretability and precision. We introduce a two-stage training framework combining single-agent hybrid generation learning and multi-agent interactive co-training, enabling agents to generate and interpret hybrid messages across multiple rounds of interaction. Experiments demonstrate that HyLaT reduces communication overhead significantly while maintaining competitive task performance, with strong generalization and robustness across diverse settings.",
+      "identifiers": [
+        "SemanticScholar:cdcb38fec54d95180c5c1099582a39076525c2c4"
+      ],
+      "semantic_scholar_id": "cdcb38fec54d95180c5c1099582a39076525c2c4",
+      "canonical_id": "arXiv:2605.25421",
+      "arxiv_id": "2605.25421",
+      "doi": "10.48550/arXiv.2605.25421",
+      "authors": [
+        "Xinyi Mou",
+        "Siyuan Wang",
+        "Zejun Li",
+        "Yu-Lan He",
+        "Zhong-Yu Wei"
+      ],
+      "priority": 114,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 10,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 114,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 188,
+        "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2604.10739",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2604.10739",
+        "id:SemanticScholar:32a56cfa1105c39edbd216ea24a0bedac4206b22",
+        "id:arXiv:2604.10739",
+        "title:when more thinking hurts overthinking in llm testtime compute scaling",
+        "url:https://arxiv.org/abs/2604.10739"
+      ],
+      "record": {
+        "title": "When More Thinking Hurts: Overthinking in LLM Test-Time Compute Scaling",
+        "source_url": "https://arxiv.org/abs/2604.10739",
+        "year": 2026,
+        "published": "2026-04-12",
+        "venue": "Annual Meeting of the Association for Computational Linguistics",
+        "citation_count": 26,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Scaling test-time compute through extended chains of thought has become a dominant paradigm for improving large language model reasoning. However, existing research implicitly assumes that longer thinking always yields better results. This assumption remains largely unexamined. We systematically investigate how the marginal utility of additional reasoning tokens changes as compute budgets increase. We find that marginal returns diminish substantially at higher budgets and that models exhibit ``overthinking'', where extended reasoning is associated with abandoning previously correct answers. Furthermore, we show that optimal thinking length varies across problem difficulty, suggesting that uniform compute allocation is suboptimal. Our cost-aware evaluation framework reveals that stopping at moderate budgets can reduce computation significantly while maintaining comparable accuracy.",
+        "identifiers": [
+          "SemanticScholar:32a56cfa1105c39edbd216ea24a0bedac4206b22"
+        ],
+        "semantic_scholar_id": "32a56cfa1105c39edbd216ea24a0bedac4206b22",
+        "canonical_id": "arXiv:2604.10739",
+        "arxiv_id": "2604.10739",
+        "doi": "10.48550/arXiv.2604.10739",
+        "authors": [
+          "Shuran Zhou",
+          "Rui Ling",
+          "Junan Chen",
+          "Xin Wang",
+          "Tao Fan",
+          "Hao Wang"
+        ],
+        "priority": 136,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 10,
+          "citations": 26,
+          "citation_count": 26,
+          "total": 136,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 231,
+          "matched_prestigious_venue": "Association for Computational Linguistics"
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2601.12307",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2601.12307",
+        "id:SemanticScholar:a68e5e3ff83ce1a7452e3a28fb016635f9a07a36",
+        "id:arXiv:2601.12307",
+        "title:rethinking the value of multiagent workflow a strong single agent baseline",
+        "url:https://arxiv.org/abs/2601.12307"
+      ],
+      "record": {
+        "title": "Rethinking the Value of Multi-Agent Workflow: A Strong Single Agent Baseline",
+        "source_url": "https://arxiv.org/abs/2601.12307",
+        "year": 2026,
+        "published": "2026-01-18",
+        "venue": "arXiv.org",
+        "citation_count": 25,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Recent advances in LLM-based multi-agent systems (MAS) show that workflows composed of multiple LLM agents with distinct roles, tools, and communication patterns can outperform single-LLM baselines on complex tasks. However, most frameworks are homogeneous, where all agents share the same base LLM and differ only in prompts, tools, and positions in the workflow. This raises the question of whether such workflows can be simulated by a single agent through multi-turn conversations. We investigate this across seven benchmarks spanning coding, mathematics, general question answering, domain-specific reasoning, and real-world planning and tool use. Our results show that a single agent can reach the performance of homogeneous workflows with an efficiency advantage from KV cache reuse, and can even match the performance of an automatically optimized heterogeneous workflow. Building on this finding, we propose \\textbf{OneFlow}, an algorithm that automatically tailors workflows for single-agent execution, reducing inference costs compared to existing automatic multi-agent design frameworks without trading off accuracy. These results position the single-LLM implementation of multi-agent workflows as a strong baseline for MAS research. We also note that single-LLM methods cannot capture heterogeneous workflows due to the lack of KV cache sharing across different LLMs, highlighting future opportunities in developing \\textit{truly} heterogeneous multi-agent systems.",
+        "identifiers": [
+          "SemanticScholar:a68e5e3ff83ce1a7452e3a28fb016635f9a07a36"
+        ],
+        "semantic_scholar_id": "a68e5e3ff83ce1a7452e3a28fb016635f9a07a36",
+        "canonical_id": "arXiv:2601.12307",
+        "arxiv_id": "2601.12307",
+        "doi": "10.48550/arXiv.2601.12307",
+        "authors": [
+          "Jiawei Xu",
+          "Arief Koesdwiady",
+          "Si-Song Bei",
+          "Yan Han",
+          "Bai-Xiang Huang",
+          "Da-Kuo Wang",
+          "Yu-Tong Chen",
+          "Z. Wang",
+          "Peihao Wang",
+          "Pan Li",
+          "Ying Ding"
+        ],
+        "priority": 125,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 25,
+          "citation_count": 25,
+          "total": 125,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 315,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2601.08079",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2601.08079",
+        "id:SemanticScholar:b731d8f739b3c3b730b8259ef08be9944737d8ef",
+        "id:arXiv:2601.08079",
+        "title:memobrain executive memory as an agentic brain for reasoning",
+        "url:https://arxiv.org/abs/2601.08079"
+      ],
+      "record": {
+        "title": "MemoBrain: Executive Memory as an Agentic Brain for Reasoning",
+        "source_url": "https://arxiv.org/abs/2601.08079",
+        "year": 2026,
+        "published": "2026-01-12",
+        "venue": "Annual Meeting of the Association for Computational Linguistics",
+        "citation_count": 15,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Complex reasoning in tool-augmented agent frameworks is inherently long-horizon, causing reasoning traces and transient tool artifacts to accumulate and strain the bounded working context of large language models. Without explicit memory mechanisms, such accumulation disrupts logical continuity and undermines task alignment. This positions memory not as an auxiliary efficiency concern, but as a core component for sustaining coherent, goal-directed reasoning over long horizons. We propose MemoBrain, an executive memory model for tool-augmented agents that constructs a dependency-aware memory over reasoning steps, capturing salient intermediate states and their logical relations. Operating as a co-pilot alongside the reasoning agent, MemoBrain organizes reasoning progress without blocking execution and actively manages the working context. Specifically, it prunes invalid steps, folds completed sub-trajectories, and preserves a compact, high-salience reasoning backbone under a fixed context budget. Together, these mechanisms enable explicit cognitive control over reasoning trajectories rather than passive context accumulation. We evaluate MemoBrain on challenging long-horizon benchmarks, including GAIA, WebWalker, and BrowseComp-Plus, demonstrating consistent improvements over strong baselines.",
+        "identifiers": [
+          "SemanticScholar:b731d8f739b3c3b730b8259ef08be9944737d8ef"
+        ],
+        "semantic_scholar_id": "b731d8f739b3c3b730b8259ef08be9944737d8ef",
+        "canonical_id": "arXiv:2601.08079",
+        "arxiv_id": "2601.08079",
+        "doi": "10.48550/arXiv.2601.08079",
+        "authors": [
+          "Hong-Jin Qian",
+          "Zhao Cao",
+          "Zheng Liu"
+        ],
+        "priority": 125,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 10,
+          "citations": 15,
+          "citation_count": 15,
+          "total": 125,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 321,
+          "matched_prestigious_venue": "Association for Computational Linguistics"
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2604.11753",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2604.11753",
+        "id:SemanticScholar:8af3b35420ceb85b157bfdacdfcff8a619926f2d",
+        "id:arXiv:2604.11753",
+        "title:agentic aggregation for parallel scaling of longhorizon agentic tasks",
+        "url:https://arxiv.org/abs/2604.11753"
+      ],
+      "record": {
+        "title": "Agentic Aggregation for Parallel Scaling of Long-Horizon Agentic Tasks",
+        "source_url": "https://arxiv.org/abs/2604.11753",
+        "year": 2026,
+        "published": "2026-04-13",
+        "venue": "arXiv.org",
+        "citation_count": 23,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "We study parallel test-time scaling for long-horizon agentic tasks such as agentic search and deep research, where multiple rollouts are generated in parallel and aggregated into a final response. While such scaling has proven effective for chain-of-thought reasoning, agentic tasks pose unique challenges: trajectories are long, multi-turn, and tool-augmented, and outputs are often open-ended. Aggregating only final answers discards rich information from trajectories, while concatenating all trajectories exceeds the model's context window. To address this, we propose AggAgent, an aggregation agent that treats parallel trajectories as an environment. We equip it with lightweight tools to inspect candidate solutions and search across trajectories, enabling it to navigate and synthesize information on demand. Across six benchmarks and three model families (GLM-4.7, Qwen3.5, MiniMax-M2.5), AggAgent outperforms all existing aggregation methods-by up to 5.3% absolute on average and 10.3% on two deep research tasks-while adding minimal overhead, as the aggregation cost remains bounded by a single agentic rollout. Our findings establish agentic aggregation as an effective and cost-efficient approach to parallel test-time scaling.",
+        "identifiers": [
+          "SemanticScholar:8af3b35420ceb85b157bfdacdfcff8a619926f2d"
+        ],
+        "semantic_scholar_id": "8af3b35420ceb85b157bfdacdfcff8a619926f2d",
+        "canonical_id": "arXiv:2604.11753",
+        "arxiv_id": "2604.11753",
+        "doi": "10.48550/arXiv.2604.11753",
+        "authors": [
+          "Yoonsang Lee",
+          "Howard Yen",
+          "Xi Ye",
+          "Dan-Qi Chen"
+        ],
+        "priority": 123,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 23,
+          "citation_count": 23,
+          "total": 123,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 230,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2607.15689",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2607.15689",
+        "id:SemanticScholar:9a560cbb0a9b45ffa31b7cfa97e5c1ad9efbb97f",
+        "id:arXiv:2607.15689",
+        "title:efficient frame selection for long videos at test time with attentionbased mllm selectors",
+        "url:https://arxiv.org/abs/2607.15689"
+      ],
+      "record": {
+        "title": "Efficient Frame Selection for Long Videos at Test Time with Attention-Based MLLM Selectors",
+        "source_url": "https://arxiv.org/abs/2607.15689",
+        "year": 2026,
+        "published": "2026-07-17",
+        "venue": "Conference on Empirical Methods in Natural Language Processing",
+        "citation_count": 10,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Understanding long videos with multimodal large language models (MLLMs) requires selecting a compact set of frames from thousands of candidates, yet identifying the right frames seemingly requires understanding the video first. We resolve this circular dependency with a simple observation: cross-modal attention at validation-selected extraction layers in MLLMs already provides query-relevant frame evidence without requiring autoregressive generation. We exploit this property to build DAFS (Dynamic Attention-based Budget-aware Frame Selection), a training-free frame selector. A lightweight MLLM selector, even with only 2B parameters, can extract frame-level evidence by converting selected-layer attention into relevance scores through query-conditioned aggregation. This enables cross-frame comparison without autoregressive decoding. To handle the selector's own context constraint, we formulate the joint allocation of candidate pool size and per-frame token budget as a discrete optimization problem solved by dynamic programming. Under a 32-frame budget, our selector improves over uniform sampling by up to 6.4 points on Video-MME and outperforms prior training-based selectors under matched frame budgets, while generalizing across selector and answerer backbones, and across tasks, without retraining.",
+        "identifiers": [
+          "SemanticScholar:9a560cbb0a9b45ffa31b7cfa97e5c1ad9efbb97f"
+        ],
+        "semantic_scholar_id": "9a560cbb0a9b45ffa31b7cfa97e5c1ad9efbb97f",
+        "canonical_id": "arXiv:2607.15689",
+        "arxiv_id": "2607.15689",
+        "doi": "10.48550/arXiv.2607.15689",
+        "authors": [
+          "Yi-Lin Wang",
+          "Xiang-Xi Zheng",
+          "Dong-Xing Mao",
+          "Lin-Jie Li",
+          "Zheng-Yuan Yang",
+          "Ping Yu",
+          "Rui Yan",
+          "Yuan Yao",
+          "A. Wang"
+        ],
+        "priority": 120,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 10,
+          "citations": 10,
+          "citation_count": 10,
+          "total": 120,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 135,
+          "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2601.21582",
+      "identity_tokens": [
+        "id:SemanticScholar:db062ab0cda2c01c7df37c16b1adc63d6c7bbbb8",
+        "id:arXiv:2601.21582",
+        "title:depthrecurrent attention mixture dreamer giving latent reasoning the attention it deserves",
+        "url:https://arxiv.org/abs/2601.21582"
+      ],
+      "record": {
+        "title": "Depth-Recurrent Attention Mixture (Dreamer): Giving Latent Reasoning the Attention it Deserves",
+        "source_url": "https://arxiv.org/abs/2601.21582",
+        "year": 2026,
+        "published": "2026-01-29",
+        "venue": null,
+        "citation_count": 16,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Depth-recurrence facilitates latent reasoning by sharing parameters across depths. However, prior work lacks combined FLOP-, parameter-, and memory-matched baselines, underutilizes depth-recurrence due to partially fixed layer stacks, and ignores the bottleneck of constant hidden-sizes that restricts many-step latent reasoning. To address this, we introduce a modular framework of depth-recurrent attention mixtures (Dreamer), combining sequence attention, depth attention, and sparse expert attention. It alleviates the hidden-size bottleneck through attention along depth, decouples scaling dimensions, and allows depth-recurrent models to scale efficiently and effectively. Across language reasoning benchmarks, our models require 2 to 8x fewer training tokens for the same accuracy as FLOP-, parameter-, and memory-matched SOTA, and outperform ca. 2x larger SOTA models with the same training tokens. We further present insights into knowledge usage across depths, e.g., showing 2 to 11x larger expert selection diversity than SOTA MoEs.",
+        "identifiers": [
+          "SemanticScholar:db062ab0cda2c01c7df37c16b1adc63d6c7bbbb8"
+        ],
+        "semantic_scholar_id": "db062ab0cda2c01c7df37c16b1adc63d6c7bbbb8",
+        "canonical_id": "arXiv:2601.21582",
+        "arxiv_id": "2601.21582",
+        "authors": [
+          "Jonas Knupp",
+          "J. Metzen",
+          "Jeremias Bohn",
+          "G. Groh",
+          "K. Kersting"
+        ],
+        "priority": 116,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 16,
+          "citation_count": 16,
+          "total": 116,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 304,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2605.25421",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2605.25421",
+        "id:SemanticScholar:cdcb38fec54d95180c5c1099582a39076525c2c4",
+        "id:arXiv:2605.25421",
+        "title:hylat efficient multiagent communication via hybrid latenttext protocol",
+        "url:https://arxiv.org/abs/2605.25421"
+      ],
+      "record": {
+        "title": "HyLaT: Efficient Multi-Agent Communication via Hybrid Latent-Text Protocol",
+        "source_url": "https://arxiv.org/abs/2605.25421",
+        "year": 2026,
+        "published": "2026-05-25",
+        "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+        "citation_count": 4,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Communication protocol design is a central challenge in large language model-based multi-agent systems. Existing single-channel approaches face an inherent communication trilemma: text-based methods are interpretable but verbose, while latent-space methods are efficient but opaque and limited to unidirectional workflows. Inspired by multi-channel communication theory, we propose HyLaT, a hybrid latent-text communication protocol that transmits elaborate cognitive signals through a latent channel for efficiency, while expressing concise critical signals in natural language to preserve interpretability and precision. We introduce a two-stage training framework combining single-agent hybrid generation learning and multi-agent interactive co-training, enabling agents to generate and interpret hybrid messages across multiple rounds of interaction. Experiments demonstrate that HyLaT reduces communication overhead significantly while maintaining competitive task performance, with strong generalization and robustness across diverse settings.",
+        "identifiers": [
+          "SemanticScholar:cdcb38fec54d95180c5c1099582a39076525c2c4"
+        ],
+        "semantic_scholar_id": "cdcb38fec54d95180c5c1099582a39076525c2c4",
+        "canonical_id": "arXiv:2605.25421",
+        "arxiv_id": "2605.25421",
+        "doi": "10.48550/arXiv.2605.25421",
+        "authors": [
+          "Xinyi Mou",
+          "Siyuan Wang",
+          "Zejun Li",
+          "Yu-Lan He",
+          "Zhong-Yu Wei"
+        ],
+        "priority": 114,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 10,
+          "citations": 4,
+          "citation_count": 4,
+          "total": 114,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 188,
+          "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:00ef75c0b3db601e896dc592b3e919d7f8c660ff54320c2c5cf5efce27134774",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
