@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（145本）
+## 自動生成の論文一覧（146本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -557,6 +557,10 @@
 - **2024-06 · [Crayon: Customized On-Device LLM via Instant Adapter Blending and Edge-Server Hybrid Inference](2024-2406.07007-crayon-customized-on-device-llm-via-instant-adapter-blending-and-edge-se.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   基礎LoRAのプールを共同学習しておき、利用者の少量の例との類似度で即座に合成してカスタムLoRAを作ることで端末内学習なしにカスタマイズし、2割だけサーバーへ逃がすハイブリッドと合わせてMMLU平均を31.0から47.6パーセントへ上げた研究。
+
+- **2024-09 · [Hermes: Memory-Efficient Pipeline Inference for Large Models on Edge Devices](2024-2409.04249-hermes-memory-efficient-pipeline-inference-for-large-models-on-edge-devi.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  層単位で重みをディスクから読み込みながら計算し、計算済みの層を即座に破棄する動的メモリ管理と、複数エージェントによる並列先読みでロード待ちの空転を埋めるパイプライン機構PipeLoadにより、精度を落とさずメモリを最大90.3%削減し最大4.24倍高速化するエッジ向け推論方式。
 
 - **2024-07 · [Co-Designing Binarized Transformer and Hardware Accelerator for Efficient End-to-End Edge Deployment](2024-2407.12070-co-designing-binarized-transformer-and-hardware-accelerator-for-efficien.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

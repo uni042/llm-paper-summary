@@ -3,7 +3,7 @@
 複数requestを複数GPU / nodeで処理するLLM servingについて、request順、batch、prefill / decodeのGPU配分、KV再利用・転送、request移動などを調整し、latencyとresource効率を改善する研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（704本）
+## 自動生成の論文一覧（705本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/11-llm-serving-scheduling-disaggregation/)
 
@@ -2730,6 +2730,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   1兆パラメータ級モデルを科学研究へ提供する基盤について、答えだけではない埋め込みや中間表現へのアクセスを含む三つの推論形態と八つの課題群を整理し、柔軟さと効率を両立する基盤への投資を提言する調査と将来像。
 
+- **2024-01 · [OTAS: An Elastic Transformer Serving System via Token Adaptation](2024-2401.05031-otas-an-elastic-transformer-serving-system-via-token-adaptation.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  モデル版を増やさず、プロンプトトークンの追加と冗長トークンの統合で精度と速度を1モデルのまま調整するトークン適応と、SLOが似たクエリの選択的バッチング、効用最大化の動的計画法を組み合わせた弾力的トランスフォーマーサービング方式。
+
 - **2023-12 · [Linear Attention via Orthogonal Memory](2023-2312.11135-linear-attention-via-orthogonal-memory.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   線形注意はその費用を下げる有力な手段だが、双方向の文脈全体を一度に圧縮する設計を、そのまま因果的な次トークン予測へ移すと、問い合わせごとに圧縮を作り直すことになり得る。A100 80GBの測定では、16,384トークン時のLAVOメモリは9,337MB、相対速度は通常注意比22.0倍と記載されている。
@@ -2749,7 +2753,7 @@
   プリフィル分割とデコード最大化混合バッチでデコードを重み読込みへ相乗りさせ、単一GPUとパイプライン並列の双方で推論スループットを改善する。
 
 - **2023-02 · [AlpaServe: Statistical Multiplexing with Model Parallelism for Deep Learning Serving](2023-2302.11665-alpaserve.md)**  
-  実装：[✓](https://github.com/alpa-projects/mms) ・ リポジトリ内被引用：202  
+  実装：[✓](https://github.com/alpa-projects/mms) ・ リポジトリ内被引用：203  
   複数モデルへ届くリクエスト数が時間ごとに偏る環境で、モデルを複数GPUへ分割して置き、空いているGPUをモデル間で共有しやすくすることで、特定モデルだけ待ち行列が伸びるのを抑えるサービング配置手法。
 
 - **2023-05 · [FastServe: Iteration-Level Preemptive Scheduling for Large Language Model Inference](2023-2305.05920-fastserve-iteration-level-preemptive-scheduling.md)**  

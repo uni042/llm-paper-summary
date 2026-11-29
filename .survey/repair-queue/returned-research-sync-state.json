@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "7733c210bde3077e538918fe46d191e9c1e3ad40",
+  "base_commit": "58179fc4e22540555e0fc8a719c3baaa8ec8a1e2",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -121,6 +121,7 @@
     "2022-04cb6c841249-pame-precision-aware-multi-exit-dnn-serving-for-reducing-latencies-of-batched-inferences.json",
     "2022-2201.06268-continual-transformers-redundancy-free-attention-for-online-inference.json",
     "2022-2203.00748-e-lang-energy-based-joint-inferencing-of-super-and-swift-language-models.json",
+    "2022-2206.11062-answer-fast-accelerating-bert-on-the-tensor-streaming-processor.json",
     "2022-2207.05022-sti-turbocharge-nlp-inference-at-the-edge-via-elastic-pipelining.json",
     "2022-2209.09130-samp-a-model-inference-toolkit-of-post-training-quantization-for-text-processing-via-self-adaptive-mixed-precision.json",
     "2022-2210.17114-quala-minilm-a-quantized-length-adaptive-minilm.json",
@@ -165,6 +166,7 @@
     "2024-008c56d1c4fa-navigator-a-decentralized-scheduler-for-latency-sensitive-ai-workflows.json",
     "2024-0f63b674eee9-arlo-serving-transformer-based-language-models-with-dynamic-input-lengths.json",
     "2024-1a2ee8dce5b4-pass-pruning-attention-heads-with-almost-sure-sparsity-targets.json",
+    "2024-2401.05031-otas-an-elastic-transformer-serving-system-via-token-adaptation.json",
     "2024-2401.09964-when-neural-code-completion-models-size-up-the-situation-attaining-cheaper-and-faster-completion-through-dynamic-model-i.json",
     "2024-2401.10652-autochunk-automated-activation-chunk-for-memory-efficient-long-sequence-inference.json",
     "2024-2401.12961-eloquent-a-more-robust-transmission-scheme-for-llm-token-streaming.json",
@@ -217,6 +219,7 @@
     "2024-2407.12070-co-designing-binarized-transformer-and-hardware-accelerator-for-efficient-end-to-end-edge-deployment.json",
     "2024-2407.15131-token-picker-accelerating-attention-in-text-generation-with-minimized-memory-transfer-via-probability-estimation.json",
     "2024-2407.19775-model-agnostic-hybrid-sharding-for-heterogeneous-distributed-inference.json",
+    "2024-2407.19947-inference-acceleration-for-large-language-models-using-stairs-assisted-greedy-generation.json",
     "2024-2407.20228-flexattention-for-efficient-high-resolution-vision-language-models.json",
     "2024-2408.00008-scalellm-a-resource-frugal-llm-serving-framework-by-optimizing-end-to-end-efficiency.json",
     "2024-2408.00274-quito-accelerating-long-context-reasoning-through-query-guided-context-compression.json",
@@ -226,12 +229,14 @@
     "2024-2408.11799-practical-token-pruning-for-foundation-models-in-few-shot-conversational-virtual-assistant-systems.json",
     "2024-2408.14906-writing-in-the-margins-better-inference-pattern-for-long-context-retrieval.json",
     "2024-2409.02026-foundations-of-large-language-model-compression-part-1-weight-quantization.json",
+    "2024-2409.04249-hermes-memory-efficient-pipeline-inference-for-large-models-on-edge-devices.json",
     "2024-2409.10644-improving-multi-candidate-speculative-decoding.json",
     "2024-2409.14595-echoatt-attend-copy-then-adjust-for-more-efficient-large-language-models.json",
     "2024-2409.14887-deploying-open-source-large-language-models-a-performance-analysis.json",
     "2024-2409.15254-archon-an-architecture-search-framework-for-inference-time-techniques.json",
     "2024-2409.15298-sorbet-a-neuromorphic-hardware-compatible-transformer-based-spiking-language-model.json",
     "2024-2409.15395-parse-trees-guided-llm-prompt-compression.json",
+    "2024-2409.20094-aggressive-post-training-compression-on-extremely-large-language-models.json",
     "2024-2410.00907-addition-is-all-you-need-for-energy-efficient-language-models.json",
     "2024-2410.02745-avg-llava-an-efficient-large-multimodal-model-with-adaptive-visual-granularity.json",
     "2024-2410.04139-from-reading-to-compressing-exploring-the-multi-document-reader-for-prompt-compression.json",
@@ -57448,6 +57453,51 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2206.11062": {
+      "order": [
+        "2026-11-29T22:41:36+00:00",
+        "2022-2206.11062-answer-fast-accelerating-bert-on-the-tensor-streaming-processor.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2401.05031": {
+      "order": [
+        "2026-11-29T22:42:31+00:00",
+        "2024-2401.05031-otas-an-elastic-transformer-serving-system-via-token-adaptation.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2407.19947": {
+      "order": [
+        "2026-11-29T22:43:26+00:00",
+        "2024-2407.19947-inference-acceleration-for-large-language-models-using-stairs-assisted-greedy-generation.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2409.04249": {
+      "order": [
+        "2026-11-29T22:44:21+00:00",
+        "2024-2409.04249-hermes-memory-efficient-pipeline-inference-for-large-models-on-edge-devices.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2409.20094": {
+      "order": [
+        "2026-11-29T22:45:14+00:00",
+        "2024-2409.20094-aggressive-post-training-compression-on-extremely-large-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -71893,6 +71943,21 @@
     "arxiv:2406.18173": [
       "papers/inference/99-other-inference-systems/2024-2406.18173-uio-llms-unbiased-incremental-optimization-for-long-context-llms.md",
       "papers/inference/99-other-inference-systems/2024-2406.18173-uio-llms-unbiased-incremental-optimization-for-long-context-llms.md"
+    ],
+    "arxiv:2206.11062": [
+      "papers/inference/09-kernel-runtime-compilation/2022-2206.11062-answer-fast-accelerating-bert-on-the-tensor-streaming-processor.md"
+    ],
+    "arxiv:2401.05031": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2401.05031-otas-an-elastic-transformer-serving-system-via-token-adaptation.md"
+    ],
+    "arxiv:2407.19947": [
+      "papers/inference/05-speculative-decoding-moe/2024-2407.19947-inference-acceleration-for-large-language-models-using-stairs-assisted-g.md"
+    ],
+    "arxiv:2409.04249": [
+      "papers/inference/08-edge-on-device-llm-systems/2024-2409.04249-hermes-memory-efficient-pipeline-inference-for-large-models-on-edge-devi.md"
+    ],
+    "arxiv:2409.20094": [
+      "papers/inference/99-other-inference-systems/2024-2409.20094-aggressive-post-training-compression-on-extremely-large-language-models.md"
     ]
   }
 }

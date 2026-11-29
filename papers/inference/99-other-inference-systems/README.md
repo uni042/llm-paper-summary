@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（872本）
+## 自動生成の論文一覧（873本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -3085,6 +3085,10 @@
 - **2024-09 · [Deploying Open-Source Large Language Models: A performance Analysis](2024-2409.14887-deploying-open-source-large-language-models-a-performance-analysis.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   vLLMでMistral系とLLaMA-3 70BをV100とA100の複数構成で実測し、同時リクエスト数とプロンプト長に対する100トークン生成時間を7構成分表にまとめ、Mixtral 8x7BではA100 2枚で総計最大約700トークン毎秒、A100 2枚で70B級が実用になるという配備目安を示した計測研究。
+
+- **2024-09 · [Aggressive Post-Training Compression on Extremely Large Language Models](2024-2409.20094-aggressive-post-training-compression-on-extremely-large-language-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  ヘッセ行列由来の層別誤差推定で層ごとにスパース率を配分し、七割超の枝刈りと四ビット量子化でもパープレックスティの指数的悪化を抑える学習後圧縮手法を提案した研究。
 
 - **2024-08 · [Writing in the Margins: Better Inference Pattern for Long Context Retrieval](2024-2408.14906-writing-in-the-margins-better-inference-pattern-for-long-context-retriev.md)**  
   実装：[✓](https://github.com/writer/writing-in-the-margins) ・ リポジトリ内被引用：0  

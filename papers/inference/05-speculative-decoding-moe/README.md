@@ -5,7 +5,7 @@ Speculative decodingで1回のtarget LLM実行から複数tokenを確定し、�
 MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexpert数や重み転送量も増えやすいため、受理されそうなdraftだけを選ぶ、必要expertを先読みする、GPU常駐expertを優先する等の研究も含める。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（506本）
+## 自動生成の論文一覧（507本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/05-speculative-decoding-moe/)
 
@@ -1976,6 +1976,10 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
   実装：✓ ・ リポジトリ内被引用：0  
   投機的復号は、小さなドラフトモデルが先の複数トークンを予測し、大きな対象モデルがそれらを一括検証することで、逐次デコードに必要な対象モデルの実行回数を減らす。Spec-BenchのMT-Bench評価では、3対象×greedy/非greedyの6条件における自己回帰生成比の単純平均高速化が1.55倍であった（Table 2）。
 
+- **2024-07 · [Inference acceleration for large language models using "stairs" assisted greedy generation](2024-2407.19947-inference-acceleration-for-large-language-models-using-stairs-assisted-g.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  補助モデルの予測の接頭辞を階段状にバッチ化して対象モデルへ一括検証させ、貪欲生成を無損失に保ちながら推論時間を最大で約十七パーセント削減した支援生成の実装研究。
+
 - **2024-06 · [Importance-Weighted Multi-Draft Speculative Sampling](2024-25dc8f5e1d17-importance-weighted-multi-draft-speculative-sampling.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   複数ドラフトの最適なトークン選択が、重要度重み付きサンプリングと単一ドラフト投機的サンプリングの2段階に分解できることを証明し、ドラフト2個での受理確率1の条件と最適値を厳密に与え、切断とハイブリッドで実装した理論主導の研究。
@@ -1995,7 +1999,7 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 ### 4年前（2022-12〜2023-11）
 
 - **2023-02 · [Accelerating Large Language Model Decoding with Speculative Sampling](2023-2302.01318-speculative-sampling.md)**  
-  実装：✓ ・ リポジトリ内被引用：593  
+  実装：✓ ・ リポジトリ内被引用：594  
   小型モデルの複数候補を大型モデルで並列検証し、出力分布を変えず700億パラメータモデルのデコードを最大約2.5倍高速化。
 
 - **2023-05 · [SpecInfer: Accelerating Generative Large Language Model Serving with Tree-based Speculative Inference and Verification](2023-2305.09781-specinfer-tree-speculative-inference.md)**  
@@ -2037,7 +2041,7 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 ### 5年前（2021-12〜2022-11）
 
 - **2022-11 · [Fast Inference from Transformers via Speculative Decoding](2022-2211.17192-speculative-decoding.md)**  
-  実装：✓ ・ リポジトリ内被引用：846  
+  実装：✓ ・ リポジトリ内被引用：847  
   軽量モデルの複数トークン提案を対象モデルで並列検証し、出力分布を変えずに直列復号回数を削減する投機的復号の基礎研究。
 
 - **2022-03 · [Speculative Decoding: Exploiting Speculative Execution for Accelerating Seq2seq Generation](2022-2203.16487-speculative-decoding-exploiting-speculative-execution-for-accelerating-s.md)**  
