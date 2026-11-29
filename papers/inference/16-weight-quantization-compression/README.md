@@ -25,7 +25,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（408本）
+## 自動生成の論文一覧（409本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/16-weight-quantization-compression/)
 
@@ -639,6 +639,10 @@
 - **2026-06 · [Tailoring LLM Weight Compression For PIM Architectures](2026-12d4703b0ce4-tailoring-llm-weight-compression-for-pim-architectures.md)**  
   実装：[✓](https://github.com/Tajdari-S/PIM-LLM-Compression) ・ リポジトリ内被引用：0  
   BF16の指数部の冗長性を使い、固定長でバンク内復号できる辞書方式と差分方式の二つの重み圧縮をPIM向けに設計し、容量を約24から25パーセント減らして復号回路の面積増を1割前後に抑える研究。
+
+- **2026-06 · [SpenseGPT: Practical One-shot Pruning Enabling Sparse and Dense GEMMs for LLM Inference](2026-2606.10445-spensegpt-practical-one-shot-pruning-enabling-sparse-and-dense-gemms-for.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  重み行列を連続した2:4疎領域と密領域へ分割して標準のcuSPARSELt/cuBLASLtカーネルで実行できるハイブリッド形式Spenseと、GLU中間次元の重要度選択・誤差補償配置を行うワンショット枝刈りSpenseGPT/SpenseGPT+を提案し、B200・FP8・vLLMで最大1.2倍のエンドツーエンドデコード高速化と高精度維持を両立した。
 
 - **2026-06 · [SPEAR: A System for Post-Quantization Error-Adaptive Recovery Enabling Efficient Low-Bit LLM Serving](2026-2606.11244-spear-error-adaptive-low-bit-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

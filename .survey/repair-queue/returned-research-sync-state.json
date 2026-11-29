@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "876385e235e4d538c7170804ad23c9c2ce7b78fc",
+  "base_commit": "ee93d57002e704acc6f7e2093518c8241dc3e198",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -635,6 +635,7 @@
     "2026-2601.19092-tirx-a-unified-tile-primitive-ml-compiler-across-heterogeneous-backends.json",
     "2026-2601.19402-proteus-sla-aware-routing-via-lagrangian-rl-for-multi-llm-serving-systems.json",
     "2026-2601.20168-efficient-token-pruning-for-llada-v.json",
+    "2026-2601.20267-sata-sparsity-aware-scheduling-for-selective-token-attention.json",
     "2026-2601.20326-beyond-speedup-utilizing-kv-cache-for-sampling-and-reasoning.json",
     "2026-2601.20408-meeting-slos-slashing-hours-automated-enterprise-llm-optimization-with-optikit.json",
     "2026-2601.20520-context-tokens-are-anchors-repetition-curse-in-dmllms-information-flow-perspective.json",
@@ -780,6 +781,7 @@
     "2026-2603.26557-memboost-a-memory-boosted-framework-for-cost-aware-llm-inference.json",
     "2026-2603.26603-sustainability-is-not-linear-quantifying-performance-energy-and-privacy-trade-offs-in-on-device-intelligence.json",
     "2026-2603.26796-robust-batch-level-query-routing-for-large-language-models-under-cost-and-capacity-constraints.json",
+    "2026-2603.28795-stepcache-step-level-reuse-with-lightweight-verification-and-selective-p.json",
     "2026-2603.29437-segpruner-semantic-geometric-visual-token-pruner-for-3d-question-answering.json",
     "2026-2603.29813-compiling-code-llms-into-lightweight-executables.json",
     "2026-2604.00136-paretobandit-budget-paced-adaptive-routing-for-non-stationary-llm-serving.json",
@@ -983,6 +985,7 @@
     "2026-2606.09514-buddy-budget-driven-dynamic-depth-routing-for-adaptive-large-language-model-inference.json",
     "2026-2606.09551-fusefss-efficient-secure-llm-inference-with-function-secret-sharing.json",
     "2026-2606.09937-rksc-reasoning-aware-kv-cache-sharing-and-confident-early-exit.json",
+    "2026-2606.10445-spensegpt-practical-one-shot-pruning-enabling-sparse-and-dense-gemms-for.json",
     "2026-2606.11357-tilefuse-a-fused-mixed-precision-kernel-library-for-efficient-quantized-llm-inference.json",
     "2026-2606.11700-comprank-efficient-llm-reranking-via-token-level-compression-and-decoding-free-scoring.json",
     "2026-2606.12487-phasequant-mitigating-activation-quantization-collapse-via-residual-stream-dynamics.json",
@@ -1008,6 +1011,7 @@
     "2026-2606.21428-does-mixture-of-experts-actually-help-inference-on-consumer-and-edge-hardware-an-empirical-study.json",
     "2026-2606.21847-unirank-unified-rank-allocation-for-low-rank-llm-compression.json",
     "2026-2606.21869-the-language-energy-divide-measuring-energy-costs-of-multilingual-llm-inference.json",
+    "2026-2606.22798-does-the-same-token-mean-the-same-state-moe-routing-as-signal-for-reason.json",
     "2026-2606.22840-rlm-cascade-response-level-speculative-decoding-for-cost-efficient-llm-api-serving.json",
     "2026-2606.22976-walk-fast-but-be-careful-understanding-parallel-sampling-in-masked-diffusion.json",
     "2026-2606.23961-forget-without-compromise-nexus-sampling-for-streaming-kv-cache-eviction-under-fixed-budgets.json",
@@ -57101,6 +57105,42 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2601.20267": {
+      "order": [
+        "2026-11-29T17:41:21+00:00",
+        "2026-2601.20267-sata-sparsity-aware-scheduling-for-selective-token-attention.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2603.28795": {
+      "order": [
+        "2026-11-29T17:43:02+00:00",
+        "2026-2603.28795-stepcache-step-level-reuse-with-lightweight-verification-and-selective-p.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2606.10445": {
+      "order": [
+        "2026-11-29T17:44:42+00:00",
+        "2026-2606.10445-spensegpt-practical-one-shot-pruning-enabling-sparse-and-dense-gemms-for.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2606.22798": {
+      "order": [
+        "2026-11-29T17:46:22+00:00",
+        "2026-2606.22798-does-the-same-token-mean-the-same-state-moe-routing-as-signal-for-reason.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -71422,6 +71462,18 @@
     "arxiv:2606.04236": [
       "papers/inference/22-diffusion-decoding-efficiency/2026-2606.04236-supportive-token-revealing-for-fast-diffusion-language-model-decoding.md",
       "papers/inference/22-diffusion-decoding-efficiency/2026-2606.04236-supportive-token-revealing-for-fast-diffusion-language-model-decoding.md"
+    ],
+    "arxiv:2601.20267": [
+      "papers/inference/13-sparse-attention/2026-2601.20267-sata-sparsity-aware-scheduling-for-selective-token-attention.md"
+    ],
+    "arxiv:2603.28795": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2603.28795-stepcache-step-level-reuse-with-lightweight-verification-and-selective-p.md"
+    ],
+    "arxiv:2606.10445": [
+      "papers/inference/16-weight-quantization-compression/2026-2606.10445-spensegpt-practical-one-shot-pruning-enabling-sparse-and-dense-gemms-for.md"
+    ],
+    "arxiv:2606.22798": [
+      "papers/inference/99-other-inference-systems/2026-2606.22798-does-the-same-token-mean-the-same-state-moe-routing-as-signal-for-reason.md"
     ]
   }
 }

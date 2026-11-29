@@ -23,7 +23,7 @@
 - [11-llm-serving-scheduling-disaggregation](../11-llm-serving-scheduling-disaggregation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（269本）
+## 自動生成の論文一覧（270本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/13-sparse-attention/)
 
@@ -705,6 +705,10 @@
 - **2026-01 · [Sparse Attention as Compact Kernel Regression](2026-2601.22766-sparse-attention-as-compact-kernel-regression.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   一方、sparsemaxやα-entmaxなどの疎注意は、関連性の低いトークンへ正確にゼロの重みを割り当てる。
+
+- **2026-01 · [SATA: Sparsity-Aware Scheduling for Selective Token Attention](2026-2601.20267-sata-sparsity-aware-scheduling-for-selective-token-attention.md)**  
+  実装：[✓](https://github.com/SenFFF/SATA) ・ リポジトリ内被引用：0  
+  TopK選択的アテンションの疎なQ-Kアクセスをヘッド内KeyソートとQuery分類（HEAD/TAIL/GLOB）で局所化し、ヘッド間のQロードとK積和を重ね合わせて早期リタイアを行う動的スケジューラSATAを提案し、CIM上で最大1.76倍高速化・2.94倍省電力化を達成した。
 
 - **2026-01 · [S3-Attention:Attention-Aligned Endogenous Retrieval for Memory-Bounded Long-Context Inference](2026-2601.17702-s3-attention-attention-aligned-endogenous-retrieval-for-memory-bounded-l.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
