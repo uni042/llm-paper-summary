@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "InfAMAX: Bridging the Compute-Memory Gap in Intel AMX for Efficient LLM Inference",
+      "source_url": "https://doi.org/10.1109/LCA.2026.3693303",
+      "year": 2026,
+      "published": "2026-01-01",
+      "venue": "IEEE computer architecture letters",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Intel Advanced Matrix Extensions (AMX) offers a theoretical peak of over 90 TFLOPS for LLM inference, yet practical efficiency often plateaus at 5–40% of its potential. Our analysis reveals that this performance gap stems from a fundamental architectural mismatch: bursty AMX memory accesses frequently saturate Line Fill Buffers (LFB), and naive multi-socket scaling triggers prohibitive synchronization overhead. To bridge this gap, we propose InfAMAX, an LLM inference framework built upon two key ideas. First, we introduce decoupled tile-pipelining and multi-level adaptive prefetching to maximize data reuse and mask LFB-induced latencies across the cache hierarchy. Second, we employ a NUMA-aware resource management strategy that enforces strict thread affinity and shape-aware partitioning to eliminate cross-socket cache coherence traffic. Experimental results show that InfAMAX improves end-to-end inference throughput by up to 2× (reducing decoding latency by 2×) over state-of-the-art libraries, providing a scalable and efficient foundation for high-performance LLM serving on modern CPUs.",
+      "identifiers": [
+        "SemanticScholar:ae20d2ed260156d3caeb963319f49d7d419cb7fe"
+      ],
+      "semantic_scholar_id": "ae20d2ed260156d3caeb963319f49d7d419cb7fe",
+      "doi": "10.1109/LCA.2026.3693303",
+      "canonical_id": "DOI:10.1109/LCA.2026.3693303",
+      "authors": [
+        "Kyeonghyeon Ryu",
+        "Yunhyeong Jeon",
+        "Gyeongseo Park",
+        "Minho Kim",
+        "Daehoon Kim"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 332,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Intel AMXの理論性能に対し実効効率が低い原因をラインフィルバッファ飽和等と特定し、分離タイルパイプラインと適応プリフェッチでLLM推論を高速化するInfAMAXであり、推論実行系への直接の貢献であるため",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "FuseDot: A Multiplication-Fused Dot Product Accelerator for Efficient LLM Inference",
+      "source_url": "https://doi.org/10.1145/3770743.3804105",
+      "year": 2026,
+      "published": "2026-07-26",
+      "venue": "Design Automation Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Weight quantization enables efficient LLM inference but requires mixed-precision computation (e.g., FP16xINT4), which is not efficient in general-purpose processors. Existing accelerators integrate custom mixed-precision arithmetic units but follow the dot-product paradigm, which suffers from numerous multiplications. This work exploits multiplication fusion in low-bit quantization and introduces MFDP, a novel dot-product paradigm that fuses identical-weight multiplications into a single operation. Based on MFDP, we propose FuseDot, an accelerator that optimizes the fusion process by incorporating index-driven generalized matrix multiplication and a hierarchical dual-phase reordering algorithm. Additionally, a cross-PE multiplier-sharing architecture with a half-multiplier scheme further amortizes multiplier costs across multiple PEs. This work achieves 1.51—1.98X performance speedups and 1.19—1.51X higher energy efficiency over state-of-the-art accelerators.",
+      "identifiers": [
+        "SemanticScholar:eeff9a1e508c736f2056d9e7d17d280a7c688536"
+      ],
+      "semantic_scholar_id": "eeff9a1e508c736f2056d9e7d17d280a7c688536",
+      "doi": "10.1145/3770743.3804105",
+      "canonical_id": "DOI:10.1145/3770743.3804105",
+      "authors": [
+        "Wen-Ju Zhao",
+        "Jian-Hui Yue",
+        "Peng-Cheng Yao",
+        "Yu-Jia Cui",
+        "Qing-Gang Wang",
+        "Yu-Fei Sun",
+        "Jia-Qi Zhai",
+        "Hai Jin",
+        "Xiao-Fei Liao"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 126,
+        "matched_prestigious_venue": null
+      },
+      "reason": "重み量子化したLLM推論の混合精度ドット積が汎用プロセッサで非効率な問題に、同一重みの乗算を融合するMFDPパラダイムとFuseDotアクセラレータを提案しており、推論ハードウェアへの直接の貢献であるため",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Vector‐Based SparseGPT: A Vector‐Based Sparsity Method for Large Language Model",
+      "source_url": "https://doi.org/10.1002/aisy.70571",
+      "year": 2026,
+      "published": "2026-10-12",
+      "venue": "Advanced Intelligent Systems",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large model sparsity methods improve inference efficiency by removing unimportant weights, but existing methods are often affected by significant accuracy degradation and typically require sparsity‐aware fine‐tuning to restore accuracy. To address this problem, we propose Vector‐Based SparseGPT(V‐SparseGPT), a high‐performance semistructured sparsity framework that eliminates the need for fine‐tuning by integrating the strengths of Optimal Brain Surgeon (OBS) and SparseGPT. Unlike the left‐to‐right iterative pruning strategy in SparseGPT, V‐SparseGPT operates on vector‐level units, enabling simultaneous selection and pruning of multiple weights while updating the remaining parameters, thereby mitigating error accumulation. To further enhance efficiency, we introduce two acceleration strategies: block‐sparsity, which divides weight matrices into smaller submatrices for independent pruning, and layer‐parallel sparsity, which records intermediate activations and performs parallel pruning across layers. Extensive experiments on Qwen2.5 and LLaMA series models demonstrate that V‐SparseGPT consistently outperforms SparseGPT. Under the 2:4 sparse pattern, it achieves up to a 32.91% reduction in perplexity and surpasses the fine‐tuning‐based approach Wanda++ on most language tasks, validating its effectiveness and robustness.",
+      "identifiers": [
+        "SemanticScholar:15a98831980ee614c0ddaf9e7bf8ca4f2547a156"
+      ],
+      "semantic_scholar_id": "15a98831980ee614c0ddaf9e7bf8ca4f2547a156",
+      "doi": "10.1002/aisy.70571",
+      "canonical_id": "DOI:10.1002/aisy.70571",
+      "authors": [
+        "Jun-Fei He",
+        "Ming-Xi Tan",
+        "Jun-Chao Dong",
+        "Peng-Fei Ying"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 48,
+        "matched_prestigious_venue": null
+      },
+      "reason": "LLMの重みスパース化で精度劣化と微調整必須の問題を、OBSとSparseGPTを統合したベクトル単位の半構造化スパース化V-SparseGPTで解き推論効率を上げる、推論向け圧縮の直接の貢献であるため",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-64554d6babe3",
+    "round": "libimp-64554d6babe3e66b-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 3,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-64554d6babe3e66b-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-64554d6babe3e66b-pre01.json",
+    "receipt": "sha256:171ffc242632b9116e7609314af8d747abb5b346a13e9bc43e056e31e8f471ab"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-64554d6babe3",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

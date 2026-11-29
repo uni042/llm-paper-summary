@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Collaborative Edge-to-Server Inference for Vision-Language Models",
+      "source_url": "https://arxiv.org/abs/2512.16349",
+      "year": 2025,
+      "published": "2025-12-18",
+      "venue": "arXiv.org",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "We propose a collaborative edge-to-server inference framework for vision-language models (VLMs) that reduces communication cost while maintaining inference accuracy. In typical deployments, visual data captured at edge devices (clients) is transmitted to the server for VLM inference. However, transmitting full-resolution images incurs high communication cost. Conversely, aggressive downsizing or excessive compression to mitigate communication overhead can discard fine-grained details, leading to accuracy degradation. To overcome this limitation, we design a communication-efficient two-stage framework. In the first stage, the server performs inference on the downsized thumbnail (global image) and quantifies the min-entropy of the output tokens. If the min-entropy exceeds a predefined threshold, the server identifies a region of interest (RoI) using the VLM's internal attention and requests the edge device to send a detail-preserved local image of the RoI. The server then refines its inference by jointly leveraging the global and local images. This selective retransmission strategy ensures that only essential visual content is additionally transmitted. Experimental results consistently confirm that the proposed framework substantially reduces communication overhead while maintaining inference accuracy across diverse VQA benchmarks.",
+      "identifiers": [
+        "SemanticScholar:7a961ecdbf9d4393eadb084a74263cba2c2e8f14"
+      ],
+      "semantic_scholar_id": "7a961ecdbf9d4393eadb084a74263cba2c2e8f14",
+      "canonical_id": "arXiv:2512.16349",
+      "arxiv_id": "2512.16349",
+      "doi": "10.48550/arXiv.2512.16349",
+      "authors": [
+        "Soochang Song",
+        "Yongjune Kim"
+      ],
+      "priority": 102,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 102,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 346,
+        "matched_prestigious_venue": null
+      },
+      "reason": "エッジで撮影した画像を縮小サムネイルでまずサーバ推論し必要に応じ詳細を送る2段階の協調推論でVLM推論の通信コストを精度を保ちながら削減する枠組みであり、分散推論への直接貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Enabling Computation and Communication Overlap in PIMs for On-Device LLM Inference",
+      "source_url": "https://doi.org/10.1109/LCA.2026.3676795",
+      "year": 2026,
+      "published": "2026-01-01",
+      "venue": "IEEE computer architecture letters",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "DRAM-based processing-in-memory (PIM) exploits all-bank execution to accelerate memory-bound workloads, but limited PIM capacity makes runtime data movement unavoidable and often performance-critical. Existing PIM architectures tightly couple computation and memory access across all banks, serializing computation and data transfer and limiting opportunities to hide communication latency. This paper proposes a bank-level computation–communication overlap mechanism that selectively assigns a subset of bank resources for communication, enabling concurrent data transfer without disrupting ongoing computation while preserving the unified control model of all-bank PIM. Evaluations on mixture-of-experts (MoE) and multi–small language model (multi-SLM) inference workloads using a simulated LPDDR5-based PIM system show execution time reductions of up to 19% and 16%, respectively, along with consistently improved channel bandwidth utilization compared to all-bank and channel-level overlap baselines.",
+      "identifiers": [
+        "SemanticScholar:d9f5fef5274b9bead9ef47a39f44bdce1aae97ca"
+      ],
+      "semantic_scholar_id": "d9f5fef5274b9bead9ef47a39f44bdce1aae97ca",
+      "doi": "10.1109/LCA.2026.3676795",
+      "canonical_id": "DOI:10.1109/LCA.2026.3676795",
+      "authors": [
+        "Siu Jeong",
+        "Suhwan Kim",
+        "Changyong Eom",
+        "Jaehyuk Huh"
+      ],
+      "priority": 102,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 102,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 332,
+        "matched_prestigious_venue": null
+      },
+      "reason": "オンデバイスLLM推論向けDRAM PIMでバンクの一部を通信専用に割り当て計算とデータ転送を重ね合わせ転送遅延を隠蔽する機構をMoE評価で示しており、推論ハードウェアへの直接貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "SpenseGPT: Practical One-shot Pruning Enabling Sparse and Dense GEMMs for LLM Inference",
+      "source_url": "https://arxiv.org/abs/2606.10445",
+      "year": 2026,
+      "published": "2026-06-09",
+      "venue": "arXiv.org",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Semi-structured 2:4 sparsity is widely supported by modern accelerators, providing up to a 2x theoretical speedup. However, its strict 50% sparsity constraint often causes non-negligible accuracy degradation under post-training pruning. Meanwhile, existing relaxed sparsity formats either require specialized compiler support or introduce runtime overheads that limit end-to-end speedup. We propose Spense, a practical hybrid sparse-dense format that splits each weight matrix into a 2:4 sparse region and a dense region. This design relaxes the effective sparsity constraint while remaining compatible with existing high-performance sparse and dense GEMM libraries, avoiding both custom compiler support and input activation expansion. Building on this format, we introduce SpenseGPT, a one-shot post-training pruning method that produces sparse and dense regions. Notably, we show that selecting the right dense regions is important, and we devise two different strategies to choose them. Experiments on Qwen3-32B and Seed-OSS-36B demonstrate that our method achieves up to 1.2x end-to-end decoding speedup on B200 GPUs with FP8 precision, while preserving accuracy. To the best of our knowledge, this is the first one-shot pruning demonstration of real-world end-to-end LLM decoding speedup from semi-structured sparse tensor cores on recent GPUs such as B200s, while maintaining model quality.",
+      "identifiers": [
+        "SemanticScholar:f20e78812488d5b2af79c38b535dd337861fc2b3"
+      ],
+      "semantic_scholar_id": "f20e78812488d5b2af79c38b535dd337861fc2b3",
+      "canonical_id": "arXiv:2606.10445",
+      "arxiv_id": "2606.10445",
+      "doi": "10.48550/arXiv.2606.10445",
+      "authors": [
+        "Jaeseong Lee",
+        "Seung-won Hwang",
+        "Samyam Rajbhandari"
+      ],
+      "priority": 102,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 102,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 173,
+        "matched_prestigious_venue": null
+      },
+      "reason": "2:4スパース領域と密領域に重み行列を分割するSpense形式で既存のスパース・密GEMMライブラリのままLLM推論を高速化するワンショットプルーニングであり、推論向け圧縮とカーネル実行への直接貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Energy-Efficient Parallel Ising SoftMax Engine for Transformer Attention Based on Asynchronous SOT-P-Bits",
+      "source_url": "https://doi.org/10.1109/LED.2026.3691358",
+      "year": 2026,
+      "published": "2026-07-01",
+      "venue": "IEEE Electron Device Letters",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Transformer models have achieved remarkable progress in both natural language processing and computer vision; however, the SoftMax operation has become a major bottleneck in Transformer inference due to costly exponential operations and repeated memory access. We present a hardware-native SoftMax engine based on an asynchronous probabilistic Ising machine built from experimentally fabricated SOT-MTJ P-Bit. A SoftMax-to-Ising compiler maps arbitrary logits into an implementable energy function, enabling direct physical sampling of the corresponding Boltzmann distribution. The resulting Ising SoftMax converges rapidly, exceeding FP16 precision at $32\\mu \\text {s}$ . When integrated into neural network workloads, it preserves high inference accuracy without noticeable degradation. These results demonstrate a fully asynchronous physical SoftMax engine and highlight its potential for energy-efficient deep learning acceleration.",
+      "identifiers": [
+        "SemanticScholar:3516d42d860f408449223116a55af1c83f307278"
+      ],
+      "semantic_scholar_id": "3516d42d860f408449223116a55af1c83f307278",
+      "doi": "10.1109/LED.2026.3691358",
+      "canonical_id": "DOI:10.1109/LED.2026.3691358",
+      "authors": [
+        "Yu Liu",
+        "Bo Zhang",
+        "Jialiang Yin",
+        "Wen-Tao Huang",
+        "Zhen-Yu Guan",
+        "Wei-Sheng S. Zhao",
+        "De-Ming Zhang",
+        "Lang Zeng"
+      ],
+      "priority": 102,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 102,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 151,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Transformer推論のボトルネックであるSoftMaxをSOT-MTJ Pビットの確率的Isingマシンへコンパイルし物理サンプリングで実行するハードウェアエンジンを実デバイスで示しており、注意演算の推論高速化への直接貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Translating KV Caches Between Hybrid-Attention Language Models: MLA Latents, Linear-Attention States and Sparse-Attention Indexers",
+      "source_url": "https://arxiv.org/abs/2611.12062",
+      "year": 2026,
+      "published": "2026-11-09",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "A model that takes over another model's conversation must normally re-read the whole history; a text hand-off shortens the re-read only by dropping content. KV-cache translation instead maps the source's cache into the target's own format, so the target continues from the full context without re-reading it. It works for grouped-query attention (GQA), but open-weights frontier models now cache compressed latents (MLA), sparse-attention indexer keys and fixed-size linear-attention states. We replicate KV-Lingo on a GQA pair and then give, for each of these objects, where to capture and inject it and a mechanism that reaches native quality. We study two hybrid pairs at 16-48B scale in both directions, Kimi-VL-A3B - Kimi-Linear-48B (MLA - MLA + Kimi Delta Attention) and Qwen3.5-27B - Qwen3.8-27B (Gated DeltaNet hybrids), plus a sparse-attention target (Qwen3.8-27B - Qwen3.8-Flash-Next). MLA latents translate with token-wise linear maps; recurrent states are copied with a closed-form correction or synthesised by replaying the target's own recurrence. Exact long-range recall needs token identity: decoding token ids from the source's layer-0 MLA latent raises needle recall from 0.09 to 0.99 at 2-32K and to 0.83-1.00 at 64K, eight times the longest training prompt. The hybrid full-MLA direction is within the paired confidence interval of native quality on every task metric, and same-shape GDN hybrids reach the native level in both directions (apart from 6% refusals inherited from the source), with time to first token 18.7 and 46.8 times shorter than a re-read at 64K tokens. Segment-wise multi-turn transfer stays at the re-prefill level; naive re-translation collapses. On the sparse-attention target, predicted indexer keys recall the needle as well as the target's own keys (one seed). We state as a hypothesis how the recipes transfer to 300B+ hybrid flagships.",
+      "identifiers": [
+        "SemanticScholar:b4aa8ac01d44e3ad10a4e211316c2ad0497b2d2e"
+      ],
+      "semantic_scholar_id": "b4aa8ac01d44e3ad10a4e211316c2ad0497b2d2e",
+      "canonical_id": "arXiv:2611.12062",
+      "arxiv_id": "2611.12062",
+      "authors": [
+        "Povilas Kvedaras",
+        "Tomas Rasymas"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 20,
+        "matched_prestigious_venue": null
+      },
+      "reason": "モデル間の引き継ぎ時にKVキャッシュをMLA潜在表現・線形注意状態・スパース注意インデクサへ変換し再読込なしで継続生成する機構を具体的に示しており、KVキャッシュ管理への直接貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-fb5f367d09d5",
+    "round": "libimp-fb5f367d09d53d43-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 7,
+    "round_submission_count": 2,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-fb5f367d09d53d43-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-fb5f367d09d53d43-pre01.json",
+    "receipt": "sha256:70aad3a0baa8f8a159ae547ccd65527afb6b3185ce58bfea7b41564fdc1bcea2"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-fb5f367d09d5",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

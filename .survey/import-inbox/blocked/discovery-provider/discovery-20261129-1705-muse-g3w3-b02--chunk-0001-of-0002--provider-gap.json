@@ -1,0 +1,90 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261129-g3w3-b02::provider-gap",
+  "reference_main_sha": "07c763cb0180245bc50805f3c3c94139bcb8f7ba",
+  "record_count": 4,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2605.18807",
+      "identity_tokens": [
+        "arXiv:2605.18807"
+      ],
+      "title": "Block-Based Double Decoders",
+      "reason": "デコーダオンリー比で推論時節約が大きいエンコーダ・デコーダの事前学習課題に対し、二重因果ブロック注意マスクで静的パッキングと全損失学習を両立させ、デコーダオンリーの学習効率とエンコーダ・デコーダの推論効率を併せ持つ構造を実証しており、推論効率化への直接貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2605.18807",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 338
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/IHMSC70922.2026.00019",
+      "identity_tokens": [
+        "DOI:10.1109/IHMSC70922.2026.00019"
+      ],
+      "title": "Modal-Aware Heterogeneous KV Cache Quantization for Vision-Language Models",
+      "reason": "VLM推論で視覚トークンが支配するKVキャッシュのメモリ圧に対し、視覚とテキストでビット配分を変えるモダリティ認識型異種量子化MA-TurboQuantを提案しており、KVキャッシュ量子化という推論システム技術への直接貢献がabstractで具体的に確認できる。",
+      "source_url": "https://doi.org/10.1109/IHMSC70922.2026.00019",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 359
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2603.27469",
+      "identity_tokens": [
+        "arXiv:2603.27469"
+      ],
+      "title": "KV Cache Quantization for Self-Forcing Video Generation: A 33-Method Empirical Study",
+      "reason": "自己強制型動画生成のロールアウトで増大するKVキャッシュをボトルネックと捉え、33種の量子化・キャッシュ方策を610件のプロンプトで実測比較した研究で、KVキャッシュ圧縮の推論メモリ挙動に関する直接の実証的貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2603.27469",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 360
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/LCA.2026.3679449",
+      "identity_tokens": [
+        "DOI:10.1109/LCA.2026.3679449"
+      ],
+      "title": "Xami: Expert-Aware Adaptive Compression for Mixture-of-Experts on Sparse Tensor Cores",
+      "reason": "全エキスパート保持によるMoEのデプロイメモリ過大に対し、ルーティングの不均一性を利用してエキスパートごとに構造的スパース化率を変える適応圧縮Xamiをスパーステンソルコア向けに提案しており、MoE推論の圧縮・配置への直接貢献が確認できる。",
+      "source_url": "https://doi.org/10.1109/LCA.2026.3679449",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 361
+    }
+  ],
+  "parent_run_key": "muse-20261129-g3w3-b02",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 28,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261129-1705-muse-g3w3-b02--chunk-0001-of-0002.json",
+  "provider_gap_ids": [
+    "DOI:10.1109/ihmsc70922.2026.00019",
+    "DOI:10.1109/lca.2026.3679449",
+    "arXiv:2603.27469",
+    "arXiv:2605.18807"
+  ]
+}

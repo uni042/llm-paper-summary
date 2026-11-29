@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "canonical_id": "DOI:10.18653/v1/2025.findings-acl.768",
+      "doi": "10.18653/v1/2025.findings-acl.768",
+      "identifiers": [
+        "DOI:10.18653/v1/2025.findings-acl.768"
+      ],
+      "title": "Improving Efficiency in Large Language Models via Extendable Block Floating Point Representation",
+      "source_url": "https://aclanthology.org/2025.findings-acl.768/",
+      "authors": [
+        "Dongyang Li",
+        "Zeyang Li",
+        "Bosheng Liu",
+        "Jigang Wu"
+      ],
+      "published": "2025/7",
+      "year": 2025,
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 516,
+        "matched_prestigious_venue": null
+      },
+      "reason": "外れ値で精度が劣化する低ビットblock floating point量子化に対し、指数共有を拡張するEES表現を提案してLLMのストレージと計算オーバーヘッドを削減する、推論向け数値表現の直接の貢献であるため",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-5d27e7d87a72",
+    "round": "libimp-5d27e7d87a72db11-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-5d27e7d87a72db11-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-5d27e7d87a72db11-pre01.json",
+    "receipt": "sha256:e5100fccfe5458d38493b67ea985712e13cf02f976da4203d506b6c3b55b9262"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-5d27e7d87a72",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

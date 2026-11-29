@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Topkima-Former: Low-Energy, Low-Latency Inference for Transformers Using Top-k In-Memory ADC",
+      "source_url": "https://arxiv.org/abs/2411.13050",
+      "year": 2024,
+      "published": "2024-11-20",
+      "venue": "IEEE Transactions on Circuits and Systems Part 1: Regular Papers",
+      "citation_count": 13,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Transformer has emerged as a leading architecture in neural language processing (NLP) and computer vision (CV). However, the extensive use of nonlinear operations, like softmax, poses a performance bottleneck during transformer inference and comprises up to 40% of the total latency. Hence, we propose innovations at the circuit, algorithm and architecture levels to accelerate the transformer. At the circuit level, we propose Topkima—combining top-<italic>k</italic> activation selection with in-memory ADC (IMA) to implement efficient softmax without any sorting overhead. Only the <italic>k</italic> largest activations are sent to softmax calculation block, reducing the huge computational cost of softmax. At the algorithmic level, a modified training scheme utilizes top-<italic>k</italic> activations only during the forward pass, combined with a sub-top-<italic>k</italic> method to address the crossbar size limitation by aggregating each sub-top-<italic>k</italic> values as global top-<italic>k</italic>. At the architecture level, we introduce a fine pipeline for efficiently scheduling data flows and an improved scale-free technique for removing scaling cost. The combined system, dubbed Topkima-Former, enhances <inline-formula> <tex-math notation=\"LaTeX\">$1.8\\times -84\\times $ </tex-math></inline-formula> speedup and <inline-formula> <tex-math notation=\"LaTeX\">$1.2\\times -36\\times $ </tex-math></inline-formula> energy efficiency (EE) over prior In-memory computing (IMC) accelerators. Compared to a conventional softmax macro and a digital top-<italic>k</italic> (Dtopk) softmax macro, our proposed Topkima softmax macro achieves about <inline-formula> <tex-math notation=\"LaTeX\">$15\\times $ </tex-math></inline-formula> and <inline-formula> <tex-math notation=\"LaTeX\">$8\\times $ </tex-math></inline-formula> faster speed respectively. Experimental evaluations demonstrate minimal (0.42% to 1.60%) accuracy loss for different models in both vision and NLP tasks.",
+      "identifiers": [
+        "SemanticScholar:50fc06c9ca5c2be77a70d7b7e0a8e478c77b5f50"
+      ],
+      "semantic_scholar_id": "50fc06c9ca5c2be77a70d7b7e0a8e478c77b5f50",
+      "canonical_id": "arXiv:2411.13050",
+      "arxiv_id": "2411.13050",
+      "doi": "10.1109/TCSI.2025.3549060",
+      "authors": [
+        "Shuai Dong",
+        "Jun-Yi Yang",
+        "Xiaoqi Peng",
+        "Hong-Yang Shang",
+        "Ye Ke",
+        "Xiao-Feng Yang",
+        "Hongjie Liu",
+        "Arindam Basu"
+      ],
+      "priority": 13,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 13,
+        "citation_count": 13,
+        "total": 13,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 739,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Transformer推論で最大40%のレイテンシを占めるsoftmax等の非線形演算に対し、top-k活性選択とインメモリADCを組み合わせた回路・アーキテクチャ・アルゴリズム協調の低エネルギー低レイテンシ推論アクセラレータを提案しており、推論ハードウェアへの直接貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-bcea3363f77f",
+    "round": "libimp-bcea3363f77f9e63-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-bcea3363f77f9e63-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-bcea3363f77f9e63-pre01.json",
+    "receipt": "sha256:af06897cd6733e9d09437066c7cbc5b5d0fc6cacd9420006da1dda59e9967c4f"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-bcea3363f77f",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

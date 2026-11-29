@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Hibana: Fast Agentic Inference on Unified-Memory Devices",
+      "source_url": "https://arxiv.org/abs/2611.10469",
+      "year": 2026,
+      "published": "2026-11-07",
+      "venue": null,
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Local AI promises capable personal assistants that run on users'own devices, keeping data and computation under their control. Open-weight models that fit on local devices can now handle practical tasks such as coding. Yet current inference engines fall short. Popular engines such as vLLM and SGLang target datacenter GPUs with dedicated host memory, while local engines underuse the memory hierarchy of unified-memory devices. We present Hibana, an inference engine for unified-memory devices that co-optimizes model representation, memory management, and decoding strategy. Model surgery, the process of editing a trained model's architecture to suit its hardware, changes how the model computes, shrinking its memory footprint and data movement. Unified-memory management preserves each agent's state across turns, so long-running agents can resume instantly instead of recomputing their state. Adaptive speculation generates several tokens per step. Hibana codesigns these features around the shared memory capacity and limited bandwidth of unified-memory systems-on-chip to support local multi-agent workloads. On a single DGX Spark serving Qwen and Nemotron models of up to 125B parameters, Hibana completes up to 3.4$\\times$ more agentic tasks per hour and delivers up to 3.9$\\times$ higher decoding throughput than other established frameworks such as vLLM, NVIDIA Flare, llama.cpp, and TensorFold. Code is available at https://github.com/sharar-project/hibana.",
+      "identifiers": [
+        "SemanticScholar:5e9bf17419f902e3f446a7ceef7d707000a81749"
+      ],
+      "semantic_scholar_id": "5e9bf17419f902e3f446a7ceef7d707000a81749",
+      "canonical_id": "arXiv:2611.10469",
+      "arxiv_id": "2611.10469",
+      "authors": [
+        "Yahya Emara",
+        "Chi-Chih Chang",
+        "Anthony Fei",
+        "Ahmed F. AbouElhamayed",
+        "Chong-Yan Chen",
+        "Hung-Yueh Chiang",
+        "Kai-Chiang Wu",
+        "Mohamed S. Abdelfattah"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 22,
+        "matched_prestigious_venue": null
+      },
+      "reason": "統合メモリデバイス上でvLLMやSGLangの不足を補いエージェント推論を高速化するHibanaの提案であり、オンデバイス推論エンジンの実行機構への直接の貢献がabstractで具体的に確認できる",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "KerColle: Unlocking Fine-Grained GPU Concurrency in Vision-Language-Action Models",
+      "source_url": "https://arxiv.org/abs/2609.22335",
+      "year": 2026,
+      "published": "2026-09-16",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Vision-Language-Action (VLA) models have emerged as foundational models for next-generation robotics. High VLA inference throughput is critical for meeting the control-rate requirements of robots. VLA models comprise two phases, a vision-language model (VLM) and an action head, that can be decoupled and executed asynchronously and concurrently across independent robot requests. Through a detailed characterization of four state-of-the-art VLAs, we observe that GPUs are severely underutilized in VLA inference as the Cooperative Thread Array (CTA) scheduler of GPU is unable to fully overlap the two independent phases of VLA execution. We identify that this inefficiency is caused by head-of-line blocking in the hardware thread-block dispatcher. We demonstrate that prior scheduling frameworks do not address the challenges posed by VLA concurrency. First, the independent phases across different robot requests each comprise numerous kernels, and at any given time, there are different combinations of kernels that are executed in parallel. This makes static or ahead-of-time scheduling policies largely ineffective. Second, many of the action-head operators are short-running kernels and there are numerous such kernels. This leaves no headroom for online profiling or preemption-based mechanisms. To address these challenges, we present KerColle, a lightweight GPU scheduling framework that leverages online Streaming Multiprocessor (SM) utilization and individual kernel resource requirements to intelligently and dynamically co-schedule kernels to efficiently overlap the two phases of execution by (1) mitigating head-of-line blocking, and (2) co-scheduling kernels with complementary resource requirements. We demonstrate in simulation, across two GPU architectures, for 4 state-of-the-art VLA models, that KerColle delivers throughput gains of up to $28\\%$.",
+      "identifiers": [
+        "SemanticScholar:e8cfa1fbf9bed927d16061d19d8a46127e36fb92"
+      ],
+      "semantic_scholar_id": "e8cfa1fbf9bed927d16061d19d8a46127e36fb92",
+      "canonical_id": "arXiv:2609.22335",
+      "arxiv_id": "2609.22335",
+      "doi": "10.1145/3838684.3846872",
+      "authors": [
+        "A. Li",
+        "Christina Giannoula",
+        "N. Vijaykumar"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 74,
+        "matched_prestigious_venue": null
+      },
+      "reason": "視覚言語モデル部と行動ヘッド部を分離し細粒度GPU並行性を解放してVLAモデル推論のスループットを高めるKerColleの提案であり、推論実行の並行化への直接の貢献が確認できる",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-7466a6a733c1",
+    "round": "libimp-7466a6a733c1ff28-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-7466a6a733c1ff28-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-7466a6a733c1ff28-pre01.json",
+    "receipt": "sha256:1bc1a3260f7053ecd7f60ea5d0464c68c44ed3d39f27085e01d24ebd9d99490c"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-7466a6a733c1",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

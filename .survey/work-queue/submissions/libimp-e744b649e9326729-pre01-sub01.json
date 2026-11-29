@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Activation Swapping for Feed Forward Networks in Batched LLM Inference on NPU",
+      "source_url": "https://doi.org/10.1109/AICAS64808.2025.11173158",
+      "year": 2025,
+      "published": "2025-04-28",
+      "venue": "International Conference on Artificial Intelligence Circuits and Systems",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Accelerating large language model (LLM) inference on modern hardware systems such as neural processing units (NPU) is essential. While increasing a batch potentially increases throughput for feed-forward networks (FFNs) in batched LLM inference, a batch size may be limited by the size of the activation scratchpad on NPU. In addition, increasing the batch size may not gain throughput, as it depends on the model and NPU configuration. This work introduces a new concept of an effective batch size for batched LLM inference on NPU. This new indicator represents the maximum batch size for a given model and hardware that can achieve throughput gain with an increase in batch size. Under the effective batch size, we propose activation swapping - a scheduling method that enables the swap-in/out of activations for FFN to/from DRAM, increasing the batch size with minimal external memory access overhead. Experimental results demonstrate that the proposed method can increase the batch size by 33.3% and achieve up to 1.27x higher throughput on the GPT-2 2.5B model with given hardware configuration.",
+      "identifiers": [
+        "SemanticScholar:cc0498d30a4e54d75650e27cc733e69e23d31618"
+      ],
+      "semantic_scholar_id": "cc0498d30a4e54d75650e27cc733e69e23d31618",
+      "doi": "10.1109/AICAS64808.2025.11173158",
+      "canonical_id": "DOI:10.1109/AICAS64808.2025.11173158",
+      "authors": [
+        "Seongho Jeong",
+        "Minseok Seo",
+        "Jungi Hyun",
+        "Hyuk-Jae Lee",
+        "Xuan Truong Nguyen"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 580,
+        "matched_prestigious_venue": null
+      },
+      "reason": "NPU上のバッチLLM推論でFFN活性化用スクラッチパッドがバッチサイズを制限する問題に対し活性化スワッピングと実効バッチサイズ指標を導入しており、推論実行メモリ管理への直接貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-e744b649e932",
+    "round": "libimp-e744b649e9326729-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-e744b649e9326729-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-e744b649e9326729-pre01.json",
+    "receipt": "sha256:addb0c99e9c7fcdc9ccba2fbe4dc92d1b0b283db5ddfd85df6693dd65c729509"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-e744b649e932",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

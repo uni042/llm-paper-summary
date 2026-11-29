@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "An Energy-Efficient Transformer Processor Exploiting Dynamic Weak Relevances in Global Attention",
+      "source_url": "https://doi.org/10.1109/JSSC.2022.3213521",
+      "year": 2023,
+      "published": "2023-01-01",
+      "venue": "IEEE Journal of Solid-State Circuits",
+      "citation_count": 51,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Transformer-based models achieve tremendous success in many artificial intelligence (AI) tasks, outperforming conventional convolution neural networks (CNNs) from natural language processing (NLP) to computer vision (CV). Their success relies on the self-attention mechanism that provides a global rather than local receptive field as CNNs. Despite its superiority, the global–level self-attention consumes <inline-formula> <tex-math notation=\"LaTeX\">$\\sim 100\\times $ </tex-math></inline-formula> more operations than CNNs and cannot be effectively handled by the existing CNN processor due to the distinct operations. It inspires an urgent requirement to design a dedicated Transformer processor. However, global self-attention involves massive naturally existent weakly related tokens (WR-Tokens) due to the redundant contents in human languages or images. These WR-Tokens generate zero and near-zero attention results that introduce energy consumption bottleneck, redundant computations, and hardware under-utilization issues, making it challenging to achieve energy-efficient self-attention computing. This article proposes a Transformer processor effectively handling the WR-Tokens to solve these challenges. First, a big-exact-small-approximate processing element (PE) reduces multiply-and-accumulate (MAC) energy for WR-Tokens by adaptively computing the small values approximately while computing the large values exactly. Second, a bidirectional asymptotical speculation unit captures and removes redundant computations of zero attention outputs by exploiting the local property of self-attention. Third, an out-of-order PE-line computing scheduler improves hardware utilization for near-zero values by reordering the operands to dovetail two operations into one multiplication. Fabricated in a 28-nm CMOS technology, the proposed processor occupies an area of 6.82 mm2. When evaluated with a 90% of approximate computing for the generative pre-trained transformer 2 (GPT-2) model, the peak energy efficiency is 27.56 TOPS/W under 0.56 V at 50 MHz, <inline-formula> <tex-math notation=\"LaTeX\">$17.66\\times $ </tex-math></inline-formula> higher than A100 graphics processing unit (GPU). Compared with the state-of-the-art Transformer processor, it reduces energy by <inline-formula> <tex-math notation=\"LaTeX\">$4.57\\times $ </tex-math></inline-formula> and offers <inline-formula> <tex-math notation=\"LaTeX\">$3.73\\times $ </tex-math></inline-formula> speedup.",
+      "identifiers": [
+        "SemanticScholar:7ce692010c494e20ecd838ca51b10c22ae58c5d5"
+      ],
+      "semantic_scholar_id": "7ce692010c494e20ecd838ca51b10c22ae58c5d5",
+      "doi": "10.1109/JSSC.2022.3213521",
+      "canonical_id": "DOI:10.1109/JSSC.2022.3213521",
+      "authors": [
+        "Yang Wang",
+        "Yu-Bin Qin",
+        "Dazheng Deng",
+        "Jingchuang Wei",
+        "Yang Zhou",
+        "Yuanqi Fan",
+        "Tianbao Chen",
+        "Hao Sun",
+        "Lei-Bo Liu",
+        "Shao-Jun Wei",
+        "Shou-Yi Yin"
+      ],
+      "priority": 51,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 51,
+        "citation_count": 51,
+        "total": 51,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1428,
+        "matched_prestigious_venue": null
+      },
+      "reason": "グローバルアテンション内の動的に弱い関連性を活用してエネルギー効率を高めるTransformerプロセッサのチップ実装であり、アテンション計算の推論ハードウェア高速化への直接の貢献が確認できる",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "PromptIntern: Saving Inference Costs by Internalizing Recurrent Prompt during Large Language Model Fine-tuning",
+      "source_url": "https://arxiv.org/abs/2407.02211",
+      "year": 2024,
+      "published": "2024-07-02",
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "citation_count": 24,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Recent advances in fine-tuning large language models (LLMs) have greatly enhanced their usage in domain-specific tasks. Despite the success, fine-tuning continues to rely on repeated and lengthy prompts, which escalate computational expenses, require more resources, and lead to slower inference. In this paper, we present a novel approach, PromptIntern, which internalizes prompt knowledge during model fine-tuning to achieve efficient inference and save costs. Instead of compressing the prompts for a vanilla model, PromptIntern aims to embed the recurrent prompt directly into the model parameters. We design a fine-tuning pipeline that includes instruction template compression, few-shot example absorption, and a progressive internalization strategy, effectively diminishing the need for intricate prompts during inference. Comprehensive experiments on challenging NL2Code tasks demonstrate that our method reduces input tokens by more than 90%, accelerates inference by 4.2 times, and reduces monetary inference costs by 88.3%.",
+      "identifiers": [
+        "SemanticScholar:e7e35bf7e359535b75344e9ba7fb9c6224ffd77b"
+      ],
+      "semantic_scholar_id": "e7e35bf7e359535b75344e9ba7fb9c6224ffd77b",
+      "canonical_id": "arXiv:2407.02211",
+      "arxiv_id": "2407.02211",
+      "doi": "10.48550/arXiv.2407.02211",
+      "authors": [
+        "Jiaru Zou",
+        "Mengyu Zhou",
+        "Tao Li",
+        "Shi Han",
+        "Dong-Mei Zhang"
+      ],
+      "priority": 34,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 24,
+        "citation_count": 24,
+        "total": 34,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 880,
+        "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+      },
+      "reason": "ファインチューニング時に繰り返し現れるプロンプトをモデルへ内在化し、推論時の入力長と計算費用を削減するPromptInternを提案しており、推論コスト削減への直接の貢献がabstractで具体的に確認できる",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-cab63a3491b0",
+    "round": "libimp-cab63a3491b0e1da-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-cab63a3491b0e1da-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-cab63a3491b0e1da-pre01.json",
+    "receipt": "sha256:877a4c57d9617f808cc556102c42cd2b4de4e274aebd0f05c238958795ca1fc0"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-cab63a3491b0",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

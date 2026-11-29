@@ -1,0 +1,108 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261129-g2w2-b03::provider-gap",
+  "reference_main_sha": "07c763cb0180245bc50805f3c3c94139bcb8f7ba",
+  "record_count": 5,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2605.17989",
+      "identity_tokens": [
+        "arXiv:2605.17989"
+      ],
+      "title": "Predictive Prefetching for Retrieval-Augmented Generation",
+      "reason": "RAGの同期的検索による遅延に対し検索要否と内容を予測してデコーディングと並行に先読みする予測プリフェッチ枠組みを提案しており、生成と検索の協調による推論遅延削減への直接貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2605.17989",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 465
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/TCAD.2024.3438995",
+      "identity_tokens": [
+        "DOI:10.1109/TCAD.2024.3438995"
+      ],
+      "title": "EASTER: Learning to Split Transformers at the Edge Robustly",
+      "reason": "エッジデバイスの故障に耐えるTransformer分割配置を学習するEASTERで推論サービングの堅牢性と性能のトレードオフを扱っており、エッジ分散推論への直接貢献が確認できる。",
+      "source_url": "https://doi.org/10.1109/TCAD.2024.3438995",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 468
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2506.18952",
+      "identity_tokens": [
+        "arXiv:2506.18952"
+      ],
+      "title": "LLMs on a Budget? Say HOLA",
+      "reason": "階層的投機的デコード、適応的RAG、構造プルーニングと量子化を統合したHOLAでエッジデバイス上のLLM実行を高速化する枠組みであり、推論高速化機構の組合せがabstractで具体的に確認できる。",
+      "source_url": "https://arxiv.org/abs/2506.18952",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 469
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2609.34942",
+      "identity_tokens": [
+        "arXiv:2609.34942"
+      ],
+      "title": "Resolution as a First-Class Decision: Task-Conditioned Routing for Efficient Multimodal Large Language Models",
+      "reason": "マルチモーダルLLM推論で入力解像度をタスク条件付きルータで決め視覚トークンの二次的計算増大を上流で抑えるTCRRを提案しており、MLLM推論効率化への直接貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2609.34942",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 470
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/WCNC61545.2025.10978306",
+      "identity_tokens": [
+        "DOI:10.1109/WCNC61545.2025.10978306"
+      ],
+      "title": "Active Prompt Caching in Edge Networks for Generative AI and LLMs: An RL-Based Approach",
+      "reason": "エッジネットワークで類似プロンプトの再送・再計算を避けるため強化学習でプロンプトキャッシュを能動的に管理する手法であり、プロンプトキャッシュによる推論遅延・帯域削減への直接貢献が確認できる。",
+      "source_url": "https://doi.org/10.1109/WCNC61545.2025.10978306",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 471
+    }
+  ],
+  "parent_run_key": "muse-20261129-g2w2-b03",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 25,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261129-1705-muse-g2w2-b03--chunk-0001-of-0002.json",
+  "provider_gap_ids": [
+    "DOI:10.1109/tcad.2024.3438995",
+    "DOI:10.1109/wcnc61545.2025.10978306",
+    "arXiv:2506.18952",
+    "arXiv:2605.17989",
+    "arXiv:2609.34942"
+  ]
+}
