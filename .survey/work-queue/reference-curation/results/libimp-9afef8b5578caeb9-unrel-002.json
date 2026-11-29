@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9afef8b5578caeb9-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2611.34440",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2611.34440",
+    "identity_tokens": [
+      "arXiv:2611.34440"
+    ],
+    "reason": "要旨を確認した結果、本論文はエージェントの失敗軌跡への言語的監督をハイパーネットワークで低ランク重み更新へ変換し、テスト時に重みを調整するvSFTの提案であり、対象はテスト時学習という適応手法であって、推論システムの効率機構への直接貢献は要旨に示されていないため対象外とした。",
+    "first_checked_at": "2026-11-29T23:08:03+00:00",
+    "last_checked_at": "2026-11-29T23:08:03+00:00",
+    "linked_from": [
+      "latest_search arxiv_api"
+    ],
+    "title": "vSFT: Learning to Verbally Tune Agents at Test Time"
+  },
+  "processed_at": "2026-11-29T23:08:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9afef8b5578c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

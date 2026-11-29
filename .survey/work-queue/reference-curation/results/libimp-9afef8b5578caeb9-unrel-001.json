@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9afef8b5578caeb9-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2611.34751",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2611.34751",
+    "identity_tokens": [
+      "arXiv:2611.34751"
+    ],
+    "reason": "要旨を確認した結果、本論文は数学理論を文脈として与えることがLLMソルバーのpass@1と正解トークン数へ与える価値を測定し、理論の自己生成・統合を検討する研究であり、対象は文脈内での問題解決能力の分析であって、推論サービングやメモリ等のシステム機構への貢献は要旨にないため対象外とした。",
+    "first_checked_at": "2026-11-29T23:08:03+00:00",
+    "last_checked_at": "2026-11-29T23:08:03+00:00",
+    "linked_from": [
+      "latest_search arxiv_api"
+    ],
+    "title": "What Is a Theory Worth to an LLM Solver? Measuring, Inducing, and Merging Theories in Context"
+  },
+  "processed_at": "2026-11-29T23:08:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9afef8b5578c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

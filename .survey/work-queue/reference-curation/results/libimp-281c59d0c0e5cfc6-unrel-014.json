@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-281c59d0c0e5cfc6-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2611.33823",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2611.33823",
+    "identity_tokens": [
+      "arXiv:2611.33823"
+    ],
+    "reason": "要旨を確認した結果、本論文はマスク拡散言語モデルにおけるdependency-ready decodingというトークン解禁順序の原則を、実践・理論の両面から精度の観点で検証する分析研究であり、対象はデコーディング順序と正答率の関係であって、推論スループット・メモリ等のシステム機構への直接貢献は要旨に示されていないため対象外とした。",
+    "first_checked_at": "2026-11-29T23:08:02+00:00",
+    "last_checked_at": "2026-11-29T23:08:02+00:00",
+    "linked_from": [
+      "latest_search arxiv_api"
+    ],
+    "title": "Pitfalls of Dependency-Ready Decoding for Masked Diffusion Language Models"
+  },
+  "processed_at": "2026-11-29T23:08:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-281c59d0c0e5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

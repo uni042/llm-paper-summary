@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-11-29T22:18:25+00:00",
-  "record_count": 10489,
+  "updated_at": "2026-11-29T23:08:05+00:00",
+  "record_count": 10499,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -160348,6 +160348,235 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Text2Mem: A Uniﬁed Memory Operation Language for Memory Operating System"
+    },
+    "arXiv:2611.34923": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.34923",
+      "identity_tokens": [
+        "arXiv:2611.34923"
+      ],
+      "reason": "要旨を確認した結果、本論文はループ間でキー・バリューをメモリとして選択的に再利用するMixture-of-Loops Attentionを持つMoLTを提案し、KVの再利用と単一走査デコーディングに触れるものの、主眼はlooped Transformerの表現力と効率のフロンティアというモデルアーキテクチャ設計にあり、サービング機構への直接貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-11-29T23:08:01+00:00",
+      "last_checked_at": "2026-11-29T23:08:01+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Mixture-of-Loops Transformer"
+    },
+    "arXiv:2611.34903": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.34903",
+      "identity_tokens": [
+        "arXiv:2611.34903"
+      ],
+      "reason": "要旨を確認した結果、本論文は長時間動画をMLLMへ入力する際のフレーム選択を、安価な画像テキスト整合スコアと疎なMLLM判定を融合して確率的に行うProbFaSを提案し、MLLM推論の入力削減・計算コスト低減に関連するものの、主目的はフレーム選択の精度であり推論システム機構そのものの貢献は間接的なためborderlineとした。",
+      "first_checked_at": "2026-11-29T23:08:01+00:00",
+      "last_checked_at": "2026-11-29T23:08:01+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ProbFaS: Probabilistic Video Frame Selection for MLLMs via Multi-Fidelity Calibration"
+    },
+    "arXiv:2611.34327": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.34327",
+      "identity_tokens": [
+        "arXiv:2611.34327"
+      ],
+      "reason": "要旨を確認した結果、本論文はマルチエージェントシステムでエージェントの役割・割当LLM・通信トポロジーを予算制約の下で動的に決めるMeterRouterを提案し、トークン量とモデル割当てのコスト最適化という推論コスト管理に関連するものの、対象はエージェント編成レベルのルーティングでありサービング基盤の機構ではないためborderlineとした。",
+      "first_checked_at": "2026-11-29T23:08:01+00:00",
+      "last_checked_at": "2026-11-29T23:08:01+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MeterRouter: Budget-Aware Dynamic Routing for Multi-Agent Systems"
+    },
+    "arXiv:2611.34161": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.34161",
+      "identity_tokens": [
+        "arXiv:2611.34161"
+      ],
+      "reason": "要旨を確認した結果、本論文は共有された計算予算の下でリクエスト群全体の効用を最大化するよう複数LLMへ協調的にルーティングするCoordRouteを提案し、API費用やGPUクラスタ容量という推論リソース配分に関連するものの、機構はリクエスト単位のモデル選択ポリシーであり推論実行系そのものの改善ではないためborderlineとした。",
+      "first_checked_at": "2026-11-29T23:08:01+00:00",
+      "last_checked_at": "2026-11-29T23:08:01+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CoordRoute: Coordinated Multi-Model Routing for Maximum Compute-Budget Utility"
+    },
+    "arXiv:2611.33844": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.33844",
+      "identity_tokens": [
+        "arXiv:2611.33844"
+      ],
+      "reason": "要旨を確認した結果、本論文はRAGパイプラインで異種rerankerを組み合わせ、キャッシュ可能な表現を共有する軽量スコアラーでオンラインの枝刈りを1.57〜1.88倍高速化すると報告しており、検索段の処理効率への貢献はあるものの、対象はreranking段でありLLM推論・サービング機構への直接貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-11-29T23:08:01+00:00",
+      "last_checked_at": "2026-11-29T23:08:01+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "When Rerankers Work Together: Better and Faster Reranking without Joint Training"
+    },
+    "arXiv:2611.33735": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.33735",
+      "identity_tokens": [
+        "arXiv:2611.33735"
+      ],
+      "reason": "要旨を確認した結果、本論文はAIグラス・スマートフォン・クラウドサーバ間でリクエストを意図に応じて振り分けるJOVE ICEというcloud-edge-device協調フレームワークを提案し、推論の配置・振り分けに関連するものの、主対象はグラス向けアシスタントの応用ワークロード支援であり、推論システムとしての評価・機構の新規性は要旨上弱いためborderlineとした。",
+      "first_checked_at": "2026-11-29T23:08:01+00:00",
+      "last_checked_at": "2026-11-29T23:08:01+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "JOVE ICE: Intent Guided Cloud Edge Device Collaboration for AI Glasses"
+    },
+    "arXiv:2409.07331": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2409.07331",
+      "identity_tokens": [
+        "arXiv:2409.07331"
+      ],
+      "reason": "全文読解の結果、本論文の主貢献は知識ベース視覚質問応答（KB-VQA）の精度向上であり、提案RACCは検索文書を学習可能なプロンプトへ圧縮し下流の凍結したマルチモーダルモデルの各層へKVキャッシュ形式の変調として注入する応用固有の枠組みである。推論遅延22.0〜59.7%減という効率の主張は単一構成での比較に限られ、汎用的な推論システム技術（KVキャッシュ管理、サービング、圧縮基盤）への直接の技術的貢献は薄いため、推論システム対象としては境界と判定する。",
+      "first_checked_at": "2026-11-29T23:08:02+00:00",
+      "last_checked_at": "2026-11-29T23:08:02+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "7",
+        "9",
+        ":",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Learning to Compress Contexts for Efficient Knowledge-based Visual Question Answering"
+    },
+    "arXiv:2610.35489": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.35489",
+      "identity_tokens": [
+        "arXiv:2610.35489"
+      ],
+      "reason": "全文の主目的は、身体性エージェントの3D視覚質問応答（ScanQA・SQA3D）という特定応用を、帯域制限と雑音のある無線チャネル越しにクラウド・エッジ協調で実行することであり、中核技術はトークン枝刈り（LGS-HTP）よりもむしろ信号対雑音比適応型の統合符号化・チャネル符号化（T-JSCC）による伝送圧縮と耐雑音伝送にある。評価指標もTop-1 EMとCIDErというタスク精度とチャネルSNRへの頑健性が中心で、LVLM推論の遅延・スループット・サービングといった推論システム面の評価は計算量の付随的な報告に留まるため、推論システムへの直接の技術的貢献は薄く境界事例と判断した。",
+      "first_checked_at": "2026-11-29T23:08:03+00:00",
+      "last_checked_at": "2026-11-29T23:08:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "TP-JSCC: Efficient Token Pruning and Joint Source-Channel Coding for LVLMs-based 3D-VQA in Cloud-Edge Collaboration"
+    },
+    "arXiv:2403.15069": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2403.15069",
+      "identity_tokens": [
+        "arXiv:2403.15069"
+      ],
+      "reason": "全文読解の結果、本論文の対象は視覚Transformer（ViT）専用であり、評価ワークロードはViT・PVT・Swin・Focal・Twins・CSWinのImageNet画像分類のみで、LLM・言語モデル・自己回帰デコード・KVキャッシュ・サービングは一切扱われていない。入力画像サイズが固定でワークロードが決定的であることを前提にコンパイル時に配置を決める方式であり、LLM推論システムへの直接の適用はない。一方で、計算ブランチの細粒度分割、整数線形計画によるスケジューリング、ローカル・グローバル相互作用を意識した配置という機構自体はTransformer推論のハードウェア編成技術として汎用性を持つため、完全な対象外ではなくLLM推論システム対象としては境界と判定する。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "1",
+        "3",
+        "4",
+        "5",
+        "6",
+        "8",
+        "9",
+        ":",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Allspark: Workload Orchestration for Visual Transformers on Processing In-Memory Systems"
+    },
+    "arXiv:2510.09696": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.09696",
+      "identity_tokens": [
+        "arXiv:2510.09696"
+      ],
+      "reason": "全文は枝刈り・二値量子化・低ランク分解へ共通に使える学習時の滑らかな移行手法であり、評価は画像分類と言語理解の小規模モデルの精度のみで、大規模言語モデルの推論速度・遅延・メモリの実測や推論システムへの具体的な適用が確認できないため、推論向け圧縮としての関連は間接的で境界事例と判断した。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Vanishing Contributions: A Unified Framework for Smooth and Iterative Model Compression"
     }
   }
 }

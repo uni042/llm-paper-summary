@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-281c59d0c0e5cfc6-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.34161",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.34161",
+    "identity_tokens": [
+      "arXiv:2611.34161"
+    ],
+    "reason": "要旨を確認した結果、本論文は共有された計算予算の下でリクエスト群全体の効用を最大化するよう複数LLMへ協調的にルーティングするCoordRouteを提案し、API費用やGPUクラスタ容量という推論リソース配分に関連するものの、機構はリクエスト単位のモデル選択ポリシーであり推論実行系そのものの改善ではないためborderlineとした。",
+    "first_checked_at": "2026-11-29T23:08:01+00:00",
+    "last_checked_at": "2026-11-29T23:08:01+00:00",
+    "linked_from": [
+      "latest_search arxiv_api"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "CoordRoute: Coordinated Multi-Model Routing for Maximum Compute-Budget Utility"
+  },
+  "processed_at": "2026-11-29T23:08:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-281c59d0c0e5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

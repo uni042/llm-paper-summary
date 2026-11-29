@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-281c59d0c0e5cfc6-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2611.34623",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2611.34623",
+    "identity_tokens": [
+      "arXiv:2611.34623"
+    ],
+    "reason": "要旨を確認した結果、本論文はModel-as-a-Serviceのセキュリティ保証を5層スタックと信頼境界で体系化し120件の研究と50件の防御を分類・評価するサーベイであり、対象はクラウドモデルサービスのセキュリティ整理であって、LLM推論・サービングの性能機構への技術的貢献は要旨に示されていないため対象外とした。",
+    "first_checked_at": "2026-11-29T23:08:02+00:00",
+    "last_checked_at": "2026-11-29T23:08:02+00:00",
+    "linked_from": [
+      "latest_search arxiv_api"
+    ],
+    "title": "From Models to Services: Systematizing Security Assurance for Model-as-a-Service"
+  },
+  "processed_at": "2026-11-29T23:08:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-281c59d0c0e5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

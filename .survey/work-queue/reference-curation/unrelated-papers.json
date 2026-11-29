@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-11-29T22:18:25+00:00",
-  "record_count": 19467,
+  "updated_at": "2026-11-29T23:08:05+00:00",
+  "record_count": 19546,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -277964,6 +277964,1112 @@
         "worker-worklist discovery_review"
       ],
       "title": "Edinburgh Research Explorer Language Modeling, Lexical Translation, Reordering: The Training Process of NMT through the Lens of Classical SMT"
+    },
+    "arXiv:2611.33584": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.33584",
+      "identity_tokens": [
+        "arXiv:2611.33584"
+      ],
+      "reason": "タイトル自体がLLMエージェントが金融知識グラフをどう変えるかのサーベイであることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:01+00:00",
+      "last_checked_at": "2026-11-29T23:08:01+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "How LLM Agents Reshape Financial Knowledge Graphs: A Survey"
+    },
+    "arXiv:2611.34907": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34907",
+      "identity_tokens": [
+        "arXiv:2611.34907"
+      ],
+      "reason": "要旨を確認した結果、本論文は長時間の対話的動画生成で人物・物体の一貫性を保つため、別GPU上のメモリエージェントがエンティティ記憶を構築し生成器のattention sinkへ事前投入するAgentic LongLiveの提案であり、主目的は動画生成の物語一貫性という応用品質であって、LLM推論・サービング機構への貢献は要旨に示されていないため対象外とした。",
+      "first_checked_at": "2026-11-29T23:08:01+00:00",
+      "last_checked_at": "2026-11-29T23:08:01+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Agentic LongLive: Asynchronous Agentic Memory for Long Video Generation"
+    },
+    "arXiv:2611.34770": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34770",
+      "identity_tokens": [
+        "arXiv:2611.34770"
+      ],
+      "reason": "要旨を確認した結果、本論文はLLM時代のサイバー防御において、攻撃者ごとの永続状態を持つハニーポットで攻撃者に多くのコストを払わせるstateful deceptionをDeception Exchange Rateで定式化する研究であり、対象は侵入防御の経済性というセキュリティ応用であって、LLM推論システム機構への貢献はないため対象外とした。",
+      "first_checked_at": "2026-11-29T23:08:01+00:00",
+      "last_checked_at": "2026-11-29T23:08:01+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Make the Adversary Spend More: Stateful Deception as a Cost-Exchange Primitive for AI-Era Cyber Defense"
+    },
+    "arXiv:2611.34657": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34657",
+      "identity_tokens": [
+        "arXiv:2611.34657"
+      ],
+      "reason": "要旨を確認した結果、本論文は動画中の反復回数を数える課題に対し、コーデックの動き情報を数え上げの仮説検証に使うCoDiCountを凍結した拡散VLMのdenoising過程へ適用する研究であり、対象は動画理解の精度という応用課題であって、推論の高速化・メモリ等のシステム機構への貢献は要旨にないため対象外とした。",
+      "first_checked_at": "2026-11-29T23:08:02+00:00",
+      "last_checked_at": "2026-11-29T23:08:02+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Counting Beyond Frames: Codec Motion Tells Frozen Diffusion VLMs How Many"
+    },
+    "arXiv:2611.34623": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34623",
+      "identity_tokens": [
+        "arXiv:2611.34623"
+      ],
+      "reason": "要旨を確認した結果、本論文はModel-as-a-Serviceのセキュリティ保証を5層スタックと信頼境界で体系化し120件の研究と50件の防御を分類・評価するサーベイであり、対象はクラウドモデルサービスのセキュリティ整理であって、LLM推論・サービングの性能機構への技術的貢献は要旨に示されていないため対象外とした。",
+      "first_checked_at": "2026-11-29T23:08:02+00:00",
+      "last_checked_at": "2026-11-29T23:08:02+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "From Models to Services: Systematizing Security Assurance for Model-as-a-Service"
+    },
+    "arXiv:2611.34207": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34207",
+      "identity_tokens": [
+        "arXiv:2611.34207"
+      ],
+      "reason": "要旨を確認した結果、本論文は大規模視覚言語モデルの幻覚を抑えるため、対照デコーディングの一部を注意機構側へ移したAttention Contrastive Decodingを提案する研究であり、目的は生成の事実性・一貫性の改善という品質課題であって、推論スループットやメモリ等のシステム機構への貢献は要旨にないため対象外とした。",
+      "first_checked_at": "2026-11-29T23:08:02+00:00",
+      "last_checked_at": "2026-11-29T23:08:02+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Beyond Logits: Coherent Hallucination Mitigation via Attention Contrastive Decoding"
+    },
+    "arXiv:2611.34183": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34183",
+      "identity_tokens": [
+        "arXiv:2611.34183"
+      ],
+      "reason": "要旨を確認した結果、本論文は教師LLMのChain-of-Thoughtベクトルを軽量な線形プロジェクタで小さい学生モデルへ転移するLightweight Reasoning Transferの研究であり、対象は推論能力のモデル間転移という学習・適応手法であって、推論実行時のシステム機構への直接貢献は要旨に示されていないため対象外とした。",
+      "first_checked_at": "2026-11-29T23:08:02+00:00",
+      "last_checked_at": "2026-11-29T23:08:02+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Lightweight Reasoning Transfer via Chain-of-Thought Vector Projection"
+    },
+    "arXiv:2611.34162": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34162",
+      "identity_tokens": [
+        "arXiv:2611.34162"
+      ],
+      "reason": "要旨を確認した結果、本論文は音声・映像の時間的整合に対するAV-LLMの感度を調べ、整合を崩した条件との対照で予測を補正するModality-Shift Contrastive Decodingを提案する研究であり、目的は音声映像理解の精度改善であって、推論システムの効率機構への貢献は要旨に確認できないため対象外とした。",
+      "first_checked_at": "2026-11-29T23:08:02+00:00",
+      "last_checked_at": "2026-11-29T23:08:02+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Modality-Shift Contrastive Decoding for Temporally Grounded Audio-Visual Understanding"
+    },
+    "arXiv:2611.33823": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.33823",
+      "identity_tokens": [
+        "arXiv:2611.33823"
+      ],
+      "reason": "要旨を確認した結果、本論文はマスク拡散言語モデルにおけるdependency-ready decodingというトークン解禁順序の原則を、実践・理論の両面から精度の観点で検証する分析研究であり、対象はデコーディング順序と正答率の関係であって、推論スループット・メモリ等のシステム機構への直接貢献は要旨に示されていないため対象外とした。",
+      "first_checked_at": "2026-11-29T23:08:02+00:00",
+      "last_checked_at": "2026-11-29T23:08:02+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Pitfalls of Dependency-Ready Decoding for Masked Diffusion Language Models"
+    },
+    "arXiv:2611.33621": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.33621",
+      "identity_tokens": [
+        "arXiv:2611.33621"
+      ],
+      "reason": "要旨を確認した結果、本論文は視覚言語モデルによる自動運転プランニングでgreedy decodingが良い軌跡を取りこぼすことを示し、複数候補をサンプリングして検証するSample-and-Verifyを提案する研究であり、対象は運転計画という応用分野の軌跡選択であって、LLM推論システム機構への貢献は要旨にないため対象外とした。",
+      "first_checked_at": "2026-11-29T23:08:02+00:00",
+      "last_checked_at": "2026-11-29T23:08:02+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Greedy Decoding Hides Good Plans: Sample-and-Verify Planning for Vision-Language Driving Models"
+    },
+    "arXiv:2611.33580": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.33580",
+      "identity_tokens": [
+        "arXiv:2611.33580"
+      ],
+      "reason": "要旨を確認した結果、本論文は凍結したVideo-LLMの意味トークンで生成型動画圧縮を誘導するLLMVCを提案し、意味特徴と視覚特徴の双方向注意でエンコーディングを改善する研究であり、対象は動画コーデックという応用分野であって、LLM推論・サービング機構への貢献は要旨に示されていないため対象外とした。",
+      "first_checked_at": "2026-11-29T23:08:02+00:00",
+      "last_checked_at": "2026-11-29T23:08:02+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "LLMVC: Large Language Model-Guided Generative Video Compression"
+    },
+    "arXiv:2611.34928": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34928",
+      "identity_tokens": [
+        "arXiv:2611.34928"
+      ],
+      "reason": "要旨を確認した結果、本論文は困難な数学問題の事後学習用に、不合格の推論トレースを分解し不確実性の高いステップへ代替候補を生成して多様な正解トレースを採掘するDARTの提案であり、対象は数学推論データの学習用収集であって、推論システム機構への貢献は要旨に確認できないため対象外とした。",
+      "first_checked_at": "2026-11-29T23:08:02+00:00",
+      "last_checked_at": "2026-11-29T23:08:02+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Diverse Alternative Reasoning Traces for Hard Math Problems"
+    },
+    "arXiv:2611.34881": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34881",
+      "identity_tokens": [
+        "arXiv:2611.34881"
+      ],
+      "reason": "要旨を確認した結果、本論文は物体認識における典型性バイアス、すなわち典型的な近傍物体から対象を予測してしまう失敗様式を、現代の視覚スタック横断で診断するフレームワークの研究であり、対象は視覚認識のバイアス分析という評価研究であって、LLM推論・サービングとは無関係なため対象外とした。",
+      "first_checked_at": "2026-11-29T23:08:02+00:00",
+      "last_checked_at": "2026-11-29T23:08:02+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Stranger Things: When Objects Appear Without Their Typical Neighbors"
+    },
+    "arXiv:2611.34831": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34831",
+      "identity_tokens": [
+        "arXiv:2611.34831"
+      ],
+      "reason": "要旨を確認した結果、本論文は知識蒸留で生じた学生モデルの信頼性低下を、蒸留コーパスなしにproximal Bregman応答関数で局所的に修復する枠組みの提案であり、対象は蒸留モデルの学習・修復手法であって、推論実行時のシステム機構への直接貢献は要旨に示されていないため対象外とした。",
+      "first_checked_at": "2026-11-29T23:08:02+00:00",
+      "last_checked_at": "2026-11-29T23:08:02+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Repairing the Trustworthiness of Distilled Language Models"
+    },
+    "arXiv:2611.33926": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.33926",
+      "identity_tokens": [
+        "arXiv:2611.33926"
+      ],
+      "reason": "タイトル自体がAIエージェントを離散要素法シミュレーションへMCPで接続する応用であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:02+00:00",
+      "last_checked_at": "2026-11-29T23:08:02+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Connecting AI Agents to Live Discrete Element Simulations via the Model Context Protocol"
+    },
+    "arXiv:2611.33913": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.33913",
+      "identity_tokens": [
+        "arXiv:2611.33913"
+      ],
+      "reason": "タイトル自体がハロゲン化物ペロブスカイトナノ結晶のリガンド設計という材料応用であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:02+00:00",
+      "last_checked_at": "2026-11-29T23:08:02+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "PerovAgent: Autonomous Ligand Design for Halide Perovskite Nanocrystals"
+    },
+    "arXiv:2611.33911": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.33911",
+      "identity_tokens": [
+        "arXiv:2611.33911"
+      ],
+      "reason": "タイトル自体が四足歩行ロボットのタスク・動作計画へのLLM応用であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:02+00:00",
+      "last_checked_at": "2026-11-29T23:08:02+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "CoTAMP: Cooperative Task and Motion Planning for Quadruped Robots with Large Language Models"
+    },
+    "arXiv:2611.33897": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.33897",
+      "identity_tokens": [
+        "arXiv:2611.33897"
+      ],
+      "reason": "タイトル自体が医療推論エージェントのツール使用経験のスケーリングであることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:02+00:00",
+      "last_checked_at": "2026-11-29T23:08:02+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "EATS: Scaling Tool-Use Experience for Medical Reasoning Agents"
+    },
+    "arXiv:2611.33848": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.33848",
+      "identity_tokens": [
+        "arXiv:2611.33848"
+      ],
+      "reason": "タイトル自体が対話型模擬実験でLLMの未知化学物質同定を測るベンチマークであることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:02+00:00",
+      "last_checked_at": "2026-11-29T23:08:02+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "ChemDeduce: Benchmarking LLMs for Unknown Chemical Identification through Interactive Simulated Experiments"
+    },
+    "arXiv:2611.33842": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.33842",
+      "identity_tokens": [
+        "arXiv:2611.33842"
+      ],
+      "reason": "タイトル自体がスーパーピクセル分類として再構成するMLLM画像セグメンテーションであることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:02+00:00",
+      "last_checked_at": "2026-11-29T23:08:02+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "SPiXSeg: Rethinking MLLM-based Image Segmentation as Superpixel Classification"
+    },
+    "arXiv:2611.33841": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.33841",
+      "identity_tokens": [
+        "arXiv:2611.33841"
+      ],
+      "reason": "タイトル自体が画像なしでのLLMの幾何的想像力という認知評価であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:02+00:00",
+      "last_checked_at": "2026-11-29T23:08:02+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "The Missing Root: Geometric Imagination Without Images in Large Language Models"
+    },
+    "arXiv:2611.33836": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.33836",
+      "identity_tokens": [
+        "arXiv:2611.33836"
+      ],
+      "reason": "タイトル自体がMLLMによる小さい脳転移の検出という医療応用であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:02+00:00",
+      "last_checked_at": "2026-11-29T23:08:02+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Can Its Own Misses Teach an MLLM to Find Small Brain Metastases?"
+    },
+    "arXiv:2611.33835": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.33835",
+      "identity_tokens": [
+        "arXiv:2611.33835"
+      ],
+      "reason": "タイトル自体が都市シーン理解のためのシーングラフ付き対照学習であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:02+00:00",
+      "last_checked_at": "2026-11-29T23:08:02+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "3D CoCa v3: Contrastive Learners with Scene Graphs for Urban Scene Understanding"
+    },
+    "arXiv:2611.33788": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.33788",
+      "identity_tokens": [
+        "arXiv:2611.33788"
+      ],
+      "reason": "タイトル自体が自然言語条件による縦断的患者軌跡の生成という医療応用であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:02+00:00",
+      "last_checked_at": "2026-11-29T23:08:02+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "InterGenEHR$^+$: An Interactive Framework for Natural Language-Conditioned Generation of Longitudinal Patient Trajectories"
+    },
+    "arXiv:2611.33748": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.33748",
+      "identity_tokens": [
+        "arXiv:2611.33748"
+      ],
+      "reason": "タイトル自体がLLM支援によるRTLバグ修復というハードウェア設計応用であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:02+00:00",
+      "last_checked_at": "2026-11-29T23:08:02+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "REFORGE: LLM-Assisted RTL Bug Repair with Structured Context and Verification Feedback"
+    },
+    "arXiv:2611.33727": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.33727",
+      "identity_tokens": [
+        "arXiv:2611.33727"
+      ],
+      "reason": "タイトル自体が高齢者の日常生活における音声LLMコンパニオンの実地研究であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:02+00:00",
+      "last_checked_at": "2026-11-29T23:08:02+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Knocking on Minds Door; A Mixed-Methods Field Study of a Voice LLM Companion in Older Adults Daily Lives"
+    },
+    "arXiv:2611.33712": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.33712",
+      "identity_tokens": [
+        "arXiv:2611.33712"
+      ],
+      "reason": "タイトル自体がLLM支援による電力コンバータ設計の反復修復であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:02+00:00",
+      "last_checked_at": "2026-11-29T23:08:02+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "PowerFix: Physics-Guided Iterative Repair for LLM-Assisted Power Converter Design"
+    },
+    "arXiv:2611.33700": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.33700",
+      "identity_tokens": [
+        "arXiv:2611.33700"
+      ],
+      "reason": "タイトル自体が会話型データ分析のための自己進化スポーツエージェントであることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:03+00:00",
+      "last_checked_at": "2026-11-29T23:08:03+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Sports Agent: A Self-Evolving System for Conversational Data Analytics"
+    },
+    "arXiv:2611.33682": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.33682",
+      "identity_tokens": [
+        "arXiv:2611.33682"
+      ],
+      "reason": "タイトル自体がワールドモデルによるUAVデータ合成のスケーリングであることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:03+00:00",
+      "last_checked_at": "2026-11-29T23:08:03+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "WorldUAV: Scaling UAV Data Synthesis via World Models"
+    },
+    "arXiv:2611.33661": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.33661",
+      "identity_tokens": [
+        "arXiv:2611.33661"
+      ],
+      "reason": "タイトル自体が系統連系インバータの動的モデル発見という電力システム応用であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:03+00:00",
+      "last_checked_at": "2026-11-29T23:08:03+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "DynaSeek: Large Language Model-Driven Hybrid Dynamic Model Discovery for Grid-Tied Inverters from Limited Measurements"
+    },
+    "arXiv:2611.33653": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.33653",
+      "identity_tokens": [
+        "arXiv:2611.33653"
+      ],
+      "reason": "タイトル自体が多言語ECクエリ理解のための系列から構造への生成であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:03+00:00",
+      "last_checked_at": "2026-11-29T23:08:03+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "OneQuery: Unified Sequence-to-Structure Generation for Multilingual E-commerce Query Understanding"
+    },
+    "arXiv:2611.33643": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.33643",
+      "identity_tokens": [
+        "arXiv:2611.33643"
+      ],
+      "reason": "タイトル自体が口腔内3Dスキャンによるう蝕スクリーニングのベンチマークという歯科応用であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:03+00:00",
+      "last_checked_at": "2026-11-29T23:08:03+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "CariesBench: A Hierarchical Multi-view Benchmark for Dental Caries Screening and Diagnostic Reasoning from 3D Intraoral Scans"
+    },
+    "arXiv:2611.33615": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.33615",
+      "identity_tokens": [
+        "arXiv:2611.33615"
+      ],
+      "reason": "タイトル自体が自然画像からの学習と数感覚の解明という認知科学研究であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:03+00:00",
+      "last_checked_at": "2026-11-29T23:08:03+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Learning from Natural Images Untangles Number Sense"
+    },
+    "arXiv:2611.33588": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.33588",
+      "identity_tokens": [
+        "arXiv:2611.33588"
+      ],
+      "reason": "タイトル自体が言語モデルによる3D手話生成という応用生成タスクであることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:03+00:00",
+      "last_checked_at": "2026-11-29T23:08:03+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "SEEL: Towards End-to-End 3D Sign Generation with Language Models"
+    },
+    "arXiv:2611.34751": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34751",
+      "identity_tokens": [
+        "arXiv:2611.34751"
+      ],
+      "reason": "要旨を確認した結果、本論文は数学理論を文脈として与えることがLLMソルバーのpass@1と正解トークン数へ与える価値を測定し、理論の自己生成・統合を検討する研究であり、対象は文脈内での問題解決能力の分析であって、推論サービングやメモリ等のシステム機構への貢献は要旨にないため対象外とした。",
+      "first_checked_at": "2026-11-29T23:08:03+00:00",
+      "last_checked_at": "2026-11-29T23:08:03+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "What Is a Theory Worth to an LLM Solver? Measuring, Inducing, and Merging Theories in Context"
+    },
+    "arXiv:2611.34440": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34440",
+      "identity_tokens": [
+        "arXiv:2611.34440"
+      ],
+      "reason": "要旨を確認した結果、本論文はエージェントの失敗軌跡への言語的監督をハイパーネットワークで低ランク重み更新へ変換し、テスト時に重みを調整するvSFTの提案であり、対象はテスト時学習という適応手法であって、推論システムの効率機構への直接貢献は要旨に示されていないため対象外とした。",
+      "first_checked_at": "2026-11-29T23:08:03+00:00",
+      "last_checked_at": "2026-11-29T23:08:03+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "vSFT: Learning to Verbally Tune Agents at Test Time"
+    },
+    "arXiv:2611.33706": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.33706",
+      "identity_tokens": [
+        "arXiv:2611.33706"
+      ],
+      "reason": "要旨を確認した結果、本論文はMLLMの幻覚を抑えるため外部視覚ツールによる証拠取得と検証を明示的な実行パイプラインとして構成する視覚エージェントEVAの提案であり、目的はマルチモーダル推論の信頼性改善であって、推論スループット・メモリ等のシステム機構への貢献は要旨にないため対象外とした。",
+      "first_checked_at": "2026-11-29T23:08:03+00:00",
+      "last_checked_at": "2026-11-29T23:08:03+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "EVA: Evidence-seeking Visual Agent for Hallucination-Resistant Multimodal Reasoning"
+    },
+    "arXiv:2611.33612": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.33612",
+      "identity_tokens": [
+        "arXiv:2611.33612"
+      ],
+      "reason": "要旨を確認した結果、本論文はツール使用エージェントが成功・失敗の軌跡から手続き記憶を作り継続的に自己改善するDual-Polarity Memoryワークフローの研究であり、対象はエージェントの学習・適応の仕組みであって、LLM推論・サービングの実行機構への直接貢献は要旨に示されていないため対象外とした。",
+      "first_checked_at": "2026-11-29T23:08:03+00:00",
+      "last_checked_at": "2026-11-29T23:08:03+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Failure Broadens, Success Sharpens: Continual Adaptation of Tool-Use Agents Across Diverse Tasks with Dual-Polarity Memory"
+    },
+    "arXiv:2611.33563": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.33563",
+      "identity_tokens": [
+        "arXiv:2611.33563"
+      ],
+      "reason": "要旨を確認した結果、本論文は自動科学仮説生成のために細粒度のインスピレーショングラフと役割分担したマルチエージェント協調を組み合わせるFIG-MACの提案であり、対象は科学仮説生成という応用タスクであって、LLM推論システム機構への貢献は要旨に確認できないため対象外とした。",
+      "first_checked_at": "2026-11-29T23:08:03+00:00",
+      "last_checked_at": "2026-11-29T23:08:03+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "FIG-MAC: A Fine-grained Inspiration Graph Empowered Multi-Agent Collaboration for Automated Scientific Hypothesis Generation"
+    },
+    "arXiv:2611.34247": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34247",
+      "identity_tokens": [
+        "arXiv:2611.34247"
+      ],
+      "reason": "タイトル自体が新規薬物標的の優先付けをLLMが予測したか既知だったかの評価であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Did the Model Forecast It, or Already Know It? Evaluating Large Language Models for Novel Drug-Target Prioritisation with a Temporal Knowledge-Graph Oracle"
+    },
+    "arXiv:2611.34214": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34214",
+      "identity_tokens": [
+        "arXiv:2611.34214"
+      ],
+      "reason": "タイトル自体が住宅市場とデジタル痕跡による近隣変化の経済・社会分析であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Beyond Gentrification: quantifying the economic, social and cultural dimensions of neighbourhood change through housing markets and digital traces"
+    },
+    "arXiv:2611.34190": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34190",
+      "identity_tokens": [
+        "arXiv:2611.34190"
+      ],
+      "reason": "タイトル自体が反復サンプリング下で検出可能なLLM透かし（ウォーターマーキング）であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "SOLO: Towards Sample-Faithful and Detectable LLM Watermarking under Repeated Sampling via Content-Anchored Single-Owner Contexts"
+    },
+    "arXiv:2611.34188": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34188",
+      "identity_tokens": [
+        "arXiv:2611.34188"
+      ],
+      "reason": "タイトル自体が間接プロンプトインジェクションへの学習不要な防御というセキュリティ研究であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "MINE: A Training-Free Defense against Indirect Prompt Injection via Mutual Information and Embedding Variance"
+    },
+    "arXiv:2611.34179": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34179",
+      "identity_tokens": [
+        "arXiv:2611.34179"
+      ],
+      "reason": "タイトル自体が心の語彙における慣習化と較正の心理言語学的研究であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Familiar Words, Unfamiliar Minds: Conventionalization without Calibration in the Vocabulary of Mind"
+    },
+    "arXiv:2611.34175": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34175",
+      "identity_tokens": [
+        "arXiv:2611.34175"
+      ],
+      "reason": "タイトル自体がLDPC符号のための意味的Tannerグラフ復号という通信符号化であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Semantic Tanner-Graph Decoding for LDPC Codes"
+    },
+    "arXiv:2611.34152": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34152",
+      "identity_tokens": [
+        "arXiv:2611.34152"
+      ],
+      "reason": "タイトル自体がマルチモーダルLLMが視覚と計画の間で失敗する箇所の分析であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Lost in the Grid: Where Multimodal LLMs Fail Between Seeing and Planning"
+    },
+    "arXiv:2611.34126": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34126",
+      "identity_tokens": [
+        "arXiv:2611.34126"
+      ],
+      "reason": "タイトル自体が部分的な証拠から動画LLMが推測できるかの評価であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Out of Sight, Not Out of Clues: Can Video LLMs Guess from Partial Evidence?"
+    },
+    "arXiv:2611.34121": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34121",
+      "identity_tokens": [
+        "arXiv:2611.34121"
+      ],
+      "reason": "タイトル自体が致死的ドローンエージェントの行動境界の不安定性という安全分析であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Unstable Action Boundaries in Lethal Drone Agents"
+    },
+    "arXiv:2611.34120": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34120",
+      "identity_tokens": [
+        "arXiv:2611.34120"
+      ],
+      "reason": "タイトル自体がM&A法務デューデリジェンスへのAI支援という法務応用であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "From Data Room to Report: End-to-End AI Support for M&A Legal Due Diligence"
+    },
+    "arXiv:2611.34098": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34098",
+      "identity_tokens": [
+        "arXiv:2611.34098"
+      ],
+      "reason": "タイトル自体が政治家のSNS投稿を通じたLLMの政治的立場の評価ベンチマークであることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Whose Side Are You On? A Framework and Benchmark for Assessing LLM Political Stances through Politicians Social Media Posts"
+    },
+    "arXiv:2611.34078": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34078",
+      "identity_tokens": [
+        "arXiv:2611.34078"
+      ],
+      "reason": "タイトル自体がマルチモーダル継続指示チューニングのためのプロジェクタ部分空間最適化という学習手法であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Projector Subspace Optimization for Multimodal Continual Instruction Tuning"
+    },
+    "arXiv:2611.34067": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34067",
+      "identity_tokens": [
+        "arXiv:2611.34067"
+      ],
+      "reason": "タイトル自体がストリーミング3Dアフォーダンス接地という3D理解の応用であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "When to Respond, Where to Ground: Streaming 3D Affordance Grounding"
+    },
+    "arXiv:2611.34024": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34024",
+      "identity_tokens": [
+        "arXiv:2611.34024"
+      ],
+      "reason": "タイトル自体が日本の医療LLM評価のためのHealthBench地域化ベンチマークであることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "JHealthBench-L: Clinician-Reviewed Localization of HealthBench for Rubric-Based Medical LLM Evaluation in Japan"
+    },
+    "arXiv:2611.34016": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34016",
+      "identity_tokens": [
+        "arXiv:2611.34016"
+      ],
+      "reason": "タイトル自体が言語モデルのウクライナ語文法能力の評価であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Evaluating Ukrainian Grammatical Competence in Language Models: Probability Versus Prompting"
+    },
+    "arXiv:2611.33991": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.33991",
+      "identity_tokens": [
+        "arXiv:2611.33991"
+      ],
+      "reason": "タイトル自体が動的空間知能の定量的運動学理解ベンチマークであることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "QK-Bench: Benchmarking Quantitative Kinematic Understanding for Dynamic Spatial Intelligence"
+    },
+    "arXiv:2611.33972": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.33972",
+      "identity_tokens": [
+        "arXiv:2611.33972"
+      ],
+      "reason": "タイトル自体が凍結エンコーダ上での勾配なし微調整による分類器構築という学習手法であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Fine-Tuning Without Gradients? Closed-Form, LLM-Written Classifiers on a Frozen Encoder"
+    },
+    "arXiv:2611.33966": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.33966",
+      "identity_tokens": [
+        "arXiv:2611.33966"
+      ],
+      "reason": "タイトル自体がLLM誘導の学習と解釈による自動数学発見であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "PatternMiner: Automated Mathematical Discovery Through LLM-Guided Training and Interpretation of Small Models"
+    },
+    "arXiv:2611.33961": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.33961",
+      "identity_tokens": [
+        "arXiv:2611.33961"
+      ],
+      "reason": "タイトル自体が物理法則の無次元スケーリング則をエージェントが発見する研究であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "AI Buckingham: Agentic Discovery of Dimensionless Scaling Laws Across Physical Regimes"
+    },
+    "arXiv:2611.33935": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.33935",
+      "identity_tokens": [
+        "arXiv:2611.33935"
+      ],
+      "reason": "タイトル自体が全スライド病理画像エージェントのベイズ推論という医療応用であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "BayesPath: Reliability-Aware Bayesian Reasoning for Whole-Slide Pathology Agents"
+    },
+    "arXiv:2611.34925": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34925",
+      "identity_tokens": [
+        "arXiv:2611.34925"
+      ],
+      "reason": "タイトル自体が海洋ロボティクスのシミュレーションスイートとベンチマークであることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine Robotics"
+    },
+    "arXiv:2611.34868": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34868",
+      "identity_tokens": [
+        "arXiv:2611.34868"
+      ],
+      "reason": "タイトル自体が通信分野におけるLLMのセキュリティ・プライバシー・倫理のサーベイであることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "A Survey of Security, Privacy, and Ethics of Large Language Models in Telecom"
+    },
+    "arXiv:2611.34848": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34848",
+      "identity_tokens": [
+        "arXiv:2611.34848"
+      ],
+      "reason": "タイトル自体が時系列推論におけるタイムスタンプの役割であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Put the World Back: Timestamps Matter in Time Series Reasoning"
+    },
+    "arXiv:2611.34832": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34832",
+      "identity_tokens": [
+        "arXiv:2611.34832"
+      ],
+      "reason": "タイトル自体がことわざを通じた集合的規範の言語学的研究であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Proverbs As A Window On Collective Prescriptions"
+    },
+    "arXiv:2611.34819": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34819",
+      "identity_tokens": [
+        "arXiv:2611.34819"
+      ],
+      "reason": "タイトル自体がLLMの脆弱性配慮型関係安全性の測定という安全性評価であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "VulnSafe: Measuring Vulnerability-Aware Relational Safety in Large Language Models"
+    },
+    "arXiv:2611.34785": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34785",
+      "identity_tokens": [
+        "arXiv:2611.34785"
+      ],
+      "reason": "タイトル自体が合成ペルソナバンクによるユーザープロンプトの文体拡張であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank"
+    },
+    "arXiv:2611.34686": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34686",
+      "identity_tokens": [
+        "arXiv:2611.34686"
+      ],
+      "reason": "タイトル自体が非侵襲的な脳信号からテキストを生成するbrain-to-textの技術報告であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Technical Report MEG2text: Beyond Alignment in Non-Invasive Brain-to-Text"
+    },
+    "arXiv:2611.34635": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34635",
+      "identity_tokens": [
+        "arXiv:2611.34635"
+      ],
+      "reason": "タイトル自体が小規模言語エージェントをゼロから学習させる研究であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "ZeroHero: Training Small Language Agents from Scratch"
+    },
+    "arXiv:2611.34598": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34598",
+      "identity_tokens": [
+        "arXiv:2611.34598"
+      ],
+      "reason": "タイトル自体がMLLMの幻覚を自動評価するプロービングフレームワークであることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "SEAM: A Self-Evolving and Adaptive Probing Framework for Automatic MLLM Hallucination Evaluation"
+    },
+    "arXiv:2611.34575": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34575",
+      "identity_tokens": [
+        "arXiv:2611.34575"
+      ],
+      "reason": "タイトル自体が医療マルチモーダル知能の大規模化という医療応用であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Sage-Med: Scaling Medical Multimodal Intelligence"
+    },
+    "arXiv:2611.34561": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34561",
+      "identity_tokens": [
+        "arXiv:2611.34561"
+      ],
+      "reason": "タイトル自体が連続環境での視覚言語ナビゲーションの学習であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Compact Vision-Language Navigation in Continuous Environmentsvia On-Policy Training and Route-Bearing Output"
+    },
+    "arXiv:2611.34539": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34539",
+      "identity_tokens": [
+        "arXiv:2611.34539"
+      ],
+      "reason": "タイトル自体が患者と医療者の安全なメッセージへのコミュニケーション行動アノテーションであることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "EPPC-CARE: Staged Hierarchical Annotation of Communication Behaviors in Secure Patient-Provider Messages"
+    },
+    "arXiv:2611.34427": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34427",
+      "identity_tokens": [
+        "arXiv:2611.34427"
+      ],
+      "reason": "タイトル自体が心臓病学ガイドラインに基づく医療質問応答の幻覚緩和と評価であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Mitigating Hallucinations in Medical Question Answering on ESC Cardiology Guidelines: Evaluation and Retrieval Optimization"
+    },
+    "arXiv:2611.34400": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34400",
+      "identity_tokens": [
+        "arXiv:2611.34400"
+      ],
+      "reason": "タイトル自体が自己進化エージェントを長期タスク列で評価するベンチマークであることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "EvoLink-Bench: A Benchmark for Evaluating Self-Evolving Agents in Long-Horizon Interdependent Task Streams"
+    },
+    "arXiv:2611.34300": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34300",
+      "identity_tokens": [
+        "arXiv:2611.34300"
+      ],
+      "reason": "タイトル自体がLLMによる科学研究の技術的インパクト推定という計量分析であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Can Large Language Models Estimate the Likely Technological Impact of Scientific Research? Evidence from Biotechnology"
+    },
+    "arXiv:2611.34298": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34298",
+      "identity_tokens": [
+        "arXiv:2611.34298"
+      ],
+      "reason": "タイトル自体が双曲表現のための放射・角度ランダム射影という表現学習であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "RAP: Radial-Angular Random Projection for Hyperbolic Representations"
+    },
+    "arXiv:2611.34292": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34292",
+      "identity_tokens": [
+        "arXiv:2611.34292"
+      ],
+      "reason": "タイトル自体が逆合成と視覚的自己蒸留による対話型ウェブサイト生成であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "WebVibe: Multimodal Interactive Website Generation via Reverse Synthesis and Visual Self-Distillation"
+    },
+    "arXiv:2611.34254": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34254",
+      "identity_tokens": [
+        "arXiv:2611.34254"
+      ],
+      "reason": "タイトル自体が実行可能な化学研究環境でLLMエージェントを評価するベンチマークであることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Crucible: Evaluating LLM Agents in Executable Chemistry Research Environments"
+    },
+    "arXiv:2611.34250": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34250",
+      "identity_tokens": [
+        "arXiv:2611.34250"
+      ],
+      "reason": "タイトル自体が医療エージェントのスキル評価と進化という医療応用であることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "MedSkill-E$^{2}$: Evaluating and Evolving Skills for Medical Agents"
+    },
+    "arXiv:2611.34249": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34249",
+      "identity_tokens": [
+        "arXiv:2611.34249"
+      ],
+      "reason": "タイトル自体が視覚言語ナビゲーションのための幾何接地エージェントであることを明示しており、対象は当該分野の応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-29T23:08:04+00:00",
+      "last_checked_at": "2026-11-29T23:08:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Navigent: A Geometry-Grounded Agentic Framework for Vision Language Navigation"
     }
   }
 }

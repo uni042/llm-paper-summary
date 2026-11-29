@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-281c59d0c0e5cfc6-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2611.34162",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2611.34162",
+    "identity_tokens": [
+      "arXiv:2611.34162"
+    ],
+    "reason": "要旨を確認した結果、本論文は音声・映像の時間的整合に対するAV-LLMの感度を調べ、整合を崩した条件との対照で予測を補正するModality-Shift Contrastive Decodingを提案する研究であり、目的は音声映像理解の精度改善であって、推論システムの効率機構への貢献は要旨に確認できないため対象外とした。",
+    "first_checked_at": "2026-11-29T23:08:02+00:00",
+    "last_checked_at": "2026-11-29T23:08:02+00:00",
+    "linked_from": [
+      "latest_search arxiv_api"
+    ],
+    "title": "Modality-Shift Contrastive Decoding for Temporally Grounded Audio-Visual Understanding"
+  },
+  "processed_at": "2026-11-29T23:08:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-281c59d0c0e5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

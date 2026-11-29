@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e9af19819b468b3b-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2510.09696",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2510.09696",
+    "identity_tokens": [
+      "arXiv:2510.09696"
+    ],
+    "reason": "全文は枝刈り・二値量子化・低ランク分解へ共通に使える学習時の滑らかな移行手法であり、評価は画像分類と言語理解の小規模モデルの精度のみで、大規模言語モデルの推論速度・遅延・メモリの実測や推論システムへの具体的な適用が確認できないため、推論向け圧縮としての関連は間接的で境界事例と判断した。",
+    "first_checked_at": "2026-11-29T23:08:04+00:00",
+    "last_checked_at": "2026-11-29T23:08:04+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Vanishing Contributions: A Unified Framework for Smooth and Iterative Model Compression"
+  },
+  "processed_at": "2026-11-29T23:08:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e9af19819b46",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
