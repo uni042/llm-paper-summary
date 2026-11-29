@@ -23,7 +23,7 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - [09-kernel-runtime-compilation](../09-kernel-runtime-compilation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（138本）
+## 自動生成の論文一覧（139本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/15-inference-simulation-emulation/)
 
@@ -491,6 +491,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2025-05 · [A Scalable and Energy-Efficient Processing-in-Memory Architecture for Gen-AI](2025-e5b6adde93fa-a-scalable-and-energy-efficient-processing-in-memory-architecture-for-ge.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   HBMのバンク直近に閾値論理の極小演算要素を並べ、行列積をDRAM内部で実行するPIMで、HAIMA比で最大71倍のエネルギー効率をシミュレーションで示す。
+
+- **2025-03 · [Leveraging Compute-in-Memory for Efficient Generative Model Inference in TPUs](2025-2503.00461-leveraging-compute-in-memory-for-efficient-generative-model-inference-in.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  TPUの行列積ユニットをデジタルメモリ内計算へ置換し、重み移動のエネルギーを削りながら生成段階の行列ベクトル積を速くすることで、TPUv4i比で言語モデル最大44.2パーセントの性能改善と行列積ユニットのエネルギー最大27.3倍削減を示したアーキテクチャ探索研究である。
 
 - **2025-03 · [Fake Runs, Real Fixes - Analyzing xPU Performance Through Simulation](2025-2503.14781-fake-runs-real-fixes-analyzing-xpu-performance-through-simulation.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

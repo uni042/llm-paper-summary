@@ -16,7 +16,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 方向は異なるが、いずれも**KV cacheがdecode時のmemory容量やmemory bandwidthのボトルネックになることを直接緩和する**研究として扱う。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（736本）
+## 自動生成の論文一覧（738本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/07-kv-cache-optimization-compression/)
 
@@ -2605,6 +2605,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   実装：✓ ・ リポジトリ内被引用：0  
   各トークンの適応しきい値による投票でKVキャッシュを追い出し、内積・外積切替可能なデータフローと要素直列スケジューリングで生成フェーズを高速化するエッジ向けアクセラレータ。エビクションで注意が最大10倍高速になる。
 
+- **2025-06 · [Paged Attention Meets FlexAttention: Unlocking Long-Context Efficiency in Deployed Inference](2025-2506.07311-paged-attention-meets-flexattention-unlocking-long-context-efficiency-in.md)**  
+  実装：[✓](https://github.com/thomasjoshi/foundation-model-stack) ・ リポジトリ内被引用：0  
+  KVキャッシュを固定サイズページとブロック表で管理するページドアテンションをFlexAttentionの融合カーネルで実行し、汎用PyTorchスタックのFMSへ組み込んで、断片化を抑えつつ遅延の線形スケーリングと精度維持を示した実装研究。
+
 - **2025-05 · [Efficient Multi-modal Long Context Learning for Training-free Adaptation](2025-2505.19812-efficient-multi-modal-long-context-learning-for-training-free-adaptation.md)**  
   実装：[✓](https://github.com/Zehong-Ma/EMLoC) ・ リポジトリ内被引用：0  
   実演例の文脈を塊ごとに分け、各層で出力分布の発散が上限以下になる最小の保持率を探して鍵値キャッシュを圧縮することで、文脈を約四・四倍に縮めながら精度を素の長文脈方式以上に保った。
@@ -2632,6 +2636,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2025-02 · [BaKlaVa - Budgeted Allocation of KV cache for Long-context Inference](2025-2502.13176-baklava-budgeted-allocation-of-kv-cache-for-long-context-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   BaKlaVaは、長文脈のLLM推論でKVキャッシュを削減する際、全注意ヘッドへ同じ保持容量を与えるのではなく、重要度の高いヘッドへ多く、低いヘッドへ少なく配分する方式である。
+
+- **2025-01 · [Parallel Key-Value Cache Fusion for Position Invariant RAG](2025-2501.07523-parallel-key-value-cache-fusion-for-position-invariant-rag.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  検索文書を1本に連結せず文書ごとに並列プリフィルしてKVキャッシュ化し、全文書へ同一の局所位置を与えて融合することで文書順序へ不変な生成を実現するRAG方式で、シャッフル時の正解率を最大21.4ポイント改善し、順序を変えても生成トークンの99%以上が一致した。
 
 - **2024-12 · [Boosting Long-Context Management via Query-Guided Activation Refilling](2024-2412.12486-boosting-long-context-management-via-query-guided-activation-refilling.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -2692,7 +2700,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   LSHの衝突確率を注意分布の提案分布として使い、CPUへ置いたKVから少数だけをサンプリングして疎注意を計算する方式。全注意の2〜5%程度の計算で精度を保ち、最大5倍のデコードスループットを示す。
 
 - **2024-05 · [You Only Cache Once: Decoder-Decoder Architectures for Language Models](2024-2405.05254-yoco.md)**  
-  実装：[✓](https://aka.ms/YOCO) ・ リポジトリ内被引用：88  
+  実装：[✓](https://aka.ms/YOCO) ・ リポジトリ内被引用：89  
   自己デコーダが一度だけ生成した大域鍵値を後半の交差デコーダ全層で共有し、長文脈の鍵値メモリと事前充填時間を桁違いに削減する。
 
 - **2024-05 · [Reducing Transformer Key-Value Cache Size with Cross-Layer Attention](2024-2405.12981-cross-layer-attention.md)**  

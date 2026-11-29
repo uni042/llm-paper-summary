@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（299本）
+## 自動生成の論文一覧（300本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -869,7 +869,7 @@
   LIMINALは、自己回帰デコードの上限を、モデル側の演算・重み・キー・バリュー（Key-Value; KV）キャッシュ需要と、加速器側の演算性能・メモリ容量・帯域・集合通信性能へ分解する解析性能モデルである。
 
 - **2024-12 · [Don't Do RAG: When Cache-Augmented Generation is All You Need for Knowledge Tasks](2024-2412.15605-don-t-do-rag-when-cache-augmented-generation-is-all-you-need-for-knowled.md)**  
-  実装：[✓](https://github.com/hhhuang/CAG) ・ リポジトリ内被引用：17  
+  実装：[✓](https://github.com/hhhuang/CAG) ・ リポジトリ内被引用：18  
   著者らはキャッシュ拡張生成（Cache-Augmented Generation、CAG）を提案する。Llama 3.1 8BをV100×8で評価した結果、SQuADとHotPotQAの多くの知識集合でCAGの回答品質は疎検索・密検索を用いるRAGと同等以上である。
 
 - **2025-10 · [Growing a Twig to Accelerate Large Vision-Language Models](2025-2503.14075-growing-a-twig-to-accelerate-large-vision-language-models.md)**  
@@ -1063,6 +1063,10 @@
 - **2025-05 · [LightRouter: Towards Efficient LLM Collaboration with Minimal Overhead](2025-2505.16221-lightrouter-towards-efficient-llm-collaboration-with-minimal-overhead.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   全候補へ短いブートトークンだけを生成させて見込みを判定し、有望なモデルだけに続きを生成させて統合する適応型ルーティングLightRouterを提案し、集成方式より低い推論コストで高い精度を示した研究。
+
+- **2025-05 · [Flash-VL 2B: Optimizing Vision-Language Model Performance for Ultra-Low Latency and High Throughput](2025-2505.09498-flash-vl-2b-optimizing-vision-language-model-performance-for-ultra-low-l.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  2B級視覚言語モデルの遅延を下げるため、固定解像度エンコーダとピクセルシャッフルによる視覚トークン4分の1圧縮、5段階学習とDPOを組み合わせ、動的版では分割境界の意味分断を暗黙的意味スティッチングで直すことで、11ベンチマーク平均64.8とL40上で60.73トークン毎秒を両立させたモデル構築論文。
 
 - **2025-04 · [Efficient LLaMA-3.2-Vision by Trimming Cross-attended Visual Features](2025-2504.00557-efficient-llama-3-2-vision-by-trimming-cross-attended-visual-features.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
