@@ -1,0 +1,470 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261129-g1w1-b03",
+ "reference_main_sha": "07c763cb0180245bc50805f3c3c94139bcb8f7ba",
+ "record_count": 27,
+ "origin": "discovery_worklist",
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2601.17680",
+   "identity_tokens": [
+    "arXiv:2601.17680"
+   ],
+   "title": "∞-MoE: Generalizing Mixture of Experts to Infinite Experts",
+   "reason": "専門家数を増やすと学習が不安定になる従来MoEに対し、大規模FFNのパラメータ部分集合を連続値で選ぶ∞-MoEを提案し計算量と性能のトレードオフを狙うが、主眼は学習安定化で推論機構は不明瞭なため",
+   "source_url": "https://arxiv.org/abs/2601.17680",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 373
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2505.17543",
+   "identity_tokens": [
+    "arXiv:2505.17543"
+   ],
+   "title": "MEGADance: Mixture-of-Experts Architecture for Genre-Aware 3D Dance Generation",
+   "reason": "音楽駆動の3Dダンス生成にジャンル認識型MoEアーキテクチャを用いるMEGADanceの提案であり、コンテンツ生成応用でLLM推論とは無関係なため",
+   "source_url": "https://arxiv.org/abs/2505.17543",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 374
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2410.21643",
+   "identity_tokens": [
+    "arXiv:2410.21643"
+   ],
+   "title": "Neural Experts: Mixture of Experts for Implicit Neural Representations",
+   "reason": "陰的ニューラル表現の学習にMoEで局所区分関数を割り当てるNeural Expertsの提案であり、画像・形状再構成が主題でLLM推論への適用はないため",
+   "source_url": "https://arxiv.org/abs/2410.21643",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 375
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2505.18455",
+   "identity_tokens": [
+    "arXiv:2505.18455"
+   ],
+   "title": "On Minimax Estimation of Parameters in Softmax-Contaminated Mixture of Experts",
+   "reason": "softmax汚染型MoEにおけるゲーティングとプロンプトパラメータの最尤推定の収束率を論じる統計理論の研究であり、推論システムへの技術的貢献はないため",
+   "source_url": "https://arxiv.org/abs/2505.18455",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 376
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.10584",
+   "identity_tokens": [
+    "arXiv:2510.10584"
+   ],
+   "title": "Equipping Vision Foundation Model with Mixture of Experts for Out-of-Distribution Detection",
+   "reason": "視覚基盤モデルにMoEを備えて分布外検出を行う研究であり、DINOv2特徴の評価が中心のコンピュータビジョン応用でLLM推論とは無関係なため",
+   "source_url": "https://arxiv.org/abs/2510.10584",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 377
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.05109",
+   "identity_tokens": [
+    "arXiv:2610.05109"
+   ],
+   "title": "LoopMoEVR: Loop-Based Degradation-Aware Mixture-of-Experts for Unified UHD Video Restoration",
+   "reason": "ループ学習と劣化認識型MoEでUHD動画復元を統一的に行うLoopMoEVRの提案であり、画像復元応用でLLM推論とは無関係なため",
+   "source_url": "https://arxiv.org/abs/2610.05109",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 378
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2508.13921",
+   "identity_tokens": [
+    "arXiv:2508.13921"
+   ],
+   "title": "DIME-Net: A Dual-Illumination Adaptive Enhancement Network Based on Retinex and Mixture-of-Experts",
+   "reason": "RetinexとMoE照度推定で低照度・逆光の画像強調を行うDIME-Netの提案であり、画像処理応用でLLM推論とは無関係なため",
+   "source_url": "https://arxiv.org/abs/2508.13921",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 379
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ACCESS.2026.3728518",
+   "identity_tokens": [
+    "DOI:10.1109/ACCESS.2026.3728518"
+   ],
+   "title": "Location-Aware Mixture-of-Experts Framework for Adaptive Speech Enhancement",
+   "reason": "音響観測と位置文脈で専門家を重み付けする位置認識型MoEによる音声強調の提案であり、音声処理応用でLLM推論とは無関係なため",
+   "source_url": "https://doi.org/10.1109/ACCESS.2026.3728518",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 380
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/Ucom67224.2025.11336877",
+   "identity_tokens": [
+    "DOI:10.1109/Ucom67224.2025.11336877"
+   ],
+   "title": "WiFi-MoE: Noise-Adaptive Mixture-of-Experts for Robust WiFi-Based Human Activity Recognition",
+   "reason": "WiFiのチャネル状態情報による人間活動認識をノイズ適応型MoEで頑健化するWiFi-MoEの提案であり、無線センシング応用でLLM推論とは無関係なため",
+   "source_url": "https://doi.org/10.1109/Ucom67224.2025.11336877",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 381
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/icassp55912.2026.11463689",
+   "identity_tokens": [
+    "DOI:10.1109/icassp55912.2026.11463689"
+   ],
+   "title": "Interpretable Music Harmonic Analysis Through Multilinear Mixture of Experts",
+   "reason": "ローマ数字分析に多重線形MoEを組み込んで解釈可能性を持たせる音楽和声解析の研究であり、音楽情報応用でLLM推論とは無関係なため",
+   "source_url": "https://doi.org/10.1109/icassp55912.2026.11463689",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 383
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2410.14972",
+   "identity_tokens": [
+    "arXiv:2410.14972"
+   ],
+   "title": "MENTOR: Mixture-of-Experts Network with Task-Oriented Perturbation for Visual Reinforcement Learning",
+   "reason": "視覚強化学習エージェントのMLPをMoEバックボーンへ替えてサンプル効率を上げるMENTORの提案であり、ロボット学習応用でLLM推論への適用はないため",
+   "source_url": "https://arxiv.org/abs/2410.14972",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 384
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2402.02952",
+   "identity_tokens": [
+    "arXiv:2402.02952"
+   ],
+   "title": "On Least Square Estimation in Softmax Gating Mixture of Experts",
+   "reason": "softmaxゲーティングMoEの最小二乗推定の性能を論じる統計理論の研究であり、推論システムへの技術的貢献はないため",
+   "source_url": "https://arxiv.org/abs/2402.02952",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 385
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2206.02107",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2206.02107"
+   ],
+   "title": "Interpretable Mixture of Experts for Structured Data",
+   "reason": "表形式・時系列データ向けに割当モジュールと専門家混合で解釈可能性を持つ予測モデルIMEを提案する研究であり、構造化データの予測応用でLLM推論とは無関係なため",
+   "source_url": "https://doi.org/10.48550/arXiv.2206.02107",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 387
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2508.01664",
+   "identity_tokens": [
+    "arXiv:2508.01664"
+   ],
+   "title": "Shape Distribution Matters: Shape-specific Mixture-of-Experts for Amodal Segmentation under Diverse Occlusions",
+   "reason": "多様な遮蔽下のアモーダルセグメンテーションに形状特化型MoEを用いる提案であり、画像理解応用でLLM推論とは無関係なため",
+   "source_url": "https://arxiv.org/abs/2508.01664",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 388
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1371/journal.pone.0331017",
+   "identity_tokens": [
+    "DOI:10.1371/journal.pone.0331017"
+   ],
+   "title": "Breast cancer classification based on the integration of diagnostic algorithms for calcifications and masses using a mixture of experts",
+   "reason": "マンモグラフィ画像の乳がん分類に放射線科医の診断過程を模した専門家混合MoRFSEを用いる研究であり、医療画像診断応用でLLM推論とは無関係なため",
+   "source_url": "https://doi.org/10.1371/journal.pone.0331017",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 389
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/EMBC58623.2025.11251555",
+   "identity_tokens": [
+    "DOI:10.1109/EMBC58623.2025.11251555"
+   ],
+   "title": "SO-MoE: A Novel Self-Organizing Mixture of Experts Framework for Cuffless Blood Pressure Measurement",
+   "reason": "カフなし血圧測定に自己組織化MoEを用いて人口統計間の精度差を解くSO-MoEの提案であり、医療計測応用でLLM推論とは無関係なため",
+   "source_url": "https://doi.org/10.1109/EMBC58623.2025.11251555",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 390
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2511.07603",
+   "identity_tokens": [
+    "arXiv:2511.07603"
+   ],
+   "title": "One Router to Route Them All: Homogeneous Expert Routing for Heterogeneous Graph Transformers",
+   "reason": "異種グラフTransformerへ型埋め込みを確率的にマスクする同種専門家ルーティングを導入する研究であり、グラフ学習が主題でLLM推論への適用はないため",
+   "source_url": "https://arxiv.org/abs/2511.07603",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 393
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2404.09679",
+   "identity_tokens": [
+    "arXiv:2404.09679"
+   ],
+   "title": "AntDT: A Self-Adaptive Distributed Training Framework for Leader and Straggler Nodes",
+   "reason": "分散学習のストラグラ問題へ自己適応するAntDTフレームワークの提案であり、学習単独の高速化で推論への具体的適用が確認できない凍結範囲のため",
+   "source_url": "https://arxiv.org/abs/2404.09679",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 394
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2412.00071",
+   "identity_tokens": [
+    "arXiv:2412.00071"
+   ],
+   "title": "COAP: Memory-Efficient Training with Correlation-Aware Gradient Projection",
+   "reason": "勾配とモーメントを相関認識型に低ランク射影して学習メモリを減らすCOAPの提案であり、学習時のメモリ効率が主題で推論への適用はないため",
+   "source_url": "https://arxiv.org/abs/2412.00071",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 395
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2512.08211",
+   "identity_tokens": [
+    "arXiv:2512.08211"
+   ],
+   "title": "MobileFineTuner: A Mobile-Native Framework for On-Device LLM Fine-Tuning in Real-World Embedded AI Applications",
+   "reason": "実世界の組み込み応用向けにスマートフォン上でLLM微調整を行うMobileFineTunerの枠組みであり、オンデバイスでも学習が主題で推論システムへの貢献は示されないため",
+   "source_url": "https://arxiv.org/abs/2512.08211",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 396
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2604.04451",
+   "identity_tokens": [
+    "arXiv:2604.04451"
+   ],
+   "title": "Beyond Few-Step Inference: Accelerating Video Diffusion Transformer Model Serving with Inter-Request Caching Reuse",
+   "reason": "動画拡散Transformerのサービングで、単一リクエスト内の類似性を使う既存キャッシュと異なりリクエスト間の類似性を再利用するChorusで高速化するが、対象はLLMでなく動画生成モデルのサービングであるため",
+   "source_url": "https://arxiv.org/abs/2604.04451",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 397
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1109/LCA.2026.3693303",
+   "identity_tokens": [
+    "DOI:10.1109/LCA.2026.3693303"
+   ],
+   "title": "InfAMAX: Bridging the Compute-Memory Gap in Intel AMX for Efficient LLM Inference",
+   "reason": "Intel AMXの理論性能に対し実効効率が低い原因をラインフィルバッファ飽和等と特定し、分離タイルパイプラインと適応プリフェッチでLLM推論を高速化するInfAMAXであり、推論実行系への直接の貢献であるため",
+   "source_url": "https://doi.org/10.1109/LCA.2026.3693303",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 398
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2606.31163",
+   "identity_tokens": [
+    "arXiv:2606.31163"
+   ],
+   "title": "ComplianceGate: Classifier-Gated Multi-Tier LLM Routing for Inference in Regulated Industries",
+   "reason": "規制産業向けにPII等のコンプライアンス判定でLLM推論を多層ルーティングするComplianceGateを提案し、コスト効率と管轄ルーティングを狙うが、主目的はガバナンス適用で推論機構の新規性は薄いため",
+   "source_url": "https://arxiv.org/abs/2606.31163",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 399
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.48550/arXiv.2508.04903",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2508.04903"
+   ],
+   "title": "RCR-Router: Efficient Role-Aware Context Routing for Multi-Agent LLM Systems with Structured Memory",
+   "reason": "マルチエージェントLLMで役割無関係な文脈の重複処理による推論コスト増に対し、構造化メモリ付きの役割条件付き文脈ルーティングRCR-Routerでトークン消費を減らすが、エージェント編成層の最適化であるため",
+   "source_url": "https://doi.org/10.48550/arXiv.2508.04903",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 400
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1002/aisy.70571",
+   "identity_tokens": [
+    "DOI:10.1002/aisy.70571"
+   ],
+   "title": "Vector‐Based SparseGPT: A Vector‐Based Sparsity Method for Large Language Model",
+   "reason": "LLMの重みスパース化で精度劣化と微調整必須の問題を、OBSとSparseGPTを統合したベクトル単位の半構造化スパース化V-SparseGPTで解き推論効率を上げる、推論向け圧縮の直接の貢献であるため",
+   "source_url": "https://doi.org/10.1002/aisy.70571",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 401
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/SANER-C67878.2026.00034",
+   "identity_tokens": [
+    "DOI:10.1109/SANER-C67878.2026.00034"
+   ],
+   "title": "Beyond Model Optimization: Practical Energy-Efficient LLM Inference Through Context-Aware Input Reduction",
+   "reason": "閉源フロンティアモデルでも使えるエネルギー効率的LLM推論として、会話履歴をTF-IDFや意味検索で推論前に削減する入力側戦略を実運用規模で評価するが、モデル外の前処理であり機構の新規性は薄いため",
+   "source_url": "https://doi.org/10.1109/SANER-C67878.2026.00034",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 402
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1145/3770743.3804105",
+   "identity_tokens": [
+    "DOI:10.1145/3770743.3804105"
+   ],
+   "title": "FuseDot: A Multiplication-Fused Dot Product Accelerator for Efficient LLM Inference",
+   "reason": "重み量子化したLLM推論の混合精度ドット積が汎用プロセッサで非効率な問題に、同一重みの乗算を融合するMFDPパラダイムとFuseDotアクセラレータを提案しており、推論ハードウェアへの直接の貢献であるため",
+   "source_url": "https://doi.org/10.1145/3770743.3804105",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 403
+  }
+ ]
+}
