@@ -1,0 +1,158 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-a2fa207b2c79a746-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-a2fa207b2c79",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1609/aaai.v40i38.40511"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 1,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "25fc031a999d4543ba47a6fde5e22d7b00973949",
+  "raw_search_result_count": 1,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 1,
+  "provider_progress": {
+    "requested_count": 1,
+    "status_counts": {
+      "allowed": 1,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-11-29T03:38:03.675497+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1609/aaai.v40i38.40511",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "RetroLM: Retrieval-Augmented KVs for Long-Context Processing",
+      "source_url": "https://doi.org/10.1609/aaai.v40i38.40511",
+      "year": 2026,
+      "published": "2026-03-14",
+      "venue": "AAAI Conference on Artificial Intelligence",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Long-context processing remains a significant challenge for large language models (LLMs). Retrieval-augmented generation (RAG) has recently emerged as a promising approach, enabling LLMs to selectively access relevant information from extended contexts to improve efficiency. However, existing RAG approaches often lag behind other efficient long-context processing methods primarily due to inherent limitations on inaccurate retrieval and fragmented contexts. To address these limitations, we propose RetroLM, a novel RAG framework designed for effective long-context processing. Unlike traditional approaches, RetroLM introduces KV-level retrieval augmentation, which partitions the LLM's KV cache into contiguous pages and performs encoding and decoding operations based on the retrieved KV pages. Built upon this framework, we further develop a specialized retriever for precise retrieval of critical pages and conduct unsupervised post-training to optimize the model’s ability to leverage retrieved information. Compared with traditional RAG, the new approach enhances robustness to retrieval inaccuracy, facilitates effective utilization of fragmented contexts, and saves the cost from repeated context-encoding operations. We conduct extensive evaluations across several popular benchmarks, including LongBench, InfiniteBench, and RULER. RetroLM consistently outperforms existing long-LLMs and RAG-based methods, especially in tasks requiring deep reasoning or extreme context lengths.",
+      "identifiers": [
+        "SemanticScholar:2d60e57ddaaa41eb5af347d53254c5d668077d84"
+      ],
+      "semantic_scholar_id": "2d60e57ddaaa41eb5af347d53254c5d668077d84",
+      "doi": "10.1609/aaai.v40i38.40511",
+      "canonical_id": "DOI:10.1609/aaai.v40i38.40511",
+      "authors": [
+        "Kun Luo",
+        "Zhengzhong Liu",
+        "Shi-Tao Xiao",
+        "Jia-Bei Chen",
+        "Hong-Jin Qian",
+        "Pei-Tian Zhang",
+        "Shanshan Jiang",
+        "Bin Dong",
+        "Jun Zhao",
+        "Kang Liu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 260,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.1609/aaai.v40i38.40511",
+      "identity_tokens": [
+        "id:DOI:10.1609/aaai.v40i38.40511",
+        "id:SemanticScholar:2d60e57ddaaa41eb5af347d53254c5d668077d84",
+        "title:retrolm retrievalaugmented kvs for longcontext processing",
+        "url:https://doi.org/10.1609/aaai.v40i38.40511"
+      ],
+      "record": {
+        "title": "RetroLM: Retrieval-Augmented KVs for Long-Context Processing",
+        "source_url": "https://doi.org/10.1609/aaai.v40i38.40511",
+        "year": 2026,
+        "published": "2026-03-14",
+        "venue": "AAAI Conference on Artificial Intelligence",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Long-context processing remains a significant challenge for large language models (LLMs). Retrieval-augmented generation (RAG) has recently emerged as a promising approach, enabling LLMs to selectively access relevant information from extended contexts to improve efficiency. However, existing RAG approaches often lag behind other efficient long-context processing methods primarily due to inherent limitations on inaccurate retrieval and fragmented contexts. To address these limitations, we propose RetroLM, a novel RAG framework designed for effective long-context processing. Unlike traditional approaches, RetroLM introduces KV-level retrieval augmentation, which partitions the LLM's KV cache into contiguous pages and performs encoding and decoding operations based on the retrieved KV pages. Built upon this framework, we further develop a specialized retriever for precise retrieval of critical pages and conduct unsupervised post-training to optimize the model’s ability to leverage retrieved information. Compared with traditional RAG, the new approach enhances robustness to retrieval inaccuracy, facilitates effective utilization of fragmented contexts, and saves the cost from repeated context-encoding operations. We conduct extensive evaluations across several popular benchmarks, including LongBench, InfiniteBench, and RULER. RetroLM consistently outperforms existing long-LLMs and RAG-based methods, especially in tasks requiring deep reasoning or extreme context lengths.",
+        "identifiers": [
+          "SemanticScholar:2d60e57ddaaa41eb5af347d53254c5d668077d84"
+        ],
+        "semantic_scholar_id": "2d60e57ddaaa41eb5af347d53254c5d668077d84",
+        "doi": "10.1609/aaai.v40i38.40511",
+        "canonical_id": "DOI:10.1609/aaai.v40i38.40511",
+        "authors": [
+          "Kun Luo",
+          "Zhengzhong Liu",
+          "Shi-Tao Xiao",
+          "Jia-Bei Chen",
+          "Hong-Jin Qian",
+          "Pei-Tian Zhang",
+          "Shanshan Jiang",
+          "Bin Dong",
+          "Jun Zhao",
+          "Kang Liu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 260,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:febe8def4b566bb560ab2ea03fa4104f660f35f1989a6664f87ad405b14cd648",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
