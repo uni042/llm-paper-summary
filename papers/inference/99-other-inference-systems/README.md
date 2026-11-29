@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（877本）
+## 自動生成の論文一覧（879本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -622,6 +622,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   疎化の上限を段階的に締め、各段階で小さな疎な差分だけを適応させて勾配を次の枝刈りへ使う方式で、六モデル・疎化率五〇から九〇パーセントの全条件で先行最良方式よりパープレキシティを下げ最大四二パーセント削減し、七十億の九割疎化を単一装置で保持状態五分の一・装置時間四九パーセント減で実行したと報告した。
 
+- **2026-10 · [PHBA: Prefix-State Hybrid Block Attention](2026-2610.08527-phba-prefix-state-hybrid-block-attention.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  長文脈で「遠くの証拠を正確に拾う」ことと「履歴全体を安く要約する」ことを、別々の機構へ分担させず1つの注意層へ統合する研究。ブロック単位で検索したトークン列に、そのブロックより前の文脈を圧縮した状態を必ず対にして付けることで、検索した証拠が文脈から切り離されて届く問題を解く。
+
 - **2026-10 · [Parse Before You Execute: Efficient Spatial Reasoning with Executable Primitives](2026-2610.41389-parse-before-you-execute-efficient-spatial-reasoning-with-executable-pri.md)**  
   実装：[✓](https://github.com/Xiwei-web/PEPS) ・ リポジトリ内被引用：0  
   質問を座標系・対象・状態・指標の基本要素へ実行前に確定させ必要な分だけ道具で計算し検証で局所修復する枠組みで、三課題すべてで最良の正解率と、反復型方式より料金十五から二十三点五パーセント減と遅延三十二点三から三十八点二パーセント減を報告した。
@@ -653,6 +657,10 @@
 - **2026-10 · [Hybrid Computer Use: A Unified Programmatic, Semantic, and Visual Interface for General Agents](2026-2610.41432-hybrid-computer-use-a-unified-programmatic-semantic-and-visual-interface.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   計算機を使う代理人の対話面を視覚と意味と手続きの三経路で統一し、圧縮した意味の観測と一括の動作と入力直前の照合で、OSWorld 2.0 の最高の部分点と完全達成率を出し、入力トークンを五十七パーセント減らし費用を五十五パーセント下げたと報告した。
+
+- **2026-10 · [HLA: Expressive Hybrid Linear Attention via Chunk-Wise Dynamic Mixing](2026-2610.05842-hla-expressive-hybrid-linear-attention-via-chunk-wise-dynamic-mixing.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  線形注意の履歴圧縮を「全部を1つの状態へ混ぜる」から「チャンクごとに遷移として残し、クエリが効かせ方を選ぶ」へ変える研究。過去のチャンクをなかったことにするか、そのまま効かせるかをクエリごとに連続値で選べるため、疎な証拠への選択的アクセスと線形時間の処理を両立させる。
 
 - **2026-10 · [FuseRAG: Fusing Structure and Evidence into Inference for Cost-Efficient Graph-based RAG](2026-2610.22818-fuserag-fusing-structure-and-evidence-into-inference-for-cost-efficient-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

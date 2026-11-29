@@ -25,7 +25,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（409本）
+## 自動生成の論文一覧（410本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/16-weight-quantization-compression/)
 
@@ -411,6 +411,10 @@
 - **2026-10 · [CoS-VQ: Coordinated Shared-Scale Vector Quantization for Large Language Models](2026-2610.37336-cos-vq-coordinated-shared-scale-vector-quantization-for-large-language-m.md)**  
   実装：[✓](https://github.com/xzktx003/Cos_VQ) ・ リポジトリ内被引用：0  
   低次元コードワードを保ち、共有スケールとハードインデックスを下側包絡の探索で協調最適化するベクトル量子化で、スケール単独調整では届かない量子化誤差の削減を約2ビット毎重みで実現し、Qwen3.8-27BでQTIPやLLVQを上回る。
+
+- **2026-10 · [Align, Then Correct: Training-Free Two-Stage Low-Rank Compensation for Extremely Quantized Large Language Models](2026-2610.08164-align-then-correct-training-free-two-stage-low-rank-compensation-for-ext.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  2ビット量子化で失われる精度を、学習なしの低ランク補償でどこまで取り戻せるかを押し広げる研究。補償ターゲットが高ランクでランク予算を無駄にしている問題と、再構成目的では消せない1次の損失信号が残る問題を切り分け、前者を非対称な出力整合で、後者を補償後モデル上での自然勾配ステップで、それぞれ閉形式のまま処理する。
 
 - **2026-10 · [Advancing SVD-based LLM Compression via Layer-Wise Error Model Search](2026-2610.32878-advancing-svd-based-llm-compression-via-layer-wise-error-model-search.md)**  
   実装：[✓](https://lems-svd.github.io) ・ リポジトリ内被引用：0  

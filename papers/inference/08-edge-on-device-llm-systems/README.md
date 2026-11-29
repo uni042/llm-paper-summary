@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（146本）
+## 自動生成の論文一覧（147本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -301,6 +301,10 @@
 - **2026-04 · [EdgeFM: Efficient Edge Inference for Vision-Language Models](2026-2604.27476-edgefm-efficient-edge-inference-for-vision-language-models.md)**  
   実装：[✓](https://github.com/windog-labs/edge-fm-x) ・ リポジトリ内被引用：0  
   本研究は、産業用エッジ装置で視覚・言語モデル（Vision-Language モデル, VLM）と大規模言語モデル（Large Language モデル, LLM）を低遅延で動かすための推論基盤EdgeFMを提案する。
+
+- **2026-04 · [CIMple: Standard-cell SRAM-based CIM with LUT-based split softmax for attention acceleration](2026-2604.15944-cimple-standard-cell-sram-based-cim-with-lut-based-split-softmax-for-att.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  自己注意の積和を32kb標準セルSRAM型CIMで、ソフトマックスを分子・分母分割の参照表で固定小数点のまま処理し、28nmで26.1 TOPS/Wと遅延33%削減、精度差0.6ポイント以内を達成したエッジ向けアクセラレータ。
 
 - **2026-04 · [A Unified Model and Document Representation for On-Device Retrieval-Augmented Generation](2026-2604.14403-a-unified-model-and-document-representation-for-on-device-retrieval-augm.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（302本）
+## 自動生成の論文一覧（303本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -341,6 +341,10 @@
 - **2026-10 · [DoubtLess: Training-Free Contrastive Decoding for Efficient Reasoning](2026-2610.18862-doubtless-training-free-contrastive-decoding-for-efficient-reasoning.md)**  
   実装：[✓](https://github.com/leoluolol/DoubtLess) ・ リポジトリ内被引用：0  
   小さい推論モデルに簡潔な読みと冗長な読みの二通りで途中経過を読ませ、そのロジット差で大きいモデルを毎ステップ誘導し、学習なしで思考連鎖を31%短縮しながら正解率を保つ対照デコード。
+
+- **2026-10 · [CARET: Training-Free Test-Time Scaling for Repository-Level Code Completion](2026-2610.04837-caret-training-free-test-time-scaling-for-repository-level-code-completi.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  コード補完の推論パイプライン全体を対象に、「検索で得た文脈が当たっているかを生成側のばらつきで判定する」「長い文脈はキャッシュしてサンプリングを安くする」「候補の正しさを後方の既存コードで検証する」という3つの工夫を、学習なしで組み合わせる研究。検索の改良だけでは届かない精度を、生成段のテスト時計算で取りにいく。
 
 - **2026-10 · [CALM: Consistency-Aware Logit Masking in Decoding Space for Mitigating Overthinking of Large Reasoning Models](2026-2610.25908-calm-consistency-aware-logit-masking-in-decoding-space-for-mitigating-ov.md)**  
   実装：[✓](https://github.com/szu-tera/CALM.git) ・ リポジトリ内被引用：0  
@@ -1221,7 +1225,7 @@
 ### 6年前（2020-12〜2021-11）
 
 - **2021-10 · [Efficiently Modeling Long Sequences with Structured State Spaces](2021-2111.00396-efficiently-modeling-long-sequences-with-structured-state-spaces.md)**  
-  実装：[✓](https://github.com/HazyResearch/state-spaces) ・ リポジトリ内被引用：142  
+  実装：[✓](https://github.com/HazyResearch/state-spaces) ・ リポジトリ内被引用：143  
   自己注意（self-注意機構）は系列長Lに対して二次の注意行列を作るため、1万〜数万ステップの系列では計算・メモリ負荷が大きくなる。論文はLong Range Arena（LRA）の全課題で当時の最良水準を更新し、長さ16,384のPath-Xで88%正解率を達成した。
 
 - **2021-11 · [You Only Sample (Almost) Once: Linear Cost Self-Attention Via Bernoulli Sampling](2021-2111.09714-you-only-sample-almost-once-linear-cost-self-attention-via-bernoulli-sam.md)**  
