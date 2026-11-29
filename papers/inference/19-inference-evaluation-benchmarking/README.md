@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（298本）
+## 自動生成の論文一覧（299本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -1157,6 +1157,10 @@
 - **2024-10 · [LLM-Rank: A Graph Theoretical Approach to Pruning Large Language Models](2024-2410.13299-llm-rank-a-graph-theoretical-approach-to-pruning-large-language-models.md)**  
   実装：[✓](https://github.com/davidbhoffmann/mlp-rank-pruning) ・ リポジトリ内被引用：0  
   モデルを重み付き有向グラフへ写し、重み付きPageRankの中心性でニューロンの重要度を決めて構造化枝刈りを行う方式。LLM版はFFNを連結して扱い、OpenLLaMA-3B-v2で低スパース率においてSliceGPTとL1ノルム枝刈りを上回る精度保持を示した。
+
+- **2024-10 · [Chip-Tuning: Classify Before Language Models Say](2024-2410.06541-chip-tuning-classify-before-language-models-say.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  各層へ小さなプロービング分類器を取り付けて分類結果を中間層から読み出し、選んだ層より後ろを全て削除する課題特化の枝刈りで、パラメータを最大約50%削りながら分類精度を未圧縮モデル以上に保ち、従来の構造化枝刈りを大きく上回った。
 
 - **2024-09 · [EchoAtt: Attend, Copy, then Adjust for More Efficient Large Language Models](2024-2409.14595-echoatt-attend-copy-then-adjust-for-more-efficient-large-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

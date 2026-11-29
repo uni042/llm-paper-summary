@@ -24,7 +24,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（44本）
+## 自動生成の論文一覧（45本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/17-pim-near-data-acceleration/)
 
@@ -202,6 +202,10 @@
 - **2024-10 · [A Survey: Collaborative Hardware and Software Design in the Era of Large Language Models](2024-2410.07265-a-survey-collaborative-hardware-and-software-design-in-the-era-of-large-.md)**  
   実装：✓ ・ リポジトリ内被引用：3  
   LLM学習・推論を対象に、演算融合、KVメモリ管理、連続バッチ、事前入力と復号の分離、MoE、注意近似、投機的復号、量子化・疎性、PIM/CIMなどをアルゴリズムとハードウェアの協調設計という軸で整理する2024年のレビュー。
+
+- **2024-11 · [FLARE: FP-Less PTQ and Low-ENOB ADC Based AMS-PiM for Error-Resilient, Fast, and Efficient Transformer Acceleration](2024-2411.14733-flare-fp-less-ptq-and-low-enob-adc-based-ams-pim-for-error-resilient-fas.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  学習後量子化をPiMへ載せる際の逆量子化・浮動小数点・高精度変換器という3つの負担を、実効最上位ビット量子化と整数ソフトマックスとビット疎性GEMVでまとめて取り除き、注意層全体をチップ内で処理するMRAM・SRAMハイブリッド型のアナログPiMアクセラレータ。
 
 - **2024-04 · [Efficient Sparse Processing-in-Memory Architecture (ESPIM) for Machine Learning Inference](2024-2404.04708-efficient-sparse-processing-in-memory-architecture-espim-for-machine-lea.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

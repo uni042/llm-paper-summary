@@ -35,10 +35,15 @@
   "selection_reason": "InAttention replaces decoder self-attention so tokens attend only to initial states, making VRAM scale linearly with context length during inference and enabling long sequences on consumer GPUs.",
   "semantic_scholar_id": "59f60dba64bd3b737e9ea6af70e153022f882851",
   "source_url": "https://arxiv.org/abs/2410.07063",
-  "status": "ready",
+  "status": "superseded",
   "title": "InAttention: Linear Context Scaling for Transformers",
   "type": "research",
   "venue": "arXiv.org",
   "workflow_version": 10,
-  "year": 2024
+  "year": 2024,
+  "superseded_at": "2026-11-29T22:55:32+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/99-other-inference-systems/2024-2410.07063-inattention-linear-context-scaling-for-transformers.md",
+  "represented_canonical_id": "arXiv:2410.07063",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

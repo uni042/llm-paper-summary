@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "05aeadf29d1935af57e6b91ca2e6bfdc687f522c",
+  "base_commit": "7a4ee08690c5043c4b1052288e1b8f126b6f4734",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -240,6 +240,8 @@
     "2024-2410.00907-addition-is-all-you-need-for-energy-efficient-language-models.json",
     "2024-2410.02745-avg-llava-an-efficient-large-multimodal-model-with-adaptive-visual-granularity.json",
     "2024-2410.04139-from-reading-to-compressing-exploring-the-multi-document-reader-for-prompt-compression.json",
+    "2024-2410.06541-chip-tuning-classify-before-language-models-say.json",
+    "2024-2410.07063-inattention-linear-context-scaling-for-transformers.json",
     "2024-2410.08666-deltadq-ultra-high-delta-compression-for-fine-tuned-llms-via-group-wise-dropout-and-separate-quantization.json",
     "2024-2410.10254-lolcats-on-low-rank-linearizing-of-large-language-models.json",
     "2024-2410.10912-alphapruning-using-heavy-tailed-self-regularization-theory-for-improved-layer-wise-pruning-of-large-language-models.json",
@@ -254,6 +256,7 @@
     "2024-2410.20488-firp-faster-llm-inference-via-future-intermediate-representation-prediction.json",
     "2024-2410.21352-llmcbench-benchmarking-large-language-model-compression-for-efficient-deployment.json",
     "2024-2410.23537-alise-accelerating-large-language-model-serving-with-speculative-scheduling.json",
+    "2024-2411.00734-multilayer-dataflow-orchestrate-butterfly-sparsity-to-accelerate-attention-computation.json",
     "2024-2411.00889-mess-energy-optimal-inferencing-in-language-model-zoos-with-service-level-guarantees.json",
     "2024-2411.01438-skyserve-serving-ai-models-across-regions-and-clouds-with-spot-instances.json",
     "2024-2411.02327-ppllava-varied-video-sequence-understanding-with-prompt-guidance.json",
@@ -263,6 +266,7 @@
     "2024-2411.12758-an-exploration-of-the-effect-of-quantisation-on-energy-consumption-and-inference-time-of-starcoder2.json",
     "2024-2411.12992-memoryformer-minimize-transformer-computation-by-removing-fully-connected-layers.json",
     "2024-2411.14345-layer-pruning-with-consensus-a-triple-win-solution.json",
+    "2024-2411.14733-flare-fp-less-ptq-and-low-enob-adc-based-ams-pim-for-error-resilient-fast-and-efficient-transformer-acceleration.json",
     "2024-2411.15100-xgrammar-flexible-and-efficient-structured-generation-engine-for-large.json",
     "2024-2411.15785-a-method-for-building-large-language-models-with-predefined-kv-cache-capacity.json",
     "2024-2411.17773-efficient-multi-modal-large-language-models-via-visual-token-grouping.json",
@@ -281,6 +285,7 @@
     "2024-2412.12486-boosting-long-context-management-via-query-guided-activation-refilling.json",
     "2024-2412.13236-cosee-consistency-oriented-signal-based-early-exiting-via-calibrated-sample-weighting-mechanism.json",
     "2024-2412.15127-adaptive-pruning-for-large-language-models-with-structural-importance-awareness.json",
+    "2024-2412.15441-insights-into-resource-utilization-of-code-small-language-models-serving-with-runtime-engines-and-execution-providers.json",
     "2024-2412.15750-extracting-interpretable-task-specific-circuits-from-large-language-models-for-faster-inference.json",
     "2024-2412.16434-symphony-improving-memory-management-for-llm-inference-workloads.json",
     "2024-25dc8f5e1d17-importance-weighted-multi-draft-speculative-sampling.json",
@@ -57498,6 +57503,51 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2410.06541": {
+      "order": [
+        "2026-11-29T22:48:59+00:00",
+        "2024-2410.06541-chip-tuning-classify-before-language-models-say.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2410.07063": {
+      "order": [
+        "2026-11-29T22:50:08+00:00",
+        "2024-2410.07063-inattention-linear-context-scaling-for-transformers.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2411.00734": {
+      "order": [
+        "2026-11-29T22:51:18+00:00",
+        "2024-2411.00734-multilayer-dataflow-orchestrate-butterfly-sparsity-to-accelerate-attention-computation.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2411.14733": {
+      "order": [
+        "2026-11-29T22:52:28+00:00",
+        "2024-2411.14733-flare-fp-less-ptq-and-low-enob-adc-based-ams-pim-for-error-resilient-fast-and-efficient-transformer-acceleration.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2412.15441": {
+      "order": [
+        "2026-11-29T22:53:37+00:00",
+        "2024-2412.15441-insights-into-resource-utilization-of-code-small-language-models-serving-with-runtime-engines-and-execution-providers.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -71963,6 +72013,21 @@
     "arxiv:2409.20094": [
       "papers/inference/99-other-inference-systems/2024-2409.20094-aggressive-post-training-compression-on-extremely-large-language-models.md",
       "papers/inference/99-other-inference-systems/2024-2409.20094-aggressive-post-training-compression-on-extremely-large-language-models.md"
+    ],
+    "arxiv:2410.06541": [
+      "papers/inference/19-inference-evaluation-benchmarking/2024-2410.06541-chip-tuning-classify-before-language-models-say.md"
+    ],
+    "arxiv:2410.07063": [
+      "papers/inference/99-other-inference-systems/2024-2410.07063-inattention-linear-context-scaling-for-transformers.md"
+    ],
+    "arxiv:2411.00734": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2411.00734-multilayer-dataflow-orchestrate-butterfly-sparsity-to-accelerate-attenti.md"
+    ],
+    "arxiv:2411.14733": [
+      "papers/inference/17-pim-near-data-acceleration/2024-2411.14733-flare-fp-less-ptq-and-low-enob-adc-based-ams-pim-for-error-resilient-fas.md"
+    ],
+    "arxiv:2412.15441": [
+      "papers/inference/09-kernel-runtime-compilation/2024-2412.15441-insights-into-resource-utilization-of-code-small-language-models-serving.md"
     ]
   }
 }

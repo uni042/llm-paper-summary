@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（378本）
+## 自動生成の論文一覧（379本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -1299,6 +1299,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2025-01 · [Longer Attention Span: Increasing Transformer Context Length with Sparse Graph Processing Techniques](2025-2502.01659-longer-attention-span-increasing-transformer-context-length-with-sparse-.md)**  
   実装：[✓](https://github.com/KLab-AI3/Graph-Processing-Attention-IPDPS-2025) ・ リポジトリ内被引用：0  
   本論文の主張は、疎な注意機構 maskを使うだけではGPUの計算は必ずしも疎にならない、という実装上の問題を解決することである。
+
+- **2024-12 · [Insights into resource utilization of code small language models serving with runtime engines and execution providers](2024-2412.15441-insights-into-resource-utilization-of-code-small-language-models-serving.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  コード生成小規模モデル12種について、ランタイムエンジンと実行プロバイダの組み合わせごとにエネルギー・時間・資源利用を実測比較し、Torch＋CUDAが最大89.16%のエネルギー削減、CPU内ではONNXが最良という構成選択の指針を示した計測研究。
 
 ### 3年前（2023-12〜2024-11）
 
