@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9ea7ed3dc734c177-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:ad8d42b72537e99e04344149c2eef3e3cd0afb84",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:ad8d42b72537e99e04344149c2eef3e3cd0afb84",
+    "identity_tokens": [
+      "SemanticScholar:ad8d42b72537e99e04344149c2eef3e3cd0afb84"
+    ],
+    "reason": "大規模モデルの学習を複数デバイスへ分割配置するMarsは自己教師ありGNN事前学習と系列予測で配置を最適化するが、目的は学習ステップ時間の短縮であり、推論への具体的適用がabstractで確認できない学習単独の高速化であるため",
+    "first_checked_at": "2026-11-29T22:18:24+00:00",
+    "last_checked_at": "2026-11-29T22:18:24+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Accelerated Device Placement Optimization with Contrastive Learning"
+  },
+  "processed_at": "2026-11-29T22:18:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9ea7ed3dc734",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

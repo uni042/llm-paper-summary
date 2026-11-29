@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-11-29T22:15:11+00:00",
-  "record_count": 10486,
+  "updated_at": "2026-11-29T22:18:25+00:00",
+  "record_count": 10489,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -160303,6 +160303,51 @@
       ],
       "borderline_recheck_count": 0,
       "title": "AICAS Grand Challenge 2024: Software and Hardware Co-optimization for General Large Language Model Inference on CPU"
+    },
+    "SemanticScholar:207614fb749c8102d0915f61fd9d8638ff0a1617": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:207614fb749c8102d0915f61fd9d8638ff0a1617",
+      "identity_tokens": [
+        "SemanticScholar:207614fb749c8102d0915f61fd9d8638ff0a1617"
+      ],
+      "reason": "基盤モデルをエッジシステムへ統合する一般エッジ知能への展望論文で、推論レイテンシや資源制約への対応として効率的ファインチューニングやエッジ向けシステム設計の研究動向を概観するが、具体的な推論システム機構の提案ではなく調査・展望が中心であるため",
+      "first_checked_at": "2026-11-29T22:18:24+00:00",
+      "last_checked_at": "2026-11-29T22:18:24+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "The Road Towards General Edge Intelligence: Standing on the Shoulders of Foundation Models"
+    },
+    "SemanticScholar:11ac633f8abe2d9812b106f44061694163dc0426": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:11ac633f8abe2d9812b106f44061694163dc0426",
+      "identity_tokens": [
+        "SemanticScholar:11ac633f8abe2d9812b106f44061694163dc0426"
+      ],
+      "reason": "適応精度量子化HAPはグループ別動的ゼロ点とワークロード再順序付けで学習後量子化の低精度化とビットシリアル加速器による推論高速化・省エネを実現する具体的設計だが、評価対象は汎用DNNファミリでLLMやTransformer推論への適用がabstractで確認できないため",
+      "first_checked_at": "2026-11-29T22:18:24+00:00",
+      "last_checked_at": "2026-11-29T22:18:24+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "HAP: Efficient Quantization Harnessing Adaptive Precision for DNN Hardware Acceleration"
+    },
+    "SemanticScholar:23aca00dba0c33e397b93278fae0f890cdd43d21": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:23aca00dba0c33e397b93278fae0f890cdd43d21",
+      "identity_tokens": [
+        "SemanticScholar:23aca00dba0c33e397b93278fae0f890cdd43d21"
+      ],
+      "reason": "LLMエージェントのメモリ操作を符号化・保存・検索にわたるスキーマ契約として標準化するメモリ操作言語と統一実行パイプラインで、エージェントのメモリ管理基盤には関係するが、推論効率化の機構ではなく言語仕様とベンチマークの提示が中心であるため",
+      "first_checked_at": "2026-11-29T22:18:24+00:00",
+      "last_checked_at": "2026-11-29T22:18:24+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Text2Mem: A Uniﬁed Memory Operation Language for Memory Operating System"
     }
   }
 }

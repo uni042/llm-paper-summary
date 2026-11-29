@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-629d47e523b12ae2-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:1fb7c47596ffc9357faa2d170892f7321307948a",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:1fb7c47596ffc9357faa2d170892f7321307948a",
+    "identity_tokens": [
+      "SemanticScholar:1fb7c47596ffc9357faa2d170892f7321307948a"
+    ],
+    "reason": "タイトル自体が法律分野のカスタムデータセット分類に事前学習言語モデルのアンサンブルを適用する実験を明示し、LLM推論システムの技術要素語を含まない法務応用であるため",
+    "first_checked_at": "2026-11-29T22:18:23+00:00",
+    "last_checked_at": "2026-11-29T22:18:23+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Experimenting with ensembles of pre-trained language models for classification of custom legal datasets"
+  },
+  "processed_at": "2026-11-29T22:18:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-629d47e523b1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

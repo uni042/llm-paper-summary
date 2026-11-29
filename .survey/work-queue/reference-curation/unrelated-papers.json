@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-11-29T22:15:11+00:00",
-  "record_count": 19459,
+  "updated_at": "2026-11-29T22:18:25+00:00",
+  "record_count": 19467,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -277608,7 +277608,7 @@
       ],
       "reason": "事前学習から転移・適応の過程でNLPモデル内部の知識がどう移るかをニューロンの特徴選好分布で可視化・定量化する解釈可能性の分析手法であり、推論の高速化やメモリ削減といった推論システムへの直接貢献はないため",
       "first_checked_at": "2026-11-29T22:15:10+00:00",
-      "last_checked_at": "2026-11-29T22:15:10+00:00",
+      "last_checked_at": "2026-11-29T22:18:23+00:00",
       "linked_from": [
         "worker-worklist discovery_review"
       ],
@@ -277622,7 +277622,7 @@
       ],
       "reason": "3Dシーン理解向けマルチモーダルLLMで、クエリ依存のモダリティ選択ルーティングとモダリティ認識ゲーティング専門家により理解精度を高めることが目的であり、LLM推論システムの実行効率への直接の技術的貢献はabstractから確認できないため",
       "first_checked_at": "2026-11-29T22:15:10+00:00",
-      "last_checked_at": "2026-11-29T22:15:10+00:00",
+      "last_checked_at": "2026-11-29T22:18:23+00:00",
       "linked_from": [
         "worker-worklist discovery_review"
       ],
@@ -277852,6 +277852,118 @@
         "worker-worklist discovery_review"
       ],
       "title": "Understanding Post-Training Structural Changes in Large Language Models"
+    },
+    "SemanticScholar:ea7dab04395e9292a80f147778b21670cd787a16": {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:ea7dab04395e9292a80f147778b21670cd787a16",
+      "identity_tokens": [
+        "SemanticScholar:ea7dab04395e9292a80f147778b21670cd787a16"
+      ],
+      "reason": "タイトル自体がTransformerによる自動ICDコーディングという医療業務への応用を明示し、KVキャッシュや量子化等のLLM推論システムの技術要素語を含まないため",
+      "first_checked_at": "2026-11-29T22:18:23+00:00",
+      "last_checked_at": "2026-11-29T22:18:23+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "title": "Towards Transformer-based Automated ICD Coding: Challenges, Pitfalls and Solutions"
+    },
+    "SemanticScholar:1fb7c47596ffc9357faa2d170892f7321307948a": {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:1fb7c47596ffc9357faa2d170892f7321307948a",
+      "identity_tokens": [
+        "SemanticScholar:1fb7c47596ffc9357faa2d170892f7321307948a"
+      ],
+      "reason": "タイトル自体が法律分野のカスタムデータセット分類に事前学習言語モデルのアンサンブルを適用する実験を明示し、LLM推論システムの技術要素語を含まない法務応用であるため",
+      "first_checked_at": "2026-11-29T22:18:23+00:00",
+      "last_checked_at": "2026-11-29T22:18:23+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "title": "Experimenting with ensembles of pre-trained language models for classification of custom legal datasets"
+    },
+    "DOI:10.1016/j.ipm.2026.104987": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1016/j.ipm.2026.104987",
+      "identity_tokens": [
+        "DOI:10.1016/j.ipm.2026.104987"
+      ],
+      "reason": "タイトル自体が科学文書のマルチモーダル要約をファセット認識型クロスモーダルメモリで強化する要約応用を明示し、LLM推論システムの技術要素語を含まないため",
+      "first_checked_at": "2026-11-29T22:18:23+00:00",
+      "last_checked_at": "2026-11-29T22:18:23+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "title": "Localize-then-summarize: Enhancing scientific multimodal summarization with facet-aware cross-modal memory"
+    },
+    "arXiv:2311.02344": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2311.02344",
+      "identity_tokens": [
+        "arXiv:2311.02344"
+      ],
+      "reason": "教師なし根拠抽出をBERTの単一フォワードパスで予測と同時に行う解釈性手法であり、トークン除去も説明抽出が目的で、LLM推論システムの高速化・メモリ効率化への技術的貢献はabstractで確認できないため",
+      "first_checked_at": "2026-11-29T22:18:24+00:00",
+      "last_checked_at": "2026-11-29T22:18:24+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "title": "You Only Forward Once: Prediction and Rationalization in A Single Forward Pass"
+    },
+    "SemanticScholar:c0fc3d3683069ef1014326e8787628c56b3f1903": {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:c0fc3d3683069ef1014326e8787628c56b3f1903",
+      "identity_tokens": [
+        "SemanticScholar:c0fc3d3683069ef1014326e8787628c56b3f1903"
+      ],
+      "reason": "社会科学者のテキスト分析向けにBERT・RoBERTa・Longformerの転移学習を解説・比較する応用論文であり、推論システムへの技術的貢献はなく、社会科学応用が主目的であるため",
+      "first_checked_at": "2026-11-29T22:18:24+00:00",
+      "last_checked_at": "2026-11-29T22:18:24+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "title": "Neural Transfer Learning with Transformers for Social Science Text Analysis"
+    },
+    "SemanticScholar:a9398f66e35132fbe3e4d6710359e7d183af5ec6": {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:a9398f66e35132fbe3e4d6710359e7d183af5ec6",
+      "identity_tokens": [
+        "SemanticScholar:a9398f66e35132fbe3e4d6710359e7d183af5ec6"
+      ],
+      "reason": "クラウド運用の障害対応を自律化するAIOps向けマルチエージェント枠組みであり、動的スケジューリングや階層メモリ圧縮も運用エージェント間の調整とログ文脈管理のためのもので、LLM推論システムへの技術的貢献ではないため",
+      "first_checked_at": "2026-11-29T22:18:24+00:00",
+      "last_checked_at": "2026-11-29T22:18:24+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "title": "AOI: Context-Aware Multi-Agent Operations via Dynamic Scheduling and Hierarchical Memory Compression"
+    },
+    "SemanticScholar:ad8d42b72537e99e04344149c2eef3e3cd0afb84": {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:ad8d42b72537e99e04344149c2eef3e3cd0afb84",
+      "identity_tokens": [
+        "SemanticScholar:ad8d42b72537e99e04344149c2eef3e3cd0afb84"
+      ],
+      "reason": "大規模モデルの学習を複数デバイスへ分割配置するMarsは自己教師ありGNN事前学習と系列予測で配置を最適化するが、目的は学習ステップ時間の短縮であり、推論への具体的適用がabstractで確認できない学習単独の高速化であるため",
+      "first_checked_at": "2026-11-29T22:18:24+00:00",
+      "last_checked_at": "2026-11-29T22:18:24+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "title": "Accelerated Device Placement Optimization with Contrastive Learning"
+    },
+    "SemanticScholar:f000cea85d8d9e46e03e22727e7d197c368b0b7e": {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:f000cea85d8d9e46e03e22727e7d197c368b0b7e",
+      "identity_tokens": [
+        "SemanticScholar:f000cea85d8d9e46e03e22727e7d197c368b0b7e"
+      ],
+      "reason": "ニューラル機械翻訳の学習過程を古典的統計的機械翻訳の構成要素との対応で分析する研究であり、非自己回帰翻訳の教師選択への示唆も学習過程の理解が主眼で、推論システムへの技術的貢献はないため",
+      "first_checked_at": "2026-11-29T22:18:24+00:00",
+      "last_checked_at": "2026-11-29T22:18:24+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "title": "Edinburgh Research Explorer Language Modeling, Lexical Translation, Reordering: The Training Process of NMT through the Lens of Classical SMT"
     }
   }
 }
