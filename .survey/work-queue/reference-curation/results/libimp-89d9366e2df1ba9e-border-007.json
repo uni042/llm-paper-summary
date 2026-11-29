@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-89d9366e2df1ba9e-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.37493",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.37493",
+    "identity_tokens": [
+      "arXiv:2609.37493"
+    ],
+    "reason": "PriceCheckはラベルなしチェックの価格付けにより棄却付き選択的LLM回答のスケジュールを構成し、提供コストと選択的リスクを制御するが、主眼は回答信頼性の意思決定でありサービング高速化機構への貢献は間接的なため保留。",
+    "first_checked_at": "2026-11-29T04:32:07+00:00",
+    "last_checked_at": "2026-11-29T04:32:07+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Risk-Controlled Selective LLM Answering by Pricing Label-Free Checks"
+  },
+  "processed_at": "2026-11-29T04:32:07+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-89d9366e2df1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

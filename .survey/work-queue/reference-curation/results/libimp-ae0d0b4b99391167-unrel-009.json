@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ae0d0b4b99391167-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.09164",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.09164",
+    "identity_tokens": [
+      "arXiv:2604.09164"
+    ],
+    "reason": "タイトルが時間的行動検出向けSSM付き時空間フォーカルアダプタを明示し、対象は動画行動検出への応用であり、LLM推論・サービングの技術要素は含まれないため対象外。",
+    "first_checked_at": "2026-11-29T04:32:08+00:00",
+    "last_checked_at": "2026-11-29T04:32:08+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Efficient Spatial-Temporal Focal Adapter with SSM for Temporal Action Detection"
+  },
+  "processed_at": "2026-11-29T04:32:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ae0d0b4b9939",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

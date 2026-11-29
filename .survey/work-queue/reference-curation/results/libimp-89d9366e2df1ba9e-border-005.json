@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-89d9366e2df1ba9e-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.06110",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.06110",
+    "identity_tokens": [
+      "arXiv:2605.06110"
+    ],
+    "reason": "予算と期限の制約下でエージェントワークフローのサブタスクへモデルと並列サンプルを動的に配分するオンライン資源配分を定式化しているが、対象はワークフロー実行の配分であり推論エンジンやサービング機構への直接貢献は薄いため保留。",
+    "first_checked_at": "2026-11-29T04:32:07+00:00",
+    "last_checked_at": "2026-11-29T04:32:07+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "On Time, Within Budget: Constraint-Driven Online Resource Allocation for Agentic Workflows"
+  },
+  "processed_at": "2026-11-29T04:32:07+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-89d9366e2df1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

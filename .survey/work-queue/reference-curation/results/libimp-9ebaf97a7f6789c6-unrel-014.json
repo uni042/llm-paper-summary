@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9ebaf97a7f6789c6-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.14618/ids-pub-10468",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.14618/ids-pub-10468",
+    "identity_tokens": [
+      "DOI:10.14618/ids-pub-10468"
+    ],
+    "reason": "OSCAR系の多言語Webコーパス生成パイプライン（goclassy）を再現・改良するUngoliantの報告であり、学習用コーパスの構築であってLLM推論とは無関係。",
+    "first_checked_at": "2026-11-29T04:32:08+00:00",
+    "last_checked_at": "2026-11-29T04:32:08+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Ungoliant: An Optimized Pipeline for the Generation of a Very Large-Scale Multilingual Web Corpus"
+  },
+  "processed_at": "2026-11-29T04:32:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9ebaf97a7f67",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

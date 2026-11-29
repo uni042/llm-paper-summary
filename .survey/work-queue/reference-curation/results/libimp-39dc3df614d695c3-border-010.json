@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-39dc3df614d695c3-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.26902",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.26902",
+    "identity_tokens": [
+      "arXiv:2606.26902"
+    ],
+    "reason": "マルチタスク統合モデルからタスク専門家を回復する本研究は、動的マージが推論時に冗長な専門家部品の保存・ロードを要する問題を動機に含むが、貢献の中心はモデルマージのパラメータ干渉の解消であり、推論システムへの直接貢献が薄いためborderlineとする。",
+    "first_checked_at": "2026-11-29T04:32:06+00:00",
+    "last_checked_at": "2026-11-29T04:32:06+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Learning to Recover Task Experts from a Multi-Task Merged Model"
+  },
+  "processed_at": "2026-11-29T04:32:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-39dc3df614d6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

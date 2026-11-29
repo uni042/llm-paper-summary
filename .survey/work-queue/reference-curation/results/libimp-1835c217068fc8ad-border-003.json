@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1835c217068fc8ad-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2303.06662",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2303.06662",
+    "identity_tokens": [
+      "arXiv:2303.06662"
+    ],
+    "reason": "有向非循環グラフ型の非自己回帰翻訳で参照とのファジーアラインメントにより多様性問題を扱いデコード遅延削減の系譜にあるが、貢献の中心は翻訳モデルの学習アラインメントでありLLM推論のデコード機構そのものではない。",
+    "first_checked_at": "2026-11-29T04:32:06+00:00",
+    "last_checked_at": "2026-11-29T04:32:06+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Fuzzy Alignments in Directed Acyclic Graph for Non-Autoregressive Machine Translation"
+  },
+  "processed_at": "2026-11-29T04:32:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1835c217068f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

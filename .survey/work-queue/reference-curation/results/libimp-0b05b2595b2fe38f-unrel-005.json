@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0b05b2595b2fe38f-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:a6347519de78c490b2d4ff9b09890638a29f0658",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:a6347519de78c490b2d4ff9b09890638a29f0658",
+    "identity_tokens": [
+      "SemanticScholar:a6347519de78c490b2d4ff9b09890638a29f0658"
+    ],
+    "reason": "タイトル自体がシーケンス学習器による音声予測という音声応用の学位プロジェクト論文を明示し、LLM推論の技術要素語を含まないためタイトル走査でunrelatedとする。",
+    "first_checked_at": "2026-11-29T04:32:06+00:00",
+    "last_checked_at": "2026-11-29T04:32:06+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Project Thesis 1: Towards Predicting Speech with Sequence Learners*"
+  },
+  "processed_at": "2026-11-29T04:32:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0b05b2595b2f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

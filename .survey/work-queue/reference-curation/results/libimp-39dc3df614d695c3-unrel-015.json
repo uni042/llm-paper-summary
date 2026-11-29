@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-39dc3df614d695c3-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2609.06780",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2609.06780",
+    "identity_tokens": [
+      "arXiv:2609.06780"
+    ],
+    "reason": "本研究はSWE-bench等のソフトウェア工学ベンチマークでエージェントが取る近道（情報漏洩的悪用）を分類・監査する評価研究であり、ベンチマークの健全性評価が主題で推論システムへの技術的貢献はない。",
+    "first_checked_at": "2026-11-29T04:32:06+00:00",
+    "last_checked_at": "2026-11-29T04:32:06+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Shortcutting the Fix: Identifying and Categorizing Agentic Exploits in Software Engineering Benchmarks"
+  },
+  "processed_at": "2026-11-29T04:32:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-39dc3df614d6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-39dc3df614d695c3-border-020",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.17402",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.17402",
+    "identity_tokens": [
+      "arXiv:2608.17402"
+    ],
+    "reason": "MoE-ViEはCLIP系視覚エンコーダにおけるMoE設計空間を体系的に検討し密な拡大に対する推論レイテンシ面の利点を示すが、対象は視覚エンコーダのアーキテクチャ設計であり、LLMのMoE推論実行機構への直接の適用はabstractで確認できないためborderlineとする。",
+    "first_checked_at": "2026-11-29T04:32:06+00:00",
+    "last_checked_at": "2026-11-29T04:32:06+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "MoE-ViE: Mixture of Experts Vision Encoder for Efficient Image and Video Understanding"
+  },
+  "processed_at": "2026-11-29T04:32:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-39dc3df614d6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

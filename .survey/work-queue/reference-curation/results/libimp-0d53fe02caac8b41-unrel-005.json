@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0d53fe02caac8b41-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:b0135059c206073c4a876eaab21d3f6bc11c3a94",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:b0135059c206073c4a876eaab21d3f6bc11c3a94",
+    "identity_tokens": [
+      "SemanticScholar:b0135059c206073c4a876eaab21d3f6bc11c3a94"
+    ],
+    "reason": "チェコ語の事実検証データセットCsFEVER/CTKFactsの構築論文で、データセット整備が主題でありLLM推論機構への貢献はないためunrelatedとする。",
+    "first_checked_at": "2026-11-29T04:32:06+00:00",
+    "last_checked_at": "2026-11-29T04:32:06+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "CsFEVER and CTKFacts: Czech Datasets for Fact Verification"
+  },
+  "processed_at": "2026-11-29T04:32:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0d53fe02caac",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

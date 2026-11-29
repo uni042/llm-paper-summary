@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9ebaf97a7f6789c6-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2306.04073",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2306.04073",
+    "identity_tokens": [
+      "arXiv:2306.04073"
+    ],
+    "reason": "パッチレベルルーティングMoE（pMoE）がCNN分類で標本複雑度を provably 削減することを示す理論研究で、MoE自体は対象範囲だが対象はCNNの学習理論でありLLM推論への貢献は示されない。",
+    "first_checked_at": "2026-11-29T04:32:08+00:00",
+    "last_checked_at": "2026-11-29T04:32:08+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Patch-level Routing in Mixture-of-Experts is Provably Sample-efficient for Convolutional Neural Networks"
+  },
+  "processed_at": "2026-11-29T04:32:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9ebaf97a7f67",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

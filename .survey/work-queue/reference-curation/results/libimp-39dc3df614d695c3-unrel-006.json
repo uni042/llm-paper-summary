@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-39dc3df614d695c3-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2605.14098",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2605.14098",
+    "identity_tokens": [
+      "arXiv:2605.14098"
+    ],
+    "reason": "Pause and Reflectは自己整合性で集約したCoT推論パス群に対するコンフォーマル手続きで棄却判定の不確実性を扱う推論信頼性の手法であり、目的は回答の正しさの保証であって推論システムの効率・実行機構への貢献はabstractに確認できない。",
+    "first_checked_at": "2026-11-29T04:32:06+00:00",
+    "last_checked_at": "2026-11-29T04:32:06+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Pause and Reflect: Conformal Aggregation for Chain-of-Thought Reasoning"
+  },
+  "processed_at": "2026-11-29T04:32:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-39dc3df614d6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

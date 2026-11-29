@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9ebaf97a7f6789c6-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2303.14177",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2303.14177",
+    "identity_tokens": [
+      "arXiv:2303.14177"
+    ],
+    "reason": "コーパスをクラスタリングし専門家LMを非同期に学習してスパースなアンサンブルとして推論する手法だが、主眼は学習の並列化と通信削減であり、推論時の機構は単なるアンサンブル結合に留まる。",
+    "first_checked_at": "2026-11-29T04:32:08+00:00",
+    "last_checked_at": "2026-11-29T04:32:08+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Scaling Expert Language Models with Unsupervised Domain Discovery"
+  },
+  "processed_at": "2026-11-29T04:32:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9ebaf97a7f67",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

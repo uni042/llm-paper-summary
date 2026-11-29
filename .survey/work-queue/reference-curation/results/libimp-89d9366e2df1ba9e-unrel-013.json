@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-89d9366e2df1ba9e-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.16838",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.16838",
+    "identity_tokens": [
+      "arXiv:2604.16838"
+    ],
+    "reason": "enclawedは単一ユーザーAIアシスタントゲートウェイの堅牢化フレームワークで、署名付きモジュール読込や監査証跡等のセキュリティ機能が中心であり、LLM推論・サービングの性能機構への直接貢献はない。",
+    "first_checked_at": "2026-11-29T04:32:08+00:00",
+    "last_checked_at": "2026-11-29T04:32:08+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "enclawed: A Configurable, Sector-Neutral Hardening Framework for Single-User AI Assistant Gateways"
+  },
+  "processed_at": "2026-11-29T04:32:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-89d9366e2df1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

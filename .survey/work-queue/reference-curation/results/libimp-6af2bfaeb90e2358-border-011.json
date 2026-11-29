@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6af2bfaeb90e2358-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.13347",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.13347",
+    "identity_tokens": [
+      "arXiv:2603.13347"
+    ],
+    "reason": "PolyGLUはTransformerのFFNで各ニューロンが4種の活性化関数から動的にルーティングするSwiGLUの代替機構であり、FFN実行に関わる要素技術ではあるが、推論効率や計算削減の効果がabstractで具体的に示されておらず機構の推論システムへの寄与が不明瞭なためborderlineとする。",
+    "first_checked_at": "2026-11-29T04:32:07+00:00",
+    "last_checked_at": "2026-11-29T04:32:07+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "PolyGLU: State-Conditional Activation Routing in Transformer Feed-Forward Networks"
+  },
+  "processed_at": "2026-11-29T04:32:07+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6af2bfaeb90e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

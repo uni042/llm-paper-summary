@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bab5d29ec9ba4016-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:bbe3c414f5f9b61dc95a350cdc6d50b1a3177277",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:bbe3c414f5f9b61dc95a350cdc6d50b1a3177277",
+    "identity_tokens": [
+      "SemanticScholar:bbe3c414f5f9b61dc95a350cdc6d50b1a3177277"
+    ],
+    "reason": "タイトル自体が言語モデルの信頼性を数え上げ課題で探る評価プローブ研究を明示し、LLM推論の技術要素語を含まないため",
+    "first_checked_at": "2026-11-29T04:32:08+00:00",
+    "last_checked_at": "2026-11-29T04:32:08+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "C OUNTING AS A MINIMAL PROBE OF LANGUAGE MODEL RELIABILITY"
+  },
+  "processed_at": "2026-11-29T04:32:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bab5d29ec9ba",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
