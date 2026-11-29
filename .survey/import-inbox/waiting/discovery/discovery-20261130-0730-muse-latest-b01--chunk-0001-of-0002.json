@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261130-latest-b01::chunk-0001-of-0002",
+  "reference_main_sha": "1033895d380a8adc83a83f769ea62a8090a1084f",
+  "record_count": 20,
+  "origin": "discovery_latest_search",
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.33679",
+      "identity_tokens": [
+        "arXiv:2611.33679"
+      ],
+      "title": "Faster and Better Query (FBQ): Learning Future-Position Probes from the First Generated Token",
+      "reason": "要旨を確認した結果、本論文はprefill終了時のKV evictionにおいて将来のdecodingステップのクエリを、既に得られている最初の生成トークンの埋め込みから学習済みオフセットで低コストに近似するFBQを提案し、プロンプトKVの保持・削除判断というKVキャッシュ機構そのものへ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2611.33679",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-30T07:30:00+09:00",
+      "last_checked_at": "2026-11-30T07:30:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.34923",
+      "identity_tokens": [
+        "arXiv:2611.34923"
+      ],
+      "title": "Mixture-of-Loops Transformer",
+      "reason": "要旨を確認した結果、本論文はループ間でキー・バリューをメモリとして選択的に再利用するMixture-of-Loops Attentionを持つMoLTを提案し、KVの再利用と単一走査デコーディングに触れるものの、主眼はlooped Transformerの表現力と効率のフロンティアというモデルアーキテクチャ設計にあり、サービング機構への直接貢献は限定的なためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2611.34923",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-30T07:30:00+09:00",
+      "last_checked_at": "2026-11-30T07:30:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.34903",
+      "identity_tokens": [
+        "arXiv:2611.34903"
+      ],
+      "title": "ProbFaS: Probabilistic Video Frame Selection for MLLMs via Multi-Fidelity Calibration",
+      "reason": "要旨を確認した結果、本論文は長時間動画をMLLMへ入力する際のフレーム選択を、安価な画像テキスト整合スコアと疎なMLLM判定を融合して確率的に行うProbFaSを提案し、MLLM推論の入力削減・計算コスト低減に関連するものの、主目的はフレーム選択の精度であり推論システム機構そのものの貢献は間接的なためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2611.34903",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-30T07:30:00+09:00",
+      "last_checked_at": "2026-11-30T07:30:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.34327",
+      "identity_tokens": [
+        "arXiv:2611.34327"
+      ],
+      "title": "MeterRouter: Budget-Aware Dynamic Routing for Multi-Agent Systems",
+      "reason": "要旨を確認した結果、本論文はマルチエージェントシステムでエージェントの役割・割当LLM・通信トポロジーを予算制約の下で動的に決めるMeterRouterを提案し、トークン量とモデル割当てのコスト最適化という推論コスト管理に関連するものの、対象はエージェント編成レベルのルーティングでありサービング基盤の機構ではないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2611.34327",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-30T07:30:00+09:00",
+      "last_checked_at": "2026-11-30T07:30:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.34161",
+      "identity_tokens": [
+        "arXiv:2611.34161"
+      ],
+      "title": "CoordRoute: Coordinated Multi-Model Routing for Maximum Compute-Budget Utility",
+      "reason": "要旨を確認した結果、本論文は共有された計算予算の下でリクエスト群全体の効用を最大化するよう複数LLMへ協調的にルーティングするCoordRouteを提案し、API費用やGPUクラスタ容量という推論リソース配分に関連するものの、機構はリクエスト単位のモデル選択ポリシーであり推論実行系そのものの改善ではないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2611.34161",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-30T07:30:00+09:00",
+      "last_checked_at": "2026-11-30T07:30:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.33844",
+      "identity_tokens": [
+        "arXiv:2611.33844"
+      ],
+      "title": "When Rerankers Work Together: Better and Faster Reranking without Joint Training",
+      "reason": "要旨を確認した結果、本論文はRAGパイプラインで異種rerankerを組み合わせ、キャッシュ可能な表現を共有する軽量スコアラーでオンラインの枝刈りを1.57〜1.88倍高速化すると報告しており、検索段の処理効率への貢献はあるものの、対象はreranking段でありLLM推論・サービング機構への直接貢献は限定的なためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2611.33844",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-30T07:30:00+09:00",
+      "last_checked_at": "2026-11-30T07:30:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.33735",
+      "identity_tokens": [
+        "arXiv:2611.33735"
+      ],
+      "title": "JOVE ICE: Intent Guided Cloud Edge Device Collaboration for AI Glasses",
+      "reason": "要旨を確認した結果、本論文はAIグラス・スマートフォン・クラウドサーバ間でリクエストを意図に応じて振り分けるJOVE ICEというcloud-edge-device協調フレームワークを提案し、推論の配置・振り分けに関連するものの、主対象はグラス向けアシスタントの応用ワークロード支援であり、推論システムとしての評価・機構の新規性は要旨上弱いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2611.33735",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-30T07:30:00+09:00",
+      "last_checked_at": "2026-11-30T07:30:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34907",
+      "identity_tokens": [
+        "arXiv:2611.34907"
+      ],
+      "title": "Agentic LongLive: Asynchronous Agentic Memory for Long Video Generation",
+      "reason": "要旨を確認した結果、本論文は長時間の対話的動画生成で人物・物体の一貫性を保つため、別GPU上のメモリエージェントがエンティティ記憶を構築し生成器のattention sinkへ事前投入するAgentic LongLiveの提案であり、主目的は動画生成の物語一貫性という応用品質であって、LLM推論・サービング機構への貢献は要旨に示されていないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2611.34907",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-30T07:30:00+09:00",
+      "last_checked_at": "2026-11-30T07:30:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34770",
+      "identity_tokens": [
+        "arXiv:2611.34770"
+      ],
+      "title": "Make the Adversary Spend More: Stateful Deception as a Cost-Exchange Primitive for AI-Era Cyber Defense",
+      "reason": "要旨を確認した結果、本論文はLLM時代のサイバー防御において、攻撃者ごとの永続状態を持つハニーポットで攻撃者に多くのコストを払わせるstateful deceptionをDeception Exchange Rateで定式化する研究であり、対象は侵入防御の経済性というセキュリティ応用であって、LLM推論システム機構への貢献はないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2611.34770",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-30T07:30:00+09:00",
+      "last_checked_at": "2026-11-30T07:30:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34657",
+      "identity_tokens": [
+        "arXiv:2611.34657"
+      ],
+      "title": "Counting Beyond Frames: Codec Motion Tells Frozen Diffusion VLMs How Many",
+      "reason": "要旨を確認した結果、本論文は動画中の反復回数を数える課題に対し、コーデックの動き情報を数え上げの仮説検証に使うCoDiCountを凍結した拡散VLMのdenoising過程へ適用する研究であり、対象は動画理解の精度という応用課題であって、推論の高速化・メモリ等のシステム機構への貢献は要旨にないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2611.34657",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-30T07:30:00+09:00",
+      "last_checked_at": "2026-11-30T07:30:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34623",
+      "identity_tokens": [
+        "arXiv:2611.34623"
+      ],
+      "title": "From Models to Services: Systematizing Security Assurance for Model-as-a-Service",
+      "reason": "要旨を確認した結果、本論文はModel-as-a-Serviceのセキュリティ保証を5層スタックと信頼境界で体系化し120件の研究と50件の防御を分類・評価するサーベイであり、対象はクラウドモデルサービスのセキュリティ整理であって、LLM推論・サービングの性能機構への技術的貢献は要旨に示されていないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2611.34623",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-30T07:30:00+09:00",
+      "last_checked_at": "2026-11-30T07:30:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34207",
+      "identity_tokens": [
+        "arXiv:2611.34207"
+      ],
+      "title": "Beyond Logits: Coherent Hallucination Mitigation via Attention Contrastive Decoding",
+      "reason": "要旨を確認した結果、本論文は大規模視覚言語モデルの幻覚を抑えるため、対照デコーディングの一部を注意機構側へ移したAttention Contrastive Decodingを提案する研究であり、目的は生成の事実性・一貫性の改善という品質課題であって、推論スループットやメモリ等のシステム機構への貢献は要旨にないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2611.34207",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-30T07:30:00+09:00",
+      "last_checked_at": "2026-11-30T07:30:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34183",
+      "identity_tokens": [
+        "arXiv:2611.34183"
+      ],
+      "title": "Lightweight Reasoning Transfer via Chain-of-Thought Vector Projection",
+      "reason": "要旨を確認した結果、本論文は教師LLMのChain-of-Thoughtベクトルを軽量な線形プロジェクタで小さい学生モデルへ転移するLightweight Reasoning Transferの研究であり、対象は推論能力のモデル間転移という学習・適応手法であって、推論実行時のシステム機構への直接貢献は要旨に示されていないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2611.34183",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-30T07:30:00+09:00",
+      "last_checked_at": "2026-11-30T07:30:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34162",
+      "identity_tokens": [
+        "arXiv:2611.34162"
+      ],
+      "title": "Modality-Shift Contrastive Decoding for Temporally Grounded Audio-Visual Understanding",
+      "reason": "要旨を確認した結果、本論文は音声・映像の時間的整合に対するAV-LLMの感度を調べ、整合を崩した条件との対照で予測を補正するModality-Shift Contrastive Decodingを提案する研究であり、目的は音声映像理解の精度改善であって、推論システムの効率機構への貢献は要旨に確認できないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2611.34162",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-30T07:30:00+09:00",
+      "last_checked_at": "2026-11-30T07:30:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.33823",
+      "identity_tokens": [
+        "arXiv:2611.33823"
+      ],
+      "title": "Pitfalls of Dependency-Ready Decoding for Masked Diffusion Language Models",
+      "reason": "要旨を確認した結果、本論文はマスク拡散言語モデルにおけるdependency-ready decodingというトークン解禁順序の原則を、実践・理論の両面から精度の観点で検証する分析研究であり、対象はデコーディング順序と正答率の関係であって、推論スループット・メモリ等のシステム機構への直接貢献は要旨に示されていないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2611.33823",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-30T07:30:00+09:00",
+      "last_checked_at": "2026-11-30T07:30:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.33621",
+      "identity_tokens": [
+        "arXiv:2611.33621"
+      ],
+      "title": "Greedy Decoding Hides Good Plans: Sample-and-Verify Planning for Vision-Language Driving Models",
+      "reason": "要旨を確認した結果、本論文は視覚言語モデルによる自動運転プランニングでgreedy decodingが良い軌跡を取りこぼすことを示し、複数候補をサンプリングして検証するSample-and-Verifyを提案する研究であり、対象は運転計画という応用分野の軌跡選択であって、LLM推論システム機構への貢献は要旨にないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2611.33621",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-30T07:30:00+09:00",
+      "last_checked_at": "2026-11-30T07:30:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.33580",
+      "identity_tokens": [
+        "arXiv:2611.33580"
+      ],
+      "title": "LLMVC: Large Language Model-Guided Generative Video Compression",
+      "reason": "要旨を確認した結果、本論文は凍結したVideo-LLMの意味トークンで生成型動画圧縮を誘導するLLMVCを提案し、意味特徴と視覚特徴の双方向注意でエンコーディングを改善する研究であり、対象は動画コーデックという応用分野であって、LLM推論・サービング機構への貢献は要旨に示されていないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2611.33580",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-30T07:30:00+09:00",
+      "last_checked_at": "2026-11-30T07:30:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34928",
+      "identity_tokens": [
+        "arXiv:2611.34928"
+      ],
+      "title": "Diverse Alternative Reasoning Traces for Hard Math Problems",
+      "reason": "要旨を確認した結果、本論文は困難な数学問題の事後学習用に、不合格の推論トレースを分解し不確実性の高いステップへ代替候補を生成して多様な正解トレースを採掘するDARTの提案であり、対象は数学推論データの学習用収集であって、推論システム機構への貢献は要旨に確認できないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2611.34928",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-30T07:30:00+09:00",
+      "last_checked_at": "2026-11-30T07:30:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34881",
+      "identity_tokens": [
+        "arXiv:2611.34881"
+      ],
+      "title": "Stranger Things: When Objects Appear Without Their Typical Neighbors",
+      "reason": "要旨を確認した結果、本論文は物体認識における典型性バイアス、すなわち典型的な近傍物体から対象を予測してしまう失敗様式を、現代の視覚スタック横断で診断するフレームワークの研究であり、対象は視覚認識のバイアス分析という評価研究であって、LLM推論・サービングとは無関係なため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2611.34881",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-30T07:30:00+09:00",
+      "last_checked_at": "2026-11-30T07:30:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34831",
+      "identity_tokens": [
+        "arXiv:2611.34831"
+      ],
+      "title": "Repairing the Trustworthiness of Distilled Language Models",
+      "reason": "要旨を確認した結果、本論文は知識蒸留で生じた学生モデルの信頼性低下を、蒸留コーパスなしにproximal Bregman応答関数で局所的に修復する枠組みの提案であり、対象は蒸留モデルの学習・修復手法であって、推論実行時のシステム機構への直接貢献は要旨に示されていないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2611.34831",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-30T07:30:00+09:00",
+      "last_checked_at": "2026-11-30T07:30:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "parent_run_key": "muse-20261130-latest-b01",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 25
+}
