@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8a49ee0ab8c87a31-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2503.06868",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2503.06868",
+    "identity_tokens": [
+      "arXiv:2503.06868"
+    ],
+    "reason": "長文生成で中間情報が失われる問題へ検索拡張型ライターを提案する研究で、対象は長文生成の品質と一貫性であり、推論システムの効率やメモリ機構への貢献は確認できない。",
+    "first_checked_at": "2026-11-29T08:08:29+00:00",
+    "last_checked_at": "2026-11-29T08:08:29+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Lost-in-the-Middle in Long-Text Generation: Synthetic Dataset, Evaluation Framework, and Mitigation"
+  },
+  "processed_at": "2026-11-29T08:08:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8a49ee0ab8c8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

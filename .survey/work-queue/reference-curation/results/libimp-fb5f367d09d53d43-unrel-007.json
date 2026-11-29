@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-fb5f367d09d53d43-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2405.14768",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2405.14768",
+    "identity_tokens": [
+      "arXiv:2405.14768"
+    ],
+    "reason": "生涯モデル編集で知識をパラメータ記憶と活性化による作業記憶のどちらへ置くかを論じるWISEの研究であり、対象は知識更新手法で推論時のメモリ管理機構ではない。",
+    "first_checked_at": "2026-11-29T08:08:30+00:00",
+    "last_checked_at": "2026-11-29T08:08:30+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "WISE: Rethinking the Knowledge Memory for Lifelong Model Editing of Large Language Models"
+  },
+  "processed_at": "2026-11-29T08:08:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-fb5f367d09d5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

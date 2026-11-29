@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-003b4c3c6ae15ed8-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.48550/arxiv.2404.09151",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.48550/arxiv.2404.09151",
+    "identity_tokens": [
+      "DOI:10.48550/arxiv.2404.09151",
+      "arXiv:2404.09151"
+    ],
+    "reason": "ブラウザやモバイル等の新興プラットフォームへLLMを配置するMLフレームワークのトップダウン開発を1年間の実践として報告しており推論配置には関連するが、技術機構の提案より開発経験の記述が中心のため境界とする。",
+    "first_checked_at": "2026-11-29T08:08:27+00:00",
+    "last_checked_at": "2026-11-29T08:08:27+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Emerging Platforms Meet Emerging LLMs: A Year-Long Journey of Top-Down Development"
+  },
+  "processed_at": "2026-11-29T08:08:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-003b4c3c6ae1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bcea3363f77f9e63-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.18473",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.18473",
+    "identity_tokens": [
+      "arXiv:2604.18473"
+    ],
+    "reason": "領域別に独立学習した専門家をMoEとして構成するモジュラー事後学習BARの研究で、対象は学習パイプラインの分割と統合であり、推論時の実行機構や効率化への貢献はabstractで確認できない。",
+    "first_checked_at": "2026-11-29T08:08:30+00:00",
+    "last_checked_at": "2026-11-29T08:08:30+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Train Separately, Merge Together: Modular Post-Training with Mixture-of-Experts"
+  },
+  "processed_at": "2026-11-29T08:08:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bcea3363f77f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

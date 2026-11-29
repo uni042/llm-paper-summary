@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-27dd3339a443bc92-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2512.22245",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2512.22245",
+    "identity_tokens": [
+      "arXiv:2512.22245"
+    ],
+    "reason": "LLM審査者の隠れ状態へ線形プローブを適用し不確実性推定を高速化する研究であり、対象は評価者の校正という能力評価の周辺手法で推論システムの実行効率への貢献とは言えない。",
+    "first_checked_at": "2026-11-29T08:08:28+00:00",
+    "last_checked_at": "2026-11-29T08:08:28+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Calibrating LLM Judges: Linear Probes for Fast and Reliable Uncertainty Estimation"
+  },
+  "processed_at": "2026-11-29T08:08:28+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-27dd3339a443",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

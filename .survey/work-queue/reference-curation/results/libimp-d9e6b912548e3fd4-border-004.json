@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d9e6b912548e3fd4-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2504.08148",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2504.08148",
+    "identity_tokens": [
+      "arXiv:2504.08148"
+    ],
+    "reason": "企業向け複合AIシステムのブループリントアーキテクチャを提示しコスト・品質・応答性といった運用要件を扱うためLLMシステム運用に関連するが、abstractは統合設計の枠組み論が中心で推論実行系の具体的機構や計測は示されないため境界とする。",
+    "first_checked_at": "2026-11-29T08:08:30+00:00",
+    "last_checked_at": "2026-11-29T08:08:30+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Orchestrating Agents and Data for Enterprise: A Blueprint Architecture for Compound AI"
+  },
+  "processed_at": "2026-11-29T08:08:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d9e6b912548e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

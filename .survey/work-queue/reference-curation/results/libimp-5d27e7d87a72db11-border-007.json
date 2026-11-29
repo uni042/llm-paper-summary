@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5d27e7d87a72db11-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.07118",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.07118",
+    "identity_tokens": [
+      "arXiv:2610.07118"
+    ],
+    "reason": "長期ホライズンのWebエージェントで対話履歴が文脈予算を超える問題に対し、追記専用メモリで事実と進捗を保持する文脈管理を扱うが、エージェント学習・応用が主目的で推論機構は間接的なため",
+    "first_checked_at": "2026-11-29T08:08:29+00:00",
+    "last_checked_at": "2026-11-29T08:08:29+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "AMBER: Training Long-Horizon Web Agents through Append-Only Memory"
+  },
+  "processed_at": "2026-11-29T08:08:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5d27e7d87a72",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

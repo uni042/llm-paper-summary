@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1c61b2d86dba92cc-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2608.14550",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2608.14550",
+    "identity_tokens": [
+      "arXiv:2608.14550"
+    ],
+    "reason": "FLOPs推定式α-FLOPsの原実験を再現し効率評価の再現性問題を論じる研究であり、対象はAI効率の評価方法論一般で推論基盤の計測機構への具体的貢献は示されないため",
+    "first_checked_at": "2026-11-29T08:08:28+00:00",
+    "last_checked_at": "2026-11-29T08:08:28+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "FLOPs vs Real Work: The Importance of Replication in AI Efficiency Assessment"
+  },
+  "processed_at": "2026-11-29T08:08:28+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1c61b2d86dba",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-003b4c3c6ae15ed8-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.24139",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.24139",
+    "identity_tokens": [
+      "arXiv:2510.24139"
+    ],
+    "reason": "LLM事前学習コーパスの行単位重複除去と末尾句読点フィルタをパターン配慮型へ改良する研究であり、対象は学習コーパスの前処理で推論への適用は示されていない。",
+    "first_checked_at": "2026-11-29T08:08:27+00:00",
+    "last_checked_at": "2026-11-29T08:08:27+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Beyond Line-Level Filtering for the Pretraining Corpora of LLMs"
+  },
+  "processed_at": "2026-11-29T08:08:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-003b4c3c6ae1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

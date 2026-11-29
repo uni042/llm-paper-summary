@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e744b649e9326729-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2509.18751",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2509.18751",
+    "identity_tokens": [
+      "arXiv:2509.18751"
+    ],
+    "reason": "時系列基盤モデルへパッチ単位メモリゲートを組み込む異常検知手法MOMEMTOであり、対象は時系列応用の検知精度でLLM推論のメモリ機構とは無関係である。",
+    "first_checked_at": "2026-11-29T08:08:30+00:00",
+    "last_checked_at": "2026-11-29T08:08:30+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "MOMEMTO: Patch-based Memory Gate Model in Time Series Foundation Model"
+  },
+  "processed_at": "2026-11-29T08:08:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e744b649e932",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

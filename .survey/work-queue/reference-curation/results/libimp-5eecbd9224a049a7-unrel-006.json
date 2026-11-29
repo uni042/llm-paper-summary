@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5eecbd9224a049a7-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2511.11627",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2511.11627",
+    "identity_tokens": [
+      "arXiv:2511.11627"
+    ],
+    "reason": "タイトル自体が全波形インバージョンという地球物理学応用向けの演算子混合モデルを明示し、LLM推論の技術要素語を含まないため",
+    "first_checked_at": "2026-11-29T08:08:29+00:00",
+    "last_checked_at": "2026-11-29T08:08:29+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "SA-EMO: Structure-Aligned Encoder Mixture of Operators for Generalizable Full-waveform Inversion"
+  },
+  "processed_at": "2026-11-29T08:08:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5eecbd9224a0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

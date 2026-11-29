@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5d27e7d87a72db11-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2502.10634",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2502.10634",
+    "identity_tokens": [
+      "arXiv:2502.10634"
+    ],
+    "reason": "パッセージ単位のin-context learningでデモンストレーションと出力の内在的関係をLLMが学習していないことを注意分析で示す能力分析であり、推論システムへの技術的貢献はないため",
+    "first_checked_at": "2026-11-29T08:08:29+00:00",
+    "last_checked_at": "2026-11-29T08:08:29+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Lost in the Passage: Passage-level In-context Learning Does Not Necessarily Need a \"Passage\""
+  },
+  "processed_at": "2026-11-29T08:08:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5d27e7d87a72",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d9e6b912548e3fd4-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2601.20300",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2601.20300",
+    "identity_tokens": [
+      "arXiv:2601.20300"
+    ],
+    "reason": "LoRAとソフトMoEで多言語自己教師あり音声モデルの継続学習時の忘却を抑えるMiLorE-SSLの研究で、対象は音声表現学習の継続学習であり、LLM推論システムとは無関係である。",
+    "first_checked_at": "2026-11-29T08:08:30+00:00",
+    "last_checked_at": "2026-11-29T08:08:30+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "MiLorE-SSL: Scaling Multilingual Capabilities in Self-Supervised Models without Forgetting"
+  },
+  "processed_at": "2026-11-29T08:08:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d9e6b912548e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
