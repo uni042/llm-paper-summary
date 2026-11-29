@@ -1,0 +1,202 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261129-f1w1::chunk-0002-of-0002",
+  "reference_main_sha": "bb9f00a79b6e56928890ee014bcf4d522a456bd3",
+  "record_count": 11,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.11423",
+      "identity_tokens": [
+        "arXiv:2603.11423"
+      ],
+      "title": "Beyond Single-Sample: Reliable Multi-Sample Distillation for Video Understanding",
+      "reason": "R-MSD is a multi-sample distillation framework that stabilizes teacher supervision for training large vision-language models on video tasks; a training method with no inference-system contribution.",
+      "source_url": "https://arxiv.org/abs/2603.11423",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:15:00+09:00",
+      "last_checked_at": "2026-11-29T13:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 337
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.28020",
+      "identity_tokens": [
+        "arXiv:2604.28020"
+      ],
+      "title": "Cost-Aware Learning",
+      "reason": "Cost-Aware SGD/GRPO minimizes the sampling cost of optimizing a finite-sum objective and RL training of LLMs; training-cost optimization, not inference cost or serving.",
+      "source_url": "https://arxiv.org/abs/2604.28020",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:15:00+09:00",
+      "last_checked_at": "2026-11-29T13:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 338
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.07500",
+      "identity_tokens": [
+        "arXiv:2606.07500"
+      ],
+      "title": "Sparse Subspace-to-Expert Sharing for Task-Agnostic Continual Learning",
+      "reason": "SETA decomposes LLM parameters into sparse task/shared experts to prevent catastrophic forgetting in continual learning; a continual-training method, not MoE inference.",
+      "source_url": "https://arxiv.org/abs/2606.07500",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:15:00+09:00",
+      "last_checked_at": "2026-11-29T13:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 340
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2609.00749",
+      "identity_tokens": [
+        "arXiv:2609.00749"
+      ],
+      "title": "ContextPipe: Database-Inspired Context Assembly for Long-Horizon Agents",
+      "reason": "ContextPipe is a runtime context-assembly pipeline for long-horizon LLM agents with a deterministic cache-aware optimizer under a hard context-window and prompt-cache budget, directly addressing inference-time context and cache management.",
+      "source_url": "https://arxiv.org/abs/2609.00749",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:15:00+09:00",
+      "last_checked_at": "2026-11-29T13:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 341
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.01263",
+      "identity_tokens": [
+        "arXiv:2611.01263"
+      ],
+      "title": "StreamClarify: Proactive Clarification for Grounded Streaming Video Question Answering",
+      "reason": "StreamClarify is a training-free grounded streaming video QA framework whose temporal-pyramid KV cache maintains bounded visual context; the KV cache is a supporting component of a video-QA application, so the inference contribution is indirect.",
+      "source_url": "https://arxiv.org/abs/2611.01263",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:15:00+09:00",
+      "last_checked_at": "2026-11-29T13:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 342
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.13694",
+      "identity_tokens": [
+        "arXiv:2410.13694"
+      ],
+      "title": "Exploring the Design Space of Visual Context Representation in Video MLLMs",
+      "reason": "Explores frame and token selection for visual context representation in video MLLMs under a fixed visual context window; token-budget design is inference-adjacent, but the work is a representation design-space study without a serving or decoding mechanism.",
+      "source_url": "https://arxiv.org/abs/2410.13694",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:15:00+09:00",
+      "last_checked_at": "2026-11-29T13:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 343
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2509.17743",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2509.17743"
+      ],
+      "title": "Adaptive Fast-and-Slow Visual Program Reasoning for Long-Form VideoQA",
+      "reason": "FS-VisPR generates fast-and-slow visual program workflows for long-form video question answering; a video-QA application framework with no inference-system mechanism.",
+      "source_url": "https://doi.org/10.48550/arXiv.2509.17743",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:15:00+09:00",
+      "last_checked_at": "2026-11-29T13:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 344
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.23362",
+      "identity_tokens": [
+        "arXiv:2503.23362"
+      ],
+      "title": "Mixture of Routers",
+      "reason": "Mixture of Routers integrates MoE routing into LoRA supervised fine-tuning to fix expert assignment during training; a fine-tuning architecture, not MoE inference or serving.",
+      "source_url": "https://arxiv.org/abs/2503.23362",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:15:00+09:00",
+      "last_checked_at": "2026-11-29T13:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 346
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2508.13828",
+      "identity_tokens": [
+        "arXiv:2508.13828"
+      ],
+      "title": "Revisiting RAG Ensemble: A Theoretical and Mechanistic Analysis of Multi-RAG System Collaboration",
+      "reason": "Theoretical and mechanistic analysis of ensembling multiple RAG systems; an analysis of RAG collaboration pipelines with no inference, decoding, cache, or serving contribution.",
+      "source_url": "https://arxiv.org/abs/2508.13828",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:15:00+09:00",
+      "last_checked_at": "2026-11-29T13:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 347
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2502.15761",
+      "identity_tokens": [
+        "arXiv:2502.15761"
+      ],
+      "title": "AIvaluateXR: An Evaluation Framework for On-Device AI in XR With Benchmarking Results",
+      "reason": "AIvaluateXR benchmarks 17 LLMs deployed on four XR devices, measuring processing speed, memory, and battery for on-device inference; it is an on-device inference measurement framework only, with no new inference technique.",
+      "source_url": "https://arxiv.org/abs/2502.15761",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:15:00+09:00",
+      "last_checked_at": "2026-11-29T13:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 348
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.15741",
+      "identity_tokens": [
+        "arXiv:2509.15741"
+      ],
+      "title": "TrueMoE: Dual-Routing Mixture of Discriminative Experts for Synthetic Image Detection",
+      "reason": "TrueMoE is a dual-routing mixture of discriminative experts for synthetic image detection; an image-forensics application, not LLM MoE inference.",
+      "source_url": "https://arxiv.org/abs/2509.15741",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:15:00+09:00",
+      "last_checked_at": "2026-11-29T13:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 350
+    }
+  ],
+  "parent_run_key": "muse-20261129-f1w1",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 31
+}

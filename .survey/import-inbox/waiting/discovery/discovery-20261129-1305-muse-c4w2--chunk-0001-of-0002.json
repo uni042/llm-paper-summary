@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261129-c4w2::chunk-0001-of-0002",
+  "reference_main_sha": "bb9f00a79b6e56928890ee014bcf4d522a456bd3",
+  "record_count": 20,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2605.05527",
+      "identity_tokens": [
+        "arXiv:2605.05527"
+      ],
+      "title": "EdgeServing: Deadline-Aware Multi-DNN Serving at the Edge",
+      "reason": "EdgeServingはエッジ単一GPU上での複数DNNサービングに対し、時間分割GPU共有と早期終了推論を組み合わせ、モデル・終了点・バッチサイズを一体で選ぶ期限考慮スケジューリングでSLO違反率とP95遅延を改善しており、サービングのスケジューリングへの直接貢献がabstractで確認できる。",
+      "source_url": "https://arxiv.org/abs/2605.05527",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 7
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/TCAD.2025.3574235",
+      "identity_tokens": [
+        "DOI:10.1109/TCAD.2025.3574235"
+      ],
+      "title": "Throughput Maximization for Transformer Inference on Processing Near-Memory Architectures",
+      "reason": "Energonはプロセッシングニアメモリ（PNM）アクセラレータ上でのエンコーダ型Transformer推論の高スループット化を目的とし、XY整列レイアウトに基づくパイプライン並列とTransformer向け細粒度分割によるマッピング枠組みを提案しており、Transformer推論実行への直接貢献が確認できる。",
+      "source_url": "https://doi.org/10.1109/TCAD.2025.3574235",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 404
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/TCAD.2025.3624278",
+      "identity_tokens": [
+        "DOI:10.1109/TCAD.2025.3624278"
+      ],
+      "title": "MARCA-v2: Mamba Accelerator With Complementary State-Space Model Sparsity and Reconfigurable Architecture",
+      "reason": "MARCA-v2はMamba等の状態空間モデルの推論処理を対象に、SSMの要素演算のメモリアクセス負荷を profiling で特定し、相補的スパース性と再構成可能アーキテクチャを持つアクセラレータを提案しており、LLM系モデルの推論高速化への直接貢献が確認できる。",
+      "source_url": "https://doi.org/10.1109/TCAD.2025.3624278",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 488
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3820171.3806875",
+      "identity_tokens": [
+        "DOI:10.1145/3820171.3806875"
+      ],
+      "title": "SageServe: Optimizing LLM Serving on Cloud Data Centers with Forecast Aware Auto-Scaling",
+      "reason": "SageServeはMicrosoft Office 365の大規模LLMサービングワークロード特性化に基づき、遅延感応・非感応タスクの混在と多様なSLAの下で予測-awareなオートスケーリングを行うLLMサービング枠組みを提案しており、LLMサービングへの直接貢献がabstractで確認できる。",
+      "source_url": "https://doi.org/10.1145/3820171.3806875",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 1
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "SemanticScholar:f4f9ff1fb8fc987e0bbcbf1ae60546a09a74788d",
+      "identity_tokens": [
+        "SemanticScholar:f4f9ff1fb8fc987e0bbcbf1ae60546a09a74788d"
+      ],
+      "title": "AlpaServe: Statistical Multiplexing with Model Parallelism for Deep Learning Serving",
+      "reason": "AlpaServeはモデル並列を統計的多重化に転用し、バースト性ワークロード下で複数深層学習モデルの配置と並列化戦略を決めるサービングシステムであり、遅延制約内で最大10倍の処理率を示すなど、モデルサービングへの直接貢献がabstractで確認できる。",
+      "source_url": "https://www.semanticscholar.org/paper/f4f9ff1fb8fc987e0bbcbf1ae60546a09a74788d",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 4
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.23919/DATE69613.2026.11539636",
+      "identity_tokens": [
+        "DOI:10.23919/DATE69613.2026.11539636"
+      ],
+      "title": "Focus Session: Hardware/Software Co-Design to Accelerate Generative AI Workloads on Heterogeneous Architectures",
+      "reason": "生成AIワークロード向けに3Dヘテロジニアス多コアと不揮発性メモリを用いるHW/SW協調設計の方法論を概説しLLM推論の熱的堅牢性にも触れるが、フォーカスセッションの概要論文であり、推論高速化機構の具体的な提案・評価がabstractからは不明瞭なため保留。",
+      "source_url": "https://doi.org/10.23919/DATE69613.2026.11539636",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 489
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.30181",
+      "identity_tokens": [
+        "arXiv:2608.30181"
+      ],
+      "title": "A.X K2 Technical Report",
+      "reason": "A.X K2は688B MoE基盤モデルの技術報告で、長文脈向けSparse Gated Attentionや4ビットNVFP4サービングへの言及はあるものの、主目的はエージェント応用向け基盤モデルの学習であり、推論システム機構の比重は副次的なため保留。",
+      "source_url": "https://arxiv.org/abs/2608.30181",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 427
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.11564",
+      "identity_tokens": [
+        "arXiv:2601.11564"
+      ],
+      "title": "Context Discipline and Performance Correlation: Analyzing LLM Performance and Quality Degradation Under Varying Context Lengths",
+      "reason": "Llama-3.1-70B等で無関係文脈の増大に伴うKVキャッシュ増大と性能・品質劣化の相関、MoEの挙動異常を分析しているが、新しい推論高速化・キャッシュ管理機構の提案ではなく実証分析が中心のため保留。",
+      "source_url": "https://arxiv.org/abs/2601.11564",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 497
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.11935",
+      "identity_tokens": [
+        "arXiv:2603.11935"
+      ],
+      "title": "MobileKernelBench: Can LLMs Write Efficient Kernels for Mobile Devices?",
+      "reason": "MobileKernelBenchはモバイルデバイス向けカーネルをLLMが書けるかを評価するベンチマークとオンデバイス検証パイプラインであり、対象はカーネル生成能力の評価であって、オンデバイス推論システム自体の機構提案ではないため保留。",
+      "source_url": "https://arxiv.org/abs/2603.11935",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 475
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.06110",
+      "identity_tokens": [
+        "arXiv:2605.06110"
+      ],
+      "title": "On Time, Within Budget: Constraint-Driven Online Resource Allocation for Agentic Workflows",
+      "reason": "予算と期限の制約下でエージェントワークフローのサブタスクへモデルと並列サンプルを動的に配分するオンライン資源配分を定式化しているが、対象はワークフロー実行の配分であり推論エンジンやサービング機構への直接貢献は薄いため保留。",
+      "source_url": "https://arxiv.org/abs/2605.06110",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 79
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.17531",
+      "identity_tokens": [
+        "arXiv:2607.17531"
+      ],
+      "title": "Oracle Gap and Signal Fidelity: A Fixed-Pool Diagnostic for Test-Time Collaboration",
+      "reason": "自己整合性や検証者パイプライン等のテスト時協調について、固定候補プールでのゲインをoracle gapと信号忠実度へ分解する診断枠組みであり、デコード機構の分析ではあるが推論システムの具体的な高速化提案ではないため保留。",
+      "source_url": "https://arxiv.org/abs/2607.17531",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 80
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.37493",
+      "identity_tokens": [
+        "arXiv:2609.37493"
+      ],
+      "title": "Risk-Controlled Selective LLM Answering by Pricing Label-Free Checks",
+      "reason": "PriceCheckはラベルなしチェックの価格付けにより棄却付き選択的LLM回答のスケジュールを構成し、提供コストと選択的リスクを制御するが、主眼は回答信頼性の意思決定でありサービング高速化機構への貢献は間接的なため保留。",
+      "source_url": "https://arxiv.org/abs/2609.37493",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 418
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arXiv.2603.04885",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2603.04885"
+      ],
+      "title": "Bounded State in an Infinite Horizon: Proactive Hierarchical Memory for Ad-Hoc Recall over Streaming Dialogues",
+      "reason": "ProStreamはストリーミング対話向けに階層的で有界状態の能動的メモリとSTEM-Benchを提案しfull-contextの無界な遅延への対処を謳うが、対象は対話エージェントの長期メモリ機構であり、KVキャッシュ等の推論機構への直接対応はabstractで不明瞭なため保留。",
+      "source_url": "https://doi.org/10.48550/arXiv.2603.04885",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 472
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.14597",
+      "identity_tokens": [
+        "arXiv:2603.14597"
+      ],
+      "title": "D-MEM: Dopamine-Gated Agentic Memory via Reward Prediction Error Routing",
+      "reason": "D-MEMは報酬予測誤差ルーティングでエージェント長期メモリの書き込み遅延とトークン消費を削減するアーキテクチャだが、対象はLLMエージェントのメモリ進化機構であり、推論サービングやデコードへの直接貢献とは言い切れないため保留。",
+      "source_url": "https://arxiv.org/abs/2603.14597",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 489
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.16386",
+      "identity_tokens": [
+        "arXiv:2608.16386"
+      ],
+      "title": "Mint-Agent: Introducing Finance-Native Agentic Foundation Models",
+      "reason": "Mint-Agentは金融ネイティブなエージェント基盤モデルのデータエンジン・ハーネス・SFT/RLVR等の学習レシピを提案するもので、対象は金融ドメインのモデル学習であり、LLM推論・サービング機構への直接貢献はない。",
+      "source_url": "https://arxiv.org/abs/2608.16386",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 497
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2603.14889",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2603.14889"
+      ],
+      "title": "Modeling and Benchmarking Spoken Dialogue Rewards with Modality and Colloquialness",
+      "reason": "SDiaRewardは音声対話の韻律・感情と口語性を捉えるエピソード単位の報酬モデルとESDR-Benchを提案するもので、対象は音声対話システムの評価・報酬モデリングであり、LLM推論・デコード機構への直接貢献はない。",
+      "source_url": "https://doi.org/10.48550/arXiv.2603.14889",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 76
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.00759",
+      "identity_tokens": [
+        "arXiv:2602.00759"
+      ],
+      "title": "Adaptive Ability Decomposing for Unlocking Large Reasoning Model Effective Reinforcement Learning",
+      "reason": "A2Dは検証可能報酬による強化学習（RLVR）で推論モデルを学習する際、問題をサブ問題へ分解して学習を効率化する手法であり、対象は推論モデルの学習過程であって推論システムの実行効率化ではない。",
+      "source_url": "https://arxiv.org/abs/2602.00759",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 76
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.16838",
+      "identity_tokens": [
+        "arXiv:2604.16838"
+      ],
+      "title": "enclawed: A Configurable, Sector-Neutral Hardening Framework for Single-User AI Assistant Gateways",
+      "reason": "enclawedは単一ユーザーAIアシスタントゲートウェイの堅牢化フレームワークで、署名付きモジュール読込や監査証跡等のセキュリティ機能が中心であり、LLM推論・サービングの性能機構への直接貢献はない。",
+      "source_url": "https://arxiv.org/abs/2604.16838",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 78
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.20585",
+      "identity_tokens": [
+        "arXiv:2606.20585"
+      ],
+      "title": "Turning Intent into Specifications: A Benchmark and an Interactive User-Assistant Agent",
+      "reason": "SpecBenchとBuddyはユーザ意図を実行可能な仕様へ変換するエージェントの能力を測るベンチマークと対話支援エージェントであり、対象は要件明確化の評価であって推論システムへの直接貢献はない。",
+      "source_url": "https://arxiv.org/abs/2606.20585",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 79
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.22255",
+      "identity_tokens": [
+        "arXiv:2602.22255"
+      ],
+      "title": "Deep Sequence Modeling with Quantum Dynamics: Language as a Wave Function",
+      "reason": "波動関数を潜在状態とする量子力学的な系列モデリング枠組みとその表現力の分離定理を提案する理論研究であり、対象は新しい系列モデルアーキテクチャの理論であってLLM推論システムへの直接貢献はない。",
+      "source_url": "https://arxiv.org/abs/2602.22255",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 427
+    }
+  ],
+  "parent_run_key": "muse-20261129-c4w2",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 31
+}

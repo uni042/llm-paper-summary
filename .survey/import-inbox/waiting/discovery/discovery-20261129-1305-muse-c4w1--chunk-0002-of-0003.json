@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261129-c4w1::chunk-0002-of-0003",
+  "reference_main_sha": "bb9f00a79b6e56928890ee014bcf4d522a456bd3",
+  "record_count": 20,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.15324",
+      "identity_tokens": [
+        "arXiv:2601.15324"
+      ],
+      "title": "Prometheus Mind: Retrofitting Memory to Frozen Language Models",
+      "reason": "Prometheus Mindは凍結したQwen3-4Bへ11個のモジュール式アダプタ（530MB）で記憶を後付けする方式で、モデル外部メモリという推論時機構には関連するが、目的は記憶能力の付与であり推論効率・サービングへの貢献がabstractで示されていないためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2601.15324",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 413
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3767295.3803622",
+      "identity_tokens": [
+        "DOI:10.1145/3767295.3803622"
+      ],
+      "title": "AIMS: Cost-Efficient LLM-Based Agent Deployment in Hybrid Cloud-Edge Environments",
+      "reason": "AIMSは適応的イテレーション単位モデルセレクタを提案し、エージェントのサブタスクごとに特徴を見てローカルSLMとクラウドLLMへ振り分けるスケジューラで、サブタスクの83.4%をローカルSLMへオフロードしコスト効率の高いハイブリッドクラウド・エッジLLM配置を実現しており、分散推論スケジューリングへの直接貢献がabstractで確認できる。",
+      "source_url": "https://doi.org/10.1145/3767295.3803622",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 416
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.05818",
+      "identity_tokens": [
+        "arXiv:2603.05818"
+      ],
+      "title": "RouteGoT: Node-Adaptive Routing for Cost-Efficient Graph of Thoughts Reasoning",
+      "reason": "RouteGoTはノード適応ルーティングとトークン予算付きグローバル推論スケジューラでGraph of Thoughtsのグラフ拡張を制御し出力トークンを79.1%削減するが、貢献の中心は推論構造（推論グラフ）の選択アルゴリズムであり、推論システムとしての実装・実行機構の記述が薄いためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2603.05818",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 427
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.04579",
+      "identity_tokens": [
+        "arXiv:2604.04579"
+      ],
+      "title": "Firebolt-VL: Efficient Vision-Language Understanding with Cross-Modality Modulation",
+      "reason": "Firebolt-VLは状態空間モデルとFiLM条件付けによる線形時間推論で効率的な視覚言語理解を目指すモデルアーキテクチャであり、効率化の対象はVLMのモデル構造そのもので、LLM推論システム（サービング・実行時）への適用機構がabstractでは不明瞭なためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2604.04579",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 428
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.09710",
+      "identity_tokens": [
+        "arXiv:2610.09710"
+      ],
+      "title": "SpikingVLA: Asynchronous Spiking Vision-Language-Action Models",
+      "reason": "SpikingVLAはANN-to-SNN変換と非同期実行でVLAモデルの低レイテンシなスパイキング推論を実現するが、対象はロボットナビゲーション向けVLAという応用モデルであり、汎用LLM推論システムへの貢献というより応用側の推論効率化であるためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2610.09710",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 428
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3801489.3806912",
+      "identity_tokens": [
+        "DOI:10.1145/3801489.3806912"
+      ],
+      "title": "WISP: Waste- and Interference-Suppressed Distributed Speculative LLM Serving at the Edge via Dynamic Drafting and SLO-Aware Batching",
+      "reason": "WISPはエッジデバイスへドラフト生成をオフロードする分散投機的LLMサービングで、無駄なドラフト時間（WDT）と検証干渉という2つのボトルネックを特定し、動的ドラフティングとSLO配慮バッチングで抑える無損失な分散投機的サービング方式であり、投機的デコードとサービングへの直接貢献がabstractで確認できる。",
+      "source_url": "https://doi.org/10.1145/3801489.3806912",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 438
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/BIBM66473.2025.11357169",
+      "identity_tokens": [
+        "DOI:10.1109/BIBM66473.2025.11357169"
+      ],
+      "title": "Polyp-MoE: Modeling Temporal Consistency and Structural Priors via Mixture-of-Experts for Video Polyp Segmentation",
+      "reason": "Polyp-MoEは内視鏡動画のポリープセグメンテーションのために時間的一貫性と構造事前知識をMoEでモデル化する医用画像手法であり、医療画像応用が主目的で、MoEはセグメンテーションの構成要素に過ぎずLLM推論システムへの貢献はない。",
+      "source_url": "https://doi.org/10.1109/BIBM66473.2025.11357169",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 440
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/INFOCOM59046.2026.11571418",
+      "identity_tokens": [
+        "DOI:10.1109/INFOCOM59046.2026.11571418"
+      ],
+      "title": "TPipe: Efficient Spiking Transformer Training with Time Parallelism and Asynchronous Pipeline",
+      "reason": "TPipeはSpikeFormerの学習を時間並列と非同期パイプラインで効率化する学習フレームワークであり、主題はスパイキングTransformerの学習高速化であって、推論への具体的適用はabstractに確認できない（学習単独の高速化）。",
+      "source_url": "https://doi.org/10.1109/INFOCOM59046.2026.11571418",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 451
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2606.22968",
+      "identity_tokens": [
+        "arXiv:2606.22968"
+      ],
+      "title": "MOCAP: Wafer-Scale-Chip-Oriented Memory-Orchestrated Chunked Pipelining Framework for Prefill-Only LLM Inference",
+      "reason": "MOCAPはprefill専用ワークロード向けに、長文脈prefillをチャンク分割しウエハースケールチップ上でメモリ統制型チャンクパイプライニングを行うフレームワークで、通信オーバーヘッドが支配的なprefillレイテンシを対象としており、LLM推論（prefill最適化）への直接貢献がabstractで確認できる。",
+      "source_url": "https://arxiv.org/abs/2606.22968",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 451
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.17515",
+      "identity_tokens": [
+        "arXiv:2609.17515"
+      ],
+      "title": "What Breaks Under Pruning in Smart Homes, and When? Evaluating LLM Degradation Across Architectures and Task Complexity",
+      "reason": "本研究はスマートホームのツールコール課題でプルーニングによるLLM性能劣化をアーキテクチャとタスク複雑さの観点から系統評価したものであり、新しい推論手法の提案ではなく能力評価のみであるため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2609.17515",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 456
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/ICCA66035.2025.11430741",
+      "identity_tokens": [
+        "DOI:10.1109/ICCA66035.2025.11430741"
+      ],
+      "title": "Performance Optimization of LLM-Based Agentic Workloads in Kubernetes Environments: Bottlenecks, Root Causes, and Solutions",
+      "reason": "Kubernetes環境におけるLLMエージェントワークロードについて、GPUメモリ制約・コンテナオーケストレーション負荷・ストレージI/O・評価エージェント間通信のボトルネックを実運用評価で特定し、GPUメモリ管理とワークロード編成の最適化でスループット2〜5倍・コールドスタート33倍高速化を示しており、推論サービング基盤の性能最適化への直接貢献がabstractで確認できる。",
+      "source_url": "https://doi.org/10.1109/ICCA66035.2025.11430741",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 470
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.18246",
+      "identity_tokens": [
+        "arXiv:2606.18246"
+      ],
+      "title": "Variable-Width Transformers",
+      "reason": "Variable-Width Transformersは層ごとに幅を変える×型アーキテクチャで容量配分を実証研究するもので、計算予算配分という推論効率と関わる論点を含むが、abstractは学習済みアーキテクチャの経験的調査が中心で推論時の具体的な効率機構が不明瞭なためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2606.18246",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 470
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2603.19635",
+      "identity_tokens": [
+        "arXiv:2603.19635"
+      ],
+      "title": "BEAVER: A Training-Free Hierarchical Prompt Compression Method via Structure-Aware Page Selection",
+      "reason": "BEAVERは学習不要の階層型プロンプト圧縮で、線形なトークン除去ではなく構造認識型のページ選択により文脈を圧縮し、長文脈LLMの推論レイテンシと情報利用のボトルネックを直接対象としており、推論効率化（プロンプト圧縮）への直接貢献がabstractで確認できる。",
+      "source_url": "https://arxiv.org/abs/2603.19635",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 472
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2407.09424",
+      "identity_tokens": [
+        "arXiv:2407.09424"
+      ],
+      "title": "TelecomGPT: A Framework to Build Telecom-Specific Large Language Models",
+      "reason": "TelecomGPTは通信ドメイン特化LLMを継続事前学習・指示チューニングで構築する枠組みであり、ドメイン適応という学習が主目的で、推論システムへの直接貢献はabstractに確認できない。",
+      "source_url": "https://arxiv.org/abs/2407.09424",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 475
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.00816",
+      "identity_tokens": [
+        "arXiv:2602.00816"
+      ],
+      "title": "Hessian Spectral Analysis at Foundation Model Scale",
+      "reason": "本研究は基盤モデル規模でのヘッセ行列スペクトルをFSDP互換の有限差分ヘッセ行列ベクトル積と確率的ランチョス求積で推定する解析研究であり、最適化・学習解析の主題で推論システムへの貢献はabstractに確認できない。",
+      "source_url": "https://arxiv.org/abs/2602.00816",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 475
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.13347",
+      "identity_tokens": [
+        "arXiv:2603.13347"
+      ],
+      "title": "PolyGLU: State-Conditional Activation Routing in Transformer Feed-Forward Networks",
+      "reason": "PolyGLUはTransformerのFFNで各ニューロンが4種の活性化関数から動的にルーティングするSwiGLUの代替機構であり、FFN実行に関わる要素技術ではあるが、推論効率や計算削減の効果がabstractで具体的に示されておらず機構の推論システムへの寄与が不明瞭なためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2603.13347",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 476
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.16843",
+      "identity_tokens": [
+        "arXiv:2603.16843"
+      ],
+      "title": "Counterfactual Distillation: Internalizing Reflective Experience into LLM Agent",
+      "reason": "Counterfactual Distillationは反実仮想的な振り返り経験をLLMエージェントへ内在化する事後学習手法であり、エージェントの学習・最適化が主目的で推論システムの実行機構への貢献はabstractに確認できない。",
+      "source_url": "https://arxiv.org/abs/2603.16843",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 476
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.17739",
+      "identity_tokens": [
+        "arXiv:2604.17739"
+      ],
+      "title": "Democratizing Tool Learning with Environments Fully Simulated by a Free 8B Language Model",
+      "reason": "TRUSTEEは無料の8B言語モデルで環境を完全シミュレーションしてツール学習エージェントを強化学習する学習手法であり、学習環境の生成コスト削減が主題で推論システムへの直接貢献はabstractに確認できない。",
+      "source_url": "https://arxiv.org/abs/2604.17739",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 476
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.15565",
+      "identity_tokens": [
+        "arXiv:2605.15565"
+      ],
+      "title": "AstraFlow: Dataflow-Oriented Reinforcement Learning for Agentic LLMs",
+      "reason": "AstraFlowはエージェント型LLMの強化学習をデータフロー指向で実行するシステムで、生成（ロールアウト）を含む学習基盤の効率化が主題であり、推論ワークロードと隣接するものの主目的は学習システムであるためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2605.15565",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 477
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.27419",
+      "identity_tokens": [
+        "arXiv:2605.27419"
+      ],
+      "title": "APS: Bias-Controlled Adaptive Prototype Simulation for Population-Scale LLM Agents",
+      "reason": "APSは人口規模LLMエージェントシミュレーションでLLM呼び出しをプロトタイプ推定へ置き換えオンラインLLMコール数を大幅に削減するが、対象は社会シミュレーションという応用ワークロードであり、汎用推論システムへの機構的貢献は間接的なためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2605.27419",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:05:00+09:00",
+      "last_checked_at": "2026-11-29T13:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 477
+    }
+  ],
+  "parent_run_key": "muse-20261129-c4w1",
+  "chunk_index": 2,
+  "chunk_count": 3,
+  "source_record_count": 44
+}

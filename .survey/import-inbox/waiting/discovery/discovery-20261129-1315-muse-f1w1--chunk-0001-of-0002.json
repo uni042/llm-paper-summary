@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261129-f1w1::chunk-0001-of-0002",
+  "reference_main_sha": "bb9f00a79b6e56928890ee014bcf4d522a456bd3",
+  "record_count": 20,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2406.07588",
+      "identity_tokens": [
+        "arXiv:2406.07588"
+      ],
+      "title": "AIM: Let Any Multi-modal Large Language Models Embrace Efficient In-Context Learning",
+      "reason": "AIM aggregates image information from multimodal demonstrations into fewer visual tokens, directly reducing the thousands of visual tokens that challenge hardware and degrade MLLM in-context inference, a concrete inference-efficiency mechanism.",
+      "source_url": "https://arxiv.org/abs/2406.07588",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:15:00+09:00",
+      "last_checked_at": "2026-11-29T13:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 9
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2504.20041",
+      "identity_tokens": [
+        "arXiv:2504.20041"
+      ],
+      "title": "Learning Streaming Video Representation via Multitask Training",
+      "reason": "StreamFormer is a streaming video understanding backbone trained with multitask visual-language alignment for embodied AI and driving; its contribution is video representation learning, not LLM inference or serving.",
+      "source_url": "https://arxiv.org/abs/2504.20041",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:15:00+09:00",
+      "last_checked_at": "2026-11-29T13:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 10
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2305.12544",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2305.12544"
+      ],
+      "title": "A PhD Student's Perspective on Research in NLP in the Era of Very Large Language Models",
+      "reason": "Position/perspective paper compiling NLP research directions for early-career researchers in the LLM era; no inference-system technique or mechanism is proposed.",
+      "source_url": "https://doi.org/10.48550/arXiv.2305.12544",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:15:00+09:00",
+      "last_checked_at": "2026-11-29T13:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 307
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.23667",
+      "identity_tokens": [
+        "arXiv:2505.23667"
+      ],
+      "title": "Formula-R1: Incentivizing LLM Reasoning over Complex Tables with Numerical Computation via Formula-Driven Reinforcement Learning",
+      "reason": "Formula-R1 uses formula-driven reinforcement learning to improve LLM numerical reasoning over tables; the contribution is reasoning capability training, with no inference, decoding, or serving mechanism.",
+      "source_url": "https://arxiv.org/abs/2505.23667",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:15:00+09:00",
+      "last_checked_at": "2026-11-29T13:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 309
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.12572",
+      "identity_tokens": [
+        "arXiv:2603.12572"
+      ],
+      "title": "LMEB: Long-horizon Memory Embedding Benchmark",
+      "reason": "LMEB is a benchmark of 22 datasets for evaluating embedding retrievers on long-horizon memory retrieval; it is capability evaluation only, with no inference-system contribution.",
+      "source_url": "https://arxiv.org/abs/2603.12572",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:15:00+09:00",
+      "last_checked_at": "2026-11-29T13:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 313
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.28682",
+      "identity_tokens": [
+        "arXiv:2609.28682"
+      ],
+      "title": "Thinking Leakage: A Causal Audit of NoThink Post-Training in Hybrid Reasoning Models",
+      "reason": "Audits NoThink post-training in hybrid reasoning models and causally attributes gains to leaked Think behavior; it concerns inference-mode behavior but proposes no decoding or serving technique, so the inference-system contribution is thin.",
+      "source_url": "https://arxiv.org/abs/2609.28682",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:15:00+09:00",
+      "last_checked_at": "2026-11-29T13:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 314
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.02423",
+      "identity_tokens": [
+        "arXiv:2407.02423"
+      ],
+      "title": "On the Anatomy of Attention",
+      "reason": "Category-theoretic formalism and taxonomy of attention variants with recombined attention components; attention-related, but the abstract shows a mathematical framework rather than a concrete attention kernel or inference-efficiency result.",
+      "source_url": "https://arxiv.org/abs/2407.02423",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:15:00+09:00",
+      "last_checked_at": "2026-11-29T13:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 316
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2504.00598",
+      "identity_tokens": [
+        "arXiv:2504.00598"
+      ],
+      "title": "CFP: Efficient Optimization of Intra-Operator Parallelism Plans for Large Model Training",
+      "reason": "CFP optimizes intra-operator parallelism plans for large-model training computation graphs; training parallelism only, with no stated application to inference.",
+      "source_url": "https://arxiv.org/abs/2504.00598",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:15:00+09:00",
+      "last_checked_at": "2026-11-29T13:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 317
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.16486",
+      "identity_tokens": [
+        "arXiv:2601.16486"
+      ],
+      "title": "Timely Machine: Awareness of Time Makes Test-Time Scaling Agentic",
+      "reason": "Redefines test-time scaling in wall-clock terms for tool-using agents and trains Timely-RL to adapt reasoning to time budgets; test-time behavior is inference-adjacent, but the contribution is agent training/benchmarking, not a serving or decoding system.",
+      "source_url": "https://arxiv.org/abs/2601.16486",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:15:00+09:00",
+      "last_checked_at": "2026-11-29T13:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 318
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.17621",
+      "identity_tokens": [
+        "arXiv:2603.17621"
+      ],
+      "title": "Complementary RL: Towards Efficient Experience-Driven Agent Learning",
+      "reason": "Complementary RL co-evolves an experience extractor and policy actor to improve RL training of LLM agents; a training method with no inference-system mechanism.",
+      "source_url": "https://arxiv.org/abs/2603.17621",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:15:00+09:00",
+      "last_checked_at": "2026-11-29T13:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 319
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.13332",
+      "identity_tokens": [
+        "arXiv:2602.13332"
+      ],
+      "title": "MedScope: Incentivizing \"Think with Videos\" for Clinical Reasoning via Coarse-to-Fine Tool Calling",
+      "reason": "MedScope is a tool-using clinical video reasoning model for evidence-based medical decision-making; a clinical application whose contribution is grounded prediction accuracy, not inference systems.",
+      "source_url": "https://arxiv.org/abs/2602.13332",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:15:00+09:00",
+      "last_checked_at": "2026-11-29T13:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 320
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2609.26779",
+      "identity_tokens": [
+        "arXiv:2609.26779"
+      ],
+      "title": "CliffCompaction: Cost-Efficient Compaction for Long-Horizon Coding Agents",
+      "reason": "CliffCompaction is an autocompaction technique that cuts agent inference cost by up to 50% under a bounded context window while preserving task performance, a direct runtime context-management contribution to LLM inference cost.",
+      "source_url": "https://arxiv.org/abs/2609.26779",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:15:00+09:00",
+      "last_checked_at": "2026-11-29T13:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 321
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.07965",
+      "identity_tokens": [
+        "arXiv:2601.07965"
+      ],
+      "title": "When Models Know When They Do Not Know: Calibration, Cascading, and Cleaning",
+      "reason": "Training-free calibration with model cascading and data cleaning based on model confidence; cascading is inference-adjacent, but the work is a general vision/language confidence method and its inference-system contribution is unclear.",
+      "source_url": "https://arxiv.org/abs/2601.07965",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:15:00+09:00",
+      "last_checked_at": "2026-11-29T13:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 322
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.06563",
+      "identity_tokens": [
+        "arXiv:2610.06563"
+      ],
+      "title": "HERA: Harness-Environment Co-Evolution for Reliable Agentic Abstention",
+      "reason": "HERA co-evolves agent harnesses and environments to teach LLM agents abstention on infeasible tasks; agent reliability training with no inference, decoding, or serving mechanism.",
+      "source_url": "https://arxiv.org/abs/2610.06563",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:15:00+09:00",
+      "last_checked_at": "2026-11-29T13:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 324
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2410.01930",
+      "identity_tokens": [
+        "arXiv:2410.01930"
+      ],
+      "title": "Don't flatten, tokenize! Unlocking the key to SoftMoE's efficacy in deep RL",
+      "reason": "Analysis showing tokenization, not expert multiplicity, drives SoftMoE gains in deep RL; a reinforcement-learning training analysis unrelated to LLM inference systems.",
+      "source_url": "https://arxiv.org/abs/2410.01930",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:15:00+09:00",
+      "last_checked_at": "2026-11-29T13:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 328
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2211.17142",
+      "identity_tokens": [
+        "arXiv:2211.17142"
+      ],
+      "title": "Learning Label Modular Prompts for Text Classification in the Wild",
+      "reason": "MODULARPROMPT is a label-modular prompt-tuning framework for text classification under non-stationary data; a training/prompting method for classification, not inference systems.",
+      "source_url": "https://arxiv.org/abs/2211.17142",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:15:00+09:00",
+      "last_checked_at": "2026-11-29T13:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 331
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2406.01876",
+      "identity_tokens": [
+        "arXiv:2406.01876"
+      ],
+      "title": "GRAM: Generative Retrieval Augmented Matching of Data Schemas in the Context of Data Security",
+      "reason": "GRAM applies LLMs to database schema matching for data-security-constrained ingestion; an enterprise data application with no inference-system contribution.",
+      "source_url": "https://arxiv.org/abs/2406.01876",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:15:00+09:00",
+      "last_checked_at": "2026-11-29T13:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 332
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arXiv.2411.16815",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2411.16815"
+      ],
+      "title": "FREE-Merging: Fourier Transform for Model Merging with Lightweight Experts",
+      "reason": "FREE-Merging filters frequency-domain interference when merging fine-tuned models and discusses performance versus deployment cost; model merging is deployment-adjacent, but no inference runtime, decoding, or serving mechanism is shown.",
+      "source_url": "https://doi.org/10.48550/arXiv.2411.16815",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:15:00+09:00",
+      "last_checked_at": "2026-11-29T13:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 333
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.22455",
+      "identity_tokens": [
+        "arXiv:2512.22455"
+      ],
+      "title": "AFA-LoRA: Enabling Non-Linear Adaptations in LoRA with Activation Function Annealing",
+      "reason": "AFA-LoRA adds annealed non-linear activations to LoRA fine-tuning and is also evaluated on speculative decoding; primarily a parameter-efficient training method, so its inference contribution is secondary and thin.",
+      "source_url": "https://arxiv.org/abs/2512.22455",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:15:00+09:00",
+      "last_checked_at": "2026-11-29T13:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 335
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.00939",
+      "identity_tokens": [
+        "arXiv:2602.00939"
+      ],
+      "title": "Improving Minimax Estimation Rates for Contaminated Mixture of Multinomial Logistic Experts via Expert Heterogeneity",
+      "reason": "Statistical convergence and minimax analysis of contaminated mixtures of multinomial logistic experts; estimation theory for a mixture model, not MoE inference or serving.",
+      "source_url": "https://arxiv.org/abs/2602.00939",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T13:15:00+09:00",
+      "last_checked_at": "2026-11-29T13:15:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 336
+    }
+  ],
+  "parent_run_key": "muse-20261129-f1w1",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 31
+}

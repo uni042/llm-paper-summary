@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "PIM GPT a hybrid process in memory accelerator for autoregressive transformers",
+      "source_url": "https://doi.org/10.1038/s44335-024-00004-2",
+      "year": 2024,
+      "published": "2024-07-25",
+      "venue": "npj Unconventional Computing",
+      "citation_count": 25,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Decoder-only Transformer models such as Generative Pre-trained Transformers (GPT) have demonstrated exceptional performance in text generation by autoregressively predicting the next token. However, the efficiency of running GPT on current hardware systems is bounded by low compute-to-memory-ratio and high memory access. In this work, we propose a Process-in-memory (PIM) GPT accelerator, PIM-GPT, which achieves end-to-end acceleration of GPT inference with high performance and high energy efficiency. PIM-GPT leverages DRAM-based PIM designs for executing multiply-accumulate (MAC) operations directly in the DRAM chips, eliminating the need to move matrix data off-chip. Non-linear functions and data communication are supported by an application specific integrated chip (ASIC). At the software level, mapping schemes are designed to maximize data locality and computation parallelism. Overall, PIM-GPT achieves 41 − 137 × , 631 − 1074 × speedup and 123 − 383 × , 320 − 602 × energy efficiency over GPU and CPU baseline on 8 GPT models with up to 1.4 billion parameters.",
+      "identifiers": [
+        "SemanticScholar:37cf966d69b58669c1a644d276ac297a7bb4fdd0"
+      ],
+      "semantic_scholar_id": "37cf966d69b58669c1a644d276ac297a7bb4fdd0",
+      "doi": "10.1038/s44335-024-00004-2",
+      "canonical_id": "DOI:10.1038/s44335-024-00004-2",
+      "authors": [
+        "Yuting Wu",
+        "Ziyu Wang",
+        "Wei D. Lu"
+      ],
+      "priority": 25,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 25,
+        "citation_count": 25,
+        "total": 25,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 857,
+        "matched_prestigious_venue": null
+      },
+      "reason": "DRAM内プロセッシングで自己回帰Transformer（GPT）の行列演算をメモリ内で実行しデータ移動を消すPIM-GPTアクセラレータを提案し、GPT推論のエンドツーエンド高速化と省エネへの直接貢献がabstractで確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-022e3ad8b515",
+    "round": "libimp-022e3ad8b515cb3b-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-022e3ad8b515cb3b-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-022e3ad8b515cb3b-pre01.json",
+    "receipt": "sha256:2078f065443ebda2321033b976d642fcdecc7eacd9299f3caacc5d74065e479d"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-022e3ad8b515",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
