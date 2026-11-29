@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（867本）
+## 自動生成の論文一覧（870本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -2440,6 +2440,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   LLaMA 2-7Bをロボットへ搭載するため、グループ量子化と混合精度、注意の削減を、FPGAロジックとAIエンジンとCPUへ演算を割り振るヘテロジニアス実装と組み合わせ、Jetson AGX Orin比1.95倍のスループットと18ワット動作を実機で示した研究。
 
+- **2025-10 · [Compressing Many-Shots in In-Context Learning](2025-2510.16092-compressing-many-shots-in-in-context-learning.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  凍結した対象モデルの各層へ層専用の圧縮表現を渡すMemComで多ショットの例を3倍から8倍に圧縮し、高圧縮でも分類精度の低下を1割未満に抑えた層別圧縮方式。
+
 - **2025-10 · [Chopping Trees: Semantic Similarity Based Dynamic Pruning for Tree-of-Thought Reasoning](2025-2511.08595-chopping-trees-semantic-similarity-based-dynamic-pruning-for-tree-of-tho.md)**  
   実装：[✓](https://github.com/kimjoonghokim/SSDP) ・ リポジトリ内被引用：0  
   展開直後の子ノードを文埋め込みの類似度でまとめ、報酬最大の代表だけを残すオンライン意味的剪定で、木探索の探索ノードを85〜90パーセント減らし、DPTS比最大2.3倍の高速化と精度の概ね維持を両立した推論時探索の効率化。
@@ -2584,6 +2588,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   長い推論を生成する言語モデルは、複雑な数学問題で有用な中間計算を積み重ねる一方、同じ検算や方針の見直しを繰り返し、答えが得られないまま出力を延ばす場合がある。正誤ラベルを集めて判定器を追加学習する方式ではなく、モデルが生成中に持つ隠れ状態を利用する。
 
+- **2025-07 · [Cascade: Token-Sharded Private LLM Inference](2025-2507.05228-cascade-token-sharded-private-llm-inference.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  隠れ状態をトークン次元で飛び飛びに分割し、各ノードには間隔の空いたトークン列だけを見せることで語彙照合攻撃を指数的に重くし、暗号も近似もなしに安全な多者間計算より最大約90倍速いプライベート推論を実現した方式。
+
 - **2025-07 · [Accurate and Efficient Fine-Tuning of Quantized Large Language Models Through Optimal Balance in Adaptation](2025-2407.17029-accurate-and-efficient-fine-tuning-of-quantized-large-language-models-th.md)**  
   実装：[✓](https://github.com/xiaocaigou/qbaraqahira) ・ リポジトリ内被引用：0  
   量子化モデルの低ランク適応が学習不足になる原因を、複雑な入出力と低いランクの不均衡と捉え、平均プーリングで入出力を圧縮してランクを広げることで釣り合いを取り、さらにブロック量子化へ合わせて4ビット推論モデルを直接作れるようにした方式。
@@ -2599,6 +2607,10 @@
 - **2025-06 · [ReTern: Exploiting Natural Redundancy and Sign Transformations for Enhanced Fault Tolerance in Compute-in-Memory-Based Ternary LLMs](2025-2506.01140-retern-exploiting-natural-redundancy-and-sign-transformations-for-enhanc.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   三値LLMをコンピュート・イン・メモリへ載せる際のスタックアット故障に対し、ゼロ重みの冗長表現と列単位の符号反転を組み合わせ、再学習なしで故障による精度低下を大幅に抑える重みマッピング手法。
+
+- **2025-06 · [PEVLM: Parallel Encoding for Vision-Language Models](2025-2506.19651-pevlm-parallel-encoding-for-vision-language-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  長尺動画のプリフィルを速くするため、冒頭フレーム入りの共有シンクブロックとフレーム単位の分割、逐次位置埋め込みの保持を組み合わせた学習なし並列エンコーディングで、注意計算量を二次から線形へ下げつつ全注意並みの精度を保つ方式。
 
 - **2025-06 · [MoTE: Mixture of Ternary Experts for Memory-efficient Large Multimodal Models](2025-2506.14435-mote-mixture-of-ternary-experts-for-memory-efficient-large-multimodal-mo.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -2815,7 +2827,7 @@
   混合専門家（Mixture-of-Experts; MoE）は総パラメータを増やしながら、各トークンで一部専門家だけを実行することで、密 モデルより計算量を抑えられる。
 
 - **2024-02 · [Massive Activations in Large Language Models](2024-2402.17762-massive-activations-in-large-language-models.md)**  
-  実装：[✓](https://github.com/locuslab/massive-activations) ・ リポジトリ内被引用：74  
+  実装：[✓](https://github.com/locuslab/massive-activations) ・ リポジトリ内被引用：75  
   著者らは入力を変えたときの値の変動と、推論中に値を直接置換する介入実験から、巨大活性値が単なる数値的不安定さではなく、自己注意（self-注意機構）へ一定の加算成分を供給する暗黙のバイアス（implicit bias）として働くと結論付ける。
 
 - **2024-07 · [Learning to (Learn at Test Time): RNNs with Expressive Hidden States](2024-2407.04620-learning-to-learn-at-test-time-rnns-with-expressive-hidden-states.md)**  
@@ -3212,13 +3224,13 @@
   実装：[✓](https://github.com/carriex/recomp) ・ リポジトリ内被引用：21  
   Xu、Shi、ChoiによるRECOMPは、検索拡張言語モデル（Retrieval-Augmented Language モデル、RALM）の推論時に、検索した文書をそのままモデルの文脈へ連結する方式を改める。原著は文脈トークン数を主要な効率指標とするため、文書量が5%になったという数値をGPU実行時間が20倍速くなったと読み替えてはならない。
 
+- **2023-07 · [PUMA: Secure Inference of LLaMA-7B in Five Minutes](2023-2307.12533-puma-secure-inference-of-llama-7b-in-five-minutes.md)**  
+  実装：[✓](https://github.com/secretflow/spu/tree/main/examples/python/ml/flax_llama7b) ・ リポジトリ内被引用：21  
+  従来の高速化方式が必要としたモデルの再学習や構造変更を避け、既存の学習済み重みをほぼそのまま秘密計算へ持ち込むことを狙う。
+
 - **2023-10 · [MatFormer: Nested Transformer for Elastic Inference](2023-2310.07707-matformer-nested-transformer-for-elastic-inference.md)**  
   実装：[✓](https://github.com/devvrit/matformer) ・ リポジトリ内被引用：19  
   大規模言語モデルを配備する際、同じ品質・遅延・計算資源の要求を持つ利用者ばかりとは限らない。モデルを後から枝刈りして調整する方法では、新しいサイズごとに再学習や調整を要することもある。
-
-- **2023-07 · [PUMA: Secure Inference of LLaMA-7B in Five Minutes](2023-2307.12533-puma-secure-inference-of-llama-7b-in-five-minutes.md)**  
-  実装：[✓](https://github.com/secretflow/spu/tree/main/examples/python/ml/flax_llama7b) ・ リポジトリ内被引用：19  
-  従来の高速化方式が必要としたモデルの再学習や構造変更を避け、既存の学習済み重みをほぼそのまま秘密計算へ持ち込むことを狙う。
 
 - **2023-10 · [A Dynamic LLM-Powered Agent Network for Task-Oriented Agent Collaboration](2023-2310.02170-a-dynamic-llm-powered-agent-network-for-task-oriented-agent-collaboratio.md)**  
   実装：[✓](https://github.com/SALT-NLP/DyLAN) ・ リポジトリ内被引用：13  

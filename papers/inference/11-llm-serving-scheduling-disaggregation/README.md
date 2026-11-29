@@ -3,7 +3,7 @@
 複数requestを複数GPU / nodeで処理するLLM servingについて、request順、batch、prefill / decodeのGPU配分、KV再利用・転送、request移動などを調整し、latencyとresource効率を改善する研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（703本）
+## 自動生成の論文一覧（704本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/11-llm-serving-scheduling-disaggregation/)
 
@@ -2256,6 +2256,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   異なるビット幅の量子化モデルのモジュールを混ぜたハイブリッド群を木探索で生成し、約100MB粒度でメモリへ合わせられる弾性配備を小さなストレージで実現する枠組み。
 
+- **2024-12 · [Centaur: Bridging the Impossible Trinity of Privacy, Efficiency, and Performance in Privacy-Preserving Transformer Inference](2024-2412.10652-centaur-bridging-the-impossible-trinity-of-privacy-efficiency-and-perfor.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  モデルパラメータはランダム置換、推論データは秘密分散で守る使い分けにより、精度を平文と同等に保ちながら既存の秘密保持Transformer推論を5.0倍から30.4倍高速化し、再構成攻撃への耐性も示すハイブリッド方式。
+
 - **2025-11 · [Symbiosis: Multi-Adapter Inference and Fine-Tuning](2025-2507.03220-symbiosis-multi-adapter-inference-and-fine-tuning.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   Symbiosisは、基盤モデルの凍結層を共有サービスへ分離し、利用者固有の注意・アダプタ・状態を各clientに残す設計によって、推論と微調整を同じ仕組みで扱う。
@@ -2324,6 +2328,10 @@
   実装：[✓](https://github.com/WhatAboutMyStar/LLM_ACTIVATION) ・ リポジトリ内被引用：0  
   MLPニューロンの信号に層ごとCanICAをかけて同時に活動するニューロン群（機能ネットワーク）を抽出し、そのマスクに属するニューロンを残す構造化枝刈り。Vicuna-7Bの20パーセント枝刈りでWikiText-2パープレキシティ15.85と、SliceGPTの60.88などを大きく上回った。
 
+- **2025-08 · [Privacy-Preserving Inference for Quantized BERT Models](2025-2508.01636-privacy-preserving-inference-for-quantized-bert-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  MPCによる秘匿推論の重さの主因である浮動小数点演算と切り捨てを、重み1ビット・活性値4ビットの層別量子化と、複数入力ルックアップテーブルによるソフトマックス・精度変換で置き換え、切り捨て負担を原理的に消したBERT秘匿推論方式。GLUE平均正解率は全精度87.2に対し82.9を保ち、推論は先行方式比で最大22倍速くなった。
+
 - **2025-07 · [Resource Multiplexing in Tuning and Serving Large Language Models](2025-350ca60c84cd-resource-multiplexing-in-tuning-and-serving-large-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   推論とファインチューニングを同じGPUへ相乗りさせるため、推論の遅延制約の中で調整作業をイテレーション単位で差し込み、調整を中断可能な形に変換し、両者のリクエストをまとめて処理する多重化システム。推論のSLOを守りながら調整のスループットが最大で約15倍になった。
@@ -2387,10 +2395,6 @@
 - **2025-01 · [Mixed-Precision Graph Neural Quantization for Low Bit Large Language Models](2025-2501.18154-mixed-precision-graph-neural-quantization-for-low-bit-large-language-mod.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   本研究は、学習済み大規模言語モデルの重みを平均2ビット前後へ事後量子化する際、すべての重み列に同じビット幅を割り当てると重要な列の誤差が大きくなり、困惑度が急激に悪化する問題を扱う。原著の効率評価はRTX 4090上の量子化前処理時間であり、生成トークン/sやエンドツーエンド推論時間の改善は示していない。
-
-- **2024-12 · [Centaur: Bridging the Impossible Trinity of Privacy, Efficiency, and Performance in Privacy-Preserving Transformer Inference](2024-2412.10652-centaur-bridging-the-impossible-trinity-of-privacy-efficiency-and-perfor.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  モデルパラメータはランダム置換、推論データは秘密分散で守る使い分けにより、精度を平文と同等に保ちながら既存の秘密保持Transformer推論を5.0倍から30.4倍高速化し、再構成攻撃への耐性も示すハイブリッド方式。
 
 ### 3年前（2023-12〜2024-11）
 
