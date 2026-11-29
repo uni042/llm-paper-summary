@@ -1,0 +1,100 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261129-g2w2-b03::chunk-0002-of-0002",
+  "reference_main_sha": "07c763cb0180245bc50805f3c3c94139bcb8f7ba",
+  "record_count": 5,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.36581",
+      "identity_tokens": [
+        "arXiv:2609.36581"
+      ],
+      "title": "MemEvo: Automatic Discovery of Streaming Video Memory Mechanisms",
+      "reason": "ストリーミング動画VLMの有界メモリ機構をプログラム探索で自動発見するMemEvoであり、推論時のメモリ保持・統合の考え方は関連するが主対象は動画理解のメモリ設計でLLMサービングへの適用は薄いため境界とする。",
+      "source_url": "https://arxiv.org/abs/2609.36581",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 481
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3712285.3759817",
+      "identity_tokens": [
+        "DOI:10.1145/3712285.3759817"
+      ],
+      "title": "GPU Lossy Compression for HPC Can Be Versatile and Ultra-Fast",
+      "reason": "HPC科学データ向けにGPUで高速な非可逆圧縮を行うVGCの提案であり、対象は科学データの保存・転送圧縮でモデル推論の圧縮や実行への貢献ではない。",
+      "source_url": "https://doi.org/10.1145/3712285.3759817",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 482
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/BigData62323.2024.10825722",
+      "identity_tokens": [
+        "DOI:10.1109/BigData62323.2024.10825722"
+      ],
+      "title": "Efficient Data-parallel Distributed DNN Training for Big Dataset under Heterogeneous GPU Cluster",
+      "reason": "異種GPUクラスタで大規模データセットのDNN学習をデータ並列で効率化する研究であり、対象は学習スループットでLLM推論の分散実行への適用は示されていない。",
+      "source_url": "https://doi.org/10.1109/BigData62323.2024.10825722",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 483
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ACCESS.2024.3465789",
+      "identity_tokens": [
+        "DOI:10.1109/ACCESS.2024.3465789"
+      ],
+      "title": "Non-Invasive, Memory Access-Triggered Near-Data Processing for DNN Training Acceleration on GPUs",
+      "reason": "GPUでのDNN学習をメモリアクセス契機のニアデータ処理で高速化するmatNDPの提案であり、対象は学習時の帯域・容量ボトルネックで推論への適用は確認できない。",
+      "source_url": "https://doi.org/10.1109/ACCESS.2024.3465789",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 484
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ITSC60802.2025.11423650",
+      "identity_tokens": [
+        "DOI:10.1109/ITSC60802.2025.11423650"
+      ],
+      "title": "OSA-YOLO: A Lightweight YOLO Framework with Omnidirectional Selective Scanning and Area-Attention for Traffic Object Detection",
+      "reason": "UAV交通監視向けにYOLOを軽量化したOSA-YOLOの物体検出研究であり、対象は交通応用の検出精度でLLM推論システムとは無関係である。",
+      "source_url": "https://doi.org/10.1109/ITSC60802.2025.11423650",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 485
+    }
+  ],
+  "parent_run_key": "muse-20261129-g2w2-b03",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 25
+}

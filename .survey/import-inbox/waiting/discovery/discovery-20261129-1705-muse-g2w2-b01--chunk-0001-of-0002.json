@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261129-g2w2-b01::chunk-0001-of-0002",
+  "reference_main_sha": "07c763cb0180245bc50805f3c3c94139bcb8f7ba",
+  "record_count": 20,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.52783/jisem.v10i63s.13943",
+      "identity_tokens": [
+        "DOI:10.52783/jisem.v10i63s.13943"
+      ],
+      "title": "Orchestrating Large Language Models in Time-Constrained Marketplace Systems: A Cost and Latency Optimization Framework",
+      "reason": "時間制約の厳しいマーケットプレイス向けにLLMの編成とコスト・レイテンシ最適化を論じるが、abstractでは対象が広告・金融取引の応用統合であり、サービング機構そのものの具体性が確認できないため境界とする。",
+      "source_url": "https://doi.org/10.52783/jisem.v10i63s.13943",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 404
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.23087",
+      "identity_tokens": [
+        "arXiv:2606.23087"
+      ],
+      "title": "FlowTrain: Flow-Based Decoupled Training for Industrial-Grade Vision-Language Models",
+      "reason": "VLMの分散学習をproducer-consumerデータフローと統一メモリプールで分離する学習フレームワークであり、対象は訓練スループットでLLM推論実行への技術的貢献はabstractに示されていない。",
+      "source_url": "https://arxiv.org/abs/2606.23087",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 405
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.12062",
+      "identity_tokens": [
+        "arXiv:2611.12062"
+      ],
+      "title": "Translating KV Caches Between Hybrid-Attention Language Models: MLA Latents, Linear-Attention States and Sparse-Attention Indexers",
+      "reason": "モデル間の引き継ぎ時にKVキャッシュをMLA潜在表現・線形注意状態・スパース注意インデクサへ変換し再読込なしで継続生成する機構を具体的に示しており、KVキャッシュ管理への直接貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2611.12062",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 406
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.11034",
+      "identity_tokens": [
+        "arXiv:2502.11034"
+      ],
+      "title": "AdaGC: Enhancing LLM Pretraining Stability via Adaptive Gradient Clipping",
+      "reason": "LLM事前学習のロススパイクに対し適応的勾配クリッピングでオプティマイザ状態の汚染を防ぐ学習安定化手法であり、推論時の処理への適用はabstractで確認できない学習単独の高速化・安定化である。",
+      "source_url": "https://arxiv.org/abs/2502.11034",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 407
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3533028.3533309",
+      "identity_tokens": [
+        "DOI:10.1145/3533028.3533309"
+      ],
+      "title": "Accelerating container-based deep learning hyperparameter optimization workloads",
+      "reason": "DocuSignのコンテナ環境で深層学習モデルのハイパーパラメータ最適化ジョブを高速化する事例であり、対象は学習ワークロードの運用でLLM推論システムへの貢献は示されていない。",
+      "source_url": "https://doi.org/10.1145/3533028.3533309",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 408
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/ICNGCS64900.2025.11183217",
+      "identity_tokens": [
+        "DOI:10.1109/ICNGCS64900.2025.11183217"
+      ],
+      "title": "Eco-Transformers: Carbon-Efficient and Accelerated Inference through Self-Pruning and Activation Freezing in Large Language Models",
+      "reason": "推論時に低マグニチュード重みのマスキングとほぼゼロの活性化の凍結をPyTorchフックで動的に行い再学習なしでTransformer推論を高速化・低炭素化する実行時最適化であり、推論効率への直接貢献が確認できる。",
+      "source_url": "https://doi.org/10.1109/ICNGCS64900.2025.11183217",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 409
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICAICTA67604.2025.11335131",
+      "identity_tokens": [
+        "DOI:10.1109/ICAICTA67604.2025.11335131"
+      ],
+      "title": "Memory Efficient Quantization-Aware Fine-Tuning Diffusion Models through Implementation of L4Q in EfficientDM Framework",
+      "reason": "EfficientDM枠組みへL4Qを組み込む拡散モデルの量子化対応ファインチューニングの省メモリ化であり、対象は拡散モデルの学習過程でLLM推論の量子化ではないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/ICAICTA67604.2025.11335131",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 410
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3649329.3655677",
+      "identity_tokens": [
+        "DOI:10.1145/3649329.3655677"
+      ],
+      "title": "Partially-Structured Transformer Pruning with Patch-Limited XOR-Gate Compression for Stall-Free Sparse-Model Access",
+      "reason": "XORゲート圧縮のパッチ数を制限する部分構造化プルーニングでスパースモデルの不規則メモリアクセスによるストールを防ぎ実効帯域を引き上げる、Transformer実サービス配置向け圧縮・アクセス機構が具体的に示されている。",
+      "source_url": "https://doi.org/10.1145/3649329.3655677",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 411
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ACCESS.2026.3722355",
+      "identity_tokens": [
+        "DOI:10.1109/ACCESS.2026.3722355"
+      ],
+      "title": "Synchronous Distributed Training With Runtime-Adaptive Mechanisms in Hybrid Cloud Environments",
+      "reason": "ハイブリッドクラウドでの同期データ並列学習に実行時適応機構を入れるASTRAの提案であり、対象は分散学習のストラグラー対策で推論サービングへの貢献はabstractにない。",
+      "source_url": "https://doi.org/10.1109/ACCESS.2026.3722355",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 413
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2405.14768",
+      "identity_tokens": [
+        "arXiv:2405.14768"
+      ],
+      "title": "WISE: Rethinking the Knowledge Memory for Lifelong Model Editing of Large Language Models",
+      "reason": "生涯モデル編集で知識をパラメータ記憶と活性化による作業記憶のどちらへ置くかを論じるWISEの研究であり、対象は知識更新手法で推論時のメモリ管理機構ではない。",
+      "source_url": "https://arxiv.org/abs/2405.14768",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 414
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.04342",
+      "identity_tokens": [
+        "arXiv:2601.04342"
+      ],
+      "title": "ReHyAt: Recurrent Hybrid Attention for Video Diffusion Transformers",
+      "reason": "動画拡散Transformer向けにsoftmax注意と線形注意を組み合わせチャンク単位の再帰で定数メモリ化する機構で注意効率化の要素はあるが、主対象が動画生成モデルの学習・生成でありLLM推論への適用は薄いため境界とする。",
+      "source_url": "https://arxiv.org/abs/2601.04342",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 415
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.21522",
+      "identity_tokens": [
+        "arXiv:2601.21522"
+      ],
+      "title": "More Bang for the Buck: Improving the Inference of Large Language Models at a Fixed Budget using Reset and Discard (ReD)",
+      "reason": "固定予算でLLMの正解カバレッジを上げるReset-and-Discardという問い合わせ方略を提案し推論予算の使い方に触れるが、内容はpass@kの統計的性質に基づく利用法でありサービング機構の貢献は薄いため境界とする。",
+      "source_url": "https://arxiv.org/abs/2601.21522",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 416
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/LCA.2026.3676795",
+      "identity_tokens": [
+        "DOI:10.1109/LCA.2026.3676795"
+      ],
+      "title": "Enabling Computation and Communication Overlap in PIMs for On-Device LLM Inference",
+      "reason": "オンデバイスLLM推論向けDRAM PIMでバンクの一部を通信専用に割り当て計算とデータ転送を重ね合わせ転送遅延を隠蔽する機構をMoE評価で示しており、推論ハードウェアへの直接貢献が確認できる。",
+      "source_url": "https://doi.org/10.1109/LCA.2026.3676795",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 417
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2512.16349",
+      "identity_tokens": [
+        "arXiv:2512.16349"
+      ],
+      "title": "Collaborative Edge-to-Server Inference for Vision-Language Models",
+      "reason": "エッジで撮影した画像を縮小サムネイルでまずサーバ推論し必要に応じ詳細を送る2段階の協調推論でVLM推論の通信コストを精度を保ちながら削減する枠組みであり、分散推論への直接貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2512.16349",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 418
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.10474",
+      "identity_tokens": [
+        "arXiv:2607.10474"
+      ],
+      "title": "Reinforcement Learning with Verifiable Physics: Post-training LLMs with Continuous Rewards",
+      "reason": "検証可能な物理報酬でLLMを事後学習しPDEソルバのコード生成能力を高める研究であり、対象は学習手法と科学応用で推論システムへの技術的貢献はabstractに示されていない。",
+      "source_url": "https://arxiv.org/abs/2607.10474",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 419
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/LED.2026.3691358",
+      "identity_tokens": [
+        "DOI:10.1109/LED.2026.3691358"
+      ],
+      "title": "Energy-Efficient Parallel Ising SoftMax Engine for Transformer Attention Based on Asynchronous SOT-P-Bits",
+      "reason": "Transformer推論のボトルネックであるSoftMaxをSOT-MTJ Pビットの確率的Isingマシンへコンパイルし物理サンプリングで実行するハードウェアエンジンを実デバイスで示しており、注意演算の推論高速化への直接貢献が確認できる。",
+      "source_url": "https://doi.org/10.1109/LED.2026.3691358",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 420
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.04620",
+      "identity_tokens": [
+        "arXiv:2602.04620"
+      ],
+      "title": "QUATRO: Query-Adaptive Trust Region Policy Optimization for LLM Fine-tuning",
+      "reason": "GRPO系強化学習ファインチューニングにクエリ適応型信頼領域を導入するQUATROの提案であり、対象はLLMの学習最適化で推論効率への具体的適用はabstractで確認できない。",
+      "source_url": "https://arxiv.org/abs/2602.04620",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 421
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2606.10445",
+      "identity_tokens": [
+        "arXiv:2606.10445"
+      ],
+      "title": "SpenseGPT: Practical One-shot Pruning Enabling Sparse and Dense GEMMs for LLM Inference",
+      "reason": "2:4スパース領域と密領域に重み行列を分割するSpense形式で既存のスパース・密GEMMライブラリのままLLM推論を高速化するワンショットプルーニングであり、推論向け圧縮とカーネル実行への直接貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2606.10445",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 422
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.10533",
+      "identity_tokens": [
+        "arXiv:2610.10533"
+      ],
+      "title": "EngramEdit: Decoupled Knowledge Updates in LLMs through Conditional Memory",
+      "reason": "条件付きメモリEngramのn-gram埋め込みを更新して事実知識を差し替えるEngramEditの提案であり、対象は知識編集手法で推論時のキャッシュやメモリ実行機構ではない。",
+      "source_url": "https://arxiv.org/abs/2610.10533",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 423
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2105.12842",
+      "identity_tokens": [
+        "arXiv:2105.12842"
+      ],
+      "title": "A full-stack search technique for domain optimized deep learning accelerators",
+      "reason": "推論アクセラレータのハードウェア・スケジューリング・コンパイラを全スタック探索するFASTでBERT等の推論高速化を狙うが、対象が汎用DNNアクセラレータ設計探索でありLLM推論への具体性は限られるため境界とする。",
+      "source_url": "https://arxiv.org/abs/2105.12842",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 424
+    }
+  ],
+  "parent_run_key": "muse-20261129-g2w2-b01",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 25
+}

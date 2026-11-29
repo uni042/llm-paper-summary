@@ -1,0 +1,151 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261129-g3w3-b02::chunk-0002-of-0002",
+  "reference_main_sha": "07c763cb0180245bc50805f3c3c94139bcb8f7ba",
+  "record_count": 8,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.18473",
+      "identity_tokens": [
+        "arXiv:2604.18473"
+      ],
+      "title": "Train Separately, Merge Together: Modular Post-Training with Mixture-of-Experts",
+      "reason": "領域別に独立学習した専門家をMoEとして構成するモジュラー事後学習BARの研究で、対象は学習パイプラインの分割と統合であり、推論時の実行機構や効率化への貢献はabstractで確認できない。",
+      "source_url": "https://arxiv.org/abs/2604.18473",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 362
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.12121",
+      "identity_tokens": [
+        "arXiv:2512.12121"
+      ],
+      "title": "MixtureKit: A General Framework for Composing, Training, and Visualizing Mixture-of-Experts Models",
+      "reason": "任意の事前学習モデルからMoEを構築・学習・可視化するオープンソース枠組みMixtureKitの研究で、対象はMoEモデルの学習と分析の道具立てであり、推論サービングや推論効率の機構は扱っていない。",
+      "source_url": "https://arxiv.org/abs/2512.12121",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 363
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3803730.3803762",
+      "identity_tokens": [
+        "DOI:10.1145/3803730.3803762"
+      ],
+      "title": "MeLt: Language Expert Specialization in Multilingual Mixture-of-Experts Models via Contrastive-Guided Training",
+      "reason": "多言語MoEで言語専門化を対照学習で促すMeLtの研究で、対象は多言語性能の不均衡という学習面の課題であり、推論システムへの技術的貢献は確認できない。",
+      "source_url": "https://doi.org/10.1145/3803730.3803762",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 364
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/DAC63849.2025.11132853",
+      "identity_tokens": [
+        "DOI:10.1109/DAC63849.2025.11132853"
+      ],
+      "title": "BirdMoE: Reducing Communication Costs for Mixture-of-Experts Training Using Load-Aware Bi-random Quantization",
+      "reason": "MoE学習のall-to-all通信を負荷認識型の二重ランダム量子化で圧縮するBirdMoEの研究で、対象は学習時の集合通信であり、推論への具体的適用が確認できない学習高速化に留まる。",
+      "source_url": "https://doi.org/10.1109/DAC63849.2025.11132853",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 365
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.35282",
+      "identity_tokens": [
+        "arXiv:2610.35282"
+      ],
+      "title": "Satellite Intelligence: Distributed Training, Collaborative Inference,and LLM Adaptation in LEO Constellation",
+      "reason": "LEO衛星コンステレーションでの分散学習・協調推論・LLM適応を論じるサーベイで、帯域や電力制約下の協調推論という論点は推論配置に関連するが、学習や衛星ネットワーク全般を含む総説であり推論機構の具体性が薄いため境界とする。",
+      "source_url": "https://arxiv.org/abs/2610.35282",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 366
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2411.13050",
+      "identity_tokens": [
+        "arXiv:2411.13050"
+      ],
+      "title": "Topkima-Former: Low-Energy, Low-Latency Inference for Transformers Using Top-k In-Memory ADC",
+      "reason": "Transformer推論で最大40%のレイテンシを占めるsoftmax等の非線形演算に対し、top-k活性選択とインメモリADCを組み合わせた回路・アーキテクチャ・アルゴリズム協調の低エネルギー低レイテンシ推論アクセラレータを提案しており、推論ハードウェアへの直接貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2411.13050",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 367
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ACCESS.2026.3692644",
+      "identity_tokens": [
+        "DOI:10.1109/ACCESS.2026.3692644"
+      ],
+      "title": "A Method of Improving Area-Efficiency for Vision Transformer Inference Accelerator Based on Accuracy-Aware Piecewise-Linear Approximation",
+      "reason": "自己注意の行列積とsoftmaxへ区分線形近似を導入してViT推論アクセラレータの面積効率を上げるハードウェア研究で、Transformer推論ハードウェアには関連するが対象は画像用ViTでありLLM推論への適用は示されないため境界とする。",
+      "source_url": "https://doi.org/10.1109/ACCESS.2026.3692644",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 368
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2309.04354",
+      "identity_tokens": [
+        "arXiv:2309.04354"
+      ],
+      "title": "Mobile V-MoEs: Scaling Down Vision Transformers via Sparse Mixture-of-Experts",
+      "reason": "スパースMoEでVision Transformerを縮小し資源制約下の視覚応用を狙うMobile V-MoEsの研究で、疎活性化によるモデル規模と推論効率の分離という論点はMoE推論に関連するが、対象は画像用ViTでありLLM推論への適用は示されないため境界とする。",
+      "source_url": "https://arxiv.org/abs/2309.04354",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 369
+    }
+  ],
+  "parent_run_key": "muse-20261129-g3w3-b02",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 28
+}

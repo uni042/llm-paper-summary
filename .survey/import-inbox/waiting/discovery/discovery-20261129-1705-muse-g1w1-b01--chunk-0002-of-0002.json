@@ -1,0 +1,134 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261129-g1w1-b01::chunk-0002-of-0002",
+  "reference_main_sha": "07c763cb0180245bc50805f3c3c94139bcb8f7ba",
+  "record_count": 7,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.19919",
+      "identity_tokens": [
+        "arXiv:2606.19919"
+      ],
+      "title": "ADaPT: Token-Level Decoupling for Efficient Large Reasoning Models",
+      "reason": "大規模推論モデルの一様な長文CoTによる高コストに対し、効率化インセンティブと正確さ最適化の系列レベル結合をトークンレベルで分離するADaPTを提案するが、効率化の実装が学習・推論のどちらに置かれるかabstractでは不明瞭なため",
+      "source_url": "https://arxiv.org/abs/2606.19919",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 329
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.18653/v1/2024.emnlp-main.563",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2024.emnlp-main.563"
+      ],
+      "title": "Breaking ReLU Barrier: Generalized MoEfication for Dense Pretrained Models",
+      "reason": "推論コスト削減のため事前学習済み密モデルをMoEへ変換する際、ReLU前提の活性化スパース性が成り立たない任意の密モデルへ一般化したG-MoEficationを提案しており、推論効率化への直接の貢献であるため",
+      "source_url": "https://doi.org/10.18653/v1/2024.emnlp-main.563",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 330
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.17536",
+      "identity_tokens": [
+        "arXiv:2505.17536"
+      ],
+      "title": "Multimodal Conversation Structure Understanding",
+      "reason": "マルチモーダルLLMが会話の役割やスレッド構造を解析できるかをTV-MMPCデータセットで評価する研究であり、能力評価のみで推論システムへの貢献はないため",
+      "source_url": "https://arxiv.org/abs/2505.17536",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 331
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2408.09453",
+      "identity_tokens": [
+        "arXiv:2408.09453"
+      ],
+      "title": "Reparameterized Multi-Resolution Convolutions for Long Sequence Modelling",
+      "reason": "長系列モデリング向けに再パラメータ化した多解像度畳み込みMRConvを提案するアーキテクチャ研究であり、学習と表現力が主題でLLM推論実行への具体的適用はないため",
+      "source_url": "https://arxiv.org/abs/2408.09453",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 332
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/BigComp68355.2026.00071",
+      "identity_tokens": [
+        "DOI:10.1109/BigComp68355.2026.00071"
+      ],
+      "title": "MiENet: A Mixture Expert Network for Dynamic Computing Resource Prediction",
+      "reason": "クラウド等の計算資源負荷予測にMoEとMambaを組み合わせたMiENetを提案する研究であり、対象は資源需要の予測応用であってLLM推論のスケジューリング機構そのものではないため",
+      "source_url": "https://doi.org/10.1109/BigComp68355.2026.00071",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 333
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2403.00877",
+      "identity_tokens": [
+        "arXiv:2403.00877"
+      ],
+      "title": "Disaggregated Multi-Tower: Topology-aware Modeling Technique for Efficient Large-Scale Recommendation",
+      "reason": "推薦モデルの平坦なアーキテクチャとデータセンタ階層の不整合を塔分解で解く分散学習手法であり、学習効率が主題でLLM推論への適用はないため",
+      "source_url": "https://arxiv.org/abs/2403.00877",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 334
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.14451",
+      "identity_tokens": [
+        "arXiv:2602.14451"
+      ],
+      "title": "Precedent-Informed Reasoning: Mitigating Overthinking in Large Reasoning Models via Test-Time Precedent Learning",
+      "reason": "大規模推論モデルの過剰思考による計算コスト増に対し、過去事例をテスト時に学んで探索空間を絞るPrecedent-Informed Reasoningを提案するが、検索事例の利用が主でサービング機構としての新規性は薄いため",
+      "source_url": "https://arxiv.org/abs/2602.14451",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 336
+    }
+  ],
+  "parent_run_key": "muse-20261129-g1w1-b01",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 27
+}

@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261129-g1w1-b02::chunk-0001-of-0002",
+  "reference_main_sha": "07c763cb0180245bc50805f3c3c94139bcb8f7ba",
+  "record_count": 20,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.13640",
+      "identity_tokens": [
+        "arXiv:2603.13640"
+      ],
+      "title": "SemRep: Generative Code Representation Learning with Code Transformations",
+      "reason": "コード変換向けに生成的なコード表現学習で意味表現を構築するSemRepの提案であり、ソフトウェア工学の表現学習が主題でLLM推論システムへの貢献はないため",
+      "source_url": "https://arxiv.org/abs/2603.13640",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 337
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.08451",
+      "identity_tokens": [
+        "arXiv:2605.08451"
+      ],
+      "title": "RubiConv - Efficient Boundary-Respecting Convolutions",
+      "reason": "FFT畳み込みを文書パッキングのある大規模学習パイプラインで使えるようにするRubiConvの提案であり、系列モデルの学習効率が主題で推論への具体的適用はないため",
+      "source_url": "https://arxiv.org/abs/2605.08451",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 338
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.24152",
+      "identity_tokens": [
+        "arXiv:2605.24152"
+      ],
+      "title": "Neuro-Inspired Inverse Learning for Planning and Control",
+      "reason": "哺乳類脳の前方・逆内部モデル等の原理に基づく身体性計画・制御フレームワークの提案であり、ロボット制御が主題でLLM推論とは無関係なため",
+      "source_url": "https://arxiv.org/abs/2605.24152",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 339
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.14550",
+      "identity_tokens": [
+        "arXiv:2608.14550"
+      ],
+      "title": "FLOPs vs Real Work: The Importance of Replication in AI Efficiency Assessment",
+      "reason": "FLOPs推定式α-FLOPsの原実験を再現し効率評価の再現性問題を論じる研究であり、対象はAI効率の評価方法論一般で推論基盤の計測機構への具体的貢献は示されないため",
+      "source_url": "https://arxiv.org/abs/2608.14550",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 340
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.04102",
+      "identity_tokens": [
+        "arXiv:2609.04102"
+      ],
+      "title": "Compressing Streaming Neural Audio Encoders via Latent-Space Distillation",
+      "reason": "オンデバイス音声入力の基盤モデル向けトークナイザである音声エンコーダを潜在空間蒸留で圧縮し、DRAM競合下の電力とレイテンシを下げる研究だが、対象はLLM本体でなく音声エンコーダの圧縮であるため",
+      "source_url": "https://arxiv.org/abs/2609.04102",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 341
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.17874",
+      "identity_tokens": [
+        "arXiv:2509.17874"
+      ],
+      "title": "Deep Hierarchical Learning with Nested Subspace Networks",
+      "reason": "固定計算予算で学習された大規模網を、入れ子部分空間で展開時の資源制約に応じて動的に使えるNested Subspace Networksを提案するが、汎用アーキテクチャの学習手法でありLLM推論への具体的適用は不明瞭なため",
+      "source_url": "https://arxiv.org/abs/2509.17874",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 343
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2410.21705",
+      "identity_tokens": [
+        "arXiv:2410.21705"
+      ],
+      "title": "AdaptGCD: Multi-Expert Adapter Tuning for Generalized Category Discovery",
+      "reason": "未知カテゴリを含む一般化カテゴリ発見に複数専門家アダプタチューニングを用いるAdaptGCDの提案であり、画像分類の学習課題でLLM推論とは無関係なため",
+      "source_url": "https://arxiv.org/abs/2410.21705",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 345
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.00835",
+      "identity_tokens": [
+        "arXiv:2506.00835"
+      ],
+      "title": "SynPO: Synergizing Descriptiveness and Preference Optimization for Video Detailed Captioning",
+      "reason": "詳細な動画キャプション生成で記述性と選好最適化を相乗させるSynPOの提案であり、生成品質の学習が主題で推論システムへの貢献はないため",
+      "source_url": "https://arxiv.org/abs/2506.00835",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 346
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.22724",
+      "identity_tokens": [
+        "arXiv:2510.22724"
+      ],
+      "title": "Scalable Neural Decoders for Practical Real-Time Quantum Error Correction",
+      "reason": "量子誤り訂正のリアルタイムデコーダをMamba型SSMで高速化する研究であり、ここでのデコードは量子符号の復号であってLLMの推論・生成デコードではないため",
+      "source_url": "https://arxiv.org/abs/2510.22724",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 347
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2508.15190",
+      "identity_tokens": [
+        "arXiv:2508.15190"
+      ],
+      "title": "SemToken: Semantic-Aware Tokenization for Efficient Long-Context Language Modeling",
+      "reason": "頻度統計のみのトークナイズによる過剰トークン化を、意味認識型トークナイズSemTokenで減らし長文脈言語モデリングの計算効率を上げる提案だが、トークナイザ設計が中心で実行時推論機構への接続は薄いため",
+      "source_url": "https://arxiv.org/abs/2508.15190",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 348
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2407.21049",
+      "identity_tokens": [
+        "arXiv:2407.21049"
+      ],
+      "title": "Evaluating Long Range Dependency Handling in Code Generation Models using Multi-Step Key Retrieval",
+      "reason": "8k文脈までの多段キー検索課題でコード生成モデルの長距離依存処理能力を評価する研究であり、能力評価のみで推論システムへの貢献はないため",
+      "source_url": "https://arxiv.org/abs/2407.21049",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 349
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.06005",
+      "identity_tokens": [
+        "arXiv:2510.06005"
+      ],
+      "title": "MASA: Rethinking the Representational Bottleneck in LoRA with Multi-A Shared Adaptation",
+      "reason": "LoRAの単一下方射影による表現ボトルネックを複数A共有の適応で解くMASAの提案であり、パラメータ効率微調整が主題で推論への具体的適用はないため",
+      "source_url": "https://arxiv.org/abs/2510.06005",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 350
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ARSO64737.2025.11124992",
+      "identity_tokens": [
+        "DOI:10.1109/ARSO64737.2025.11124992"
+      ],
+      "title": "Foundational Models for Robotics need to be made Bio-Inspired",
+      "reason": "ロボット基盤モデルへ生体着想の記憶・推論原理を取り入れるべきだと論じる立場表明論文であり、具体的な推論システム機構の提案はないため",
+      "source_url": "https://doi.org/10.1109/ARSO64737.2025.11124992",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 351
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2507.14959",
+      "identity_tokens": [
+        "arXiv:2507.14959"
+      ],
+      "title": "Polymorph: Energy-Efficient Multi-Label Classification for Video Streams on Embedded Devices",
+      "reason": "組み込みデバイス上のリアルタイム多ラベル動画分類で、フレームごとに最小限のLoRAアダプタ集合を動的活性化してエネルギー効率を上げるPolymorphだが、対象は動画分類モデルでLLM推論ではないため",
+      "source_url": "https://arxiv.org/abs/2507.14959",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 353
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.05745",
+      "identity_tokens": [
+        "arXiv:2511.05745"
+      ],
+      "title": "Beyond Redundancy: Diverse and Specialized Multi-Expert Sparse Autoencoder",
+      "reason": "LLM解釈用のスパース自己符号化器を専門家分割とゲーティングで狭幅化し、高次元SAEの学習・推論コストを下げる試みだが、目的は解釈可能性ツールの効率化でLLMサービング自体への貢献は間接的なため",
+      "source_url": "https://arxiv.org/abs/2511.05745",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 354
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.18653/2026.emnlp-main.2280",
+      "identity_tokens": [
+        "DOI:10.18653/2026.emnlp-main.2280"
+      ],
+      "title": "HS-SFT: Hybrid Sparse Supervised Fine-tuning for Offline LLM KV Cache Eviction",
+      "reason": "長文脈LLMの自己回帰デコードで線形に増えるKVキャッシュのレイテンシとメモリを、オフライン方策を学習させるハイブリッドスパースSFTによるKVキャッシュエビクションで削減する、推論メモリ管理への直接の貢献であるため",
+      "source_url": "https://doi.org/10.18653/2026.emnlp-main.2280",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 360
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2610.03135",
+      "identity_tokens": [
+        "arXiv:2610.03135"
+      ],
+      "title": "Page-EntroKV: Hardware-Aligned, Entropy-Weighted KV-Cache Eviction under Grouped-Query Attention",
+      "reason": "GQA下でヘッド別エビクションが物理KVバッファの和集合を膨らませる問題に対し、ページ整合でエントロピー重み付けするPage-EntroKVを提案するKVキャッシュエビクションであり、サービングへの直接の貢献であるため",
+      "source_url": "https://arxiv.org/abs/2610.03135",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 361
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.01252",
+      "identity_tokens": [
+        "arXiv:2512.01252"
+      ],
+      "title": "Efficient Training of Diffusion Mixture-of-Experts Models: A Practical Recipe",
+      "reason": "拡散MoEモデルのルーティングより未開拓なアーキテクチャ構成空間を系統的に調べる学習レシピの研究であり、拡散モデルの学習が主題でLLM推論への適用はないため",
+      "source_url": "https://arxiv.org/abs/2512.01252",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 362
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.18338",
+      "identity_tokens": [
+        "arXiv:2503.18338"
+      ],
+      "title": "SPMTrack: Spatio-Temporal Parameter-Efficient Fine-Tuning with Mixture of Experts for Scalable Visual Tracking",
+      "reason": "単一ストリーム視覚トラッカーにMoE型のパラメータ効率微調整を組み合わせるSPMTrackの提案であり、視覚追跡応用でLLM推論とは無関係なため",
+      "source_url": "https://arxiv.org/abs/2503.18338",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 363
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2504.00819",
+      "identity_tokens": [
+        "arXiv:2504.00819"
+      ],
+      "title": "Mixture-of-Experts for Distributed Edge Computing with Channel-Aware Gating Function",
+      "reason": "サーバと専門家クライアントが無線網で推論を分担する分散MoEで、チャネル状態をゲーティングに組み込む提案であり、分散推論の形態ではあるが対象は汎用DNNと無線通信でLLMサービングへの接続は薄いため",
+      "source_url": "https://arxiv.org/abs/2504.00819",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 364
+    }
+  ],
+  "parent_run_key": "muse-20261129-g1w1-b02",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 27
+}

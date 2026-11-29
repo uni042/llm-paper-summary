@@ -1,0 +1,100 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261129-g2w2-b01::chunk-0002-of-0002",
+  "reference_main_sha": "07c763cb0180245bc50805f3c3c94139bcb8f7ba",
+  "record_count": 5,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.13554",
+      "identity_tokens": [
+        "arXiv:2510.13554"
+      ],
+      "title": "Attention Illuminates LLM Reasoning: The Preplan-and-Anchor Rhythm Enables Fine-Grained Policy Optimization",
+      "reason": "LLMの推論過程を注意パターンから読み解き強化学習のクレジット割り当てに使う研究であり、対象は推論過程の解釈と学習時の方策最適化で推論システムの実行効率への貢献ではない。",
+      "source_url": "https://arxiv.org/abs/2510.13554",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 425
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.02502",
+      "identity_tokens": [
+        "arXiv:2503.02502"
+      ],
+      "title": "LADM: Long-context Training Data Selection with Attention-based Dependency Measurement for LLMs",
+      "reason": "注意に基づく依存度測定で長文脈の継続学習データを選別するLADMの提案であり、対象は学習データ選択で推論時の長文脈処理機構への貢献はabstractに示されていない。",
+      "source_url": "https://arxiv.org/abs/2503.02502",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 426
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2312.01700",
+      "identity_tokens": [
+        "arXiv:2312.01700"
+      ],
+      "title": "Data Management For Training Large Language Models: A Survey",
+      "reason": "LLMの事前学習と教師ありファインチューニングにおける学習データ管理のサーベイであり、対象は学習データの運用全般で推論システムへの直接の技術的貢献はない。",
+      "source_url": "https://arxiv.org/abs/2312.01700",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 427
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2210.10246",
+      "identity_tokens": [
+        "arXiv:2210.10246"
+      ],
+      "title": "Tempo: Accelerating Transformer-Based Model Training through Memory Footprint Reduction",
+      "reason": "Transformer学習時の活性化保存によるメモリフットプリントを削減しバッチ拡大を狙うTempoの提案であり、対象は学習スループットで推論メモリ管理への適用は示されていない。",
+      "source_url": "https://arxiv.org/abs/2210.10246",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 428
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3721145.3728488",
+      "identity_tokens": [
+        "DOI:10.1145/3721145.3728488"
+      ],
+      "title": "Fast and Fair Training for Deep Learning in Heterogeneous GPU Clusters",
+      "reason": "異種GPUクラスタでの深層学習学習ジョブの高速かつ公平なスケジューリングに関する研究であり、対象は学習ジョブ管理でLLM推論サービングのスケジューリングではない。",
+      "source_url": "https://doi.org/10.1145/3721145.3728488",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 429
+    }
+  ],
+  "parent_run_key": "muse-20261129-g2w2-b01",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 25
+}

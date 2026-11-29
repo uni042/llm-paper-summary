@@ -1,0 +1,134 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261129-g1w1-b02::chunk-0002-of-0002",
+  "reference_main_sha": "07c763cb0180245bc50805f3c3c94139bcb8f7ba",
+  "record_count": 7,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2504.21190",
+      "identity_tokens": [
+        "arXiv:2504.21190"
+      ],
+      "title": "TT-LoRA MoE: Using Parameter-Efficient Fine-Tuning and Sparse Mixture-Of-Experts",
+      "reason": "テンソル列分解したLoRA専門家を凍結して組み合わせるTT-LoRA MoEの提案であり、パラメータ効率微調整の学習枠組みが主題で推論実行への具体的貢献は示されないため",
+      "source_url": "https://arxiv.org/abs/2504.21190",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 365
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2026.findings-acl.857",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.findings-acl.857"
+      ],
+      "title": "From Pseudo-Balancing to True Specialization: Memory-Aware Routing for Mixture-of-Experts",
+      "reason": "MoEの専門家負荷不均衡とルーティング崩壊に対し、意味整合を優先するメモリ認識ルーティングを提案するが、abstractの主眼は学習ステップ間の疑似均衡の解消で推論時の効果は不明瞭なため",
+      "source_url": "https://doi.org/10.18653/v1/2026.findings-acl.857",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 366
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.14246",
+      "identity_tokens": [
+        "arXiv:2611.14246"
+      ],
+      "title": "SinkState: On-the-Fly SVD of Recurrent States for Efficient Hybrid LLM Serving",
+      "reason": "ソフトマックス注意と線形注意のハイブリッドLLMサービングで、線形層の再帰状態が低ランクであることを利用しデコードごとのSVDで状態を圧縮するSinkStateを提案しており、サービング効率への直接の貢献であるため",
+      "source_url": "https://arxiv.org/abs/2611.14246",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 367
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2511.04036",
+      "identity_tokens": [
+        "arXiv:2511.04036"
+      ],
+      "title": "PICNIC: Silicon Photonic Interconnected Chiplets with Computational Network and In-memory Computing for LLM Inference Acceleration",
+      "reason": "シリコンフォトニクス相互接続と不揮発性インメモリ計算チップレットで通信ボトルネックを解くLLM推論アクセラレータPICNICを提案し、A100比の高速化を示しており推論ハードウェアへの直接の貢献であるため",
+      "source_url": "https://arxiv.org/abs/2511.04036",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 368
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.04754",
+      "identity_tokens": [
+        "arXiv:2605.04754"
+      ],
+      "title": "AxMoE: Characterizing the Impact of Approximate Multipliers on Mixture-of-Experts DNN Architectures",
+      "reason": "エッジDNN推論で近似乗算器とMoE条件付き計算の相互作用を初めて特性評価するAxMoEの研究であり、効率の観点は推論だが対象は汎用DNNの特性解析でLLMサービング機構の提案ではないため",
+      "source_url": "https://arxiv.org/abs/2605.04754",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 370
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2106.03760",
+      "identity_tokens": [
+        "arXiv:2106.03760"
+      ],
+      "title": "DSelect-k: Differentiable Selection in the Mixture of Experts with Applications to Multi-Task Learning",
+      "reason": "MoEのスパースゲートの非滑らかさによる収束問題を、連続微分可能なDSelect-kで解くゲーティング機構の提案であり、MoE機構そのものだが多タスク学習向けの一般手法でLLM推論への具体的適用は示されないため",
+      "source_url": "https://arxiv.org/abs/2106.03760",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 371
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ACSAC67867.2025.00091",
+      "identity_tokens": [
+        "DOI:10.1109/ACSAC67867.2025.00091"
+      ],
+      "title": "MOEVIL: Poisoning Experts to Compromise the Safety of Mixture-of-Experts LLMs",
+      "reason": "微調整済みLLMを専門家として組み込むMoE LLMへ毒性専門家を混入させる攻撃MOEVILの安全性研究であり、推論効率や実行機構への貢献はないため",
+      "source_url": "https://doi.org/10.1109/ACSAC67867.2025.00091",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 372
+    }
+  ],
+  "parent_run_key": "muse-20261129-g1w1-b02",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 27
+}

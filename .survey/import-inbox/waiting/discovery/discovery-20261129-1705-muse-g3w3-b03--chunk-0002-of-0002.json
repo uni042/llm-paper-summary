@@ -1,0 +1,151 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261129-g3w3-b03::chunk-0002-of-0002",
+  "reference_main_sha": "07c763cb0180245bc50805f3c3c94139bcb8f7ba",
+  "record_count": 8,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.12311",
+      "identity_tokens": [
+        "arXiv:2505.12311"
+      ],
+      "title": "Scene-Adaptive Motion Planning with Explicit Mixture of Experts and Interaction-Oriented Optimization",
+      "reason": "自動運転の軌跡計画へ明示的MoEと相互作用指向最適化を導入するEMoE-Plannerの研究で、対象は運転計画タスクであり、推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2505.12311",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 392
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICCC68654.2025.11438142",
+      "identity_tokens": [
+        "DOI:10.1109/ICCC68654.2025.11438142"
+      ],
+      "title": "Fusing Communication and Computation for 3D Tensor Parallel Training of Large Models",
+      "reason": "大規模モデルの3次元テンソル並列学習で通信と計算を融合する研究で、対象は学習時の並列化効率であり、推論への具体的適用が確認できないため範囲外である。",
+      "source_url": "https://doi.org/10.1109/ICCC68654.2025.11438142",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 393
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/MSN63567.2024.00102",
+      "identity_tokens": [
+        "DOI:10.1109/MSN63567.2024.00102"
+      ],
+      "title": "DOME: Dynamic Optimization of GPU Memory for Training DNN Models with Limited Resources",
+      "reason": "資源制約GPUでのDNN学習向けにスワップと再計算を動的最適化するDOMEの研究で、対象は学習時のGPUメモリ管理であり、推論メモリ管理への適用は示されていない。",
+      "source_url": "https://doi.org/10.1109/MSN63567.2024.00102",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 394
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3508396.3512869",
+      "identity_tokens": [
+        "DOI:10.1145/3508396.3512869"
+      ],
+      "title": "Towards efficient vision transformer inference: a first study of transformers on mobile devices",
+      "reason": "モバイルデバイス上でのVision Transformer推論効率を初めて体系的に計測した研究で、オンデバイスTransformer推論の計測として関連はあるが対象はViTであり、LLM推論のメモリやデコード特性は扱われていないため境界とする。",
+      "source_url": "https://doi.org/10.1145/3508396.3512869",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 395
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1364/JOCN.579324",
+      "identity_tokens": [
+        "DOI:10.1364/JOCN.579324"
+      ],
+      "title": "Task placement and traffic interleaving for cross-datacenter LLM training over optical networks",
+      "reason": "データセンタ間LLM学習の光ネットワーク向けタスク配置とトラフィック交互配置CrossOpticの研究で、対象は学習トラフィックのネットワーク最適化であり、推論システムへの貢献は確認できない。",
+      "source_url": "https://doi.org/10.1364/JOCN.579324",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 396
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.01285",
+      "identity_tokens": [
+        "arXiv:2608.01285"
+      ],
+      "title": "Stop When Memory Suffices: Evidence-Conditioned Progressive Execution for LLM Agents",
+      "reason": "LLMエージェントの長期記憶について、証拠が十分な時点で深い探索を止める証拠条件付き段階実行を提案し推論コストとレイテンシの削減を論点にするが、対象はエージェントの記憶アクセス方策でありサービング機構としての具体性は限られるため境界とする。",
+      "source_url": "https://arxiv.org/abs/2608.01285",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 397
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.16184",
+      "identity_tokens": [
+        "arXiv:2605.16184"
+      ],
+      "title": "Runtime-Orchestrated Second-Order Optimization for Scalable LLM Training",
+      "reason": "二階最適化の状態をGPU・CPU・NVMeへ動的配置するLLM学習ランタイムAsteriaの研究で、対象は学習時の最適化器状態管理であり、推論実行系への適用は示されていない。",
+      "source_url": "https://arxiv.org/abs/2605.16184",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 398
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2304.11267",
+      "identity_tokens": [
+        "arXiv:2304.11267"
+      ],
+      "title": "Speed Is All You Need: On-Device Acceleration of Large Diffusion Models via GPU-Aware Optimizations",
+      "reason": "10億パラメータ超の大規模拡散モデルを端末上で動かすためGPU特性に合わせた最適化でオンデバイス高速化を図る研究で、オンデバイス推論最適化の手法論は関連するが対象は拡散モデルでありLLM推論への直接の適用は確認できないため境界とする。",
+      "source_url": "https://arxiv.org/abs/2304.11267",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T17:05:00+09:00",
+      "last_checked_at": "2026-11-29T17:05:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 399
+    }
+  ],
+  "parent_run_key": "muse-20261129-g3w3-b03",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 28
+}
