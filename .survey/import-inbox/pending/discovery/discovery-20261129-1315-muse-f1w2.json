@@ -1,0 +1,759 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261129-f1w2",
+ "reference_main_sha": "bb9f00a79b6e56928890ee014bcf4d522a456bd3",
+ "record_count": 44,
+ "origin": "discovery_worklist",
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/IALP61005.2023.10337097",
+   "identity_tokens": [
+    "DOI:10.1109/IALP61005.2023.10337097"
+   ],
+   "title": "Chinese Long Text Summarization Generation Based on Multi-Task Re-Ordering and Smooth Gating Control",
+   "reason": "中国語長文要約の再順序付け多タスク学習と平滑ゲーティングが対象で、要約品質の改善が目的でありLLM推論システムへの貢献はない",
+   "source_url": "https://doi.org/10.1109/IALP61005.2023.10337097",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 355
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/IJCNN64981.2025.11228473",
+   "identity_tokens": [
+    "DOI:10.1109/IJCNN64981.2025.11228473"
+   ],
+   "title": "NPMTiny: A Group-Decision-Oriented Non-Performing Mind Benchmark",
+   "reason": "多者対話における認知バイアス検出能力を測るNPMTinyベンチマークの提案であり、能力評価のみで推論機構への貢献はない",
+   "source_url": "https://doi.org/10.1109/IJCNN64981.2025.11228473",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 356
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2503.01268",
+   "identity_tokens": [
+    "arXiv:2503.01268"
+   ],
+   "title": "Multi-Level Collaboration in Model Merging",
+   "reason": "パラメータレベルモデルマージとアンサンブルの性能相関の理論・検証であり、推論実行やサービングの効率化を扱わない",
+   "source_url": "https://arxiv.org/abs/2503.01268",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 358
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2511.06237",
+   "identity_tokens": [
+    "arXiv:2511.06237"
+   ],
+   "title": "Mixtures of SubExperts for Large Language Continual Learning",
+   "reason": "LLMの継続学習向けにSubExpertsとサブルーティングで容量を因子化するMoSEを提案するが、目的は安定性-可塑性の両立であり推論時の実行効率への貢献はabstractで確認できない",
+   "source_url": "https://arxiv.org/abs/2511.06237",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 359
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.3390/electronics15173865",
+   "identity_tokens": [
+    "DOI:10.3390/electronics15173865"
+   ],
+   "title": "MorphCloud-LLM: Elastic Spot-Instance-Aware LLM Serving with Transparent Preemption Recovery and Speculative Decoding Continuity",
+   "reason": "スポットインスタンス上のLLMサービングを対象に、増分KVキャッシュチェックポイント、プリエンプション予測、移行中の投機的デコード継続を統合し移行遅延1390ms等を具体的に示すサービングシステムである",
+   "source_url": "https://doi.org/10.3390/electronics15173865",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 360
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1016/j.neunet.2026.109014",
+   "identity_tokens": [
+    "DOI:10.1016/j.neunet.2026.109014"
+   ],
+   "title": "Optimizing speculative decoding via dynamic multi-path and dual-stream networks",
+   "reason": "LLMの投機的デコードにおける候補トークン受入率の低さを、デュアルストリームネットワークと動的マルチパスデコードで改善し複数トークンの同時受入を可能にする推論高速化手法である",
+   "source_url": "https://doi.org/10.1016/j.neunet.2026.109014",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 361
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1145/3795866.3844455",
+   "identity_tokens": [
+    "DOI:10.1145/3795866.3844455"
+   ],
+   "title": "CFMoE: Cache-Friendly Mixture of Experts Model Serving System on Edge Devices",
+   "reason": "エッジデバイス上のMoE LLMサービングを対象に、ルーティング局所性を活かしたキャッシュフレンドリーなモデル・微調整・推論エンジンの統合最適化CFMoEを提案する推論システムである",
+   "source_url": "https://doi.org/10.1145/3795866.3844455",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 362
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2403.02600",
+   "identity_tokens": [
+    "arXiv:2403.02600"
+   ],
+   "title": "TESTAM: A Time-Enhanced Spatio-Temporal Attention Model with Mixture of Experts",
+   "reason": "交通量予測を対象に時間・時空間モデリングの専門家を分けたTESTAMであり、応用分野の予測精度改善でLLM推論への貢献はない",
+   "source_url": "https://arxiv.org/abs/2403.02600",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 363
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2502.05602",
+   "identity_tokens": [
+    "arXiv:2502.05602"
+   ],
+   "title": "UbiMoE: A Ubiquitous Mixture-of-Experts Vision Transformer Accelerator With Hybrid Computation Pattern on FPGA",
+   "reason": "MoE Vision Transformer向けFPGAアクセラレータUbiMoEでストリーミング注意カーネル等を最適化するが、対象は画像ViTでありLLM推論への直接適用はabstractで確認できない",
+   "source_url": "https://arxiv.org/abs/2502.05602",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 364
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2306.05011",
+   "identity_tokens": [
+    "arXiv:2306.05011"
+   ],
+   "title": "Attention Weighted Mixture of Experts with Contrastive Learning for Personalized Ranking in E-commerce",
+   "reason": "Eコマースのパーソナライズドランキングに注意重み付きMoEと対照学習を適用する応用研究であり、推論システムへの貢献はない",
+   "source_url": "https://arxiv.org/abs/2306.05011",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 365
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1145/3725536.3725539",
+   "identity_tokens": [
+    "DOI:10.1145/3725536.3725539"
+   ],
+   "title": "Aristos: Pipelining One-sided Communication in Distributed Mixture of Experts",
+   "reason": "分散MoE TransformerのAll-to-All通信ボトルネックを、グローバルバリアを排した非同期通信とパイプライニングで解消するAristosであり、分散MoE実行への直接貢献が具体的に示される",
+   "source_url": "https://doi.org/10.1145/3725536.3725539",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 366
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ISPASS57527.2023.00037",
+   "identity_tokens": [
+    "DOI:10.1109/ISPASS57527.2023.00037"
+   ],
+   "title": "AMPeD: An Analytical Model for Performance in Distributed Training of Transformers",
+   "reason": "Transformerの分散学習における並列化マッピング予測のための解析モデルAMPeDであり、対象は学習性能で推論ではない",
+   "source_url": "https://doi.org/10.1109/ISPASS57527.2023.00037",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 367
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1049/ein2.70038",
+   "identity_tokens": [
+    "DOI:10.1049/ein2.70038"
+   ],
+   "title": "GPU Power Modelling for LLM Serving With Serving‐Visible Information",
+   "reason": "vLLMによるQwen3-8Bサービングを対象にサービング可視情報からGPUボード電力を回帰予測する計測研究だが、サービング自体の効率改善機構は示されず関連は薄い",
+   "source_url": "https://doi.org/10.1049/ein2.70038",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 368
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.18653/v1/2025.findings-emnlp.393",
+   "identity_tokens": [
+    "DOI:10.18653/v1/2025.findings-emnlp.393"
+   ],
+   "title": "Offloaded Reasoning: Efficient Inference for Large Language Models via Modular Reasoning and Refinement",
+   "reason": "軽量モデルが推論トレースを生成し大規模モデルが最終回答するモジュール型Offloaded Reasoningで、最大8倍の推論高速化をGSM8K等で示すLLM推論効率化手法である",
+   "source_url": "https://doi.org/10.18653/v1/2025.findings-emnlp.393",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 369
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2502.06832",
+   "identity_tokens": [
+    "arXiv:2502.06832"
+   ],
+   "title": "Optimizing Robustness and Accuracy in Mixture of Experts: A Dual-Model Approach",
+   "reason": "MoEの敵対的ロバスト性を専門家ロバスト化とデュアルモデルで高める研究であり、目的は安全性・頑健性で推論効率への貢献は副次的言及に留まる",
+   "source_url": "https://arxiv.org/abs/2502.06832",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 370
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2504.08989",
+   "identity_tokens": [
+    "arXiv:2504.08989"
+   ],
+   "title": "RouterKT: Mixture-of-Experts for Knowledge Tracing",
+   "reason": "知識追跡タスクにperson-wiseルーティングのMoEを適用する教育応用であり、LLM推論システムへの貢献はない",
+   "source_url": "https://arxiv.org/abs/2504.08989",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 371
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2601.09305",
+   "identity_tokens": [
+    "arXiv:2601.09305"
+   ],
+   "title": "Progressive mixture-of-experts with autoencoder routing for continual RANS turbulence modelling",
+   "reason": "RANS乱流モデリングの継続学習にautoencoderルーティング付き進行型MoEを適用する流体応用であり、対象外分野である",
+   "source_url": "https://arxiv.org/abs/2601.09305",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 372
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.04058",
+   "identity_tokens": [
+    "arXiv:2605.04058"
+   ],
+   "title": "MP-ISMoE: Mixed-Precision Interactive Side Mixture-of-Experts for Efficient Transfer Learning",
+   "reason": "パラメータ効率転移学習の微調整メモリ削減を目的とした混合精度側ネットワークMoEであり、量子化も学習時勾配メモリ対策で推論向けではない",
+   "source_url": "https://arxiv.org/abs/2605.04058",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 373
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2307.15324",
+   "identity_tokens": [
+    "arXiv:2307.15324"
+   ],
+   "title": "TaskExpert: Dynamically Assembling Multi-Task Representations with Memorial Mixture-of-Experts",
+   "reason": "マルチタスク学習の特徴デコードに記念碑的MoEを用いるTaskExpertであり、汎用学習手法でLLM推論への適用は確認できない",
+   "source_url": "https://arxiv.org/abs/2307.15324",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 374
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2402.00893",
+   "identity_tokens": [
+    "arXiv:2402.00893"
+   ],
+   "title": "MoDE: A Mixture-of-Experts Model with Mutual Distillation among the Experts",
+   "reason": "専門家間の相互蒸留でMoEの汎化を高めるMoDEであり、表形式・NLP・CVの学習手法で推論システムへの貢献はない",
+   "source_url": "https://arxiv.org/abs/2402.00893",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 375
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2501.16454",
+   "identity_tokens": [
+    "arXiv:2501.16454"
+   ],
+   "title": "One-for-All Does Not Work! Enhancing Vulnerability Detection by Mixture-of-Experts (MoE)",
+   "reason": "脆弱性検出をCWE分類と専門家別検出に分けるMoE応用であり、セキュリティ応用が主目的で推論への貢献はない",
+   "source_url": "https://arxiv.org/abs/2501.16454",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 376
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/BigComp68355.2026.00057",
+   "identity_tokens": [
+    "DOI:10.1109/BigComp68355.2026.00057"
+   ],
+   "title": "MEDKGC: A Mixture-of-Experts Enhanced Diffusion Model for Multimodal Knowledge Graph Completion",
+   "reason": "マルチモーダル知識グラフ補完にMoE強化拡散モデルを用いるMEDKGCであり、知識グラフ応用でLLM推論への貢献はない",
+   "source_url": "https://doi.org/10.1109/BigComp68355.2026.00057",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 377
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2609.02293",
+   "identity_tokens": [
+    "arXiv:2609.02293"
+   ],
+   "title": "SEAL: Reinforcing Global Safety in Mixture-of-Experts through Shared Expert ALignment",
+   "reason": "MoE LLMの脱獄等への脆弱性に対し共有専門家の安全ニューロンを整列させるSEALであり、安全防御が目的で推論システム効率への貢献はない",
+   "source_url": "https://arxiv.org/abs/2609.02293",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 378
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2503.21227",
+   "identity_tokens": [
+    "arXiv:2503.21227"
+   ],
+   "title": "LLaVA-CMoE: Towards Continual Mixture of Experts for Large Vision-Language Models",
+   "reason": "大規模視覚言語モデルの継続学習向けにprobe専門家と確率的タスクロケータで専門家を拡張するLLaVA-CMoEだが、主目的は破滅的忘却の回避であり推論実行効率への貢献は不明瞭である",
+   "source_url": "https://arxiv.org/abs/2503.21227",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 379
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.48550/arXiv.2306.08586",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2306.08586"
+   ],
+   "title": "Fed-ZERO: Efficient Zero-shot Personalization with Federated Mixture of Experts",
+   "reason": "推論コストとデータ異質性を動機に連合学習下でMoEのゲーティングと専門家を動的編成するDDOMEを提案するが、成果は連合学習の精度改善であり推論システムへの直接貢献は薄い",
+   "source_url": "https://doi.org/10.48550/arXiv.2306.08586",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 380
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/TIM.2026.3720889",
+   "identity_tokens": [
+    "DOI:10.1109/TIM.2026.3720889"
+   ],
+   "title": "Single-Sensor Punch Force Estimation via a Physics-Inspired Mixture of Experts",
+   "reason": "単一IMUセンサによるボクシングのパンチ力推定に物理着想MoEを用いる計測応用であり、LLM推論とは無関係である",
+   "source_url": "https://doi.org/10.1109/TIM.2026.3720889",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 381
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2509.09748",
+   "identity_tokens": [
+    "arXiv:2509.09748"
+   ],
+   "title": "DiTReducio: A Training-Free Acceleration for DiT-Based TTS via Progressive Calibration",
+   "reason": "DiTベースTTSの推論を進捗キャリブレーションによるTemporal/Branch Skippingで訓練不要に圧縮しFLOPs75.4%削減を示すが、対象は音声合成DiTでありLLM推論への直接貢献ではない",
+   "source_url": "https://arxiv.org/abs/2509.09748",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 382
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2601.00457",
+   "identity_tokens": [
+    "arXiv:2601.00457"
+   ],
+   "title": "Geometric Regularization in Mixture-of-Experts: The Disconnect Between Weights and Activations",
+   "reason": "MoEの幾何正則化が重み空間と活性化空間の重なりに与える影響を分析する研究で、MoE機構の理解には関連するが推論システムへの具体的機構や効率改善は示されない",
+   "source_url": "https://arxiv.org/abs/2601.00457",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 383
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2402.11919",
+   "identity_tokens": [
+    "arXiv:2402.11919"
+   ],
+   "title": "Unraveling Complex Data Diversity in Underwater Acoustic Target Recognition through Convolution-based Mixture of Experts",
+   "reason": "水中音響目標認識に畳み込みベースMoEを適用する信号認識応用であり、LLM推論への貢献はない",
+   "source_url": "https://arxiv.org/abs/2402.11919",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 384
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1016/j.hcc.2026.100404",
+   "identity_tokens": [
+    "DOI:10.1016/j.hcc.2026.100404"
+   ],
+   "title": "A unified cross-task recommendation paradigm with mixture-of-experts routing mechanism",
+   "reason": "推薦タスク群の微調整にMoEルーティング付きLoRAを用いるRec-MoELoRAであり、推薦応用と微調整が主目的で推論への貢献はない",
+   "source_url": "https://doi.org/10.1016/j.hcc.2026.100404",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 386
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2602.01466",
+   "identity_tokens": [
+    "arXiv:2602.01466"
+   ],
+   "title": "Rethinking Multinomial Logistic Mixture of Experts with Sigmoid Gating Function",
+   "reason": "多項ロジスティックMoEにおけるsigmoidゲートの標本複雑性と収束を理論解析する研究で、LLM MoEのルーティングには関連するが推論実行への直接貢献は確認できない",
+   "source_url": "https://arxiv.org/abs/2602.01466",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 387
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.24055",
+   "identity_tokens": [
+    "arXiv:2510.24055"
+   ],
+   "title": "Language-Conditioned Representations and Mixture-of-Experts Policy for Robust Multi-Task Robotic Manipulation",
+   "reason": "言語条件付き視覚表現とMoE密度ポリシーによるマルチタスクロボット操作の研究であり、ロボット応用でLLM推論への貢献はない",
+   "source_url": "https://arxiv.org/abs/2510.24055",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 388
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2402.05220",
+   "identity_tokens": [
+    "arXiv:2402.05220"
+   ],
+   "title": "On Parameter Estimation in Deviated Gaussian Mixture of Experts",
+   "reason": "逸脱ガウス専門家混合のパラメータ推定におけるMLE収束率の統計理論であり、ニューラルMoEの推論システムとは無関係である",
+   "source_url": "https://arxiv.org/abs/2402.05220",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 389
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.18653/v1/2025.ijcnlp-long.84",
+   "identity_tokens": [
+    "DOI:10.18653/v1/2025.ijcnlp-long.84"
+   ],
+   "title": "TaCL-CoMoE: Task-adaptive Contrastive Learning with Cooperative Mixture of Experts for Multi-task Social Media Analysis",
+   "reason": "ソーシャルメディアのマルチタスク分析に協調MoEとタスク適応対照学習を用いるTaCL-CoMoEであり、NLP応用で推論への貢献はない",
+   "source_url": "https://doi.org/10.18653/v1/2025.ijcnlp-long.84",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 391
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2507.12611",
+   "identity_tokens": [
+    "arXiv:2507.12611"
+   ],
+   "title": "Astro-MoE: Mixture of Experts for Multiband Astronomical Time Series",
+   "reason": "多バンド天文時系列にMoE Transformerを用いるAstro-MoEであり、天文学応用でLLM推論への貢献はない",
+   "source_url": "https://arxiv.org/abs/2507.12611",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 393
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3689338",
+   "identity_tokens": [
+    "DOI:10.1145/3689338"
+   ],
+   "title": "DELTA: Memory-Efficient Training via Dynamic Fine-Grained Recomputation and Swapping",
+   "reason": "大規模モデル学習のGPUメモリ削減を動的再計算・スワップ・プリフェッチで図るDELTAであり、対象は学習で推論ではない",
+   "source_url": "https://doi.org/10.1145/3689338",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 394
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1109/2575-8411.2026.00081",
+   "identity_tokens": [
+    "DOI:10.1109/2575-8411.2026.00081"
+   ],
+   "title": "Batchmon: Exploiting Serverless Functions for Cost-Effective, SLO-Driven Batch Inference Serving",
+   "reason": "SLO駆動のバッチ推論サービングを対象に、小規模ジョブは専用GPU、大規模ジョブはGPUとサーバレス関数へ分割するBatchmonであり、推論サービング基盤への直接貢献が示される",
+   "source_url": "https://doi.org/10.1109/2575-8411.2026.00081",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 395
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2602.14302",
+   "identity_tokens": [
+    "arXiv:2602.14302"
+   ],
+   "title": "Floe: Federated Specialization for Real-Time LLM–SLM Inference",
+   "reason": "クラウドLLMとエッジ側小規模言語モデルの連合によるリアルタイム推論Floeで、異質性対応LoRAとlogitレベル融合によりエッジ推論遅延を削減する分散推論手法である",
+   "source_url": "https://arxiv.org/abs/2602.14302",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 396
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2603.26770",
+   "identity_tokens": [
+    "arXiv:2603.26770"
+   ],
+   "title": "Quantized Vision-Language Models for Damage Assessment: A Comparative Study of LLaVA-1.5-7B Quantization Levels",
+   "reason": "橋梁損傷評価という応用を目的にLLaVA-1.5-7Bの量子化レベルを比較しQ5_K_Mの品質・速度トレードオフを示すが、主目的は損傷評価応用であり量子化機構自体の新規貢献はない",
+   "source_url": "https://arxiv.org/abs/2603.26770",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 397
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.02391",
+   "identity_tokens": [
+    "arXiv:2608.02391"
+   ],
+   "title": "Cooperative Coevolution for Resource-Constrained Agentic LLM Post-Training",
+   "reason": "LLMエージェントの事後学習を進化戦略の協調共進化で効率化するCoPESであり、対象は学習・事後訓練で推論ではない",
+   "source_url": "https://arxiv.org/abs/2608.02391",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 398
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.28116",
+   "identity_tokens": [
+    "arXiv:2606.28116"
+   ],
+   "title": "Mechanism-Aligned Observability for Training Instability of Large Language Models",
+   "reason": "FlashAttentionの逆伝播誤差やMoEルータ挙動を内部表現で監視する学習不安定性の観測手法であり、対象は学習過程で推論への貢献はない",
+   "source_url": "https://arxiv.org/abs/2606.28116",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 399
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/EIECS63941.2024.10800533",
+   "identity_tokens": [
+    "DOI:10.1109/EIECS63941.2024.10800533"
+   ],
+   "title": "Synergized Data Efficiency and Compression (SEC) Optimization for Large Language Models",
+   "reason": "データ効率とモデル圧縮を統合するSECでモデルサイズ67.6%圧縮と推論速度50%改善を主張するが、制御機構は学習過程に組み込まれ推論システムへの具体的適用が不明瞭である",
+   "source_url": "https://doi.org/10.1109/EIECS63941.2024.10800533",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 400
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2410.04519",
+   "identity_tokens": [
+    "arXiv:2410.04519"
+   ],
+   "title": "RevMUX: Data Multiplexing with Reversible Adapters for Efficient LLM Batch Inference",
+   "reason": "複数入力を複合入力へ多重化して共有フォワードパスで処理する可逆アダプタRevMUXにより、分類性能を保ちながらLLMバッチ推論の効率を高める手法である",
+   "source_url": "https://arxiv.org/abs/2410.04519",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 401
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/INFOCOM59046.2026.11571753",
+   "identity_tokens": [
+    "DOI:10.1109/INFOCOM59046.2026.11571753"
+   ],
+   "title": "PhOrch: Proactive Phase-Level Flow Path Orchestration For Contention-Free LLM Training",
+   "reason": "LLM学習トラフィックのフロー競合を位相レベル経路編成で解消するPhOrchであり、対象は分散学習通信で推論ではない",
+   "source_url": "https://doi.org/10.1109/INFOCOM59046.2026.11571753",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T13:15:00+09:00",
+   "last_checked_at": "2026-11-29T13:15:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 402
+  }
+ ]
+}
