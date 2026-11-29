@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（859本）
+## 自動生成の論文一覧（860本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -949,6 +949,10 @@
 - **2026-07 · [ST-Veto: Spatio-Temporal Token Veto for Diffusion MLLMs via Taylor Prediction and Visual Grounding](2026-2607.17884-st-veto-spatio-temporal-token-veto-for-diffusion-mllms-via-taylor-predic.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   著者が提案する時空間トークン拒否（Spatio-Temporal Token Veto、ST-Veto）は、ある反復で確信度が高くても、その確信度の時間変化が不安定、あるいは画像への注意が弱い候補を一時的に拒否し、条件を満たす別の候補を先に確定させる。
+
+- **2026-07 · [SpCCL: A Sparsity-Aware Collective Communication Library for GPU Platforms](2026-2607.04676-spccl-a-sparsity-aware-collective-communication-library-for-gpu-platform.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  ビットベクトル基盤のGPU向け低メタデータ疎形式Piciと通信段階・リンク種別に応じて疎／密表現を切り替える適応リング集団通信SpCCLをNCCLX上に実装し、99%疎率でNCCL比all-gather最大5.25倍・all-reduce最大2.66倍、DDP学習最大26%高速化を達成した。
 
 - **2026-07 · [SCOPE: Boosting LLM Efficiency with Scoped Position Encoding](2026-c67f95485dce-scope-boosting-llm-efficiency-with-scoped-position-encoding.md)**  
   実装：[✓](https://github.com/oncemoe/ScoPE) ・ リポジトリ内被引用：0  
@@ -3425,7 +3429,7 @@
 ### 8年前（2018-12〜2019-11）
 
 - **2019-09 · [Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism](2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md)**  
-  実装：[✓](https://github.com/NVIDIA/Megatron-LM) ・ リポジトリ内被引用：402  
+  実装：[✓](https://github.com/NVIDIA/Megatron-LM) ・ リポジトリ内被引用：403  
   この論文の対象は、巨大な言語モデルの学習時に、モデル重み・勾配・最適化器状態が単一GPUのメモリに収まらない問題である。従来のモデル全体を別の言語や専用コンパイラで書き直す方法とは異なり、PyTorchの既存Transformer実装へ少数の集約通信を挿入する設計である。
 
 - **2019-04 · [Mask-Predict: Parallel Decoding of Conditional Masked Language Models](2019-1904.09324-mask-predict-parallel-decoding-of-conditional-masked-language-models.md)**  

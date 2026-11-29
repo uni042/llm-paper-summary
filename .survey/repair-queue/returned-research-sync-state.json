@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "b85c5829abe2ab0863445b41dc5f4f9ba11fd495",
+  "base_commit": "f47de3efa51dcc4cc137f9993301c7ac237b3fe2",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -657,6 +657,7 @@
     "2026-2602.00608-scalable-generative-game-engine-breaking-the-resolution-wall-via-hardware-algorithm-co-design.json",
     "2026-2602.01744-softmax-linear-attention-reclaiming-global-competition.json",
     "2026-2602.01901-q-cache-visual-attention-is-valuable-in-less-than-half-of-decode-layers-for-multimodal.json",
+    "2026-2602.01975-intraslice-towards-high-performance-structural-pruning-with-block-intra.json",
     "2026-2602.02071-baps-a-fine-grained-low-precision-scheme-for-softmax-in-attention-via-block-aware-precision-rescaling.json",
     "2026-2602.02126-two-stage-grid-optimization-for-group-wise-quantization-of-llms.json",
     "2026-2602.02151-revisiting-adaptive-rounding-with-vectorized-reparameterization-for-llm-quantization.json",
@@ -1034,6 +1035,7 @@
     "2026-2606.30553-cosm-a-cooperative-scheduling-framework-for-concurrent-pim-and-cpu-execution-on-mobile-devices.json",
     "2026-2606.30709-hierarchical-global-attention-hga.json",
     "2026-2606.31580-laser-load-aware-serving-with-early-exit-for-reasoning-llms-at-the-edge.json",
+    "2026-2606.31903-attend-transform-or-silence-operator-level-visual-skipping-for-efficient.json",
     "2026-2607.01127-logbquant-quantizing-language-models-in-logarithmic-space.json",
     "2026-2607.01241-mapping-text-to-multiplex-graph-prompt-compression-as-levy-walk-guided-graph-pruning.json",
     "2026-2607.01308-cache-merging-as-a-convergent-replicated-state-for-multi-agent-latent-reasoning.json",
@@ -1046,6 +1048,7 @@
     "2026-2607.04371-nemotron-labs-3-puzzle-75b-a9b-compressing-hybrid-moe-llms.json",
     "2026-2607.04443-wan-streamer-v0-2-higher-resolution-same-latency.json",
     "2026-2607.04668-elastic-gang-per-token-membership-change-for-a-hard-barriered-llm-inference-gang-co-scheduled-with-os-processes.json",
+    "2026-2607.04676-spccl-a-sparsity-aware-collective-communication-library-for-gpu-platform.json",
     "2026-2607.05475-is-your-npu-ready-for-llms-dissecting-the-hidden-efficiency-bottlenecks-in-mobile-llm-inference.json",
     "2026-2607.06202-ubep-re-architecting-expert-parallelism-communication-library-for-production-superpods.json",
     "2026-2607.06906-the-harness-effect-how-orchestration-design-sets-the-token-economics-of-enterprise-agentic-ai.json",
@@ -1249,6 +1252,7 @@
     "2026-2609.25053-latentport-beyond-kv-cache-cross-model-transfer-of-recurrent-memory-in-hybrid-language-models-a-4b-to-9b-hybrid-state-ha.json",
     "2026-2609.25845-visual-jev-accurate-and-efficient-decisions-from-shared-visual-context.json",
     "2026-2609.26177-magnitude-profile-pruning-calibration-free-structured-attention-head-removal-for-transformer-compression.json",
+    "2026-2609.26779-cliffcompaction-cost-efficient-compaction-for-long-horizon-coding-agents.json",
     "2026-2609.29343-speech-block-influence-component-specific-layer-scoring-for-pruning-speech-llms.json",
     "2026-2609.29499-task-aware-spectral-pruning-a-mixture-of-masks-framework-for-efficient-llm-inference.json",
     "2026-2609.29664-to-think-or-not-to-think-allocating-reasoning-where-it-helps.json",
@@ -57141,6 +57145,42 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2602.01975": {
+      "order": [
+        "2026-11-29T17:52:22+00:00",
+        "2026-2602.01975-intraslice-towards-high-performance-structural-pruning-with-block-intra.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2606.31903": {
+      "order": [
+        "2026-11-29T17:53:10+00:00",
+        "2026-2606.31903-attend-transform-or-silence-operator-level-visual-skipping-for-efficient.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2607.04676": {
+      "order": [
+        "2026-11-29T17:53:59+00:00",
+        "2026-2607.04676-spccl-a-sparsity-aware-collective-communication-library-for-gpu-platform.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2609.26779": {
+      "order": [
+        "2026-11-29T17:54:48+00:00",
+        "2026-2609.26779-cliffcompaction-cost-efficient-compaction-for-long-horizon-coding-agents.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -71478,6 +71518,18 @@
     "arxiv:2606.22798": [
       "papers/inference/99-other-inference-systems/2026-2606.22798-does-the-same-token-mean-the-same-state-moe-routing-as-signal-for-reason.md",
       "papers/inference/99-other-inference-systems/2026-2606.22798-does-the-same-token-mean-the-same-state-moe-routing-as-signal-for-reason.md"
+    ],
+    "arxiv:2602.01975": [
+      "papers/inference/21-static-structured-pruning/2026-2602.01975-intraslice-towards-high-performance-structural-pruning-with-block-intra-.md"
+    ],
+    "arxiv:2606.31903": [
+      "papers/inference/04-conditional-computation/2026-2606.31903-attend-transform-or-silence-operator-level-visual-skipping-for-efficient.md"
+    ],
+    "arxiv:2607.04676": [
+      "papers/inference/99-other-inference-systems/2026-2607.04676-spccl-a-sparsity-aware-collective-communication-library-for-gpu-platform.md"
+    ],
+    "arxiv:2609.26779": [
+      "papers/inference/14-agentic-inference-serving-runtime/2026-2609.26779-cliffcompaction-cost-efficient-compaction-for-long-horizon-coding-agents.md"
     ]
   }
 }

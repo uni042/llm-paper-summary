@@ -28,7 +28,7 @@
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（87本）
+## 自動生成の論文一覧（88本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/21-static-structured-pruning/)
 
@@ -134,6 +134,10 @@
 - **2026-02 · [TraceNAS: Zero-shot LLM Pruning via Gradient Trace Correlation](2026-2602.02891-tracenas-zero-shot-llm-pruning-via-gradient-trace-correlation.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   TraceNASは、事前学習済み大規模言語モデル（Large Language モデル、LLM）から層と内部チャネルを削除する構造的枝刈り（structured 枝刈り）において、候補構造を逐一学習させずに選ぶための探索方式である。
+
+- **2026-02 · [IntraSlice: Towards High-Performance Structural Pruning with Block-Intra PCA for LLMs](2026-2602.01975-intraslice-towards-high-performance-structural-pruning-with-block-intra-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  残差経路を乱さずMHA・FFN内部にPCA圧縮を閉じ込めて重みへ完全融合する構造化枝刈りIntraSlice（適応ヘッドPCA・漸進スライス反復PCA・スパースPCA補正付き大域非均一配分）を提案し、追加パラメータなしで既存構造化枝刈りやSliceGPTを上回る精度と実用的な単一GPU圧縮速度を両立した。
 
 - **2026-02 · [GradMAP: Faster Layer Pruning with Gradient Metric and Projection Compensation](2026-2602.14649-gradmap-faster-layer-pruning-with-gradient-metric-and-projection-compens.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

@@ -35,10 +35,15 @@
   "selection_reason": "本論文はビットベクタ形式Piciによる疎なペイロードの圧縮・展開をGPU上で行い、疎性に応じて表現を切り替えるall-gather／reduce-scatter／all-reduce集合通信を実装し、99%疎性でNCCL比最大5.25倍の高速化と深層学習アプリの26%高速化を示しており、分散推論を含むGPU通信への直接貢献が確認できる。",
   "semantic_scholar_id": "2ba8e278b605f8f9c100676d024b3ff841fa8089",
   "source_url": "https://arxiv.org/abs/2607.04676",
-  "status": "ready",
+  "status": "superseded",
   "title": "SpCCL: A Sparsity-Aware Collective Communication Library for GPU Platforms",
   "type": "research",
   "venue": "arXiv.org",
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-11-29T17:56:09+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/99-other-inference-systems/2026-2607.04676-spccl-a-sparsity-aware-collective-communication-library-for-gpu-platform.md",
+  "represented_canonical_id": "arXiv:2607.04676",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

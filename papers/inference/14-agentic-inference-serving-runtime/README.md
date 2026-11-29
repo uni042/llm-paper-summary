@@ -24,7 +24,7 @@
 - [10-kv-cache-offload-recomputation](../10-kv-cache-offload-recomputation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（116本）
+## 自動生成の論文一覧（117本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/14-agentic-inference-serving-runtime/)
 
@@ -286,6 +286,10 @@
 - **2026-09 · [DeepEdu-v1: Efficient and Scalable Agentic LLMs for Vietnamese Education](2026-2609.31568-deepedu-v1-efficient-and-scalable-agentic-llms-for-vietnamese-education.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   教育アプリケーション論文という題名だが、SCRはLLM推論基盤へ独立に適用できる方式であり、本サーベイではこちらを中心に扱う。
+
+- **2026-09 · [CliffCompaction: Cost-Efficient Compaction for Long-Horizon Coding Agents](2026-2609.26779-cliffcompaction-cost-efficient-compaction-for-long-horizon-coding-agents.md)**  
+  実装：[✓](https://github.com/nguyenvuthientrang/cliffcompaction) ・ リポジトリ内被引用：0  
+  上限予算まで履歴を自然成長させてKVキャッシュを再利用した上で、言い換えなしの切り詰めと前回圧縮結果の完全破棄により文脈ドリフトを防ぐエージェント向け文脈圧縮CliffCompactionを提案し、費用半減・自ホストvLLM最大2.62倍高速化・KernelBench 3.58倍を達成した。
 
 - **2026-09 · [BIO-MEMART: Biometric-Aware KV Cache Memory for Multi-User LLM Agents](2026-2609.08566-bio-memart-biometric-aware-kv-cache-memory-for-multi-user-llm-agents.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

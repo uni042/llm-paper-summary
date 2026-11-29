@@ -35,10 +35,15 @@
   "selection_reason": "マルチモーダルLLM推論で後段層の視覚トークン更新が答えに効かない冗長性に着目し、層ごとに注意とFFNの演算子単位で視覚計算をスキップする枠組みを提案してTFLOPsを33.7%削減しつつ性能の99.5%を保持した、MLLM推論効率化の研究である。",
   "semantic_scholar_id": "ae34ed00bdcfeffb22f820ae7267a56acc8b06f1",
   "source_url": "https://arxiv.org/abs/2606.31903",
-  "status": "ready",
+  "status": "superseded",
   "title": "Attend, Transform, or Silence: Operator-Level Visual Skipping for Efficient Multimodal LLM Inference",
   "type": "research",
   "venue": "arXiv.org",
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-11-29T17:56:09+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/04-conditional-computation/2026-2606.31903-attend-transform-or-silence-operator-level-visual-skipping-for-efficient.md",
+  "represented_canonical_id": "arXiv:2606.31903",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }
