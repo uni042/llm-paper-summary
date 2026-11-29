@@ -1,0 +1,681 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-bb53c2308a7ce207-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-bb53c2308a7c",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/icc52391.2025.11160774",
+    "DOI:10.1109/tcsi.2025.3601717",
+    "DOI:10.1109/tvlsi.2026.3657777",
+    "DOI:10.1145/3768168",
+    "arXiv:2508.15813",
+    "arXiv:2604.02556",
+    "arXiv:2604.21592"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 7,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "95475e03ac0bbc7e56b713b6f5af5440aae73196",
+  "raw_search_result_count": 7,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 7,
+  "provider_progress": {
+    "requested_count": 7,
+    "status_counts": {
+      "allowed": 7,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-11-29T08:14:09.884777+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/icc52391.2025.11160774",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1109/tcsi.2025.3601717",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1109/tvlsi.2026.3657777",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1145/3768168",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2508.15813",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2604.02556",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2604.21592",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Sculpt4D: Generating 4D Shapes via Sparse-Attention Diffusion Transformers",
+      "source_url": "https://arxiv.org/abs/2604.21592",
+      "year": 2026,
+      "published": "2026-04-23",
+      "venue": "Computer Vision and Pattern Recognition",
+      "citation_count": 5,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Recent breakthroughs in 3D generative modeling have yielded remarkable progress in static shape synthesis, yet high-fidelity dynamic 4D generation remains elusive, hindered by temporal artifacts and prohibitive computational demand. We present Sculpt4D, a native 4D generative framework that seamlessly integrates efficient temporal modeling into a pretrained 3D Diffusion Transformer (Hunyuan3D 2.1), thereby mitigating the scarcity of 4D training data. At its core lies a Block Sparse Attention mechanism that preserves object identity by anchoring to the initial frame while capturing rich motion dynamics via a time-decaying sparse mask. This design faithfully models complex spatiotemporal dependencies with high fidelity, while sidestepping the quadratic overhead of full attention and reducing network total computation by 56%. Consequently, Sculpt4D establishes a new state-of-the-art in temporally coherent 4D synthesis and charts a path toward efficient and scalable 4D generation.",
+      "identifiers": [
+        "SemanticScholar:a8ab6a83aaa706b470d12658f787996e5434b8d0"
+      ],
+      "semantic_scholar_id": "a8ab6a83aaa706b470d12658f787996e5434b8d0",
+      "canonical_id": "arXiv:2604.21592",
+      "arxiv_id": "2604.21592",
+      "doi": "10.48550/arXiv.2604.21592",
+      "authors": [
+        "Minghao Yin",
+        "Wen-Bo Hu",
+        "Jia-Le Xu",
+        "Ying Shan",
+        "Kai Han"
+      ],
+      "priority": 105,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 5,
+        "citation_count": 5,
+        "total": 105,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 220,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "A 3.51 TOPS/mm2 Transformer Accelerator Exploiting Bipolar Sparsity and Approximate Gating",
+      "source_url": "https://doi.org/10.1109/TCSI.2025.3601717",
+      "year": 2026,
+      "published": "2026-03-01",
+      "venue": "IEEE Transactions on Circuits and Systems Part 1: Regular Papers",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Transformer models excel at natural language processing tasks but are challenging to deploy on edge devices due to high memory and computation demands. To address this, we proposed an energy- and area-efficient transformer accelerator. We identify ‘0’ bits in positive and ‘1’ bits in negative 2’s complement activation values as bipolar sparsity. This form of sparsity shares a larger proportion than the traditional bit-level sparsity in transformer models. We propose a bipolar sparsity compressor (BSC) together with a bipolar processing element (BPE) to detect and skip the bipolar sparsity in a bit-group (BG) level during the inference. It reduces a large proportion of ineffective computations and improves throughput. The significant sparsity scheduling (SSS) dynamically adjusts broadcast settings based on BG-level sparsity ratios, balancing the sparsity skipping and memory access. Furthermore, an importance approximate gating (IAG) filters out unimportant tokens/heads during the attention computation by reusing sparsity information from the BSC, further reducing processing latency and energy consumption. Implemented in a 28nm process, the proposed accelerator achieves <inline-formula> <tex-math notation=\"LaTeX\">$7.62\\times $ </tex-math></inline-formula> and <inline-formula> <tex-math notation=\"LaTeX\">$12.43\\times $ </tex-math></inline-formula> throughput improvements on RoBERTa-B and GPT2-xl, respectively. The area efficiency reaches up to 3.51 TOPS/mm<sup>2</sup> due to skipping a large proportion of bipolar sparsity, reaching <inline-formula> <tex-math notation=\"LaTeX\">$4.83\\times$ </tex-math></inline-formula> and <inline-formula> <tex-math notation=\"LaTeX\">$5.85\\times $ </tex-math></inline-formula> higher compared with the state-of-the-art approximate computing accelerator and the computing in memory accelerator on the benchmark model.",
+      "identifiers": [
+        "SemanticScholar:ac3e813538d15860cd6bfbbbb406413c65f80a1e"
+      ],
+      "semantic_scholar_id": "ac3e813538d15860cd6bfbbbb406413c65f80a1e",
+      "doi": "10.1109/TCSI.2025.3601717",
+      "canonical_id": "DOI:10.1109/TCSI.2025.3601717",
+      "authors": [
+        "Zhong-Yu Zhao",
+        "Rujian Cao",
+        "Ka-Fai Un",
+        "Wei-Han Yu",
+        "R. P. Martins",
+        "Pui-In Mak"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 273,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "E-Flash: Energy-Efficient LLM Mapping on NAND Flash-Based In-Storage Inference Computing",
+      "source_url": "https://doi.org/10.1109/TVLSI.2026.3657777",
+      "year": 2026,
+      "published": "2026-04-01",
+      "venue": "IEEE Transactions on Very Large Scale Integration (vlsi) Systems",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Transformer-based deep neural networks (DNNs) have achieved remarkable success across a wide range of applications such as image and text generation tasks. However, The continuous growth of model size and memory demands imposes significant pressure on energy consumption and memory bandwidth, especially during weight access operations. To deal with such a challenge, prior studies have investigated NAND flash-based processing-in-memory (PIM) architectures, but it still experiences large energy consumption due to the significant increase in the recent model sizes. In this work, we present E-Flash, a digital NAND flash-based architecture for energy-efficient DNN weight access. E-Flash introduces a novel state-switching algorithm that reallocates frequently occurring weight patterns to low-power cell states in triple-level cell (TLC) flash memory. In addition, a cell-first allocation scheme further amplifies energy savings by aligning bit patterns within cells. Evaluation results on quantized BERT and Llama 2 models demonstrate up to 37.73% and 16.74% reduction in read energy, respectively, with negligible hardware overhead.",
+      "identifiers": [
+        "SemanticScholar:f9b54c73ecf559e8c86b7cfad2c6534462b2fba8"
+      ],
+      "semantic_scholar_id": "f9b54c73ecf559e8c86b7cfad2c6534462b2fba8",
+      "doi": "10.1109/TVLSI.2026.3657777",
+      "canonical_id": "DOI:10.1109/TVLSI.2026.3657777",
+      "authors": [
+        "Gisan Ji",
+        "Sanghun Shin",
+        "Jangho Baik",
+        "Wonbo Shim",
+        "Sungju Ryu"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 242,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Fast NF4 Dequantization Kernels for Large Language Model Inference",
+      "source_url": "https://arxiv.org/abs/2604.02556",
+      "year": 2026,
+      "published": "2026-04-02",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models (LLMs) have grown beyond the memory capacity of single GPU devices, necessitating quantization techniques for practical deployment. While NF4 (4-bit NormalFloat) quantization enables 4$\\times$ memory reduction, inference on current NVIDIA GPUs (e.g., Ampere A100) requires expensive dequantization back to FP16 format, creating a critical performance bottleneck. This paper presents a lightweight shared memory optimization that addresses this gap through principled memory hierarchy exploitation while maintaining full ecosystem compatibility. We compare our technique against the open-source BitsAndBytes implementation, achieving 2.0--2.2$\\times$ kernel speedup across three models (Gemma 27B, Qwen3 32B, and Llama3.3 70B) and up to 1.54$\\times$ end-to-end improvement by leveraging the 12--15$\\times$ latency advantage of shared memory over global memory access. Our optimization reduces instruction counts through simplified indexing logic while using only 64 bytes of shared memory per thread block, demonstrating that lightweight optimizations can deliver substantial performance gains with minimal engineering effort. This work provides a plug-and-play solution for the HuggingFace ecosystem that democratizes access to advanced models on existing GPU infrastructure.",
+      "identifiers": [
+        "SemanticScholar:1e5f3441381f8c80f875d5374774f855d5b4b34f"
+      ],
+      "semantic_scholar_id": "1e5f3441381f8c80f875d5374774f855d5b4b34f",
+      "canonical_id": "arXiv:2604.02556",
+      "arxiv_id": "2604.02556",
+      "doi": "10.48550/arXiv.2604.02556",
+      "authors": [
+        "Xiang Qi",
+        "Chao-Yi Jiang",
+        "M. Annavaram"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 241,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "SCOPE: A Generative Approach for LLM Prompt Compression",
+      "source_url": "https://arxiv.org/abs/2508.15813",
+      "year": 2025,
+      "published": "2025-08-16",
+      "venue": "arXiv.org",
+      "citation_count": 9,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "A big issue in modern LLM applications is they tend to feed long context to LLM, which results in high inference cost and latency, and may exceed the context limit. Prompt compression addresses this issue by reducing the length of input context with minimum loss of generation quality, i.e, the goal of prompt compression is to shorten the LLM input while maintaining a high generation quality. To overcome these limitations, we propose SCOPE, a training-free generative prompt compression framework based on chunk-level rewriting. Unlike the existing token removal methods, our method centers at a chunking-and-summarization mechanism. Specifically, SCOPE splits a prompt into semantically coherent chunks and rewrites the chunks to be more concise. Then the chunks are reconstructed into a meaningful prompt. Additionally, we design several optimization techniques for SCOPE, effectively preserving critical information and text coherence in compression, as well as providing finer-grained control of the compression ratio. We conduct extensive evaluation on typical LLM applications like question-answering and summarization. Results show that SCOPE consistently outperforms the evaluated selective compression baselines across most settings, with particularly strong gains at high compression ratios.",
+      "identifiers": [
+        "SemanticScholar:4c101e9b3a84a793b00d3ed00c5232435420142c"
+      ],
+      "semantic_scholar_id": "4c101e9b3a84a793b00d3ed00c5232435420142c",
+      "canonical_id": "arXiv:2508.15813",
+      "arxiv_id": "2508.15813",
+      "doi": "10.48550/arXiv.2508.15813",
+      "authors": [
+        "Tinghui Zhang",
+        "Yifan Wang",
+        "Daisy Zhe Wang"
+      ],
+      "priority": 9,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 9,
+        "citation_count": 9,
+        "total": 9,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 470,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Towards Energy-Efficient Edge Inference in Radio Cpns: a Mixture-of-Depths Transformer Based Tri-Parallel Distributed Approach",
+      "source_url": "https://doi.org/10.1109/ICC52391.2025.11160774",
+      "year": 2025,
+      "published": "2025-06-08",
+      "venue": "ICC 2025 - IEEE International Conference on Communications",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models (LLMs) have shown remarkable abilities by significantly scaling up model size, but this has also greatly increased their computing overhead. Traditional solutions to reduce the overhead are offloading inference tasks to cloud servers. With the evolution of computing power networks, computing resources are increasingly distributed at the network edge, allowing inference tasks to be handled locally. This edge inference can reduce traffic stress on backbone networks from cloud offloading and improve the utilization of heterogeneous edge computing power. However, the challenge is how to balance the gigantic computing workloads of LLMs with the limited computing power at the edge. To overcome this, a mixture-of-depths (MoD) Transformer based tri-parallel distributed approach was introduced. By dynamically allocating computing power to specific positions in the Transformer and parallel computing, this approach maximizes the capabilities of heterogeneous edge nodes to achieve resource-efficient inference. Simulation results showed that the proposal performs best in various edge environments, reducing inference delay by up to 24.3 % and energy consumption by up to 37.5%, respectively.",
+      "identifiers": [
+        "SemanticScholar:5fe3ebe95449181cd4428593d4fec9adb035152b"
+      ],
+      "semantic_scholar_id": "5fe3ebe95449181cd4428593d4fec9adb035152b",
+      "doi": "10.1109/ICC52391.2025.11160774",
+      "canonical_id": "DOI:10.1109/ICC52391.2025.11160774",
+      "authors": [
+        "Liu Gao",
+        "Di-Xiang Gao",
+        "Nian Xia",
+        "Mu-Gen Peng",
+        "Dong Wang",
+        "Xi-Qing Liu"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 539,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Ultrafast Generative AI by Ultradense 3D Integration: A Case Study on LLM-based Edge Inference",
+      "source_url": "https://doi.org/10.1145/3768168",
+      "year": 2025,
+      "published": "2025-11-11",
+      "venue": "ACM Trans. Design Autom. Electr. Syst.",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Generative AI (GenAI) is one of the most critical applications today, continually challenging the limits of semiconductor technology. We introduce a very fine-grained 3D memory-on-logic architecture along with a novel data mapping strategy to support Large Language Model (LLM)-based GenAI, including both prefill and generation stages. Our conceptual analysis shows how ultradense 3D connectivity can enhance text generation speed and energy-efficiency well-beyond current limits. Preliminary findings from a basic analytical model indicate that the single batch autoregressive generation rate for Llama 3.2 1B could surpass 5K tokens/sec by maximizing weight locality and enhancing memory bandwidth through massively parallel 3D links between Multiply-Accumulate (MAC) units in the logic tier and their dedicated memory partitions in the 3D stack. We also explore the impact of advanced logic nodes and quantify their benefits in reducing prefill latency. Finally, we examine the challenges associated with memory access power and power density under extreme bandwidth conditions and present pipelined access strategies to address them.",
+      "identifiers": [
+        "SemanticScholar:ecea52a41dc56d7686c54ee6459c4dfdc0d577b5"
+      ],
+      "semantic_scholar_id": "ecea52a41dc56d7686c54ee6459c4dfdc0d577b5",
+      "doi": "10.1145/3768168",
+      "canonical_id": "DOI:10.1145/3768168",
+      "authors": [
+        "K. Akarvardar",
+        "Xiaoyu Sun",
+        "B. Crafton",
+        "Xiaochen Peng",
+        "Haruki Mori",
+        "Abhiroop Bhattacharjee",
+        "H. Fujiwara",
+        "H.-S. Philip Wong"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 383,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2604.21592",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2604.21592",
+        "id:SemanticScholar:a8ab6a83aaa706b470d12658f787996e5434b8d0",
+        "id:arXiv:2604.21592",
+        "title:sculpt4d generating 4d shapes via sparseattention diffusion transformers",
+        "url:https://arxiv.org/abs/2604.21592"
+      ],
+      "record": {
+        "title": "Sculpt4D: Generating 4D Shapes via Sparse-Attention Diffusion Transformers",
+        "source_url": "https://arxiv.org/abs/2604.21592",
+        "year": 2026,
+        "published": "2026-04-23",
+        "venue": "Computer Vision and Pattern Recognition",
+        "citation_count": 5,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Recent breakthroughs in 3D generative modeling have yielded remarkable progress in static shape synthesis, yet high-fidelity dynamic 4D generation remains elusive, hindered by temporal artifacts and prohibitive computational demand. We present Sculpt4D, a native 4D generative framework that seamlessly integrates efficient temporal modeling into a pretrained 3D Diffusion Transformer (Hunyuan3D 2.1), thereby mitigating the scarcity of 4D training data. At its core lies a Block Sparse Attention mechanism that preserves object identity by anchoring to the initial frame while capturing rich motion dynamics via a time-decaying sparse mask. This design faithfully models complex spatiotemporal dependencies with high fidelity, while sidestepping the quadratic overhead of full attention and reducing network total computation by 56%. Consequently, Sculpt4D establishes a new state-of-the-art in temporally coherent 4D synthesis and charts a path toward efficient and scalable 4D generation.",
+        "identifiers": [
+          "SemanticScholar:a8ab6a83aaa706b470d12658f787996e5434b8d0"
+        ],
+        "semantic_scholar_id": "a8ab6a83aaa706b470d12658f787996e5434b8d0",
+        "canonical_id": "arXiv:2604.21592",
+        "arxiv_id": "2604.21592",
+        "doi": "10.48550/arXiv.2604.21592",
+        "authors": [
+          "Minghao Yin",
+          "Wen-Bo Hu",
+          "Jia-Le Xu",
+          "Ying Shan",
+          "Kai Han"
+        ],
+        "priority": 105,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 5,
+          "citation_count": 5,
+          "total": 105,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 220,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/tcsi.2025.3601717",
+      "identity_tokens": [
+        "id:DOI:10.1109/tcsi.2025.3601717",
+        "id:SemanticScholar:ac3e813538d15860cd6bfbbbb406413c65f80a1e",
+        "title:a 351 topsmm2 transformer accelerator exploiting bipolar sparsity and approximate gating",
+        "url:https://doi.org/10.1109/TCSI.2025.3601717"
+      ],
+      "record": {
+        "title": "A 3.51 TOPS/mm2 Transformer Accelerator Exploiting Bipolar Sparsity and Approximate Gating",
+        "source_url": "https://doi.org/10.1109/TCSI.2025.3601717",
+        "year": 2026,
+        "published": "2026-03-01",
+        "venue": "IEEE Transactions on Circuits and Systems Part 1: Regular Papers",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Transformer models excel at natural language processing tasks but are challenging to deploy on edge devices due to high memory and computation demands. To address this, we proposed an energy- and area-efficient transformer accelerator. We identify ‘0’ bits in positive and ‘1’ bits in negative 2’s complement activation values as bipolar sparsity. This form of sparsity shares a larger proportion than the traditional bit-level sparsity in transformer models. We propose a bipolar sparsity compressor (BSC) together with a bipolar processing element (BPE) to detect and skip the bipolar sparsity in a bit-group (BG) level during the inference. It reduces a large proportion of ineffective computations and improves throughput. The significant sparsity scheduling (SSS) dynamically adjusts broadcast settings based on BG-level sparsity ratios, balancing the sparsity skipping and memory access. Furthermore, an importance approximate gating (IAG) filters out unimportant tokens/heads during the attention computation by reusing sparsity information from the BSC, further reducing processing latency and energy consumption. Implemented in a 28nm process, the proposed accelerator achieves <inline-formula> <tex-math notation=\"LaTeX\">$7.62\\times $ </tex-math></inline-formula> and <inline-formula> <tex-math notation=\"LaTeX\">$12.43\\times $ </tex-math></inline-formula> throughput improvements on RoBERTa-B and GPT2-xl, respectively. The area efficiency reaches up to 3.51 TOPS/mm<sup>2</sup> due to skipping a large proportion of bipolar sparsity, reaching <inline-formula> <tex-math notation=\"LaTeX\">$4.83\\times$ </tex-math></inline-formula> and <inline-formula> <tex-math notation=\"LaTeX\">$5.85\\times $ </tex-math></inline-formula> higher compared with the state-of-the-art approximate computing accelerator and the computing in memory accelerator on the benchmark model.",
+        "identifiers": [
+          "SemanticScholar:ac3e813538d15860cd6bfbbbb406413c65f80a1e"
+        ],
+        "semantic_scholar_id": "ac3e813538d15860cd6bfbbbb406413c65f80a1e",
+        "doi": "10.1109/TCSI.2025.3601717",
+        "canonical_id": "DOI:10.1109/TCSI.2025.3601717",
+        "authors": [
+          "Zhong-Yu Zhao",
+          "Rujian Cao",
+          "Ka-Fai Un",
+          "Wei-Han Yu",
+          "R. P. Martins",
+          "Pui-In Mak"
+        ],
+        "priority": 101,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 101,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 273,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/tvlsi.2026.3657777",
+      "identity_tokens": [
+        "id:DOI:10.1109/tvlsi.2026.3657777",
+        "id:SemanticScholar:f9b54c73ecf559e8c86b7cfad2c6534462b2fba8",
+        "title:eflash energyefficient llm mapping on nand flashbased instorage inference computing",
+        "url:https://doi.org/10.1109/TVLSI.2026.3657777"
+      ],
+      "record": {
+        "title": "E-Flash: Energy-Efficient LLM Mapping on NAND Flash-Based In-Storage Inference Computing",
+        "source_url": "https://doi.org/10.1109/TVLSI.2026.3657777",
+        "year": 2026,
+        "published": "2026-04-01",
+        "venue": "IEEE Transactions on Very Large Scale Integration (vlsi) Systems",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Transformer-based deep neural networks (DNNs) have achieved remarkable success across a wide range of applications such as image and text generation tasks. However, The continuous growth of model size and memory demands imposes significant pressure on energy consumption and memory bandwidth, especially during weight access operations. To deal with such a challenge, prior studies have investigated NAND flash-based processing-in-memory (PIM) architectures, but it still experiences large energy consumption due to the significant increase in the recent model sizes. In this work, we present E-Flash, a digital NAND flash-based architecture for energy-efficient DNN weight access. E-Flash introduces a novel state-switching algorithm that reallocates frequently occurring weight patterns to low-power cell states in triple-level cell (TLC) flash memory. In addition, a cell-first allocation scheme further amplifies energy savings by aligning bit patterns within cells. Evaluation results on quantized BERT and Llama 2 models demonstrate up to 37.73% and 16.74% reduction in read energy, respectively, with negligible hardware overhead.",
+        "identifiers": [
+          "SemanticScholar:f9b54c73ecf559e8c86b7cfad2c6534462b2fba8"
+        ],
+        "semantic_scholar_id": "f9b54c73ecf559e8c86b7cfad2c6534462b2fba8",
+        "doi": "10.1109/TVLSI.2026.3657777",
+        "canonical_id": "DOI:10.1109/TVLSI.2026.3657777",
+        "authors": [
+          "Gisan Ji",
+          "Sanghun Shin",
+          "Jangho Baik",
+          "Wonbo Shim",
+          "Sungju Ryu"
+        ],
+        "priority": 101,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 101,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 242,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2604.02556",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2604.02556",
+        "id:SemanticScholar:1e5f3441381f8c80f875d5374774f855d5b4b34f",
+        "id:arXiv:2604.02556",
+        "title:fast nf4 dequantization kernels for large language model inference",
+        "url:https://arxiv.org/abs/2604.02556"
+      ],
+      "record": {
+        "title": "Fast NF4 Dequantization Kernels for Large Language Model Inference",
+        "source_url": "https://arxiv.org/abs/2604.02556",
+        "year": 2026,
+        "published": "2026-04-02",
+        "venue": "arXiv.org",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large language models (LLMs) have grown beyond the memory capacity of single GPU devices, necessitating quantization techniques for practical deployment. While NF4 (4-bit NormalFloat) quantization enables 4$\\times$ memory reduction, inference on current NVIDIA GPUs (e.g., Ampere A100) requires expensive dequantization back to FP16 format, creating a critical performance bottleneck. This paper presents a lightweight shared memory optimization that addresses this gap through principled memory hierarchy exploitation while maintaining full ecosystem compatibility. We compare our technique against the open-source BitsAndBytes implementation, achieving 2.0--2.2$\\times$ kernel speedup across three models (Gemma 27B, Qwen3 32B, and Llama3.3 70B) and up to 1.54$\\times$ end-to-end improvement by leveraging the 12--15$\\times$ latency advantage of shared memory over global memory access. Our optimization reduces instruction counts through simplified indexing logic while using only 64 bytes of shared memory per thread block, demonstrating that lightweight optimizations can deliver substantial performance gains with minimal engineering effort. This work provides a plug-and-play solution for the HuggingFace ecosystem that democratizes access to advanced models on existing GPU infrastructure.",
+        "identifiers": [
+          "SemanticScholar:1e5f3441381f8c80f875d5374774f855d5b4b34f"
+        ],
+        "semantic_scholar_id": "1e5f3441381f8c80f875d5374774f855d5b4b34f",
+        "canonical_id": "arXiv:2604.02556",
+        "arxiv_id": "2604.02556",
+        "doi": "10.48550/arXiv.2604.02556",
+        "authors": [
+          "Xiang Qi",
+          "Chao-Yi Jiang",
+          "M. Annavaram"
+        ],
+        "priority": 101,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 101,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 241,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2508.15813",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2508.15813",
+        "id:SemanticScholar:4c101e9b3a84a793b00d3ed00c5232435420142c",
+        "id:arXiv:2508.15813",
+        "title:scope a generative approach for llm prompt compression",
+        "url:https://arxiv.org/abs/2508.15813"
+      ],
+      "record": {
+        "title": "SCOPE: A Generative Approach for LLM Prompt Compression",
+        "source_url": "https://arxiv.org/abs/2508.15813",
+        "year": 2025,
+        "published": "2025-08-16",
+        "venue": "arXiv.org",
+        "citation_count": 9,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "A big issue in modern LLM applications is they tend to feed long context to LLM, which results in high inference cost and latency, and may exceed the context limit. Prompt compression addresses this issue by reducing the length of input context with minimum loss of generation quality, i.e, the goal of prompt compression is to shorten the LLM input while maintaining a high generation quality. To overcome these limitations, we propose SCOPE, a training-free generative prompt compression framework based on chunk-level rewriting. Unlike the existing token removal methods, our method centers at a chunking-and-summarization mechanism. Specifically, SCOPE splits a prompt into semantically coherent chunks and rewrites the chunks to be more concise. Then the chunks are reconstructed into a meaningful prompt. Additionally, we design several optimization techniques for SCOPE, effectively preserving critical information and text coherence in compression, as well as providing finer-grained control of the compression ratio. We conduct extensive evaluation on typical LLM applications like question-answering and summarization. Results show that SCOPE consistently outperforms the evaluated selective compression baselines across most settings, with particularly strong gains at high compression ratios.",
+        "identifiers": [
+          "SemanticScholar:4c101e9b3a84a793b00d3ed00c5232435420142c"
+        ],
+        "semantic_scholar_id": "4c101e9b3a84a793b00d3ed00c5232435420142c",
+        "canonical_id": "arXiv:2508.15813",
+        "arxiv_id": "2508.15813",
+        "doi": "10.48550/arXiv.2508.15813",
+        "authors": [
+          "Tinghui Zhang",
+          "Yifan Wang",
+          "Daisy Zhe Wang"
+        ],
+        "priority": 9,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 9,
+          "citation_count": 9,
+          "total": 9,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 470,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/icc52391.2025.11160774",
+      "identity_tokens": [
+        "id:DOI:10.1109/icc52391.2025.11160774",
+        "id:SemanticScholar:5fe3ebe95449181cd4428593d4fec9adb035152b",
+        "title:towards energyefficient edge inference in radio cpns a mixtureofdepths transformer based triparallel distributed approach",
+        "url:https://doi.org/10.1109/ICC52391.2025.11160774"
+      ],
+      "record": {
+        "title": "Towards Energy-Efficient Edge Inference in Radio Cpns: a Mixture-of-Depths Transformer Based Tri-Parallel Distributed Approach",
+        "source_url": "https://doi.org/10.1109/ICC52391.2025.11160774",
+        "year": 2025,
+        "published": "2025-06-08",
+        "venue": "ICC 2025 - IEEE International Conference on Communications",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large language models (LLMs) have shown remarkable abilities by significantly scaling up model size, but this has also greatly increased their computing overhead. Traditional solutions to reduce the overhead are offloading inference tasks to cloud servers. With the evolution of computing power networks, computing resources are increasingly distributed at the network edge, allowing inference tasks to be handled locally. This edge inference can reduce traffic stress on backbone networks from cloud offloading and improve the utilization of heterogeneous edge computing power. However, the challenge is how to balance the gigantic computing workloads of LLMs with the limited computing power at the edge. To overcome this, a mixture-of-depths (MoD) Transformer based tri-parallel distributed approach was introduced. By dynamically allocating computing power to specific positions in the Transformer and parallel computing, this approach maximizes the capabilities of heterogeneous edge nodes to achieve resource-efficient inference. Simulation results showed that the proposal performs best in various edge environments, reducing inference delay by up to 24.3 % and energy consumption by up to 37.5%, respectively.",
+        "identifiers": [
+          "SemanticScholar:5fe3ebe95449181cd4428593d4fec9adb035152b"
+        ],
+        "semantic_scholar_id": "5fe3ebe95449181cd4428593d4fec9adb035152b",
+        "doi": "10.1109/ICC52391.2025.11160774",
+        "canonical_id": "DOI:10.1109/ICC52391.2025.11160774",
+        "authors": [
+          "Liu Gao",
+          "Di-Xiang Gao",
+          "Nian Xia",
+          "Mu-Gen Peng",
+          "Dong Wang",
+          "Xi-Qing Liu"
+        ],
+        "priority": 1,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 1,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 539,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1145/3768168",
+      "identity_tokens": [
+        "id:DOI:10.1145/3768168",
+        "id:SemanticScholar:ecea52a41dc56d7686c54ee6459c4dfdc0d577b5",
+        "title:ultrafast generative ai by ultradense 3d integration a case study on llmbased edge inference",
+        "url:https://doi.org/10.1145/3768168"
+      ],
+      "record": {
+        "title": "Ultrafast Generative AI by Ultradense 3D Integration: A Case Study on LLM-based Edge Inference",
+        "source_url": "https://doi.org/10.1145/3768168",
+        "year": 2025,
+        "published": "2025-11-11",
+        "venue": "ACM Trans. Design Autom. Electr. Syst.",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Generative AI (GenAI) is one of the most critical applications today, continually challenging the limits of semiconductor technology. We introduce a very fine-grained 3D memory-on-logic architecture along with a novel data mapping strategy to support Large Language Model (LLM)-based GenAI, including both prefill and generation stages. Our conceptual analysis shows how ultradense 3D connectivity can enhance text generation speed and energy-efficiency well-beyond current limits. Preliminary findings from a basic analytical model indicate that the single batch autoregressive generation rate for Llama 3.2 1B could surpass 5K tokens/sec by maximizing weight locality and enhancing memory bandwidth through massively parallel 3D links between Multiply-Accumulate (MAC) units in the logic tier and their dedicated memory partitions in the 3D stack. We also explore the impact of advanced logic nodes and quantify their benefits in reducing prefill latency. Finally, we examine the challenges associated with memory access power and power density under extreme bandwidth conditions and present pipelined access strategies to address them.",
+        "identifiers": [
+          "SemanticScholar:ecea52a41dc56d7686c54ee6459c4dfdc0d577b5"
+        ],
+        "semantic_scholar_id": "ecea52a41dc56d7686c54ee6459c4dfdc0d577b5",
+        "doi": "10.1145/3768168",
+        "canonical_id": "DOI:10.1145/3768168",
+        "authors": [
+          "K. Akarvardar",
+          "Xiaoyu Sun",
+          "B. Crafton",
+          "Xiaochen Peng",
+          "Haruki Mori",
+          "Abhiroop Bhattacharjee",
+          "H. Fujiwara",
+          "H.-S. Philip Wong"
+        ],
+        "priority": 1,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 1,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 383,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:2b79050e6e2f6e692ca4a5401bbfeb758b4d8bd38bcafaf9aa975b2ff742c9ac",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
