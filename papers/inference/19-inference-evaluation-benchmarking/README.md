@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（300本）
+## 自動生成の論文一覧（302本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -837,7 +837,7 @@
 ### 2年前（2024-12〜2025-11）
 
 - **2025-03 · [Stop Overthinking: A Survey on Efficient Reasoning for Large Language Models](2025-2503.16419-stop-overthinking-a-survey-on-efficient-reasoning-for-large-language-mod.md)**  
-  実装：[✓](https://github.com/Eclipsess/Awesome-Efficient-Reasoning-LLMs) ・ リポジトリ内被引用：61  
+  実装：[✓](https://github.com/Eclipsess/Awesome-Efficient-Reasoning-LLMs) ・ リポジトリ内被引用：62  
   本論文は、推論に特化した大規模言語モデルが長い思考連鎖（Chain-of-Thought; CoT）を生成することで正答率を高める一方、単純な質問にも冗長な検証や反復を行ってしまう「過剰思考」を減らす研究を整理したサーベイである。
 
 - **2025-02 · [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](2025-2502.05171-scaling-up-test-time-compute-with-latent-reasoning-a-recurrent-depth-app.md)**  
@@ -1047,6 +1047,14 @@
 - **2025-07 · [Characterizing State Space Model and Hybrid Language Model Performance with Long Context](2025-2507.12442-characterizing-state-space-model-and-hybrid-language-model-performance-w.md)**  
   実装：[✓](https://github.com/sapmitra/ssm-scope) ・ リポジトリ内被引用：0  
   近年はSSMと注意機構を組み合わせたHybridモデルも登場した。本論文は、RTX 4090（24GB）とJetson Orin Nano（8GB共有メモリ）を対象に、Transformer・SSM・Hybridの文脈長による性能逆転、メモリ上限、消費エネルギー、演算子別のボトルネックを計測したシステム特性評価である。
+
+- **2025-06 · [LaVi: Efficient Large Vision-Language Models via Internal Feature Modulation](2025-2506.16691-lavi-efficient-large-vision-language-models-via-internal-feature-modulat.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  視覚トークンをテキストへ連結せず、視覚特徴から作った差分で言語モデルのレイヤー正規化のアフィンパラメータをトークンごとに書き換えて視覚情報を内部状態へ注入することで、系列長を増やさずに計算量94.0%削減と3.1倍の高速化を精度維持のまま達成した視覚言語モデル。
+
+- **2025-06 · [ConsumerBench: Benchmarking Generative AI Applications on End-User Devices](2025-2506.17538-consumerbench-benchmarking-generative-ai-applications-on-end-user-device.md)**  
+  実装：[✓](https://github.com/efeslab/ConsumerBench) ・ リポジトリ内被引用：0  
+  複数生成AIアプリが1台のコンシューマ機器を共有する現実的な条件を再現し、資源競合・不公平な割当て・静的設定の失敗を実測で示したベンチマーク研究。
 
 - **2025-05 · [Towards Efficient Key-Value Cache Management for Prefix Prefilling in LLM Inference](2025-2505.21919-towards-efficient-key-value-cache-management-for-prefix-prefilling-in-ll.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

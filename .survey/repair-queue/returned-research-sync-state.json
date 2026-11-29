@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "bebd0efacd13eb49e207178e68169aa7151bec85",
+  "base_commit": "b461edfbb4f650e9bf0d756f4bc30c5ceade26d3",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -418,8 +418,10 @@
     "2025-2506.10822-recut-balancing-reasoning-length-and-accuracy-in-llms-via-stepwise-trails-and-preference-optimization.json",
     "2025-2506.11120-sdmprune-self-distillation-mlp-pruning-for-efficient-large-language-models.json",
     "2025-2506.13514-tensorslm-energy-efficient-embedding-compression-of-sub-billion-parameter-language-models-on-low-end-devices.json",
+    "2025-2506.16691-lavi-efficient-large-vision-language-models-via-internal-feature-modulation.json",
     "2025-2506.17254-near-optimal-online-deployment-and-routing-for-streaming-llms.json",
     "2025-2506.17255-ultrasketchllm-sub-1-bit-llm-compression-via-sketch-and-hardware-friendly-operators.json",
+    "2025-2506.17538-consumerbench-benchmarking-generative-ai-applications-on-end-user-devices.json",
     "2025-2506.18582-parallel-continuous-chain-of-thought-with-jacobi-iteration.json",
     "2025-2506.18796-context-aware-codellm-eviction-for-ai-assisted-coding.json",
     "2025-2506.19651-pevlm-parallel-encoding-for-vision-language-models.json",
@@ -444,6 +446,7 @@
     "2025-2507.14715-exploring-the-dynamic-scheduling-space-of-real-time-generative-ai-applications-on-emerging-heterogeneous-systems.json",
     "2025-2507.17245-distrattention-an-efficient-and-flexible-self-attention-mechanism-on-modern-gpus.json",
     "2025-2507.17618-simlens-for-early-exit-in-large-language-models.json",
+    "2025-2507.18122-maximizing-prefix-confidence-at-test-time-efficiently-improves-mathematical-reasoning.json",
     "2025-2508.01540-magicvl-2b-empowering-vision-language-models-on-mobile-devices-with-lightweight-visual-encoders-via-curriculum-learning.json",
     "2025-2508.01636-privacy-preserving-inference-for-quantized-bert-models.json",
     "2025-2508.03726-hierarchical-verification-of-speculative-beams-for-accelerating-llm-inference.json",
@@ -455,6 +458,7 @@
     "2025-2508.09471-eggs-ptp-an-expander-graph-guided-structured-post-training-pruning-method-for-large-language-models.json",
     "2025-2508.12590-energy-efficient-wireless-llm-inference-via-uncertainty-and-importance-aware-speculative-decoding.json",
     "2025-2508.15044-reward-shifted-speculative-sampling-is-an-efficient-test-time-weak-to-strong-aligner.json",
+    "2025-2508.15813-scope-a-generative-approach-for-llm-prompt-compression.json",
     "2025-2508.15828-z-pruner-post-training-pruning-of-large-language-models-for-efficiency-without-retraining.json",
     "2025-2508.16151-hardwired-neurons-language-processing-units-as-general-purpose-cognitive-substrates.json",
     "2025-2508.16680-calr-corrective-adaptive-low-rank-decomposition-for-efficient-llm-layer-compression.json",
@@ -514,6 +518,7 @@
     "2025-2510.19496-cares-context-aware-resolution-selector-for-vlms.json",
     "2025-2510.19498-energy-efficient-and-dequantization-free-q-llms-a-spiking-neural-network-approach-to-salient-value-mitigation.json",
     "2025-2510.19644-corova-compressed-representations-for-vector-augmented-code-completion.json",
+    "2025-2510.21398-boosting-accuracy-and-efficiency-of-budget-forcing-in-llms-via-reinforcement-learning-for-mathematical-reasoning.json",
     "2025-2510.22101-scaling-up-efficient-small-language-models-serving-and-deployment-for-semantic-job-search.json",
     "2025-2510.23652-the-structural-scalpel-automated-contiguous-layer-pruning-for-large-language-models.json",
     "2025-2510.24390-improving-llm-reasoning-via-dependency-aware-query-decomposition-and-logic-parallel-content-expansion.json",
@@ -57598,6 +57603,78 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2506.16691": {
+      "order": [
+        "2026-11-29T23:04:31+00:00",
+        "2025-2506.16691-lavi-efficient-large-vision-language-models-via-internal-feature-modulation.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2506.17538": {
+      "order": [
+        "2026-11-29T23:05:41+00:00",
+        "2025-2506.17538-consumerbench-benchmarking-generative-ai-applications-on-end-user-devices.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2507.18122": {
+      "order": [
+        "2026-11-29T23:06:51+00:00",
+        "2025-2507.18122-maximizing-prefix-confidence-at-test-time-efficiently-improves-mathematical-reasoning.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2508.15813": {
+      "order": [
+        "2026-11-29T23:06:54+00:00",
+        "2025-2508.15813-scope-a-generative-approach-for-llm-prompt-compression.json"
+      ],
+      "status": "blocked_quality",
+      "result": {
+        "schema_version": 1,
+        "artifact_type": "research",
+        "status": "blocked_quality",
+        "source_sha256": "364a2e95e5a57e2e3a64b8b7a6c2bab7c765762d4b96809d3936537e492829f9",
+        "normalized_source_sha256": null,
+        "japanese_normalized": false,
+        "blocked_path": ".survey/import-inbox/blocked/research/2025-2508.15813-scope-a-generative-approach-for-llm-prompt-compression.md",
+        "canonical_id": "arXiv:2508.15813",
+        "worker_completed_at": "2026-11-30T07:50:00+09:00",
+        "worker_run_key": "muse-20261130-b2-w2",
+        "quality_metrics": {
+          "quality_gate_version": "2026-10-07-v1",
+          "body_chars": 3917,
+          "body_paragraphs": 20,
+          "method_chars": 1432,
+          "method_paragraphs": 4,
+          "evaluation_chars": 481,
+          "limitation_chars": 220,
+          "insufficiency_flags": [
+            "評価説明量 481 < 500"
+          ]
+        },
+        "failures": [
+          "説明不足トリガー: 評価説明量 481 < 500"
+        ],
+        "processed_at": "2026-11-29T23:06:54+00:00"
+      },
+      "return_count": 1
+    },
+    "arXiv:2510.21398": {
+      "order": [
+        "2026-11-29T23:08:04+00:00",
+        "2025-2510.21398-boosting-accuracy-and-efficiency-of-budget-forcing-in-llms-via-reinforcement-learning-for-mathematical-reasoning.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -72103,6 +72180,18 @@
     "arxiv:2506.07311": [
       "papers/inference/07-kv-cache-optimization-compression/2025-2506.07311-paged-attention-meets-flexattention-unlocking-long-context-efficiency-in.md",
       "papers/inference/07-kv-cache-optimization-compression/2025-2506.07311-paged-attention-meets-flexattention-unlocking-long-context-efficiency-in.md"
+    ],
+    "arxiv:2506.16691": [
+      "papers/inference/19-inference-evaluation-benchmarking/2025-2506.16691-lavi-efficient-large-vision-language-models-via-internal-feature-modulat.md"
+    ],
+    "arxiv:2506.17538": [
+      "papers/inference/19-inference-evaluation-benchmarking/2025-2506.17538-consumerbench-benchmarking-generative-ai-applications-on-end-user-device.md"
+    ],
+    "arxiv:2507.18122": [
+      "papers/inference/99-other-inference-systems/2025-2507.18122-maximizing-prefix-confidence-at-test-time-efficiently-improves-mathemati.md"
+    ],
+    "arxiv:2510.21398": [
+      "papers/inference/99-other-inference-systems/2025-2510.21398-boosting-accuracy-and-efficiency-of-budget-forcing-in-llms-via-reinforce.md"
     ]
   }
 }
