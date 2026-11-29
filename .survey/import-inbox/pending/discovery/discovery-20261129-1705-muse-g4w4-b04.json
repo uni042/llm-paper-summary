@@ -1,0 +1,266 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261129-g4w4-b04",
+ "reference_main_sha": "07c763cb0180245bc50805f3c3c94139bcb8f7ba",
+ "record_count": 15,
+ "origin": "discovery_worklist",
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ICCCN65249.2025.11133974",
+   "identity_tokens": [
+    "DOI:10.1109/ICCCN65249.2025.11133974"
+   ],
+   "title": "TOPO-X: Co-optimize Flow Scheduling, Topology, and ML Training Parallelism",
+   "reason": "フロー・スケジューリングとトポロジとML学習並列度を協調最適化するTOPO-Xの提案であり、対象はGPUクラスタでの分散学習の資源利用であって推論サービングへの適用は確認できない",
+   "source_url": "https://doi.org/10.1109/ICCCN65249.2025.11133974",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 483
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1109/APCCAS67402.2025.11379849",
+   "identity_tokens": [
+    "DOI:10.1109/APCCAS67402.2025.11379849"
+   ],
+   "title": "An Efficient Accelerator for Attention Mechanism Based on Combined-Head Low-Rank Projection and Unified-PE Candidate Selection",
+   "reason": "ヘッド結合低ランク射影と統一PE候補選択でアテンション機構のストレージと計算オーバーヘッドを削減するアクセラレータの提案であり、Transformer推論ハードウェアへの直接の貢献が確認できる",
+   "source_url": "https://doi.org/10.1109/APCCAS67402.2025.11379849",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 484
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1109/SOCC66126.2025.11235334",
+   "identity_tokens": [
+    "DOI:10.1109/SOCC66126.2025.11235334"
+   ],
+   "title": "Power Efficient Attention Acceleration on CGLA",
+   "reason": "FlashAttention系の発想でアテンションの二次計算量とメモリアクセスを抑えるCGLA上の電力効率的アテンション加速の提案であり、推論時のアテンションカーネル・ハードウェアへの直接の貢献が確認できる",
+   "source_url": "https://doi.org/10.1109/SOCC66126.2025.11235334",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 485
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2510.27182",
+   "identity_tokens": [
+    "arXiv:2510.27182"
+   ],
+   "title": "SERFLOW: A Cross-Service Cost Optimization Framework for SLO-Aware Dynamic ML Inference",
+   "reason": "FaaSとIaaS間でMLモデル分割を動的にオフロードしSLOを満たしつつコストを最適化するSERFLOWの枠組みであり、ML推論サービングには関わるが対象は汎用ML推論でLLM固有の実行機構への貢献は薄いため境界とする",
+   "source_url": "https://arxiv.org/abs/2510.27182",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 486
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.10917",
+   "identity_tokens": [
+    "arXiv:2606.10917"
+   ],
+   "title": "Role-Agent: Bootstrapping LLM Agents via Dual-Role Evolution",
+   "reason": "二重役割の自己進化でLLMエージェントをブートストラップするRole-Agentの学習枠組みであり、対象はエージェントの学習環境とフィードバックであって推論システムへの貢献はない",
+   "source_url": "https://arxiv.org/abs/2606.10917",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 488
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.15620",
+   "identity_tokens": [
+    "arXiv:2602.15620"
+   ],
+   "title": "STAPO: Stabilizing Reinforcement Learning for LLMs by Silencing Rare Spurious Tokens",
+   "reason": "希少な spurious トークンを抑えてLLM強化学習の安定性を高めるSTAPOの提案であり、対象はRL微調整の学習安定性であって推論時の実行効率への貢献は確認できない",
+   "source_url": "https://arxiv.org/abs/2602.15620",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 489
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/MIOT.2025.3608631",
+   "identity_tokens": [
+    "DOI:10.1109/MIOT.2025.3608631"
+   ],
+   "title": "From Cloud to Edge: Enabling Offline IoT With Small-Scale Language Models",
+   "reason": "オフラインIoT向けに小規模言語モデルをエッジで動かす展望を論じる記事であり、オンデバイス推論と関連はあるが具体的な推論機構の提案ではなく概説的性格が強いため境界とする",
+   "source_url": "https://doi.org/10.1109/MIOT.2025.3608631",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 490
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.55056/jec.1047",
+   "identity_tokens": [
+    "DOI:10.55056/jec.1047"
+   ],
+   "title": "Performance analysis of localised large language models in resource-constrained edge for Python and Rust APIs",
+   "reason": "資源制約エッジ上で量子化済みLLMをPythonとRustのAPIで実行した際の遅延を比較する性能分析であり、推論ランタイムの計測には当たるが小規模モデルの実測比較に留まり機構提案がないため境界とする",
+   "source_url": "https://doi.org/10.55056/jec.1047",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 491
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.03988",
+   "identity_tokens": [
+    "arXiv:2603.03988"
+   ],
+   "title": "SORT: A Systematically Optimized Ranking Transformer for Industrial-scale Recommenders",
+   "reason": "産業規模レコメンダのランキング向けにTransformerを最適化したSORTの提案であり、対象は推薦システムという応用タスクのモデルであってLLM推論システムへの貢献はない",
+   "source_url": "https://arxiv.org/abs/2603.03988",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 492
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.07153",
+   "identity_tokens": [
+    "arXiv:2605.07153"
+   ],
+   "title": "Beyond Reasoning: Reinforcement Learning Unlocks Parametric Knowledge in LLMs",
+   "reason": "強化学習がLLMのパラメトリック知識の想起を改善できるかを検証する研究であり、対象はRLによる知識想起という学習・能力の問いであり推論システムの技術ではない",
+   "source_url": "https://arxiv.org/abs/2605.07153",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 493
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.07853",
+   "identity_tokens": [
+    "arXiv:2610.07853"
+   ],
+   "title": "Lost in the bf16 Cast: Exporting Ternary Language Models Can Revert Most Low-Learning-Rate Code Changes",
+   "reason": "三値言語モデルのbf16キャスト経由のエクスポートで低学習率の変更が巻き戻る問題を監査した研究であり、量子化モデルの配備正確性には関わるが推論実行機構の提案ではなく監査報告のため境界とする",
+   "source_url": "https://arxiv.org/abs/2610.07853",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 494
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.10473",
+   "identity_tokens": [
+    "arXiv:2603.10473"
+   ],
+   "title": "Aligning Large Language Models with Searcher Preferences",
+   "reason": "検索者の選好へLLMを整合させ生成型検索へ応用する研究であり、対象は検索という応用サービスの品質であって推論システムの効率や実行機構への貢献は確認できない",
+   "source_url": "https://arxiv.org/abs/2603.10473",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 495
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.04421",
+   "identity_tokens": [
+    "arXiv:2605.04421"
+   ],
+   "title": "FLUID: Continuous-Time Hyperconnected Sparse Transformer for Sink-Free Learning",
+   "reason": "連続時間Transformerのアテンション計算へ連続ダイナミクスを導入するFLUIDのアーキテクチャ提案であり、対象は不規則時系列等のモデリング能力であって推論システムの効率化ではない",
+   "source_url": "https://arxiv.org/abs/2605.04421",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 496
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.24231",
+   "identity_tokens": [
+    "arXiv:2608.24231"
+   ],
+   "title": "RecurSE: Bounded Recursive Self-Evaluation for LLM Rubric Judges",
+   "reason": "LLM-as-judgeの自己評価信号で判定モデルを強化学習させるRecurSEの研究であり、対象は評価モデルの学習手法であって推論時の実行効率やサービングへの貢献はない",
+   "source_url": "https://arxiv.org/abs/2608.24231",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 497
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2512.23518",
+   "identity_tokens": [
+    "arXiv:2512.23518"
+   ],
+   "title": "Single LLM Debate, MoLaCE: Mixture of Latent Concept Experts Against Confirmation Bias",
+   "reason": "単一LLM内の潜在概念エキスパート混合で確証バイアスに対抗する討論方式の研究であり、対象は生成のバイアスという能力・挙動の問題であって推論システムの技術的貢献はない",
+   "source_url": "https://arxiv.org/abs/2512.23518",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-29T17:05:00+09:00",
+   "last_checked_at": "2026-11-29T17:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 498
+  }
+ ]
+}
