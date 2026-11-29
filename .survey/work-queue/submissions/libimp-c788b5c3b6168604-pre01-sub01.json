@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "SwiftTron: An Efficient Hardware Accelerator for Quantized Transformers",
+      "source_url": "https://arxiv.org/abs/2304.03986",
+      "year": 2023,
+      "published": "2023-04-08",
+      "venue": "IEEE International Joint Conference on Neural Network",
+      "citation_count": 46,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Transformers' compute- intensive operations pose enormous challenges for their deployment in resource- constrained EdgeAI / tiny ML devices. As an established neural network compression technique, quantization reduces the hardware computational and memory resources. In particular, fixed-point quantization is desirable to ease the computations using lightweight blocks, like adders and multipliers, of the underlying hardware. However, deploying fully-quantized Transformers on existing general-purpose hardware, generic AI accelerators, or specialized architectures for Transformers with floating-point units might be infeasible and/or inefficient. Towards this, we propose SwiftTron, an efficient specialized hardware accelerator designed for Quantized Transformers. SwiftTron supports the execution of different types of Transformers' operations (like Attention, Softmax, GELU, and Layer Normalization) and accounts for diverse scaling factors to perform correct computations. We synthesize the complete SwiftTron architecture in a 65 nm CMOS technology with the ASIC design flow. Our Accelerator executes the RoBERTa-base model in 1.83 ns, while consuming 33.64 mW power, and occupying an area of 273 mm 2• To ease the reproducibility, the RTL of our SwiftTron architecture is released at https://github.com/albertomarchisio/SwiftTron.",
+      "identifiers": [
+        "SemanticScholar:4b0868fcee18fe18f4966fdb1ebf82786ebb4fef"
+      ],
+      "semantic_scholar_id": "4b0868fcee18fe18f4966fdb1ebf82786ebb4fef",
+      "canonical_id": "arXiv:2304.03986",
+      "arxiv_id": "2304.03986",
+      "doi": "10.1109/IJCNN54540.2023.10191521",
+      "authors": [
+        "Alberto Marchisio",
+        "Davide Dura",
+        "M. Capra",
+        "M. Martina",
+        "G. Masera",
+        "Muhammad Shafique"
+      ],
+      "priority": 46,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 46,
+        "citation_count": 46,
+        "total": 46,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1331,
+        "matched_prestigious_venue": null
+      },
+      "reason": "SwiftTronは量子化Transformer専用のハードウェアアクセラレータで、Attention・Softmax・GELU・LayerNorm等の演算を固定小数点量子化で実行し資源制約エッジでのTransformer推論を効率化する、量子化と推論ハードウェアへの直接貢献である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-c788b5c3b616",
+    "round": "libimp-c788b5c3b6168604-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-c788b5c3b6168604-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-c788b5c3b6168604-pre01.json",
+    "receipt": "sha256:247796953a3d407621469be2258c1c86255ca8448f1abb084fb47af44f209b51"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-c788b5c3b616",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

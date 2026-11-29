@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "CliffCompaction: Cost-Efficient Compaction for Long-Horizon Coding Agents",
+      "source_url": "https://arxiv.org/abs/2609.26779",
+      "year": 2026,
+      "published": "2026-09-22",
+      "venue": "arXiv.org",
+      "citation_count": 6,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Agents often work on complex problems that require millions of tokens of context, which necessitates compacting across sessions due to limited context windows. We develop CliffCompaction, an autocompaction technique that reduces cost by up to 50% under a bounded context while maintaining or improving performance on Terminal-Bench and achieving new levels of efficiency for test-time scaling and state-of-the-art results on KernelBench. The per-rollout savings of CliffCompaction make the performance--cost trade-off of test-time scaling more efficient, adding over 10 percentage points on Terminal-Bench for less than the cost of two full-context runs. Under parallel test-time scaling, CliffCompaction lets Kimi K2.6 match Opus 4.7, and exceed Opus 4.6 and GPT-5.3 Codex at lower cost. The key to CliffCompaction's effectiveness is that it keeps compacted information faithful by only truncating or dropping content, never rephrasing or rewriting it. We never compact a compaction---each pass operates only on original content, and prior compacted output is discarded, preventing context drift from accumulating. These properties sustain continual learning over sessions exceeding a million tokens: on KernelBench, CliffCompaction reaches CUDA kernel speedups of $2.23\\times$ after 200 steps and $3.58\\times$ after 400 steps, surpassing specialized search algorithms and trained agents despite being a general-purpose compaction technique. We open-source a scaffold-agnostic API-proxy implementation of CliffCompaction usable with Claude Code, Codex and other harnesses.",
+      "identifiers": [
+        "SemanticScholar:9f35defd62838d30a254123d61bad10b41b0b027"
+      ],
+      "semantic_scholar_id": "9f35defd62838d30a254123d61bad10b41b0b027",
+      "canonical_id": "arXiv:2609.26779",
+      "arxiv_id": "2609.26779",
+      "doi": "10.48550/arXiv.2609.26779",
+      "authors": [
+        "Trang Nguyen",
+        "Eulrang Cho",
+        "Bing-Qing Chen",
+        "Tim Dettmers"
+      ],
+      "priority": 106,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 6,
+        "citation_count": 6,
+        "total": 106,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 68,
+        "matched_prestigious_venue": null
+      },
+      "reason": "CliffCompaction is an autocompaction technique that cuts agent inference cost by up to 50% under a bounded context window while preserving task performance, a direct runtime context-management contribution to LLM inference cost.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "AIM: Let Any Multi-modal Large Language Models Embrace Efficient In-Context Learning",
+      "source_url": "https://arxiv.org/abs/2406.07588",
+      "year": 2024,
+      "published": "2024-06-11",
+      "venue": "AAAI Conference on Artificial Intelligence",
+      "citation_count": 25,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "In-context learning (ICL) advances Large Language Models (LLMs) exhibiting emergent ability on downstream tasks without updating billions of parameters. However, in the area of multimodal Large Language Models (MLLMs), two problems hinder the application of multimodal ICL: (1) Most primary MLLMs are only trained on single-image datasets, making them unable to read extra multimodal demonstrations. (2) With the demonstrations increasing, thousands of visual tokens highly challenge hardware and degrade ICL performance. During preliminary explorations, we discovered that the inner LLM focuses more on the linguistic modality within multimodal demonstrations during generation. Therefore, we propose a general and lightweight framework AIM to tackle the mentioned problems through Aggregating Image information of Multimodal demonstrations to the latent space of the corresponding textual labels. After aggregation, AIM substitutes each demonstration with generated fused virtual tokens whose length is reduced to the same as its texts. Except for shortening input length, AIM further upgrades MLLMs pre-trained on image-text pairs to support multimodal ICL, as images from demonstrations are disregarded. Furthermore, benefiting from aggregating different demonstrations independently, AIM configures Demonstration Bank (DB) to avoid repeated aggregation, which significantly boosts model efficiency. We build AIM upon QWen-VL and LLaVA-Next, and AIM is comprehensively evaluated on image caption, VQA, and hateful speech detection. Outstanding results reveal that AIM provides an efficient and effective solution in upgrading MLLMs for multimodal ICL.",
+      "identifiers": [
+        "SemanticScholar:a5be2bdabccd534684cc49a20029e5e074163b3a"
+      ],
+      "semantic_scholar_id": "a5be2bdabccd534684cc49a20029e5e074163b3a",
+      "canonical_id": "arXiv:2406.07588",
+      "arxiv_id": "2406.07588",
+      "doi": "10.48550/arXiv.2406.07588",
+      "authors": [
+        "Jun Gao",
+        "Qian Qiao",
+        "Tianxiang Wu",
+        "Zi-Li Wang",
+        "Ziqiang Cao",
+        "Wen-Jie Li"
+      ],
+      "priority": 25,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 25,
+        "citation_count": 25,
+        "total": 25,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 901,
+        "matched_prestigious_venue": null
+      },
+      "reason": "AIM aggregates image information from multimodal demonstrations into fewer visual tokens, directly reducing the thousands of visual tokens that challenge hardware and degrade MLLM in-context inference, a concrete inference-efficiency mechanism.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-a7982a47b6a5",
+    "round": "libimp-a7982a47b6a5817b-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-a7982a47b6a5817b-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-a7982a47b6a5817b-pre01.json",
+    "receipt": "sha256:b02ae434b56e1ba085d78470d4e5c0439304084ad28b21b1b98fe23e16170ab6"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-a7982a47b6a5",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "SATA: Sparsity-Aware Scheduling for Selective Token Attention",
+      "source_url": "https://arxiv.org/abs/2601.20267",
+      "year": 2026,
+      "published": "2026-01-28",
+      "venue": "Design, Automation and Test in Europe",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Transformers have become the foundation of numerous state-of-the-art AI models across diverse domains, thanks to their powerful attention mechanism for modeling long-range dependencies. However, the quadratic scaling complexity of attention poses significant challenges for efficient hardware implementation. While techniques such as quantization and pruning help mitigate this issue, selective token attention offers a promising alternative by narrowing the attention scope to only the most relevant tokens, reducing computation and filtering out noise.In this work, we propose SATA, a locality-centric dynamic scheduling scheme that proactively manages sparsely distributed access patterns from selective Query-Key operations. By reordering operand flow and exploiting data locality, our approach enables early fetch and retirement of intermediate Query/Key vectors, improving system utilization. We implement and evaluate our token management strategy in a control and compute system, using runtime traces from selective-attention-based models. Experimental results show that our method improves system throughput by up to 1.76× and boosts energy efficiency by 2.94×, while incurring minimal scheduling overhead.",
+      "identifiers": [
+        "SemanticScholar:1934e6d98f957ff96d26c66a24e57d2bd4371a03"
+      ],
+      "semantic_scholar_id": "1934e6d98f957ff96d26c66a24e57d2bd4371a03",
+      "canonical_id": "arXiv:2601.20267",
+      "arxiv_id": "2601.20267",
+      "doi": "10.23919/DATE69613.2026.11539124",
+      "authors": [
+        "Zhenkun Fan",
+        "Zi-Shen Wan",
+        "Che-Kai Liu",
+        "A. Lele",
+        "W. Khwa",
+        "Bo Zhang",
+        "Meng-Fan Chang",
+        "A. Raychowdhury"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 305,
+        "matched_prestigious_venue": null
+      },
+      "reason": "選択的トークン注意（selective token attention）の疎なアクセスパターンを局所性中心の動的スケジューリングで管理するSATAを提案し、スループット最大1.76倍・エネルギー効率2.94倍を示す、注意機構のスケジューリングへの直接貢献がabstractで確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "DIVE: Dynamic Iterative Visual Evidence Construction for Efficient Vision-Language Models",
+      "source_url": "https://arxiv.org/abs/2608.04496",
+      "year": 2026,
+      "published": "2026-08-05",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Visual inputs in vision-language models (VLMs) are often encoded into substantially longer token sequences than text, making visual tokens a major bottleneck for efficient inference. Abundant recent methods address this bottleneck by scoring token importance and pruning low-scoring tokens in a single pass. However, one-shot scoring is insufficient because a token's prompt-relevant usefulness depends on the evidence already retained. Motivated by this insight, we introduce DIVE (Dynamic Iterative Visual Evidence Construction), a training-free framework that recasts visual-token pruning as dynamic evidence construction. DIVE repeatedly selects the remaining token with the highest residual-conditioned score, updates the visual and prompt residuals to discount the evidence already explained, and re-evaluates the remaining tokens. This select-update-re-evaluate process builds a retained set of complementary, prompt-relevant evidence. Experiments across eight image-understanding benchmarks show that DIVE consistently preserves performance across token budgets. With an 88.9% reduction in visual tokens, DIVE retains 98.2% of the uncompressed model's average performance. Code is available at https://github.com/Zhong-Chenchen/DIVE.git.",
+      "identifiers": [
+        "SemanticScholar:b01873d6e86275740d589ccdf62560f8d90b6225"
+      ],
+      "semantic_scholar_id": "b01873d6e86275740d589ccdf62560f8d90b6225",
+      "canonical_id": "arXiv:2608.04496",
+      "arxiv_id": "2608.04496",
+      "doi": "10.48550/arXiv.2608.04496",
+      "authors": [
+        "Cheng Zhong",
+        "Xiao An",
+        "Zi-Jie Wang",
+        "Jie-Pan Li",
+        "Guang-Yi Yang",
+        "Wei He"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 116,
+        "matched_prestigious_venue": null
+      },
+      "reason": "視覚トークンを残差条件付きスコアで反復選択し証拠を動的に構築する学習不要のプルーニングDIVEにより、視覚トークンを88.9%削減しても性能の98.2%を保持する、効率的なVLM推論への直接貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-9ebaf97a7f67",
+    "round": "libimp-9ebaf97a7f6789c6-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-9ebaf97a7f6789c6-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-9ebaf97a7f6789c6-pre01.json",
+    "receipt": "sha256:575eabeb2a6145f7a0eb16748ae01617237b66b3e80839020c0b4ac5bee367ee"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-9ebaf97a7f67",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
