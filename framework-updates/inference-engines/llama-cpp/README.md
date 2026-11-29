@@ -100,6 +100,17 @@ b11888からb11912までの差分を追加。すべてpre-release開発ビルド
 
 一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b11901 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11905 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11909 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11910 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11912
 
+## 2026-11-29 — llama.cpp b12843〜b12849（開発ビルド）
+
+b12842の続き。開発ビルドは b12849（2026-11-29 21:08 UTC）まで進んだ。いずれもpre-releaseの開発ビルドであり正式版ではない。番号の範囲であって全番号にreleaseがある意味ではない。重要変更だけを拾う（b12842→b12849の差分は7 commit）。
+
+- **MiniCPM5 MoEへ対応**（PR #32644）。新しいMoE architectureのモデル対応で、一般モデルの速度向上を示すものではない。
+- **WebGPU: Flash Attentionのprefillを高速化**（PR #33192）、**MUL_MAT / MUL_MAT_IDへweight scaleを適用**（PR #33266）。後者は量子化した重みのscaleを正しく反映する経路の修正で、速度倍率は公表されていない。
+- **HIP: VMM使用時に無限loopを起こすCU_CHECK macroのshadowingを修正**（PR #33227）。backend別のcorrectness修正。
+- その他、Gemma 4 12Bのmodel size label修正（PR #33275）、llama-perplexityで `--kl-divergence` 使用時に `--chunks` を尊重する変更（PR #32257）、cpp-httplib 0.69.0への更新（PR #33310）を含む。
+
+一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b12849 ; https://github.com/ggml-org/llama.cpp/compare/b12842...b12849
+
 ## 2026-11-28 — llama.cpp b12819〜b12842（開発ビルド）
 
 b12818の続き。開発ビルドは b12842（2026-11-28 21:59 UTC）まで進んだ。いずれもpre-releaseの開発ビルドであり正式版ではない。番号の範囲であって全番号にreleaseがある意味ではない。重要変更だけを拾う（b12818→b12842の差分は24 commit）。

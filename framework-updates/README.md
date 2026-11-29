@@ -69,6 +69,13 @@
 
 ## 最新更新
 
+### 2026-11-30 — llama.cpp開発ビルド b12849まで／DeepSpeed v0.20.2
+
+- **llama.cpp開発ビルド b12843〜b12849（2026-11-29 UTC）**: MiniCPM5 MoE対応、WebGPUのFlash Attention prefill高速化とMUL_MAT / MUL_MAT_IDへのweight scale適用、HIPのVMM無限loop修正等。正式版はv1.1.0のまま、速度倍率は未公表。[llama.cpp](inference-engines/llama-cpp/)
+- **DeepSpeed v0.20.2（2026-11-28 UTC、正式版）**: subchannel FP8 / INT8量子化学習（nn.Linear / AutoEP experts）、AutoEP + AutoTP foldingのUniversal Checkpointing、rollout decode graphの再利用、ROCm向けquantizer対応等。速度倍率は未公表。[DeepSpeed](training-frameworks/deepspeed/)
+- **モデル新規公開は0件**。Ollama v0.40.20-rc0は公開候補版のみで正式版はv0.40.19のまま。vLLM v0.34.0 / SGLang v0.5.23 / TensorRT-LLM v1.3.0（v1.4.0rc4は公開候補版）/ LMDeploy v0.18.0 / vLLM-Omni v0.34.0 / MLX v0.32.5 / LightLLM v1.2.0 / ExLlamaV2 v0.3.2 / ROCm 7.14.0 が引き続き最新正式版。
+
+
 ### 2026-11-29 — llama.cpp開発ビルド b12842まで
 
 - **llama.cpp開発ビルド b12819〜b12842（2026-11-28 UTC）**: Inkling 2のNVFP4 pass-through、CUDAのADD_ID修正とmma Flash Attention調整、HIPのRDNA3.5向けWMMA MMQ、Vulkan coopmat2 GDN最適化、ggmlのCONCAT backward等。正式版はv1.1.0のまま、速度倍率は未公表。[llama.cpp](inference-engines/llama-cpp/)

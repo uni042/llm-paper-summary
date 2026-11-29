@@ -61,6 +61,15 @@ Ampere / Ada GPUで16 expertsのforwardは **0.256 → 0.107 ms**、forward+back
 
 H200／Qwen3-8B、16K sequenceではpeak CUDA memory **22.46 → 19.89 GiB**。step timeは **2.0%増**に抑え、同期的にcopyするblocking方式より **1.7倍高速**。[PR #8282](https://github.com/deepspeedai/DeepSpeed/pull/8282)
 
+### 2026-11-28 — v0.20.2（released）
+
+- **subchannel FP8 / INT8量子化学習**: `nn.Linear` とAutoEP expertsへsubchannel単位のFP8 / INT8量子化学習を追加（PR #9131）。量子化の粒度を細かくし、低精度学習の精度とmemory効率の両立を狙う変更で、速度倍率は公表されていない。
+- **AutoEP + AutoTP foldingのUniversal Checkpointing**: ZeRO-3配下でAutoEPとAutoTP foldingを組み合わせた構成のcheckpoint保存・復元に対応（PR #8848）。あわせてAutoEPのrouting replay（PR #8634）とgrouped AutoEP top-k routingの検証（PR #8630）を追加。
+- **rolloutのdecode graph再利用**: 静的なrollout decode graphを呼び出し間で再利用し（PR #9077）、RL rollout側の生成overheadを減らす。vocabulary-parallel logitsのgatherと乱数共有の修正（PR #9162）も含む。
+- **ROCm向けquantizer対応**（PR #9168）とfused GLU互換性のgate、native CPU Adam更新中のGIL解放（PR #9035）、SuperOffloadのCPU Adam state checkpointing等（PR #8972）を含む。
+
+[v0.20.2](https://github.com/deepspeedai/DeepSpeed/releases/tag/v0.20.2)
+
 ### 用語メモ
 
 - **ZeRO-3**: parameter、gradient、optimizer stateをGPU間へ分割し、各GPUがmodel全状態を持たなくて済むようにする方式。
