@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "fb83522d7eb03ade15c6c41457c1bf4564dce473",
+  "base_commit": "b92774e8a5639454b015d104748feec728673947",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -526,6 +526,7 @@
     "2025-2512.00335-efficient-kernel-mapping-and-comprehensive-system-evaluation-of-llm-acceleration-on-a-cgla.json",
     "2025-2512.01039-joint-partitioning-and-placement-of-foundation-models-for-real-time-edge-ai.json",
     "2025-2512.02351-understanding-and-harnessing-sparsity-in-unified-multimodal-models.json",
+    "2025-2512.02874-think-in-parallel-answer-as-one-logit-averaging-for-open-ended-reasoning.json",
     "2025-2512.02924-autoneural-co-designing-vision-language-models-for-npu-inference.json",
     "2025-2512.03062-fermigrad-svd-an-llm-compression-pipeline-with-global-rank-selection-and-gauge-fixing.json",
     "2025-2512.05597-fast-scenescript-fast-and-accurate-language-based-3d-scene-understanding-via-multi-token-prediction.json",
@@ -634,6 +635,7 @@
     "2026-2601.19001-frost-filtering-reasoning-outliers-with-attention-for-efficient-reasoning.json",
     "2026-2601.19092-tirx-a-unified-tile-primitive-ml-compiler-across-heterogeneous-backends.json",
     "2026-2601.19402-proteus-sla-aware-routing-via-lagrangian-rl-for-multi-llm-serving-systems.json",
+    "2026-2601.19739-tokenseek-memory-efficient-fine-tuning-via-instance-aware-token-ditching.json",
     "2026-2601.20168-efficient-token-pruning-for-llada-v.json",
     "2026-2601.20267-sata-sparsity-aware-scheduling-for-selective-token-attention.json",
     "2026-2601.20326-beyond-speedup-utilizing-kv-cache-for-sampling-and-reasoning.json",
@@ -703,6 +705,8 @@
     "2026-2602.13595-the-quantization-trap-breaking-linear-scaling-laws-in-multi-hop-reasoning.json",
     "2026-2602.13665-hyfunc-accelerating-llm-based-function-calls-for-agentic-ai-through-hybrid-model-cascade-and-dynamic-templating.json",
     "2026-2602.13680-allmem-a-memory-centric-recipe-for-efficient-long-context-modeling.json",
+    "2026-2602.14077-gts-inference-time-scaling-of-latent-reasoning-with-a-learnable-gaussian.json",
+    "2026-2602.14302-floe-federated-specialization-for-real-time-llm-slm-inference.json",
     "2026-2602.14649-gradmap-faster-layer-pruning-with-gradient-metric-and-projection-compensation.json",
     "2026-2602.15200-compot-calibration-optimized-matrix-procrustes-orthogonalization-for-transformers-compression.json",
     "2026-2602.15379-flashmem-supporting-modern-dnn-workloads-on-mobile-with-gpu-memory-hierarchy-optimizations.json",
@@ -725,6 +729,7 @@
     "2026-2603.00356-token-management-in-multi-tenant-ai-inference-platforms.json",
     "2026-2603.01376-3basil-an-algorithmic-framework-for-sparse-plus-low-rank-compression-of-llms.json",
     "2026-2603.01661-hero-adaptive-orchestration-of-retrieval-augmented-generation-on-heterogeneous-mobile-soc.json",
+    "2026-2603.01875-kdflow-a-user-friendly-and-efficient-knowledge-distillation-framework-fo.json",
     "2026-2603.02228-neural-paging-learning-context-management-policies-for-turing-complete-agents.json",
     "2026-2603.02633-robust-heterogeneous-analog-digital-computing-for-mixture-of-experts-models-with-theoretical-generalization-guarantees.json",
     "2026-2603.02737-ouroboros-wafer-scale-sram-cim-with-token-grained-pipelining-for-llm-inference.json",
@@ -57181,6 +57186,51 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2512.02874": {
+      "order": [
+        "2026-11-29T17:58:44+00:00",
+        "2025-2512.02874-think-in-parallel-answer-as-one-logit-averaging-for-open-ended-reasoning.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2601.19739": {
+      "order": [
+        "2026-11-29T17:59:54+00:00",
+        "2026-2601.19739-tokenseek-memory-efficient-fine-tuning-via-instance-aware-token-ditching.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2602.14077": {
+      "order": [
+        "2026-11-29T18:01:04+00:00",
+        "2026-2602.14077-gts-inference-time-scaling-of-latent-reasoning-with-a-learnable-gaussian.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2602.14302": {
+      "order": [
+        "2026-11-29T18:02:13+00:00",
+        "2026-2602.14302-floe-federated-specialization-for-real-time-llm-slm-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2603.01875": {
+      "order": [
+        "2026-11-29T18:03:23+00:00",
+        "2026-2603.01875-kdflow-a-user-friendly-and-efficient-knowledge-distillation-framework-fo.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -71534,6 +71584,21 @@
     "arxiv:2609.26779": [
       "papers/inference/14-agentic-inference-serving-runtime/2026-2609.26779-cliffcompaction-cost-efficient-compaction-for-long-horizon-coding-agents.md",
       "papers/inference/14-agentic-inference-serving-runtime/2026-2609.26779-cliffcompaction-cost-efficient-compaction-for-long-horizon-coding-agents.md"
+    ],
+    "arxiv:2512.02874": [
+      "papers/inference/99-other-inference-systems/2025-2512.02874-think-in-parallel-answer-as-one-logit-averaging-for-open-ended-reasoning.md"
+    ],
+    "arxiv:2601.19739": [
+      "papers/inference/99-other-inference-systems/2026-2601.19739-tokenseek-memory-efficient-fine-tuning-via-instance-aware-token-ditching.md"
+    ],
+    "arxiv:2602.14077": [
+      "papers/inference/99-other-inference-systems/2026-2602.14077-gts-inference-time-scaling-of-latent-reasoning-with-a-learnable-gaussian.md"
+    ],
+    "arxiv:2602.14302": [
+      "papers/inference/08-edge-on-device-llm-systems/2026-2602.14302-floe-federated-specialization-for-real-time-llm-slm-inference.md"
+    ],
+    "arxiv:2603.01875": [
+      "papers/inference/99-other-inference-systems/2026-2603.01875-kdflow-a-user-friendly-and-efficient-knowledge-distillation-framework-fo.md"
     ]
   }
 }

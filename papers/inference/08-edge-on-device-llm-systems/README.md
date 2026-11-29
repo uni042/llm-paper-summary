@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（140本）
+## 自動生成の論文一覧（141本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -325,6 +325,10 @@
 - **2026-02 · [Quantization-Aware Collaborative Inference for Large Embodied AI Models](2026-2602.13052-quantization-aware-collaborative-inference-for-large-embodied-ai-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   端末側の計算能力・電池・通信帯域には制約があるため、端末側モデルを量子化して計算負荷を減らすことが有効である。実機はJetson AGX Orin 64GBとRTX 3090を2枚備えたサーバを無線LANで接続した構成で、遅延制約が強いと高周波数、エネルギー制約が強いと低周波数が有利になることを確認する。
+
+- **2026-02 · [Floe: Federated Specialization for Real-Time LLM-SLM Inference](2026-2602.14302-floe-federated-specialization-for-real-time-llm-slm-inference.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  異機種対応のクラスタ化連合LoRA学習と二段階オンデバイス・プライバシー隔離、1ms未満のBGEルータおよび200msタイムアウト付きロジット融合により、クラウドLLMとエッジSLMを実時間協調させるFloeを提案した。
 
 - **2026-01 · [SwiftKV: An Edge-Oriented Attention Algorithm and Multi-Head Accelerator for Fast, Efficient LLM Decoding](2026-2601.10953-swiftkv-an-edge-oriented-attention-algorithm-and-multi-head-accelerator-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

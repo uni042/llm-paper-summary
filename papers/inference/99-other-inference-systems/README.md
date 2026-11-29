@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（860本）
+## 自動生成の論文一覧（864本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -1518,6 +1518,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   既成の言語モデルをLoRAで適応させ、長文を離散・可変長のZトークンへ圧縮して復号も行う自動符号化で、内容に応じた配分により長文脈のメモリと遅延を大きく削った。
 
+- **2026-03 · [KDFlow: A User-Friendly and Efficient Knowledge Distillation Framework for Large Language Models](2026-2603.01875-kdflow-a-user-friendly-and-efficient-knowledge-distillation-framework-fo.md)**  
+  実装：[✓](https://github.com/songmzhang/KDFlow) ・ リポジトリ内被引用：0  
+  教師推論にSGLang・生徒学習にPyTorch FSDP2を分離配置し、最終隠れ状態転送＋生徒側凍結LMヘッド再計算とCUDA IPC同期によりオフ／オンポリシー・異種トークナイザ蒸留を最大6.36倍高速化したKDFlowを提案した。
+
 - **2026-03 · [InfoDensity: Rewarding Information-Dense Traces for Efficient Reasoning](2026-2603.17310-infodensity-rewarding-information-dense-traces-for-efficient-reasoning.md)**  
   実装：[✓](https://github.com/amao0o0/InfoDensity) ・ リポジトリ内被引用：0  
   そこで、後方からの最大値包絡（suffix-max envelope）によって軌跡全体の形を要約し、同一問題に対する複数生成の相対的な長さで補正する報酬を設計した。原著表2では、DeepSeek-R1-Distill-Qwen-1.5Bの4ベンチマーク平均正答率が36.5%から50.8%へ上がり、平均生成長は11.1千から7.5千トークンへ短縮した。
@@ -1642,6 +1646,10 @@
   実装：[✓](https://github.com/ShengxuanQiu/HyPER) ・ リポジトリ内被引用：0  
   経路プールの信頼度と多様さを64トークンごとに観測して分岐・短区間拡張・1トークン精錬を使い分ける学習なしの制御と、長さと信頼度による最終投票で、Qwen3-NextのAIME24正解率を自己整合の90.7%から97.3%へ上げ、トークン費用を正規化値0.61まで下げた。
 
+- **2026-02 · [GTS: Inference-Time Scaling of Latent Reasoning with a Learnable Gaussian Thought Sampler](2026-2602.14077-gts-inference-time-scaling-of-latent-reasoning-with-a-learnable-gaussian.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  連続潜在空間で多段推論を行う潜在推論モデル（COCONUT、CODI等）において、テスト時スケーリング（ITS）の探索多様性を生む従来手法はDropoutや固定等方ガウス雑音といった経験的摂動に頼っていた。本論文（GTS）は軽量な学習可能ガウス思考サンプラーをGRPOで訓練し、制御可能な高効率探索を実現した。
+
 - **2026-02 · [Greedy-Gnorm: A Gradient Matrix Norm-Based Alternative to Attention Entropy for Head Pruning](2026-2602.04491-greedy-gnorm-a-gradient-matrix-norm-based-alternative-to-attention-entro.md)**  
   実装：[✓](https://github.com/dionysus23334/Greedy-Gnorm) ・ リポジトリ内被引用：0  
   ヘッドを1つ削るたびにクエリ・キー・バリュー勾配行列のノルムの積で重要度を計算し直す貪欲なヘッド枝刈りで、静的な注意エントロピーより滑らかな精度低下を実現し、BERTの容量を22.52パーセント削減する。
@@ -1709,6 +1717,10 @@
 - **2026-01 · [Towards Understanding Best Practices for Quantization of Vision-Language Models](2026-2601.15287-towards-understanding-best-practices-for-quantization-of-vision-language.md)**  
   実装：[✓](https://github.com/gautomdas/mmq) ・ リポジトリ内被引用：0  
   本論文は、視覚言語モデル（Vision-Language モデル; VLM）を低ビット化するとき、視覚符号化器（Vision Transformer; ViT）、視覚と言語の接続器、言語モデル（LLM）のどこを何ビットにするのが有利かを、複数のタスクと量子化方式で比較する実証研究である。
+
+- **2026-01 · [TokenSeek: Memory Efficient Fine Tuning via Instance-Aware Token Ditching](2026-2601.19739-tokenseek-memory-efficient-fine-tuning-via-instance-aware-token-ditching.md)**  
+  実装：[✓](https://runjia.tech/iclr_tokenseek/) ・ リポジトリ内被引用：0  
+  前向き自己注意の列和と最終層活性化勾配の合成スコアで事例ごとに重要トークン10%を選び、非選択トークンは前向き計算のみ残して逆伝播と中間活性化保持を遮断することで微調整メモリを最大約85%削減するTokenSeekを提案した。
 
 - **2026-01 · [SPRINT: Scalable Secure & Differentially Private Inference for Transformers](2026-6e8bb6985b9f-sprint-scalable-secure-differentially-private-inference-for-transformers.md)**  
   実装：[✓](https://github.com/SAP/sprint) ・ リポジトリ内被引用：0  
@@ -1822,6 +1834,10 @@
   実装：[✓](https://github.com/dhruvdcoder/xlm-core) ・ リポジトリ内被引用：0  
   これに対して、非自己回帰言語モデルにはマスク拡散、挿入型生成、編集型生成など複数の方式がある。
 
+- **2025-12 · [Think in Parallel, Answer as One: Logit Averaging for Open-Ended Reasoning](2025-2512.02874-think-in-parallel-answer-as-one-logit-averaging-for-open-ended-reasoning.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  K本の思考トレースを並列生成したのち回答フェーズのソフトマックス前ロジットを毎トークン平均して単一解を同期デコードすることで、多数決不能なコード生成やDeepResearch課題へテスト時並列計算を効かせるThinkMergeを提案した。
+
 - **2025-12 · [SparseSwaps: Tractable LLM Pruning Mask Refinement at Scale](2025-2512.10922-sparseswaps-tractable-llm-pruning-mask-refinement-at-scale.md)**  
   実装：[✓](https://github.com/ZIB-IOL/SparseSwaps) ・ リポジトリ内被引用：0  
   行単位の疎制約でマスク選択を行ごとに分離し、グラム行列で1件交換の正確な効果を定数時間評価して既存枝刈りマスクを単調改善し、層誤差を最大60パーセント減らす後付け改良法。
@@ -1925,7 +1941,7 @@
   そこで問題ごとに適切な予算を推定する推論時方式TALE-EPと、適切な予算下の短い正答を学習させる事後学習方式TALE-PTを提案する。
 
 - **2025-02 · [TokenSkip: Controllable Chain-of-Thought Compression in LLMs](2025-2502.12067-tokenskip-controllable-chain-of-thought-compression-in-llms.md)**  
-  実装：[✓](https://github.com/hemingkx/TokenSkip) ・ リポジトリ内被引用：52  
+  実装：[✓](https://github.com/hemingkx/TokenSkip) ・ リポジトリ内被引用：53  
   思考連鎖（Chain-of-Thought、CoT）は、複雑な数学や論理の問題を段階的に解くことで大規模言語モデルの正答率を改善する。保持率を条件として複数の圧縮版を学習させ、推論時に指定した保持率に応じて短い思考列をモデル自身が直接生成するようにする。
 
 - **2025-02 · [Chain of Draft: Thinking Faster by Writing Less](2025-2502.18600-chain-of-draft-thinking-faster-by-writing-less.md)**  
@@ -3165,7 +3181,7 @@
   従来の線形注意や疎注意はこの費用を減らせる一方、長距離の連想記憶や文脈内での規則適用に必要な表現能力が不足し、密な注意層を混ぜないと大規模モデルの品質に届かない場合があった。著者らは、注意機構が持つ三つの性質、すなわち入力に応じて演算内容が変わること、系列長に対してパラメータ数が線形に増えないこと、任意の過去位置を参照できることに注目した。
 
 - **2023-06 · [MiniLLM: On-Policy Distillation of Large Language Models](2023-2306.08543-minillm-on-policy-distillation-of-large-language-models.md)**  
-  実装：[✓](https://github.com/microsoft/LMOps/tree/main/minillm) ・ リポジトリ内被引用：52  
+  実装：[✓](https://github.com/microsoft/LMOps/tree/main/minillm) ・ リポジトリ内被引用：53  
   MiniLLMは、大規模な教師言語モデルから小規模な学生言語モデルへ生成能力を移す知識蒸留（Knowledge Distillation; KD）の学習方式である。
 
 - **2023-07 · [Skeleton-of-Thought: Prompting LLMs for Efficient Parallel Generation](2023-2307.15337-skeleton-of-thought-prompting-llms-for-efficient-parallel-generation.md)**  
@@ -3429,7 +3445,7 @@
 ### 8年前（2018-12〜2019-11）
 
 - **2019-09 · [Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism](2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md)**  
-  実装：[✓](https://github.com/NVIDIA/Megatron-LM) ・ リポジトリ内被引用：403  
+  実装：[✓](https://github.com/NVIDIA/Megatron-LM) ・ リポジトリ内被引用：404  
   この論文の対象は、巨大な言語モデルの学習時に、モデル重み・勾配・最適化器状態が単一GPUのメモリに収まらない問題である。従来のモデル全体を別の言語や専用コンパイラで書き直す方法とは異なり、PyTorchの既存Transformer実装へ少数の集約通信を挿入する設計である。
 
 - **2019-04 · [Mask-Predict: Parallel Decoding of Conditional Masked Language Models](2019-1904.09324-mask-predict-parallel-decoding-of-conditional-masked-language-models.md)**  
