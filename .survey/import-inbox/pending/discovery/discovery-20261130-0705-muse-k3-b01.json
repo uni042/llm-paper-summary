@@ -1,0 +1,147 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261130-k3-b01",
+ "reference_main_sha": "501ce4eaa615991d830cd558e9011bea2f427505",
+ "record_count": 8,
+ "origin": "discovery_worklist",
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2311.02344",
+   "identity_tokens": [
+    "arXiv:2311.02344"
+   ],
+   "title": "You Only Forward Once: Prediction and Rationalization in A Single Forward Pass",
+   "reason": "教師なし根拠抽出をBERTの単一フォワードパスで予測と同時に行う解釈性手法であり、トークン除去も説明抽出が目的で、LLM推論システムの高速化・メモリ効率化への技術的貢献はabstractで確認できないため",
+   "source_url": "https://arxiv.org/abs/2311.02344",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-30T07:05:00+09:00",
+   "last_checked_at": "2026-11-30T07:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 12
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:c0fc3d3683069ef1014326e8787628c56b3f1903",
+   "identity_tokens": [
+    "SemanticScholar:c0fc3d3683069ef1014326e8787628c56b3f1903"
+   ],
+   "title": "Neural Transfer Learning with Transformers for Social Science Text Analysis",
+   "reason": "社会科学者のテキスト分析向けにBERT・RoBERTa・Longformerの転移学習を解説・比較する応用論文であり、推論システムへの技術的貢献はなく、社会科学応用が主目的であるため",
+   "source_url": "https://www.semanticscholar.org/paper/c0fc3d3683069ef1014326e8787628c56b3f1903",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-30T07:05:00+09:00",
+   "last_checked_at": "2026-11-30T07:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 22
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "SemanticScholar:207614fb749c8102d0915f61fd9d8638ff0a1617",
+   "identity_tokens": [
+    "SemanticScholar:207614fb749c8102d0915f61fd9d8638ff0a1617"
+   ],
+   "title": "The Road Towards General Edge Intelligence: Standing on the Shoulders of Foundation Models",
+   "reason": "基盤モデルをエッジシステムへ統合する一般エッジ知能への展望論文で、推論レイテンシや資源制約への対応として効率的ファインチューニングやエッジ向けシステム設計の研究動向を概観するが、具体的な推論システム機構の提案ではなく調査・展望が中心であるため",
+   "source_url": "https://www.semanticscholar.org/paper/207614fb749c8102d0915f61fd9d8638ff0a1617",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-30T07:05:00+09:00",
+   "last_checked_at": "2026-11-30T07:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 23
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:a9398f66e35132fbe3e4d6710359e7d183af5ec6",
+   "identity_tokens": [
+    "SemanticScholar:a9398f66e35132fbe3e4d6710359e7d183af5ec6"
+   ],
+   "title": "AOI: Context-Aware Multi-Agent Operations via Dynamic Scheduling and Hierarchical Memory Compression",
+   "reason": "クラウド運用の障害対応を自律化するAIOps向けマルチエージェント枠組みであり、動的スケジューリングや階層メモリ圧縮も運用エージェント間の調整とログ文脈管理のためのもので、LLM推論システムへの技術的貢献ではないため",
+   "source_url": "https://www.semanticscholar.org/paper/a9398f66e35132fbe3e4d6710359e7d183af5ec6",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-30T07:05:00+09:00",
+   "last_checked_at": "2026-11-30T07:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 35
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "SemanticScholar:11ac633f8abe2d9812b106f44061694163dc0426",
+   "identity_tokens": [
+    "SemanticScholar:11ac633f8abe2d9812b106f44061694163dc0426"
+   ],
+   "title": "HAP: Efficient Quantization Harnessing Adaptive Precision for DNN Hardware Acceleration",
+   "reason": "適応精度量子化HAPはグループ別動的ゼロ点とワークロード再順序付けで学習後量子化の低精度化とビットシリアル加速器による推論高速化・省エネを実現する具体的設計だが、評価対象は汎用DNNファミリでLLMやTransformer推論への適用がabstractで確認できないため",
+   "source_url": "https://www.semanticscholar.org/paper/11ac633f8abe2d9812b106f44061694163dc0426",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-30T07:05:00+09:00",
+   "last_checked_at": "2026-11-30T07:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 37
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "SemanticScholar:23aca00dba0c33e397b93278fae0f890cdd43d21",
+   "identity_tokens": [
+    "SemanticScholar:23aca00dba0c33e397b93278fae0f890cdd43d21"
+   ],
+   "title": "Text2Mem: A Uniﬁed Memory Operation Language for Memory Operating System",
+   "reason": "LLMエージェントのメモリ操作を符号化・保存・検索にわたるスキーマ契約として標準化するメモリ操作言語と統一実行パイプラインで、エージェントのメモリ管理基盤には関係するが、推論効率化の機構ではなく言語仕様とベンチマークの提示が中心であるため",
+   "source_url": "https://www.semanticscholar.org/paper/23aca00dba0c33e397b93278fae0f890cdd43d21",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-30T07:05:00+09:00",
+   "last_checked_at": "2026-11-30T07:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 37
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:ad8d42b72537e99e04344149c2eef3e3cd0afb84",
+   "identity_tokens": [
+    "SemanticScholar:ad8d42b72537e99e04344149c2eef3e3cd0afb84"
+   ],
+   "title": "Accelerated Device Placement Optimization with Contrastive Learning",
+   "reason": "大規模モデルの学習を複数デバイスへ分割配置するMarsは自己教師ありGNN事前学習と系列予測で配置を最適化するが、目的は学習ステップ時間の短縮であり、推論への具体的適用がabstractで確認できない学習単独の高速化であるため",
+   "source_url": "https://www.semanticscholar.org/paper/ad8d42b72537e99e04344149c2eef3e3cd0afb84",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-30T07:05:00+09:00",
+   "last_checked_at": "2026-11-30T07:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 38
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:f000cea85d8d9e46e03e22727e7d197c368b0b7e",
+   "identity_tokens": [
+    "SemanticScholar:f000cea85d8d9e46e03e22727e7d197c368b0b7e"
+   ],
+   "title": "Edinburgh Research Explorer Language Modeling, Lexical Translation, Reordering: The Training Process of NMT through the Lens of Classical SMT",
+   "reason": "ニューラル機械翻訳の学習過程を古典的統計的機械翻訳の構成要素との対応で分析する研究であり、非自己回帰翻訳の教師選択への示唆も学習過程の理解が主眼で、推論システムへの技術的貢献はないため",
+   "source_url": "https://www.semanticscholar.org/paper/f000cea85d8d9e46e03e22727e7d197c368b0b7e",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-11-30T07:05:00+09:00",
+   "last_checked_at": "2026-11-30T07:05:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 39
+  }
+ ]
+}
