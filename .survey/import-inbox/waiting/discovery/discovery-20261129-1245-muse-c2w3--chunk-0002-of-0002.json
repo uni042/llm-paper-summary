@@ -1,0 +1,338 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261129-c2w3::chunk-0002-of-0002",
+  "reference_main_sha": "bb9f00a79b6e56928890ee014bcf4d522a456bd3",
+  "record_count": 19,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2412.01007",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2412.01007"
+      ],
+      "title": "CoRNStack: High-Quality Contrastive Data for Better Code Ranking",
+      "reason": "一貫性フィルタとハードネガティブで構築したコード検索向け対照学習データセットCoRNStackの提案であり、対象は埋め込みモデルの学習データで推論機構への貢献はないため",
+      "source_url": "https://doi.org/10.48550/arXiv.2412.01007",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 145
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2210.03999",
+      "identity_tokens": [
+        "arXiv:2210.03999"
+      ],
+      "title": "ngram-OAXE: Phrase-Based Order-Agnostic Cross Entropy for Non-Autoregressive Machine Translation",
+      "reason": "非自己回帰機械翻訳の順序非依存交差エントロピーをn-gramフレーズ単位へ拡張した学習損失の提案であり、デコード手順や推論実行の変更は伴わないため",
+      "source_url": "https://arxiv.org/abs/2210.03999",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 145
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2305.14919",
+      "identity_tokens": [
+        "arXiv:2305.14919"
+      ],
+      "title": "Frugal Prompting for Dialog Models",
+      "reason": "対話モデル向けプロンプト構成と対話履歴の情報密度を調べ履歴表現をコンパクト化する知見を示すが、プロンプト設計の実証研究であり推論システム機構の提案ではないため",
+      "source_url": "https://arxiv.org/abs/2305.14919",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 146
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2406.13249",
+      "identity_tokens": [
+        "arXiv:2406.13249"
+      ],
+      "title": "R^2AG: Incorporating Retrieval Information into Retrieval Augmented Generation",
+      "reason": "検索器の特徴をR2-Formerで取り込み検索情報を生成へ統合するRAGフレームワークだが、主眼は生成品質の改善であり推論効率やサービング機構への貢献は限定的であるため",
+      "source_url": "https://arxiv.org/abs/2406.13249",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 146
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2408.09777",
+      "identity_tokens": [
+        "arXiv:2408.09777"
+      ],
+      "title": "Summarizing Long Regulatory Documents with a Multi-Step Pipeline",
+      "reason": "長文規制文書の要約に抽出・抽象の多段パイプラインを適用しモデル種別ごとの有効性を比較した応用研究であり、推論機構そのものへの貢献はないため",
+      "source_url": "https://arxiv.org/abs/2408.09777",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 147
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.04140",
+      "identity_tokens": [
+        "arXiv:2410.04140"
+      ],
+      "title": "Gap Preserving Distillation by Building Bidirectional Mappings with A Dynamic Teacher",
+      "reason": "動的教師モデルで教師と生徒の性能ギャップを保つ知識蒸留GPDを提案するが、対象はモデルの学習・圧縮過程であり推論時の実行機構への直接貢献は示されないため",
+      "source_url": "https://arxiv.org/abs/2410.04140",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 147
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2504.01018",
+      "identity_tokens": [
+        "arXiv:2504.01018"
+      ],
+      "title": "Self-Routing RAG: Binding Selective Retrieval with Knowledge Verbalization",
+      "reason": "選択的検索を知識源選択として定式化し単一の生成パス内で検索要否と知識の言語化を決めるSR-RAGでRAGの効率と信頼性を上げるが、生成・デコード機構自体の変更ではないため",
+      "source_url": "https://arxiv.org/abs/2504.01018",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 148
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.17629",
+      "identity_tokens": [
+        "arXiv:2506.17629"
+      ],
+      "title": "CLiViS: Unleashing Cognitive Map through Linguistic-Visual Synergy for Embodied Visual Reasoning",
+      "reason": "LLMの計画とVLMの知覚を認知マップで仲介する身体化視覚推論フレームワークであり、対象はエージェント応用の推論タスク遂行でLLM推論システムへの貢献はないため",
+      "source_url": "https://arxiv.org/abs/2506.17629",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 148
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2405.19284",
+      "identity_tokens": [
+        "arXiv:2405.19284"
+      ],
+      "title": "Optimizing Foundation Model Inference on a Many-Tiny-Core Open-Source RISC-V Platform",
+      "reason": "多数の小コアを持つオープンソースRISC-Vプラットフォーム上で、分散SoftmaxプリミティブとSIMDオペランドストリーミング等のISA拡張・専用DMAによりTransformer基盤モデルのエンドツーエンド推論を最適化した直接の推論実行貢献であるため",
+      "source_url": "https://arxiv.org/abs/2405.19284",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 413
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2404.08567",
+      "identity_tokens": [
+        "arXiv:2404.08567"
+      ],
+      "title": "CATP: Cross-Attention Token Pruning for Accuracy Preserved Multimodal Model Inference",
+      "reason": "マルチモーダルモデルのcross-attention層の投票でトークン重要度を決めるCATPが、精度を保ちながら推論時のトークンプルーニングで計算量を削減する、推論効率化を目的とした直接の手法であるため",
+      "source_url": "https://arxiv.org/abs/2404.08567",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 426
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2407.06533",
+      "identity_tokens": [
+        "arXiv:2407.06533"
+      ],
+      "title": "LETS-C: Leveraging Text Embedding for Time Series Classification",
+      "reason": "テキスト埋め込みモデルで時系列を埋め込み軽量な分類ヘッドで分類する時系列分類手法であり、対象は時系列応用でLLM推論への貢献はないため",
+      "source_url": "https://arxiv.org/abs/2407.06533",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 430
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2211.08253",
+      "identity_tokens": [
+        "arXiv:2211.08253"
+      ],
+      "title": "HMOE: Hypernetwork-based Mixture of Experts for Domain Generalization",
+      "reason": "ハイパーネットワークで専門家の重みを生成するMoEをドメイン汎化に用いる学習手法であり、MoEの用途は汎化性能の改善で推論時のMoE実行機構とは無関係であるため",
+      "source_url": "https://arxiv.org/abs/2211.08253",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 443
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2408.02545",
+      "identity_tokens": [
+        "arXiv:2408.02545"
+      ],
+      "title": "RAG Foundry: A Framework for Enhancing LLMs for Retrieval Augmented Generation",
+      "reason": "データ作成・学習・推論・評価を統合したRAG構築フレームワークRAG Foundryの提案であり、RAGシステムの開発基盤ではあるが推論機構そのものの新規貢献は含まないため",
+      "source_url": "https://arxiv.org/abs/2408.02545",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 28
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2025.acl-long.1461",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2025.acl-long.1461"
+      ],
+      "title": "IRIS: Interpretable Retrieval-Augmented Classification for Long Interspersed Document Sequences",
+      "reason": "長文文書をチャンク化し検索と線形注意で集約する検索拡張分類フレームワークIRISで単一GPU学習可能な長文処理を実現するが、主目的は文書分類応用であり推論機構の一般化は限定的なため",
+      "source_url": "https://doi.org/10.18653/v1/2025.acl-long.1461",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 142
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2026.acl-long.1793",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.acl-long.1793"
+      ],
+      "title": "SPARKLE: A Structured and Plug-and-play Agentic Retrieval Policy for Adaptive RAG Models",
+      "reason": "プロキシモデルの知識グラフ推論で検索方策を制御するプラグアンドプレイな適応RAG方策SPARKLEだが、対象は検索判断の制御でありLLM推論実行機構への貢献は間接的であるため",
+      "source_url": "https://doi.org/10.18653/v1/2026.acl-long.1793",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 142
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2108.08447",
+      "identity_tokens": [
+        "arXiv:2108.08447"
+      ],
+      "title": "MvSR-NAT: Multi-view Subset Regularization for Non-Autoregressive Machine Translation",
+      "reason": "条件付きマスク言語モデルに基づく非自己回帰機械翻訳へ多視点部分集合正則化を加える学習手法であり、デコード手順の変更や推論効率化の機構は含まれないため",
+      "source_url": "https://arxiv.org/abs/2108.08447",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 142
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2210.02995",
+      "identity_tokens": [
+        "arXiv:2210.02995"
+      ],
+      "title": "Compressed Vision for Efficient Video Understanding",
+      "reason": "ニューラル圧縮した動画を直接入力して長時間動画理解を効率化するコンピュータビジョンのフレームワークであり、対象は映像処理パイプラインでLLM推論とは無関係であるため",
+      "source_url": "https://arxiv.org/abs/2210.02995",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 143
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2407.21363",
+      "identity_tokens": [
+        "arXiv:2407.21363"
+      ],
+      "title": "ESIQA: Perceptual Quality Assessment of Vision-Pro-based Egocentric Spatial Images",
+      "reason": "Vision Pro向け一人称空間画像の知覚品質評価データベースESIQADを構築する研究であり、対象はXRコンテンツの品質評価でLLM推論への貢献はないため",
+      "source_url": "https://arxiv.org/abs/2407.21363",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 143
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2410.00070",
+      "identity_tokens": [
+        "arXiv:2410.00070"
+      ],
+      "title": "Mamba for Streaming ASR Combined with Unimodal Aggregation",
+      "reason": "Mambaエンコーダと単峰性集約でストリーミング音声認識の精度と遅延を改善する研究であり、対象はASR応用モデルでLLM推論システムへの貢献はないため",
+      "source_url": "https://arxiv.org/abs/2410.00070",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 143
+    }
+  ],
+  "parent_run_key": "muse-20261129-c2w3",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 39
+}

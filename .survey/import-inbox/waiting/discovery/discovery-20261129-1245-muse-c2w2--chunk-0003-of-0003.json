@@ -1,0 +1,134 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261129-c2w2::chunk-0003-of-0003",
+  "reference_main_sha": "bb9f00a79b6e56928890ee014bcf4d522a456bd3",
+  "record_count": 7,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.08209",
+      "identity_tokens": [
+        "arXiv:2601.08209"
+      ],
+      "title": "Generation-Augmented Generation: A Plug-and-Play Framework for Private Knowledge Injection in Large Language Models",
+      "reason": "私的知識を生成で注入するGeneration-Augmented Generationの提案であり、対象は知識注入の品質とRAGの脆弱性で、LLM推論の効率や実行機構への貢献は示されていないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2601.08209",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 482
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.21503",
+      "identity_tokens": [
+        "arXiv:2601.21503"
+      ],
+      "title": "MAR: Efficient Large Language Models via Module-aware Architecture Refinement",
+      "reason": "状態空間モデルと活性化スパース化でLLMの推論エネルギーを減らす効率的アーキテクチャMARの提案だが、スパイキングニューラルネット統合を含むモデル構造の改変が主題で、既存モデルの推論基盤への適用性は限られるためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2601.21503",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 482
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.18126",
+      "identity_tokens": [
+        "arXiv:2603.18126"
+      ],
+      "title": "A Survey of Neural Network Variational Monte Carlo from a Computing Workload Characterization Perspective",
+      "reason": "量子多体問題向けニューラルネットワーク変分モンテカルロ法のGPUワークロード特性を調査したサーベイであり、対象は物理シミュレーションの実行特性でLLM推論への貢献はないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2603.18126",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 482
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.00009",
+      "identity_tokens": [
+        "arXiv:2604.00009"
+      ],
+      "title": "Eyla: Toward an Identity-Anchored LLM Architecture with Integrated Biological Priors - Vision, Implementation Attempt, and Lessons from AI-Assisted Development",
+      "reason": "生物学的 priorを統合したアイデンティティ固定型LLMアーキテクチャEylaの設計 rationaleと実装試行の失敗分析であり、推論システムへの具体的な技術的貢献はabstractで確認できないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2604.00009",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 483
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.19642",
+      "identity_tokens": [
+        "arXiv:2604.19642"
+      ],
+      "title": "Micro Language Models Enable Instant Responses",
+      "reason": "8Mから30M級のマイクロ言語モデルが端末上で応答の冒頭語を即時生成しクラウドモデルの遅延を隠す協調生成の提案だが、主題は極小モデルの生成能力の実証寄りで、サービング機構の詳細は限定的であるためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2604.19642",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 483
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.17945",
+      "identity_tokens": [
+        "arXiv:2606.17945"
+      ],
+      "title": "Small Initialization Matters for Large Language Models",
+      "reason": "LLMの事前学習における初期化スケールの影響と発達軌跡を分析した研究であり、学習の初期化という訓練側の話題が主題で推論・サービングへの貢献はないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2606.17945",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 483
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.00454",
+      "identity_tokens": [
+        "arXiv:2601.00454"
+      ],
+      "title": "Defensive M2S: Training Guardrail Models on Compressed Multi-turn Conversations",
+      "reason": "多ターン会話を単一ターンへ圧縮してガードレールモデルを学習し推論トークンを94.6%削減するDefensive M2Sの提案であり、推論費用削減には関係するが対象は安全性スクリーニングという応用モデルに限られるためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2601.00454",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 492
+    }
+  ],
+  "parent_run_key": "muse-20261129-c2w2",
+  "chunk_index": 3,
+  "chunk_count": 3,
+  "source_record_count": 47
+}

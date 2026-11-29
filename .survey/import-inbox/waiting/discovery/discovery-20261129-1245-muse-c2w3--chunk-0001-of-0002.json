@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261129-c2w3::chunk-0001-of-0002",
+  "reference_main_sha": "bb9f00a79b6e56928890ee014bcf4d522a456bd3",
+  "record_count": 20,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.02163",
+      "identity_tokens": [
+        "arXiv:2602.02163"
+      ],
+      "title": "Reg4Pru: Regularisation Through Random Token Routing for Token Pruning",
+      "reason": "視覚Transformerのトークンプルーニングに対する学習正則化を血液血管セグメンテーションで評価する研究であり、対象は画像dense predictionの学習安定化でLLM推論の実行機構への貢献はないため",
+      "source_url": "https://arxiv.org/abs/2602.02163",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 493
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.21663",
+      "identity_tokens": [
+        "arXiv:2603.21663"
+      ],
+      "title": "TAMTRL: Teacher-Aligned Reward Reshaping for Multi-Turn Reinforcement Learning in Long-Context Compression",
+      "reason": "長コンテキスト圧縮における多ターン強化学習の報酬再形成で、教師信号によりメモリ更新の信用割当を改善するが、対象は学習手順であり推論時のメモリ機構そのものは示されないため",
+      "source_url": "https://arxiv.org/abs/2603.21663",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 493
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.52202/079017-4208",
+      "identity_tokens": [
+        "DOI:10.52202/079017-4208"
+      ],
+      "title": "Attention boosted Individualized Regression",
+      "reason": "自己注意との接続を解釈として用いる個別化回帰の統計手法で、個別化医療や脳MRI解析を動機とするものであり、LLM推論や注意機構の高速化への貢献はないため",
+      "source_url": "https://doi.org/10.52202/079017-4208",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 50
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.13053/cys-28-4-5225",
+      "identity_tokens": [
+        "DOI:10.13053/cys-28-4-5225"
+      ],
+      "title": "Word Embeddings: A Comprehensive Survey",
+      "reason": "Word2VecやGloVe、BERT等の単語埋め込み手法を概観する系統的レビューであり、推論システムやデコード効率に関する新たな機構の提案はないため",
+      "source_url": "https://doi.org/10.13053/cys-28-4-5225",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 149
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2026.acl-long.1562",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.acl-long.1562"
+      ],
+      "title": "RAG-on-a-Diet: A Reinforcement Learning-Based Dynamic Resource Optimization Framework for RAG",
+      "reason": "RAGの各推論ホップで十分な最小モデルを強化学習エージェントが選択し推論コストを削減するが、対象はモデル選択と停止規則の制御であり推論実行機構そのものへの貢献は間接的であるため",
+      "source_url": "https://doi.org/10.18653/v1/2026.acl-long.1562",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 149
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.52202/085713-1960",
+      "identity_tokens": [
+        "DOI:10.52202/085713-1960"
+      ],
+      "title": "PMLF: A Physics-Guided Multiscale Loss Framework for Structurally Heterogeneous Time Series",
+      "reason": "時系列を季節成分とトレンド成分へ分解し物理由来の成分別損失を与える予測フレームワークであり、対象は時系列予測の学習損失設計でLLM推論とは無関係であるため",
+      "source_url": "https://doi.org/10.52202/085713-1960",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 149
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2208.12496",
+      "identity_tokens": [
+        "arXiv:2208.12496"
+      ],
+      "title": "Nearest Neighbor Non-autoregressive Text Generation",
+      "reason": "最近傍文を初期状態として反復編集する非自己回帰テキスト生成でデコード反復回数を減らすが、機械翻訳向けの編集型デコーダの手法でありLLMサービングの実行機構とは距離があるため",
+      "source_url": "https://arxiv.org/abs/2208.12496",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 150
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2211.14732",
+      "identity_tokens": [
+        "arXiv:2211.14732"
+      ],
+      "title": "Deep representation learning: Fundamentals, Perspectives, Applications, and Open Challenges",
+      "reason": "深層表現学習の基礎・応用・課題を広く論じる総説であり、LLM推論やサービングの効率化に直接関わる機構の提案は含まれないため",
+      "source_url": "https://arxiv.org/abs/2211.14732",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 150
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2408.12068",
+      "identity_tokens": [
+        "arXiv:2408.12068"
+      ],
+      "title": "SDE: A Simplified and Disentangled Dependency Encoding Framework for State Space Models in Time Series Forecasting",
+      "reason": "状態空間モデルで長期時系列予測の依存関係を符号化するフレームワークであり、対象は時系列予測モデルの学習構造でLLM推論への貢献はないため",
+      "source_url": "https://arxiv.org/abs/2408.12068",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 151
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.18251",
+      "identity_tokens": [
+        "arXiv:2410.18251"
+      ],
+      "title": "Context-Augmented Code Generation Using Programming Knowledge Graphs",
+      "reason": "プログラミング知識グラフでコード生成時の検索文脈を細粒度化し無関係文脈を剪定するが、主目的はコード生成の精度向上であり推論機構への貢献は検索文脈管理にとどまるため",
+      "source_url": "https://arxiv.org/abs/2410.18251",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 151
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.00789",
+      "identity_tokens": [
+        "arXiv:2506.00789"
+      ],
+      "title": "RARE: Retrieval-Aware Robustness Evaluation for Retrieval-Augmented Generation Systems",
+      "reason": "RAGシステムの頑健性を摂動下で stress-test する評価フレームワークとベンチマークの提案であり、関連はあるが推論・サービング機構そのものの改善は含まないため",
+      "source_url": "https://arxiv.org/abs/2506.00789",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 151
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2507.23440",
+      "identity_tokens": [
+        "arXiv:2507.23440"
+      ],
+      "title": "Self-Foveate: Enhancing Diversity and Difficulty of Synthesized Instructions from Unsupervised Text via Multi-Level Foveation",
+      "reason": "教師なしテキストから多階層foveationで多様で難しい指示データを合成する学習データ生成手法であり、LLMの学習側の研究で推論機構への貢献はないため",
+      "source_url": "https://arxiv.org/abs/2507.23440",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 152
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.03902",
+      "identity_tokens": [
+        "arXiv:2510.03902"
+      ],
+      "title": "Multi-Agent Code-Orchestrated Generation for Reliable Infrastructure-as-Code",
+      "reason": "専門エージェント群がTerraform構成を分担生成するInfrastructure-as-Code向けマルチエージェント応用であり、LLM推論の実行機構とは無関係な応用層の提案であるため",
+      "source_url": "https://arxiv.org/abs/2510.03902",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 152
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.12066",
+      "identity_tokens": [
+        "arXiv:2510.12066"
+      ],
+      "title": "AI Agents as Universal Task Solvers",
+      "reason": "AIエージェントを確率力学系として捉えtransductive inferenceの観点から推論学習の理論的結果を示す学習理論の研究であり、推論システムの実装機構への貢献はないため",
+      "source_url": "https://arxiv.org/abs/2510.12066",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 152
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2025.findings-emnlp.272",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2025.findings-emnlp.272"
+      ],
+      "title": "GenPoE: Generative Passage-level Mixture of Experts for Knowledge Enhancement of LLMs",
+      "reason": "検索passageから専門家パラメータを生成するハイパーネットワークでpassage単位MoEを構成しLLMの知識を強化するが、主目的は知識適応でありMoE推論の実行効率化ではないため",
+      "source_url": "https://doi.org/10.18653/v1/2025.findings-emnlp.272",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 447
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/TC.2025.3576935",
+      "identity_tokens": [
+        "DOI:10.1109/TC.2025.3576935"
+      ],
+      "title": "SAL-PIM: A Subarray-Level Processing-in-Memory Architecture With LUT-Based Linear Interpolation for Transformer-Based Text Generation",
+      "reason": "HBMベースのprocessing-in-memoryアーキテクチャSAL-PIMが、逐次生成段階がメモリ帯域律速となるTransformerテキスト生成デコードをサブアレイレベル処理とLUT線形補間でエンドツーエンドに高速化する推論ハードウェアの直接貢献であるため",
+      "source_url": "https://doi.org/10.1109/TC.2025.3576935",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 452
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.01221",
+      "identity_tokens": [
+        "arXiv:2509.01221"
+      ],
+      "title": "DaMoC: Efficiently Selecting the Optimal Large Language Model for Fine-tuning Domain Tasks Based on Data and Model Compression",
+      "reason": "データ圧縮と層類似度によるモデル圧縮でファインチューニング対象LLMの選定を効率化するが、主目的は学習前のモデル選択であり圧縮も選定の手段にとどまるため",
+      "source_url": "https://arxiv.org/abs/2509.01221",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 458
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.52202/085713-2421",
+      "identity_tokens": [
+        "DOI:10.52202/085713-2421"
+      ],
+      "title": "Mixtures of Subspaces for Bandwidth Efficient Context Parallel Training",
+      "reason": "低帯域の分散環境で文脈並列学習の活性化通信を部分空間混合で95%以上圧縮するが、対象は事前学習の分散学習であり推論時の文脈並列への直接適用は示されないため",
+      "source_url": "https://doi.org/10.52202/085713-2421",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 7
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.14778/3749646.3749647",
+      "identity_tokens": [
+        "DOI:10.14778/3749646.3749647"
+      ],
+      "title": "Doctopus: Budget-aware Structural Table Extraction from Unstructured Documents",
+      "reason": "非構造化文書からの属性抽出でLLMと非LLM戦略を予算制約下で組み合わせトークンコストと品質を両立させるシステムだが、主目的は文書抽出応用であり推論機構の提案ではないため",
+      "source_url": "https://doi.org/10.14778/3749646.3749647",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 144
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2026.findings-acl.1603",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.findings-acl.1603"
+      ],
+      "title": "Let Retrievers Think Before Action: Thought-Augmented Embedding for Dense Retrieval",
+      "reason": "検索モデルにクエリへの思考生成を組み込むO1 Embedderで密検索の精度を上げるが、対象は検索埋め込みモデルの改良でありLLM推論・サービング機構への貢献は間接的であるため",
+      "source_url": "https://doi.org/10.18653/v1/2026.findings-acl.1603",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 145
+    }
+  ],
+  "parent_run_key": "muse-20261129-c2w3",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 39
+}

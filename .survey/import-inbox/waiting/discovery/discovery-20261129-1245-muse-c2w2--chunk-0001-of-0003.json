@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261129-c2w2::chunk-0001-of-0003",
+  "reference_main_sha": "bb9f00a79b6e56928890ee014bcf4d522a456bd3",
+  "record_count": 20,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.21800",
+      "identity_tokens": [
+        "arXiv:2602.21800"
+      ],
+      "title": "An Evaluation of Context Length Extrapolation in Long Code via Positional Embeddings and Efficient Attention",
+      "reason": "推論のみで使える位置埋め込みと効率的注意による長コード向け文脈長外挿の評価研究であり、対象は推論時手法の分析に留まり、新しいサービング機構や実行系の提案はabstractで確認できないためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2602.21800",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 422
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.17743",
+      "identity_tokens": [
+        "arXiv:2605.17743"
+      ],
+      "title": "MoASE++: Mixture of Activation Sparsity Experts with Domain-Adaptive On-policy Distillation for Continual Test Time Adaptation",
+      "reason": "画像分類とセマンティックセグメンテーションの継続的テスト時適応を対象とする視覚モデル手法であり、MoEは視覚バックボーンのプラグイン要素に留まりLLM推論への直接貢献はないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2605.17743",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 423
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2610.02951",
+      "identity_tokens": [
+        "arXiv:2610.02951"
+      ],
+      "title": "Dynamic Expert Pruning for Multi-Agent Systems",
+      "reason": "マルチエージェント提供時にプロンプトから必要専門家を予測しリクエスト単位でMoE専門家を動的に剪定して常駐メモリを削減するDynamic Expert Pruningを提案し、MoE推論の展開制約へ直接作用するためacceptとする。",
+      "source_url": "https://arxiv.org/abs/2610.02951",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 423
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2026.findings-acl.2097",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.findings-acl.2097"
+      ],
+      "title": "Lost in Decomposition: Analyzing and Mitigating the Limitations of Long Context Methods via Context Dependency",
+      "reason": "長文脈手法の分解機構が文脈依存モデリングを妨げることを分析し緩和を論じる研究で、RAG等のワークフロー性能の汎化分析が主題であり、推論実行機構そのものへの貢献は間接的であるためborderlineとする。",
+      "source_url": "https://doi.org/10.18653/v1/2026.findings-acl.2097",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 431
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2405.12843",
+      "identity_tokens": [
+        "arXiv:2405.12843"
+      ],
+      "title": "OpenCarbonEval: A Unified Carbon Emission Estimation Framework in Large-Scale AI Models",
+      "reason": "大規模AIモデルの学習時炭素排出量をスループットモデルで事前推定するOpenCarbonEvalの提案であり、対象は学習の環境影響評価でLLM推論・サービングへの貢献はないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2405.12843",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 431
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.03731",
+      "identity_tokens": [
+        "arXiv:2603.03731"
+      ],
+      "title": "HyperParallel: A Supernode-Affinity AI Framework",
+      "reason": "スーパーノード向けに階層メモリ管理とMPMD並列を備えるAIフレームワークHyperParallelの提案だが、abstractでは学習を含む汎用ワークロードの編成が主題で、推論サービング固有の機構や評価は具体化されていないためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2603.03731",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 431
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.24763",
+      "identity_tokens": [
+        "arXiv:2608.24763"
+      ],
+      "title": "MoTE: Mixture of Task Experts for Multi-Task Video Understanding",
+      "reason": "手続き的映像言語モデルの多タスク映像理解のためにタスク別専門家へ変換するアーキテクチャ研究であり、映像理解の精度が目的でLLM推論効率への貢献は示されていないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2608.24763",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 432
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/ASP-DAC66049.2026.11420572",
+      "identity_tokens": [
+        "DOI:10.1109/ASP-DAC66049.2026.11420572"
+      ],
+      "title": "M3DKV: Monolithic 3D Gain Cell Memory Enabled Efficient KV Cache & Processing",
+      "reason": "モノリシック3Dゲインセルメモリ上にKVキャッシュを保持し近メモリで注意計算を行うM3DKVアクセラレータを提案し、長文脈デコードのKV再読込と帯域制約へ直接対処するためacceptとする。",
+      "source_url": "https://doi.org/10.1109/ASP-DAC66049.2026.11420572",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 435
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/ASP-DAC66049.2026.11420669",
+      "identity_tokens": [
+        "DOI:10.1109/ASP-DAC66049.2026.11420669"
+      ],
+      "title": "MoEA: A Mixture of Experts Accelerator with Direct Token Access and Dynamic Expert Scheduling",
+      "reason": "直接トークンアクセスでオフチップのトークン再配置を省き、動的専門家スケジューラで専門家間のトークン再利用を最適化するMoE推論専用アクセラレータMoEAを提案するためacceptとする。",
+      "source_url": "https://doi.org/10.1109/ASP-DAC66049.2026.11420669",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 436
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2605.23911",
+      "identity_tokens": [
+        "arXiv:2605.23911"
+      ],
+      "title": "Cross-Platform Fused MoE Dispatch in Triton: Portable Expert Routing Without CUDA",
+      "reason": "ルータ採点からトークン順列・専門家GEMM・出力結合までをTritonで融合した可搬なMoEディスパッチカーネルを実装し、推論バッチでのスループットをCUDA最適化実装と比較して示す直接のMoE推論カーネル貢献であるためacceptとする。",
+      "source_url": "https://arxiv.org/abs/2605.23911",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 436
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.10330",
+      "identity_tokens": [
+        "arXiv:2605.10330"
+      ],
+      "title": "Fast Training of Mixture-of-Experts for Time Series Forecasting via Expert Loss Integration",
+      "reason": "時系列予測向けMoEの学習を専門家別損失の統合と部分オンライン学習で高速化する研究であり、予測精度と学習最適化が主題でLLM推論への貢献はないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2605.10330",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 437
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.10219",
+      "identity_tokens": [
+        "arXiv:2611.10219"
+      ],
+      "title": "Multi-GPU MoE Inference with Adaptive Expert Offloading",
+      "reason": "複数GPUとホストメモリにまたがる適応的専門家オフロードAdaOffloadを提案し、プリフィルとデコードのGPU-CPU協調実行で大規模MoE推論のメモリ制約とスケーリングに対処するためacceptとする。",
+      "source_url": "https://arxiv.org/abs/2611.10219",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 438
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.14039",
+      "identity_tokens": [
+        "arXiv:2602.14039"
+      ],
+      "title": "Geometry-Preserving Aggregation for Mixture-of-Experts Embedding Models",
+      "reason": "MoE埋め込みモデルの専門家出力の球面幾何を保つ集約演算子SBAの提案であり、対象は埋め込み表現の品質で、LLMの生成推論やサービング効率への適用はabstractで確認できないためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2602.14039",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 443
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.06415",
+      "identity_tokens": [
+        "arXiv:2605.06415"
+      ],
+      "title": "E = T*H/(O+B): A Dimensionless Control Parameter for Mixture-of-Experts Ecology",
+      "reason": "MoE学習時の死専門家の発生を予測する無次元制御パラメータを12件の学習実験で導く研究であり、ルーティング健全性という学習動態の分析が主題で推論機構への貢献はないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2605.06415",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 444
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.09907",
+      "identity_tokens": [
+        "arXiv:2606.09907"
+      ],
+      "title": "LongMoE: Longitudinal Multimodal Learning via Trajectory-Aware Mixture-of-Experts",
+      "reason": "臨床マルチモーダル学習におけるモダリティ欠損と縦断的疾病軌跡を扱うLongMoEの提案であり、医療診断応用が目的でLLM推論への貢献はないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2606.09907",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 447
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.16427",
+      "identity_tokens": [
+        "arXiv:2607.16427"
+      ],
+      "title": "Multi-level context Modeling for consistent expert selection in Mixture-of-Experts",
+      "reason": "多層文脈融合でMoEルータの専門家選択一貫性を高めるMCF-MOEの提案だが、評価は言語モデリングと言語理解ベンチマークであり、推論時の効率やサービングへの効果はabstractで示されていないためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2607.16427",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 447
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icassp55912.2026.11464271",
+      "identity_tokens": [
+        "DOI:10.1109/icassp55912.2026.11464271"
+      ],
+      "title": "Sliding-Cache VLA: Training-Free Acceleration of Vision Language Action Models via Foreground-Background Decoupling",
+      "reason": "前景・背景分離とスライディングキャッシュで視覚言語行動モデルを学習不要に高速化する手法だが、対象はロボティクス向けVLAモデルの応用高速化であり、LLM推論基盤への一般化は限定的であるためborderlineとする。",
+      "source_url": "https://doi.org/10.1109/icassp55912.2026.11464271",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 450
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/ISWCS69382.2026.11714111",
+      "identity_tokens": [
+        "DOI:10.1109/ISWCS69382.2026.11714111"
+      ],
+      "title": "Latency-Aware Edge LLM Inference via Model Preloading and Semantic Knowledge Reuse",
+      "reason": "ネットワークエッジでの低遅延LLM推論に向け、モデルの適応的プリロードと意味的知識再利用を統合し遅延を定式化して最適化する枠組みを提案するため、エッジサービングへの直接貢献としてacceptとする。",
+      "source_url": "https://doi.org/10.1109/ISWCS69382.2026.11714111",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 452
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/IWQoS70441.2026.11661040",
+      "identity_tokens": [
+        "DOI:10.1109/IWQoS70441.2026.11661040"
+      ],
+      "title": "TAILOR: Token-Aware Partitioning and Routing for Edge–Cloud Transformer Inference",
+      "reason": "トークン長バケットとKVキャッシュ増大を踏まえたメモリ可行な分割・ルーティングでエッジ・クラウド協調の自己回帰Transformer推論を最適化するTAILORを提案するためacceptとする。",
+      "source_url": "https://doi.org/10.1109/IWQoS70441.2026.11661040",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 452
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.11800",
+      "identity_tokens": [
+        "arXiv:2605.11800"
+      ],
+      "title": "ROMER: Expert Replacement and Router Calibration for Robust MoE LLMs on Analog Compute-in-Memory Systems",
+      "reason": "アナログCIM上のMoE LLMのハードウェアノイズに対する専門家置換とルータ較正ROMERの提案であり、推論ハードウェアには関係するが主題はノイズ下の頑健性回復で、推論効率の改善機構としては間接的であるためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2605.11800",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-11-29T12:45:00+09:00",
+      "last_checked_at": "2026-11-29T12:45:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 453
+    }
+  ],
+  "parent_run_key": "muse-20261129-c2w2",
+  "chunk_index": 1,
+  "chunk_count": 3,
+  "source_record_count": 47
+}
