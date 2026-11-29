@@ -1,0 +1,494 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-6c870ed06e3ff5eb-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-6c870ed06e3f",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/dcc66757.2026.00082",
+    "DOI:10.1109/hpsr68369.2026.11615182",
+    "DOI:10.1109/lca.2025.3559738",
+    "DOI:10.1109/wacv61042.2026.00112",
+    "DOI:10.1145/3819836.3819894"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 5,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "eda49f58b5248e4fcd76fa1e3311d52ee0eae526",
+  "raw_search_result_count": 5,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 5,
+  "provider_progress": {
+    "requested_count": 5,
+    "status_counts": {
+      "allowed": 5,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-11-29T08:42:10.094519+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/dcc66757.2026.00082",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1109/hpsr68369.2026.11615182",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1109/lca.2025.3559738",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1109/wacv61042.2026.00112",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1145/3819836.3819894",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Pyramid: Accelerating LLM Inference With Cross-Level Processing-in-Memory",
+      "source_url": "https://doi.org/10.1109/LCA.2025.3559738",
+      "year": 2025,
+      "published": "2025-01-01",
+      "venue": "IEEE computer architecture letters",
+      "citation_count": 10,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Integrating processing-in-memory (PIM) with GPUs accelerates large language model (LLM) inference, but existing GPU-PIM systems encounter several challenges. While GPUs excel in large general matrix-matrix multiplications (GEMM), they struggle with small-scale operations better suited for PIM, which currently cannot handle them independently. Additionally, the computational demands of activation operations exceed the capabilities of current PIM technologies, leading to excessive data movement between the GPU and memory. PIM's potential for general matrix-vector multiplications (GEMV) is also limited by insufficient support for fine-grained parallelism. To address these issues, we propose Pyramid, a novel GPU-PIM system that optimizes PIM for LLM inference by strategically allocating cross-level computational resources within PIM to meet diverse needs and leveraging the strengths of both technologies. Evaluation results demonstrate that Pyramid outperforms existing systems like NeuPIM, AiM, and AttAcc by factors of 2.31×, <inline-formula><tex-math notation=\"LaTeX\">$1.91\\times$</tex-math><alternatives><mml:math><mml:mrow><mml:mn>1</mml:mn><mml:mo>.</mml:mo><mml:mn>91</mml:mn><mml:mo>×</mml:mo></mml:mrow></mml:math><inline-graphic xlink:href=\"chen-ieq1-3559738.gif\"/></alternatives></inline-formula>, and <inline-formula><tex-math notation=\"LaTeX\">$1.72\\times$</tex-math><alternatives><mml:math><mml:mrow><mml:mn>1</mml:mn><mml:mo>.</mml:mo><mml:mn>72</mml:mn><mml:mo>×</mml:mo></mml:mrow></mml:math><inline-graphic xlink:href=\"chen-ieq2-3559738.gif\"/></alternatives></inline-formula>, respectively.",
+      "identifiers": [
+        "SemanticScholar:c33782a52fd4d20ee223f027c6babecc727c48f2"
+      ],
+      "semantic_scholar_id": "c33782a52fd4d20ee223f027c6babecc727c48f2",
+      "doi": "10.1109/LCA.2025.3559738",
+      "canonical_id": "DOI:10.1109/LCA.2025.3559738",
+      "authors": [
+        "Liang Yan",
+        "Xiao-Yang Lu",
+        "Xiao-Ming Chen",
+        "Yin-He Han",
+        "Xian-He Sun"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 10,
+        "citation_count": 10,
+        "total": 10,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 697,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "MR-Pruner: Training-free Multi-resolution Visual Token Pruning for Multi-modal Large Language Models",
+      "source_url": "https://doi.org/10.1109/WACV61042.2026.00112",
+      "year": 2026,
+      "published": "2026-03-06",
+      "venue": "IEEE Workshop/Winter Conference on Applications of Computer Vision",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large Language Models (LLMs) extended to multi-modal inputs have led to Multi-modal LLMs (MLLMs) that perform strongly on vision-language tasks. Recent MLLMs adopt multi-resolution inputs to capture both global context and local details, but this substantially increases visual tokens and computational cost. Existing pruning methods reduce redundancy but are designed for single-resolution settings, overlooking the characteristics of multi-resolution tokens. We observe two key properties: tokens from different resolutions follow distinct distributions of information content, and tokens across resolutions exhibit mutual complementarity, such that pruning one type can often be compensated by the other. Based on this observation, we propose Multi-Resolution Token Pruning method (MR-Pruner), a training-free, graph-based pruning framework for multi-resolution MLLMs. MR-Pruner incorporates three components—Intra-resolution, Cross-resolution Token Scoring, and Informativeness-aware Token Pruning—that adaptively allocate pruning ratios and facilitate information propagation across resolutions. Experiments on eight benchmarks show that MR-Pruner achieves superior efficiency–performance trade-offs. For example, when only 10% of the visual tokens are retained, it leads to an average performance degradation of 3.6%. For reproducibility, the source code is available at https://github.com/gooriiie/MR-Pruner.",
+      "identifiers": [
+        "SemanticScholar:945f51c0399148a944e3f6a38bb2b69b93f6a595"
+      ],
+      "semantic_scholar_id": "945f51c0399148a944e3f6a38bb2b69b93f6a595",
+      "doi": "10.1109/WACV61042.2026.00112",
+      "canonical_id": "DOI:10.1109/WACV61042.2026.00112",
+      "authors": [
+        "Seunghoon Han",
+        "Hyewon Lee",
+        "Soyoung Park",
+        "Jong-Ryul Lee",
+        "Sung-Su Lim"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 268,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Anomaly-Aware Resource Scheduling in LLM Inference & Serving",
+      "source_url": "https://doi.org/10.1145/3819836.3819894",
+      "year": 2026,
+      "published": "2026-03-13",
+      "venue": "Proceedings of the 2026 5th International Conference on Cyber Security, Artificial Intelligence and Digital Economy",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large Language Model (LLM) inference services face significant operational challenges where resource utilization and service quality are critically impacted by anomalies including long-tail requests, hardware failures, and traffic spikes. This paper presents ARES, an anomaly-aware resource scheduling system that implements real-time detection, adaptive scheduling, and automated failover mechanisms. Production deployment shows 43% P99 latency improvement, 67% SLA violation reduction, and 28% cost decrease compared to baseline schedulers.",
+      "identifiers": [
+        "SemanticScholar:739243031096082bb2120ff3b53a8e1abb8ca025"
+      ],
+      "semantic_scholar_id": "739243031096082bb2120ff3b53a8e1abb8ca025",
+      "doi": "10.1145/3819836.3819894",
+      "canonical_id": "DOI:10.1145/3819836.3819894",
+      "authors": [
+        "Ming-Xuan Tao"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 261,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Pushing Bit-Width Limits in LLM Quantization with Saliency-Guided Mix-Precision Allocation and Learnable Affine Transformation",
+      "source_url": "https://doi.org/10.1109/DCC66757.2026.00082",
+      "year": 2026,
+      "published": "2026-03-24",
+      "venue": "Data Compression Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Despite strong generalization ability, large language models (LLMs) are resource-intensive to deploy. Post-training quantization (PTQ) effectively compresses pretrained LLMs without retraining. Although recent studies target extremely low-bit quantization, most methods rely on extra parameters and the effective bit-width usually exceeds 2 bits. We introduce a saliency-guided mixed-precision PTQ framework that achieves an average bit-width of 1.70 bits while maintaining competitive performance. The proposed method allocates bit-widths across weight groups under a strict total budget, guided by a cross-precision saliency metric. The key innovation is a learnable affine transformation consisting of rotation, scaling, and shifting to align quantization grids with local weight distributions to minimize error. Experiments show that the proposed method matches state-of-the-art low-bit PTQ performance, while reducing the average bit-width by approximately 0.55 bits in Table 1.",
+      "identifiers": [
+        "SemanticScholar:49605b34fc263dc57f0960ae300fac8d03170fe9"
+      ],
+      "semantic_scholar_id": "49605b34fc263dc57f0960ae300fac8d03170fe9",
+      "doi": "10.1109/DCC66757.2026.00082",
+      "canonical_id": "DOI:10.1109/DCC66757.2026.00082",
+      "authors": [
+        "Shuoyu Ma",
+        "Wen-Rui Dai",
+        "Maida Cao",
+        "Shaohui Li",
+        "Zi-Yang Zheng",
+        "Cheng-Lin Li",
+        "Jun-Ni Zou",
+        "Hong-Kai Xiong"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 250,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Dynamic Task Scheduling and Function Orchestration for Serverless LLM",
+      "source_url": "https://doi.org/10.1109/HPSR68369.2026.11615182",
+      "year": 2026,
+      "published": "2026-06-01",
+      "venue": "International Conference on High Performance Switching and Routing",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Serverless Computing has become the dominant paradigm for cloud providers to deploy applications due to its inherent convenient resource management. However, modern serverless workloads e.g., Large Language Model inference, require significant resources and are prone to latency violations especially under bursty traffic patterns. Although traditional autoscaling and task scheduling mechanisms provide adequate performance, they often lead to inefficient utilization of resources. In this paper, we propose a dynamic task scheduling and autoscaling framework for serverless LLM inference workloads that is built on top of Knative. The proposed framework employs the Additive Increase Multiplicative Decrease admission control algorithm to dynamically dispatch incoming requests towards different function configurations. Moreover, an optimization problem is formulated to determine the optimal function configuration to satisfy SLA constraints while also minimizing deployment cost. The scheduling parameters are dynamically adapted based on the theoretical guarantees of prior works, enabling stable performance and responsive resource allocation under dynamic workloads. We evaluate our approach using an LLM-inference application and compare it against baseline scheduling and autoscaling strategies. Experimental results demonstrate that our solution results in only 0.19% SLA violations throughout an experiment with realistic serverless trace, while significantly decreasing the required vCPUs, i.e., 32% less average vCPUs compared to the second best solution. These results highlight its effectiveness for managing resource-intensive LLM inference in serverless environments.",
+      "identifiers": [
+        "SemanticScholar:d1fb457984eaa1d439f324e6c6ece6d801ee9dc4"
+      ],
+      "semantic_scholar_id": "d1fb457984eaa1d439f324e6c6ece6d801ee9dc4",
+      "doi": "10.1109/HPSR68369.2026.11615182",
+      "canonical_id": "DOI:10.1109/HPSR68369.2026.11615182",
+      "authors": [
+        "Myrsini Kellari",
+        "Christina Diamanti",
+        "Dimitrios Spatharakis",
+        "A. Leivadeas",
+        "S. Papavassiliou"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 181,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.1109/lca.2025.3559738",
+      "identity_tokens": [
+        "id:DOI:10.1109/lca.2025.3559738",
+        "id:SemanticScholar:c33782a52fd4d20ee223f027c6babecc727c48f2",
+        "title:pyramid accelerating llm inference with crosslevel processinginmemory",
+        "url:https://doi.org/10.1109/LCA.2025.3559738"
+      ],
+      "record": {
+        "title": "Pyramid: Accelerating LLM Inference With Cross-Level Processing-in-Memory",
+        "source_url": "https://doi.org/10.1109/LCA.2025.3559738",
+        "year": 2025,
+        "published": "2025-01-01",
+        "venue": "IEEE computer architecture letters",
+        "citation_count": 10,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Integrating processing-in-memory (PIM) with GPUs accelerates large language model (LLM) inference, but existing GPU-PIM systems encounter several challenges. While GPUs excel in large general matrix-matrix multiplications (GEMM), they struggle with small-scale operations better suited for PIM, which currently cannot handle them independently. Additionally, the computational demands of activation operations exceed the capabilities of current PIM technologies, leading to excessive data movement between the GPU and memory. PIM's potential for general matrix-vector multiplications (GEMV) is also limited by insufficient support for fine-grained parallelism. To address these issues, we propose Pyramid, a novel GPU-PIM system that optimizes PIM for LLM inference by strategically allocating cross-level computational resources within PIM to meet diverse needs and leveraging the strengths of both technologies. Evaluation results demonstrate that Pyramid outperforms existing systems like NeuPIM, AiM, and AttAcc by factors of 2.31×, <inline-formula><tex-math notation=\"LaTeX\">$1.91\\times$</tex-math><alternatives><mml:math><mml:mrow><mml:mn>1</mml:mn><mml:mo>.</mml:mo><mml:mn>91</mml:mn><mml:mo>×</mml:mo></mml:mrow></mml:math><inline-graphic xlink:href=\"chen-ieq1-3559738.gif\"/></alternatives></inline-formula>, and <inline-formula><tex-math notation=\"LaTeX\">$1.72\\times$</tex-math><alternatives><mml:math><mml:mrow><mml:mn>1</mml:mn><mml:mo>.</mml:mo><mml:mn>72</mml:mn><mml:mo>×</mml:mo></mml:mrow></mml:math><inline-graphic xlink:href=\"chen-ieq2-3559738.gif\"/></alternatives></inline-formula>, respectively.",
+        "identifiers": [
+          "SemanticScholar:c33782a52fd4d20ee223f027c6babecc727c48f2"
+        ],
+        "semantic_scholar_id": "c33782a52fd4d20ee223f027c6babecc727c48f2",
+        "doi": "10.1109/LCA.2025.3559738",
+        "canonical_id": "DOI:10.1109/LCA.2025.3559738",
+        "authors": [
+          "Liang Yan",
+          "Xiao-Yang Lu",
+          "Xiao-Ming Chen",
+          "Yin-He Han",
+          "Xian-He Sun"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 10,
+          "citation_count": 10,
+          "total": 10,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 697,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/wacv61042.2026.00112",
+      "identity_tokens": [
+        "id:DOI:10.1109/wacv61042.2026.00112",
+        "id:SemanticScholar:945f51c0399148a944e3f6a38bb2b69b93f6a595",
+        "title:mrpruner trainingfree multiresolution visual token pruning for multimodal large language models",
+        "url:https://doi.org/10.1109/WACV61042.2026.00112"
+      ],
+      "record": {
+        "title": "MR-Pruner: Training-free Multi-resolution Visual Token Pruning for Multi-modal Large Language Models",
+        "source_url": "https://doi.org/10.1109/WACV61042.2026.00112",
+        "year": 2026,
+        "published": "2026-03-06",
+        "venue": "IEEE Workshop/Winter Conference on Applications of Computer Vision",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large Language Models (LLMs) extended to multi-modal inputs have led to Multi-modal LLMs (MLLMs) that perform strongly on vision-language tasks. Recent MLLMs adopt multi-resolution inputs to capture both global context and local details, but this substantially increases visual tokens and computational cost. Existing pruning methods reduce redundancy but are designed for single-resolution settings, overlooking the characteristics of multi-resolution tokens. We observe two key properties: tokens from different resolutions follow distinct distributions of information content, and tokens across resolutions exhibit mutual complementarity, such that pruning one type can often be compensated by the other. Based on this observation, we propose Multi-Resolution Token Pruning method (MR-Pruner), a training-free, graph-based pruning framework for multi-resolution MLLMs. MR-Pruner incorporates three components—Intra-resolution, Cross-resolution Token Scoring, and Informativeness-aware Token Pruning—that adaptively allocate pruning ratios and facilitate information propagation across resolutions. Experiments on eight benchmarks show that MR-Pruner achieves superior efficiency–performance trade-offs. For example, when only 10% of the visual tokens are retained, it leads to an average performance degradation of 3.6%. For reproducibility, the source code is available at https://github.com/gooriiie/MR-Pruner.",
+        "identifiers": [
+          "SemanticScholar:945f51c0399148a944e3f6a38bb2b69b93f6a595"
+        ],
+        "semantic_scholar_id": "945f51c0399148a944e3f6a38bb2b69b93f6a595",
+        "doi": "10.1109/WACV61042.2026.00112",
+        "canonical_id": "DOI:10.1109/WACV61042.2026.00112",
+        "authors": [
+          "Seunghoon Han",
+          "Hyewon Lee",
+          "Soyoung Park",
+          "Jong-Ryul Lee",
+          "Sung-Su Lim"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 268,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1145/3819836.3819894",
+      "identity_tokens": [
+        "id:DOI:10.1145/3819836.3819894",
+        "id:SemanticScholar:739243031096082bb2120ff3b53a8e1abb8ca025",
+        "title:anomalyaware resource scheduling in llm inference serving",
+        "url:https://doi.org/10.1145/3819836.3819894"
+      ],
+      "record": {
+        "title": "Anomaly-Aware Resource Scheduling in LLM Inference & Serving",
+        "source_url": "https://doi.org/10.1145/3819836.3819894",
+        "year": 2026,
+        "published": "2026-03-13",
+        "venue": "Proceedings of the 2026 5th International Conference on Cyber Security, Artificial Intelligence and Digital Economy",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large Language Model (LLM) inference services face significant operational challenges where resource utilization and service quality are critically impacted by anomalies including long-tail requests, hardware failures, and traffic spikes. This paper presents ARES, an anomaly-aware resource scheduling system that implements real-time detection, adaptive scheduling, and automated failover mechanisms. Production deployment shows 43% P99 latency improvement, 67% SLA violation reduction, and 28% cost decrease compared to baseline schedulers.",
+        "identifiers": [
+          "SemanticScholar:739243031096082bb2120ff3b53a8e1abb8ca025"
+        ],
+        "semantic_scholar_id": "739243031096082bb2120ff3b53a8e1abb8ca025",
+        "doi": "10.1145/3819836.3819894",
+        "canonical_id": "DOI:10.1145/3819836.3819894",
+        "authors": [
+          "Ming-Xuan Tao"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 261,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/dcc66757.2026.00082",
+      "identity_tokens": [
+        "id:DOI:10.1109/dcc66757.2026.00082",
+        "id:SemanticScholar:49605b34fc263dc57f0960ae300fac8d03170fe9",
+        "title:pushing bitwidth limits in llm quantization with saliencyguided mixprecision allocation and learnable affine transformation",
+        "url:https://doi.org/10.1109/DCC66757.2026.00082"
+      ],
+      "record": {
+        "title": "Pushing Bit-Width Limits in LLM Quantization with Saliency-Guided Mix-Precision Allocation and Learnable Affine Transformation",
+        "source_url": "https://doi.org/10.1109/DCC66757.2026.00082",
+        "year": 2026,
+        "published": "2026-03-24",
+        "venue": "Data Compression Conference",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Despite strong generalization ability, large language models (LLMs) are resource-intensive to deploy. Post-training quantization (PTQ) effectively compresses pretrained LLMs without retraining. Although recent studies target extremely low-bit quantization, most methods rely on extra parameters and the effective bit-width usually exceeds 2 bits. We introduce a saliency-guided mixed-precision PTQ framework that achieves an average bit-width of 1.70 bits while maintaining competitive performance. The proposed method allocates bit-widths across weight groups under a strict total budget, guided by a cross-precision saliency metric. The key innovation is a learnable affine transformation consisting of rotation, scaling, and shifting to align quantization grids with local weight distributions to minimize error. Experiments show that the proposed method matches state-of-the-art low-bit PTQ performance, while reducing the average bit-width by approximately 0.55 bits in Table 1.",
+        "identifiers": [
+          "SemanticScholar:49605b34fc263dc57f0960ae300fac8d03170fe9"
+        ],
+        "semantic_scholar_id": "49605b34fc263dc57f0960ae300fac8d03170fe9",
+        "doi": "10.1109/DCC66757.2026.00082",
+        "canonical_id": "DOI:10.1109/DCC66757.2026.00082",
+        "authors": [
+          "Shuoyu Ma",
+          "Wen-Rui Dai",
+          "Maida Cao",
+          "Shaohui Li",
+          "Zi-Yang Zheng",
+          "Cheng-Lin Li",
+          "Jun-Ni Zou",
+          "Hong-Kai Xiong"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 250,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/hpsr68369.2026.11615182",
+      "identity_tokens": [
+        "id:DOI:10.1109/hpsr68369.2026.11615182",
+        "id:SemanticScholar:d1fb457984eaa1d439f324e6c6ece6d801ee9dc4",
+        "title:dynamic task scheduling and function orchestration for serverless llm",
+        "url:https://doi.org/10.1109/HPSR68369.2026.11615182"
+      ],
+      "record": {
+        "title": "Dynamic Task Scheduling and Function Orchestration for Serverless LLM",
+        "source_url": "https://doi.org/10.1109/HPSR68369.2026.11615182",
+        "year": 2026,
+        "published": "2026-06-01",
+        "venue": "International Conference on High Performance Switching and Routing",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Serverless Computing has become the dominant paradigm for cloud providers to deploy applications due to its inherent convenient resource management. However, modern serverless workloads e.g., Large Language Model inference, require significant resources and are prone to latency violations especially under bursty traffic patterns. Although traditional autoscaling and task scheduling mechanisms provide adequate performance, they often lead to inefficient utilization of resources. In this paper, we propose a dynamic task scheduling and autoscaling framework for serverless LLM inference workloads that is built on top of Knative. The proposed framework employs the Additive Increase Multiplicative Decrease admission control algorithm to dynamically dispatch incoming requests towards different function configurations. Moreover, an optimization problem is formulated to determine the optimal function configuration to satisfy SLA constraints while also minimizing deployment cost. The scheduling parameters are dynamically adapted based on the theoretical guarantees of prior works, enabling stable performance and responsive resource allocation under dynamic workloads. We evaluate our approach using an LLM-inference application and compare it against baseline scheduling and autoscaling strategies. Experimental results demonstrate that our solution results in only 0.19% SLA violations throughout an experiment with realistic serverless trace, while significantly decreasing the required vCPUs, i.e., 32% less average vCPUs compared to the second best solution. These results highlight its effectiveness for managing resource-intensive LLM inference in serverless environments.",
+        "identifiers": [
+          "SemanticScholar:d1fb457984eaa1d439f324e6c6ece6d801ee9dc4"
+        ],
+        "semantic_scholar_id": "d1fb457984eaa1d439f324e6c6ece6d801ee9dc4",
+        "doi": "10.1109/HPSR68369.2026.11615182",
+        "canonical_id": "DOI:10.1109/HPSR68369.2026.11615182",
+        "authors": [
+          "Myrsini Kellari",
+          "Christina Diamanti",
+          "Dimitrios Spatharakis",
+          "A. Leivadeas",
+          "S. Papavassiliou"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 181,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:cb0def2a7c77da6706458c80f14888c2f09db33c437650011300e2a7306f979a",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
