@@ -5,7 +5,7 @@
 MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり、この系統では主にTransformer本体の実行深度や処理対象tokenを動的に変える。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（255本）
+## 自動生成の論文一覧（256本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/04-conditional-computation/)
 
@@ -527,6 +527,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 - **2026-03 · [Dynamic Token Compression for Efficient Video Understanding through Reinforcement Learning](2026-2603.26365-dynamic-token-compression-for-efficient-video-understanding-through-rein.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   フレーム間残差を驚きの信号として使う軽量な方策網に、品質と疎さの報酬による強化学習と疑似動画から実動画への段階的学習でトークンの残し方を学ばせ、強い圧縮でも無圧縮並み以上の品質と16倍の入力処理高速化を得た。
+
+- **2026-03 · [Dynamic sparsity in tree-structured feed-forward layers at scale](2026-2604.08565-dynamic-sparsity-in-tree-structured-feed-forward-layers-at-scale.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  二分木の硬いルーティングでトークンごとに1経路だけを計算するFFF層が、10億パラメータ超の言語モデルでも密な層と同等の品質を保つことと、学習中に経路が自動で枝刈りされる現象を示した大規模検証。
 
 - **2026-03 · [Balancing Saliency and Coverage: Semantic Prominence-Aware Budgeting for Visual Token Compression in VLMs](2026-2603.14892-balancing-saliency-and-coverage-semantic-prominence-aware-budgeting-for-.md)**  
   実装：[✓](https://github.com/jayaylee/PromPrune) ・ リポジトリ内被引用：0  

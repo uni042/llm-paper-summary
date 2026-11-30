@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "015f27316c1148a1fcfc3f12d7c64a17dec4e813",
+  "base_commit": "7306edb04f7f7baa72d04205b4b10f6779755310",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -909,6 +909,8 @@
     "2026-2603.28795-stepcache-step-level-reuse-with-lightweight-verification-and-selective-p.json",
     "2026-2603.29437-segpruner-semantic-geometric-visual-token-pruner-for-3d-question-answering.json",
     "2026-2603.29813-compiling-code-llms-into-lightweight-executables.json",
+    "2026-2603.29913-sisa-a-scale-in-systolic-array-for-gemm-acceleration.json",
+    "2026-2604.00028-sequence-aware-split-heuristic-to-mitigate-sm-underutilization-in-flashattention-3-low-head-count-decoding.json",
     "2026-2604.00136-paretobandit-budget-paced-adaptive-routing-for-non-stationary-llm-serving.json",
     "2026-2604.00317-from-skew-to-symmetry-node-interconnect-multi-path-balancing-with-execution-time-planning-for-modern-gpu-clusters.json",
     "2026-2604.00754-stochastic-attention-connectome-inspired-randomized-routing-for-expressive-linear-time-attention.json",
@@ -917,6 +919,7 @@
     "2026-2604.01609-swift-svd-theoretical-optimality-meets-practical-efficiency-in-low-rank-llm-compression.json",
     "2026-2604.01881-hieravid-hierarchical-token-pruning-for-fast-video-large-language-models.json",
     "2026-2604.02340-not-all-denoising-steps-are-equal-model-scheduling-for-faster-masked-diffusion-language-models.json",
+    "2026-2604.02556-fast-nf4-dequantization-kernels-for-large-language-model-inference.json",
     "2026-2604.02570-wsvd-weighted-low-rank-approximation-for-fast-and-efficient-execution-of-low-precision-vision-language-models.json",
     "2026-2604.02816-qapruner-quantization-aware-vision-token-pruning-for-multimodal-large-language-models.json",
     "2026-2604.02945-msao-adaptive-modality-sparsity-aware-offloading-with-edge-cloud-collaboration-for-efficient-multimodal-llm-inference.json",
@@ -924,6 +927,7 @@
     "2026-2604.03950-diagonal-tiled-mixed-precision-attention-for-efficient-low-bit-mxfp-inference.json",
     "2026-2604.04493-slab-sparse-lowrank-binary-decomposition-for-efficient-large-language-models.json",
     "2026-2604.04701-muxq-mixed-to-uniform-precision-matrix-quantization-via-low-rank-outlier-decomposition.json",
+    "2026-2604.04783-gpu-acceleration-of-tfhe-based-high-precision-nonlinear-layers-for-encrypted-llm-inference.json",
     "2026-2604.04930-early-stopping-for-large-reasoning-models-via-confidence-dynamics.json",
     "2026-2604.04972-rcp-representation-consistency-pruner-for-mitigating-distribution-shift-in-large-vision-language-models.json",
     "2026-2604.05250-dualdiffusion-a-speculative-decoding-strategy-for-masked-diffusion-models.json",
@@ -937,6 +941,7 @@
     "2026-2604.07173-infinilora-disaggregated-multi-lora-serving.json",
     "2026-2604.07526-from-llm-to-silicon-rl-driven-asic-architecture-exploration-for-on-device-ai-inference.json",
     "2026-2604.07716-breaking-the-kv-cache-bottleneck-fan-duality-model-achieves-o-1-decode-memory-with-superior-associative-recall.json",
+    "2026-2604.08565-dynamic-sparsity-in-tree-structured-feed-forward-layers-at-scale.json",
     "2026-2604.08964-breaking-block-boundaries-anchor-based-history-stable-decoding-for-diffusion-large-language-models.json",
     "2026-2604.09150-think-less-know-more-state-aware-reasoning-compression-with-knowledge-gu.json",
     "2026-2604.09377-task-aware-llm-routing-with-multi-level-task-profile-guided-data-synthesis-for-cold-start.json",
@@ -59782,6 +59787,51 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2603.29913": {
+      "order": [
+        "2026-11-30T07:26:14+00:00",
+        "2026-2603.29913-sisa-a-scale-in-systolic-array-for-gemm-acceleration.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2604.00028": {
+      "order": [
+        "2026-11-30T07:27:13+00:00",
+        "2026-2604.00028-sequence-aware-split-heuristic-to-mitigate-sm-underutilization-in-flashattention-3-low-head-count-decoding.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2604.02556": {
+      "order": [
+        "2026-11-30T07:28:13+00:00",
+        "2026-2604.02556-fast-nf4-dequantization-kernels-for-large-language-model-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2604.04783": {
+      "order": [
+        "2026-11-30T07:29:14+00:00",
+        "2026-2604.04783-gpu-acceleration-of-tfhe-based-high-precision-nonlinear-layers-for-encrypted-llm-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2604.08565": {
+      "order": [
+        "2026-11-30T07:30:14+00:00",
+        "2026-2604.08565-dynamic-sparsity-in-tree-structured-feed-forward-layers-at-scale.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -74922,6 +74972,21 @@
     "arxiv:2603.26556": [
       "papers/inference/19-inference-evaluation-benchmarking/2026-2603.26556-when-perplexity-lies-generation-focused-distillation-of-hybrid-sequence-.md",
       "papers/inference/19-inference-evaluation-benchmarking/2026-2603.26556-when-perplexity-lies-generation-focused-distillation-of-hybrid-sequence-.md"
+    ],
+    "arxiv:2603.29913": [
+      "papers/inference/15-inference-simulation-emulation/2026-2603.29913-sisa-a-scale-in-systolic-array-for-gemm-acceleration.md"
+    ],
+    "arxiv:2604.00028": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2604.00028-sequence-aware-split-heuristic-to-mitigate-sm-underutilization-in-flasha.md"
+    ],
+    "arxiv:2604.02556": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2604.02556-fast-nf4-dequantization-kernels-for-large-language-model-inference.md"
+    ],
+    "arxiv:2604.04783": [
+      "papers/inference/99-other-inference-systems/2026-2604.04783-gpu-acceleration-of-tfhe-based-high-precision-nonlinear-layers-for-encry.md"
+    ],
+    "arxiv:2604.08565": [
+      "papers/inference/04-conditional-computation/2026-2604.08565-dynamic-sparsity-in-tree-structured-feed-forward-layers-at-scale.md"
     ]
   }
 }

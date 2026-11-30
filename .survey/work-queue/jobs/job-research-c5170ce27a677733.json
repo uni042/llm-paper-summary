@@ -35,10 +35,15 @@
   "selection_reason": "FlashAttention-3の低ヘッド数デコードで生じるSM遊休に対し、系列長だけでなく系列分割可否を再判定するsequence-aware splitヒューリスティクスを提案し、デコードカーネル効率を21〜24%改善したと一次要旨で確認でき、注意カーネルの推論最適化へ直接貢献する。",
   "semantic_scholar_id": "6f0921d4474f2cb4e29719885d48b3acd0005593",
   "source_url": "https://arxiv.org/abs/2604.00028",
-  "status": "ready",
+  "status": "superseded",
   "title": "Sequence-Aware Split Heuristic to Mitigate SM Underutilization in FlashAttention-3 Low-Head-Count Decoding",
   "type": "research",
   "venue": "arXiv.org",
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-11-30T07:31:52+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/09-kernel-runtime-compilation/2026-2604.00028-sequence-aware-split-heuristic-to-mitigate-sm-underutilization-in-flasha.md",
+  "represented_canonical_id": "arXiv:2604.00028",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

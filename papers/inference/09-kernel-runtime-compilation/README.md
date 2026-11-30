@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（392本）
+## 自動生成の論文一覧（394本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -882,6 +882,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：0  
   本論文は、性能と価格の異なるGPUが混在するクラスタで、モデルのフェーズやTransformerブロックより細かいCUDAカーネル単位に処理を配置する推論実行基盤を提案する。
 
+- **2026-04 · [Fast NF4 Dequantization Kernels for Large Language Model Inference](2026-2604.02556-fast-nf4-dequantization-kernels-for-large-language-model-inference.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  NF4の16要素の参照表を共有メモリへ載せ替え、木構造の分岐による添字計算をビット演算の直接添字へ置き換えることで、逆量子化カーネルを2.0から2.2倍、推論全体を最大1.54倍速くした、出力がビット単位で一致する無損失なカーネル最適化。
+
 - **2026-04 · [Fast Cross-Operator Optimization of Attention Dataflow](2026-2604.03446-fast-cross-operator-optimization-of-attention-dataflow.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   中間の注意得点行列を外部DRAMへ書き戻すと大量のメモリ転送が生じるため、複数演算を融合し、オンチップの小さなバッファで部分結果を保持することが重要になる。MMEE（Matrix Multiplication Encoded Enumeration、行列積符号化列挙）は、この探索空間を解析式と行列演算で高速に評価する手法である。
@@ -921,6 +925,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-03 · [TiledAttention: a CUDA Tile SDPA Kernel for PyTorch](2026-2603.01960-tiledattention-a-cuda-tile-sdpa-kernel-for-pytorch.md)**  
   実装：[✓](https://github.com/thisistaimur/TiledAttention) ・ リポジトリ内被引用：0  
   オンラインソフトマックス型SDPAをcuTile Pythonで実装し、タイル等のスケジュールをPythonから直接いじれるようにしたPyTorch向けカーネル基盤。本番融合カーネルには平均0.632倍と及ばないが非融合経路には14倍以上速く、形状ごとの勝敗地図まで含めて再現可能な形で提示する。
+
+- **2026-03 · [Sequence-Aware Split Heuristic to Mitigate SM Underutilization in FlashAttention-3 Low-Head-Count Decoding](2026-2604.00028-sequence-aware-split-heuristic-to-mitigate-sm-underutilization-in-flasha.md)**  
+  実装：[✓](https://github.com/mllopartbsc/fa3-heuristic-fix) ・ リポジトリ内被引用：0  
+  FlashAttention-3の系列長だけを見る分割ガードを、タイル総数も見る条件へ直し、低ヘッド数デコードの境界条件で系列分割を有効にすることで、メタデータ経路のカーネル効率を21〜24%改善した。
 
 - **2026-03 · [RSR-core: A High-Performance Engine for Low-Bit Matrix-Vector Multiplication](2026-2603.27462-rsr-core-a-high-performance-engine-for-low-bit-matrix-vector-multiplicat.md)**  
   実装：[✓](https://github.com/UIC-InDeXLab/RSR-core) ・ リポジトリ内被引用：0  
@@ -1351,7 +1359,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 ### 3年前（2023-12〜2024-11）
 
 - **2024-07 · [FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision](2024-2407.08608-flashattention-3-fast-and-accurate-attention-with-asynchrony-and-low-pre.md)**  
-  実装：[✓](https://github.com/Dao-AILab/flash-attention) ・ リポジトリ内被引用：241  
+  実装：[✓](https://github.com/Dao-AILab/flash-attention) ・ リポジトリ内被引用：242  
   従来のFlashAttention系列は、注意重みの巨大な中間行列を高帯域メモリ（HBM）に書き戻さず、共有メモリとレジスタ内でタイルごとに処理することでメモリ転送を削減した。
 
 - **2024-04 · [PyTorch 2: Faster Machine Learning Through Dynamic Python Bytecode Transformation and Graph Compilation](2024-d5ec11366816-pytorch-2-faster-machine-learning-through-dynamic-python-bytecode-transf.md)**  

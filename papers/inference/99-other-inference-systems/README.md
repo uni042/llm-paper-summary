@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（938本）
+## 自動生成の論文一覧（939本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -1581,6 +1581,10 @@
 - **2026-04 · [Integrated Electro-Optic Attention Nonlinearities for Transformers](2026-2604.09512-integrated-electro-optic-attention-nonlinearities-for-transformers.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   この論文は、非線形関数をデジタル回路で近似する代わりに、光の干渉に伴う電圧と透過光強度の非線形関係を演算として利用する方式を提案する。
+
+- **2026-04 · [GPU Acceleration of TFHE-Based High-Precision Nonlinear Layers for Encrypted LLM Inference](2026-2604.04783-gpu-acceleration-of-tfhe-based-high-precision-nonlinear-layers-for-encry.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  TFHEのルックアップ評価に数値的な補正を組み合わせて精度の上限を超え、指数・GELU・逆平方根からSoftmax・LayerNorm・GELU層を構成し、PBSのバッチ分割でGPUへ載せることで、暗号化LLM推論の非線形層をCPU比で最大17.05倍高速化した研究。
 
 - **2026-04 · [Folding Tensor and Sequence Parallelism for Memory-Efficient Transformers](2026-2604.26294-folding-tensor-and-sequence-parallelism-for-memory-efficient-transformer.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -3603,7 +3607,7 @@
 ### 5年前（2021-12〜2022-11）
 
 - **2022-06 · [DeepSpeed Inference: Enabling Efficient Inference of Transformer Models at Unprecedented Scale](2022-2207.00032-deepspeed-inference-enabling-efficient-inference-of-transformer-models-at-unprecedented-scale.md)**  
-  実装：[✓](https://github.com/microsoft/DeepSpeed) ・ リポジトリ内被引用：215  
+  実装：[✓](https://github.com/microsoft/DeepSpeed) ・ リポジトリ内被引用：216  
   単一の量子化方式や一種類の並列化を万能解とせず、GPU内実行向けのDeepSpeed Transformerと、CPU主記憶・NVMeを使うZeRO-Inferenceという二つの経路を組み合わせる。
 
 - **2022-02 · [ST-MoE: Designing Stable and Transferable Sparse Expert Models](2022-2202.08906-st-moe-designing-stable-and-transferable-sparse-expert-models.md)**  
