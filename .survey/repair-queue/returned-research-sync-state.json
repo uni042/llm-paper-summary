@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "7be68f090cfa67118e24e72800793be5014a2c94",
+  "base_commit": "9b7d3e6bd38fa2507202228a8b16cced00b906dd",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -577,8 +577,10 @@
     "2025-2510.22936-ppe-positional-preservation-embedding-for-token-compression-in-multimodal-large-language-models.json",
     "2025-2510.23652-the-structural-scalpel-automated-contiguous-layer-pruning-for-large-language-models.json",
     "2025-2510.24390-improving-llm-reasoning-via-dependency-aware-query-decomposition-and-logic-parallel-content-expansion.json",
+    "2025-2510.24940-semcot-accelerating-chain-of-thought-reasoning-through-semantically-aligned-implicit-tokens.json",
     "2025-2510.25977-neuronmlp-efficient-llm-inference-via-singular-value-decomposition-compression-and-tiling-on-aws-trainium.json",
     "2025-2510.26446-1-1-2-a-synergistic-sparse-and-low-rank-compression-method-for-large-language-models.json",
+    "2025-2510.26697-the-end-of-manual-decoding-towards-truly-end-to-end-language-models.json",
     "2025-2511.00315-language-modeling-with-factorization-memory.json",
     "2025-2511.00536-word-salad-chopper-reasoning-models-waste-a-ton-of-decoding-budget-on-useless-repetitions-self-knowingly.json",
     "2025-2511.02043-flashlight-pytorch-compiler-extensions-to-accelerate-attention-variants.json",
@@ -625,6 +627,7 @@
     "2025-2512.09304-racam-enhancing-dram-with-reuse-aware-computation-and-automated-mapping-for-ml-inference.json",
     "2025-2512.09927-token-expand-merge-training-free-token-compression-for-vision-language-action-models.json",
     "2025-2512.10922-sparseswaps-tractable-llm-pruning-mask-refinement-at-scale.json",
+    "2025-2512.10990-dora-qoe-aware-hybrid-parallelism-for-distributed-edge-ai.json",
     "2025-2512.11135-network-and-compiler-optimizations-for-efficient-linear-algebra-kernels-in-private-transformer-inference.json",
     "2025-2512.11221-adaptive-soft-rolling-kv-freeze-with-entropy-guided-recovery-sublinear-memory-growth-for-efficient-llm-inference.json",
     "2025-2512.11411-sliced-relu-attention-quasi-linear-contextual-expressivity-via-sorting.json",
@@ -646,6 +649,7 @@
     "2025-2512.20198-designing-spatial-architectures-for-sparse-attention-star-accelerator-via-cross-stage-tiling.json",
     "2025-2512.20276-actionflow-a-pipelined-action-acceleration-for-vision-language-models-on-edge.json",
     "2025-2512.20636-data-free-pruning-of-self-attention-layers-in-llms.json",
+    "2025-2512.20687-photon-hierarchical-autoregressive-modeling-for-lightspeed-and-memory-efficient-language-generation.json",
     "2025-2512.20839-input-adaptive-visual-preprocessing-for-efficient-fast-vision-language-model-inference.json",
     "2025-2512.20861-memory-efficient-acceleration-of-block-low-rank-foundation-models-on-resource-constrained-gpus.json",
     "2025-2512.21309-a-plan-reuse-mechanism-for-llm-driven-agent.json",
@@ -657,6 +661,7 @@
     "2025-2512.23310-splitwise-collaborative-edgecloud-inference-for-llms-via-lyapunov-assisted-drl.json",
     "2025-2601.11577-computation-bandwidth-memory-trade-offs-a-unified-paradigm-for-ai-infras.json",
     "2025-2601.14260-end-to-end-transformer-acceleration-through-processing-in-memory-architectures.json",
+    "2025-2a28533f06a9-improving-efficiency-in-large-language-models-via-extendable-block-floating-point-representation.json",
     "2025-350ca60c84cd-resource-multiplexing-in-tuning-and-serving-large-language-models.json",
     "2025-39681c9463ae-mppq-enhancing-post-training-quantization-for-llms-via-mixed-supervision-proxy-rounding-and-pre-searching.json",
     "2025-3b8e234e37c9-hape-hardware-aware-llm-pruning-for-efficient-on-device-inference-optimization.json",
@@ -59505,6 +59510,78 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2510.24940": {
+      "order": [
+        "2026-11-30T06:43:42+00:00",
+        "2025-2510.24940-semcot-accelerating-chain-of-thought-reasoning-through-semantically-aligned-implicit-tokens.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2510.26697": {
+      "order": [
+        "2026-11-30T06:44:38+00:00",
+        "2025-2510.26697-the-end-of-manual-decoding-towards-truly-end-to-end-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2512.10990": {
+      "order": [
+        "2026-11-30T06:45:33+00:00",
+        "2025-2512.10990-dora-qoe-aware-hybrid-parallelism-for-distributed-edge-ai.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2512.20687": {
+      "order": [
+        "2026-11-30T06:45:34+00:00",
+        "2025-2512.20687-photon-hierarchical-autoregressive-modeling-for-lightspeed-and-memory-efficient-language-generation.json"
+      ],
+      "status": "blocked_quality",
+      "result": {
+        "schema_version": 1,
+        "artifact_type": "research",
+        "status": "blocked_quality",
+        "source_sha256": "8d20685ece35e47fbf653bba0c7594801c289883b72d364bbe6ca308ccf42353",
+        "normalized_source_sha256": null,
+        "japanese_normalized": false,
+        "blocked_path": ".survey/import-inbox/blocked/research/2025-2512.20687-photon-hierarchical-autoregressive-modeling-for-lightspeed-and-memory-efficient-language-generation.md",
+        "canonical_id": "arXiv:2512.20687",
+        "worker_completed_at": "2026-11-30T13:43:53+09:00",
+        "worker_run_key": "muse-20261130-c1b5-w1",
+        "quality_metrics": {
+          "quality_gate_version": "2026-10-07-v1",
+          "body_chars": 4425,
+          "body_paragraphs": 18,
+          "method_chars": 1484,
+          "method_paragraphs": 4,
+          "evaluation_chars": 495,
+          "limitation_chars": 300,
+          "insufficiency_flags": [
+            "評価説明量 495 < 500"
+          ]
+        },
+        "failures": [
+          "説明不足トリガー: 評価説明量 495 < 500"
+        ],
+        "processed_at": "2026-11-30T06:45:34+00:00"
+      },
+      "return_count": 1
+    },
+    "DOI:10.18653/v1/2025.findings-acl.768": {
+      "order": [
+        "2026-11-30T06:46:29+00:00",
+        "2025-2a28533f06a9-improving-efficiency-in-large-language-models-via-extendable-block-floating-point-representation.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -74549,6 +74626,18 @@
     "arxiv:2510.22936": [
       "papers/inference/99-other-inference-systems/2025-2510.22936-ppe-positional-preservation-embedding-for-token-compression-in-multimoda.md",
       "papers/inference/99-other-inference-systems/2025-2510.22936-ppe-positional-preservation-embedding-for-token-compression-in-multimoda.md"
+    ],
+    "arxiv:2510.24940": [
+      "papers/inference/99-other-inference-systems/2025-2510.24940-semcot-accelerating-chain-of-thought-reasoning-through-semantically-alig.md"
+    ],
+    "arxiv:2510.26697": [
+      "papers/inference/19-inference-evaluation-benchmarking/2025-2510.26697-the-end-of-manual-decoding-towards-truly-end-to-end-language-models.md"
+    ],
+    "arxiv:2512.10990": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2512.10990-dora-qoe-aware-hybrid-parallelism-for-distributed-edge-ai.md"
+    ],
+    "doi:10.18653/v1/2025.findings-acl.768": [
+      "papers/inference/15-inference-simulation-emulation/2025-2a28533f06a9-improving-efficiency-in-large-language-models-via-extendable-block-float.md"
     ]
   }
 }

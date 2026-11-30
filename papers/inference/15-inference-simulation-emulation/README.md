@@ -23,7 +23,7 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - [09-kernel-runtime-compilation](../09-kernel-runtime-compilation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（146本）
+## 自動生成の論文一覧（147本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/15-inference-simulation-emulation/)
 
@@ -499,6 +499,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2025-07 · [Temporal-Aware GPU Resource Allocation for Distributed LLM Inference via Reinforcement Learning](2025-2507.10259-temporal-aware-gpu-resource-allocation-for-distributed-llm-inference-via.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   複数の地域に分散したGPUサーバーへ推論要求を割り当てるとき、現在の空き容量だけを見て最も速そうなサーバーを選ぶと、需要の増加に遅れて起動するサーバーや、短時間で頻繁に移動する要求が生まれる。
+
+- **2025-07 · [Improving Efficiency in Large Language Models via Extendable Block Floating Point Representation](2025-2a28533f06a9-improving-efficiency-in-large-language-models-via-extendable-block-float.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  低ビットBFPの外れ値問題を、共有指数の下位ビットを仮数の最下位ビットへ埋め込んで指数幅を実質的に広げるEESで解き、追加保存なしにダイナミックレンジを広げ、FP16比で平均13.6倍のエネルギー効率を得た量子化表現。
 
 - **2025-07 · [Hybrid Systolic Array Accelerator with Optimized Dataflow for Edge Large Language Model Inference](2025-2507.09010-hybrid-systolic-array-accelerator-with-optimized-dataflow-for-edge-large.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

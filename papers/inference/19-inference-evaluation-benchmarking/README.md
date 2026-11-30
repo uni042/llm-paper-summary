@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（319本）
+## 自動生成の論文一覧（320本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -1043,6 +1043,10 @@
 - **2025-11 · [Analyzing and Modeling LLM Response Lengths with Extreme Value Theory: Anchoring Effects and Hybrid Distributions](2025-a08ef62fbe5d-analyzing-and-modeling-llm-response-lengths-with-extreme-value-theory-an.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   要求ごとの出力長がばらつくと、短い応答と非常に長い応答が混在し、GPUの連続バッチングやスケジューラの資源配分が難しくなる。
+
+- **2025-10 · [The End of Manual Decoding: Towards Truly End-to-End Language Models](2025-2510.26697-the-end-of-manual-decoding-towards-truly-end-to-end-language-models.md)**  
+  実装：[✓](https://github.com/Zacks917/AutoDeco) ・ リポジトリ内被引用：0  
+  温度とトップpを人手で固定する代わりに、隠れ状態からトークンごとに両者を予測する軽量ヘッドと微分可能なソフトトップpでデコード自体を学習可能にし、遅延増平均1.7%・メモリ増4MBで専門家チューニング並みのPass@1を得たエンドツーエンド生成の方式。
 
 - **2025-10 · [Sparse Query Attention (SQA): A Computationally Efficient Attention Mechanism with Query Heads Reduction](2025-2510.01817-sparse-query-attention-sqa-a-computationally-efficient-attention-mechani.md)**  
   実装：[✓](https://github.com/RxAI-dev/rxnn-Attention) ・ リポジトリ内被引用：0  
