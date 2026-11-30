@@ -35,10 +35,15 @@
   "selection_reason": "FastEは最終読み出し型LLM埋め込みモデルで深層ほど接頭辞状態が圧縮可能になる冗長性を利用し、読み出し位置からの注意スコアで接頭辞状態を順位付けして学習不要にトークン圧縮を行う手法で、埋め込み推論の計算削減に直接貢献する。",
   "semantic_scholar_id": "6bc0685160d66d2d2d4db35b5ff512c833ef967a",
   "source_url": "https://arxiv.org/abs/2609.08407",
-  "status": "ready",
+  "status": "superseded",
   "title": "FastE: Readout-Triggered Token Compression for LLM Embedding Inference",
   "type": "research",
   "venue": "arXiv.org",
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-11-30T00:01:50+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/99-other-inference-systems/2026-2609.08407-faste-readout-triggered-token-compression-for-llm-embedding-inference.md",
+  "represented_canonical_id": "arXiv:2609.08407",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

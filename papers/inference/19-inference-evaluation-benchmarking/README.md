@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（305本）
+## 自動生成の論文一覧（307本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -402,6 +402,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   疑似量子化した射影特徴で視覚トークンを選び、同じ選択で量子化調整を行う共同設計により、4ビット化と88.9パーセント枝刈りを併用しても性能を保ちながら推論を2.8倍速くする方式。
 
+- **2026-09 · [Not All AI Agents Are Equal: Characterizing Resource and Performance Dynamics](2026-2609.19947-not-all-ai-agents-are-equal-characterizing-resource-and-performance-dyna.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  LLMエージェントの遅延とローカル資源需要はタスクで全く異なり、RAQAはCPUと常駐メモリ、Web検索は遠隔待ち、コーディングはディスクI/Oが律速になり得ることを実測で示した特性化研究。観測に基づくアドミッション制御とタスク別CPU配分で混合負荷の平均遅延を最大32%削減した。
+
 - **2026-09 · [Measured Joules, Learned Routes: Learning to Route for Energy-Efficient LLM Serving](2026-2609.23085-measured-joules-learned-routes-learning-to-route-for-energy-efficient-ll.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   9モデルの全候補に全クエリを解かせた実測エネルギー記録からゲート付き順位報酬を作り、小型言語モデルルーターを教師あり微調整とGRPOで学習して、精度をほぼ保ちながら回答エネルギーを約23パーセント下げるルーティング手法。
@@ -481,6 +485,10 @@
 - **2026-08 · [Ripple-Pivot Search: Active Parallel Decoding for Diffusion Large Language Models](2026-2608.11742-ripple-pivot-search-active-parallel-decoding-for-diffusion-large-languag.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   中エントロピーの位置を先に確定する波及効果を使い、ピボット位置と置くトークンの両方を先読みで探す学習不要の探索で、拡散言語モデルの並列デコードを4〜10倍速くする方式。
+
+- **2026-08 · [Reasoning-Aware Compression: Identifying and Protecting Vulnerable Reasoning Circuits for Energy-Efficient LLM Deployment](2026-2609.05512-reasoning-aware-compression-identifying-and-protecting-vulnerable-reason.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  推論モデルの全モジュールを1つずつINT4化して精度低下を測る摂動走査で脆弱な推論回路を特定し、上位だけをFP16へ戻す選択的量子化により、ProofWriterでFP16比+12ポイント・エネルギー9.7%減という両立点を実測した研究。
 
 - **2026-08 · [Pro-Router: Token-Aware Progressive Model Routing with Adaptive Edge-Cloud Collaboration for Efficient Multimodal LLM Inference](2026-2608.28726-pro-router-token-aware-progressive-model-routing-with-adaptive-edge-clou.md)**  
   実装：[✓](https://github.com/xinyuangui2/pro-router) ・ リポジトリ内被引用：0  

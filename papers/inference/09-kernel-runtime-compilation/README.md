@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（379本）
+## 自動生成の論文一覧（380本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -565,6 +565,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-09 · [Exploring the Efficiency of 3D-Stacked AI Chip Architecture for LLM Inference with VOXEL](2026-2604.26821-exploring-the-efficiency-of-3d-stacked-ai-chip-architecture-for-llm-infe.md)**  
   実装：[✓](https://github.com/yiqiliu2/voxelsim) ・ リポジトリ内被引用：0  
   VOXELは、演算コアの上に多数のDRAMバンクを三次元積層したAIチップを対象に、コンパイラが生成する演算配置・データ配置と、分散メモリ・オンチップ通信・熱制約を一体として評価するシミュレータである。性能差の大部分は設計空間を模擬した結果であり、量産シリコンの確定性能として扱わない。
+
+- **2026-09 · [Every Kernel Is a Join: Automatic Multi-GPU Parallelism for AI Computations in Einsummable](2026-2609.03905-every-kernel-is-a-join-automatic-multi-gpu-parallelism-for-ai-computatio.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  全演算をテンソル関係の結合と集約として表し、演算ごとの分割候補から通信量最小の組み合わせを動的計画法で選び、通信自体も計算ごとに合成する自動複数GPU並列化により、8台A100のトランスフォーマーブロックで手調整実装を上回った研究。
 
 - **2026-09 · [EFQ-Softmax: Exp-Free Quantization for Softmax](2026-2609.09721-efq-softmax-exp-free-quantization-for-softmax.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

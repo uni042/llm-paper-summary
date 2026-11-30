@@ -3,7 +3,7 @@
 複数requestを複数GPU / nodeで処理するLLM servingについて、request順、batch、prefill / decodeのGPU配分、KV再利用・転送、request移動などを調整し、latencyとresource効率を改善する研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（706本）
+## 自動生成の論文一覧（707本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/11-llm-serving-scheduling-disaggregation/)
 
@@ -1021,6 +1021,10 @@
 - **2026-10 · [A Shape-Adaptive Architecture with Disaggregated Quantization for Efficient LLM Serving](2026-2610.07443-a-shape-adaptive-architecture-with-disaggregated-quantization-for-effici.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   シストリックアレイのタイル形状を空間・時間の3次元でバッチ形状へ適応させ、プリフィルとデコードで量子化を使い分けることで、デコードの利用率崩壊とフェーズ間の精度方式の不一致を同時に解くアクセラレータ。
+
+- **2026-09 · [XMerge: Cross-Axis Selection and Reconstructive Layer Merging for LLM Depth Compression](2026-2609.02083-xmerge-cross-axis-selection-and-reconstructive-layer-merging-for-llm-dep.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  層削除の失敗を「外す場所の選択」と「吸収の演算子」に分け、両軸で静かなブロックを選ぶ交差軸選択と、残存ブロックを元のペア出力へ再フィットする再構成マージで、4層削除でも品質保持率69パーセントと崩壊ゼロを達成した深さ圧縮の研究。
 
 - **2026-09 · [Topology-Aware Data Movement for Disaggregated GPU Inference](2026-2607.28633-topology-aware-data-movement.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

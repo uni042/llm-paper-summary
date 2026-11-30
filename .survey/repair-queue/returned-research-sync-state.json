@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "8412025f745ec221ad9473aca1bf99f1c33fe227",
+  "base_commit": "02e84f9dbfd331177fd424624013d03b82404cec",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -1262,16 +1262,20 @@
     "2026-2609.01084-hardware-acceleration-of-block-diffusion-llm-for-edge-devices.json",
     "2026-2609.01224-s2prune-spatially-structured-visual-token-pruning-for-multimodal-large-language-models.json",
     "2026-2609.01925-crisp-cliff-aware-input-adaptive-sparse-prefilling-with-structural-mass-motivated-routing.json",
+    "2026-2609.02083-xmerge-cross-axis-selection-and-reconstructive-layer-merging-for-llm-depth-compression.json",
     "2026-2609.02780-shallowstream-index-shallow-then-answer-deep-for-streaming-video-understanding.json",
     "2026-2609.03158-who-speaks-for-the-pruned-visual-token-pruning-as-coverage-optimization.json",
+    "2026-2609.03905-every-kernel-is-a-join-automatic-multi-gpu-parallelism-for-ai-computations-in-einsummable.json",
     "2026-2609.04238-budgeting-bytes-a-windowed-storage-roofline-and-dual-budget-architecture.json",
     "2026-2609.04288-scalable-context-orchestration-for-serving-llms-over-voice.json",
     "2026-2609.04947-mcpo-modality-contrastive-preference-optimization-for-multimodal-cot-compression.json",
+    "2026-2609.05512-reasoning-aware-compression-identifying-and-protecting-vulnerable-reasoning-circuits-for-energy-efficient-llm-deployment.json",
     "2026-2609.05707-intra-prompt-parallel-decoding-for-common-context-question-answering.json",
     "2026-2609.05916-star-pro-stage-wise-token-adaptive-reduction-with-progressive-refinement-for-efficient-large-vision-language-models.json",
     "2026-2609.06974-train-overcomplete-deploy-compact-scaling-recovery-capacity-for-structured-llm-pruning.json",
     "2026-2609.07008-redknot-mla-multi-head-offline-online-reuse-for-deepseek-v4-long-context-serving.json",
     "2026-2609.08345-cover-coverage-based-token-pruning-for-multi-view-3d-reasoning-in-vlms.json",
+    "2026-2609.08407-faste-readout-triggered-token-compression-for-llm-embedding-inference.json",
     "2026-2609.09721-efq-softmax-exp-free-quantization-for-softmax.json",
     "2026-2609.09883-forward-free-llm-depth-pruning-via-weight-redundancy.json",
     "2026-2609.09989-stable-answers-unfinished-reasoning-self-consensus-early-exit-signal.json",
@@ -1290,6 +1294,7 @@
     "2026-2609.18131-colla-q-toward-collaborative-experts-in-moe-quantization-via-minimax-precision-balancing.json",
     "2026-2609.18916-higher-order-pruning-of-experts-in-mixture-of-experts-language-models.json",
     "2026-2609.19499-sample-count-is-not-enough-candidate-generation-strategy-shapes-the-energy-and-performance-of-llm-test-time-scaling.json",
+    "2026-2609.19947-not-all-ai-agents-are-equal-characterizing-resource-and-performance-dynamics.json",
     "2026-2609.21483-weave-fine-grained-dynamic-sm-scheduling-in-an-moe-megakernel-for-compute-communication-overlap.json",
     "2026-2609.23033-wavefront-decoding-parallelized-self-speculative-decoding-for-looped-language-models.json",
     "2026-2609.23058-lazyagent-demand-driven-materialization-and-physical-optimization-of-agentic-programs.json",
@@ -57775,6 +57780,51 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2609.02083": {
+      "order": [
+        "2026-11-29T23:52:21+00:00",
+        "2026-2609.02083-xmerge-cross-axis-selection-and-reconstructive-layer-merging-for-llm-depth-compression.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2609.03905": {
+      "order": [
+        "2026-11-29T23:54:02+00:00",
+        "2026-2609.03905-every-kernel-is-a-join-automatic-multi-gpu-parallelism-for-ai-computations-in-einsummable.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2609.05512": {
+      "order": [
+        "2026-11-29T23:55:44+00:00",
+        "2026-2609.05512-reasoning-aware-compression-identifying-and-protecting-vulnerable-reasoning-circuits-for-energy-efficient-llm-deployment.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2609.08407": {
+      "order": [
+        "2026-11-29T23:57:25+00:00",
+        "2026-2609.08407-faste-readout-triggered-token-compression-for-llm-embedding-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2609.19947": {
+      "order": [
+        "2026-11-29T23:59:06+00:00",
+        "2026-2609.19947-not-all-ai-agents-are-equal-characterizing-resource-and-performance-dynamics.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -72336,6 +72386,21 @@
     "arxiv:2609.01084": [
       "papers/inference/07-kv-cache-optimization-compression/2026-2609.01084-hardware-acceleration-of-block-diffusion-llm-for-edge-devices.md",
       "papers/inference/07-kv-cache-optimization-compression/2026-2609.01084-hardware-acceleration-of-block-diffusion-llm-for-edge-devices.md"
+    ],
+    "arxiv:2609.02083": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2609.02083-xmerge-cross-axis-selection-and-reconstructive-layer-merging-for-llm-dep.md"
+    ],
+    "arxiv:2609.03905": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2609.03905-every-kernel-is-a-join-automatic-multi-gpu-parallelism-for-ai-computatio.md"
+    ],
+    "arxiv:2609.05512": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2609.05512-reasoning-aware-compression-identifying-and-protecting-vulnerable-reason.md"
+    ],
+    "arxiv:2609.08407": [
+      "papers/inference/99-other-inference-systems/2026-2609.08407-faste-readout-triggered-token-compression-for-llm-embedding-inference.md"
+    ],
+    "arxiv:2609.19947": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2609.19947-not-all-ai-agents-are-equal-characterizing-resource-and-performance-dyna.md"
     ]
   }
 }
