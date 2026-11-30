@@ -3,7 +3,7 @@
 複数requestを複数GPU / nodeで処理するLLM servingについて、request順、batch、prefill / decodeのGPU配分、KV再利用・転送、request移動などを調整し、latencyとresource効率を改善する研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（713本）
+## 自動生成の論文一覧（714本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/11-llm-serving-scheduling-disaggregation/)
 
@@ -2753,6 +2753,10 @@
 - **2024-05 · [Efficient Distributed LLM Inference with Dynamic Partitioning](2024-2326b3d5db35-efficient-distributed-llm-inference-with-dynamic-partitioning.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   テンソル並列の全分割戦略を記号探索してパレート最適な3方式を残し、入力長とGPU特性の閾値で実行時に切り替える動的分割で、L4上のLlama 2で初回トークンまでの時間を最大40パーセント、遅延を最大18パーセント削減する修士論文。
+
+- **2024-05 · [Accelerating Transformers with Spectrum-Preserving Token Merging](2024-2405.16148-accelerating-transformers-with-spectrum-preserving-token-merging.md)**  
+  実装：[✓](https://github.com/hchautran/PiToMe) ・ リポジトリ内被引用：0  
+  エネルギースコアで冗長なトークンだけを統合対象に選び情報量の多いトークンを保護することで、スペクトル性質を保ちながら再学習なしに演算量を40〜60%削減し、精度低下を平均0.5%程度に抑えるトークン統合方式。
 
 - **2024-03 · [SEVEN: Pruning Transformer Model by Reserving Sentinels](2024-2403.12688-seven-pruning-transformer-model-by-reserving-sentinels.md)**  
   実装：[✓](https://github.com/xiaojinying/SEVEN) ・ リポジトリ内被引用：0  

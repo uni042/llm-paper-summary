@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（909本）
+## 自動生成の論文一覧（911本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -3310,6 +3310,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   履歴を項目IDと属性IDの列として符号化し、小型の自己回帰型利用者エンコーダで密なベクトル列へ変換した後、LLMの中間層に交差注意（cross-注意機構）で取り込ませる。MovieLens 20M、Google Review、Amazon Reviewを用いた実験では、長い履歴を使うほど計算量削減が顕著になった。
 
+- **2024-02 · [Linear-time Minimum Bayes Risk Decoding with Reference Aggregation](2024-2402.04251-linear-time-minimum-bayes-risk-decoding-with-reference-aggregation.md)**  
+  実装：[✓](https://github.com/ZurichNLP/mbr) ・ リポジトリ内被引用：0  
+  MBR復号の全ペア指標計算を、参照群を平均化できる表現で1つに集約して各仮説と1回だけ比べる形へ変え、効用推定を二乗時間から線形時間にしてChrFで82.0%、COMETで95〜99%の時間削減を得る方式。
+
 - **2024-02 · [Institutional Platform for Secure Self-Service Large Language Model Exploration](2024-2402.00913-institutional-platform-for-secure-self-service-large-language-model-expl.md)**  
   実装：[✓](https://github.com/innovationcore/llmfactory) ・ リポジトリ内被引用：0  
   機関内向けに、データ管理から学習ジョブ管理、LoRAXによるマルチアダプタ推論までをセルフサービス化し、孤立した計算資源をCrescoのエージェント網で暗号化・テナント分離つきに束ねる安全なLLM基盤の構築報告。
@@ -3538,6 +3542,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   注意を浮動小数点に残し全結合だけを量子化するモードを含む混合精度の組み合わせを、精度劣化を考慮する配分アルゴリズムで自動推奨し、カーネル融合と合わせてBERT系テキスト処理の推論をFasterTransformer比最大1.15倍まで速くする学習後量子化のツールキット。
 
+- **2022-04 · [GLAT: Glancing at Latent Variables for Parallel Text Generation](2022-2204.02030-glat-glancing-at-latent-variables-for-parallel-text-generation.md)**  
+  実装：[✓](https://github.com/baoy-nlp/Latent-GLAT) ・ リポジトリ内被引用：0  
+  離散潜在変数で出力の多様性を分解し潜在変数への一瞥学習を組み合わせることで、自己回帰教師の蒸留なしに非自己回帰の並列生成を学習し、翻訳で自己回帰モデルとの差を2.34 BLEUまで縮めつつデコード11.31倍の高速化を保つ方式。
+
 - **2022-03 · [DTQAtten: Leveraging Dynamic Token-based Quantization for Efficient Attention Architecture](2022-51ecca33c669-dtqatten-leveraging-dynamic-token-based-quantization-for-efficient-atten.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   トークン重要度に応じて0／4／8ビットへ動的に振り分ける混合精度量子化と、同精度トークンの並べ替えでストールを消す可変速シストリックアレイを一体設計し、精度を保ったまま注意計算を高速化する。
@@ -3637,7 +3645,7 @@
   本論文の積キー記憶層（Product Key メモリ; PKM）は、二つの部分キー集合の直積で巨大なキー集合を暗黙的に作り、各部分集合の上位候補だけを調べて全積キー集合に対する正確な上位選択を行う。検索結果に対応する少数の値ベクトルだけを読み出して加重和を計算するため、総パラメータ容量と活性計算量を分離できる。
 
 - **2019-11 · [Mask-Predict: Parallel Decoding of Conditional Masked Language Models](2019-0bc18ef37a7d-mask-predict-parallel-decoding-of-conditional-masked-language-models.md)**  
-  実装：[✓](https://github.com/facebookresearch/Mask-Predict) ・ リポジトリ内被引用：11  
+  実装：[✓](https://github.com/facebookresearch/Mask-Predict) ・ リポジトリ内被引用：12  
   翻訳文全体を毎回捨てる反復改良方式とは異なり、高信頼の語を固定して低信頼位置へ文脈を提供する点が中心的な設計である。
 
 - **2019-03 · [Supporting Very Large Models using Automatic Dataflow Graph Partitioning](2019-1807.08887-supporting-very-large-models-using-automatic-dataflow-graph-partitioning.md)**  

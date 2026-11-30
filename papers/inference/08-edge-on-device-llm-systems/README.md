@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（152本）
+## 自動生成の論文一覧（154本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -604,6 +604,10 @@
   実装：✓ ・ リポジトリ内被引用：31  
   端末で言語モデルを動かす場合、モデル重みがメモリ容量を超えると、生成のたびにストレージから重みを読み直すことがある。原著の構成は三つの機構からなる。Jetson TX2/Orin NXとAndroidスマートフォンで、標準の大型モデル単独生成に対してトークン当たり平均時間をIoT端末で2.9〜9.3倍、スマートフォンで3.47〜4.67倍短縮したと報告する。
 
+- **2023-04 · [SwiftTron: An Efficient Hardware Accelerator for Quantized Transformers](2023-2304.03986-swifttron-an-efficient-hardware-accelerator-for-quantized-transformers.md)**  
+  実装：[✓](https://github.com/albertomarchisio/SwiftTron) ・ リポジトリ内被引用：0  
+  量子化トランスフォーマーの全演算を、再量子化ユニットと整数近似の非線形演算ユニットで浮動小数点へ戻さず実行する専用ASICで、RoBERTa-baseをGPU比3.81倍で実行する設計。
+
 ### 5年前（2021-12〜2022-11）
 
 - **2022-06 · [Language model compression with weighted low-rank factorization](2022-2207.00112-language-model-compression-with-weighted-low-rank-factorization.md)**  
@@ -623,6 +627,10 @@
 - **2021-07 · [FLAT: An Optimized Dataflow for Mitigating Attention Performance Bottlenecks](2021-2107.06419-flat-an-optimized-dataflow-for-mitigating-attention-performance-bottlene.md)**  
   実装：✓ ・ リポジトリ内被引用：4  
   注意の中間テンソルをオフチップへ書き戻さず、ロジットから適用までを行単位に融合とタイル化で処理し、メモリフットプリントを二乗から線形へ落として長系列でもアクセラレータを動かすデータフロー最適化。
+
+- **2021-03 · [Hardware Acceleration of Fully Quantized BERT for Efficient Natural Language Processing](2021-2103.02800-hardware-acceleration-of-fully-quantized-bert-for-efficient-natural-lang.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  BERTの全要素を整数・固定小数点へ落とす完全量子化と、ビット幅再構成可能な演算器を持つFPGAアクセラレータの協調設計で、重み7.94倍圧縮とCPU比28.91倍の電力効率を得る方式。
 
 ### 7年前（2019-12〜2020-11）
 
