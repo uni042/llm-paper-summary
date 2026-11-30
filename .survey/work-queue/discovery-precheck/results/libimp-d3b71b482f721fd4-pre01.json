@@ -1,0 +1,1046 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-d3b71b482f721fd4-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-d3b71b482f72",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2611.36480",
+    "arXiv:2611.36649",
+    "arXiv:2611.36722",
+    "arXiv:2611.36893",
+    "arXiv:2611.36929",
+    "arXiv:2611.37426",
+    "arXiv:2611.37439",
+    "arXiv:2611.37527",
+    "arXiv:2611.37561",
+    "arXiv:2611.37708",
+    "arXiv:2611.37738"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 11,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "7b554898145d0191c9952abaa7a60df194a25532",
+  "raw_search_result_count": 11,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 11,
+  "provider_progress": {
+    "requested_count": 11,
+    "status_counts": {
+      "allowed": 11,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-11-30T22:27:42.145524+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2611.36480",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.36649",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.36722",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.36893",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.36929",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.37426",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.37439",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.37527",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.37561",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.37708",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.37738",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "DMTP: A Better First Token for Block Drafting via MTP",
+      "source_url": "https://arxiv.org/abs/2611.37561",
+      "year": 2026,
+      "published": "2026-11-27",
+      "venue": null,
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Speculative decoding accelerates Large Language Model (LLM) inference by verifying lightweight draft proposals in parallel. Parallel block drafters such as DFlash generate multiple candidates in a single pass, yet strict left-to-right verification discards the entire block whenever the first candidate is rejected. Conversely, native Multi-Token Prediction (MTP) modules trained alongside the target model offer strong first-token accuracy and out-of-distribution generalization, but incur serial latency when extended across multiple steps. To address these limitations, we introduce \\textbf{DMTP}, a cooperative speculative decoding framework where native MTP initiates each block and DFlash generates the remaining continuation in parallel. Specifically, MTP proposes the first token and injects its hidden state into DFlash via a lightweight residual on that token's embedding to leverage extra predictive information from MTP. Conditioning parallel drafting on a concrete first token both inherits MTP's first-token accuracy and shifts the remaining block one step forward, making subsequent tokens easier to predict. Across short- and long-context benchmarks on Qwen3.6-27B, Qwen3.6-35B-A3B, and Qwen3.8-Next-120B, DMTP consistently outperforms DFlash and DFlash2 while surpassing Native MTP on nearly all workloads. It improves accepted length by up to 35.64\\% over DFlash2 on long-context workloads and boosts workload-serving throughput over DFlash by 17.10\\%--23.75\\%. Moreover, DMTP is orthogonal to existing MTP and DFlash optimizations, with further gains from checkpoint adaptation and joint fine-tuning.",
+      "identifiers": [
+        "SemanticScholar:629e8ba0cd1757f2e1dfd694a0416ea12ca4c6e5"
+      ],
+      "semantic_scholar_id": "629e8ba0cd1757f2e1dfd694a0416ea12ca4c6e5",
+      "canonical_id": "arXiv:2611.37561",
+      "arxiv_id": "2611.37561",
+      "authors": [
+        "Yu-Hao Shen",
+        "Jia-Nuo Huang",
+        "Yi Zhang",
+        "Yang Xu",
+        "Hao Yu",
+        "Xin Wang",
+        "Yu-Cheng Li",
+        "Hui-Qiang Jiang",
+        "Xi Lin",
+        "Di Liu",
+        "Jun Zhang",
+        "Tian-Yu Liu",
+        "Bo Zheng",
+        "Dayiheng Liu",
+        "Jian-Wei Zhang",
+        "Cong Wang"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Ternix: Learning and Deploying Ternary Language Models with Shared Scaling",
+      "source_url": "https://arxiv.org/abs/2611.36480",
+      "year": 2026,
+      "published": "2026-11-26",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Demand for running large language models (LLMs) on edge devices has continued to grow recently. CPU-centric deployment extends on-device intelligence to hardware without dedicated GPUs, as CPUs are the most ubiquitous processors across these systems. We present Ternix-9B, which jointly learns ternary connections and shared group and source scales across all text parameters through online distillation from Qwen3.5-9B. To improve CPU inference efficiency, we combine compact weight encoding, table-lookup computation, and parallel scheduling. Evaluations across seven full benchmarks and nine x86 and ARM CPUs show that Ternix-9B achieves a 50.16% mean score (76.9% of the BF16 teacher) with a 2.53 GB CPU execution weight file, while decoding at 32.19 tokens/s on an Intel Core Ultra 5 laptop and 51.85 tokens/s on Apple M6.",
+      "identifiers": [
+        "SemanticScholar:f5ac7e5222cd12e90eedd2795b2c1535a684c53f"
+      ],
+      "semantic_scholar_id": "f5ac7e5222cd12e90eedd2795b2c1535a684c53f",
+      "canonical_id": "arXiv:2611.36480",
+      "arxiv_id": "2611.36480",
+      "authors": [
+        "Guo-Xiang Xu",
+        "Guo-Zhen Ji",
+        "Qi Sun",
+        "Cheng Zhuo"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 4,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "EviCastKV: Query-Conditioned Multimodal KV Cache Compression",
+      "source_url": "https://arxiv.org/abs/2611.36649",
+      "year": 2026,
+      "published": "2026-11-26",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Multimodal large language models produce large key--value (KV) caches, making compression a joint problem of evidence retention, physical allocation, and execution cost. We present EviCastKV, a training-free approach to query-conditioned cache construction with exact-retention and shared-source configurations. Exact retention combines prompt-conditioned demand, value-sensitive inter-modal coverage, and routed planning. A shared capacity transaction packs selected original K/V entries under an initial physical-byte budget while preserving positions. Across two LLaVA checkpoints, matched-capacity experiments show that EviCastKV improves COCO CIDEr from 107.84 to 111.48 over a local VL-Cache implementation at 40 MiB, with 19.65% lower mean request time. On MileBench at 16 MiB, it improves ROUGE-L by 2.21 points and Accuracy by 18.75 percentage points over a local LOOK-M implementation, with 38.6% lower request time. Prompt Top-K remains competitive in quality. EviCastKV's shared-source configuration quantizes a common projection input, protects selected entries exactly, and reconstructs layer-local operands. On 256 inspected COCO images, it uses 41.14/73.22 MiB initial/final decode-owned storage and scores 119.77 CIDEr. Together, these configurations characterize complementary quality--latency and storage trade-offs in query-conditioned multimodal cache construction.",
+      "identifiers": [
+        "SemanticScholar:e073075d6dd88be8a2a20860ffabc4824924d80b"
+      ],
+      "semantic_scholar_id": "e073075d6dd88be8a2a20860ffabc4824924d80b",
+      "canonical_id": "arXiv:2611.36649",
+      "arxiv_id": "2611.36649",
+      "authors": [
+        "Arup Kumar Sarker",
+        "Mills Staylor",
+        "Aymen Alsaadi",
+        "Gregor von Laszewski",
+        "Yue Cheng",
+        "S. Jha",
+        "Geoffrey C. Fox"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 4,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Mind the Gap: Minimizing Bubbles in Pipeline-Parallel LLM Serving",
+      "source_url": "https://arxiv.org/abs/2611.36722",
+      "year": 2026,
+      "published": "2026-11-26",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Whether accelerators are connected by PCIe or NVLink, serving a model that outgrows a tightly coupled accelerator group requires pipeline parallelism (PP), yet pipeline bubbles keep PP from turning its communication advantage into throughput. We target four types of bubbles, across stages, microbatches, memory, and the prefill/decode (P/D) handoff, and show that the levers serving engines already expose (layer partitioning, prefill chunk size, speculative draft length, request admission, and prefill microbatching) each move more than one bubble and interact, so tuning them in isolation leaves throughput unclaimed. We present Headway, which co-optimizes these levers: it selects the layer partition offline because repartitioning is computationally costly. It jointly schedules chunk size and draft length online under TTFT and TPOT guards and coordinates request admission and prefill microbatching in P/D-disaggregated serving. On replayed coding-agent sessions with two models, Headway improves token throughput over state-of-the-art pipeline-parallel serving systems by 17.5% on average (up to 32.6%) in co-located serving and by 19.2% in disaggregated serving, while reducing mean time between output tokens by 17.6% at comparable time-to-first-token latency.",
+      "identifiers": [
+        "SemanticScholar:61628ec6484a6073c9ab4d9ad7582ea35aa7b0aa"
+      ],
+      "semantic_scholar_id": "61628ec6484a6073c9ab4d9ad7582ea35aa7b0aa",
+      "canonical_id": "arXiv:2611.36722",
+      "arxiv_id": "2611.36722",
+      "authors": [
+        "You-He Jiang",
+        "Yi Xu",
+        "Hao-Ran Wu",
+        "Zhan Shu",
+        "E. Ardestani",
+        "Adnan Aziz"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 4,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "WEAVE: Compressing State Changes Along Native Evolution in Linear Attention LLMs",
+      "source_url": "https://arxiv.org/abs/2611.36893",
+      "year": 2026,
+      "published": "2026-11-27",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "A new generation of hybrid linear-attention models replaces much of the growing KV cache with fixed-size recurrent states. Yet agent serving must retain many of these states as checkpoints for prefix reuse across turns and branches, creating substantial GPU-memory pressure and costly prefix recomputation under load. We present WEAVE, a training-free approach that encodes state changes from a shared anchor and efficiently constructs these compact representations from the model's native updates. WEAVE combines shared-anchor residuals, recurrence-driven encoding from native model updates, and periodic compaction with fused GPU kernels for efficient online serving. We evaluate WEAVE on Qwen3.5-35B-A3B and Kimi-Linear-48B across reasoning, long-context, and agentic workloads. WEAVE compresses recurrent checkpoints by up to 4.26x while maintaining task quality and outperforming INT8 and INT4 quantization on all six benchmarks. Integrated into vLLM's native prefix-cache path, the reduced state footprint lowers prefix eviction and recomputation under memory pressure, yielding up to 6.96x lower TTFT and 3.14x higher token goodput under SLO constraints.",
+      "identifiers": [
+        "SemanticScholar:4aea8548e85c13e9e28a92d7f279e6fc5e147141"
+      ],
+      "semantic_scholar_id": "4aea8548e85c13e9e28a92d7f279e6fc5e147141",
+      "canonical_id": "arXiv:2611.36893",
+      "arxiv_id": "2611.36893",
+      "authors": [
+        "Ze-Dong Liu",
+        "Xin-Yang Ma",
+        "Man Liu",
+        "Bing Lu",
+        "Yu-Han Chen",
+        "Ding-Wen Tao",
+        "Guang-Ming Tan"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "HBFresh: Selective Refresh Management for LLM Inference on High-Bandwidth Flash",
+      "source_url": "https://arxiv.org/abs/2611.36929",
+      "year": 2026,
+      "published": "2026-11-27",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "High-bandwidth flash (HBF) is an emerging NAND-based memory technology that expands memory capacity next to the GPU for LLM inference. HBF holds model weights, which are written once and read many times, yet repeated reads accumulate read disturb and force refresh writes that consume program/erase endurance. Whole-block refresh rewrites still-healthy pages. Selective refresh rewrites fewer pages but leaves partially valid blocks that complicate later garbage collection (GC). Our simulation of single-level-cell (SLC) read disturb with real model weights shows that a block serves a median of 4.2x the one-million-read interval of baseline whole-block refresh before its first page needs refresh. Therefore, the refresh of healthy pages can be deferred. We present HBFresh, which uses a Markov model of per-page placement and read-disturb history to forecast future free-space demand, and jointly decides where refreshed data is placed and when GC is triggered. Simulations driven by LLM inference workloads show that HBFresh uses 18.75%-60.6% fewer page programs than the best static GC threshold at each occupancy and, at the lowest tested occupancy, lowers the worst-case inference latency from 73 ms to 17 ms.",
+      "identifiers": [
+        "SemanticScholar:e1af36f849436b0f9b3d9a4e4b9136aa478f7e5e"
+      ],
+      "semantic_scholar_id": "e1af36f849436b0f9b3d9a4e4b9136aa478f7e5e",
+      "canonical_id": "arXiv:2611.36929",
+      "arxiv_id": "2611.36929",
+      "authors": [
+        "Yuan-Wu Zhu",
+        "Yan-Peng Hu",
+        "Jing-Wei Sun",
+        "Guang-Zhong Sun"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "GPUFREELINSCALELLM: Architecting Memory Hierarchy for Scalable LLM Inference on SIMD Multicores",
+      "source_url": "https://arxiv.org/abs/2611.37426",
+      "year": 2026,
+      "published": "2026-11-27",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Matrix-Vector (MVM) and Matrix-Matrix Multiplications (MMM) are critical kernels in LLM inference. While prefill processes multiple tokens concurrently and is dominated by compute-intensive MMM, decode repeatedly executes memory-intensive MVM for single-token generation. This work investigates the memory-hierarchy and scalability of SIMD based LLM inference on multicore systems without GPUs. We propose LinScaleLLM, a memory hierarchy organization for SIMD multicore architectures, featuring private L1 and L2 caches per core and shared L3 cache and DRAM controller or channel resources among clusters of four cores. We characterize SIMDized MVM and show that reduced arithmetic work increases weight-consumption rates, making L2 latency a primary scaling bottleneck. To address this, we investigate a lightweight, latency aware private L2 prefetching strategy that decouples prefetch lookahead from degree. For regular MVM access streams, deeper lookahead with a low prefetch degree improves timeliness without substantially increasing DRAM traffic. The D12/K1 configuration (12 cache lines ahead, degree 1) achieves an L2 demand-miss rate of approximately 3.3% up to 16 cores. With improved prefetch timeliness, memory bandwidth becomes the dominant scalability constraint. Scaling memory-controller resources with core count restores scalability, achieving up to 127.55x speedup on 64 cores, with MVM performance comparable to standard and high-end GPUs. For complete llama.cpp decode steps of Llama3.21B simulated in Sniper simulator, LinScaleLLM achieves 114.0x speedup on 64 cores over a single scalar core without prefetching. We also characterize SIMDized prefill, demonstrating substantial MMM data-reuse benefits, with up to 12.20x SIMD speedup on a single core and 71.23x overall speedup on 64 cores over the single-core non-SIMD baseline.",
+      "identifiers": [
+        "SemanticScholar:46340e731df751eaf38906585b387c7e6e2d4e77"
+      ],
+      "semantic_scholar_id": "46340e731df751eaf38906585b387c7e6e2d4e77",
+      "canonical_id": "arXiv:2611.37426",
+      "arxiv_id": "2611.37426",
+      "authors": [
+        "Madhumitha Basetti",
+        "Vishva Ranjan Singh",
+        "Devashree Tripathy",
+        "A. Sahu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Parallel-Parallel Speculative Decoding",
+      "source_url": "https://arxiv.org/abs/2611.37439",
+      "year": 2026,
+      "published": "2026-11-27",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Speculative decoding accelerates memory-bandwidth-bound inference of large autoregressive (AR) target models using a small, fast drafter model. Target-latent-conditioned parallel drafters, such as DFlash, currently offer the best accuracy-latency tradeoff, leading to the highest reported speedups. However, latent conditioning still requires executing drafting and verification sequentially, placing drafting latency on the critical path. This limits achievable speedups and prevents effective use of emerging hardware that can support concurrent drafting and verification. We introduce parallel-parallel speculative (PaPaSpec) decoding, which runs a multi-layer latent-conditioned parallel drafter concurrently with verification, hiding drafting latency entirely. The key enabler is a prefix and depth-causal latent conditioning scheme that restricts each drafter layer to only access the target latents computed so far. Hiding drafting behind verification not only removes it from the critical latency path, but also buys the drafter additional time to refine its draft. We exploit this by looping over intermediate layers until new conditioning information arrives, which increases the acceptance length while keeping the drafter size constant. For single-request decoding on H100 GPUs, PaPaSpec accelerates AR generation across seven benchmarks (covering math, coding, and chat) by 3.44-5.98 on average, a 19-31% improvement over DFlash and 9-18% over D-PACE. The gain transfers to vLLM in single-batch (5-10% over D-PACE) and multi-batch servings of up to 16 concurrent requests (1.7-11.1% on SPEED-bench).",
+      "identifiers": [
+        "SemanticScholar:c818c8dba397f7b73fd7f34cb099d6c06ccdd27e"
+      ],
+      "semantic_scholar_id": "c818c8dba397f7b73fd7f34cb099d6c06ccdd27e",
+      "canonical_id": "arXiv:2611.37439",
+      "arxiv_id": "2611.37439",
+      "authors": [
+        "M. Hersche",
+        "Ilias Mc Auliffe",
+        "Nicolas Menet",
+        "Abbas Rahimi"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "SnowballCost: A Systematic Measurement of the Impact of Ultra-Long Responses on Large Language Model Inference Services",
+      "source_url": "https://arxiv.org/abs/2611.37527",
+      "year": 2026,
+      "published": "2026-11-27",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Modern Large Language Models (LLMs) support ever-larger context windows and output budgets. Under autoregressive decoding, the cost of generating a response grows faster than its length, yet the cost that ultra-long responses impose on LLM inference services remains underexplored. We present SnowballCost, a framework that measures this cost across serving engines, models, and GPU configurations. From the measurements we derive an inference cost model and calibrate it. Its coefficients are set by the model architecture, the GPU specifications, and the serving engine, so one calibration carries over to other deployments. The cost model also gives two threshold lengths, one at which a linear cost estimate fails and one at which a request stops being profitable. We find that (1) even optimized engines such as vLLM and SGLang exhibit super-linear growth in inference time at extreme response lengths, up to 1M tokens. (2) When served alongside requests with ultra-long responses, normal requests are only slightly affected, and their SLO attainment barely changes. The requests with ultra-long responses themselves take longer to generate each token as their output grows, and a few of them occupy the provider's GPUs long after the normal traffic has finished. (3) An ultra-long response can become unprofitable before it completes. Our framework, request traces, and analysis scripts are available at https://github.com/fengxijia/SnowballCost.",
+      "identifiers": [
+        "SemanticScholar:b84fa8cc4eb903ade28e0b1cfaf0cb35a5b30ea2"
+      ],
+      "semantic_scholar_id": "b84fa8cc4eb903ade28e0b1cfaf0cb35a5b30ea2",
+      "canonical_id": "arXiv:2611.37527",
+      "arxiv_id": "2611.37527",
+      "authors": [
+        "Xi-Jia Feng",
+        "Han Qiu",
+        "Jian-Shuo Dong",
+        "Biplab Sikdar"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "ServeCast: Predicting LLM Serving Throughput and Latency Across Models from Microbenchmarks",
+      "source_url": "https://arxiv.org/abs/2611.37708",
+      "year": 2026,
+      "published": "2026-11-27",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Deciding how to deploy an LLM means predicting its throughput and latency under varying load. Benchmarking every candidate model on every GPU is expensive, and prediction is complicated by continuous batching and by request contexts that evolve. We introduce ServeCast, a performance model that follows requests with variable prompt and output lengths through admission, prefill, and decode under limited GPU memory. Its explicit parameters describe the LLM architecture and the clock and memory bandwidth of the GPU, and three timing coefficients are calibrated with microbenchmarks. To predict how a different LLM is served on the same GPU, ServeCast may transfer the performance model. The transfer updates the explicit parameters and keeps the timing coefficients fitted on a different LLM, so no re-profiling is needed. Our extensive numerical evaluation spans three GPUs, six LLMs, and three trace-derived workloads, comparing ServeCast with Vidur, a widely used simulator. When both are calibrated on the target, the aggregate mean absolute percentage error (MAPE) of ServeCast is 6.4% for mean request throughput, 11.9% for time to first token (TTFT), and 7.5% for time per output token (TPOT), against 8.9%, 25.0%, and 8.6% for Vidur, respectively. Under cross-model transfer, throughput and TPOT errors are comparable to those of Vidur, which requires calibration for each model/GPU pair, while ServeCast's aggregate TTFT predictions are still more accurate.",
+      "identifiers": [
+        "SemanticScholar:f0c690e238318116560b21d86c96232c36b8ca4f"
+      ],
+      "semantic_scholar_id": "f0c690e238318116560b21d86c96232c36b8ca4f",
+      "canonical_id": "arXiv:2611.37708",
+      "arxiv_id": "2611.37708",
+      "authors": [
+        "Emilio Incerto",
+        "Li-Shan Yang",
+        "Yu Sun",
+        "M. Tribastone"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Scaling Engram Inference with Tiered CXL Memory and Cross-Block Execution",
+      "source_url": "https://arxiv.org/abs/2611.37738",
+      "year": 2026,
+      "published": "2026-11-27",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Engram replaces part of knowledge retrieval in large language models with sparse lookup, reserving more Transformer blocks for compositional reasoning. However, scaling its embeddings poses two challenges: balancing memory capacity, cost, and access latency across Engram blocks, and hiding hidden-state-dependent Gate and Conv execution while limiting hidden-state differences. We present FlexEngram, a decode-focused framework with three mechanisms. First, block-wise disaggregated placement uses HBM for backbone state, host DRAM for Embedding outputs, CXL-DRAM for early Engram blocks'embeddings, and CXL-PCM for the rest. Sharing, batched reads, and reusable pinned buffers reduce delivery costs. Second, dependency-aware heterogeneous execution uses earlier hidden states to overlap Gate and Conv with backbone computation through CPU, GPU, or ASIC acceleration. The target block adds the resulting delta to its hidden state, while CUDA fusion reduces residual GPU overhead. Third, an adaptive scheduler predicts the minimum CPU-accelerated lookahead distance from Gate-Conv and transfer costs and observed block times. GPU and ASIC acceleration use one-block lookahead. On Qwen3-4B and Llama-3.1-8B-Instruct, FlexEngram improves average decode throughput by 3.15% over VanillaEngram and 3.23% over PoolingEngram. The scheduler achieves a 100% match between predicted and measured minimum lookahead distances across multiple workloads. Eight Engrams outperform two-module VanillaEngram in throughput. Across the three paths, each added Engram incurs 0.24% mean throughput loss, an 83.46% smaller decline than VanillaEngram, supporting larger conditional memory with minimal overhead.",
+      "identifiers": [
+        "SemanticScholar:9e12934d017f7498e7a3bf04b2974ac22019c0ad"
+      ],
+      "semantic_scholar_id": "9e12934d017f7498e7a3bf04b2974ac22019c0ad",
+      "canonical_id": "arXiv:2611.37738",
+      "arxiv_id": "2611.37738",
+      "authors": [
+        "Hao-Jia Zhang",
+        "H. Xun",
+        "Yang Ou",
+        "Jia-Qing Xu",
+        "Fang-Xu Lv",
+        "Zi-Cong Wang",
+        "Wei Chen",
+        "Li-Zhou Wu",
+        "Ming-Che Lai"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2611.37561",
+      "identity_tokens": [
+        "id:SemanticScholar:629e8ba0cd1757f2e1dfd694a0416ea12ca4c6e5",
+        "id:arXiv:2611.37561",
+        "title:dmtp a better first token for block drafting via mtp",
+        "url:https://arxiv.org/abs/2611.37561"
+      ],
+      "record": {
+        "title": "DMTP: A Better First Token for Block Drafting via MTP",
+        "source_url": "https://arxiv.org/abs/2611.37561",
+        "year": 2026,
+        "published": "2026-11-27",
+        "venue": null,
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Speculative decoding accelerates Large Language Model (LLM) inference by verifying lightweight draft proposals in parallel. Parallel block drafters such as DFlash generate multiple candidates in a single pass, yet strict left-to-right verification discards the entire block whenever the first candidate is rejected. Conversely, native Multi-Token Prediction (MTP) modules trained alongside the target model offer strong first-token accuracy and out-of-distribution generalization, but incur serial latency when extended across multiple steps. To address these limitations, we introduce \\textbf{DMTP}, a cooperative speculative decoding framework where native MTP initiates each block and DFlash generates the remaining continuation in parallel. Specifically, MTP proposes the first token and injects its hidden state into DFlash via a lightweight residual on that token's embedding to leverage extra predictive information from MTP. Conditioning parallel drafting on a concrete first token both inherits MTP's first-token accuracy and shifts the remaining block one step forward, making subsequent tokens easier to predict. Across short- and long-context benchmarks on Qwen3.6-27B, Qwen3.6-35B-A3B, and Qwen3.8-Next-120B, DMTP consistently outperforms DFlash and DFlash2 while surpassing Native MTP on nearly all workloads. It improves accepted length by up to 35.64\\% over DFlash2 on long-context workloads and boosts workload-serving throughput over DFlash by 17.10\\%--23.75\\%. Moreover, DMTP is orthogonal to existing MTP and DFlash optimizations, with further gains from checkpoint adaptation and joint fine-tuning.",
+        "identifiers": [
+          "SemanticScholar:629e8ba0cd1757f2e1dfd694a0416ea12ca4c6e5"
+        ],
+        "semantic_scholar_id": "629e8ba0cd1757f2e1dfd694a0416ea12ca4c6e5",
+        "canonical_id": "arXiv:2611.37561",
+        "arxiv_id": "2611.37561",
+        "authors": [
+          "Yu-Hao Shen",
+          "Jia-Nuo Huang",
+          "Yi Zhang",
+          "Yang Xu",
+          "Hao Yu",
+          "Xin Wang",
+          "Yu-Cheng Li",
+          "Hui-Qiang Jiang",
+          "Xi Lin",
+          "Di Liu",
+          "Jun Zhang",
+          "Tian-Yu Liu",
+          "Bo Zheng",
+          "Dayiheng Liu",
+          "Jian-Wei Zhang",
+          "Cong Wang"
+        ],
+        "priority": 101,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 101,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.36480",
+      "identity_tokens": [
+        "id:SemanticScholar:f5ac7e5222cd12e90eedd2795b2c1535a684c53f",
+        "id:arXiv:2611.36480",
+        "title:ternix learning and deploying ternary language models with shared scaling",
+        "url:https://arxiv.org/abs/2611.36480"
+      ],
+      "record": {
+        "title": "Ternix: Learning and Deploying Ternary Language Models with Shared Scaling",
+        "source_url": "https://arxiv.org/abs/2611.36480",
+        "year": 2026,
+        "published": "2026-11-26",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Demand for running large language models (LLMs) on edge devices has continued to grow recently. CPU-centric deployment extends on-device intelligence to hardware without dedicated GPUs, as CPUs are the most ubiquitous processors across these systems. We present Ternix-9B, which jointly learns ternary connections and shared group and source scales across all text parameters through online distillation from Qwen3.5-9B. To improve CPU inference efficiency, we combine compact weight encoding, table-lookup computation, and parallel scheduling. Evaluations across seven full benchmarks and nine x86 and ARM CPUs show that Ternix-9B achieves a 50.16% mean score (76.9% of the BF16 teacher) with a 2.53 GB CPU execution weight file, while decoding at 32.19 tokens/s on an Intel Core Ultra 5 laptop and 51.85 tokens/s on Apple M6.",
+        "identifiers": [
+          "SemanticScholar:f5ac7e5222cd12e90eedd2795b2c1535a684c53f"
+        ],
+        "semantic_scholar_id": "f5ac7e5222cd12e90eedd2795b2c1535a684c53f",
+        "canonical_id": "arXiv:2611.36480",
+        "arxiv_id": "2611.36480",
+        "authors": [
+          "Guo-Xiang Xu",
+          "Guo-Zhen Ji",
+          "Qi Sun",
+          "Cheng Zhuo"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 4,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.36649",
+      "identity_tokens": [
+        "id:SemanticScholar:e073075d6dd88be8a2a20860ffabc4824924d80b",
+        "id:arXiv:2611.36649",
+        "title:evicastkv queryconditioned multimodal kv cache compression",
+        "url:https://arxiv.org/abs/2611.36649"
+      ],
+      "record": {
+        "title": "EviCastKV: Query-Conditioned Multimodal KV Cache Compression",
+        "source_url": "https://arxiv.org/abs/2611.36649",
+        "year": 2026,
+        "published": "2026-11-26",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Multimodal large language models produce large key--value (KV) caches, making compression a joint problem of evidence retention, physical allocation, and execution cost. We present EviCastKV, a training-free approach to query-conditioned cache construction with exact-retention and shared-source configurations. Exact retention combines prompt-conditioned demand, value-sensitive inter-modal coverage, and routed planning. A shared capacity transaction packs selected original K/V entries under an initial physical-byte budget while preserving positions. Across two LLaVA checkpoints, matched-capacity experiments show that EviCastKV improves COCO CIDEr from 107.84 to 111.48 over a local VL-Cache implementation at 40 MiB, with 19.65% lower mean request time. On MileBench at 16 MiB, it improves ROUGE-L by 2.21 points and Accuracy by 18.75 percentage points over a local LOOK-M implementation, with 38.6% lower request time. Prompt Top-K remains competitive in quality. EviCastKV's shared-source configuration quantizes a common projection input, protects selected entries exactly, and reconstructs layer-local operands. On 256 inspected COCO images, it uses 41.14/73.22 MiB initial/final decode-owned storage and scores 119.77 CIDEr. Together, these configurations characterize complementary quality--latency and storage trade-offs in query-conditioned multimodal cache construction.",
+        "identifiers": [
+          "SemanticScholar:e073075d6dd88be8a2a20860ffabc4824924d80b"
+        ],
+        "semantic_scholar_id": "e073075d6dd88be8a2a20860ffabc4824924d80b",
+        "canonical_id": "arXiv:2611.36649",
+        "arxiv_id": "2611.36649",
+        "authors": [
+          "Arup Kumar Sarker",
+          "Mills Staylor",
+          "Aymen Alsaadi",
+          "Gregor von Laszewski",
+          "Yue Cheng",
+          "S. Jha",
+          "Geoffrey C. Fox"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 4,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.36722",
+      "identity_tokens": [
+        "id:SemanticScholar:61628ec6484a6073c9ab4d9ad7582ea35aa7b0aa",
+        "id:arXiv:2611.36722",
+        "title:mind the gap minimizing bubbles in pipelineparallel llm serving",
+        "url:https://arxiv.org/abs/2611.36722"
+      ],
+      "record": {
+        "title": "Mind the Gap: Minimizing Bubbles in Pipeline-Parallel LLM Serving",
+        "source_url": "https://arxiv.org/abs/2611.36722",
+        "year": 2026,
+        "published": "2026-11-26",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Whether accelerators are connected by PCIe or NVLink, serving a model that outgrows a tightly coupled accelerator group requires pipeline parallelism (PP), yet pipeline bubbles keep PP from turning its communication advantage into throughput. We target four types of bubbles, across stages, microbatches, memory, and the prefill/decode (P/D) handoff, and show that the levers serving engines already expose (layer partitioning, prefill chunk size, speculative draft length, request admission, and prefill microbatching) each move more than one bubble and interact, so tuning them in isolation leaves throughput unclaimed. We present Headway, which co-optimizes these levers: it selects the layer partition offline because repartitioning is computationally costly. It jointly schedules chunk size and draft length online under TTFT and TPOT guards and coordinates request admission and prefill microbatching in P/D-disaggregated serving. On replayed coding-agent sessions with two models, Headway improves token throughput over state-of-the-art pipeline-parallel serving systems by 17.5% on average (up to 32.6%) in co-located serving and by 19.2% in disaggregated serving, while reducing mean time between output tokens by 17.6% at comparable time-to-first-token latency.",
+        "identifiers": [
+          "SemanticScholar:61628ec6484a6073c9ab4d9ad7582ea35aa7b0aa"
+        ],
+        "semantic_scholar_id": "61628ec6484a6073c9ab4d9ad7582ea35aa7b0aa",
+        "canonical_id": "arXiv:2611.36722",
+        "arxiv_id": "2611.36722",
+        "authors": [
+          "You-He Jiang",
+          "Yi Xu",
+          "Hao-Ran Wu",
+          "Zhan Shu",
+          "E. Ardestani",
+          "Adnan Aziz"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 4,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.36893",
+      "identity_tokens": [
+        "id:SemanticScholar:4aea8548e85c13e9e28a92d7f279e6fc5e147141",
+        "id:arXiv:2611.36893",
+        "title:weave compressing state changes along native evolution in linear attention llms",
+        "url:https://arxiv.org/abs/2611.36893"
+      ],
+      "record": {
+        "title": "WEAVE: Compressing State Changes Along Native Evolution in Linear Attention LLMs",
+        "source_url": "https://arxiv.org/abs/2611.36893",
+        "year": 2026,
+        "published": "2026-11-27",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "A new generation of hybrid linear-attention models replaces much of the growing KV cache with fixed-size recurrent states. Yet agent serving must retain many of these states as checkpoints for prefix reuse across turns and branches, creating substantial GPU-memory pressure and costly prefix recomputation under load. We present WEAVE, a training-free approach that encodes state changes from a shared anchor and efficiently constructs these compact representations from the model's native updates. WEAVE combines shared-anchor residuals, recurrence-driven encoding from native model updates, and periodic compaction with fused GPU kernels for efficient online serving. We evaluate WEAVE on Qwen3.5-35B-A3B and Kimi-Linear-48B across reasoning, long-context, and agentic workloads. WEAVE compresses recurrent checkpoints by up to 4.26x while maintaining task quality and outperforming INT8 and INT4 quantization on all six benchmarks. Integrated into vLLM's native prefix-cache path, the reduced state footprint lowers prefix eviction and recomputation under memory pressure, yielding up to 6.96x lower TTFT and 3.14x higher token goodput under SLO constraints.",
+        "identifiers": [
+          "SemanticScholar:4aea8548e85c13e9e28a92d7f279e6fc5e147141"
+        ],
+        "semantic_scholar_id": "4aea8548e85c13e9e28a92d7f279e6fc5e147141",
+        "canonical_id": "arXiv:2611.36893",
+        "arxiv_id": "2611.36893",
+        "authors": [
+          "Ze-Dong Liu",
+          "Xin-Yang Ma",
+          "Man Liu",
+          "Bing Lu",
+          "Yu-Han Chen",
+          "Ding-Wen Tao",
+          "Guang-Ming Tan"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.36929",
+      "identity_tokens": [
+        "id:SemanticScholar:e1af36f849436b0f9b3d9a4e4b9136aa478f7e5e",
+        "id:arXiv:2611.36929",
+        "title:hbfresh selective refresh management for llm inference on highbandwidth flash",
+        "url:https://arxiv.org/abs/2611.36929"
+      ],
+      "record": {
+        "title": "HBFresh: Selective Refresh Management for LLM Inference on High-Bandwidth Flash",
+        "source_url": "https://arxiv.org/abs/2611.36929",
+        "year": 2026,
+        "published": "2026-11-27",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "High-bandwidth flash (HBF) is an emerging NAND-based memory technology that expands memory capacity next to the GPU for LLM inference. HBF holds model weights, which are written once and read many times, yet repeated reads accumulate read disturb and force refresh writes that consume program/erase endurance. Whole-block refresh rewrites still-healthy pages. Selective refresh rewrites fewer pages but leaves partially valid blocks that complicate later garbage collection (GC). Our simulation of single-level-cell (SLC) read disturb with real model weights shows that a block serves a median of 4.2x the one-million-read interval of baseline whole-block refresh before its first page needs refresh. Therefore, the refresh of healthy pages can be deferred. We present HBFresh, which uses a Markov model of per-page placement and read-disturb history to forecast future free-space demand, and jointly decides where refreshed data is placed and when GC is triggered. Simulations driven by LLM inference workloads show that HBFresh uses 18.75%-60.6% fewer page programs than the best static GC threshold at each occupancy and, at the lowest tested occupancy, lowers the worst-case inference latency from 73 ms to 17 ms.",
+        "identifiers": [
+          "SemanticScholar:e1af36f849436b0f9b3d9a4e4b9136aa478f7e5e"
+        ],
+        "semantic_scholar_id": "e1af36f849436b0f9b3d9a4e4b9136aa478f7e5e",
+        "canonical_id": "arXiv:2611.36929",
+        "arxiv_id": "2611.36929",
+        "authors": [
+          "Yuan-Wu Zhu",
+          "Yan-Peng Hu",
+          "Jing-Wei Sun",
+          "Guang-Zhong Sun"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.37426",
+      "identity_tokens": [
+        "id:SemanticScholar:46340e731df751eaf38906585b387c7e6e2d4e77",
+        "id:arXiv:2611.37426",
+        "title:gpufreelinscalellm architecting memory hierarchy for scalable llm inference on simd multicores",
+        "url:https://arxiv.org/abs/2611.37426"
+      ],
+      "record": {
+        "title": "GPUFREELINSCALELLM: Architecting Memory Hierarchy for Scalable LLM Inference on SIMD Multicores",
+        "source_url": "https://arxiv.org/abs/2611.37426",
+        "year": 2026,
+        "published": "2026-11-27",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Matrix-Vector (MVM) and Matrix-Matrix Multiplications (MMM) are critical kernels in LLM inference. While prefill processes multiple tokens concurrently and is dominated by compute-intensive MMM, decode repeatedly executes memory-intensive MVM for single-token generation. This work investigates the memory-hierarchy and scalability of SIMD based LLM inference on multicore systems without GPUs. We propose LinScaleLLM, a memory hierarchy organization for SIMD multicore architectures, featuring private L1 and L2 caches per core and shared L3 cache and DRAM controller or channel resources among clusters of four cores. We characterize SIMDized MVM and show that reduced arithmetic work increases weight-consumption rates, making L2 latency a primary scaling bottleneck. To address this, we investigate a lightweight, latency aware private L2 prefetching strategy that decouples prefetch lookahead from degree. For regular MVM access streams, deeper lookahead with a low prefetch degree improves timeliness without substantially increasing DRAM traffic. The D12/K1 configuration (12 cache lines ahead, degree 1) achieves an L2 demand-miss rate of approximately 3.3% up to 16 cores. With improved prefetch timeliness, memory bandwidth becomes the dominant scalability constraint. Scaling memory-controller resources with core count restores scalability, achieving up to 127.55x speedup on 64 cores, with MVM performance comparable to standard and high-end GPUs. For complete llama.cpp decode steps of Llama3.21B simulated in Sniper simulator, LinScaleLLM achieves 114.0x speedup on 64 cores over a single scalar core without prefetching. We also characterize SIMDized prefill, demonstrating substantial MMM data-reuse benefits, with up to 12.20x SIMD speedup on a single core and 71.23x overall speedup on 64 cores over the single-core non-SIMD baseline.",
+        "identifiers": [
+          "SemanticScholar:46340e731df751eaf38906585b387c7e6e2d4e77"
+        ],
+        "semantic_scholar_id": "46340e731df751eaf38906585b387c7e6e2d4e77",
+        "canonical_id": "arXiv:2611.37426",
+        "arxiv_id": "2611.37426",
+        "authors": [
+          "Madhumitha Basetti",
+          "Vishva Ranjan Singh",
+          "Devashree Tripathy",
+          "A. Sahu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.37439",
+      "identity_tokens": [
+        "id:SemanticScholar:c818c8dba397f7b73fd7f34cb099d6c06ccdd27e",
+        "id:arXiv:2611.37439",
+        "title:parallelparallel speculative decoding",
+        "url:https://arxiv.org/abs/2611.37439"
+      ],
+      "record": {
+        "title": "Parallel-Parallel Speculative Decoding",
+        "source_url": "https://arxiv.org/abs/2611.37439",
+        "year": 2026,
+        "published": "2026-11-27",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Speculative decoding accelerates memory-bandwidth-bound inference of large autoregressive (AR) target models using a small, fast drafter model. Target-latent-conditioned parallel drafters, such as DFlash, currently offer the best accuracy-latency tradeoff, leading to the highest reported speedups. However, latent conditioning still requires executing drafting and verification sequentially, placing drafting latency on the critical path. This limits achievable speedups and prevents effective use of emerging hardware that can support concurrent drafting and verification. We introduce parallel-parallel speculative (PaPaSpec) decoding, which runs a multi-layer latent-conditioned parallel drafter concurrently with verification, hiding drafting latency entirely. The key enabler is a prefix and depth-causal latent conditioning scheme that restricts each drafter layer to only access the target latents computed so far. Hiding drafting behind verification not only removes it from the critical latency path, but also buys the drafter additional time to refine its draft. We exploit this by looping over intermediate layers until new conditioning information arrives, which increases the acceptance length while keeping the drafter size constant. For single-request decoding on H100 GPUs, PaPaSpec accelerates AR generation across seven benchmarks (covering math, coding, and chat) by 3.44-5.98 on average, a 19-31% improvement over DFlash and 9-18% over D-PACE. The gain transfers to vLLM in single-batch (5-10% over D-PACE) and multi-batch servings of up to 16 concurrent requests (1.7-11.1% on SPEED-bench).",
+        "identifiers": [
+          "SemanticScholar:c818c8dba397f7b73fd7f34cb099d6c06ccdd27e"
+        ],
+        "semantic_scholar_id": "c818c8dba397f7b73fd7f34cb099d6c06ccdd27e",
+        "canonical_id": "arXiv:2611.37439",
+        "arxiv_id": "2611.37439",
+        "authors": [
+          "M. Hersche",
+          "Ilias Mc Auliffe",
+          "Nicolas Menet",
+          "Abbas Rahimi"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.37527",
+      "identity_tokens": [
+        "id:SemanticScholar:b84fa8cc4eb903ade28e0b1cfaf0cb35a5b30ea2",
+        "id:arXiv:2611.37527",
+        "title:snowballcost a systematic measurement of the impact of ultralong responses on large language model inference services",
+        "url:https://arxiv.org/abs/2611.37527"
+      ],
+      "record": {
+        "title": "SnowballCost: A Systematic Measurement of the Impact of Ultra-Long Responses on Large Language Model Inference Services",
+        "source_url": "https://arxiv.org/abs/2611.37527",
+        "year": 2026,
+        "published": "2026-11-27",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Modern Large Language Models (LLMs) support ever-larger context windows and output budgets. Under autoregressive decoding, the cost of generating a response grows faster than its length, yet the cost that ultra-long responses impose on LLM inference services remains underexplored. We present SnowballCost, a framework that measures this cost across serving engines, models, and GPU configurations. From the measurements we derive an inference cost model and calibrate it. Its coefficients are set by the model architecture, the GPU specifications, and the serving engine, so one calibration carries over to other deployments. The cost model also gives two threshold lengths, one at which a linear cost estimate fails and one at which a request stops being profitable. We find that (1) even optimized engines such as vLLM and SGLang exhibit super-linear growth in inference time at extreme response lengths, up to 1M tokens. (2) When served alongside requests with ultra-long responses, normal requests are only slightly affected, and their SLO attainment barely changes. The requests with ultra-long responses themselves take longer to generate each token as their output grows, and a few of them occupy the provider's GPUs long after the normal traffic has finished. (3) An ultra-long response can become unprofitable before it completes. Our framework, request traces, and analysis scripts are available at https://github.com/fengxijia/SnowballCost.",
+        "identifiers": [
+          "SemanticScholar:b84fa8cc4eb903ade28e0b1cfaf0cb35a5b30ea2"
+        ],
+        "semantic_scholar_id": "b84fa8cc4eb903ade28e0b1cfaf0cb35a5b30ea2",
+        "canonical_id": "arXiv:2611.37527",
+        "arxiv_id": "2611.37527",
+        "authors": [
+          "Xi-Jia Feng",
+          "Han Qiu",
+          "Jian-Shuo Dong",
+          "Biplab Sikdar"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.37708",
+      "identity_tokens": [
+        "id:SemanticScholar:f0c690e238318116560b21d86c96232c36b8ca4f",
+        "id:arXiv:2611.37708",
+        "title:servecast predicting llm serving throughput and latency across models from microbenchmarks",
+        "url:https://arxiv.org/abs/2611.37708"
+      ],
+      "record": {
+        "title": "ServeCast: Predicting LLM Serving Throughput and Latency Across Models from Microbenchmarks",
+        "source_url": "https://arxiv.org/abs/2611.37708",
+        "year": 2026,
+        "published": "2026-11-27",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Deciding how to deploy an LLM means predicting its throughput and latency under varying load. Benchmarking every candidate model on every GPU is expensive, and prediction is complicated by continuous batching and by request contexts that evolve. We introduce ServeCast, a performance model that follows requests with variable prompt and output lengths through admission, prefill, and decode under limited GPU memory. Its explicit parameters describe the LLM architecture and the clock and memory bandwidth of the GPU, and three timing coefficients are calibrated with microbenchmarks. To predict how a different LLM is served on the same GPU, ServeCast may transfer the performance model. The transfer updates the explicit parameters and keeps the timing coefficients fitted on a different LLM, so no re-profiling is needed. Our extensive numerical evaluation spans three GPUs, six LLMs, and three trace-derived workloads, comparing ServeCast with Vidur, a widely used simulator. When both are calibrated on the target, the aggregate mean absolute percentage error (MAPE) of ServeCast is 6.4% for mean request throughput, 11.9% for time to first token (TTFT), and 7.5% for time per output token (TPOT), against 8.9%, 25.0%, and 8.6% for Vidur, respectively. Under cross-model transfer, throughput and TPOT errors are comparable to those of Vidur, which requires calibration for each model/GPU pair, while ServeCast's aggregate TTFT predictions are still more accurate.",
+        "identifiers": [
+          "SemanticScholar:f0c690e238318116560b21d86c96232c36b8ca4f"
+        ],
+        "semantic_scholar_id": "f0c690e238318116560b21d86c96232c36b8ca4f",
+        "canonical_id": "arXiv:2611.37708",
+        "arxiv_id": "2611.37708",
+        "authors": [
+          "Emilio Incerto",
+          "Li-Shan Yang",
+          "Yu Sun",
+          "M. Tribastone"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.37738",
+      "identity_tokens": [
+        "id:SemanticScholar:9e12934d017f7498e7a3bf04b2974ac22019c0ad",
+        "id:arXiv:2611.37738",
+        "title:scaling engram inference with tiered cxl memory and crossblock execution",
+        "url:https://arxiv.org/abs/2611.37738"
+      ],
+      "record": {
+        "title": "Scaling Engram Inference with Tiered CXL Memory and Cross-Block Execution",
+        "source_url": "https://arxiv.org/abs/2611.37738",
+        "year": 2026,
+        "published": "2026-11-27",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Engram replaces part of knowledge retrieval in large language models with sparse lookup, reserving more Transformer blocks for compositional reasoning. However, scaling its embeddings poses two challenges: balancing memory capacity, cost, and access latency across Engram blocks, and hiding hidden-state-dependent Gate and Conv execution while limiting hidden-state differences. We present FlexEngram, a decode-focused framework with three mechanisms. First, block-wise disaggregated placement uses HBM for backbone state, host DRAM for Embedding outputs, CXL-DRAM for early Engram blocks'embeddings, and CXL-PCM for the rest. Sharing, batched reads, and reusable pinned buffers reduce delivery costs. Second, dependency-aware heterogeneous execution uses earlier hidden states to overlap Gate and Conv with backbone computation through CPU, GPU, or ASIC acceleration. The target block adds the resulting delta to its hidden state, while CUDA fusion reduces residual GPU overhead. Third, an adaptive scheduler predicts the minimum CPU-accelerated lookahead distance from Gate-Conv and transfer costs and observed block times. GPU and ASIC acceleration use one-block lookahead. On Qwen3-4B and Llama-3.1-8B-Instruct, FlexEngram improves average decode throughput by 3.15% over VanillaEngram and 3.23% over PoolingEngram. The scheduler achieves a 100% match between predicted and measured minimum lookahead distances across multiple workloads. Eight Engrams outperform two-module VanillaEngram in throughput. Across the three paths, each added Engram incurs 0.24% mean throughput loss, an 83.46% smaller decline than VanillaEngram, supporting larger conditional memory with minimal overhead.",
+        "identifiers": [
+          "SemanticScholar:9e12934d017f7498e7a3bf04b2974ac22019c0ad"
+        ],
+        "semantic_scholar_id": "9e12934d017f7498e7a3bf04b2974ac22019c0ad",
+        "canonical_id": "arXiv:2611.37738",
+        "arxiv_id": "2611.37738",
+        "authors": [
+          "Hao-Jia Zhang",
+          "H. Xun",
+          "Yang Ou",
+          "Jia-Qing Xu",
+          "Fang-Xu Lv",
+          "Zi-Cong Wang",
+          "Wei Chen",
+          "Li-Zhou Wu",
+          "Ming-Che Lai"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:ea4805ff76058940ff333c3c20fe7ad680c91e8f100d4efd6652529529e61757",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
