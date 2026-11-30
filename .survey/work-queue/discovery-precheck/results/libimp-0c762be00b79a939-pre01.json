@@ -1,0 +1,131 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-0c762be00b79a939-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-0c762be00b79",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "SemanticScholar:4468e5d3429b4d5537c78994b0c7bfcab67741dd"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 1,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "49dd25fd1eb12664bac169640cce340c7dcf609f",
+  "raw_search_result_count": 1,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 1,
+  "provider_progress": {
+    "requested_count": 1,
+    "status_counts": {
+      "allowed": 1,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-11-30T22:58:04.561881+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "SemanticScholar:4468e5d3429b4d5537c78994b0c7bfcab67741dd",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "DeepSeek-V3.2-Exp: Boosting Long-Context Efficiency with DeepSeek Sparse Attention",
+      "source_url": "https://www.semanticscholar.org/paper/4468e5d3429b4d5537c78994b0c7bfcab67741dd",
+      "year": null,
+      "published": null,
+      "venue": null,
+      "citation_count": 101,
+      "citation_count_source": "semantic_scholar",
+      "abstract": null,
+      "identifiers": [
+        "SemanticScholar:4468e5d3429b4d5537c78994b0c7bfcab67741dd"
+      ],
+      "semantic_scholar_id": "4468e5d3429b4d5537c78994b0c7bfcab67741dd",
+      "canonical_id": "SemanticScholar:4468e5d3429b4d5537c78994b0c7bfcab67741dd",
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 101,
+        "citation_count": 101,
+        "total": 101,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": null,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:SemanticScholar:4468e5d3429b4d5537c78994b0c7bfcab67741dd",
+      "identity_tokens": [
+        "id:SemanticScholar:4468e5d3429b4d5537c78994b0c7bfcab67741dd",
+        "title:deepseekv32exp boosting longcontext efficiency with deepseek sparse attention",
+        "url:https://www.semanticscholar.org/paper/4468e5d3429b4d5537c78994b0c7bfcab67741dd"
+      ],
+      "record": {
+        "title": "DeepSeek-V3.2-Exp: Boosting Long-Context Efficiency with DeepSeek Sparse Attention",
+        "source_url": "https://www.semanticscholar.org/paper/4468e5d3429b4d5537c78994b0c7bfcab67741dd",
+        "year": null,
+        "published": null,
+        "venue": null,
+        "citation_count": 101,
+        "citation_count_source": "semantic_scholar",
+        "abstract": null,
+        "identifiers": [
+          "SemanticScholar:4468e5d3429b4d5537c78994b0c7bfcab67741dd"
+        ],
+        "semantic_scholar_id": "4468e5d3429b4d5537c78994b0c7bfcab67741dd",
+        "canonical_id": "SemanticScholar:4468e5d3429b4d5537c78994b0c7bfcab67741dd",
+        "priority": 101,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 101,
+          "citation_count": 101,
+          "total": 101,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": null,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:92bfc896131c1fba3ca223c6d819e40e3e230cae3d82a26f1ded2982a31f24ca",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

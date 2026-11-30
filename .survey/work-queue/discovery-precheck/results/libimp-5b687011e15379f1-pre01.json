@@ -1,0 +1,347 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-5b687011e15379f1-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-5b687011e153",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1016/j.future.2026.108735",
+    "DOI:10.1109/pimrc62392.2025.11274878",
+    "DOI:10.1145/3820171.3806875",
+    "DOI:10.37394/23205.2026.25.21",
+    "SemanticScholar:1e09ef02e0b8ce7d60e0c1ca2592bdec03877761",
+    "SemanticScholar:8f75ea35c30c188795ffc64afefbc4bf5c531fa4",
+    "arXiv:2611.07496"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 7,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": false,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "49dd25fd1eb12664bac169640cce340c7dcf609f",
+  "raw_search_result_count": 6,
+  "retrieval_duplicate_filtered_count": 3,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 3,
+  "provider_progress": {
+    "requested_count": 7,
+    "status_counts": {
+      "allowed": 3,
+      "filtered_by_snapshot": 3,
+      "provider_unresolved": 1,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch",
+      "semantic_scholar_single"
+    ]
+  },
+  "progress_observed_at": "2026-11-30T22:58:11.179153+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1016/j.future.2026.108735",
+      "status": "provider_unresolved",
+      "lookup_route": "semantic_scholar_single"
+    },
+    {
+      "requested_id": "DOI:10.1109/pimrc62392.2025.11274878",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1145/3820171.3806875",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "title:sageserve optimizing llm serving on cloud data centers with forecast aware autoscaling"
+    },
+    {
+      "requested_id": "DOI:10.37394/23205.2026.25.21",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "SemanticScholar:1e09ef02e0b8ce7d60e0c1ca2592bdec03877761",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "title:efficient oneshot compression via lowrank local feature distillation"
+    },
+    {
+      "requested_id": "SemanticScholar:8f75ea35c30c188795ffc64afefbc4bf5c531fa4",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "title:dynamic expert quantization for scalable mixtureofexperts inference"
+    },
+    {
+      "requested_id": "arXiv:2611.07496",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "ZYFA: Speed and Accuracy of FP8 FlashAttention on AMD CDNA4",
+      "source_url": "https://arxiv.org/abs/2611.07496",
+      "year": 2026,
+      "published": "2026-11-05",
+      "venue": null,
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Attention is a core building block of frontier models and often dominates compute-bound prefill at long context. FP8 matrix instructions offer twice the peak throughput of BF16, but they accelerate only matrix multiplication, and the softmax between the two matrix multiplications of attention runs on vector units that FP8 does not accelerate. On the AMD Instinct MI355X, the vendor's AITER kernels reach 39% of peak FP8 matrix throughput at 32K tokens, compared with 49% in BF16. Attention is also more numerically sensitive to quantization than feed-forward layers, and unlike NVIDIA's Hopper and Blackwell GPUs, the MI355X does not track the completion of matrix instructions in hardware, so overlapping the softmax with the matrix multiplications depends on instruction order. We present ZYFA, prefill kernels for the MI355X built on three techniques: (1) computing each FP8 probability directly from its score with a multiply-add and an integer conversion instead of an exponential; (2) a ping-pong schedule in which one group of threads computes its softmax while another executes its matrix multiplications; and (3) scaling each block of probabilities up by a power of two before rounding, and normalizing by the sum of the rounded probabilities. On attention inputs captured from three models and timed at sustained clock speeds, ZYFA achieves 1.16-1.76x the throughput of AITER. On the Gaussian inputs of kernel benchmarks at 32K tokens, it achieves 1.26-1.37x at head dimension 128 and 1.99x for DeepSeek-style multi-head latent attention. The sustained clock of the MI355X depends on operand values, so throughput on random inputs does not reliably predict throughput on real model activations. At head dimension 128, ZYFA's numerical error is within a few percent of that of Composable Kernel and Triton and 62-78% lower than that of AITER's. The source code is available at https://github.com/Zyphra/zyfa.",
+      "identifiers": [
+        "SemanticScholar:90731837c6791fa1c1e7134e4e585e11534cbfb5"
+      ],
+      "semantic_scholar_id": "90731837c6791fa1c1e7134e4e585e11534cbfb5",
+      "canonical_id": "arXiv:2611.07496",
+      "arxiv_id": "2611.07496",
+      "authors": [
+        "Quentin Anthony",
+        "Ganesh Bikshandi",
+        "Praneeth Medepalli",
+        "Stephen Ebert"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 25,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Inference-Time Compute Allocation in LLMs: Dynamic Depth and Token Selection for Efficient Problem Solving",
+      "source_url": "https://doi.org/10.37394/23205.2026.25.21",
+      "year": 2026,
+      "published": "2026-10-23",
+      "venue": "WSEAS Transactions on Computers",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models (LLMs) deliver impressive performance across diverse natural language processing tasks, but their intensive computation and memory requirements severely restrict real-world deployment, especially on edge devices and in latency-sensitive cloud services. Static inference pipelines execute full layers and full tokens for all inputs, resulting in significant resource waste for simple and routine queries. Although dynamic inference methods have emerged to alleviate this issue, most focus only on either layer-level or token-level optimization, and few provide reliable mechanisms to guarantee bounded performance degradation. In this paper, we propose D²TS-LLM, a unified plug-and-play framework for Dynamic Depth and Token Selection that achieves on-demand computational resource allocation for LLM inference. The framework consists of a multi-dimensional lightweight perceptron for estimating input difficulty and token importance, a joint decision module for adaptive layer activation and token-aware computation reduction, and a lightweight performance monitor with dynamic fallback to ensure performance loss remains within a predefined safe threshold. Extensive experiments on representative LLMs (LLaMA-7B, LLaMA-13B, OPT-6.7B) and five common benchmarks (MMLU, GSM8K, SQuAD v2.0, CNN/Daily Mail, Alpaca) demonstrate that D²TS-LLM reduces computational cost by 42.3%–61.3% and accelerates inference by 38.2%–55.7% with performance loss controlled below 1%. Compared with representative state-of-the-art dynamic inference, quantization, and cache optimization methods, our approach achieves superior efficiency-performance trade-offs and strong cross-model and cross-dataset generalization.",
+      "identifiers": [
+        "SemanticScholar:b859bba4c156683cdd1e4d60524b5f5591214e8a"
+      ],
+      "semantic_scholar_id": "b859bba4c156683cdd1e4d60524b5f5591214e8a",
+      "doi": "10.37394/23205.2026.25.21",
+      "canonical_id": "DOI:10.37394/23205.2026.25.21",
+      "authors": [
+        "Yu-Chien Liao",
+        "Zi-Jian Zeng"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 38,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Think Fast, Infer Smart: A Hybrid Distributed LLMs Inference at the Wireless Edge",
+      "source_url": "https://doi.org/10.1109/PIMRC62392.2025.11274878",
+      "year": 2025,
+      "published": "2025-09-01",
+      "venue": "IEEE International Symposium on Personal, Indoor and Mobile Radio Communications",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Deploying large language models (LLMs) at the wireless edge is a promising solution to meet the low-latency, high-computation demands of next-generation AI applications. Although the existing literature has introduced approaches to enable distributed LLM inference, these methods largely overlook the distinct computational and communication characteristics of the two-phase LLM inference process—the pre-fill and decode phases. This oversight leads to suboptimal performance and limits scalability in real-world deployments. To address these issues, we propose a novel collaborative inference framework that strategically minimizes inference latency by optimally distributing computational loads across edge devices, the edge server, and the cloud. Our approach introduces a hybrid framework that combines head-wise parallel processing with layer-wise partitioning of LLM models, supported by a dual-phase optimization strategy. In the pre-fill phase, we optimize assigning attention heads to selected edge devices for parallel computation and efficient resource use. We then optimize for minimal latency by selecting participants, determining head assignments per device, and allocating bandwidth while meeting all constraints. In the de-code phase, our framework adaptively decides whether to execute computations locally on the edge server, offload them to the cloud, or redistribute tasks among edge devices, optimizing this decision based on the remaining latency budget and the sequential nature of the decode phase. The simulation results demonstrate that the proposed framework significantly outperforms the baseline methods, achieving a 56% reduction in inference latency, 40% improvement in bandwidth efficiency and 35% improvement in resource utilization.",
+      "identifiers": [
+        "SemanticScholar:99e3e00902b737b3b62775051e39e7043154f2cf"
+      ],
+      "semantic_scholar_id": "99e3e00902b737b3b62775051e39e7043154f2cf",
+      "doi": "10.1109/PIMRC62392.2025.11274878",
+      "canonical_id": "DOI:10.1109/PIMRC62392.2025.11274878",
+      "authors": [
+        "A. Albaseer",
+        "Elmahdi Bentafat",
+        "Moqbel Hamood",
+        "M. Abdallah",
+        "Ala I. Al-Fuqaha",
+        "M. Hamdi"
+      ],
+      "priority": 2,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 2,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 455,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2611.07496",
+      "identity_tokens": [
+        "id:SemanticScholar:90731837c6791fa1c1e7134e4e585e11534cbfb5",
+        "id:arXiv:2611.07496",
+        "title:zyfa speed and accuracy of fp8 flashattention on amd cdna4",
+        "url:https://arxiv.org/abs/2611.07496"
+      ],
+      "record": {
+        "title": "ZYFA: Speed and Accuracy of FP8 FlashAttention on AMD CDNA4",
+        "source_url": "https://arxiv.org/abs/2611.07496",
+        "year": 2026,
+        "published": "2026-11-05",
+        "venue": null,
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Attention is a core building block of frontier models and often dominates compute-bound prefill at long context. FP8 matrix instructions offer twice the peak throughput of BF16, but they accelerate only matrix multiplication, and the softmax between the two matrix multiplications of attention runs on vector units that FP8 does not accelerate. On the AMD Instinct MI355X, the vendor's AITER kernels reach 39% of peak FP8 matrix throughput at 32K tokens, compared with 49% in BF16. Attention is also more numerically sensitive to quantization than feed-forward layers, and unlike NVIDIA's Hopper and Blackwell GPUs, the MI355X does not track the completion of matrix instructions in hardware, so overlapping the softmax with the matrix multiplications depends on instruction order. We present ZYFA, prefill kernels for the MI355X built on three techniques: (1) computing each FP8 probability directly from its score with a multiply-add and an integer conversion instead of an exponential; (2) a ping-pong schedule in which one group of threads computes its softmax while another executes its matrix multiplications; and (3) scaling each block of probabilities up by a power of two before rounding, and normalizing by the sum of the rounded probabilities. On attention inputs captured from three models and timed at sustained clock speeds, ZYFA achieves 1.16-1.76x the throughput of AITER. On the Gaussian inputs of kernel benchmarks at 32K tokens, it achieves 1.26-1.37x at head dimension 128 and 1.99x for DeepSeek-style multi-head latent attention. The sustained clock of the MI355X depends on operand values, so throughput on random inputs does not reliably predict throughput on real model activations. At head dimension 128, ZYFA's numerical error is within a few percent of that of Composable Kernel and Triton and 62-78% lower than that of AITER's. The source code is available at https://github.com/Zyphra/zyfa.",
+        "identifiers": [
+          "SemanticScholar:90731837c6791fa1c1e7134e4e585e11534cbfb5"
+        ],
+        "semantic_scholar_id": "90731837c6791fa1c1e7134e4e585e11534cbfb5",
+        "canonical_id": "arXiv:2611.07496",
+        "arxiv_id": "2611.07496",
+        "authors": [
+          "Quentin Anthony",
+          "Ganesh Bikshandi",
+          "Praneeth Medepalli",
+          "Stephen Ebert"
+        ],
+        "priority": 101,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 101,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 25,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.37394/23205.2026.25.21",
+      "identity_tokens": [
+        "id:DOI:10.37394/23205.2026.25.21",
+        "id:SemanticScholar:b859bba4c156683cdd1e4d60524b5f5591214e8a",
+        "title:inferencetime compute allocation in llms dynamic depth and token selection for efficient problem solving",
+        "url:https://doi.org/10.37394/23205.2026.25.21"
+      ],
+      "record": {
+        "title": "Inference-Time Compute Allocation in LLMs: Dynamic Depth and Token Selection for Efficient Problem Solving",
+        "source_url": "https://doi.org/10.37394/23205.2026.25.21",
+        "year": 2026,
+        "published": "2026-10-23",
+        "venue": "WSEAS Transactions on Computers",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large language models (LLMs) deliver impressive performance across diverse natural language processing tasks, but their intensive computation and memory requirements severely restrict real-world deployment, especially on edge devices and in latency-sensitive cloud services. Static inference pipelines execute full layers and full tokens for all inputs, resulting in significant resource waste for simple and routine queries. Although dynamic inference methods have emerged to alleviate this issue, most focus only on either layer-level or token-level optimization, and few provide reliable mechanisms to guarantee bounded performance degradation. In this paper, we propose D²TS-LLM, a unified plug-and-play framework for Dynamic Depth and Token Selection that achieves on-demand computational resource allocation for LLM inference. The framework consists of a multi-dimensional lightweight perceptron for estimating input difficulty and token importance, a joint decision module for adaptive layer activation and token-aware computation reduction, and a lightweight performance monitor with dynamic fallback to ensure performance loss remains within a predefined safe threshold. Extensive experiments on representative LLMs (LLaMA-7B, LLaMA-13B, OPT-6.7B) and five common benchmarks (MMLU, GSM8K, SQuAD v2.0, CNN/Daily Mail, Alpaca) demonstrate that D²TS-LLM reduces computational cost by 42.3%–61.3% and accelerates inference by 38.2%–55.7% with performance loss controlled below 1%. Compared with representative state-of-the-art dynamic inference, quantization, and cache optimization methods, our approach achieves superior efficiency-performance trade-offs and strong cross-model and cross-dataset generalization.",
+        "identifiers": [
+          "SemanticScholar:b859bba4c156683cdd1e4d60524b5f5591214e8a"
+        ],
+        "semantic_scholar_id": "b859bba4c156683cdd1e4d60524b5f5591214e8a",
+        "doi": "10.37394/23205.2026.25.21",
+        "canonical_id": "DOI:10.37394/23205.2026.25.21",
+        "authors": [
+          "Yu-Chien Liao",
+          "Zi-Jian Zeng"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 38,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/pimrc62392.2025.11274878",
+      "identity_tokens": [
+        "id:DOI:10.1109/pimrc62392.2025.11274878",
+        "id:SemanticScholar:99e3e00902b737b3b62775051e39e7043154f2cf",
+        "title:think fast infer smart a hybrid distributed llms inference at the wireless edge",
+        "url:https://doi.org/10.1109/PIMRC62392.2025.11274878"
+      ],
+      "record": {
+        "title": "Think Fast, Infer Smart: A Hybrid Distributed LLMs Inference at the Wireless Edge",
+        "source_url": "https://doi.org/10.1109/PIMRC62392.2025.11274878",
+        "year": 2025,
+        "published": "2025-09-01",
+        "venue": "IEEE International Symposium on Personal, Indoor and Mobile Radio Communications",
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Deploying large language models (LLMs) at the wireless edge is a promising solution to meet the low-latency, high-computation demands of next-generation AI applications. Although the existing literature has introduced approaches to enable distributed LLM inference, these methods largely overlook the distinct computational and communication characteristics of the two-phase LLM inference process—the pre-fill and decode phases. This oversight leads to suboptimal performance and limits scalability in real-world deployments. To address these issues, we propose a novel collaborative inference framework that strategically minimizes inference latency by optimally distributing computational loads across edge devices, the edge server, and the cloud. Our approach introduces a hybrid framework that combines head-wise parallel processing with layer-wise partitioning of LLM models, supported by a dual-phase optimization strategy. In the pre-fill phase, we optimize assigning attention heads to selected edge devices for parallel computation and efficient resource use. We then optimize for minimal latency by selecting participants, determining head assignments per device, and allocating bandwidth while meeting all constraints. In the de-code phase, our framework adaptively decides whether to execute computations locally on the edge server, offload them to the cloud, or redistribute tasks among edge devices, optimizing this decision based on the remaining latency budget and the sequential nature of the decode phase. The simulation results demonstrate that the proposed framework significantly outperforms the baseline methods, achieving a 56% reduction in inference latency, 40% improvement in bandwidth efficiency and 35% improvement in resource utilization.",
+        "identifiers": [
+          "SemanticScholar:99e3e00902b737b3b62775051e39e7043154f2cf"
+        ],
+        "semantic_scholar_id": "99e3e00902b737b3b62775051e39e7043154f2cf",
+        "doi": "10.1109/PIMRC62392.2025.11274878",
+        "canonical_id": "DOI:10.1109/PIMRC62392.2025.11274878",
+        "authors": [
+          "A. Albaseer",
+          "Elmahdi Bentafat",
+          "Moqbel Hamood",
+          "M. Abdallah",
+          "Ala I. Al-Fuqaha",
+          "M. Hamdi"
+        ],
+        "priority": 2,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 2,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 455,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:26e4b9483b721871c619b9346ce64d0aa03ccaff80e95d7896eb9ed0dfc13d47",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
