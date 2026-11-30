@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-11-30T04:29:02+00:00",
-  "record_count": 10511,
+  "updated_at": "2026-11-30T04:35:26+00:00",
+  "record_count": 10512,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -160921,6 +160921,35 @@
       ],
       "borderline_recheck_count": 0,
       "title": "DiMS: Distilling Multiple Steps of Iterative Non-Autoregressive Transformers"
+    },
+    "arXiv:2505.02311": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.02311",
+      "identity_tokens": [
+        "arXiv:2505.02311"
+      ],
+      "reason": "全文の主眼は質問応答における小規模モデルの幻覚を注意と不確実性から作る指標AttenHScoreで検出し、必要なときだけ大規模モデルを呼び出すことであり、協調の枠組み自体は推論費用と性能の両立を掲げるものの、評価は幻覚検出のAUROCと質問応答のF1が中心で、呼出し率に対する遅延・スループット・費用の定量評価がなく、検索チャンクの並べ替えも含む質問応答の精度改善手法としての性格が強いため、LLM推論システムへの貢献は間接的で境界事例と判断した。",
+      "first_checked_at": "2026-11-30T04:35:25+00:00",
+      "last_checked_at": "2026-11-30T04:35:25+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Invoke Interfaces Only When Needed: Adaptive Invocation for Large Language Models in Question Answering"
     }
   }
 }
