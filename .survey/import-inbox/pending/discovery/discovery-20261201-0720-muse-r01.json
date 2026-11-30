@@ -1,0 +1,657 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261201-latest-b01",
+ "reference_main_sha": "857af0493e11c7cb4beb6e94e9b44fd0742e5ca0",
+ "record_count": 38,
+ "origin": "discovery_latest_search",
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2611.37942",
+   "identity_tokens": [
+    "arXiv:2611.37942"
+   ],
+   "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
+   "reason": "要旨を確認した結果、本論文はRLVR後学習のメモリ効率化（勾配・オプティマイザ状態の基底射影ActGRAと16bit重みの誤差保持）が主題であり、推論は同一重みを流用する副次的言及にとどまる。学習単独の効率化で推論システムへの具体的適用が確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2611.37942",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2611.37857",
+   "identity_tokens": [
+    "arXiv:2611.37857"
+   ],
+   "title": "Monitoring Activations for Real-Time Detection of Cyber Misuse",
+   "reason": "要旨を確認した結果、本論文はモデルの内部活性を読む小型分類器ICPでサイバー悪用をリアルタイム検出する安全性監視が主題であり、vLLM・SGLangへの統合とスループット低下0.6%の実測は監視機構の配備コスト評価にとどまる。推論システム自体への貢献が薄いためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2611.37857",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2611.37738",
+   "identity_tokens": [
+    "arXiv:2611.37738"
+   ],
+   "title": "Scaling Engram Inference with Tiered CXL Memory and Cross-Block Execution",
+   "reason": "要旨を確認した結果、本論文はEngramモデルのデコード推論を対象に、HBM・ホストDRAM・CXL-DRAM・CXL-PCMへのブロック単位の階層配置、隠れ状態依存のGate/Conv実行の重ね合わせ、適応的先読みスケジューラからなるFlexEngramを提案し、デコードスループット改善を実測しており、階層メモリと推論スケジューリングへ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2611.37738",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2611.37708",
+   "identity_tokens": [
+    "arXiv:2611.37708"
+   ],
+   "title": "ServeCast: Predicting LLM Serving Throughput and Latency Across Models from Microbenchmarks",
+   "reason": "要旨を確認した結果、本論文はLLMサービングの性能モデルServeCastを提案し、連続バッチング下で可変長のリクエストをadmission・prefill・decodeの各段で追跡してスループット・TTFT・TPOTをマイクロベンチマーク較正のみで予測し、モデル間転移も可能にしており、推論基盤の計測・シミュレーションへ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2611.37708",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2611.37561",
+   "identity_tokens": [
+    "arXiv:2611.37561"
+   ],
+   "title": "DMTP: A Better First Token for Block Drafting via MTP",
+   "reason": "要旨を確認した結果、本論文は投機的デコードのブロックドラフトにおいて、ネイティブMTPモジュールに初トークンを生成させ隠れ状態をDFlashへ注入して残りを並列ドラフトするDMTPを提案し、受理長とサービングスループットの改善を実測しており、投機的デコード機構そのものへ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2611.37561",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2611.37527",
+   "identity_tokens": [
+    "arXiv:2611.37527"
+   ],
+   "title": "SnowballCost: A Systematic Measurement of the Impact of Ultra-Long Responses on Large Language Model Inference Services",
+   "reason": "要旨を確認した結果、本論文は超長応答がLLM推論サービスへ与えるコストをvLLM・SGLang等のサービングエンジンと複数GPU構成で体系的に実測するSnowballCostと、その測定から較正した推論コストモデルを提示しており、推論基盤の計測へ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2611.37527",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2611.37439",
+   "identity_tokens": [
+    "arXiv:2611.37439"
+   ],
+   "title": "Parallel-Parallel Speculative Decoding",
+   "reason": "要旨を確認した結果、本論文は潜在条件付き並列ドラフタを検証と並行実行してドラフト遅延をクリティカルパスから隠すPaPaSpecを提案し、prefix・深さ因果な潜在条件付けと中間層ループによる受理長延長で単一リクエストおよびvLLMサービングの高速化を実測しており、投機的デコード機構へ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2611.37439",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2611.37426",
+   "identity_tokens": [
+    "arXiv:2611.37426"
+   ],
+   "title": "GPUFREELINSCALELLM: Architecting Memory Hierarchy for Scalable LLM Inference on SIMD Multicores",
+   "reason": "要旨を確認した結果、本論文はGPUを持たないSIMDマルチコア上でのLLM推論を対象に、私有L1/L2と共有L3からなるメモリ階層LinScaleLLMとL2プリフェッチ戦略を提案し、llama.cppのデコードステップ全体でシミュレーション評価してスケーラビリティを示しており、推論向けメモリ階層・カーネル実行へ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2611.37426",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2611.37419",
+   "identity_tokens": [
+    "arXiv:2611.37419"
+   ],
+   "title": "Generic, Not Wrong: Behavioural Drift under Visual KV-Cache Pruning",
+   "reason": "要旨を確認した結果、本論文はVideo-LLMの視覚KVキャッシュ剪定について、精度が保たれても予測の振る舞いが大きく漂移することを示す評価研究であり、新しい剪定・キャッシュ機構の提案ではない。KVキャッシュ運用の評価観点としては関連するが推論システムへの技術的貢献が薄いためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2611.37419",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2611.37273",
+   "identity_tokens": [
+    "arXiv:2611.37273"
+   ],
+   "title": "Shared KV Heads, Sliding Windows, and Vocabulary Size: Measured Memory and Retrieval Trade-offs in LLaMA 7B, Mistral 7B, and Qwen2.5-7B",
+   "reason": "要旨を確認した結果、本論文はLLaMA 7B・Mistral 7B・Qwen2.5-7Bの共有KVヘッド数・スライディングウィンドウ・語彙サイズがKVキャッシュメモリ量とデコード遅延へ与える影響を単一GPUで実測した比較研究であり、新規の推論機構は提案していない。計測知見は有用だが直接貢献が薄いためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2611.37273",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2611.37031",
+   "identity_tokens": [
+    "arXiv:2611.37031"
+   ],
+   "title": "ICL-R: Reconstructing the Computational Effects of Demonstrations for Implicit Multimodal In-Context Learning",
+   "reason": "要旨を確認した結果、本論文はマルチモーダル文脈内学習でデモンストレーションの計算効果を注意ルーティングと値のずれとして再構成し、デモ除去後もゼロショット並みの推論コストで精度を保つICL-Rを提案する。推論時コスト削減と関係はするが主題はモデル手法としての文脈内学習の再構成であり、推論システム機構への貢献は間接的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2611.37031",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2611.36929",
+   "identity_tokens": [
+    "arXiv:2611.36929"
+   ],
+   "title": "HBFresh: Selective Refresh Management for LLM Inference on High-Bandwidth Flash",
+   "reason": "要旨を確認した結果、本論文はGPU近傍の大容量メモリとして高帯域フラッシュ（HBF）をLLM推論の重み配置先に使う際の読み出し擾乱によるリフレッシュを、ページ単位の選択的リフレッシュとGC連携で管理するHBFreshを提案し、推論遅延の改善をシミュレーションで示しており、推論向けメモリ階層へ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2611.36929",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2611.36893",
+   "identity_tokens": [
+    "arXiv:2611.36893"
+   ],
+   "title": "WEAVE: Compressing State Changes Along Native Evolution in Linear Attention LLMs",
+   "reason": "要旨を確認した結果、本論文は線形注意モデルの再帰状態チェックポイントを共有アンカーからの残差として圧縮するWEAVEを提案し、vLLMのネイティブなプリフィックスキャッシュ経路へ統合してTTFTとグッドプットの改善を実測しており、エージェントサービングの状態保持・再利用という推論システム機構へ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2611.36893",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2611.36831",
+   "identity_tokens": [
+    "arXiv:2611.36831"
+   ],
+   "title": "A2Optimizer: Accelerating Time-to-Efficiency of LLM Serving with Agents",
+   "reason": "要旨を確認した結果、本論文はLLMサービングの構成・コード最適化をAIコーディングエージェントへ委ねる際のGPUベンチマーク待ちを、性能シミュレータA2Simで代替してtime-to-efficiencyを短縮するA2Optimizerを提案する。サービング最適化の周辺基盤ではあるが、サービング実行機構そのものへの直接貢献は薄いためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2611.36831",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2611.36774",
+   "identity_tokens": [
+    "arXiv:2611.36774"
+   ],
+   "title": "CLASH: Detecting Contradictions in Multi-Document Policy Corpora with a Two-Stage LLM framework",
+   "reason": "要旨を確認した結果、本論文は組織のポリシー文書群から矛盾する条項ペアを埋め込み検索とLLM検証の2段で検出するCLASHという文書監査応用であり、LLMは判定器として使われるだけで推論・サービングのシステム機構への貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2611.36774",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2611.36722",
+   "identity_tokens": [
+    "arXiv:2611.36722"
+   ],
+   "title": "Mind the Gap: Minimizing Bubbles in Pipeline-Parallel LLM Serving",
+   "reason": "要旨を確認した結果、本論文はパイプライン並列LLMサービングのバブルを対象に、層分割・プリフィルチャンクサイズ・投機ドラフト長・リクエストadmission・P/D分離時のマイクロバッチを協調最適化するHeadwayを提案し、共置・分離両構成でスループット改善を実測しており、分散推論スケジューリングへ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2611.36722",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2611.36649",
+   "identity_tokens": [
+    "arXiv:2611.36649"
+   ],
+   "title": "EviCastKV: Query-Conditioned Multimodal KV Cache Compression",
+   "reason": "要旨を確認した結果、本論文はマルチモーダルLLMのKVキャッシュ圧縮として、クエリ条件付きの需要推定と容量トランザクションによる原本K/Vの選択的保持を行うEviCastKVを提案し、品質とリクエスト時間の改善を実測しており、KVキャッシュ機構そのものへ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2611.36649",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2611.36552",
+   "identity_tokens": [
+    "arXiv:2611.36552"
+   ],
+   "title": "Agent Smith in Action: Internet-scale, Automated Security Analysis of MCP Tools",
+   "reason": "要旨を確認した結果、本論文はMCPサーバ群のツールチェーンに潜むセキュリティ欠陥を静的解析とLLM支援で大規模に監査するSCAN-MCPというセキュリティ分析応用であり、LLM推論・サービングのシステム機構を対象とするものではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2611.36552",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2611.36539",
+   "identity_tokens": [
+    "arXiv:2611.36539"
+   ],
+   "title": "Backtracking with Linear-in-Depth Search-Space Growth: Width-Limited Tree Search for Large Language Models",
+   "reason": "要旨を確認した結果、本論文は推論時探索において木探索のバックトラック可能性を保ちながら層ごとの幅制約で探索空間増大を線形に抑えるWLTSを提案する。デコード時の探索制御ではあるが目的は推論精度と探索予算配分であり、サービングや実行系の効率機構への貢献は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2611.36539",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2611.36480",
+   "identity_tokens": [
+    "arXiv:2611.36480"
+   ],
+   "title": "Ternix: Learning and Deploying Ternary Language Models with Shared Scaling",
+   "reason": "要旨を確認した結果、本論文は三値言語モデルTernix-9Bをオンライン蒸留で学習するとともに、コンパクトな重み符号化・テーブルルックアップ計算・並列スケジューリングによるCPU推論の効率化を実装し、複数CPUでのデコード速度を実測しており、量子化モデルのオンデバイス推論実行へ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2611.36480",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2611.36361",
+   "identity_tokens": [
+    "arXiv:2611.36361"
+   ],
+   "title": "SAVE-WAM: Speculative Action Verification with Environment Feedback for Asynchronous World-Action Models",
+   "reason": "要旨を確認した結果、本論文はロボットのWorld-Actionモデルの非同期推論で生じる生成ずれを、投機的デコードに着想を得た草案検証と再計画で閉ループ補正するSAVE-WAMを提案する。検証機構の発想はLLMの投機的デコードと共通するが対象はロボット制御であり、LLM推論システムへの直接貢献は薄いためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2611.36361",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2611.36349",
+   "identity_tokens": [
+    "arXiv:2611.36349"
+   ],
+   "title": "KVFocus: A Perturbation-Theoretic Token-Risk Score for Selective KV Cache Reuse in RAG",
+   "reason": "要旨を確認した結果、本論文はRAGにおけるKVキャッシュ再利用の誤差伝播を摂動理論で解析し、再利用トークンのリスクスコアで選択的再計算を行うKVFocusを提案してTTFT高速化と品質のトレードオフ改善を実測しており、プリフィックスキャッシュ再利用機構そのものへ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2611.36349",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2611.36290",
+   "identity_tokens": [
+    "arXiv:2611.36290"
+   ],
+   "title": "SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents",
+   "reason": "要旨を確認した結果、本論文はVLMベースGUIエージェントの推論を対象に、フェーズ特化型投機的デコードとドラフタ注意による履歴視覚トークン剪定を協調設計したSpecGUIをSGLang上に実装し、デコード高速化とプリフィル削減を実測しており、投機的デコード機構へ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2611.36290",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2611.36259",
+   "identity_tokens": [
+    "arXiv:2611.36259"
+   ],
+   "title": "BALANCER: Balanced Agentic Learning via Adaptive dyNamic Context ExtRaction for Hard Word Sense Disambiguation",
+   "reason": "要旨を確認した結果、本論文は語義曖昧性解消（WSD）の精度をエージェント型LLMパイプラインで高めるBALANCERというNLPタスク応用であり、推論システムの機構・効率化を対象とするものではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2611.36259",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2611.36233",
+   "identity_tokens": [
+    "arXiv:2611.36233"
+   ],
+   "title": "Barter: Trading KV Retention for Workflow Progress in Tool-Interleaved LLM Serving",
+   "reason": "要旨を確認した結果、本論文はツール呼び出しを挟むLLMサービングにおいて、ツール待ち中のKV状態保持と他ワークフローの進行を天秤にかけて提供リクエストと回収対象KVを共同決定するサービングシステムBarterを提案し、ジョブ完了時間の改善をトレース駆動評価で示しており、サービングスケジューリングへ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2611.36233",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2611.36231",
+   "identity_tokens": [
+    "arXiv:2611.36231"
+   ],
+   "title": "Unpredictable But Expected: Informativity Effects in Large Language Models",
+   "reason": "要旨を確認した結果、本論文は人間の読解で知られる情報量効果がLLMのサプライザルや生成に現れるかを調べる心理言語学的な能力分析であり、推論システムの機構や効率化への貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2611.36231",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2611.36044",
+   "identity_tokens": [
+    "arXiv:2611.36044"
+   ],
+   "title": "A Masked Future Is Not a Hidden Future: Keeping MXFP8 Attention Causal",
+   "reason": "要旨を確認した結果、本論文はMXFP8注意で量子化スケール共有が因果性を破る問題を特定し、トークン局所スケールを用いる因果的注意カーネルを実装して学習・推論双方のスループットとメモリ改善を実測しており、注意カーネルと量子化推論へ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2611.36044",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2611.36031",
+   "identity_tokens": [
+    "arXiv:2611.36031"
+   ],
+   "title": "Beyond Post-hoc Rationales: Improving Reasoning SFT for LLM-based Recommendation",
+   "reason": "要旨を確認した結果、本論文はLLMベース推薦基盤モデルの推論時CoTをSFT段階で改善するR2-SFTという学習手法であり、対象は推薦タスクの精度であって推論システムの効率機構ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2611.36031",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2611.35783",
+   "identity_tokens": [
+    "arXiv:2611.35783"
+   ],
+   "title": "WeaveMX: Zero-Code Orchestration of Structured Multi-Agent Systems for Asset Generation",
+   "reason": "要旨を確認した結果、本論文は複雑なデジタルアセット生成のためのマルチエージェントシステムをMarkdown宣言で編成するWeaveMXというエージェント開発基盤であり、LLM推論・サービングの実行機構を対象とするものではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2611.35783",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2611.35764",
+   "identity_tokens": [
+    "arXiv:2611.35764"
+   ],
+   "title": "RebaseKV: Hiding Prefill Latency in Multi-Agent LLMs via Optimistic Cache Alignment",
+   "reason": "要旨を確認した結果、本論文はマルチエージェントLLMで役割指示の差し替えがプリフィックスキャッシュを無効化する問題に対し、前任エージェントのキャッシュを楽観的に流用しながら正確なキャッシュを並行構築するRebaseKVを提案し、引き継ぎ時TTFTの高速化を実測しており、プリフィックスキャッシュ機構へ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2611.35764",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2611.35704",
+   "identity_tokens": [
+    "arXiv:2611.35704"
+   ],
+   "title": "TokenSimV3: Full-Stack Simulation for Agentic LLM Serving and Hardware-Software Co-Design",
+   "reason": "要旨を確認した結果、本論文はマルチノードのエージェント型・分離型LLMサービングと3階層KVキャッシュを再現するフルスタックシミュレータTokenSimV3を提案し、実クラスタでの予測精度と高速性を検証しており、推論基盤のシミュレーションへ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2611.35704",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2611.35669",
+   "identity_tokens": [
+    "arXiv:2611.35669"
+   ],
+   "title": "Behavioral Traits as Privileged Supervision for Self-Distilled Reasoning",
+   "reason": "要旨を確認した結果、本論文は行動特性を特権的教師信号として推論能力を自己蒸留で学習させるτ-OPSDという学習手法であり、推論は学習対象の能力を指すもので推論システムの効率機構への適用は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2611.35669",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2611.35599",
+   "identity_tokens": [
+    "arXiv:2611.35599"
+   ],
+   "title": "AsterMind V1: Exploring Space Intelligence",
+   "reason": "要旨を確認した結果、本論文は低軌道上の軌道計算基盤でLLMサービングを行う際の軌道力学・通信・計算を連成シミュレーションするAsterMindを提案する。サービング容量のモデリングではあるが対象は未実在の軌道配備環境の計画評価であり、実サービング機構への直接貢献は薄いためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2611.35599",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2611.35594",
+   "identity_tokens": [
+    "arXiv:2611.35594"
+   ],
+   "title": "Do LLMs Speak the User's Language? A Study of Personalized Language Selection in Multilingual LLMs",
+   "reason": "要旨を確認した結果、本論文は多言語ユーザーの言語背景に応じた応答言語選択というパーソナライゼーションの能力評価ベンチマークPULSEと整列手法の研究であり、推論システムの機構・効率化を対象とするものではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2611.35594",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2611.35587",
+   "identity_tokens": [
+    "arXiv:2611.35587"
+   ],
+   "title": "Tree Speculative Decoding with In-Call KV Repair on a Commercial Static-Graph NPU",
+   "reason": "要旨を確認した結果、本論文は静的グラフNPU上で木投機的デコードを実現するため、修復行と木行を固定長呼び出しへ詰め込みKVの正規順序ずれを次回呼び出し内で再スコアリングする検証器を提案し、実機で速度とエネルギーの改善を実測しており、投機的デコードとKV管理へ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2611.35587",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2611.35568",
+   "identity_tokens": [
+    "arXiv:2611.35568"
+   ],
+   "title": "TaRo: Temporal Reuse of Top-Ranked KV Cache Entries for Efficient Streaming Video-Language Models",
+   "reason": "要旨を確認した結果、本論文はストリーミング動画言語モデルの選択的注意において、フレーム間でKV候補バンクを再利用して増加するKV履歴への探索コストを抑えるTaRoを提案し、LLMプリフィルの高速化を実測しており、KVキャッシュの選択・再利用機構へ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2611.35568",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2611.35524",
+   "identity_tokens": [
+    "arXiv:2611.35524"
+   ],
+   "title": "Upright DRAM on Logic: Edge-Connected Memory Cubes for Bandwidth-Bound LLM Inference",
+   "reason": "要旨を確認した結果、本論文は帯域律速なLLM推論を対象に、論理ダイ上にエッジ接続DRAMキューブを直立配置するメモリアーキテクチャを提案し、冷却・電力・配線を含む設計空間探索でHBM配置とのデコードスループット比較を示しており、推論向けハードウェア・メモリ階層へ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2611.35524",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2611.35407",
+   "identity_tokens": [
+    "arXiv:2611.35407"
+   ],
+   "title": "MoEXViz: Interactive Visualizations of Sparse Mixture-of-Experts",
+   "reason": "要旨を確認した結果、本論文はスパースMoEモデルのトークン・層単位ルーティングを可視化する分析プラットフォームMoEXVizの提案であり、MoE推論の解釈支援としては関連するが、推論の実行効率やスケジューリング機構への技術的貢献は確認できないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2611.35407",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T07:20:00+09:00",
+   "last_checked_at": "2026-12-01T07:20:00+09:00",
+   "linked_from": [
+    "latest_search arxiv_api"
+   ],
+   "origin": "discovery_latest_search"
+  }
+ ]
+}
