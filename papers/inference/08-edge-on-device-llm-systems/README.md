@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（158本）
+## 自動生成の論文一覧（159本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -495,6 +495,10 @@
 - **2025-11 · [Why Should the Server Do It All?: A Scalable, Versatile, and Model-Agnostic Framework for Server-Light DNN Inference over Massively Distributed Clients via Training-Free Intermediate Feature Compression](2025-2511.11608-why-should-the-server-do-it-all-a-scalable-versatile-and-model-agnostic-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   分割推論の中間特徴を非対称トップK、大きさ分割、適応ビット量子化の3段で正確な比率に圧縮し、計算をエッジへ寄せることで、上り通信を最大10分の1、サーバGPU時間を最大4.4分の1にし、精度低下を概ね3ポイント以内に収めた学習不要の分散推論基盤。
+
+- **2025-11 · [Rethinking I/O Caching for Large Language Model Inference on Resource-Constrained Mobile Platforms](2025-faa7452ce887-rethinking-i-o-caching-for-large-language-model-inference-on-resource-co.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  モバイルLLM推論のファイルアクセスを実トレースで分析し、一回走査・ホット集合・重みループの3パターンを抽出して、ホット集合の全量保持とループのピン留めを行うバッファキャッシュ方針と必要容量の見積もり式を提案し、端末級ごとの実行可能モデル規模を示した研究。
 
 - **2025-11 · [Joint Partitioning and Placement of Foundation Models for Real-Time Edge AI](2025-2512.01039-joint-partitioning-and-placement-of-foundation-models-for-real-time-edge.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

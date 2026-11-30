@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（934本）
+## 自動生成の論文一覧（937本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -1918,6 +1918,10 @@
   実装：[✓](https://github.com/sbudzinskiy/LAMP-LLM) ・ リポジトリ内被引用：0  
   行列積の直後に続く非線形演算が丸め誤差を増幅する度合いを先読みし、注意機構のキー・クエリ内積などのうち数値的に敏感なごく一部だけを高精度で再累算することで、GPT-2 XLの低精度推論誤差を最大2桁超削減する混合精度累算フレームワーク。
 
+- **2026-01 · [Green LLM Techniques in Action: How Effective Are Existing Techniques for Improving the Energy Efficiency of LLM-Based Applications in Industry?](2026-2601.02512-green-llm-techniques-in-action-how-effective-are-existing-techniques-for.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  産業用チャットボット実物に大・小モデル協調、プロンプト最適化、量子化、バッチ処理を適用して電力実測した結果、複雑度で小モデルへ振り分ける方式だけが精度をほぼ保って60〜95%のエネルギー削減を達成し、大きな削減手法は精度を実務上許容できない水準まで落としたという実測研究。
+
 - **2026-01 · [FourierSampler: Unlocking Non-Autoregressive Potential in Diffusion Language Models via Frequency-Guided Generation](2026-2601.23182-fouriersampler-unlocking-non-autoregressive-potential-in-diffusion-langu.md)**  
   実装：[✓](https://github.com/ShirleYoung/FourierSampler) ・ リポジトリ内被引用：0  
   拡散言語モデルの隠れ状態で低周波が構造、高周波が詳細を担うという発見に基づき、周波数窓を滑らせて構造から詳細へ復号順序を誘導し、LLaDAとSDARで数学とコードの精度を一貫して上げる学習不要のサンプラー。
@@ -2456,6 +2460,10 @@
   実装：[✓](https://github.com/mi150/VaLoRA) ・ リポジトリ内被引用：1  
   オンラインでは入力形状に合うタイル構成を事前探索したATMMカーネルを使い、LoRAを基盤重みへ統合するモード、統合しないモード、両者を混ぜるdeLoRAモードを負荷に応じて選ぶ。
 
+- **2025-04 · [Efficient One-shot Compression via Low-Rank Local Feature Distillation](2025-e959a2a72242-efficient-one-shot-compression-via-low-rank-local-feature-distillation.md)**  
+  実装：[✓](https://github.com/yaya-sy/lillama) ・ リポジトリ内被引用：1  
+  対象層の活性値をSVD初期化した低ランク重みで局所蒸留するワンショット圧縮Lillamaは、教師＋生徒の統合損失と局所勾配更新で収束を速め、Mixtral-8x7Bを単一A100で数分・性能95%以上保持で圧縮し、Phi-2は1,300万トークンで40%圧縮できる。
+
 - **2025-04 · [An Empirical Study on Prompt Compression for Large Language Models](2025-2505.00019-an-empirical-study-on-prompt-compression-for-large-language-models.md)**  
   実装：[✓](https://github.com/3DAgentWorld/Toolkit-for-Prompt-Compression) ・ リポジトリ内被引用：1  
   本論文は、長いプロンプトを事前に短縮してLLMへ渡すテキスト入力の圧縮について、6種類の方式を同一の評価枠組みで比較する実証研究である。また、単一A6000 GPU上の圧縮器処理時間はSCRLの67ms/入力からKiSの2410ms/入力まで大きく異なる。
@@ -2931,6 +2939,10 @@
 - **2025-03 · [Text Compression for Efficient Language Generation](2025-2503.11426-text-compression-for-efficient-language-generation.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   文を一つの埋め込みへ圧縮し、完了した文の埋め込みをキャッシュして生成する階層型モデルで、小規模領域で計算量最大約10倍と速度最大3倍の効率を得る一方、品質の代償も測る研究。
+
+- **2025-03 · [Leveraging Approximate Caching for Faster Retrieval-Augmented Generation](2025-ceb720ad58f9-leveraging-approximate-caching-for-faster-retrieval-augmented-generation.md)**  
+  実装：[✓](https://github.com/sacs-epfl/proximity) ・ リポジトリ内被引用：0  
+  似た質問への過去の検索結果を近似キャッシュで再利用し、局所性鋭敏ハッシュで高速に引けるようにしたRAG検索高速化Proximity。偏りのある医療質問ワークロードでデータベース呼出しを77.2%削減しつつ再現率と精度を維持した。
 
 - **2025-03 · [IteRABRe: Iterative Recovery-Aided Block Reduction](2025-2503.06291-iterabre-iterative-recovery-aided-block-reduction.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
