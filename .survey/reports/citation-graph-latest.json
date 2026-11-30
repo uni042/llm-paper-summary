@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T17:51:58+00:00",
-  "paper_count": 5947,
-  "edge_count": 73005,
+  "generated_at": "2026-11-30T17:57:15+00:00",
+  "paper_count": 5950,
+  "edge_count": 73011,
   "citation_counts": {
     "papers/inference/01-offload-hierarchical-memory/2021-2101.06840-zero-offload-democratizing-billion-scale-model-training.md": 30,
     "papers/inference/01-offload-hierarchical-memory/2021-2110.03888-m6-10t-a-sharing-delinking-paradigm-for-efficient-multi-trillion-paramet.md": 4,
@@ -1352,6 +1352,7 @@
     "papers/inference/07-kv-cache-optimization-compression/2025-2512.13586-refusion-a-diffusion-large-language-model-with-parallel-autoregressive-d.md": 2,
     "papers/inference/07-kv-cache-optimization-compression/2025-2512.15550-ctkvr-kv-cache-retrieval-for-long-context-llms-via-centroid-then-token-i.md": 0,
     "papers/inference/07-kv-cache-optimization-compression/2025-2512.16822-mepic-position-independent-chunk-kv-sharing.md": 10,
+    "papers/inference/07-kv-cache-optimization-compression/2025-2512.20687-photon-hierarchical-autoregressive-modeling-for-lightspeed-and-memory-ef.md": 0,
     "papers/inference/07-kv-cache-optimization-compression/2025-2601.14260-end-to-end-transformer-acceleration-through-processing-in-memory-archite.md": 0,
     "papers/inference/07-kv-cache-optimization-compression/2025-26c8fc4003ac-addressing-activation-outliers-in-llms-a-systematic-review-of-post-train.md": 2,
     "papers/inference/07-kv-cache-optimization-compression/2025-2af879bf02e3-clusterattn-kv-cache-compression-under-intrinsic-attention-clustering.md": 1,
@@ -1439,6 +1440,7 @@
     "papers/inference/07-kv-cache-optimization-compression/2026-2604.12452-latent-condensed-transformer-for-efficient-long-context-modeling.md": 0,
     "papers/inference/07-kv-cache-optimization-compression/2026-2604.13349-when-less-latent-leads-to-better-relay-information-preserving-compressio.md": 2,
     "papers/inference/07-kv-cache-optimization-compression/2026-2604.13556-yoco-enhancing-yoco-with-kv-residual-connections-for-efficient-llm-infer.md": 1,
+    "papers/inference/07-kv-cache-optimization-compression/2026-2604.15153-compressing-sequences-in-the-latent-embedding-space-k-token-merging-for-.md": 0,
     "papers/inference/07-kv-cache-optimization-compression/2026-2604.15356-sequential-kv-cache-compression-via-probabilistic-language-tries-beyond-.md": 0,
     "papers/inference/07-kv-cache-optimization-compression/2026-2604.15409-the-illusion-of-equivalence-systematic-fp16-divergence-in-kv-cached-auto.md": 3,
     "papers/inference/07-kv-cache-optimization-compression/2026-2604.16395-stream2llm-overlap-context-streaming-and-prefill-for-reduced-time-to-fir.md": 0,
@@ -2668,13 +2670,13 @@
     "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2407.19775-model-agnostic-hybrid-sharding-for-heterogeneous-distributed-inference.md": 0,
     "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2408.00008-scalellm-a-resource-frugal-llm-serving-framework-by-optimizing-end-to-en.md": 0,
     "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2408.00741-dynamollm.md": 134,
-    "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2408.05235-slo-aware-gpu-frequency-scaling-for-energy-efficient-llm-inference-serving.md": 7,
+    "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2408.05235-slo-aware-gpu-frequency-scaling-for-energy-efficient-llm-inference-serving.md": 8,
     "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2408.08147-pd-serve-disaggregated-llm-at-scale.md": 37,
     "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2408.12757-nanoflow.md": 105,
     "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2408.13510-intelligent-router-for-llm-workloads-improving-performance-through-workload-aware-routing.md": 12,
     "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2408.15792-efficient-llm-scheduling-learning-to-rank.md": 85,
     "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2409.15104-csps-a-communication-efficient-sequence-parallelism-based-serving-system-for-transformer-based-models-with-long-prompts.md": 4,
-    "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2409.17264-no-request-left-behind-tackling-heterogeneity-in-long-context-llm-infere.md": 28,
+    "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2409.17264-no-request-left-behind-tackling-heterogeneity-in-long-context-llm-infere.md": 29,
     "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2410.01035-embedding-based-scheduling.md": 35,
     "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2410.01228-conserve-fine-grained-gpu-harvesting-for-llm-online-and-offline-co-serving.md": 24,
     "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2410.03834-graphrouter-a-graph-based-router-for-llm-selections.md": 37,
@@ -3391,7 +3393,7 @@
     "papers/inference/12-moe-parallelism-communication/2026-2611.33542-rankcast-phase-aware-rank-balancing-in-moe-serving.md": 0,
     "papers/inference/12-moe-parallelism-communication/2026-3190de0b4969-ifmoe-an-inference-framework-design-for-fine-grained-moe.md": 1,
     "papers/inference/12-moe-parallelism-communication/2026-ed9cd1f7c49b-parallelism-strategies-and-concurrency-effects-for-mixture-of-experts-in.md": 0,
-    "papers/inference/13-sparse-attention/2019-1904.10509-generating-long-sequences-with-sparse-transformers.md": 314,
+    "papers/inference/13-sparse-attention/2019-1904.10509-generating-long-sequences-with-sparse-transformers.md": 315,
     "papers/inference/13-sparse-attention/2019-1905.07799-adaptive-attention-span-in-transformers.md": 33,
     "papers/inference/13-sparse-attention/2019-1911.02972-blockwise-self-attention-for-long-document-understanding.md": 40,
     "papers/inference/13-sparse-attention/2020-2001.04451-reformer-the-efficient-transformer.md": 230,
@@ -3829,6 +3831,7 @@
     "papers/inference/15-inference-simulation-emulation/2025-2512.05409-sq-format-a-unified-sparse-quantized-hardware-friendly-data-format-for-l.md": 0,
     "papers/inference/15-inference-simulation-emulation/2025-2512.07312-dco-dynamic-cache-orchestration-for-llm-accelerators-through-predictive-.md": 0,
     "papers/inference/15-inference-simulation-emulation/2025-2512.09304-racam-enhancing-dram-with-reuse-aware-computation-and-automated-mapping-.md": 0,
+    "papers/inference/15-inference-simulation-emulation/2025-2512.12801-fine-grained-energy-prediction-for-parallellized-llm-inference-with-pie-.md": 0,
     "papers/inference/15-inference-simulation-emulation/2025-2512.19606-rapid-llm-runtime-analysis-of-parallel-infrastructure-for-distributed-ll.md": 0,
     "papers/inference/15-inference-simulation-emulation/2025-2512.22925-argus-token-aware-distributed-llm-inference-optimization.md": 0,
     "papers/inference/15-inference-simulation-emulation/2025-2a28533f06a9-improving-efficiency-in-large-language-models-via-extendable-block-float.md": 0,
@@ -4969,7 +4972,7 @@
     "papers/inference/99-other-inference-systems/2019-1807.08887-supporting-very-large-models-using-automatic-dataflow-graph-partitioning.md": 8,
     "papers/inference/99-other-inference-systems/2019-1904.09324-mask-predict-parallel-decoding-of-conditional-masked-language-models.md": 20,
     "papers/inference/99-other-inference-systems/2019-1907.05242-large-memory-layers-with-product-keys.md": 16,
-    "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md": 413,
+    "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md": 414,
     "papers/inference/99-other-inference-systems/2020-2002.11985-compressing-large-scale-transformer-based-models-a-case-study-on-bert.md": 16,
     "papers/inference/99-other-inference-systems/2020-2004.11886-lite-transformer-with-long-short-range-attention.md": 12,
     "papers/inference/99-other-inference-systems/2020-2005.08025-intellicode-compose-code-generation-using-transformer.md": 8,
@@ -5022,7 +5025,7 @@
     "papers/inference/99-other-inference-systems/2023-2306.02379-modular-transformers-compressing-transformers-into-modularized-layers-fo.md": 1,
     "papers/inference/99-other-inference-systems/2023-2306.08543-minillm-on-policy-distillation-of-large-language-models.md": 55,
     "papers/inference/99-other-inference-systems/2023-2307.03712-int-fp-qsim-mixed-precision-and-formats-for-large-language-models-and-vi.md": 0,
-    "papers/inference/99-other-inference-systems/2023-2307.06945-in-context-autoencoder-for-context-compression-in-a-large-language-model.md": 98,
+    "papers/inference/99-other-inference-systems/2023-2307.06945-in-context-autoencoder-for-context-compression-in-a-large-language-model.md": 99,
     "papers/inference/99-other-inference-systems/2023-2307.07705-ca-lora-adapting-existing-lora-for-compressed-llms-to-enable-efficient-m.md": 0,
     "papers/inference/99-other-inference-systems/2023-2307.07982-a-survey-of-techniques-for-optimizing-transformer-inference.md": 7,
     "papers/inference/99-other-inference-systems/2023-2307.08045-beyond-classical-attention-quantum-attention-for-scalable-computation.md": 1,
@@ -5236,7 +5239,7 @@
     "papers/inference/99-other-inference-systems/2025-2505.21077-efficient-large-language-model-inference-with-neural-block-linearization.md": 0,
     "papers/inference/99-other-inference-systems/2025-2505.22425-scaling-reasoning-without-attention.md": 0,
     "papers/inference/99-other-inference-systems/2025-2505.23061-dingo-constrained-inference-for-diffusion-llms.md": 1,
-    "papers/inference/99-other-inference-systems/2025-2506.00307-lossless-token-sequence-compression-via-meta-tokens.md": 0,
+    "papers/inference/99-other-inference-systems/2025-2506.00307-lossless-token-sequence-compression-via-meta-tokens.md": 1,
     "papers/inference/99-other-inference-systems/2025-2506.01084-zip2zip-inference-time-adaptive-tokenization-via-online-compression.md": 0,
     "papers/inference/99-other-inference-systems/2025-2506.01140-retern-exploiting-natural-redundancy-and-sign-transformations-for-enhanc.md": 0,
     "papers/inference/99-other-inference-systems/2025-2506.02210-exchangeability-in-neural-network-and-its-application-to-dynamic-pruning.md": 0,
@@ -27749,6 +27752,9 @@
       "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2511.02230-continuum-agent-kv-cache-ttl-scheduling.md",
       "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2511.03475-contextpilot-fast-long-context-inference-via-context-reuse.md"
     ],
+    "papers/inference/07-kv-cache-optimization-compression/2025-2512.20687-photon-hierarchical-autoregressive-modeling-for-lightspeed-and-memory-ef.md": [
+      "papers/inference/13-sparse-attention/2019-1904.10509-generating-long-sequences-with-sparse-transformers.md"
+    ],
     "papers/inference/07-kv-cache-optimization-compression/2025-2601.14260-end-to-end-transformer-acceleration-through-processing-in-memory-archite.md": [
       "papers/inference/01-offload-hierarchical-memory/2024-2401.03868-flightllm-efficient-large-language-model-inference-with-a-complete-mappi.md",
       "papers/inference/07-kv-cache-optimization-compression/2024-2401.18079-kvquant.md",
@@ -29111,6 +29117,10 @@
       "papers/inference/07-kv-cache-optimization-compression/2025-2512.03870-reconstructing-kv-caches-with-cross-layer-fusion-for-enhanced-transforme.md",
       "papers/inference/09-kernel-runtime-compilation/2023-2307.08691-flashattention-2.md",
       "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+    ],
+    "papers/inference/07-kv-cache-optimization-compression/2026-2604.15153-compressing-sequences-in-the-latent-embedding-space-k-token-merging-for-.md": [
+      "papers/inference/99-other-inference-systems/2023-2307.06945-in-context-autoencoder-for-context-compression-in-a-large-language-model.md",
+      "papers/inference/99-other-inference-systems/2025-2506.00307-lossless-token-sequence-compression-via-meta-tokens.md"
     ],
     "papers/inference/07-kv-cache-optimization-compression/2026-2604.15356-sequential-kv-cache-compression-via-probabilistic-language-tries-beyond-.md": [
       "papers/inference/05-speculative-decoding-moe/2022-2211.17192-speculative-decoding.md",
@@ -66422,6 +66432,11 @@
       "papers/inference/17-pim-near-data-acceleration/2024-2403.00579-neupims-npu-pim-heterogeneous-acceleration-for-batched-llm-inferencing.md",
       "papers/inference/17-pim-near-data-acceleration/2025-2401.17005-sal-pim-a-subarray-level-processing-in-memory-architecture-with-lut-base.md",
       "papers/inference/99-other-inference-systems/2022-2207.00032-deepspeed-inference-enabling-efficient-inference-of-transformer-models-at-unprecedented-scale.md"
+    ],
+    "papers/inference/15-inference-simulation-emulation/2025-2512.12801-fine-grained-energy-prediction-for-parallellized-llm-inference-with-pie-.md": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2408.05235-slo-aware-gpu-frequency-scaling-for-energy-efficient-llm-inference-serving.md",
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2409.17264-no-request-left-behind-tackling-heterogeneity-in-long-context-llm-infere.md",
+      "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md"
     ],
     "papers/inference/15-inference-simulation-emulation/2025-2512.19606-rapid-llm-runtime-analysis-of-parallel-infrastructure-for-distributed-ll.md": [
       "papers/inference/09-kernel-runtime-compilation/2022-2205.14135-flashattention.md",
