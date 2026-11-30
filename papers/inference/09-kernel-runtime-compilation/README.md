@@ -1228,6 +1228,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：1  
   常識推論、知識、翻訳、文章生成などの一部だけが大きく損なわれる場合、汎用instructionデータを均等に使って回復学習しても、限られた学習予算を劣化していない能力へ使ったり、互いに矛盾する指示へ過適合したりする。PASERは、剪定済みLLMのどの能力がどれだけ変化したかを元モデルとの出力分布の差で推定し、その劣化に応じて回復学習データを選ぶ方式である。
 
+- **2024-12 · [Insights into resource utilization of code small language models serving with runtime engines and execution providers](2024-2412.15441-insights-into-resource-utilization-of-code-small-language-models-serving.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  コード生成小規模モデル12種について、ランタイムエンジンと実行プロバイダの組み合わせごとにエネルギー・時間・資源利用を実測比較し、Torch＋CUDAが最大89.16%のエネルギー削減、CPU内ではONNXが最良という構成選択の指針を示した計測研究。
+
 - **2024-12 · [GQSA: Group Quantization and Sparsity for Accelerating Large Language Model Inference](2024-2412.17560-gqsa-group-quantization-and-sparsity-for-accelerating-large-language-mod.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   LLMの推論を軽くする方法として、重みを低ビット化する量子化と、重要度の低い重みを削除する疎化がある。特に2:4の半構造化疎化はハードウェアに合う一方、疎化率が50%に固定され、低ビット量子化と自由に組み合わせにくい。
@@ -1343,10 +1347,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2025-01 · [Longer Attention Span: Increasing Transformer Context Length with Sparse Graph Processing Techniques](2025-2502.01659-longer-attention-span-increasing-transformer-context-length-with-sparse-.md)**  
   実装：[✓](https://github.com/KLab-AI3/Graph-Processing-Attention-IPDPS-2025) ・ リポジトリ内被引用：0  
   本論文の主張は、疎な注意機構 maskを使うだけではGPUの計算は必ずしも疎にならない、という実装上の問題を解決することである。
-
-- **2024-12 · [Insights into resource utilization of code small language models serving with runtime engines and execution providers](2024-2412.15441-insights-into-resource-utilization-of-code-small-language-models-serving.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  コード生成小規模モデル12種について、ランタイムエンジンと実行プロバイダの組み合わせごとにエネルギー・時間・資源利用を実測比較し、Torch＋CUDAが最大89.16%のエネルギー削減、CPU内ではONNXが最良という構成選択の指針を示した計測研究。
 
 ### 3年前（2023-12〜2024-11）
 
