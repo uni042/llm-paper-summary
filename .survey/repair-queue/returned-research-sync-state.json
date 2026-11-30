@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "4815e79fac53ed344c678d50b4d36f7e39b1156f",
+  "base_commit": "37d7862bb115a9ee163e6a2d00111e29deebbcae",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -685,6 +685,7 @@
     "2025-7e148a9b32f9-efficient-self-attention-with-smart-pruning-for-sustainable-large-language-models.json",
     "2025-9cce4f3ac879-faster-speculative-decoding-via-effective-draft-decoder-with-pruned-candidate-tree.json",
     "2025-9d0005ab2d5d-minimizing-transformer-inference-overhead-using-controlling-element-on-shenwei-ai-accelerator.json",
+    "2025-a50f763bb975-optiprune-effective-pruning-approach-for-every-target-sparsity.json",
     "2025-a91bc1cbd978-fasttree-optimizing-attention-kernel-and-runtime-for-tree-structured-llm.json",
     "2025-aa3980d056fb-adaptive-scheduling-of-multimodal-large-language-model-in-intelligent-edge-computing.json",
     "2025-ab6ea28d1fd1-ppqformer-privacy-preserving-quantized-transformer-for-efficient-and-secure-inference.json",
@@ -695,6 +696,7 @@
     "2025-c17b021f4e80-automated-fine-grained-mixture-of-experts-quantization.json",
     "2025-ceb720ad58f9-leveraging-approximate-caching-for-faster-retrieval-augmented-generation.json",
     "2025-d1489180a09a-attention-level-speculation.json",
+    "2025-d4cc4157cfaf-score-cost-and-latency-constrained-routing-for-llms.json",
     "2025-d9e213765995-accelerating-rag-systems-a-performance-oriented-systematic-mapping.json",
     "2025-da55ad6c4c3d-computationally-efficient-fpga-based-large-language-model-inference-for-real-time-decision-making-in-robotic-systems.json",
     "2025-doi-10.18653-v1-2025.findings-acl.1035-shortgpt-layer-pruning.json",
@@ -2024,6 +2026,7 @@
     "2026-2611.05724-give-the-drafter-a-second-chance-to-guess-parallel-reconsideration-for-speculative-decoding.json",
     "2026-2611.05804-matching-the-training-time-weight-rule-in-inference-time-expert-deactivation.json",
     "2026-2611.06047-ri-prune-relation-and-information-aware-visual-token-pruning-for-multi-image-vision-language-models.json",
+    "2026-2611.06057-vexpert-virtualizing-expert-storage-for-adaptive-load-balancing-in-distributed-moe-inference.json",
     "2026-2611.06084-shallow-encoding-emits-deep-memories.json",
     "2026-2611.06147-safestart-mitigating-the-overlooked-safety-cost-of-active-expert-reduction-in-moe-serving.json",
     "2026-2611.06397-where-should-a-kv-cache-repair-budget-go-distractor-structure-and-contextual-compatibility-in-non-prefix-reuse.json",
@@ -59890,6 +59893,33 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "SemanticScholar:dd53745a3ac7d33856a7df059331893417f6f293": {
+      "order": [
+        "2026-11-30T22:41:20+00:00",
+        "2025-a50f763bb975-optiprune-effective-pruning-approach-for-every-target-sparsity.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "SemanticScholar:81ecef9d40ac25fd4215c17a5f3843374b0ac289": {
+      "order": [
+        "2026-11-30T22:43:03+00:00",
+        "2025-d4cc4157cfaf-score-cost-and-latency-constrained-routing-for-llms.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.06057": {
+      "order": [
+        "2026-11-30T22:48:14+00:00",
+        "2026-2611.06057-vexpert-virtualizing-expert-storage-for-adaptive-load-balancing-in-distributed-moe-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -75302,6 +75332,15 @@
     ],
     "arxiv:2510.01239": [
       "papers/inference/08-edge-on-device-llm-systems/2025-2510.01239-ciflex-contextual-instruction-flow-for-sub-task-execution-in-multi-turn-.md"
+    ],
+    "semanticscholar:dd53745a3ac7d33856a7df059331893417f6f293": [
+      "papers/inference/99-other-inference-systems/2025-a50f763bb975-optiprune-effective-pruning-approach-for-every-target-sparsity.md"
+    ],
+    "semanticscholar:81ecef9d40ac25fd4215c17a5f3843374b0ac289": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2025-d4cc4157cfaf-faster-cheaper-just-as-good-cost-and-latency-constrained-routing-for-llm.md"
+    ],
+    "arxiv:2611.06057": [
+      "papers/inference/99-other-inference-systems/2026-2611.06057-vexpert-virtualizing-expert-storage-for-adaptive-load-balancing-in-distr.md"
     ]
   }
 }

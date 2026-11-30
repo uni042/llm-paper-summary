@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（400本）
+## 自動生成の論文一覧（401本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -677,6 +677,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-07 · [Kernelized Linear Attention: Breaking the Capacity Wall with Symmetric Cones](2026-2607.17419-kernelized-linear-attention-breaking-the-capacity-wall-with-symmetric-co.md)**  
   実装：[✓](https://github.com/ayghri/KATA) ・ リポジトリ内被引用：0  
   論文はこの「容量の壁」を単なる実装問題ではなく、特徴空間内で互いに区別可能なキー方向を何個置けるかという球面充填問題として扱う。KATA（Kernelized Linear 注意機構 活性値）は、注意重みの非負性を保証する対称錐の特徴写像を設計軸に置く。
+
+- **2026-07 · [GRID: Grammar-Railed Decoding for Enterprise SQL Generation](2026-2607.11951-grid-grammar-railed-decoding-for-enterprise-sql-generation.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  構文解析の構成でマスクをキー付けし文法自体を接頭辞判定器にするGRIDは、健全性などの4保証と監査再生を備え、vLLM提供の上乗せ+1.51%でSpider実行正解率94.5%を達成した。
 
 - **2026-07 · [FlashTrie: A GPU-Accelerated Constrained Beam Search for Generative Retrieval](2026-2607.10044-flashtrie-a-gpu-accelerated-constrained-beam-search-for-generative-retri.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

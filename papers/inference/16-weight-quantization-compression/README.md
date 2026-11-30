@@ -170,6 +170,10 @@
   実装：✓ ・ リポジトリ内被引用：2  
   大規模言語モデル（Large Language モデル; LLM）の推論における重み量子化は、GPUメモリ容量と重み読み出し帯域を節約する一方、ビット幅を下げるほど丸め誤差を増やす。
 
+- **2026-10 · [RapidMoE: Exploiting Cross-Asymmetry via Adaptive Residual Offloading for Large-Scale MoE Inference](2026-2610.01265-rapidmoe-exploiting-cross-asymmetry-via-adaptive-residual-offloading-for.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  たとえばDeepSeek-R1は671Bパラメータのうち約37Bを活性化するが、FP16重みをGPU VRAMへ格納するには700GB超を要する。単一ノードのCPU–GPU混在機では、GPUに置けない専門家をPCIe経由で都度転送する方式は転送遅延が律速になり、専門家計算自体をCPUへ寄せる方式はCPU側へ仕事が集中してGPUを十分使えない。
+
 - **2026-09 · [SPHQuant: Efficient extreme low bit weight quantization for Vision-Language Models](2026-2609.24875-sphquant-efficient-extreme-low-bit-weight-quantization-for-vision-langua.md)**  
   実装：[✓](https://github.com/Pushazf/SPHQuant) ・ リポジトリ内被引用：1  
   重みを符号と半径と単位方向へ分解する球面量子化で外れ値を半径へ隔離し、半径への追加精度と小さな方向符号帳で極低ビットの精度を保ちながら、生成をQTIPより30.3パーセント速くした。
@@ -355,10 +359,6 @@
 - **2026-10 · [RECAP: Calibrating Low-Bit Reasoning Models on the History They Read](2026-2610.15259-recap-calibrating-low-bit-reasoning-models-on-the-history-they-read.md)**  
   実装：[✓](https://github.com/AI-Efficiency/RECAP) ・ リポジトリ内被引用：0  
   長い推論履歴を現在の量子化器で再生成した接頭辞を読みながら短いブロックを回転させて再構成し、キャッシュ誤差を後続の注意への影響で重み付けて較正することで、低ビット推論モデルの精度低下を抑える学習後量子化。
-
-- **2026-10 · [RapidMoE: Exploiting Cross-Asymmetry via Adaptive Residual Offloading for Large-Scale MoE Inference](2026-2610.01265-rapidmoe-exploiting-cross-asymmetry-via-adaptive-residual-offloading-for.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  たとえばDeepSeek-R1は671Bパラメータのうち約37Bを活性化するが、FP16重みをGPU VRAMへ格納するには700GB超を要する。単一ノードのCPU–GPU混在機では、GPUに置けない専門家をPCIe経由で都度転送する方式は転送遅延が律速になり、専門家計算自体をCPUへ寄せる方式はCPU側へ仕事が集中してGPUを十分使えない。
 
 - **2026-10 · [OSFP4: Joint Optimization of Diagonal Smoothing and Block Scales for NVFP4 Quantization](2026-2610.08231-osfp4-joint-optimization-of-diagonal-smoothing-and-block-scales-for-nvfp.md)**  
   実装：[✓](https://github.com/neriahbd/OSFP4) ・ リポジトリ内被引用：0  
