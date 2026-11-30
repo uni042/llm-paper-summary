@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-11-30T04:52:31+00:00",
-  "record_count": 10514,
+  "updated_at": "2026-11-30T05:01:57+00:00",
+  "record_count": 10517,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -161007,6 +161007,90 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Selective Regenerative Decoding: Trajectory-Level Intervention for Inference-Time Reasoning"
+    },
+    "arXiv:2610.24628": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.24628",
+      "identity_tokens": [
+        "arXiv:2610.24628"
+      ],
+      "reason": "全文の主目的は消費者向けハードウェアで動く30Bエージェントモデルの公開と能力評価であり、推論面は既存手法の適用が中心である。4ビット量子化はllama.cppのQ4_K_M系やGPTQ・AWQ・EvoPress等の既存プロファイルの比較選択で、BF16の55.7GBを19.65GB等へ下げる結果は具体的だが新規の量子化機構ではなく、投機的デコードも既存のDFlashドラフターの採用と学習手順の報告にとどまる。オンデバイス推論との関連は明確だが、推論システムへの直接の技術的貢献は薄いため境界事例と判断した。",
+      "first_checked_at": "2026-11-30T05:01:55+00:00",
+      "last_checked_at": "2026-11-30T05:01:55+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Muse Glimmer 30B: An On-Device Agentic Model"
+    },
+    "arXiv:2605.25421": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.25421",
+      "identity_tokens": [
+        "arXiv:2605.25421"
+      ],
+      "reason": "全文は、マルチエージェント間の通信を潜在チャネルとテキストチャネルの併用にするプロトコルを、単一エージェントの混成生成学習と多エージェント対話共学習の2段階学習で獲得させる手法であり、評価の中心はエージェントタスクの性能と通信オーバーヘッドの削減である。推論サービングの遅延・スループット・メモリといった推論システムの実装や実測はなく、効率は学習済みプロトコルの性質として示されるため、LLM推論システムとしての関連は間接的で境界事例と判断した。",
+      "first_checked_at": "2026-11-30T05:01:56+00:00",
+      "last_checked_at": "2026-11-30T05:01:56+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "HyLaT: Efficient Multi-Agent Communication via Hybrid Latent-Text Protocol"
+    },
+    "arXiv:2602.14432": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.14432",
+      "identity_tokens": [
+        "arXiv:2602.14432"
+      ],
+      "reason": "全文は活性値外れ値の原因を重みの支配的特異値に求め、微調整時に上位特異値だけを選択的に減衰させて量子化しやすくする手法であり、機構自体は推論向け量子化に直結する。しかし主評価はSigLIP2等の視覚エンコーダのImageNet分類とMS-COCO検出・分割のPTQ/QAT精度であり、純粋な言語モデルでの検証は付録の予備実験（Qwen2.5-0.5BのGSM8K、RTN量子化でW8A8〜W6A6に+2.0〜2.6ポイント）1件のみで、LLM推論の遅延・スループット・メモリの実測もないため、LLM推論システムへの貢献は現時点では間接的で境界事例と判断した。",
+      "first_checked_at": "2026-11-30T05:01:57+00:00",
+      "last_checked_at": "2026-11-30T05:01:57+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "S2D: Selective Spectral Decay for Quantization-Friendly Conditioning of Neural Activations"
     }
   }
 }

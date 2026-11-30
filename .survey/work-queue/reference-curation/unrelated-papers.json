@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-11-29T23:08:05+00:00",
-  "record_count": 19546,
+  "updated_at": "2026-11-30T05:01:57+00:00",
+  "record_count": 19547,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -279070,6 +279070,33 @@
         "latest_search arxiv_api"
       ],
       "title": "Navigent: A Geometry-Grounded Agentic Framework for Vision Language Navigation"
+    },
+    "arXiv:2604.21592": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.21592",
+      "identity_tokens": [
+        "arXiv:2604.21592"
+      ],
+      "reason": "全文は動画から動的な3次元形状（4Dアセット）を生成する拡散トランスフォーマーの研究であり、対象は3次元生成モデルの時間一貫性と幾何品質である。第1フレームへのアンカーと時間減衰マスクによるブロック疎注意で総計算量を56%減らす機構は4D形状生成専用に設計されたもので、大規模言語モデルの推論・サービング・デコードへの適用や評価は確認できないため、LLM推論システムの対象範囲外と判断した。",
+      "first_checked_at": "2026-11-30T05:01:57+00:00",
+      "last_checked_at": "2026-11-30T05:01:57+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Sculpt4D: Generating 4D Shapes via Sparse-Attention Diffusion Transformers"
     }
   }
 }

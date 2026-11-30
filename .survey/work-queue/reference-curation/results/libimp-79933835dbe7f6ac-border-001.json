@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-79933835dbe7f6ac-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.25421",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.25421",
+    "identity_tokens": [
+      "arXiv:2605.25421"
+    ],
+    "reason": "全文は、マルチエージェント間の通信を潜在チャネルとテキストチャネルの併用にするプロトコルを、単一エージェントの混成生成学習と多エージェント対話共学習の2段階学習で獲得させる手法であり、評価の中心はエージェントタスクの性能と通信オーバーヘッドの削減である。推論サービングの遅延・スループット・メモリといった推論システムの実装や実測はなく、効率は学習済みプロトコルの性質として示されるため、LLM推論システムとしての関連は間接的で境界事例と判断した。",
+    "first_checked_at": "2026-11-30T05:01:56+00:00",
+    "last_checked_at": "2026-11-30T05:01:56+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "HyLaT: Efficient Multi-Agent Communication via Hybrid Latent-Text Protocol"
+  },
+  "processed_at": "2026-11-30T05:01:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-79933835dbe7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

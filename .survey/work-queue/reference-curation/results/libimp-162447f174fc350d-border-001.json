@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-162447f174fc350d-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.24628",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.24628",
+    "identity_tokens": [
+      "arXiv:2610.24628"
+    ],
+    "reason": "全文の主目的は消費者向けハードウェアで動く30Bエージェントモデルの公開と能力評価であり、推論面は既存手法の適用が中心である。4ビット量子化はllama.cppのQ4_K_M系やGPTQ・AWQ・EvoPress等の既存プロファイルの比較選択で、BF16の55.7GBを19.65GB等へ下げる結果は具体的だが新規の量子化機構ではなく、投機的デコードも既存のDFlashドラフターの採用と学習手順の報告にとどまる。オンデバイス推論との関連は明確だが、推論システムへの直接の技術的貢献は薄いため境界事例と判断した。",
+    "first_checked_at": "2026-11-30T05:01:55+00:00",
+    "last_checked_at": "2026-11-30T05:01:55+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Muse Glimmer 30B: An On-Device Agentic Model"
+  },
+  "processed_at": "2026-11-30T05:01:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-162447f174fc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

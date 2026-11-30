@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c6402657513b66c6-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.21592",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.21592",
+    "identity_tokens": [
+      "arXiv:2604.21592"
+    ],
+    "reason": "全文は動画から動的な3次元形状（4Dアセット）を生成する拡散トランスフォーマーの研究であり、対象は3次元生成モデルの時間一貫性と幾何品質である。第1フレームへのアンカーと時間減衰マスクによるブロック疎注意で総計算量を56%減らす機構は4D形状生成専用に設計されたもので、大規模言語モデルの推論・サービング・デコードへの適用や評価は確認できないため、LLM推論システムの対象範囲外と判断した。",
+    "first_checked_at": "2026-11-30T05:01:57+00:00",
+    "last_checked_at": "2026-11-30T05:01:57+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Sculpt4D: Generating 4D Shapes via Sparse-Attention Diffusion Transformers"
+  },
+  "processed_at": "2026-11-30T05:01:57+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c6402657513b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
