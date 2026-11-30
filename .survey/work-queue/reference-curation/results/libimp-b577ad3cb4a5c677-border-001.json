@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b577ad3cb4a5c677-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.14561",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.14561",
+    "identity_tokens": [
+      "arXiv:2608.14561"
+    ],
+    "reason": "全文はLLMサービングのプリフィックスキャッシュを動機に、複数クラスのキャッシュ置換を全クラス共通のトークン質量不均衡シグナルとクラス別整流フラックスで制御する方針を提案するが、実装は汎用キャッシュシミュレータlibCacheSimのプラグインで、評価は合成ワークロードのみであり、実LLMサービングのトレース・vLLMやSGLangへの統合・実遅延の測定がない（著者らも制限として明記）。キャッシュエビクションという推論システム要素への関連は直接的だが、LLM推論システムとしての実証が欠けるため境界事例と判断した。",
+    "first_checked_at": "2026-11-30T03:54:52+00:00",
+    "last_checked_at": "2026-11-30T03:54:52+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "3",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "A Biophysically-Inspired Feedback Controller for Multi-Class Cache Fairness"
+  },
+  "processed_at": "2026-11-30T03:54:52+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b577ad3cb4a5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
