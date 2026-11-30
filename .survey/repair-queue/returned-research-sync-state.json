@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "959440eb73117bb6963073962061e1f0e6bdd3e9",
+  "base_commit": "0b1bfb808bdd5d173b677055c6c08202b6810adc",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -2194,7 +2194,9 @@
     "2026-b05762d80b35-gradient-enhancement-task-aware-post-training-quantization.json",
     "2026-be7fa99be335-interaction-effects-in-hybrid-compression-of-small-language-models.json",
     "2026-c303fad14871-latentllm-activation-aware-transform-to-multi-head-latent-attention.json",
+    "2026-c56998384597-surviving-resource-constraint-compression-capability-retention-under-tensor-train-decomposition-for-sub-billion-paramete.json",
     "2026-c5badaa23ebf-fp2-a-2-bit-floating-point-format-for-edge-ai-inference-and-fine-tuning.json",
+    "2026-c8419d53bf29-hardware-oriented-approximations-of-softmax-and-rmsnorm-for-efficient-transformer-inference.json",
     "2026-ca88519757de-coral-co-evolutionary-optimization-of-routing-and-adaptive-prompts-for-cost-efficient-llm-deployment.json",
     "2026-component-aware-self-speculative-decoding-for-hybrid-language-models.json",
     "2026-component-aware-self-speculative-decoding-hybrid-language-models.json",
@@ -7262,6 +7264,7 @@
     "retry-research-0d9ad9b8d6fd--libfile_8f73390c3a6c819197c31ab5aaa7be4d--2102.03902-nystromformer.json",
     "retry-research-0dad694a9cbc--libfile_4593bbd988d481919f39b116d5cb7628--2026-2605.30571-memory-bound-not-bandwidth-limited-research-20261014-1200-scheduled-chat-.json",
     "retry-research-0e21b88b41a4--libfile_e69bf863f8a88191bf8e8e6af4414a6f--2024-2412.17246-blitzscale-live-autoscaling-research-20261018-1256-scheduled-chat-00-r01.json",
+    "retry-research-0e274775a30d--2026-2607.10044-flashtrie-a-gpu-accelerated-constrained-beam-search-for-generative-retrieval.json",
     "retry-research-0e6433180a32--libfile_f105bb85b13c8191bcbe4e4bd32bdb5f--2026-2609.36222-base-batch-expert-removal-cost-research-20261019-0304-scheduled-chat-00-r.json",
     "retry-research-0e72c760dc01--libfile_a8b274a8119c81919aa8c78b3839600a--2026-2607.23193-omniscope-modality-decoupled-token-compression-research-20261019-2130-sch.json",
     "retry-research-0e84fe39498e--libfile_fe9bf5ab63f0819196df16d8ef0593c5--2024-2405.13792-xrag.json",
@@ -7488,6 +7491,7 @@
     "retry-research-20d8e699e9f5--libfile_2b16c39665d88191b08b0fca1eefb411--2025-2510.14557-mx-plus-repair-20261008-0032.json",
     "retry-research-21041f85cbab--libfile_4a96a08b50708191b87e5fb961a1a282--2607.06763-trees-from-marginals.json",
     "retry-research-212c36ab5656--libfile_ee229bd06d688191b12c3e3af1c4f1ec--2016-1606.09274-nmt-magnitude-pruning-research-20261016-1700-scheduled-chat-00-r01.json",
+    "retry-research-2166c63cd473--2024-2411.13050-topkima-former-low-energy-low-latency-inference-for-transformers-using-top-k-in-memory-adc.json",
     "retry-research-218213fafd5f--libfile_8ded7292da70819189cf39439b4576c3--2026-2604.19767-paypal-eagle3-nemotron-research-20261021-2126-scheduled-chat-30-r01.json",
     "retry-research-21daf25b4c41--libfile_6b0ac4bb40608191804fde0d8fd894df--2026-2604.12452-latent-condensed-attention-research-20261018-0530-scheduled-chat-30-r01.json",
     "retry-research-222320b10c02--libfile_f0f2b275def48191af80b5c56f35a73f--2026-2610.04646-seis-self-evolving-inference-systems-research-20261018-1230-scheduled-cha.json",
@@ -59020,8 +59024,8 @@
     },
     "arXiv:2411.13050": {
       "order": [
-        "2026-11-30T05:17:05+00:00",
-        "2024-2411.13050-topkima-former-low-energy-low-latency-inference-for-transformers-using-top-k-in-memory-adc.json"
+        "2026-11-30T08:40:12+00:00",
+        "retry-research-2166c63cd473--2024-2411.13050-topkima-former-low-energy-low-latency-inference-for-transformers-using-top-k-in-memory-adc.json"
       ],
       "status": "blocked_quality",
       "result": {
@@ -59031,7 +59035,7 @@
         "source_sha256": "73a0bbe3c4886a3b3978fd6945ed6a429996ce87c2ed13a39290caebd09de1c8",
         "normalized_source_sha256": null,
         "japanese_normalized": false,
-        "blocked_path": ".survey/import-inbox/blocked/research/2024-2411.13050-topkima-former-low-energy-low-latency-inference-for-transformers-using-top-k-in-memory-adc.md",
+        "blocked_path": ".survey/import-inbox/blocked/research/retry-research-2166c63cd473--2024-2411.13050-topkima-former-low-energy-low-latency-inference-for-transformers-using-top-k-in-memory-adc.md",
         "canonical_id": "arXiv:2411.13050",
         "worker_completed_at": "2026-11-30T13:25:14+09:00",
         "worker_run_key": "muse-20261130-c1b4-w2",
@@ -59050,9 +59054,9 @@
         "failures": [
           "説明不足トリガー: 評価説明量 465 < 500"
         ],
-        "processed_at": "2026-11-30T05:17:05+00:00"
+        "processed_at": "2026-11-30T08:40:12+00:00"
       },
-      "return_count": 2
+      "return_count": 3
     },
     "arXiv:2412.04317": {
       "order": [
@@ -60010,8 +60014,8 @@
     },
     "arXiv:2607.10044": {
       "order": [
-        "2026-11-30T07:49:38+00:00",
-        "2026-2607.10044-flashtrie-a-gpu-accelerated-constrained-beam-search-for-generative-retrieval.json"
+        "2026-11-30T08:40:10+00:00",
+        "retry-research-0e274775a30d--2026-2607.10044-flashtrie-a-gpu-accelerated-constrained-beam-search-for-generative-retrieval.json"
       ],
       "status": "blocked_quality",
       "result": {
@@ -60021,7 +60025,7 @@
         "source_sha256": "cb2d8a3611bb7eb00dd4da8f1e698641a1d97cff479cad8190a42af74a4c34df",
         "normalized_source_sha256": null,
         "japanese_normalized": false,
-        "blocked_path": ".survey/import-inbox/blocked/research/2026-2607.10044-flashtrie-a-gpu-accelerated-constrained-beam-search-for-generative-retrieval.md",
+        "blocked_path": ".survey/import-inbox/blocked/research/retry-research-0e274775a30d--2026-2607.10044-flashtrie-a-gpu-accelerated-constrained-beam-search-for-generative-retrieval.md",
         "canonical_id": "arXiv:2607.10044",
         "worker_completed_at": "2026-11-30T13:43:53+09:00",
         "worker_run_key": "muse-20261130-c1b5-w1",
@@ -60040,9 +60044,9 @@
         "failures": [
           "説明不足トリガー: 評価説明量 476 < 500"
         ],
-        "processed_at": "2026-11-30T07:49:38+00:00"
+        "processed_at": "2026-11-30T08:40:10+00:00"
       },
-      "return_count": 2
+      "return_count": 3
     },
     "arXiv:2607.15689": {
       "order": [
@@ -60390,6 +60394,24 @@
       "order": [
         "2026-11-30T08:34:21+00:00",
         "2026-acb7a0c83c9d-efficient-low-precision-gemm-on-ascend-npu-hgemm-s-synergy-of-pipeline-scheduling-tiling-and-memory-optimization.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.1007/s11633-026-1653-x": {
+      "order": [
+        "2026-11-30T08:38:19+00:00",
+        "2026-c56998384597-surviving-resource-constraint-compression-capability-retention-under-tensor-train-decomposition-for-sub-billion-paramete.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.3390/mi17010084": {
+      "order": [
+        "2026-11-30T08:39:30+00:00",
+        "2026-c8419d53bf29-hardware-oriented-approximations-of-softmax-and-rmsnorm-for-efficient-transformer-inference.json"
       ],
       "status": "imported",
       "result": null,
@@ -75690,6 +75712,12 @@
     "doi:10.3390/computers15010039": [
       "papers/inference/19-inference-evaluation-benchmarking/2026-acb7a0c83c9d-efficient-low-precision-gemm-on-ascend-npu-hgemm-s-synergy-of-pipeline-s.md",
       "papers/inference/19-inference-evaluation-benchmarking/2026-acb7a0c83c9d-efficient-low-precision-gemm-on-ascend-npu-hgemm-s-synergy-of-pipeline-s.md"
+    ],
+    "doi:10.1007/s11633-026-1653-x": [
+      "papers/inference/99-other-inference-systems/2026-c56998384597-surviving-resource-constraint-compression-capability-retention-under-ten.md"
+    ],
+    "doi:10.3390/mi17010084": [
+      "papers/inference/99-other-inference-systems/2026-c8419d53bf29-hardware-oriented-approximations-of-softmax-and-rmsnorm-for-efficient-tr.md"
     ]
   }
 }

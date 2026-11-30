@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（950本）
+## 自動生成の論文一覧（952本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -1082,6 +1082,10 @@
   実装：[✓](https://github.com/PointFiveLabs/ai-efficiency-benchmark) ・ リポジトリ内被引用：0  
   コーディングエージェントの文脈削減を2908回の課金実行で対照測定し、費用の大半がプロンプトキャッシュであり、ツール出力を38パーセント削っても費用が6.8パーセント増えるなど、トークン削減と費用削減が切り離されることを示した実証研究。
 
+- **2026-07 · [Surviving Resource-constraint Compression: Capability Retention under Tensor-train Decomposition for Sub-billion Parameter Language Models](2026-c56998384597-surviving-resource-constraint-compression-capability-retention-under-ten.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  追加学習なしのテンソルトレイン分解で小規模言語モデルの埋め込みを圧縮し、メモリ削減と引き換えにRaspberry Piで最大0.5ミリ秒/トークンの再構成遅延を受け入れる方式と、圧縮法ごとに保持される能力が異なることの系統的分析。
+
 - **2026-07 · [STEEL: Sparsity-Aware Fused Attention for Energy-Efficient Long-Sequence Inference on AMD's XDNA NPU](2026-2607.09385-steel-sparsity-aware-fused-attention-for-energy-efficient-long-sequence-.md)**  
   実装：[✓](https://github.com/amd/iron) ・ リポジトリ内被引用：0  
   FlashAttentionをデータフロー化して三段階パイプラインでニューラル処理装置へ載せ、因果マスクの疎性を意識した配置で負荷の偏りを均すSTEEL。CPU比でエネルギーを9.17分の1まで減らした。
@@ -1969,6 +1973,10 @@
 - **2026-01 · [LAMP: Look-Ahead Mixed-Precision Inference of Large Language Models](2026-2601.21623-lamp-look-ahead-mixed-precision-inference-of-large-language-models.md)**  
   実装：[✓](https://github.com/sbudzinskiy/LAMP-LLM) ・ リポジトリ内被引用：0  
   行列積の直後に続く非線形演算が丸め誤差を増幅する度合いを先読みし、注意機構のキー・クエリ内積などのうち数値的に敏感なごく一部だけを高精度で再累算することで、GPT-2 XLの低精度推論誤差を最大2桁超削減する混合精度累算フレームワーク。
+
+- **2026-01 · [Hardware-Oriented Approximations of Softmax and RMSNorm for Efficient Transformer Inference](2026-c8419d53bf29-hardware-oriented-approximations-of-softmax-and-rmsnorm-for-efficient-tr.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  ソフトマックスとRMSNormの非線形演算を、範囲削減付き二分参照表と先行一検出による逆平方根分解で固定小数点近似し、FPGA上でDSPほぼゼロ・パープレキシティ劣化0.026に収めた研究。
 
 - **2026-01 · [Green LLM Techniques in Action: How Effective Are Existing Techniques for Improving the Energy Efficiency of LLM-Based Applications in Industry?](2026-2601.02512-green-llm-techniques-in-action-how-effective-are-existing-techniques-for.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
