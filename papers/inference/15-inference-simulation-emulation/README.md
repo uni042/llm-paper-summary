@@ -23,7 +23,7 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - [09-kernel-runtime-compilation](../09-kernel-runtime-compilation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（144本）
+## 自動生成の論文一覧（145本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/15-inference-simulation-emulation/)
 
@@ -519,6 +519,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2025-03 · [Fake Runs, Real Fixes - Analyzing xPU Performance Through Simulation](2025-2503.14781-fake-runs-real-fixes-analyzing-xpu-performance-through-simulation.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   本番実行の機械語トレースをハードウェア設計用シミュレータで再生し、DMAの待ちやメモリ断片化を命令単位で解析して最適化を自動提案する性能解析手法。再コンパイル不要で本番設定のまま使える。
+
+- **2025-01 · [Atleus: Accelerating Transformers on the Edge Enabled by 3D Heterogeneous Manycore Architectures](2025-2501.09588-atleus-accelerating-transformers-on-the-edge-enabled-by-3d-heterogeneous.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  静的な重み計算をReRAMのメモリ内計算へ、動的計算とLoRAをシストリックアレイへ分担させ、3次元積層と層内パイプラインでつなぐことで、書き換え耐久の問題を避けながら微調整と推論の両方をGPU比最大56倍の速度と64.5倍のエネルギー効率で実行するエッジ向け異種アクセラレータ。
 
 - **2024-12 · [TruncFormer: Private LLM Inference Using Only Truncations](2024-2412.01042-truncformer-private-llm-inference-using-only-truncations.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

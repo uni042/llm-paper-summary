@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "26b408b75c12193ed0f5b4953feb8e82b13a8684",
+  "base_commit": "b57ae7470189c95cb7e1d29bd84742d606d39387",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -322,6 +322,7 @@
     "2025-2501.07139-flexquant-elastic-quantization-framework-for-locally-hosted-llm-on-edge-devices.json",
     "2025-2501.07523-parallel-key-value-cache-fusion-for-position-invariant-rag.json",
     "2025-2501.08631-swsc-shared-weight-for-similar-channel-in-llm.json",
+    "2025-2501.09588-atleus-accelerating-transformers-on-the-edge-enabled-by-3d-heterogeneous-manycore-architectures.json",
     "2025-2501.14205-serving-long-context-llms-at-the-mobile-edge-test-time-reinforcement-learning-based-model-caching-and-inference-offloadi.json",
     "2025-2501.15665-stagformer-time-staggering-transformer-decoding-for-runninglayers-in-parallel.json",
     "2025-2501.16376-swiftprune-hessian-free-weight-pruning-for-large-language-models.json",
@@ -361,6 +362,7 @@
     "2025-2503.11663-meadow-memory-efficient-dataflow-and-data-packing-for-low-power-edge-llms.json",
     "2025-2503.13108-lifting-the-veil-on-visual-information-flow-in-mllms-unlocking-pathways-to-faster-inference.json",
     "2025-2503.14781-fake-runs-real-fixes-analyzing-xpu-performance-through-simulation.json",
+    "2025-2503.16980-vqtoken-neural-discrete-token-representation-learning-for-extreme-token-reduction-in-video-large-language-models.json",
     "2025-2503.17101-large-language-model-compression-via-the-nested-activation-aware-decomposition.json",
     "2025-2503.19876-sla-awareness-for-ai-assisted-coding.json",
     "2025-2503.20322-dynamic-pyramid-network-for-efficient-multimodal-large-language-models.json",
@@ -408,16 +410,19 @@
     "2025-2505.18149-first-finish-search-efficient-test-time-scaling-in-large-language-models.json",
     "2025-2505.18232-two-stage-regularization-based-structured-pruning-for-llms.json",
     "2025-2505.18824-flatattention-dataflow-and-fabric-collectives-co-optimization-for-efficient-attention.json",
+    "2025-2505.18975-fastmamba-a-high-speed-and-efficient-mamba-accelerator-on-fpga-with-accurate-quantization.json",
     "2025-2505.19342-astra-communication-efficient-acceleration-for-multi-device-transformer-inference.json",
     "2025-2505.19349-deca-a-near-core-llm-decompression-accelerator-grounded-on-a-3d-roofline-model.json",
     "2025-2505.19812-efficient-multi-modal-long-context-learning-for-training-free-adaptation.json",
     "2025-2505.20112-erc-svd-error-controlled-svd-for-large-language-model-compression.json",
     "2025-2505.20839-fireq-fast-int4-fp8-kernel-and-rope-aware-quantization-for-llm-inference-acceleration.json",
+    "2025-2505.20921-automatic-transmission-for-llm-tiers-optimizing-cost-and-accuracy-in-large-language-models.json",
     "2025-2505.20932-qwt-v2-practical-effective-and-efficient-post-training-quantization.json",
     "2025-2505.21919-towards-efficient-key-value-cache-management-for-prefix-prefilling-in-llm-inference.json",
     "2025-2505.22425-scaling-reasoning-without-attention.json",
     "2025-2505.23061-dingo-constrained-inference-for-diffusion-llms.json",
     "2025-2506.00307-lossless-token-sequence-compression-via-meta-tokens.json",
+    "2025-2506.01084-zip2zip-inference-time-adaptive-tokenization-via-online-compression.json",
     "2025-2506.01140-retern-exploiting-natural-redundancy-and-sign-transformations-for-enhanced-fault-tolerance-in-compute-in-memory-based-ternary-llms.json",
     "2025-2506.02210-exchangeability-in-neural-network-and-its-application-to-dynamic-pruning.json",
     "2025-2506.02561-pruning-general-large-language-models-into-customized-expert-models.json",
@@ -58980,6 +58985,78 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2501.09588": {
+      "order": [
+        "2026-11-30T05:24:30+00:00",
+        "2025-2501.09588-atleus-accelerating-transformers-on-the-edge-enabled-by-3d-heterogeneous-manycore-architectures.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2503.16980": {
+      "order": [
+        "2026-11-30T05:26:12+00:00",
+        "2025-2503.16980-vqtoken-neural-discrete-token-representation-learning-for-extreme-token-reduction-in-video-large-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2505.18975": {
+      "order": [
+        "2026-11-30T05:27:54+00:00",
+        "2025-2505.18975-fastmamba-a-high-speed-and-efficient-mamba-accelerator-on-fpga-with-accurate-quantization.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2505.20921": {
+      "order": [
+        "2026-11-30T05:27:58+00:00",
+        "2025-2505.20921-automatic-transmission-for-llm-tiers-optimizing-cost-and-accuracy-in-large-language-models.json"
+      ],
+      "status": "blocked_quality",
+      "result": {
+        "schema_version": 1,
+        "artifact_type": "research",
+        "status": "blocked_quality",
+        "source_sha256": "19960e302d92c7f3479663fe33f6766c006dec852f78d43c781fff70cc5202c4",
+        "normalized_source_sha256": null,
+        "japanese_normalized": false,
+        "blocked_path": ".survey/import-inbox/blocked/research/2025-2505.20921-automatic-transmission-for-llm-tiers-optimizing-cost-and-accuracy-in-large-language-models.md",
+        "canonical_id": "arXiv:2505.20921",
+        "worker_completed_at": "2026-11-30T13:52:00+09:00",
+        "worker_run_key": "muse-20261130-c1b4-w1",
+        "quality_metrics": {
+          "quality_gate_version": "2026-10-07-v1",
+          "body_chars": 3680,
+          "body_paragraphs": 16,
+          "method_chars": 1467,
+          "method_paragraphs": 4,
+          "evaluation_chars": 436,
+          "limitation_chars": 231,
+          "insufficiency_flags": [
+            "評価説明量 436 < 500"
+          ]
+        },
+        "failures": [
+          "説明不足トリガー: 評価説明量 436 < 500"
+        ],
+        "processed_at": "2026-11-30T05:27:58+00:00"
+      },
+      "return_count": 1
+    },
+    "arXiv:2506.01084": {
+      "order": [
+        "2026-11-30T05:29:40+00:00",
+        "2025-2506.01084-zip2zip-inference-time-adaptive-tokenization-via-online-compression.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -73889,6 +73966,18 @@
     "arxiv:2412.04317": [
       "papers/inference/99-other-inference-systems/2024-2412.04317-flashsloth-lightning-multimodal-large-language-models-via-embedded-visua.md",
       "papers/inference/99-other-inference-systems/2024-2412.04317-flashsloth-lightning-multimodal-large-language-models-via-embedded-visua.md"
+    ],
+    "arxiv:2501.09588": [
+      "papers/inference/15-inference-simulation-emulation/2025-2501.09588-atleus-accelerating-transformers-on-the-edge-enabled-by-3d-heterogeneous.md"
+    ],
+    "arxiv:2503.16980": [
+      "papers/inference/99-other-inference-systems/2025-2503.16980-vqtoken-neural-discrete-token-representation-learning-for-extreme-token-.md"
+    ],
+    "arxiv:2505.18975": [
+      "papers/inference/08-edge-on-device-llm-systems/2025-2505.18975-fastmamba-a-high-speed-and-efficient-mamba-accelerator-on-fpga-with-accu.md"
+    ],
+    "arxiv:2506.01084": [
+      "papers/inference/99-other-inference-systems/2025-2506.01084-zip2zip-inference-time-adaptive-tokenization-via-online-compression.md"
     ]
   }
 }

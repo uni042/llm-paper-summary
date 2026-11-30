@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（154本）
+## 自動生成の論文一覧（155本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -535,6 +535,10 @@
 - **2025-06 · [HAPE: Hardware-Aware LLM Pruning For Efficient On-Device Inference Optimization](2025-3b8e234e37c9-hape-hardware-aware-llm-pruning-for-efficient-on-device-inference-optimi.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   疎率ではなく実機の遅延感度で重要度を決め、ブロック内の動的疎率と枝刈り中の疎コンパイルを組み合わせ、学習なしで端末向けにLLMを枝刈りするハードウェア考慮型の枠組み。
+
+- **2025-05 · [FastMamba: A High-Speed and Efficient Mamba Accelerator on FPGA with Accurate Quantization](2025-2505.18975-fastmamba-a-high-speed-and-efficient-mamba-accelerator-on-fpga-with-accu.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  アダマール変換による8ビット量子化と、SSM向けの2の累乗量子化・非線形関数の線形近似を組み合わせ、Mamba2をFPGAでプリフィル最大68.80倍（CPU比）まで加速する専用アクセラレータ。
 
 - **2025-02 · [CoSMoEs: Compact Sparse Mixture of Experts](2025-2503.00245-cosmoes-compact-sparse-mixture-of-experts.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
