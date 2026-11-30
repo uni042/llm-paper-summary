@@ -1,0 +1,691 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261130-c1-prescreen-b01",
+ "reference_main_sha": "5a87e31383cf6ec9e91dd1a2e337534555a35478",
+ "record_count": 40,
+ "origin": "research_prescreen_relevance",
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/TNSM.2026.3730014",
+   "identity_tokens": [
+    "DOI:10.1109/TNSM.2026.3730014",
+    "10.1109/TNSM.2026.3730014"
+   ],
+   "title": "Generative AI Service Provision in Heterogeneous Edge Networks: A Dynamic Two-Stage Optimization Approach",
+   "reason": "『Generative AI Service Provision in Heterogeneous Edge…』は IEEE Transactions on Network and Service Management に掲載された推論サービングに関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+   "source_url": "https://doi.org/10.1109/TNSM.2026.3730014",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-45.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 145
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ICUIS67429.2025.11380536",
+   "identity_tokens": [
+    "DOI:10.1109/ICUIS67429.2025.11380536",
+    "10.1109/ICUIS67429.2025.11380536"
+   ],
+   "title": "Energy-Efficient Co-Processing: A Hybrid CPUAccelerator Pipeline for Low-Bit Quantized Large Language Model Inference",
+   "reason": "2025 5th International Conference on Ubiquitous Computing and Intelligent Information Systems (ICUIS) 掲載の『Energy-Efficient Co-Processing: A Hybrid CPUAccelerator…』は量子化による推論効率化を扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+   "source_url": "https://doi.org/10.1109/ICUIS67429.2025.11380536",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-30.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 146
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1145/3769002.3769969",
+   "identity_tokens": [
+    "DOI:10.1145/3769002.3769969",
+    "10.1145/3769002.3769969"
+   ],
+   "title": "Adaptive Block Size Selection for Translating Triton Kernels to RVV",
+   "reason": "『Adaptive Block Size Selection for Translating Triton…』（Research in Adaptive and Convergent Systems）は推論カーネルの論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+   "source_url": "https://doi.org/10.1145/3769002.3769969",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-45.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 146
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ICAICE68195.2025.11382476",
+   "identity_tokens": [
+    "DOI:10.1109/ICAICE68195.2025.11382476",
+    "10.1109/ICAICE68195.2025.11382476"
+   ],
+   "title": "Effective Rank-Based Layer-Wise Low-Rank Approximation for LLMs",
+   "reason": "低ランク近似による圧縮を主題とする 2025 6th International Conference on Artificial Intelligence and Computer Engineering (ICAICE) の『Effective Rank-Based Layer-Wise Low-Rank Approximation for…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+   "source_url": "https://doi.org/10.1109/ICAICE68195.2025.11382476",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-00.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 147
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ICDM68174.2025.11309612",
+   "identity_tokens": [
+    "DOI:10.1109/ICDM68174.2025.11309612",
+    "10.1109/ICDM68174.2025.11309612"
+   ],
+   "title": "RAGRouter: A Retrieval-Augmented Routing Strategy Model for Large Language Model",
+   "reason": "『RAGRouter: A Retrieval-Augmented Routing Strategy Model for…』は Industrial Conference on Data Mining の推論時のルーティング関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+   "source_url": "https://doi.org/10.1109/ICDM68174.2025.11309612",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-45.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 147
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ICTA68203.2025.11329991",
+   "identity_tokens": [
+    "DOI:10.1109/ICTA68203.2025.11329991",
+    "10.1109/ICTA68203.2025.11329991"
+   ],
+   "title": "A Chiplet-Based Architecture with Fine-Grained Expert Mapping and Attention Fusion Strategy for High-Performance MoE-LLM Acceleration",
+   "reason": "『A Chiplet-Based Architecture with Fine-Grained Expert…』は Information and Communication Technologies and Accessibility に掲載されたアテンション機構の高速化に関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+   "source_url": "https://doi.org/10.1109/ICTA68203.2025.11329991",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-00.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 148
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ASICON66040.2025.11326469",
+   "identity_tokens": [
+    "DOI:10.1109/ASICON66040.2025.11326469",
+    "10.1109/ASICON66040.2025.11326469"
+   ],
+   "title": "A Hybrid Processing-in-Memory and Computing-in-Memory Architecture for Large Language Model Inference in Edge Devices",
+   "reason": "International Conference on ASIC 掲載の『A Hybrid Processing-in-Memory and Computing-in-Memory…』はエッジ推論を扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+   "source_url": "https://doi.org/10.1109/ASICON66040.2025.11326469",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-30.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 148
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ICCT67417.2025.11374015",
+   "identity_tokens": [
+    "DOI:10.1109/ICCT67417.2025.11374015",
+    "10.1109/ICCT67417.2025.11374015"
+   ],
+   "title": "Reinforcement Learning-Assisted Expert Offloading for Low-Latency MoE on Edge Computing",
+   "reason": "『Reinforcement Learning-Assisted Expert Offloading for…』（International Conference on Speech Technology and Human-Computer Dialogue）はMoE 推論の論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+   "source_url": "https://doi.org/10.1109/ICCT67417.2025.11374015",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-00.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 149
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/APCCAS67402.2025.11376624",
+   "identity_tokens": [
+    "DOI:10.1109/APCCAS67402.2025.11376624",
+    "10.1109/APCCAS67402.2025.11376624"
+   ],
+   "title": "CLCO-S1: Efficient Softmax1 Architecture of Cross Level Collaborative Optimization for Transformer",
+   "reason": "Transformer 推論を主題とする Asia Pacific Conference on Circuits and Systems の『CLCO-S1: Efficient Softmax1 Architecture of Cross Level…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+   "source_url": "https://doi.org/10.1109/APCCAS67402.2025.11376624",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-30.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 149
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/APCCAS67402.2025.11379849",
+   "identity_tokens": [
+    "DOI:10.1109/APCCAS67402.2025.11379849",
+    "10.1109/APCCAS67402.2025.11379849"
+   ],
+   "title": "An Efficient Accelerator for Attention Mechanism Based on Combined-Head Low-Rank Projection and Unified-PE Candidate Selection",
+   "reason": "『An Efficient Accelerator for Attention Mechanism Based on…』は Asia Pacific Conference on Circuits and Systems のアテンション機構の高速化関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+   "source_url": "https://doi.org/10.1109/APCCAS67402.2025.11379849",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-45.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 149
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/SOCC66126.2025.11235334",
+   "identity_tokens": [
+    "DOI:10.1109/SOCC66126.2025.11235334",
+    "10.1109/SOCC66126.2025.11235334"
+   ],
+   "title": "Power Efficient Attention Acceleration on CGLA",
+   "reason": "『Power Efficient Attention Acceleration on CGLA』は ACM Symposium on Cloud Computing に掲載されたアテンション機構の高速化に関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+   "source_url": "https://doi.org/10.1109/SOCC66126.2025.11235334",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-30.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 150
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/IC2E65552.2025.00014",
+   "identity_tokens": [
+    "DOI:10.1109/IC2E65552.2025.00014",
+    "10.1109/IC2E65552.2025.00014"
+   ],
+   "title": "TurboBatch—Rate-Safe Asynchronous Batch Processing for Cloud LLM APIs",
+   "reason": "2025 IEEE International Conference on Cloud Engineering (IC2E) 掲載の『TurboBatch—Rate-Safe Asynchronous Batch Processing for…』はバッチ処理による推論効率化を扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+   "source_url": "https://doi.org/10.1109/IC2E65552.2025.00014",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-45.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 150
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/PCI66488.2025.11219707",
+   "identity_tokens": [
+    "DOI:10.1109/PCI66488.2025.11219707",
+    "10.1109/PCI66488.2025.11219707"
+   ],
+   "title": "SNN-Inspired Soft Sparsity for Bit-Efficient Transformer Quantization",
+   "reason": "『SNN-Inspired Soft Sparsity for Bit-Efficient Transformer…』（Panhellenic Conference on Informatics）は量子化による推論効率化の論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+   "source_url": "https://doi.org/10.1109/PCI66488.2025.11219707",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-00.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 151
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/AANN66429.2025.11257694",
+   "identity_tokens": [
+    "DOI:10.1109/AANN66429.2025.11257694",
+    "10.1109/AANN66429.2025.11257694"
+   ],
+   "title": "RepoFusion-in-Decoder: Efficient Cross-File Code Completion via Lightweight Encoder Fusion",
+   "reason": "コード生成モデルの推論を主題とする 2025 5th International Conference on Advanced Algorithms and Neural Networks (AANN) の『RepoFusion-in-Decoder: Efficient Cross-File Code Completion…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+   "source_url": "https://doi.org/10.1109/AANN66429.2025.11257694",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-30.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 151
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/HPCC67675.2025.00058",
+   "identity_tokens": [
+    "DOI:10.1109/HPCC67675.2025.00058",
+    "10.1109/HPCC67675.2025.00058"
+   ],
+   "title": "HeadTile: A Scalable and Efficient Accelerator for Large Language Model Inference with 3D Memory Integration",
+   "reason": "『HeadTile: A Scalable and Efficient Accelerator for Large…』は IEEE International Conference on High Performance Computing and Communications の推論アクセラレータ関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+   "source_url": "https://doi.org/10.1109/HPCC67675.2025.00058",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-45.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 151
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/NaNA66698.2025.00037",
+   "identity_tokens": [
+    "DOI:10.1109/NaNA66698.2025.00037",
+    "10.1109/NaNA66698.2025.00037"
+   ],
+   "title": "PrivSeek: Lightweight and Private Inference for Distilled DeepSeek-Qwen via Secret Sharing",
+   "reason": "『PrivSeek: Lightweight and Private Inference for Distilled…』は International Conference on Networking and Network Applications に掲載された蒸留モデルの推論に関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+   "source_url": "https://doi.org/10.1109/NaNA66698.2025.00037",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-00.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 152
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/COINS65080.2025.11125766",
+   "identity_tokens": [
+    "DOI:10.1109/COINS65080.2025.11125766",
+    "10.1109/COINS65080.2025.11125766"
+   ],
+   "title": "Acceleration of Large Language Models with Emerging Compute and Communication Technology",
+   "reason": "Coins 掲載の『Acceleration of Large Language Models with Emerging Compute…』は推論アクセラレータを扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+   "source_url": "https://doi.org/10.1109/COINS65080.2025.11125766",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-30.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 152
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ITC-CSCC66376.2025.11137617",
+   "identity_tokens": [
+    "DOI:10.1109/ITC-CSCC66376.2025.11137617",
+    "10.1109/ITC-CSCC66376.2025.11137617"
+   ],
+   "title": "An Integer-Only Quantized Transformer with LayerNorm Removal and Linear Attention for Efficient MCU Deployment in TinyML Applications",
+   "reason": "『An Integer-Only Quantized Transformer with LayerNorm…』（2025 International Technical Conference on Circuits/Systems, Computers, and Communications (ITC-CSCC)）は量子化による推論効率化の論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+   "source_url": "https://doi.org/10.1109/ITC-CSCC66376.2025.11137617",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-30.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 153
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/IWQoS65803.2025.11143449",
+   "identity_tokens": [
+    "DOI:10.1109/IWQoS65803.2025.11143449",
+    "10.1109/IWQoS65803.2025.11143449"
+   ],
+   "title": "LLMConf: Knowledge-Enhanced Configuration Optimization for Large Language Model Inference",
+   "reason": "エッジ推論を主題とする International Workshop on Quality of Service の『LLMConf: Knowledge-Enhanced Configuration Optimization for…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+   "source_url": "https://doi.org/10.1109/IWQoS65803.2025.11143449",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-45.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 153
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/DAC63849.2025.11132809",
+   "identity_tokens": [
+    "DOI:10.1109/DAC63849.2025.11132809",
+    "10.1109/DAC63849.2025.11132809"
+   ],
+   "title": "PASK: Cold Start Mitigation for Inference with Proactive and Selective Kernel Loading on GPUs",
+   "reason": "『PASK: Cold Start Mitigation for Inference with Proactive…』は Design Automation Conference の推論カーネル関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+   "source_url": "https://doi.org/10.1109/DAC63849.2025.11132809",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-30.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 154
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ISCAS56072.2025.11043162",
+   "identity_tokens": [
+    "DOI:10.1109/ISCAS56072.2025.11043162",
+    "10.1109/ISCAS56072.2025.11043162"
+   ],
+   "title": "A Reinforcement Learning-Based Retraining-Free Pruning for Encoder-Based Language Models",
+   "reason": "『A Reinforcement Learning-Based Retraining-Free Pruning for…』は International Symposium on Circuits and Systems に掲載されたプルーニングによるモデル圧縮に関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+   "source_url": "https://doi.org/10.1109/ISCAS56072.2025.11043162",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-00.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 155
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/HPSC66065.2025.00025",
+   "identity_tokens": [
+    "DOI:10.1109/HPSC66065.2025.00025",
+    "10.1109/HPSC66065.2025.00025"
+   ],
+   "title": "AdaptServe: Auto-Scalable DL Serving with Dynamic Model Parallelism",
+   "reason": "International Conference on High Performance Scientific Computing 掲載の『AdaptServe: Auto-Scalable DL Serving with Dynamic Model…』は推論サービングを扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+   "source_url": "https://doi.org/10.1109/HPSC66065.2025.00025",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-30.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 155
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/AICAS64808.2025.11173095",
+   "identity_tokens": [
+    "DOI:10.1109/AICAS64808.2025.11173095",
+    "10.1109/AICAS64808.2025.11173095"
+   ],
+   "title": "An Adaptive Scheme of Threshold Adjustment for Dynamic Sparsity Extraction of Self-Attention Network",
+   "reason": "『An Adaptive Scheme of Threshold Adjustment for Dynamic…』（International Conference on Artificial Intelligence Circuits and Systems）はアテンション機構の高速化の論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+   "source_url": "https://doi.org/10.1109/AICAS64808.2025.11173095",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-45.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 155
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/AICAS64808.2025.11173158",
+   "identity_tokens": [
+    "DOI:10.1109/AICAS64808.2025.11173158",
+    "10.1109/AICAS64808.2025.11173158"
+   ],
+   "title": "Activation Swapping for Feed Forward Networks in Batched LLM Inference on NPU",
+   "reason": "推論ハードウェアを主題とする International Conference on Artificial Intelligence Circuits and Systems の『Activation Swapping for Feed Forward Networks in Batched…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+   "source_url": "https://doi.org/10.1109/AICAS64808.2025.11173158",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-00.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 156
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ICASSP49660.2025.10888695",
+   "identity_tokens": [
+    "DOI:10.1109/ICASSP49660.2025.10888695",
+    "10.1109/ICASSP49660.2025.10888695"
+   ],
+   "title": "Efficient Long Document Ranking via Adaptive Token Pruning with Query-Document Alignment",
+   "reason": "『Efficient Long Document Ranking via Adaptive Token Pruning…』は IEEE International Conference on Acoustics, Speech, and Signal Processing のプルーニングによるモデル圧縮関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+   "source_url": "https://doi.org/10.1109/ICASSP49660.2025.10888695",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-30.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 156
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.23919/DATE64628.2025.10992963",
+   "identity_tokens": [
+    "DOI:10.23919/DATE64628.2025.10992963",
+    "10.23919/DATE64628.2025.10992963"
+   ],
+   "title": "AttentionLib: A Scalable Optimization Framework for Automated Attention Acceleration on FPGA",
+   "reason": "『AttentionLib: A Scalable Optimization Framework for…』は Design, Automation and Test in Europe に掲載されたアテンション機構の高速化に関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+   "source_url": "https://doi.org/10.23919/DATE64628.2025.10992963",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-45.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 156
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.23919/DATE64628.2025.10993106",
+   "identity_tokens": [
+    "DOI:10.23919/DATE64628.2025.10993106",
+    "10.23919/DATE64628.2025.10993106"
+   ],
+   "title": "OPS: Outlier-Aware Precision-Slice Framework for LLM Acceleration",
+   "reason": "Design, Automation and Test in Europe 掲載の『OPS: Outlier-Aware Precision-Slice Framework for LLM…』は推論アクセラレータを扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+   "source_url": "https://doi.org/10.23919/DATE64628.2025.10993106",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-00.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 157
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ICCE63647.2025.10930021",
+   "identity_tokens": [
+    "DOI:10.1109/ICCE63647.2025.10930021",
+    "10.1109/ICCE63647.2025.10930021"
+   ],
+   "title": "On-Device Generative AI Model Robustness Enhancement via Quantization-Aware Normalization",
+   "reason": "『On-Device Generative AI Model Robustness Enhancement via…』（IEEE International Conference on Consumer Electronics）は量子化による推論効率化の論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+   "source_url": "https://doi.org/10.1109/ICCE63647.2025.10930021",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-00.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 158
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/TrustCom63139.2024.00233",
+   "identity_tokens": [
+    "DOI:10.1109/TrustCom63139.2024.00233",
+    "10.1109/TrustCom63139.2024.00233"
+   ],
+   "title": "THEF: A Privacy-Preserving Framework for Transformer Inference leveraging HE and TEE",
+   "reason": "推論サービングを主題とする International Conference on Trust, Security and Privacy in Computing and Communications の『THEF: A Privacy-Preserving Framework for Transformer…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+   "source_url": "https://doi.org/10.1109/TrustCom63139.2024.00233",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-30.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 158
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/GLOBECOM52923.2024.10901297",
+   "identity_tokens": [
+    "DOI:10.1109/GLOBECOM52923.2024.10901297",
+    "10.1109/GLOBECOM52923.2024.10901297"
+   ],
+   "title": "Benchmark GELU in Secure Multi-Party Computation",
+   "reason": "『Benchmark GELU in Secure Multi-Party Computation』は Global Communications Conference のプライベート／セキュア推論関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+   "source_url": "https://doi.org/10.1109/GLOBECOM52923.2024.10901297",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-45.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 158
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/TCAD.2024.3410841",
+   "identity_tokens": [
+    "DOI:10.1109/TCAD.2024.3410841",
+    "10.1109/TCAD.2024.3410841"
+   ],
+   "title": "Automatic Mapping of Heterogeneous DNN Models on Adaptive Multiaccelerator Systems",
+   "reason": "『Automatic Mapping of Heterogeneous DNN Models on Adaptive…』は IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems に掲載された推論アクセラレータに関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+   "source_url": "https://doi.org/10.1109/TCAD.2024.3410841",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-00.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 159
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/CloudNet62863.2024.10815926",
+   "identity_tokens": [
+    "DOI:10.1109/CloudNet62863.2024.10815926",
+    "10.1109/CloudNet62863.2024.10815926"
+   ],
+   "title": "Nona: A Stochastic Congestion-Aware Job Scheduler for Real-Time Inference Queries",
+   "reason": "2024 IEEE 13th International Conference on Cloud Networking (CloudNet) 掲載の『Nona: A Stochastic Congestion-Aware Job Scheduler for…』は推論スケジューリングを扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+   "source_url": "https://doi.org/10.1109/CloudNet62863.2024.10815926",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-30.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 159
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ICCD58817.2023.00068",
+   "identity_tokens": [
+    "DOI:10.1109/ICCD58817.2023.00068",
+    "10.1109/ICCD58817.2023.00068"
+   ],
+   "title": "Hardware-Software Co-Design for Content-Based Sparse Attention",
+   "reason": "『Hardware-Software Co-Design for Content-Based Sparse…』（ICCD）はアテンション機構の高速化の論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+   "source_url": "https://doi.org/10.1109/ICCD58817.2023.00068",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-00.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 163
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "SemanticScholar:44041470bcc088789a6cf14d7121d34f77577e20",
+   "identity_tokens": [
+    "SemanticScholar:44041470bcc088789a6cf14d7121d34f77577e20",
+    "44041470bcc088789a6cf14d7121d34f77577e20"
+   ],
+   "title": "OPTQ: A CCURATE P OST -T RAINING Q UANTIZATION FOR G ENERATIVE P RE - TRAINED T RANSFORMERS",
+   "reason": "LLM 推論システムを主題とする 掲載誌情報のない候補 の『OPTQ: A CCURATE P OST -T RAINING Q UANTIZATION FOR G…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+   "source_url": "https://www.semanticscholar.org/paper/44041470bcc088789a6cf14d7121d34f77577e20",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-45.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 163
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/TCCN.2026.3713352",
+   "identity_tokens": [
+    "DOI:10.1109/TCCN.2026.3713352",
+    "10.1109/TCCN.2026.3713352"
+   ],
+   "title": "Hierarchical Meta-Graph Reinforcement Learning for Collaborative GenAI Model Caching and Inference Scheduling",
+   "reason": "『Hierarchical Meta-Graph Reinforcement Learning for…』は IEEE Transactions on Cognitive Communications and Networking の推論スケジューリング関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+   "source_url": "https://doi.org/10.1109/TCCN.2026.3713352",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-45.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 136
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ICCASIT66611.2025.11348646",
+   "identity_tokens": [
+    "DOI:10.1109/ICCASIT66611.2025.11348646",
+    "10.1109/ICCASIT66611.2025.11348646"
+   ],
+   "title": "Optimizing LLM Inference on Edge Devices Using SIMD Accelerations",
+   "reason": "『Optimizing LLM Inference on Edge Devices Using SIMD…』は 2025 IEEE 7th International Conference on Civil Aviation Safety and Information Technology (ICCASIT) に掲載された推論アクセラレータに関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+   "source_url": "https://doi.org/10.1109/ICCASIT66611.2025.11348646",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-45.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 137
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/LES.2025.3600563",
+   "identity_tokens": [
+    "DOI:10.1109/LES.2025.3600563",
+    "10.1109/LES.2025.3600563"
+   ],
+   "title": "QLlama: An FPGA-Based Microscaling Quantization Accelerator for Energy-Efficient Llama2 Inference",
+   "reason": "IEEE Embedded Systems Letters 掲載の『QLlama: An FPGA-Based Microscaling Quantization Accelerator…』は量子化による推論効率化を扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+   "source_url": "https://doi.org/10.1109/LES.2025.3600563",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-30.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 138
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ICNGCS64900.2025.11183217",
+   "identity_tokens": [
+    "DOI:10.1109/ICNGCS64900.2025.11183217",
+    "10.1109/ICNGCS64900.2025.11183217"
+   ],
+   "title": "Eco-Transformers: Carbon-Efficient and Accelerated Inference through Self-Pruning and Activation Freezing in Large Language Models",
+   "reason": "『Eco-Transformers: Carbon-Efficient and Accelerated…』（2025 International Conference on Next Generation Computing Systems (ICNGCS)）はプルーニングによるモデル圧縮の論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+   "source_url": "https://doi.org/10.1109/ICNGCS64900.2025.11183217",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-45.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 138
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/TCSII.2025.3580135",
+   "identity_tokens": [
+    "DOI:10.1109/TCSII.2025.3580135",
+    "10.1109/TCSII.2025.3580135"
+   ],
+   "title": "KV-Cache Oriented Query-Aware Sparse Attention Accelerator With Cross-Stage Precision-Configurable Digital CIM",
+   "reason": "KVキャッシュの管理を主題とする IEEE Transactions on Circuits and Systems - II - Express Briefs の『KV-Cache Oriented Query-Aware Sparse Attention Accelerator…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+   "source_url": "https://doi.org/10.1109/TCSII.2025.3580135",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-30.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 139
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ISVLSI65124.2025.11130305",
+   "identity_tokens": [
+    "DOI:10.1109/ISVLSI65124.2025.11130305",
+    "10.1109/ISVLSI65124.2025.11130305"
+   ],
+   "title": "Efficient Deployment of Very Wide and Very Deep Hypersparse FFNs on FPGA",
+   "reason": "『Efficient Deployment of Very Wide and Very Deep Hypersparse…』は IEEE Computer Society Annual Symposium on VLSI のスパース化による推論削減関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+   "source_url": "https://doi.org/10.1109/ISVLSI65124.2025.11130305",
+   "body_check": "research_prescreen_oa_recovery: OpenAlex best_oa_location/locations を 2026-11-30 に確認し、公開された一次全文の所在がなかった（closed access / OAなし）ため本文未読",
+   "first_checked_at": "2026-11-30",
+   "last_checked_at": "2026-11-30",
+   "linked_from": "worker-worklist-45.json",
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 139
+  }
+ ]
+}
