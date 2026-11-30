@@ -24,7 +24,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（48本）
+## 自動生成の論文一覧（49本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/17-pim-near-data-acceleration/)
 
@@ -214,6 +214,10 @@
 - **2024-07 · [PIM GPT a hybrid process in memory accelerator for autoregressive transformers](2024-d6194162ff96-pim-gpt-a-hybrid-process-in-memory-accelerator-for-autoregressive-transf.md)**  
   実装：✓ ・ リポジトリ内被引用：3  
   DRAMバンク内に積和回路を置くPIMでベクトル行列積を現地実行し、非線形処理と通信をASICへ分離するハイブリッド構成と、行ヒット率を高める重み配置により、GPT推論をGPU比41倍から137倍高速化しエネルギー効率も2桁倍改善するPIM-GPTの研究。
+
+- **2024-11 · [Topkima-Former: Low-energy, Low-Latency Inference for Transformers using top-k In-memory ADC](2024-2411.13050-topkima-former-low-energy-low-latency-inference-for-transformers-using-t.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  インメモリADCのランプ波を降順化して大きい内積値から順に検出・k個で早期停止させる回路構造とTFCBP学習を組み合わせ、ソート遅延なしでSoftmax負荷を15倍高速化する。
 
 - **2024-11 · [FLARE: FP-Less PTQ and Low-ENOB ADC Based AMS-PiM for Error-Resilient, Fast, and Efficient Transformer Acceleration](2024-2411.14733-flare-fp-less-ptq-and-low-enob-adc-based-ams-pim-for-error-resilient-fas.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

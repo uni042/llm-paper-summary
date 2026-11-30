@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "ccd295a7dace3dd485c09b0f5a3d071eab67dcf2",
+  "base_commit": "616d2e6db6e1fa1742f27bd4b5ff42272c7375b7",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -297,6 +297,7 @@
     "2024-2411.10606-amoeballm-constructing-any-shape-large-language-models-for-efficient-and-instant-deployment.json",
     "2024-2411.12758-an-exploration-of-the-effect-of-quantisation-on-energy-consumption-and-inference-time-of-starcoder2.json",
     "2024-2411.12992-memoryformer-minimize-transformer-computation-by-removing-fully-connected-layers.json",
+    "2024-2411.13050-topkima-former-low-energy-low-latency-inference-for-transformers-using-t.json",
     "2024-2411.13050-topkima-former-low-energy-low-latency-inference-for-transformers-using-top-k-in-memory-adc.json",
     "2024-2411.14345-layer-pruning-with-consensus-a-triple-win-solution.json",
     "2024-2411.14733-flare-fp-less-ptq-and-low-enob-adc-based-ams-pim-for-error-resilient-fast-and-efficient-transformer-acceleration.json",
@@ -442,6 +443,7 @@
     "2025-2505.19812-efficient-multi-modal-long-context-learning-for-training-free-adaptation.json",
     "2025-2505.20112-erc-svd-error-controlled-svd-for-large-language-model-compression.json",
     "2025-2505.20839-fireq-fast-int4-fp8-kernel-and-rope-aware-quantization-for-llm-inference-acceleration.json",
+    "2025-2505.20921-automatic-transmission-for-llm-tiers-optimizing-cost-and-accuracy-in-lar.json",
     "2025-2505.20921-automatic-transmission-for-llm-tiers-optimizing-cost-and-accuracy-in-large-language-models.json",
     "2025-2505.20932-qwt-v2-practical-effective-and-efficient-post-training-quantization.json",
     "2025-2505.21919-towards-efficient-key-value-cache-management-for-prefix-prefilling-in-llm-inference.json",
@@ -452,6 +454,7 @@
     "2025-2506.01140-retern-exploiting-natural-redundancy-and-sign-transformations-for-enhanced-fault-tolerance-in-compute-in-memory-based-ternary-llms.json",
     "2025-2506.02210-exchangeability-in-neural-network-and-its-application-to-dynamic-pruning.json",
     "2025-2506.02561-pruning-general-large-language-models-into-customized-expert-models.json",
+    "2025-2506.02818-procrustesgpt-compressing-llms-with-structured-matrices-and-orthogonal-t.json",
     "2025-2506.02818-procrustesgpt-compressing-llms-with-structured-matrices-and-orthogonal-transformations.json",
     "2025-2506.02847-clone-customizing-llms-for-efficient-latency-aware-inference-at-the-edge.json",
     "2025-2506.05300-power-law-guided-dynamic-sifting-for-efficient-attention.json",
@@ -1220,6 +1223,7 @@
     "2026-2607.09029-mosaic-adaptive-inter-layer-composition-for-efficient-heterogeneous-vision-language-models.json",
     "2026-2607.09385-steel-sparsity-aware-fused-attention-for-energy-efficient-long-sequence-inference-on-amd-s-xdna-npu.json",
     "2026-2607.09889-remembering-distinct-items-not-tokens-a-learnable-dirichlet-process-cache-between-state-space-models-and-attention.json",
+    "2026-2607.10044-flashtrie-a-gpu-accelerated-constrained-beam-search-for-generative-retri.json",
     "2026-2607.10044-flashtrie-a-gpu-accelerated-constrained-beam-search-for-generative-retrieval.json",
     "2026-2607.10137-rdq-residual-distribution-quantization-for-large-language-models.json",
     "2026-2607.10640-spectral-heat-flow-for-conservative-token-condensation-in-vision-language-models.json",
@@ -59048,38 +59052,11 @@
     },
     "arXiv:2411.13050": {
       "order": [
-        "2026-11-30T08:40:12+00:00",
-        "retry-research-2166c63cd473--2024-2411.13050-topkima-former-low-energy-low-latency-inference-for-transformers-using-top-k-in-memory-adc.json"
+        "2026-11-30T17:52:52+00:00",
+        "2024-2411.13050-topkima-former-low-energy-low-latency-inference-for-transformers-using-t.json"
       ],
-      "status": "blocked_quality",
-      "result": {
-        "schema_version": 1,
-        "artifact_type": "research",
-        "status": "blocked_quality",
-        "source_sha256": "73a0bbe3c4886a3b3978fd6945ed6a429996ce87c2ed13a39290caebd09de1c8",
-        "normalized_source_sha256": null,
-        "japanese_normalized": false,
-        "blocked_path": ".survey/import-inbox/blocked/research/retry-research-2166c63cd473--2024-2411.13050-topkima-former-low-energy-low-latency-inference-for-transformers-using-top-k-in-memory-adc.md",
-        "canonical_id": "arXiv:2411.13050",
-        "worker_completed_at": "2026-11-30T13:25:14+09:00",
-        "worker_run_key": "muse-20261130-c1b4-w2",
-        "quality_metrics": {
-          "quality_gate_version": "2026-10-07-v1",
-          "body_chars": 4796,
-          "body_paragraphs": 22,
-          "method_chars": 1898,
-          "method_paragraphs": 8,
-          "evaluation_chars": 465,
-          "limitation_chars": 368,
-          "insufficiency_flags": [
-            "評価説明量 465 < 500"
-          ]
-        },
-        "failures": [
-          "説明不足トリガー: 評価説明量 465 < 500"
-        ],
-        "processed_at": "2026-11-30T08:40:12+00:00"
-      },
+      "status": "imported",
+      "result": null,
       "return_count": 4
     },
     "arXiv:2412.04317": {
@@ -59120,38 +59097,11 @@
     },
     "arXiv:2505.20921": {
       "order": [
-        "2026-11-30T08:48:46+00:00",
-        "retry-research-f976fc138524--2025-2505.20921-automatic-transmission-for-llm-tiers-optimizing-cost-and-accuracy-in-large-language-models.json"
+        "2026-11-30T17:53:47+00:00",
+        "2025-2505.20921-automatic-transmission-for-llm-tiers-optimizing-cost-and-accuracy-in-lar.json"
       ],
-      "status": "blocked_quality",
-      "result": {
-        "schema_version": 1,
-        "artifact_type": "research",
-        "status": "blocked_quality",
-        "source_sha256": "19960e302d92c7f3479663fe33f6766c006dec852f78d43c781fff70cc5202c4",
-        "normalized_source_sha256": null,
-        "japanese_normalized": false,
-        "blocked_path": ".survey/import-inbox/blocked/research/retry-research-f976fc138524--2025-2505.20921-automatic-transmission-for-llm-tiers-optimizing-cost-and-accuracy-in-large-language-models.md",
-        "canonical_id": "arXiv:2505.20921",
-        "worker_completed_at": "2026-11-30T13:52:00+09:00",
-        "worker_run_key": "muse-20261130-c1b4-w1",
-        "quality_metrics": {
-          "quality_gate_version": "2026-10-07-v1",
-          "body_chars": 3680,
-          "body_paragraphs": 16,
-          "method_chars": 1467,
-          "method_paragraphs": 4,
-          "evaluation_chars": 436,
-          "limitation_chars": 231,
-          "insufficiency_flags": [
-            "評価説明量 436 < 500"
-          ]
-        },
-        "failures": [
-          "説明不足トリガー: 評価説明量 436 < 500"
-        ],
-        "processed_at": "2026-11-30T08:48:46+00:00"
-      },
+      "status": "imported",
+      "result": null,
       "return_count": 4
     },
     "arXiv:2506.01084": {
@@ -59426,38 +59376,11 @@
     },
     "arXiv:2506.02818": {
       "order": [
-        "2026-11-30T08:46:00+00:00",
-        "retry-research-63a8f4e25d31--2025-2506.02818-procrustesgpt-compressing-llms-with-structured-matrices-and-orthogonal-transformations.json"
+        "2026-11-30T17:54:43+00:00",
+        "2025-2506.02818-procrustesgpt-compressing-llms-with-structured-matrices-and-orthogonal-t.json"
       ],
-      "status": "blocked_quality",
-      "result": {
-        "schema_version": 1,
-        "artifact_type": "research",
-        "status": "blocked_quality",
-        "source_sha256": "40f3f4916e8cc1f2cbd871d97c6b332dbe5f07d6d19fabb8b050496e93db503c",
-        "normalized_source_sha256": null,
-        "japanese_normalized": false,
-        "blocked_path": ".survey/import-inbox/blocked/research/retry-research-63a8f4e25d31--2025-2506.02818-procrustesgpt-compressing-llms-with-structured-matrices-and-orthogonal-transformations.md",
-        "canonical_id": "arXiv:2506.02818",
-        "worker_completed_at": "2026-11-30T13:46:00+09:00",
-        "worker_run_key": "muse-20261130-c1b4-w1",
-        "quality_metrics": {
-          "quality_gate_version": "2026-10-07-v1",
-          "body_chars": 3468,
-          "body_paragraphs": 16,
-          "method_chars": 1208,
-          "method_paragraphs": 4,
-          "evaluation_chars": 439,
-          "limitation_chars": 235,
-          "insufficiency_flags": [
-            "評価説明量 439 < 500"
-          ]
-        },
-        "failures": [
-          "説明不足トリガー: 評価説明量 439 < 500"
-        ],
-        "processed_at": "2026-11-30T08:46:00+00:00"
-      },
+      "status": "imported",
+      "result": null,
       "return_count": 4
     },
     "arXiv:2506.12473": {
@@ -59984,38 +59907,11 @@
     },
     "arXiv:2607.10044": {
       "order": [
-        "2026-11-30T08:40:10+00:00",
-        "retry-research-0e274775a30d--2026-2607.10044-flashtrie-a-gpu-accelerated-constrained-beam-search-for-generative-retrieval.json"
+        "2026-11-30T17:56:35+00:00",
+        "2026-2607.10044-flashtrie-a-gpu-accelerated-constrained-beam-search-for-generative-retri.json"
       ],
-      "status": "blocked_quality",
-      "result": {
-        "schema_version": 1,
-        "artifact_type": "research",
-        "status": "blocked_quality",
-        "source_sha256": "cb2d8a3611bb7eb00dd4da8f1e698641a1d97cff479cad8190a42af74a4c34df",
-        "normalized_source_sha256": null,
-        "japanese_normalized": false,
-        "blocked_path": ".survey/import-inbox/blocked/research/retry-research-0e274775a30d--2026-2607.10044-flashtrie-a-gpu-accelerated-constrained-beam-search-for-generative-retrieval.md",
-        "canonical_id": "arXiv:2607.10044",
-        "worker_completed_at": "2026-11-30T13:43:53+09:00",
-        "worker_run_key": "muse-20261130-c1b5-w1",
-        "quality_metrics": {
-          "quality_gate_version": "2026-10-07-v1",
-          "body_chars": 4594,
-          "body_paragraphs": 18,
-          "method_chars": 1462,
-          "method_paragraphs": 4,
-          "evaluation_chars": 476,
-          "limitation_chars": 322,
-          "insufficiency_flags": [
-            "評価説明量 476 < 500"
-          ]
-        },
-        "failures": [
-          "説明不足トリガー: 評価説明量 476 < 500"
-        ],
-        "processed_at": "2026-11-30T08:40:10+00:00"
-      },
+      "status": "imported",
+      "result": null,
       "return_count": 4
     },
     "arXiv:2607.15689": {
@@ -75724,6 +75620,18 @@
     "arxiv:2604.15153": [
       "papers/inference/07-kv-cache-optimization-compression/2026-2604.15153-compressing-sequences-in-the-latent-embedding-space-k-token-merging-for-.md",
       "papers/inference/07-kv-cache-optimization-compression/2026-2604.15153-compressing-sequences-in-the-latent-embedding-space-k-token-merging-for-.md"
+    ],
+    "arxiv:2411.13050": [
+      "papers/inference/17-pim-near-data-acceleration/2024-2411.13050-topkima-former-low-energy-low-latency-inference-for-transformers-using-t.md"
+    ],
+    "arxiv:2505.20921": [
+      "papers/inference/23-model-routing-cascades/2025-2505.20921-automatic-transmission-for-llm-tiers-optimizing-cost-and-accuracy-in-lar.md"
+    ],
+    "arxiv:2506.02818": [
+      "papers/inference/16-weight-quantization-compression/2025-2506.02818-procrustesgpt-compressing-llms-with-structured-matrices-and-orthogonal-t.md"
+    ],
+    "arxiv:2607.10044": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2607.10044-flashtrie-a-gpu-accelerated-constrained-beam-search-for-generative-retri.md"
     ]
   }
 }
