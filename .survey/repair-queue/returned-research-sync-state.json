@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "616d2e6db6e1fa1742f27bd4b5ff42272c7375b7",
+  "base_commit": "acb39789afe8bc93abb51f8d80a989355d8f009e",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -59394,38 +59394,11 @@
     },
     "arXiv:2506.16655": {
       "order": [
-        "2026-11-30T08:43:25+00:00",
-        "retry-research-2e8a47f9292a--2025-2506.16655-arch-router-aligning-llm-routing-with-human-preferences.json"
+        "2026-11-30T17:55:39+00:00",
+        "2025-2506.16655-arch-router-aligning-llm-routing-with-human-preferences.json"
       ],
-      "status": "blocked_quality",
-      "result": {
-        "schema_version": 1,
-        "artifact_type": "research",
-        "status": "blocked_quality",
-        "source_sha256": "412d6b4a2950b4aede3c259a874f6e5148afec60f7c94bb0536ee996c0dd8721",
-        "normalized_source_sha256": null,
-        "japanese_normalized": false,
-        "blocked_path": ".survey/import-inbox/blocked/research/retry-research-2e8a47f9292a--2025-2506.16655-arch-router-aligning-llm-routing-with-human-preferences.md",
-        "canonical_id": "arXiv:2506.16655",
-        "worker_completed_at": "2026-11-30T13:40:00+09:00",
-        "worker_run_key": "muse-20261130-c1b4-w1",
-        "quality_metrics": {
-          "quality_gate_version": "2026-10-07-v1",
-          "body_chars": 3421,
-          "body_paragraphs": 16,
-          "method_chars": 1284,
-          "method_paragraphs": 4,
-          "evaluation_chars": 447,
-          "limitation_chars": 215,
-          "insufficiency_flags": [
-            "評価説明量 447 < 500"
-          ]
-        },
-        "failures": [
-          "説明不足トリガー: 評価説明量 447 < 500"
-        ],
-        "processed_at": "2026-11-30T08:43:25+00:00"
-      },
+      "status": "imported",
+      "result": null,
       "return_count": 4
     },
     "arXiv:2507.22931": {
@@ -75622,16 +75595,23 @@
       "papers/inference/07-kv-cache-optimization-compression/2026-2604.15153-compressing-sequences-in-the-latent-embedding-space-k-token-merging-for-.md"
     ],
     "arxiv:2411.13050": [
+      "papers/inference/17-pim-near-data-acceleration/2024-2411.13050-topkima-former-low-energy-low-latency-inference-for-transformers-using-t.md",
       "papers/inference/17-pim-near-data-acceleration/2024-2411.13050-topkima-former-low-energy-low-latency-inference-for-transformers-using-t.md"
     ],
     "arxiv:2505.20921": [
+      "papers/inference/23-model-routing-cascades/2025-2505.20921-automatic-transmission-for-llm-tiers-optimizing-cost-and-accuracy-in-lar.md",
       "papers/inference/23-model-routing-cascades/2025-2505.20921-automatic-transmission-for-llm-tiers-optimizing-cost-and-accuracy-in-lar.md"
     ],
     "arxiv:2506.02818": [
+      "papers/inference/16-weight-quantization-compression/2025-2506.02818-procrustesgpt-compressing-llms-with-structured-matrices-and-orthogonal-t.md",
       "papers/inference/16-weight-quantization-compression/2025-2506.02818-procrustesgpt-compressing-llms-with-structured-matrices-and-orthogonal-t.md"
     ],
     "arxiv:2607.10044": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2607.10044-flashtrie-a-gpu-accelerated-constrained-beam-search-for-generative-retri.md",
       "papers/inference/09-kernel-runtime-compilation/2026-2607.10044-flashtrie-a-gpu-accelerated-constrained-beam-search-for-generative-retri.md"
+    ],
+    "arxiv:2506.16655": [
+      "papers/inference/23-model-routing-cascades/2025-2506.16655-arch-router-aligning-llm-routing-with-human-preferences.md"
     ]
   }
 }
