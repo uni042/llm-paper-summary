@@ -23,7 +23,7 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - [09-kernel-runtime-compilation](../09-kernel-runtime-compilation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（141本）
+## 自動生成の論文一覧（142本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/15-inference-simulation-emulation/)
 
@@ -213,6 +213,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2026-09 · [RoofLang: Enabling AI-Driven Architecting of LLM Inference Systems](2026-2609.12551-rooflang-ai-driven-llm-inference-architecting.md)**  
   実装：[✓](https://github.com/yzygitzh/rooflang) ・ リポジトリ内被引用：0  
   RoofLangはLLM推論を計算・ハードウェアグラフと意味保存変換で表し、実装非依存のシミュレーションを評価器としてAIに配置・並列化・通信構成を探索させる設計基盤である。
+
+- **2026-09 · [Learning-Based Collaborative MEC for LLM Inference with Soft-Deadline Awareness via Transformer-Enhanced PPO](2026-2608.02031-learning-based-collaborative-mec-for-llm-inference-with-soft-deadline-aw.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  LLMリクエストを依存つきサブタスクの階層DAGとして扱い、上限つきで期限を延長できるソフトデッドラインの下で、過去の状態系列を読むTransformer強化PPOがMECサーバ間のタスク移行先を決めることで、期限内完了率を移行なしや従来PPOより高めた協調型エッジ推論の枠組み。
 
 - **2026-09 · [KerColle: Unlocking Fine-Grained GPU Concurrency in Vision-Language-Action Models](2026-2609.22335-kercolle-unlocking-fine-grained-gpu-concurrency-in-vision-language-actio.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
