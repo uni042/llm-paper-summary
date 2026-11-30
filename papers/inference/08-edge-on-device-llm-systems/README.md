@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（148本）
+## 自動生成の論文一覧（149本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -145,6 +145,10 @@
 - **2026-10 · [HydraLLM: Adaptive Width Slicing for Elastic Text and Vision-Language Models](2026-2610.23455-hydrallm-adaptive-width-slicing-for-elastic-text-and-vision-language-mod.md)**  
   実装：[✓](https://github.com/tuhh-ncps/hydrallm) ・ リポジトリ内被引用：0  
   有効ヘッド数1つで埋め込みから出力ヘッドまでの幅を連動させ、単一の重みから入れ子の部分モデルを実行時に切り出す弾性推論と、静的モデルを重要度並べ替えと確率的学習で弾性化する変換手順、および視覚射影への拡張。
+
+- **2026-10 · [HeteroVDiff: Pipelining Video Diffusion across Mobile NPU and GPU with Shared Weights](2026-2610.16244-heterovdiff-pipelining-video-diffusion-across-mobile-npu-and-gpu-with-sh.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  動画拡散モデルのノイズ除去をスマホのNPUとGPUにまたがらせる際、重みの複製と切り分け粒度の問題を、INT8重みの単一コピー共有とブロック境界での一回だけの切り分けで解き、Galaxy S25実機でNPU単独比1.35〜1.50倍のストリームスループットと約48%の重みメモリ削減を実測した研究。
 
 - **2026-09 · [TierKV: Long-Context On-Device LLMs via Predictive Multi-Tier KV Caching](2026-2609.21172-tierkv-long-context-on-device-llms-via-predictive-multi-tier-kv-caching.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -535,7 +539,7 @@
 ### 3年前（2023-12〜2024-11）
 
 - **2024-06 · [PowerInfer-2: Fast Large Language Model Inference on a Smartphone](2024-2406.06282-powerinfer-2-fast-large-language-model-inference-on-a-smartphone.md)**  
-  実装：[✓](https://github.com/Tiiny-AI/PowerInfer) ・ リポジトリ内被引用：85  
+  実装：[✓](https://github.com/Tiiny-AI/PowerInfer) ・ リポジトリ内被引用：86  
   PowerInfer-2は、利用頻度を測った重みだけをスマホの高速メモリへ置き、残りをUFSから読みつつCPU・NPU計算と重ねて、容量不足と読出し待ちを減らす方式。
 
 - **2024-08 · [SwapMoE: Serving Off-the-shelf MoE-based Large Language Models with Tunable Memory Budget](2023-2308.15030-swapmoe-serving-off-the-shelf-moe-based-large-language-models-with-tunable-memor.md)**  

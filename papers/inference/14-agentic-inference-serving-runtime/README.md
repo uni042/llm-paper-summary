@@ -46,7 +46,7 @@
   MORIはエージェントの直近の推論・ツール待機時間から相対アイドル度を求め、KVキャッシュをGPUとCPU DRAMへ容量適応的に配置して、高負荷時のスループットと応答性を改善する。
 
 - **2026-06 · [CacheWise: Understanding Workloads and Optimizing KVCache Management for Efficiently Serving LLM Coding Agents](2026-2606.16824-cachewise-understanding-workloads-and-optimizing-kvcache-management-for-efficiently-serving-llm-coding-agents.md)**  
-  実装：[✓](https://github.com/cachewise-project/cachewise-coding-traces) ・ リポジトリ内被引用：16  
+  実装：[✓](https://github.com/cachewise-project/cachewise-coding-traces) ・ リポジトリ内被引用：17  
   実コーディングエージェントの接頭辞局所性とツール待ち時間を利用し、接頭辞優先スケジューリングと予測型KV追い出しでセッション完了を最大3.5倍改善。
 
 - **2026-03 · [Efficient LLM Serving for Agentic Workflows: A Data Systems Perspective](2026-2603.16104-efficient-llm-serving-agentic-workflows-helium.md)**  
@@ -121,6 +121,10 @@
   実装：✓ ・ リポジトリ内被引用：2  
   エージェント文脈を仮想メモリとしてページングし、古いツール結果を追い出して再参照時に復元する透明プロキシ。139万追い出しで0.0254%フォルト率を報告。
 
+- **2026-03 · [HeRo: Adaptive Orchestration of Agentic RAG on Heterogeneous Mobile SoC](2026-2603.01661-hero-adaptive-orchestration-of-agentic-rag-on-heterogeneous-mobile-soc.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  携帯SoC上のエージェント型検索拡張生成を、段階ごとの処理装置適性と共有帯域の混雑をモデル化して動的に割り振るHeRoで、市販端末のエンドツーエンド遅延を最大10.94倍削減するシステム。
+
 - **2026-01 · [Agentic Memory: Learning Unified Long-Term and Short-Term Memory Management for Large Language Model Agents](2026-2601.01885-agentic-memory-learning-unified-long-term-and-short-term-memory-manageme.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   長時間動作するLLMエージェントには、会話や作業をまたいで残す長期記憶（Long-Term メモリ; LTM）と、現在のプロンプト内で参照する短期記憶（Short-Term メモリ; STM）がある。従来は、長期記憶の追加・更新を外部の記憶管理器に任せ、短期文脈の検索・要約は一定間隔や文脈長しきい値で動かすことが多かった。
@@ -128,6 +132,10 @@
 - **2026-11 · [When Cache Pressure Becomes a Trap: Metastability in Agent Serving](2026-2611.02543-when-cache-pressure-becomes-a-trap-metastability-in-agent-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   短い流入急増が接頭辞キャッシュの溢れとセッション滞留のフィードバックで持続障害になる準安定障害を実機で示し、流体モデルで脆弱条件を導いた上で、固定優先度・予測ピークによる受付制限・デコードメモリ貸し出しで防ぐ方式を提案した。
+
+- **2026-10 · [Taking Tokenization off the Host for Agentic LLM Serving](2026-2610.13325-taking-tokenization-off-the-host-for-agentic-llm-serving.md)**  
+  実装：[✓](https://github.com/Msiavashi/GraphTok) ・ リポジトリ内被引用：1  
+  符号化の全工程を1つのCUDAグラフとしてGPUで実行するトークン化器で、参照と同一のトークン番号を保ったまま、接頭辞活用時の応答開始を2倍以上速くし、前面の供給能力を大きく広げた。
 
 - **2026-10 · [HiState: Hierarchical Prefix Cache Management for Hybrid LLM Serving in Agentic Workloads](2026-2610.41508-histate-hierarchical-prefix-cache-management-for-hybrid-llm-serving-in-a.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -177,10 +185,6 @@
   実装：[✓](https://github.com/dorcha-inc/orla) ・ リポジトリ内被引用：1  
   分類段階をQwen3-4B、重い段階をQwen3-8Bへ割り当てた異種構成は、単一Qwen3-8Bの比較対象に対し壁時計時間38%、平均完了時間60%、推定推論費用35%を削減した。
 
-- **2026-03 · [HeRo: Adaptive Orchestration of Agentic RAG on Heterogeneous Mobile SoC](2026-2603.01661-hero-adaptive-orchestration-of-agentic-rag-on-heterogeneous-mobile-soc.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  携帯SoC上のエージェント型検索拡張生成を、段階ごとの処理装置適性と共有帯域の混雑をモデル化して動的に割り振るHeRoで、市販端末のエンドツーエンド遅延を最大10.94倍削減するシステム。
-
 - **2026-03 · [CUCo: An Agentic Framework for Compute and Communication Co-design](2026-2603.02376-cuco-an-agentic-framework-for-compute-and-communication-co-design.md)**  
   実装：[✓](https://anonymous.4open.science/r/CUCo-06EC/) ・ リポジトリ内被引用：1  
   既存の分散処理では、行列積や注意計算を高速化する担当と、NCCL通信を高速化する担当が分離されやすい。続いて性能探索の低速経路（slow-path）で、コンパイル・数値照合・実機ベンチマークを通した候補だけを残し、進化的な探索で転送と計算の重なり方を改善する。
@@ -226,10 +230,6 @@
 - **2026-10 · [Thought Blocks: Non-Autoregressive Latent Communication for Multi-Agent Systems via Trajectory-to-State Compilation](2026-2610.23056-thought-blocks-non-autoregressive-latent-communication-for-multi-agent-s.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   マルチエージェント間の潜在メッセージを、自己回帰的な潜在軌跡を実行せず固定サイズのKVブロックとして一括構築する方式で、テキスト通信と比べて平均遅延を8.6倍削減する。
-
-- **2026-10 · [Taking Tokenization off the Host for Agentic LLM Serving](2026-2610.13325-taking-tokenization-off-the-host-for-agentic-llm-serving.md)**  
-  実装：[✓](https://github.com/Msiavashi/GraphTok) ・ リポジトリ内被引用：0  
-  符号化の全工程を1つのCUDAグラフとしてGPUで実行するトークン化器で、参照と同一のトークン番号を保ったまま、接頭辞活用時の応答開始を2倍以上速くし、前面の供給能力を大きく広げた。
 
 - **2026-10 · [LADS: Lease-Aware Delivery Scheduling of Tool Results for Language Model Agents](2026-2611.00881-lads-lease-aware-delivery-scheduling-of-tool-results-for-language-model-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -449,13 +449,13 @@
   実装：✓ ・ リポジトリ内被引用：17  
   この構造は能力を上げる一方、通常の単一ターン推論を前提に設計されたGPUサービングでは、長い逐次依存、外部ツール待ち、繰り返しプリフィル、可変長生成を生み、平均利用率だけでは実コストを捉えにくい。代表結果では、HotpotQAやMATHのCPU・外部ツール待ちが実行時間の最大54.5%を占める条件があり、LLM実行中も復号がGPU時間の74.1%を占める。
 
+- **2025-06 · [Agent.xpu: Efficient Scheduling of Agentic LLM Workloads on Heterogeneous SoC](2025-2506.24045-agent-xpu-efficient-scheduling-of-agentic-llm-workloads-on-heterogeneous.md)**  
+  実装：[✓](https://github.com/xinming-wei/LLM.xpu) ・ リポジトリ内被引用：13  
+  Agent.xpuは、個人端末で複数の言語モデル利用エージェントを同時に動かす際、中央処理装置、統合画像処理装置、ニューラル処理装置を協調させる推論実行基盤である。
+
 - **2025-05 · [HEXGEN-FLOW: Optimizing LLM Inference Request Scheduling for Agentic Text-to-SQL](2025-2505.05286-hexgen-flow-optimizing-llm-inference-request-scheduling-for-agentic-text.md)**  
   実装：[✓](https://github.com/Relaxed-System-Lab/Hexgen-Flow) ・ リポジトリ内被引用：13  
   本研究は、一つの利用者問い合わせが約20回の大規模言語モデル（LLM）呼び出しを誘発するエージェント型Text-to-SQL処理に対し、問い合わせ全体の応答期限を守る推論スケジューラを設計する。
-
-- **2025-06 · [Agent.xpu: Efficient Scheduling of Agentic LLM Workloads on Heterogeneous SoC](2025-2506.24045-agent-xpu-efficient-scheduling-of-agentic-llm-workloads-on-heterogeneous.md)**  
-  実装：[✓](https://github.com/xinming-wei/LLM.xpu) ・ リポジトリ内被引用：12  
-  Agent.xpuは、個人端末で複数の言語モデル利用エージェントを同時に動かす際、中央処理装置、統合画像処理装置、ニューラル処理装置を協調させる推論実行基盤である。
 
 - **2025-10 · [Speculative Actions: A Lossless Framework for Faster Agentic Systems](2025-2510.04371-speculative-actions-a-lossless-framework-for-faster-agentic-systems.md)**  
   実装：[✓](https://github.com/naimengye/speculative-action) ・ リポジトリ内被引用：10  

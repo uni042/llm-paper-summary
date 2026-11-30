@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（888本）
+## 自動生成の論文一覧（892本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -83,6 +83,10 @@
 - **2026-01 · [Residual Context Diffusion Language Models](2026-2601.22954-residual-context-diffusion-language-models.md)**  
   実装：[✓](https://github.com/yuezhouhu/residual-context-diffusion) ・ リポジトリ内被引用：3  
   マスク型拡散大規模言語モデル（dLLM）は、複数のトークン位置を同時に予測し、確信度が高い位置だけを確定しながら残りを反復更新する。SDAR-8Bでブロック長64のMATH500正答率は通常の逐次ノイズ除去（Sequential Denoising、SeqD）の64.20%から74.40%へ、AIME24は7.08%から18.75%へ改善する。
+
+- **2025-12 · [Zero-Overhead Introspection for Adaptive Test-Time Compute](2025-2512.01457-zero-overhead-introspection-for-adaptive-test-time-compute.md)**  
+  実装：✓ ・ リポジトリ内被引用：3  
+  数学推論などでは、同じ質問に対して複数の回答候補を生成し、多数決（Majority Voting）や最良候補選択（Best-of-N）で正答率を高められる。しかし固定個数の候補を最後まで生成すると、既に正しい回答が得られそうな簡単な質問でも計算を浪費し、失敗しそうな長い推論系列が全体の応答時間を引き延ばす。外部の報酬モデルを推論時に追加で走らせる必要はない。
 
 - **2026-09 · [STEPQuant: When and Where Errors Matter in Delta-Rule Recurrent State Quantization](2026-2609.38169-stepquant-when-and-where-errors-matter-in-delta-rule-recurrent-state-qua.md)**  
   実装：[✓](https://github.com/Dreamer-Toby/STEPQuant) ・ リポジトリ内被引用：2  
@@ -191,10 +195,6 @@
 - **2026-01 · [LOOKAT: Lookup-Optimized Key-Attention for Memory-Efficient Transformers](2026-2601.10155-lookat-lookup-optimized-key-attention-for-memory-efficient-transformers.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   LOOKATは、自己回帰Transformerの注意得点計算を、ベクトル検索における内積類似度検索として扱い、キーを圧縮したまま注意得点を計算する方式である。GPT-2の第1注意層で、64次元のキーを2個の1バイト符号へ圧縮すると、キー表現は128バイトから2バイトへ減り、キー単体の表現上の圧縮率は64倍となる。
-
-- **2025-12 · [Zero-Overhead Introspection for Adaptive Test-Time Compute](2025-2512.01457-zero-overhead-introspection-for-adaptive-test-time-compute.md)**  
-  実装：✓ ・ リポジトリ内被引用：2  
-  数学推論などでは、同じ質問に対して複数の回答候補を生成し、多数決（Majority Voting）や最良候補選択（Best-of-N）で正答率を高められる。しかし固定個数の候補を最後まで生成すると、既に正しい回答が得られそうな簡単な質問でも計算を浪費し、失敗しそうな長い推論系列が全体の応答時間を引き延ばす。外部の報酬モデルを推論時に追加で走らせる必要はない。
 
 - **2025-12 · [Bolmo: Byteifying the Next Generation of Language Models](2025-2512.15586-bolmo-byteifying-the-next-generation-of-language-models.md)**  
   実装：[✓](https://github.com/allenai/bolmo-core) ・ リポジトリ内被引用：2  
@@ -618,6 +618,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   一つの静的な配置規則で暗号化デコードのブートストラップ費用を文脈長の閉形式にし、トークン選択から書き戻しまで暗号の下でループ全体をサーバ側で回してクライアントをオフラインにする方式。
 
+- **2026-10 · [SpectrumQuant: Spectrum Alignment for LLM Quantization](2026-2610.20303-spectrumquant-spectrum-alignment-for-llm-quantization.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  共有スケール量子化で誤差最小となる分散均等化を原理として、活性値共分散の固有基底による整列とHadamard混合の合成で回転を閉形式に求めるPTQ。W4-A4-KV4で学習型回転と同等の精度を保ち、70BのキャリブレーションをSpinQuant比で時間1/21・メモリ1/9.8に削減。
+
 - **2026-10 · [Spectral-MoE: Heterogeneous Per-Layer Expert Utilization in Dense-to-MoE Conversion](2026-2610.19232-spectral-moe-heterogeneous-per-layer-expert-utilization-in-dense-to-moe-.md)**  
   実装：[✓](https://github.com/ZacharyBroveak/Spectral-MoE) ・ リポジトリ内被引用：0  
   密モデルから混合専門家モデルへの変換で、トークンあたり総予算を厳密に保ちながら層ごとのエキスパート使用数を静的またはトークン動的に学習して配分し直し、同じ使用率の一律配分より品質を改善する手法。
@@ -686,6 +690,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   グラフ証拠の直列化順序最適化がNP困難であることを示し、証拠を再利用可能な潜在メモリとしてデコーダ注意へ注入し、テキストには少数の事実アンカーだけを残すことで、品質を上げながらTTFTを最大2.7倍高速化するグラフ型RAGの枠組みFuseRAG。
 
+- **2026-10 · [FoveaTree: Information-Density Trees for Query-Guided Visual Token Pruning in Video Large Language Models](2026-2610.16744-foveatree-information-density-trees-for-query-guided-visual-token-prunin.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  動画LLMの視覚トークン枝刈りで、領域を潰したときの特徴歪みから作る四分木で圧縮しやすさを測る第1段と、注意スコアを木の祖先へ伝播させて位置バイアスに強くする第2段を組み合わせ、保持率30%で全モデル同等以上の精度とTFLOPs 53.2%削減を両立した学習不要の研究。
+
 - **2026-10 · [FIGFLEX: A Mixed-Precision FP-INT GEMM Accelerator Co-Designed with Low-Bit LLM Quantization](2026-2610.30480-figflex-a-mixed-precision-fp-int-gemm-accelerator-co-designed-with-low-b.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   重みのビット数が下がるほど計算が速くなる基数4のFP-INTデータパスと、GPTQの補償後誤差でビット配分を決める量子化器を協調設計し、低ビット化をメモリだけでなく計算の利得へ変えたアクセラレータ。
@@ -710,6 +718,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   全二重音声対話で80ミリ秒ごとに必要だったバックボーン計算を、マスク付き未来予測で複数フレーム分まとめて行い、信頼できる接頭辞だけを再生しながらユーザー発話との不一致では未再生分だけを書き直すことで、対話の振る舞いを保ちながら実時間で1.46倍から1.59倍に高速化した研究。
 
+- **2026-10 · [Delta Tokenizer: Reference-Identical Tokenization of Session Deltas and Segment-Parallelism for Long Prompts on Multicore CPUs](2026-2610.19801-delta-tokenizer-reference-identical-tokenization-of-session-deltas-and-s.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  セッションの差分だけを安定境界で接続して参照と完全一致させる増分トークナイズと、安全な切断位置でのチャンク並列符号化、チャンク単位スケジューリングを備えたCPUトークナイズ基盤。ターンの符号化を約40倍短縮し、SGLangの中央値TTFTを59%削減、P99 TTFTを最大23倍改善。
+
 - **2026-10 · [DecisionRank: On-Policy Distillation for Decision-Model Rerankers](2026-2610.42128-decisionrank-on-policy-distillation-for-decision-model-rerankers.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   生徒の現在の順位を教師に教師強制で評価させ、残り候補への条件付き選好で先頭トークンスコアを直接直す項目空間オン方策蒸留により、小さい決断モデルが27B教師を超える順位品質と24.5倍の高速化を両立した。
@@ -721,6 +733,10 @@
 - **2026-10 · [Continue or Restart? The Limits of Early Failure Prediction in Coding Agents](2026-2610.35971-continue-or-restart-the-limits-of-early-failure-prediction-in-coding-age.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   147,002件の軌跡で、早期接頭辞は同一課題の試行を偶然並みにしか分けられないこと、学習型再起動の利得は試行選択ではなく課題間配分から来ること、予算内では継続が再起動を支配することを示した。
+
+- **2026-10 · [Confidence-Calibrated Inference Expansion for Evaluator-Guided Test-Time Reasoning](2026-2610.20836-confidence-calibrated-inference-expansion-for-evaluator-guided-test-time.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  評価器ガイド推論の各ステップで信頼・フォールバック・拡張を選ぶ3行動コントローラを、行動別に較正した信頼度と計算コストの明示価格付けで運用し、幅拡張で固定方策比の効用を維持・改善しながらオンライン計算量を約30%、改訂拡張で約16%削減したテスト時計算配分の研究。
 
 - **2026-10 · [CacheLink: Functional KV Transport for Zero-Prefill Cross-Model Context Handoff](2026-2610.15509-cachelink-functional-kv-transport-for-zero-prefill-cross-model-context-h.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -2875,7 +2891,7 @@
 ### 3年前（2023-12〜2024-11）
 
 - **2024-08 · [Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters](2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md)**  
-  実装：✓ ・ リポジトリ内被引用：117  
+  実装：✓ ・ リポジトリ内被引用：118  
   本論文は、大規模言語モデル（LLM）の推論時に追加の計算予算を与える場合、その予算を何回の独立サンプリング、何段の探索、何回の逐次自己修正へ割り当てるべきかを分析する。さらに、小型モデルの推論時追加計算と、約14倍大きいモデルの事前学習を浮動小数点演算回数（FLOPs）で揃えて比較する。
 
 - **2024-09 · [OLMoE: Open Mixture-of-Experts Language Models](2024-2409.02060-olmoe-open-mixture-of-experts-language-models.md)**  

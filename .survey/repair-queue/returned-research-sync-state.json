@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "8666edf2d3553c727ef8d4f954b6eef0e035ff4b",
+  "base_commit": "01d925e440f537764df1acb3c41490b73b6978f6",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -1542,7 +1542,9 @@
     "2026-2610.15921-fast-and-accurate-improving-personalized-llm-performance-by-semantic-concentration-inspired-workload-split-between-rag-and-fine-tuning.json",
     "2026-2610.16003-pair-memory-efficient-and-fast-inference-with-reading-reasoning-fusion.json",
     "2026-2610.16165-think-before-you-speak-training-free-latent-communication-between-language-models.json",
+    "2026-2610.16244-heterovdiff-pipelining-video-diffusion-across-mobile-npu-and-gpu-with-shared-weights.json",
     "2026-2610.16368-loopquant-accurate-and-efficient-post-training-quantization-for-looped-transformers.json",
+    "2026-2610.16744-foveatree-information-density-trees-for-query-guided-visual-token-pruning-in-video-large-language-models.json",
     "2026-2610.16890-forge-procedural-weight-generation-for-sparse-moe-inference.json",
     "2026-2610.17191-freesolo-linear-time-sparse-attention-with-zero-shot-length-extrapolation.json",
     "2026-2610.17202-mlafication-efficiently-enabling-high-fidelity-mla-for-modern-llms.json",
@@ -1578,14 +1580,17 @@
     "2026-2610.19292-whose-turn-is-it-context-guided-model-routing-for-stateful-agents.json",
     "2026-2610.19382-ixi-slm-on-device-slm-for-ai-call-agent-service.json",
     "2026-2610.19605-pn-mix-pair-norm-guided-mixed-precision-key-cache-quantization-for-efficient-long-output-llm-inference.json",
+    "2026-2610.19801-delta-tokenizer-reference-identical-tokenization-of-session-deltas-and-segment-parallelism-for-long-prompts-on-multicore.json",
     "2026-2610.19819-the-cost-of-context-profiling-the-energy-footprint-of-input-tokens-in-large-language-models.json",
     "2026-2610.19822-jointserve-serving-multi-model-agents-on-memory-constrained-gpus.json",
     "2026-2610.20136-seeing-at-the-edge-energy-characterization-of-vision-language-model-inference-on-edge-platforms.json",
+    "2026-2610.20303-spectrumquant-spectrum-alignment-for-llm-quantization.json",
     "2026-2610.20353-beyond-expert-rankings-contrast-calibration-for-mixed-precision-moe-quantization.json",
     "2026-2610.20392-fold-position-free-far-memory-with-local-order-for-long-context-speculative-decoding.json",
     "2026-2610.20503-ready-recurrent-states-as-dynamic-context-for-speculative-drafting-in-hybrid-linear-attention-large-language-models.json",
     "2026-2610.20637-expanding-attention-taylor-series-route-to-linear-time-transformers.json",
     "2026-2610.20686-rolaq-joint-rotation-and-range-calibration-for-2-bit-kv-caches-in-multi-head-latent-attention.json",
+    "2026-2610.20836-confidence-calibrated-inference-expansion-for-evaluator-guided-test-time-reasoning.json",
     "2026-2610.20865-long-context-drafting-does-not-require-long-context-drafters.json",
     "2026-2610.21241-range-decoupling-kv-cache-reuse-granularity-from-storage-work.json",
     "2026-2610.21257-fractional-power-of-two-quantization-for-efficient-and-effective-multiplier-free-llm-inference.json",
@@ -58025,6 +58030,51 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2610.16244": {
+      "order": [
+        "2026-11-30T00:51:18+00:00",
+        "2026-2610.16244-heterovdiff-pipelining-video-diffusion-across-mobile-npu-and-gpu-with-shared-weights.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.16744": {
+      "order": [
+        "2026-11-30T00:52:38+00:00",
+        "2026-2610.16744-foveatree-information-density-trees-for-query-guided-visual-token-pruning-in-video-large-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.19801": {
+      "order": [
+        "2026-11-30T00:53:58+00:00",
+        "2026-2610.19801-delta-tokenizer-reference-identical-tokenization-of-session-deltas-and-segment-parallelism-for-long-prompts-on-multicore.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.20303": {
+      "order": [
+        "2026-11-30T00:55:18+00:00",
+        "2026-2610.20303-spectrumquant-spectrum-alignment-for-llm-quantization.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.20836": {
+      "order": [
+        "2026-11-30T00:56:38+00:00",
+        "2026-2610.20836-confidence-calibrated-inference-expansion-for-evaluator-guided-test-time-reasoning.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -72686,6 +72736,21 @@
     "arxiv:2610.15398": [
       "papers/inference/19-inference-evaluation-benchmarking/2026-2610.15398-ga-svd-generation-aware-singular-value-decomposition-for-llm-compression.md",
       "papers/inference/19-inference-evaluation-benchmarking/2026-2610.15398-ga-svd-generation-aware-singular-value-decomposition-for-llm-compression.md"
+    ],
+    "arxiv:2610.16244": [
+      "papers/inference/08-edge-on-device-llm-systems/2026-2610.16244-heterovdiff-pipelining-video-diffusion-across-mobile-npu-and-gpu-with-sh.md"
+    ],
+    "arxiv:2610.16744": [
+      "papers/inference/99-other-inference-systems/2026-2610.16744-foveatree-information-density-trees-for-query-guided-visual-token-prunin.md"
+    ],
+    "arxiv:2610.19801": [
+      "papers/inference/99-other-inference-systems/2026-2610.19801-delta-tokenizer-reference-identical-tokenization-of-session-deltas-and-s.md"
+    ],
+    "arxiv:2610.20303": [
+      "papers/inference/99-other-inference-systems/2026-2610.20303-spectrumquant-spectrum-alignment-for-llm-quantization.md"
+    ],
+    "arxiv:2610.20836": [
+      "papers/inference/99-other-inference-systems/2026-2610.20836-confidence-calibrated-inference-expansion-for-evaluator-guided-test-time.md"
     ]
   }
 }
