@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-83c4c197157edca9-border-001",
+  "operation": "mark_borderline",
+  "canonical_id": "arXiv:2605.01060",
+  "reason": "全文はWalmartの本番環境で8億件超のテキスト埋め込みを生成するGPUエンコーディング基盤であり、論理パーティション単位の処理で増えるプロセス間通信を、複数パーティションを束ねるSuperBatch集約と2閾値のストリーミング方針で償却する内容である。対象モデルはMiniLM、bge-base、E5-large等の埋め込みエンコーダであり、生成LLMの推論・サービング（デコード、KVキャッシュ、リクエストスケジューリング）への技術的貢献は確認できない。GPUバッチ処理という推論実行の周辺技術ではあるが、本サーベイのLLM推論システムへの適用は間接的であるため境界事例と判断した。",
+  "title": "SURGE: SuperBatch Unified Resource-efficient GPU Encoding for Heterogeneous Partitioned Data",
+  "identity_tokens": [
+    "arXiv:2605.01060",
+    "2605.01060"
+  ],
+  "linked_from": [
+    "w",
+    "o",
+    "r",
+    "k",
+    "e",
+    "r",
+    "-",
+    "w",
+    "o",
+    "r",
+    "k",
+    "l",
+    "i",
+    "s",
+    "t",
+    "-",
+    "3",
+    "0",
+    ".",
+    "j",
+    "s",
+    "o",
+    "n"
+  ],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-83c4c197157e",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
