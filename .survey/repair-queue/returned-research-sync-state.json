@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "b02dfb88c4e13b636b88c824f34cf683175bd425",
+  "base_commit": "4815e79fac53ed344c678d50b4d36f7e39b1156f",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -59164,74 +59164,20 @@
     },
     "arXiv:2509.21743": {
       "order": [
-        "2026-11-30T08:43:26+00:00",
-        "retry-research-32ebb9f5910f--2025-2509.21743-retrieval-of-thought-efficient-reasoning-via-reusing-thoughts.json"
+        "2026-11-30T22:32:43+00:00",
+        "2025-2509.21743-retrieval-of-thought-efficient-reasoning-via-reusing-thoughts.json"
       ],
-      "status": "blocked_quality",
-      "result": {
-        "schema_version": 1,
-        "artifact_type": "research",
-        "status": "blocked_quality",
-        "source_sha256": "7b4629e33c81d23520cc664f114da27abe5189bb785b79d3870ce782d9301b51",
-        "normalized_source_sha256": null,
-        "japanese_normalized": false,
-        "blocked_path": ".survey/import-inbox/blocked/research/retry-research-32ebb9f5910f--2025-2509.21743-retrieval-of-thought-efficient-reasoning-via-reusing-thoughts.md",
-        "canonical_id": "arXiv:2509.21743",
-        "worker_completed_at": "2026-11-30T13:43:53+09:00",
-        "worker_run_key": "muse-20261130-c1b5-w1",
-        "quality_metrics": {
-          "quality_gate_version": "2026-10-07-v1",
-          "body_chars": 4563,
-          "body_paragraphs": 18,
-          "method_chars": 1660,
-          "method_paragraphs": 4,
-          "evaluation_chars": 468,
-          "limitation_chars": 293,
-          "insufficiency_flags": [
-            "評価説明量 468 < 500"
-          ]
-        },
-        "failures": [
-          "説明不足トリガー: 評価説明量 468 < 500"
-        ],
-        "processed_at": "2026-11-30T08:43:26+00:00"
-      },
+      "status": "imported",
+      "result": null,
       "return_count": 4
     },
     "arXiv:2510.01239": {
       "order": [
-        "2026-11-30T08:47:31+00:00",
-        "retry-research-a43bbd8e9b10--2025-2510.01239-ciflex-contextual-instruction-flow-for-sub-task-execution-in-multi-turn-interactions-with-a-single-on-device-llm.json"
+        "2026-11-30T22:35:07+00:00",
+        "2025-2510.01239-ciflex-contextual-instruction-flow-for-sub-task-execution-in-multi-turn-interactions-with-a-single-on-device-llm.json"
       ],
-      "status": "blocked_quality",
-      "result": {
-        "schema_version": 1,
-        "artifact_type": "research",
-        "status": "blocked_quality",
-        "source_sha256": "32ece1234d9ee95072ad524b5672a62a201cf5b648ef754e2f1c7cc063bf2c1e",
-        "normalized_source_sha256": null,
-        "japanese_normalized": false,
-        "blocked_path": ".survey/import-inbox/blocked/research/retry-research-a43bbd8e9b10--2025-2510.01239-ciflex-contextual-instruction-flow-for-sub-task-execution-in-multi-turn-interactions-with-a-single-on-device-llm.md",
-        "canonical_id": "arXiv:2510.01239",
-        "worker_completed_at": "2026-11-30T13:28:00+09:00",
-        "worker_run_key": "muse-20261130-c1b4-w1",
-        "quality_metrics": {
-          "quality_gate_version": "2026-10-07-v1",
-          "body_chars": 3826,
-          "body_paragraphs": 17,
-          "method_chars": 1442,
-          "method_paragraphs": 4,
-          "evaluation_chars": 416,
-          "limitation_chars": 232,
-          "insufficiency_flags": [
-            "評価説明量 416 < 500"
-          ]
-        },
-        "failures": [
-          "説明不足トリガー: 評価説明量 416 < 500"
-        ],
-        "processed_at": "2026-11-30T08:47:31+00:00"
-      },
+      "status": "imported",
+      "result": null,
       "return_count": 4
     },
     "arXiv:2510.22936": {
@@ -75340,13 +75286,22 @@
       "papers/inference/99-other-inference-systems/2025-2508.15813-scope-a-generative-approach-for-llm-prompt-compression.md"
     ],
     "arxiv:2502.12559": [
+      "papers/inference/15-inference-simulation-emulation/2025-2502.12559-distributed-on-device-llm-inference-with-over-the-air-computation.md",
       "papers/inference/15-inference-simulation-emulation/2025-2502.12559-distributed-on-device-llm-inference-with-over-the-air-computation.md"
     ],
     "arxiv:2509.25919": [
+      "papers/inference/99-other-inference-systems/2025-2509.25919-accelerating-llm-inference-with-precomputed-query-storage.md",
       "papers/inference/99-other-inference-systems/2025-2509.25919-accelerating-llm-inference-with-precomputed-query-storage.md"
     ],
     "semanticscholar:557d959276620e3832563992d116233b61e6a7c7": [
+      "papers/inference/19-inference-evaluation-benchmarking/2025-54acd0112a29-asa-adaptive-subquadratic-attention-with-dynamic-complexity-adjustment.md",
       "papers/inference/19-inference-evaluation-benchmarking/2025-54acd0112a29-asa-adaptive-subquadratic-attention-with-dynamic-complexity-adjustment.md"
+    ],
+    "arxiv:2509.21743": [
+      "papers/inference/19-inference-evaluation-benchmarking/2025-2509.21743-retrieval-of-thought-efficient-reasoning-via-reusing-thoughts.md"
+    ],
+    "arxiv:2510.01239": [
+      "papers/inference/08-edge-on-device-llm-systems/2025-2510.01239-ciflex-contextual-instruction-flow-for-sub-task-execution-in-multi-turn-.md"
     ]
   }
 }
