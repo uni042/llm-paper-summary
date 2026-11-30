@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "37ba9087ad9b4012eb06e616f4532351ee3ef4bf",
+  "base_commit": "6599e20e41667dd269a683b4bd89164c7d2343ac",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -1896,11 +1896,13 @@
     "2026-2611.10178-the-storage-view-of-kv-cache-characterizing-cache-behavior-across-llm-workloads.json",
     "2026-2611.10219-multi-gpu-moe-inference-with-adaptive-expert-offloading.json",
     "2026-2611.10432-d-real-acceptance-length-optimization-with-unbiased-gradients-for-speculative-decoding.json",
+    "2026-2611.10469-hibana-fast-agentic-inference-on-unified-memory-devices.json",
     "2026-2611.10511-calfa-kv-joint-calibration-and-fisher-guided-anchors-for-1-bit-kv-cache-compression.json",
     "2026-2611.10848-multiturnroute-a-platform-for-building-and-evaluating-multi-turn-llm-routers.json",
     "2026-2611.11036-when-is-high-bandwidth-flash-cost-effective-for-llm-inference.json",
     "2026-2611.11223-sga-sparse-training-native-swiglu-gates-for-activation-sparse-and-low-bit-llms.json",
     "2026-2611.11696-direct-gpu-energy-measurements-of-batch-level-sharing-in-mixture-of-experts-and-recurrent-models.json",
+    "2026-2611.12062-translating-kv-caches-between-hybrid-attention-language-models-mla-latents-linear-attention-states-and-sparse-attention.json",
     "2026-2611.12240-prune-don-t-merge-expert-compression-of-mixture-of-experts-llms-on-multilingual-production-tasks.json",
     "2026-2611.12356-dforktree-accelerating-speculative-decoding-with-fork-aware-block-diffusion-draft-trees.json",
     "2026-2611.13017-multi-future-drafting-mixture-block-drafters-for-tree-verified-speculative-decoding.json",
@@ -7957,6 +7959,7 @@
     "retry-research-bf43566fb93b--libfile_7b42f483c0f88191a84bc85c258868de--2025-2505.24544-beagle-cross-attention-speculative-decoding-research-20261026-1400-schedu.json",
     "retry-research-bf52f72ece2d--libfile_57b30b122ad48191a27de3dee67061cf--2026-2603.27960-efficient-lvlm-inference-survey-research-20261029-0245-scheduled-chat-45-.json",
     "retry-research-bf545f226cc9--libfile_4aff3285df88819181f1fa65fb0cb6e3--2025-2512.09487-routerag-adaptive-hybrid-retrieval-research-20261013-2100-scheduled-chat-.json",
+    "retry-research-bf5b6eee4469--2025-2508.15813-scope-a-generative-approach-for-llm-prompt-compression.json",
     "retry-research-bfbf93b173ea--libfile_69f99a32522481918cdc9267aa4d4589--2026-2610.00418-communitykv-graph-partition-sparse-decoding-research-20261018-1430-schedu.json",
     "retry-research-c0231cec699f--libfile_f72504682ae481919e6f87afffedb224--2024-2411.18462-svip-under16kb-reaudit-20261008-1455-scheduled-chat-00-r01.json",
     "retry-research-c0261ca95232--libfile_b0c013e3b488819195a99557ceb8d6c1--2020-2004.03844-dropping-transformer-layers-metadata-repair-20261012-0645-scheduled-chat-.json",
@@ -8212,6 +8215,7 @@
     "retry-research-f901910a60e5--libfile_050e535af0248191812eb1b89f8634b2--2026-2606.04032-qkv-projection-sharing-kv-cache-research-20261015-0530-scheduled-chat-30-.json",
     "retry-research-f94ed93031d1--2025-2502.15075-quantize-what-counts-more-for-keys-less-for-values.json",
     "retry-research-f9b65cd13d25--libfile_9c19d35a85e88191ac837dc13f9f9410--2026-2602.04789-light-forcing-chunk-aware-hierarchical-sparse-attention-returned-repair-2.json",
+    "retry-research-f9e58f7a0cb4--2022-2211.07715-fast-distilbert-on-cpus.json",
     "retry-research-fa5931a120af--libfile_868c868d49308191878fd3bc5d34b6c1--2025-2502.15955-compression-barriers-transformers-research-20261025-1703-scheduled-chat-0.json",
     "retry-research-faa38526e203--libfile_9e108f57f08c81919df2ab3bdd6f2312--2026-2602.09113-speculative-decoding-energy-returned-repair-20261020-1930-scheduled-chat-.json",
     "retry-research-fb02127e743b--libfile_42ecbd6a2154819183a666e7591470d3--2025-2512.12284-vrex-streaming-video-kv-retrieval-research-20261029-0845-scheduled-chat-4.json",
@@ -57459,8 +57463,8 @@
     },
     "arXiv:2211.07715": {
       "order": [
-        "2026-11-29T22:29:47+00:00",
-        "2022-2211.07715-fast-distilbert-on-cpus.json"
+        "2026-11-30T01:43:45+00:00",
+        "retry-research-f9e58f7a0cb4--2022-2211.07715-fast-distilbert-on-cpus.json"
       ],
       "status": "blocked_quality",
       "result": {
@@ -57470,7 +57474,7 @@
         "source_sha256": "023d99cc17e686138c3d79952711df542fdc540611d9cb400f6f48e9dee6aa3b",
         "normalized_source_sha256": null,
         "japanese_normalized": false,
-        "blocked_path": ".survey/import-inbox/blocked/research/2022-2211.07715-fast-distilbert-on-cpus.md",
+        "blocked_path": ".survey/import-inbox/blocked/research/retry-research-f9e58f7a0cb4--2022-2211.07715-fast-distilbert-on-cpus.md",
         "canonical_id": "arXiv:2211.07715",
         "worker_completed_at": "2026-11-30T07:40:00+09:00",
         "worker_run_key": "muse-20261130-b1-w4",
@@ -57489,9 +57493,9 @@
         "failures": [
           "説明不足トリガー: 評価説明量 498 < 500"
         ],
-        "processed_at": "2026-11-29T22:29:47+00:00"
+        "processed_at": "2026-11-30T01:43:45+00:00"
       },
-      "return_count": 2
+      "return_count": 3
     },
     "arXiv:2303.09184": {
       "order": [
@@ -57693,8 +57697,8 @@
     },
     "arXiv:2508.15813": {
       "order": [
-        "2026-11-29T23:06:54+00:00",
-        "2025-2508.15813-scope-a-generative-approach-for-llm-prompt-compression.json"
+        "2026-11-30T01:43:42+00:00",
+        "retry-research-bf5b6eee4469--2025-2508.15813-scope-a-generative-approach-for-llm-prompt-compression.json"
       ],
       "status": "blocked_quality",
       "result": {
@@ -57704,7 +57708,7 @@
         "source_sha256": "364a2e95e5a57e2e3a64b8b7a6c2bab7c765762d4b96809d3936537e492829f9",
         "normalized_source_sha256": null,
         "japanese_normalized": false,
-        "blocked_path": ".survey/import-inbox/blocked/research/2025-2508.15813-scope-a-generative-approach-for-llm-prompt-compression.md",
+        "blocked_path": ".survey/import-inbox/blocked/research/retry-research-bf5b6eee4469--2025-2508.15813-scope-a-generative-approach-for-llm-prompt-compression.md",
         "canonical_id": "arXiv:2508.15813",
         "worker_completed_at": "2026-11-30T07:50:00+09:00",
         "worker_run_key": "muse-20261130-b2-w2",
@@ -57723,9 +57727,9 @@
         "failures": [
           "説明不足トリガー: 評価説明量 481 < 500"
         ],
-        "processed_at": "2026-11-29T23:06:54+00:00"
+        "processed_at": "2026-11-30T01:43:42+00:00"
       },
-      "return_count": 2
+      "return_count": 3
     },
     "arXiv:2510.21398": {
       "order": [
@@ -58271,6 +58275,24 @@
       "order": [
         "2026-11-30T01:37:43+00:00",
         "2026-2611.10219-multi-gpu-moe-inference-with-adaptive-expert-offloading.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.10469": {
+      "order": [
+        "2026-11-30T01:42:30+00:00",
+        "2026-2611.10469-hibana-fast-agentic-inference-on-unified-memory-devices.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.12062": {
+      "order": [
+        "2026-11-30T01:43:40+00:00",
+        "2026-2611.12062-translating-kv-caches-between-hybrid-attention-language-models-mla-latents-linear-attention-states-and-sparse-attention.json"
       ],
       "status": "imported",
       "result": null,
@@ -73036,6 +73058,12 @@
     "arxiv:2611.10219": [
       "papers/inference/02-adaptive-expert-computation-compression/2026-2611.10219-multi-gpu-moe-inference-with-adaptive-expert-offloading.md",
       "papers/inference/02-adaptive-expert-computation-compression/2026-2611.10219-multi-gpu-moe-inference-with-adaptive-expert-offloading.md"
+    ],
+    "arxiv:2611.10469": [
+      "papers/inference/05-speculative-decoding-moe/2026-2611.10469-hibana-fast-agentic-inference-on-unified-memory-devices.md"
+    ],
+    "arxiv:2611.12062": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2611.12062-translating-kv-caches-between-hybrid-attention-language-models-mla-laten.md"
     ]
   }
 }

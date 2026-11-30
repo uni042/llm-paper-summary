@@ -16,7 +16,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 方向は異なるが、いずれも**KV cacheがdecode時のmemory容量やmemory bandwidthのボトルネックになることを直接緩和する**研究として扱う。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（743本）
+## 自動生成の論文一覧（744本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/07-kv-cache-optimization-compression/)
 
@@ -998,6 +998,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-11 · [TripleKV: Predict, Prefetch, Protect -- KV Cache Management for AI Agents](2026-2611.25112-triplekv-predict-prefetch-protect-kv-cache-management-for-ai-agents.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ツール実行中に追い出されたエージェントのKVキャッシュについて、完了時刻をツール固有に予測してSSDからホストDRAMへだけ先読みし、保護付き置換で再利用まで残すことで、クリティカルパス上のSSD読みを要するリクエストを45から76パーセントから10パーセント未満へ減らす3階層KV管理。
+
+- **2026-11 · [Translating KV Caches Between Hybrid-Attention Language Models: MLA Latents, Linear-Attention States and Sparse-Attention Indexers](2026-2611.12062-translating-kv-caches-between-hybrid-attention-language-models-mla-laten.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  GQA向けに成立していたKVキャッシュ翻訳を、MLA潜在・線形注意の再帰状態・疎注意インデクサキーへ拡張し、トークン恒等性の復元を鍵に原生品質の引き継ぎと64Kで最大46.8倍の初回トークン時間短縮を示した研究。
 
 - **2026-11 · [Transformer-FSQ: Discrete Latents for Extreme KV-Cache Compression](2026-2611.09598-transformer-fsq-discrete-latents-for-extreme-kv-cache-compression.md)**  
   実装：[✓](https://github.com/ASzecsenyi/transformer-fsq) ・ リポジトリ内被引用：0  
