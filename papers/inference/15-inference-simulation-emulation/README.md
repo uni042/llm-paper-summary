@@ -23,7 +23,7 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - [09-kernel-runtime-compilation](../09-kernel-runtime-compilation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（152本）
+## 自動生成の論文一覧（153本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/15-inference-simulation-emulation/)
 
@@ -483,6 +483,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2025-12 · [RACAM: Enhancing DRAM with Reuse-Aware Computation and Automated Mapping for ML Inference](2025-2512.09304-racam-enhancing-dram-with-reuse-aware-computation-and-automated-mapping-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   DRAM内ビットシリアル計算に局所性バッファでのビット再利用、内部ブロードキャスト、自動マッピングを加え、LLM推論のデコードを中心にGPU比で最大112倍、面積あたりでProteus比200倍超をシミュレーションで示した。
+
+- **2025-12 · [Fine-Grained Energy Prediction For Parallellized LLM Inference With PIE-P](2025-2512.12801-fine-grained-energy-prediction-for-parallellized-llm-inference-with-pie-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  マルチGPU並列LLM推論における同期待機と通信の非決定性をオフライン反復計測で捉え、通信ノードを組み込んだモジュール粒度モデル木によりシステム全体の消費電力量を予測する。
 
 - **2025-12 · [DCO: Dynamic Cache Orchestration for LLM Accelerators through Predictive Management](2025-2512.07312-dco-dynamic-cache-orchestration-for-llm-accelerators-through-predictive-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

@@ -16,7 +16,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 方向は異なるが、いずれも**KV cacheがdecode時のmemory容量やmemory bandwidthのボトルネックになることを直接緩和する**研究として扱う。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（747本）
+## 自動生成の論文一覧（749本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/07-kv-cache-optimization-compression/)
 
@@ -2039,6 +2039,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   実装：✓ ・ リポジトリ内被引用：0  
   長文脈のLLM推論では、各層・各注意ヘッドのKeyとValueを過去トークン分保持するKVキャッシュがメモリを圧迫する。トークン単位で古いKVを捨てる方法や、低ビット化する方法とは別に、Keyベクトルのチャネル方向の冗長性を利用する圧縮がある。
 
+- **2026-04 · [Compressing Sequences in the Latent Embedding Space: K-Token Merging for Large Language Models](2026-2604.15153-compressing-sequences-in-the-latent-embedding-space-k-token-merging-for-.md)**  
+  実装：[✓](https://github.com/shsjxzh/K-Token-Merging) ・ リポジトリ内被引用：0  
+  連続K個の入力トークン埋め込みを平均初期化された軽量残差MLPエンコーダで1つの潜在埋め込みへ圧縮し、LoRA適応済みLLMで原語彙のまま生成することで入力長を最大75%削減する。
+
 - **2026-03 · [TurboESM: Ultra-Efficient 3-Bit KV Cache Quantization for Protein Language Models with Orthogonal Rotation and QJL Correction](2026-2603.26110-turboesm-ultra-efficient-3-bit-kv-cache-quantization-for-protein-languag.md)**  
   実装：[✓](https://github.com/YueHuLab/TurboESM) ・ リポジトリ内被引用：0  
   タンパク質言語モデルの鋭い外れ値に対し、RoPEの後に直交回転を掛ける順序、ヘッドごとの特異値分解較正、二重ルックアップテーブルと1ビット残差補正で3ビットKVキャッシュ量子化を成立させ、ESM-2 650Mでメモリを7.1倍圧縮しながら類似度0.96超を保つ手法。
@@ -2560,6 +2564,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2025-01 · [StagFormer: Time Staggering Transformer Decoding for RunningLayers In Parallel](2025-2501.15665-stagformer-time-staggering-transformer-decoding-for-runninglayers-in-par.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   層をスタックに分け、上位スタックの依存を1時刻前へずらすことでデコード時に深さ方向の並列実行を可能にするアーキテクチャStagFormerを提案し、品質維持と引き換えにKVキャッシュ増加と追加計算を伴うことを示した研究。
+
+- **2025-12 · [PHOTON: Hierarchical Autoregressive Modeling for Lightspeed and Memory-Efficient Language Generation](2025-2512.20687-photon-hierarchical-autoregressive-modeling-for-lightspeed-and-memory-ef.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  トークン列を多段階チャンクへ圧縮する階層エンコーダと有界局所注意の並列トップダウンデコーダに加え、最粗KVキャッシュのみを更新する再帰生成でKV転送帯域を大幅に削減する。
 
 - **2025-12 · [KV Cache Recycling to Expand Usable Context Capacity in Low Parameter LLMs](2025-2512.11851-kv-cache-recycling-to-expand-usable-context-capacity-in-low-parameter-ll.md)**  
   実装：[✓](https://colab.research.google.com/drive/158a52vcjriRSBGzDXwxfhMqEFtNS5HwQ) ・ リポジトリ内被引用：0  

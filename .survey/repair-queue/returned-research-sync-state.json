@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "cf9210d85f75787acfd348404378714b194cd0e2",
+  "base_commit": "4d6d099fd6c20ce2ffc13d55eb13a83cd720266a",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -635,6 +635,7 @@
     "2025-2512.11851-kv-cache-recycling-to-expand-usable-context-capacity-in-low-parameter-llms.json",
     "2025-2512.12560-streamingassistant-efficient-visual-token-pruning-for-accelerating-online-video-understanding.json",
     "2025-2512.12701-efficient-vision-language-reasoning-via-adaptive-token-pruning.json",
+    "2025-2512.12801-fine-grained-energy-prediction-for-parallellized-llm-inference-with-pie.json",
     "2025-2512.13494-skipcat-rank-maximized-low-rank-compression-of-large-language-models-via-shared-projection-and-block-skipping.json",
     "2025-2512.13586-refusion-a-diffusion-large-language-model-with-parallel-autoregressive-decoding.json",
     "2025-2512.14052-hypervl-an-efficient-and-dynamic-multimodal-large-language-model-for-edge-devices.json",
@@ -649,6 +650,7 @@
     "2025-2512.20198-designing-spatial-architectures-for-sparse-attention-star-accelerator-via-cross-stage-tiling.json",
     "2025-2512.20276-actionflow-a-pipelined-action-acceleration-for-vision-language-models-on-edge.json",
     "2025-2512.20636-data-free-pruning-of-self-attention-layers-in-llms.json",
+    "2025-2512.20687-photon-hierarchical-autoregressive-modeling-for-lightspeed-and-memory-ef.json",
     "2025-2512.20687-photon-hierarchical-autoregressive-modeling-for-lightspeed-and-memory-efficient-language-generation.json",
     "2025-2512.20839-input-adaptive-visual-preprocessing-for-efficient-fast-vision-language-model-inference.json",
     "2025-2512.20861-memory-efficient-acceleration-of-block-low-rank-foundation-models-on-resource-constrained-gpus.json",
@@ -967,6 +969,7 @@
     "2026-2604.13556-yoco-enhancing-yoco-with-kv-residual-connections-for-efficient-llm-inference.json",
     "2026-2604.14246-awakening-dormant-experts-counterfactual-routing-to-mitigate-moe-hallucinations.json",
     "2026-2604.15153-compressing-sequences-in-the-latent-embedding-space-k-token-merging-for-large-language-models.json",
+    "2026-2604.15153-compressing-sequences-in-the-latent-embedding-space-k-token-merging-for.json",
     "2026-2604.15188-vispco-visual-token-pruning-configuration-optimization-via-budget-aware-pareto-frontier-learning-for-vision-language-models.json",
     "2026-2604.15464-ragged-paged-attention-a-high-performance-and-flexible-llm-inference-kernel-for-tpu.json",
     "2026-2604.15728-privacy-preserving-llms-routing.json",
@@ -59630,38 +59633,11 @@
     },
     "arXiv:2512.20687": {
       "order": [
-        "2026-11-30T08:46:02+00:00",
-        "retry-research-66713d2cebe9--2025-2512.20687-photon-hierarchical-autoregressive-modeling-for-lightspeed-and-memory-efficient-language-generation.json"
+        "2026-11-30T17:46:33+00:00",
+        "2025-2512.20687-photon-hierarchical-autoregressive-modeling-for-lightspeed-and-memory-ef.json"
       ],
-      "status": "blocked_quality",
-      "result": {
-        "schema_version": 1,
-        "artifact_type": "research",
-        "status": "blocked_quality",
-        "source_sha256": "8d20685ece35e47fbf653bba0c7594801c289883b72d364bbe6ca308ccf42353",
-        "normalized_source_sha256": null,
-        "japanese_normalized": false,
-        "blocked_path": ".survey/import-inbox/blocked/research/retry-research-66713d2cebe9--2025-2512.20687-photon-hierarchical-autoregressive-modeling-for-lightspeed-and-memory-efficient-language-generation.md",
-        "canonical_id": "arXiv:2512.20687",
-        "worker_completed_at": "2026-11-30T13:43:53+09:00",
-        "worker_run_key": "muse-20261130-c1b5-w1",
-        "quality_metrics": {
-          "quality_gate_version": "2026-10-07-v1",
-          "body_chars": 4425,
-          "body_paragraphs": 18,
-          "method_chars": 1484,
-          "method_paragraphs": 4,
-          "evaluation_chars": 495,
-          "limitation_chars": 300,
-          "insufficiency_flags": [
-            "評価説明量 495 < 500"
-          ]
-        },
-        "failures": [
-          "説明不足トリガー: 評価説明量 495 < 500"
-        ],
-        "processed_at": "2026-11-30T08:46:02+00:00"
-      },
+      "status": "imported",
+      "result": null,
       "return_count": 4
     },
     "DOI:10.18653/v1/2025.findings-acl.768": {
@@ -59936,38 +59912,11 @@
     },
     "arXiv:2604.15153": {
       "order": [
-        "2026-11-30T08:43:21+00:00",
-        "retry-research-24028d85c2a7--2026-2604.15153-compressing-sequences-in-the-latent-embedding-space-k-token-merging-for-large-language-models.json"
+        "2026-11-30T17:48:06+00:00",
+        "2026-2604.15153-compressing-sequences-in-the-latent-embedding-space-k-token-merging-for.json"
       ],
-      "status": "blocked_quality",
-      "result": {
-        "schema_version": 1,
-        "artifact_type": "research",
-        "status": "blocked_quality",
-        "source_sha256": "513bfabd34ed1af35ce7f587d19e72b130c1acfa43155af2731005d4bbd08b29",
-        "normalized_source_sha256": null,
-        "japanese_normalized": false,
-        "blocked_path": ".survey/import-inbox/blocked/research/retry-research-24028d85c2a7--2026-2604.15153-compressing-sequences-in-the-latent-embedding-space-k-token-merging-for-large-language-models.md",
-        "canonical_id": "arXiv:2604.15153",
-        "worker_completed_at": "2026-11-30T13:43:53+09:00",
-        "worker_run_key": "muse-20261130-c1b5-w1",
-        "quality_metrics": {
-          "quality_gate_version": "2026-10-07-v1",
-          "body_chars": 4187,
-          "body_paragraphs": 18,
-          "method_chars": 1279,
-          "method_paragraphs": 4,
-          "evaluation_chars": 472,
-          "limitation_chars": 282,
-          "insufficiency_flags": [
-            "評価説明量 472 < 500"
-          ]
-        },
-        "failures": [
-          "説明不足トリガー: 評価説明量 472 < 500"
-        ],
-        "processed_at": "2026-11-30T08:43:21+00:00"
-      },
+      "status": "imported",
+      "result": null,
       "return_count": 4
     },
     "arXiv:2605.23911": {
@@ -60442,6 +60391,15 @@
       "order": [
         "2026-11-30T17:39:19+00:00",
         "2026-2611.00421-ranklane-efficient-moe-prefill-on-accelerators-with-ranked-expert-capaci.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2512.12801": {
+      "order": [
+        "2026-11-30T17:45:01+00:00",
+        "2025-2512.12801-fine-grained-energy-prediction-for-parallellized-llm-inference-with-pie.json"
       ],
       "status": "imported",
       "result": null,
@@ -75754,6 +75712,15 @@
     "arxiv:2611.00421": [
       "papers/inference/12-moe-parallelism-communication/2026-2611.00421-ranklane-efficient-moe-prefill-on-accelerators-with-ranked-expert-capaci.md",
       "papers/inference/12-moe-parallelism-communication/2026-2611.00421-ranklane-efficient-moe-prefill-on-accelerators-with-ranked-expert-capaci.md"
+    ],
+    "arxiv:2512.12801": [
+      "papers/inference/15-inference-simulation-emulation/2025-2512.12801-fine-grained-energy-prediction-for-parallellized-llm-inference-with-pie-.md"
+    ],
+    "arxiv:2512.20687": [
+      "papers/inference/07-kv-cache-optimization-compression/2025-2512.20687-photon-hierarchical-autoregressive-modeling-for-lightspeed-and-memory-ef.md"
+    ],
+    "arxiv:2604.15153": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2604.15153-compressing-sequences-in-the-latent-embedding-space-k-token-merging-for-.md"
     ]
   }
 }
