@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-11-30T05:25:20+00:00",
-  "record_count": 10520,
+  "updated_at": "2026-11-30T05:27:28+00:00",
+  "record_count": 10521,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -161178,6 +161178,35 @@
       ],
       "borderline_recheck_count": 0,
       "title": "To Exit or Not to Exit: Cost-Effective Early-Exit Architecture Based on Markov Decision Process"
+    },
+    "DOI:10.1145/3713082.3730381": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3713082.3730381",
+      "identity_tokens": [
+        "DOI:10.1145/3713082.3730381"
+      ],
+      "reason": "全文は基盤モデルの推論で使う重み・KVキャッシュ・活性値の読み書き特性（読み：書き比1000対1超、逐次的で予測可能）を分析し、保持時間を時間〜日単位へ緩めた新しいメモリ素子クラスManaged-Retention Memoryを提唱するHotOSのポジションペーパーであり、推論システムの機構・実装・プロトタイプや推論性能の実測はなく、貢献の中心がメモリデバイス技術の要件定義と呼びかけにあるため、推論メモリ階層との関連は強いものの境界事例と判断した。",
+      "first_checked_at": "2026-11-30T05:27:26+00:00",
+      "last_checked_at": "2026-11-30T05:27:26+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Storage Class Memory is Dead, All Hail Managed-Retention Memory: Rethinking Memory for the AI Era"
     }
   }
 }
