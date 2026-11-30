@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact_type": "returned_research_queue",
-  "generated_at": "2026-11-30T08:46:18+00:00",
+  "generated_at": "2026-11-30T08:47:34+00:00",
   "policy": {
     "priority": "before normal Research/Discovery work",
     "assignment": "sha256(canonical_id)[0] mod 3",
@@ -372,60 +372,6 @@
       "worker_run_key": "muse-20261130-b1-w4"
     },
     {
-      "canonical_id": "arXiv:2607.04593",
-      "title": null,
-      "source_url": "https://arxiv.org/abs/2607.04593",
-      "returned_at": "2026-11-30T03:47:09+00:00",
-      "return_count": 2,
-      "assigned_worker": "scheduled-chat-30",
-      "reason": "blocked_quality",
-      "failures": [
-        "説明不足トリガー: 評価説明量 472 < 500"
-      ],
-      "quality_metrics": {
-        "quality_gate_version": "2026-10-07-v1",
-        "body_chars": 4193,
-        "body_paragraphs": 17,
-        "method_chars": 1259,
-        "method_paragraphs": 4,
-        "evaluation_chars": 472,
-        "limitation_chars": 251,
-        "insufficiency_flags": [
-          "評価説明量 472 < 500"
-        ]
-      },
-      "blocked_path": ".survey/import-inbox/blocked/research/2026-2607.04593-torino-token-reduction-via-interpretable-concept-overlap-in-vision-language-models.md",
-      "import_result_path": ".survey/import-inbox/results/research/2026-2607.04593-torino-token-reduction-via-interpretable-concept-overlap-in-vision-language-models.json",
-      "worker_run_key": "muse-20261130-c1b1-w4"
-    },
-    {
-      "canonical_id": "arXiv:2607.23373",
-      "title": null,
-      "source_url": "https://arxiv.org/abs/2607.23373",
-      "returned_at": "2026-11-30T03:57:17+00:00",
-      "return_count": 2,
-      "assigned_worker": "scheduled-chat-45",
-      "reason": "blocked_quality",
-      "failures": [
-        "説明不足トリガー: 評価説明量 463 < 500"
-      ],
-      "quality_metrics": {
-        "quality_gate_version": "2026-10-07-v1",
-        "body_chars": 4084,
-        "body_paragraphs": 17,
-        "method_chars": 1419,
-        "method_paragraphs": 4,
-        "evaluation_chars": 463,
-        "limitation_chars": 263,
-        "insufficiency_flags": [
-          "評価説明量 463 < 500"
-        ]
-      },
-      "blocked_path": ".survey/import-inbox/blocked/research/2026-2607.23373-ultravit-latency-optimized-on-device-vision-encoder-for-large-vision-language-models.md",
-      "import_result_path": ".survey/import-inbox/results/research/2026-2607.23373-ultravit-latency-optimized-on-device-vision-encoder-for-large-vision-language-models.json",
-      "worker_run_key": "muse-20261130-c1b1-w3"
-    },
-    {
       "canonical_id": "arXiv:2505.20921",
       "title": null,
       "source_url": "https://arxiv.org/abs/2505.20921",
@@ -451,87 +397,6 @@
       "blocked_path": ".survey/import-inbox/blocked/research/2025-2505.20921-automatic-transmission-for-llm-tiers-optimizing-cost-and-accuracy-in-large-language-models.md",
       "import_result_path": ".survey/import-inbox/results/research/2025-2505.20921-automatic-transmission-for-llm-tiers-optimizing-cost-and-accuracy-in-large-language-models.json",
       "worker_run_key": "muse-20261130-c1b4-w1"
-    },
-    {
-      "canonical_id": "DOI:10.18653/v1/2025.naacl-long.404",
-      "title": null,
-      "source_url": "https://doi.org/10.18653/v1/2025.naacl-long.404",
-      "returned_at": "2026-11-30T05:59:17+00:00",
-      "return_count": 2,
-      "assigned_worker": "scheduled-chat-30",
-      "reason": "blocked_quality",
-      "failures": [
-        "説明不足トリガー: 評価説明量 499 < 500"
-      ],
-      "quality_metrics": {
-        "quality_gate_version": "2026-10-07-v1",
-        "body_chars": 3002,
-        "body_paragraphs": 12,
-        "method_chars": 953,
-        "method_paragraphs": 3,
-        "evaluation_chars": 499,
-        "limitation_chars": 155,
-        "insufficiency_flags": [
-          "評価説明量 499 < 500"
-        ]
-      },
-      "blocked_path": ".survey/import-inbox/blocked/research/0000-6a6ae8a10dbb-scaling-llm-inference-efficiently-with-optimized-sample-compute-allocation.md",
-      "import_result_path": ".survey/import-inbox/results/research/0000-6a6ae8a10dbb-scaling-llm-inference-efficiently-with-optimized-sample-compute-allocation.json",
-      "worker_run_key": "muse-20261130-c1oa3-w1"
-    },
-    {
-      "canonical_id": "arXiv:2510.01239",
-      "title": null,
-      "source_url": "https://arxiv.org/abs/2510.01239",
-      "returned_at": "2026-11-30T06:38:27+00:00",
-      "return_count": 2,
-      "assigned_worker": "scheduled-chat-00",
-      "reason": "blocked_quality",
-      "failures": [
-        "説明不足トリガー: 評価説明量 416 < 500"
-      ],
-      "quality_metrics": {
-        "quality_gate_version": "2026-10-07-v1",
-        "body_chars": 3826,
-        "body_paragraphs": 17,
-        "method_chars": 1442,
-        "method_paragraphs": 4,
-        "evaluation_chars": 416,
-        "limitation_chars": 232,
-        "insufficiency_flags": [
-          "評価説明量 416 < 500"
-        ]
-      },
-      "blocked_path": ".survey/import-inbox/blocked/research/2025-2510.01239-ciflex-contextual-instruction-flow-for-sub-task-execution-in-multi-turn-interactions-with-a-single-on-device-llm.md",
-      "import_result_path": ".survey/import-inbox/results/research/2025-2510.01239-ciflex-contextual-instruction-flow-for-sub-task-execution-in-multi-turn-interactions-with-a-single-on-device-llm.json",
-      "worker_run_key": "muse-20261130-c1b4-w1"
-    },
-    {
-      "canonical_id": "arXiv:2608.09160",
-      "title": null,
-      "source_url": "https://arxiv.org/abs/2608.09160",
-      "returned_at": "2026-11-30T08:04:15+00:00",
-      "return_count": 2,
-      "assigned_worker": "scheduled-chat-30",
-      "reason": "blocked_quality",
-      "failures": [
-        "説明不足トリガー: 評価説明量 498 < 500"
-      ],
-      "quality_metrics": {
-        "quality_gate_version": "2026-10-07-v1",
-        "body_chars": 3666,
-        "body_paragraphs": 19,
-        "method_chars": 1076,
-        "method_paragraphs": 4,
-        "evaluation_chars": 498,
-        "limitation_chars": 247,
-        "insufficiency_flags": [
-          "評価説明量 498 < 500"
-        ]
-      },
-      "blocked_path": ".survey/import-inbox/blocked/research/2026-2608.09160-swiftqk-fast-and-communication-efficient-tensor-parallelism-for-query-key-normalization.md",
-      "import_result_path": ".survey/import-inbox/results/research/2026-2608.09160-swiftqk-fast-and-communication-efficient-tensor-parallelism-for-query-key-normalization.json",
-      "worker_run_key": "muse-20261130-c1b1-w1"
     },
     {
       "canonical_id": "arXiv:2607.10044",
@@ -859,7 +724,7 @@
     },
     {
       "canonical_id": "arXiv:2506.02818",
-      "title": "ProcrustesGPT: Compressing LLMs with Structured Matrices and Orthogonal Transformations",
+      "title": null,
       "source_url": "https://arxiv.org/abs/2506.02818",
       "returned_at": "2026-11-30T08:46:00+00:00",
       "return_count": 4,
@@ -886,7 +751,7 @@
     },
     {
       "canonical_id": "arXiv:2512.20687",
-      "title": "PHOTON: Hierarchical Autoregressive Modeling for Lightspeed and Memory-Efficient Language Generation",
+      "title": null,
       "source_url": "https://arxiv.org/abs/2512.20687",
       "returned_at": "2026-11-30T08:46:02+00:00",
       "return_count": 4,
@@ -913,7 +778,7 @@
     },
     {
       "canonical_id": "arXiv:2406.07588",
-      "title": "AIM: Let Any Multimodal Large Language Models Embrace Efficient In-Context Learning",
+      "title": null,
       "source_url": "https://arxiv.org/abs/2406.07588",
       "returned_at": "2026-11-30T08:46:05+00:00",
       "return_count": 4,
@@ -940,7 +805,7 @@
     },
     {
       "canonical_id": "arXiv:2607.25504",
-      "title": "At-the-Roofline Sparse Tensor Contractions on Vector Processors for Transformer Inference",
+      "title": null,
       "source_url": "https://arxiv.org/abs/2607.25504",
       "returned_at": "2026-11-30T08:46:08+00:00",
       "return_count": 4,
@@ -967,7 +832,7 @@
     },
     {
       "canonical_id": "arXiv:2606.04974",
-      "title": "SAID: Accelerating Diffusion-Based Language Models via Scaffold-Aware Iterative Decoding",
+      "title": null,
       "source_url": "https://arxiv.org/abs/2606.04974",
       "returned_at": "2026-11-30T08:46:11+00:00",
       "return_count": 4,
@@ -991,6 +856,141 @@
       "blocked_path": ".survey/import-inbox/blocked/research/retry-research-78edcaf64d68--2026-2606.04974-said-accelerating-diffusion-based-language-models-via-scaffold-aware-iterative-decoding.md",
       "import_result_path": ".survey/import-inbox/results/research/retry-research-78edcaf64d68--2026-2606.04974-said-accelerating-diffusion-based-language-models-via-scaffold-aware-iterative-decoding.json",
       "worker_run_key": "muse-20261130-c1b2-w2"
+    },
+    {
+      "canonical_id": "arXiv:2608.09160",
+      "title": "SwiftQK: Fast and Communication-Efficient Tensor Parallelism for Query-Key Normalization",
+      "source_url": "https://arxiv.org/abs/2608.09160",
+      "returned_at": "2026-11-30T08:47:26+00:00",
+      "return_count": 3,
+      "assigned_worker": "scheduled-chat-30",
+      "reason": "blocked_quality",
+      "failures": [
+        "説明不足トリガー: 評価説明量 498 < 500"
+      ],
+      "quality_metrics": {
+        "quality_gate_version": "2026-10-07-v1",
+        "body_chars": 3666,
+        "body_paragraphs": 19,
+        "method_chars": 1076,
+        "method_paragraphs": 4,
+        "evaluation_chars": 498,
+        "limitation_chars": 247,
+        "insufficiency_flags": [
+          "評価説明量 498 < 500"
+        ]
+      },
+      "blocked_path": ".survey/import-inbox/blocked/research/retry-research-82aa26a60641--2026-2608.09160-swiftqk-fast-and-communication-efficient-tensor-parallelism-for-query-key-normalization.md",
+      "import_result_path": ".survey/import-inbox/results/research/retry-research-82aa26a60641--2026-2608.09160-swiftqk-fast-and-communication-efficient-tensor-parallelism-for-query-key-normalization.json",
+      "worker_run_key": "muse-20261130-c1b1-w1"
+    },
+    {
+      "canonical_id": "DOI:10.18653/v1/2025.naacl-long.404",
+      "title": "Scaling LLM Inference Efficiently with Optimized Sample Compute Allocation",
+      "source_url": "https://doi.org/10.18653/v1/2025.naacl-long.404",
+      "returned_at": "2026-11-30T08:47:28+00:00",
+      "return_count": 3,
+      "assigned_worker": "scheduled-chat-30",
+      "reason": "blocked_quality",
+      "failures": [
+        "説明不足トリガー: 評価説明量 499 < 500"
+      ],
+      "quality_metrics": {
+        "quality_gate_version": "2026-10-07-v1",
+        "body_chars": 3002,
+        "body_paragraphs": 12,
+        "method_chars": 953,
+        "method_paragraphs": 3,
+        "evaluation_chars": 499,
+        "limitation_chars": 155,
+        "insufficiency_flags": [
+          "評価説明量 499 < 500"
+        ]
+      },
+      "blocked_path": ".survey/import-inbox/blocked/research/retry-research-955dd59b51df--0000-6a6ae8a10dbb-scaling-llm-inference-efficiently-with-optimized-sample-compute-allocation.md",
+      "import_result_path": ".survey/import-inbox/results/research/retry-research-955dd59b51df--0000-6a6ae8a10dbb-scaling-llm-inference-efficiently-with-optimized-sample-compute-allocation.json",
+      "worker_run_key": "muse-20261130-c1oa3-w1"
+    },
+    {
+      "canonical_id": "arXiv:2607.23373",
+      "title": "UltraViT: Latency-Optimized On-device Vision Encoder for Large Vision-Language Models",
+      "source_url": "https://arxiv.org/abs/2607.23373",
+      "returned_at": "2026-11-30T08:47:30+00:00",
+      "return_count": 3,
+      "assigned_worker": "scheduled-chat-45",
+      "reason": "blocked_quality",
+      "failures": [
+        "説明不足トリガー: 評価説明量 463 < 500"
+      ],
+      "quality_metrics": {
+        "quality_gate_version": "2026-10-07-v1",
+        "body_chars": 4084,
+        "body_paragraphs": 17,
+        "method_chars": 1419,
+        "method_paragraphs": 4,
+        "evaluation_chars": 463,
+        "limitation_chars": 263,
+        "insufficiency_flags": [
+          "評価説明量 463 < 500"
+        ]
+      },
+      "blocked_path": ".survey/import-inbox/blocked/research/retry-research-a25189540f08--2026-2607.23373-ultravit-latency-optimized-on-device-vision-encoder-for-large-vision-language-models.md",
+      "import_result_path": ".survey/import-inbox/results/research/retry-research-a25189540f08--2026-2607.23373-ultravit-latency-optimized-on-device-vision-encoder-for-large-vision-language-models.json",
+      "worker_run_key": "muse-20261130-c1b1-w3"
+    },
+    {
+      "canonical_id": "arXiv:2510.01239",
+      "title": "CIFLEX: Contextual Instruction Flow for Sub-task Execution in Multi-Turn Interactions with a Single On-Device LLM",
+      "source_url": "https://arxiv.org/abs/2510.01239",
+      "returned_at": "2026-11-30T08:47:31+00:00",
+      "return_count": 3,
+      "assigned_worker": "scheduled-chat-00",
+      "reason": "blocked_quality",
+      "failures": [
+        "説明不足トリガー: 評価説明量 416 < 500"
+      ],
+      "quality_metrics": {
+        "quality_gate_version": "2026-10-07-v1",
+        "body_chars": 3826,
+        "body_paragraphs": 17,
+        "method_chars": 1442,
+        "method_paragraphs": 4,
+        "evaluation_chars": 416,
+        "limitation_chars": 232,
+        "insufficiency_flags": [
+          "評価説明量 416 < 500"
+        ]
+      },
+      "blocked_path": ".survey/import-inbox/blocked/research/retry-research-a43bbd8e9b10--2025-2510.01239-ciflex-contextual-instruction-flow-for-sub-task-execution-in-multi-turn-interactions-with-a-single-on-device-llm.md",
+      "import_result_path": ".survey/import-inbox/results/research/retry-research-a43bbd8e9b10--2025-2510.01239-ciflex-contextual-instruction-flow-for-sub-task-execution-in-multi-turn-interactions-with-a-single-on-device-llm.json",
+      "worker_run_key": "muse-20261130-c1b4-w1"
+    },
+    {
+      "canonical_id": "arXiv:2607.04593",
+      "title": "TORINO: Token Reduction via Interpretable Concept Overlap in Vision-Language Models",
+      "source_url": "https://arxiv.org/abs/2607.04593",
+      "returned_at": "2026-11-30T08:47:33+00:00",
+      "return_count": 3,
+      "assigned_worker": "scheduled-chat-30",
+      "reason": "blocked_quality",
+      "failures": [
+        "説明不足トリガー: 評価説明量 472 < 500"
+      ],
+      "quality_metrics": {
+        "quality_gate_version": "2026-10-07-v1",
+        "body_chars": 4193,
+        "body_paragraphs": 17,
+        "method_chars": 1259,
+        "method_paragraphs": 4,
+        "evaluation_chars": 472,
+        "limitation_chars": 251,
+        "insufficiency_flags": [
+          "評価説明量 472 < 500"
+        ]
+      },
+      "blocked_path": ".survey/import-inbox/blocked/research/retry-research-e1c91b9b8345--2026-2607.04593-torino-token-reduction-via-interpretable-concept-overlap-in-vision-language-models.md",
+      "import_result_path": ".survey/import-inbox/results/research/retry-research-e1c91b9b8345--2026-2607.04593-torino-token-reduction-via-interpretable-concept-overlap-in-vision-language-models.json",
+      "worker_run_key": "muse-20261130-c1b1-w4"
     }
   ]
 }

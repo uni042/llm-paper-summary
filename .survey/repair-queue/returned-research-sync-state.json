@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "0a9371941e807b265269a314725d4c9f23411aee",
+  "base_commit": "79190e30e849088b56c7e7768e8758f6e63ed3a5",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -7891,6 +7891,7 @@
     "retry-research-8247412e78b1--libfile_b5906fde392c819182d46a736de6a7d2--2026-2604.07955-rescomp-compensation-aware-quantization-research-20261016-0700-scheduled-.json",
     "retry-research-8285ebbb11cc--libfile_f8eed6dd893881919fe36baac83fc78a--2412.18547-tale.json",
     "retry-research-82a017177297--2024-2403.10799-toward-adaptive-large-language-models-structured-pruning-via-hybrid-grained-weight-importance-assessment.json",
+    "retry-research-82aa26a60641--2026-2608.09160-swiftqk-fast-and-communication-efficient-tensor-parallelism-for-query-key-normalization.json",
     "retry-research-82ca7ca7554c--libfile_b2985d9c7ba08191be26e0df7bf84b82--2608.13524-dartree.json",
     "retry-research-839fe415f343--2025-2508.15044-reward-shifted-speculative-sampling-is-an-efficient-test-time-weak-to-strong-aligner.json",
     "retry-research-83aeb023d444--libfile_d0ceaac79a708191aeba309de18b37d9--2026-2608.26112-treegraft-metadata-completed-20261024-1245-scheduled-chat-45-r01.json",
@@ -7977,6 +7978,7 @@
     "retry-research-9529174bc8ef--libfile_64a9825ec6fc8191802f6daf71bcb8ff--2026-2605.15491-ghosted-layers-activation-alignment-research-20261014-2056-scheduled-chat.json",
     "retry-research-952ea16a168c--libfile_5e606db91dc081918a7ebc3542c000db--2026-doi-10.3390-s26041101-dynamic-microbatch-tokenbudget-research-20261016-1445-schedule.json",
     "retry-research-954aee1ded17--libfile_c3c768de0278819196515b9afab98cdb--2025-doi-10.1109-access.2025.3568702-activation-outlier-ptq-survey-research-20261027-1204.json",
+    "retry-research-955dd59b51df--0000-6a6ae8a10dbb-scaling-llm-inference-efficiently-with-optimized-sample-compute-allocation.json",
     "retry-research-956d819ad09a--libfile_7ad6fcf8cc1881918702b3708d962c85--2026-2605.28051-diffprune-fully-differentiable-visual-token-pruning-research-20261020-044.json",
     "retry-research-95b522386159--file_00000000f95481fd9b258bb37c3c4380--2025-iiswc-performance-cost-returned-repair-20261109-1630-scheduled-chat-30-r01.json",
     "retry-research-95bab6c0d6ad--libfile_e8d0b9f00b10819181ab951ce0593b20--2026-2602.16054-claa-under16kb-semantic-reaudit-20261024-1045-scheduled-chat-45-r01.json",
@@ -8022,12 +8024,14 @@
     "retry-research-a12973f87b3b--libfile_956d4f2253488191bde3caab3e060dd0--2024-2406.02500-unified-moe-compression-research-20261018-1800-scheduled-chat-00-r01.json",
     "retry-research-a13ec6523fb2--2026-14ed0b92764b-a-survey-on-edge-multimodal-large-models-compression-inference-acceleration-and-applications.json",
     "retry-research-a1c4af702eeb--libfile_065fc6a915948191adbfb02fda86db70--2024-2411.10741-metala-linear-attention-research-20261020-0703-scheduled-chat-00-r01.json",
+    "retry-research-a25189540f08--2026-2607.23373-ultravit-latency-optimized-on-device-vision-encoder-for-large-vision-language-models.json",
     "retry-research-a2b1f9e644d2--libfile_ac37fc5b472c8191af5b7356c636a061--2025-2511.19097-decorl-parallel-reasoning-research-20261014-0200-scheduled-chat-00-r01.json",
     "retry-research-a322f7afd082--libfile_b82530221664819199274d4fa3934c4a--2026-2609.11716-why-ptq-works-repair-20261008-1111-scheduled-chat-00.json",
     "retry-research-a3716b8c4997--libfile_87b9b49a3b448191b2df20a4ad882bb3--2026-2606.07116-offq-outlier-offset-quantization-research-20261022-2300-scheduled-chat-00.json",
     "retry-research-a392cfbf54c5--libfile_98d910774d2c8191be1093331f8d703a--2026-2609.35621-cartridges-plus-plus-research-20261012-0900-scheduled-chat-00-r01.json",
     "retry-research-a39594e4bab9--libfile_d438f284a60881919ecc9deeb8f1802c--2026-2602.18176-info-gain-masked-diffusion-research-20261015-1325-scheduled-chat-30-r01.json",
     "retry-research-a40f9227916f--libfile_0debec3e3cbc81919bf619fb4fe7bcee--2025-2501.14743-kvdirect-distributed-disaggregated-llm-inference-research-20261019-1145-s.json",
+    "retry-research-a43bbd8e9b10--2025-2510.01239-ciflex-contextual-instruction-flow-for-sub-task-execution-in-multi-turn-interactions-with-a-single-on-device-llm.json",
     "retry-research-a45752a57915--libfile_55ce690620908191b2fd63f6ff624e5d--2026-2606.26587-sharq-fp4-sparse-dense-returned-repair-20261022-0404-scheduled-chat-00-r0.json",
     "retry-research-a464e938f0b1--interactive-20261008-bottom-up-reaudit-fastserve-2305.05920.json",
     "retry-research-a47c91d6a3ac--libfile_608715f0ee9881919fd7050286c3bcc9--2024-2407.05690-transact-transitional-activation-pruning-research-20261020-1000-scheduled.json",
@@ -8285,6 +8289,7 @@
     "retry-research-e1a065f8327d--libfile_e98db928832481919ba3cbae9b119383--2026-2609.39223-qatfactory-deployment-aligned-quantization-research-20261018-1430-schedul.json",
     "retry-research-e1abd90fb246--libfile_ec184df894648191ae4dfb6fb559b059--2605.06675-ratequant.json",
     "retry-research-e1b5bbafee01--file_00000000892881f59dee4bdb75d35fa2--2024-2407.06204-moe-survey-under16kb-reaudit-20261009-0930-scheduled-chat-30-r01-timestamp-f.json",
+    "retry-research-e1c91b9b8345--2026-2607.04593-torino-token-reduction-via-interpretable-concept-overlap-in-vision-language-models.json",
     "retry-research-e23aa58d4dc4--libfile_58fd4d35ee648191af566eb13060d58e--2024-2411.02795-rwkv-evolution-survey-research-20261030-1616-scheduled-chat-45-r02.json",
     "retry-research-e27c61914cab--libfile_67ba937edf848191b88ce6ac39ca9b1a--2024-2404.08698-anpd-adaptive-ngram-parallel-decoding-research-20261016-0330-scheduled-ch.json",
     "retry-research-e2e4704c599c--libfile_77550488f61881918a5535cf3f8e86f5--2026-2608.09595-icbq-seam-interleaved-ptq-research-20261030-0449-scheduled-chat-45-r02.json",
@@ -58489,8 +58494,8 @@
     },
     "arXiv:2607.04593": {
       "order": [
-        "2026-11-30T03:47:09+00:00",
-        "2026-2607.04593-torino-token-reduction-via-interpretable-concept-overlap-in-vision-language-models.json"
+        "2026-11-30T08:47:33+00:00",
+        "retry-research-e1c91b9b8345--2026-2607.04593-torino-token-reduction-via-interpretable-concept-overlap-in-vision-language-models.json"
       ],
       "status": "blocked_quality",
       "result": {
@@ -58500,7 +58505,7 @@
         "source_sha256": "e869ba820ca15e52453c541aee1ee8ff7b86ff6c035aa5c909d6d2dc32abcf5a",
         "normalized_source_sha256": null,
         "japanese_normalized": false,
-        "blocked_path": ".survey/import-inbox/blocked/research/2026-2607.04593-torino-token-reduction-via-interpretable-concept-overlap-in-vision-language-models.md",
+        "blocked_path": ".survey/import-inbox/blocked/research/retry-research-e1c91b9b8345--2026-2607.04593-torino-token-reduction-via-interpretable-concept-overlap-in-vision-language-models.md",
         "canonical_id": "arXiv:2607.04593",
         "worker_completed_at": "2026-11-30T13:00:00+09:00",
         "worker_run_key": "muse-20261130-c1b1-w4",
@@ -58519,9 +58524,9 @@
         "failures": [
           "説明不足トリガー: 評価説明量 472 < 500"
         ],
-        "processed_at": "2026-11-30T03:47:09+00:00"
+        "processed_at": "2026-11-30T08:47:33+00:00"
       },
-      "return_count": 2
+      "return_count": 3
     },
     "arXiv:2607.08027": {
       "order": [
@@ -58642,8 +58647,8 @@
     },
     "arXiv:2607.23373": {
       "order": [
-        "2026-11-30T03:57:17+00:00",
-        "2026-2607.23373-ultravit-latency-optimized-on-device-vision-encoder-for-large-vision-language-models.json"
+        "2026-11-30T08:47:30+00:00",
+        "retry-research-a25189540f08--2026-2607.23373-ultravit-latency-optimized-on-device-vision-encoder-for-large-vision-language-models.json"
       ],
       "status": "blocked_quality",
       "result": {
@@ -58653,7 +58658,7 @@
         "source_sha256": "04adb89f3379bbb9e18ba743cb19667787fc45fd999f16cbebb436df80667cc3",
         "normalized_source_sha256": null,
         "japanese_normalized": false,
-        "blocked_path": ".survey/import-inbox/blocked/research/2026-2607.23373-ultravit-latency-optimized-on-device-vision-encoder-for-large-vision-language-models.md",
+        "blocked_path": ".survey/import-inbox/blocked/research/retry-research-a25189540f08--2026-2607.23373-ultravit-latency-optimized-on-device-vision-encoder-for-large-vision-language-models.md",
         "canonical_id": "arXiv:2607.23373",
         "worker_completed_at": "2026-11-30T12:45:00+09:00",
         "worker_run_key": "muse-20261130-c1b1-w3",
@@ -58672,9 +58677,9 @@
         "failures": [
           "説明不足トリガー: 評価説明量 463 < 500"
         ],
-        "processed_at": "2026-11-30T03:57:17+00:00"
+        "processed_at": "2026-11-30T08:47:30+00:00"
       },
-      "return_count": 2
+      "return_count": 3
     },
     "arXiv:2607.25504": {
       "order": [
@@ -59245,8 +59250,8 @@
     },
     "DOI:10.18653/v1/2025.naacl-long.404": {
       "order": [
-        "2026-11-30T05:59:17+00:00",
-        "0000-6a6ae8a10dbb-scaling-llm-inference-efficiently-with-optimized-sample-compute-allocation.json"
+        "2026-11-30T08:47:28+00:00",
+        "retry-research-955dd59b51df--0000-6a6ae8a10dbb-scaling-llm-inference-efficiently-with-optimized-sample-compute-allocation.json"
       ],
       "status": "blocked_quality",
       "result": {
@@ -59256,7 +59261,7 @@
         "source_sha256": "38a60ad5ac5c1241539fa3375f2c401e94c1fc755ac61023f79e8e4fd5d9ad64",
         "normalized_source_sha256": null,
         "japanese_normalized": false,
-        "blocked_path": ".survey/import-inbox/blocked/research/0000-6a6ae8a10dbb-scaling-llm-inference-efficiently-with-optimized-sample-compute-allocation.md",
+        "blocked_path": ".survey/import-inbox/blocked/research/retry-research-955dd59b51df--0000-6a6ae8a10dbb-scaling-llm-inference-efficiently-with-optimized-sample-compute-allocation.md",
         "canonical_id": "DOI:10.18653/v1/2025.naacl-long.404",
         "worker_completed_at": "2026-11-30T14:50:00+09:00",
         "worker_run_key": "muse-20261130-c1oa3-w1",
@@ -59275,9 +59280,9 @@
         "failures": [
           "説明不足トリガー: 評価説明量 499 < 500"
         ],
-        "processed_at": "2026-11-30T05:59:17+00:00"
+        "processed_at": "2026-11-30T08:47:28+00:00"
       },
-      "return_count": 2
+      "return_count": 3
     },
     "DOI:10.18653/v1/2025.emnlp-main.1074": {
       "order": [
@@ -59551,8 +59556,8 @@
     },
     "arXiv:2510.01239": {
       "order": [
-        "2026-11-30T06:38:27+00:00",
-        "2025-2510.01239-ciflex-contextual-instruction-flow-for-sub-task-execution-in-multi-turn-interactions-with-a-single-on-device-llm.json"
+        "2026-11-30T08:47:31+00:00",
+        "retry-research-a43bbd8e9b10--2025-2510.01239-ciflex-contextual-instruction-flow-for-sub-task-execution-in-multi-turn-interactions-with-a-single-on-device-llm.json"
       ],
       "status": "blocked_quality",
       "result": {
@@ -59562,7 +59567,7 @@
         "source_sha256": "32ece1234d9ee95072ad524b5672a62a201cf5b648ef754e2f1c7cc063bf2c1e",
         "normalized_source_sha256": null,
         "japanese_normalized": false,
-        "blocked_path": ".survey/import-inbox/blocked/research/2025-2510.01239-ciflex-contextual-instruction-flow-for-sub-task-execution-in-multi-turn-interactions-with-a-single-on-device-llm.md",
+        "blocked_path": ".survey/import-inbox/blocked/research/retry-research-a43bbd8e9b10--2025-2510.01239-ciflex-contextual-instruction-flow-for-sub-task-execution-in-multi-turn-interactions-with-a-single-on-device-llm.md",
         "canonical_id": "arXiv:2510.01239",
         "worker_completed_at": "2026-11-30T13:28:00+09:00",
         "worker_run_key": "muse-20261130-c1b4-w1",
@@ -59581,9 +59586,9 @@
         "failures": [
           "説明不足トリガー: 評価説明量 416 < 500"
         ],
-        "processed_at": "2026-11-30T06:38:27+00:00"
+        "processed_at": "2026-11-30T08:47:31+00:00"
       },
-      "return_count": 2
+      "return_count": 3
     },
     "arXiv:2510.22936": {
       "order": [
@@ -60154,8 +60159,8 @@
     },
     "arXiv:2608.09160": {
       "order": [
-        "2026-11-30T08:04:15+00:00",
-        "2026-2608.09160-swiftqk-fast-and-communication-efficient-tensor-parallelism-for-query-key-normalization.json"
+        "2026-11-30T08:47:26+00:00",
+        "retry-research-82aa26a60641--2026-2608.09160-swiftqk-fast-and-communication-efficient-tensor-parallelism-for-query-key-normalization.json"
       ],
       "status": "blocked_quality",
       "result": {
@@ -60165,7 +60170,7 @@
         "source_sha256": "4c4f96a22e31bb5730d752278874eeeef40bf174d5bcf4374cdee70fa3008b13",
         "normalized_source_sha256": null,
         "japanese_normalized": false,
-        "blocked_path": ".survey/import-inbox/blocked/research/2026-2608.09160-swiftqk-fast-and-communication-efficient-tensor-parallelism-for-query-key-normalization.md",
+        "blocked_path": ".survey/import-inbox/blocked/research/retry-research-82aa26a60641--2026-2608.09160-swiftqk-fast-and-communication-efficient-tensor-parallelism-for-query-key-normalization.md",
         "canonical_id": "arXiv:2608.09160",
         "worker_completed_at": "2026-11-30T12:33:41+09:00",
         "worker_run_key": "muse-20261130-c1b1-w1",
@@ -60184,9 +60189,9 @@
         "failures": [
           "説明不足トリガー: 評価説明量 498 < 500"
         ],
-        "processed_at": "2026-11-30T08:04:15+00:00"
+        "processed_at": "2026-11-30T08:47:26+00:00"
       },
-      "return_count": 2
+      "return_count": 3
     },
     "arXiv:2608.12574": {
       "order": [
