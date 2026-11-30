@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9627deaf22868dfd-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2206.02999",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2206.02999",
+    "identity_tokens": [
+      "arXiv:2206.02999"
+    ],
+    "reason": "全文は機械翻訳向けの反復型非自己回帰Transformerについて、教師の複数ステップのデコードを生徒の1ステップへ蒸留する学習手法であり、対象は6層・512次元の小規模な翻訳モデルで評価もWMTのBLEUのみであり、大規模言語モデルの推論や推論システムへの適用・実測が確認できないため、LLM推論システムとしての関連は間接的で境界事例と判断した。",
+    "first_checked_at": "2026-11-30T04:29:02+00:00",
+    "last_checked_at": "2026-11-30T04:29:02+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "4",
+      "5",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "DiMS: Distilling Multiple Steps of Iterative Non-Autoregressive Transformers"
+  },
+  "processed_at": "2026-11-30T04:29:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9627deaf2286",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
