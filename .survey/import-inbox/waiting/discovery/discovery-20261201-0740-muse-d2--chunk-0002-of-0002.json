@@ -1,0 +1,96 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261201-cont2-d2::chunk-0002-of-0002",
+  "reference_main_sha": "b02dfb88c4e13b636b88c824f34cf683175bd425",
+  "record_count": 5,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:8e4ef98fef609660f3960b76cdcfd598e6666ee2",
+      "identity_tokens": [
+        "SemanticScholar:8e4ef98fef609660f3960b76cdcfd598e6666ee2"
+      ],
+      "title": "Simple, Scalable Reasoning via Iterated Summarization",
+      "reason": "一次要旨（ICML 2025）を確認した結果、本論文は長い推論過程を要約して文脈長制約を越えて思考時間を延ばす反復要約を検討し、backtrackingを保つ要約戦略でAIME精度を11%上げるテスト時介入であり、推論時の文脈圧縮には関わるが目的は推論能力の拡張でサービング効率の機構ではないためborderlineとした。",
+      "source_url": "https://www.semanticscholar.org/paper/8e4ef98fef609660f3960b76cdcfd598e6666ee2",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01",
+      "last_checked_at": "2026-12-01",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 56,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:0dfbf0b0c31433a1a6ff82a8b159dea3732fb8f9",
+      "identity_tokens": [
+        "SemanticScholar:0dfbf0b0c31433a1a6ff82a8b159dea3732fb8f9"
+      ],
+      "title": "Towards AI-Native Data Systems with the Semantic Operator Model and LOTUS",
+      "reason": "一次要旨を確認した結果、本論文は自然言語条件のフィルタ・結合・集約を行う意味演算子の形式化と、その実行コストを精度保証付きで下げる最適化枠組みをLOTUSシステムで示すデータシステム研究であり、LLM呼び出しの実行最適化には関わるが主対象はデータ処理の抽象化でLLMサービング機構ではないためborderlineとした。",
+      "source_url": "https://www.semanticscholar.org/paper/0dfbf0b0c31433a1a6ff82a8b159dea3732fb8f9",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01",
+      "last_checked_at": "2026-12-01",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 57,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1016/j.csl.2024.101765",
+      "identity_tokens": [
+        "DOI:10.1016/j.csl.2024.101765",
+        "10.1016/j.csl.2024.101765"
+      ],
+      "title": "Widening the bottleneck of lexical choice for non-autoregressive translation",
+      "reason": "一次要旨（ScienceDirect）を確認した結果、本論文は知識蒸留データと生データの乖離による低頻度語の語彙選択誤りを、KL項追加・逆蒸留・単言語データ活用という学習側の手法で改善する非自己回帰翻訳の研究であり、推論コストを増やさないとはいえ貢献は翻訳品質の学習改善にあるためunrelatedとした。",
+      "source_url": "https://doi.org/10.1016/j.csl.2024.101765",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01",
+      "last_checked_at": "2026-12-01",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 58,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:88cc97c0467ead27de2513ae2c4af97be4caf483",
+      "identity_tokens": [
+        "SemanticScholar:88cc97c0467ead27de2513ae2c4af97be4caf483"
+      ],
+      "title": "Large Knowledge Model: From Papers to a Scientific Reasoning Landscape",
+      "reason": "一次要旨（arXiv）を確認した結果、本論文Large Knowledge Modelは論文を根拠付き推論グラフへ変換し、質問・ワークフロー・証拠の3つのランドスケープで科学的検索やQAを支援する知識基盤であり、LLM推論システムへの技術的貢献はないためunrelatedとした。",
+      "source_url": "https://www.semanticscholar.org/paper/88cc97c0467ead27de2513ae2c4af97be4caf483",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01",
+      "last_checked_at": "2026-12-01",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 59,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:9a3039e19943a5df45cbbdab5f9b40c9d98946a4",
+      "identity_tokens": [
+        "SemanticScholar:9a3039e19943a5df45cbbdab5f9b40c9d98946a4"
+      ],
+      "title": "Fingerprint Identification of Generative Models Using a MultiFormer Ensemble Approach",
+      "reason": "一次要旨（CEURワーキングノート）を確認した結果、本論文はImageCLEFのGANフィンガープリント課題に向け、BLIP2とDINOv2を組み合わせたMultiFormerアンサンブルで結核CT画像から生成モデルの指紋を識別する医用画像タスクの参加報告であり、LLM推論とは無関係のためunrelatedとした。",
+      "source_url": "https://www.semanticscholar.org/paper/9a3039e19943a5df45cbbdab5f9b40c9d98946a4",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01",
+      "last_checked_at": "2026-12-01",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 60,
+      "origin": "discovery_worklist"
+    }
+  ],
+  "parent_run_key": "muse-20261201-cont2-d2",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 25
+}
