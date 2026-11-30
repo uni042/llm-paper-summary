@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b7972177ebb5a292-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.14156",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.14156",
+    "identity_tokens": [
+      "arXiv:2604.14156"
+    ],
+    "reason": "全文は圧縮センシングによる測定と疎な復元でタスク条件付き・トークン適応型に実行サブネットワークを選ぶ枠組みの提案と理論的分析であり、主題自体はLLM推論の構造的削減に直接関係する。しかし第13節は期待される利点、第15節は実施すべき実験計画の提示にとどまり、実装・実測の評価結果が一切なく、遅延やメモリの改善が一次資料で確認できないため、現時点では即Researchの根拠が弱い境界事例と判断した。",
+    "first_checked_at": "2026-11-30T04:22:11+00:00",
+    "last_checked_at": "2026-11-30T04:22:11+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Compressed-Sensing-Guided, Inference-Aware Structured Reduction for Large Language Models"
+  },
+  "processed_at": "2026-11-30T04:22:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b7972177ebb5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
