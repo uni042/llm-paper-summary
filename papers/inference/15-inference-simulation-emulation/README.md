@@ -23,7 +23,7 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - [09-kernel-runtime-compilation](../09-kernel-runtime-compilation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（149本）
+## 自動生成の論文一覧（150本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/15-inference-simulation-emulation/)
 
@@ -349,6 +349,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2026-04 · [FusionCIM: Accelerating LLM Inference with Fusion-Driven Computing-in-Memory Architecture](2026-2604.25317-fusioncim-accelerating-llm-inference-with-fusion-driven-computing-in-mem.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   注意の2つの行列積を内積型と外積型のCIMマクロへ振り分け、クエリと出力を固定するデータフローと対角起点のオンラインソフトマックスで融合したアクセラレータ。シミュレーションで従来CIM比1.98倍の高速化と3.85倍の省エネルギーを示した。
+
+- **2026-04 · [EdgeCIM: A Hardware-Software Co-Design for CIM-Based Acceleration of Small Language Models](2026-2604.11512-edgecim-a-hardware-software-co-design-for-cim-based-acceleration-of-smal.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  デコードの行列ベクトル積をデジタルSRAM型CIMで処理し、総タイル数と同時に動くアクティブタイル数を分けて重み転送と計算を重ねることで、INT4で平均336.4トークン毎秒と商用エッジチップ比で最大7.07倍のスループットを解析評価で示した、エッジ向け小規模言語モデルのハードウェア・ソフトウェア協調設計。
 
 - **2026-04 · [DeepStack: Facilitating Co-Design Exploration of 3D DRAM-Stacked Accelerators for Distributed LLM Inference](2026-2604.04750-deepstack-facilitating-co-design-exploration-of-3d-dram-stacked-accelera.md)**  
   実装：[✓](https://github.com/tile-ai/DeepStack/tree/ae) ・ リポジトリ内被引用：0  

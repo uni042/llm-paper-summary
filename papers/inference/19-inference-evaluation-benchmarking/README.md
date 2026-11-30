@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（325本）
+## 自動生成の論文一覧（326本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -789,6 +789,10 @@
 - **2026-04 · [Awakening Dormant Experts: Counterfactual Routing to Mitigate MoE Hallucinations](2026-2604.14246-awakening-dormant-experts-counterfactual-routing-to-mitigate-moe-halluci.md)**  
   実装：[✓](https://github.com/ZhaiYanbo/CoR) ・ リポジトリ内被引用：0  
   眠った専門エキスパートを反事実影響で起こし、総活性数を変えずに層間予算を知識層へ移すことで、事実性平均を約2ポイント上げ静的増量を上回る学習なしのルーティング是正。
+
+- **2026-04 · [Agentic Aggregation for Parallel Scaling of Long-Horizon Agentic Tasks](2026-2604.11753-agentic-aggregation-for-parallel-scaling-of-long-horizon-agentic-tasks.md)**  
+  実装：[✓](https://github.com/princeton-pli/AggAgent) ・ リポジトリ内被引用：0  
+  並列生成した長いエージェント軌跡を、集約専用エージェントが解の取得・検索・区間読解のツールで必要な箇所だけ読み、単一文脈窓のコストで軌跡横断に統合する並列テスト時スケーリングの集約法で、最強の既存集約から平均最大5.3ポイント改善した。
 
 - **2026-03 · [When Perplexity Lies: Generation-Focused Distillation of Hybrid Sequence Models](2026-2603.26556-when-perplexity-lies-generation-focused-distillation-of-hybrid-sequence-.md)**  
   実装：[✓](https://github.com/juankost/gen-distill) ・ リポジトリ内被引用：0  

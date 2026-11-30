@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（939本）
+## 自動生成の論文一覧（941本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -16,13 +16,13 @@
   実装：✓ ・ リポジトリ内被引用：20  
   著者らはこの方式を段階蒸留（Cascade Distillation）と呼ぶ。したがって「全評価項目で教師と同等」ではない。
 
+- **2025-12 · [Recursive Language Models](2025-2512.24601-recursive-language-models.md)**  
+  実装：[✓](https://github.com/alexzhang13/rlm) ・ リポジトリ内被引用：12  
+  再帰型言語モデル（Recursive Language モデル; RLM）は、長い入力を大規模言語モデルの注意窓へ丸ごと入れる代わりに、持続的なプログラム実行環境の変数として保存し、モデル自身がコードを生成して入力の必要箇所を調査・分割・変換する推論方式である。
+
 - **2026-01 · [Latent Space Communication via K-V Cache Alignment](2026-2601.06123-latent-space-communication-via-k-v-cache-alignment.md)**  
   実装：✓ ・ リポジトリ内被引用：11  
   モデル固有のKVキャッシュを、共有潜在空間への入出力変換器を介して交換する。単に同じ数値へ復元するのではなく、受信側が後続トークンを正しく予測できる状態を学ぶことで、異なる言語モデル間の内部状態共有を可能にする。
-
-- **2025-12 · [Recursive Language Models](2025-2512.24601-recursive-language-models.md)**  
-  実装：[✓](https://github.com/alexzhang13/rlm) ・ リポジトリ内被引用：11  
-  再帰型言語モデル（Recursive Language モデル; RLM）は、長い入力を大規模言語モデルの注意窓へ丸ごと入れる代わりに、持続的なプログラム実行環境の変数として保存し、モデル自身がコードを生成して入力の必要箇所を調査・分割・変換する推論方式である。
 
 - **2026-01 · [SWE-Pruner: Self-Adaptive Context Pruning for Coding Agents](2026-2601.16746-swe-pruner-self-adaptive-context-pruning-for-coding-agents.md)**  
   実装：[✓](https://github.com/Ayanami1314/swe-pruner) ・ リポジトリ内被引用：10  
@@ -1494,6 +1494,10 @@
   実装：[✓](https://anonymous.4open.science/r/adaptive_inverted_index_routing_code-D6FE/) ・ リポジトリ内被引用：0  
   本研究が解くのは、非常に多数の小さな専門家を使う混合専門家モデル（Mixture-of-Experts、MoE）で、専門家を選ぶルータ自身が高価になるという問題である。具体的には、入力トークンを最も近い符号語へ割り当て、その符号語に結び付いた専門家番号の候補表を取得する。著者は最大約10%の相対困惑度改善をPEERとの比較で報告する。
 
+- **2026-04 · [When More Thinking Hurts: Overthinking in LLM Test-Time Compute Scaling](2026-2604.10739-when-more-thinking-hurts-overthinking-in-llm-test-time-compute-scaling.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  テスト時計算の限界効用が逓減し、長く考えすぎると正解を捨てる過剰思考が起きることを反転イベントの追跡で測り、難易度ごとに最適な思考長が違うことと、早期停止で計算を約4割節約しながら精度をほぼ保てることを示した計測研究。
+
 - **2026-04 · [VisPCO: Visual Token Pruning Configuration Optimization via Budget-Aware Pareto-Frontier Learning for Vision-Language Models](2026-2604.15188-vispco-visual-token-pruning-configuration-optimization-via-budget-aware-.md)**  
   実装：[✓](https://github.com/JHW5981/VisPCO) ・ リポジトリ内被引用：0  
   視覚トークン枝刈りの層ごとの比率設定を予算つきのパレート最適化として勾配で自動探索する枠組みで、予算半分の条件で無作為設定の平均から平均成績を約八ポイント回復し、経験的な最適曲線へほぼ一致する設定を約一時間で得たと報告した。
@@ -1641,6 +1645,10 @@
 - **2026-03 · [ReLope: KL-Regularized LoRA Probes for Multimodal LLM Routing](2026-2603.24787-relope-kl-regularized-lora-probes-for-multimodal-llm-routing.md)**  
   実装：[✓](https://github.com/Spinozaaa/ReLope) ・ リポジトリ内被引用：0  
   画像で弱まる隠れ状態の正解信号を、注意集約とKL正則化付きLoRAで作り直し、マルチモーダルモデルのルーティングAUCを標準プローブから平均4ポイント以上引き上げる。
+
+- **2026-03 · [QCFuse: Query-Centric Cache Fusion for Efficient RAG Inference](2026-2604.08585-qcfuse-query-centric-cache-fusion-for-efficient-rag-inference.md)**  
+  実装：[✓](https://github.com/uYanJX/QCFuse-Demo) ・ リポジトリ内被引用：0  
+  チャンク要約アンカーで文脈を持たせたクエリと重要層1層の注意分析で再計算トークンを選び、KVキャッシュ融合をパイプライン化することで、全計算比で最大2倍のTTFT高速化と同等精度での40%の遅延削減を得たRAG推論システム。
 
 - **2026-03 · [Prompt Compression in Production Task Orchestration: A Pre-Registered Randomized Trial](2026-2603.23525-prompt-compression-in-production-task-orchestration-a-pre-registered-ran.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -3047,7 +3055,7 @@
 ### 3年前（2023-12〜2024-11）
 
 - **2024-08 · [Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters](2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md)**  
-  実装：✓ ・ リポジトリ内被引用：118  
+  実装：✓ ・ リポジトリ内被引用：119  
   本論文は、大規模言語モデル（LLM）の推論時に追加の計算予算を与える場合、その予算を何回の独立サンプリング、何段の探索、何回の逐次自己修正へ割り当てるべきかを分析する。さらに、小型モデルの推論時追加計算と、約14倍大きいモデルの事前学習を浮動小数点演算回数（FLOPs）で揃えて比較する。
 
 - **2024-09 · [OLMoE: Open Mixture-of-Experts Language Models](2024-2409.02060-olmoe-open-mixture-of-experts-language-models.md)**  
