@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（147本）
+## 自動生成の論文一覧（148本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -185,6 +185,10 @@
 - **2026-09 · [EStream: Fast and Memory-Efficient MoE Prefill through Expert Virtualization on Mobile NPUs](2026-2609.06551-estream.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   EStreamはMoE入力処理で必要な専門家をUFSから固定作業領域へ順次読み込み、NPU計算と重ね、静的共有グラフでDRAM不足と読出し待ちを減らす方式。
+
+- **2026-09 · [Communication-Aware Model Distributed Inference via Latent Representation Compression](2026-2609.30413-communication-aware-model-distributed-inference-via-latent-representatio.md)**  
+  実装：[✓](https://github.com/neu-spiral/communication-aware-inference) ・ リポジトリ内被引用：0  
+  エッジ上の分散推論でステージ間の活性値圧縮率をチャネル状態に応じて最適化し、QoSスループットを守りながら精度を最大化する枠組み。CSI既知なら閉形式解と凸最適化、未知なら確率的双対降下で解き、3種の実機テストベッドで悲観的ベースラインを上回る効用を示した。
 
 - **2026-09 · [AceSpec: An Asymmetric Edge-Cloud Collaborative Framework for Communication-Efficient LLM Inference](2026-2609.02514-acespec-asymmetric-edge-cloud-collaborative-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

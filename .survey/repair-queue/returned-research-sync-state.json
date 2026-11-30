@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "d782a8a917168a3f054c1bc5cd3cef45071b5e34",
+  "base_commit": "58851f859b884eb655cd0c29e2622c8053e1b169",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -1296,23 +1296,28 @@
     "2026-2609.19499-sample-count-is-not-enough-candidate-generation-strategy-shapes-the-energy-and-performance-of-llm-test-time-scaling.json",
     "2026-2609.19947-not-all-ai-agents-are-equal-characterizing-resource-and-performance-dynamics.json",
     "2026-2609.21483-weave-fine-grained-dynamic-sm-scheduling-in-an-moe-megakernel-for-compute-communication-overlap.json",
+    "2026-2609.22131-correlation-aware-structured-pruning-for-large-language-models.json",
+    "2026-2609.22335-kercolle-unlocking-fine-grained-gpu-concurrency-in-vision-language-action-models.json",
     "2026-2609.23033-wavefront-decoding-parallelized-self-speculative-decoding-for-looped-language-models.json",
     "2026-2609.23058-lazyagent-demand-driven-materialization-and-physical-optimization-of-agentic-programs.json",
     "2026-2609.23085-measured-joules-learned-routes-learning-to-route-for-energy-efficient-llm-serving.json",
     "2026-2609.23314-valuediff-value-geometric-kv-cache-eviction-for-sink-suppressed-llms.json",
     "2026-2609.23715-layer-aware-position-embeddings-for-visual-token-pruning-in-multimodal-large-language-models.json",
     "2026-2609.24270-dissecting-how-die-scaling-breaks-gpu-fine-grained-scheduling.json",
+    "2026-2609.24485-vprune-efficient-training-free-pre-llm-visual-token-pruning.json",
     "2026-2609.24847-spectra-adaptive-execution-of-speculative-decoding-on-a-runtime-reconfigurable-tiled-architecture.json",
     "2026-2609.24875-sphquant-efficient-extreme-low-bit-weight-quantization-for-vision-language-models.json",
     "2026-2609.25053-latentport-beyond-kv-cache-cross-model-transfer-of-recurrent-memory-in-hybrid-language-models-a-4b-to-9b-hybrid-state-ha.json",
     "2026-2609.25845-visual-jev-accurate-and-efficient-decisions-from-shared-visual-context.json",
     "2026-2609.26177-magnitude-profile-pruning-calibration-free-structured-attention-head-removal-for-transformer-compression.json",
     "2026-2609.26779-cliffcompaction-cost-efficient-compaction-for-long-horizon-coding-agents.json",
+    "2026-2609.29219-schedules-are-solvable-symbols-tuning-free-compilation-of-tile-programs-on-dataflow-architectures.json",
     "2026-2609.29343-speech-block-influence-component-specific-layer-scoring-for-pruning-speech-llms.json",
     "2026-2609.29499-task-aware-spectral-pruning-a-mixture-of-masks-framework-for-efficient-llm-inference.json",
     "2026-2609.29664-to-think-or-not-to-think-allocating-reasoning-where-it-helps.json",
     "2026-2609.29812-flashloop-fast-and-memory-efficient-looped-transformers-via-lazy-updates.json",
     "2026-2609.29875-when-can-agents-forget-their-reasoning-iclr-for-long-horizon-agent-context-compression.json",
+    "2026-2609.30413-communication-aware-model-distributed-inference-via-latent-representation-compression.json",
     "2026-2609.30820-quantizing-looped-transformers-feedback-exposure-and-calibration-blindness.json",
     "2026-2609.30884-cachereforge-bounded-recovery-for-stale-kv-caches-under-evolving-adapters.json",
     "2026-2609.30950-low-bit-recurrent-states-in-hybrid-language-models.json",
@@ -57825,6 +57830,51 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2609.22131": {
+      "order": [
+        "2026-11-30T00:04:15+00:00",
+        "2026-2609.22131-correlation-aware-structured-pruning-for-large-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2609.22335": {
+      "order": [
+        "2026-11-30T00:05:14+00:00",
+        "2026-2609.22335-kercolle-unlocking-fine-grained-gpu-concurrency-in-vision-language-action-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2609.24485": {
+      "order": [
+        "2026-11-30T00:06:13+00:00",
+        "2026-2609.24485-vprune-efficient-training-free-pre-llm-visual-token-pruning.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2609.29219": {
+      "order": [
+        "2026-11-30T00:07:12+00:00",
+        "2026-2609.29219-schedules-are-solvable-symbols-tuning-free-compilation-of-tile-programs-on-dataflow-architectures.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2609.30413": {
+      "order": [
+        "2026-11-30T00:08:11+00:00",
+        "2026-2609.30413-communication-aware-model-distributed-inference-via-latent-representation-compression.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -72406,6 +72456,21 @@
     "arxiv:2609.19947": [
       "papers/inference/19-inference-evaluation-benchmarking/2026-2609.19947-not-all-ai-agents-are-equal-characterizing-resource-and-performance-dyna.md",
       "papers/inference/19-inference-evaluation-benchmarking/2026-2609.19947-not-all-ai-agents-are-equal-characterizing-resource-and-performance-dyna.md"
+    ],
+    "arxiv:2609.22131": [
+      "papers/inference/99-other-inference-systems/2026-2609.22131-correlation-aware-structured-pruning-for-large-language-models.md"
+    ],
+    "arxiv:2609.22335": [
+      "papers/inference/15-inference-simulation-emulation/2026-2609.22335-kercolle-unlocking-fine-grained-gpu-concurrency-in-vision-language-actio.md"
+    ],
+    "arxiv:2609.24485": [
+      "papers/inference/99-other-inference-systems/2026-2609.24485-vprune-efficient-training-free-pre-llm-visual-token-pruning.md"
+    ],
+    "arxiv:2609.29219": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2609.29219-schedules-are-solvable-symbols-tuning-free-compilation-of-tile-programs-.md"
+    ],
+    "arxiv:2609.30413": [
+      "papers/inference/08-edge-on-device-llm-systems/2026-2609.30413-communication-aware-model-distributed-inference-via-latent-representatio.md"
     ]
   }
 }

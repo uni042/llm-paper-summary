@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（882本）
+## 自動生成の論文一覧（884本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -746,6 +746,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   軽量エンコーダの類似度分布のエントロピーで意味検索と新しさの配分を適応させ、対象Video-LLMの視覚符号化を選ばれた観測だけに限定することで、ストリーミング動画理解の視覚処理費用を半分以下にする学習不要の証拠配分。
 
+- **2026-09 · [VPRune: Efficient Training-free Pre-LLM Visual Token Pruning](2026-2609.24485-vprune-efficient-training-free-pre-llm-visual-token-pruning.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  LLM入力前の視覚トークン枝刈りで精度が落ちる3原因（テキスト誘導バイアス、破棄トークンの情報損失、位置の歪み）へ、視覚のみの多様性選択・類似度による情報再利用・位置保存復元で対処する学習不要の枠組み。70%削減でも全トークン性能の94.87%を保持し、エッジCPUでプリフィルを38.0%短縮した。
+
 - **2026-09 · [Train Overcomplete, Deploy Compact: Scaling Recovery Capacity for Structured LLM Pruning](2026-2609.06974-train-overcomplete-deploy-compact-scaling-recovery-capacity-for-structur.md)**  
   実装：[✓](https://github.com/mmai-laboratory/OverRep) ・ リポジトリ内被引用：0  
   枝刈りの回復段階だけを一時的に過完備化して大きな容量で学習し、配備時には代数的に畳み込んで小型構造へ戻すことで、推論時の追加費用なしに保持性能を最大8.4ポイント上げた構造化枝刈りの回復手法。
@@ -937,6 +941,10 @@
 - **2026-08 · [Is Discrete Difficulty Sufficient? Leveraging Continuous Difficulty for Efficient Self-Consistency in LLMs](2026-2608.24590-is-discrete-difficulty-sufficient-leveraging-continuous-difficulty-for-e.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   出力エントロピーを最終トークン埋め込みから予測する線形プローブで問題の難しさを連続信号として推定し、自己整合性のサンプリング本数を問題ごとに比例配分することで、正解率をほぼ保ったままトークン消費を最大76.7パーセント削減した効率的なテスト時計算配分の研究。
+
+- **2026-08 · [Correlation-Aware Structured Pruning for Large Language Models](2026-2609.22131-correlation-aware-structured-pruning-for-large-language-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  枝刈り単位同士の相関を再構成誤差の非対角成分として定式化し、相互作用を見る貪欲選択と層ごとの圧縮率配分で構造化枝刈りを行う方式で、20%枝刈り時の平均精度で先行手法を上回った研究。
 
 - **2026-08 · [CForce: Boosting Parallel Decoding for dLLMs via Consistency Forcing](2026-2608.13925-cforce-boosting-parallel-decoding-for-dllms-via-consistency-forcing.md)**  
   実装：[✓](https://github.com/inclusionAI/dFactory) ・ リポジトリ内被引用：0  
