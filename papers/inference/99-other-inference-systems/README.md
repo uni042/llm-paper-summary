@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（956本）
+## 自動生成の論文一覧（957本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -2752,6 +2752,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   推論進捗ベクトルへの介入強度を、問題の難しさによる初期化とトークンごとの予測エントロピーによる調整で動的に制御し、トークン上限1024のMath500でQwen-32Bの正解数を75件から102件へ増やした、推論時の考えすぎを抑える適応制御。
 
+- **2025-09 · [Accelerating LLM Inference with Precomputed Query Storage](2025-2509.25919-accelerating-llm-inference-with-precomputed-query-storage.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  予測可能なクエリの応答をオフラインで事前計算して830MBのストレージへ保存し、意味検索でヒットすれば推論を回避することで、品質を保ったまま実効遅延を最大17.3%削減したストレージ支援型の推論高速化の研究。
+
 - **2025-08 · [SCOPE: A Generative Approach for LLM Prompt Compression](2025-2508.15813-scope-a-generative-approach-for-llm-prompt-compression.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   プロンプトを意味的チャンクへ分けて軽量要約モデルで書き換える学習不要の生成型プロンプト圧縮で、トークン削除型より文脈の整合性を保ち、高圧縮率ほど選択型の比較対象への優位が大きくなる方式。
@@ -3047,7 +3051,7 @@
 ### 3年前（2024-01〜2024-12）
 
 - **2024-08 · [Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters](2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md)**  
-  実装：✓ ・ リポジトリ内被引用：121  
+  実装：✓ ・ リポジトリ内被引用：122  
   本論文は、大規模言語モデル（LLM）の推論時に追加の計算予算を与える場合、その予算を何回の独立サンプリング、何段の探索、何回の逐次自己修正へ割り当てるべきかを分析する。さらに、小型モデルの推論時追加計算と、約14倍大きいモデルの事前学習を浮動小数点演算回数（FLOPs）で揃えて比較する。
 
 - **2024-09 · [OLMoE: Open Mixture-of-Experts Language Models](2024-2409.02060-olmoe-open-mixture-of-experts-language-models.md)**  
@@ -3063,7 +3067,7 @@
   本論文は、再帰型ニューラルネットワーク（Recurrent Neural Network、RNN）の隠れ状態を単なる固定長ベクトルではなく、小さな機械学習モデルの重みとして表現するテスト時訓練（Test-Time 学習、TTT）層を提案する。
 
 - **2024-12 · [Token-Budget-Aware LLM Reasoning](2024-2412.18547-token-budget-aware-llm-reasoning.md)**  
-  実装：[✓](https://github.com/GeniusHTX/TALE) ・ リポジトリ内被引用：56  
+  実装：[✓](https://github.com/GeniusHTX/TALE) ・ リポジトリ内被引用：57  
   そこで問題ごとに適切な予算を推定する推論時方式TALE-EPと、適切な予算下の短い正答を学習させる事後学習方式TALE-PTを提案する。
 
 - **2024-06 · [Your Absorbing Discrete Diffusion Secretly Models the Conditional Distributions of Clean Data](2026-2406.03736-your-absorbing-discrete-diffusion-secretly-models-the-conditional-distri.md)**  
@@ -3813,7 +3817,7 @@
 ### 8年前（2019-01〜2019-12）
 
 - **2019-09 · [Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism](2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md)**  
-  実装：[✓](https://github.com/NVIDIA/Megatron-LM) ・ リポジトリ内被引用：415  
+  実装：[✓](https://github.com/NVIDIA/Megatron-LM) ・ リポジトリ内被引用：416  
   この論文の対象は、巨大な言語モデルの学習時に、モデル重み・勾配・最適化器状態が単一GPUのメモリに収まらない問題である。従来のモデル全体を別の言語や専用コンパイラで書き直す方法とは異なり、PyTorchの既存Transformer実装へ少数の集約通信を挿入する設計である。
 
 - **2019-04 · [Mask-Predict: Parallel Decoding of Conditional Masked Language Models](2019-1904.09324-mask-predict-parallel-decoding-of-conditional-masked-language-models.md)**  

@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（335本）
+## 自動生成の論文一覧（337本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -921,7 +921,7 @@
 ### 2年前（2025-01〜2025-12）
 
 - **2025-03 · [Stop Overthinking: A Survey on Efficient Reasoning for Large Language Models](2025-2503.16419-stop-overthinking-a-survey-on-efficient-reasoning-for-large-language-mod.md)**  
-  実装：[✓](https://github.com/Eclipsess/Awesome-Efficient-Reasoning-LLMs) ・ リポジトリ内被引用：64  
+  実装：[✓](https://github.com/Eclipsess/Awesome-Efficient-Reasoning-LLMs) ・ リポジトリ内被引用：65  
   本論文は、推論に特化した大規模言語モデルが長い思考連鎖（Chain-of-Thought; CoT）を生成することで正答率を高める一方、単純な質問にも冗長な検証や反復を行ってしまう「過剰思考」を減らす研究を整理したサーベイである。
 
 - **2025-02 · [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](2025-2502.05171-scaling-up-test-time-compute-with-latent-reasoning-a-recurrent-depth-app.md)**  
@@ -1124,6 +1124,10 @@
   実装：[✓](https://github.com/Rachum-thu/tolerator) ・ リポジトリ内被引用：0  
   拡散言語モデルの確定済みトークンを直せない問題に対し、まず全体を埋めてから部分集合を再マスクして予測し直す相互検証リファインメントを後段に置く、学習不要の2段階デコードToleratorを提案し、同一計算予算で2モデル・5ベンチマークの品質改善を示した研究。
 
+- **2025-09 · [Retrieval-of-Thought: Efficient Reasoning via Reusing Thoughts](2025-2509.21743-retrieval-of-thought-efficient-reasoning-via-reusing-thoughts.md)**  
+  実装：[✓](https://github.com/ahme0599/Retrieval-of-Thought) ・ リポジトリ内被引用：0  
+  過去の推論ステップを逐次辺と意味辺の思考グラフへ整理し、推論時に報酬誘導の走査で問題固有のテンプレートを動的に組み立てて生成を誘導することで、正解率を保ちながら出力トークンを最大約40%、遅延を最大82%、コストを最大59%削減する推論時効率化の枠組み。
+
 - **2025-09 · [PLaMo 2 Technical Report](2025-2509.04897-plamo-2-technical-report.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   PLaMo 2 Technical Reportは、Preferred Networksが開発した日本語向け大規模言語モデル系列のアーキテクチャ、学習・蒸留、長文脈対応、推論実装と量子化をまとめた技術報告である。推論側では、31BモデルのBF16重みが約63GB、KVキャッシュが約110KB/トークンであり、32K文脈だけで約3.6GBのKVを使う。
@@ -1171,6 +1175,10 @@
 - **2025-06 · [ConsumerBench: Benchmarking Generative AI Applications on End-User Devices](2025-2506.17538-consumerbench-benchmarking-generative-ai-applications-on-end-user-device.md)**  
   実装：[✓](https://github.com/efeslab/ConsumerBench) ・ リポジトリ内被引用：0  
   複数生成AIアプリが1台のコンシューマ機器を共有する現実的な条件を再現し、資源競合・不公平な割当て・静的設定の失敗を実測で示したベンチマーク研究。
+
+- **2025-06 · [ASA: Adaptive Subquadratic Attention with Dynamic Complexity Adjustment](2025-54acd0112a29-asa-adaptive-subquadratic-attention-with-dynamic-complexity-adjustment.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  クエリとキーを低次元射影して個別にソフトマックスを掛け、キーでバリューを要約してからクエリで引き出す二段階注意ASA。計算量をO(nd²+ndm)へ下げ、1.3Bで平均正解率59.7%、長系列ではFlashAttention-2比9倍以上の高速化を示した研究。
 
 - **2025-05 · [Towards Efficient Key-Value Cache Management for Prefix Prefilling in LLM Inference](2025-2505.21919-towards-efficient-key-value-cache-management-for-prefix-prefilling-in-ll.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

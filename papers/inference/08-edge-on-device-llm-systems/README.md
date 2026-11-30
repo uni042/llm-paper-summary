@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（161本）
+## 自動生成の論文一覧（162本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -531,6 +531,10 @@
 - **2025-09 · [Context-Driven Performance Modeling for Causal Inference Operators on Neural Processing Units](2025-2509.25155-context-driven-performance-modeling-for-causal-inference-operators-on-ne.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   本論文は、長い文脈を扱う言語モデルの演算を小型端末の神経処理装置（NPU）へ移したとき、理論計算量が小さい方式ほど速いとは限らない問題を検証する。論文の表VIでは長文条件の標準因果注意が停止率96.7%、キャッシュ効率7.7%であるのに対し、Toeplitzは別の長さ条件で停止率36.4%、キャッシュ効率87.9%を示す。
+
+- **2025-09 · [CIFLEX: Contextual Instruction Flow for Sub-task Execution in Multi-Turn Interactions with a Single On-Device LLM](2025-2510.01239-ciflex-contextual-instruction-flow-for-sub-task-execution-in-multi-turn-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  主経路のKVキャッシュを残したまま指示だけを差し替えてサブタスクを側経路で実行し、終われば主経路へ戻る実行方式と、二値分類へ分解したサブタスク選択により、多ターン会話の再プリフィル費用を同等の品質で抑えるオンデバイス向け実行システム。
 
 - **2025-08 · [eMamba: Efficient Acceleration Framework for Mamba Models in Edge Computing](2025-2508.10370-emamba-efficient-acceleration-framework-for-mamba-models-in-edge-computi.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

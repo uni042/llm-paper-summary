@@ -23,7 +23,7 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - [09-kernel-runtime-compilation](../09-kernel-runtime-compilation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（153本）
+## 自動生成の論文一覧（154本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/15-inference-simulation-emulation/)
 
@@ -551,6 +551,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2025-03 · [Fake Runs, Real Fixes - Analyzing xPU Performance Through Simulation](2025-2503.14781-fake-runs-real-fixes-analyzing-xpu-performance-through-simulation.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   本番実行の機械語トレースをハードウェア設計用シミュレータで再生し、DMAの待ちやメモリ断片化を命令単位で解析して最適化を自動提案する性能解析手法。再コンパイル不要で本番設定のまま使える。
+
+- **2025-02 · [Distributed On-Device LLM Inference With Over-the-Air Computation](2025-2502.12559-distributed-on-device-llm-inference-with-over-the-air-computation.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  テンソル並列のオールリデュースを無線チャネルの重ね合わせで一括計算するオーバー・ジ・エア集約と、モデル割り当てとビームフォーミングの混合時間スケール最適化により、端末側分散推論の生成時間をデジタル集約比で最大約3倍短縮した研究。
 
 - **2025-01 · [Atleus: Accelerating Transformers on the Edge Enabled by 3D Heterogeneous Manycore Architectures](2025-2501.09588-atleus-accelerating-transformers-on-the-edge-enabled-by-3d-heterogeneous.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

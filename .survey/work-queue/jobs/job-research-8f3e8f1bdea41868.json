@@ -35,10 +35,15 @@
   "selection_reason": "単一オンデバイスLLMのマルチターン処理で主タスクのKVキャッシュを再利用しサブタスク専用パスへ分岐・ロールバックすることで再プリフィルを避けるCIFLEXを提案しており、KVキャッシュ再利用による推論計算削減へ直接貢献する。",
   "semantic_scholar_id": "7b4de2b75e30499bbb772eea64bfea75ec0a72b9",
   "source_url": "https://arxiv.org/abs/2510.01239",
-  "status": "ready",
+  "status": "superseded",
   "title": "CIFLEX: Contextual Instruction Flow for Sub-task Execution in Multi-Turn Interactions with a Single On-Device LLM",
   "type": "research",
   "venue": "Conference on Empirical Methods in Natural Language Processing",
   "workflow_version": 10,
-  "year": 2025
+  "year": 2025,
+  "superseded_at": "2026-11-30T22:38:19+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/08-edge-on-device-llm-systems/2025-2510.01239-ciflex-contextual-instruction-flow-for-sub-task-execution-in-multi-turn-.md",
+  "represented_canonical_id": "arXiv:2510.01239",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }
