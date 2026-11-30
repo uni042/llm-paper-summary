@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（949本）
+## 自動生成の論文一覧（950本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -319,6 +319,10 @@
 - **2026-05 · [Tensor Cache: Eviction-conditioned Associative Memory for Transformers](2026-2605.22884-tensor-cache-eviction-conditioned-associative-memory-for-transformers.md)**  
   実装：[✓](https://github.com/kswain98/tensor-cache) ・ リポジトリ内被引用：1  
   長文脈や同時要求数が増えるほどキャッシュの占有量が増え、GPUメモリ容量と帯域を圧迫する。学習可能なゲートでL1の局所注意出力とL2の読出しを融合することで、固定容量を保ちながら窓外の情報を予測へ戻す。
+
+- **2026-05 · [Dynamic Prompt Compression for Efficient Inference of Large Language Models](2026-2504.11004-dynamic-prompt-compression-for-efficient-inference-of-large-language-mod.md)**  
+  実装：[✓](https://github.com/Fhujinwu/DCP) ・ リポジトリ内被引用：1  
+  プロンプト圧縮をマルコフ決定過程として逐次決定化し、黒箱モデルなしで学習できる報酬とカリキュラム学習で、課題非依存に最大12.9倍の圧縮と性能維持を両立した方式LLM-DCP。
 
 - **2026-05 · [ConQuR: Corner Aligned Activation Quantization via Optimized Rotations for LLMs](2026-2605.10793-conqur-corner-aligned-activation-quantization-via-optimized-rotations-fo.md)**  
   実装：✓ ・ リポジトリ内被引用：1  

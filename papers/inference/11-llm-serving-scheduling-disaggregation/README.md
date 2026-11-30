@@ -3,7 +3,7 @@
 複数requestを複数GPU / nodeで処理するLLM servingについて、request順、batch、prefill / decodeのGPU配分、KV再利用・転送、request移動などを調整し、latencyとresource効率を改善する研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（726本）
+## 自動生成の論文一覧（727本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/11-llm-serving-scheduling-disaggregation/)
 
@@ -1325,6 +1325,10 @@
 - **2026-07 · [FinCacheServe: Dependency-Consistent Answer Reuse for Cost-Efficient RAG Serving over Mutable Enterprise Documents](2026-2607.26076-fincacheserve-dependency-consistent-answer-reuse-for-cost-efficient-rag-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   生成済み回答を企業意図と文書版・証拠指紋・道具指紋で守る回答キャッシュにより、更新に弱い再利用を避けながらホスト型7BトレースでLLM呼出しの53.27パーセントを省き、依存関係の古い出力は観測ゼロだった。
+
+- **2026-07 · [EQUIP: EQUivariant preserving In-Place updates for Efficient Token Pruning](2026-803a421d69c6-equip-equivariant-preserving-in-place-updates-for-efficient-token-prunin.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  トークン枝刈りのKV詰め直しコピーとRoPE再計算を、注意の置換同変性を利用したインプレース更新と位置の再索引で消し、精度を完全一致させたままStreamingLLM比で最大で幾何平均1.62倍（CPU）に高速化したEQUIP。
 
 - **2026-07 · [DumpsterCluster: From Dumpster Diving to Serving LLaMA-70B on $60 GPUs](2026-2608.14614-dumpstercluster-from-dumpster-diving-to-serving-llama-70b-on-60-gpus.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -2821,7 +2825,7 @@
 ### 4年前（2022-12〜2023-11）
 
 - **2023-09 · [Efficient Memory Management for Large Language Model Serving with PagedAttention](2023-2309.06180-vllm-pagedattention-efficient-memory-management.md)**  
-  実装：[✓](https://github.com/vllm-project/vllm) ・ リポジトリ内被引用：2090  
+  実装：[✓](https://github.com/vllm-project/vllm) ・ リポジトリ内被引用：2091  
   vLLMは、要求ごとに大きな連続領域を予約していたKVキャッシュを固定長ブロックへ分解し、論理的な並びとGPU上の物理配置を分離する。必要なブロックだけ動的に割り当て、同じ接頭辞のKVを共有することで、限られたGPUメモリへより多くの要求を同時に載せる。
 
 - **2023-11 · [Splitwise: Efficient Generative LLM Inference Using Phase Splitting](2023-2311.18677-splitwise-efficient-generative-llm-inference-phase-splitting.md)**  

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "c179a7a9738d620654f8f8123db0635210fa5be4",
+  "base_commit": "a7a3d6ed5c762e9be00b082586d27d169ac7b17f",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -2181,11 +2181,16 @@
     "2026-74b48e33dfa6-greenscheduler-coordinated-two-tier-energy-optimization-for-disaggregated-llm-serving.json",
     "2026-7c3882fcb8c1-pruneprivytune-accelerating-language-models-with-pruning-and-differentially-private-fine-tuning.json",
     "2026-7eea80f9c804-bros-efficient-llm-serving-on-hybrid-real-time-and-best-effort-requests.json",
+    "2026-803a421d69c6-equip-equivariant-preserving-in-place-updates-for-efficient-token-pruning.json",
     "2026-821af81d8bc3-iroknight-ownership-preserving-neural-acceleration-for-inference-serving.json",
+    "2026-89a53a9cb4d9-adaptive-voco-complexity-aware-visual-token-compression-for-vision-language-models.json",
     "2026-8d428e79f81e-hardware-characterization-of-diffusion-vs-autoregressive-language-model-inference-compute-vs-memory-bottlenecks.json",
     "2026-93feb35fa88e-energy-efficient-and-dequantization-free-quantization-of-llms-a-spiking-neural-network-approach-to-salient-value-mitigat.json",
+    "2026-94e411011e26-dynamic-prompt-compression-for-efficient-inference-of-large-language-models.json",
     "2026-97023514dc43-ecm-enhancing-compressibility-of-quantized-vision-encoder-and-llm-for-large-vision-language-models.json",
+    "2026-9bfab6778a82-inference-perf-a-benchmarking-tool-for-genai-inference.json",
     "2026-a2b6831ca639-gcpt-gradient-aware-clustering-method-for-efficient-post-training-quantization-in-large-neural-networks.json",
+    "2026-acb7a0c83c9d-efficient-low-precision-gemm-on-ascend-npu-hgemm-s-synergy-of-pipeline-scheduling-tiling-and-memory-optimization.json",
     "2026-b05762d80b35-gradient-enhancement-task-aware-post-training-quantization.json",
     "2026-be7fa99be335-interaction-effects-in-hybrid-compression-of-small-language-models.json",
     "2026-c303fad14871-latentllm-activation-aware-transform-to-multi-head-latent-attention.json",
@@ -60344,6 +60349,51 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "DOI:10.18653/v1/2026.acl-long.1210": {
+      "order": [
+        "2026-11-30T08:30:46+00:00",
+        "2026-803a421d69c6-equip-equivariant-preserving-in-place-updates-for-efficient-token-pruning.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.1109/icassp55912.2026.11465113": {
+      "order": [
+        "2026-11-30T08:31:41+00:00",
+        "2026-89a53a9cb4d9-adaptive-voco-complexity-aware-visual-token-compression-for-vision-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.1109/TKDE.2026.3669558": {
+      "order": [
+        "2026-11-30T08:32:35+00:00",
+        "2026-94e411011e26-dynamic-prompt-compression-for-efficient-inference-of-large-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.21105/joss.10314": {
+      "order": [
+        "2026-11-30T08:33:27+00:00",
+        "2026-9bfab6778a82-inference-perf-a-benchmarking-tool-for-genai-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.3390/computers15010039": {
+      "order": [
+        "2026-11-30T08:34:21+00:00",
+        "2026-acb7a0c83c9d-efficient-low-precision-gemm-on-ascend-npu-hgemm-s-synergy-of-pipeline-scheduling-tiling-and-memory-optimization.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -75620,6 +75670,21 @@
     "doi:10.5753/sbrc.2026.19707": [
       "papers/inference/99-other-inference-systems/2026-71e90816e2bd-melhorando-a-efici-ncia-energ-tica-na-execu-o-de-llms-via-controle-de-po.md",
       "papers/inference/99-other-inference-systems/2026-71e90816e2bd-melhorando-a-efici-ncia-energ-tica-na-execu-o-de-llms-via-controle-de-po.md"
+    ],
+    "doi:10.18653/v1/2026.acl-long.1210": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-803a421d69c6-equip-equivariant-preserving-in-place-updates-for-efficient-token-prunin.md"
+    ],
+    "doi:10.1109/icassp55912.2026.11465113": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2512.18496-adaptive-voco-complexity-aware-visual-token-compression-for-vision-langu.md"
+    ],
+    "doi:10.1109/tkde.2026.3669558": [
+      "papers/inference/99-other-inference-systems/2026-2504.11004-dynamic-prompt-compression-for-efficient-inference-of-large-language-mod.md"
+    ],
+    "doi:10.21105/joss.10314": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-9bfab6778a82-inference-perf-a-benchmarking-tool-for-genai-inference.md"
+    ],
+    "doi:10.3390/computers15010039": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-acb7a0c83c9d-efficient-low-precision-gemm-on-ascend-npu-hgemm-s-synergy-of-pipeline-s.md"
     ]
   }
 }

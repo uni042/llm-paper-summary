@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（332本）
+## 自動生成の論文一覧（335本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -75,6 +75,10 @@
 - **2026-05 · [When NPUs Are Not Always Faster: A Stage-Level Analysis of Mobile LLM Inference](2026-2605.27435-when-npus-are-not-always-faster-a-stage-level-analysis-of-mobile-llm-inf.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   携帯端末でニューラル処理装置が常に速いわけではないことを段階別に実測し、入力処理では中央処理装置が最大1.6倍速く、逐次生成の実効加速も1.05から1.20倍にとどまり、全面任せでは電力が最大51パーセント増えることを示した。
+
+- **2026-05 · [Adaptive-VoCo: Complexity-Aware Visual Token Compression for Vision-Language Models](2026-2512.18496-adaptive-voco-complexity-aware-visual-token-compression-for-vision-langu.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  視覚トークン圧縮の固定レートを、画像の複雑さを統計量から推定するレート予測器で入力適応化する適応的-VoCo。7ベンチマークの性能保持率を固定レートの81.0%から89.3%へ高め、単純な画像ほど少ないトークンで推論する。
 
 - **2026-04 · [Reasoning Language Model Inference Serving Unveiled: An Empirical Study](2025-2510.18672-reasoning-language-model-inference-serving-unveiled.md)**  
   実装：[✓](https://github.com/lqinfdim/RLMServing) ・ リポジトリ内被引用：2  
@@ -546,6 +550,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   MoEの融合カーネル・4/8ビット量子化・グラフコンパイルを単体とE2Eで測定し、局所高速化が起動律速や品質へどう波及するかを分解して、置換可能な最適化の限界を明らかにする研究。
 
+- **2026-08 · [Inference Perf: A Benchmarking Tool for GenAI Inference](2026-9bfab6778a82-inference-perf-a-benchmarking-tool-for-genai-inference.md)**  
+  実装：[✓](https://github.com/kubernetes-sigs/inference-perf) ・ リポジトリ内被引用：0  
+  モデルサーバー非依存に生成AI推論を測る標準ベンチマークInference Perfの設計と指標体系。複数プロセス負荷生成で10k要求/秒超、標準指標の定義統一、トレース再生と複数ターン対話の再現で、本番規模のサービング比較を可能にする。
+
 - **2026-08 · [Elbow-Based MoE Routing: A Training-Free Inference Time Plugin for Expert Selection](2026-2608.04401-elbow-based-moe-routing-a-training-free-inference-time-plugin-for-expert.md)**  
   実装：[✓](https://github.com/rpan188/elbow-routing) ・ リポジトリ内被引用：0  
   ルータ確率の降順曲線の肘を検出してトークンごとにエキスパート数を決める再学習不要の推論時プラグインで、OLMoEの6ベンチマークで精度を0.33ポイント以内に保ちながら平均遅延を5.3%削減したMoEルーティング方式。
@@ -918,6 +926,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   反省トークンの地点で探査文字列への続きのエントロピーを測り、確信が十分なら思考を打ち切って応答段階へ移す学習不要の適応的打ち切りで、小規模な推論モデルのトークンを最大約40%削りながら精度をほぼ保つ方式。
 
+- **2026-01 · [Efficient Low-Precision GEMM on Ascend NPU: HGEMM's Synergy of Pipeline Scheduling, Tiling, and Memory Optimization](2026-acb7a0c83c9d-efficient-low-precision-gemm-on-ascend-npu-hgemm-s-synergy-of-pipeline-s.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  Ascend NPUのCubeとVectorの分離が招く転送と遊休を、二重ストリームのパイプライン、形適応タイリング、ShuffleK、SplitKで解消する半精度GEMMで、CATLASS比で平均3.56倍、利用率90%超を実測した研究。
+
 - **2025-12 · [Viability and Performance of a Private LLM Server for SMBs: A Benchmark Analysis of Qwen3-30B on Consumer-Grade Hardware](2025-2512.23029-viability-and-performance-of-a-private-llm-server-for-smbs-a-benchmark-a.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   RTX 5090を1基使う自社サーバーで量子化Qwen3-30Bを実測した分析研究。品質はMMLU83パーセントでクラウドに近い一方、同時利用が増えると1人あたり効率が急落し、実用範囲は軽い同時利用に限られることを示す。
@@ -953,7 +965,7 @@
   この研究は、推論時の計算量を思考連鎖（chain-of-thought; CoT）の出力トークン数ではなく、モデル内部の反復深さで増やす。入力を処理するprelude、共有されるrecurrent core、出力を作るcodaにTransformerを分け、coreを推論時に何回でも反復する。
 
 - **2025-01 · [LLaVA-Mini: Efficient Image and Video Large Multimodal Models with One Vision Token](2025-2501.03895-llava-mini-efficient-image-and-video-large-multimodal-models-with-one-vi.md)**  
-  実装：[✓](https://github.com/ictnlp/LLaVA-Mini) ・ リポジトリ内被引用：40  
+  実装：[✓](https://github.com/ictnlp/LLaVA-Mini) ・ リポジトリ内被引用：41  
   画像を1枚だけ扱う場合でも自己注意と中間活性の負荷が増え、動画ではフレーム数にほぼ比例して言語モデルの文脈が膨らむ。別の学習可能なクエリを使った圧縮器が、言語モデルへ渡す視覚トークンを最少1個にする。
 
 - **2025-05 · [ServeGen: Workload Characterization and Generation of Large Language Model Serving in Production](2026-2505.09999-servegen-workload-characterization-and-generation-of-large-language-mode.md)**  
