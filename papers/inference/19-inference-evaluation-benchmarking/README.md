@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（328本）
+## 自動生成の論文一覧（331本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -542,6 +542,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   MoEの融合カーネル・4/8ビット量子化・グラフコンパイルを単体とE2Eで測定し、局所高速化が起動律速や品質へどう波及するかを分解して、置換可能な最適化の限界を明らかにする研究。
 
+- **2026-08 · [Elbow-Based MoE Routing: A Training-Free Inference Time Plugin for Expert Selection](2026-2608.04401-elbow-based-moe-routing-a-training-free-inference-time-plugin-for-expert.md)**  
+  実装：[✓](https://github.com/rpan188/elbow-routing) ・ リポジトリ内被引用：0  
+  ルータ確率の降順曲線の肘を検出してトークンごとにエキスパート数を決める再学習不要の推論時プラグインで、OLMoEの6ベンチマークで精度を0.33ポイント以内に保ちながら平均遅延を5.3%削減したMoEルーティング方式。
+
 - **2026-08 · [Dynamic Resolution Routing for Efficient Egocentric Grounding](2026-2608.01638-dynamic-resolution-routing-for-efficient-egocentric-grounding.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   低解像度画像で対象らしい場所を予測し、選ばれたパッチだけを高解像度で符号化して低解像度文脈へ順序を保って差し込む解像度ルーティングで、視覚トークンを最大67パーセント減らしながら全解像度性能の86.4パーセントを保ち、枝刈り方式より最大1.66倍速くする。
@@ -549,6 +553,10 @@
 - **2026-08 · [DRLM: Deep Reinforcement Learning-Based LLM Query Orchestration in Edge Environments](2026-2609.00442-drlm-deep-reinforcement-learning-based-llm-query-orchestration-in-edge-e.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   クエリの意味分類に基づく品質推定と特徴ベースの遅延予測を、装置の負荷状態とともに因子化PPOへ入力し、エッジ上のモデル・装置・量子化の割当てをクエリごとに決めるLLMオーケストレーション。遅延最大51パーセント減と引き換えに正解率は最大8パーセント低下する。
+
+- **2026-08 · [DIVE: Dynamic Iterative Visual Evidence Construction for Efficient Vision-Language Models](2026-2608.04496-dive-dynamic-iterative-visual-evidence-construction-for-efficient-vision.md)**  
+  実装：[✓](https://github.com/Zhong-Chenchen/DIVE) ・ リポジトリ内被引用：0  
+  視覚トークンの枝刈りを、残差を更新しながら証拠を1つずつ選ぶ動的な構築として行い、既に残した証拠と重なるトークンの価値を割り引くことで、88.9%の視覚トークン削減でも性能の98.2%を保ち、プリフィルを2.26倍高速化した学習なしの手法。
 
 - **2026-08 · [Diagnose Before You Compress: Prediction-Independent Bottleneck Witness Refinement for LLM Serving Traces](2026-2608.00423-bottleneck-preserving-witnessing.md)**  
   実装：[✓](https://github.com/llmllmllm/BPW) ・ リポジトリ内被引用：0  
@@ -565,6 +573,10 @@
 - **2026-08 · [Beyond Accuracy: Auditing Spatial Provenance in Visual Token Pruning for OCR-Critical MLLM Inference](2026-2608.00077-beyond-accuracy-auditing-spatial-provenance-in-visual-token-pruning-for-.md)**  
   実装：[✓](https://github.com/SouthWinter/spatial-provenance-audit) ・ リポジトリ内被引用：0  
   視覚トークンを間引けば言語モデル側の事前計算（プリフィル）とその作業用メモリを削減できるが、単に「保持率30%で正答率がほぼ同じ」という評価には穴がある。さらにトークンを統合する手法については、統合出力の出自集合と、代表位置で局所的に追跡できる範囲を区別する。
+
+- **2026-08 · [An AI4AI Framework for Visual Token Pruning](2026-2608.07193-an-ai4ai-framework-for-visual-token-pruning.md)**  
+  実装：[✓](https://github.com/AIM-ResearchLab/AutoPrune) ・ リポジトリ内被引用：0  
+  視覚トークン枝刈りの方針を、131個の原子を持つ専用言語の上で強い基本方針への残差修正として表し、大規模言語モデルに自動探索させることで、94.4%のトークン削減でも性能の99%以上を保ち、プリフィル遅延を6.4倍下げる方針を得た自動設計の枠組み。
 
 - **2026-07 · [X-Router: Decoupling Knowledge and Reasoning for Cost-Effective LLM Inference](2026-84e681c2c88f-x-router-decoupling-knowledge-and-reasoning-for-cost-effective-llm-infer.md)**  
   実装：[✓](https://github.com/718shame/X-router) ・ リポジトリ内被引用：0  

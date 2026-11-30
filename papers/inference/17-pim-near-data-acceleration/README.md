@@ -24,7 +24,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（47本）
+## 自動生成の論文一覧（48本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/17-pim-near-data-acceleration/)
 
@@ -74,6 +74,10 @@
 - **2026-08 · [Rethinking Unified Memory for NPU-PIM Systems: Dual-View Memory for Dynamic Inference of LLM](2026-2608.06989-dual-view-memory-npu-pim.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   NPU/PIMで共有する物理配置と各デバイスが見る論理配置を分離し、実行時の演算特性に応じて実行先を切り替えても帯域を落とさない統合メモリ方式。
+
+- **2026-08 · [On Design Principles for Efficient Heterogeneous DRAM-PIM-GPU Systems](2026-2608.04169-on-design-principles-for-efficient-heterogeneous-dram-pim-gpu-systems.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  DRAM-PIMとGPUの異種システムを静的電力込みで評価し、動的電力だけでは効率を最大3.85倍過大評価すること、チャネル数と階層配分の決め方、配置改善の上限が5.6%であることを示した設計原則の研究。
 
 - **2026-08 · [NOVA: Technology-Architecture Co-Design of Near-Memory Processing for Attention-SSM-MoE Hybrid LLM Inference](2026-2608.22613-nova-technology-architecture-co-design-near-memory-hybrid-llm-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
