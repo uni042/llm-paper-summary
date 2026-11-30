@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（946本）
+## 自動生成の論文一覧（949本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -375,6 +375,10 @@
 - **2026-03 · [TIDE: Token-Informed Depth Execution for Per-Token Early Exit in LLM Inference](2026-2603.21365-tide-token-informed-depth-execution-for-per-token-early-exit-in-llm-infe.md)**  
   実装：[✓](https://github.com/RightNow-AI/TIDE) ・ リポジトリ内被引用：1  
   TIDE（Token-Informed Depth Execution）は、学習済み大規模言語モデル（LLM）の中間層における隠れ状態が最終層の表現へ近づいたかを、後付けの小規模な二値分類器で判定する方式である。元の言語モデルの重みを変更せず、約2,000件のWikiText-103文による較正をA100上で約170秒で実行できる点が実装上の特徴である。
+
+- **2026-03 · [RetroLM: Retrieval-Augmented KVs for Long-Context Processing](2026-2502.11444-retrolm-retrieval-augmented-kvs-for-long-context-processing.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  検索拡張をテキストではなくKVキャッシュのページ単位で行い、ブックマークトークンの表現で重要ページを検索する学習可能な検索器と、疎なKVへの適応訓練で、KV予算2Kでも全注意を上回る長文脈処理を実現したRetroLM。
 
 - **2026-03 · [Multi-Head Low-Rank Attention](2026-2603.02188-multi-head-low-rank-attention.md)**  
   実装：[✓](https://github.com/SongtaoLiu0823/MLRA) ・ リポジトリ内被引用：1  
@@ -1410,6 +1414,10 @@
   実装：[✓](https://github.com/arunv3rma/MeMo) ・ リポジトリ内被引用：0  
   従来の検索拡張生成（RAG）は質問ごとに検索索引から文書を取得するため、検索雑音、複数文書にまたがる関係の取りこぼし、長い引用文脈の投入が問題になる。MeMoは、知識を記憶する小型モデルと、推論・回答を担当する凍結モデルを分離する。
 
+- **2026-05 · [Melhorando a Eficiência Energética na Execução de LLMs via Controle de Potência de GPUs Orientado por SLAs](2026-71e90816e2bd-melhorando-a-efici-ncia-energ-tica-na-execu-o-de-llms-via-controle-de-po.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  SLA違反とGPUテレメトリに応じて電力上限を乗算増加・加算減少とスナップで動かすGPU電力制御。8×H200実機で、固定上限が高負荷でSLAを割る条件でも動的制御はエネルギーを基準未満に抑えつつSLAを維持した。
+
 - **2026-05 · [LocateAnything: Fast and High-Quality Vision-Language Grounding with Parallel Box Decoding](2026-2605.27365-locateanything-fast-and-high-quality-vision-language-grounding-with-para.md)**  
   実装：[✓](https://github.com/NVlabs/Eagle/tree/main/Embodied) ・ リポジトリ内被引用：0  
   各矩形を、四つの量子化座標と構造トークンからなる長さ6のブロックで表し、ブロック内部は同時に予測する。
@@ -1657,6 +1665,10 @@
 - **2026-03 · [The 1/W Law: An Analytical Study of Context-Length Routing Topology and GPU Generation Gains for LLM Inference Energy Efficiency](2026-2603.17280-the-1-w-law-an-analytical-study-of-context-length-routing-topology-and-g.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   文脈窓が2倍になるとワットあたりトークンが半分になる1/W則を解析的に導き、文脈長ルーティングがGPU世代交代より大きな省エネ手段であり、両者の利得が乗算で重なることを示す分析研究。
+
+- **2026-03 · [SMIDT: High-Performance Inference Framework for MoE Models with Dynamic Top-K Routing](2026-54f7280fdcf0-smidt-high-performance-inference-framework-for-moe-models-with-dynamic-t.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  動的Top-Kルーティングで層ごとに変わるMoEの計算量を、モジュール単位のパイプライン分割、余剰メモリを使うエキスパート複製DPMoE、二分探索と動的計画法による並列構成の自動探索で均し、手作業調整比で最大3.13倍のスループットを得たMoE推論フレームワークSMIDT。
 
 - **2026-03 · [SecDTD: Dynamic Token Drop for Secure Transformers Inference](2026-2603.13670-secdtd-dynamic-token-drop-for-secure-transformers-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

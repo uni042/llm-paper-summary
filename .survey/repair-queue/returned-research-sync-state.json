@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "2d802a04671e22ea5d9e195ffe4cc581ab097e84",
+  "base_commit": "4de33b778dea7348b1fb82928c4048b66493d361",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -2159,6 +2159,8 @@
     "2026-2611.34630-a-differential-computing-accelerator-for-llm-inference-leveraging-bit-slice-transition-sparsity.json",
     "2026-2611.34776-dfly2-turbocharging-long-context-speculative-decoding-by-sharing-the-target-s-sparsity.json",
     "2026-2b611e85a822-layer-wise-heterogeneity-guided-heterogeneous-pruning-an-llm-compression-method.json",
+    "2026-2bee00e318cb-lodar-layered-optimization-for-distributed-adaptive-llm-routing.json",
+    "2026-2f321a2441b0-streamlining-long-chain-reasoning-via-differentiable-hierarchical-fusion.json",
     "2026-30a04bed718a-learning-to-compress-energy-aware-large-language-model-serving-via-adaptive-kv-caching.json",
     "2026-30f6425d9933-lightweight-haar-wavelet-subband-pruning-for-llms.json",
     "2026-3d4df1e5f969-leaf-a-low-latency-evaluation-architecture-for-feedforward-block-in-privacy-preserving-transformer-inference.json",
@@ -2166,12 +2168,15 @@
     "2026-4fa7ab93c4a9-simserving-native-execution-simulation-for-evolution-resilient-llm-serving-configuration-tuning.json",
     "2026-5223769ccd56-tensor-program-superoptimization-through-cost-guided-symbolic-program-synthesis.json",
     "2026-53bf172d8ba2-orion-a-collaborative-edge-inference-framework-for-large-language-models-processing-multi-sensor-data-in-uav-swarms.json",
+    "2026-54f7280fdcf0-smidt-high-performance-inference-framework-for-moe-models-with-dynamic-top-k-routing.json",
+    "2026-56cf0d90a61e-retrolm-retrieval-augmented-kvs-for-long-context-processing.json",
     "2026-61064d66f56b-plug-and-play-kv-cache-reuse-for-low-latency-retrieval-augmented-generation.json",
     "2026-6489368bb8a1-an-empirical-study-of-llm-serving-in-confidential-gpus.json",
     "2026-6929b899bc4d-meso-memory-efficient-speculative-offloading-for-large-language-model-inference.json",
     "2026-6dab97b83788-formal-schedulability-analysis-for-llm-inference-ttft-and-tbt-deadline-guarantees-via-response-time-theory.json",
     "2026-6e8bb6985b9f-sprint-scalable-secure-differentially-private-inference-for-transformers.json",
     "2026-7076e1d844a5-a-comparative-study-of-kv-cache-quantisation-methods-for-large-language-model-inference.json",
+    "2026-71e90816e2bd-melhorando-a-eficiencia-energetica-na-execucao-de-llms-via-controle-de-potencia-de-gpus-orientado-por-slas.json",
     "2026-740889701e27-a-survey-of-quantization-in-llm-unlocking-potential-hardware-efficiency.json",
     "2026-74b48e33dfa6-greenscheduler-coordinated-two-tier-energy-optimization-for-disaggregated-llm-serving.json",
     "2026-7c3882fcb8c1-pruneprivytune-accelerating-language-models-with-pruning-and-differentially-private-fine-tuning.json",
@@ -60294,6 +60299,51 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "DOI:10.1007/s44443-026-01343-9": {
+      "order": [
+        "2026-11-30T08:19:01+00:00",
+        "2026-2bee00e318cb-lodar-layered-optimization-for-distributed-adaptive-llm-routing.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.24963/ijcai.2026/635": {
+      "order": [
+        "2026-11-30T08:20:44+00:00",
+        "2026-2f321a2441b0-streamlining-long-chain-reasoning-via-differentiable-hierarchical-fusion.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.1609/aaai.v40i27.39403": {
+      "order": [
+        "2026-11-30T08:22:26+00:00",
+        "2026-54f7280fdcf0-smidt-high-performance-inference-framework-for-moe-models-with-dynamic-top-k-routing.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.1609/aaai.v40i38.40511": {
+      "order": [
+        "2026-11-30T08:24:09+00:00",
+        "2026-56cf0d90a61e-retrolm-retrieval-augmented-kvs-for-long-context-processing.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.5753/sbrc.2026.19707": {
+      "order": [
+        "2026-11-30T08:25:52+00:00",
+        "2026-71e90816e2bd-melhorando-a-eficiencia-energetica-na-execucao-de-llms-via-controle-de-potencia-de-gpus-orientado-por-slas.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -75550,6 +75600,21 @@
     "arxiv:2610.21810": [
       "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2610.21810-n-gram-memories-at-two-bits-quantizing-lookup-tables-in-large-language-m.md",
       "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2610.21810-n-gram-memories-at-two-bits-quantizing-lookup-tables-in-large-language-m.md"
+    ],
+    "doi:10.1007/s44443-026-01343-9": [
+      "papers/inference/15-inference-simulation-emulation/2026-2bee00e318cb-lodar-layered-optimization-for-distributed-adaptive-llm-routing.md"
+    ],
+    "doi:10.24963/ijcai.2026/635": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2f321a2441b0-streamlining-long-chain-reasoning-via-differentiable-hierarchical-fusion.md"
+    ],
+    "doi:10.1609/aaai.v40i27.39403": [
+      "papers/inference/99-other-inference-systems/2026-54f7280fdcf0-smidt-high-performance-inference-framework-for-moe-models-with-dynamic-t.md"
+    ],
+    "doi:10.1609/aaai.v40i38.40511": [
+      "papers/inference/99-other-inference-systems/2026-2502.11444-retrolm-retrieval-augmented-kvs-for-long-context-processing.md"
+    ],
+    "doi:10.5753/sbrc.2026.19707": [
+      "papers/inference/99-other-inference-systems/2026-71e90816e2bd-melhorando-a-efici-ncia-energ-tica-na-execu-o-de-llms-via-controle-de-po.md"
     ]
   }
 }

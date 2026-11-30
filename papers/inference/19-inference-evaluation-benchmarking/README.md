@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（331本）
+## 自動生成の論文一覧（332本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -409,6 +409,10 @@
 - **2026-09 · [Task-Oriented Key-Layer KV Communication for Efficient Latent Multi-Agent Collaboration](2026-2610.08820-task-oriented-key-layer-kv-communication-for-efficient-latent-multi-agen.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   マルチエージェント潜在通信で、受信側の推論軌跡の歪みが最小になる単一層のKVキャッシュだけを送り、同じ層から潜在推論を始める学習不要の枠組みKITE。全層通信比で通信量28〜36倍削減、最大3倍高速化、精度は最大23.3ポイント向上した。
+
+- **2026-09 · [Streamlining Long-Chain Reasoning via Differentiable Hierarchical Fusion](2026-2f321a2441b0-streamlining-long-chain-reasoning-via-differentiable-hierarchical-fusion.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  推論モデルとベースモデルの重み融合係数を、層別係数と注意・MLP別の層内係数へ分解して勾配降下で学ぶDHFにより、応答長を55%削りながら既存融合手法より精度を2.8〜6%上回る融合モデルを作る方式。
 
 - **2026-09 · [STAR-Pro: Stage-Wise Token Adaptive Reduction with Progressive Refinement for Efficient Large Vision-Language Models](2026-2609.05916-star-pro-stage-wise-token-adaptive-reduction-with-progressive-refinement.md)**  
   実装：[✓](https://github.com/EasonAI-5589/starpro) ・ リポジトリ内被引用：0  
