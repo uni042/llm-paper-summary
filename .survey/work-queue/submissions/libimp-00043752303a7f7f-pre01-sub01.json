@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Numerical Optimizations for Weighted Low-rank Estimation on Language Models",
+      "source_url": "https://arxiv.org/abs/2211.09718",
+      "year": 2022,
+      "published": "2022-11-02",
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "citation_count": 25,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Singular value decomposition (SVD) is one of the most popular compression methods that approximate a target matrix with smaller matrices. However, standard SVD treats the parameters within the matrix with equal importance, which is a simple but unrealistic assumption. The parameters of a trained neural network model may affect the task performance unevenly, which suggests non-equal importance among the parameters. Compared to SVD, the decomposition method aware of parameter importance is the more practical choice in real cases. Unlike standard SVD, weighed value decomposition is a non-convex optimization problem that lacks a closed-form solution. We systematically investigated multiple optimization strategies to tackle the problem and examined our method by compressing Transformer-based language models.Further, we designed a metric to predict when the SVD may introduce a significant performance drop, for which our method can be a rescue strategy.The extensive evaluations demonstrate that our method can perform better than current SOTA methods in compressing Transformer-based language models.",
+      "identifiers": [
+        "SemanticScholar:a18eab311e4d6a115bbca835885704cc74e3e687"
+      ],
+      "semantic_scholar_id": "a18eab311e4d6a115bbca835885704cc74e3e687",
+      "canonical_id": "arXiv:2211.09718",
+      "arxiv_id": "2211.09718",
+      "doi": "10.48550/arXiv.2211.09718",
+      "authors": [
+        "Ting Hua",
+        "Yen-Chang Hsu",
+        "Felicity Wang",
+        "Qiang Lou",
+        "Yi-Lin Shen",
+        "Hong-Xia Jin"
+      ],
+      "priority": 35,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 25,
+        "citation_count": 25,
+        "total": 35,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1489,
+        "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+      },
+      "reason": "要旨を確認した結果、本論文はパラメータの重要度を重み付けした低ランク近似（重み付きSVD）を非凸最適化として系統的に解き、Transformer系言語モデルの圧縮で既存手法を上回る性能と、SVDが大きく劣化する条件の予測指標を示しており、推論向けモデル圧縮へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_worklist"
+    },
+    {
+      "title": "EASTER: Learning to Split Transformers at the Edge Robustly",
+      "source_url": "https://doi.org/10.1109/TCAD.2024.3438995",
+      "year": 2024,
+      "published": "2024-11-01",
+      "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+      "citation_count": 20,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Prevalent large transformer models present significant computational challenges for resource-constrained devices at the Edge. While distributing the workload of deep learning models across multiple edge devices has been extensively studied, these works typically overlook the impact of failures of edge devices. Unpredictable failures, due to, e.g., connectivity issues or discharged batteries, can compromise the reliability of inference serving at the Edge. In this article, we introduce a novel methodology, called EASTER, designed to learn robust distribution strategies for transformer models against device failures that consider the tradeoff between robustness (i.e., maintaining model functionality against failures) and resource utilization (considering memory usage and computations). We evaluate EASTER with three representative transformers—ViT, GPT-2, and Vicuna—under device failures. Our results demonstrate EASTER’s efficiency in memory usage, and possible end-to-end latency improvement for inference across multiple edge devices while preserving model accuracy as much as possible under device failures.",
+      "identifiers": [
+        "SemanticScholar:ec7168fef7e3d5920d756361bbf0cd7328a46fb7"
+      ],
+      "semantic_scholar_id": "ec7168fef7e3d5920d756361bbf0cd7328a46fb7",
+      "doi": "10.1109/TCAD.2024.3438995",
+      "canonical_id": "DOI:10.1109/TCAD.2024.3438995",
+      "authors": [
+        "Xiao-Tian Guo",
+        "Quan Jiang",
+        "Y. Shen",
+        "A. Pimentel",
+        "T. Stefanov"
+      ],
+      "priority": 20,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 20,
+        "citation_count": 20,
+        "total": 20,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 759,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文EASTERはエッジデバイス障害時にも推論サービングを継続できるよう、メモリ使用量と計算量を考慮してTransformerモデルの分割配置戦略を学習する手法であり、ViT・GPT-2・Vicunaで推論のエンドツーエンド遅延改善を示すエッジ分散推論の機構へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_worklist"
+    },
+    {
+      "title": "Knowledge Distillation of Russian Language Models with Reduction of Vocabulary",
+      "source_url": "https://arxiv.org/abs/2205.02340",
+      "year": 2022,
+      "published": "2022-05-04",
+      "venue": "Computational Linguistics and Intellectual Technologies",
+      "citation_count": 13,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Today, transformer language models serve as a core component for majority of natural language processing tasks. Industrial application of such models requires minimization of computation time and memory footprint. Knowledge distillation is one of approaches to address this goal. Existing methods in this field are mainly focused on reducing the number of layers or dimension of embeddings/hidden representations. Alternative option is to reduce the number of tokens in vocabulary and therefore the embeddings matrix of the student model. The main problem with vocabulary minimization is mismatch between input sequences and output class distributions of a teacher and a student models. As a result, it is impossible to directly apply KL-based knowledge distillation. We propose two simple yet effective alignment techniques to make knowledge distillation to the students with reduced vocabulary. Evaluation of distilled models on a number of common benchmarks for Russian such as Russian SuperGLUE, SberQuAD, RuSentiment, ParaPhaser, Collection-3 demonstrated that our techniques allow to achieve compression from 17× to 49×, while maintaining quality of 1.7× compressed student with the full-sized vocabulary, but reduced number of Transformer layers only. We make our code and distilled models available.",
+      "identifiers": [
+        "SemanticScholar:f019c76f90f1a822351d76d317339f4c7bb8da06"
+      ],
+      "semantic_scholar_id": "f019c76f90f1a822351d76d317339f4c7bb8da06",
+      "canonical_id": "arXiv:2205.02340",
+      "arxiv_id": "2205.02340",
+      "doi": "10.48550/arXiv.2205.02340",
+      "authors": [
+        "Алина Алексеевна Колесникова",
+        "Yuri Kuratov",
+        "Vasily Konovalov",
+        "M. Burtsev"
+      ],
+      "priority": 13,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 13,
+        "citation_count": 13,
+        "total": 13,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1671,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文は産業応用での計算時間とメモリフットプリント削減を目的に、語彙を削減した学生モデルへの知識蒸留を可能にする2つのアライメント手法を提案し、17〜49倍の圧縮を示しており、より小さいモデルをデプロイする推論向け圧縮へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_worklist"
+    },
+    {
+      "title": "Active Prompt Caching in Edge Networks for Generative AI and LLMs: An RL-Based Approach",
+      "source_url": "https://doi.org/10.1109/WCNC61545.2025.10978306",
+      "year": 2025,
+      "published": "2025-03-24",
+      "venue": "IEEE Wireless Communications and Networking Conference",
+      "citation_count": 5,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Generative AI (GAI) and Large Language Models (LLMs) have revolutionized natural language processing and content creation. However, their significant computational demands during inference often require cloud servers, which are currently the only viable option for handling complex multi-modal models like GPT-4. The inherent complexity of these models increases latency, posing challenges even within cloud environments. Furthermore, cloud reliance brings other challenges, including high bandwidth consumption to transfer diverse data types. Worse, in personalized GAI applications like virtual assistants, similar prompts frequently occur, causing redundant transmission and computation of replies, which further increases overhead. Accelerating the inference of multi-modal systems is, therefore, critical in artificial intelligence. In this paper, we aim to improve the inference efficiency through prompt caching; if a current prompt is semantically similar to a previous one, the system can reuse the earlier response without invoking the model again. We leverage collaborative edge computing to cache popular replies and store their request embeddings. New prompts are locally processed to extract embeddings, with their qualities determined by the resources available on edge servers. Our problem is formulated as an optimization to manage offloading decisions for GAI tasks, aiming to avoid cloud inferences and minimize latency while maximizing reply quality. Given its non-convex nature, we propose to solve it via Block Successive Upper Bound Minimization (BSUM). Reinforcement learning is employed to actively pre-cache prompts, tackling the complexity of unknown prompt popularity. Our approach demonstrates near-optimal performance, significantly outperforming cloud-only solutions.",
+      "identifiers": [
+        "SemanticScholar:5f80bcab934e9f7d7f53f259afafc0d7a5c70046"
+      ],
+      "semantic_scholar_id": "5f80bcab934e9f7d7f53f259afafc0d7a5c70046",
+      "doi": "10.1109/WCNC61545.2025.10978306",
+      "canonical_id": "DOI:10.1109/WCNC61545.2025.10978306",
+      "authors": [
+        "Emna Baccour",
+        "A. Erbad",
+        "Amr Mohamed",
+        "Mounir Hamdi",
+        "M. Guizani"
+      ],
+      "priority": 5,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 5,
+        "citation_count": 5,
+        "total": 5,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 616,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文は意味的に類似したプロンプトへの過去の応答を協調エッジネットワークにキャッシュし再利用することでLLM推論の遅延と冗長な伝送・計算を削減する、強化学習ベースのactive prompt cachingを提案しており、推論サービングのキャッシュ機構へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_worklist"
+    },
+    {
+      "title": "Efficient and Accurate Post-Training Sparsification of Large Language Models with Proximal Operators",
+      "source_url": "https://doi.org/10.1145/3746262.3761975",
+      "year": 2025,
+      "published": "2025-10-26",
+      "venue": "RichMediaGAI@MM",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Deploying large language models (LLMs) faces great challenges because of their massive parameters and computations. Traditional pruning methods can hardly be applied for LLMs due to their high GPU and data consumption for fine-tuning or retraining on the full dataset. In response, post-training techniques with reduced resource requirements have gained increasing popularity, as it typically does not require retraining, with certain performance degradation. In this paper, we propose an efficient and accurate post-training sparsification method using Alternating Direction Method of Multipliers (ADMM), to minimize the accuracy loss through searching pruned weights and modifying remaining weights. Based on proximal operators, ADMM can split the original pruning problem into multiple sub-problems, which are easier to solve with our derived optimal solutions. Our comprehensive experiments across various LLM families (based on transformers or state space models) and datasets demonstrate our superior performance in terms of perplexity and accuracy over SOTA baselines.",
+      "identifiers": [
+        "SemanticScholar:0826149dd323094a01b4ea0a3bf9889b296887e1"
+      ],
+      "semantic_scholar_id": "0826149dd323094a01b4ea0a3bf9889b296887e1",
+      "doi": "10.1145/3746262.3761975",
+      "canonical_id": "DOI:10.1145/3746262.3761975",
+      "authors": [
+        "Pu Zhao",
+        "D. Gunawan",
+        "Xuan Shen",
+        "Zheng Zhan",
+        "Xuehang Guo",
+        "Jun Liu",
+        "Zhenglun Kong",
+        "Yan-Zhi Wang",
+        "Gao-Wen Liu",
+        "Xue Lin"
+      ],
+      "priority": 2,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 2,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 400,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文は再学習を要しないpost-trainingスパース化をADMMと近接作用素で定式化し、枝刈りした重みの探索と残存重みの修正を交互に行ってperplexityと精度の劣化を抑えつつLLMのパラメータを削減する手法を提案しており、デプロイ時のモデル圧縮という推論向けスパース化へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_worklist"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-00043752303a",
+    "round": "libimp-00043752303a7f7f-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 5,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-00043752303a7f7f-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-00043752303a7f7f-pre01.json",
+    "receipt": "sha256:f36449eebd68f330e64a4bce61f5afabbd85f0ac6ce6c20e9bc6d2ad42638da2"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-00043752303a",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

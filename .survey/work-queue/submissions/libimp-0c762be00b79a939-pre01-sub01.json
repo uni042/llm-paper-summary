@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "DeepSeek-V3.2-Exp: Boosting Long-Context Efficiency with DeepSeek Sparse Attention",
+      "source_url": "https://www.semanticscholar.org/paper/4468e5d3429b4d5537c78994b0c7bfcab67741dd",
+      "year": null,
+      "published": null,
+      "venue": null,
+      "citation_count": 101,
+      "citation_count_source": "semantic_scholar",
+      "abstract": null,
+      "identifiers": [
+        "SemanticScholar:4468e5d3429b4d5537c78994b0c7bfcab67741dd"
+      ],
+      "semantic_scholar_id": "4468e5d3429b4d5537c78994b0c7bfcab67741dd",
+      "canonical_id": "SemanticScholar:4468e5d3429b4d5537c78994b0c7bfcab67741dd",
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 101,
+        "citation_count": 101,
+        "total": 101,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": null,
+        "matched_prestigious_venue": null
+      },
+      "reason": "一次要旨（DeepSeek公式技術報告）を確認した結果、本論文DeepSeek-V3.2-Expはlightning indexerで各クエリが参照すべきKVエントリを細粒度に選択するDeepSeek Sparse AttentionをMLA上に実装し、長文脈での学習・推論効率を品質をほぼ保ったまま大幅に改善する注意機構を提示しており、推論向けスパース注意への直接貢献があるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_worklist"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-0c762be00b79",
+    "round": "libimp-0c762be00b79a939-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-0c762be00b79a939-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-0c762be00b79a939-pre01.json",
+    "receipt": "sha256:92bfc896131c1fba3ca223c6d819e40e3e230cae3d82a26f1ded2982a31f24ca"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-0c762be00b79",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
