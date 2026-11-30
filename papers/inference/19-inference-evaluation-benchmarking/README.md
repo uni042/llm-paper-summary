@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（323本）
+## 自動生成の論文一覧（325本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -790,6 +790,10 @@
   実装：[✓](https://github.com/ZhaiYanbo/CoR) ・ リポジトリ内被引用：0  
   眠った専門エキスパートを反事実影響で起こし、総活性数を変えずに層間予算を知識層へ移すことで、事実性平均を約2ポイント上げ静的増量を上回る学習なしのルーティング是正。
 
+- **2026-03 · [When Perplexity Lies: Generation-Focused Distillation of Hybrid Sequence Models](2026-2603.26556-when-perplexity-lies-generation-focused-distillation-of-hybrid-sequence-.md)**  
+  実装：[✓](https://github.com/juankost/gen-distill) ・ リポジトリ内被引用：0  
+  Transformerから線形時間のHybrid-KDAモデルへの蒸留で、困惑度評価が生成品質の差を隠し設計選択の順位まで逆転させることを示し、生成ベース評価で選んだ蒸留レシピにより教師の86〜90%の知識系正解率を保ちつつKVキャッシュを最大75%削減した研究。
+
 - **2026-03 · [Towards Efficient Large Vision-Language Models: A Comprehensive Survey on Inference Strategies](2026-2603.27960-towards-efficient-large-vision-language-models-a-comprehensive-survey-on.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   Surendra PathakとBo Hanによる本サーベイは、大規模視覚言語モデル（LVLM）の推論を高速化・省メモリ化する既存研究を、①視覚トークン圧縮、②KVキャッシュ管理とサービング、③モデル構造と注意計算の最適化、④高度な復号戦略という四つの層に整理する。
@@ -805,6 +809,10 @@
 - **2026-03 · [Spend Less, Reason Better: Budget-Aware Value Tree Search for LLM Agents](2026-2603.12634-spend-less-reason-better-budget-aware-value-tree-search-for-llm-agents.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   実サービスではツール呼び出し回数、生成トークン数、API料金に上限があるため、単に推論を長くする方式は適さない。原著はgpt-oss-20bとQwen3-30B-A3B-Instruct-2507を用い、HotpotQA、2WikiMultihopQA、MuSiQue、Bamboogleで評価した。
+
+- **2026-03 · [SCA: Segment-Wise CoT Compression with Answer Alignment](2026-2603.07598-sca-segment-wise-cot-compression-with-answer-alignment.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  生成文を思考と回答のセグメントへ分け、圧縮報酬を成功した思考トークンだけへ流し、回答は凍結した元モデルへの長さと分布の整合で守る後学習により、精度と回答の形を保ったまま思考トークンを3〜4割削るCoT圧縮方式。
 
 - **2026-03 · [AE-LLM: Adaptive Efficiency Optimization for Large Language Models](2026-2603.20492-ae-llm-adaptive-efficiency-optimization-for-large-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
