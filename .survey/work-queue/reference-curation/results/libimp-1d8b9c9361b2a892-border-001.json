@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1d8b9c9361b2a892-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.04069",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.04069",
+    "identity_tokens": [
+      "arXiv:2605.04069"
+    ],
+    "reason": "全文は、訓練済みモデルの重みから得るリプシッツ定数で正しさを自己認証するパラメータ化エキスパートのキャッシュを、KVキャッシュやMoEの一般化として理論的に提案する枠組みであり、ヒット率やエネルギー削減は定理による上限の形でのみ示され、実装・実測・ベンチマーク評価が一切ない。対象もLLM推論に限らず神経推論全般、ロボティクス、拡散モデル、記号AI、生態系製品の議論まで広がり、著者自身が最悪ケースと実効値の乖離を未解決の実証課題と認めているため、LLM推論システムとしての関連は概念的で境界事例と判断した。",
+    "first_checked_at": "2026-11-30T04:14:49+00:00",
+    "last_checked_at": "2026-11-30T04:14:49+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "3",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "LAWS: Learning from Actual Workloads Symbolically - A Self-Certifying Parametrized Cache Architecture for Neural Inference, Robotics, and Edge Deployment"
+  },
+  "processed_at": "2026-11-30T04:14:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1d8b9c9361b2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

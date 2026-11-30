@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a434f551ee25b14c-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.29193",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.29193",
+    "identity_tokens": [
+      "arXiv:2603.29193"
+    ],
+    "reason": "全文は長期対話向けの適応型文脈圧縮の枠組みで、重要度と一貫性によるターン選択と動的予算配分を定式化しているが、評価は先行研究の報告値を並べた表が中心で、自手法の結果はモデル名・ハードウェア・予算条件を特定しない範囲値（回答精度0.89から0.91、トークン削減25%から55%、遅延改善10%から35%）として示されるのみであり、圧縮が推論効率へ具体的にどう効くかを示す再現可能な一次証拠が確認できないため、推論システムとしての関連は境界事例と判断した。",
+    "first_checked_at": "2026-11-30T04:14:50+00:00",
+    "last_checked_at": "2026-11-30T04:14:50+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Developing Adaptive Context Compression Techniques for Large Language Models (LLMs) in Long-Running Interactions"
+  },
+  "processed_at": "2026-11-30T04:14:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a434f551ee25",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

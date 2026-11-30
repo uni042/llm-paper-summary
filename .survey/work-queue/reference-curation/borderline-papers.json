@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-11-30T03:59:51+00:00",
-  "record_count": 10506,
+  "updated_at": "2026-11-30T04:14:51+00:00",
+  "record_count": 10508,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -160778,6 +160778,63 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Pruning via Causal Attribution Preserves Reasoning Performance in Large Language Models"
+    },
+    "arXiv:2605.04069": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.04069",
+      "identity_tokens": [
+        "arXiv:2605.04069"
+      ],
+      "reason": "全文は、訓練済みモデルの重みから得るリプシッツ定数で正しさを自己認証するパラメータ化エキスパートのキャッシュを、KVキャッシュやMoEの一般化として理論的に提案する枠組みであり、ヒット率やエネルギー削減は定理による上限の形でのみ示され、実装・実測・ベンチマーク評価が一切ない。対象もLLM推論に限らず神経推論全般、ロボティクス、拡散モデル、記号AI、生態系製品の議論まで広がり、著者自身が最悪ケースと実効値の乖離を未解決の実証課題と認めているため、LLM推論システムとしての関連は概念的で境界事例と判断した。",
+      "first_checked_at": "2026-11-30T04:14:49+00:00",
+      "last_checked_at": "2026-11-30T04:14:49+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LAWS: Learning from Actual Workloads Symbolically - A Self-Certifying Parametrized Cache Architecture for Neural Inference, Robotics, and Edge Deployment"
+    },
+    "arXiv:2603.29193": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.29193",
+      "identity_tokens": [
+        "arXiv:2603.29193"
+      ],
+      "reason": "全文は長期対話向けの適応型文脈圧縮の枠組みで、重要度と一貫性によるターン選択と動的予算配分を定式化しているが、評価は先行研究の報告値を並べた表が中心で、自手法の結果はモデル名・ハードウェア・予算条件を特定しない範囲値（回答精度0.89から0.91、トークン削減25%から55%、遅延改善10%から35%）として示されるのみであり、圧縮が推論効率へ具体的にどう効くかを示す再現可能な一次証拠が確認できないため、推論システムとしての関連は境界事例と判断した。",
+      "first_checked_at": "2026-11-30T04:14:50+00:00",
+      "last_checked_at": "2026-11-30T04:14:50+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Developing Adaptive Context Compression Techniques for Large Language Models (LLMs) in Long-Running Interactions"
     }
   }
 }
