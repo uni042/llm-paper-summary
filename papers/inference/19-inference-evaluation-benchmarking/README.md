@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（315本）
+## 自動生成の論文一覧（316本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -726,6 +726,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   ハイブリッドVLMへの蒸留で細部の視覚情報だけが落ちる失敗を、残差のずれが高密度パッチへ集中する現象として診断し、整列損失の重みをパッチ密度で配り直すHEEDで、推論費用を変えずにOCR系の成績を回復させる研究。
 
+- **2026-05 · [Dense2MoE: Pushing the Pareto Frontier of On-Device LLMs via Unified Pruning and Upcycling](2026-2605.26496-dense2moe-pushing-the-pareto-frontier-of-on-device-llms-via-unified-prun.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  冗長層の注意だけを捨て、そのMLPを保持層のエキスパートへ融合する層融合アップサイクリングにより、密なLLMをオンデバイス向けMoEへ作り替え、種モデルより速く高精度な構成をRoofline理論の遅延評価で得た枠組み。
+
 - **2026-05 · [CSR: Infinite-Horizon Real-Time Policies With Massive Cached State Representations](2026-2605.07325-csr-infinite-horizon-real-time-policies-with-massive-cached-state-repres.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ロボットの状態履歴を書き換えない静的プリフィックスと小さな動的末尾へ分け、追い出しは別資源で裏側に再計算して差し替えることで、235Bモデルと12万トークン文脈の応答開始遅延を14.67秒から0.56秒へ26倍下げ、想起率でも検索型を上回る枠組み。
@@ -1159,7 +1163,7 @@
   Azure OpenAI GPTサービスの1031万件・213日分の実トレースと再生基盤BurstGPT-Perfを公開し、平均RPSだけを揃えた合成負荷では見えないバースト、会話間隔、応答長、失敗がサービング評価の結論を変えることを示す。
 
 - **2024-03 · [The Unreasonable Ineffectiveness of the Deeper Layers](2024-2403.17887-the-unreasonable-ineffectiveness-of-the-deeper-layers.md)**  
-  実装：✓ ・ リポジトリ内被引用：65  
+  実装：✓ ・ リポジトリ内被引用：66  
   削除したい層数を決め、入力・出力間の角距離が最小の連続ブロックを選択し、実際に層を除去する。Llama-2系列の5-shot MMLUでは削除率45〜55%付近で急落するが、Qwen系列では約20%付近で急落する。
 
 - **2024-04 · [Characterizing Power Management Opportunities for LLMs in the Cloud](2024-ad611bbc0cdc-characterizing-power-management-opportunities-for-llms-in-the-cloud.md)**  

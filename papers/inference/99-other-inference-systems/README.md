@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（902本）
+## 自動生成の論文一覧（903本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -1141,6 +1141,10 @@
 - **2026-07 · [CLARO: Controlled Attribute-Driven Reasoning Optimization for Efficient Chain-of-Thought](2026-682e6def443e-claro-controlled-attribute-driven-reasoning-optimization-for-efficient-c.md)**  
   実装：[✓](https://github.com/odedsc/CLARO) ・ リポジトリ内被引用：0  
   思考連鎖の長さではなく、読みやすさ・数式密度・統語圧縮・低冗長さという言語構造の属性を正解条件付きの報酬で強化学習し、トークン予算内での精度を最大で相対63.6%改善する効率的推論方式CLAROと、その即効版である属性誘導プロンプト。
+
+- **2026-07 · [ChronoStitch: Training-Free Composition of Visual KV Memories for Long-Horizon Temporal Reasoning](2026-2607.19547-chronostitch-training-free-composition-of-visual-kv-memories-for-long-ho.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  独立に保存した視覚KVキャッシュを、3軸の回転位置への再基底化とずれの大きいトークンの選択的再計算で学習なしに合成し、時間推論の精度を素朴な連結より改善しつつ、共同プリフィルより3.3倍速く質問へ答える方法。
 
 - **2026-07 · [An Efficient vLLM-Based Inference Pipeline for Unified Audio Understanding and Generation](2026-2607.02119-an-efficient-vllm-based-inference-pipeline-for-unified-audio-understandi.md)**  
   実装：[✓](https://github.com/whr-a/vllm/tree/opuslm) ・ リポジトリ内被引用：0  

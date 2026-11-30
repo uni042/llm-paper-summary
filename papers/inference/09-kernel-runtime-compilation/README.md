@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（384本）
+## 自動生成の論文一覧（385本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -251,6 +251,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-06 · [Attention at the Theoretical Minimum: A Mathematics of Arrays Framework for Memory-Optimal Transformer Kernels](2026-2606.07713-attention-at-the-theoretical-minimum-a-mathematics-of-arrays-framework-f.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   注意とソフトマックスを配列代数MoAのpsi簡約で中間配列のない表示的正規形へ書き換え、メモリ移動量が理論的下限O(n・dk＋n・dv)へ一致することを証明した理論研究。実測ではなく予測モデルで高速化2倍から100倍を見積もる。
+
+- **2026-06 · [A 35B Hybrid-Attention Mixture-of-Experts Model on a 6GB 2011 GPU: Hand-Written 4-bit CUDA Inference for Fermi](2026-2606.24031-a-35b-hybrid-attention-mixture-of-experts-model-on-a-6gb-2011-gpu-hand-w.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  2011年の6GB GPUと旧式ホストで35B級MoEを動かすため、GPUプリフィルとCPU整数デコードへ分割し、再帰状態の位置スナップショットでプリフィックス再利用まで復活させ、プリフィル34パーセント短縮とデコード約3倍を実測する実装研究。
 
 - **2026-05 · [ViBE: Co-Optimizing Workload Skew and Hardware Variability for MoE Serving](2026-2606.00735-vibe-co-optimizing-workload-skew-and-hardware-variability-for-moe-servin.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -714,6 +718,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：0  
   BrownoutMoEは、混合専門家モデル（Mixture of エキスパート、MoE）の推論配信において、低頻度の専門家をまとめて計算量とメモリ転送を減らす際の精度低下を抑える方式である。
 
+- **2026-07 · [A Modern Multimodal Assistant on a 6 GB 2011 GPU: Stage-Validated, All-GPU CUDA Inference for Fermi](2026-2607.14568-a-modern-multimodal-assistant-on-a-6-gb-2011-gpu-stage-validated-all-gpu.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  2011年の6GB GPUへ現代的なマルチモーダル助手を全GPUで移植した手作り推論エンジンの報告で、ベンダー行列積の活用、再帰層のチャンク化、注意の書き換えにより、プリフィル毎秒361〜408トークンと画像質問1.7秒を段階検証付きで達成した。
+
 - **2026-06 · [TileMaxSim: Roofline Regimes and Compression Limits for Fused GPU MaxSim Scoring](2026-2606.26439-tilemaxsim-roofline-regimes-and-compression-limits-for-fused-gpu-maxsim-.md)**  
   実装：[✓](https://github.com/ashutoshuiuc/tilemaxsim) ・ リポジトリ内被引用：0  
   融合した最大類似度スコア計算が帯域律速から計算律速へ切り替わる境界を閉形式と実測で示し、転送量を15.9倍減らす積量子化の融合が従属的な表引き65億回のために3.0倍遅くなることを明らかにした分析研究。
@@ -753,10 +761,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-06 · [Accelerating GPU Inference of Large Language Models with Moderately Unstructured Sparse Weight Matrices](2026-2607.08786-moderately-unstructured-sparse-gpu-inference.md)**  
   実装：[✓](https://github.com/moui0/cudac) ・ リポジトリ内被引用：0  
   約50%の非構造疎重みを2:4疎テンソルコア層・差分距離で再配置する補助層・微小残差層へ分解し、疎テンソルコアとCUDAコアを重ねて実行してSpInfer比最大1.64倍を達成する。
-
-- **2026-06 · [A 35B Hybrid-Attention Mixture-of-Experts Model on a 6GB 2011 GPU: Hand-Written 4-bit CUDA Inference for Fermi](2026-2606.24031-a-35b-hybrid-attention-mixture-of-experts-model-on-a-6gb-2011-gpu-hand-w.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  2011年の6GB GPUと旧式ホストで35B級MoEを動かすため、GPUプリフィルとCPU整数デコードへ分割し、再帰状態の位置スナップショットでプリフィックス再利用まで復活させ、プリフィル34パーセント短縮とデコード約3倍を実測する実装研究。
 
 - **2026-05 · [XFP: Quality-Targeted Adaptive Codebook Quantization with Sparse Outlier Separation for LLM Inference](2026-2605.14844-xfp-quality-targeted-adaptive-codebook-quantization-with-sparse-outlier-.md)**  
   実装：[✓](https://github.com/flash7777/vllm/tree/multiquant) ・ リポジトリ内被引用：0  
