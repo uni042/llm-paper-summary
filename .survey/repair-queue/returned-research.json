@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact_type": "returned_research_queue",
-  "generated_at": "2026-11-30T07:46:48+00:00",
+  "generated_at": "2026-11-30T07:51:50+00:00",
   "policy": {
     "priority": "before normal Research/Discovery work",
     "assignment": "sha256(canonical_id)[0] mod 3",
@@ -12,7 +12,7 @@
     ],
     "completion": "removed after a later imported/already_represented receipt, or an earlier imported receipt verified against a published paper of the same canonical_id"
   },
-  "count": 31,
+  "count": 33,
   "entries": [
     {
       "canonical_id": "DOI:10.1145/3725338",
@@ -856,6 +856,60 @@
       "blocked_path": ".survey/import-inbox/blocked/research/2026-2604.15153-compressing-sequences-in-the-latent-embedding-space-k-token-merging-for-large-language-models.md",
       "import_result_path": ".survey/import-inbox/results/research/2026-2604.15153-compressing-sequences-in-the-latent-embedding-space-k-token-merging-for-large-language-models.json",
       "worker_run_key": "muse-20261130-c1b5-w1"
+    },
+    {
+      "canonical_id": "arXiv:2607.10044",
+      "title": "FlashTrie: A GPU-Accelerated Constrained Beam Search for Generative Retrieval",
+      "source_url": "https://arxiv.org/abs/2607.10044",
+      "returned_at": "2026-11-30T07:49:38+00:00",
+      "return_count": 1,
+      "assigned_worker": "scheduled-chat-45",
+      "reason": "blocked_quality",
+      "failures": [
+        "説明不足トリガー: 評価説明量 476 < 500"
+      ],
+      "quality_metrics": {
+        "quality_gate_version": "2026-10-07-v1",
+        "body_chars": 4594,
+        "body_paragraphs": 18,
+        "method_chars": 1462,
+        "method_paragraphs": 4,
+        "evaluation_chars": 476,
+        "limitation_chars": 322,
+        "insufficiency_flags": [
+          "評価説明量 476 < 500"
+        ]
+      },
+      "blocked_path": ".survey/import-inbox/blocked/research/2026-2607.10044-flashtrie-a-gpu-accelerated-constrained-beam-search-for-generative-retrieval.md",
+      "import_result_path": ".survey/import-inbox/results/research/2026-2607.10044-flashtrie-a-gpu-accelerated-constrained-beam-search-for-generative-retrieval.json",
+      "worker_run_key": "muse-20261130-c1b5-w1"
+    },
+    {
+      "canonical_id": "arXiv:2607.28966",
+      "title": "BLADE: Boundary-Expanded and Layer-Adaptive Dynamic Exit for Efficient LLM Reasoning",
+      "source_url": "https://arxiv.org/abs/2607.28966",
+      "returned_at": "2026-11-30T07:50:29+00:00",
+      "return_count": 1,
+      "assigned_worker": "scheduled-chat-30",
+      "reason": "blocked_quality",
+      "failures": [
+        "説明不足トリガー: 評価説明量 482 < 500"
+      ],
+      "quality_metrics": {
+        "quality_gate_version": "2026-10-07-v1",
+        "body_chars": 4349,
+        "body_paragraphs": 20,
+        "method_chars": 1529,
+        "method_paragraphs": 6,
+        "evaluation_chars": 482,
+        "limitation_chars": 314,
+        "insufficiency_flags": [
+          "評価説明量 482 < 500"
+        ]
+      },
+      "blocked_path": ".survey/import-inbox/blocked/research/2026-2607.28966-blade-boundary-expanded-and-layer-adaptive-dynamic-exit-for-efficient-llm-reasoning.md",
+      "import_result_path": ".survey/import-inbox/results/research/2026-2607.28966-blade-boundary-expanded-and-layer-adaptive-dynamic-exit-for-efficient-llm-reasoning.json",
+      "worker_run_key": "muse-20261130-c1b1-w3"
     }
   ]
 }

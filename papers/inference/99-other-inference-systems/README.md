@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（942本）
+## 自動生成の論文一覧（944本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -1138,6 +1138,10 @@
   実装：[✓](https://github.com/google-coral/coralnpu（ベースコア）。eNPUの改変実装・シミュレータの公開URLは一次資料に記載なし。) ・ リポジトリ内被引用：0  
   eNPUは、演算器・SRAM・HBM・接続を別電圧周波数領域に分け、非同期転送と演算子別計画をSLO余裕で切替えて、NPUサービングの非ボトルネック電力を落とす。
 
+- **2026-07 · [Efficient Frame Selection for Long Videos at Test Time with Attention-Based MLLM Selectors](2026-2607.15689-efficient-frame-selection-for-long-videos-at-test-time-with-attention-ba.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  小さなマルチモーダルモデルの中間層のクロスモーダル注意を関連度スコアへ変換し、フレーム数とトークン数の配分を動的計画法で予算内に較正する学習不要の長尺動画フレーム選択で、32フレーム予算で等間隔サンプリングを最大11.5ポイント上回った。
+
 - **2026-07 · [Deputy: Accelerating Large Language Model Inference with Dynamic Low-Rank Substitution](2026-475f29630847-deputy-accelerating-large-language-model-inference-with-dynamic-low-rank.md)**  
   実装：[✓](https://github.com/yuhua-zhou/Deputy) ・ リポジトリ内被引用：0  
   トークンごとに注意層・FFN層の実行分岐（全計算／低ランク計算／スキップ）を軽量な決定モジュールで選ぶ動的低ランク置換Deputyは、LoRA共有行列への最小二乗フィットで追加行列を1個に抑え、ハイブリッドKVキャッシュで容量を38%減らし、Llama 2-7Bで精度を保ったままFLOPsを62%まで削減する。
@@ -1189,6 +1193,10 @@
 - **2026-06 · [Towards Fast and Effective Long Video Understanding of Multimodal Large Language Models via Adaptive Quasi-Gaussian Sampling](2026-2606.24187-towards-fast-and-effective-long-video-understanding-of-multimodal-large-.md)**  
   実装：[✓](https://github.com/Zkayovo-xmu/AdaQ) ・ リポジトリ内被引用：0  
   類似度の分散で準ガウス分布の3シグマ区間を質問ごとに広げたり狭めたりしてフレームを柔らかく抽出する学習不要の方式で、少ないフレームで長編動画理解の正解率を上げた。
+
+- **2026-06 · [SVD-Surgeon: Optimal Singular-Value Surgery for Large Language Model Compression](2026-2606.23568-svd-surgeon-optimal-singular-value-surgery-for-large-language-model-comp.md)**  
+  実装：[✓](https://github.com/mahmoud-safari/SVD-Surgeon) ・ リポジトリ内被引用：0  
+  特異値をパラメータとする二次近似から残存特異値の閉形式補正と選択用の顕著度を導き、既存の特異値分解型圧縮へ再学習なしで重ねることで、強い圧縮での困惑度の崩れを大きく抑えた圧縮手法。
 
 - **2026-06 · [SMEPilot: Characterizing and Optimizing LLM Inference with Scalable Matrix Extensions](2026-2606.16332-smepilot-characterizing-and-optimizing-llm-inference-with-scalable-matrix-extensions.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
