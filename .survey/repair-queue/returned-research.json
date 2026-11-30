@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact_type": "returned_research_queue",
-  "generated_at": "2026-11-30T08:44:54+00:00",
+  "generated_at": "2026-11-30T08:46:12+00:00",
   "policy": {
     "priority": "before normal Research/Discovery work",
     "assignment": "sha256(canonical_id)[0] mod 3",
@@ -426,87 +426,6 @@
       "worker_run_key": "muse-20261130-c1b1-w3"
     },
     {
-      "canonical_id": "arXiv:2607.25504",
-      "title": null,
-      "source_url": "https://arxiv.org/abs/2607.25504",
-      "returned_at": "2026-11-30T03:57:20+00:00",
-      "return_count": 2,
-      "assigned_worker": "scheduled-chat-00",
-      "reason": "blocked_quality",
-      "failures": [
-        "説明不足トリガー: 評価説明量 493 < 500"
-      ],
-      "quality_metrics": {
-        "quality_gate_version": "2026-10-07-v1",
-        "body_chars": 4138,
-        "body_paragraphs": 17,
-        "method_chars": 1347,
-        "method_paragraphs": 4,
-        "evaluation_chars": 493,
-        "limitation_chars": 284,
-        "insufficiency_flags": [
-          "評価説明量 493 < 500"
-        ]
-      },
-      "blocked_path": ".survey/import-inbox/blocked/research/2026-2607.25504-at-the-roofline-sparse-tensor-contractions-on-vector-processors-for-transformer-inference.md",
-      "import_result_path": ".survey/import-inbox/results/research/2026-2607.25504-at-the-roofline-sparse-tensor-contractions-on-vector-processors-for-transformer-inference.json",
-      "worker_run_key": "muse-20261130-c1b1-w3"
-    },
-    {
-      "canonical_id": "arXiv:2606.04974",
-      "title": null,
-      "source_url": "https://arxiv.org/abs/2606.04974",
-      "returned_at": "2026-11-30T04:16:54+00:00",
-      "return_count": 2,
-      "assigned_worker": "scheduled-chat-45",
-      "reason": "blocked_quality",
-      "failures": [
-        "説明不足トリガー: 評価説明量 454 < 500"
-      ],
-      "quality_metrics": {
-        "quality_gate_version": "2026-10-07-v1",
-        "body_chars": 4577,
-        "body_paragraphs": 22,
-        "method_chars": 1837,
-        "method_paragraphs": 7,
-        "evaluation_chars": 454,
-        "limitation_chars": 340,
-        "insufficiency_flags": [
-          "評価説明量 454 < 500"
-        ]
-      },
-      "blocked_path": ".survey/import-inbox/blocked/research/2026-2606.04974-said-accelerating-diffusion-based-language-models-via-scaffold-aware-iterative-decoding.md",
-      "import_result_path": ".survey/import-inbox/results/research/2026-2606.04974-said-accelerating-diffusion-based-language-models-via-scaffold-aware-iterative-decoding.json",
-      "worker_run_key": "muse-20261130-c1b2-w2"
-    },
-    {
-      "canonical_id": "arXiv:2406.07588",
-      "title": null,
-      "source_url": "https://arxiv.org/abs/2406.07588",
-      "returned_at": "2026-11-30T05:15:20+00:00",
-      "return_count": 2,
-      "assigned_worker": "scheduled-chat-30",
-      "reason": "blocked_quality",
-      "failures": [
-        "説明不足トリガー: 評価説明量 478 < 500"
-      ],
-      "quality_metrics": {
-        "quality_gate_version": "2026-10-07-v1",
-        "body_chars": 4486,
-        "body_paragraphs": 22,
-        "method_chars": 1658,
-        "method_paragraphs": 7,
-        "evaluation_chars": 478,
-        "limitation_chars": 260,
-        "insufficiency_flags": [
-          "評価説明量 478 < 500"
-        ]
-      },
-      "blocked_path": ".survey/import-inbox/blocked/research/2024-2406.07588-aim-let-any-multi-modal-large-language-models-embrace-efficient-in-context-learning.md",
-      "import_result_path": ".survey/import-inbox/results/research/2024-2406.07588-aim-let-any-multi-modal-large-language-models-embrace-efficient-in-context-learning.json",
-      "worker_run_key": "muse-20261130-c1b5-w2"
-    },
-    {
       "canonical_id": "arXiv:2505.20921",
       "title": null,
       "source_url": "https://arxiv.org/abs/2505.20921",
@@ -561,33 +480,6 @@
       "worker_run_key": "muse-20261130-c1oa3-w1"
     },
     {
-      "canonical_id": "arXiv:2506.02818",
-      "title": null,
-      "source_url": "https://arxiv.org/abs/2506.02818",
-      "returned_at": "2026-11-30T06:31:42+00:00",
-      "return_count": 2,
-      "assigned_worker": "scheduled-chat-30",
-      "reason": "blocked_quality",
-      "failures": [
-        "説明不足トリガー: 評価説明量 439 < 500"
-      ],
-      "quality_metrics": {
-        "quality_gate_version": "2026-10-07-v1",
-        "body_chars": 3468,
-        "body_paragraphs": 16,
-        "method_chars": 1208,
-        "method_paragraphs": 4,
-        "evaluation_chars": 439,
-        "limitation_chars": 235,
-        "insufficiency_flags": [
-          "評価説明量 439 < 500"
-        ]
-      },
-      "blocked_path": ".survey/import-inbox/blocked/research/2025-2506.02818-procrustesgpt-compressing-llms-with-structured-matrices-and-orthogonal-transformations.md",
-      "import_result_path": ".survey/import-inbox/results/research/2025-2506.02818-procrustesgpt-compressing-llms-with-structured-matrices-and-orthogonal-transformations.json",
-      "worker_run_key": "muse-20261130-c1b4-w1"
-    },
-    {
       "canonical_id": "arXiv:2510.01239",
       "title": null,
       "source_url": "https://arxiv.org/abs/2510.01239",
@@ -613,33 +505,6 @@
       "blocked_path": ".survey/import-inbox/blocked/research/2025-2510.01239-ciflex-contextual-instruction-flow-for-sub-task-execution-in-multi-turn-interactions-with-a-single-on-device-llm.md",
       "import_result_path": ".survey/import-inbox/results/research/2025-2510.01239-ciflex-contextual-instruction-flow-for-sub-task-execution-in-multi-turn-interactions-with-a-single-on-device-llm.json",
       "worker_run_key": "muse-20261130-c1b4-w1"
-    },
-    {
-      "canonical_id": "arXiv:2512.20687",
-      "title": null,
-      "source_url": "https://arxiv.org/abs/2512.20687",
-      "returned_at": "2026-11-30T06:45:34+00:00",
-      "return_count": 2,
-      "assigned_worker": "scheduled-chat-45",
-      "reason": "blocked_quality",
-      "failures": [
-        "説明不足トリガー: 評価説明量 495 < 500"
-      ],
-      "quality_metrics": {
-        "quality_gate_version": "2026-10-07-v1",
-        "body_chars": 4425,
-        "body_paragraphs": 18,
-        "method_chars": 1484,
-        "method_paragraphs": 4,
-        "evaluation_chars": 495,
-        "limitation_chars": 300,
-        "insufficiency_flags": [
-          "評価説明量 495 < 500"
-        ]
-      },
-      "blocked_path": ".survey/import-inbox/blocked/research/2025-2512.20687-photon-hierarchical-autoregressive-modeling-for-lightspeed-and-memory-efficient-language-generation.md",
-      "import_result_path": ".survey/import-inbox/results/research/2025-2512.20687-photon-hierarchical-autoregressive-modeling-for-lightspeed-and-memory-efficient-language-generation.json",
-      "worker_run_key": "muse-20261130-c1b5-w1"
     },
     {
       "canonical_id": "arXiv:2608.09160",
@@ -859,7 +724,7 @@
     },
     {
       "canonical_id": "arXiv:2605.20936",
-      "title": "DASH: Fast Differentiable Architecture Search for Hybrid Attention in Minutes on a Single GPU",
+      "title": null,
       "source_url": "https://arxiv.org/abs/2605.20936",
       "returned_at": "2026-11-30T08:44:38+00:00",
       "return_count": 4,
@@ -886,7 +751,7 @@
     },
     {
       "canonical_id": "arXiv:2609.30270",
-      "title": "HybridInfer: Thermal-Aware Reinforcement-Learning Tier Routing for On-Device, Edge, and Cloud LLM Inference",
+      "title": null,
       "source_url": "https://arxiv.org/abs/2609.30270",
       "returned_at": "2026-11-30T08:44:40+00:00",
       "return_count": 4,
@@ -913,7 +778,7 @@
     },
     {
       "canonical_id": "arXiv:2607.28966",
-      "title": "BLADE: Boundary-Expanded and Layer-Adaptive Dynamic Exit for Efficient LLM Reasoning",
+      "title": null,
       "source_url": "https://arxiv.org/abs/2607.28966",
       "returned_at": "2026-11-30T08:44:43+00:00",
       "return_count": 4,
@@ -940,7 +805,7 @@
     },
     {
       "canonical_id": "arXiv:2607.11951",
-      "title": "GRID: Grammar-Railed Decoding for Enterprise SQL Generation",
+      "title": null,
       "source_url": "https://arxiv.org/abs/2607.11951",
       "returned_at": "2026-11-30T08:44:45+00:00",
       "return_count": 4,
@@ -967,7 +832,7 @@
     },
     {
       "canonical_id": "arXiv:2310.12818",
-      "title": "Boosting Inference Efficiency: Unleashing the Power of Parameter-Shared Pre-trained Language Models",
+      "title": null,
       "source_url": "https://arxiv.org/abs/2310.12818",
       "returned_at": "2026-11-30T08:44:47+00:00",
       "return_count": 4,
@@ -991,6 +856,141 @@
       "blocked_path": ".survey/import-inbox/blocked/research/retry-research-592b6fa52a4f--2023-2310.12818-boosting-inference-efficiency-unleashing-the-power-of-parameter-shared-pre-trained-language-models.md",
       "import_result_path": ".survey/import-inbox/results/research/retry-research-592b6fa52a4f--2023-2310.12818-boosting-inference-efficiency-unleashing-the-power-of-parameter-shared-pre-trained-language-models.json",
       "worker_run_key": "muse-20261130-c1b4-w1"
+    },
+    {
+      "canonical_id": "arXiv:2506.02818",
+      "title": "ProcrustesGPT: Compressing LLMs with Structured Matrices and Orthogonal Transformations",
+      "source_url": "https://arxiv.org/abs/2506.02818",
+      "returned_at": "2026-11-30T08:46:00+00:00",
+      "return_count": 3,
+      "assigned_worker": "scheduled-chat-30",
+      "reason": "blocked_quality",
+      "failures": [
+        "説明不足トリガー: 評価説明量 439 < 500"
+      ],
+      "quality_metrics": {
+        "quality_gate_version": "2026-10-07-v1",
+        "body_chars": 3468,
+        "body_paragraphs": 16,
+        "method_chars": 1208,
+        "method_paragraphs": 4,
+        "evaluation_chars": 439,
+        "limitation_chars": 235,
+        "insufficiency_flags": [
+          "評価説明量 439 < 500"
+        ]
+      },
+      "blocked_path": ".survey/import-inbox/blocked/research/retry-research-63a8f4e25d31--2025-2506.02818-procrustesgpt-compressing-llms-with-structured-matrices-and-orthogonal-transformations.md",
+      "import_result_path": ".survey/import-inbox/results/research/retry-research-63a8f4e25d31--2025-2506.02818-procrustesgpt-compressing-llms-with-structured-matrices-and-orthogonal-transformations.json",
+      "worker_run_key": "muse-20261130-c1b4-w1"
+    },
+    {
+      "canonical_id": "arXiv:2512.20687",
+      "title": "PHOTON: Hierarchical Autoregressive Modeling for Lightspeed and Memory-Efficient Language Generation",
+      "source_url": "https://arxiv.org/abs/2512.20687",
+      "returned_at": "2026-11-30T08:46:02+00:00",
+      "return_count": 3,
+      "assigned_worker": "scheduled-chat-45",
+      "reason": "blocked_quality",
+      "failures": [
+        "説明不足トリガー: 評価説明量 495 < 500"
+      ],
+      "quality_metrics": {
+        "quality_gate_version": "2026-10-07-v1",
+        "body_chars": 4425,
+        "body_paragraphs": 18,
+        "method_chars": 1484,
+        "method_paragraphs": 4,
+        "evaluation_chars": 495,
+        "limitation_chars": 300,
+        "insufficiency_flags": [
+          "評価説明量 495 < 500"
+        ]
+      },
+      "blocked_path": ".survey/import-inbox/blocked/research/retry-research-66713d2cebe9--2025-2512.20687-photon-hierarchical-autoregressive-modeling-for-lightspeed-and-memory-efficient-language-generation.md",
+      "import_result_path": ".survey/import-inbox/results/research/retry-research-66713d2cebe9--2025-2512.20687-photon-hierarchical-autoregressive-modeling-for-lightspeed-and-memory-efficient-language-generation.json",
+      "worker_run_key": "muse-20261130-c1b5-w1"
+    },
+    {
+      "canonical_id": "arXiv:2406.07588",
+      "title": "AIM: Let Any Multimodal Large Language Models Embrace Efficient In-Context Learning",
+      "source_url": "https://arxiv.org/abs/2406.07588",
+      "returned_at": "2026-11-30T08:46:05+00:00",
+      "return_count": 3,
+      "assigned_worker": "scheduled-chat-30",
+      "reason": "blocked_quality",
+      "failures": [
+        "説明不足トリガー: 評価説明量 478 < 500"
+      ],
+      "quality_metrics": {
+        "quality_gate_version": "2026-10-07-v1",
+        "body_chars": 4486,
+        "body_paragraphs": 22,
+        "method_chars": 1658,
+        "method_paragraphs": 7,
+        "evaluation_chars": 478,
+        "limitation_chars": 260,
+        "insufficiency_flags": [
+          "評価説明量 478 < 500"
+        ]
+      },
+      "blocked_path": ".survey/import-inbox/blocked/research/retry-research-6855e1977bfd--2024-2406.07588-aim-let-any-multi-modal-large-language-models-embrace-efficient-in-context-learning.md",
+      "import_result_path": ".survey/import-inbox/results/research/retry-research-6855e1977bfd--2024-2406.07588-aim-let-any-multi-modal-large-language-models-embrace-efficient-in-context-learning.json",
+      "worker_run_key": "muse-20261130-c1b5-w2"
+    },
+    {
+      "canonical_id": "arXiv:2607.25504",
+      "title": "At-the-Roofline Sparse Tensor Contractions on Vector Processors for Transformer Inference",
+      "source_url": "https://arxiv.org/abs/2607.25504",
+      "returned_at": "2026-11-30T08:46:08+00:00",
+      "return_count": 3,
+      "assigned_worker": "scheduled-chat-00",
+      "reason": "blocked_quality",
+      "failures": [
+        "説明不足トリガー: 評価説明量 493 < 500"
+      ],
+      "quality_metrics": {
+        "quality_gate_version": "2026-10-07-v1",
+        "body_chars": 4138,
+        "body_paragraphs": 17,
+        "method_chars": 1347,
+        "method_paragraphs": 4,
+        "evaluation_chars": 493,
+        "limitation_chars": 284,
+        "insufficiency_flags": [
+          "評価説明量 493 < 500"
+        ]
+      },
+      "blocked_path": ".survey/import-inbox/blocked/research/retry-research-73ba36a362dd--2026-2607.25504-at-the-roofline-sparse-tensor-contractions-on-vector-processors-for-transformer-inference.md",
+      "import_result_path": ".survey/import-inbox/results/research/retry-research-73ba36a362dd--2026-2607.25504-at-the-roofline-sparse-tensor-contractions-on-vector-processors-for-transformer-inference.json",
+      "worker_run_key": "muse-20261130-c1b1-w3"
+    },
+    {
+      "canonical_id": "arXiv:2606.04974",
+      "title": "SAID: Accelerating Diffusion-Based Language Models via Scaffold-Aware Iterative Decoding",
+      "source_url": "https://arxiv.org/abs/2606.04974",
+      "returned_at": "2026-11-30T08:46:11+00:00",
+      "return_count": 3,
+      "assigned_worker": "scheduled-chat-45",
+      "reason": "blocked_quality",
+      "failures": [
+        "説明不足トリガー: 評価説明量 454 < 500"
+      ],
+      "quality_metrics": {
+        "quality_gate_version": "2026-10-07-v1",
+        "body_chars": 4577,
+        "body_paragraphs": 22,
+        "method_chars": 1837,
+        "method_paragraphs": 7,
+        "evaluation_chars": 454,
+        "limitation_chars": 340,
+        "insufficiency_flags": [
+          "評価説明量 454 < 500"
+        ]
+      },
+      "blocked_path": ".survey/import-inbox/blocked/research/retry-research-78edcaf64d68--2026-2606.04974-said-accelerating-diffusion-based-language-models-via-scaffold-aware-iterative-decoding.md",
+      "import_result_path": ".survey/import-inbox/results/research/retry-research-78edcaf64d68--2026-2606.04974-said-accelerating-diffusion-based-language-models-via-scaffold-aware-iterative-decoding.json",
+      "worker_run_key": "muse-20261130-c1b2-w2"
     }
   ]
 }
