@@ -2,7 +2,7 @@
 
 主要LLMフレームワークで起きた、**推論速度・学習速度・memory使用量・GPU間通信・offload方式を実質的に変える更新**を、このページから追えるように継続管理する。
 
-- フレームワーク差分の最終確認: **2026-11-29**
+- フレームワーク差分の最終確認: **2026-11-30**
 - 用語・可読性の最終監査: **2026-09-07**
 
 この2つは分けて扱う。2026-10-02の差分確認で、TensorRT Edge-LLMとvLLM-Omniを独立した継続監視対象へ追加した。TensorRT-LLM / vLLM本体とは別ページで、edge / physical-AI推論とomni-modality multi-stage serving固有の主要更新を追跡する。
@@ -68,6 +68,12 @@
 ---
 
 ## 最新更新
+
+### 2026-12-01 — llama.cpp開発ビルド b12870まで／OpenVINO GenAI 2026.5.0.0
+
+- **llama.cpp開発ビルド b12850〜b12870（2026-11-30 UTC）**: Vulkanで投機的検証tokenとGQA headを1つのFlash Attention row tileへ折り畳み、CONV_2D / 3D性能改善、GCN向けHIP sparse Flash Attention、HexagonのFWHT-32 / Quant Scales対応等。正式版はv1.1.0のまま、速度倍率は未公表。[llama.cpp](inference-engines/llama-cpp/)
+- **OpenVINO GenAI 2026.5.0.0（2026-11-30 UTC、正式版）**: hybrid model向けprefix cachingの投機的デコード拡張、DFlash / DSpark draftのPagedAttention + continuous batching対応、sampled speculative decodingの厳密化、ASR pipeline新設等。速度倍率は未公表。[OpenVINO GenAI](inference-engines/openvino-genai/)
+- **モデル新規公開は0件**。HF上のMistral Multimodal Embed 1B・NVIDIA Nemotron系embedding / image modelは既存repoの修正のみで、新規LLM公開として記録しない。vLLM v0.34.0 / SGLang v0.5.23 / TensorRT-LLM v1.3.0 / Ollama v0.40.19（v0.40.20-rc0は公開候補版のみ）/ LMDeploy v0.18.0 / vLLM-Omni v0.34.0 / MLX v0.32.5 / DeepSpeed v0.20.2 / ROCm 7.14.0 が引き続き最新正式版。
 
 ### 2026-11-30 — llama.cpp開発ビルド b12849まで／DeepSpeed v0.20.2
 

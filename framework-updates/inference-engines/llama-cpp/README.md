@@ -100,6 +100,18 @@ b11888からb11912までの差分を追加。すべてpre-release開発ビルド
 
 一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b11901 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11905 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11909 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11910 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11912
 
+## 2026-11-30 — llama.cpp b12850〜b12870（開発ビルド）
+
+b12849の続き。開発ビルドは b12870（2026-11-30 21:26 UTC）まで進んだ。いずれもpre-releaseの開発ビルドであり正式版ではない。番号の範囲であって全番号にreleaseがある意味ではない。重要変更だけを拾う（b12849→b12870の差分は21 commit）。
+
+- **Vulkan: 投機的検証tokenとGQA headを1つのFlash Attention row tileへ折り畳み**（PR #30190）。検証tokenをまとめて処理する経路のkernel効率に関わる変更で、速度倍率は公表されていない。あわせて **VulkanのCONV_2D / 3D性能改善**（PR #32629、vision encoder等の畳み込み経路）。
+- **ggml-cuda: GCN向けHIP sparse Flash Attentionを追加**（PR #30370）。AMD旧世代GCN向けのbackend拡張であり、一般モデルの速度向上を示すものではない。
+- **Hexagon: online FWHT-32とQuant Scalesに対応**（PR #33347）。Qualcomm Hexagon向けの量子化経路の拡張。
+- **BERT: Sentence Transformersのdense output projectionに対応**（PR #33280）。embedding用途の出力経路の拡張。変換ではper-channel FP8 weightの逆量子化時に警告を出すようになった（PR #33312）。
+- その他、Metalのsoft_max / sum_rowsの短い行向け最適化（PR #33189）、WebGPUのmat-vec workgroup sizeの行長別調整（PR #33308）、serverのchat parsingへの `--json-schema` 受け渡し（PR #31862）等を含む。いずれも速度倍率は公表されておらず、正式版はv1.1.0のまま。
+
+一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b12870 ; https://github.com/ggml-org/llama.cpp/compare/b12849...b12870
+
 ## 2026-11-29 — llama.cpp b12843〜b12849（開発ビルド）
 
 b12842の続き。開発ビルドは b12849（2026-11-29 21:08 UTC）まで進んだ。いずれもpre-releaseの開発ビルドであり正式版ではない。番号の範囲であって全番号にreleaseがある意味ではない。重要変更だけを拾う（b12842→b12849の差分は7 commit）。

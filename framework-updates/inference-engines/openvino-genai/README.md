@@ -27,6 +27,13 @@ OpenVINO GenAIの主要な機能・性能更新を継続的に記録する集約
 
 ## 主要更新
 
+### 2026-11-30 — 2026.5.0.0（released）
+
+- **hybrid model向けprefix cachingを投機的デコードへ拡張**（PR #4499）: prefix cacheの再利用を、hybrid architecture modelのspeculative decoding経路でも使えるようにした。あわせてcontinuous batching側で、hybrid model + prefix caching時のpartial preemption修正（PR #4611）と、Omni系の中間hidden stateをprefix caching向けにcacheする変更（PR #4711）が入った。共通prefixを持つrequestでprefill再計算を減らす経路が、対象model種別と実行方式の両面で広がった。
+- **DFlash / DSpark draftをPagedAttention + continuous batching経由で対応**（PR #4869）: 新しいdraft方式を、paged KV管理とcontinuous batchingを組み合わせたserving経路で使えるようにした。あわせてsampled speculative decodingをFastDraft / EAGLE3 / MTPで厳密（exact）化（PR #4881）、Qwen3-VL向けEagle3 draftのtext embedding cache（PR #4376）。速度倍率はrelease noteに未掲載。
+- **ASR pipelineの新設**: 汎用ASR pipeline API（PR #4336、Qwen3-ASRのsplit export対応 #4722 / Paged Attention対応 #4495、SenseVoiceSmall対応 #4592等）を追加し、音声認識もLLM / VLMと同じGenAI pipeline体系で扱えるようにした。あわせてImage2Video pipeline（PR #3907）、NPU向けtext rerankingのbatched scoring（PR #4064）、vision modelの再compile回避（PR #4383）を含む。
+- 2026.4.1.0から2026.5.0.0への正式版更新として記録する。個別の速度倍率は公表されていないため記録しない。[release](https://github.com/openvinotoolkit/openvino.genai/releases/tag/2026.5.0.0)
+
 ### 2026-08-05 — 2026.3.0.0（released）
 
 - **EAGLE系Dynamic Tree Search speculative decodingを正式releaseへ収録**: draft側が1本のtoken列だけでなく複数候補を木構造（tree）として作り、target modelがまとめて検証する方式。
