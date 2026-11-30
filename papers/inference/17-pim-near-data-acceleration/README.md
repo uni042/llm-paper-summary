@@ -28,10 +28,10 @@
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/17-pim-near-data-acceleration/)
 
-分類は相互排他的。直近12か月は公開年月ベース（現在は **2025-12〜2026-11**）。直近12か月でリポジトリ内被引用が1件以上ある論文は注目枠へ分離し、それ以前は現在月から12か月単位の「2年前」「3年前」…に分け、各区分内を引用数順に並べる。「リポジトリ内被引用」は収録済み別論文の一次資料の参考文献欄を構造化した `references` から、同一リポジトリ内論文への参照を数える。
+分類は相互排他的。直近12か月は公開年月ベース（現在は **2026-01〜2026-12**）。直近12か月でリポジトリ内被引用が1件以上ある論文は注目枠へ分離し、それ以前は現在月から12か月単位の「2年前」「3年前」…に分け、各区分内を引用数順に並べる。「リポジトリ内被引用」は収録済み別論文の一次資料の参考文献欄を構造化した `references` から、同一リポジトリ内論文への参照を数える。
 「実装」は論文メタデータで明示されたコード／実装情報のみを表示し、未確認は `—` とする。
 
-### 注目：直近12か月・リポジトリ内で被引用（2025-12〜2026-11）
+### 注目：直近12か月・リポジトリ内で被引用（2026-01〜2026-12）
 
 - **2026-03 · [PIMphony: Overcoming Bandwidth and Capacity Inefficiency in PIM-Based Long-Context LLM Inference System](2026-ff07d7af9733-pimphony-overcoming-bandwidth-and-capacity-inefficiency-in-pim-based-long-context-llm-inference-system.md)**  
   実装：✓ ・ リポジトリ内被引用：8  
@@ -41,19 +41,11 @@
   実装：✓ ・ リポジトリ内被引用：4  
   Heliosは、動的な大規模言語モデルの推論提供に適した三次元積層DRAM型の近メモリ処理装置を、記憶管理・演算・通信の三層から共同設計する研究である。Heliosは鍵・値キャッシュを64トークンなどの細粒度ブロックに分割し、4×4個の処理エンジンへ分散配置する。
 
-- **2025-12 · [KVNAND: Efficient On-Device Large Language Model Inference Using DRAM-Free In-Flash Computing](2025-2512.03608-kvnand-dram-free-in-flash-computing.md)**  
-  実装：✓ ・ リポジトリ内被引用：2  
-  重みとKVキャッシュを計算機能付き三次元NANDに置き、短文脈用の共置型と長文脈用の分離型を使い分けて、フラッシュ内注意計算とページ配置を最適化する。
-
 - **2026-04 · [AMMA: A Multi-Chiplet Memory-Centric Architecture for Low-Latency 1M Context Attention Serving](2026-2604.26103-amma-a-multi-chiplet-memory-centric-architecture-for-low-latency-1m-cont.md)**  
   実装：[✓](https://github.com/zhongkaiyu/AMMA) ・ リポジトリ内被引用：1  
   計算ダイを近傍処理付きメモリキューブへ置き換え、二段の並列化と集合通信の組み替えで帯域を使い切るメモリ中心の注意加速器で、エイチ百比で遅延一五・五分の一とエネルギー六・九分の一をシミュレーション中心の評価で示した。
 
-- **2025-12 · [CHIME: Chiplet-based Heterogeneous Near-Memory Acceleration for Edge Multimodal LLM Inference](2026-2601.19908-chime-chiplet-near-memory-mllm-inference.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  視覚入力で膨らむKVキャッシュと演算重みをDRAM・RRAMへ役割分担し、近メモリ実行と局所性を保つ演算融合で端末MLLM推論のデータ移動を抑える設計を示す。
-
-### 直近12か月・未被引用（2025-12〜2026-11）
+### 直近12か月・未被引用（2026-01〜2026-12）
 
 - **2026-11 · [HELIX: HEterogeneous LLM Inference with FleXible and Fine-Grained Partitioning](2026-2611.06513-helix-heterogeneous-llm-inference-with-flexible-and-fine-grained-partiti.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -131,11 +123,7 @@
   実装：✓ ・ リポジトリ内被引用：0  
   LPDDR5の各バンクを4疑似バンクへ分割して内部帯域を広げ、行列ベクトル積と行列積の同時実行モードと非対称なKVキャッシュ配置を組み合わせ、端末の低バッチ推論のデコードを高速化するメモリ内計算アーキテクチャ。
 
-- **2025-12 · [Adaptive Soft Rolling KV Freeze with Entropy-Guided Recovery: Sublinear Memory Growth for Efficient LLM Inference](2025-2512.11221-adaptive-soft-rolling-kv-freeze-with-entropy-guided-recovery-sublinear-m.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  低重要トークンのキー・バリューを捨てずに退避して注意から外し、凍結時間を検出回数の平方根で伸ばして順に戻すことで、五百トークン生成で活性キャッシュを五百十四から百七十へ六六・九三パーセント削減したが、生成時間は約五倍になり、回復機構は未実装の提案にとどまる。
-
-### 2年前（2024-12〜2025-11）
+### 2年前（2025-01〜2025-12）
 
 - **2025-10 · [Stratum: System-Hardware Co-Design with Tiered Monolithic 3D-Stackable DRAM for Efficient MoE Serving](2025-stratum-system-hardware-co-design-with-tiered-monolithic-3d-stackable-dram-for-efficient-moe-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：16  
@@ -165,6 +153,14 @@
   実装：[✓](https://github.com/LUT-FPGA/LUT-LLM) ・ リポジトリ内被引用：3  
   活性値・重み共同ベクトル量子化で線形層を2次元表引きへ変換し、AMD V80上のQwen3 1.7BでGPU比1.10〜3.29倍高速化を示す。
 
+- **2025-12 · [KVNAND: Efficient On-Device Large Language Model Inference Using DRAM-Free In-Flash Computing](2025-2512.03608-kvnand-dram-free-in-flash-computing.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  重みとKVキャッシュを計算機能付き三次元NANDに置き、短文脈用の共置型と長文脈用の分離型を使い分けて、フラッシュ内注意計算とページ配置を最適化する。
+
+- **2025-12 · [CHIME: Chiplet-based Heterogeneous Near-Memory Acceleration for Edge Multimodal LLM Inference](2026-2601.19908-chime-chiplet-near-memory-mllm-inference.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  視覚入力で膨らむKVキャッシュと演算重みをDRAM・RRAMへ役割分担し、近メモリ実行と局所性を保つ演算融合で端末MLLM推論のデータ移動を抑える設計を示す。
+
 - **2025-11 · [Sangam: Chiplet-Based DRAM-PIM Accelerator with CXL Integration for LLM Inferencing](2025-2511.12286-sangam-chiplet-based-dram-pim-accelerator-with-cxl-integration-for-llm-i.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   LLMの復号段階では、一つの出力トークンを作るたびに大きな重み行列と過去のKVキャッシュを読み出す。バッチが小さいと行列積は実質的に行列とベクトルの積になり、GPUの大量の演算器を十分に使えないまま外部メモリの帯域が律速になる。GPUを使わずに推論する構成と、計算集約的な処理をGPUへ任せる協調構成の両方を設計対象とする。
@@ -185,11 +181,15 @@
   実装：✓ ・ リポジトリ内被引用：1  
   MVDRAMは、メモリそのものを演算資源にすることで、大規模言語モデル（LLM）の逐次生成における重み読み出しを減らす実機システムである。著者らはXilinx Alveo U200上のメモリ制御器と市販DDR4-2400モジュール4枚で実験し、2ビットLlama2-13Bのトークン生成処理量をCPU基準比2.18倍、4ビットでは1.31倍にした。
 
+- **2025-12 · [Adaptive Soft Rolling KV Freeze with Entropy-Guided Recovery: Sublinear Memory Growth for Efficient LLM Inference](2025-2512.11221-adaptive-soft-rolling-kv-freeze-with-entropy-guided-recovery-sublinear-m.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  低重要トークンのキー・バリューを捨てずに退避して注意から外し、凍結時間を検出回数の平方根で伸ばして順に戻すことで、五百トークン生成で活性キャッシュを五百十四から百七十へ六六・九三パーセント削減したが、生成時間は約五倍になり、回復機構は未実装の提案にとどまる。
+
 - **2025-11 · [Towards Floating Point-Based AI Acceleration: Hybrid PIM with Non-Uniform Data Format and Reduced Multiplications](2025-4b36ce92772b-towards-floating-point-based-ai-acceleration-hybrid-pim-with-non-uniform.md)**  
   実装：[✓](https://github.com/gld17/PN) ・ リポジトリ内被引用：0  
   演算の量子化感度に応じてデータ形式を使い分けるハイブリッドPIMの提案。MVMにはRRAMクロスバのシフト加算を保つ非一様形式PN、要素積と深さ方向畳み込みには対数近似で乗算を加算へ変える近似FP乗算を3D-SRAMで実行し、FP並み精度でGPU比最大99.4倍の高速化と5697.7倍の効率改善を示した研究。
 
-### 3年前（2023-12〜2024-11）
+### 3年前（2024-01〜2024-12）
 
 - **2024-04 · [AttAcc! Unleashing the Power of PIM for Batched Transformer-based Generative Model Inference](2024-attacc-unleashing-the-power-of-pim-for-batched-transformer-based-generative-model-inference.md)**  
   実装：[✓](https://github.com/scale-snu/attacc_simulator) ・ リポジトリ内被引用：45  
@@ -223,13 +223,13 @@
   実装：✓ ・ リポジトリ内被引用：0  
   疎な行列ベクトル積をメモリ内処理で実行するための配置・スケジューリング・プリフェッチ・スイッチ簡素化を提案し、密なメモリ内処理比で平均二倍の高速化と大幅な省エネルギーをシミュレーションで示した研究。
 
-### 4年前（2022-12〜2023-11）
+### 4年前（2023-01〜2023-12）
 
 - **2023-08 · [Samsung PIM/PNM for Transformer based AI: Energy Efficiency on PIM/PNM Cluster](2023-0a1390643d73-samsung-pim-pnm-for-transformer-based-ai-energy-efficiency-on-pim-pnm-cl.md)**  
   実装：✓ ・ リポジトリ内被引用：4  
   この研究は、SamsungがHot Chips 35で公開した、メモリ内処理（processing-in-メモリ、PIM）とメモリ近傍処理（processing-near-メモリ、PNM）のシステム実装報告である。
 
-### 5年前（2021-12〜2022-11）
+### 5年前（2022-01〜2022-12）
 
 - **2022-04 · [TransPIM: A Memory-based Acceleration via Software-Hardware Co-Design for Transformer](2022-392657209cc9-transpim-a-memory-based-acceleration-via-software-hardware-co-design-for.md)**  
   実装：✓ ・ リポジトリ内被引用：27  

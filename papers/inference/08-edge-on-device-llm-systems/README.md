@@ -7,10 +7,10 @@
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
-分類は相互排他的。直近12か月は公開年月ベース（現在は **2025-12〜2026-11**）。直近12か月でリポジトリ内被引用が1件以上ある論文は注目枠へ分離し、それ以前は現在月から12か月単位の「2年前」「3年前」…に分け、各区分内を引用数順に並べる。「リポジトリ内被引用」は収録済み別論文の一次資料の参考文献欄を構造化した `references` から、同一リポジトリ内論文への参照を数える。
+分類は相互排他的。直近12か月は公開年月ベース（現在は **2026-01〜2026-12**）。直近12か月でリポジトリ内被引用が1件以上ある論文は注目枠へ分離し、それ以前は現在月から12か月単位の「2年前」「3年前」…に分け、各区分内を引用数順に並べる。「リポジトリ内被引用」は収録済み別論文の一次資料の参考文献欄を構造化した `references` から、同一リポジトリ内論文への参照を数える。
 「実装」は論文メタデータで明示されたコード／実装情報のみを表示し、未確認は `—` とする。
 
-### 注目：直近12か月・リポジトリ内で被引用（2025-12〜2026-11）
+### 注目：直近12か月・リポジトリ内で被引用（2026-01〜2026-12）
 
 - **2026-05 · [An Efficient Context Management System for On-Device LLMaaS (Libra; preprint: LLM as a System Service on Mobile Devices)](2024-2403.11805-llm-as-a-system-service-on-mobile-devices.md)**  
   実装：✓ ・ リポジトリ内被引用：20  
@@ -56,6 +56,10 @@
   実装：✓ ・ リポジトリ内被引用：2  
   OnePlus 12上の測定では、フラッシュ常駐標的モデルの検証時間のうち約78〜93%を入出力が占める条件があり、演算高速化だけではこの待ち時間を解消できない。Leverは投機的復号（投機的復号）を「サーバGPUで標的モデルの計算回数を減らす方式」ではなく、「フラッシュ常駐モデルの呼出し回数を複数トークンへ償却する方式」として再設計する。
 
+- **2026-04 · [Efficient Mixture-of-Experts LLM Inference with Apple Silicon NPUs](2026-2604.18788-npumoe-apple-silicon-npu-moe-inference.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  NPUMoEは、Apple NPUで動的な専門家選択を固定容量のグループと共有計算グラフへ変換し、頻出群を常駐させて小粒度実行とCPU同期を減らす方式。
+
 - **2026-10 · [Stepped MoE: Segment-Level Routing with Configurable Inference Complexity](2026-2610.07348-stepped-moe-segment-level-routing-with-configurable-inference-complexity.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   区間ごとに全層の専門家を一括選択して固定し、入れ替えの入出力を消しながら、1つのモデルから活性1Bから4Bまでを選べるようにした、端末向けの専門家混合構造。
@@ -96,23 +100,11 @@
   実装：[✓](https://github.com/mdahshan/swarm_llm) ・ リポジトリ内被引用：1  
   不確実性と安全性でクエリを振り分け、エッジの小規模モデルの群れで答えられない分だけクラウドの大きなモデルを召喚し、クラウド利用を約4分の1に抑える協調推論の制御層。
 
-- **2026-04 · [Efficient Mixture-of-Experts LLM Inference with Apple Silicon NPUs](2026-2604.18788-npumoe-apple-silicon-npu-moe-inference.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  NPUMoEは、Apple NPUで動的な専門家選択を固定容量のグループと共有計算グラフへ変換し、頻出群を常駐させて小粒度実行とCPU同期を減らす方式。
-
 - **2026-04 · [EdgeFlow: Fast Cold Starts for LLMs on Mobile Devices](2026-2604.09083-edgeflow-fast-cold-starts-mobile-llms.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   モバイルLLMのコールドスタートで浪費されるフラッシュ帯域を、重要度別の可変精度量子化・SIMD向け重み格納・CPU/NPU協調実行で削減し、同等精度条件の初回応答を最大4.07倍高速化する。
 
-- **2025-12 · [LOIP: Collaborative LLM Inference with Offloading-based Pipeline Parallelism on Edge Devices](2025-2512.21835-loip-collaborative-llm-inference-with-offloading-based-pipeline-parallel.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  LOIPは、端末ごとのメモリ容量・演算性能が異なる複数のNVIDIA Jetsonを連携させ、モデルのパラメータを量子化・枝刈りせずに推論するための実行基盤である。
-
-- **2025-12 · [ActionFlow: A Pipelined Action Acceleration for Vision Language Models on Edge](2025-2512.20276-actionflow-a-pipelined-action-acceleration-for-vision-language-models-on.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  連続制御の現在フレームのプリフィルと過去フレームのデコードを1バッチへ詰めるリクエスト間パイプライン化で、再学習なしにエッジ上の視覚言語行動モデルを2.55倍高速化する推論基盤。
-
-### 直近12か月・未被引用（2025-12〜2026-11）
+### 直近12か月・未被引用（2026-01〜2026-12）
 
 - **2026-11 · [SGA-Sparse: Training Native SwiGLU Gates for Activation-Sparse and Low-Bit LLMs](2026-2611.11223-sga-sparse-training-native-swiglu-gates-for-activation-sparse-and-low-bi.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -370,35 +362,7 @@
   実装：✓ ・ リポジトリ内被引用：0  
   合成データ、蒸留、LoRA、ハイパーパラメータ最適化、GPTQ量子化を束ねたエッジ配備パイプラインと最適化器比較の検証を提示したが、第2版の著者訂正で中核の精度知見が実験基盤の不備により無効と明示された論文。信頼できるのはメモリと遅延の実測のみである。
 
-- **2025-12 · [TOGGLE: Temporal Logic-Guided Large Language Model Compression for Edge](2025-2512.16855-toggle-temporal-logic-guided-large-language-model-compression-for-edge.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  言語特性を信号時相論理で仕様化し、そのロバストネスを制約にしたベイズ最適化で層別の量子化と枝刈りを再学習なしに決めることで、特性を満たす範囲で最大3.3倍の計算量削減と68.8%のサイズ削減を得たエッジ向け圧縮の枠組み。
-
-- **2025-12 · [PerCache: Predictive Hierarchical Cache for RAG Applications on Mobile Devices](2025-2601.11553-percache-predictive-hierarchical-cache-for-rag-applications-on-mobile-de.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  質問と回答の組と知識断片の中間テンソルを2層に貯め、空き時間に将来の質問を予測して先回りで満たす携帯向け階層キャッシュで、PerLTQAの平均遅延を最も強い比較対象の64.94秒から23.73秒へ63.5%削減した。
-
-- **2025-12 · [Input-Adaptive Visual Preprocessing for Efficient Fast Vision-Language Model Inference](2025-2512.20839-input-adaptive-visual-preprocessing-for-efficient-fast-vision-language-m.md)**  
-  実装：[✓](https://github.com/kmdavidds/mlfastlm) ・ リポジトリ内被引用：0  
-  画像の複雑さに応じて解像度と切り抜きを変える前処理をFastVLMの前に置き、モデル無変更で視覚トークンを55パーセント超、画像あたり推論時間を50パーセント超減らす軽量な効率化。
-
-- **2025-12 · [Efficient Vision-Language Reasoning via Adaptive Token Pruning](2025-2512.12701-efficient-vision-language-reasoning-via-adaptive-token-pruning.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  ViTとLLMの境界でCLS自己注意による物体顕著度とCLIPテキスト・パッチ間類似度を重みαで統合し、再学習もモデル内部改変もなしに重要視覚トークン上位K個だけを通す適応型トークン枝刈りATPの設計と予備評価を示した。
-
-- **2025-12 · [Collaborative Edge-to-Server Inference for Vision-Language Models](2025-2512.16349-collaborative-edge-to-server-inference-for-vision-language-models.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  縮小画像でVLM初期推論した際に出力最小エントロピーが高い場合だけ注意マップ由来の局所領域クロップを端末へ追加要求し、二段階のエントロピー比較（δ=0.1）で誤劣化も防ぐエッジ・サーバ協調VLM推論基盤を提案した。
-
-- **2025-12 · [AutoNeural: Co-Designing Vision-Language Models for NPU Inference](2025-2512.02924-autoneural-co-designing-vision-language-models-for-npu-inference.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  視覚エンコーダを深さ方向分離畳み込みのMobileNet系へ、言語バックボーンをTransformerと状態空間層のハイブリッドへ置き換え、量子化の脆さとKVキャッシュのメモリ入出力を構造から消すことで、車載NPU上で14倍の低遅延と7倍低い量子化誤差を実機で示したNPUネイティブな視覚言語モデルの共同設計。
-
-- **2025-12 · [Atom: Efficient On-Device Video-Language Pipelines Through Modular Reuse](2025-2512.17108-atom-efficient-on-device-video-language-pipelines-through-modular-reuse.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  動画言語パイプラインをエンコーダと共有言語デコーダのモジュールへ分解し、常駐再利用とクリップ並列で再読込と直列実行を消すことで、スマートフォン上のエンドツーエンド遅延を27〜33%削減しつつピークメモリ増を約40MBに抑えるオンデバイス実行システム。
-
-### 2年前（2024-12〜2025-11）
+### 2年前（2025-01〜2025-12）
 
 - **2025-05 · [EdgeShard: Efficient LLM Inference via Collaborative Edge Computing](2025-d6d0a70f5bc4-edgeshard-efficient-llm-inference-via-collaborative-edge-computing.md)**  
   実装：✓ ・ リポジトリ内被引用：41  
@@ -468,6 +432,14 @@
   実装：✓ ・ リポジトリ内被引用：2  
   クラウドに大きな言語モデル（LLM）を置き、端末やエッジに小さな言語モデル（SLM）を置く場合、単純な分担には二つの問題がある。システムプロンプトのように複数ユーザー間で再利用可能な文脈と、個人の質問のようにローカルに保持すべき入力を分離できれば、両者の妥協点を作れる。
 
+- **2025-12 · [LOIP: Collaborative LLM Inference with Offloading-based Pipeline Parallelism on Edge Devices](2025-2512.21835-loip-collaborative-llm-inference-with-offloading-based-pipeline-parallel.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  LOIPは、端末ごとのメモリ容量・演算性能が異なる複数のNVIDIA Jetsonを連携させ、モデルのパラメータを量子化・枝刈りせずに推論するための実行基盤である。
+
+- **2025-12 · [ActionFlow: A Pipelined Action Acceleration for Vision Language Models on Edge](2025-2512.20276-actionflow-a-pipelined-action-acceleration-for-vision-language-models-on.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  連続制御の現在フレームのプリフィルと過去フレームのデコードを1バッチへ詰めるリクエスト間パイプライン化で、再学習なしにエッジ上の視覚言語行動モデルを2.55倍高速化する推論基盤。
+
 - **2025-10 · [MoBiLE: Efficient Mixture-of-Experts Inference on Consumer GPU with Mixture of Big Little Experts](2025-2510.12357-mobile-efficient-mixture-of-experts-inference-on-consumer-gpu-with-mixtu.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   MoBiLEは、総パラメータがGPUメモリに収まらないMixture-of-Experts（MoE）言語モデルを、消費者向けGPUとCPU DRAMの組合せで実行するときの転送ボトルネックを削減する推論方式である。
@@ -495,6 +467,34 @@
 - **2025-04 · [Mosaic: Composite Projection Pruning for Resource-efficient LLMs](2025-2504.06323-mosaic-composite-projection-pruning-for-resource-efficient-llms.md)**  
   実装：[✓](https://github.com/blessonvar/Mosaic) ・ リポジトリ内被引用：1  
   Mosaicは、事前学習済み大規模言語モデルを限られたメモリの装置へ配置するため、Transformerの各線形射影に異なる削減率を割り当てる方式である。通常の非構造化枝刈りは重みを零化するため品質を比較的保てるが、重み行列の寸法を縮めない限り汎用の密行列演算ではメモリや時間の削減に結びつきにくい。
+
+- **2025-12 · [TOGGLE: Temporal Logic-Guided Large Language Model Compression for Edge](2025-2512.16855-toggle-temporal-logic-guided-large-language-model-compression-for-edge.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  言語特性を信号時相論理で仕様化し、そのロバストネスを制約にしたベイズ最適化で層別の量子化と枝刈りを再学習なしに決めることで、特性を満たす範囲で最大3.3倍の計算量削減と68.8%のサイズ削減を得たエッジ向け圧縮の枠組み。
+
+- **2025-12 · [PerCache: Predictive Hierarchical Cache for RAG Applications on Mobile Devices](2025-2601.11553-percache-predictive-hierarchical-cache-for-rag-applications-on-mobile-de.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  質問と回答の組と知識断片の中間テンソルを2層に貯め、空き時間に将来の質問を予測して先回りで満たす携帯向け階層キャッシュで、PerLTQAの平均遅延を最も強い比較対象の64.94秒から23.73秒へ63.5%削減した。
+
+- **2025-12 · [Input-Adaptive Visual Preprocessing for Efficient Fast Vision-Language Model Inference](2025-2512.20839-input-adaptive-visual-preprocessing-for-efficient-fast-vision-language-m.md)**  
+  実装：[✓](https://github.com/kmdavidds/mlfastlm) ・ リポジトリ内被引用：0  
+  画像の複雑さに応じて解像度と切り抜きを変える前処理をFastVLMの前に置き、モデル無変更で視覚トークンを55パーセント超、画像あたり推論時間を50パーセント超減らす軽量な効率化。
+
+- **2025-12 · [Efficient Vision-Language Reasoning via Adaptive Token Pruning](2025-2512.12701-efficient-vision-language-reasoning-via-adaptive-token-pruning.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  ViTとLLMの境界でCLS自己注意による物体顕著度とCLIPテキスト・パッチ間類似度を重みαで統合し、再学習もモデル内部改変もなしに重要視覚トークン上位K個だけを通す適応型トークン枝刈りATPの設計と予備評価を示した。
+
+- **2025-12 · [Collaborative Edge-to-Server Inference for Vision-Language Models](2025-2512.16349-collaborative-edge-to-server-inference-for-vision-language-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  縮小画像でVLM初期推論した際に出力最小エントロピーが高い場合だけ注意マップ由来の局所領域クロップを端末へ追加要求し、二段階のエントロピー比較（δ=0.1）で誤劣化も防ぐエッジ・サーバ協調VLM推論基盤を提案した。
+
+- **2025-12 · [AutoNeural: Co-Designing Vision-Language Models for NPU Inference](2025-2512.02924-autoneural-co-designing-vision-language-models-for-npu-inference.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  視覚エンコーダを深さ方向分離畳み込みのMobileNet系へ、言語バックボーンをTransformerと状態空間層のハイブリッドへ置き換え、量子化の脆さとKVキャッシュのメモリ入出力を構造から消すことで、車載NPU上で14倍の低遅延と7倍低い量子化誤差を実機で示したNPUネイティブな視覚言語モデルの共同設計。
+
+- **2025-12 · [Atom: Efficient On-Device Video-Language Pipelines Through Modular Reuse](2025-2512.17108-atom-efficient-on-device-video-language-pipelines-through-modular-reuse.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  動画言語パイプラインをエンコーダと共有言語デコーダのモジュールへ分解し、常駐再利用とクリップ並列で再読込と直列実行を消すことで、スマートフォン上のエンドツーエンド遅延を27〜33%削減しつつピークメモリ増を約40MBに抑えるオンデバイス実行システム。
 
 - **2025-11 · [Why Should the Server Do It All?: A Scalable, Versatile, and Model-Agnostic Framework for Server-Light DNN Inference over Massively Distributed Clients via Training-Free Intermediate Feature Compression](2025-2511.11608-why-should-the-server-do-it-all-a-scalable-versatile-and-model-agnostic-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -564,11 +564,7 @@
   実装：✓ ・ リポジトリ内被引用：0  
   LLMを小型GPUやエッジデバイスへ配置する際、重み行列の疎化だけでは、専用の疎行列カーネルがなければ実行速度を改善しにくい。層やニューロンを物理的に削除する構造化剪定は、通常の密行列演算でもパラメータ数・演算量を減らせるが、削除による品質低下が大きくなりやすい。削除後は、校正入力に対する元の線形出力を最小二乗問題で再構成するマスク調整を行う。
 
-- **2024-12 · [Deploying Foundation Model Powered Agent Services: A Survey](2024-2412.13437-deploying-foundation-model-powered-agent-services-a-survey.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  本論文は、基盤モデル（foundation モデル）を使うエージェントサービスを、端末、エッジ、クラウドにまたがる異種資源上へ配備する際のシステム技術を整理した文献サーベイである。
-
-### 3年前（2023-12〜2024-11）
+### 3年前（2024-01〜2024-12）
 
 - **2024-06 · [PowerInfer-2: Fast Large Language Model Inference on a Smartphone](2024-2406.06282-powerinfer-2-fast-large-language-model-inference-on-a-smartphone.md)**  
   実装：[✓](https://github.com/Tiiny-AI/PowerInfer) ・ リポジトリ内被引用：86  
@@ -602,6 +598,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   基礎LoRAのプールを共同学習しておき、利用者の少量の例との類似度で即座に合成してカスタムLoRAを作ることで端末内学習なしにカスタマイズし、2割だけサーバーへ逃がすハイブリッドと合わせてMMLU平均を31.0から47.6パーセントへ上げた研究。
 
+- **2024-12 · [Deploying Foundation Model Powered Agent Services: A Survey](2024-2412.13437-deploying-foundation-model-powered-agent-services-a-survey.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  本論文は、基盤モデル（foundation モデル）を使うエージェントサービスを、端末、エッジ、クラウドにまたがる異種資源上へ配備する際のシステム技術を整理した文献サーベイである。
+
 - **2024-09 · [Hermes: Memory-Efficient Pipeline Inference for Large Models on Edge Devices](2024-2409.04249-hermes-memory-efficient-pipeline-inference-for-large-models-on-edge-devi.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   層単位で重みをディスクから読み込みながら計算し、計算済みの層を即座に破棄する動的メモリ管理と、複数エージェントによる並列先読みでロード待ちの空転を埋めるパイプライン機構PipeLoadにより、精度を落とさずメモリを最大90.3%削減し最大4.24倍高速化するエッジ向け推論方式。
@@ -618,7 +618,7 @@
   実装：✓ ・ リポジトリ内被引用：0  
   重み行列の特異値エントロピーを有効性制約付きで最大化する数理計画により、学習なしでモバイル向け生成言語モデルの建築を決め、OPT-350Mと同等以上の精度をパラメータ82%削減で達成しJetson Nanoで4.9倍高速なモデル群MeRinoを設計した研究。
 
-### 4年前（2022-12〜2023-11）
+### 4年前（2023-01〜2023-12）
 
 - **2023-08 · [EdgeMoE: Empowering Sparse Large Language Models on Mobile Devices](2023-2308.14352-edgemoe.md)**  
   実装：[✓](https://github.com/UbiquitousLearning/mllm) ・ リポジトリ内被引用：70  
@@ -632,7 +632,7 @@
   実装：[✓](https://github.com/albertomarchisio/SwiftTron) ・ リポジトリ内被引用：0  
   量子化トランスフォーマーの全演算を、再量子化ユニットと整数近似の非線形演算ユニットで浮動小数点へ戻さず実行する専用ASICで、RoBERTa-baseをGPU比3.81倍で実行する設計。
 
-### 5年前（2021-12〜2022-11）
+### 5年前（2022-01〜2022-12）
 
 - **2022-06 · [Language model compression with weighted low-rank factorization](2022-2207.00112-language-model-compression-with-weighted-low-rank-factorization.md)**  
   実装：✓ ・ リポジトリ内被引用：65  
@@ -646,7 +646,7 @@
   実装：✓ ・ リポジトリ内被引用：8  
   Transformerをシャード単位で深さ・幅・ビット幅を調整できる弾力的なサブモデルにし、重要度順に入出力予算を配るパイプライン計画と小さなプリロードで、モバイル端末の数百ミリ秒目標を満たしながら常駐方式比でメモリを平均122倍削減する推論エンジン。
 
-### 6年前（2020-12〜2021-11）
+### 6年前（2021-01〜2021-12）
 
 - **2021-07 · [FLAT: An Optimized Dataflow for Mitigating Attention Performance Bottlenecks](2021-2107.06419-flat-an-optimized-dataflow-for-mitigating-attention-performance-bottlene.md)**  
   実装：✓ ・ リポジトリ内被引用：4  
@@ -656,7 +656,7 @@
   実装：✓ ・ リポジトリ内被引用：1  
   BERTの全要素を整数・固定小数点へ落とす完全量子化と、ビット幅再構成可能な演算器を持つFPGAアクセラレータの協調設計で、重み7.94倍圧縮とCPU比28.91倍の電力効率を得る方式。
 
-### 7年前（2019-12〜2020-11）
+### 7年前（2020-01〜2020-12）
 
 - **2020-11 · [EdgeBERT: Sentence-Level Energy Optimizations for Latency-Aware Multi-Task NLP Inference](2020-2011.14203-edgebert-sentence-level-energy-optimizations-for-latency-aware-multi-tas.md)**  
   実装：✓ ・ リポジトリ内被引用：26  

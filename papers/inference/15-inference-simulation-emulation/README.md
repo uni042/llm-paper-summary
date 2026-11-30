@@ -27,10 +27,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/15-inference-simulation-emulation/)
 
-分類は相互排他的。直近12か月は公開年月ベース（現在は **2025-12〜2026-11**）。直近12か月でリポジトリ内被引用が1件以上ある論文は注目枠へ分離し、それ以前は現在月から12か月単位の「2年前」「3年前」…に分け、各区分内を引用数順に並べる。「リポジトリ内被引用」は収録済み別論文の一次資料の参考文献欄を構造化した `references` から、同一リポジトリ内論文への参照を数える。
+分類は相互排他的。直近12か月は公開年月ベース（現在は **2026-01〜2026-12**）。直近12か月でリポジトリ内被引用が1件以上ある論文は注目枠へ分離し、それ以前は現在月から12か月単位の「2年前」「3年前」…に分け、各区分内を引用数順に並べる。「リポジトリ内被引用」は収録済み別論文の一次資料の参考文献欄を構造化した `references` から、同一リポジトリ内論文への参照を数える。
 「実装」は論文メタデータで明示されたコード／実装情報のみを表示し、未確認は `—` とする。
 
-### 注目：直近12か月・リポジトリ内で被引用（2025-12〜2026-11）
+### 注目：直近12か月・リポジトリ内で被引用（2026-01〜2026-12）
 
 - **2026-02 · [LLMServingSim 2.0: A Unified Simulator for Heterogeneous and Disaggregated LLM Serving Infrastructure](2026-2602.23036-llmservingsim-2-heterogeneous-disaggregated-simulator.md)**  
   実装：[✓](https://github.com/casys-kaist/LLMServingSim) ・ リポジトリ内被引用：19  
@@ -144,7 +144,7 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：✓ ・ リポジトリ内被引用：1  
   外れ値の重みをMRAM、内側の重みをノイズ配慮型量子化でReRAMへ分けて置く量子化とメモリの協調設計で、端末向け小規模モデルのメモリ・エネルギー・遅延を16ビット比で大きく削減した。
 
-### 直近12か月・未被引用（2025-12〜2026-11）
+### 直近12か月・未被引用（2026-01〜2026-12）
 
 - **2026-11 · [XM-Sparse: High-Throughput Sparse-Attention LLM Serving over Scale-up Memory Pools](2026-2611.22280-xm-sparse-high-throughput-sparse-attention-llm-serving-over-scale-up-mem.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -410,31 +410,7 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：✓ ・ リポジトリ内被引用：0  
   光アクセス網TWDM-PONのONUとOLT自体を推論ノード化し、信頼度のβ分位点しきい値による層間オフロードと、混雑時に第2波長を起動する時間・波長ハイブリッドスライシングで、推論遅延を最大50%削減するソフトウェア定義型の階層推論基盤。
 
-- **2025-12 · [TEAS: TOKEN- AND ENERGY-AWARE AUTOSCALING FOR COST-EFFICIENT LLM SERVING](2025-e4d39853fadd-teas-token-and-energy-aware-autoscaling-for-cost-efficient-llm-serving.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  LLMサービングの台数制御を、実効トークンによる負荷計測、コールドスタート先を見た予測と実測誤差の余裕、バースト度に応じた目標利用率、エネルギー損益分岐に基づく縮小遅延で作り替え、バースト時にSLO達成率を大きく守るオートスケーラTEAS。
-
-- **2025-12 · [SQ-format: A Unified Sparse-Quantized Hardware-friendly Data Format for LLMs](2025-2512.05409-sq-format-a-unified-sparse-quantized-hardware-friendly-data-format-for-l.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  非構造的な任意位置の疎性より、ハードウェアが扱う要素数を予測しやすく、低精度の密な経路と高精度の疎な経路を組み合わせやすい。Llama-3-70Bの入力処理（プリフィル）では、W4A8基準の10分8秒に対し、静的活性SQ方式の疎性0.875で5分55秒となり、1.71倍の高速化を報告する。
-
-- **2025-12 · [RAPID-LLM: Runtime Analysis of Parallel Infrastructure for Distributed LLM Training and Inference](2025-2512.19606-rapid-llm-runtime-analysis-of-parallel-infrastructure-for-distributed-ll.md)**  
-  実装：[✓](https://github.com/nanocad-lab/Rapid-LLM) ・ リポジトリ内被引用：0  
-  RAPID-LLMは、大規模言語モデル（LLM）の分散学習と推論について、モデル構造、並列化方式、GPU仕様、通信網構成を与えると実行時間を予測する基盤である。A100とH100における学習・推論124条件の実測値に対し、全体の平均絶対百分率誤差（Mean Absolute Percentage Error; MAPE）は10.0%である。
-
-- **2025-12 · [RACAM: Enhancing DRAM with Reuse-Aware Computation and Automated Mapping for ML Inference](2025-2512.09304-racam-enhancing-dram-with-reuse-aware-computation-and-automated-mapping-.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  DRAM内ビットシリアル計算に局所性バッファでのビット再利用、内部ブロードキャスト、自動マッピングを加え、LLM推論のデコードを中心にGPU比で最大112倍、面積あたりでProteus比200倍超をシミュレーションで示した。
-
-- **2025-12 · [DCO: Dynamic Cache Orchestration for LLM Accelerators through Predictive Management](2025-2512.07312-dco-dynamic-cache-orchestration-for-llm-accelerators-through-predictive-.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  DCOは、複数の人工知能演算コアが共有する最終段キャッシュ（last-level キャッシュ、LLC）を、単なる過去のアクセス時刻ではなく、演算グラフから分かるテンソルの参照予定回数とデータフローに従って管理する提案である。論文v2のHTML本文は従来LRUに対する最大1.90倍の速度向上を記す。
-
-- **2025-12 · [Argus: Token Aware Distributed LLM Inference Optimization](2025-2512.22925-argus-token-aware-distributed-llm-inference-optimization.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  生成前に出力トークン長を予測するLASと、リアプノフ最適化で長期QoEを解くオフロード決定IODCCを組み合わせ、エッジ・クラウド間のリクエスト振り分けを自己回帰生成の時間ばらつきに適応させるArgusを提案し、実トレースのシミュレーションで比較手法を上回る。
-
-### 2年前（2024-12〜2025-11）
+### 2年前（2025-01〜2025-12）
 
 - **2025-04 · [SplitReason: Learning To Offload Reasoning](2025-2504.16379-splitreason-learning-to-offload-reasoning.md)**  
   実装：[✓](https://github.com/abdelfattah-lab/SplitReason) ・ リポジトリ内被引用：7  
@@ -491,6 +467,30 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2025-04 · [MIST: A Co-Design Framework for Heterogeneous, Multi-Stage LLM Inference](2025-2504.09775-mist-a-co-design-framework-for-heterogeneous-multi-stage-llm-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   LLMサービングの性能は、モデルのプリフィルとデコードだけでなく、RAGの検索、KVキャッシュの再利用、ネットワーク転送、スケジューリング、異なるモデルを使う複数クライアントなどの組合せで決まる。しかし異なるベンダーを跨いだプリフィル/デコード（PD）分離を、実際の統一サービングスタックで検証できないことが多い。
+
+- **2025-12 · [TEAS: TOKEN- AND ENERGY-AWARE AUTOSCALING FOR COST-EFFICIENT LLM SERVING](2025-e4d39853fadd-teas-token-and-energy-aware-autoscaling-for-cost-efficient-llm-serving.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  LLMサービングの台数制御を、実効トークンによる負荷計測、コールドスタート先を見た予測と実測誤差の余裕、バースト度に応じた目標利用率、エネルギー損益分岐に基づく縮小遅延で作り替え、バースト時にSLO達成率を大きく守るオートスケーラTEAS。
+
+- **2025-12 · [SQ-format: A Unified Sparse-Quantized Hardware-friendly Data Format for LLMs](2025-2512.05409-sq-format-a-unified-sparse-quantized-hardware-friendly-data-format-for-l.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  非構造的な任意位置の疎性より、ハードウェアが扱う要素数を予測しやすく、低精度の密な経路と高精度の疎な経路を組み合わせやすい。Llama-3-70Bの入力処理（プリフィル）では、W4A8基準の10分8秒に対し、静的活性SQ方式の疎性0.875で5分55秒となり、1.71倍の高速化を報告する。
+
+- **2025-12 · [RAPID-LLM: Runtime Analysis of Parallel Infrastructure for Distributed LLM Training and Inference](2025-2512.19606-rapid-llm-runtime-analysis-of-parallel-infrastructure-for-distributed-ll.md)**  
+  実装：[✓](https://github.com/nanocad-lab/Rapid-LLM) ・ リポジトリ内被引用：0  
+  RAPID-LLMは、大規模言語モデル（LLM）の分散学習と推論について、モデル構造、並列化方式、GPU仕様、通信網構成を与えると実行時間を予測する基盤である。A100とH100における学習・推論124条件の実測値に対し、全体の平均絶対百分率誤差（Mean Absolute Percentage Error; MAPE）は10.0%である。
+
+- **2025-12 · [RACAM: Enhancing DRAM with Reuse-Aware Computation and Automated Mapping for ML Inference](2025-2512.09304-racam-enhancing-dram-with-reuse-aware-computation-and-automated-mapping-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  DRAM内ビットシリアル計算に局所性バッファでのビット再利用、内部ブロードキャスト、自動マッピングを加え、LLM推論のデコードを中心にGPU比で最大112倍、面積あたりでProteus比200倍超をシミュレーションで示した。
+
+- **2025-12 · [DCO: Dynamic Cache Orchestration for LLM Accelerators through Predictive Management](2025-2512.07312-dco-dynamic-cache-orchestration-for-llm-accelerators-through-predictive-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  DCOは、複数の人工知能演算コアが共有する最終段キャッシュ（last-level キャッシュ、LLC）を、単なる過去のアクセス時刻ではなく、演算グラフから分かるテンソルの参照予定回数とデータフローに従って管理する提案である。論文v2のHTML本文は従来LRUに対する最大1.90倍の速度向上を記す。
+
+- **2025-12 · [Argus: Token Aware Distributed LLM Inference Optimization](2025-2512.22925-argus-token-aware-distributed-llm-inference-optimization.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  生成前に出力トークン長を予測するLASと、リアプノフ最適化で長期QoEを解くオフロード決定IODCCを組み合わせ、エッジ・クラウド間のリクエスト振り分けを自己回帰生成の時間ばらつきに適応させるArgusを提案し、実トレースのシミュレーションで比較手法を上回る。
 
 - **2025-11 · [Multiplexed Heterogeneous LLM Serving via Stage-Aligned Parallelism](2025-832f2fc32711-multiplexed-heterogeneous-llm-serving-via-stage-aligned-parallelism.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -552,23 +552,11 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：✓ ・ リポジトリ内被引用：0  
   静的な重み計算をReRAMのメモリ内計算へ、動的計算とLoRAをシストリックアレイへ分担させ、3次元積層と層内パイプラインでつなぐことで、書き換え耐久の問題を避けながら微調整と推論の両方をGPU比最大56倍の速度と64.5倍のエネルギー効率で実行するエッジ向け異種アクセラレータ。
 
-- **2024-12 · [TruncFormer: Private LLM Inference Using Only Truncations](2024-2412.01042-truncformer-private-llm-inference-using-only-truncations.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  非線形演算を加算・乗算・切り捨ての列へ展開し、切り捨てを溢れが起きる場所だけへ静的に置くことで、任意の言語モデルへ使えるプライベート推論の変換枠組み。
-
-- **2024-12 · [Distributed Inference with Minimal Off-Chip Traffic for Transformers on Low-Power MCUs](2024-2412.04372-distributed-inference-with-minimal-off-chip-traffic-for-transformers-on-.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  重みを複製しないテンソル並列型分割で小型Transformerを複数MCUへ分散し、オンチップだけで推論してオフチップアクセスを消す方式。シミュレーションでTinyLlama自己回帰が8チップ26.1倍、MobileBERTが4チップ4.7倍の高速化を示した。
-
-### 3年前（2023-12〜2024-11）
+### 3年前（2024-01〜2024-12）
 
 - **2024-05 · [Vidur: A Large-Scale Simulation Framework For LLM Inference](2024-2405.05465-vidur-a-large-scale-simulation-framework-for-llm-inference.md)**  
   実装：[✓](https://github.com/microsoft/vidur) ・ リポジトリ内被引用：85  
   Vidurは、大規模言語モデル（LLM）をどのGPUに何台配置し、どの並列化方式・バッチ化方式で処理するかを、候補ごとに実機で運転せず比較するためのシミュレータである。LLaMA2-7B/70B、InternLM-20B、Qwen-72Bを使った実機比較では、オンライン負荷での正規化要求遅延の誤差は最大でも9%未満と報告される。
-
-- **2023-12 · [LLMCompass: Enabling Efficient Hardware Design for Large Language Model Inference](2023-2312.03134-llmcompass-enabling-efficient-hardware-design-for-large-language-model-i.md)**  
-  実装：[✓](https://github.com/PrincetonUniversity/LLMCompass) ・ リポジトリ内被引用：40  
-  入力はモデルの計算グラフと装置構成であり、出力は演算子別・推論段階別の遅延、チップ面積、製造費用の推定値である。性能推定と面積・費用推定を同一の設計空間で組み合わせるため、最速のチップだけでなく、価格に見合った推論性能を評価できる。
 
 - **2024-08 · [LLMServingSim: A HW/SW Co-Simulation Infrastructure for LLM Inference Serving at Scale](2024-2408.05499-llmservingsim-a-hw-sw-co-simulation-infrastructure-for-llm-inference-ser.md)**  
   実装：[✓](https://github.com/casys-kaist/llmservingsim) ・ リポジトリ内被引用：22  
@@ -602,6 +590,14 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：✓ ・ リポジトリ内被引用：1  
   MAS-注意機構は、演算資源とオンチップ記憶容量が限られる端末向けニューラル演算器において、正確な注意機構を高速化する計算配置方式である。著者らは、改変TileFlow・Timeloop・Accelergyによる端末向け演算器のシミュレーションで、FLATに対する注意演算サイクルの最大2.75倍の高速化、最大54.03%の推定消費エネルギー削減を報告した。
 
+- **2024-12 · [TruncFormer: Private LLM Inference Using Only Truncations](2024-2412.01042-truncformer-private-llm-inference-using-only-truncations.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  非線形演算を加算・乗算・切り捨ての列へ展開し、切り捨てを溢れが起きる場所だけへ静的に置くことで、任意の言語モデルへ使えるプライベート推論の変換枠組み。
+
+- **2024-12 · [Distributed Inference with Minimal Off-Chip Traffic for Transformers on Low-Power MCUs](2024-2412.04372-distributed-inference-with-minimal-off-chip-traffic-for-transformers-on-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  重みを複製しないテンソル並列型分割で小型Transformerを複数MCUへ分散し、オンチップだけで推論してオフチップアクセスを消す方式。シミュレーションでTinyLlama自己回帰が8チップ26.1倍、MobileBERTが4チップ4.7倍の高速化を示した。
+
 - **2024-11 · [SoftmAP: Software-Hardware Co-design for Integer-Only Softmax on Associative Processors](2024-2411.17847-softmap-software-hardware-co-design-for-integer-only-softmax-on-associat.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ソフトマックスの指数関数を整数のみの2次多項式近似へ置き換え、ビットシリアル・ワードパラレルな連想プロセッサへ写像する協調設計SoftmAPの研究。精度が保てる混合精度の選定と、GPU比で最大3桁のエネルギー削減見積もりを示した。
@@ -626,7 +622,11 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：✓ ・ リポジトリ内被引用：0  
   新規トークンのパケットへ未確認トークンを同梱して各パケットを単独で描画可能にし、不安定回線での再送待ちによる描画停止を、既定シミュレーション条件で再送方式比71.0パーセント、パケット複製方式比31.6パーセント減らしたLLMトークンストリーミング向け転送方式。
 
-### 4年前（2022-12〜2023-11）
+### 4年前（2023-01〜2023-12）
+
+- **2023-12 · [LLMCompass: Enabling Efficient Hardware Design for Large Language Model Inference](2023-2312.03134-llmcompass-enabling-efficient-hardware-design-for-large-language-model-i.md)**  
+  実装：[✓](https://github.com/PrincetonUniversity/LLMCompass) ・ リポジトリ内被引用：40  
+  入力はモデルの計算グラフと装置構成であり、出力は演算子別・推論段階別の遅延、チップ面積、製造費用の推定値である。性能推定と面積・費用推定を同一の設計空間で組み合わせるため、最速のチップだけでなく、価格に見合った推論性能を評価できる。
 
 - **2023-10 · [Sia: Heterogeneity-aware, goodput-optimized ML-cluster scheduling](2023-2c2071afa90d-sia-heterogeneity-aware-goodput-optimized-ml-cluster-scheduling.md)**  
   実装：[✓](https://github.com/siasosp23/artifacts) ・ リポジトリ内被引用：5  
@@ -640,13 +640,13 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：[✓](https://github.com/zhuhanqing/Lightening-Transformer) ・ リポジトリ内被引用：0  
   両辺とも動的な行列積を光の干渉で一括計算する動的フォトニックテンソルコアと光配信による入力共有で、従来の光加速器比でエネルギー2.6倍以上・遅延12倍以上の改善をシミュレーションで示したTransformer向け光加速器。
 
-### 7年前（2019-12〜2020-11）
+### 7年前（2020-01〜2020-12）
 
 - **2020-02 · [A3: Accelerating Attention Mechanisms in Neural Networks with Approximation](2020-2002.10941-a3-accelerating-attention-mechanisms-in-neural-networks-with-approximati.md)**  
   実装：✓ ・ リポジトリ内被引用：35  
   通常の注意機構は、クエリベクトルと全キー行の内積を求め、softmaxで正規化し、値ベクトルを重み付き合成する。保守的設定は近似によるタスク精度の低下をおおむね1%に抑える一方、積極的設定はおおむね8%の精度低下を伴う。
 
-### 9年前（2017-12〜2018-11）
+### 10年前（2017-01〜2017-12）
 
 - **2017-12 · [Ray: A Distributed Framework for Emerging AI Applications](2017-1712.05889-ray-a-distributed-framework-for-emerging-ai-applications.md)**  
   実装：[✓](https://github.com/ray-project/ray) ・ リポジトリ内被引用：37  

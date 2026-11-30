@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "243f4b90a5430ad5a7e9bc5844e909a9258af08b",
+  "base_commit": "d8b39828c02bed130583d409bdad8c0a983a7792",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -1957,6 +1957,7 @@
     "2026-2611.00351-sieve-preserving-cross-image-evidence-via-depth-aware-token-compression.json",
     "2026-2611.00391-rethinking-kv-cache-eviction-for-agentic-llm-serving.json",
     "2026-2611.00408-tileweave-heterogeneous-tiling-for-sparse-prefill-on-mobile-socs.json",
+    "2026-2611.00421-ranklane-efficient-moe-prefill-on-accelerators-with-ranked-expert-capaci.json",
     "2026-2611.00486-integer-exact-microscaling-running-mxfp4-language-models-on-int8-matrix-units.json",
     "2026-2611.00495-understanding-gpu-megakernels-why-residency-can-mislead.json",
     "2026-2611.00506-weights-that-stay-on-chip-megakernels-for-serial-heads-in-speculative-decoding.json",
@@ -60436,6 +60437,15 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2611.00421": {
+      "order": [
+        "2026-11-30T17:39:19+00:00",
+        "2026-2611.00421-ranklane-efficient-moe-prefill-on-accelerators-with-ranked-expert-capaci.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -75740,6 +75750,9 @@
     "doi:10.3390/mi17010084": [
       "papers/inference/99-other-inference-systems/2026-c8419d53bf29-hardware-oriented-approximations-of-softmax-and-rmsnorm-for-efficient-tr.md",
       "papers/inference/99-other-inference-systems/2026-c8419d53bf29-hardware-oriented-approximations-of-softmax-and-rmsnorm-for-efficient-tr.md"
+    ],
+    "arxiv:2611.00421": [
+      "papers/inference/12-moe-parallelism-communication/2026-2611.00421-ranklane-efficient-moe-prefill-on-accelerators-with-ranked-expert-capaci.md"
     ]
   }
 }
