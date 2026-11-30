@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（394本）
+## 自動生成の論文一覧（396本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -742,6 +742,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：0  
   アテンションシンク下でFP8変換により確率値がゼロへ落ちる崩壊を閉形式で定量化し、逆方向走査とスケール256のどちらでも解消でき、256が三条件を満たす最適な静的スケールであることを示す分析。
 
+- **2026-06 · [MIVE: A Minimalist Integer Vector Engine for Softmax LayerNorm and RMSNorm Acceleration](2026-2606.17781-mive-a-minimalist-integer-vector-engine-for-softmax-layernorm-and-rmsnor.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  ソフトマックスと2種の正規化を共通の基本演算へ分解し、積和演算器と集約器を共有する1つの整数ベクトルエンジンで実行することで、3関数対応と高い面積・電力効率を両立した推論向けハードウェア。
+
 - **2026-06 · [Joint Structural Pruning and Mixed-Precision Quantization for LLM Compression](2026-2606.07819-joint-structural-pruning-and-mixed-precision-quantization-for-llm-compre.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   混合精度量子化と構造的枝刈りの二値マスクを、エンドツーエンド損失で学習するハイパーネットワークで同時最適化する圧縮手法。超低ビットで先行手法を上回り、実測でもプリフィル高速化とメモリ削減を示す。
@@ -905,6 +909,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-04 · [Efficient Matrix Implementation for Rotary Position Embedding](2026-2604.09742-efficient-matrix-implementation-for-rotary-position-embedding.md)**  
   実装：[✓](https://gitcode.com/cann/ops-transformer) ・ リポジトリ内被引用：0  
   回転位置埋め込みの分割と結合を一つの構造化行列変換へ書き換える数学的に等価な再定式化で、多次元版まで統一し演算子単体で最大約3.7倍、モデル全体でも数パーセントの高速化と大幅な実装簡素化を得る方式。
+
+- **2026-04 · [Cross-Platform Fused MoE Dispatch in Triton: Portable Expert Routing Without CUDA](2026-2605.23911-cross-platform-fused-moe-dispatch-in-triton-portable-expert-routing-with.md)**  
+  実装：[✓](https://github.com/bassrehab/triton-kernels) ・ リポジトリ内被引用：0  
+  MoE層の順伝播全体をTritonだけで実装し、ブロック計画型のグループ行列積とゲート・アップ射影の融合で起動回数を5回へ固定することで、A100でMegablocksの89から131%の性能を保ちながら、同じコードがAMD MI300Xでも動く移植性を得た研究。
 
 - **2026-04 · [Continuous Semantic Caching for Low-Cost LLM Serving](2026-2604.20021-continuous-semantic-caching-for-low-cost-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1430,13 +1438,13 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：[✓](https://github.com/GATECH-EIC/ShiftAddLLM) ・ リポジトリ内被引用：10  
   大規模言語モデルの重みを低ビット化すればGPUメモリの占有を減らせる。しかし、通常の重み量子化では、低ビット整数を推論時に浮動小数点へ復元して乗算する場合があり、保存容量の削減がそのまま計算演算の削減を意味しない。OPT-66Bの重みメモリはFP16の122 GBから３ビット時23 GB、２ビット時16 GBへ減少した。
 
+- **2024-03 · [Scattered Mixture-of-Experts Implementation](2024-2403.08245-scattered-mixture-of-experts-implementation.md)**  
+  実装：[✓](https://github.com/shawntan/scattermoe) ・ リポジトリ内被引用：9  
+  特にバッチが大きい学習や複数要求の推論では、中間のトークン表現を何度も高帯域メモリへ書き戻すことが問題になる。ScatterMoEは専門家へ割り当てたトークンを実体の配列として並べ替える代わりに、専門家順の索引を並べ替え、カーネルが入力の必要な位置を直接読み込む。
+
 - **2024-09 · [CHESS: Optimizing LLM Inference via Channel-Wise Thresholding and Selective Sparsification](2024-2409.01366-chess-optimizing-llm-inference-via-channel-wise-thresholding-and-selecti.md)**  
   実装：[✓](https://github.com/ZeonfaiHo/CHESS) ・ リポジトリ内被引用：8  
   注意機構には同じ閾値を機械的に適用せず、問い合わせ射影と出力射影に限定して活性疎化を行う。Intel Core i9-12900K、64GB DDR4、単一要求、FP32というCPU測定条件で、注意投影も選択的に疎化した構成の復号高速化は最大1.27倍である。
-
-- **2024-03 · [Scattered Mixture-of-Experts Implementation](2024-2403.08245-scattered-mixture-of-experts-implementation.md)**  
-  実装：[✓](https://github.com/shawntan/scattermoe) ・ リポジトリ内被引用：8  
-  特にバッチが大きい学習や複数要求の推論では、中間のトークン表現を何度も高帯域メモリへ書き戻すことが問題になる。ScatterMoEは専門家へ割り当てたトークンを実体の配列として並べ替える代わりに、専門家順の索引を並べ替え、カーネルが入力の必要な位置を直接読み込む。
 
 - **2024-02 · [L4Q: Parameter Efficient Quantization-Aware Fine-Tuning on Large Language Models](2024-2402.04902-l4q-parameter-efficient-quantization-aware-fine-tuning-on-large-language.md)**  
   実装：✓ ・ リポジトリ内被引用：8  
