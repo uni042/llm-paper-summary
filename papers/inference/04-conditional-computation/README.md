@@ -5,7 +5,7 @@
 MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり、この系統では主にTransformer本体の実行深度や処理対象tokenを動的に変える。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（257本）
+## 自動生成の論文一覧（259本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/04-conditional-computation/)
 
@@ -380,6 +380,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   実装：[✓](https://github.com/baokou-fw2/HAP) ・ リポジトリ内被引用：0  
   視覚トークン枝刈りで全ヘッド一様平均が抱える雑音混入を、ヘッドごとのプロンプト整合度PAQで重み付けする二段集約へ置き換え、LLaVA-1.5-7Bでトークン5.6パーセント保持でも相対性能99.1パーセントと2.82倍の高速化を両立させる学習不要の枝刈り。
 
+- **2026-08 · [Funnel of Thoughts: Efficient Test-Time Scaling via Early Voting and Rollout Pruning](2026-2608.15065-funnel-of-thoughts-efficient-test-time-scaling-via-early-voting-and-roll.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  生成テキスト中の21語彙ためらい密度に基づく相対剪定と回答確定軌跡の早期投票バンクにより、32並列多数決の精度を保ったまま注意計算量を半減する。
+
 - **2026-08 · [E2S-Pruner: Progressive Two-Stage Evidence Fusion for Visual Token Pruning in Vision-Language Models](2026-2608.23253-e2s-pruner-progressive-two-stage-evidence-fusion-for-visual-token-prunin.md)**  
   実装：[✓](https://github.com/taoyu-qian/E2S-Pruner.git) ・ リポジトリ内被引用：0  
   注意ヘッドと層の証拠をデンプスター・シェーファー理論で信頼度付きに融合し空間的な偏りも抑える視覚トークン枝刈りで、LLaVA-1.5-7Bの平均128トークン時に性能保持率96.8パーセントとスループット1.96倍を達成した。
@@ -431,6 +435,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 - **2026-07 · [Capturing Token Tendencies for Training-Free Token Pruning in Multimodal Large Language Models](2026-2607.28341-capturing-token-tendencies-for-training-free-token-pruning-in-multimodal.md)**  
   実装：[✓](https://github.com/JieMaMagic/Trend-aware-Pruning) ・ リポジトリ内被引用：0  
   本論文は、多モーダル大規模言語モデル（Multimodal Large Language モデル、MLLM）の推論時に、画像由来の視覚トークンを削減する学習不要の手法を提案する。LLaVA-v1.5-7Bの実験では、初期保持288/576トークンの条件で平均相対性能98.89%を維持し、計算量を元の55.10%へ削減した。
+
+- **2026-07 · [BLADE: Boundary-Expanded and Layer-Adaptive Dynamic Exit for Efficient LLM Reasoning](2026-2607.28966-blade-boundary-expanded-and-layer-adaptive-dynamic-exit-for-efficient-ll.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  文・自己懐疑・段落の多粒度境界と蒸留で選んだ少数隠れ層プローブ、非対称停止規則により推論モデルの過剰思考トークンを最大24.8%削減する。
 
 - **2026-06 · [Stop When Further Reasoning Won't Help: Attention-State Adaptive Generation in Reasoning Models](2026-2606.15070-stop-when-further-reasoning-won-t-help-attention-state-adaptive-generati.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

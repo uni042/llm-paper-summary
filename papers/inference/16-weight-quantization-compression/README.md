@@ -25,7 +25,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（413本）
+## 自動生成の論文一覧（414本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/16-weight-quantization-compression/)
 
@@ -535,6 +535,10 @@
 - **2026-08 · [SandwichQuant: Which Parameters Matter Before and After Quantization?](2026-2608.24173-sandwichquant-which-parameters-matter-before-and-after-quantization.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   事後量子化（Post-学習 量子化; PTQ）の品質を回復する研究では、重み、量子化尺度、丸め、局所再構成などを調整する。Llama2-7B、Llama3-8B、Qwen3-8Bなどの強い量子化条件で一貫して改善し、Llama2-7BのW2A4KV4条件では比較構成の平均6タスク精度48.9を55.1へ改善する一方、推論時の追加演算子は増やさない。
+
+- **2026-08 · [Reservoir of Importance: Learning Semi-Structured Sparsity with Differentiable Subset Sampling](2026-2608.23048-reservoir-of-importance-learning-semi-structured-sparsity-with-different.md)**  
+  実装：[✓](https://github.com/havisdino/roi) ・ リポジトリ内被引用：0  
+  N:M半構造化枝刈りのマスク学習において組合せ数のカテゴリカル表現を排し、要素数Mのロジットに対する微分可能リザーバサンプリングでメモリ費用を抑えつつ高精度な疎マスクを学習する。
 
 - **2026-08 · [ReRound: Reconstructive Rounding to Resolve Midpoint Ambiguity in Calibration-Free LLM Quantization](2026-2608.11045-reround-reconstructive-rounding-to-resolve-midpoint-ambiguity-in-calibra.md)**  
   実装：[✓](https://github.com/louisYen/ReRound) ・ リポジトリ内被引用：0  
