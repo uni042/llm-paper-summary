@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-11-30T05:43:59+00:00",
-  "record_count": 10526,
+  "updated_at": "2026-11-30T05:52:05+00:00",
+  "record_count": 10678,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -161350,6 +161350,4369 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Tree-Structured Non-Autoregressive Decoding for Sequence-to-Sequence Text Generation"
+    },
+    "DOI:10.1109/iceic69189.2026.11386208": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iceic69189.2026.11386208",
+      "identity_tokens": [
+        "DOI:10.1109/iceic69189.2026.11386208"
+      ],
+      "reason": "『RANQ: Region-Adaptive Non-uniform Quantization for…』は International Conference on Electronics, Information and Communications に掲載された量子化による推論効率化に関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:02+00:00",
+      "last_checked_at": "2026-11-30T05:52:02+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "RANQ: Region-Adaptive Non-uniform Quantization for Efficient LLM Compression"
+    },
+    "DOI:10.1109/lca.2026.3689575": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/lca.2026.3689575",
+      "identity_tokens": [
+        "DOI:10.1109/lca.2026.3689575"
+      ],
+      "reason": "IEEE computer architecture letters 掲載の『KiF: Accelerating Low-Batch LLM Inference Using In-Flash KV…』はKVキャッシュの管理を扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:02+00:00",
+      "last_checked_at": "2026-11-30T05:52:02+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "KiF: Accelerating Low-Batch LLM Inference Using In-Flash KV Cache"
+    },
+    "DOI:10.1109/lca.2026.3691007": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/lca.2026.3691007",
+      "identity_tokens": [
+        "DOI:10.1109/lca.2026.3691007"
+      ],
+      "reason": "『A Simulator for LLM Inference Systems Exploiting CXL Memory…』（IEEE computer architecture letters）は推論時のメモリ管理の論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Simulator for LLM Inference Systems Exploiting CXL Memory Pools"
+    },
+    "DOI:10.1109/ikt69652.2025.11626766": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ikt69652.2025.11626766",
+      "identity_tokens": [
+        "DOI:10.1109/ikt69652.2025.11626766"
+      ],
+      "reason": "Transformer 推論を主題とする Conference on Information and Knowledge Technology の『Design of Low-Latency Floating-Point Units for Softmax…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Design of Low-Latency Floating-Point Units for Softmax Computation in Transformer-Based Large Language Models"
+    },
+    "DOI:10.1109/sp61157.2025.00175": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/sp61157.2025.00175",
+      "identity_tokens": [
+        "DOI:10.1109/sp61157.2025.00175"
+      ],
+      "reason": "『SHARK: Actively Secure Inference Using Function Secret…』は IEEE Symposium on Security and Privacy のプライベート／セキュア推論関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SHARK: Actively Secure Inference Using Function Secret Sharing"
+    },
+    "DOI:10.1109/tcsii.2025.3596228": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tcsii.2025.3596228",
+      "identity_tokens": [
+        "DOI:10.1109/tcsii.2025.3596228"
+      ],
+      "reason": "『BETA: A Bit-Grained Transformer Attention Accelerator With…』は IEEE Transactions on Circuits and Systems - II - Express Briefs に掲載されたアテンション機構の高速化に関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "BETA: A Bit-Grained Transformer Attention Accelerator With Efficient Early Termination"
+    },
+    "DOI:10.1109/tpds.2023.3280805": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tpds.2023.3280805",
+      "identity_tokens": [
+        "DOI:10.1109/tpds.2023.3280805"
+      ],
+      "reason": "IEEE Transactions on Parallel and Distributed Systems 掲載の『Full-Stack Optimizing Transformer Inference on ARM…』はTransformer 推論を扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Full-Stack Optimizing Transformer Inference on ARM Many-Core CPU"
+    },
+    "DOI:10.1109/sc41404.2022.00074": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/sc41404.2022.00074",
+      "identity_tokens": [
+        "DOI:10.1109/sc41404.2022.00074"
+      ],
+      "reason": "『QoS-Aware Irregular Collaborative Inference for Improving…』（International Conference for High Performance Computing, Networking, Storage and Analysis）はLLM 推論システムの論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "QoS-Aware Irregular Collaborative Inference for Improving Throughput of DNN Services"
+    },
+    "DOI:10.1109/jetcas.2024.3427421": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/jetcas.2024.3427421",
+      "identity_tokens": [
+        "DOI:10.1109/jetcas.2024.3427421"
+      ],
+      "reason": "エッジ推論を主題とする IEEE Journal on Emerging and Selected Topics in Circuits and Systems の『HALO: Communication-Aware Heterogeneous 2.5-D System for…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "HALO: Communication-Aware Heterogeneous 2.5-D System for Energy-Efficient LLM Execution at Edge"
+    },
+    "DOI:10.1109/jssc.2022.3213521": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/jssc.2022.3213521",
+      "identity_tokens": [
+        "DOI:10.1109/jssc.2022.3213521"
+      ],
+      "reason": "『An Energy-Efficient Transformer Processor Exploiting…』は IEEE Journal of Solid-State Circuits のアテンション機構の高速化関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "An Energy-Efficient Transformer Processor Exploiting Dynamic Weak Relevances in Global Attention"
+    },
+    "DOI:10.1007/978-3-031-72643-9_13": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1007/978-3-031-72643-9_13",
+      "identity_tokens": [
+        "DOI:10.1007/978-3-031-72643-9_13"
+      ],
+      "reason": "『IVTP: Instruction-Guided Visual Token Pruning for Large…』は European Conference on Computer Vision に掲載されたプルーニングによるモデル圧縮に関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "IVTP: Instruction-Guided Visual Token Pruning for Large Vision-Language Models"
+    },
+    "DOI:10.1109/jssc.2022.3213542": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/jssc.2022.3213542",
+      "identity_tokens": [
+        "DOI:10.1109/jssc.2022.3213542"
+      ],
+      "reason": "IEEE Journal of Solid-State Circuits 掲載の『TranCIM: Full-Digital Bitline-Transpose CIM-based Sparse…』はスパース化による推論削減を扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "TranCIM: Full-Digital Bitline-Transpose CIM-based Sparse Transformer Accelerator With Pipeline/Parallel Reconfigurable Modes"
+    },
+    "DOI:10.1109/led.2026.3691358": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/led.2026.3691358",
+      "identity_tokens": [
+        "DOI:10.1109/led.2026.3691358"
+      ],
+      "reason": "『Energy-Efficient Parallel Ising SoftMax Engine for…』（IEEE Electron Device Letters）はアテンション機構の高速化の論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Energy-Efficient Parallel Ising SoftMax Engine for Transformer Attention Based on Asynchronous SOT-P-Bits"
+    },
+    "DOI:10.1109/tcsi.2025.3601717": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tcsi.2025.3601717",
+      "identity_tokens": [
+        "DOI:10.1109/tcsi.2025.3601717"
+      ],
+      "reason": "スパース化による推論削減を主題とする IEEE Transactions on Circuits and Systems Part 1: Regular Papers の『A 3.51 TOPS/mm2 Transformer Accelerator Exploiting Bipolar…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A 3.51 TOPS/mm2 Transformer Accelerator Exploiting Bipolar Sparsity and Approximate Gating"
+    },
+    "DOI:10.1109/isscc49663.2026.11409083": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/isscc49663.2026.11409083",
+      "identity_tokens": [
+        "DOI:10.1109/isscc49663.2026.11409083"
+      ],
+      "reason": "『17.3 ARIES and REGULUS: A Unified and Scalable…』は IEEE International Solid-State Circuits Conference のオンデバイス推論関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "17.3 ARIES and REGULUS: A Unified and Scalable hardware–software co-designed NPU SoC Family for On-Device and On-Premises Multimodal Inference"
+    },
+    "DOI:10.1109/lca.2026.3693303": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/lca.2026.3693303",
+      "identity_tokens": [
+        "DOI:10.1109/lca.2026.3693303"
+      ],
+      "reason": "『InfAMAX: Bridging the Compute-Memory Gap in Intel AMX for…』は IEEE computer architecture letters に掲載された推論時のメモリ管理に関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "InfAMAX: Bridging the Compute-Memory Gap in Intel AMX for Efficient LLM Inference"
+    },
+    "DOI:10.1109/jiot.2026.3659676": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/jiot.2026.3659676",
+      "identity_tokens": [
+        "DOI:10.1109/jiot.2026.3659676"
+      ],
+      "reason": "IEEE Internet of Things Journal 掲載の『Reliable and Efficient LLM Inference on…』は推論スケジューリングを扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Reliable and Efficient LLM Inference on Resource-Constrained Mobile Devices via Dynamic Scheduling"
+    },
+    "DOI:10.23919/date69613.2026.11539157": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.23919/date69613.2026.11539157",
+      "identity_tokens": [
+        "DOI:10.23919/date69613.2026.11539157"
+      ],
+      "reason": "『RISC-V ISA Extensions for Vectorized Unstructured Sparse…』（Design, Automation and Test in Europe）はスパース化による推論削減の論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "RISC-V ISA Extensions for Vectorized Unstructured Sparse SpMM in LLM Inference"
+    },
+    "DOI:10.1109/lca.2026.3676795": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/lca.2026.3676795",
+      "identity_tokens": [
+        "DOI:10.1109/lca.2026.3676795"
+      ],
+      "reason": "オンデバイス推論を主題とする IEEE computer architecture letters の『Enabling Computation and Communication Overlap in PIMs for…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Enabling Computation and Communication Overlap in PIMs for On-Device LLM Inference"
+    },
+    "DOI:10.1109/tcad.2025.3574235": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tcad.2025.3574235",
+      "identity_tokens": [
+        "DOI:10.1109/tcad.2025.3574235"
+      ],
+      "reason": "『Throughput Maximization for Transformer Inference on…』は IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems の推論時のメモリ管理関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Throughput Maximization for Transformer Inference on Processing Near-Memory Architectures"
+    },
+    "DOI:10.1109/icassp55912.2026.11462099": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icassp55912.2026.11462099",
+      "identity_tokens": [
+        "DOI:10.1109/icassp55912.2026.11462099"
+      ],
+      "reason": "『Fourier Pruning for Large Language Models Compression』は IEEE International Conference on Acoustics, Speech, and Signal Processing に掲載されたプルーニングによるモデル圧縮に関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Fourier Pruning for Large Language Models Compression"
+    },
+    "DOI:10.1109/icassp55912.2026.11463419": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icassp55912.2026.11463419",
+      "identity_tokens": [
+        "DOI:10.1109/icassp55912.2026.11463419"
+      ],
+      "reason": "IEEE International Conference on Acoustics, Speech, and Signal Processing 掲載の『Training-Free Prompt Compression via Shallow-Layer…』はLLM 推論システムを扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Training-Free Prompt Compression via Shallow-Layer Structural-Semantic Fusion"
+    },
+    "DOI:10.1109/icassp55912.2026.11464991": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icassp55912.2026.11464991",
+      "identity_tokens": [
+        "DOI:10.1109/icassp55912.2026.11464991"
+      ],
+      "reason": "『MotionFusion: Fusing Motion and Saliency for Fast Video…』（IEEE International Conference on Acoustics, Speech, and Signal Processing）はLLM 推論の論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MotionFusion: Fusing Motion and Saliency for Fast Video Large Language Model Inference"
+    },
+    "DOI:10.1109/ccgrid68966.2026.00010": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ccgrid68966.2026.00010",
+      "identity_tokens": [
+        "DOI:10.1109/ccgrid68966.2026.00010"
+      ],
+      "reason": "推論アクセラレータを主題とする IEEE/ACM International Symposium on Cluster, Cloud and Internet Computing の『Kernel-Initiated One-Sided Networking for GPU-Accelerated…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Kernel-Initiated One-Sided Networking for GPU-Accelerated AI Workloads"
+    },
+    "DOI:10.1109/ccgrid68966.2026.00022": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ccgrid68966.2026.00022",
+      "identity_tokens": [
+        "DOI:10.1109/ccgrid68966.2026.00022"
+      ],
+      "reason": "『EmbdC: Error-Bounded Lossy Video Embedding Compression for…』は IEEE/ACM International Symposium on Cluster, Cloud and Internet Computing のオンデバイス推論関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "EmbdC: Error-Bounded Lossy Video Embedding Compression for On-Device LLM Inference"
+    },
+    "DOI:10.1117/12.3114673": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1117/12.3114673",
+      "identity_tokens": [
+        "DOI:10.1117/12.3114673"
+      ],
+      "reason": "『A LUT-based sparse transformer accelerator with structured…』は International Conference on Algorithms, Microchips and Network Applications に掲載されたスパース化による推論削減に関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A LUT-based sparse transformer accelerator with structured sparsity for efficient inference"
+    },
+    "DOI:10.1109/iccect68671.2026.11565091": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iccect68671.2026.11565091",
+      "identity_tokens": [
+        "DOI:10.1109/iccect68671.2026.11565091"
+      ],
+      "reason": "2026 IEEE 4th International Conference on Control, Electronics and Computer Technology (ICCECT) 掲載の『SkipHBM: Bridging the Granularity Gap in Sparse LLM…』はスパース化による推論削減を扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SkipHBM: Bridging the Granularity Gap in Sparse LLM Inference"
+    },
+    "DOI:10.1109/ispass69572.2026.00053": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ispass69572.2026.00053",
+      "identity_tokens": [
+        "DOI:10.1109/ispass69572.2026.00053"
+      ],
+      "reason": "『HeadSkip: Characterizing and Accelerating ‘Small’ Language…』（IEEE International Symposium on Performance Analysis of Systems and Software）は推論アクセラレータの論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "HeadSkip: Characterizing and Accelerating ‘Small’ Language Models on Edge CPUs"
+    },
+    "DOI:10.1109/ipac69021.2026.11542717": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ipac69021.2026.11542717",
+      "identity_tokens": [
+        "DOI:10.1109/ipac69021.2026.11542717"
+      ],
+      "reason": "量子化による推論効率化を主題とする 2026 International Conference on Intelligent Perception and Autonomous Control (IPAC) の『Saliency-Aware Mixed-Precision Block Floating-Point…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Saliency-Aware Mixed-Precision Block Floating-Point Quantization for Large Language Models"
+    },
+    "DOI:10.23919/date69613.2026.11539097": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.23919/date69613.2026.11539097",
+      "identity_tokens": [
+        "DOI:10.23919/date69613.2026.11539097"
+      ],
+      "reason": "『DyGen: A Constant-Time Kernel Generator for Dynamic-Shape…』は Design, Automation and Test in Europe の推論カーネル関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "DyGen: A Constant-Time Kernel Generator for Dynamic-Shape Neural Networks"
+    },
+    "DOI:10.23919/date69613.2026.11539471": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.23919/date69613.2026.11539471",
+      "identity_tokens": [
+        "DOI:10.23919/date69613.2026.11539471"
+      ],
+      "reason": "『Efficient LLM Decoding on Ryzen AI NPUs』は Design, Automation and Test in Europe に掲載されたデコード高速化に関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Efficient LLM Decoding on Ryzen AI NPUs"
+    },
+    "DOI:10.23919/date69613.2026.11539717": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.23919/date69613.2026.11539717",
+      "identity_tokens": [
+        "DOI:10.23919/date69613.2026.11539717"
+      ],
+      "reason": "Design, Automation and Test in Europe 掲載の『LUT-APP: Dynamic-Precision LUT-based Approximation Unifying…』はTransformer 推論を扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LUT-APP: Dynamic-Precision LUT-based Approximation Unifying Non-Linear Operations in Transformers"
+    },
+    "DOI:10.23919/date69613.2026.11539743": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.23919/date69613.2026.11539743",
+      "identity_tokens": [
+        "DOI:10.23919/date69613.2026.11539743"
+      ],
+      "reason": "『GCPT: Gradient-aware Clustering Method for Efficient…』（Design, Automation and Test in Europe）は量子化による推論効率化の論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "GCPT: Gradient-aware Clustering Method for Efficient Post-Training Quantization in Large Neural Networks"
+    },
+    "DOI:10.1117/12.3116015": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1117/12.3116015",
+      "identity_tokens": [
+        "DOI:10.1117/12.3116015"
+      ],
+      "reason": "アテンション機構の高速化を主題とする International Conference on Computer Vision, Algorithms, and Communication の『Linear transformer: ReLU-based linear attention for O(n)…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Linear transformer: ReLU-based linear attention for O(n) complexity"
+    },
+    "DOI:10.1109/tvlsi.2026.3657777": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tvlsi.2026.3657777",
+      "identity_tokens": [
+        "DOI:10.1109/tvlsi.2026.3657777"
+      ],
+      "reason": "『E-Flash: Energy-Efficient LLM Mapping on NAND Flash-Based…』は IEEE Transactions on Very Large Scale Integration (vlsi) Systems の検索・ランキング推論関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "E-Flash: Energy-Efficient LLM Mapping on NAND Flash-Based In-Storage Inference Computing"
+    },
+    "DOI:10.1109/eect68756.2026.11517795": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/eect68756.2026.11517795",
+      "identity_tokens": [
+        "DOI:10.1109/eect68756.2026.11517795"
+      ],
+      "reason": "『Outlier-aware Low-bit Quantization for LLM-based TTS:…』は 2026 6th International Conference on Advances in Electrical, Electronics and Computing Technology (EECT) に掲載された量子化による推論効率化に関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Outlier-aware Low-bit Quantization for LLM-based TTS: DuQuant MLP-only W4A8 Quantization on TTS Model"
+    },
+    "DOI:10.1109/dcc66757.2026.00082": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/dcc66757.2026.00082",
+      "identity_tokens": [
+        "DOI:10.1109/dcc66757.2026.00082"
+      ],
+      "reason": "Data Compression Conference 掲載の『Pushing Bit-Width Limits in LLM Quantization with…』は量子化による推論効率化を扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Pushing Bit-Width Limits in LLM Quantization with Saliency-Guided Mix-Precision Allocation and Learnable Affine Transformation"
+    },
+    "DOI:10.1109/wacv61042.2026.00112": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/wacv61042.2026.00112",
+      "identity_tokens": [
+        "DOI:10.1109/wacv61042.2026.00112"
+      ],
+      "reason": "『MR-Pruner: Training-free Multi-resolution Visual Token…』（IEEE Workshop/Winter Conference on Applications of Computer Vision）はプルーニングによるモデル圧縮の論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MR-Pruner: Training-free Multi-resolution Visual Token Pruning for Multi-modal Large Language Models"
+    },
+    "DOI:10.1109/asp-dac66049.2026.11420572": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/asp-dac66049.2026.11420572",
+      "identity_tokens": [
+        "DOI:10.1109/asp-dac66049.2026.11420572"
+      ],
+      "reason": "KVキャッシュの管理を主題とする Asia and South Pacific Design Automation Conference の『M3DKV: Monolithic 3D Gain Cell Memory Enabled Efficient KV…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "M3DKV: Monolithic 3D Gain Cell Memory Enabled Efficient KV Cache & Processing"
+    },
+    "DOI:10.1109/asp-dac66049.2026.11420669": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/asp-dac66049.2026.11420669",
+      "identity_tokens": [
+        "DOI:10.1109/asp-dac66049.2026.11420669"
+      ],
+      "reason": "『MoEA: A Mixture of Experts Accelerator with Direct Token…』は Asia and South Pacific Design Automation Conference のMoE 推論関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MoEA: A Mixture of Experts Accelerator with Direct Token Access and Dynamic Expert Scheduling"
+    },
+    "DOI:10.1109/icc52391.2025.11160774": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icc52391.2025.11160774",
+      "identity_tokens": [
+        "DOI:10.1109/icc52391.2025.11160774"
+      ],
+      "reason": "『Towards Energy-Efficient Edge Inference in Radio Cpns: a…』は ICC 2025 - IEEE International Conference on Communications に掲載されたエッジ推論に関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Towards Energy-Efficient Edge Inference in Radio Cpns: a Mixture-of-Depths Transformer Based Tri-Parallel Distributed Approach"
+    },
+    "DOI:10.5555/3709347.3743976": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.5555/3709347.3743976",
+      "identity_tokens": [
+        "DOI:10.5555/3709347.3743976"
+      ],
+      "reason": "Adaptive Agents and Multi-Agent Systems 掲載の『Context Adaptive Memory-Efficient LLM Inference for Edge…』はエッジ推論を扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Context Adaptive Memory-Efficient LLM Inference for Edge Multi-Agent Systems"
+    },
+    "DOI:10.1109/iscas56072.2025.11043177": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iscas56072.2025.11043177",
+      "identity_tokens": [
+        "DOI:10.1109/iscas56072.2025.11043177"
+      ],
+      "reason": "『A 62.8 TOPS/W FP-INT Digital Computing-in Memory Processor…』（International Symposium on Circuits and Systems）は推論時のメモリ管理の論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A 62.8 TOPS/W FP-INT Digital Computing-in Memory Processor with Bit-Reordered Adder Tree and Low Active Hierarchical Accumulator"
+    },
+    "DOI:10.1109/iscas56072.2025.11043292": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iscas56072.2025.11043292",
+      "identity_tokens": [
+        "DOI:10.1109/iscas56072.2025.11043292"
+      ],
+      "reason": "アテンション機構の高速化を主題とする International Symposium on Circuits and Systems の『A 46 TOPS/W In-/Near-Memory Computing Processor for Large…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A 46 TOPS/W In-/Near-Memory Computing Processor for Large Language Model with Extended Sparse Attention"
+    },
+    "DOI:10.1109/iscas56072.2025.11044273": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iscas56072.2025.11044273",
+      "identity_tokens": [
+        "DOI:10.1109/iscas56072.2025.11044273"
+      ],
+      "reason": "『A 17.1 TOPS/W FP-INT Transformer Inference Accelerator with…』は International Symposium on Circuits and Systems のスパース化による推論削減関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A 17.1 TOPS/W FP-INT Transformer Inference Accelerator with Sparsity Boosting and Output Importance-Aware Processing"
+    },
+    "DOI:10.1109/icassp49660.2025.10888801": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icassp49660.2025.10888801",
+      "identity_tokens": [
+        "DOI:10.1109/icassp49660.2025.10888801"
+      ],
+      "reason": "『GPT-C: Generative PrompT Compression』は IEEE International Conference on Acoustics, Speech, and Signal Processing に掲載されたLLM 推論システムに関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "GPT-C: Generative PrompT Compression"
+    },
+    "DOI:10.1109/edge62653.2024.00015": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/edge62653.2024.00015",
+      "identity_tokens": [
+        "DOI:10.1109/edge62653.2024.00015"
+      ],
+      "reason": "International Conference on Edge Computing [Services Society] 掲載の『Navigator: A Decentralized Scheduler for Latency-Sensitive…』は推論スケジューリングを扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Navigator: A Decentralized Scheduler for Latency-Sensitive AI Workflows"
+    },
+    "DOI:10.1109/iceic61013.2024.10457117": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iceic61013.2024.10457117",
+      "identity_tokens": [
+        "DOI:10.1109/iceic61013.2024.10457117"
+      ],
+      "reason": "『Lightweight Error Correction for In-Storage Acceleration of…』（International Conference on Electronics, Information and Communications）は推論アクセラレータの論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Lightweight Error Correction for In-Storage Acceleration of Large Language Model Inference"
+    },
+    "DOI:10.1109/ipdps64566.2025.00106": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ipdps64566.2025.00106",
+      "identity_tokens": [
+        "DOI:10.1109/ipdps64566.2025.00106"
+      ],
+      "reason": "アテンション機構の高速化を主題とする IEEE International Parallel and Distributed Processing Symposium の『FATHOM: Fast Attention Through Optimizing Memory』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "FATHOM: Fast Attention Through Optimizing Memory"
+    },
+    "DOI:10.1109/iscas56072.2025.11043703": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iscas56072.2025.11043703",
+      "identity_tokens": [
+        "DOI:10.1109/iscas56072.2025.11043703"
+      ],
+      "reason": "『A 65.1 TOPS/W Digital CIM Processor for Ultra-Low-Bit…』は International Symposium on Circuits and Systems のTransformer 推論関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A 65.1 TOPS/W Digital CIM Processor for Ultra-Low-Bit Transformers with Multiplexer-based Adder and Scaling Factor-based Reordering"
+    },
+    "DOI:10.1117/12.3066920": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1117/12.3066920",
+      "identity_tokens": [
+        "DOI:10.1117/12.3066920"
+      ],
+      "reason": "『Optimization of reduction kernel based on Triton compiler』は Conference on Electronic Information Engineering and Data Processing に掲載された推論カーネルに関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Optimization of reduction kernel based on Triton compiler"
+    },
+    "DOI:10.1109/iscait64916.2025.11010601": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iscait64916.2025.11010601",
+      "identity_tokens": [
+        "DOI:10.1109/iscait64916.2025.11010601"
+      ],
+      "reason": "2025 4th International Symposium on Computer Applications and Information Technology (ISCAIT) 掲載の『Speculative Inference with vLLM: Optimizing Heterogeneous…』はデコード高速化を扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Speculative Inference with vLLM: Optimizing Heterogeneous Computing in Training-Inference Integrated Environments"
+    },
+    "DOI:10.1109/iccd63220.2024.00039": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iccd63220.2024.00039",
+      "identity_tokens": [
+        "DOI:10.1109/iccd63220.2024.00039"
+      ],
+      "reason": "『HOLES: Boosting Large Language Models Efficiency with…』（ICCD）は推論ハードウェアの論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "HOLES: Boosting Large Language Models Efficiency with Hardware-Friendly Lossless Encoding"
+    },
+    "DOI:10.1109/isvlsi65124.2025.11130222": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/isvlsi65124.2025.11130222",
+      "identity_tokens": [
+        "DOI:10.1109/isvlsi65124.2025.11130222"
+      ],
+      "reason": "Transformer 推論を主題とする IEEE Computer Society Annual Symposium on VLSI の『CIM for Transformer Models: Enhancing Large Language Model…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CIM for Transformer Models: Enhancing Large Language Model Inference Efficiency"
+    },
+    "DOI:10.23919/date64628.2025.10992781": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.23919/date64628.2025.10992781",
+      "identity_tokens": [
+        "DOI:10.23919/date64628.2025.10992781"
+      ],
+      "reason": "『EVASION: Efficient KV CAche CompreSsion vIa PrOduct…』は Design, Automation and Test in Europe のKVキャッシュの管理関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "EVASION: Efficient KV CAche CompreSsion vIa PrOduct QuaNtization"
+    },
+    "DOI:10.1145/3704440.3704777": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3704440.3704777",
+      "identity_tokens": [
+        "DOI:10.1145/3704440.3704777"
+      ],
+      "reason": "『Comparative Analysis and Optimization of LoRA Adapter…』は Middleware Demos/Posters/Doctoral Symposium に掲載された推論サービングに関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Comparative Analysis and Optimization of LoRA Adapter Co-serving for Large Language Models"
+    },
+    "DOI:10.1109/tcad.2024.3445263": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tcad.2024.3445263",
+      "identity_tokens": [
+        "DOI:10.1109/tcad.2024.3445263"
+      ],
+      "reason": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems 掲載の『Efficient Batched Inference in Conditional Neural Networks』はバッチ処理による推論効率化を扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Efficient Batched Inference in Conditional Neural Networks"
+    },
+    "DOI:10.1109/islped58423.2023.10244459": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/islped58423.2023.10244459",
+      "identity_tokens": [
+        "DOI:10.1109/islped58423.2023.10244459"
+      ],
+      "reason": "『A Fully-Integrated Energy-Scalable Transformer Accelerator…』（International Symposium on Low Power Electronics and Design）は推論アクセラレータの論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Fully-Integrated Energy-Scalable Transformer Accelerator Supporting Adaptive Model Configuration and Word Elimination for Language Understanding on Edge Devices"
+    },
+    "DOI:10.1109/tsusc.2025.3528105": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tsusc.2025.3528105",
+      "identity_tokens": [
+        "DOI:10.1109/tsusc.2025.3528105"
+      ],
+      "reason": "推論スケジューリングを主題とする IEEE Transactions on Sustainable Computing の『Serving Transformer Models via Joint Requst Scheduling and…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Serving Transformer Models via Joint Requst Scheduling and Batching in the Network Edge"
+    },
+    "DOI:10.1109/tc.2025.3528125": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tc.2025.3528125",
+      "identity_tokens": [
+        "DOI:10.1109/tc.2025.3528125"
+      ],
+      "reason": "『SLOpt: Serving Real-Time Inference Pipeline With Strict…』は IEEE transactions on computers の推論サービング関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SLOpt: Serving Real-Time Inference Pipeline With Strict Latency Constraint"
+    },
+    "DOI:10.1109/iscas56072.2025.11043162": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iscas56072.2025.11043162",
+      "identity_tokens": [
+        "DOI:10.1109/iscas56072.2025.11043162"
+      ],
+      "reason": "『A Reinforcement Learning-Based Retraining-Free Pruning for…』は International Symposium on Circuits and Systems に掲載されたプルーニングによるモデル圧縮に関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Reinforcement Learning-Based Retraining-Free Pruning for Encoder-Based Language Models"
+    },
+    "DOI:10.1109/hpsc66065.2025.00025": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/hpsc66065.2025.00025",
+      "identity_tokens": [
+        "DOI:10.1109/hpsc66065.2025.00025"
+      ],
+      "reason": "International Conference on High Performance Scientific Computing 掲載の『AdaptServe: Auto-Scalable DL Serving with Dynamic Model…』は推論サービングを扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "AdaptServe: Auto-Scalable DL Serving with Dynamic Model Parallelism"
+    },
+    "DOI:10.1109/aicas64808.2025.11173095": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/aicas64808.2025.11173095",
+      "identity_tokens": [
+        "DOI:10.1109/aicas64808.2025.11173095"
+      ],
+      "reason": "『An Adaptive Scheme of Threshold Adjustment for Dynamic…』（International Conference on Artificial Intelligence Circuits and Systems）はアテンション機構の高速化の論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "An Adaptive Scheme of Threshold Adjustment for Dynamic Sparsity Extraction of Self-Attention Network"
+    },
+    "DOI:10.1109/aicas64808.2025.11173158": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/aicas64808.2025.11173158",
+      "identity_tokens": [
+        "DOI:10.1109/aicas64808.2025.11173158"
+      ],
+      "reason": "推論ハードウェアを主題とする International Conference on Artificial Intelligence Circuits and Systems の『Activation Swapping for Feed Forward Networks in Batched…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Activation Swapping for Feed Forward Networks in Batched LLM Inference on NPU"
+    },
+    "DOI:10.1109/icassp49660.2025.10888695": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icassp49660.2025.10888695",
+      "identity_tokens": [
+        "DOI:10.1109/icassp49660.2025.10888695"
+      ],
+      "reason": "『Efficient Long Document Ranking via Adaptive Token Pruning…』は IEEE International Conference on Acoustics, Speech, and Signal Processing のプルーニングによるモデル圧縮関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Efficient Long Document Ranking via Adaptive Token Pruning with Query-Document Alignment"
+    },
+    "DOI:10.23919/date64628.2025.10992963": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.23919/date64628.2025.10992963",
+      "identity_tokens": [
+        "DOI:10.23919/date64628.2025.10992963"
+      ],
+      "reason": "『AttentionLib: A Scalable Optimization Framework for…』は Design, Automation and Test in Europe に掲載されたアテンション機構の高速化に関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "AttentionLib: A Scalable Optimization Framework for Automated Attention Acceleration on FPGA"
+    },
+    "DOI:10.23919/date64628.2025.10993106": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.23919/date64628.2025.10993106",
+      "identity_tokens": [
+        "DOI:10.23919/date64628.2025.10993106"
+      ],
+      "reason": "Design, Automation and Test in Europe 掲載の『OPS: Outlier-Aware Precision-Slice Framework for LLM…』は推論アクセラレータを扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "OPS: Outlier-Aware Precision-Slice Framework for LLM Acceleration"
+    },
+    "DOI:10.1109/icce63647.2025.10930021": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icce63647.2025.10930021",
+      "identity_tokens": [
+        "DOI:10.1109/icce63647.2025.10930021"
+      ],
+      "reason": "『On-Device Generative AI Model Robustness Enhancement via…』（IEEE International Conference on Consumer Electronics）は量子化による推論効率化の論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "On-Device Generative AI Model Robustness Enhancement via Quantization-Aware Normalization"
+    },
+    "DOI:10.1109/trustcom63139.2024.00233": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/trustcom63139.2024.00233",
+      "identity_tokens": [
+        "DOI:10.1109/trustcom63139.2024.00233"
+      ],
+      "reason": "推論サービングを主題とする International Conference on Trust, Security and Privacy in Computing and Communications の『THEF: A Privacy-Preserving Framework for Transformer…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "THEF: A Privacy-Preserving Framework for Transformer Inference leveraging HE and TEE"
+    },
+    "DOI:10.1109/globecom52923.2024.10901297": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/globecom52923.2024.10901297",
+      "identity_tokens": [
+        "DOI:10.1109/globecom52923.2024.10901297"
+      ],
+      "reason": "『Benchmark GELU in Secure Multi-Party Computation』は Global Communications Conference のプライベート／セキュア推論関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Benchmark GELU in Secure Multi-Party Computation"
+    },
+    "DOI:10.1109/tcad.2024.3410841": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tcad.2024.3410841",
+      "identity_tokens": [
+        "DOI:10.1109/tcad.2024.3410841"
+      ],
+      "reason": "『Automatic Mapping of Heterogeneous DNN Models on Adaptive…』は IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems に掲載された推論アクセラレータに関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Automatic Mapping of Heterogeneous DNN Models on Adaptive Multiaccelerator Systems"
+    },
+    "DOI:10.1109/cloudnet62863.2024.10815926": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/cloudnet62863.2024.10815926",
+      "identity_tokens": [
+        "DOI:10.1109/cloudnet62863.2024.10815926"
+      ],
+      "reason": "2024 IEEE 13th International Conference on Cloud Networking (CloudNet) 掲載の『Nona: A Stochastic Congestion-Aware Job Scheduler for…』は推論スケジューリングを扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Nona: A Stochastic Congestion-Aware Job Scheduler for Real-Time Inference Queries"
+    },
+    "DOI:10.1109/iccd58817.2023.00068": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iccd58817.2023.00068",
+      "identity_tokens": [
+        "DOI:10.1109/iccd58817.2023.00068"
+      ],
+      "reason": "『Hardware-Software Co-Design for Content-Based Sparse…』（ICCD）はアテンション機構の高速化の論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Hardware-Software Co-Design for Content-Based Sparse Attention"
+    },
+    "SemanticScholar:44041470bcc088789a6cf14d7121d34f77577e20": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:44041470bcc088789a6cf14d7121d34f77577e20",
+      "identity_tokens": [
+        "44041470bcc088789a6cf14d7121d34f77577e20",
+        "SemanticScholar:44041470bcc088789a6cf14d7121d34f77577e20"
+      ],
+      "reason": "LLM 推論システムを主題とする 掲載誌情報のない候補 の『OPTQ: A CCURATE P OST -T RAINING Q UANTIZATION FOR G…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "OPTQ: A CCURATE P OST -T RAINING Q UANTIZATION FOR G ENERATIVE P RE - TRAINED T RANSFORMERS"
+    },
+    "DOI:10.1109/tccn.2026.3713352": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tccn.2026.3713352",
+      "identity_tokens": [
+        "DOI:10.1109/tccn.2026.3713352"
+      ],
+      "reason": "『Hierarchical Meta-Graph Reinforcement Learning for…』は IEEE Transactions on Cognitive Communications and Networking の推論スケジューリング関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Hierarchical Meta-Graph Reinforcement Learning for Collaborative GenAI Model Caching and Inference Scheduling"
+    },
+    "DOI:10.1109/iccasit66611.2025.11348646": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iccasit66611.2025.11348646",
+      "identity_tokens": [
+        "DOI:10.1109/iccasit66611.2025.11348646"
+      ],
+      "reason": "『Optimizing LLM Inference on Edge Devices Using SIMD…』は 2025 IEEE 7th International Conference on Civil Aviation Safety and Information Technology (ICCASIT) に掲載された推論アクセラレータに関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Optimizing LLM Inference on Edge Devices Using SIMD Accelerations"
+    },
+    "DOI:10.1109/les.2025.3600563": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/les.2025.3600563",
+      "identity_tokens": [
+        "DOI:10.1109/les.2025.3600563"
+      ],
+      "reason": "IEEE Embedded Systems Letters 掲載の『QLlama: An FPGA-Based Microscaling Quantization Accelerator…』は量子化による推論効率化を扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "QLlama: An FPGA-Based Microscaling Quantization Accelerator for Energy-Efficient Llama2 Inference"
+    },
+    "DOI:10.1109/icngcs64900.2025.11183217": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icngcs64900.2025.11183217",
+      "identity_tokens": [
+        "DOI:10.1109/icngcs64900.2025.11183217"
+      ],
+      "reason": "『Eco-Transformers: Carbon-Efficient and Accelerated…』（2025 International Conference on Next Generation Computing Systems (ICNGCS)）はプルーニングによるモデル圧縮の論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Eco-Transformers: Carbon-Efficient and Accelerated Inference through Self-Pruning and Activation Freezing in Large Language Models"
+    },
+    "DOI:10.1109/tcsii.2025.3580135": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tcsii.2025.3580135",
+      "identity_tokens": [
+        "DOI:10.1109/tcsii.2025.3580135"
+      ],
+      "reason": "KVキャッシュの管理を主題とする IEEE Transactions on Circuits and Systems - II - Express Briefs の『KV-Cache Oriented Query-Aware Sparse Attention Accelerator…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "KV-Cache Oriented Query-Aware Sparse Attention Accelerator With Cross-Stage Precision-Configurable Digital CIM"
+    },
+    "DOI:10.1109/isvlsi65124.2025.11130305": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/isvlsi65124.2025.11130305",
+      "identity_tokens": [
+        "DOI:10.1109/isvlsi65124.2025.11130305"
+      ],
+      "reason": "『Efficient Deployment of Very Wide and Very Deep Hypersparse…』は IEEE Computer Society Annual Symposium on VLSI のスパース化による推論削減関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Efficient Deployment of Very Wide and Very Deep Hypersparse FFNs on FPGA"
+    },
+    "DOI:10.1109/tnsm.2026.3730014": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tnsm.2026.3730014",
+      "identity_tokens": [
+        "DOI:10.1109/tnsm.2026.3730014"
+      ],
+      "reason": "『Generative AI Service Provision in Heterogeneous Edge…』は IEEE Transactions on Network and Service Management に掲載された推論サービングに関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Generative AI Service Provision in Heterogeneous Edge Networks: A Dynamic Two-Stage Optimization Approach"
+    },
+    "DOI:10.1109/icuis67429.2025.11380536": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icuis67429.2025.11380536",
+      "identity_tokens": [
+        "DOI:10.1109/icuis67429.2025.11380536"
+      ],
+      "reason": "2025 5th International Conference on Ubiquitous Computing and Intelligent Information Systems (ICUIS) 掲載の『Energy-Efficient Co-Processing: A Hybrid CPUAccelerator…』は量子化による推論効率化を扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Energy-Efficient Co-Processing: A Hybrid CPUAccelerator Pipeline for Low-Bit Quantized Large Language Model Inference"
+    },
+    "DOI:10.1145/3769002.3769969": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3769002.3769969",
+      "identity_tokens": [
+        "DOI:10.1145/3769002.3769969"
+      ],
+      "reason": "『Adaptive Block Size Selection for Translating Triton…』（Research in Adaptive and Convergent Systems）は推論カーネルの論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Adaptive Block Size Selection for Translating Triton Kernels to RVV"
+    },
+    "DOI:10.1109/icaice68195.2025.11382476": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icaice68195.2025.11382476",
+      "identity_tokens": [
+        "DOI:10.1109/icaice68195.2025.11382476"
+      ],
+      "reason": "低ランク近似による圧縮を主題とする 2025 6th International Conference on Artificial Intelligence and Computer Engineering (ICAICE) の『Effective Rank-Based Layer-Wise Low-Rank Approximation for…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Effective Rank-Based Layer-Wise Low-Rank Approximation for LLMs"
+    },
+    "DOI:10.1109/icdm68174.2025.11309612": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icdm68174.2025.11309612",
+      "identity_tokens": [
+        "DOI:10.1109/icdm68174.2025.11309612"
+      ],
+      "reason": "『RAGRouter: A Retrieval-Augmented Routing Strategy Model for…』は Industrial Conference on Data Mining の推論時のルーティング関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:03+00:00",
+      "last_checked_at": "2026-11-30T05:52:03+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "RAGRouter: A Retrieval-Augmented Routing Strategy Model for Large Language Model"
+    },
+    "DOI:10.1109/icta68203.2025.11329991": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icta68203.2025.11329991",
+      "identity_tokens": [
+        "DOI:10.1109/icta68203.2025.11329991"
+      ],
+      "reason": "『A Chiplet-Based Architecture with Fine-Grained Expert…』は Information and Communication Technologies and Accessibility に掲載されたアテンション機構の高速化に関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Chiplet-Based Architecture with Fine-Grained Expert Mapping and Attention Fusion Strategy for High-Performance MoE-LLM Acceleration"
+    },
+    "DOI:10.1109/asicon66040.2025.11326469": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/asicon66040.2025.11326469",
+      "identity_tokens": [
+        "DOI:10.1109/asicon66040.2025.11326469"
+      ],
+      "reason": "International Conference on ASIC 掲載の『A Hybrid Processing-in-Memory and Computing-in-Memory…』はエッジ推論を扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Hybrid Processing-in-Memory and Computing-in-Memory Architecture for Large Language Model Inference in Edge Devices"
+    },
+    "DOI:10.1109/icct67417.2025.11374015": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icct67417.2025.11374015",
+      "identity_tokens": [
+        "DOI:10.1109/icct67417.2025.11374015"
+      ],
+      "reason": "『Reinforcement Learning-Assisted Expert Offloading for…』（International Conference on Speech Technology and Human-Computer Dialogue）はMoE 推論の論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Reinforcement Learning-Assisted Expert Offloading for Low-Latency MoE on Edge Computing"
+    },
+    "DOI:10.1109/apccas67402.2025.11376624": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/apccas67402.2025.11376624",
+      "identity_tokens": [
+        "DOI:10.1109/apccas67402.2025.11376624"
+      ],
+      "reason": "Transformer 推論を主題とする Asia Pacific Conference on Circuits and Systems の『CLCO-S1: Efficient Softmax1 Architecture of Cross Level…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CLCO-S1: Efficient Softmax1 Architecture of Cross Level Collaborative Optimization for Transformer"
+    },
+    "DOI:10.1109/apccas67402.2025.11379849": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/apccas67402.2025.11379849",
+      "identity_tokens": [
+        "DOI:10.1109/apccas67402.2025.11379849"
+      ],
+      "reason": "『An Efficient Accelerator for Attention Mechanism Based on…』は Asia Pacific Conference on Circuits and Systems のアテンション機構の高速化関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "An Efficient Accelerator for Attention Mechanism Based on Combined-Head Low-Rank Projection and Unified-PE Candidate Selection"
+    },
+    "DOI:10.1109/socc66126.2025.11235334": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/socc66126.2025.11235334",
+      "identity_tokens": [
+        "DOI:10.1109/socc66126.2025.11235334"
+      ],
+      "reason": "『Power Efficient Attention Acceleration on CGLA』は ACM Symposium on Cloud Computing に掲載されたアテンション機構の高速化に関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Power Efficient Attention Acceleration on CGLA"
+    },
+    "DOI:10.1109/ic2e65552.2025.00014": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ic2e65552.2025.00014",
+      "identity_tokens": [
+        "DOI:10.1109/ic2e65552.2025.00014"
+      ],
+      "reason": "2025 IEEE International Conference on Cloud Engineering (IC2E) 掲載の『TurboBatch—Rate-Safe Asynchronous Batch Processing for…』はバッチ処理による推論効率化を扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "TurboBatch—Rate-Safe Asynchronous Batch Processing for Cloud LLM APIs"
+    },
+    "DOI:10.1109/pci66488.2025.11219707": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/pci66488.2025.11219707",
+      "identity_tokens": [
+        "DOI:10.1109/pci66488.2025.11219707"
+      ],
+      "reason": "『SNN-Inspired Soft Sparsity for Bit-Efficient Transformer…』（Panhellenic Conference on Informatics）は量子化による推論効率化の論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SNN-Inspired Soft Sparsity for Bit-Efficient Transformer Quantization"
+    },
+    "DOI:10.1109/aann66429.2025.11257694": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/aann66429.2025.11257694",
+      "identity_tokens": [
+        "DOI:10.1109/aann66429.2025.11257694"
+      ],
+      "reason": "コード生成モデルの推論を主題とする 2025 5th International Conference on Advanced Algorithms and Neural Networks (AANN) の『RepoFusion-in-Decoder: Efficient Cross-File Code Completion…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "RepoFusion-in-Decoder: Efficient Cross-File Code Completion via Lightweight Encoder Fusion"
+    },
+    "DOI:10.1109/hpcc67675.2025.00058": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/hpcc67675.2025.00058",
+      "identity_tokens": [
+        "DOI:10.1109/hpcc67675.2025.00058"
+      ],
+      "reason": "『HeadTile: A Scalable and Efficient Accelerator for Large…』は IEEE International Conference on High Performance Computing and Communications の推論アクセラレータ関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "HeadTile: A Scalable and Efficient Accelerator for Large Language Model Inference with 3D Memory Integration"
+    },
+    "DOI:10.1109/nana66698.2025.00037": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/nana66698.2025.00037",
+      "identity_tokens": [
+        "DOI:10.1109/nana66698.2025.00037"
+      ],
+      "reason": "『PrivSeek: Lightweight and Private Inference for Distilled…』は International Conference on Networking and Network Applications に掲載された蒸留モデルの推論に関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PrivSeek: Lightweight and Private Inference for Distilled DeepSeek-Qwen via Secret Sharing"
+    },
+    "DOI:10.1109/coins65080.2025.11125766": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/coins65080.2025.11125766",
+      "identity_tokens": [
+        "DOI:10.1109/coins65080.2025.11125766"
+      ],
+      "reason": "Coins 掲載の『Acceleration of Large Language Models with Emerging Compute…』は推論アクセラレータを扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Acceleration of Large Language Models with Emerging Compute and Communication Technology"
+    },
+    "DOI:10.1109/itc-cscc66376.2025.11137617": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/itc-cscc66376.2025.11137617",
+      "identity_tokens": [
+        "DOI:10.1109/itc-cscc66376.2025.11137617"
+      ],
+      "reason": "『An Integer-Only Quantized Transformer with LayerNorm…』（2025 International Technical Conference on Circuits/Systems, Computers, and Communications (ITC-CSCC)）は量子化による推論効率化の論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "An Integer-Only Quantized Transformer with LayerNorm Removal and Linear Attention for Efficient MCU Deployment in TinyML Applications"
+    },
+    "DOI:10.1109/iwqos65803.2025.11143449": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iwqos65803.2025.11143449",
+      "identity_tokens": [
+        "DOI:10.1109/iwqos65803.2025.11143449"
+      ],
+      "reason": "エッジ推論を主題とする International Workshop on Quality of Service の『LLMConf: Knowledge-Enhanced Configuration Optimization for…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LLMConf: Knowledge-Enhanced Configuration Optimization for Large Language Model Inference"
+    },
+    "DOI:10.1109/dac63849.2025.11132809": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/dac63849.2025.11132809",
+      "identity_tokens": [
+        "DOI:10.1109/dac63849.2025.11132809"
+      ],
+      "reason": "『PASK: Cold Start Mitigation for Inference with Proactive…』は Design Automation Conference の推論カーネル関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PASK: Cold Start Mitigation for Inference with Proactive and Selective Kernel Loading on GPUs"
+    },
+    "DOI:10.1109/iiswc71020.2026.00019": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iiswc71020.2026.00019",
+      "identity_tokens": [
+        "DOI:10.1109/iiswc71020.2026.00019"
+      ],
+      "reason": "『Compute-Communication Overlap Is Not Free: A Cross-Layer…』は IEEE International Symposium on Workload Characterization に掲載されたLLM 推論に関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Compute-Communication Overlap Is Not Free: A Cross-Layer Characterization in GPU LLM Workloads"
+    },
+    "DOI:10.1109/iiswc71020.2026.00026": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iiswc71020.2026.00026",
+      "identity_tokens": [
+        "DOI:10.1109/iiswc71020.2026.00026"
+      ],
+      "reason": "IEEE International Symposium on Workload Characterization 掲載の『C2ME: Characterizing Ciphertext Matrix Multiplication…』はLLM 推論システムを扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "C2ME: Characterizing Ciphertext Matrix Multiplication Encodings for FHE Inference"
+    },
+    "DOI:10.1109/iiswc71020.2026.00065": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iiswc71020.2026.00065",
+      "identity_tokens": [
+        "DOI:10.1109/iiswc71020.2026.00065"
+      ],
+      "reason": "『How Far Can PIMs Replace GPUs in Energy-Efficient…』（IEEE International Symposium on Workload Characterization）は推論サービングの論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "How Far Can PIMs Replace GPUs in Energy-Efficient Multi-Turn Agent Serving?"
+    },
+    "DOI:10.1109/iconica70605.2026.11736551": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iconica70605.2026.11736551",
+      "identity_tokens": [
+        "DOI:10.1109/iconica70605.2026.11736551"
+      ],
+      "reason": "LLM 推論を主題とする 2026 International Conference on Next-Gen Intelligent Computing and Applications (ICONICA) の『An Empirical Evaluation of Locally Deployed LLMs Under…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "An Empirical Evaluation of Locally Deployed LLMs Under Concurrent Load"
+    },
+    "DOI:10.1109/iswcs69382.2026.11714111": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iswcs69382.2026.11714111",
+      "identity_tokens": [
+        "DOI:10.1109/iswcs69382.2026.11714111"
+      ],
+      "reason": "『Latency-Aware Edge LLM Inference via Model Preloading and…』は International Symposium on Wireless Communication Systems のエッジ推論関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Latency-Aware Edge LLM Inference via Model Preloading and Semantic Knowledge Reuse"
+    },
+    "DOI:10.1109/2575-8411.2026.00081": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/2575-8411.2026.00081",
+      "identity_tokens": [
+        "DOI:10.1109/2575-8411.2026.00081"
+      ],
+      "reason": "『Batchmon: Exploiting Serverless Functions for…』は IEEE International Conference on Distributed Computing Systems に掲載された推論サービングに関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Batchmon: Exploiting Serverless Functions for Cost-Effective, SLO-Driven Batch Inference Serving"
+    },
+    "DOI:10.1109/cvprf71909.2026.00285": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/cvprf71909.2026.00285",
+      "identity_tokens": [
+        "DOI:10.1109/cvprf71909.2026.00285"
+      ],
+      "reason": "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition- FINDINGS Track (CVPRF) 掲載の『MipKV: A Sparsify-Then-Recover Paradigm for Accelerating…』はスパース化による推論削減を扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MipKV: A Sparsify-Then-Recover Paradigm for Accelerating Large Vision-Language Model Pre-Filling"
+    },
+    "DOI:10.1109/hpsr68369.2026.11615182": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/hpsr68369.2026.11615182",
+      "identity_tokens": [
+        "DOI:10.1109/hpsr68369.2026.11615182"
+      ],
+      "reason": "『Dynamic Task Scheduling and Function Orchestration for…』（International Conference on High Performance Switching and Routing）は推論スケジューリングの論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Dynamic Task Scheduling and Function Orchestration for Serverless LLM"
+    },
+    "DOI:10.1109/icarai70085.2026.11635457": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icarai70085.2026.11635457",
+      "identity_tokens": [
+        "DOI:10.1109/icarai70085.2026.11635457"
+      ],
+      "reason": "LLM 推論を主題とする 2026 International Conference Automatics, Robotics and Artificial Intelligence (ICARAI) の『Cost-Aware LLM Invocation Strategies in Large-Scale…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Cost-Aware LLM Invocation Strategies in Large-Scale Enterprise Systems"
+    },
+    "DOI:10.1109/ijcnn69854.2026.11730032": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ijcnn69854.2026.11730032",
+      "identity_tokens": [
+        "DOI:10.1109/ijcnn69854.2026.11730032"
+      ],
+      "reason": "『OBEQuant: Outlier-aware Batch-norm Equivalent Quantization…』は IEEE International Joint Conference on Neural Network の量子化による推論効率化関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "OBEQuant: Outlier-aware Batch-norm Equivalent Quantization for Large Language Models"
+    },
+    "DOI:10.1109/ivmsp68335.2026.11618864": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ivmsp68335.2026.11618864",
+      "identity_tokens": [
+        "DOI:10.1109/ivmsp68335.2026.11618864"
+      ],
+      "reason": "『EBC-LLM: Expert-Bank Compression Via Cluster-Shared…』は Image, Video, and Multidimensional Signal Processing Workshop に掲載されたLLM 推論に関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "EBC-LLM: Expert-Bank Compression Via Cluster-Shared Rotation and Runtime-Aligned Structured Payloads"
+    },
+    "DOI:10.1109/iwqos70441.2026.11661040": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iwqos70441.2026.11661040",
+      "identity_tokens": [
+        "DOI:10.1109/iwqos70441.2026.11661040"
+      ],
+      "reason": "International Workshop on Quality of Service 掲載の『TAILOR: Token-Aware Partitioning and Routing for Edge–Cloud…』はエッジ推論を扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "TAILOR: Token-Aware Partitioning and Routing for Edge–Cloud Transformer Inference"
+    },
+    "DOI:10.1109/jetcas.2026.3665635": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/jetcas.2026.3665635",
+      "identity_tokens": [
+        "DOI:10.1109/jetcas.2026.3665635"
+      ],
+      "reason": "『ROSETTA: ROM-Overlaid STT-MRAM for Efficient MVM and…』（IEEE Journal on Emerging and Selected Topics in Circuits and Systems）は推論アクセラレータの論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ROSETTA: ROM-Overlaid STT-MRAM for Efficient MVM and Softmax Operations Toward Accelerating Transformer Inference"
+    },
+    "DOI:10.1109/mdm71479.2026.00056": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/mdm71479.2026.00056",
+      "identity_tokens": [
+        "DOI:10.1109/mdm71479.2026.00056"
+      ],
+      "reason": "LLM 推論を主題とする International Conference on Mobile Data Management の『ShrinkLLM: Automated LLM Compression via AI Agents』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ShrinkLLM: Automated LLM Compression via AI Agents"
+    },
+    "DOI:10.1109/iccworkshops63917.2026.11586620": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iccworkshops63917.2026.11586620",
+      "identity_tokens": [
+        "DOI:10.1109/iccworkshops63917.2026.11586620"
+      ],
+      "reason": "『Efficient Pipeline Parallel Edge Inference for Large…』は 2026 IEEE International Conference on Communications Workshops (ICC Workshops) のエッジ推論関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Efficient Pipeline Parallel Edge Inference for Large Language Models in Wireless Networks"
+    },
+    "DOI:10.1109/iscas66217.2026.11562368": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iscas66217.2026.11562368",
+      "identity_tokens": [
+        "DOI:10.1109/iscas66217.2026.11562368"
+      ],
+      "reason": "『Adaptive Row-wise Attention Score Pruning and Compensation…』は International Symposium on Circuits and Systems に掲載されたアテンション機構の高速化に関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Adaptive Row-wise Attention Score Pruning and Compensation for Attention Acceleration"
+    },
+    "DOI:10.1109/iscas66217.2026.11562440": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iscas66217.2026.11562440",
+      "identity_tokens": [
+        "DOI:10.1109/iscas66217.2026.11562440"
+      ],
+      "reason": "International Symposium on Circuits and Systems 掲載の『A 198.7 μJ/token Block Diffusion LLM Processor with Mask…』はLLM 推論を扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A 198.7 μJ/token Block Diffusion LLM Processor with Mask Token Similarity-Based Activation Reuse"
+    },
+    "DOI:10.1109/aiiot68874.2026.11569559": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/aiiot68874.2026.11569559",
+      "identity_tokens": [
+        "DOI:10.1109/aiiot68874.2026.11569559"
+      ],
+      "reason": "『CostRoute: Output-Cost-Dominant Pre-Dispatch Routing for…』（2026 IEEE World AI IoT Congress (AIIoT)）は推論時のルーティングの論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CostRoute: Output-Cost-Dominant Pre-Dispatch Routing for Multi-Provider Large Language Model APIs"
+    },
+    "DOI:10.1109/icassp55912.2026.11460400": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icassp55912.2026.11460400",
+      "identity_tokens": [
+        "DOI:10.1109/icassp55912.2026.11460400"
+      ],
+      "reason": "プルーニングによるモデル圧縮を主題とする IEEE International Conference on Acoustics, Speech, and Signal Processing の『Semantic-Guided Slow-Fast Pruning of Visual Tokens for…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Semantic-Guided Slow-Fast Pruning of Visual Tokens for Vision-Language Models"
+    },
+    "DOI:10.1109/icassp55912.2026.11460984": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icassp55912.2026.11460984",
+      "identity_tokens": [
+        "DOI:10.1109/icassp55912.2026.11460984"
+      ],
+      "reason": "『AdaPrune: A Two-Stage Filter-Select Methods for Visual…』は IEEE International Conference on Acoustics, Speech, and Signal Processing のプルーニングによるモデル圧縮関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "AdaPrune: A Two-Stage Filter-Select Methods for Visual Token Pruning In Specialized VLMs"
+    },
+    "DOI:10.1109/tcad.2024.3483092": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tcad.2024.3483092",
+      "identity_tokens": [
+        "DOI:10.1109/tcad.2024.3483092"
+      ],
+      "reason": "『OPASCA: Outer Product-Based Accelerator With Unified…』は IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems に掲載されたアテンション機構の高速化に関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "OPASCA: Outer Product-Based Accelerator With Unified Architecture for Sparse Convolution and Attention"
+    },
+    "DOI:10.23919/date64628.2025.10992691": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.23919/date64628.2025.10992691",
+      "identity_tokens": [
+        "DOI:10.23919/date64628.2025.10992691"
+      ],
+      "reason": "Design, Automation and Test in Europe 掲載の『DEAR-PIM: Processing-in-Memory Architecture with…』は推論時のメモリ管理を扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "DEAR-PIM: Processing-in-Memory Architecture with Disaggregated Execution of All-bank Requests"
+    },
+    "DOI:10.1016/j.csi.2025.103996": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1016/j.csi.2025.103996",
+      "identity_tokens": [
+        "DOI:10.1016/j.csi.2025.103996"
+      ],
+      "reason": "『Accelerating Mixture-of-Experts language model inference…』（Comput. Stand. Interfaces）は推論アクセラレータの論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Accelerating Mixture-of-Experts language model inference via plug-and-play lookahead gate on a single GPU"
+    },
+    "DOI:10.1109/tcc.2024.3521657": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tcc.2024.3521657",
+      "identity_tokens": [
+        "DOI:10.1109/tcc.2024.3521657"
+      ],
+      "reason": "エッジ推論を主題とする IEEE Transactions on Cloud Computing の『Understanding Serverless Inference in Mobile-Edge Networks:…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Understanding Serverless Inference in Mobile-Edge Networks: A Benchmark Approach"
+    },
+    "DOI:10.1007/s13389-024-00365-1": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1007/s13389-024-00365-1",
+      "identity_tokens": [
+        "DOI:10.1007/s13389-024-00365-1"
+      ],
+      "reason": "『MLFormer: a high performance MPC linear inference framework…』は Journal of Cryptographic Engineering のTransformer 推論関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MLFormer: a high performance MPC linear inference framework for transformers"
+    },
+    "DOI:10.1145/3629526.3645045": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3629526.3645045",
+      "identity_tokens": [
+        "DOI:10.1145/3629526.3645045"
+      ],
+      "reason": "『Leftovers for LLaMA』は International Conference on Performance Engineering に掲載されたLLM 推論システムに関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Leftovers for LLaMA"
+    },
+    "DOI:10.1109/a-sscc58667.2023.10347953": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/a-sscc58667.2023.10347953",
+      "identity_tokens": [
+        "DOI:10.1109/a-sscc58667.2023.10347953"
+      ],
+      "reason": "International Symposium on Security in Computing and Communications 掲載の『A 28nm 49.7TOPS/W Sparse Transformer Processor with…』はスパース化による推論削減を扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A 28nm 49.7TOPS/W Sparse Transformer Processor with Random-Projection-Based Speculation, Multi-Stationary Dataflow, and Redundant Partial Product Elimination"
+    },
+    "DOI:10.1109/tnse.2025.3605623": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tnse.2025.3605623",
+      "identity_tokens": [
+        "DOI:10.1109/tnse.2025.3605623"
+      ],
+      "reason": "『PrivTF: Efficient and Privacy-Preserving Transformer…』（IEEE Transactions on Network Science and Engineering）は推論サービングの論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PrivTF: Efficient and Privacy-Preserving Transformer Inference With Optimized Protocols for Secure NLP"
+    },
+    "DOI:10.1109/cvpr52734.2025.00878": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/cvpr52734.2025.00878",
+      "identity_tokens": [
+        "DOI:10.1109/cvpr52734.2025.00878"
+      ],
+      "reason": "プルーニングによるモデル圧縮を主題とする Computer Vision and Pattern Recognition の『Libra-Merging: Importance-Redundancy and Pruning-Merging…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Libra-Merging: Importance-Redundancy and Pruning-Merging Trade-Off for Acceleration Plug-In in Large Vision-Language Model"
+    },
+    "DOI:10.1109/icc52391.2025.11161094": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icc52391.2025.11161094",
+      "identity_tokens": [
+        "DOI:10.1109/icc52391.2025.11161094"
+      ],
+      "reason": "『Joint Caching and Inference for Large Language Models in…』は ICC 2025 - IEEE International Conference on Communications のLLM 推論関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Joint Caching and Inference for Large Language Models in Wireless Networks"
+    },
+    "DOI:10.1145/3724394": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3724394",
+      "identity_tokens": [
+        "DOI:10.1145/3724394"
+      ],
+      "reason": "『HNM-CIM: An Algorithm-Hardware Co-designed SRAM-based CIM…』は ACM Trans. Design Autom. Electr. Syst. に掲載されたスパース化による推論削減に関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "HNM-CIM: An Algorithm-Hardware Co-designed SRAM-based CIM for Transformer Acceleration Exploiting Hybrid N:M Sparsity"
+    },
+    "DOI:10.1109/asp-dac58780.2024.10473968": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/asp-dac58780.2024.10473968",
+      "identity_tokens": [
+        "DOI:10.1109/asp-dac58780.2024.10473968"
+      ],
+      "reason": "Asia and South Pacific Design Automation Conference 掲載の『PRIMATE: Processing in Memory Acceleration for Dynamic…』はプルーニングによるモデル圧縮を扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PRIMATE: Processing in Memory Acceleration for Dynamic Token-pruning Transformers"
+    },
+    "DOI:10.1109/lca.2025.3559738": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/lca.2025.3559738",
+      "identity_tokens": [
+        "DOI:10.1109/lca.2025.3559738"
+      ],
+      "reason": "『Pyramid: Accelerating LLM Inference With Cross-Level…』（IEEE computer architecture letters）は推論アクセラレータの論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Pyramid: Accelerating LLM Inference With Cross-Level Processing-in-Memory"
+    },
+    "DOI:10.1109/ipdpsw63119.2024.00016": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ipdpsw63119.2024.00016",
+      "identity_tokens": [
+        "DOI:10.1109/ipdpsw63119.2024.00016"
+      ],
+      "reason": "推論アクセラレータを主題とする IEEE International Symposium on Parallel & Distributed Processing, Workshops and Phd Forum の『Toward a Holistic Performance Evaluation of Large Language…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Toward a Holistic Performance Evaluation of Large Language Models Across Diverse AI Accelerators"
+    },
+    "DOI:10.1145/3858916": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3858916",
+      "identity_tokens": [
+        "DOI:10.1145/3858916"
+      ],
+      "reason": "『One-Step Limits of Randomized Speculative Decoding』は ACM AI Letters のデコード高速化関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "One-Step Limits of Randomized Speculative Decoding"
+    },
+    "DOI:10.1109/tc.2026.3725429": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tc.2026.3725429",
+      "identity_tokens": [
+        "DOI:10.1109/tc.2026.3725429"
+      ],
+      "reason": "『Fast LM Head via Coarse-Fine Decomposition and Tile-Wise…』は IEEE transactions on computers に掲載されたLLM 推論システムに関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Fast LM Head via Coarse-Fine Decomposition and Tile-Wise Weight Clustering"
+    },
+    "DOI:10.1109/tcsi.2026.3700091": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tcsi.2026.3700091",
+      "identity_tokens": [
+        "DOI:10.1109/tcsi.2026.3700091"
+      ],
+      "reason": "IEEE Transactions on Circuits and Systems Part 1: Regular Papers 掲載の『BGM: A Block Processing Unit-Integrated GEMM Accelerator…』は量子化による推論効率化を扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "BGM: A Block Processing Unit-Integrated GEMM Accelerator for Hardware-Efficient LLM Inference via Outlier-Aware Merge-and-Split Block Quantization"
+    },
+    "DOI:10.1109/tmc.2026.3711495": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tmc.2026.3711495",
+      "identity_tokens": [
+        "DOI:10.1109/tmc.2026.3711495"
+      ],
+      "reason": "『DWI: Efficient On-Device LLM Decoding Through Dynamic Width…』（IEEE Transactions on Mobile Computing）はデコード高速化の論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "DWI: Efficient On-Device LLM Decoding Through Dynamic Width Selection on Nested Models"
+    },
+    "DOI:10.1109/tmc.2026.3723098": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tmc.2026.3723098",
+      "identity_tokens": [
+        "DOI:10.1109/tmc.2026.3723098"
+      ],
+      "reason": "LLM 推論システムを主題とする IEEE Transactions on Mobile Computing の『Communication-Budgeted Chunk-Aware Mixed Model Parallelism…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Communication-Budgeted Chunk-Aware Mixed Model Parallelism for Collaborative Inference"
+    },
+    "DOI:10.1109/tpds.2026.3737245": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tpds.2026.3737245",
+      "identity_tokens": [
+        "DOI:10.1109/tpds.2026.3737245"
+      ],
+      "reason": "『DIAMM: A Distributed Inference Acceleration Framework for…』は IEEE Transactions on Parallel and Distributed Systems の推論アクセラレータ関連論文だが、一次全文が closed access で取得できず、手法の詳細と評価条件を検証できないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "DIAMM: A Distributed Inference Acceleration Framework for Multimodal Edge Applications"
+    },
+    "DOI:10.1109/tcad.2025.3624278": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tcad.2025.3624278",
+      "identity_tokens": [
+        "DOI:10.1109/tcad.2025.3624278"
+      ],
+      "reason": "『MARCA-v2: Mamba Accelerator With Complementary State-Space…』は IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems に掲載されたスパース化による推論削減に関する論文だが、OpenAlex で確認した範囲では公開された一次全文の所在がなく、機構や評価を一次資料で裏付けられないため、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MARCA-v2: Mamba Accelerator With Complementary State-Space Model Sparsity and Reconfigurable Architecture"
+    },
+    "DOI:10.1109/isca66397.2026.00076": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/isca66397.2026.00076",
+      "identity_tokens": [
+        "DOI:10.1109/isca66397.2026.00076"
+      ],
+      "reason": "International Symposium on Computer Architecture 掲載の『Mapping and Communication Optimizations with Fault…』はLLM 推論を扱い推論システムとの関連がうかがえるものの、closed access で一次全文が取得できず、提案手法の具体性を確認できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Mapping and Communication Optimizations with Fault Tolerance for Wafer-Scale LLM Inference"
+    },
+    "DOI:10.1109/isca66397.2026.00167": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/isca66397.2026.00167",
+      "identity_tokens": [
+        "DOI:10.1109/isca66397.2026.00167"
+      ],
+      "reason": "『Power Sloshing in Compound Servers for Large-Scale AI…』（International Symposium on Computer Architecture）はLLM 推論システムの論文であるが、OA 所在が存在せず公開された一次全文が取得できないことから、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Power Sloshing in Compound Servers for Large-Scale AI Inference Workloads"
+    },
+    "DOI:10.1109/hpca68181.2026.11408557": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/hpca68181.2026.11408557",
+      "identity_tokens": [
+        "DOI:10.1109/hpca68181.2026.11408557"
+      ],
+      "reason": "推論サービングを主題とする International Symposium on High-Performance Computer Architecture の『SpotCC: Facilitating Coded Computation for Prediction…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SpotCC: Facilitating Coded Computation for Prediction Serving Systems on Spot Instances"
+    },
+    "DOI:10.1587/nolta.2026ncp0012": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1587/nolta.2026ncp0012",
+      "identity_tokens": [
+        "DOI:10.1587/nolta.2026ncp0012"
+      ],
+      "reason": "『Lightweight Attention Mechanisms Using Nyström Low-Rank…』は Nonlinear Theory and Its Applications IEICE に掲載されたアテンション機構の高速化に関する論文だが、J-STAGE で取得できた PDF が別論文の中身で identity が一致しなかったため公開された一次全文が取得できず、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Lightweight Attention Mechanisms Using Nyström Low-Rank Approximation and Their Computational Architectures"
+    },
+    "DOI:10.1145/3725536.3725539": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3725536.3725539",
+      "identity_tokens": [
+        "DOI:10.1145/3725536.3725539"
+      ],
+      "reason": "Sigmetrics Performance Evaluation Review 掲載の『Aristos: Pipelining One-sided Communication in Distributed…』はMoE 推論を扱うものの、ACM は 403、OpenAlex content は 429、Semantic Scholar にも公開 PDF がなかったことから一次全文を確認できず、提案手法の具体性を裏付けられないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Aristos: Pipelining One-sided Communication in Distributed Mixture of Experts"
+    },
+    "DOI:10.32604/cmc.2026.078473": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.32604/cmc.2026.078473",
+      "identity_tokens": [
+        "DOI:10.32604/cmc.2026.078473"
+      ],
+      "reason": "『Privacy-Preserving Transformer Inference with Optimized…』（Computers, Materials & Continua）は同型暗号とセキュア計算によるプライベート推論の論文であるが、出版社 CDN の PDF が別論文の中身で identity が一致しなかったため本文取得に至らず、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Privacy-Preserving Transformer Inference with Optimized Homomorphic Encryption and Secure Collaborative Computing"
+    },
+    "DOI:10.1145/3731806.3731859": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3731806.3731859",
+      "identity_tokens": [
+        "DOI:10.1145/3731806.3731859"
+      ],
+      "reason": "『Distributed Inference of Large Language Models on Edge…』は International Conference on Software and Computer Applications に掲載されたエッジ推論に関する論文だが、OA 所在が ACM のみで pdfdirect が 403 だったため公開された一次全文が取得できず、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Distributed Inference of Large Language Models on Edge Devices"
+    },
+    "DOI:10.1145/3627673.3679071": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3627673.3679071",
+      "identity_tokens": [
+        "DOI:10.1145/3627673.3679071"
+      ],
+      "reason": "International Conference on Information and Knowledge Management 掲載の『Towards Real-Time and Personalized Code Generation』はコード生成モデルの推論を扱うものの、OA 所在が ACM のみで pdfdirect が 403 だった（2ページのデモ論文）ことから一次全文を確認できず、提案手法の具体性を裏付けられないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Towards Real-Time and Personalized Code Generation"
+    },
+    "DOI:10.1145/3770743.3804004": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3770743.3804004",
+      "identity_tokens": [
+        "DOI:10.1145/3770743.3804004"
+      ],
+      "reason": "『AMBER: A Unified Accelerator for Multi-Precision LLM…』（Design Automation Conference）は推論アクセラレータの論文であるが、ACM pdfdirect が Cloudflare で取得できなかったため本文取得に至らず、Research に必要な本文レベルの根拠が得られないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "AMBER: A Unified Accelerator for Multi-Precision LLM Inference Exploiting Bit-Level Redundancy and Reconfigurability"
+    },
+    "DOI:10.1002/aisy.70571": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1002/aisy.70571",
+      "identity_tokens": [
+        "DOI:10.1002/aisy.70571"
+      ],
+      "reason": "『Vector‐Based SparseGPT: A Vector‐Based Sparsity Method for…』は Advanced Intelligent Systems に掲載されたスパース化による推論削減に関する論文だが、Wiley pdfdirect が 403／接続失敗で、代替の著者公開版もなかったため公開された一次全文が取得できず、Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Vector‐Based SparseGPT: A Vector‐Based Sparsity Method for Large Language Model"
+    },
+    "DOI:10.1145/3545008.3545052": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3545008.3545052",
+      "identity_tokens": [
+        "DOI:10.1145/3545008.3545052"
+      ],
+      "reason": "International Conference on Parallel Processing 掲載の『TCB: Accelerating Transformer Inference Services with…』は推論アクセラレータを扱うものの、ACM pdfdirect が Cloudflare で取得できなかったことから一次全文を確認できず、提案手法の具体性を裏付けられないため境界として記録する。",
+      "first_checked_at": "2026-11-30T05:52:04+00:00",
+      "last_checked_at": "2026-11-30T05:52:04+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "TCB: Accelerating Transformer Inference Services with Request Concatenation"
     }
   }
 }

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6d3ce2907d07920a-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:44041470bcc088789a6cf14d7121d34f77577e20",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:44041470bcc088789a6cf14d7121d34f77577e20",
+    "identity_tokens": [
+      "44041470bcc088789a6cf14d7121d34f77577e20",
+      "SemanticScholar:44041470bcc088789a6cf14d7121d34f77577e20"
+    ],
+    "reason": "LLM 推論システムを主題とする 掲載誌情報のない候補 の『OPTQ: A CCURATE P OST -T RAINING Q UANTIZATION FOR G…』については、OpenAlex の locations を確認しても公開本文への経路がなく、要旨だけでは推論システムへの貢献を確定できないため境界として記録する。",
+    "first_checked_at": "2026-11-30T05:52:03+00:00",
+    "last_checked_at": "2026-11-30T05:52:03+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "4",
+      "5",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "OPTQ: A CCURATE P OST -T RAINING Q UANTIZATION FOR G ENERATIVE P RE - TRAINED T RANSFORMERS"
+  },
+  "processed_at": "2026-11-30T05:52:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6d3ce2907d07",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
