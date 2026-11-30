@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "3d91cfbb16f4fd3f9d7784355da0d66288b4a3ba",
+  "base_commit": "82bccf0feb3049d48b0f0bef339275ab11f3e3d5",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -165,10 +165,13 @@
     "2023-2312.05215-deltazip-efficient-serving-of-multiple-full-model-tuned-llms.json",
     "2023-2312.07046-rethinking-compression-reduced-order-modelling-of-latent-features-in-large-language-models.json",
     "2023-2312.17649-investigating-the-effects-of-sparse-attention-on-cross-encoders.json",
+    "2023-3a8afdfe7b84-cofris-coordinated-frequency-and-resource-scaling-for-gpu-inference-servers.json",
     "2023-4587313dce71-poster-pipellm-pipeline-llm-inference-on-heterogeneous-devices-with-sequence-slicing.json",
+    "2023-91c3a657429f-improving-throughput-oriented-generative-inference-with-cpus.json",
     "2023-dfdf93e19be2-improving-computation-and-memory-efficiency-for-real-world-transformer-inference-on-gpus.json",
     "2024-008c56d1c4fa-navigator-a-decentralized-scheduler-for-latency-sensitive-ai-workflows.json",
     "2024-0f63b674eee9-arlo-serving-transformer-based-language-models-with-dynamic-input-lengths.json",
+    "2024-0ff1a64247b1-edgetran-device-aware-co-search-of-transformers-for-efficient-inference-on-mobile-edge-platforms.json",
     "2024-1a2ee8dce5b4-pass-pruning-attention-heads-with-almost-sure-sparsity-targets.json",
     "2024-2401.05031-otas-an-elastic-transformer-serving-system-via-token-adaptation.json",
     "2024-2401.09964-when-neural-code-completion-models-size-up-the-situation-attaining-cheaper-and-faster-completion-through-dynamic-model-i.json",
@@ -302,6 +305,7 @@
     "2024-2412.15441-insights-into-resource-utilization-of-code-small-language-models-serving-with-runtime-engines-and-execution-providers.json",
     "2024-2412.15750-extracting-interpretable-task-specific-circuits-from-large-language-models-for-faster-inference.json",
     "2024-2412.16434-symphony-improving-memory-management-for-llm-inference-workloads.json",
+    "2024-246cb5647f8b-pfgemv-utilization-maximizing-architecture-in-fast-matrixvector-multiplication-for-gpt2-inference.json",
     "2024-25dc8f5e1d17-importance-weighted-multi-draft-speculative-sampling.json",
     "2024-26667446fd09-cmn-a-co-designed-neural-architecture-search-for-efficient-computing-in-memory-based-mixture-of-experts.json",
     "2024-468b43887ef3-how-speculative-can-speculative-decoding-be.json",
@@ -316,6 +320,7 @@
     "2025-05067fc6be56-dyorc-efficient-serving-of-dynamic-machine-learning-workflows.json",
     "2025-092f003ff9f0-generalsparse-bridging-the-gap-in-spmm-for-pruned-large-language-model.json",
     "2025-1112a5ba6dee-benchmarking-and-characterization-of-large-language-model-inference-on-apple-silicon.json",
+    "2025-177e2a269635-a-unified-and-resource-aware-framework-for-adaptive-inference-acceleration-on-edge-and-embedded-platforms.json",
     "2025-1efbe4ec3d0b-empiric-exploring-missing-pieces-in-kv-cache-compression-for-reducing-computation-storage-and-latency-in-long-context-ll.json",
     "2025-2501.01672-practical-secure-inference-algorithm-for-a-fine-tuned-large-language-model-based-on-fully-homomorphic-encryption.json",
     "2025-2501.05248-deriving-coding-specific-sub-models-from-llms-using-resource-efficient-pruning.json",
@@ -59057,6 +59062,51 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "DOI:10.1145/3634769.3634808": {
+      "order": [
+        "2026-11-30T05:35:25+00:00",
+        "2023-3a8afdfe7b84-cofris-coordinated-frequency-and-resource-scaling-for-gpu-inference-servers.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.1145/3609510.3609815": {
+      "order": [
+        "2026-11-30T05:37:10+00:00",
+        "2023-91c3a657429f-improving-throughput-oriented-generative-inference-with-cpus.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.1109/TMC.2023.3328287": {
+      "order": [
+        "2026-11-30T05:38:56+00:00",
+        "2024-0ff1a64247b1-edgetran-device-aware-co-search-of-transformers-for-efficient-inference-on-mobile-edge-platforms.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.4218/etrij.2024-0111": {
+      "order": [
+        "2026-11-30T05:40:42+00:00",
+        "2024-246cb5647f8b-pfgemv-utilization-maximizing-architecture-in-fast-matrixvector-multiplication-for-gpt2-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.3390/electronics14112188": {
+      "order": [
+        "2026-11-30T05:42:30+00:00",
+        "2025-177e2a269635-a-unified-and-resource-aware-framework-for-adaptive-inference-acceleration-on-edge-and-embedded-platforms.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -73982,6 +74032,21 @@
     "arxiv:2506.01084": [
       "papers/inference/99-other-inference-systems/2025-2506.01084-zip2zip-inference-time-adaptive-tokenization-via-online-compression.md",
       "papers/inference/99-other-inference-systems/2025-2506.01084-zip2zip-inference-time-adaptive-tokenization-via-online-compression.md"
+    ],
+    "doi:10.1145/3634769.3634808": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2023-3a8afdfe7b84-cofris-coordinated-frequency-and-resource-scaling-for-gpu-inference-serv.md"
+    ],
+    "doi:10.1145/3609510.3609815": [
+      "papers/inference/99-other-inference-systems/2023-91c3a657429f-improving-throughput-oriented-generative-inference-with-cpus.md"
+    ],
+    "doi:10.1109/tmc.2023.3328287": [
+      "papers/inference/08-edge-on-device-llm-systems/2024-2303.13745-edgetran-device-aware-co-search-of-transformers-for-efficient-inference-.md"
+    ],
+    "doi:10.4218/etrij.2024-0111": [
+      "papers/inference/99-other-inference-systems/2024-246cb5647f8b-pf-gemv-utilization-maximizing-architecture-in-fast-matrix-vector-multip.md"
+    ],
+    "doi:10.3390/electronics14112188": [
+      "papers/inference/08-edge-on-device-llm-systems/2025-177e2a269635-a-unified-and-resource-aware-framework-for-adaptive-inference-accelerati.md"
     ]
   }
 }

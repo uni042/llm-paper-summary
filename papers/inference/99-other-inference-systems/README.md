@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（915本）
+## 自動生成の論文一覧（917本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -3214,6 +3214,10 @@
   実装：[✓](https://github.com/Clement25/SharedLLM) ・ リポジトリ内被引用：0  
   一方、単純に過去文脈を一様圧縮すると、質問に必要な細かい事実まで失われやすい。論文要旨の速度改善（ストリーミング型比約2倍、エンコーダ・デコーダ型比約3倍）は対象実装・装置での比較であり、一般的なLLM推論のトークン/s改善倍率と同一視しない。
 
+- **2024-10 · [PF‐GEMV: Utilization maximizing architecture in fast matrix–vector multiplication for GPT‐2 inference](2024-246cb5647f8b-pf-gemv-utilization-maximizing-architecture-in-fast-matrix-vector-multip.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  外積型プロセッサでGEMV時に遊ぶ処理要素へ、ベクトル側ポートへ行列を折り返し低精度で詰めて流すPF-GEMVで、8×8配列の利用率を12.5%から93.7%へ上げ、GPT-2 largeのバッチ1推論をサイクル計算で約7倍速くするアクセラレータ方式。
+
 - **2024-10 · [InAttention: Linear Context Scaling for Transformers](2024-2410.07063-inattention-linear-context-scaling-for-transformers.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   各層の注意の向き先を隠れ状態から入力直後の初期状態へ変え、推論で計算すべき状態を最終位置の塔だけへ絞ることで、VRAMを文脈長に対して線形化し、8192トークンでメモリ使用量を58339MBから4337MBへ減らした注意機構の再設計。
@@ -3456,6 +3460,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   特徴行列の特異値分解から作った射影でTransformer全体を低次元部分空間へ移し、隠れ次元を直接削る圧縮法で、圧縮率44パーセントでも精度低下を最大1.6パーセントに抑える。
 
+- **2023-08 · [Improving Throughput-oriented Generative Inference with CPUs](2023-91c3a657429f-improving-throughput-oriented-generative-inference-with-cpus.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  FlexGen型の重みオフロード推論で支配的な重み転送の裏に、デコーダ層前半の多ヘッド注意と一部の全結合計算をCPUへ逃がして計算と転送を重ね、OPT-30B・バッチ1で生成遅延を約40%下げる一方、大バッチでは利得が消える境界まで実測した研究。
+
 - **2023-07 · [INT-FP-QSim: Mixed Precision and Formats For Large Language Models and Vision Transformers](2023-2307.03712-int-fp-qsim-mixed-precision-and-formats-for-large-language-models-and-vi.md)**  
   実装：[✓](https://github.com/lightmatter-ai/INT-FP-QSim) ・ リポジトリ内被引用：0  
   整数と浮動小数点の量子化を一つのシミュレータで比べられるようにし、重み4ビット条件の横断調査で、ベクトル単位の適応スケーリングが全体キャリブレーションより大幅に精度を保ち、低ビット浮動小数点は整数に対して明確な利点がないことを示す研究。
@@ -3511,7 +3519,7 @@
 ### 5年前（2021-12〜2022-11）
 
 - **2022-06 · [DeepSpeed Inference: Enabling Efficient Inference of Transformer Models at Unprecedented Scale](2022-2207.00032-deepspeed-inference-enabling-efficient-inference-of-transformer-models-at-unprecedented-scale.md)**  
-  実装：[✓](https://github.com/microsoft/DeepSpeed) ・ リポジトリ内被引用：214  
+  実装：[✓](https://github.com/microsoft/DeepSpeed) ・ リポジトリ内被引用：215  
   単一の量子化方式や一種類の並列化を万能解とせず、GPU内実行向けのDeepSpeed Transformerと、CPU主記憶・NVMeを使うZeRO-Inferenceという二つの経路を組み合わせる。
 
 - **2022-02 · [ST-MoE: Designing Stable and Transferable Sparse Expert Models](2022-2202.08906-st-moe-designing-stable-and-transferable-sparse-expert-models.md)**  

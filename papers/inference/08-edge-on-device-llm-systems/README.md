@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（155本）
+## 自動生成の論文一覧（157本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -540,6 +540,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   アダマール変換による8ビット量子化と、SSM向けの2の累乗量子化・非線形関数の線形近似を組み合わせ、Mamba2をFPGAでプリフィル最大68.80倍（CPU比）まで加速する専用アクセラレータ。
 
+- **2025-05 · [A Unified and Resource-Aware Framework for Adaptive Inference Acceleration on Edge and Embedded Platforms](2025-177e2a269635-a-unified-and-resource-aware-framework-for-adaptive-inference-accelerati.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  混合精度量子化・疎な注意・動的エキスパートルーティングをトークン複雑度の推定で統合し、入力とハードウェアへ適応する推論加速フレームワーク。LLaMA-7Bで遅延58%・メモリ57%削減、Jetson Orin NXとA100の両方で評価した。
+
 - **2025-02 · [CoSMoEs: Compact Sparse Mixture of Experts](2025-2503.00245-cosmoes-compact-sparse-mixture-of-experts.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   端末規模で計算量と総パラメータを揃えた公平な比較によりMoEが密モデルを上回ることを示し、重み分解エキスパートと、入れ替えを6倍減らすブロック単位選択損失でオフロード推論を1.5倍高速化した研究。
@@ -593,6 +597,10 @@
 - **2024-07 · [Co-Designing Binarized Transformer and Hardware Accelerator for Efficient End-to-End Edge Deployment](2024-2407.12070-co-designing-binarized-transformer-and-hardware-accelerator-for-efficien.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   二値化TransformerのモデルBMTと専用アクセラレータBATを設計空間探索で共同最適化し、GLUEの精度をほぼ保ったままFPGA上で先行アクセラレータ比スループット最大49.37倍とエネルギー効率最大88.53倍を実測したエッジ向け共同設計。
+
+- **2024-06 · [EdgeTran: Device-Aware Co-Search of Transformers for Efficient Inference on Mobile Edge Platforms](2024-2303.13745-edgetran-device-aware-co-search-of-transformers-for-efficient-inference-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  Transformerのアーキテクチャとエッジデバイスの組を、遅延・エネルギー・ピーク電力の代理モデル予測に基づくベイズ最適化で共同探索し、成長・枝刈りの後処理で詰めるEdgeTran。BERTBaseより2.8倍小さくGLUEで0.8%高精度なモデルを得た。
 
 - **2024-02 · [Merino: Entropy-driven Design for Generative Language Models on IoT Devices](2024-2403.07921-merino-entropy-driven-design-for-generative-language-models-on-iot-devic.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
