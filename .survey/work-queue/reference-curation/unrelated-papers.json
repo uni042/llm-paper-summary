@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-11-30T05:01:57+00:00",
-  "record_count": 19547,
+  "updated_at": "2026-11-30T17:35:45+00:00",
+  "record_count": 19561,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -279097,6 +279097,234 @@
         "w"
       ],
       "title": "Sculpt4D: Generating 4D Shapes via Sparse-Attention Diffusion Transformers"
+    },
+    "arXiv:2602.16154": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.16154",
+      "identity_tokens": [
+        "arXiv:2602.16154",
+        "id:arXiv:2602.16154",
+        "url:https://arxiv.org/abs/2602.16154"
+      ],
+      "reason": "CoTの忠実性と精度を両立するための複数リスナー強化学習手法REMULであり、推論速度やメモリ効率のシステム研究ではない。",
+      "first_checked_at": "2026-11-30T17:35:43+00:00",
+      "last_checked_at": "2026-11-30T17:35:43+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md",
+        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md",
+        "papers/inference/99-other-inference-systems/2026-2601.08584-ministral-3.md"
+      ],
+      "title": "Balancing Faithfulness and Performance in Reasoning via Multi-Listener Soft Execution"
+    },
+    "arXiv:2601.04651": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.04651",
+      "identity_tokens": [
+        "arXiv:2601.04651",
+        "id:arXiv:2601.04651",
+        "url:https://arxiv.org/abs/2601.04651"
+      ],
+      "reason": "RAGにおける推論器・検証器の敵対的協調強化学習フレームワークARRであり、推論システム効率化は扱っていない。",
+      "first_checked_at": "2026-11-30T17:35:43+00:00",
+      "last_checked_at": "2026-11-30T17:35:43+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md",
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md",
+        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+      ],
+      "title": "Adversarial Yet Cooperative: Multi-Perspective Reasoning in Retrieved-Augmented Language Models"
+    },
+    "arXiv:2503.22675": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.22675",
+      "identity_tokens": [
+        "arXiv:2503.22675",
+        "id:arXiv:2503.22675",
+        "url:https://arxiv.org/abs/2503.22675"
+      ],
+      "reason": "逐次推薦システム向けに暗黙的多段階推論を導入するReaRecであり、LLM推論・学習システム領域とは異なる応用タスク。",
+      "first_checked_at": "2026-11-30T17:35:43+00:00",
+      "last_checked_at": "2026-11-30T17:35:43+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2025-2502.05171-scaling-up-test-time-compute-with-latent-reasoning-a-recurrent-depth-app.md",
+        "papers/inference/99-other-inference-systems/2022-2206.01861-zeroquant-efficient-and-affordable-post-training-quantization-for-large-.md",
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "title": "Think Before Recommend: Unleashing the Latent Reasoning Power for Sequential Recommendation"
+    },
+    "arXiv:2611.36896": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.36896",
+      "identity_tokens": [
+        "arXiv:2611.36896",
+        "id:arXiv:2611.36896",
+        "url:https://arxiv.org/abs/2611.36896"
+      ],
+      "reason": "Web資料から植物成長記述を生成して3D植生シミュレーション資産を作るエージェント応用研究（PlantWeaver）であり、LLM推論システムの効率化は対象外。",
+      "first_checked_at": "2026-11-30T17:35:43+00:00",
+      "last_checked_at": "2026-11-30T17:35:43+00:00",
+      "linked_from": [],
+      "title": "PlantWeaver: Growing Simulation-Ready Plant Populations with Botanically Grounded Agents"
+    },
+    "arXiv:2611.37160": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.37160",
+      "identity_tokens": [
+        "arXiv:2611.37160",
+        "id:arXiv:2611.37160",
+        "url:https://arxiv.org/abs/2611.37160"
+      ],
+      "reason": "3D点群処理用の畳み込みなし連続座標位相アテンションバックボーン（PhasorPT）の提案であり、LLM推論・学習システムとは無関係。",
+      "first_checked_at": "2026-11-30T17:35:43+00:00",
+      "last_checked_at": "2026-11-30T17:35:43+00:00",
+      "linked_from": [],
+      "title": "PhasorPT: Continuous Geometry for Convolution-Free Point Transformers"
+    },
+    "arXiv:2611.36099": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.36099",
+      "identity_tokens": [
+        "arXiv:2611.36099",
+        "id:arXiv:2611.36099",
+        "url:https://arxiv.org/abs/2611.36099"
+      ],
+      "reason": "ストリーミング3Dシーン再構成（LingBot-Map 2.0）でキーフレームを再統合するGCR手法であり、LLM推論システム研究ではない。",
+      "first_checked_at": "2026-11-30T17:35:43+00:00",
+      "last_checked_at": "2026-11-30T17:35:43+00:00",
+      "linked_from": [],
+      "title": "Reconsolidatable Streaming 3D Reconstruction"
+    },
+    "arXiv:2611.36361": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.36361",
+      "identity_tokens": [
+        "arXiv:2611.36361",
+        "id:arXiv:2611.36361",
+        "url:https://arxiv.org/abs/2611.36361"
+      ],
+      "reason": "非同期World-Actionロボット方策の行動逸脱を環境観測フィードバックで検証・再計画するSAVE-WAMであり、LLM推論計算効率化ではない。",
+      "first_checked_at": "2026-11-30T17:35:43+00:00",
+      "last_checked_at": "2026-11-30T17:35:43+00:00",
+      "linked_from": [],
+      "title": "SAVE-WAM: Speculative Action Verification with Environment Feedback for Asynchronous World-Action Models"
+    },
+    "arXiv:2611.35783": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.35783",
+      "identity_tokens": [
+        "arXiv:2611.35783",
+        "id:arXiv:2611.35783",
+        "url:https://arxiv.org/abs/2611.35783"
+      ],
+      "reason": "Markdown記述とMCPで構造化マルチエージェント資産生成をゼロコードオーケストレーションするWeaveMXであり、推論システム・メモリ最適化ではない。",
+      "first_checked_at": "2026-11-30T17:35:43+00:00",
+      "last_checked_at": "2026-11-30T17:35:43+00:00",
+      "linked_from": [],
+      "title": "WeaveMX: Zero-Code Orchestration of Structured Multi-Agent Systems for Asset Generation"
+    },
+    "arXiv:2611.35724": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.35724",
+      "identity_tokens": [
+        "arXiv:2611.35724",
+        "id:arXiv:2611.35724",
+        "url:https://arxiv.org/abs/2611.35724"
+      ],
+      "reason": "嗅覚VR向けに言語記述から匂いマップを生成する際のプロンプト最適化検証研究であり、LLM推論システム研究とは無関係。",
+      "first_checked_at": "2026-11-30T17:35:43+00:00",
+      "last_checked_at": "2026-11-30T17:35:43+00:00",
+      "linked_from": [],
+      "title": "Odor Map by LLM Inference of Verbal Descriptions"
+    },
+    "arXiv:2602.12281": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.12281",
+      "identity_tokens": [
+        "arXiv:2602.12281",
+        "id:arXiv:2602.12281",
+        "url:https://arxiv.org/abs/2602.12281"
+      ],
+      "reason": "ロボットVLAの指示追従におけるテスト時対照検証器CoVerの学習と行動選択評価であり、LLM推論基盤の計算・メモリ効率化ではない。",
+      "first_checked_at": "2026-11-30T17:35:43+00:00",
+      "last_checked_at": "2026-11-30T17:35:43+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2409.15254-archon-an-architecture-search-framework-for-inference-time-techniques.md",
+        "papers/inference/21-static-structured-pruning/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md",
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md",
+        "papers/inference/99-other-inference-systems/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md"
+      ],
+      "title": "Scaling Verification Can Be More Effective than Scaling Policy Learning for Vision-Language-Action Alignment"
+    },
+    "arXiv:2601.02295": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.02295",
+      "identity_tokens": [
+        "arXiv:2601.02295",
+        "id:arXiv:2601.02295",
+        "url:https://arxiv.org/abs/2601.02295"
+      ],
+      "reason": "ロボット操作VLAでの失敗予測バックトラッキングとMBRデコードによるタスク成功率向上研究（CycleVLA）であり、LLM推論システム対象外。",
+      "first_checked_at": "2026-11-30T17:35:43+00:00",
+      "last_checked_at": "2026-11-30T17:35:43+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md",
+        "papers/inference/99-other-inference-systems/2024-2410.20290-fast-best-of-n-decoding-via-speculative-rejection.md"
+      ],
+      "title": "CycleVLA: Proactive Self-Correcting Vision-Language-Action Models via Subtask Backtracking and Minimum Bayes Risk Decoding"
+    },
+    "arXiv:2604.03312": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.03312",
+      "identity_tokens": [
+        "arXiv:2604.03312",
+        "id:arXiv:2604.03312",
+        "url:https://arxiv.org/abs/2604.03312"
+      ],
+      "reason": "ムーアの法則終焉後のコンピュータアーキテクチャ自動探索パイプラインを論じるポジションペーパーであり、LLM推論システム研究ではない。",
+      "first_checked_at": "2026-11-30T17:35:43+00:00",
+      "last_checked_at": "2026-11-30T17:35:43+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2311.18677-splitwise-efficient-generative-llm-inference-phase-splitting.md",
+        "papers/inference/19-inference-evaluation-benchmarking/2025-2507.14397-liminal-exploring-the-frontiers-of-llm-decode-performance.md",
+        "papers/inference/99-other-inference-systems/2024-2405.21060-transformers-are-ssms-generalized-models-and-efficient-algorithms-throug.md"
+      ],
+      "title": "Computer Architecture's AlphaZero Moment: Automated Discovery in an Encircled World"
+    },
+    "arXiv:2602.06034": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.06034",
+      "identity_tokens": [
+        "arXiv:2602.06034",
+        "id:arXiv:2602.06034",
+        "url:https://arxiv.org/abs/2602.06034"
+      ],
+      "reason": "MLLMによる汎用マルチモーダル検索で外部視覚ツールを用いて根拠確認を行う強化学習エージェントV-Retrverであり、推論効率化ではない。",
+      "first_checked_at": "2026-11-30T17:35:43+00:00",
+      "last_checked_at": "2026-11-30T17:35:43+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md",
+        "papers/inference/19-inference-evaluation-benchmarking/2025-2501.03895-llava-mini-efficient-image-and-video-large-multimodal-models-with-one-vi.md",
+        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+      ],
+      "title": "V-Retrver: Evidence-Driven Agentic Reasoning for Universal Multimodal Retrieval"
+    },
+    "arXiv:2609.00833": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.00833",
+      "identity_tokens": [
+        "arXiv:2609.00833",
+        "id:arXiv:2609.00833",
+        "url:https://arxiv.org/abs/2609.00833"
+      ],
+      "reason": "検索エージェントの強化学習において事実有用性推定で密なプロセス報酬を与える訓練手法であり、推論システム最適化ではない。",
+      "first_checked_at": "2026-11-30T17:35:43+00:00",
+      "last_checked_at": "2026-11-30T17:35:43+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2025-2511.02805-memsearcher-training-llms-to-reason-search-and-manage-memory-via-end-to-.md",
+        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md",
+        "papers/inference/99-other-inference-systems/2025-2506.15841-mem1-learning-to-synergize-memory-and-reasoning-for-efficient-long-horiz.md"
+      ],
+      "title": "Dense Process Supervision for Search Agents via Fact Utility Estimation"
     }
   }
 }

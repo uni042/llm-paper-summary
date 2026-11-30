@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-11-30T05:57:05+00:00",
-  "record_count": 10707,
+  "updated_at": "2026-11-30T17:35:44+00:00",
+  "record_count": 10719,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -166546,6 +166546,202 @@
       ],
       "borderline_recheck_count": 0,
       "title": "HitKV: Activation Frequency Knows Which Tokens Are Important"
+    },
+    "arXiv:2605.11436": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.11436",
+      "identity_tokens": [
+        "arXiv:2605.11436",
+        "id:arXiv:2605.11436",
+        "url:https://arxiv.org/abs/2605.11436"
+      ],
+      "reason": "長期間部分観測タスクで信念状態と方策を分離しコンテキスト長をほぼ一定に保つ強化学習エージェントAgent-BRACEだが、RL訓練による表現抽象化が主軸で境界例。",
+      "first_checked_at": "2026-11-30T17:35:42+00:00",
+      "last_checked_at": "2026-11-30T17:35:42+00:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2025-2510.00615-acon-optimizing-context-compression-for-long-horizon-llm-agents.md",
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md",
+        "papers/inference/99-other-inference-systems/2025-2506.15841-mem1-learning-to-synergize-memory-and-reasoning-for-efficient-long-horiz.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Agent-BRACE: Decoupling Beliefs from Actions in Long-Horizon Tasks via Verbalized State Uncertainty"
+    },
+    "arXiv:2604.24003": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.24003",
+      "identity_tokens": [
+        "arXiv:2604.24003",
+        "id:arXiv:2604.24003",
+        "url:https://arxiv.org/abs/2604.24003"
+      ],
+      "reason": "GRPO後学習時のステップ単位Advantage選択（SAS）で推論長を16.3%圧縮するが、推論制御ではなくRLポストトレーニング最適化のため境界例。",
+      "first_checked_at": "2026-11-30T17:35:43+00:00",
+      "last_checked_at": "2026-11-30T17:35:43+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2025-2503.16419-stop-overthinking-a-survey-on-efficient-reasoning-for-large-language-mod.md",
+        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md",
+        "papers/inference/99-other-inference-systems/2025-2502.04463-training-language-models-to-reason-efficiently.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Stabilizing Efficient Reasoning with Step-Level Advantage Selection"
+    },
+    "arXiv:2607.08938": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.08938",
+      "identity_tokens": [
+        "arXiv:2607.08938",
+        "id:arXiv:2607.08938",
+        "url:https://arxiv.org/abs/2607.08938"
+      ],
+      "reason": "メタエージェントが失敗軌跡からハーネスを自動最適化しSLMでLLM並み性能を低コスト達成する研究だが、推論エンジンやモデル機構ではなくプロンプト/ツール外枠最適化のため境界例。",
+      "first_checked_at": "2026-11-30T17:35:43+00:00",
+      "last_checked_at": "2026-11-30T17:35:43+00:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2025-2510.00615-acon-optimizing-context-compression-for-long-horizon-llm-agents.md",
+        "papers/inference/13-sparse-attention/2026-2606.19348-deepseek-v4-towards-highly-efficient-million-token-context-intelligence.md",
+        "papers/inference/99-other-inference-systems/2025-2512.24601-recursive-language-models.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Better Harnesses, Smaller Models: Building 90% Cheaper Agents via Automated Harness Adaptation"
+    },
+    "arXiv:2611.37541": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.37541",
+      "identity_tokens": [
+        "arXiv:2611.37541",
+        "id:arXiv:2611.37541",
+        "url:https://arxiv.org/abs/2611.37541"
+      ],
+      "reason": "自己回帰動画生成で小型Draftと大型TargetをRankPulse・StateBridge（KVキャッシュ再利用）で協調させるが、対象がLLMではなく動画生成拡散モデルのため境界例。",
+      "first_checked_at": "2026-11-30T17:35:43+00:00",
+      "last_checked_at": "2026-11-30T17:35:43+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Collaborative Forcing: eRank-Guided Burst Scheduling for Autoregressive Video Generation"
+    },
+    "arXiv:2611.37247": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.37247",
+      "identity_tokens": [
+        "arXiv:2611.37247",
+        "id:arXiv:2611.37247",
+        "url:https://arxiv.org/abs/2611.37247"
+      ],
+      "reason": "Mixture-of-Transformersロボット方策モデルで層前半への接続集中枝刈りによりKVキャッシュ等を削減するが、対象がロボット制御VLA中心のため境界例。",
+      "first_checked_at": "2026-11-30T17:35:43+00:00",
+      "last_checked_at": "2026-11-30T17:35:43+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Less Fusion, Same Action: Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models"
+    },
+    "arXiv:2611.37166": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.37166",
+      "identity_tokens": [
+        "arXiv:2611.37166",
+        "id:arXiv:2611.37166",
+        "url:https://arxiv.org/abs/2611.37166"
+      ],
+      "reason": "長期間エージェント強化学習（GRPO）のロールアウトと学習を協調制御しKVキャッシュスラッシングを抑えるが、主目的が強化学習訓練基盤のため境界例。",
+      "first_checked_at": "2026-11-30T17:35:43+00:00",
+      "last_checked_at": "2026-11-30T17:35:43+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Pacemaker: Keeping Training Fed in Long-Horizon Agentic RL via Progress-Driven Training-Rollout Co-Orchestration"
+    },
+    "arXiv:2611.36930": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.36930",
+      "identity_tokens": [
+        "arXiv:2611.36930",
+        "id:arXiv:2611.36930",
+        "url:https://arxiv.org/abs/2611.36930"
+      ],
+      "reason": "拡散MoE推論で時間ステップ・層間の局所誤差をDPで割り当てる訓練不要スパース専門家割当（ESEA）を提案するが、主対象が画像拡散モデルのため境界例。",
+      "first_checked_at": "2026-11-30T17:35:43+00:00",
+      "last_checked_at": "2026-11-30T17:35:43+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "ESEA: Error-Aware Sparse Expert Allocation for Efficient Diffusion MoE Inference"
+    },
+    "arXiv:2611.36517": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.36517",
+      "identity_tokens": [
+        "arXiv:2611.36517",
+        "id:arXiv:2611.36517",
+        "url:https://arxiv.org/abs/2611.36517"
+      ],
+      "reason": "AAAゲーム向けリアルタイムVLMエージェントZETAで履歴圧縮に伴うKVキャッシュ不整合を防ぐ二重経路推論基盤を提案するが、ゲームエージェント構築が主軸のため境界例。",
+      "first_checked_at": "2026-11-30T17:35:43+00:00",
+      "last_checked_at": "2026-11-30T17:35:43+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent"
+    },
+    "arXiv:2611.36210": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.36210",
+      "identity_tokens": [
+        "arXiv:2611.36210",
+        "id:arXiv:2611.36210",
+        "url:https://arxiv.org/abs/2611.36210"
+      ],
+      "reason": "スライディングウィンドウのFIFO置換を疎なゲート付き精密化で置き換える再帰Transformerを提案するが、小規模メモリの基礎実験のみでLLM推論効率評価が限定的。",
+      "first_checked_at": "2026-11-30T17:35:43+00:00",
+      "last_checked_at": "2026-11-30T17:35:43+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Fast Weights Recurrent Transformer"
+    },
+    "arXiv:2611.36064": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.36064",
+      "identity_tokens": [
+        "arXiv:2611.36064",
+        "id:arXiv:2611.36064",
+        "url:https://arxiv.org/abs/2611.36064"
+      ],
+      "reason": "ロボット操作VLAモデルの自己回帰行動生成に非自己回帰ドラフタと物理許容誤差検証を組み合わせたTrailBlazer-Rだが、LLM推論ではなくロボティクス制御対象。",
+      "first_checked_at": "2026-11-30T17:35:43+00:00",
+      "last_checked_at": "2026-11-30T17:35:43+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "TrailBlazer-R: Speculative Decoding for Autoregressive Vision-Language-Action Models in Robotics"
+    },
+    "arXiv:2611.35534": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.35534",
+      "identity_tokens": [
+        "arXiv:2611.35534",
+        "id:arXiv:2611.35534",
+        "url:https://arxiv.org/abs/2611.35534"
+      ],
+      "reason": "EAGLE-3やDFlash等の投機的デコード用ドラフタのオフライン訓練向け隠れ状態キャッシュをPCA-RWFで圧縮するSpecZipであり、推論本体ではなく訓練効率化のため境界例。",
+      "first_checked_at": "2026-11-30T17:35:43+00:00",
+      "last_checked_at": "2026-11-30T17:35:43+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "SpecZip: Efficient Speculative Drafter Training on Compressed Hidden-State Caches"
+    },
+    "arXiv:2608.23848": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.23848",
+      "identity_tokens": [
+        "arXiv:2608.23848",
+        "id:arXiv:2608.23848",
+        "url:https://arxiv.org/abs/2608.23848"
+      ],
+      "reason": "試行回数予算が厳しいエージェント探索向けの価値ベース木探索方策ExTSを提案するが、LLMランタイムではなくアプリケーション探索アルゴリズムのため境界例。",
+      "first_checked_at": "2026-11-30T17:35:43+00:00",
+      "last_checked_at": "2026-11-30T17:35:43+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md",
+        "papers/inference/19-inference-evaluation-benchmarking/2026-2603.12634-spend-less-reason-better-budget-aware-value-tree-search-for-llm-agents.md",
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Exploit More, Explore Smarter for Budget-Constrained Agentic Search"
     }
   }
 }

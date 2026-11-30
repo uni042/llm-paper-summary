@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-56919ff6c2aacfeb-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2611.36896",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2611.36896",
+    "identity_tokens": [
+      "arXiv:2611.36896",
+      "id:arXiv:2611.36896",
+      "url:https://arxiv.org/abs/2611.36896"
+    ],
+    "reason": "Web資料から植物成長記述を生成して3D植生シミュレーション資産を作るエージェント応用研究（PlantWeaver）であり、LLM推論システムの効率化は対象外。",
+    "first_checked_at": "2026-11-30T17:35:43+00:00",
+    "last_checked_at": "2026-11-30T17:35:43+00:00",
+    "linked_from": [],
+    "title": "PlantWeaver: Growing Simulation-Ready Plant Populations with Botanically Grounded Agents"
+  },
+  "processed_at": "2026-11-30T17:35:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-56919ff6c2aa",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

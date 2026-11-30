@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3918c451a82273db-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.24003",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.24003",
+    "identity_tokens": [
+      "arXiv:2604.24003",
+      "id:arXiv:2604.24003",
+      "url:https://arxiv.org/abs/2604.24003"
+    ],
+    "reason": "GRPO後学習時のステップ単位Advantage選択（SAS）で推論長を16.3%圧縮するが、推論制御ではなくRLポストトレーニング最適化のため境界例。",
+    "first_checked_at": "2026-11-30T17:35:43+00:00",
+    "last_checked_at": "2026-11-30T17:35:43+00:00",
+    "linked_from": [
+      "papers/inference/19-inference-evaluation-benchmarking/2025-2503.16419-stop-overthinking-a-survey-on-efficient-reasoning-for-large-language-mod.md",
+      "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md",
+      "papers/inference/99-other-inference-systems/2025-2502.04463-training-language-models-to-reason-efficiently.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Stabilizing Efficient Reasoning with Step-Level Advantage Selection"
+  },
+  "processed_at": "2026-11-30T17:35:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3918c451a822",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

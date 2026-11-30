@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7ed0ee672e3fb845-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.36064",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.36064",
+    "identity_tokens": [
+      "arXiv:2611.36064",
+      "id:arXiv:2611.36064",
+      "url:https://arxiv.org/abs/2611.36064"
+    ],
+    "reason": "ロボット操作VLAモデルの自己回帰行動生成に非自己回帰ドラフタと物理許容誤差検証を組み合わせたTrailBlazer-Rだが、LLM推論ではなくロボティクス制御対象。",
+    "first_checked_at": "2026-11-30T17:35:43+00:00",
+    "last_checked_at": "2026-11-30T17:35:43+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "TrailBlazer-R: Speculative Decoding for Autoregressive Vision-Language-Action Models in Robotics"
+  },
+  "processed_at": "2026-11-30T17:35:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7ed0ee672e3f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
