@@ -5,7 +5,7 @@ MoEで毎回同じ数のexpertを実行するのではなく、**token・layer�
 `Expert Prefetch` が「この先必要になるexpertを予測して早めにGPUへ用意する」ことを主眼とするのに対し、この系統は**そもそもどのexpertを何個実行するか、あるいはexpert構成そのものをどう小さくするか**が中心となる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（139本）
+## 自動生成の論文一覧（140本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/02-adaptive-expert-computation-compression/)
 
@@ -227,6 +227,10 @@ MoEで毎回同じ数のexpertを実行するのではなく、**token・layer�
   ヌル専門家をトークン選択型MoEへ組み込み、因果性を保ったまま情報量に応じて実専門家数を変え、同一期待計算量で損失・下流性能の効率前線を改善する。
 
 ### 直近12か月・未被引用（2025-12〜2026-11）
+
+- **2026-11 · [Multi-GPU MoE Inference with Adaptive Expert Offloading](2026-2611.10219-multi-gpu-moe-inference-with-adaptive-expert-offloading.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  複数GPUのMoEオフロードが伸びない原因である分割・競合・負荷の不均一を、GPUとCPUで別々の分割、競合込みコストモデル、実行時観測による方針適応で解き、最大15.5倍のデコード高速化を示した実行エンジン。
 
 - **2026-11 · [Matching the Training-Time Weight Rule in Inference-Time Expert Deactivation](2026-2611.05804-matching-the-training-time-weight-rule-in-inference-time-expert-deactiva.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

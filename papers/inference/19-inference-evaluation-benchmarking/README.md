@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（313本）
+## 自動生成の論文一覧（315本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -218,6 +218,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   失敗分も含めた検証済み完了当たりのエネルギーで量子化を測り直し、固定した呼び出しでは10〜25%安い4ビット形式が実実行では余分な作業と未完了で49%高くなる一方、キャッシュ競合のある40GB配置では空きメモリの効果で安くなり、最安の精度は同時実行数と配置で変わることを実機で示した。
 
+- **2026-11 · [SpecCompact: Accelerating LLM Agent Context Compaction with Slot-Parallel Semantic Speculative Verification](2026-2611.06876-speccompact-accelerating-llm-agent-context-compaction-with-slot-parallel.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  エージェント要約のスロットは独立生成でも情報を保てるという観測を使い、小型ドラフタの並列草案を対象モデルが行単位で意味検証と局所修復する方式で、圧縮を最大5.63倍、実利用では中央値8.68倍速くした枠組み。
+
 - **2026-11 · [SHADOWPREFILL: Keeping Your Next Model Warm for Per-Step Model Routing in Agentic LLM Serving](2026-2611.13176-shadowprefill-keeping-your-next-model-warm-for-per-step-model-routing-in.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   モデル切り替えで失われるプリフィックス再利用を、選ばれていないモデルの余裕容量で文脈を影プリフィルして先回りすることで回復する方式。切り替え遅延を最大21.4パーセント、トークン費用を最大46.1パーセント削減する。
@@ -269,6 +273,10 @@
 - **2026-11 · [AutoEMatic: Runtime-Adaptive Mixed-Precision LLM Inference via Automatic Exponent-Mantissa Refinement](2026-2611.10165-autoematic-runtime-adaptive-mixed-precision-llm-inference-via-automatic-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   次トークンの不確かさと層の更新量を実行時に観測して層ごとの精度を2、4、6ビットから選び、単一のNVFP4表現から全精度を導く形式とカーネルで、精度と速度を両立させる実行時適応型の混合精度推論。
+
+- **2026-11 · [ACSeL: Adaptive Configuration Search for Hardware-Constrained LLM Inference](2026-2611.07570-acsel-adaptive-configuration-search-for-hardware-constrained-llm-inferen.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  10の7乗規模の推論設定空間を、分布乖離による品質代理RMQDと少量実測で補正した遅延推定、帯状混合精度探索で絞り込み、制約内で最も品質が高い設定を実測なしに選ぶ探索枠組み。
 
 - **2026-10 · [VLA-HWBench: Where the Time Goes When VLA Models Run on Edge Hardware](2026-2610.34717-vla-hwbench-where-the-time-goes-when-vla-models-run-on-edge-hardware.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
