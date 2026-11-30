@@ -2654,6 +2654,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/02-adaptive-expert-computation-compression/2026-2611.10219-multi-gpu-moe-inference-with-adaptive-expert-offloading.md",
+      "status": "PASS",
+      "summary": "複数GPUのMoEオフロードが伸びない原因である分割・競合・負荷の不均一を、GPUとCPUで別々の分割、競合込みコストモデル、実行時観測による方針適応で解き、最大15.5倍のデコード高速化を示した実行エンジン。",
+      "char_count": 105,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/02-adaptive-expert-computation-compression/2026-moep-modular-expert-paths.md",
       "status": "PASS",
       "summary": "固定総パラメータ予算のまま縮小次元の並列Transformerブロックをトークン単位で選ぶ層レベル疎経路。小規模では一部改善するが、Pythia-1Bでは密モデルより遅くメモリも増え、層レベル疎性が実効効率へ直結しない境界を示す。",
@@ -4716,6 +4725,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/04-conditional-computation/2026-2606.31903-attend-transform-or-silence-operator-level-visual-skipping-for-efficient.md",
+      "status": "PASS",
+      "summary": "後半層の視覚トークン更新が回答表現にほぼ影響しない（answer-silent）一方、層ごとにアテンションとFFNのどちらが支配的かが異なる事実に基づき、全視覚トークンを残したまま層別リスク計測で冗長な演算器のみをバイパスするMLLM向け学習不要手法Op-Skipを提案した。",
+      "char_count": 138,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/04-conditional-computation/2026-2607.02484-combating-textual-noise-and-redundancy-entropy-aware-dense-visual-token-.md",
       "status": "PASS",
       "summary": "CLIPのテキストトークン別エントロピーで広域ノイズを除き、空間平滑化・劣モジュラ施設配置で画像パッチを非冗長に選択。精度は改善するが選択計算の費用が残る。",
@@ -5595,6 +5613,15 @@
       "status": "PASS",
       "summary": "6・9・12層を共有するドラフトモデルを同時学習し、予測確信度で層数を切り替えることで、対象LLMごとのドラフト管理を抑えつつ複数モデルの投機的復号を高速化する。",
       "char_count": 81,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/05-speculative-decoding-moe/2024-2407.19947-inference-acceleration-for-large-language-models-using-stairs-assisted-g.md",
+      "status": "PASS",
+      "summary": "補助モデルの予測の接頭辞を階段状にバッチ化して対象モデルへ一括検証させ、貪欲生成を無損失に保ちながら推論時間を最大で約十七パーセント削減した支援生成の実装研究。",
+      "char_count": 80,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -8986,6 +9013,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/05-speculative-decoding-moe/2026-2610.12939-surfing-the-activation-wave-analyzing-the-information-and-geometry-of-ll.md",
+      "status": "PASS",
+      "summary": "投機的デコードでドラフトモデルへ渡す対象モデルの層の選び方を、行列エントロピーとCKA遷移で原理化し、エントロピー最大化のビーム探索ELSIが固定ヒューリスティクスを平均受理トークン数で上回ることと、層の数より選び方が重要であることを示した分析・手法研究。",
+      "char_count": 128,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/05-speculative-decoding-moe/2026-2610.13778-replayssm-cache-ssm-inputs-not-state.md",
       "status": "PASS",
       "summary": "SSMの状態を毎ステップ書く代わりに、チェックポイントと直近入力のバッファから状態を再構成する形へ変え、状態書き込みを窓ごと1回へ減らすことで、標準デコードを最大1.47倍、投機的デコードを約1.8倍高速化し、低精度状態の誤差蓄積も断ち切ったvLLM向けのサービング方式。",
@@ -9346,6 +9382,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/05-speculative-decoding-moe/2026-2611.02401-accelerating-llm-decoding-with-in-dram-parallelism.md",
+      "status": "PASS",
+      "summary": "DRAM内計算の遊んだ列・バンク並列を、後続射影を残差への先読みと更新への補正に分解して重ね合わせることで埋め、補正は層冗長性で項数を削る近似にして、PUDベースライン比で最大1.41倍のデコード高速化を示したアルゴリズムとシステムの協調設計。",
+      "char_count": 122,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/05-speculative-decoding-moe/2026-2611.04042-testing-processor-contracts-in-speculative-decoding-engines.md",
       "status": "PASS",
       "summary": "投機的デコードの無損失保証が依るプロセッサ接頭辞契約を定式化し、列挙参照と差分検定のBADCで実エンジンの2つの違反原因を確認した一方、診断手法としての優位性は示されなかったことを正直に報告した検証研究。",
@@ -9422,6 +9467,15 @@
       "status": "PASS",
       "summary": "下書きが実際に引いた接頭辞の生存確率で受理確率を重み付けした期待受理長を、提案分布の勾配まで含めて偏りなく最適化する投機的デコードの事後学習で、受理長を最大0.23トークン、実サービングのスループットを最大9.4パーセント伸ばす。",
       "char_count": 115,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/05-speculative-decoding-moe/2026-2611.10469-hibana-fast-agentic-inference-on-unified-memory-devices.md",
+      "status": "PASS",
+      "summary": "統一メモリデバイス向けに、エキスパート共有などのモデル手術、SSDを第2層に使うセッションキャッシュ、適応的投機を協調設計したローカルエージェント推論エンジンで、DGX Spark上でタスク完了最大3.4倍、デコード最大3.9倍を示した研究。",
+      "char_count": 121,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -11040,6 +11094,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/07-kv-cache-optimization-compression/2025-2501.07523-parallel-key-value-cache-fusion-for-position-invariant-rag.md",
+      "status": "PASS",
+      "summary": "検索文書を1本に連結せず文書ごとに並列プリフィルしてKVキャッシュ化し、全文書へ同一の局所位置を与えて融合することで文書順序へ不変な生成を実現するRAG方式で、シャッフル時の正解率を最大21.4ポイント改善し、順序を変えても生成トークンの99%以上が一致した。",
+      "char_count": 130,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/07-kv-cache-optimization-compression/2025-2501.08192-preserve-prefetching-model-weights-and-kv-cache-in-distributed-llm-serving.md",
       "status": "PASS",
       "summary": "集合通信の待ち時間に次層の重みとKVキャッシュをL2へ先読みし、計算グラフの依存・L2容量に従って命令を挿入する分散LLM推論最適化。",
@@ -11521,6 +11584,15 @@
       "status": "PASS",
       "summary": "プロンプトの長間隔キャッシュとV類似度による応答トークン選択更新で、拡散LLM推論の再計算を学習なしに削減する。",
       "char_count": 56,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/07-kv-cache-optimization-compression/2025-2506.07311-paged-attention-meets-flexattention-unlocking-long-context-efficiency-in.md",
+      "status": "PASS",
+      "summary": "KVキャッシュを固定サイズページとブロック表で管理するページドアテンションをFlexAttentionの融合カーネルで実行し、汎用PyTorchスタックのFMSへ組み込んで、断片化を抑えつつ遅延の線形スケーリングと精度維持を示した実装研究。",
+      "char_count": 120,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -14425,6 +14497,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/07-kv-cache-optimization-compression/2026-2609.01084-hardware-acceleration-of-block-diffusion-llm-for-edge-devices.md",
+      "status": "PASS",
+      "summary": "ブロック拡散LLMの精緻化が毎ステップ読み直すKVとFFN重みの交通を、精度タグつき広帯域LPDDRと精度階層つきKV・FFN方針の協調設計で減らし、モデル化評価でエネルギー最大3.96倍削減と遅延最大4.44倍高速化、品質低下1ポイント未満を示した研究。",
+      "char_count": 128,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/07-kv-cache-optimization-compression/2026-2609.02027-multi-turn-lru-hit-ratio-mean-field.md",
       "status": "PASS",
       "summary": "多ターン会話の最終使用時刻型鍵値キャッシュを確率モデル化し、メモリ容量と会話到着率からヒット率を推定する平均場式を導出。Qwen3-8B実機評価で到着率0.5〜2.0毎秒の条件において絶対誤差0.015未満・相対誤差7%未満を確認する。",
@@ -16072,10 +16153,28 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/07-kv-cache-optimization-compression/2026-2610.34519-triage-efficient-vision-language-action-inference-needs-both-reuse-and-p.md",
+      "status": "PASS",
+      "summary": "再計算しない視覚トークンを一律に捨てるか再利用するかの二択を、浅い層で測るドリフトによるトークンごとの振り分けへ変え、固定予算の再計算と組み合わせて、ロボット搭載ボードのプリフィル遅延を最大48%削りながら成功率の低下を3ポイント以内に抑えたVLA推論の高速化手法。",
+      "char_count": 133,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/07-kv-cache-optimization-compression/2026-2610.34731-mcf-a-memory-and-communication-aware-co-designed-framework-for-long-cont.md",
       "status": "PASS",
       "summary": "文脈並列のKV配置をプリフィルの段階に合わせて動的に変え、序盤は再利用の多いKVを複製して転送待ちを隠し、終盤は所有者だけの配置へ戻してデコードへそのまま渡すことで、長文脈プリフィルの遅延を下げる枠組みとそのFPGA実装。",
       "char_count": 111,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/07-kv-cache-optimization-compression/2026-2610.34959-guiflow-temporal-redundancy-aware-incremental-inference-for-gui-agents.md",
+      "status": "PASS",
+      "summary": "GUIエージェントの連続ステップで重なる履歴と画面を毎回計算し直す無駄を、位置合わせ済み履歴KVの注入、変化箇所だけの視覚更新、出典管理付きの深層KV再利用、過去応答の検証付きドラフト化でパイプライン全体から削り、最大3.49倍の高速化を学習なしで示した増分推論の枠組み。",
+      "char_count": 136,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -16094,6 +16193,15 @@
       "status": "PASS",
       "summary": "複数ターン会話の振り分けで、候補のモデル・GPU・地域のすべてに履歴再計算の炭素を課金し、次ターンで逆戻りしそうな切替をゲートで止めることで、キャッシュを壊す移動を避けて排出を減らす炭素配慮ルーティング方式。",
       "char_count": 104,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/07-kv-cache-optimization-compression/2026-2610.35985-let-the-gate-decide-per-lookup-precision-for-quantized-conditional-memor.md",
+      "status": "PASS",
+      "summary": "条件付きメモリ表の量子化でビットを配る基準は参照頻度ではなく、その参照に掛かるゲートであることを突き止め、1ビット残差符号のはしごの第1段でゲートを計算して重要な参照だけ深く読む方式で、GPU表メモリを7.8倍削りながらPopQAの低下を0.2点に抑えた量子化方式。",
+      "char_count": 133,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -16315,6 +16423,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/07-kv-cache-optimization-compression/2026-2611.07593-tact-kv-tri-axis-cosine-transform-for-compressing-volumetric-kv-caches-i.md",
+      "status": "PASS",
+      "summary": "3次元スキャンの視覚KVキャッシュが持つ3軸の空間相関を3次元コサイン変換で周波数領域へ集約し、逆ウォーターフィリングのビット配分で圧縮して、1ビットでも予測反転を最小に抑えたKV圧縮方式。",
+      "char_count": 95,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/07-kv-cache-optimization-compression/2026-2611.08770-rekv-overlapping-quantized-kv-transfer-and-suffix-recomputation.md",
       "status": "PASS",
       "summary": "プリフィル・デコード分離のKV受け渡しで、層境界より前を量子化転送し、境界状態から後ろをデコード側で再計算して転送と重ねることで、8K受け渡し遅延をBF16全転送の最大3.65倍まで短縮した、品質ゲート付きの結合方針。",
@@ -16373,6 +16490,15 @@
       "status": "PASS",
       "summary": "注意出力に合わせた量子化器の共同較正と、フィッシャー型感度で重み付けした再構成誤差による高精度アンカー選択を組み合わせ、1ビット級のKVキャッシュでBF16との平均差を最小で0.90点まで縮める圧縮法。",
       "char_count": 101,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/07-kv-cache-optimization-compression/2026-2611.12062-translating-kv-caches-between-hybrid-attention-language-models-mla-laten.md",
+      "status": "PASS",
+      "summary": "GQA向けに成立していたKVキャッシュ翻訳を、MLA潜在・線形注意の再帰状態・疎注意インデクサキーへ拡張し、トークン恒等性の復元を鍵に原生品質の引き継ぎと64Kで最大46.8倍の初回トークン時間短縮を示した研究。",
+      "char_count": 106,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -16954,6 +17080,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/08-edge-on-device-llm-systems/2024-2409.04249-hermes-memory-efficient-pipeline-inference-for-large-models-on-edge-devi.md",
+      "status": "PASS",
+      "summary": "層単位で重みをディスクから読み込みながら計算し、計算済みの層を即座に破棄する動的メモリ管理と、複数エージェントによる並列先読みでロード待ちの空転を埋めるパイプライン機構PipeLoadにより、精度を落とさずメモリを最大90.3%削減し最大4.24倍高速化するエッジ向け推論方式。",
+      "char_count": 139,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/08-edge-on-device-llm-systems/2024-2412.13437-deploying-foundation-model-powered-agent-services-a-survey.md",
       "status": "PASS",
       "summary": "基盤モデルの実行最適化から異種資源配置・圧縮・エージェントの外部ツール利用までを五層で整理し、低遅延なエッジ・クラウド配信の未解決課題を比較したサーベイ。",
@@ -17278,6 +17413,33 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/08-edge-on-device-llm-systems/2025-2512.12701-efficient-vision-language-reasoning-via-adaptive-token-pruning.md",
+      "status": "PASS",
+      "summary": "ViTとLLMの境界でCLS自己注意による物体顕著度とCLIPテキスト・パッチ間類似度を重みαで統合し、再学習もモデル内部改変もなしに重要視覚トークン上位K個だけを通す適応型トークン枝刈りATPの設計と予備評価を示した。",
+      "char_count": 110,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/08-edge-on-device-llm-systems/2025-2512.16349-collaborative-edge-to-server-inference-for-vision-language-models.md",
+      "status": "PASS",
+      "summary": "縮小画像でVLM初期推論した際に出力最小エントロピーが高い場合だけ注意マップ由来の局所領域クロップを端末へ追加要求し、二段階のエントロピー比較（δ=0.1）で誤劣化も防ぐエッジ・サーバ協調VLM推論基盤を提案した。",
+      "char_count": 107,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/08-edge-on-device-llm-systems/2025-2512.16855-toggle-temporal-logic-guided-large-language-model-compression-for-edge.md",
+      "status": "PASS",
+      "summary": "言語特性を信号時相論理で仕様化し、そのロバストネスを制約にしたベイズ最適化で層別の量子化と枝刈りを再学習なしに決めることで、特性を満たす範囲で最大3.3倍の計算量削減と68.8%のサイズ削減を得たエッジ向け圧縮の枠組み。",
+      "char_count": 110,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/08-edge-on-device-llm-systems/2025-2512.17108-atom-efficient-on-device-video-language-pipelines-through-modular-reuse.md",
       "status": "PASS",
       "summary": "動画言語パイプラインをエンコーダと共有言語デコーダのモジュールへ分解し、常駐再利用とクリップ並列で再読込と直列実行を消すことで、スマートフォン上のエンドツーエンド遅延を27〜33%削減しつつピークメモリ増を約40MBに抑えるオンデバイス実行システム。",
@@ -17404,6 +17566,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/08-edge-on-device-llm-systems/2026-2602.14302-floe-federated-specialization-for-real-time-llm-slm-inference.md",
+      "status": "PASS",
+      "summary": "異機種対応のクラスタ化連合LoRA学習と二段階オンデバイス・プライバシー隔離、1ms未満のBGEルータおよび200msタイムアウト付きロジット融合により、クラウドLLMとエッジSLMを実時間協調させるFloeを提案した。",
+      "char_count": 110,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/08-edge-on-device-llm-systems/2026-2603.00126-quickgrasp-responsive-video-language-querying-service-via-accelerated-to.md",
       "status": "PASS",
       "summary": "端末の小規模な視覚言語モデルを優先し、信頼度が足りない質問だけ視覚トークンを共有してエッジの大規模モデルへ送る構成と、キーフレーム整列の高速トークン化、バンディットによるトークン密度選択を組み合わせ、長動画で応答遅延を最大12.8倍下げながら大規模モデル並みの精度を保つ動画質問応答の提供系。",
@@ -17485,6 +17656,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/08-edge-on-device-llm-systems/2026-2604.15944-cimple-standard-cell-sram-based-cim-with-lut-based-split-softmax-for-att.md",
+      "status": "PASS",
+      "summary": "自己注意の積和を32kb標準セルSRAM型CIMで、ソフトマックスを分子・分母分割の参照表で固定小数点のまま処理し、28nmで26.1 TOPS/Wと遅延33%削減、精度差0.6ポイント以内を達成したエッジ向けアクセラレータ。",
+      "char_count": 113,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/08-edge-on-device-llm-systems/2026-2604.16007-memexplorer-navigating-the-heterogeneous-memory-design-space-for-agentic-inference-npus.md",
       "status": "PASS",
       "summary": "SRAM/HBM/LPDDR/GDDR/HBFを統一モデル化し、プリフィル/デコードNPUとメモリ階層を共同探索して、基準NPU比でプリフィル最大2.3倍・デコード最大1.93倍の電力効率を得る。",
@@ -17516,6 +17696,15 @@
       "status": "PASS",
       "summary": "単一要求に特化した軽量エッジ推論基盤。演算子表と固定KV前置文、段階別最適化によりOrin NX上のVLMで総遅延630.0→423.6ms。",
       "char_count": 71,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/08-edge-on-device-llm-systems/2026-2605.05527-edgeserving-deadline-aware-multi-dnn-serving-at-the-edge.md",
+      "status": "PASS",
+      "summary": "時分割排他GPU実行と早期脱出モデルをオフライン遅延表で結び、実行後に他全キューへ波及する待機切迫度を予測した全キュー安定度スコア最小化によってSLO違反率1%未満を保つエッジ向け多DNNサービング基盤EdgeServingを提案した。",
+      "char_count": 118,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -17890,6 +18079,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/08-edge-on-device-llm-systems/2026-2609.30413-communication-aware-model-distributed-inference-via-latent-representatio.md",
+      "status": "PASS",
+      "summary": "エッジ上の分散推論でステージ間の活性値圧縮率をチャネル状態に応じて最適化し、QoSスループットを守りながら精度を最大化する枠組み。CSI既知なら閉形式解と凸最適化、未知なら確率的双対降下で解き、3種の実機テストベッドで悲観的ベースラインを上回る効用を示した。",
+      "char_count": 129,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/08-edge-on-device-llm-systems/2026-2609.34653-omnitide-co-designing-algorithms-and-systems-for-efficient-on-device-omn.md",
       "status": "PASS",
       "summary": "マルチモーダル時系列ユニット単位のKV保持と、物理ページの選択的再配置を組み合わせ、端末内ストリーミング推論の品質と実効速度を両立。",
@@ -17926,6 +18124,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/08-edge-on-device-llm-systems/2026-2610.16244-heterovdiff-pipelining-video-diffusion-across-mobile-npu-and-gpu-with-sh.md",
+      "status": "PASS",
+      "summary": "動画拡散モデルのノイズ除去をスマホのNPUとGPUにまたがらせる際、重みの複製と切り分け粒度の問題を、INT8重みの単一コピー共有とブロック境界での一回だけの切り分けで解き、Galaxy S25実機でNPU単独比1.35〜1.50倍のストリームスループットと約48%の重みメモリ削減を実測した研究。",
+      "char_count": 149,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/08-edge-on-device-llm-systems/2026-2610.20136-seeing-at-the-edge-energy-characterization-of-vision-language-model-infe.md",
       "status": "PASS",
       "summary": "PiとJetsonの4つの実行経路で視覚言語モデルのシステム全体エネルギーを測り、固定費と出力比例分へ分解して、NPUとGPUの有利さが出力長で逆転することを示した計測研究。",
@@ -17935,10 +18142,28 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/08-edge-on-device-llm-systems/2026-2610.22435-trace-transformer-residual-activation-codebook-encoding-for-communicatio.md",
+      "status": "PASS",
+      "summary": "注意後残差をベクトル量子化してインデックスだけを送り、受信側は事前計算済みK/Vバッファを引いて射影計算を省略することで通信と計算を重ね、多解像度コードブックで再学習なしにビットレートを変えられるエッジ分散推論。Astra比で最大1.89ポイント高精度・1.27倍高速、通信量は非圧縮比で最大1/22,624。",
+      "char_count": 155,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/08-edge-on-device-llm-systems/2026-2610.23455-hydrallm-adaptive-width-slicing-for-elastic-text-and-vision-language-mod.md",
       "status": "PASS",
       "summary": "有効ヘッド数1つで埋め込みから出力ヘッドまでの幅を連動させ、単一の重みから入れ子の部分モデルを実行時に切り出す弾性推論と、静的モデルを重要度並べ替えと確率的学習で弾性化する変換手順、および視覚射影への拡張。",
       "char_count": 103,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/08-edge-on-device-llm-systems/2026-2610.29302-compressing-onboard-language-models-for-space-robots-under-a-behavioral-.md",
+      "status": "PASS",
+      "summary": "宇宙ロボット搭載モデル向けに、AWQ・GPTQ・AutoRoundの量子化済みモジュールを線形層ごとに組み合わせ、置換の採否を最終出力分布と参照モデルとのKLが下がるかどうかだけで決める、ラベル不要の量子化器合成方式。",
+      "char_count": 109,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -18137,6 +18362,15 @@
       "status": "PASS",
       "summary": "二値符号化した低ビット重みを逆量子化せず、活性値から生成した参照表の部分積を引くGPU行列積により、OPT-175Bの3ビット生成をOPTQ比約2.1倍高速化する。",
       "char_count": 82,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/09-kernel-runtime-compilation/2022-2206.11062-answer-fast-accelerating-bert-on-the-tensor-streaming-processor.md",
+      "status": "PASS",
+      "summary": "BERTの非線形演算を行列積へ融合してGroq TSPの行列積ユニットを持続稼働させる実装で、バッチ1推論の決定的テール遅延130マイクロ秒と従来最速比6倍を達成したハードウェア実装研究。",
+      "char_count": 94,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -18596,6 +18830,15 @@
       "status": "PASS",
       "summary": "スコア修正・マスク関数をPyTorchで記述するとコンパイラが融合注意カーネルを生成し、BlockMaskで疎性も利用する注意プログラミングモデル。",
       "char_count": 74,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/09-kernel-runtime-compilation/2024-2412.15441-insights-into-resource-utilization-of-code-small-language-models-serving.md",
+      "status": "PASS",
+      "summary": "コード生成小規模モデル12種について、ランタイムエンジンと実行プロバイダの組み合わせごとにエネルギー・時間・資源利用を実測比較し、Torch＋CUDAが最大89.16%のエネルギー削減、CPU内ではONNXが最良という構成選択の指針を示した計測研究。",
+      "char_count": 125,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -20743,6 +20986,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/09-kernel-runtime-compilation/2026-2609.03905-every-kernel-is-a-join-automatic-multi-gpu-parallelism-for-ai-computatio.md",
+      "status": "PASS",
+      "summary": "全演算をテンソル関係の結合と集約として表し、演算ごとの分割候補から通信量最小の組み合わせを動的計画法で選び、通信自体も計算ごとに合成する自動複数GPU並列化により、8台A100のトランスフォーマーブロックで手調整実装を上回った研究。",
+      "char_count": 116,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/09-kernel-runtime-compilation/2026-2609.04244-monomoe-fused-megakernel-quantized-moe-decoding.md",
       "status": "PASS",
       "summary": "少トークンMoE復号を重み主導型の常駐巨大カーネルへ再構成し、ルーティングから二段の専門家射影と縮約までを融合してメモリ帯域利用を高める。",
@@ -20898,6 +21150,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/09-kernel-runtime-compilation/2026-2609.29219-schedules-are-solvable-symbols-tuning-free-compilation-of-tile-programs-.md",
+      "status": "PASS",
+      "summary": "タイル型SPMDプログラムのブロックサイズとパイプライン選択を記号のまま保持し、ハードウェア記述から導いた制約と遅延式をCP-SATで解いてコア間通信とコア内パイプラインを同時最適化するチューニング不要コンパイラで、Tenstorrent 2世代でベンダーライブラリTTNNと同等以上の性能をプロファイリングなしに達成した。",
+      "char_count": 162,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/09-kernel-runtime-compilation/2026-2609.31975-model-casting-and-low-parameter-gating-towards-more-sparsely-activated-f.md",
       "status": "PASS",
       "summary": "中間訓練で活性化を替えて全結合層の中間活性を目標どおり疎にし、低ランク化したゲートで理論上限3倍を超え、同一品質で学習不要方式の2倍の計算削減を得る方式。",
@@ -20994,6 +21255,15 @@
       "status": "PASS",
       "summary": "本番LLM推論へ再起動なしに取り付けるオンデマンドプロファイリングと、非効率パターンの照合、AIエージェントによる統制実験を組み合わせた継続的最適化システムを提案し、本番規模で運用実績を示した研究。",
       "char_count": 99,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/09-kernel-runtime-compilation/2026-2610.00049-fast-polynomial-transcendentals-for-llms.md",
+      "status": "PASS",
+      "summary": "特殊関数ユニットで処理されるシグモイドやSiLUを、対象精度の丸めまで含めて設計した短い多項式へ置き換えて消費側カーネル内でパック演算する方式を検証し、統合先の学習ステップで最大8.0パーセントの改善と、モデルによっては品質が崩壊する境界とを示した研究。",
+      "char_count": 127,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -21129,6 +21399,15 @@
       "status": "PASS",
       "summary": "ドライバ層で重複した重みページを検出して物理ページを共有し、転送前の重複除去と書き込み時コピーで分離を保つことで、フレームワークを改変せずに同居インスタンスのメモリ重複を最大59.8パーセント削減する方式。",
       "char_count": 103,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/09-kernel-runtime-compilation/2026-2610.26891-pw-pruning-phase-aware-expert-selection-for-speech-centric-omni-modal-mo.md",
+      "status": "PASS",
+      "summary": "エキスパート枝刈りの選択統計を音響プリフィルと回答生成の2フェーズに分け、フェーズ別カーネルの対数行列式利得で1つの静的エキスパート集合を選ぶPW-Pruning。Qwen3-Omniで32/128エキスパート保持時にプール型よりMMAU-mini +3.20、MMSU +4.38ポイント。",
+      "char_count": 146,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -21327,6 +21606,15 @@
       "status": "PASS",
       "summary": "行最大値の凍結と巻き戻し、指数のアフィン近似の行列積への畳み込み、確率の2段階変換と行和の行列積化で、ソフトマックスのベクトル仕事をほぼ消した量子化注意カーネルを MI355X で実装し、BF16比で最大3.2倍のカーネル高速化と動画生成で最大2.05倍の高速化を示した研究。",
       "char_count": 138,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/09-kernel-runtime-compilation/2026-2611.10049-lorazor-trimming-adapter-execution-for-efficient-multi-lora-serving.md",
+      "status": "PASS",
+      "summary": "アダプタは生成の最後まで要らないという観測から、リクエスト単位でアダプタを早期に外す判断と、外した分だけカーネル起動を縮める実行を組み合わせ、精度低下を小さく抑えて最大3.02倍のスループットを得たマルチLoRA提供方式。",
+      "char_count": 111,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -23048,6 +23336,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2401.05031-otas-an-elastic-transformer-serving-system-via-token-adaptation.md",
+      "status": "PASS",
+      "summary": "モデル版を増やさず、プロンプトトークンの追加と冗長トークンの統合で精度と速度を1モデルのまま調整するトークン適応と、SLOが似たクエリの選択的バッチング、効用最大化の動的計画法を組み合わせた弾力的トランスフォーマーサービング方式。",
+      "char_count": 115,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2401.08294-inferflow-an-efficient-and-highly-configurable-inference-engine-for-larg.md",
       "status": "PASS",
       "summary": "原子的なTransformer部品を設定で組み立て、2重みを7ビットに詰めるQ3H量子化と層・テンソル複合分割により、モデル追加の容易さとGPU推論効率を両立する。",
@@ -23610,6 +23907,15 @@
       "status": "PASS",
       "summary": "API待機時のKV処理方式を予測してメモリ時間積で要求を順位付けし、拡張LLM推論の遅延をINFERCEPT比27〜85%削減する。",
       "char_count": 66,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2411.00734-multilayer-dataflow-orchestrate-butterfly-sparsity-to-accelerate-attenti.md",
+      "status": "PASS",
+      "summary": "バタフライ疎性の交換パターンを多層データフローグラフへ編成し直し、処理要素アレイ上をデータが流れる形で再利用を最大化することで、GPUではキャッシュ効率が崩れる注意の疎性計算を最大14.34倍高速化しエネルギー効率を11.14倍にした再構成可能データフロー方式。",
+      "char_count": 131,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -24671,6 +24977,15 @@
       "status": "PASS",
       "summary": "GPU行列積の最適タイルと入力・復号の動的配分を理論化し、復号の期限とGPUメモリ使用率を使って初回応答を短縮するSLAIスケジューラを提案。",
       "char_count": 71,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2508.01636-privacy-preserving-inference-for-quantized-bert-models.md",
+      "status": "PASS",
+      "summary": "MPCによる秘匿推論の重さの主因である浮動小数点演算と切り捨てを、重み1ビット・活性値4ビットの層別量子化と、複数入力ルックアップテーブルによるソフトマックス・精度変換で置き換え、切り捨て負担を原理的に消したBERT秘匿推論方式。GLUE平均正解率は全精度87.2に対し82.9を保ち、推論は先行方式比で最大22倍速くなった。",
+      "char_count": 163,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -26216,6 +26531,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2603.28795-stepcache-step-level-reuse-with-lightweight-verification-and-selective-p.md",
+      "status": "PASS",
+      "summary": "応答を順序付きステップ列としてキャッシュし、軽量検証と局所パッチ・スキップ再生成を組み合わせてサービング遅延とトークン消費を削減しつつ出力整合性を保つバックエンド非依存のステップ単位再利用層StepCacheを提案した。",
+      "char_count": 110,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2603.29002-memory-processing-pipeline-gpu-fpga.md",
       "status": "PASS",
       "summary": "疎注意・RAG・圧縮メモリを4段階の共通メモリ処理へ分解し、不規則・メモリ律速部分をFPGA、密計算をGPUへ割り当てて長文推論の遅延と消費エネルギーを削減する異種実行方式。",
@@ -27487,6 +27811,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2607.22595-origami-an-llm-serving-system-with-first-class-interpretability-apps.md",
+      "status": "PASS",
+      "summary": "MIアプリをCUDAグラフ対応のTritonカーネルと共有スクラッチ空間へコンパイルし、閾値付き注意スコア抽出カーネルFlashInspectおよびCUDA仮想メモリによる無停止の動的有効化・KVキャッシュ回収を実装したvLLM基盤OrigaMIを提案した。",
+      "char_count": 129,
+      "japanese_ratio": 0.9555555555555556,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2607.23815-kalypso-relational-llm-serving.md",
       "status": "PASS",
       "summary": "意味クエリの演算子依存をサーバーへ伝え、KVキャッシュの再利用と段階別メモリ予算の動的調整でクエリ全体を高速化する。",
@@ -27892,6 +28225,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2609.02083-xmerge-cross-axis-selection-and-reconstructive-layer-merging-for-llm-dep.md",
+      "status": "PASS",
+      "summary": "層削除の失敗を「外す場所の選択」と「吸収の演算子」に分け、両軸で静かなブロックを選ぶ交差軸選択と、残存ブロックを元のペア出力へ再フィットする再構成マージで、4層削除でも品質保持率69パーセントと崩壊ゼロを達成した深さ圧縮の研究。",
+      "char_count": 114,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2609.02109-meanfield-surrogate-runtime-scheduling-shared-gpus.md",
       "status": "PASS",
       "summary": "共有GPU上の異種LLM/視覚推論で、各モデルの局所構成＋集約GPU状態から性能を予測する平均場代理モデルにより、プロファイル数を実測で約20Nへ抑えつつ5モデル78,732構成を26msで近似探索する。",
@@ -28281,6 +28623,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2609.34045-kafila-serving-large-language-models-on-a-trusted-set-of-heterogeneous-c.md",
+      "status": "PASS",
+      "summary": "信頼済みマシンだけの有界グループで、NAT越えにリングを組み、各デバイスの実測メモリ帯域に基づくコストモデルでパイプラインブロック分割とヘッド配置を厳密に決めることで、最遅ステージを均等分割比最大5.2倍短くする消費者向けマシン群のLLMサービング。",
+      "char_count": 125,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2609.34117-slimwise-decoupling-expert-pruning-across-prefill-and-decode-for-efficie.md",
       "status": "PASS",
       "summary": "完全MoEで入力を事前計算し、そのKVキャッシュを枝刈り済み復号器へ無変換で引き継ぐことで、事前計算の品質を保ちつつ復号のエキスパート重み転送を削減する。",
@@ -28367,6 +28718,15 @@
       "summary": "拡散LLMの出力ブロックとdenoisingステップの二次元活動確率をプロンプトから予測し、環境別費用と組み合わせてスケジューリングする。",
       "char_count": 69,
       "japanese_ratio": 0.859375,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2610.02766-exact-memory-time-optimization-for-prefix-cached-language-model-serving.md",
+      "status": "PASS",
+      "summary": "後段ブロックの再利用が前段プリフィックスの残存を前提とする依存をヒット証明の閉包問題として最小カットで厳密に解き、タイムアウト保持方針の最適値と、より単純な順序付き方針との差を証明付きで certify する保持最適化モデル。",
+      "char_count": 113,
+      "japanese_ratio": 0.9351851851851852,
       "failures": [],
       "warnings": []
     },
@@ -30823,6 +31183,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/13-sparse-attention/2026-2601.20267-sata-sparsity-aware-scheduling-for-selective-token-attention.md",
+      "status": "PASS",
+      "summary": "TopK選択的アテンションの疎なQ-Kアクセスをヘッド内KeyソートとQuery分類（HEAD/TAIL/GLOB）で局所化し、ヘッド間のQロードとK積和を重ね合わせて早期リタイアを行う動的スケジューラSATAを提案し、CIM上で最大1.76倍高速化・2.94倍省電力化を達成した。",
+      "char_count": 141,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/13-sparse-attention/2026-2601.22766-sparse-attention-as-compact-kernel-regression.md",
       "status": "WARN",
       "summary": "sparsemax・α-entmaxの疎注意を有界支持カーネル回帰へ対応付け、支持領域と帯域幅の選び方が文脈内学習・長さ外挿を左右することを示す。",
@@ -32660,6 +33029,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/14-agentic-inference-serving-runtime/2026-2603.27299-from-inference-routing-to-agent-orchestration-declarative-policy-compila.md",
+      "status": "PASS",
+      "summary": "非チューリング完全なSemantic Router DSL（.sr）を推論ゲートウェイ・LangGraph/OpenClaw・MCP/A2A境界・Kubernetes/NETCONFへ同時コンパイルし、層間の設定乖離をコンパイラ不変条件として防ぐ検証基盤を提案した。",
+      "char_count": 133,
+      "japanese_ratio": 0.9696969696969697,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/14-agentic-inference-serving-runtime/2026-2604.05149-evolverouter-co-evolving-routing-and-prompt-for-multi-agent-question-ans.md",
       "status": "PASS",
       "summary": "EvolveRouterはグラフ型エージェント選択と失敗例に基づく指示文修復を共同改善し、回答一致による適応的終了で呼出数を69～88%削減、5課題のF1を改善する。",
@@ -33128,6 +33506,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/14-agentic-inference-serving-runtime/2026-2609.26779-cliffcompaction-cost-efficient-compaction-for-long-horizon-coding-agents.md",
+      "status": "PASS",
+      "summary": "上限予算まで履歴を自然成長させてKVキャッシュを再利用した上で、言い換えなしの切り詰めと前回圧縮結果の完全破棄により文脈ドリフトを防ぐエージェント向け文脈圧縮CliffCompactionを提案し、費用半減・自ホストvLLM最大2.62倍高速化・KernelBench 3.58倍を達成した。",
+      "char_count": 146,
+      "japanese_ratio": 0.9622641509433962,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/14-agentic-inference-serving-runtime/2026-2609.29875-when-can-agents-forget-their-reasoning-iclr-for-long-horizon-agent-conte.md",
       "status": "PASS",
       "summary": "実行済み推論を代理エントロピーで選んでオンラインに削除する学習不要の圧縮で、260課題の報酬を上げながら入力トークンを25.5パーセント削り、推論が忘れられるのは由来状態が外部化された後だと示した。",
@@ -33521,6 +33908,15 @@
       "status": "PASS",
       "summary": "長文脈エージェント向けに、エッジへのモデルキャッシュとエッジ／クラウド間の推論オフロードをテスト時にも学習する強化学習T2DRLで一体に決め、二重オランダ式オークションで資源配分を補うことで、比較対象よりシステム費用を少なくとも30パーセント下げる枠組み。",
       "char_count": 128,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/15-inference-simulation-emulation/2025-2503.00461-leveraging-compute-in-memory-for-efficient-generative-model-inference-in.md",
+      "status": "PASS",
+      "summary": "TPUの行列積ユニットをデジタルメモリ内計算へ置換し、重み移動のエネルギーを削りながら生成段階の行列ベクトル積を速くすることで、TPUv4i比で言語モデル最大44.2パーセントの性能改善と行列積ユニットのエネルギー最大27.3倍削減を示したアーキテクチャ探索研究である。",
+      "char_count": 135,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -34302,6 +34698,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/15-inference-simulation-emulation/2026-2609.22335-kercolle-unlocking-fine-grained-gpu-concurrency-in-vision-language-actio.md",
+      "status": "PASS",
+      "summary": "VLAの2フェーズがGPUディスパッチャの先頭ブロッキングで直列化する問題を、カーネルごとの実行ユニット強度タグとSM利用率レジスタによる相補的同時配置で解き、シミュレーションでスループットを最大28パーセント改善したスケジューリング方式。",
+      "char_count": 120,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/15-inference-simulation-emulation/2026-2609.25782-hot-cold-tiering-of-hbm-and-high-bandwidth-flash-for-agentic-llm-serving.md",
       "status": "PASS",
       "summary": "エージェント型LLMの稼働KVをHBM、休止KVを高帯域フラッシュへ分離し、退避時だけ書き込むことで、シミュレーション上の同時セッション容量を約24倍に増やしつつ復帰遅延とフラッシュ読出電力を抑える。",
@@ -34416,6 +34821,15 @@
       "status": "PASS",
       "summary": "カーネル集合ごとに一回だけの短い実測を基準にし、固定費を保つ移転則と離散事象の模擬で他配置の性能を予測する枠組みで、十一の基準実測から百七十二構成のトークン当たり時間を中央値誤差八・一パーセントで予測し、探索を実機試行から予測上の探索へ変えたと報告した。",
       "char_count": 127,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/15-inference-simulation-emulation/2026-2611.04144-hypaic-personal-ai-computer-with-high-bandwidth-flash-for-high-performan.md",
+      "status": "PASS",
+      "summary": "容量不足の個人用AI計算機へ高帯域フラッシュを組み込み、重みは読み取り専用でフラッシュへ、実行時データはLPDDRへ置く配置で、1兆級MoEを1台で動かし電力あたり性能を最大3.59倍にしたアーキテクチャ提案。",
+      "char_count": 105,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -37237,6 +37651,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/16-weight-quantization-compression/2026-2606.10445-spensegpt-practical-one-shot-pruning-enabling-sparse-and-dense-gemms-for.md",
+      "status": "PASS",
+      "summary": "重み行列を連続した2:4疎領域と密領域へ分割して標準のcuSPARSELt/cuBLASLtカーネルで実行できるハイブリッド形式Spenseと、GLU中間次元の重要度選択・誤差補償配置を行うワンショット枝刈りSpenseGPT/SpenseGPT+を提案し、B200・FP8・vLLMで最大1.2倍のエンドツーエンドデコード高速化と高精度維持を両立した。",
+      "char_count": 177,
+      "japanese_ratio": 0.8320610687022901,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/16-weight-quantization-compression/2026-2606.11244-spear-error-adaptive-low-bit-serving.md",
       "status": "PASS",
       "summary": "トークン適応型量子化誤差補償とカーネル・通信・SLOスケジューリングを共同設計し、W4–FP16のperplexity差を56–75%回復。",
@@ -37880,6 +38303,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/16-weight-quantization-compression/2026-2609.38521-shaman-q-shampoo-augmented-nanoquant-for-sub-1-bit-llm-weights.md",
+      "status": "PASS",
+      "summary": "サブ1ビット量子化NanoQuantの対角再構成幾何を、Fisher情報のKronecker当てはめによる密な曲率計量へ置き換え、統計の測り直しとランク再配分を加えて、同じ総ビット数・同じデプロイ形式のままパープレキシティを下げる学習後量子化。",
+      "char_count": 122,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/16-weight-quantization-compression/2026-2609.39223-qatfactory-a-versatile-deployment-aligned-framework-for-quantization-awa.md",
       "status": "PASS",
       "summary": "推論エンジンのNVFP4・MXFP4・Q4_K数値規則をBF16学習で模擬し、低精度のまま直接配備できるモデルを自己蒸留・強化学習で生成する公開基盤。",
@@ -37952,10 +38384,28 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/16-weight-quantization-compression/2026-2610.08164-align-then-correct-training-free-two-stage-low-rank-compensation-for-ext.md",
+      "status": "PASS",
+      "summary": "極端に量子化された重みへの学習なし低ランク補償を、Fisher重み付きの非対称な出力整合でターゲットを低ランク化する第1段階と、補償後モデルで測り直した1次信号を自然勾配の閉形式ステップで吸収する第2段階に分け、2ビット量子化の精度回復を大きく伸ばす方式。",
+      "char_count": 128,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/16-weight-quantization-compression/2026-2610.08231-osfp4-joint-optimization-of-diagonal-smoothing-and-block-scales-for-nvfp.md",
       "status": "PASS",
       "summary": "NVFP4量子化で、射影ごとの対角平滑化とブロック尺度を、ディザ付き量子化の損失で共同最適化し、最後に決定的尺度を探し直す学習後量子化。同条件の比較手法中で最高の平均精度を保ちながらネイティブ実行の効率をほぼ維持する。",
       "char_count": 109,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/16-weight-quantization-compression/2026-2610.09212-curvetq-rotation-free-trellis-quantization-of-llm-weights-via-curvature-.md",
+      "status": "PASS",
+      "summary": "ヘッセ行列のLDL対角成分による曲率の重みをトレリス探索の枝メトリックへ入れることで、ランダム回転なしに2ビット量子化の精度を回転ありの最良手法以上にし、回転を戻す費用がない分デコードも最速にする量子化方式。",
+      "char_count": 104,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -38258,6 +38708,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/17-pim-near-data-acceleration/2024-2404.04708-efficient-sparse-processing-in-memory-architecture-espim-for-machine-lea.md",
+      "status": "PASS",
+      "summary": "疎な行列ベクトル積をメモリ内処理で実行するための配置・スケジューリング・プリフェッチ・スイッチ簡素化を提案し、密なメモリ内処理比で平均二倍の高速化と大幅な省エネルギーをシミュレーションで示した研究。",
+      "char_count": 99,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/17-pim-near-data-acceleration/2024-2409.01141-duplex-a-device-for-large-language-models-with-mixture-of-experts-groupe.md",
       "status": "PASS",
       "summary": "MoEとGQAの低演算密度演算をHBMロジックダイのLogic-PIMへ、高密度演算をxPUへ割り当てる異種演算デバイス。最大2.67倍処理量・42%省エネは仮想ハードウェアの評価。",
@@ -38280,6 +38739,15 @@
       "status": "PASS",
       "summary": "NPUとPIMが主記憶を共有する構成に、全結合演算の配置選択とメモリ競合を考慮した注意演算スケジューリングを組み合わせ、GPT-2の推論遅延を短縮する。",
       "char_count": 76,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/17-pim-near-data-acceleration/2024-2411.14733-flare-fp-less-ptq-and-low-enob-adc-based-ams-pim-for-error-resilient-fas.md",
+      "status": "PASS",
+      "summary": "学習後量子化をPiMへ載せる際の逆量子化・浮動小数点・高精度変換器という3つの負担を、実効最上位ビット量子化と整数ソフトマックスとビット疎性GEMVでまとめて取り除き、注意層全体をチップ内で処理するMRAM・SRAMハイブリッド型のアナログPiMアクセラレータ。",
+      "char_count": 131,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -38665,6 +39133,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/19-inference-evaluation-benchmarking/2023-2303.09184-block-wise-bit-compression-of-transformer-based-models.md",
+      "status": "PASS",
+      "summary": "重み・中間結果・非線形演算まで含めたトランスフォーマ全体を、ブロック単位のシフト量子化と参照表で再学習なしに低ビット化し、精度低下一パーセント未満を多くの課題で示した研究。",
+      "char_count": 86,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/19-inference-evaluation-benchmarking/2023-2306.01768-a-quantitative-review-on-language-model-efficiency-research.md",
       "status": "PASS",
       "summary": "効率的Transformer・状態空間モデルの既報ベンチマークを出典別に集約し、同じモデルの数値不一致、比較漏れ、タスク別の優劣を可視化する定量的レビュー。",
@@ -38804,6 +39281,15 @@
       "status": "PASS",
       "summary": "画像と指示に応じて視覚トークンの粒度を5段階から選ぶルータを、言語モデル自身の回答の対数確率を教師にするRGLFで学習し、AI2Dで視覚トークン85.3パーセント削減と2.53倍の高速化を性能向上と両立させる。",
       "char_count": 105,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/19-inference-evaluation-benchmarking/2024-2410.06541-chip-tuning-classify-before-language-models-say.md",
+      "status": "PASS",
+      "summary": "各層へ小さなプロービング分類器を取り付けて分類結果を中間層から読み出し、選んだ層より後ろを全て削除する課題特化の枝刈りで、パラメータを最大約50%削りながら分類精度を未圧縮モデル以上に保ち、従来の構造化枝刈りを大きく上回った。",
+      "char_count": 113,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -39061,6 +39547,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/19-inference-evaluation-benchmarking/2025-2505.09498-flash-vl-2b-optimizing-vision-language-model-performance-for-ultra-low-l.md",
+      "status": "PASS",
+      "summary": "2B級視覚言語モデルの遅延を下げるため、固定解像度エンコーダとピクセルシャッフルによる視覚トークン4分の1圧縮、5段階学習とDPOを組み合わせ、動的版では分割境界の意味分断を暗黙的意味スティッチングで直すことで、11ベンチマーク平均64.8とL40上で60.73トークン毎秒を両立させたモデル構築論文。",
+      "char_count": 151,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/19-inference-evaluation-benchmarking/2025-2505.16221-lightrouter-towards-efficient-llm-collaboration-with-minimal-overhead.md",
       "status": "PASS",
       "summary": "全候補へ短いブートトークンだけを生成させて見込みを判定し、有望なモデルだけに続きを生成させて統合する適応型ルーティングLightRouterを提案し、集成方式より低い推論コストで高い精度を示した研究。",
@@ -39092,6 +39587,24 @@
       "status": "PASS",
       "summary": "GPU数・種類・バッチ差が浮動小数点の演算順序を変えて貪欲復号まで分岐させることを実測し、重みはBF16保存・演算時だけFP32へ昇格するLayerCastで再現性とメモリ効率を両立する。",
       "char_count": 94,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/19-inference-evaluation-benchmarking/2025-2506.16691-lavi-efficient-large-vision-language-models-via-internal-feature-modulat.md",
+      "status": "PASS",
+      "summary": "視覚トークンをテキストへ連結せず、視覚特徴から作った差分で言語モデルのレイヤー正規化のアフィンパラメータをトークンごとに書き換えて視覚情報を内部状態へ注入することで、系列長を増やさずに計算量94.0%削減と3.1倍の高速化を精度維持のまま達成した視覚言語モデル。",
+      "char_count": 131,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/19-inference-evaluation-benchmarking/2025-2506.17538-consumerbench-benchmarking-generative-ai-applications-on-end-user-device.md",
+      "status": "PASS",
+      "summary": "複数生成AIアプリが1台のコンシューマ機器を共有する現実的な条件を再現し、資源競合・不公平な割当て・静的設定の失敗を実測で示したベンチマーク研究。",
+      "char_count": 73,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -39656,6 +40169,15 @@
       "status": "PASS",
       "summary": "RL訓練済み推論モデルの平均思考長を制御すると、数学・コード課題の正答率は中間長で最大化し得る。最頻回答の正しさと回答分散を分けて分析し、長すぎる思考での標本漏出を示す。",
       "char_count": 85,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/19-inference-evaluation-benchmarking/2026-2602.09805-beyond-accuracy-decomposing-the-reasoning-efficiency-of-llms.md",
+      "status": "PASS",
+      "summary": "1,000生成トークンあたりの正答数 E0 を完了率・完了後正答率・作業量正規化発話オーバーヘッド・圧縮密度へと正確分解し、推論LLMの「論理不足」「打ち切り」「冗長」「反復崩壊」を切り分ける3層評価プロトコルを提案した。",
+      "char_count": 111,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -40536,6 +41058,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/19-inference-evaluation-benchmarking/2026-2608.24658-parason-revealing-subtask-and-trial-parallelism-in-llm-reasoning.md",
+      "status": "PASS",
+      "summary": "推論過程の分析で、試行を並べる並列性が難問では並列化可能計算の65.5%を占めることを示し、文法で表した並列軌跡の学習と遅延込みの強化学習により、推論基盤上で平均約1.7倍の高速化を実現した研究。",
+      "char_count": 98,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/19-inference-evaluation-benchmarking/2026-2608.26389-lowrankarena-a-standardized-evaluation-platform-for-svd-based-llm-compre.md",
       "status": "PASS",
       "summary": "特異値分解型LLM圧縮5方式を統一条件で再評価し、モデル依存の順位逆転、困惑度の崩壊、入力処理高速化と生成全体の減速の乖離を検証。3TiB超の再現用成果を公開。",
@@ -40549,6 +41080,15 @@
       "status": "PASS",
       "summary": "復号済みトークンを候補と確定へ分け、候補を信頼度の高い文脈だけで検証して検証文脈の汚染を断つ取消可能復号で、Saber比2.71倍の高速化と品質改善を両立した。",
       "char_count": 80,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/19-inference-evaluation-benchmarking/2026-2608.26575-benchmarking-confidential-computing-performance-on-nvidia-blackwell-gpus.md",
+      "status": "PASS",
+      "summary": "機密実行環境での推論の性能税を対照実験で測り、正しく構成すれば1〜3%だが未修正の推論基盤では30〜40%になること、その主因が暗号ではなくカーネル投入ごとの固定費と暗号化集合通信の2軸であることを特定した計測研究。",
+      "char_count": 108,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -40621,6 +41161,15 @@
       "status": "PASS",
       "summary": "視覚トークン枝刈りを、残すトークンの順位付けではなく捨てるトークンの代表者を決める被覆最適化RCMとして定式化し、プロジェクター空間での被覆と第1層注意の需要重みで学習不要に選択するCoverPrunerが、94.4パーセント削減でも全モデル性能の93.7パーセントを保持した研究。",
       "char_count": 141,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/19-inference-evaluation-benchmarking/2026-2609.05512-reasoning-aware-compression-identifying-and-protecting-vulnerable-reason.md",
+      "status": "PASS",
+      "summary": "推論モデルの全モジュールを1つずつINT4化して精度低下を測る摂動走査で脆弱な推論回路を特定し、上位だけをFP16へ戻す選択的量子化により、ProofWriterでFP16比+12ポイント・エネルギー9.7%減という両立点を実測した研究。",
+      "char_count": 119,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -40739,6 +41288,15 @@
       "summary": "単一H100 NVLでvLLMとTensorRT-LLMを同一負荷比較し、接頭辞再利用が容量内でTTFTを5〜6.5倍減らす一方、バーストか固定到着かでランタイムの優劣が反転し、差の主因はキャッシュより上位のスケジューリングにあると示す。",
       "char_count": 119,
       "japanese_ratio": 0.9534883720930233,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/19-inference-evaluation-benchmarking/2026-2609.19947-not-all-ai-agents-are-equal-characterizing-resource-and-performance-dyna.md",
+      "status": "PASS",
+      "summary": "LLMエージェントの遅延とローカル資源需要はタスクで全く異なり、RAQAはCPUと常駐メモリ、Web検索は遠隔待ち、コーディングはディスクI/Oが律速になり得ることを実測で示した特性化研究。観測に基づくアドミッション制御とタスク別CPU配分で混合負荷の平均遅延を最大32%削減した。",
+      "char_count": 141,
+      "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
     },
@@ -40862,6 +41420,24 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/19-inference-evaluation-benchmarking/2026-2609.36452-reliable-parallel-decoding-in-masked-diffusion-language-models.md",
+      "status": "PASS",
+      "summary": "マスク拡散言語モデルの並列デコードで、層方向に安定した予測だけを候補にし、上流の未解決位置の累積エントロピーが予算を超える候補の確定を遅らせることで、固定ブロック順序なしに精度を保ちながら最高スループットを出す学習不要の確定規則。",
+      "char_count": 115,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/19-inference-evaluation-benchmarking/2026-2609.37090-task-oriented-visual-feature-compression-via-residual-vector-quantizatio.md",
+      "status": "PASS",
+      "summary": "デバイス・エッジ協調推論で送る視覚特徴を、クエリ関連度で偏らせたクラスタリング集約と残差ベクトル量子化で1特徴98ビットの索引列へ圧縮し、量子化誤差補償で品質を回復することで、先行TOFCの半分以下のペイロードで同等のタスク性能を保つ特徴圧縮。",
+      "char_count": 122,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/19-inference-evaluation-benchmarking/2026-2609.37590-focus-training-free-decision-preserving-context-compression-for-llm-agen.md",
       "status": "PASS",
       "summary": "エージェント履歴を推論・行動・観測の単位に分け、下書きモデルの将来計画が各単位をどれだけ頻繁に依存先として挙げるかで将来有用性を測り、学習なしでテスト時に残す単位を選ぶ圧縮方式を提案し、文脈量を減らしながら成功率を上げた研究。",
@@ -40880,10 +41456,28 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/19-inference-evaluation-benchmarking/2026-2610.02951-dynamic-expert-pruning-for-multi-agent-systems.md",
+      "status": "PASS",
+      "summary": "エージェントのシステムプロンプトとタスク入力から、そのリクエスト専用のエキスパート保持マスクを軽量予測器が1回のフォワードで予測し、静的枝刈りが崩壊する保持率25%でも使える精度を保つ動的エキスパート枝刈り。",
+      "char_count": 104,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/19-inference-evaluation-benchmarking/2026-2610.03296-jove-joint-execution-and-verification-for-resource-aware-llm-task-graphs.md",
       "status": "PASS",
       "summary": "タスクグラフの各ノードへの実行モデルの割当てと、有料検証を行うノードの選択を、予算と遅延の制約の下でクエリごとの混合整数計画として同時に決め、検証結果で品質推定をオンラインに学ぶ枠組み。",
       "char_count": 93,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/19-inference-evaluation-benchmarking/2026-2610.04837-caret-training-free-test-time-scaling-for-repository-level-code-completi.md",
+      "status": "PASS",
+      "summary": "リポジトリレベルコード補完で、サンプルの一致度を見て検索文脈を切り替えるカスケードと、プリフィックスキャッシュ上のサンプリング、カーソル後方のコードで候補を検証する選択を組み合わせ、1回の生成に近い計算量で補完精度を大きく上げる学習なしのテスト時スケーリング。",
+      "char_count": 130,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -40916,6 +41510,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/19-inference-evaluation-benchmarking/2026-2610.08820-task-oriented-key-layer-kv-communication-for-efficient-latent-multi-agen.md",
+      "status": "PASS",
+      "summary": "マルチエージェント潜在通信で、受信側の推論軌跡の歪みが最小になる単一層のKVキャッシュだけを送り、同じ層から潜在推論を始める学習不要の枠組みKITE。全層通信比で通信量28〜36倍削減、最大3倍高速化、精度は最大23.3ポイント向上した。",
+      "char_count": 119,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/19-inference-evaluation-benchmarking/2026-2610.09778-reproducible-llm-inference-benchmarking-a-sequential-isolation-protocol-.md",
       "status": "PASS",
       "summary": "ベンチマークの実行順序・再起動・ウォームアップ・間隔を統制する順次分離プロトコルで、推論測定のrun間変動係数を15.2パーセントから2.2パーセントへ下げ、回帰テストに使える再現性を得る方法と実測。",
@@ -40938,6 +41541,15 @@
       "status": "PASS",
       "summary": "小さい・低ビットのモデルを並列に複数回試行しテストで検証して選ぶことで、失われた一発正解率の多くを回復できることを示し、7Bの8回試行が32Bの1回にメモリ約4分の1で匹敵・上回ることを実測する分析研究。",
       "char_count": 102,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/19-inference-evaluation-benchmarking/2026-2610.15398-ga-svd-generation-aware-singular-value-decomposition-for-llm-compression.md",
+      "status": "PASS",
+      "summary": "SVD低ランク圧縮が生成タスクで弱い問題に対し、生徒自身の生成軌跡から得た蒸留勾配で出力側の感度を測る両側白色化と、進化探索による全体ランク配分を組み合わせ、Mistral-7Bの20%圧縮でSVD-LLM比パープレキシティ50.4→37.8、MMLU 39.8→47.9を達成した研究。",
+      "char_count": 144,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -41010,6 +41622,15 @@
       "status": "PASS",
       "summary": "試行回答の連続一致を検出した後も生成を打ち切らず、行動遷移点トークンのロジットを抑えることで冗長な再検討を減らし、トークンを約2割削減しながら精度を保つ学習不要のデコード手法。",
       "char_count": 88,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/19-inference-evaluation-benchmarking/2026-2610.29229-cache-locally-recompute-selectively-for-streaming-video-understanding.md",
+      "status": "PASS",
+      "summary": "ストリーミング動画理解で、アイドル時間に短い注意ウィンドウで安くプリフィルしてKVを貯め、質問が来たら全層で頻繁に検索されたクエリ関連トークンだけを再計算してキャッシュを上書きすることで、文脈ミスマッチを直しながら総計算量まで減らす学習不要の方式。",
+      "char_count": 124,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -41136,6 +41757,24 @@
       "status": "PASS",
       "summary": "エキスパート削減によるMoE高速化が精度をほぼ保ったまま拒否だけを弱めることを実測で示し、原因が応答の冒頭にあることを特定して、冒頭だけ全エキスパートで計算するSafeStartで高速化の大半と拒否の両方を保つ対策を与えた研究。",
       "char_count": 114,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/19-inference-evaluation-benchmarking/2026-2611.06876-speccompact-accelerating-llm-agent-context-compaction-with-slot-parallel.md",
+      "status": "PASS",
+      "summary": "エージェント要約のスロットは独立生成でも情報を保てるという観測を使い、小型ドラフタの並列草案を対象モデルが行単位で意味検証と局所修復する方式で、圧縮を最大5.63倍、実利用では中央値8.68倍速くした枠組み。",
+      "char_count": 104,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/19-inference-evaluation-benchmarking/2026-2611.07570-acsel-adaptive-configuration-search-for-hardware-constrained-llm-inferen.md",
+      "status": "PASS",
+      "summary": "10の7乗規模の推論設定空間を、分布乖離による品質代理RMQDと少量実測で補正した遅延推定、帯状混合精度探索で絞り込み、制約内で最も品質が高い設定を実測なしに選ぶ探索枠組み。",
+      "char_count": 87,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -42443,6 +43082,15 @@
       "status": "PASS",
       "summary": "ブロック前後の隠れ状態の相互情報量で冗長な層を見分け、連続ブロック単位の反復入れ替えで削除組合せを大域的に磨く枝刈り方式で、従来法より小さい品質低下で層を削減した。",
       "char_count": 82,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/21-static-structured-pruning/2026-2602.01975-intraslice-towards-high-performance-structural-pruning-with-block-intra-.md",
+      "status": "PASS",
+      "summary": "残差経路を乱さずMHA・FFN内部にPCA圧縮を閉じ込めて重みへ完全融合する構造化枝刈りIntraSlice（適応ヘッドPCA・漸進スライス反復PCA・スパースPCA補正付き大域非均一配分）を提案し、追加パラメータなしで既存構造化枝刈りやSliceGPTを上回る精度と実用的な単一GPU圧縮速度を両立した。",
+      "char_count": 153,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -44077,6 +44725,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/99-other-inference-systems/2023-2310.13513-exploring-the-potential-of-flexible-8-bit-format-design-and-algorithm.md",
+      "status": "PASS",
+      "summary": "非正規数を備えた4種のFP8形式と整数形式を層ごとに混ぜて選ぶ混合量子化を設計し、分解能ベースの高速選択でINT8の精度劣化をほぼ全精度水準まで回復させた研究。",
+      "char_count": 80,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/99-other-inference-systems/2023-2311.15269-tessel-boosting-distributed-execution-of-large-dnn-models-via-flexible-s.md",
       "status": "PASS",
       "summary": "演算子配置を入力に、繰り返し部分であるリピーテンドの構築と前後の時間最適な補完という二段階探索で分散実行スケジュールを自動生成し、学習で最大5.5倍、推論でも遅延とスループットの改善を得るスケジュール探索システム。",
@@ -44515,6 +45172,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/99-other-inference-systems/2024-2406.18173-uio-llms-unbiased-incremental-optimization-for-long-context-llms.md",
+      "status": "PASS",
+      "summary": "文脈区間を特殊トークンの活性値へ圧縮してキャッシュとして引き継ぐ長文脈化を、偏りのない増分最適化で学習し、追加パラメータ二パーセントで文脈を十万トークンまで広げた研究。",
+      "char_count": 84,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/99-other-inference-systems/2024-2407.00029-distributed-inference-performance-optimization-for-llms-on-cpus.md",
       "status": "PASS",
       "summary": "CPUだけの分散推論で、トークンIDのブロードキャスト、層あたり1回の同期、計算と通信の間のゼロコピーの三つにより通信を削り、Xeon 4台で72Bモデルをトークンあたり140ミリ秒で生成する実践報告。",
@@ -44668,6 +45334,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/99-other-inference-systems/2024-2409.20094-aggressive-post-training-compression-on-extremely-large-language-models.md",
+      "status": "PASS",
+      "summary": "ヘッセ行列由来の層別誤差推定で層ごとにスパース率を配分し、七割超の枝刈りと四ビット量子化でもパープレックスティの指数的悪化を抑える学習後圧縮手法を提案した研究。",
+      "char_count": 80,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/99-other-inference-systems/2024-2410.00037-moshi-a-speech-text-foundation-model-for-real-time-dialogue.md",
       "status": "PASS",
       "summary": "12.5Hzの音声符号化と時間・深さ方向の階層生成、フレームごとのテキスト先行予測で、割り込み可能な全二重音声対話を約200msで実行する。",
@@ -44708,6 +45383,15 @@
       "status": "PASS",
       "summary": "低精度化率Qrと量子化ブロックサイズQbをモデル規模Nと組み合わせ、混合量子化による損失増加を予測する経験則を17モデル・54,600構成で検証する。",
       "char_count": 75,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2024-2410.07063-inattention-linear-context-scaling-for-transformers.md",
+      "status": "PASS",
+      "summary": "各層の注意の向き先を隠れ状態から入力直後の初期状態へ変え、推論で計算すべき状態を最終位置の塔だけへ絞ることで、VRAMを文脈長に対して線形化し、8192トークンでメモリ使用量を58339MBから4337MBへ減らした注意機構の再設計。",
+      "char_count": 117,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -45763,6 +46447,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/99-other-inference-systems/2025-2506.02210-exchangeability-in-neural-network-and-its-application-to-dynamic-pruning.md",
+      "status": "PASS",
+      "summary": "パラメータと中間値の交換可能性という対称性を使い、交換可能な値の一部だけを計算して統計的に打ち切りを判断する動的枝刈りExPruneを提案し、ReLUの負入力を早期予測する実体化で、精度低下なしにFLOPsを最大26.3%、精度低下1%以内で最大39.05%削減した理論主導の推論最適化。",
+      "char_count": 144,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/99-other-inference-systems/2025-2506.05387-advancing-decoding-strategies-enhancements-in-locally-typical-sampling-f.md",
       "status": "PASS",
       "summary": "ASTSは局所典型性サンプリングの候補閾値をエントロピー分散で調整し、意味類似度・関連度・反復抑制でトークン確率を再重み付けする。生成品質の改善を報告するが式と数値例に不整合がある。",
@@ -45900,6 +46593,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/99-other-inference-systems/2025-2506.19651-pevlm-parallel-encoding-for-vision-language-models.md",
+      "status": "PASS",
+      "summary": "長尺動画のプリフィルを速くするため、冒頭フレーム入りの共有シンクブロックとフレーム単位の分割、逐次位置埋め込みの保持を組み合わせた学習なし並列エンコーディングで、注意計算量を二次から線形へ下げつつ全注意並みの精度を保つ方式。",
+      "char_count": 112,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/99-other-inference-systems/2025-2507.03828-impact-importance-aware-activation-space-reconstruction.md",
       "status": "PASS",
       "summary": "活性値の次元ごとの重要度を勾配で測り、重要度で重み付けした活性値共分散行列の固有ベクトルを再構成基底とする低ランク圧縮で、従来法より最大48.6パーセント大きなサイズ削減を同精度で達成し、同精度ではスループット最大35パーセント増とメモリ最大41パーセント減を示した研究。",
@@ -45945,6 +46647,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/99-other-inference-systems/2025-2507.05228-cascade-token-sharded-private-llm-inference.md",
+      "status": "PASS",
+      "summary": "隠れ状態をトークン次元で飛び飛びに分割し、各ノードには間隔の空いたトークン列だけを見せることで語彙照合攻撃を指数的に重くし、暗号も近似もなしに安全な多者間計算より最大約90倍速いプライベート推論を実現した方式。",
+      "char_count": 105,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/99-other-inference-systems/2025-2507.06087-core-enhancing-metacognition-with-label-free-self-evaluation-in-lrms.md",
       "status": "PASS",
       "summary": "隠れ状態軌跡の周期性から冗長な思考を検出して回答へ移行する推論時制御。32B AIMEは精度+10ポイント、推論長-24.6%、14B GSM8Kには負の結果。",
@@ -45985,6 +46696,15 @@
       "status": "PASS",
       "summary": "LLM量子化を前処理変換と誤差補償に分解して統一評価。W4A4、FP4、粒度・対称性・低ランク補償の精度とGPU実測遅延のトレードオフを検証する。",
       "char_count": 73,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2025-2507.18122-maximizing-prefix-confidence-at-test-time-efficiently-improves-mathemati.md",
+      "status": "PASS",
+      "summary": "完全な試行を何本も生成せず、32トークンの接頭辞の信頼度で有望な1本だけを完走させることで、多数決に近い精度を約6分の1の推論時間で得るテスト時スケーリングの研究。",
+      "char_count": 82,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -46507,6 +47227,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/99-other-inference-systems/2025-2510.16092-compressing-many-shots-in-in-context-learning.md",
+      "status": "PASS",
+      "summary": "凍結した対象モデルの各層へ層専用の圧縮表現を渡すMemComで多ショットの例を3倍から8倍に圧縮し、高圧縮でも分類精度の低下を1割未満に抑えた層別圧縮方式。",
+      "char_count": 78,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/99-other-inference-systems/2025-2510.16805-mixed-precision-quantization-for-language-models-techniques-and-prospect.md",
       "status": "PASS",
       "summary": "混合精度量子化サーベイ。MPW/MPW+UPA/MPW+MPAを分類し、4bitと2bitの品質差、ハードウェア実装の課題を整理。",
@@ -46556,6 +47285,15 @@
       "status": "PASS",
       "summary": "検索した別ファイル断片を1件1ベクトルへ圧縮して射影し、10トークンだけを入力へ足すことで、コード補完の品質を保ちながら最初のトークンまでの時間を20パーセントから38パーセント減らす方式。",
       "char_count": 95,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2025-2510.21398-boosting-accuracy-and-efficiency-of-budget-forcing-in-llms-via-reinforce.md",
+      "status": "PASS",
+      "summary": "バジェットフォーシングの冗長化を、長さ依存の正解報酬と未完生成への罰則を持つ強化学習で矯正し、1.5Bモデルで精度を上げながら平均トークン数を4割減らした研究。",
+      "char_count": 80,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -46794,6 +47532,15 @@
       "status": "PASS",
       "summary": "既存出力ロジットで回答報酬と残り生成長の同時分布を予測し、推論時の複数サンプルを費用・遅延に応じて適応配分するZIP-RC。",
       "char_count": 62,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2025-2512.02874-think-in-parallel-answer-as-one-logit-averaging-for-open-ended-reasoning.md",
+      "status": "PASS",
+      "summary": "K本の思考トレースを並列生成したのち回答フェーズのソフトマックス前ロジットを毎トークン平均して単一解を同期デコードすることで、多数決不能なコード生成やDeepResearch課題へテスト時並列計算を効かせるThinkMergeを提案した。",
+      "char_count": 119,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -47083,6 +47830,15 @@
       "summary": "大きな重みをスパースに取り出し、残差をRCM順序付けしてから対角は密・非対角は低ランクという階層因数分解（HSS）で近似する重み圧縮sHSSを提案し、LLaMA-7Bの注意射影で保存量最大1.7倍削減とスパース＋SVD系より良いパープレキシティを示す。",
       "char_count": 126,
       "japanese_ratio": 0.96,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2025-2601.11577-computation-bandwidth-memory-trade-offs-a-unified-paradigm-for-ai-infras.md",
+      "status": "PASS",
+      "summary": "AI基盤の「計算・帯域・メモリ」を対等に交換可能な3資源と位置づけ、生成動画伝送、動的並列／異種クラスタ分散訓練（Arachne等）、動画拡散キャッシュ、空間共有マルチモーダル前処理の6事例で資源トレードオフを定式化・実証したAI Trinityを提案した。",
+      "char_count": 129,
+      "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
     },
@@ -47546,6 +48302,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/99-other-inference-systems/2026-2601.19739-tokenseek-memory-efficient-fine-tuning-via-instance-aware-token-ditching.md",
+      "status": "PASS",
+      "summary": "前向き自己注意の列和と最終層活性化勾配の合成スコアで事例ごとに重要トークン10%を選び、非選択トークンは前向き計算のみ残して逆伝播と中間活性化保持を遮断することで微調整メモリを最大約85%削減するTokenSeekを提案した。",
+      "char_count": 113,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/99-other-inference-systems/2026-2601.20520-context-tokens-are-anchors-understanding-the-repetition-curse-in-dmllms-.md",
       "status": "PASS",
       "summary": "拡散型マルチモーダルモデルでキャッシュが引き起こす反復現象を、文脈トークンがアンカーであるという情報フロー分析で説明し、注意強化とエントロピー誘導投票のCoTAで隣接反復率を大幅に減らした研究。",
@@ -47951,6 +48716,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/99-other-inference-systems/2026-2602.14077-gts-inference-time-scaling-of-latent-reasoning-with-a-learnable-gaussian.md",
+      "status": "PASS",
+      "summary": "連続潜在推論モデルの隠れ状態へ文脈依存の対角ガウス摂動を注入する軽量サンプラーをGRPO型強化学習で最適化し、固定雑音による過探索を抑えつつ高いPass@N探索効率を引き出すGTSを提案した。",
+      "char_count": 96,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/99-other-inference-systems/2026-2602.15843-the-perplexity-paradox-why-code-compresses-better-than-math-in-llm-promp.md",
       "status": "PASS",
       "summary": "トークンの予測困難さと課題重要性のずれを分析し、課題別圧縮率と品質予測ゲートを組み合わせるTAACを提案。MBPP実測と合成評価の差も検討する。",
@@ -48099,6 +48873,15 @@
       "status": "PASS",
       "summary": "重みの疎＋低ランク分解を3ブロックの交互方向乗数法で同時最適化し、ブロック単位の出力整合で精緻化する一括圧縮で、困惑度の劣化を3割超縮め圧縮も2.5倍超高速化した。",
       "char_count": 82,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2026-2603.01875-kdflow-a-user-friendly-and-efficient-knowledge-distillation-framework-fo.md",
+      "status": "PASS",
+      "summary": "教師推論にSGLang・生徒学習にPyTorch FSDP2を分離配置し、最終隠れ状態転送＋生徒側凍結LMヘッド再計算とCUDA IPC同期によりオフ／オンポリシー・異種トークナイザ蒸留を最大6.36倍高速化したKDFlowを提案した。",
+      "char_count": 118,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -48297,6 +49080,15 @@
       "status": "PASS",
       "summary": "枝刈りと量子化の順序を、単独適用時の性能低下に基づく強度で決める「弱→強」仮説を理論・LLaMA実験で検証。低ビット量子化と回転後枝刈りの品質悪化も報告。",
       "char_count": 77,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2026-2603.19571-curvestream-boosting-streaming-video-understanding-in-mllms-via-curvatur.md",
+      "status": "PASS",
+      "summary": "映像特徴軌跡の1次変化と2次幾何曲率から意味遷移強度を実時間測り、オンラインK-Sigma二重閾値で高解像・圧縮・破棄の3階層へ固定容量ルーティングすることでOOMを防ぎつつストリーミングMLLM精度を10%超向上するCurveStreamを提案した。",
+      "char_count": 126,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -49539,6 +50331,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/99-other-inference-systems/2026-2606.22798-does-the-same-token-mean-the-same-state-moe-routing-as-signal-for-reason.md",
+      "status": "PASS",
+      "summary": "同一トークンIDでもMoEルータが選ぶエキスパート状態が問題文脈や解答ベースンを分離する性質を用い、解答文字列を読まずに境界・デリミタ窓のルーティングK近傍密度で複数ロールアウトを選択するRADを提案し、数学で多数決並み・コードやエージェントパッチ選択で優位な選択を達成した。",
+      "char_count": 138,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/99-other-inference-systems/2026-2606.24187-towards-fast-and-effective-long-video-understanding-of-multimodal-large-.md",
       "status": "PASS",
       "summary": "類似度の分散で準ガウス分布の3シグマ区間を質問ごとに広げたり狭めたりしてフレームを柔らかく抽出する学習不要の方式で、少ないフレームで長編動画理解の正解率を上げた。",
@@ -49634,6 +50435,15 @@
       "summary": "複数コードブックの音声トークン生成を主従分解でvLLMの単一ストリーム経路へ載せ、CFGの条件・無条件リクエストを対で同時スケジュールして、音声理解と生成を統合した高スループット推論パイプラインを実現する研究。",
       "char_count": 105,
       "japanese_ratio": 0.9595959595959596,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2026-2607.04676-spccl-a-sparsity-aware-collective-communication-library-for-gpu-platform.md",
+      "status": "PASS",
+      "summary": "ビットベクトル基盤のGPU向け低メタデータ疎形式Piciと通信段階・リンク種別に応じて疎／密表現を切り替える適応リング集団通信SpCCLをNCCLX上に実装し、99%疎率でNCCL比all-gather最大5.25倍・all-reduce最大2.66倍、DDP学習最大26%高速化を達成した。",
+      "char_count": 146,
+      "japanese_ratio": 0.8235294117647058,
       "failures": [],
       "warnings": []
     },
@@ -49750,6 +50560,15 @@
       "status": "PASS",
       "summary": "マスクを複数化し各トークンに指定マスクを持たせることで終端のエントロピー潰れを解消し、離散状態のまま少ステップ生成向けの整合性蒸留を可能にする拡散言語モデルの枠組み。",
       "char_count": 83,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2026-2607.20129-cusum-shaped-inference-time-monitoring-and-targeted-re-decoding-for-quan.md",
+      "status": "PASS",
+      "summary": "位置校正付き6特徴窓スコアをCUSUM型リセット統計量で逐次監視し、異常警報時にKVキャッシュを整合ロールバックして制約付き再デコードを行う無学習コントローラMGT-Bを提案し、MATH-500での+1.67pt改善とOmni-MATHへの非転移境界を厳密検証した。",
+      "char_count": 133,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -49944,6 +50763,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/99-other-inference-systems/2026-2608.20473-aggregating-visual-information-with-optimal-transport-for-videolm-token-.md",
+      "status": "PASS",
+      "summary": "視覚トークンの圧縮を最適輸送として定式化し、輸送対応から圧縮表現と出所情報を同時に得る方式で、質問に応じた配分と多粒度の集約を組み合わせ、10倍圧縮でも精度をほぼ保った研究。",
+      "char_count": 87,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/99-other-inference-systems/2026-2608.22788-tailsieve-partial-rollout-guided-tail-routing-for-llm-rollouts.md",
       "status": "PASS",
       "summary": "部分生成の未完了群を長尾信号にし、長尾隔離量とGPU複製器数を同時制御して同期ロールアウトの最遅完了を短縮する。",
@@ -50043,6 +50871,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/99-other-inference-systems/2026-2608.28008-visual-token-coding-for-video-multimodal-large-language-models.md",
+      "status": "PASS",
+      "summary": "映像符号化の基準フレーム予測と残差測定を視覚トークンへ移し、残差が大きい場面転換を新しい基準フレームとして予算を動的に配る圧縮方式で、トークン半減でも性能保持率100.1%を学習なしに達成した研究。",
+      "char_count": 99,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/99-other-inference-systems/2026-2608.28099-speculative-probing-llm-monitoring-at-speculative-decoding-cost.md",
       "status": "PASS",
       "summary": "既存の投機的復号ヘッドとKVキャッシュに少数の学習可能ソフトプロンプトを接続し、生成中の指示矛盾・反復思考・安全性を低い追加計算で分類する。",
@@ -50113,6 +50950,15 @@
       "summary": "異種CUDA/NCCL–CANN/HCCL境界で消費者が必要とする観測結果を型付き契約へコンパイルし、不要な全logit転送をトークン投影へ縮約して結果通信を99.97%以上削減する通信計画器。",
       "char_count": 97,
       "japanese_ratio": 0.9285714285714286,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2026-2609.08407-faste-readout-triggered-token-compression-for-llm-embedding-inference.md",
+      "status": "PASS",
+      "summary": "埋め込み推論でプレフィックス状態の冗長性が深さとともに増すことを示し、読み出し状態との整合度が閾値を超えた層で注意スコア順位により一括圧縮する学習不要の方式により、FLOPsを40.11パーセント削りながら検索品質の99.53パーセントを保った研究。",
+      "char_count": 125,
+      "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
     },
@@ -50189,10 +51035,28 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/99-other-inference-systems/2026-2609.22131-correlation-aware-structured-pruning-for-large-language-models.md",
+      "status": "PASS",
+      "summary": "枝刈り単位同士の相関を再構成誤差の非対角成分として定式化し、相互作用を見る貪欲選択と層ごとの圧縮率配分で構造化枝刈りを行う方式で、20%枝刈り時の平均精度で先行手法を上回った研究。",
+      "char_count": 90,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/99-other-inference-systems/2026-2609.23715-layer-aware-position-embeddings-for-visual-token-pruning-in-multimodal-l.md",
       "status": "PASS",
       "summary": "枝刈り後の位置番号を全層一律にせず、中間のグラウンディング敏感層だけ元の番号を保ち他は詰め直すことで、CDPrunerで77.8パーセント削減しても元の性能の98.2パーセントを保持する。",
       "char_count": 94,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2026-2609.24485-vprune-efficient-training-free-pre-llm-visual-token-pruning.md",
+      "status": "PASS",
+      "summary": "LLM入力前の視覚トークン枝刈りで精度が落ちる3原因（テキスト誘導バイアス、破棄トークンの情報損失、位置の歪み）へ、視覚のみの多様性選択・類似度による情報再利用・位置保存復元で対処する学習不要の枠組み。70%削減でも全トークン性能の94.87%を保持し、エッジCPUでプリフィルを38.0%短縮した。",
+      "char_count": 150,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -50360,6 +51224,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/99-other-inference-systems/2026-2610.00204-query-independent-variable-rate-visual-token-coding.md",
+      "status": "PASS",
+      "summary": "視覚トークンを捨てずにトークンごとのビット数を変える可変レート符号化RDTok。実測の歪み・レート曲線上で予算配分を動的計画法で厳密に解き、クエリ非依存のため別質問への持ち越しでも劣化しない。等ビットで一様レートや枝刈りを上回る出力保持を示した。",
+      "char_count": 123,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/99-other-inference-systems/2026-2610.00497-gumbel-straight-flow-distilling-autoregressive-models-into-one-step-flow.md",
       "status": "PASS",
       "summary": "自己回帰モデルのガンベル最大化サンプリングが作る交わらない直線のノイズとデータの経路を教師とし、フローマップへ蒸留することで、並列な一段階生成を行う言語モデル。",
@@ -50432,6 +51305,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/99-other-inference-systems/2026-2610.05842-hla-expressive-hybrid-linear-attention-via-chunk-wise-dynamic-mixing.md",
+      "status": "PASS",
+      "summary": "ゲート付きデルタネットの履歴をチャンクごとのアフィン遷移として保持し、クエリごとに計算されるゲートで過去チャンクの効かせ方を動的に混ぜることで、線形注意の弱点だった遠距離の選択的アクセスを改善する方式。",
+      "char_count": 101,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/99-other-inference-systems/2026-2610.07904-apexquant-data-free-elastic-quantization-by-residual-re-isotropization.md",
       "status": "PASS",
       "summary": "残差へ毎回新しい回転を掛けて再量子化を繰り返すデータフリー量子化で、誤差の幾何級数的減衰を理論で保証し、1つの成果物の接頭辞がそのまま低精度モデルになる弾力性を持つ。",
@@ -50446,6 +51328,15 @@
       "summary": "凍結LLMの内部表現と学習した検索トークンだけで証拠チャンクを選び、外部検索モデルなしにコーパス検索と長文脈推論を一つの選択機構で統一する方式。",
       "char_count": 72,
       "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2026-2610.08527-phba-prefix-state-hybrid-block-attention.md",
+      "status": "PASS",
+      "summary": "スライディング窓の代わりに上位kブロックを検索し、各ブロックへその前文脈を圧縮したプリフィックス状態を対にして取得することで、遠距離の正確な証拠と圧縮された履歴の両方を1つの層で使えるようにしたハイブリッド注意機構。",
+      "char_count": 108,
+      "japanese_ratio": 0.9903846153846154,
       "failures": [],
       "warnings": []
     },
@@ -50495,10 +51386,28 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/99-other-inference-systems/2026-2610.12959-video-codec-guided-training-free-token-compression-for-video-large-langu.md",
+      "status": "PASS",
+      "summary": "視覚トークン圧縮の決定コストに着目し、動画コーデックの残差で保護候補を絞り、動きベクトルを参照連鎖で伝播させて時間マージの候補を局所化することで、FlashVID同等の性能のまま特徴比較回数を最大96.6%削減した学習不要の研究。",
+      "char_count": 115,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/99-other-inference-systems/2026-2610.13735-orthros-phase-aware-heterogeneous-attention-for-efficient-transformers.md",
       "status": "PASS",
       "summary": "アテンションの使い分けを層ではなくプリフィルとデコードのフェーズへ移し、全トークンはスライディングウィンドウ、予測位置だけフルアテンションで処理することで、100万トークンのプリフィルを21.9倍速くしながら128Kの針探し検索をほぼ完璧に保つ統合モジュール。",
       "char_count": 130,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2026-2610.14074-one-model-multiple-compute-budgets-multi-ratio-conceptmoe-for-flexible-c.md",
+      "status": "PASS",
+      "summary": "トークンをコンセプトへ圧縮する比率を2・4・8と切り替えることで、1つの共有モデルがターンごとに異なる計算予算を提供し、別モデルへの切替で生じる履歴の再プリフィルを回避しながら精度と計算量のトレードオフを改善する方式。",
+      "char_count": 109,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -50517,6 +51426,15 @@
       "status": "PASS",
       "summary": "テンソル並列のオールリデュースを4ビット化し、注入される丸め誤差を二つの時間スケールのフィードバックで打ち消して蓄積を有界に抑えることで、精度をほぼ保ちながら通信を最大2.09倍高速化する方式。",
       "char_count": 97,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2026-2610.15139-when-dynamic-scaling-fails-a-scale-state-feedback-governs-recurrent-stat.md",
+      "status": "PASS",
+      "summary": "再帰状態の量子化が短い評価では安全に見えて長いデコードで崩れる現象を、曝露長という軸で測定し、動的スケーリングの破綻がスケールと状態のフィードバックであることを介入実験で示し、外れ値対策よりスケールの封じ込めが効くことを明らかにした分析研究。",
+      "char_count": 121,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -50549,6 +51467,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/99-other-inference-systems/2026-2610.16744-foveatree-information-density-trees-for-query-guided-visual-token-prunin.md",
+      "status": "PASS",
+      "summary": "動画LLMの視覚トークン枝刈りで、領域を潰したときの特徴歪みから作る四分木で圧縮しやすさを測る第1段と、注意スコアを木の祖先へ伝播させて位置バイアスに強くする第2段を組み合わせ、保持率30%で全モデル同等以上の精度とTFLOPs 53.2%削減を両立した学習不要の研究。",
+      "char_count": 135,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/99-other-inference-systems/2026-2610.18557-revisiting-cauchy-schwarz-norm-bounds-for-sdc-detection-in-llm-inference.md",
       "status": "PASS",
       "summary": "行列積出力のノルム上限だけでサイレントデータ破損を検出する方式を故障注入で再評価し、稠密モデルの線形層ではチェックサム方式の検出能力の99パーセントを検証費用87パーセント減で保ち、MoEルーターでは55パーセントに落ちることを示した研究。",
@@ -50567,6 +51494,33 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/99-other-inference-systems/2026-2610.19801-delta-tokenizer-reference-identical-tokenization-of-session-deltas-and-s.md",
+      "status": "PASS",
+      "summary": "セッションの差分だけを安定境界で接続して参照と完全一致させる増分トークナイズと、安全な切断位置でのチャンク並列符号化、チャンク単位スケジューリングを備えたCPUトークナイズ基盤。ターンの符号化を約40倍短縮し、SGLangの中央値TTFTを59%削減、P99 TTFTを最大23倍改善。",
+      "char_count": 143,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2026-2610.20303-spectrumquant-spectrum-alignment-for-llm-quantization.md",
+      "status": "PASS",
+      "summary": "共有スケール量子化で誤差最小となる分散均等化を原理として、活性値共分散の固有基底による整列とHadamard混合の合成で回転を閉形式に求めるPTQ。W4-A4-KV4で学習型回転と同等の精度を保ち、70BのキャリブレーションをSpinQuant比で時間1/21・メモリ1/9.8に削減。",
+      "char_count": 143,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2026-2610.20836-confidence-calibrated-inference-expansion-for-evaluator-guided-test-time.md",
+      "status": "PASS",
+      "summary": "評価器ガイド推論の各ステップで信頼・フォールバック・拡張を選ぶ3行動コントローラを、行動別に較正した信頼度と計算コストの明示価格付けで運用し、幅拡張で固定方策比の効用を維持・改善しながらオンライン計算量を約30%、改訂拡張で約16%削減したテスト時計算配分の研究。",
+      "char_count": 132,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/99-other-inference-systems/2026-2610.22026-augment-the-cache-replace-the-activation-a-2x2-study-of-internal-state-s.md",
       "status": "PASS",
       "summary": "エージェント間の内部状態共有は担い手と融合方法の組み合わせで決まり、KVキャッシュは増強、活性値は置換が正解という非対称な規則を、同一対照階段の2×2実験で示した研究。",
@@ -50580,6 +51534,24 @@
       "status": "PASS",
       "summary": "グラフ証拠の直列化順序最適化がNP困難であることを示し、証拠を再利用可能な潜在メモリとしてデコーダ注意へ注入し、テキストには少数の事実アンカーだけを残すことで、品質を上げながらTTFTを最大2.7倍高速化するグラフ型RAGの枠組みFuseRAG。",
       "char_count": 123,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2026-2610.22957-query-adaptive-recurrent-tokenization.md",
+      "status": "PASS",
+      "summary": "凍結した視覚特徴から、クエリ関連パッチの再構成が十分になるまでスロットを再帰的に追加する方式で、視覚トークンの内容と個数の両方を質問に適応させ、約29トークンで密な入力の精度の9割超を保つ視覚トークナイザ。",
+      "char_count": 103,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2026-2610.23324-catchup-depth-aware-re-admission-of-visual-tokens-for-efficient-large-vi.md",
+      "status": "PASS",
+      "summary": "視覚トークンの可逆ルーティングに、再入場トークンが飛ばした層の表現変化を近傍アンカーの遷移で近似する局所遷移補正を組み合わせ、予算64トークンで密モデルの性能92.17%保持と遅延8.0%削減、接地精度は全分割で最良を達成した学習不要のLVLM高速化。",
+      "char_count": 126,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -50612,6 +51584,33 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/99-other-inference-systems/2026-2610.26840-latcomm-reusable-context-compression-for-latent-communication-between-la.md",
+      "status": "PASS",
+      "summary": "文脈を質問なしで一度だけ固定サイズの潜在パケットへ圧縮し、別の凍結LLMがプロンプト依存のゲート付きクロスアテンションで質問ごとに読み分ける、再利用可能なLLM間の潜在通信インターフェース。",
+      "char_count": 95,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2026-2610.28537-beyond-4-bits-data-centric-post-training-quantization-and-recovery.md",
+      "status": "PASS",
+      "summary": "2ビット量子化でスカラー方式が崩壊する条件を系統的に調べ、ベクトルコードブック表現、タスク整合キャリブレーション、コードブックのみの蒸留回復を組み合わせることで、量子化認識学習の約半分の計算で精度を回復させる実践レシピを提示した研究。",
+      "char_count": 117,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2026-2610.28773-building-a-nested-ladder-for-llm-unstructured-post-training-pruning.md",
+      "status": "PASS",
+      "summary": "非構造化枝刈りの層別スパース率配分を、現在のモデルで実測した限界ダメージの小さい層から少しずつ確定していく増分方式で決め、予算間で正確に入れ子になるマスク列と、70%以上の高スパース率での頑健性を得る配分プロトコル。",
+      "char_count": 108,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/99-other-inference-systems/2026-2610.29545-pace-periodic-and-channel-aligned-encoding-of-four-bit-recurrent-states.md",
       "status": "PASS",
       "summary": "再帰状態の4ビット量子化で、丸めを毎トークンから8トークンに1回へ減らし、スケールグループを大きな成分が集まる列方向へそろえ、誤差を長く保つヘッドだけ8ビットにすることで、8ビット手法に約3分の2のメモリで迫る精度を出す方式。",
@@ -50635,6 +51634,15 @@
       "summary": "拡散言語モデルの制約付きデコードで、スタックとフィールド履歴を実行時パラメータとして残す遷移プログラムへスキーマをコンパイルし、プロパティの任意順序でも厳密な同時推論を可能にしてBFCL遅延を最大46.26倍削減する方式。",
       "char_count": 111,
       "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2026-2610.31667-direct-pass-k-optimization-for-thought-pruning-balancing-quality-and-div.md",
+      "status": "PASS",
+      "summary": "多数の推論候補を途中で絞る枝刈りで、品質重視と多様性重視の板挟みを、残した集合のpass@kそのものを目的関数にして解き、成否の相関を潜在ガウスモデルで学んで貪欲に選ぶことで、8モデルで既存の枝刈り手法を上回ったテスト時計算の削減手法。",
+      "char_count": 118,
+      "japanese_ratio": 0.954954954954955,
       "failures": [],
       "warnings": []
     },
@@ -51496,8 +52504,8 @@
   ],
   "coverage": {
     "mode": "changed_plus_rotation_merged",
-    "audited_today": 872,
-    "carried_forward": 4828,
-    "total": 5700
+    "audited_today": 937,
+    "carried_forward": 4875,
+    "total": 5812
   }
 }
