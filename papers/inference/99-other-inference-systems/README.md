@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（920本）
+## 自動生成の論文一覧（923本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -897,6 +897,10 @@
 - **2026-09 · [GroupMask: Layer-Adaptive Group-wise Sparsity for Semi-Structured LLM Pruning](2026-2609.33977-groupmask-layer-adaptive-group-wise-sparsity-for-semi-structured-llm-pru.md)**  
   実装：[✓](https://github.com/ZhengaoLi/GroupMask) ・ リポジトリ内被引用：0  
   グループ単位で保持・削除する半構造化スパース化で、全層の選択子をハイパーネットワークが生成し予算正則化と自己蒸留で学習させ、N:Mでは効かなかった層適応配分がグループ粒度では効くことを示した枝刈り手法。
+
+- **2026-09 · [FPGA-Based Softmax Approximation: Analytical Cost–Error Modeling and Pareto Optimization](2026-9d0289d947ef-fpga-based-softmax-approximation-analytical-cost-error-modeling-and-pare.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  FPGA向けソフトマックス近似について、LUT6単位のコストモデルと閉形式の誤差モデルを導出して設計空間を網羅探索し、固定最大値減算と二分割指数方式で精度と面積の最適な組合せを与え、単一レーン201 LUT6で先行実装比約49パーセントの資源削減を示した研究。
 
 - **2026-09 · [Forward-Free LLM Depth Pruning via Weight Redundancy](2026-2609.09883-forward-free-llm-depth-pruning-via-weight-redundancy.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -2324,6 +2328,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   DeCoRLは、長い推論手順を単一の大規模言語モデル（LLM）が順番に生成する代わりに、役割の異なる小さな推論モジュールへ分解して同時に実行し、出力を統合する枠組みである。著者はNVIDIA A100を使った10段階の推論問題で、逐次実行1,202ミリ秒に対してDeCoRLが316ミリ秒となり、約3.8倍高速化したと報告する。
 
+- **2025-11 · [DCP: Dual-Cue Pruning for Efficient Large Vision-Language Models](2025-77534b3e3410-dcp-dual-cue-pruning-for-efficient-large-vision-language-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  テキスト関連度（勾配重み付き注意）と画像構造重要度（深層自己注意）の二つの手がかりで視覚トークンを入力前に選ぶDCPは、保持率25%でも精度をほぼ維持し、LLaVA-1.5-7BでTTFTを1.97倍、NeXT-13Bで2.52倍高速化する。
+
 - **2025-10 · [Untangling Component Imbalance in Hybrid Linear Attention Conversion Methods](2025-2510.05901-untangling-component-imbalance-in-hybrid-linear-attention-conversion-met.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   事前学習済みTransformerの通常のsoftmax注意を線形注意（LA）へ置き換えれば、過去のキーと値を全トークン分保持せず、一定サイズの再帰状態へ集約できる。しかし注意機構を変更しただけでは元モデルの精度が下がるため、注意転写と追加微調整を行う。
@@ -2707,6 +2715,10 @@
 - **2025-07 · [Maximizing Prefix-Confidence at Test-Time Efficiently Improves Mathematical Reasoning](2025-2507.18122-maximizing-prefix-confidence-at-test-time-efficiently-improves-mathemati.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   完全な試行を何本も生成せず、32トークンの接頭辞の信頼度で有望な1本だけを完走させることで、多数決に近い精度を約6分の1の推論時間で得るテスト時スケーリングの研究。
+
+- **2025-07 · [Masks Can be Learned as an Alternative to Experts](2025-b63322b4dd0e-masks-can-be-learned-as-an-alternative-to-experts.md)**  
+  実装：[✓](https://github.com/lpyhdzx/Mixture-of-Masks) ・ リポジトリ内被引用：0  
+  密なLLMのFFNへ学習可能な二値マスクを導入し、L0正則化と漸進的疎化でエキスパートの役割分担（共有／固有／不使用）を自動獲得するMixture-of-Masksは、FFNの50%活性化で密モデルの性能の97%を保持し、均等分割のMoEficationを上回る。
 
 - **2025-07 · [GeLaCo: An Evolutionary Approach to Layer Compression](2025-2507.10059-gelaco-an-evolutionary-approach-to-layer-compression.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

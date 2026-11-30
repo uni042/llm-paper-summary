@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "2d25826cd99278cd45e862e3d1e7c9c729f7815c",
+  "base_commit": "fce53d5de021aba94f2143f91b896c8e49bf3d94",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -65,10 +65,12 @@
     "0000-67a90d0976d5-a-multi-engine-dataflow-for-moe-decoding-on-scratchpad-based-tensor-accelerators.json",
     "0000-682e6def443e-claro-controlled-attribute-driven-reasoning-optimization-for-efficient-chain-of-thought.json",
     "0000-685f90406825-l-earning-w-hat-m-atters-s-upervising-s-parse-a-ttention-r-outing-with-c-ausal-e-vidence-s-ets.json",
+    "0000-6a6ae8a10dbb-scaling-llm-inference-efficiently-with-optimized-sample-compute-allocation.json",
     "0000-6f8f63691373-hookmoe-a-learnable-performance-compensation-strategy-of-mixture-of-experts-for-llm-inference-acceleration.json",
     "0000-73146b754a26-firewall-routing-blocking-leads-to-better-hybrid-inference-for-llms.json",
     "0000-7375569eb00f-distributed-llm-serving-on-consumer-grade-gpus-by-reconciling-computation-and-communication.json",
     "0000-770e9fc7a26c-uva-dare-digital-academic-repository-swiftsnni-optimized-scheduling-for-secure-neural-network-inference-snni-on-multi-co.json",
+    "0000-77534b3e3410-dcp-dual-cue-pruning-for-efficient-large-vision-language-models.json",
     "0000-7a9744ef55e4-logits-based-block-pruning-with-affine-transformations-for-large-language-models.json",
     "0000-7c4a0355f923-task-aware-block-pruning-with-output-distribution-signals-for-large-language-models.json",
     "0000-812fc13a8ba3-adamix-adaptive-mixing-for-short-and-long-reasoning-adapters.json",
@@ -78,6 +80,7 @@
     "0000-89ae46e494cf-jw-svd-bridging-the-cross-modal-mismatch-in-post-training-mllm-compression.json",
     "0000-8ac901573970-d-fss-a-tten-d-ynamic-f-ine-grained-s-tructured-s-parse-a-ttention-m-echanism.json",
     "0000-9723e70ce878-flowhn-adaptive-token-routing-for-efficient-parallel-hybrid-networks.json",
+    "0000-9d0289d947ef-fpga-based-softmax-approximation-analytical-costerror-modeling-and-pareto-optimization.json",
     "0000-a1f72e13ea4b-c-hunk-llm-a-l-ightweight-p-luggable-f-rame-work-for-a-ccelerating-llm-s-i-nference.json",
     "0000-a46d04ddafae-accurate-and-efficient-fine-tuning-of-quantized-large-language-models-through-optimal-balance-in-adaptation.json",
     "0000-a4fadb2637c2-hisvd-principled-low-rank-approximation-of-llms-via-hierarchical-modeling-of-information-capacity-and-spectral-structure.json",
@@ -85,6 +88,7 @@
     "0000-a91e8d907724-t-ri-i-nfer-h-ybrid-d-isaggregated-s-cheduling-for-m-ultimodal-l-arge-l-anguage-m-odel-s-erving.json",
     "0000-a9c6d6258692-search-in-context-efficient-multi-hop-qa-over-long-contexts-via-monte-carlo-tree-search-with-dynamic-kv-retrieval.json",
     "0000-b388700aa349-pe-qat-parameter-efficient-quantization-aware-training-for-large-language-models.json",
+    "0000-b63322b4dd0e-masks-can-be-learned-as-an-alternative-to-experts.json",
     "0000-b91ae66e6514-lightmoe-task-aware-expert-availability-management-for-memory-efficient-moe-llm-inference.json",
     "0000-b9a679571edc-sca-selective-compression-attention-for-efficiently-extending-the-context-window-of-large-language-models.json",
     "0000-ba3a8b36c1eb-look-and-think-efficient-multimodal-reasoning-via-modality-decoupled-compression.json",
@@ -59157,6 +59161,69 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "DOI:10.18653/v1/2025.naacl-long.404": {
+      "order": [
+        "2026-11-30T05:59:17+00:00",
+        "0000-6a6ae8a10dbb-scaling-llm-inference-efficiently-with-optimized-sample-compute-allocation.json"
+      ],
+      "status": "blocked_quality",
+      "result": {
+        "schema_version": 1,
+        "artifact_type": "research",
+        "status": "blocked_quality",
+        "source_sha256": "38a60ad5ac5c1241539fa3375f2c401e94c1fc755ac61023f79e8e4fd5d9ad64",
+        "normalized_source_sha256": null,
+        "japanese_normalized": false,
+        "blocked_path": ".survey/import-inbox/blocked/research/0000-6a6ae8a10dbb-scaling-llm-inference-efficiently-with-optimized-sample-compute-allocation.md",
+        "canonical_id": "DOI:10.18653/v1/2025.naacl-long.404",
+        "worker_completed_at": "2026-11-30T14:50:00+09:00",
+        "worker_run_key": "muse-20261130-c1oa3-w1",
+        "quality_metrics": {
+          "quality_gate_version": "2026-10-07-v1",
+          "body_chars": 3002,
+          "body_paragraphs": 12,
+          "method_chars": 953,
+          "method_paragraphs": 3,
+          "evaluation_chars": 499,
+          "limitation_chars": 155,
+          "insufficiency_flags": [
+            "評価説明量 499 < 500"
+          ]
+        },
+        "failures": [
+          "説明不足トリガー: 評価説明量 499 < 500"
+        ],
+        "processed_at": "2026-11-30T05:59:17+00:00"
+      },
+      "return_count": 1
+    },
+    "DOI:10.18653/v1/2025.emnlp-main.1074": {
+      "order": [
+        "2026-11-30T06:00:33+00:00",
+        "0000-77534b3e3410-dcp-dual-cue-pruning-for-efficient-large-vision-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.1109/OJCAS.2026.3731578": {
+      "order": [
+        "2026-11-30T06:01:47+00:00",
+        "0000-9d0289d947ef-fpga-based-softmax-approximation-analytical-costerror-modeling-and-pareto-optimization.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.18653/v1/2025.acl-long.768": {
+      "order": [
+        "2026-11-30T06:03:01+00:00",
+        "0000-b63322b4dd0e-masks-can-be-learned-as-an-alternative-to-experts.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -74122,6 +74189,15 @@
     "doi:10.18653/v1/2026.findings-acl.994": [
       "papers/inference/19-inference-evaluation-benchmarking/2026-84e681c2c88f-x-router-decoupling-knowledge-and-reasoning-for-cost-effective-llm-infer.md",
       "papers/inference/19-inference-evaluation-benchmarking/2026-84e681c2c88f-x-router-decoupling-knowledge-and-reasoning-for-cost-effective-llm-infer.md"
+    ],
+    "doi:10.18653/v1/2025.emnlp-main.1074": [
+      "papers/inference/99-other-inference-systems/2025-77534b3e3410-dcp-dual-cue-pruning-for-efficient-large-vision-language-models.md"
+    ],
+    "doi:10.1109/ojcas.2026.3731578": [
+      "papers/inference/99-other-inference-systems/2026-9d0289d947ef-fpga-based-softmax-approximation-analytical-cost-error-modeling-and-pare.md"
+    ],
+    "doi:10.18653/v1/2025.acl-long.768": [
+      "papers/inference/99-other-inference-systems/2025-b63322b4dd0e-masks-can-be-learned-as-an-alternative-to-experts.md"
     ]
   }
 }

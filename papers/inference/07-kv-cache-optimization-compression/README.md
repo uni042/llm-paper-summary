@@ -16,7 +16,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 方向は異なるが、いずれも**KV cacheがdecode時のmemory容量やmemory bandwidthのボトルネックになることを直接緩和する**研究として扱う。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（745本）
+## 自動生成の論文一覧（746本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/07-kv-cache-optimization-compression/)
 
@@ -1854,6 +1854,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-07 · [FastTPS: An Optimized Method for LLM Token Phase for AI accelerators](2026-2607.11211-fasttps-an-optimized-method-for-llm-token-phase-for-ai-accelerators.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   トークン生成段階のKV連結を静的キャッシュへの直接書き込みで消し、注意とMLPを深く融合して演算強度を上げるデータフロー最適化。NPU実機で最大6.0倍の高速化と帯域利用率93パーセントを達成。
+
+- **2026-07 · [EOP-LLM: Energy Oriented Pruning for Large Language Models](2026-ba821ec03101-eop-llm-energy-oriented-pruning-for-large-language-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  推論エネルギーを実機較正した代理指標で見積り、トークン保持とFFN幅を双対変数で価格付けして系列ごとのエネルギー予算を守る動的枝刈りEOP-LLM。密実行の50%のエネルギーでも比較対象より大幅に低いパープレキシティと高い正解率を保った。
 
 - **2026-07 · [DynaCalKV: Key-Value Cache Compression via Head Grouping and Adaptive Rank Allocation](2026-2607.24331-dynacalkv-key-value-cache-compression-via-head-grouping-and-adaptive-rank-allocation.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
