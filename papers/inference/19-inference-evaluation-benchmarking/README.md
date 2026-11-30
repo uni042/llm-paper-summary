@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（307本）
+## 自動生成の論文一覧（309本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -374,6 +374,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   54実測点と校正シミュレータで推論最適化の組合せを品質・遅延・費用の同一Pareto面へ置き、制約別の支配構成を示す。
 
+- **2026-09 · [Task-Oriented Visual Feature Compression via Residual Vector Quantization for Device-Edge Multimodal Inference](2026-2609.37090-task-oriented-visual-feature-compression-via-residual-vector-quantizatio.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  デバイス・エッジ協調推論で送る視覚特徴を、クエリ関連度で偏らせたクラスタリング集約と残差ベクトル量子化で1特徴98ビットの索引列へ圧縮し、量子化誤差補償で品質を回復することで、先行TOFCの半分以下のペイロードで同等のタスク性能を保つ特徴圧縮。
+
 - **2026-09 · [STAR-Pro: Stage-Wise Token Adaptive Reduction with Progressive Refinement for Efficient Large Vision-Language Models](2026-2609.05916-star-pro-stage-wise-token-adaptive-reduction-with-progressive-refinement.md)**  
   実装：[✓](https://github.com/EasonAI-5589/starpro) ・ リポジトリ内被引用：0  
   融合前はピボット付きQRで特徴被覆を保つ候補プールを作り、デコーダ内では深さで変わる注意に合わせて段階的に絞る2段階の視覚トークン削減で、90.5パーセント削減でも性能の92.7パーセント保持と2.24倍高速化を両立した。
@@ -389,6 +393,10 @@
 - **2026-09 · [Separating Stream Stability from Long-Term Recall in Language Models](2026-2609.07282-stream-stability-long-term-recall-threeh.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   長時間生成の安定性・過去情報への因果アクセス・タスク効用をThreeHの3到達距離へ分離し、注意シンクの安定生成を長期記憶と誤認しない評価契約を示す。
+
+- **2026-09 · [Reliable Parallel Decoding in Masked Diffusion Language Models](2026-2609.36452-reliable-parallel-decoding-in-masked-diffusion-language-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  マスク拡散言語モデルの並列デコードで、層方向に安定した予測だけを候補にし、上流の未解決位置の累積エントロピーが予算を超える候補の確定を遅らせることで、固定ブロック順序なしに精度を保ちながら最高スループットを出す学習不要の確定規則。
 
 - **2026-09 · [PrefixBench-H100: Characterizing Prefix Reuse and Time-to-First-Token in H100 LLM Serving](2026-2609.19657-prefixbench-h100-prefix-reuse-ttft.md)**  
   実装：[✓](https://doi.org/10.5281/zenodo.21725505) ・ リポジトリ内被引用：0  

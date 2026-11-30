@@ -35,10 +35,15 @@
   "selection_reason": "Blackwell世代GPUでFlashAttention-4が露呈させた特殊関数ユニットのボトルネックに対し、sigmoidやtanh、SiLUを短い多項式プログラムで置換して注意やSwiGLUの消費カーネル内で高速化しGB200上の統合タスクで実測した、LLM推論カーネルへの直接の貢献である。",
   "semantic_scholar_id": "d47aac19ee693d4cedc6f63d7058499b2700a9a4",
   "source_url": "https://arxiv.org/abs/2610.00049",
-  "status": "ready",
+  "status": "superseded",
   "title": "Fast Polynomial Transcendentals for LLMs",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-11-30T00:17:40+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/09-kernel-runtime-compilation/2026-2610.00049-fast-polynomial-transcendentals-for-llms.md",
+  "represented_canonical_id": "arXiv:2610.00049",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

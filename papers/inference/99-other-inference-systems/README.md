@@ -416,6 +416,10 @@
   実装：[✓](https://github.com/safal312/on-the-limits-of-layer-pruning) ・ リポジトリ内被引用：1  
   本研究は大規模言語モデルの層を丸ごと削る深さ方向の枝刈り（層 枝刈り）が、分類課題と生成型推論課題で異なる品質低下を起こす原因を調べる。主な実験では、層の約25%を除去し、元モデルが生成した回答を教師にして再学習する。
 
+- **2026-02 · [NLI: Non-uniform Linear Interpolation Approximation of Nonlinear Operators](2026-2602.02988-nli-non-uniform-linear-interpolation-approximation-of-nonlinear-operator.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  非線形関数の区間分割を動的計画法で最適化した非一様線形補間の参照表と、二段アドレス変換の専用ユニットで、精度をほぼ落とさず非線形演算を四倍超効率化する方式。
+
 - **2026-02 · [Neural Attention Search Linear: Towards Adaptive Token-Level Hybrid Attention Models](2026-2602.03681-neural-attention-search-linear-towards-adaptive-token-level-hybrid-atten.md)**  
   実装：[✓](https://github.com/automl/NeuralAttentionSearchLinear) ・ リポジトリ内被引用：1  
   NAtS-L（Neural 注意機構 Search Linear）は、従来の「ある層はソフトマックス注意、別の層は線形注意」という固定的な混成構成を、同じ層の中で入力トークン塊ごとに注意演算を選択する構成へ拡張した研究である。
@@ -1646,10 +1650,6 @@
   実装：✓ ・ リポジトリ内被引用：0  
   モデルを複数トラックへ分けてGPUごとに独立実行し、一定層ごとにだけ同期することで同期回数を最大16倍減らし、30Bモデルで最初のトークンまでの時間を15から30パーセント短縮するアーキテクチャ。
 
-- **2026-02 · [NLI: Non-uniform Linear Interpolation Approximation of Nonlinear Operators](2026-2602.02988-nli-non-uniform-linear-interpolation-approximation-of-nonlinear-operator.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  非線形関数の区間分割を動的計画法で最適化した非一様線形補間の参照表と、二段アドレス変換の専用ユニットで、精度をほぼ落とさず非線形演算を四倍超効率化する方式。
-
 - **2026-02 · [Neural Paging: Learning Context Management Policies for Turing-Complete Agents](2026-2603.02228-neural-paging-learning-context-management-policies-for-turing-complete-a.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   コンテキスト管理をページング問題として定式化し、推論本体から切り離した学習型コントローラと感度の頑健性 bound を提案する理論論文で、検証は合成トレースに限られる。
@@ -2867,7 +2867,7 @@
   混合専門家（Mixture-of-Experts; MoE）は総パラメータを増やしながら、各トークンで一部専門家だけを実行することで、密 モデルより計算量を抑えられる。
 
 - **2024-02 · [Massive Activations in Large Language Models](2024-2402.17762-massive-activations-in-large-language-models.md)**  
-  実装：[✓](https://github.com/locuslab/massive-activations) ・ リポジトリ内被引用：75  
+  実装：[✓](https://github.com/locuslab/massive-activations) ・ リポジトリ内被引用：76  
   著者らは入力を変えたときの値の変動と、推論中に値を直接置換する介入実験から、巨大活性値が単なる数値的不安定さではなく、自己注意（self-注意機構）へ一定の加算成分を供給する暗黙のバイアス（implicit bias）として働くと結論付ける。
 
 - **2024-07 · [Learning to (Learn at Test Time): RNNs with Expressive Hidden States](2024-2407.04620-learning-to-learn-at-test-time-rnns-with-expressive-hidden-states.md)**  
@@ -3551,7 +3551,7 @@
   GPipeは、単一のGPUやTPUに収まらないニューラルネットワークを、層の連続区間ごとに複数の装置へ分割して学習する方式である。実際に学習した557百万パラメータのAmoebaNetはImageNet-2012の上位1件正解率84.4%、60億パラメータ・128層の多言語Transformerは102言語対で個別の二言語モデルを上回った。
 
 - **2018-06 · [PipeDream: Generalized Pipeline Parallelism for DNN Training](2018-1806.03377-pipedream-generalized-pipeline-parallelism-for-dnn-training.md)**  
-  実装：✓ ・ リポジトリ内被引用：98  
+  実装：✓ ・ リポジトリ内被引用：99  
   DNNの連続層を複数GPUへ割り当て、異なるミニバッチの順伝播と逆伝播を交互に重ねる。層の計算・通信費用を測って段を自動分割し、順伝播時の重み版を逆伝播まで保持することで非同期実行の整合性を保つ。
 
 - **2018-02 · [Horovod: fast and easy distributed deep learning in TensorFlow](2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md)**  

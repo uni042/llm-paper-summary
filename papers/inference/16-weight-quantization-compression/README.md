@@ -25,7 +25,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（410本）
+## 自動生成の論文一覧（411本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/16-weight-quantization-compression/)
 
@@ -467,6 +467,10 @@
 - **2026-09 · [Softmax Reparameterization for Output-Head Quantization](2026-2609.31291-softmax-reparameterization-for-output-head-quantization.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   全精度では予測が変わらない出力ヘッドの同値な表し方の中から、量子化後の分布のずれが最小になるものを検証KLで選ぶ再パラメータ化で、歪みの大きいヘッドのKLを最大93パーセント減らした。
+
+- **2026-09 · [ShamAN-Q: Shampoo Augmented NanoQuant for Sub-1-bit LLM Weights](2026-2609.38521-shaman-q-shampoo-augmented-nanoquant-for-sub-1-bit-llm-weights.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  サブ1ビット量子化NanoQuantの対角再構成幾何を、Fisher情報のKronecker当てはめによる密な曲率計量へ置き換え、統計の測り直しとランク再配分を加えて、同じ総ビット数・同じデプロイ形式のままパープレキシティを下げる学習後量子化。
 
 - **2026-09 · [Security-Enhanced Seed-Based Weight Quantization for Large Language Models](2026-2609.38477-security-enhanced-seed-based-weight-quantization-for-large-language-mode.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1563,7 +1567,7 @@
   量子化では、1パラメータ当たりのビット数を下げるほど同じ重みメモリへ大きなモデルを置ける。
 
 - **2023-09 · [PB-LLM: Partially Binarized Large Language Models](2023-2310.00034-pb-llm-partially-binarized-large-language-models.md)**  
-  実装：[✓](https://github.com/hahnyuan/BinaryLLM) ・ リポジトリ内被引用：64  
+  実装：[✓](https://github.com/hahnyuan/BinaryLLM) ・ リポジトリ内被引用：65  
   重みを一律1ビット化するのではなく、ヘッセ行列で選んだ少数の顕著重みを高精度で残し、それ以外だけを±1へ二値化する。LLaMA-7Bでは顕著重み30%を残す量子化対応学習版が7つのゼロショット常識推論で平均66.9を達成し、10%まで減らしても60.6を保つ。
 
 - **2023-06 · [OliVe: Accelerating Large Language Models via Hardware-friendly Outlier-Victim Pair Quantization](2023-olive-accelerating-large-language-models-via-hardware-friendly-outlier-victim-pair-quantization.md)**  

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "d0949a795d868bfeef983e8f48130c740f3aebd0",
+  "base_commit": "3937b9ad3b117ee7ae5f967e620f0b98ce71ccca",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -1338,6 +1338,7 @@
     "2026-2609.33477-just-let-linear-states-forget-the-distant-past-prefix-caching-via-suffix-replay-for-hybrid-llms.json",
     "2026-2609.33503-relaxkv-recomputation-guided-by-the-query-with-sparse-context-attention-for-efficient-kv-cache-reuse.json",
     "2026-2609.33977-groupmask-layer-adaptive-group-wise-sparsity-for-semi-structured-llm-pruning.json",
+    "2026-2609.34045-kafila-serving-large-language-models-on-a-trusted-set-of-heterogeneous-commodity-machines.json",
     "2026-2609.34054-precache-efficient-kv-cache-sharing-for-multi-lora-agents-via-low-rank-precomputation-and-neutral-reconstruction.json",
     "2026-2609.34259-quantaspike-short-window-spike-driven-quantization-for-large-language-models.json",
     "2026-2609.34319-text-vision-synergistic-token-caching-a-training-free-framework-for-efficient-vision-language-action-inference.json",
@@ -1355,10 +1356,12 @@
     "2026-2609.35579-output-aware-residual-stream-pruning-for-large-language-models.json",
     "2026-2609.35817-less-uniform-discrete-diffusion-is-more-powerful-and-scalable.json",
     "2026-2609.36202-fastguide-accelerating-reward-guidance-for-diffusion-large-language-models.json",
+    "2026-2609.36452-reliable-parallel-decoding-in-masked-diffusion-language-models.json",
     "2026-2609.36860-ironllm-forging-compact-edge-native-language-models-for-real-time-embodied-intelligence.json",
     "2026-2609.36954-purlin-separating-orchestration-from-the-datapath-of-collectives.json",
     "2026-2609.37042-gleanvid-complementary-token-selection-for-efficient-video-large-language-models.json",
     "2026-2609.37062-vskipper-translating-dynamic-layer-skipping-into-llm-serving-gains.json",
+    "2026-2609.37090-task-oriented-visual-feature-compression-via-residual-vector-quantization-for-device-edge-multimodal-inference.json",
     "2026-2609.37345-when-to-retrieve-when-to-stay-uncertainty-aware-temporal-evidence-allocation-for-streaming-video-llms.json",
     "2026-2609.37362-pretrain-once-route-anywhere-towards-a-foundation-model-for-llm-routing.json",
     "2026-2609.37538-avsg-accelerated-vectorized-sparse-gather-for-efficient-kv-cache-offload-in-sparse-attention-llm-serving.json",
@@ -1369,6 +1372,7 @@
     "2026-2609.38121-wush-kv-kv-cache-quantization-with-data-adaptive-transforms.json",
     "2026-2609.38166-leapquant-efficient-linear-attention-with-accurate-recurrent-state-quantization.json",
     "2026-2609.38386-decode-latency-feedback-prefill-a-model-free-controller-and-its-generalization-limits.json",
+    "2026-2609.38521-shaman-q-shampoo-augmented-nanoquant-for-sub-1-bit-llm-weights.json",
     "2026-2609.38997-settle-learning-when-to-stop-reasoning.json",
     "2026-2609.39138-mose-mode-switching-expander-for-mixed-llm-training-and-inference.json",
     "2026-2609.39185-low-discrepancy-dither-for-quantized-recurrent-state-caches.json",
@@ -1380,6 +1384,7 @@
     "2026-2609.40093-efficient-expert-parallel-communication-on-pcie-connected-consumer-gpus.json",
     "2026-2609.40127-learning-functional-subspaces-for-neural-network-compression.json",
     "2026-2609.40247-herschel-continuous-optimization-of-production-llm-inference-through-on-demand-profiling.json",
+    "2026-2610.00049-fast-polynomial-transcendentals-for-llms.json",
     "2026-2610.00267-therme-predictive-management-of-shared-thermal-headroom-for-sustained-llm-inference-on-thermally-constrained-edge-socs.json",
     "2026-2610.00497-gumbel-straight-flow-distilling-autoregressive-models-into-one-step-flow-maps.json",
     "2026-2610.00671-megaflux-skew-resilient-moe-megakernels-via-pipelined-expert-replication.json",
@@ -57875,6 +57880,51 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2609.34045": {
+      "order": [
+        "2026-11-30T00:12:08+00:00",
+        "2026-2609.34045-kafila-serving-large-language-models-on-a-trusted-set-of-heterogeneous-commodity-machines.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2609.36452": {
+      "order": [
+        "2026-11-30T00:13:07+00:00",
+        "2026-2609.36452-reliable-parallel-decoding-in-masked-diffusion-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2609.37090": {
+      "order": [
+        "2026-11-30T00:14:06+00:00",
+        "2026-2609.37090-task-oriented-visual-feature-compression-via-residual-vector-quantization-for-device-edge-multimodal-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2609.38521": {
+      "order": [
+        "2026-11-30T00:15:05+00:00",
+        "2026-2609.38521-shaman-q-shampoo-augmented-nanoquant-for-sub-1-bit-llm-weights.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.00049": {
+      "order": [
+        "2026-11-30T00:16:03+00:00",
+        "2026-2610.00049-fast-polynomial-transcendentals-for-llms.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -72476,6 +72526,21 @@
     "arxiv:2609.30413": [
       "papers/inference/08-edge-on-device-llm-systems/2026-2609.30413-communication-aware-model-distributed-inference-via-latent-representatio.md",
       "papers/inference/08-edge-on-device-llm-systems/2026-2609.30413-communication-aware-model-distributed-inference-via-latent-representatio.md"
+    ],
+    "arxiv:2609.34045": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2609.34045-kafila-serving-large-language-models-on-a-trusted-set-of-heterogeneous-c.md"
+    ],
+    "arxiv:2609.36452": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2609.36452-reliable-parallel-decoding-in-masked-diffusion-language-models.md"
+    ],
+    "arxiv:2609.37090": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2609.37090-task-oriented-visual-feature-compression-via-residual-vector-quantizatio.md"
+    ],
+    "arxiv:2609.38521": [
+      "papers/inference/16-weight-quantization-compression/2026-2609.38521-shaman-q-shampoo-augmented-nanoquant-for-sub-1-bit-llm-weights.md"
+    ],
+    "arxiv:2610.00049": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2610.00049-fast-polynomial-transcendentals-for-llms.md"
     ]
   }
 }

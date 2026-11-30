@@ -3,7 +3,7 @@
 複数requestを複数GPU / nodeで処理するLLM servingについて、request順、batch、prefill / decodeのGPU配分、KV再利用・転送、request移動などを調整し、latencyとresource効率を改善する研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（707本）
+## 自動生成の論文一覧（708本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/11-llm-serving-scheduling-disaggregation/)
 
@@ -1085,6 +1085,10 @@
 - **2026-09 · [Latency-Aware Orchestration for Multi-Agent LLM Workflows on Heterogeneous GPUs](2026-2609.03335-latency-aware-multi-agent-orchestration-heterogeneous-gpus.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   依存するエージェント処理グラフから近接後続を先読みし、モデルの常駐・読込・解放と異種GPU配置・実行順を共同で決めて、モデル待ちと不要なGPU占有を減らす。
+
+- **2026-09 · [Kafila: Serving Large Language Models on a Trusted Set of Heterogeneous Commodity Machines](2026-2609.34045-kafila-serving-large-language-models-on-a-trusted-set-of-heterogeneous-c.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  信頼済みマシンだけの有界グループで、NAT越えにリングを組み、各デバイスの実測メモリ帯域に基づくコストモデルでパイプラインブロック分割とヘッド配置を厳密に決めることで、最遅ステージを均等分割比最大5.2倍短くする消費者向けマシン群のLLMサービング。
 
 - **2026-09 · [HoneyRoute: Honeypot-Model Routing for Adversarial LLM Serving](2026-2609.08306-honeyroute-adversarial-llm-serving-routing.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
