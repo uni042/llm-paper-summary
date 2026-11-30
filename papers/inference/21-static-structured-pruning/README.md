@@ -299,6 +299,10 @@
   実装：[✓](https://github.com/Lucius-lsr/NutePrune) ・ リポジトリ内被引用：2  
   無傷のモデル1個にマスクとLoRAを取り替えて多数の教師を演じさせることで、メモリ追加なしに漸進的蒸留を構造化プルーニングへ適用したNutePruneの研究。教師と生徒のスパース率の差を一定に保ち、能力差による蒸留の難化を抑える。
 
+- **2024-03 · [Toward Adaptive Large Language Models Structured Pruning via Hybrid-grained Weight Importance Assessment](2024-2403.10799-toward-adaptive-large-language-models-structured-pruning-via-hybrid-grai.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  粗い粒度と細かい粒度のテイラー重要度推定を層の役割に応じて適応的に融合する構造化枝刈りで、LLaMA-7Bを20パーセント削っても単一粒度方式より平均正解率を保ち、遅延を約1.82倍速くする。
+
 - **2024-12 · [Extracting Interpretable Task-Specific Circuits from Large Language Models for Faster Inference](2024-2412.15750-extracting-interpretable-task-specific-circuits-from-large-language-mode.md)**  
   実装：[✓](https://github.com/jgcarrasco/circuit-extraction) ・ リポジトリ内被引用：0  
   注意ヘッドと多層パーセプトロンをKLダイバージェンスの増分で判定して実際に除去し、タスク専用の小さく高速な部分モデルを抽出する枝刈り手法。
@@ -326,10 +330,6 @@
 - **2024-05 · [OpenBA-V2: Reaching 77.3% High Compression Ratio with Fast Multi-Stage Pruning](2024-2405.05957-openba-v2-reaching-77-3-high-compression-ratio-with-fast-multi-stage-pru.md)**  
   実装：[✓](https://github.com/OpenNLG/OpenBA-v2) ・ リポジトリ内被引用：0  
   OpenBA-V2は、中国語・英語を中心に学習したencoder-decoder型のOpenBA（15Bパラメータ）を、3.4Bへ縮小するための多段階圧縮・継続事前学習の研究である。元モデルから約77.3%のパラメータを削除しながら、層単位、行列の幅方向、語彙埋め込みという異なる削減対象を順番に処理する。
-
-- **2024-03 · [Toward Adaptive Large Language Models Structured Pruning via Hybrid-grained Weight Importance Assessment](2024-2403.10799-toward-adaptive-large-language-models-structured-pruning-via-hybrid-grai.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  粗い粒度と細かい粒度のテイラー重要度推定を層の役割に応じて適応的に融合する構造化枝刈りで、LLaMA-7Bを20パーセント削っても単一粒度方式より平均正解率を保ち、遅延を約1.82倍速くする。
 
 ### 4年前（2023-01〜2023-12）
 
