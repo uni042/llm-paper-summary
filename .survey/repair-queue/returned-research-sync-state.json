@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "0a2a9b6f89f7f2a54f96bf698550a1d1ac4ac316",
+  "base_commit": "46ffac9fa5ffbcd0f8911ee0cdcb9e9c82771f48",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -1090,6 +1090,7 @@
     "2026-2607.04302-hifa4-training-free-4-bit-flashattention-on-ascend-hif4-npus-for-llm-inference.json",
     "2026-2607.04371-nemotron-labs-3-puzzle-75b-a9b-compressing-hybrid-moe-llms.json",
     "2026-2607.04443-wan-streamer-v0-2-higher-resolution-same-latency.json",
+    "2026-2607.04593-torino-token-reduction-via-interpretable-concept-overlap-in-vision-language-models.json",
     "2026-2607.04668-elastic-gang-per-token-membership-change-for-a-hard-barriered-llm-inference-gang-co-scheduled-with-os-processes.json",
     "2026-2607.04676-spccl-a-sparsity-aware-collective-communication-library-for-gpu-platform.json",
     "2026-2607.05475-is-your-npu-ready-for-llms-dissecting-the-hidden-efficiency-bottlenecks-in-mobile-llm-inference.json",
@@ -1098,6 +1099,7 @@
     "2026-2607.07046-voltron-enabling-elastic-multi-device-execution-of-llm-inference-for-empowered-edge-intelligence.json",
     "2026-2607.07706-the-key-to-going-linear-analysis-driven-transformer-linearization.json",
     "2026-2607.07724-uncertainty-gated-selection-for-block-sparse-attention.json",
+    "2026-2607.08027-structured-pruning-of-large-language-models-via-power-transformation-and-sign-preserving-score-aggregation-with-adaptive.json",
     "2026-2607.08029-rethinking-small-vlm-quantization-from-component-wise-analysis-to-hardware-aware.json",
     "2026-2607.08116-mores-mobile-reasoning-as-a-service-via-distributed-llm-inference-time-scaling.json",
     "2026-2607.08779-signed-symmetric-quantization-for-few-bit-integers.json",
@@ -1109,8 +1111,11 @@
     "2026-2607.11089-os-pruner-pruning-chains-of-thought-of-reasoning-models-via-optimal-stopping.json",
     "2026-2607.11211-fasttps-an-optimized-method-for-llm-token-phase-for-ai-accelerators.json",
     "2026-2607.11368-decomposing-runtime-kernel-and-quantization-speedups-via-a-matched-fp16-intermediate-a-hardware-conditioned-case-study-o.json",
+    "2026-2607.11951-grid-grammar-railed-decoding-for-enterprise-sql-generation.json",
     "2026-2607.12161-token-reduction-is-not-cost-reduction.json",
     "2026-2607.12266-saturation-makes-quantization-error-additive-a-coverage-model-with-a-certificate.json",
+    "2026-2607.12756-visco-leveraging-large-language-models-as-intrinsic-encoders-for-visual-token-compression.json",
+    "2026-2607.13649-cimera-compute-in-interconnect-and-memory-with-reconfigurable-precision-for-llm-inference.json",
     "2026-2607.14327-prem-learning-what-to-preserve-and-when-to-refresh-for-context-compression.json",
     "2026-2607.14427-per-token-fixed-point-convergence-in-depth-recurrent-transformers.json",
     "2026-2607.14557-seeing-the-end-at-step-zero-accelerating-diffusion-mllms-via-mlp-sparsity-aware-truncation.json",
@@ -58347,6 +58352,132 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2607.04593": {
+      "order": [
+        "2026-11-30T03:47:09+00:00",
+        "2026-2607.04593-torino-token-reduction-via-interpretable-concept-overlap-in-vision-language-models.json"
+      ],
+      "status": "blocked_quality",
+      "result": {
+        "schema_version": 1,
+        "artifact_type": "research",
+        "status": "blocked_quality",
+        "source_sha256": "e869ba820ca15e52453c541aee1ee8ff7b86ff6c035aa5c909d6d2dc32abcf5a",
+        "normalized_source_sha256": null,
+        "japanese_normalized": false,
+        "blocked_path": ".survey/import-inbox/blocked/research/2026-2607.04593-torino-token-reduction-via-interpretable-concept-overlap-in-vision-language-models.md",
+        "canonical_id": "arXiv:2607.04593",
+        "worker_completed_at": "2026-11-30T13:00:00+09:00",
+        "worker_run_key": "muse-20261130-c1b1-w4",
+        "quality_metrics": {
+          "quality_gate_version": "2026-10-07-v1",
+          "body_chars": 4193,
+          "body_paragraphs": 17,
+          "method_chars": 1259,
+          "method_paragraphs": 4,
+          "evaluation_chars": 472,
+          "limitation_chars": 251,
+          "insufficiency_flags": [
+            "評価説明量 472 < 500"
+          ]
+        },
+        "failures": [
+          "説明不足トリガー: 評価説明量 472 < 500"
+        ],
+        "processed_at": "2026-11-30T03:47:09+00:00"
+      },
+      "return_count": 1
+    },
+    "arXiv:2607.08027": {
+      "order": [
+        "2026-11-30T03:48:36+00:00",
+        "2026-2607.08027-structured-pruning-of-large-language-models-via-power-transformation-and-sign-preserving-score-aggregation-with-adaptive.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2607.11951": {
+      "order": [
+        "2026-11-30T03:48:39+00:00",
+        "2026-2607.11951-grid-grammar-railed-decoding-for-enterprise-sql-generation.json"
+      ],
+      "status": "blocked_quality",
+      "result": {
+        "schema_version": 1,
+        "artifact_type": "research",
+        "status": "blocked_quality",
+        "source_sha256": "fea584c3992b6d144b5998f0e6aa9a4e4838b4ea4705668034527bad78d30ccd",
+        "normalized_source_sha256": null,
+        "japanese_normalized": false,
+        "blocked_path": ".survey/import-inbox/blocked/research/2026-2607.11951-grid-grammar-railed-decoding-for-enterprise-sql-generation.md",
+        "canonical_id": "arXiv:2607.11951",
+        "worker_completed_at": "2026-11-30T12:50:00+09:00",
+        "worker_run_key": "muse-20261130-c1b1-w4",
+        "quality_metrics": {
+          "quality_gate_version": "2026-10-07-v1",
+          "body_chars": 4807,
+          "body_paragraphs": 17,
+          "method_chars": 1451,
+          "method_paragraphs": 4,
+          "evaluation_chars": 497,
+          "limitation_chars": 341,
+          "insufficiency_flags": [
+            "評価説明量 497 < 500"
+          ]
+        },
+        "failures": [
+          "説明不足トリガー: 評価説明量 497 < 500"
+        ],
+        "processed_at": "2026-11-30T03:48:39+00:00"
+      },
+      "return_count": 1
+    },
+    "arXiv:2607.12756": {
+      "order": [
+        "2026-11-30T03:48:42+00:00",
+        "2026-2607.12756-visco-leveraging-large-language-models-as-intrinsic-encoders-for-visual-token-compression.json"
+      ],
+      "status": "blocked_quality",
+      "result": {
+        "schema_version": 1,
+        "artifact_type": "research",
+        "status": "blocked_quality",
+        "source_sha256": "0bb13106f361688d30003383a56db1d4a313baeedad47a6d7be7adbe5c5234bc",
+        "normalized_source_sha256": null,
+        "japanese_normalized": false,
+        "blocked_path": ".survey/import-inbox/blocked/research/2026-2607.12756-visco-leveraging-large-language-models-as-intrinsic-encoders-for-visual-token-compression.md",
+        "canonical_id": "arXiv:2607.12756",
+        "worker_completed_at": "2026-11-30T12:40:00+09:00",
+        "worker_run_key": "muse-20261130-c1b1-w4",
+        "quality_metrics": {
+          "quality_gate_version": "2026-10-07-v1",
+          "body_chars": 3822,
+          "body_paragraphs": 18,
+          "method_chars": 1134,
+          "method_paragraphs": 4,
+          "evaluation_chars": 468,
+          "limitation_chars": 208,
+          "insufficiency_flags": [
+            "評価説明量 468 < 500"
+          ]
+        },
+        "failures": [
+          "説明不足トリガー: 評価説明量 468 < 500"
+        ],
+        "processed_at": "2026-11-30T03:48:42+00:00"
+      },
+      "return_count": 1
+    },
+    "arXiv:2607.13649": {
+      "order": [
+        "2026-11-30T03:50:09+00:00",
+        "2026-2607.13649-cimera-compute-in-interconnect-and-memory-with-reconfigurable-precision-for-llm-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -73136,6 +73267,12 @@
     "arxiv:2608.03649": [
       "papers/inference/99-other-inference-systems/2026-2608.03649-when-do-fewer-visual-tokens-accelerate-multimodal-inference-a-break-even.md",
       "papers/inference/99-other-inference-systems/2026-2608.03649-when-do-fewer-visual-tokens-accelerate-multimodal-inference-a-break-even.md"
+    ],
+    "arxiv:2607.08027": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2607.08027-structured-pruning-of-large-language-models-via-power-transformation-and.md"
+    ],
+    "arxiv:2607.13649": [
+      "papers/inference/15-inference-simulation-emulation/2026-2607.13649-cimera-compute-in-interconnect-and-memory-with-reconfigurable-precision-.md"
     ]
   }
 }

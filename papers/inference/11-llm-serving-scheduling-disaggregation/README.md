@@ -3,7 +3,7 @@
 複数requestを複数GPU / nodeで処理するLLM servingについて、request順、batch、prefill / decodeのGPU配分、KV再利用・転送、request移動などを調整し、latencyとresource効率を改善する研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（709本）
+## 自動生成の論文一覧（710本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/11-llm-serving-scheduling-disaggregation/)
 
@@ -1261,6 +1261,10 @@
 - **2026-07 · [Wan-Streamer v0.2: Higher Resolution, Same Latency](2026-2607.04443-wan-streamer-v0-2-higher-resolution-same-latency.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   対話映像の解像度を192かける336から640かける368へ上げながら、シンカーを単一GPUに残し映像潜在生成だけをUlysses型文脈並列の複数GPUパフォーマーへ移すことで、モデル側遅延約200ミリ秒を保つストリーミング音声映像モデルの改版。
+
+- **2026-07 · [Structured Pruning of Large Language Models via Power Transformation and Sign-Preserving Score Aggregation with Adaptive Feature Retention](2026-2607.08027-structured-pruning-of-large-language-models-via-power-transformation-and.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  AFRの重みスコアをニューロンへ集約する際の分布ずれ、符号喪失、外れ値を3つの補正で直す構造化枝刈りは、単純平均を最大21.27ポイント上回り、50%枝刈りで1.57倍の実測高速化を達成した。
 
 - **2026-07 · [SpecBox: Speculative Sandbox Scheduling for Efficient LLM Agent Serving](2026-2607.23933-specbox-speculative-sandbox-scheduling-agent-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
