@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "66610ae836cace13d386da07fe98b09b8afabd6d",
+  "base_commit": "e49e6a2a1c52359f432620cd71af4de610ec38d2",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -2169,6 +2169,7 @@
     "2026-2611.33111-draft-calibration-for-speculative-decoding-accelerating-llm-serving-by-matching-draft-and-target-distributions.json",
     "2026-2611.33542-rankcast-phase-aware-rank-balancing-in-moe-serving.json",
     "2026-2611.33625-state-space-attention-learning-context-dependent-memory-retention.json",
+    "2026-2611.33679-faster-and-better-query-fbq-learning-future-position-probes-from-the-first-generated-token.json",
     "2026-2611.33691-l2c2-enhancing-large-scale-chiplets-for-agent-long-context-llm-inference-with-sparse-and-distributed-attention.json",
     "2026-2611.33751-vapor-improving-multimodal-reasoning-with-sparse-visual-updates.json",
     "2026-2611.33896-looped-models-are-fast-multi-token-predictors.json",
@@ -2207,6 +2208,7 @@
     "2026-7eea80f9c804-bros-efficient-llm-serving-on-hybrid-real-time-and-best-effort-requests.json",
     "2026-803a421d69c6-equip-equivariant-preserving-in-place-updates-for-efficient-token-pruning.json",
     "2026-821af81d8bc3-iroknight-ownership-preserving-neural-acceleration-for-inference-serving.json",
+    "2026-8956725de122-vlm-ptq-efficient-post-training-quantization-for-large-vision-language-models.json",
     "2026-89a53a9cb4d9-adaptive-voco-complexity-aware-visual-token-compression-for-vision-language-models.json",
     "2026-8d428e79f81e-hardware-characterization-of-diffusion-vs-autoregressive-language-model-inference-compute-vs-memory-bottlenecks.json",
     "2026-93feb35fa88e-energy-efficient-and-dequantization-free-quantization-of-llms-a-spiking-neural-network-approach-to-salient-value-mitigat.json",
@@ -2216,6 +2218,7 @@
     "2026-a2b6831ca639-gcpt-gradient-aware-clustering-method-for-efficient-post-training-quantization-in-large-neural-networks.json",
     "2026-acb7a0c83c9d-efficient-low-precision-gemm-on-ascend-npu-hgemm-s-synergy-of-pipeline-scheduling-tiling-and-memory-optimization.json",
     "2026-b05762d80b35-gradient-enhancement-task-aware-post-training-quantization.json",
+    "2026-b998fcf375b2-ojbkq-objective-joint-babai-klein-based-quantization.json",
     "2026-be7fa99be335-interaction-effects-in-hybrid-compression-of-small-language-models.json",
     "2026-c303fad14871-latentllm-activation-aware-transform-to-multi-head-latent-attention.json",
     "2026-c56998384597-surviving-resource-constraint-compression-capability-retention-under-tensor-train-decomposition-for-sub-billion-paramete.json",
@@ -59866,6 +59869,33 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2611.33679": {
+      "order": [
+        "2026-11-30T22:54:14+00:00",
+        "2026-2611.33679-faster-and-better-query-fbq-learning-future-position-probes-from-the-first-generated-token.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "SemanticScholar:eab8a215a82ad635c5ef61daf1d87af1fe9bceaf": {
+      "order": [
+        "2026-11-30T22:55:58+00:00",
+        "2026-8956725de122-vlm-ptq-efficient-post-training-quantization-for-large-vision-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "SemanticScholar:dd0bf73fe8f83673650030fbf6845121ca82cc05": {
+      "order": [
+        "2026-11-30T22:57:41+00:00",
+        "2026-b998fcf375b2-ojbkq-objective-joint-babai-klein-based-quantization.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -75296,6 +75326,15 @@
     ],
     "arxiv:2607.12756": [
       "papers/inference/99-other-inference-systems/2026-2607.12756-visco-leveraging-large-language-models-as-intrinsic-encoders-for-visual-.md"
+    ],
+    "arxiv:2611.33679": [
+      "papers/inference/99-other-inference-systems/2026-2611.33679-faster-and-better-query-fbq-learning-future-position-probes-from-the-fir.md"
+    ],
+    "semanticscholar:eab8a215a82ad635c5ef61daf1d87af1fe9bceaf": [
+      "papers/inference/16-weight-quantization-compression/2026-8956725de122-vlm-ptq-efficient-post-training-quantization-for-large-vision-language-m.md"
+    ],
+    "semanticscholar:dd0bf73fe8f83673650030fbf6845121ca82cc05": [
+      "papers/inference/16-weight-quantization-compression/2026-b998fcf375b2-ojbkq-objective-joint-babai-klein-based-quantization.md"
     ]
   }
 }
