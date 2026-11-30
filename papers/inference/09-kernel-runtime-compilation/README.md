@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（382本）
+## 自動生成の論文一覧（383本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -433,6 +433,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-10 · [Reorienting the Vector Axis: Restructuring FlashAttention for Long-Vector Processors](2026-2610.29489-reorienting-the-vector-axis-restructuring-flashattention-for-long-vector.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   長ベクトルプロセッサ向けにFlashAttentionのスコアタイルと累積出力を転置してクエリ軸をベクトル長にし、行ごとの縮約を消し、指数関数の多項式係数をスカラーレジスタへ逃がすことで、実チップでカーネルを1.84倍から2.08倍高速化するカーネル再構成の研究。
+
+- **2026-10 · [PW-Pruning: Phase-Aware Expert Selection for Speech-Centric Omni-Modal Models](2026-2610.26891-pw-pruning-phase-aware-expert-selection-for-speech-centric-omni-modal-mo.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  エキスパート枝刈りの選択統計を音響プリフィルと回答生成の2フェーズに分け、フェーズ別カーネルの対数行列式利得で1つの静的エキスパート集合を選ぶPW-Pruning。Qwen3-Omniで32/128エキスパート保持時にプール型よりMMAU-mini +3.20、MMSU +4.38ポイント。
 
 - **2026-10 · [PhOSv1: Efficient Scaling of Model Sleeping on a Single Server for Autoscaling with GPU-Context Deduplication](2026-2610.39999-phosv1-efficient-scaling-of-model-sleeping-on-a-single-server-for-autosc.md)**  
   実装：[✓](https://github.com/blitz-serving/PhoenixOSv1) ・ リポジトリ内被引用：0  

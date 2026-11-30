@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（149本）
+## 自動生成の論文一覧（150本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -129,6 +129,10 @@
 - **2026-11 · [Any-Rate: Half-Bit Multi-Precision LLM Quantization with Coded Bit-Planes](2026-2611.34402-any-rate-half-bit-multi-precision-llm-quantization-with-coded-bit-planes.md)**  
   実装：[✓](https://github.com/hoonki2002/Any-Rate) ・ リポジトリ内被引用：0  
   8重みのブロックでビットプレーンをハミング符号語へ制限して0.5ビット刻みの精度を作り、モード別の誤差フィードバック目標で全モードを共同符号化することで、1つのチェックポイントから2から8ビットを読み分け、2ビットでもFP16精度の69パーセントを保つ入れ子型多精度量子化。
+
+- **2026-10 · [TRACE: Transformer Residual Activation Codebook Encoding for Communication-efficient Distributed Edge Inference](2026-2610.22435-trace-transformer-residual-activation-codebook-encoding-for-communicatio.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  注意後残差をベクトル量子化してインデックスだけを送り、受信側は事前計算済みK/Vバッファを引いて射影計算を省略することで通信と計算を重ね、多解像度コードブックで再学習なしにビットレートを変えられるエッジ分散推論。Astra比で最大1.89ポイント高精度・1.27倍高速、通信量は非圧縮比で最大1/22,624。
 
 - **2026-10 · [TileWeave: Heterogeneous Tiling for Sparse Prefill on Mobile SoCs](2026-2611.00408-tileweave-heterogeneous-tiling-for-sparse-prefill-on-mobile-socs.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -460,6 +464,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   エッジ推論のGPU周波数とバッチサイズの組み合わせを多腕バンディットとして探索し、事後分布の更新で最適構成を素早く見つけることで、Jetson AGX Orin上でエネルギー遅延積を既定構成比12.4から29.9パーセント下げるエネルギー管理の枠組み。
 
+- **2025-07 · [Prism: Communication-efficient Distributed Inference for Foundation Models at Edge](2025-2507.12145-prism-communication-efficient-distributed-inference-for-foundation-model.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  位置方向に分割した分散Transformer推論で、デバイス間へ送る中間特徴を区間平均へ圧縮し、重複を数えるスケーリング付きソフトマックスでキー・バリュー計算の重複まで消すことで、BERTでは通信を最大99.2パーセント減らしながらGLUE精度をほぼ保ったエッジ分散推論方式。
+
 - **2025-05 · [Scaling On-Device GPU Inference for Large Generative Models](2025-2505.00232-scaling-on-device-gpu-inference-for-large-generative-models.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   テンソル仮想化で論理配置と物理GPUオブジェクトを分離し、デバイス特化や段階配慮型最適化を組み合わせるML Driftにより、従来より10倍から100倍大きな生成モデルを端末GPUで動かし、既存エンジン比で桁違いの性能を示す。
@@ -503,10 +511,6 @@
 - **2025-08 · [Efficient Edge LLMs Deployment via HessianAware Quantization and CPU GPU Collaborative](2025-2508.07329-efficient-edge-llms-deployment-via-hessianaware-quantization-and-cpu-gpu.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   本研究は、GPUメモリが限られた端末でMixture-of-Experts（MoE）モデルを実行する際の二つの問題を同時に扱う。第一に、重みだけでなく活性値も整数8ビットへ量子化すると、少数の極端な活性値が量子化範囲を支配し、精度が悪化し得る。
-
-- **2025-07 · [Prism: Communication-efficient Distributed Inference for Foundation Models at Edge](2025-2507.12145-prism-communication-efficient-distributed-inference-for-foundation-model.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  位置方向に分割した分散Transformer推論で、デバイス間へ送る中間特徴を区間平均へ圧縮し、重複を数えるスケーリング付きソフトマックスでキー・バリュー計算の重複まで消すことで、BERTでは通信を最大99.2パーセント減らしながらGLUE精度をほぼ保ったエッジ分散推論方式。
 
 - **2025-06 · [Ubiquitous memory augmentation via mobile multimodal embedding system](2025-5504da64243a-ubiquitous-memory-augmentation-via-mobile-multimodal-embedding-system.md)**  
   実装：[✓](https://github.com/caidongqi/Mobile-Search-Engine/tree/pc) ・ リポジトリ内被引用：0  

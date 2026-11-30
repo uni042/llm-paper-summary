@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "c7c03367bb88660ef8463796dd8511517ebaf13a",
+  "base_commit": "5c8c78f5530a6bf5ad8837868b9b02594fba9a4a",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -1605,6 +1605,7 @@
     "2026-2610.22026-augment-the-cache-replace-the-activation-a-2x2-study-of-internal-state-sharing.json",
     "2026-2610.22099-tips-a-tiny-inference-time-policy-for-scaling-in-diffusion-language-models.json",
     "2026-2610.22130-dropkv-decoupling-residual-output-perturbation-for-near-optimal-kv-cache-eviction.json",
+    "2026-2610.22435-trace-transformer-residual-activation-codebook-encoding-for-communication-efficient-distributed-edge-inference.json",
     "2026-2610.22543-on-the-spot-enhancing-speculative-decoding-for-diffusion-language-models-via-commit-order-prediction.json",
     "2026-2610.22579-memllm-end-to-end-in-storage-acceleration-of-on-device-retrieval-augmented-generation-using-precomputed-kv-caches.json",
     "2026-2610.22731-accelerated-dataflow-scaling-inference-in-streaming-data-analytics-with-efficiency.json",
@@ -1612,9 +1613,11 @@
     "2026-2610.22818-fuserag-fusing-structure-and-evidence-into-inference-for-cost-efficient-graph-based-rag.json",
     "2026-2610.22863-understanding-kv-residency-in-production-scale-agentic-llm-workloads.json",
     "2026-2610.22877-bs-spec-bfp-based-bit-sharing-for-self-speculative-llm-decoding-with-lut-driven-mixed-precision-acceleration.json",
+    "2026-2610.22957-query-adaptive-recurrent-tokenization.json",
     "2026-2610.22985-prism-attention-proposal-refined-index-sharing-mechanism-for-efficient-llms-inference.json",
     "2026-2610.23006-efficient-cpu-gpu-collaborative-moe-inference-via-adaptive-expert-assignment.json",
     "2026-2610.23056-thought-blocks-non-autoregressive-latent-communication-for-multi-agent-systems-via-trajectory-to-state-compilation.json",
+    "2026-2610.23324-catchup-depth-aware-re-admission-of-visual-tokens-for-efficient-large-vision-language-models.json",
     "2026-2610.23455-hydrallm-adaptive-width-slicing-for-elastic-text-and-vision-language-models.json",
     "2026-2610.23503-hbfsim-a-simulator-for-exploring-hbf-in-memory-hierarchies-for-llms.json",
     "2026-2610.23532-exploiting-the-flexibility-of-llm-inference-for-frequency-regulation-service.json",
@@ -1643,7 +1646,9 @@
     "2026-2610.26660-tandem-serving-hybrid-linear-attention-gui-agents-on-mobile-npus.json",
     "2026-2610.26693-parallel-language-models-via-variational-decoding.json",
     "2026-2610.26754-tokengate-adapting-llms-for-fast-and-memory-efficient-prefill-with-learned-token-pruning.json",
+    "2026-2610.26840-latcomm-reusable-context-compression-for-latent-communication-between-large-language-models.json",
     "2026-2610.26849-sarp-an-on-ssd-index-for-kvcache-with-fast-prefix-matching-and-recovery.json",
+    "2026-2610.26891-pw-pruning-phase-aware-expert-selection-for-speech-centric-omni-modal-models.json",
     "2026-2610.26991-3d-moe-complementarity-guided-hardware-software-co-design-for-moe-decode-on-3d-stacked-nmp.json",
     "2026-2610.27123-reconstruction-optimized-expert-pruning-for-mixture-of-experts-language-models.json",
     "2026-2610.27438-mlips-multi-layer-indexer-pool-sharing.json",
@@ -58075,6 +58080,51 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2610.22435": {
+      "order": [
+        "2026-11-30T01:01:23+00:00",
+        "2026-2610.22435-trace-transformer-residual-activation-codebook-encoding-for-communication-efficient-distributed-edge-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.22957": {
+      "order": [
+        "2026-11-30T01:02:34+00:00",
+        "2026-2610.22957-query-adaptive-recurrent-tokenization.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.23324": {
+      "order": [
+        "2026-11-30T01:03:45+00:00",
+        "2026-2610.23324-catchup-depth-aware-re-admission-of-visual-tokens-for-efficient-large-vision-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.26840": {
+      "order": [
+        "2026-11-30T01:04:56+00:00",
+        "2026-2610.26840-latcomm-reusable-context-compression-for-latent-communication-between-large-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.26891": {
+      "order": [
+        "2026-11-30T01:06:07+00:00",
+        "2026-2610.26891-pw-pruning-phase-aware-expert-selection-for-speech-centric-omni-modal-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -72756,6 +72806,21 @@
     "arxiv:2610.20836": [
       "papers/inference/99-other-inference-systems/2026-2610.20836-confidence-calibrated-inference-expansion-for-evaluator-guided-test-time.md",
       "papers/inference/99-other-inference-systems/2026-2610.20836-confidence-calibrated-inference-expansion-for-evaluator-guided-test-time.md"
+    ],
+    "arxiv:2610.22435": [
+      "papers/inference/08-edge-on-device-llm-systems/2026-2610.22435-trace-transformer-residual-activation-codebook-encoding-for-communicatio.md"
+    ],
+    "arxiv:2610.22957": [
+      "papers/inference/99-other-inference-systems/2026-2610.22957-query-adaptive-recurrent-tokenization.md"
+    ],
+    "arxiv:2610.23324": [
+      "papers/inference/99-other-inference-systems/2026-2610.23324-catchup-depth-aware-re-admission-of-visual-tokens-for-efficient-large-vi.md"
+    ],
+    "arxiv:2610.26840": [
+      "papers/inference/99-other-inference-systems/2026-2610.26840-latcomm-reusable-context-compression-for-latent-communication-between-la.md"
+    ],
+    "arxiv:2610.26891": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2610.26891-pw-pruning-phase-aware-expert-selection-for-speech-centric-omni-modal-mo.md"
     ]
   }
 }
