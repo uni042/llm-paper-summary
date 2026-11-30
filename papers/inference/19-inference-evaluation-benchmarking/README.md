@@ -984,6 +984,10 @@
   実装：[✓](https://github.com/icip-cas/MemSearcher) ・ リポジトリ内被引用：1  
   検索エージェント（search agent）が外部検索を何度も行うと、思考、検索クエリ、検索結果を全て会話履歴に追記する従来のReAct方式では、ターンが増えるにつれて入力文脈が長くなる。検索エージェントの入力文脈はほぼ一定長で、論文の評価条件では4,000トークン未満を維持する。
 
+- **2025-10 · [CARES: Context-Aware Resolution Selector for VLMs](2025-2510.19496-cares-context-aware-resolution-selector-for-vlms.md)**  
+  実装：[✓](https://github.com/mkimhi/CARES) ・ リポジトリ内被引用：1  
+  小型の代理モデルで画像と質問を見て必要最小限の入力解像度を予測し、対象の視覚言語モデルを無改造のまま前段で振り分けるCARESにより、9ベンチマークで精度をほぼ保ちながらプリフィル計算を最大で平均78パーセント削減した解像度選択の研究。
+
 - **2025-09 · [Motivating Next-Gen Accelerators with Flexible N:M Activation Sparsity via Benchmarking Lightweight Post-Training Sparsification Approaches](2025-2509.22166-motivating-next-gen-accelerators-with-flexible-n-m-activation-sparsity-v.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   半構造化N:M疎性は、各M要素のうちN要素を残す制約を設ける。2:4、4:8、8:16、16:32はいずれも50%の要素をゼロ化するが、ブロックが大きいほど、どの要素を残すかの組合せが増える。したがって本研究は「半構造化活性疎性が現時点で実用上安全」と結論するより、将来ハードウェアの設計選択を促す精度とコストの基礎ベンチマークとして読むべきである。
@@ -1055,10 +1059,6 @@
 - **2025-10 · [Finish First, Perfect Later: Test-Time Token-Level Cross-Validation for Diffusion Large Language Models](2025-2510.05090-finish-first-perfect-later-test-time-token-level-cross-validation-for-di.md)**  
   実装：[✓](https://github.com/Rachum-thu/tolerator) ・ リポジトリ内被引用：0  
   拡散言語モデルの確定済みトークンを直せない問題に対し、まず全体を埋めてから部分集合を再マスクして予測し直す相互検証リファインメントを後段に置く、学習不要の2段階デコードToleratorを提案し、同一計算予算で2モデル・5ベンチマークの品質改善を示した研究。
-
-- **2025-10 · [CARES: Context-Aware Resolution Selector for VLMs](2025-2510.19496-cares-context-aware-resolution-selector-for-vlms.md)**  
-  実装：[✓](https://github.com/mkimhi/CARES) ・ リポジトリ内被引用：0  
-  小型の代理モデルで画像と質問を見て必要最小限の入力解像度を予測し、対象の視覚言語モデルを無改造のまま前段で振り分けるCARESにより、9ベンチマークで精度をほぼ保ちながらプリフィル計算を最大で平均78パーセント削減した解像度選択の研究。
 
 - **2025-09 · [PLaMo 2 Technical Report](2025-2509.04897-plamo-2-technical-report.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
