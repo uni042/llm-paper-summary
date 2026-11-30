@@ -24,7 +24,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（46本）
+## 自動生成の論文一覧（47本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/17-pim-near-data-acceleration/)
 
@@ -164,6 +164,10 @@
 - **2025-11 · [Sangam: Chiplet-Based DRAM-PIM Accelerator with CXL Integration for LLM Inferencing](2025-2511.12286-sangam-chiplet-based-dram-pim-accelerator-with-cxl-integration-for-llm-i.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   LLMの復号段階では、一つの出力トークンを作るたびに大きな重み行列と過去のKVキャッシュを読み出す。バッチが小さいと行列積は実質的に行列とベクトルの積になり、GPUの大量の演算器を十分に使えないまま外部メモリの帯域が律速になる。GPUを使わずに推論する構成と、計算集約的な処理をGPUへ任せる協調構成の両方を設計対象とする。
+
+- **2025-09 · [SAL-PIM: A Subarray-Level Processing-in-Memory Architecture With LUT-Based Linear Interpolation for Transformer-Based Text Generation](2025-2401.17005-sal-pim-a-subarray-level-processing-in-memory-architecture-with-lut-base.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  HBM2のサブアレイ隣接演算ユニット、LUT線形補間による非線形関数のPIM内計算、チャネルレベルALUによるバンク間集約を組み合わせ、Transformerテキスト生成をメモリ内でエンドツーエンドに実行してGPU比最大4.72倍を狙うPIMアーキテクチャSAL-PIM。
 
 - **2025-09 · [HPIM: Heterogeneous Processing-In-Memory-based Accelerator for Large Language Models Inference](2025-2509.12993-hpim-heterogeneous-processing-in-memory-based-accelerator-for-large-lang.md)**  
   実装：✓ ・ リポジトリ内被引用：1  

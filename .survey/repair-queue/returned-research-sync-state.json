@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "b5536484800619841cb45024a25a1b4aa712ce5a",
+  "base_commit": "e01929bf941e180421031d753d89ff80c4558d0a",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -662,12 +662,15 @@
     "2025-2601.11577-computation-bandwidth-memory-trade-offs-a-unified-paradigm-for-ai-infras.json",
     "2025-2601.14260-end-to-end-transformer-acceleration-through-processing-in-memory-architectures.json",
     "2025-2a28533f06a9-improving-efficiency-in-large-language-models-via-extendable-block-floating-point-representation.json",
+    "2025-2ecac9d021b3-dynamic-batch-processing-with-flexidecode-scheduler-for-efficient-llm-inference-in-iiot.json",
     "2025-350ca60c84cd-resource-multiplexing-in-tuning-and-serving-large-language-models.json",
     "2025-39681c9463ae-mppq-enhancing-post-training-quantization-for-llms-via-mixed-supervision-proxy-rounding-and-pre-searching.json",
     "2025-3b8e234e37c9-hape-hardware-aware-llm-pruning-for-efficient-on-device-inference-optimization.json",
+    "2025-43dd89c43db9-sal-pim-a-subarray-level-processing-in-memory-architecture-with-lut-based-linear-interpolation-for-transformer-based-tex.json",
     "2025-4b36ce92772b-towards-floating-point-based-ai-acceleration-hybrid-pim-with-non-uniform-data-format-and-reduced-multiplications.json",
     "2025-4c4870e17ce2-toppings-cpu-assisted-rank-aware-adapter-serving-for-llm-inference.json",
     "2025-5504da64243a-ubiquitous-memory-augmentation-via-mobile-multimodal-embedding-system.json",
+    "2025-5c3e01573991-flowloader-an-efficient-large-language-model-loader-via-parallel-transmissions-and-local-multi-tier-caching.json",
     "2025-61ee18f9ab39-accelerating-1-bit-llms-via-in-memory-computing-architectures.json",
     "2025-63d5bd54b66a-lightweighting-large-models-a-review-of-model-compression-techniques.json",
     "2025-72feac01c8db-enabling-efficient-gpu-communication-over-multiple-nics-with-fuselink.json",
@@ -675,6 +678,8 @@
     "2025-9cce4f3ac879-faster-speculative-decoding-via-effective-draft-decoder-with-pruned-candidate-tree.json",
     "2025-9d0005ab2d5d-minimizing-transformer-inference-overhead-using-controlling-element-on-shenwei-ai-accelerator.json",
     "2025-a91bc1cbd978-fasttree-optimizing-attention-kernel-and-runtime-for-tree-structured-llm.json",
+    "2025-aa3980d056fb-adaptive-scheduling-of-multimodal-large-language-model-in-intelligent-edge-computing.json",
+    "2025-ab6ea28d1fd1-ppqformer-privacy-preserving-quantized-transformer-for-efficient-and-secure-inference.json",
     "2025-addressing-activation-outliers-in-llms-ptq-survey.json",
     "2025-af96f29ab97d-towards-ml-system-extensibility.json",
     "2025-b174259d82b3-quantization-methods-for-energy-efficient-llm-deployments.json",
@@ -59582,6 +59587,51 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "DOI:10.26599/bdma.2025.9020025": {
+      "order": [
+        "2026-11-30T06:49:58+00:00",
+        "2025-2ecac9d021b3-dynamic-batch-processing-with-flexidecode-scheduler-for-efficient-llm-inference-in-iiot.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.1109/TC.2025.3576935": {
+      "order": [
+        "2026-11-30T06:50:50+00:00",
+        "2025-43dd89c43db9-sal-pim-a-subarray-level-processing-in-memory-architecture-with-lut-based-linear-interpolation-for-transformer-based-tex.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.1007/s11227-025-07646-4": {
+      "order": [
+        "2026-11-30T06:51:41+00:00",
+        "2025-5c3e01573991-flowloader-an-efficient-large-language-model-loader-via-parallel-transmissions-and-local-multi-tier-caching.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.1145/3774908": {
+      "order": [
+        "2026-11-30T06:52:34+00:00",
+        "2025-aa3980d056fb-adaptive-scheduling-of-multimodal-large-language-model-in-intelligent-edge-computing.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.1145/3728725.3728743": {
+      "order": [
+        "2026-11-30T06:53:28+00:00",
+        "2025-ab6ea28d1fd1-ppqformer-privacy-preserving-quantized-transformer-for-efficient-and-secure-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -74642,6 +74692,21 @@
     "doi:10.18653/v1/2025.findings-acl.768": [
       "papers/inference/15-inference-simulation-emulation/2025-2a28533f06a9-improving-efficiency-in-large-language-models-via-extendable-block-float.md",
       "papers/inference/15-inference-simulation-emulation/2025-2a28533f06a9-improving-efficiency-in-large-language-models-via-extendable-block-float.md"
+    ],
+    "doi:10.26599/bdma.2025.9020025": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2ecac9d021b3-dynamic-batch-processing-with-flexidecode-scheduler-for-efficient-llm-in.md"
+    ],
+    "doi:10.1109/tc.2025.3576935": [
+      "papers/inference/17-pim-near-data-acceleration/2025-2401.17005-sal-pim-a-subarray-level-processing-in-memory-architecture-with-lut-base.md"
+    ],
+    "doi:10.1007/s11227-025-07646-4": [
+      "papers/inference/99-other-inference-systems/2025-5c3e01573991-flowloader-an-efficient-large-language-model-loader-via-parallel-transmi.md"
+    ],
+    "doi:10.1145/3774908": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2025-aa3980d056fb-adaptive-scheduling-of-multimodal-large-language-model-in-intelligent-ed.md"
+    ],
+    "doi:10.1145/3728725.3728743": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2025-ab6ea28d1fd1-ppqformer-privacy-preserving-quantized-transformer-for-efficient-and-sec.md"
     ]
   }
 }

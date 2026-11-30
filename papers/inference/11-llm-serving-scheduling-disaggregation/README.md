@@ -3,7 +3,7 @@
 複数requestを複数GPU / nodeで処理するLLM servingについて、request順、batch、prefill / decodeのGPU配分、KV再利用・転送、request移動などを調整し、latencyとresource効率を改善する研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（719本）
+## 自動生成の論文一覧（722本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/11-llm-serving-scheduling-disaggregation/)
 
@@ -1690,6 +1690,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   FaSTeR-MoAは、複数の大規模言語モデル（large language モデル、LLM）が候補回答を生成し、別のモデルが統合するエージェント混合（mixture of agents、MoA）の推論処理を高速化する方式である。
 
+- **2025-12 · [Dynamic Batch Processing with FlexiDecode Scheduler for Efficient LLM Inference in IIoT](2025-2ecac9d021b3-dynamic-batch-processing-with-flexidecode-scheduler-for-efficient-llm-in.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  出力長予測に基づいて残り生成の長いリクエストを一時停止し、新規プリフィルへ枠を譲りながらデコードバッチサイズを負荷に応じて動的に変えるスケジューラFDSを提案し、単一GPU実測でvLLM比のエンドツーエンド遅延を最大23パーセント削減し計算利用率を約10パーセント高めた研究。
+
 - **2025-12 · [Dora: QoE-Aware Hybrid Parallelism for Distributed Edge AI](2025-2512.10990-dora-qoe-aware-hybrid-parallelism-for-distributed-edge-ai.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   体験品質の遅延とエネルギー制約を満たす候補だけを動的計画法で絞り、共有リンクの競合を入れた通信スケジューリングと実行時の計画混合で仕上げることで、エッジ分散推論と学習で最大6.3倍の高速化と最大82%の省エネルギーを得たハイブリッド並列プランナー。
@@ -2324,6 +2328,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   条件分岐で呼ぶ部品が変わる動的ワークフローを、部品ごとの独立サービス化とリクエストをまたぐバッチ処理、マルコフ予測による投機的スケジューリングと先行ロード、同一デバイス内のゼロコピー受け渡しで高速化し、実測で平均遅延を最大198%改善したサービングシステム。
 
+- **2025-11 · [Adaptive Scheduling of Multimodal Large Language Model in Intelligent Edge Computing](2025-aa3980d056fb-adaptive-scheduling-of-multimodal-large-language-model-in-intelligent-ed.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  MLLMを符号器とLLMへ分離して異種エッジデバイスへ分散配置し、符号化の構成（コンポーネント・電力・負荷）選択を安全制約付きGP-UCBバンディットで適応的に決める方式。実測駆動の評価で総エネルギーを比較対象より13〜40%削減した。
+
 - **2025-11 · [A Scalable NorthPole System with End-to-End Vertical Integration for Low-Latency and Energy-Efficient LLM Inference](2025-2511.15950-a-scalable-northpole-system-with-end-to-end-vertical-integration-for-low.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   本研究はIBMの専用ニューラル推論アクセラレータNorthPoleを288枚組み合わせ、18台の2Uサーバからなるラックへ実装した大規模言語モデル推論システムである。2,048トークン文脈、28同時利用者の一インスタンスで、最初のトークンまでの時間64.8ミリ秒、トークン間遅延2.8ミリ秒、出力処理量10,341トークン/秒を報告する。
@@ -2431,6 +2439,10 @@
 - **2025-02 · [TranSQL+: Serving Large Language Models with SQL on Low-Resource Hardware](2025-2502.02818-transql-serving-large-language-models-with-sql-on-low-resource-hardware.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   計算グラフを純粋なSQLへ変換し関係データベースを推論エンジンとして使うことで、GPUなし・低メモリ機器でも大規模言語モデルを動かすコード生成方式。
+
+- **2025-02 · [PPQformer: Privacy-Preserving Quantized Transformer for Efficient and Secure Inference.](2025-ab6ea28d1fd1-ppqformer-privacy-preserving-quantized-transformer-for-efficient-and-sec.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  RSS型の多者間計算による秘匿Transformer推論へ重み・活性値の8ビット量子化とSmoothQuant平滑化を組み込み、環を16ビット化してメモリを半減し、安全なReLU・Softmax・LayerNormプロトコルと合わせて、BERT-baseでMPCFormer比で推論時間を約半分、通信量を約3分の1にした方式PPQformer。
 
 - **2025-01 · [Mixed-Precision Graph Neural Quantization for Low Bit Large Language Models](2025-2501.18154-mixed-precision-graph-neural-quantization-for-low-bit-large-language-mod.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -2840,13 +2852,13 @@
   実装：✓ ・ リポジトリ内被引用：1  
   集中型スケジューラが期限内で発送を遅らせてバッチを太らせる非仕事保存型の調度と、エポック単位のモデル配置最適化で、混合モデル負荷の有効スループットを最大4.7倍にする推論サービング基盤。
 
+- **2023-06 · [Computron: Serving Distributed Deep Learning Models with Model Parallel Swapping](2023-2306.13835-computron-serving-distributed-deep-learning-models-with-model-parallel-s.md)**  
+  実装：[✓](https://github.com/dlzou/computron) ・ リポジトリ内被引用：1  
+  モデル並列で分散した複数大規模モデルのパラメータシャードを、クラスタ全体のCPU-GPUリンク帯域を使ってCPUメモリとGPUメモリの間で並列スワップすることで、GPUメモリ容量を超えるモデル集合を共有クラスタでサービングし、入れ替え時間を並列度に応じて短縮するシステム。
+
 - **2023-10 · [CoFRIS: Coordinated Frequency and Resource Scaling for GPU Inference Servers](2023-3a8afdfe7b84-cofris-coordinated-frequency-and-resource-scaling-for-gpu-inference-serv.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   GPU推論サーバの遅延スラックを、周波数スケーリングとCU資源スケーリングの協調で電力削減へ変えるCoFRIS。RPSごとの最適構成表を実行時に参照し、MI50実機と電力モデルで平均電力28%削減（無対策比）を示した。
-
-- **2023-06 · [Computron: Serving Distributed Deep Learning Models with Model Parallel Swapping](2023-2306.13835-computron-serving-distributed-deep-learning-models-with-model-parallel-s.md)**  
-  実装：[✓](https://github.com/dlzou/computron) ・ リポジトリ内被引用：0  
-  モデル並列で分散した複数大規模モデルのパラメータシャードを、クラスタ全体のCPU-GPUリンク帯域を使ってCPUメモリとGPUメモリの間で並列スワップすることで、GPUメモリ容量を超えるモデル集合を共有クラスタでサービングし、入れ替え時間を並列度に応じて短縮するシステム。
 
 - **2023-05 · [PruMUX: Augmenting Data Multiplexing with Model Compression](2023-2305.14706-prumux-augmenting-data-multiplexing-with-model-compression.md)**  
   実装：[✓](https://github.com/yushansu/PruMUX) ・ リポジトリ内被引用：0  
