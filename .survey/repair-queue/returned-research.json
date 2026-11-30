@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact_type": "returned_research_queue",
-  "generated_at": "2026-11-30T08:42:23+00:00",
+  "generated_at": "2026-11-30T08:43:29+00:00",
   "policy": {
     "priority": "before normal Research/Discovery work",
     "assignment": "sha256(canonical_id)[0] mod 3",
@@ -426,33 +426,6 @@
       "worker_run_key": "muse-20261130-c1b1-w4"
     },
     {
-      "canonical_id": "arXiv:2607.12756",
-      "title": null,
-      "source_url": "https://arxiv.org/abs/2607.12756",
-      "returned_at": "2026-11-30T03:48:42+00:00",
-      "return_count": 2,
-      "assigned_worker": "scheduled-chat-45",
-      "reason": "blocked_quality",
-      "failures": [
-        "説明不足トリガー: 評価説明量 468 < 500"
-      ],
-      "quality_metrics": {
-        "quality_gate_version": "2026-10-07-v1",
-        "body_chars": 3822,
-        "body_paragraphs": 18,
-        "method_chars": 1134,
-        "method_paragraphs": 4,
-        "evaluation_chars": 468,
-        "limitation_chars": 208,
-        "insufficiency_flags": [
-          "評価説明量 468 < 500"
-        ]
-      },
-      "blocked_path": ".survey/import-inbox/blocked/research/2026-2607.12756-visco-leveraging-large-language-models-as-intrinsic-encoders-for-visual-token-compression.md",
-      "import_result_path": ".survey/import-inbox/results/research/2026-2607.12756-visco-leveraging-large-language-models-as-intrinsic-encoders-for-visual-token-compression.json",
-      "worker_run_key": "muse-20261130-c1b1-w4"
-    },
-    {
       "canonical_id": "arXiv:2607.23373",
       "title": null,
       "source_url": "https://arxiv.org/abs/2607.23373",
@@ -696,60 +669,6 @@
       "worker_run_key": "muse-20261130-c1b4-w1"
     },
     {
-      "canonical_id": "arXiv:2506.16655",
-      "title": null,
-      "source_url": "https://arxiv.org/abs/2506.16655",
-      "returned_at": "2026-11-30T06:32:55+00:00",
-      "return_count": 2,
-      "assigned_worker": "scheduled-chat-00",
-      "reason": "blocked_quality",
-      "failures": [
-        "説明不足トリガー: 評価説明量 447 < 500"
-      ],
-      "quality_metrics": {
-        "quality_gate_version": "2026-10-07-v1",
-        "body_chars": 3421,
-        "body_paragraphs": 16,
-        "method_chars": 1284,
-        "method_paragraphs": 4,
-        "evaluation_chars": 447,
-        "limitation_chars": 215,
-        "insufficiency_flags": [
-          "評価説明量 447 < 500"
-        ]
-      },
-      "blocked_path": ".survey/import-inbox/blocked/research/2025-2506.16655-arch-router-aligning-llm-routing-with-human-preferences.md",
-      "import_result_path": ".survey/import-inbox/results/research/2025-2506.16655-arch-router-aligning-llm-routing-with-human-preferences.json",
-      "worker_run_key": "muse-20261130-c1b4-w1"
-    },
-    {
-      "canonical_id": "arXiv:2509.21743",
-      "title": null,
-      "source_url": "https://arxiv.org/abs/2509.21743",
-      "returned_at": "2026-11-30T06:38:24+00:00",
-      "return_count": 2,
-      "assigned_worker": "scheduled-chat-30",
-      "reason": "blocked_quality",
-      "failures": [
-        "説明不足トリガー: 評価説明量 468 < 500"
-      ],
-      "quality_metrics": {
-        "quality_gate_version": "2026-10-07-v1",
-        "body_chars": 4563,
-        "body_paragraphs": 18,
-        "method_chars": 1660,
-        "method_paragraphs": 4,
-        "evaluation_chars": 468,
-        "limitation_chars": 293,
-        "insufficiency_flags": [
-          "評価説明量 468 < 500"
-        ]
-      },
-      "blocked_path": ".survey/import-inbox/blocked/research/2025-2509.21743-retrieval-of-thought-efficient-reasoning-via-reusing-thoughts.md",
-      "import_result_path": ".survey/import-inbox/results/research/2025-2509.21743-retrieval-of-thought-efficient-reasoning-via-reusing-thoughts.json",
-      "worker_run_key": "muse-20261130-c1b5-w1"
-    },
-    {
       "canonical_id": "arXiv:2510.01239",
       "title": null,
       "source_url": "https://arxiv.org/abs/2510.01239",
@@ -801,33 +720,6 @@
       },
       "blocked_path": ".survey/import-inbox/blocked/research/2025-2512.20687-photon-hierarchical-autoregressive-modeling-for-lightspeed-and-memory-efficient-language-generation.md",
       "import_result_path": ".survey/import-inbox/results/research/2025-2512.20687-photon-hierarchical-autoregressive-modeling-for-lightspeed-and-memory-efficient-language-generation.json",
-      "worker_run_key": "muse-20261130-c1b5-w1"
-    },
-    {
-      "canonical_id": "arXiv:2604.15153",
-      "title": null,
-      "source_url": "https://arxiv.org/abs/2604.15153",
-      "returned_at": "2026-11-30T07:37:58+00:00",
-      "return_count": 2,
-      "assigned_worker": "scheduled-chat-45",
-      "reason": "blocked_quality",
-      "failures": [
-        "説明不足トリガー: 評価説明量 472 < 500"
-      ],
-      "quality_metrics": {
-        "quality_gate_version": "2026-10-07-v1",
-        "body_chars": 4187,
-        "body_paragraphs": 18,
-        "method_chars": 1279,
-        "method_paragraphs": 4,
-        "evaluation_chars": 472,
-        "limitation_chars": 282,
-        "insufficiency_flags": [
-          "評価説明量 472 < 500"
-        ]
-      },
-      "blocked_path": ".survey/import-inbox/blocked/research/2026-2604.15153-compressing-sequences-in-the-latent-embedding-space-k-token-merging-for-large-language-models.md",
-      "import_result_path": ".survey/import-inbox/results/research/2026-2604.15153-compressing-sequences-in-the-latent-embedding-space-k-token-merging-for-large-language-models.json",
       "worker_run_key": "muse-20261130-c1b5-w1"
     },
     {
@@ -885,33 +777,6 @@
       "worker_run_key": "muse-20261130-c1b1-w1"
     },
     {
-      "canonical_id": "arXiv:2608.23048",
-      "title": null,
-      "source_url": "https://arxiv.org/abs/2608.23048",
-      "returned_at": "2026-11-30T08:07:18+00:00",
-      "return_count": 2,
-      "assigned_worker": "scheduled-chat-45",
-      "reason": "blocked_quality",
-      "failures": [
-        "説明不足トリガー: 評価説明量 456 < 500"
-      ],
-      "quality_metrics": {
-        "quality_gate_version": "2026-10-07-v1",
-        "body_chars": 4435,
-        "body_paragraphs": 18,
-        "method_chars": 1442,
-        "method_paragraphs": 4,
-        "evaluation_chars": 456,
-        "limitation_chars": 281,
-        "insufficiency_flags": [
-          "評価説明量 456 < 500"
-        ]
-      },
-      "blocked_path": ".survey/import-inbox/blocked/research/2026-2608.23048-reservoir-of-importance-learning-semi-structured-sparsity-with-differentiable-subset-sampling.md",
-      "import_result_path": ".survey/import-inbox/results/research/2026-2608.23048-reservoir-of-importance-learning-semi-structured-sparsity-with-differentiable-subset-sampling.json",
-      "worker_run_key": "muse-20261130-c1b5-w1"
-    },
-    {
       "canonical_id": "arXiv:2609.30270",
       "title": null,
       "source_url": "https://arxiv.org/abs/2609.30270",
@@ -940,7 +805,7 @@
     },
     {
       "canonical_id": "arXiv:2607.10044",
-      "title": "FlashTrie: A GPU-Accelerated Constrained Beam Search for Generative Retrieval",
+      "title": null,
       "source_url": "https://arxiv.org/abs/2607.10044",
       "returned_at": "2026-11-30T08:40:10+00:00",
       "return_count": 4,
@@ -967,7 +832,7 @@
     },
     {
       "canonical_id": "arXiv:2411.13050",
-      "title": "Topkima-Former: Low-Energy, Low-Latency Inference for Transformers Using Top-k In-Memory ADC",
+      "title": null,
       "source_url": "https://arxiv.org/abs/2411.13050",
       "returned_at": "2026-11-30T08:40:12+00:00",
       "return_count": 4,
@@ -991,6 +856,141 @@
       "blocked_path": ".survey/import-inbox/blocked/research/retry-research-2166c63cd473--2024-2411.13050-topkima-former-low-energy-low-latency-inference-for-transformers-using-top-k-in-memory-adc.md",
       "import_result_path": ".survey/import-inbox/results/research/retry-research-2166c63cd473--2024-2411.13050-topkima-former-low-energy-low-latency-inference-for-transformers-using-top-k-in-memory-adc.json",
       "worker_run_key": "muse-20261130-c1b4-w2"
+    },
+    {
+      "canonical_id": "arXiv:2604.15153",
+      "title": "Compressing Sequences in the Latent Embedding Space: K-Token Merging for Large Language Models",
+      "source_url": "https://arxiv.org/abs/2604.15153",
+      "returned_at": "2026-11-30T08:43:21+00:00",
+      "return_count": 3,
+      "assigned_worker": "scheduled-chat-45",
+      "reason": "blocked_quality",
+      "failures": [
+        "説明不足トリガー: 評価説明量 472 < 500"
+      ],
+      "quality_metrics": {
+        "quality_gate_version": "2026-10-07-v1",
+        "body_chars": 4187,
+        "body_paragraphs": 18,
+        "method_chars": 1279,
+        "method_paragraphs": 4,
+        "evaluation_chars": 472,
+        "limitation_chars": 282,
+        "insufficiency_flags": [
+          "評価説明量 472 < 500"
+        ]
+      },
+      "blocked_path": ".survey/import-inbox/blocked/research/retry-research-24028d85c2a7--2026-2604.15153-compressing-sequences-in-the-latent-embedding-space-k-token-merging-for-large-language-models.md",
+      "import_result_path": ".survey/import-inbox/results/research/retry-research-24028d85c2a7--2026-2604.15153-compressing-sequences-in-the-latent-embedding-space-k-token-merging-for-large-language-models.json",
+      "worker_run_key": "muse-20261130-c1b5-w1"
+    },
+    {
+      "canonical_id": "arXiv:2607.12756",
+      "title": "VisCo: Leveraging Large Language Models as Intrinsic Encoders for Visual Token Compression",
+      "source_url": "https://arxiv.org/abs/2607.12756",
+      "returned_at": "2026-11-30T08:43:23+00:00",
+      "return_count": 3,
+      "assigned_worker": "scheduled-chat-45",
+      "reason": "blocked_quality",
+      "failures": [
+        "説明不足トリガー: 評価説明量 468 < 500"
+      ],
+      "quality_metrics": {
+        "quality_gate_version": "2026-10-07-v1",
+        "body_chars": 3822,
+        "body_paragraphs": 18,
+        "method_chars": 1134,
+        "method_paragraphs": 4,
+        "evaluation_chars": 468,
+        "limitation_chars": 208,
+        "insufficiency_flags": [
+          "評価説明量 468 < 500"
+        ]
+      },
+      "blocked_path": ".survey/import-inbox/blocked/research/retry-research-2af851a612f2--2026-2607.12756-visco-leveraging-large-language-models-as-intrinsic-encoders-for-visual-token-compression.md",
+      "import_result_path": ".survey/import-inbox/results/research/retry-research-2af851a612f2--2026-2607.12756-visco-leveraging-large-language-models-as-intrinsic-encoders-for-visual-token-compression.json",
+      "worker_run_key": "muse-20261130-c1b1-w4"
+    },
+    {
+      "canonical_id": "arXiv:2506.16655",
+      "title": "Arch-Router: Aligning LLM Routing with Human Preferences",
+      "source_url": "https://arxiv.org/abs/2506.16655",
+      "returned_at": "2026-11-30T08:43:25+00:00",
+      "return_count": 3,
+      "assigned_worker": "scheduled-chat-00",
+      "reason": "blocked_quality",
+      "failures": [
+        "説明不足トリガー: 評価説明量 447 < 500"
+      ],
+      "quality_metrics": {
+        "quality_gate_version": "2026-10-07-v1",
+        "body_chars": 3421,
+        "body_paragraphs": 16,
+        "method_chars": 1284,
+        "method_paragraphs": 4,
+        "evaluation_chars": 447,
+        "limitation_chars": 215,
+        "insufficiency_flags": [
+          "評価説明量 447 < 500"
+        ]
+      },
+      "blocked_path": ".survey/import-inbox/blocked/research/retry-research-2e8a47f9292a--2025-2506.16655-arch-router-aligning-llm-routing-with-human-preferences.md",
+      "import_result_path": ".survey/import-inbox/results/research/retry-research-2e8a47f9292a--2025-2506.16655-arch-router-aligning-llm-routing-with-human-preferences.json",
+      "worker_run_key": "muse-20261130-c1b4-w1"
+    },
+    {
+      "canonical_id": "arXiv:2509.21743",
+      "title": "Retrieval-of-Thought: Efficient Reasoning via Reusing Thoughts",
+      "source_url": "https://arxiv.org/abs/2509.21743",
+      "returned_at": "2026-11-30T08:43:26+00:00",
+      "return_count": 3,
+      "assigned_worker": "scheduled-chat-30",
+      "reason": "blocked_quality",
+      "failures": [
+        "説明不足トリガー: 評価説明量 468 < 500"
+      ],
+      "quality_metrics": {
+        "quality_gate_version": "2026-10-07-v1",
+        "body_chars": 4563,
+        "body_paragraphs": 18,
+        "method_chars": 1660,
+        "method_paragraphs": 4,
+        "evaluation_chars": 468,
+        "limitation_chars": 293,
+        "insufficiency_flags": [
+          "評価説明量 468 < 500"
+        ]
+      },
+      "blocked_path": ".survey/import-inbox/blocked/research/retry-research-32ebb9f5910f--2025-2509.21743-retrieval-of-thought-efficient-reasoning-via-reusing-thoughts.md",
+      "import_result_path": ".survey/import-inbox/results/research/retry-research-32ebb9f5910f--2025-2509.21743-retrieval-of-thought-efficient-reasoning-via-reusing-thoughts.json",
+      "worker_run_key": "muse-20261130-c1b5-w1"
+    },
+    {
+      "canonical_id": "arXiv:2608.23048",
+      "title": "Reservoir of Importance: Learning Semi-Structured Sparsity with Differentiable Subset Sampling",
+      "source_url": "https://arxiv.org/abs/2608.23048",
+      "returned_at": "2026-11-30T08:43:28+00:00",
+      "return_count": 3,
+      "assigned_worker": "scheduled-chat-45",
+      "reason": "blocked_quality",
+      "failures": [
+        "説明不足トリガー: 評価説明量 456 < 500"
+      ],
+      "quality_metrics": {
+        "quality_gate_version": "2026-10-07-v1",
+        "body_chars": 4435,
+        "body_paragraphs": 18,
+        "method_chars": 1442,
+        "method_paragraphs": 4,
+        "evaluation_chars": 456,
+        "limitation_chars": 281,
+        "insufficiency_flags": [
+          "評価説明量 456 < 500"
+        ]
+      },
+      "blocked_path": ".survey/import-inbox/blocked/research/retry-research-3d0482f31d51--2026-2608.23048-reservoir-of-importance-learning-semi-structured-sparsity-with-differentiable-subset-sampling.md",
+      "import_result_path": ".survey/import-inbox/results/research/retry-research-3d0482f31d51--2026-2608.23048-reservoir-of-importance-learning-semi-structured-sparsity-with-differentiable-subset-sampling.json",
+      "worker_run_key": "muse-20261130-c1b5-w1"
     }
   ]
 }
