@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ef5e210bb668809c-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.06515",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.06515",
+    "identity_tokens": [
+      "arXiv:2606.06515"
+    ],
+    "reason": "全文はフォトニックTransformerアクセラレータの設計空間探索手法であり、評価ワークロードはDeiT-T/S/BとBERT-B/Lのみで、生成型LLMの推論やサービングの実測はなく、面積・電力・エネルギー・遅延も解析モデルに基づく探索結果であるため、LLM推論システムへの関連はハードウェア設計の周辺領域にとどまる境界事例と判断した。",
+    "first_checked_at": "2026-11-30T03:59:51+00:00",
+    "last_checked_at": "2026-11-30T03:59:51+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "4",
+      "5",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "DxPTA: An Architecture Design Space Exploration with Optical Dataflow-guided Strategy for HW/SW Co-Design of Photonic Transformer Accelerators"
+  },
+  "processed_at": "2026-11-30T03:59:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ef5e210bb668",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

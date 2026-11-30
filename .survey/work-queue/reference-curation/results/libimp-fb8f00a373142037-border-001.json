@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-fb8f00a373142037-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.19350",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.19350",
+    "identity_tokens": [
+      "arXiv:2606.19350"
+    ],
+    "reason": "全文は注意ヘッドを一時的にマスクした介入測定で因果的な重要度を求め、重み枝刈りの基準にする手法であり、評価はLlama-3-8B-InstructとMistral-7B-Instructにおける推論ベンチマークの正解率と困惑度をWandaと比べたもののみで、対象は非構造化の疎さである。推論の遅延・スループット・メモリ使用量の実測はなく、著者ら自身も非構造化枝刈りの遅延上の利得は疎な推論基盤の成熟を待つ必要があると述べており、推論向け圧縮としての関連はあるが推論システムへの直接の実測的貢献は薄いため境界事例と判断した。",
+    "first_checked_at": "2026-11-30T03:59:51+00:00",
+    "last_checked_at": "2026-11-30T03:59:51+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Pruning via Causal Attribution Preserves Reasoning Performance in Large Language Models"
+  },
+  "processed_at": "2026-11-30T03:59:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-fb8f00a37314",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

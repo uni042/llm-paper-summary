@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e123e2b41687cc40-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.26644",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.26644",
+    "identity_tokens": [
+      "arXiv:2604.26644"
+    ],
+    "reason": "全文は数学推論のテスト時スケーリングについて、複数サンプルの不一致を難易度の信号として多数決と書き換えを使い分ける戦略ルーティングであり、主目的と評価は7つの数学ベンチマークでの正解率の向上で、サンプリング費用の削減は副次的な扱いにとどまる。推論サービング、遅延、スループット、カーネル、メモリといった推論システム面の機構や実測はなく、推論時計算の配分という接点はあるものの推論システムへの直接の技術的貢献は薄いため境界事例と判断した。",
+    "first_checked_at": "2026-11-30T03:59:51+00:00",
+    "last_checked_at": "2026-11-30T03:59:51+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "4",
+      "5",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "When to Vote, When to Rewrite: Disagreement-Guided Strategy Routing for Test-Time Scaling"
+  },
+  "processed_at": "2026-11-30T03:59:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e123e2b41687",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
