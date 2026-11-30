@@ -1,5 +1,5 @@
 ---
-canonical_id: "SemanticScholar:81ecef9d40ac25fd4215c17a5f3843374b0ac289"
+canonical_id: SemanticScholar:81ecef9d40ac25fd4215c17a5f3843374b0ac289
 arxiv_id: null
 doi: null
 openreview_id: null
@@ -9,52 +9,60 @@ arxiv_categories:
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 6408
 quality_method_chars: 1881
 quality_evaluation_chars: 2449
 quality_limitation_chars: 216
 storage_targets: []
-bottlenecks: ["全リクエストを大規模モデルへ送る費用と遅延", "静的なルーティング閾値では負荷変動へ追随できない"]
+bottlenecks:
+- 全リクエストを大規模モデルへ送る費用と遅延
+- 静的なルーティング閾値では負荷変動へ追随できない
 hardware_details: null
 quality_effect: null
 evidence_locations: []
 references:
-  - "doi:10.18653/v1/p19-1346"
-  - "arXiv:2407.21783"
-  - "arXiv:2306.06000"
-  - "doi:10.1145/3600006.3613165"
-  - "arXiv:2406.18665"
-  - "arXiv:1606.05250"
-  - "arXiv:2410.01035"
+- doi:10.18653/v1/p19-1346
+- arXiv:2407.21783
+- arXiv:2306.06000
+- doi:10.1145/3600006.3613165
+- arXiv:2406.18665
+- arXiv:1606.05250
+- arXiv:2410.01035
 references_checked_at: 2026-12-01
 references_source: primary-reference-section
 references_total: 10
-title: "Faster, Cheaper, Just as Good: Cost- and Latency-Constrained Routing for LLMs"
-summary: "複数のLLMを組み合わせる複合AIシステムでは、簡単なプロンプトまで大規模モデルへ送ると費用と遅延が膨らむ一方、小規模モデルへ寄せすぎると難しいプロンプトの品質が落ちる。本論文のSCOREは、リクエストごとに各モデルの応答品質と応答長を予測し、利用者が指定した総費用の上限とプロンプト単位の遅延上限の下で、予測品質から費用と遅延のペナルティを差し引いた純便益が最大のモデルを選ぶオンラインのルーティング方式である。遅延には待ち行列の待ち時間を含めるため、混雑したモデルを避ける負荷分散が決定規則の中に組み込まれる。予備評価では品質と長さの完全情報を仮定し、Llama 3.2 Instruct 1BとLlama 3.1 Instruct 70Bの2モデル構成で、品質を無視する比較対象より制約を守りながら平均応答品質が高いことが図で示されている。ただし予測器そのものは実装途上であり、数値表による定量結果は提示されていない。"
-list_summary: "各モデルの応答品質と応答長を予測し、費用上限と遅延上限の下で純便益が最大のモデルへプロンプトを振り分けるオンラインルーティング方式で、待ち時間を含む遅延モデルにより負荷分散も同時に扱う。"
+title: 'Faster, Cheaper, Just as Good: Cost- and Latency-Constrained Routing for LLMs'
+summary: 複数のLLMを組み合わせる複合AIシステムでは、簡単なプロンプトまで大規模モデルへ送ると費用と遅延が膨らむ一方、小規模モデルへ寄せすぎると難しいプロンプトの品質が落ちる。本論文のSCOREは、リクエストごとに各モデルの応答品質と応答長を予測し、利用者が指定した総費用の上限とプロンプト単位の遅延上限の下で、予測品質から費用と遅延のペナルティを差し引いた純便益が最大のモデルを選ぶオンラインのルーティング方式である。遅延には待ち行列の待ち時間を含めるため、混雑したモデルを避ける負荷分散が決定規則の中に組み込まれる。予備評価では品質と長さの完全情報を仮定し、Llama 3.2 Instruct 1BとLlama 3.1 Instruct 70Bの2モデル構成で、品質を無視する比較対象より制約を守りながら平均応答品質が高いことが図で示されている。ただし予測器そのものは実装途上であり、数値表による定量結果は提示されていない。
+list_summary: 各モデルの応答品質と応答長を予測し、費用上限と遅延上限の下で純便益が最大のモデルへプロンプトを振り分けるオンラインルーティング方式で、待ち時間を含む遅延モデルにより負荷分散も同時に扱う。
 authors:
-  - "Javid Lakha"
-  - "Minlan Yu"
-  - "Rana Shahout"
-authors_affiliations: "Harvard University"
+- Javid Lakha
+- Minlan Yu
+- Rana Shahout
+authors_affiliations: Harvard University
 published: 2025-01-01
-publication: "ICLR 2025 Workshop on Sparsity in LLMs (SLLM)"
-publication_type: "workshop"
-publication_status: "Published"
-lineage: ""
-topics: ["LLMルーティング", "モデル選択", "サービング最適化", "費用・遅延制約"]
-importance: ""
-hardware_evaluation: "NVIDIA H100 80GBを3基使用し、70Bモデルを2基、1Bモデルと予測器を1基に配置。サービングにはvLLMを使用"
-source: "https://minlanyu.seas.harvard.edu/writeup/sllm25-score.pdf"
-sources: ["https://minlanyu.seas.harvard.edu/writeup/sllm25-score.pdf"]
+publication: ICLR 2025 Workshop on Sparsity in LLMs (SLLM)
+publication_type: workshop
+publication_status: Published
+lineage: ''
+topics:
+- LLMルーティング
+- モデル選択
+- サービング最適化
+- 費用・遅延制約
+importance: ''
+hardware_evaluation: NVIDIA H100 80GBを3基使用し、70Bモデルを2基、1Bモデルと予測器を1基に配置。サービングにはvLLMを使用
+source: https://minlanyu.seas.harvard.edu/writeup/sllm25-score.pdf
+sources:
+- https://minlanyu.seas.harvard.edu/writeup/sllm25-score.pdf
 code: null
-implementation: "vLLM上で2モデルを運用する試作システム。品質・長さ予測器は設計と学習データ構築の段階で、予備評価は完全情報の仮定で実施。公式コードURLは本文に明記されていないためcodeはnullとした"
+implementation: vLLM上で2モデルを運用する試作システム。品質・長さ予測器は設計と学習データ構築の段階で、予備評価は完全情報の仮定で実施。公式コードURLは本文に明記されていないためcodeはnullとした
 last_checked: 2026-12-01
-worker_id: "muse"
-worker_run_key: "muse-20261201-cont2-r3"
-worker_completed_at: "2026-12-01T07:20:00+09:00"
-reference_main_sha: "18bbac7bf1599e3a494dadc1fbdc0ee2574a53d5"
+worker_id: muse
+worker_run_key: muse-20261201-cont2-r3
+worker_completed_at: '2026-12-01T07:20:00+09:00'
+reference_main_sha: 18bbac7bf1599e3a494dadc1fbdc0ee2574a53d5
+implementation_status: official-code-not-confirmed
 ---
 
 # Faster, Cheaper, Just as Good: Cost- and Latency-Constrained Routing for LLMs

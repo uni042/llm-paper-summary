@@ -1,5 +1,5 @@
 ---
-canonical_id: "SemanticScholar:dd53745a3ac7d33856a7df059331893417f6f293"
+canonical_id: SemanticScholar:dd53745a3ac7d33856a7df059331893417f6f293
 arxiv_id: null
 doi: null
 openreview_id: null
@@ -9,58 +9,66 @@ arxiv_categories:
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 7077
 quality_method_chars: 2073
 quality_evaluation_chars: 3001
 quality_limitation_chars: 270
 storage_targets: []
-bottlenecks: ["枝刈り手法の有効な目標スパース率の範囲が狭い", "一様スパースと非一様スパースの優位が目標率で逆転する"]
+bottlenecks:
+- 枝刈り手法の有効な目標スパース率の範囲が狭い
+- 一様スパースと非一様スパースの優位が目標率で逆転する
 hardware_details: null
 quality_effect: null
 evidence_locations: []
 references:
-  - "arXiv:1803.05457"
-  - "arXiv:2407.21783"
-  - "arXiv:1902.09574"
-  - "arXiv:2105.06990"
-  - "arXiv:2203.07259"
-  - "arXiv:2010.07611"
-  - "arXiv:1609.07843"
-  - "arXiv:2104.08378"
-  - "arXiv:2205.11380"
-  - "arXiv:2109.04404"
-  - "arXiv:1710.01878"
+- arXiv:1803.05457
+- arXiv:2407.21783
+- arXiv:1902.09574
+- arXiv:2105.06990
+- arXiv:2203.07259
+- arXiv:2010.07611
+- arXiv:1609.07843
+- arXiv:2104.08378
+- arXiv:2205.11380
+- arXiv:2109.04404
+- arXiv:1710.01878
 references_checked_at: 2026-12-01
 references_source: primary-reference-section
 references_total: 47
-title: "OptiPrune: Effective Pruning Approach for Every Target Sparsity"
-summary: "学習後枝刈りの既存手法は、目標スパース率の特定の範囲でしか最適にならない。本論文は実証研究で2つの知見を確かめた。第1に、層ごとの一様なスパース率は低い目標率で有利だが、高い目標率では層ごとに率を変える非一様な配分が有利になり、一様からのずれを大きくするほど高率側の利得が増える。第2に、相対重要度に基づくマスク型の枝刈りは低い率で有利だが、ヘッセ行列による重み再構成は高い率で有利になる。提案するOptiPruneは、目標率からずれの大きさを線形に決め、外れ値の分布に応じて層ごとのスパース率を配分し、層ごとの率としきい値を比べてマスク型と再構成型の解法を層単位で切り替える。代表結果として、10%から80%の全目標率で平均したゼロショット精度が4モデルすべてで比較対象の最良となり、Llama2-7Bでは49.26%と、次点の48.82%を上回った。"
-list_summary: "目標スパース率に応じて非一様配分のずれと解法を切り替える学習後枝刈りで、低率では相対重要度のマスク、高率ではヘッセ再構成を使い、全率域で安定した精度を狙う方式。"
+title: 'OptiPrune: Effective Pruning Approach for Every Target Sparsity'
+summary: 学習後枝刈りの既存手法は、目標スパース率の特定の範囲でしか最適にならない。本論文は実証研究で2つの知見を確かめた。第1に、層ごとの一様なスパース率は低い目標率で有利だが、高い目標率では層ごとに率を変える非一様な配分が有利になり、一様からのずれを大きくするほど高率側の利得が増える。第2に、相対重要度に基づくマスク型の枝刈りは低い率で有利だが、ヘッセ行列による重み再構成は高い率で有利になる。提案するOptiPruneは、目標率からずれの大きさを線形に決め、外れ値の分布に応じて層ごとのスパース率を配分し、層ごとの率としきい値を比べてマスク型と再構成型の解法を層単位で切り替える。代表結果として、10%から80%の全目標率で平均したゼロショット精度が4モデルすべてで比較対象の最良となり、Llama2-7Bでは49.26%と、次点の48.82%を上回った。
+list_summary: 目標スパース率に応じて非一様配分のずれと解法を切り替える学習後枝刈りで、低率では相対重要度のマスク、高率ではヘッセ再構成を使い、全率域で安定した精度を狙う方式。
 authors:
-  - "Nguyen-Khang Le"
-  - "Ryo Sato"
-  - "Dai Nakashima"
-  - "Takeshi Suzuki"
-  - "Minh Le Nguyen"
-authors_affiliations: "Japan Advanced Institute of Science and Technology、RICOH"
+- Nguyen-Khang Le
+- Ryo Sato
+- Dai Nakashima
+- Takeshi Suzuki
+- Minh Le Nguyen
+authors_affiliations: Japan Advanced Institute of Science and Technology、RICOH
 published: 2025-01-19
-publication: "Proceedings of the 31st International Conference on Computational Linguistics (COLING 2025)"
-publication_type: "conference"
-publication_status: "Published"
-lineage: ""
-topics: ["学習後枝刈り", "スパース化", "モデル圧縮", "非一様スパース"]
-importance: ""
-hardware_evaluation: "枝刈り対象はLlama2 7B／13B、Llama3 8B、OPT 6.7B。推論高速化は先行研究の引用値のみで自前の実測なし"
-source: "https://aclanthology.org/2025.coling-main.243.pdf"
-sources: ["https://aclanthology.org/2025.coling-main.243.pdf"]
-code: "https://aclanthology.org/2025.coling-main.243/"
-implementation: "著者らが既存手法を再実装して組み合わせ可能にした基盤の上に構築。コードとデータは公開と本文に明記されているが、本文PDF内にリポジトリのURLは記載されていないため、codeには一次資料の掲載ページを記録した"
+publication: Proceedings of the 31st International Conference on Computational Linguistics (COLING 2025)
+publication_type: conference
+publication_status: Published
+lineage: ''
+topics:
+- 学習後枝刈り
+- スパース化
+- モデル圧縮
+- 非一様スパース
+importance: ''
+hardware_evaluation: 枝刈り対象はLlama2 7B／13B、Llama3 8B、OPT 6.7B。推論高速化は先行研究の引用値のみで自前の実測なし
+source: https://aclanthology.org/2025.coling-main.243.pdf
+sources:
+- https://aclanthology.org/2025.coling-main.243.pdf
+code: https://aclanthology.org/2025.coling-main.243/
+implementation: 著者らが既存手法を再実装して組み合わせ可能にした基盤の上に構築。コードとデータは公開と本文に明記されているが、本文PDF内にリポジトリのURLは記載されていないため、codeには一次資料の掲載ページを記録した
 last_checked: 2026-12-01
-worker_id: "muse"
-worker_run_key: "muse-20261201-cont2-r3"
-worker_completed_at: "2026-12-01T07:20:00+09:00"
-reference_main_sha: "18bbac7bf1599e3a494dadc1fbdc0ee2574a53d5"
+worker_id: muse
+worker_run_key: muse-20261201-cont2-r3
+worker_completed_at: '2026-12-01T07:20:00+09:00'
+reference_main_sha: 18bbac7bf1599e3a494dadc1fbdc0ee2574a53d5
+implementation_status: official-code-available
 ---
 
 # OptiPrune: Effective Pruning Approach for Every Target Sparsity

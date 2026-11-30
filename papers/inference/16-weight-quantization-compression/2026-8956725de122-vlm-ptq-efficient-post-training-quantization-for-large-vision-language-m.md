@@ -1,5 +1,5 @@
 ---
-canonical_id: "SemanticScholar:eab8a215a82ad635c5ef61daf1d87af1fe9bceaf"
+canonical_id: SemanticScholar:eab8a215a82ad635c5ef61daf1d87af1fe9bceaf
 arxiv_id: null
 doi: null
 openreview_id: null
@@ -9,62 +9,71 @@ arxiv_categories:
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 6997
 quality_method_chars: 1891
 quality_evaluation_chars: 2929
 quality_limitation_chars: 249
 storage_targets: []
-bottlenecks: ["低ビット量子化での出力残差による最適量子化点のずれ", "視覚トークンとテキストトークンの統計差によるヘッセ行列の偏り"]
+bottlenecks:
+- 低ビット量子化での出力残差による最適量子化点のずれ
+- 視覚トークンとテキストトークンの統計差によるヘッセ行列の偏り
 hardware_details: null
 quality_effect: null
 evidence_locations: []
 references:
-  - "arXiv:2210.17323"
-  - "arXiv:2501.13987"
-  - "arXiv:2404.16790"
-  - "arXiv:2408.03326"
-  - "arXiv:2504.02692"
-  - "arXiv:2409.12191"
-  - "arXiv:2502.13923"
-  - "arXiv:2511.21631"
-  - "arXiv:2508.18265"
-  - "arXiv:2405.16406"
-  - "arXiv:2308.13137"
-  - "arXiv:2304.14178"
-  - "arXiv:2304.01089"
-  - "arXiv:2407.12772"
-  - "arXiv:2408.13257"
-  - "arXiv:2304.10592"
-  - "arXiv:2504.10479"
-  - "arXiv:2412.05271"
+- arXiv:2210.17323
+- arXiv:2501.13987
+- arXiv:2404.16790
+- arXiv:2408.03326
+- arXiv:2504.02692
+- arXiv:2409.12191
+- arXiv:2502.13923
+- arXiv:2511.21631
+- arXiv:2508.18265
+- arXiv:2405.16406
+- arXiv:2308.13137
+- arXiv:2304.14178
+- arXiv:2304.01089
+- arXiv:2407.12772
+- arXiv:2408.13257
+- arXiv:2304.10592
+- arXiv:2504.10479
+- arXiv:2412.05271
 references_checked_at: 2026-12-01
 references_source: primary-reference-section
 references_total: 47
-title: "VLM-PTQ: Efficient Post-Training Quantization for Large Vision-Language Models"
-summary: "視覚言語モデルの学習後量子化では、重み補償型の手法をそのまま持ち込むと2つの不具合が出る。第1に、非対称キャリブレーションの目的の下では最も近い量子化レベルへ丸める通常の丸めが最適ではなく、前層から伝播した出力残差の分だけ最適な量子化点がずれる。第2に、全入力チャネルを一様に扱うと、視覚トークンとテキストトークンで統計が違うためにヘッセ行列が片方のモダリティへ偏り、量子化パラメータが歪む。本論文のVLM-PTQは、残差と逆ヘッセ行列の列から閉形式の補正項を導いて量子化対象をずらす修正と、モダリティ別にヘッセ行列の対角を分けて重要度ベクトルを作り、層ごとに気づき係数を軽量探索で決めるモダリティ対応量子化を組み合わせる。代表結果として、Qwen2.5-VL-7Bの3ビット重み量子化で平均精度がGPTAQの65.0%から71.3%へ上がり、2ビットでも43.1%から48.4%へ改善したことが、8つのベンチマークで報告されている。"
-list_summary: "非対称キャリブレーションでの最適量子化点のずれを閉形式の補正項で直し、視覚とテキストで分けたヘッセ統計から重要度を作る、視覚言語モデル向けの学習後量子化方式。"
+title: 'VLM-PTQ: Efficient Post-Training Quantization for Large Vision-Language Models'
+summary: 視覚言語モデルの学習後量子化では、重み補償型の手法をそのまま持ち込むと2つの不具合が出る。第1に、非対称キャリブレーションの目的の下では最も近い量子化レベルへ丸める通常の丸めが最適ではなく、前層から伝播した出力残差の分だけ最適な量子化点がずれる。第2に、全入力チャネルを一様に扱うと、視覚トークンとテキストトークンで統計が違うためにヘッセ行列が片方のモダリティへ偏り、量子化パラメータが歪む。本論文のVLM-PTQは、残差と逆ヘッセ行列の列から閉形式の補正項を導いて量子化対象をずらす修正と、モダリティ別にヘッセ行列の対角を分けて重要度ベクトルを作り、層ごとに気づき係数を軽量探索で決めるモダリティ対応量子化を組み合わせる。代表結果として、Qwen2.5-VL-7Bの3ビット重み量子化で平均精度がGPTAQの65.0%から71.3%へ上がり、2ビットでも43.1%から48.4%へ改善したことが、8つのベンチマークで報告されている。
+list_summary: 非対称キャリブレーションでの最適量子化点のずれを閉形式の補正項で直し、視覚とテキストで分けたヘッセ統計から重要度を作る、視覚言語モデル向けの学習後量子化方式。
 authors:
-  - "Juncan Deng"
-  - "Kejie Huang"
-authors_affiliations: "Zhejiang University"
+- Juncan Deng
+- Kejie Huang
+authors_affiliations: Zhejiang University
 published: 2026-01-01
-publication: "CVPR 2026"
-publication_type: "conference"
-publication_status: "Published"
-lineage: ""
-topics: ["学習後量子化", "視覚言語モデル", "重み補償", "低ビット量子化"]
-importance: ""
-hardware_evaluation: "量子化は単一のNVIDIA H20 96GBで実施。対象は1Bから72Bの視覚言語モデルで、言語モデル部分のみを量子化"
-source: "https://openaccess.thecvf.com/content/CVPR2026/html/Deng_VLM-PTQ_Efficient_Post-Training_Quantization_for_Large_Vision-Language_Models_CVPR_2026_paper.html"
-sources: ["https://openaccess.thecvf.com/content/CVPR2026/html/Deng_VLM-PTQ_Efficient_Post-Training_Quantization_for_Large_Vision-Language_Models_CVPR_2026_paper.html", "https://openaccess.thecvf.com/content/CVPR2026/papers/Deng_VLM-PTQ_Efficient_Post-Training_Quantization_for_Large_Vision-Language_Models_CVPR_2026_paper.pdf"]
+publication: CVPR 2026
+publication_type: conference
+publication_status: Published
+lineage: ''
+topics:
+- 学習後量子化
+- 視覚言語モデル
+- 重み補償
+- 低ビット量子化
+importance: ''
+hardware_evaluation: 量子化は単一のNVIDIA H20 96GBで実施。対象は1Bから72Bの視覚言語モデルで、言語モデル部分のみを量子化
+source: https://openaccess.thecvf.com/content/CVPR2026/html/Deng_VLM-PTQ_Efficient_Post-Training_Quantization_for_Large_Vision-Language_Models_CVPR_2026_paper.html
+sources:
+- https://openaccess.thecvf.com/content/CVPR2026/html/Deng_VLM-PTQ_Efficient_Post-Training_Quantization_for_Large_Vision-Language_Models_CVPR_2026_paper.html
+- https://openaccess.thecvf.com/content/CVPR2026/papers/Deng_VLM-PTQ_Efficient_Post-Training_Quantization_for_Large_Vision-Language_Models_CVPR_2026_paper.pdf
 code: null
-implementation: "PyTorch実装。GPTQ系の重み補償パイプラインへ補正項とモダリティ対応の重要度を差し込む形で、公式コードURLは本文確認範囲に明記されていないためcodeはnullとした"
+implementation: PyTorch実装。GPTQ系の重み補償パイプラインへ補正項とモダリティ対応の重要度を差し込む形で、公式コードURLは本文確認範囲に明記されていないためcodeはnullとした
 last_checked: 2026-12-01
-worker_id: "muse"
-worker_run_key: "muse-20261201-cont2-r3"
-worker_completed_at: "2026-12-01T07:20:00+09:00"
-reference_main_sha: "18bbac7bf1599e3a494dadc1fbdc0ee2574a53d5"
+worker_id: muse
+worker_run_key: muse-20261201-cont2-r3
+worker_completed_at: '2026-12-01T07:20:00+09:00'
+reference_main_sha: 18bbac7bf1599e3a494dadc1fbdc0ee2574a53d5
+implementation_status: official-code-not-confirmed
 ---
 
 # VLM-PTQ: Efficient Post-Training Quantization for Large Vision-Language Models
