@@ -1,5 +1,5 @@
 ---
-canonical_id: "DOI:10.3390/computers15010039"
+canonical_id: DOI:10.3390/computers15010039
 arxiv_id: null
 doi: 10.3390/computers15010039
 openreview_id: null
@@ -9,7 +9,7 @@ arxiv_categories:
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 5050
 quality_method_chars: 2297
 quality_evaluation_chars: 768
@@ -19,37 +19,44 @@ bottlenecks: []
 hardware_details: null
 quality_effect: null
 evidence_locations: []
-references: ["arXiv:2203.15556", "arXiv:2205.01068", "arXiv:2206.09557", "arXiv:2307.09288", "arXiv:2511.16041", "arXiv:2512.13282"]
+references:
+- arXiv:2203.15556
+- arXiv:2205.01068
+- arXiv:2206.09557
+- arXiv:2307.09288
+- arXiv:2511.16041
+- arXiv:2512.13282
 references_checked_at: 2026-11-30
 references_source: primary-reference-section
 references_total: 55
-title: "Efficient Low-Precision GEMM on Ascend NPU: HGEMM's Synergy of Pipeline Scheduling, Tiling, and Memory Optimization"
-summary: "大規模言語モデルの推論と学習を支える行列積（GEMM）は、華為のAscend NPUでは行列演算専用のCubeユニットと要素単位演算専用のVectorユニットが分かれているため、両者の間でデータを往復させる転送と待ち時間が律速になる。本論文のHGEMMは半精度GEMMを対象に、二つの命令ストリームを並行させるパイプラインスケジューリング、行列の形ごとにタイル寸法を自動で選ぶ適応型タイリング、K方向の処理順序を入れ替えてメモリアクセスの直列化を避けるShuffleK、小さい行列で遊ぶAIコアをK方向分割で埋めるSplitKを組み合わせる。Atlas 300T A2での実測では、ランダムな行列形5000件で平均182.62 TFLOPSを出し、同じハードウェアのCATLASSテンプレート実装より平均3.56倍、NVIDIA A800上のcuBLASより平均2.10倍速く、ベンチマーク条件では計算利用率が90%を超えた。OPTモデルの全結合層の形をした推論向け条件でもCATLASS比で平均4.40倍の高速化を示す。"
-list_summary: "Ascend NPUのCubeとVectorの分離が招く転送と遊休を、二重ストリームのパイプライン、形適応タイリング、ShuffleK、SplitKで解消する半精度GEMMで、CATLASS比で平均3.56倍、利用率90%超を実測した研究。"
+title: 'Efficient Low-Precision GEMM on Ascend NPU: HGEMM''s Synergy of Pipeline Scheduling, Tiling, and Memory Optimization'
+summary: 大規模言語モデルの推論と学習を支える行列積（GEMM）は、華為のAscend NPUでは行列演算専用のCubeユニットと要素単位演算専用のVectorユニットが分かれているため、両者の間でデータを往復させる転送と待ち時間が律速になる。本論文のHGEMMは半精度GEMMを対象に、二つの命令ストリームを並行させるパイプラインスケジューリング、行列の形ごとにタイル寸法を自動で選ぶ適応型タイリング、K方向の処理順序を入れ替えてメモリアクセスの直列化を避けるShuffleK、小さい行列で遊ぶAIコアをK方向分割で埋めるSplitKを組み合わせる。Atlas 300T A2での実測では、ランダムな行列形5000件で平均182.62 TFLOPSを出し、同じハードウェアのCATLASSテンプレート実装より平均3.56倍、NVIDIA A800上のcuBLASより平均2.10倍速く、ベンチマーク条件では計算利用率が90%を超えた。OPTモデルの全結合層の形をした推論向け条件でもCATLASS比で平均4.40倍の高速化を示す。
+list_summary: Ascend NPUのCubeとVectorの分離が招く転送と遊休を、二重ストリームのパイプライン、形適応タイリング、ShuffleK、SplitKで解消する半精度GEMMで、CATLASS比で平均3.56倍、利用率90%超を実測した研究。
 authors:
 - Erkun Zhang
 - Pengxiang Xu
 - Lu Lu
-authors_affiliations: "South China University of Technology、Pengcheng Laboratory"
+authors_affiliations: South China University of Technology、Pengcheng Laboratory
 published: 2026-01-08
-publication: "Computers"
-publication_type: "Journal"
+publication: Computers
+publication_type: Journal
 publication_status: Published
-lineage: ""
+lineage: ''
 topics: []
-importance: ""
-hardware_evaluation: ""
-source: "https://doi.org/10.3390/computers15010039"
+importance: ''
+hardware_evaluation: ''
+source: https://doi.org/10.3390/computers15010039
 sources:
-- "https://doi.org/10.3390/computers15010039"
-- "https://www.mdpi.com/2073-431X/15/1/39"
+- https://doi.org/10.3390/computers15010039
+- https://www.mdpi.com/2073-431X/15/1/39
 code: null
-implementation: "Ascend NPU（Atlas 300T A2）向けの半精度GEMMカーネル実装と実測による研究。公開コードの所在は本文で確認できない"
+implementation: Ascend NPU（Atlas 300T A2）向けの半精度GEMMカーネル実装と実測による研究。公開コードの所在は本文で確認できない
 last_checked: 2026-11-30
-worker_id: "muse"
-worker_run_key: "muse-20261130-c1oa3-w2"
-worker_completed_at: "2026-11-30T14:55:00+09:00"
-reference_main_sha: "5a87e31383cf6ec9e91dd1a2e337534555a35478"
+worker_id: muse
+worker_run_key: muse-20261130-c1oa3-w2
+worker_completed_at: '2026-11-30T14:55:00+09:00'
+reference_main_sha: 5a87e31383cf6ec9e91dd1a2e337534555a35478
+implementation_status: official-code-not-confirmed
 ---
 
 # Efficient Low-Precision GEMM on Ascend NPU: HGEMM's Synergy of Pipeline Scheduling, Tiling, and Memory Optimization

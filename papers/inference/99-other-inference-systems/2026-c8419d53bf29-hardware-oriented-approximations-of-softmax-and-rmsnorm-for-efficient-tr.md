@@ -1,5 +1,5 @@
 ---
-canonical_id: "DOI:10.3390/mi17010084"
+canonical_id: DOI:10.3390/mi17010084
 arxiv_id: null
 doi: 10.3390/mi17010084
 openreview_id: null
@@ -9,7 +9,7 @@ arxiv_categories:
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 4560
 quality_method_chars: 2011
 quality_evaluation_chars: 808
@@ -19,36 +19,45 @@ bottlenecks: []
 hardware_details: null
 quality_effect: null
 evidence_locations: []
-references: ["arXiv:1609.07843", "arXiv:1805.02867", "arXiv:1906.00532", "arXiv:2007.05558", "arXiv:2205.01068", "arXiv:2302.13971", "arXiv:2307.09288", "arXiv:2405.17849"]
+references:
+- arXiv:1609.07843
+- arXiv:1805.02867
+- arXiv:1906.00532
+- arXiv:2007.05558
+- arXiv:2205.01068
+- arXiv:2302.13971
+- arXiv:2307.09288
+- arXiv:2405.17849
 references_checked_at: 2026-11-30
 references_source: primary-reference-section
 references_total: 36
-title: "Hardware-Oriented Approximations of Softmax and RMSNorm for Efficient Transformer Inference"
-summary: "トランスフォーマの推論では、行列積のような線形演算の最適化が進む一方で、注意機構のソフトマックスと残差接続の正規化（RMSNorm）という非線形演算子は指数関数、除算、逆平方根といったハードウェアに重い演算を含むため、特にFPGAのような資源の限られた環境で遅延と資源の律速になる。本論文は、最大値引き算で入力範囲を絞るSafeSoftmaxにさらに範囲削減を加え、指数関数を二つの小さい参照表と加算器で近似する二分参照表方式、ビット幅を信号対雑音歪み比の解析とパレート分析で選ぶ構成探索、区間の系統誤差を差し引く誤差補償、除算を対数領域の減算へ書き換える工夫をソフトマックスへ適用する。RMSNormでは、先行一検出で逆平方根を仮数部と指数部へ分解し、二つの参照表と一回の乗算で近似する。両演算子を三段パイプラインの固定小数点回路としてXilinx Alveo U55Cへ実装し、300MHz動作でソフトマックスは参照表3112個・DSPゼロ、RMSNormは参照表3954個・DSP18個に収め、LLaMA2-7Bへ組み込んでもFP16基準とのパープレキシティ差は0.026に留まった。"
-list_summary: "ソフトマックスとRMSNormの非線形演算を、範囲削減付き二分参照表と先行一検出による逆平方根分解で固定小数点近似し、FPGA上でDSPほぼゼロ・パープレキシティ劣化0.026に収めた研究。"
+title: Hardware-Oriented Approximations of Softmax and RMSNorm for Efficient Transformer Inference
+summary: トランスフォーマの推論では、行列積のような線形演算の最適化が進む一方で、注意機構のソフトマックスと残差接続の正規化（RMSNorm）という非線形演算子は指数関数、除算、逆平方根といったハードウェアに重い演算を含むため、特にFPGAのような資源の限られた環境で遅延と資源の律速になる。本論文は、最大値引き算で入力範囲を絞るSafeSoftmaxにさらに範囲削減を加え、指数関数を二つの小さい参照表と加算器で近似する二分参照表方式、ビット幅を信号対雑音歪み比の解析とパレート分析で選ぶ構成探索、区間の系統誤差を差し引く誤差補償、除算を対数領域の減算へ書き換える工夫をソフトマックスへ適用する。RMSNormでは、先行一検出で逆平方根を仮数部と指数部へ分解し、二つの参照表と一回の乗算で近似する。両演算子を三段パイプラインの固定小数点回路としてXilinx Alveo U55Cへ実装し、300MHz動作でソフトマックスは参照表3112個・DSPゼロ、RMSNormは参照表3954個・DSP18個に収め、LLaMA2-7Bへ組み込んでもFP16基準とのパープレキシティ差は0.026に留まった。
+list_summary: ソフトマックスとRMSNormの非線形演算を、範囲削減付き二分参照表と先行一検出による逆平方根分解で固定小数点近似し、FPGA上でDSPほぼゼロ・パープレキシティ劣化0.026に収めた研究。
 authors:
 - Yiwen Kang
 - Dong Wang
-authors_affiliations: "Beijing Jiaotong University"
+authors_affiliations: Beijing Jiaotong University
 published: 2026-01-01
-publication: "Micromachines"
-publication_type: "Journal"
+publication: Micromachines
+publication_type: Journal
 publication_status: Published
-lineage: ""
+lineage: ''
 topics: []
-importance: ""
-hardware_evaluation: ""
-source: "https://doi.org/10.3390/mi17010084"
+importance: ''
+hardware_evaluation: ''
+source: https://doi.org/10.3390/mi17010084
 sources:
-- "https://doi.org/10.3390/mi17010084"
-- "https://www.mdpi.com/2072-666X/17/1/84"
+- https://doi.org/10.3390/mi17010084
+- https://www.mdpi.com/2072-666X/17/1/84
 code: null
-implementation: "Xilinx Alveo U55C FPGA向けの固定小数点パイプライン回路として実装し、llama.cppと組み合わせた異種実行で評価した研究。公開コードの所在は本文で確認できない"
+implementation: Xilinx Alveo U55C FPGA向けの固定小数点パイプライン回路として実装し、llama.cppと組み合わせた異種実行で評価した研究。公開コードの所在は本文で確認できない
 last_checked: 2026-11-30
-worker_id: "muse"
-worker_run_key: "muse-20261130-c1oa3-w2"
-worker_completed_at: "2026-11-30T14:58:00+09:00"
-reference_main_sha: "5a87e31383cf6ec9e91dd1a2e337534555a35478"
+worker_id: muse
+worker_run_key: muse-20261130-c1oa3-w2
+worker_completed_at: '2026-11-30T14:58:00+09:00'
+reference_main_sha: 5a87e31383cf6ec9e91dd1a2e337534555a35478
+implementation_status: official-code-not-confirmed
 ---
 
 # Hardware-Oriented Approximations of Softmax and RMSNorm for Efficient Transformer Inference
