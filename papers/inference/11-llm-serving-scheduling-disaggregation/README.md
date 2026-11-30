@@ -3,7 +3,7 @@
 複数requestを複数GPU / nodeで処理するLLM servingについて、request順、batch、prefill / decodeのGPU配分、KV再利用・転送、request移動などを調整し、latencyとresource効率を改善する研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（724本）
+## 自動生成の論文一覧（726本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/11-llm-serving-scheduling-disaggregation/)
 
@@ -930,6 +930,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   ハイブリッドモデルの再帰チェックポイント内部をページ化し畳み込み状態を詰め込む共有プール改良と、種別別ネイティブプールの二択を実機で比較し、改良段の利得と、優劣が予算・負荷・受付方針で反転する条件を測定した研究。
 
+- **2026-10 · [N-Gram Memories at Two Bits: Quantizing Lookup Tables in Large Language Models](2026-2610.21810-n-gram-memories-at-two-bits-quantizing-lookup-tables-in-large-language-m.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  条件付きメモリの参照テーブルを、行ごとの2ビットコードと局所スケール、テーブル共有のガウス型トレリス復元で表すことで、要求行だけを復元する選択的ルックアップを保ったまま容量を4〜8分の1にし、サービングで扱えるワークロードを広げた量子化手法。
+
 - **2026-10 · [LIRQuant: An Efficient Locally Isolated Rotation Quantization Method for Large Language Models](2026-2610.25675-lirquant-an-efficient-locally-isolated-rotation-quantization-method-for-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   チャネルごとの量子化感度の不均一さに着目し、感度の高い部分だけに学習可能回転、残りに固定のアダマール変換を当てる分離型の量子化で、全4ビット条件の精度首位と、較正25分・20.3ギガバイトという最小の較正費用を両立した。
@@ -1285,6 +1289,10 @@
 - **2026-07 · [PDD: Unleashing Economical and Flexible Heterogeneous LLM Inference via Cross-Datacenter Prefill-Decode Disaggregation](2026-2609.13161-pdd-cross-datacenter-prefill-decode-disaggregation.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   広域KV転送中だけ近傍の中継GPUでデコードを先行し、遠隔GPUへトークンIDで引き継ぐ三段PD分離により、データセンター間異種推論のTTFTと費用効率を改善する。
+
+- **2026-07 · [Optimizing Denoising Trajectories in dLLMs: A Lightweight Evolutionary Heuristic Approach](2026-2609.26052-optimizing-denoising-trajectories-in-dllms-a-lightweight-evolutionary-he.md)**  
+  実装：[✓](https://github.com/RS2002/Evo-Denoiser) ・ リポジトリ内被引用：0  
+  拡散言語モデルのデノイズ順序を、信頼度と有効注意と位置の7特徴を平均場文脈で統合する393パラメータのスコアラで決め、進化戦略で学習することで、GSM8Kで67.6%など4ベンチマークで従来スケジューラを上回った研究。
 
 - **2026-07 · [On the Limitations of Non-GPU AI Accelerators for Large-Model Inference: A Field Study of MoE and Multimodal Serving on Huawei Ascend](2026-2607.08215-on-the-limitations-of-non-gpu-ai-accelerators-for-large-model-inference-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

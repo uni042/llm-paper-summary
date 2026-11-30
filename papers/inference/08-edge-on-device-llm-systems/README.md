@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（159本）
+## 自動生成の論文一覧（160本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -165,6 +165,10 @@
 - **2026-09 · [ThermE: Predictive Management of Shared Thermal Headroom for Sustained LLM Inference on Thermally Constrained Edge SoCs](2026-2610.00267-therme-predictive-management-of-shared-thermal-headroom-for-sustained-ll.md)**  
   実装：[✓](https://anonymous.4open.science/r/ThermE-codebase-D37B/) ・ リポジトリ内被引用：0  
   候補操作の発熱を事前に見積もり、熱余裕を予測して周波数設定とトークン上限を不確実さ込みで選ぶことで、共有冷却のエッジSoC上でvLLM比で最初のトークンまでの時間を40.55パーセント減らし、品質目標違反率を5.70パーセントまで下げた実行系の研究。
+
+- **2026-09 · [Shallow to Deep: Aligning Token Pruning with Stage-wise Roles in LVLMs](2026-2609.25635-shallow-to-deep-aligning-token-pruning-with-stage-wise-roles-in-lvlms.md)**  
+  実装：[✓](https://github.com/Twilight03/STD) ・ リポジトリ内被引用：0  
+  ビジョンエンコーダの浅層はエッジ検出、中層は対象認識、深層は意味集約という役割の違いに合わせ、浅層は高周波スペクトル、中層は平滑化した注意、深層は安定局面でのみ発火する条件で視覚トークンを段階的に捨てることで、トークン94.4%削減でも精度を保ちプリフィルを3.9倍速くする学習不要の枝刈り枠組み。
 
 - **2026-09 · [Partition-Aware Scheduling for Mobile Heterogeneous Inference Co-Execution](2026-2609.14213-partition-aware-scheduling-for-mobile-heterogeneous-inference-co-execution.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

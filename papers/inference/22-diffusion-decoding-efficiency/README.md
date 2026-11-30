@@ -86,6 +86,10 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
   実装：✓ ・ リポジトリ内被引用：1  
   自己回帰型モデルは基本的に次の一語を順番に生成するのに対し、マスク型dLLMは多数の未確定位置を同時に予測し、確信度の低い位置を再びマスクして次の反復で修正する。
 
+- **2026-05 · [Cluster-Level Attention-Guided Parallel Decoding for Masked Diffusion Language Models](2026-2605.29607-cluster-level-attention-guided-parallel-decoding-for-masked-diffusion-la.md)**  
+  実装：[✓](https://github.com/ziyigu2004/CLAD) ・ リポジトリ内被引用：1  
+  マスク拡散言語モデルの確定単位を1トークンから高信頼度の連続区間へ広げ、注意由来の衝突グラフで両立する区間だけを並列確定することで、標準デコード比最大8.47倍の高速化と精度維持を両立する学習不要デコーダ。
+
 - **2026-04 · [STDec: Spatio-Temporal Stability Guided Decoding for dLLMs](2026-2604.06330-stdec-spatio-temporal-stability-guided-decoding-for-dllms.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   拡散言語モデルの確定済み近傍と予測識別子の跨ステップ一貫性から位置ごとの閾値を動的に作る学習不要のデコードで、LLaDAのMBPPで14.17倍まで高速化しながらスコアをほぼ保った。
@@ -155,10 +159,6 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
 - **2026-05 · [LEAP: Unlocking dLLM Parallelism via Lookahead Early-Convergence Token Detection](2026-2605.10980-leap-unlocking-dllm-parallelism-via-lookahead-early-convergence-token-de.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   拡散言語モデルで、将来文脈の候補による摂動前後で予測が変わらないトークンを早期収束として検出し、信頼度閾値未満の中信頼度トークンまで安全に並列確定することでステップ数と遅延を減らした学習不要の手法。
-
-- **2026-05 · [Cluster-Level Attention-Guided Parallel Decoding for Masked Diffusion Language Models](2026-2605.29607-cluster-level-attention-guided-parallel-decoding-for-masked-diffusion-la.md)**  
-  実装：[✓](https://github.com/ziyigu2004/CLAD) ・ リポジトリ内被引用：0  
-  マスク拡散言語モデルの確定単位を1トークンから高信頼度の連続区間へ広げ、注意由来の衝突グラフで両立する区間だけを並列確定することで、標準デコード比最大8.47倍の高速化と精度維持を両立する学習不要デコーダ。
 
 - **2026-05 · [BlockBatch: Multi-Scale Consensus Decoding for Efficient Diffusion Language Model Inference](2026-2605.29233-blockbatch-multi-scale-consensus-decoding-for-efficient-diffusion-langua.md)**  
   実装：[✓](https://github.com/Laurence-Wu/BlockBatch) ・ リポジトリ内被引用：0  

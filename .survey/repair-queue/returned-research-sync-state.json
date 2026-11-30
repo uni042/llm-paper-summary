@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "9d40e5eb7fe36d64739b4b76ae084695714dae24",
+  "base_commit": "12a095953546fffd35e8f24f0676473936bbcbd1",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -1446,7 +1446,9 @@
     "2026-2609.24847-spectra-adaptive-execution-of-speculative-decoding-on-a-runtime-reconfigurable-tiled-architecture.json",
     "2026-2609.24875-sphquant-efficient-extreme-low-bit-weight-quantization-for-vision-language-models.json",
     "2026-2609.25053-latentport-beyond-kv-cache-cross-model-transfer-of-recurrent-memory-in-hybrid-language-models-a-4b-to-9b-hybrid-state-ha.json",
+    "2026-2609.25635-shallow-to-deep-aligning-token-pruning-with-stage-wise-roles-in-lvlms.json",
     "2026-2609.25845-visual-jev-accurate-and-efficient-decisions-from-shared-visual-context.json",
+    "2026-2609.26052-optimizing-denoising-trajectories-in-dllms-a-lightweight-evolutionary-heuristic-approach.json",
     "2026-2609.26177-magnitude-profile-pruning-calibration-free-structured-attention-head-removal-for-transformer-compression.json",
     "2026-2609.26779-cliffcompaction-cost-efficient-compaction-for-long-horizon-coding-agents.json",
     "2026-2609.29219-schedules-are-solvable-symbols-tuning-free-compilation-of-tile-programs-on-dataflow-architectures.json",
@@ -1455,6 +1457,7 @@
     "2026-2609.29664-to-think-or-not-to-think-allocating-reasoning-where-it-helps.json",
     "2026-2609.29812-flashloop-fast-and-memory-efficient-looped-transformers-via-lazy-updates.json",
     "2026-2609.29875-when-can-agents-forget-their-reasoning-iclr-for-long-horizon-agent-context-compression.json",
+    "2026-2609.30270-hybridinfer-thermal-aware-reinforcement-learning-tier-routing-for-on-device-edge-and-cloud-llm-inference.json",
     "2026-2609.30413-communication-aware-model-distributed-inference-via-latent-representation-compression.json",
     "2026-2609.30820-quantizing-looped-transformers-feedback-exposure-and-calibration-blindness.json",
     "2026-2609.30884-cachereforge-bounded-recovery-for-stale-kv-caches-under-evolving-adapters.json",
@@ -1475,6 +1478,7 @@
     "2026-2609.33465-gsm-efficient-language-modeling-with-shared-global-state.json",
     "2026-2609.33477-just-let-linear-states-forget-the-distant-past-prefix-caching-via-suffix-replay-for-hybrid-llms.json",
     "2026-2609.33503-relaxkv-recomputation-guided-by-the-query-with-sparse-context-attention-for-efficient-kv-cache-reuse.json",
+    "2026-2609.33698-one-latent-many-tokens-jointly-learning-compressed-embeddings-for-efficient-language-diffusion.json",
     "2026-2609.33977-groupmask-layer-adaptive-group-wise-sparsity-for-semi-structured-llm-pruning.json",
     "2026-2609.34045-kafila-serving-large-language-models-on-a-trusted-set-of-heterogeneous-commodity-machines.json",
     "2026-2609.34054-precache-efficient-kv-cache-sharing-for-multi-lora-agents-via-low-rank-precomputation-and-neutral-reconstruction.json",
@@ -1739,6 +1743,7 @@
     "2026-2610.21500-when-the-kv-cache-is-slower-than-the-gpu-scaling-remote-kv-tiers-for-context-parallel-prefill.json",
     "2026-2610.21594-loopahead-speculating-ahead-for-faster-decoding-in-looped-language-models.json",
     "2026-2610.21808-roleq-role-aligned-scales-for-converting-language-models-to-ternary.json",
+    "2026-2610.21810-n-gram-memories-at-two-bits-quantizing-lookup-tables-in-large-language-models.json",
     "2026-2610.21815-exact-makespan-bounds-and-the-gpipe-homogeneity-bias-for-heterogeneous-llm-inference-pipelines.json",
     "2026-2610.22026-augment-the-cache-replace-the-activation-a-2x2-study-of-internal-state-sharing.json",
     "2026-2610.22099-tips-a-tiny-inference-time-policy-for-scaling-in-diffusion-language-models.json",
@@ -60217,6 +60222,78 @@
         "processed_at": "2026-11-30T08:07:18+00:00"
       },
       "return_count": 2
+    },
+    "arXiv:2609.25635": {
+      "order": [
+        "2026-11-30T08:11:21+00:00",
+        "2026-2609.25635-shallow-to-deep-aligning-token-pruning-with-stage-wise-roles-in-lvlms.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2609.26052": {
+      "order": [
+        "2026-11-30T08:12:21+00:00",
+        "2026-2609.26052-optimizing-denoising-trajectories-in-dllms-a-lightweight-evolutionary-heuristic-approach.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2609.30270": {
+      "order": [
+        "2026-11-30T08:12:23+00:00",
+        "2026-2609.30270-hybridinfer-thermal-aware-reinforcement-learning-tier-routing-for-on-device-edge-and-cloud-llm-inference.json"
+      ],
+      "status": "blocked_quality",
+      "result": {
+        "schema_version": 1,
+        "artifact_type": "research",
+        "status": "blocked_quality",
+        "source_sha256": "3f573160634c6456f271bf8935f5e886550af52e19fad1a113e4ef5dc9731d3f",
+        "normalized_source_sha256": null,
+        "japanese_normalized": false,
+        "blocked_path": ".survey/import-inbox/blocked/research/2026-2609.30270-hybridinfer-thermal-aware-reinforcement-learning-tier-routing-for-on-device-edge-and-cloud-llm-inference.md",
+        "canonical_id": "arXiv:2609.30270",
+        "worker_completed_at": "2026-11-30T12:45:00+09:00",
+        "worker_run_key": "muse-20261130-c1b1-w4",
+        "quality_metrics": {
+          "quality_gate_version": "2026-10-07-v1",
+          "body_chars": 4130,
+          "body_paragraphs": 18,
+          "method_chars": 1125,
+          "method_paragraphs": 4,
+          "evaluation_chars": 488,
+          "limitation_chars": 271,
+          "insufficiency_flags": [
+            "評価説明量 488 < 500"
+          ]
+        },
+        "failures": [
+          "説明不足トリガー: 評価説明量 488 < 500"
+        ],
+        "processed_at": "2026-11-30T08:12:23+00:00"
+      },
+      "return_count": 1
+    },
+    "arXiv:2609.33698": {
+      "order": [
+        "2026-11-30T08:13:24+00:00",
+        "2026-2609.33698-one-latent-many-tokens-jointly-learning-compressed-embeddings-for-efficient-language-diffusion.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.21810": {
+      "order": [
+        "2026-11-30T08:14:23+00:00",
+        "2026-2610.21810-n-gram-memories-at-two-bits-quantizing-lookup-tables-in-large-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -75457,6 +75534,18 @@
     "arxiv:2608.15762": [
       "papers/inference/15-inference-simulation-emulation/2026-2608.15762-global-simulation-guided-dynamic-operator-scheduling-for-efficient-multi.md",
       "papers/inference/15-inference-simulation-emulation/2026-2608.15762-global-simulation-guided-dynamic-operator-scheduling-for-efficient-multi.md"
+    ],
+    "arxiv:2609.25635": [
+      "papers/inference/08-edge-on-device-llm-systems/2026-2609.25635-shallow-to-deep-aligning-token-pruning-with-stage-wise-roles-in-lvlms.md"
+    ],
+    "arxiv:2609.26052": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2609.26052-optimizing-denoising-trajectories-in-dllms-a-lightweight-evolutionary-he.md"
+    ],
+    "arxiv:2609.33698": [
+      "papers/inference/99-other-inference-systems/2026-2609.33698-one-latent-many-tokens-jointly-learning-compressed-embeddings-for-effici.md"
+    ],
+    "arxiv:2610.21810": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2610.21810-n-gram-memories-at-two-bits-quantizing-lookup-tables-in-large-language-m.md"
     ]
   }
 }
