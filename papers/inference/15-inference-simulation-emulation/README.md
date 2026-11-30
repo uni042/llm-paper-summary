@@ -23,7 +23,7 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - [09-kernel-runtime-compilation](../09-kernel-runtime-compilation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（140本）
+## 自動生成の論文一覧（141本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/15-inference-simulation-emulation/)
 
@@ -96,9 +96,17 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：✓ ・ リポジトリ内被引用：2  
   カーネルをタスクへ分解し命令パイプラインごとの需要を解析してから学習モデルで実行時間を予測するGPU性能モデルで、11種のGPUでカーネル誤差6.1パーセントまで下げ、性能上限の診断で融合MoEを最大1.7倍速くした。
 
+- **2026-11 · [HyPAIC: Personal AI Computer with High Bandwidth Flash for High Performance Trillion-Parameter LLM Inference](2026-2611.04144-hypaic-personal-ai-computer-with-high-bandwidth-flash-for-high-performan.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  容量不足の個人用AI計算機へ高帯域フラッシュを組み込み、重みは読み取り専用でフラッシュへ、実行時データはLPDDRへ置く配置で、1兆級MoEを1台で動かし電力あたり性能を最大3.59倍にしたアーキテクチャ提案。
+
 - **2026-10 · [ePACT: Energy-Performance-Aware Commitment Tracking for LLM Serving](2026-2610.01784-epact-energy-performance-aware-commitment-tracking-for-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   LLMサービングの電力を単純に減らすのではなく、事前に契約した時間単位の電力量へ実消費を近づける。要求ごとのサービス期限を予測し、レプリカ数とGPUクロックをオンラインで調整する。
+
+- **2026-09 · [Text-Vision Synergistic Token Caching: A Training-Free Framework for Efficient Vision-Language-Action Inference](2026-2609.34319-text-vision-synergistic-token-caching-a-training-free-framework-for-effi.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  視覚言語行動モデルの推論で、テキストと視覚の相乗効果に基づき注意ヘッドの選別と再利用層の選択を行う学習不要のトークンキャッシュにより、保持率12.5%でも既存キャッシュより成功率を最大14.5ポイント高く保ち計算量を2.45分の1にする枠組み。
 
 - **2026-09 · [Hot–Cold Tiering of HBM and High Bandwidth Flash for Agentic LLM Serving](2026-2609.25782-hot-cold-tiering-of-hbm-and-high-bandwidth-flash-for-agentic-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -201,10 +209,6 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2026-09 · [Trillion-Parameter MoE in a Box: Decoupling Memory Provisioning with High-Bandwidth Flash](2026-2609.15636-trillion-parameter-moe-in-a-box-decoupling-memory-provisioning-with-high.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   本研究は、総パラメータ数が1兆を超える混合専門家モデル（Mixture-of-Experts、MoE）を、多数の要求で負荷を平準化するクラスタではなく、同時要求数1〜8程度の単一装置で動かす場合のメモリ設計を検討する。
-
-- **2026-09 · [Text-Vision Synergistic Token Caching: A Training-Free Framework for Efficient Vision-Language-Action Inference](2026-2609.34319-text-vision-synergistic-token-caching-a-training-free-framework-for-effi.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  視覚言語行動モデルの推論で、テキストと視覚の相乗効果に基づき注意ヘッドの選別と再利用層の選択を行う学習不要のトークンキャッシュにより、保持率12.5%でも既存キャッシュより成功率を最大14.5ポイント高く保ち計算量を2.45分の1にする枠組み。
 
 - **2026-09 · [RoofLang: Enabling AI-Driven Architecting of LLM Inference Systems](2026-2609.12551-rooflang-ai-driven-llm-inference-architecting.md)**  
   実装：[✓](https://github.com/yzygitzh/rooflang) ・ リポジトリ内被引用：0  

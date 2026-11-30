@@ -3126,6 +3126,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   尺度を固定した静的量子化と環をまたぐ型変換手続きと知識蒸留を組み合わせ、量子化した秘匿推論を初めて実行可能にし、先行方式比で最大4.40倍の高速化を精度低下を抑えて達成した。
 
+- **2024-04 · [CQIL: Inference Latency Optimization with Concurrent Computation of Quasi-Independent Layers](2024-2404.06709-cqil-inference-latency-optimization-with-concurrent-computation-of-quasi.md)**  
+  実装：[✓](https://github.com/Photooon/CQIL) ・ リポジトリ内被引用：1  
+  隣接層の入力が似ていることを使い、中間の層の群に入力を共有させて複数計算機で同時計算し、注意出力を群内で回すバイパスで損失を補う方式で、三百三十億パラメータのモデルの遅延を最大四十八・三パーセント削減し、課題の平均得点の低下を約二ポイントに抑えたと報告した。
+
 - **2024-03 · [QuantTune: Optimizing Model Quantization with Adaptive Outlier-Driven Fine Tuning](2024-2403.06497-quanttune-optimizing-model-quantization-with-adaptive-outlier-driven-fin.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   整数のビット幅を小さくすると、重みと活性を低精度で表現でき、メモリや演算資源を節約できる可能性がある。しかし通常の対称一様量子化では、一部の極端に大きい活性値に量子化の最大範囲を合わせると、同じビット数で表現する刻み幅が粗くなる。
@@ -3253,10 +3257,6 @@
 - **2024-04 · [HLSTransform: Energy-Efficient Llama 2 Inference on FPGAs Via High Level Synthesis](2024-2405.00738-hlstransform-energy-efficient-llama-2-inference-on-fpgas-via-high-level-.md)**  
   実装：[✓](https://github.com/HLSTransform/submission) ・ リポジトリ内被引用：0  
   Llama 2系の小規模モデルを高位合成と8ビット量子化でFPGAへ実装し、トークンあたりエネルギーをCPU比12.75分の1、GPU比8.25分の1へ下げながら、CPUの2.46倍の速度を保った省電力推論の実証。
-
-- **2024-04 · [CQIL: Inference Latency Optimization with Concurrent Computation of Quasi-Independent Layers](2024-2404.06709-cqil-inference-latency-optimization-with-concurrent-computation-of-quasi.md)**  
-  実装：[✓](https://github.com/Photooon/CQIL) ・ リポジトリ内被引用：0  
-  隣接層の入力が似ていることを使い、中間の層の群に入力を共有させて複数計算機で同時計算し、注意出力を群内で回すバイパスで損失を補う方式で、三百三十億パラメータのモデルの遅延を最大四十八・三パーセント削減し、課題の平均得点の低下を約二ポイントに抑えたと報告した。
 
 - **2024-03 · [IM-Unpack: Training and Inference with Arbitrarily Low Precision Integers](2024-2403.07339-im-unpack-training-and-inference-with-arbitrarily-low-precision-integers.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -3581,7 +3581,7 @@
 ### 8年前（2018-12〜2019-11）
 
 - **2019-09 · [Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism](2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md)**  
-  実装：[✓](https://github.com/NVIDIA/Megatron-LM) ・ リポジトリ内被引用：410  
+  実装：[✓](https://github.com/NVIDIA/Megatron-LM) ・ リポジトリ内被引用：411  
   この論文の対象は、巨大な言語モデルの学習時に、モデル重み・勾配・最適化器状態が単一GPUのメモリに収まらない問題である。従来のモデル全体を別の言語や専用コンパイラで書き直す方法とは異なり、PyTorchの既存Transformer実装へ少数の集約通信を挿入する設計である。
 
 - **2019-04 · [Mask-Predict: Parallel Decoding of Conditional Masked Language Models](2019-1904.09324-mask-predict-parallel-decoding-of-conditional-masked-language-models.md)**  

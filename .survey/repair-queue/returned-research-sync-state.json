@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "29342cd707b95a2bd0153ddaa89edc0a9073c2a3",
+  "base_commit": "0a50f337a7571802423cb4d626031434815127a4",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -1716,18 +1716,21 @@
     "2026-2610.34056-intra-interleaved-non-contiguous-token-sparse-attention.json",
     "2026-2610.34103-t2d-target-to-draft-model-pruning-adaptation-for-efficient-speculative-decoding.json",
     "2026-2610.34436-prefix-keys-and-values-matter-late-ripe-caching-for-self-speculative-decoding-in-looped-language-models.json",
+    "2026-2610.34519-triage-efficient-vision-language-action-inference-needs-both-reuse-and-pruning.json",
     "2026-2610.34717-vla-hwbench-where-the-time-goes-when-vla-models-run-on-edge-hardware.json",
     "2026-2610.34721-prefetch-steered-routing-deterministic-cache-aware-expert-selection-for-offloaded-mixture-of-experts-decoding.json",
     "2026-2610.34731-mcf-a-memory-and-communication-aware-co-designed-framework-for-long-context-llm-inference.json",
     "2026-2610.34763-the-physical-cost-of-context-quality-constrained-resource-accounting-for-coding-agents.json",
     "2026-2610.34824-sparta-a-sparse-ternary-llm-accelerator-with-adaptive-attention-and-unified-datapath-for-long-context-edge-inference.json",
     "2026-2610.34886-thinkbit-search-codewords-recalibrate-scales-select-by-reasoning.json",
+    "2026-2610.34959-guiflow-temporal-redundancy-aware-incremental-inference-for-gui-agents.json",
     "2026-2610.35023-bellowskv-one-latent-for-many-layers-expanded-on-demand.json",
     "2026-2610.35230-context-is-not-free-carbon-aware-llm-routing-for-multi-turn-llm-web-services-across-geo-distributed-data-centers.json",
     "2026-2610.35309-shared-context-separate-engines-stateful-streaming-inference-for-multimodal-llms-on-edge-socs.json",
     "2026-2610.35955-rescom-activation-residual-compensation-for-large-language-model-quantization.json",
     "2026-2610.35957-distributed-llm-inference-via-communication-efficient-speculative-decoding.json",
     "2026-2610.35971-continue-or-restart-the-limits-of-early-failure-prediction-in-coding-agents.json",
+    "2026-2610.35985-let-the-gate-decide-per-lookup-precision-for-quantized-conditional-memory-in-llms.json",
     "2026-2610.36339-inc-moe-overlapping-in-network-collectives-and-expert-computation-for-expert-parallel-mixture-of-experts-inference.json",
     "2026-2610.36355-wakman-workload-aware-kvcache-manager.json",
     "2026-2610.36383-from-generation-to-scoring-scaling-llm-based-semantic-labeling-at-linkedin.json",
@@ -1830,6 +1833,7 @@
     "2026-2611.02082-fairway-load-aware-kv-cache-reuse-for-llm-prefill-scheduling.json",
     "2026-2611.02278-concise-9b-removing-the-slack-from-a-reasoning-model-s-thinking.json",
     "2026-2611.02297-factorspec-serving-exact-relational-constraints-as-speculative-drafts.json",
+    "2026-2611.02401-accelerating-llm-decoding-with-in-dram-parallelism.json",
     "2026-2611.02508-attentionindex-accelerating-learned-sparse-attention-with-a-causal-inverted-file-index.json",
     "2026-2611.02543-when-cache-pressure-becomes-a-trap-metastability-in-agent-serving.json",
     "2026-2611.02583-basiskv-value-latents-for-communication-and-key-routing.json",
@@ -1845,6 +1849,7 @@
     "2026-2611.04032-rocm-inferasim-cut-llm-serving-trial-costs-and-deploy-the-best-configuration.json",
     "2026-2611.04042-testing-processor-contracts-in-speculative-decoding-engines.json",
     "2026-2611.04055-hybridspec-throughput-aware-speculative-decoding-for-hybrid-gdn-moe-models.json",
+    "2026-2611.04144-hypaic-personal-ai-computer-with-high-bandwidth-flash-for-high-performance-trillion-parameter-llm-inference.json",
     "2026-2611.04253-umload-fast-on-demand-model-loading-on-unified-memory-architecture.json",
     "2026-2611.04313-coarse-semantic-blocks-for-efficient-training-free-sparse-attention.json",
     "2026-2611.04327-anchor-augmented-cross-layer-recurrent-state-for-long-context-retrieval-in-test-time-training.json",
@@ -58175,6 +58180,51 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2610.34519": {
+      "order": [
+        "2026-11-30T01:20:13+00:00",
+        "2026-2610.34519-triage-efficient-vision-language-action-inference-needs-both-reuse-and-pruning.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.34959": {
+      "order": [
+        "2026-11-30T01:21:56+00:00",
+        "2026-2610.34959-guiflow-temporal-redundancy-aware-incremental-inference-for-gui-agents.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.35985": {
+      "order": [
+        "2026-11-30T01:23:39+00:00",
+        "2026-2610.35985-let-the-gate-decide-per-lookup-precision-for-quantized-conditional-memory-in-llms.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.02401": {
+      "order": [
+        "2026-11-30T01:25:21+00:00",
+        "2026-2611.02401-accelerating-llm-decoding-with-in-dram-parallelism.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.04144": {
+      "order": [
+        "2026-11-30T01:27:03+00:00",
+        "2026-2611.04144-hypaic-personal-ai-computer-with-high-bandwidth-flash-for-high-performance-trillion-parameter-llm-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -72896,6 +72946,21 @@
     "arxiv:2610.31667": [
       "papers/inference/99-other-inference-systems/2026-2610.31667-direct-pass-k-optimization-for-thought-pruning-balancing-quality-and-div.md",
       "papers/inference/99-other-inference-systems/2026-2610.31667-direct-pass-k-optimization-for-thought-pruning-balancing-quality-and-div.md"
+    ],
+    "arxiv:2610.34519": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2610.34519-triage-efficient-vision-language-action-inference-needs-both-reuse-and-p.md"
+    ],
+    "arxiv:2610.34959": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2610.34959-guiflow-temporal-redundancy-aware-incremental-inference-for-gui-agents.md"
+    ],
+    "arxiv:2610.35985": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2610.35985-let-the-gate-decide-per-lookup-precision-for-quantized-conditional-memor.md"
+    ],
+    "arxiv:2611.02401": [
+      "papers/inference/05-speculative-decoding-moe/2026-2611.02401-accelerating-llm-decoding-with-in-dram-parallelism.md"
+    ],
+    "arxiv:2611.04144": [
+      "papers/inference/15-inference-simulation-emulation/2026-2611.04144-hypaic-personal-ai-computer-with-high-bandwidth-flash-for-high-performan.md"
     ]
   }
 }

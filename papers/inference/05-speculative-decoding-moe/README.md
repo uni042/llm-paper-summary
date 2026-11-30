@@ -5,7 +5,7 @@ Speculative decodingで1回のtarget LLM実行から複数tokenを確定し、�
 MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexpert数や重み転送量も増えやすいため、受理されそうなdraftだけを選ぶ、必要expertを先読みする、GPU常駐expertを優先する等の研究も含める。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（508本）
+## 自動生成の論文一覧（509本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/05-speculative-decoding-moe/)
 
@@ -839,6 +839,10 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 - **2026-11 · [Asymmetric Speculative Decoding: Unlocking In-Context Learning in Draft Models](2026-2611.34010-asymmetric-speculative-decoding-unlocking-in-context-learning-in-draft-m.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ドラフトへだけ解法事例を与えて推論から軌跡の模倣へ仕事を変え、文脈内学習で受理率を初トークンから上げる学習不要の非対称投機的デコードで、自己回帰比最大4.95倍を無損失に達成した方式。
+
+- **2026-11 · [Accelerating LLM Decoding with In-DRAM Parallelism](2026-2611.02401-accelerating-llm-decoding-with-in-dram-parallelism.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  DRAM内計算の遊んだ列・バンク並列を、後続射影を残差への先読みと更新への補正に分解して重ね合わせることで埋め、補正は層冗長性で項数を削る近似にして、PUDベースライン比で最大1.41倍のデコード高速化を示したアルゴリズムとシステムの協調設計。
 
 - **2026-10 · [Weights That Stay: On-Chip Megakernels for Serial Heads in Speculative Decoding](2026-2611.00506-weights-that-stay-on-chip-megakernels-for-serial-heads-in-speculative-de.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
