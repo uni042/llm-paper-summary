@@ -1,0 +1,136 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "antigravity-local",
+  "run_key": "antigravity-20261201-0235-r01::provider-gap",
+  "reference_main_sha": "8a89e45e5ca0aef18d0c8c75d563adbbd285191e",
+  "record_count": 7,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.36044",
+      "identity_tokens": [
+        "id:arXiv:2611.36044",
+        "url:https://arxiv.org/abs/2611.36044"
+      ],
+      "title": "A Masked Future Is Not a Hidden Future: Keeping MXFP8 Attention Causal",
+      "reason": "Blackwell GPUのMXFP8量子化注意機構で量子化スケール共有による因果性破綻をトークン局所スケールで解決しMXFP8 KVキャッシュ推論にも対応するカーネル研究のため採用。",
+      "source_url": "https://arxiv.org/abs/2611.36044",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T02:34:11+09:00",
+      "last_checked_at": "2026-12-01T02:34:11+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.35764",
+      "identity_tokens": [
+        "id:arXiv:2611.35764",
+        "url:https://arxiv.org/abs/2611.35764"
+      ],
+      "title": "RebaseKV: Hiding Prefill Latency in Multi-Agent LLMs via Optimistic Cache Alignment",
+      "reason": "マルチエージェントLLMの引継ぎ時に前段KVキャッシュの位置調整と並列正確プリフィルを重ねてTTFTを最大2.95倍短縮するRebaseKVを提案しており採用。",
+      "source_url": "https://arxiv.org/abs/2611.35764",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T02:34:11+09:00",
+      "last_checked_at": "2026-12-01T02:34:11+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.36290",
+      "identity_tokens": [
+        "id:arXiv:2611.36290",
+        "url:https://arxiv.org/abs/2611.36290"
+      ],
+      "title": "SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents",
+      "reason": "VLM GUIエージェント向けに推論段階・行動段階別投機的デコードとドラフト注意に基づく視覚トークン枝刈りを協調設計したSpecGUIを提案しており採用。",
+      "source_url": "https://arxiv.org/abs/2611.36290",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T02:34:11+09:00",
+      "last_checked_at": "2026-12-01T02:34:11+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.35587",
+      "identity_tokens": [
+        "id:arXiv:2611.35587",
+        "url:https://arxiv.org/abs/2611.35587"
+      ],
+      "title": "Tree Speculative Decoding with In-Call KV Repair on a Commercial Static-Graph NPU",
+      "reason": "静的グラフNPU（Rebellions ATOM+）上で固定長呼び出し内にツリー検証とインコールKV修復を収めるツリー投機的デコードを提案し電力・速度改善を実測したため採用。",
+      "source_url": "https://arxiv.org/abs/2611.35587",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T02:34:11+09:00",
+      "last_checked_at": "2026-12-01T02:34:11+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.36722",
+      "identity_tokens": [
+        "id:arXiv:2611.36722",
+        "url:https://arxiv.org/abs/2611.36722"
+      ],
+      "title": "Mind the Gap: Minimizing Bubbles in Pipeline-Parallel LLM Serving",
+      "reason": "パイプライン並列LLMサービング（P/D分離含む）で4種のバブルを層分割・チャンク長・投機長・アドミッションの協調最適化で削減するHeadwayを提案しており採用。",
+      "source_url": "https://arxiv.org/abs/2611.36722",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T02:34:11+09:00",
+      "last_checked_at": "2026-12-01T02:34:11+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.36233",
+      "identity_tokens": [
+        "id:arXiv:2611.36233",
+        "url:https://arxiv.org/abs/2611.36233"
+      ],
+      "title": "Barter: Trading KV Retention for Workflow Progress in Tool-Interleaved LLM Serving",
+      "reason": "ツール呼出しを挟むLLMサービングで待機中KVキャッシュ保持と他リクエスト進行のトレードオフを動的に最適化するスケジューラBarterを提案しており採用。",
+      "source_url": "https://arxiv.org/abs/2611.36233",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T02:34:11+09:00",
+      "last_checked_at": "2026-12-01T02:34:11+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.35704",
+      "identity_tokens": [
+        "id:arXiv:2611.35704",
+        "url:https://arxiv.org/abs/2611.35704"
+      ],
+      "title": "TokenSimV3: Full-Stack Simulation for Agentic LLM Serving and Hardware-Software Co-Design",
+      "reason": "GPU・DRAM・共有ストレージ3階層KVキャッシュとマルチノードエージェントサービングをGB200/GB300実測で較正模擬するシミュレータTokenSimV3のため採用。",
+      "source_url": "https://arxiv.org/abs/2611.35704",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T02:34:11+09:00",
+      "last_checked_at": "2026-12-01T02:34:11+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "parent_run_key": "antigravity-20261201-0235-r01",
+  "chunk_index": 2,
+  "chunk_count": 3,
+  "source_record_count": 48,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261201-0235-antigravity-r01--chunk-0002-of-0003.json",
+  "provider_gap_ids": [
+    "arXiv:2611.35587",
+    "arXiv:2611.35704",
+    "arXiv:2611.35764",
+    "arXiv:2611.36044",
+    "arXiv:2611.36233",
+    "arXiv:2611.36290",
+    "arXiv:2611.36722"
+  ]
+}
