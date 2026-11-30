@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（903本）
+## 自動生成の論文一覧（905本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -1310,6 +1310,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   全文投入、検索拡張、要約・圧縮などの文脈管理方式は、回答品質だけ、または入力トークン数だけを比較すると運用上の優劣が決めにくい。HotpotQAの5,000問をGPT-5.4 miniで評価した結果、再利用回数が1から100へ増えると、F1約0.78の運用点で有効トークン数が566から424へ約25%減る構成が選ばれた。
 
+- **2026-05 · [SparseForge: Efficient Semi-Structured LLM Sparsification via Annealing of Hessian-Guided Soft-Mask](2026-2605.06402-sparseforge-efficient-semi-structured-llm-sparsification-via-annealing-o.md)**  
+  実装：[✓](https://github.com/tsinghua-ideal/SparseForge) ・ リポジトリ内被引用：0  
+  疎マスクを連続変数として学習し、ヘシアン誘導のターゲットへ徐々に焼きなますことで、再学習トークンを約8分の1に抑えながら2:4半構造化疎性の精度回復を達成する疎化の枠組み。
+
 - **2026-05 · [Self-Orchestrating Language Models: Leveraging Semantic Dependence for Efficient Inference](2026-2609.14850-self-orchestrating-language-models-leveraging-semantic-dependence-for-ef.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   意味的に独立する文章断片や推論段階をモデルに印付けさせ、ランタイムが並列デコード、不要なKVページの解放、または拡散生成の並列順序に利用する三方式を示すMIT博士論文。各方式は別個に評価され、速度向上は課題・設定によって品質との交換条件がある。
@@ -1449,6 +1453,10 @@
 - **2026-05 · [Compute Where it Counts: Self Optimizing Language Models](2026-2605.10875-compute-where-it-counts-self-optimizing-language-models.md)**  
   実装：[✓](https://github.com/akhauriyash/SOL) ・ リポジトリ内被引用：0  
   Self-Optimizing Language Models（SOL）は、LLM推論の各トークンに同じ圧縮率・計算予算を与えるのではなく、トークンごとに計算の必要度が異なるという性質を利用して、どこで計算を節約し、どこで品質を守るかを小型制御器に学習させる方式である。
+
+- **2026-05 · [CIVIC: End-to-End Sequence Compactness for Efficient Vision-Language Models](2026-2605.28115-civic-end-to-end-sequence-compactness-for-efficient-vision-language-mode.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  視覚トークンの圧縮をエンコーダからプリフィルとKVキャッシュまで一貫させる経路設計により、復元処理の無駄を消し、KVキャッシュを約3分の1、総遅延を3543ミリ秒から2515ミリ秒へ減らした視覚言語モデルの推論効率化。
 
 - **2026-05 · [BitLM: Unlocking Multi-Token Language Generation with Bitwise Continuous Diffusion](2026-2605.11577-bitlm-unlocking-multi-token-language-generation-with-bitwise-continuous-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

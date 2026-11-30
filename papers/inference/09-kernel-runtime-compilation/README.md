@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（387本）
+## 自動生成の論文一覧（388本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -777,6 +777,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-05 · [SonicSampler: Unified Tile-Aware Kernels for LLM Sampling and Speculative Verification](2026-2607.20475-sonicsampler-unified-tile-aware-kernels-for-llm-sampling-and-speculative.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   SonicSamplerは語彙を固定長タイルへ分割し、第1段階で要求別のロジット変換とタイル内top-k抽出を融合し、第2段階でタイル候補を統合して確率切り詰め・乱数抽出・投機的検証を行う。
+
+- **2026-05 · [PrunePath: Towards Highly Structured Sparse Language Models](2026-2605.28283-prunepath-towards-highly-structured-sparse-language-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  全結合層を専門家化し、ソフトマックス分布の累積確率を予算として専門家を選ぶことで、1つのチェックポイントから推論時の閾値だけで疎さを調整でき、実測でピークメモリ17.9%削減を得た構造化疎化手法。
 
 - **2026-05 · [PopPy: Opportunistically Exploiting Parallelism in Python Compound AI Applications](2026-2605.18697-poppy-opportunistically-exploiting-parallelism-in-python-compound-ai-app.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

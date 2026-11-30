@@ -3,7 +3,7 @@
 複数requestを複数GPU / nodeで処理するLLM servingについて、request順、batch、prefill / decodeのGPU配分、KV再利用・転送、request移動などを調整し、latencyとresource効率を改善する研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（712本）
+## 自動生成の論文一覧（713本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/11-llm-serving-scheduling-disaggregation/)
 
@@ -1361,6 +1361,10 @@
 - **2026-06 · [IroKnight: Ownership-Preserving Neural Acceleration for Inference Serving](2026-821af81d8bc3-iroknight-ownership-preserving-neural-acceleration-for-inference-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   平文をALU内部の過渡信号だけに限定し、チップ上の全保存領域を暗号化・認証するNPU設計。パッドの先行生成と積和に並行する認証で、FHE級のデータ所有権を遅延増3.3パーセントで実現する。
+
+- **2026-06 · [IR3DE: A Linear Router for Large Language Models](2026-2606.06098-ir3de-a-linear-router-for-large-language-models.md)**  
+  実装：[✓](https://github.com/gensyn-ai/IR3DE) ・ リポジトリ内被引用：0  
+  トークン埋め込みへのリッジ回帰を閉形式で解く線形ルーターと、エントロピーの小さいトークンだけの投票で、追加の言語モデルもデータ集中もなしにドメイン専門家へ振り分け、Reasoning設定で正規化性能98.4%を達成した推論ルーティング手法。
 
 - **2026-06 · [HeraSys: Collaborative Serving of Multiple LLM Workflows via Fine-Grained End-to-End Optimization](2026-2607.22578-herasys-collaborative-serving-of-multiple-llm-workflows-via-fine-grained.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
