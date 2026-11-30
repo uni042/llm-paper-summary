@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "82d4417305ae728d33c7b018d2330e01503a0601",
+  "base_commit": "c92d4e113e78fe91d0ae8632ddff2e79d090d714",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -207,11 +207,13 @@
     "2024-2405.16283-turnip-a-nondeterministic-gpu-runtime-with-cpu-ram-offload.json",
     "2024-2405.17052-selfcp-compressing-over-limit-prompt-via-the-frozen-large-language-model-itself.json",
     "2024-2405.17470-athena-efficient-block-wise-post-training-quantization-for-large-language-models-using-second-order-matrix-derivative-in.json",
+    "2024-2405.19284-optimizing-foundation-model-inference-on-a-many-tiny-core-open-source-risc-v-platform.json",
     "2024-2405.21060-transformers-are-ssms-generalized-models-and-efficient-algorithms-through-structured-state-space-duality.json",
     "2024-2406.00030-large-language-model-pruning.json",
     "2024-2406.02376-retaining-key-information-under-high-compression-ratios-query-guided-compressor-for-llms.json",
     "2024-2406.06571-subllm-a-novel-efficient-architecture-with-token-sequence-subsampling-for-llm.json",
     "2024-2406.07007-crayon-customized-on-device-llm-via-instant-adapter-blending-and-edge-server-hybrid-inference.json",
+    "2024-2406.07588-aim-let-any-multi-modal-large-language-models-embrace-efficient-in-context-learning.json",
     "2024-2406.09041-me-switch-a-memory-efficient-expert-switching-framework-for-large-language-models.json",
     "2024-2406.11477-how-can-we-effectively-expand-the-vocabulary-of-llms-with-0-01gb-of-target-language-text.json",
     "2024-2406.12018-citrus-chunked-instruction-aware-state-eviction-for-long-sequence-modeling.json",
@@ -222,6 +224,7 @@
     "2024-2406.18002-decoding-with-limited-teacher-supervision-requires-understanding-when-to-trust-the-teacher.json",
     "2024-2406.18173-uio-llms-unbiased-incremental-optimization-for-long-context-llms.json",
     "2024-2407.00029-distributed-inference-performance-optimization-for-llms-on-cpus.json",
+    "2024-2407.02211-promptintern-saving-inference-costs-by-internalizing-recurrent-prompt-during-large-language-model-fine-tuning.json",
     "2024-2407.02328-efficient-sparse-attention-needs-adaptive-token-release.json",
     "2024-2407.04147-an-adaptive-language-agnostic-pruning-method-for-greener-language-models-for-code.json",
     "2024-2407.11717-turbo-informativity-driven-acceleration-plug-in-for-vision-language-large-models.json",
@@ -274,6 +277,7 @@
     "2024-2411.10606-amoeballm-constructing-any-shape-large-language-models-for-efficient-and-instant-deployment.json",
     "2024-2411.12758-an-exploration-of-the-effect-of-quantisation-on-energy-consumption-and-inference-time-of-starcoder2.json",
     "2024-2411.12992-memoryformer-minimize-transformer-computation-by-removing-fully-connected-layers.json",
+    "2024-2411.13050-topkima-former-low-energy-low-latency-inference-for-transformers-using-top-k-in-memory-adc.json",
     "2024-2411.14345-layer-pruning-with-consensus-a-triple-win-solution.json",
     "2024-2411.14733-flare-fp-less-ptq-and-low-enob-adc-based-ams-pim-for-error-resilient-fast-and-efficient-transformer-acceleration.json",
     "2024-2411.15100-xgrammar-flexible-and-efficient-structured-generation-engine-for-large.json",
@@ -284,6 +288,7 @@
     "2024-2412.01042-truncformer-private-llm-inference-using-only-truncations.json",
     "2024-2412.03214-continual-low-rank-scaled-dot-product-attention.json",
     "2024-2412.03599-cptquant-a-novel-mixed-precision-post-training-quantization-techniques-for-large-language-models.json",
+    "2024-2412.04317-flashsloth-lightning-multimodal-large-language-models-via-embedded-visual-compression.json",
     "2024-2412.04372-distributed-inference-with-minimal-off-chip-traffic-for-transformers-on-low-power-mcus.json",
     "2024-2412.05225-beexformer-a-fast-inferencing-binarized-transformer-with-early-exits.json",
     "2024-2412.06106-efficient-context-propagating-perceiver-architectures-for-auto-regressive-language-modeling.json",
@@ -58876,6 +58881,105 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2405.19284": {
+      "order": [
+        "2026-11-30T05:15:16+00:00",
+        "2024-2405.19284-optimizing-foundation-model-inference-on-a-many-tiny-core-open-source-risc-v-platform.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2406.07588": {
+      "order": [
+        "2026-11-30T05:15:20+00:00",
+        "2024-2406.07588-aim-let-any-multi-modal-large-language-models-embrace-efficient-in-context-learning.json"
+      ],
+      "status": "blocked_quality",
+      "result": {
+        "schema_version": 1,
+        "artifact_type": "research",
+        "status": "blocked_quality",
+        "source_sha256": "5ae63d8142a271f41cb7d1a571c3682a5114031c74bfdf02a868f9d433643f81",
+        "normalized_source_sha256": null,
+        "japanese_normalized": false,
+        "blocked_path": ".survey/import-inbox/blocked/research/2024-2406.07588-aim-let-any-multi-modal-large-language-models-embrace-efficient-in-context-learning.md",
+        "canonical_id": "arXiv:2406.07588",
+        "worker_completed_at": "2026-11-30T13:50:00+09:00",
+        "worker_run_key": "muse-20261130-c1b5-w2",
+        "quality_metrics": {
+          "quality_gate_version": "2026-10-07-v1",
+          "body_chars": 4486,
+          "body_paragraphs": 22,
+          "method_chars": 1658,
+          "method_paragraphs": 7,
+          "evaluation_chars": 478,
+          "limitation_chars": 260,
+          "insufficiency_flags": [
+            "評価説明量 478 < 500"
+          ]
+        },
+        "failures": [
+          "説明不足トリガー: 評価説明量 478 < 500"
+        ],
+        "processed_at": "2026-11-30T05:15:20+00:00"
+      },
+      "return_count": 1
+    },
+    "arXiv:2407.02211": {
+      "order": [
+        "2026-11-30T05:17:02+00:00",
+        "2024-2407.02211-promptintern-saving-inference-costs-by-internalizing-recurrent-prompt-during-large-language-model-fine-tuning.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2411.13050": {
+      "order": [
+        "2026-11-30T05:17:05+00:00",
+        "2024-2411.13050-topkima-former-low-energy-low-latency-inference-for-transformers-using-top-k-in-memory-adc.json"
+      ],
+      "status": "blocked_quality",
+      "result": {
+        "schema_version": 1,
+        "artifact_type": "research",
+        "status": "blocked_quality",
+        "source_sha256": "73a0bbe3c4886a3b3978fd6945ed6a429996ce87c2ed13a39290caebd09de1c8",
+        "normalized_source_sha256": null,
+        "japanese_normalized": false,
+        "blocked_path": ".survey/import-inbox/blocked/research/2024-2411.13050-topkima-former-low-energy-low-latency-inference-for-transformers-using-top-k-in-memory-adc.md",
+        "canonical_id": "arXiv:2411.13050",
+        "worker_completed_at": "2026-11-30T13:25:14+09:00",
+        "worker_run_key": "muse-20261130-c1b4-w2",
+        "quality_metrics": {
+          "quality_gate_version": "2026-10-07-v1",
+          "body_chars": 4796,
+          "body_paragraphs": 22,
+          "method_chars": 1898,
+          "method_paragraphs": 8,
+          "evaluation_chars": 465,
+          "limitation_chars": 368,
+          "insufficiency_flags": [
+            "評価説明量 465 < 500"
+          ]
+        },
+        "failures": [
+          "説明不足トリガー: 評価説明量 465 < 500"
+        ],
+        "processed_at": "2026-11-30T05:17:05+00:00"
+      },
+      "return_count": 1
+    },
+    "arXiv:2412.04317": {
+      "order": [
+        "2026-11-30T05:18:47+00:00",
+        "2024-2412.04317-flashsloth-lightning-multimodal-large-language-models-via-embedded-visual-compression.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -73773,6 +73877,15 @@
     "arxiv:2405.16148": [
       "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2405.16148-accelerating-transformers-with-spectrum-preserving-token-merging.md",
       "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2405.16148-accelerating-transformers-with-spectrum-preserving-token-merging.md"
+    ],
+    "arxiv:2405.19284": [
+      "papers/inference/09-kernel-runtime-compilation/2024-2405.19284-optimizing-foundation-model-inference-on-a-many-tiny-core-open-source-ri.md"
+    ],
+    "arxiv:2407.02211": [
+      "papers/inference/99-other-inference-systems/2024-2407.02211-promptintern-saving-inference-costs-by-internalizing-recurrent-prompt-du.md"
+    ],
+    "arxiv:2412.04317": [
+      "papers/inference/99-other-inference-systems/2024-2412.04317-flashsloth-lightning-multimodal-large-language-models-via-embedded-visua.md"
     ]
   }
 }

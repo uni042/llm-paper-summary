@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（911本）
+## 自動生成の論文一覧（913本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -2928,6 +2928,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   大規模言語モデルを実運用に配置する際、同じモデルでもGPU、推論ランタイム、入力長、バッチ数、GPU分割方式が変わると、初トークン遅延（TTFT）、復号スループット、GPUメモリ使用量が大きく変化する。
 
+- **2024-12 · [FlashSloth: Lightning Multimodal Large Language Models via Embedded Visual Compression](2024-2412.04317-flashsloth-lightning-multimodal-large-language-models-via-embedded-visua.md)**  
+  実装：[✓](https://github.com/codefanw/FlashSloth) ・ リポジトリ内被引用：0  
+  視覚トークンを注意プーリングで81個へ圧縮し、言語モデル内部に埋めた9個のクエリで指示関連の視覚情報を引き直して損失を補うことで、応答時間を約半分以下にしながら小型マルチモーダルモデルとして競合する性能を保った効率化手法。
+
 - **2024-12 · [Enhanced Computationally Efficient Long LoRA Inspired Perceiver Architectures for Auto-Regressive Language Modeling](2024-2412.06106-enhanced-computationally-efficient-long-lora-inspired-perceiver-architec.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   PerceiverARの履歴情報が第1層で失われる弱点を、履歴を全層へ運ぶ3拡張と、セグメントを半分重ねて交差注意を行い受容野を層ごとに広げるLLPで改善し、注意計算を全注意の12%に抑えながらWikitext-103でPerceiverARの約5分の1の規模でより良いパープレキシティを達成した効率的注意アーキテクチャ研究。
@@ -3241,6 +3245,10 @@
 - **2024-08 · [QUITO: Accelerating Long-Context Reasoning through Query-Guided Context Compression](2024-2408.00274-quito-accelerating-long-context-reasoning-through-query-guided-context-c.md)**  
   実装：[✓](https://github.com/Wenshansilvia/attention_compressor) ・ リポジトリ内被引用：0  
   質問への応答開始を示すトリガートークンの注意分布で文脈中の語の重要度を測り予算内で残す文脈圧縮QUITOを提案し、2倍圧縮のNaturalQuestionsで正解率58.9%と、パープレキシティ基準の比較対象38.7から53.2%を上回った。
+
+- **2024-07 · [PromptIntern: Saving Inference Costs by Internalizing Recurrent Prompt during Large Language Model Fine-tuning](2024-2407.02211-promptintern-saving-inference-costs-by-internalizing-recurrent-prompt-du.md)**  
+  実装：[✓](https://github.com/microsoft/PromptIntern) ・ リポジトリ内被引用：0  
+  繰り返されるテンプレートと少数ショット事例を、圧縮率と事例数を段階的にゼロへ下げる微調整でパラメータへ内在化させ、推論時は質問だけの入力で入力トークン90%以上削減と費用88.3%削減を得る方式。
 
 - **2024-06 · [VcLLM: Video Codecs are Secretly Tensor Codecs](2024-2407.00467-vcllm-video-codecs-are-secretly-tensor-codecs.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
