@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "6c39fff9c34dd1ed77fcf3518fec6312001aaea2",
+  "base_commit": "c507e35f4a376f34ea821d1f160bda7b0dc134b0",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -1325,6 +1325,7 @@
     "2026-2608.08630-vlzip-unified-visual-and-textual-compression-for-interleaved-long-context-modeling.json",
     "2026-2608.08652-legolm-structured-weight-sharing-for-large-language-models.json",
     "2026-2608.08730-dispatch-overhead-not-kernel-quality-the-performance-bottleneck-in-single-stream-webgpu-llm-inference.json",
+    "2026-2608.09160-swiftqk-fast-and-communication-efficient-tensor-parallelism-for-query-key-normalization.json",
     "2026-2608.09252-fsgen-agile-fused-and-sparse-accelerator-generator-with-accurate-power-model-for-llm-applications.json",
     "2026-2608.10137-the-parser-already-knows-lightweight-bias-correction-in-constrained-decoding.json",
     "2026-2608.11235-cora-diff-confidence-oriented-residual-acceptance-for-efficient-diffusion-language-model-inference.json",
@@ -1332,7 +1333,9 @@
     "2026-2608.11879-total-recall-at-what-cost-benchmarking-the-serving-cost-of-agentic-memory-systems.json",
     "2026-2608.12123-ready-cohorts-bounding-gpu-opportunity-and-avoiding-host-round-trips-in-llm-agent.json",
     "2026-2608.12385-decode-branch-transformers-decoupling-the-primary-prefill-path-from-additional-decode-computation.json",
+    "2026-2608.12574-trie-automata-for-constrained-decoding-over-large-finite-sets.json",
     "2026-2608.13057-tempo-makespan-aware-expert-parallel-load-balancing-across-memory-and-compute-bound-regimes.json",
+    "2026-2608.13076-spade-speculative-decoding-for-precise-and-low-cost-distributed-edge-cloud-inference.json",
     "2026-2608.13226-coverprune-coverage-driven-token-pruning-for-3d-vlms-via-optimal-transport.json",
     "2026-2608.13416-streamttt-reconciling-real-time-perception-and-long-term-memory-in-streaming-vlms.json",
     "2026-2608.13426-reduced-matrix-multiplication-input-adaptive-matrix-product-reduction-for-llm-inference.json",
@@ -1343,6 +1346,7 @@
     "2026-2608.14586-efficient-block-layer-parallel-inference-for-vision-language-action-on-hybrid-architectures.json",
     "2026-2608.14614-dumpstercluster-from-dumpster-diving-to-serving-llama-70b-on-60-gpus.json",
     "2026-2608.15592-when-entropy-is-not-enough-reclaiming-lost-semantics-in-llm-output-length-prediction.json",
+    "2026-2608.15762-global-simulation-guided-dynamic-operator-scheduling-for-efficient-multi-tenant-model-serving.json",
     "2026-2608.15817-rlcascaderouter-quality-estimator-free-cascade-routing-via-reinforcement-learning.json",
     "2026-2608.16425-paratempo-efficient-parallel-reasoning-via-temporal-confidence.json",
     "2026-2608.17336-tilemix-tile-centric-mixed-precision-attention-for-llm-inference-acceleration.json",
@@ -1358,6 +1362,7 @@
     "2026-2608.21362-kvboost-chunk-level-key-value-cache-reuse-with-deviation-guided-recomputation-for-efficient-large-language-model-inferen.json",
     "2026-2608.21693-benchmarking-composable-compression-techniques-in-mixture-of-experts-llms.json",
     "2026-2608.22708-cacherouter-a-dual-path-tool-routing-architecture-with-cache-preserving-main-model-isolation-for-long-tail-tool-discover.json",
+    "2026-2608.23048-reservoir-of-importance-learning-semi-structured-sparsity-with-differentiable-subset-sampling.json",
     "2026-2608.23253-e2s-pruner-progressive-two-stage-evidence-fusion-for-visual-token-pruning-in-vision-language-models.json",
     "2026-2608.23463-proxyformer-a-dual-stream-proxy-architecture-for-ultra-long-context-and-high-resolution-generation.json",
     "2026-2608.23921-hap-head-adaptive-visual-token-pruning-via-cross-modal-alignment.json",
@@ -60113,6 +60118,105 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2608.09160": {
+      "order": [
+        "2026-11-30T08:04:15+00:00",
+        "2026-2608.09160-swiftqk-fast-and-communication-efficient-tensor-parallelism-for-query-key-normalization.json"
+      ],
+      "status": "blocked_quality",
+      "result": {
+        "schema_version": 1,
+        "artifact_type": "research",
+        "status": "blocked_quality",
+        "source_sha256": "4c4f96a22e31bb5730d752278874eeeef40bf174d5bcf4374cdee70fa3008b13",
+        "normalized_source_sha256": null,
+        "japanese_normalized": false,
+        "blocked_path": ".survey/import-inbox/blocked/research/2026-2608.09160-swiftqk-fast-and-communication-efficient-tensor-parallelism-for-query-key-normalization.md",
+        "canonical_id": "arXiv:2608.09160",
+        "worker_completed_at": "2026-11-30T12:33:41+09:00",
+        "worker_run_key": "muse-20261130-c1b1-w1",
+        "quality_metrics": {
+          "quality_gate_version": "2026-10-07-v1",
+          "body_chars": 3666,
+          "body_paragraphs": 19,
+          "method_chars": 1076,
+          "method_paragraphs": 4,
+          "evaluation_chars": 498,
+          "limitation_chars": 247,
+          "insufficiency_flags": [
+            "評価説明量 498 < 500"
+          ]
+        },
+        "failures": [
+          "説明不足トリガー: 評価説明量 498 < 500"
+        ],
+        "processed_at": "2026-11-30T08:04:15+00:00"
+      },
+      "return_count": 1
+    },
+    "arXiv:2608.12574": {
+      "order": [
+        "2026-11-30T08:05:16+00:00",
+        "2026-2608.12574-trie-automata-for-constrained-decoding-over-large-finite-sets.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2608.13076": {
+      "order": [
+        "2026-11-30T08:06:16+00:00",
+        "2026-2608.13076-spade-speculative-decoding-for-precise-and-low-cost-distributed-edge-cloud-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2608.15762": {
+      "order": [
+        "2026-11-30T08:07:16+00:00",
+        "2026-2608.15762-global-simulation-guided-dynamic-operator-scheduling-for-efficient-multi-tenant-model-serving.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2608.23048": {
+      "order": [
+        "2026-11-30T08:07:18+00:00",
+        "2026-2608.23048-reservoir-of-importance-learning-semi-structured-sparsity-with-differentiable-subset-sampling.json"
+      ],
+      "status": "blocked_quality",
+      "result": {
+        "schema_version": 1,
+        "artifact_type": "research",
+        "status": "blocked_quality",
+        "source_sha256": "b1cf31b003a50696120d0c7572f9e5db79dc873419085050bd6341755801c9e9",
+        "normalized_source_sha256": null,
+        "japanese_normalized": false,
+        "blocked_path": ".survey/import-inbox/blocked/research/2026-2608.23048-reservoir-of-importance-learning-semi-structured-sparsity-with-differentiable-subset-sampling.md",
+        "canonical_id": "arXiv:2608.23048",
+        "worker_completed_at": "2026-11-30T13:43:53+09:00",
+        "worker_run_key": "muse-20261130-c1b5-w1",
+        "quality_metrics": {
+          "quality_gate_version": "2026-10-07-v1",
+          "body_chars": 4435,
+          "body_paragraphs": 18,
+          "method_chars": 1442,
+          "method_paragraphs": 4,
+          "evaluation_chars": 456,
+          "limitation_chars": 281,
+          "insufficiency_flags": [
+            "評価説明量 456 < 500"
+          ]
+        },
+        "failures": [
+          "説明不足トリガー: 評価説明量 456 < 500"
+        ],
+        "processed_at": "2026-11-30T08:07:18+00:00"
+      },
+      "return_count": 1
     }
   },
   "imported_paper_paths": {
@@ -75341,6 +75445,15 @@
     "arxiv:2608.07193": [
       "papers/inference/19-inference-evaluation-benchmarking/2026-2608.07193-an-ai4ai-framework-for-visual-token-pruning.md",
       "papers/inference/19-inference-evaluation-benchmarking/2026-2608.07193-an-ai4ai-framework-for-visual-token-pruning.md"
+    ],
+    "arxiv:2608.12574": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2608.12574-trie-automata-for-constrained-decoding-over-large-finite-sets.md"
+    ],
+    "arxiv:2608.13076": [
+      "papers/inference/05-speculative-decoding-moe/2026-2608.13076-spade-speculative-decoding-for-precise-and-low-cost-distributed-edge-clo.md"
+    ],
+    "arxiv:2608.15762": [
+      "papers/inference/15-inference-simulation-emulation/2026-2608.15762-global-simulation-guided-dynamic-operator-scheduling-for-efficient-multi.md"
     ]
   }
 }

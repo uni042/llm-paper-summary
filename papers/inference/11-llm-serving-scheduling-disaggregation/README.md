@@ -3,7 +3,7 @@
 複数requestを複数GPU / nodeで処理するLLM servingについて、request順、batch、prefill / decodeのGPU配分、KV再利用・転送、request移動などを調整し、latencyとresource効率を改善する研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（723本）
+## 自動生成の論文一覧（724本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/11-llm-serving-scheduling-disaggregation/)
 
@@ -567,6 +567,10 @@
 - **2026-08 · [When Does Disaggregation Pay? Simulating Prefill--Decode--Attention--FFN Specialization for Agentic LLM Inference](2026-2608.03741-heteropanacea.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   プリフィル/デコードと注意/FFNを最大4段へ分離するシミュレータで、計算性能・メモリ帯域・通信費の異なる装置配置を比較し、分離が有利な資源条件を測定する研究。
+
+- **2026-08 · [Trie Automata for Constrained Decoding over Large Finite Sets](2026-2608.12574-trie-automata-for-constrained-decoding-over-large-finite-sets.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  有限集合制約に特化し、文字レベルトライと Aho-Corasick 照合で有効トークンマスクを事前計算することで、ステップ計算を約7倍、バッチサービングのスループットを29倍に高め、K=10000まで100ミリ秒未満のコンパイルを保った制約付きデコード方式。
 
 - **2026-08 · [SplitScaling: Adaptive Scaling for Disaggregated LLM Serving Against Traffic Bursts via DRL](2026-92b65c48d388-splitscaling-adaptive-scaling-for-disaggregated-llm-serving-against-traffic-bursts-via-drl.md)**  
   実装：[✓](https://github.com/Onlytonight/SplitScaling) ・ リポジトリ内被引用：1  

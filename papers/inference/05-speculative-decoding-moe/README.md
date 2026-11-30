@@ -5,7 +5,7 @@ Speculative decodingで1回のtarget LLM実行から複数tokenを確定し、�
 MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexpert数や重み転送量も増えやすいため、受理されそうなdraftだけを選ぶ、必要expertを先読みする、GPU常駐expertを優先する等の研究も含める。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（512本）
+## 自動生成の論文一覧（513本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/05-speculative-decoding-moe/)
 
@@ -1067,6 +1067,10 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 - **2026-08 · [WA-SpecDec: World-Aware Speculative Decoding for Vision-Language-Action Models](2026-2608.08725-wa-specdec-world-aware-speculative-decoding-for-vision-language-action-m.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   WA-SpecDecは受理しきい値自体を動的に変えるのではない。LIBERO四系列の評価では、通常の投機的復号に対し、同一の受理方式と比較条件で成功率と速度を改善した。
+
+- **2026-08 · [SPADE: Speculative Decoding for Precise and Low Cost Distributed Edge Cloud Inference](2026-2608.13076-spade-speculative-decoding-for-precise-and-low-cost-distributed-edge-clo.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  エッジの小さいドラフトモデルとクラウドの大きい検証モデルへ投機的デコードを分散配置し、検証を並列化して却下時だけ直すことで、クラウド呼出しを76〜77.4%減らしながらフルモデル並みの性能を保った分散推論の枠組み。
 
 - **2026-08 · [Oilbird: Training-Free Speculative Decoding with Keys the Verifier Already Computes](2026-2608.03839-oilbird-training-free-speculative-decoding-with-keys-the-verifier-alread.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
