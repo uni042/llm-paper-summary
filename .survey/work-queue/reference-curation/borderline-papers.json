@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-11-30T04:14:51+00:00",
-  "record_count": 10508,
+  "updated_at": "2026-11-30T04:19:15+00:00",
+  "record_count": 10509,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -160835,6 +160835,35 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Developing Adaptive Context Compression Techniques for Large Language Models (LLMs) in Long-Running Interactions"
+    },
+    "arXiv:2601.18832": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.18832",
+      "identity_tokens": [
+        "arXiv:2601.18832"
+      ],
+      "reason": "全文の主貢献は、推論時の潜在空間探索によって数学・コード推論の軌跡カバレッジ（Pass@k曲線のAUC）を最大13ポイント改善することであり、推論コストは削減対象ではなく1.1〜1.3倍のオーバーヘッドを許容する前提で語られる。チャンク単位のKVキャッシュリセットによるメモリ有界化など推論システムに触れる要素はあるものの補助的な位置づけで、スループットや遅延やメモリの実測によるシステム貢献が主軸ではないため、推論時計算の配分手法として関連はあるが境界事例と判断した。",
+      "first_checked_at": "2026-11-30T04:19:14+00:00",
+      "last_checked_at": "2026-11-30T04:19:14+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "The Geometric Reasoner: Manifold-Informed Latent Foresight Search for Long-Context Reasoning"
     }
   }
 }

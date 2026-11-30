@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9c3b7921d2d57d58-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2601.18832",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2601.18832",
+    "identity_tokens": [
+      "arXiv:2601.18832"
+    ],
+    "reason": "全文の主貢献は、推論時の潜在空間探索によって数学・コード推論の軌跡カバレッジ（Pass@k曲線のAUC）を最大13ポイント改善することであり、推論コストは削減対象ではなく1.1〜1.3倍のオーバーヘッドを許容する前提で語られる。チャンク単位のKVキャッシュリセットによるメモリ有界化など推論システムに触れる要素はあるものの補助的な位置づけで、スループットや遅延やメモリの実測によるシステム貢献が主軸ではないため、推論時計算の配分手法として関連はあるが境界事例と判断した。",
+    "first_checked_at": "2026-11-30T04:19:14+00:00",
+    "last_checked_at": "2026-11-30T04:19:14+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "4",
+      "5",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "The Geometric Reasoner: Manifold-Informed Latent Foresight Search for Long-Context Reasoning"
+  },
+  "processed_at": "2026-11-30T04:19:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9c3b7921d2d5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
