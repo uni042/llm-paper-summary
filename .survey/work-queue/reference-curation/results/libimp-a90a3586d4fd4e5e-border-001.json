@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a90a3586d4fd4e5e-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2601.08079",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2601.08079",
+    "identity_tokens": [
+      "arXiv:2601.08079"
+    ],
+    "reason": "全文はツール利用エージェントの推論過程をthought単位へ抽象化し依存グラフとして保持して、FoldとFlushで作業文脈を再編する意味的な文脈管理であり、評価の主軸はGAIA・WebWalker・BrowseComp-Plusのタスク精度で、KVキャッシュやサービング等の推論システム機構への直接の技術的貢献や推論速度・メモリの実測は効率分析の副次的な範囲にとどまるため、推論システムとの関連は文脈予算管理を介した間接的なものとして境界事例と判断した。",
+    "first_checked_at": "2026-11-30T05:03:11+00:00",
+    "last_checked_at": "2026-11-30T05:03:11+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "3",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "MemoBrain: Executive Memory as an Agentic Brain for Reasoning"
+  },
+  "processed_at": "2026-11-30T05:03:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a90a3586d4fd",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
