@@ -1,28 +1,24 @@
 {
   "schema_version": 1,
   "artifact_type": "research",
-  "status": "blocked_quality",
-  "source_sha256": "023d99cc17e686138c3d79952711df542fdc540611d9cb400f6f48e9dee6aa3b",
-  "normalized_source_sha256": null,
-  "japanese_normalized": false,
-  "blocked_path": ".survey/import-inbox/blocked/research/2022-2211.07715-fast-distilbert-on-cpus.md",
+  "status": "imported",
+  "source_sha256": "a617e0ef4234a3c2a8b2ef9682a4faa6739a221aa0fbf2064c970427c75f16e9",
   "canonical_id": "arXiv:2211.07715",
-  "worker_completed_at": "2026-11-30T07:40:00+09:00",
-  "worker_run_key": "muse-20261130-b1-w4",
+  "paper_path": "papers/inference/09-kernel-runtime-compilation/2022-2211.07715-fast-distilbert-on-cpus.md",
+  "lineage": "09-kernel-runtime-compilation",
+  "audit_status": "PASS",
+  "japanese_normalized": false,
+  "worker_completed_at": "2026-12-01T07:15:43+09:00",
+  "worker_run_key": "muse-20261201-cont2-repair-a",
   "quality_metrics": {
     "quality_gate_version": "2026-10-07-v1",
-    "body_chars": 4094,
-    "body_paragraphs": 21,
+    "body_chars": 5825,
+    "body_paragraphs": 26,
     "method_chars": 1735,
     "method_paragraphs": 5,
-    "evaluation_chars": 498,
+    "evaluation_chars": 2229,
     "limitation_chars": 275,
-    "insufficiency_flags": [
-      "評価説明量 498 < 500"
-    ]
+    "insufficiency_flags": []
   },
-  "failures": [
-    "説明不足トリガー: 評価説明量 498 < 500"
-  ],
-  "processed_at": "2026-11-29T22:29:47+00:00"
+  "processed_at": "2026-11-30T22:20:03+00:00"
 }

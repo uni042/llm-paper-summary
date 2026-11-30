@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（952本）
+## 自動生成の論文一覧（956本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -2752,6 +2752,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   推論進捗ベクトルへの介入強度を、問題の難しさによる初期化とトークンごとの予測エントロピーによる調整で動的に制御し、トークン上限1024のMath500でQwen-32Bの正解数を75件から102件へ増やした、推論時の考えすぎを抑える適応制御。
 
+- **2025-08 · [SCOPE: A Generative Approach for LLM Prompt Compression](2025-2508.15813-scope-a-generative-approach-for-llm-prompt-compression.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  プロンプトを意味的チャンクへ分けて軽量要約モデルで書き換える学習不要の生成型プロンプト圧縮で、トークン削除型より文脈の整合性を保ち、高圧縮率ほど選択型の比較対象への優位が大きくなる方式。
+
 - **2025-08 · [Hardwired-Neurons Language Processing Units as General-Purpose Cognitive Substrates](2025-2508.16151-hardwired-neurons-language-processing-units-as-general-purpose-cognitive.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   LLMの重みを金属配線の形状として回路へ埋め込み、メモリアクセスを消すことで桁違いのスループットとエネルギー効率を狙う言語処理ユニットと、その製造を成立させる配線埋め込み方法の提案。
@@ -2955,6 +2959,10 @@
 - **2025-04 · [Scaling Test-Time Inference with Policy-Optimized, Dynamic Retrieval-Augmented Generation via KV Caching and Decoding](2025-2504.01281-scaling-test-time-inference-with-policy-optimized-dynamic-retrieval-augm.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   本研究は、外部文書を参照する検索拡張生成（RAG）を、検索タイミング、検索結果への忠実性、推論時のメモリ消費の三つの観点から改善する。提案は、方策最適化PORAG、選択的検索ATLAS、KV圧縮CRITICという異なる段階の機構を接続するものである。
+
+- **2025-04 · [Scaling LLM Inference Efficiently with Optimized Sample Compute Allocation](2025-6a6ae8a10dbb-scaling-llm-inference-efficiently-with-optimized-sample-compute-allocati.md)**  
+  実装：[✓](https://github.com/LeiLiLab/OSCA) ・ リポジトリ内被引用：0  
+  サンプル計算量を生成設定間で混ぜて配る混合配分を学習するOSCA。純粋配分の最適値をも上回り、コード生成で128倍、推論課題で25倍少ない計算で同等精度を達成し、エージェント課題にも効く。
 
 - **2025-04 · [LVLM_CSP: Accelerating Large Vision Language Models via Clustering, Scattering, and Pruning for Reasoning Segmentation](2025-2504.10854-lvlm-csp-accelerating-large-vision-language-models-via-clustering-scatte.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -3198,6 +3206,10 @@
   実装：✓ ・ リポジトリ内被引用：2  
   実験は画像分類用の視覚Transformer（ViT）であり、LLMのKVキャッシュ圧縮やGPU推論時間の改善を直接実証したものではない。
 
+- **2024-09 · [Parse Trees Guided LLM Prompt Compression](2024-2409.15395-parse-trees-guided-llm-prompt-compression.md)**  
+  実装：[✓](https://github.com/LengendaryHippopotamus/PartPrompt) ・ リポジトリ内被引用：2  
+  プロンプト圧縮を構文木と文書階層の大域木の枝刈りへ変換し、局所エントロピーと節点値調整で選ぶPartPromptを提案し、残存率20%のBBCnewsでBLEU 13.69と、生成型を含む比較対象の9.22から11.31を上回った。
+
 - **2024-06 · [Recurrent Context Compression: Efficiently Expanding the Context Window of LLM](2024-2406.06110-recurrent-context-compression-efficiently-expanding-the-context-window-o.md)**  
   実装：[✓](https://github.com/WUHU-G/RCC_Transformer) ・ リポジトリ内被引用：2  
   通常のTransformerは、学習時の文脈窓を超えると品質が落ちやすいという別の問題もある。Recurrent Context Compression（RCC）は、長文を短い区間へ分割し、各区間の情報を少数の隠れベクトルへ圧縮して復号器に渡す方式である。主張する32倍圧縮時のBLEU-4約0.95は、特定の短文再構成タスクでの値である。
@@ -3234,10 +3246,6 @@
   実装：✓ ・ リポジトリ内被引用：1  
   浮動小数点乗算の仮数部の積を落として定数で補い、乗算を1回の整数加算で近似する L-Mul を提案し、fp8 乗算より少ないゲート数で同等以上の精度を示すとともに、注意機構への学習なし置換で bf16 との平均差0.07パーセントに収まることを言語モデルで確認した研究。
 
-- **2024-09 · [Parse Trees Guided LLM Prompt Compression](2024-2409.15395-parse-trees-guided-llm-prompt-compression.md)**  
-  実装：[✓](https://github.com/LengendaryHippopotamus/PartPrompt) ・ リポジトリ内被引用：1  
-  プロンプト圧縮を構文木と文書階層の大域木の枝刈りへ変換し、局所エントロピーと節点値調整で選ぶPartPromptを提案し、残存率20%のBBCnewsでBLEU 13.69と、生成型を含む比較対象の9.22から11.31を上回った。
-
 - **2024-08 · [Practical Token Pruning for Foundation Models in Few-shot Conversational Virtual Assistant Systems](2024-2408.11799-practical-token-pruning-for-foundation-models-in-few-shot-conversational.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   注意スコアから測る重要度で早い層1か所だけトークンを間引く学習不要の枝刈りと、設定を全タスク共通化する適応法で、文埋め込みモデルの推論を20〜34パーセント速くする実運用の報告。
@@ -3253,6 +3261,10 @@
 - **2024-05 · [Task-agnostic Distillation of Encoder-Decoder Language Models](2024-2305.12330-task-agnostic-distillation-of-encoder-decoder-language-models.md)**  
   実装：[✓](https://github.com/GeneZC/MiniEnD) ・ リポジトリ内被引用：1  
   提案法MiniEnDは、教師と学生の最終層の関係分布を整合する蒸留に、エンコーダとデコーダの接続を反映する損失を追加する。
+
+- **2024-05 · [SelfCP: Compressing Over-Limit Prompt via the Frozen Large Language Model Itself](2024-2405.17052-selfcp-compressing-over-limit-prompt-via-the-frozen-large-language-model.md)**  
+  実装：[✓](https://github.com/jungao1106/SelfCP) ・ リポジトリ内被引用：1  
+  凍結した対象モデル自身に超過分だけを12倍のメモリトークンへ圧縮させ、残りは無加工で読ませることで、学習可能パラメータ17Mのまま長文プロンプトの品質と処理可能量を回復する圧縮方式。
 
 - **2024-05 · [Ditto: Quantization-aware Secure Inference of Transformers upon MPC](2024-2405.05525-ditto-quantization-aware-secure-inference-of-transformers-upon-mpc.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -3406,9 +3418,9 @@
   実装：✓ ・ リポジトリ内被引用：0  
   教師の助けを冒頭数トークンに限る条件で、信頼の重みを事例ごとに予測し、生徒のエントロピーが中間帯のときだけ知識を注入することで、小さなモデルの生成品質を一貫して上げるデコード法。
 
-- **2024-05 · [SelfCP: Compressing Over-Limit Prompt via the Frozen Large Language Model Itself](2024-2405.17052-selfcp-compressing-over-limit-prompt-via-the-frozen-large-language-model.md)**  
-  実装：[✓](https://github.com/jungao1106/SelfCP) ・ リポジトリ内被引用：0  
-  凍結した対象モデル自身に超過分だけを12倍のメモリトークンへ圧縮させ、残りは無加工で読ませることで、学習可能パラメータ17Mのまま長文プロンプトの品質と処理可能量を回復する圧縮方式。
+- **2024-06 · [AIM: Let Any Multimodal Large Language Models Embrace Efficient In-Context Learning](2024-2406.07588-aim-let-any-multimodal-large-language-models-embrace-efficient-in-contex.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  例示の画像情報をテキスト側の隠れ状態へ集約した融合仮想トークンで視覚トークンを置き換え、例示長を約4〜8%まで縮めることで、単一画像学習のモデルでも効率的なマルチモーダル文脈内学習を可能にした。
 
 - **2024-05 · [Language-Specific Pruning for Efficient Reduction of Large Language Models](2024-f34641a221bb-language-specific-pruning-for-efficient-reduction-of-large-language-mode.md)**  
   実装：[✓](https://github.com/mshamrai/language-specific-pruning) ・ リポジトリ内被引用：0  
@@ -3477,11 +3489,11 @@
   キー・値ブロックをリング転送しながらブロック注意計算を重畳し、系列長に依存しない活性化メモリで最大文脈長をデバイス数に比例して拡張する分散注意方式。
 
 - **2023-04 · [Learning to Compress Prompts with Gist Tokens](2023-2304.08467-learning-to-compress-prompts-with-gist-tokens.md)**  
-  実装：[✓](https://github.com/jayelm/gisting) ・ リポジトリ内被引用：120  
+  実装：[✓](https://github.com/jayelm/gisting) ・ リポジトリ内被引用：121  
   指示の鍵・値状態をそのままキャッシュすれば再計算は減るものの、保持する状態の長さは指示トークン数に比例する。Jesse Muらの研究は、指示の意味を短い要旨トークン（gist トークン）の内部状態へ集約し、後続の異なる入力に再利用する「要旨化（gisting）」を提案する。
 
 - **2023-07 · [In-context Autoencoder for Context Compression in a Large Language Model](2023-2307.06945-in-context-autoencoder-for-context-compression-in-a-large-language-model.md)**  
-  実装：[✓](https://github.com/getao/icae) ・ リポジトリ内被引用：99  
+  実装：[✓](https://github.com/getao/icae) ・ リポジトリ内被引用：100  
   本論文は、大規模言語モデル（LLM）の長い入力文脈を、同じモデルがそのまま利用できる短い連続表現へ学習圧縮する文脈内自己符号化器（In-context Autoencoder、ICAE）を提案する。
 
 - **2023-11 · [LLaMA-VID: An Image is Worth 2 Tokens in Large Language Models](2023-2311.17043-llama-vid-an-image-is-worth-2-tokens-in-large-language-models.md)**  
@@ -3517,7 +3529,7 @@
   著者らは、質問の対象実体のウィキペディア閲覧数を人気度の代理指標として、質問の関係種別ごとに閾値を学習し、閾値未満の質問だけ外部文書を検索する適応的検索（適応的 Retrieval）を提案した。PopQAで最良の組合せは正答率46.5%となり、どの常時検索・検索なしの構成よりも5.3ポイント高いと報告する。
 
 - **2023-10 · [RECOMP: Improving Retrieval-Augmented LMs with Compression and Selective Augmentation](2023-2310.04408-recomp-improving-retrieval-augmented-lms-with-compression-and-selective-.md)**  
-  実装：[✓](https://github.com/carriex/recomp) ・ リポジトリ内被引用：23  
+  実装：[✓](https://github.com/carriex/recomp) ・ リポジトリ内被引用：24  
   Xu、Shi、ChoiによるRECOMPは、検索拡張言語モデル（Retrieval-Augmented Language モデル、RALM）の推論時に、検索した文書をそのままモデルの文脈へ連結する方式を改める。原著は文脈トークン数を主要な効率指標とするため、文書量が5%になったという数値をGPU実行時間が20倍速くなったと読み替えてはならない。
 
 - **2023-07 · [PUMA: Secure Inference of LLaMA-7B in Five Minutes](2023-2307.12533-puma-secure-inference-of-llama-7b-in-five-minutes.md)**  
@@ -3591,6 +3603,10 @@
 - **2023-10 · [Exploring the Potential of Flexible 8-bit Format: Design and Algorithm](2023-2310.13513-exploring-the-potential-of-flexible-8-bit-format-design-and-algorithm.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   非正規数を備えた4種のFP8形式と整数形式を層ごとに混ぜて選ぶ混合量子化を設計し、分解能ベースの高速選択でINT8の精度劣化をほぼ全精度水準まで回復させた研究。
+
+- **2023-10 · [Boosting Inference Efficiency: Unleashing the Power of Parameter-Shared Pre-trained Language Models](2023-2310.12818-boosting-inference-efficiency-unleashing-the-power-of-parameter-shared-p.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  パラメータ共有モデルの順伝播を常微分方程式の離散化とみなして推論時にステップサイズを広げ反復回数を減らし、事前学習時に小さいステップで学ばせることでその近似誤差を抑え、保存量だけでなく推論計算まで減らす手法。
 
 - **2023-09 · [Understanding the Impact of Post-Training Quantization on Large Language Models](2023-2309.05210-understanding-the-impact-of-post-training-quantization-on-large-language.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（399本）
+## 自動生成の論文一覧（400本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -1601,6 +1601,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2022-10 · [ByteTransformer: A High-Performance Transformer Boosted for Variable-Length Inputs](2022-2210.03052-bytetransformer-a-high-performance-transformer-boosted-for-variable-leng.md)**  
   実装：[✓](https://github.com/bytedance/ByteTransformer) ・ リポジトリ内被引用：8  
   ByteTransformerは、バッチに混在する長さの異なる文章をBERT系のTransformerへ入力する際、最長文章に合わせたゼロ埋め（padding）で発生する計算とGPUメモリ転送の無駄を削減する推論実装である。論文の重要性は、入力の有効トークンだけを扱う表現と、注意計算の実行形態を一体で設計した点にある。
+
+- **2022-10 · [Fast DistilBERT on CPUs](2022-2211.07715-fast-distilbert-on-cpus.md)**  
+  実装：[✓](https://github.com/intel/intel-extension-for-transformers) ・ リポジトリ内被引用：0  
+  ブロック単位の疎性・知識蒸留・INT8量子化による圧縮と、VNNIを使う疎行列カーネルと専用実行系を一体で設計し、CPU上で本番条件のスループットを最大4.1倍にした研究。
 
 - **2022-06 · [Answer Fast: Accelerating BERT on the Tensor Streaming Processor](2022-2206.11062-answer-fast-accelerating-bert-on-the-tensor-streaming-processor.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
