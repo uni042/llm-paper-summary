@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-11-29T23:08:05+00:00",
-  "record_count": 10499,
+  "updated_at": "2026-11-30T03:44:17+00:00",
+  "record_count": 10500,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -160577,6 +160577,35 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Vanishing Contributions: A Unified Framework for Smooth and Iterative Model Compression"
+    },
+    "arXiv:2608.03026": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.03026",
+      "identity_tokens": [
+        "arXiv:2608.03026"
+      ],
+      "reason": "全文はAI-RANにおける無線資源配分と共同推論の理論最適化が主対象で、枝刈り率・タスクスケジューリング・帯域・送信電力をレート歪み理論で定式化し数値シミュレーションで評価するものであり、評価タスクもCIFAR-10画像分類と映像キャプション生成で、大規模言語モデルの推論システムとしての具体的な機構や実機サービングの実測が確認できないため、分散推論との関連はあるが境界事例と判断した。",
+      "first_checked_at": "2026-11-30T03:44:15+00:00",
+      "last_checked_at": "2026-11-30T03:44:15+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Pruning-Aware Multi-Cluster Co-Inference for Large AI Models in AI-RANs"
     }
   }
 }
