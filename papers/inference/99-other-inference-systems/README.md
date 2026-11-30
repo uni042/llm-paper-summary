@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（937本）
+## 自動生成の論文一覧（938本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -1890,6 +1890,10 @@
   実装：[✓](https://github.com/tianyiniu/RoutingGenData) ・ リポジトリ内被引用：0  
   本論文は、課題の短い説明だけを使って生成モデルに質問・回答対を作らせる「生成データによる振分け（ルーティング with Generated Data; RGD）」を定式化し、その環境に適したCASCAL（Consensus-Aware Skill Clustering and Aggregation for LLMs）を提案する。
 
+- **2026-01 · [ROSA-Tuning: Enhancing Long-Context Modeling via Suffix Matching](2026-2602.02499-rosa-tuning-enhancing-long-context-modeling-via-suffix-matching.md)**  
+  実装：[✓](https://github.com/zyaaa-ux/ROSA-Tuning) ・ リポジトリ内被引用：0  
+  隠れ表現を二値化した記号列をCPUの接尾辞オートマトンで検索し、過去の一致位置の後継値をウィンドウ注意へ注入することで、計算量とGPUメモリをほぼ変えずにLongBench平均を29.41から57.14まで回復させた。
+
 - **2026-01 · [ROMA: Real-time Omni-Multimodal Assistant with Interactive Streaming Understanding](2026-2601.10323-roma-real-time-omni-multimodal-assistant-with-interactive-streaming-unde.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ただし、これは継続的な入力処理の平均時間であり、発話内容の生成時間、ネットワーク遅延、音声合成、極端に長い履歴を含むシステム全体の最悪応答遅延ではない。YouCook2の実況開始時刻のF1は35.21で、比較するVideoLLM-onlineの18.82を上回る。
@@ -2292,6 +2296,10 @@
   実装：[✓](https://github.com/whyNLP/PCCoT) ・ リポジトリ内被引用：2  
   連続思考の逐次依存をヤコビ反復で並列化し、数学推論の正解率を保ったまま学習と推論の時間をほぼ半減させる。
 
+- **2025-06 · [Graph-KV: Breaking Sequence via Injecting Structural Biases into Large Language Models](2025-2506.07334-graph-kv-breaking-sequence-via-injecting-structural-biases-into-large-la.md)**  
+  実装：[✓](https://github.com/Graph-COM/GraphKV) ・ リポジトリ内被引用：2  
+  テキスト片のKVをグラフの辺に沿ってだけ結び位置符号も出典と対象で分けて共有することで、平坦化の位置バイアスと二次計算を避け多段推論で逐次符号化を上回る。
+
 - **2025-05 · [Semantic Caching of Contextual Summaries for Efficient Question-Answering with Language Models](2025-2505.11271-semantic-caching-of-contextual-summaries-for-efficient-question-answerin.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   本研究は、文書検索とLLM呼出しを組み合わせる質問応答で、回答そのものでもKVキャッシュでもなく、質問に合わせて生成した中間の文書要約をキャッシュする方法を扱う。文書を検索した後に要約し、その要約と質問を使って回答する複数段階のワークフローでは、同じ文書に対して似た質問が繰り返される。
@@ -2431,10 +2439,6 @@
 - **2025-06 · [Latent Multi-Head Attention for Small Language Models](2025-2506.09342-latent-multi-head-attention-for-small-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   本研究は、大規模LLMで利用される多頭潜在注意（Multi-head Latent 注意機構、MLA）の低ランクKV表現が、数千万〜数億パラメータ規模の小型GPTでも有効かを調べる。
-
-- **2025-06 · [Graph-KV: Breaking Sequence via Injecting Structural Biases into Large Language Models](2025-2506.07334-graph-kv-breaking-sequence-via-injecting-structural-biases-into-large-la.md)**  
-  実装：[✓](https://github.com/Graph-COM/GraphKV) ・ リポジトリ内被引用：1  
-  テキスト片のKVをグラフの辺に沿ってだけ結び位置符号も出典と対象で分けて共有することで、平坦化の位置バイアスと二次計算を避け多段推論で逐次符号化を上回る。
 
 - **2025-06 · [Efficient Reasoning Through Suppression of Self-Affirmation Reflections in Large Reasoning Models](2025-2506.12353-efficient-reasoning-through-suppression-of-self-affirmation-reflections-.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -3055,7 +3059,7 @@
   本論文は、再帰型ニューラルネットワーク（Recurrent Neural Network、RNN）の隠れ状態を単なる固定長ベクトルではなく、小さな機械学習モデルの重みとして表現するテスト時訓練（Test-Time 学習、TTT）層を提案する。
 
 - **2023-12 · [Zoology: Measuring and Improving Recall in Efficient Language Models](2023-2312.04927-zoology-measuring-and-improving-recall-in-efficient-language-models.md)**  
-  実装：[✓](https://github.com/HazyResearch/zoology) ・ リポジトリ内被引用：51  
+  実装：[✓](https://github.com/HazyResearch/zoology) ・ リポジトリ内被引用：52  
   Zoologyは注意、H3、Hyena、RWKVなどの系列混合器を共通条件で比較し、注意なしの方式がどのようなトークンで失敗するかを細かく測定した研究である。Pileの検証データで、以前の文脈に現れた二語連接の続きを再び予測する位置を「連想想起ヒット」として抽出すると、該当位置は全トークンの6.4%にすぎない。
 
 - **2024-06 · [Your Absorbing Discrete Diffusion Secretly Models the Conditional Distributions of Clean Data](2026-2406.03736-your-absorbing-discrete-diffusion-secretly-models-the-conditional-distri.md)**  

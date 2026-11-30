@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（321本）
+## 自動生成の論文一覧（323本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -818,6 +818,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   拡散言語モデルの各位置で上位2確率の比を確信度として測り、確定済み近傍に近い位置ほど閾値を下げる空間変調付きの学習不要なトークン単位早期終了で、生成ステップを大幅に減らす方式。
 
+- **2026-02 · [Gradually Compacting Large Language Models for Reasoning Like a Boiling Frog](2026-2602.04919-gradually-compacting-large-language-models-for-reasoning-like-a-boiling-.md)**  
+  実装：[✓](https://github.com/Arrebol-logos/PTL) ・ リポジトリ内被引用：0  
+  枝刈りと回復学習を小刻みに繰り返すループで推論モデルを段階的に縮め、一括枝刈りの急激な精度崩壊を避けながら約4割のパラメータ削減とFLOPs削減、実行時効率の向上を精度ほぼ維持で得る段階的圧縮方式。
+
 - **2026-02 · [CoRefine: Confidence-Guided Self-Refinement for Adaptive Test-Time Compute](2026-2602.08948-corefine-confidence-guided-self-refinement-for-adaptive-test-time-comput.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   推論トレース全体の信頼度の動態を小さなConv1Dコントローラで読み、停止・再検討・別方針を選ぶ適応型の自己洗練により、512サンプルの多数決と同等以上の精度を約190分の1のトークンで達成した研究。
@@ -845,6 +849,10 @@
 - **2026-01 · [Tensor Program Superoptimization through Cost-Guided Symbolic Program Synthesis](2026-5223769ccd56-tensor-program-superoptimization-through-cost-guided-symbolic-program-sy.md)**  
   実装：[✓](https://doi.org/10.5281/zenodo.17638076) ・ リポジトリ内被引用：0  
   テンソルプログラムを記号実行で数式化し、スケッチ合成と実測コストモデルの分枝限定法で等価な高速プログラムを自動発見する超最適化器STENSO。NumPyで幾何平均3.8倍、JAXとPyTorchで1.6倍の高速化を報告する。
+
+- **2026-01 · [Rethinking the Value of Multi-Agent Workflow: A Strong Single Agent Baseline](2026-2601.12307-rethinking-the-value-of-multi-agent-workflow-a-strong-single-agent-basel.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  同質なマルチエージェントワークフローを単一エージェントの多ターン会話で実行し、共有KVキャッシュで重なる文脈の再入力を消すことで性能を保ったまま推論費用を下げ、さらに性能と費用を同時に狙う自動設計OneFlowでその利得を広げられることを示した研究。
 
 - **2026-01 · [ProfInfer: An eBPF-based Fine-Grained LLM Inference Profiler](2026-2601.20755-profinfer-an-ebpf-based-fine-grained-llm-inference-profiler.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -925,7 +933,7 @@
   LLM推論の電力量を、入力長・出力長・バッチ数・GPU・推論基盤・復号方式・モデル並列の組合せで実測し、実トラフィックの入出力長分布を区間化して総消費量を推定する。適切なソフトウェア最適化で未最適化PyTorch比最大73%削減できる一方、投機的復号や複数GPUは条件によって逆に電力量を増やす。
 
 - **2025-11 · [Latent Collaboration in Multi-Agent Systems](2025-2511.20639-latent-collaboration-in-multi-agent-systems.md)**  
-  実装：[✓](https://github.com/Gen-Verse/LatentMAS) ・ リポジトリ内被引用：20  
+  実装：[✓](https://github.com/Gen-Verse/LatentMAS) ・ リポジトリ内被引用：21  
   LatentMASはこの境界を変え、エージェントが最終層の隠れ状態を連続表現のまま自己回帰生成し、層ごとの鍵・値キャッシュ（KVキャッシュ）を共有作業メモリとして次のエージェントへ渡す。著者は既存モデルを追加学習しない訓練不要方式として設計し、入力埋め込みと最終層隠れ状態の分布の違いを補正する線形写像を組み込む。
 
 - **2025-07 · [LIMINAL: Exploring The Frontiers of LLM Decode Performance](2025-2507.14397-liminal-exploring-the-frontiers-of-llm-decode-performance.md)**  

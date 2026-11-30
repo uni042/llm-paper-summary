@@ -23,7 +23,7 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - [09-kernel-runtime-compilation](../09-kernel-runtime-compilation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（147本）
+## 自動生成の論文一覧（148本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/15-inference-simulation-emulation/)
 
@@ -377,6 +377,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2026-02 · [TriGen: NPU Architecture for End-to-End Acceleration of Large Language Models based on SW-HW Co-Design](2026-2602.12962-trigen-npu-architecture-for-end-to-end-acceleration-of-large-language-mo.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   TriGenは、モバイルや組込み機器のようにSRAM容量とDRAM帯域が厳しく制限される環境で、Transformer型LLMの線形演算だけでなくRMSNorm、softmax、SiLUなどの非線形演算を含むモデル全体を一つのNPU設計で実行する研究である。
+
+- **2026-02 · [Multi-Agentic AI for Fairness-Aware and Accelerated Multi-modal Large Model Inference in Real-world Mobile Edge Networks](2026-2602.07215-multi-agentic-ai-for-fairness-aware-and-accelerated-multi-modal-large-mo.md)**  
+  実装：[✓](https://github.com/hpn-bristol/agentic-edge-lm) ・ リポジトリ内被引用：0  
+  基盤モデルで動く3種のエージェントが長期計画・プロンプト振り分け・モデル有効化を分担してエッジ上のマルチモーダルモデル推論を運用し、実機テストベッドでオンライン学習系比較対象より42.9%低い平均遅延と公平性指数0.925を両立した研究。
 
 - **2026-02 · [From Buffers to Registers: Unlocking Fine-Grained FlashAttention with Hybrid-Bonded 3D NPU Co-Design](2026-2602.11016-from-buffers-to-registers-unlocking-fine-grained-flashattention-with-hyb.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
