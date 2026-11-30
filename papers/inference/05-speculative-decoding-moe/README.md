@@ -5,7 +5,7 @@ Speculative decodingで1回のtarget LLM実行から複数tokenを確定し、�
 MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexpert数や重み転送量も増えやすいため、受理されそうなdraftだけを選ぶ、必要expertを先読みする、GPU常駐expertを優先する等の研究も含める。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（510本）
+## 自動生成の論文一覧（511本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/05-speculative-decoding-moe/)
 
@@ -1689,6 +1689,10 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 - **2025-11 · [Striking the Right Balance between Compute and Copy: Improving LLM Inferencing Under Speculative Decoding](2025-2511.12031-striking-the-right-balance-between-compute-and-copy-improving-llm-infere.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   BMC（Balancing メモリ and Compute）は、LLMの復号時にキー・値キャッシュ（key-value キャッシュ; KVキャッシュ）を拡張する際のメモリ再確保・コピー費用と、未使用のキャッシュ領域を含む余分な注意計算を交換する方式である。
+
+- **2025-11 · [Offloaded Reasoning: Efficient Inference for Large Language Models via Modular Reasoning and Refinement](2025-22e4ee053815-offloaded-reasoning-efficient-inference-for-large-language-models-via-mo.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  推論過程の生成を1.5Bの軽量モデルへ委譲し、大規模モデルはトレースの消費と回答生成（ORRではトレースの改善も）に専念させることで、Math500で最大約7.5倍の高速化と精度維持を両立するモジュール型推論方式。
 
 - **2025-11 · [FractalLLM: Lossless Self-Speculative Decoding with Layer Embedded Self-Compression](2025-2d13577b2303-fractalllm-lossless-self-speculative-decoding-with-layer-embedded-self-c.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

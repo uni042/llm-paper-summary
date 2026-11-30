@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（317本）
+## 自動生成の論文一覧（318本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -565,6 +565,10 @@
 - **2026-08 · [Beyond Accuracy: Auditing Spatial Provenance in Visual Token Pruning for OCR-Critical MLLM Inference](2026-2608.00077-beyond-accuracy-auditing-spatial-provenance-in-visual-token-pruning-for-.md)**  
   実装：[✓](https://github.com/SouthWinter/spatial-provenance-audit) ・ リポジトリ内被引用：0  
   視覚トークンを間引けば言語モデル側の事前計算（プリフィル）とその作業用メモリを削減できるが、単に「保持率30%で正答率がほぼ同じ」という評価には穴がある。さらにトークンを統合する手法については、統合出力の出自集合と、代表位置で局所的に追跡できる範囲を区別する。
+
+- **2026-07 · [X-Router: Decoupling Knowledge and Reasoning for Cost-Effective LLM Inference](2026-84e681c2c88f-x-router-decoupling-knowledge-and-reasoning-for-cost-effective-llm-infer.md)**  
+  実装：[✓](https://github.com/718shame/X-router) ・ リポジトリ内被引用：0  
+  知識の必要性と推論の必要性の2軸で質問を判定し、直接回答・RAG・CoT・RAG+CoTの4経路からコスト効用最大の経路を選ぶ二軸ルーティングで、トークン最大86%・遅延最大84%削減と品質改善を両立する方式X-Router。
 
 - **2026-07 · [WaveZip: Wavelet-Driven Space-Time Decoupling for Video Token Condensation](2026-2607.23265-wavezip-wavelet-driven-space-time-decoupling-for-video-token-condensatio.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1163,7 +1167,7 @@
   Azure OpenAI GPTサービスの1031万件・213日分の実トレースと再生基盤BurstGPT-Perfを公開し、平均RPSだけを揃えた合成負荷では見えないバースト、会話間隔、応答長、失敗がサービング評価の結論を変えることを示す。
 
 - **2024-03 · [The Unreasonable Ineffectiveness of the Deeper Layers](2024-2403.17887-the-unreasonable-ineffectiveness-of-the-deeper-layers.md)**  
-  実装：✓ ・ リポジトリ内被引用：66  
+  実装：✓ ・ リポジトリ内被引用：67  
   削除したい層数を決め、入力・出力間の角距離が最小の連続ブロックを選択し、実際に層を除去する。Llama-2系列の5-shot MMLUでは削除率45〜55%付近で急落するが、Qwen系列では約20%付近で急落する。
 
 - **2024-04 · [Characterizing Power Management Opportunities for LLMs in the Cloud](2024-ad611bbc0cdc-characterizing-power-management-opportunities-for-llms-in-the-cloud.md)**  
