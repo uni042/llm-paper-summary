@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（923本）
+## 自動生成の論文一覧（925本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -854,6 +854,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   端末エージェントは、言語モデルが提案したコマンドやファイル変更を実行環境へ送る。単一候補を実行する基準のPass@1は50.00%。
 
+- **2026-09 · [MBA: Efficient Hardware Accelerator for MXFP4 Quantization via Learnable Block-Wise Affine Transformation](2026-ae2bcd97f21e-mba-efficient-hardware-accelerator-for-mxfp4-quantization-via-learnable-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  MXFP4のブロック構造に揃えた学習可能なブロック対角アフィン変換で、ブロック境界を越える外れ値拡散を止めて量子化精度を守り、BF16とMXFP4を1つの演算器で処理するデュアルモードPEの専用アクセラレータまで含むMBA。W4A4KV4で全LLaMAモデル最良のパープレキシティと、TOPS/W 2.66倍を達成。
+
 - **2026-09 · [Maverick: Private and Verifiable LLM Inference Made Practical via Matrix-Vector Multiplication Delegation](2026-2609.10264-maverick-private-and-verifiable-llm-inference-made-practical-via-matrix-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   行列ベクトル積の委譲に、符号とスパースチャレンジによる情報理論的に健全な検証とLPN系マスクのプライバシーを組み合わせ、サーバ負担ほぼゼロで私的かつ検証可能なLLM推論を実現するMaverickの研究。
@@ -1469,6 +1473,10 @@
 - **2026-05 · [CIVIC: End-to-End Sequence Compactness for Efficient Vision-Language Models](2026-2605.28115-civic-end-to-end-sequence-compactness-for-efficient-vision-language-mode.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   視覚トークンの圧縮をエンコーダからプリフィルとKVキャッシュまで一貫させる経路設計により、復元処理の無駄を消し、KVキャッシュを約3分の1、総遅延を3543ミリ秒から2515ミリ秒へ減らした視覚言語モデルの推論効率化。
+
+- **2026-05 · [BlockFormer: An Efficient Private Batch Transformer Inference With Homomorphic Encryption via Block Packing](2026-5f63dec323b1-blockformer-an-efficient-private-batch-transformer-inference-with-homomo.md)**  
+  実装：[✓](https://github.com/whcjimmy/BlockFormer) ・ リポジトリ内被引用：0  
+  準同型暗号による秘匿Transformer推論で、バッチが小さいと指数的に遅くなるMOAIの欠点を、行列をブロック単位で暗号文へ詰めるブロックパッキングと低次多項式近似、知識蒸留で解消するBlockFormer。バッチ4でMOAI比28.3倍、通信量はMPC方式比で約600倍削減。
 
 - **2026-05 · [BitLM: Unlocking Multi-Token Language Generation with Bitwise Continuous Diffusion](2026-2605.11577-bitlm-unlocking-multi-token-language-generation-with-bitwise-continuous-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

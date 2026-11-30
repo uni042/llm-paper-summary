@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（318本）
+## 自動生成の論文一覧（319本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -1155,6 +1155,10 @@
 - **2025-02 · [KVCrush: Key value cache size-reduction using similarity in head-behaviour](2025-2503.00022-kvcrush-key-value-cache-size-reduction-using-similarity-in-head-behaviou.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   KVCrushは、長文脈のLLM推論でKVキャッシュを縮小する際に、重要度の高いトークンだけを残す既存方式の弱点を補う手法である。平均KV削減率約4倍の条件でも精度低下を小さく抑えられる一方、すべての個別課題でFullKVに勝つわけではない。
+
+- **2024-12 · [SS1: Accelerating Inference with Fast and Expressive Sketch Structured Transform](2024-35ff905df0f0-ss1-accelerating-inference-with-fast-and-expressive-sketch-structured-tr.md)**  
+  実装：[✓](https://github.com/apd10/Sketch-Structured-Linear/) ・ リポジトリ内被引用：0  
+  パラメータ共有をニューロン内部に限定し、入力の加減算スケッチと圧縮重みの積へ書き換えて演算量自体を減らす構造化線形変換SS1を提案し、GPT-2で最大約1.30倍、射影したBERTで品質維持のまま1.31倍、Llama-3-8Bで微調整なし1.11倍の推論高速化を示した研究。
 
 - **2024-12 · [Pruning All-Rounder: Rethinking and Improving Inference Efficiency for Large Vision Language Models](2024-2412.06458-pruning-all-rounder-rethinking-and-improving-inference-efficiency-for-la.md)**  
   実装：[✓](https://github.com/ASGO-MM/Pruning-All-Rounder) ・ リポジトリ内被引用：0  

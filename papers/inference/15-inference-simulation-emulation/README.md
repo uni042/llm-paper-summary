@@ -23,7 +23,7 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - [09-kernel-runtime-compilation](../09-kernel-runtime-compilation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（145本）
+## 自動生成の論文一覧（146本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/15-inference-simulation-emulation/)
 
@@ -385,6 +385,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2026-01 · [Mugi: Value Level Parallelism For Efficient LLMs](2026-2601.10823-mugi-value-level-parallelism-for-efficient-llms.md)**  
   実装：[✓](https://zenodo.org/records/18063514) ・ リポジトリ内被引用：0  
   Mugiは、値レベル並列性（Value Level Parallelism; VLP）という、数値が一致する複数の演算に対して中間結果を共有するハードウェア方式を、LLMの推論へ適用した研究である。
+
+- **2026-01 · [Enabling Software-Defined Tiered LLM Inference Continuum on Passive Optical Network](2026-8ba26f80596b-enabling-software-defined-tiered-llm-inference-continuum-on-passive-opti.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  光アクセス網TWDM-PONのONUとOLT自体を推論ノード化し、信頼度のβ分位点しきい値による層間オフロードと、混雑時に第2波長を起動する時間・波長ハイブリッドスライシングで、推論遅延を最大50%削減するソフトウェア定義型の階層推論基盤。
 
 - **2025-12 · [TEAS: TOKEN- AND ENERGY-AWARE AUTOSCALING FOR COST-EFFICIENT LLM SERVING](2025-e4d39853fadd-teas-token-and-energy-aware-autoscaling-for-cost-efficient-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

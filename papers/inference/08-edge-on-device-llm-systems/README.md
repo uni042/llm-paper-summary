@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（157本）
+## 自動生成の論文一覧（158本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -349,6 +349,10 @@
 - **2026-02 · [Quantization-Aware Collaborative Inference for Large Embodied AI Models](2026-2602.13052-quantization-aware-collaborative-inference-for-large-embodied-ai-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   端末側の計算能力・電池・通信帯域には制約があるため、端末側モデルを量子化して計算負荷を減らすことが有効である。実機はJetson AGX Orin 64GBとRTX 3090を2枚備えたサーバを無線LANで接続した構成で、遅延制約が強いと高周波数、エネルギー制約が強いと低周波数が有利になることを確認する。
+
+- **2026-02 · [MaaI: ML-as-an-Infrastructure for Diverse Personalized Inference With Edge Offloading](2026-1ce7a7d29e85-maai-ml-as-an-infrastructure-for-diverse-personalized-inference-with-edg.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  モデルを層で分割し、初期層とタスク固有LoRAアダプタをエッジ機器へ、残りの基盤計算をサーバへ置くことで、サーバに微調整済みモデルを抱えさせずに多様な個人向けLLMを提供するMaaI。70Bモデルでは先頭20層の微調整で全層並みの品質が得られることを示した。
 
 - **2026-02 · [Floe: Federated Specialization for Real-Time LLM-SLM Inference](2026-2602.14302-floe-federated-specialization-for-real-time-llm-slm-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
