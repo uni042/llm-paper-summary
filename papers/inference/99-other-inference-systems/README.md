@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（927本）
+## 自動生成の論文一覧（929本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -2784,6 +2784,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   MoTE（Mixture of Ternary Experts）は、画像と言語を扱うマルチモーダル言語モデルを密な事前学習済みモデルからMoEへ拡張する際、既存のFFNを高精度の共有専門家として保持し、新たな経路選択専門家だけを三値の重みで学習する方式である。
 
+- **2025-06 · [Hardware Accelerator for Approximation-Based Softmax and Layer Normalization in Transformers](2025-02de92d76b9a-hardware-accelerator-for-approximation-based-softmax-and-layer-normaliza.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  Softmaxの指数を区分線形近似、LayerNormの平方根をニュートン・ラフソン反復で近似し、逐次実行に着目してデータパスを共有する統合FPGAアクセラレータは、分類精度の低下1%以内でSoftmaxを最大7.6倍、LayerNormを最大2.0倍高速化する。
+
 - **2025-06 · [Fast on the Easy, Deep on the Hard: Efficient Reasoning via Powered Length Penalty](2025-2506.10446-fast-on-the-easy-deep-on-the-hard-efficient-reasoning-via-powered-length.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   正解報酬へ長さのべき乗に反比例する項を加え、短い応答ほど長さ差が効き長い応答では効かない報酬にすることで、易しい問題のトークンを最大で約九割減らしつつ難しい問題の精度を保った。
@@ -3237,6 +3241,10 @@
 - **2024-11 · [Interactions Across Blocks in Post-Training Quantization of Large Language Models](2024-2411.03934-interactions-across-blocks-in-post-training-quantization-of-large-langua.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   本研究は、LLMの学習後量子化（PTQ）でよく使われる各Transformerブロックを独立に最適化する手法が、どこまで妥当かを実験的に検証する。
+
+- **2024-11 · [Breaking ReLU Barrier: Generalized MoEfication for Dense Pretrained Models](2024-eb42e131b236-breaking-relu-barrier-generalized-moefication-for-dense-pretrained-model.md)**  
+  実装：[✓](https://github.com/thnkinbtfly/G-MoEfication) ・ リポジトリ内被引用：0  
+  ReLU前提だったMoEficationを、一般化した疎性と代表値による非活性エキスパートの置換で任意の活性化関数へ広げたG-MoEfication。密な学習済みモデルを追加事前学習なしにMoE化し、計算量58%で性能96%程度を保つ。
 
 - **2024-11 · [Anchor Attention, Small Cache: Code Generation with Large Language Models](2024-2411.06680-anchor-attention-small-cache-code-generation-with-large-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

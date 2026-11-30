@@ -3,7 +3,7 @@
 複数requestを複数GPU / nodeで処理するLLM servingについて、request順、batch、prefill / decodeのGPU配分、KV再利用・転送、request移動などを調整し、latencyとresource効率を改善する研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（717本）
+## 自動生成の論文一覧（718本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/11-llm-serving-scheduling-disaggregation/)
 
@@ -2383,6 +2383,10 @@
 - **2025-07 · [Enabling Efficient GPU Communication over Multiple NICs with FuseLink](2025-72feac01c8db-enabling-efficient-gpu-communication-over-multiple-nics-with-fuselink.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   GPUとネットワークカードの静的な結び付けによる帯域の無駄を解くため、サーバ内のGPU間接続を使って空いているカードへトラフィックを中継する通信方式。バッファの再マッピングで中継し、実行中のタスクを妨げないよう優先度付きで制御する。サーバ間帯域は最大212GB/s、LLMサービングの初回トークン遅延は最大2.73倍短縮した。
+
+- **2025-06 · [TagRouter: Learning Route to LLMs through Tags for Open-Domain Text Generation Tasks](2025-2506.12473-tagrouter-learning-route-to-llms-through-tags-for-open-domain-text-gener.md)**  
+  実装：[✓](https://huggingface.co/itpossible/TagGenerator) ・ リポジトリ内被引用：0  
+  クエリをタグ集合へ圧縮し、タグ単位のモデル別勝敗スコアとコストしきい値で推論前に振り分ける再学習不要のルーティングで、実クエリで最大モデル単独より受入率を上げながら費用を17.20%削減した。
 
 - **2025-06 · [Optimizing MoE Routers: Design, Implementation, and Evaluation in Transformer Models](2025-2506.16419-optimizing-moe-routers-design-implementation-and-evaluation-in-transform.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

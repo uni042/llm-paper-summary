@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "12f3de28f63efa94036e1327c960d47d612ee32c",
+  "base_commit": "6516034d22a5382edca8400e7d311051a4365c76",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -332,10 +332,12 @@
     "2024-ce454f0d0a1b-on-the-way-to-lossless-compression-of-language-transformers-exploring-cross-domain-properties-of-quantization.json",
     "2024-d6194162ff96-pim-gpt-a-hybrid-process-in-memory-accelerator-for-autoregressive-transformers.json",
     "2024-e4d953294da1-car-an-efficient-kv-cache-reuse-system-for-large-language-model-inference.json",
+    "2024-eb42e131b236-breaking-relu-barrier-generalized-moefication-for-dense-pretrained-models.json",
     "2024-f00175abf388-large-language-model-inference-acceleration-based-on-hybrid-model-branch-prediction.json",
     "2024-f2a8773c290e-glitches-gpu-fpga-llm-inference-through-a-collaborative-heterogeneous-system.json",
     "2024-f34641a221bb-language-specific-pruning-for-efficient-reduction-of-large-language-models.json",
     "2024-kivi-asymmetric-2bit-kv-cache-quantization.json",
+    "2025-02de92d76b9a-hardware-accelerator-for-approximation-based-softmax-and-layer-normalization-in-transformers.json",
     "2025-05067fc6be56-dyorc-efficient-serving-of-dynamic-machine-learning-workflows.json",
     "2025-092f003ff9f0-generalsparse-bridging-the-gap-in-spmm-for-pruned-large-language-model.json",
     "2025-1112a5ba6dee-benchmarking-and-characterization-of-large-language-model-inference-on-apple-silicon.json",
@@ -450,6 +452,7 @@
     "2025-2506.01140-retern-exploiting-natural-redundancy-and-sign-transformations-for-enhanced-fault-tolerance-in-compute-in-memory-based-ternary-llms.json",
     "2025-2506.02210-exchangeability-in-neural-network-and-its-application-to-dynamic-pruning.json",
     "2025-2506.02561-pruning-general-large-language-models-into-customized-expert-models.json",
+    "2025-2506.02818-procrustesgpt-compressing-llms-with-structured-matrices-and-orthogonal-transformations.json",
     "2025-2506.02847-clone-customizing-llms-for-efficient-latency-aware-inference-at-the-edge.json",
     "2025-2506.05300-power-law-guided-dynamic-sifting-for-efficient-attention.json",
     "2025-2506.06884-free-fast-and-robust-vision-language-models-with-early-exits.json",
@@ -461,7 +464,9 @@
     "2025-2506.10446-fast-on-the-easy-deep-on-the-hard-efficient-reasoning-via-powered-length-penalty.json",
     "2025-2506.10822-recut-balancing-reasoning-length-and-accuracy-in-llms-via-stepwise-trails-and-preference-optimization.json",
     "2025-2506.11120-sdmprune-self-distillation-mlp-pruning-for-efficient-large-language-models.json",
+    "2025-2506.12473-tagrouter-learning-route-to-llms-through-tags-for-open-domain-text-generation-tasks.json",
     "2025-2506.13514-tensorslm-energy-efficient-embedding-compression-of-sub-billion-parameter-language-models-on-low-end-devices.json",
+    "2025-2506.16655-arch-router-aligning-llm-routing-with-human-preferences.json",
     "2025-2506.16691-lavi-efficient-large-vision-language-models-via-internal-feature-modulation.json",
     "2025-2506.17254-near-optimal-online-deployment-and-routing-for-streaming-llms.json",
     "2025-2506.17255-ultrasketchllm-sub-1-bit-llm-compression-via-sketch-and-hardware-friendly-operators.json",
@@ -59297,6 +59302,105 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "DOI:10.18653/v1/2024.emnlp-main.563": {
+      "order": [
+        "2026-11-30T06:30:28+00:00",
+        "2024-eb42e131b236-breaking-relu-barrier-generalized-moefication-for-dense-pretrained-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.3390/electronics14122337": {
+      "order": [
+        "2026-11-30T06:31:39+00:00",
+        "2025-02de92d76b9a-hardware-accelerator-for-approximation-based-softmax-and-layer-normalization-in-transformers.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2506.02818": {
+      "order": [
+        "2026-11-30T06:31:42+00:00",
+        "2025-2506.02818-procrustesgpt-compressing-llms-with-structured-matrices-and-orthogonal-transformations.json"
+      ],
+      "status": "blocked_quality",
+      "result": {
+        "schema_version": 1,
+        "artifact_type": "research",
+        "status": "blocked_quality",
+        "source_sha256": "40f3f4916e8cc1f2cbd871d97c6b332dbe5f07d6d19fabb8b050496e93db503c",
+        "normalized_source_sha256": null,
+        "japanese_normalized": false,
+        "blocked_path": ".survey/import-inbox/blocked/research/2025-2506.02818-procrustesgpt-compressing-llms-with-structured-matrices-and-orthogonal-transformations.md",
+        "canonical_id": "arXiv:2506.02818",
+        "worker_completed_at": "2026-11-30T13:46:00+09:00",
+        "worker_run_key": "muse-20261130-c1b4-w1",
+        "quality_metrics": {
+          "quality_gate_version": "2026-10-07-v1",
+          "body_chars": 3468,
+          "body_paragraphs": 16,
+          "method_chars": 1208,
+          "method_paragraphs": 4,
+          "evaluation_chars": 439,
+          "limitation_chars": 235,
+          "insufficiency_flags": [
+            "評価説明量 439 < 500"
+          ]
+        },
+        "failures": [
+          "説明不足トリガー: 評価説明量 439 < 500"
+        ],
+        "processed_at": "2026-11-30T06:31:42+00:00"
+      },
+      "return_count": 1
+    },
+    "arXiv:2506.12473": {
+      "order": [
+        "2026-11-30T06:32:53+00:00",
+        "2025-2506.12473-tagrouter-learning-route-to-llms-through-tags-for-open-domain-text-generation-tasks.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2506.16655": {
+      "order": [
+        "2026-11-30T06:32:55+00:00",
+        "2025-2506.16655-arch-router-aligning-llm-routing-with-human-preferences.json"
+      ],
+      "status": "blocked_quality",
+      "result": {
+        "schema_version": 1,
+        "artifact_type": "research",
+        "status": "blocked_quality",
+        "source_sha256": "412d6b4a2950b4aede3c259a874f6e5148afec60f7c94bb0536ee996c0dd8721",
+        "normalized_source_sha256": null,
+        "japanese_normalized": false,
+        "blocked_path": ".survey/import-inbox/blocked/research/2025-2506.16655-arch-router-aligning-llm-routing-with-human-preferences.md",
+        "canonical_id": "arXiv:2506.16655",
+        "worker_completed_at": "2026-11-30T13:40:00+09:00",
+        "worker_run_key": "muse-20261130-c1b4-w1",
+        "quality_metrics": {
+          "quality_gate_version": "2026-10-07-v1",
+          "body_chars": 3421,
+          "body_paragraphs": 16,
+          "method_chars": 1284,
+          "method_paragraphs": 4,
+          "evaluation_chars": 447,
+          "limitation_chars": 215,
+          "insufficiency_flags": [
+            "評価説明量 447 < 500"
+          ]
+        },
+        "failures": [
+          "説明不足トリガー: 評価説明量 447 < 500"
+        ],
+        "processed_at": "2026-11-30T06:32:55+00:00"
+      },
+      "return_count": 1
     }
   },
   "imported_paper_paths": {
@@ -74317,6 +74421,15 @@
     "doi:10.1038/s44335-024-00004-2": [
       "papers/inference/17-pim-near-data-acceleration/2024-d6194162ff96-pim-gpt-a-hybrid-process-in-memory-accelerator-for-autoregressive-transf.md",
       "papers/inference/17-pim-near-data-acceleration/2024-d6194162ff96-pim-gpt-a-hybrid-process-in-memory-accelerator-for-autoregressive-transf.md"
+    ],
+    "doi:10.18653/v1/2024.emnlp-main.563": [
+      "papers/inference/99-other-inference-systems/2024-eb42e131b236-breaking-relu-barrier-generalized-moefication-for-dense-pretrained-model.md"
+    ],
+    "doi:10.3390/electronics14122337": [
+      "papers/inference/99-other-inference-systems/2025-02de92d76b9a-hardware-accelerator-for-approximation-based-softmax-and-layer-normaliza.md"
+    ],
+    "arxiv:2506.12473": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2506.12473-tagrouter-learning-route-to-llms-through-tags-for-open-domain-text-gener.md"
     ]
   }
 }
