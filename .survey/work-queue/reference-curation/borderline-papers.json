@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-11-30T04:35:26+00:00",
-  "record_count": 10512,
+  "updated_at": "2026-11-30T04:37:47+00:00",
+  "record_count": 10513,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -160950,6 +160950,35 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Invoke Interfaces Only When Needed: Adaptive Invocation for Large Language Models in Question Answering"
+    },
+    "arXiv:2304.10593": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2304.10593",
+      "identity_tokens": [
+        "arXiv:2304.10593"
+      ],
+      "reason": "全文はCNNのプライベート推論（暗号化入力上の推論）でReLU数とFLOPsを同時最適化するネットワーク再設計であり、評価はRegNet・ConvNeXt系を基にしたHybReNetのCIFAR-100・TinyImageNetにおける精度と実行時間で、同ReLU数条件で精度2.1%増と5.2倍の実行時間改善、CIFAR-100とTinyImageNetで最大8.7倍の実行時間改善を報告する一方、論文自身が対象範囲の節でTransformer系モデルを明示的に除外し、LLM・自己回帰デコード・KVキャッシュ・サービングは扱わないため、ReLU配置とチャネル割当による推論効率化の機構としての関連はあるがLLM推論システムへの直接適用ではない境界事例と判断した。",
+      "first_checked_at": "2026-11-30T04:37:46+00:00",
+      "last_checked_at": "2026-11-30T04:37:46+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "DeepReShape: Redesigning Neural Networks for Efficient Private Inference"
     }
   }
 }

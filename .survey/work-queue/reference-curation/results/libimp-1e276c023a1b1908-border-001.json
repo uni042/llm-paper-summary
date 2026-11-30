@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1e276c023a1b1908-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2304.10593",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2304.10593",
+    "identity_tokens": [
+      "arXiv:2304.10593"
+    ],
+    "reason": "全文はCNNのプライベート推論（暗号化入力上の推論）でReLU数とFLOPsを同時最適化するネットワーク再設計であり、評価はRegNet・ConvNeXt系を基にしたHybReNetのCIFAR-100・TinyImageNetにおける精度と実行時間で、同ReLU数条件で精度2.1%増と5.2倍の実行時間改善、CIFAR-100とTinyImageNetで最大8.7倍の実行時間改善を報告する一方、論文自身が対象範囲の節でTransformer系モデルを明示的に除外し、LLM・自己回帰デコード・KVキャッシュ・サービングは扱わないため、ReLU配置とチャネル割当による推論効率化の機構としての関連はあるがLLM推論システムへの直接適用ではない境界事例と判断した。",
+    "first_checked_at": "2026-11-30T04:37:46+00:00",
+    "last_checked_at": "2026-11-30T04:37:46+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "4",
+      "5",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "DeepReShape: Redesigning Neural Networks for Efficient Private Inference"
+  },
+  "processed_at": "2026-11-30T04:37:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1e276c023a1b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
