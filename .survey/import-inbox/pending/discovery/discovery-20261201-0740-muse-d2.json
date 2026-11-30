@@ -1,0 +1,419 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261201-cont2-d2",
+ "reference_main_sha": "b02dfb88c4e13b636b88c824f34cf683175bd425",
+ "record_count": 25,
+ "origin": "discovery_worklist",
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2505.17288",
+   "identity_tokens": [
+    "arXiv:2505.17288",
+    "2505.17288"
+   ],
+   "title": "Learning to Choose or Choosing to Learn: Best-of-N vs. Supervised Fine-Tuning for Bit String Generation",
+   "reason": "一次要旨を確認した結果、本論文はビット文字列生成を事例に、教師あり微調整と報酬モデルで生成候補を選ぶBest-of-Nという2つのLLM適応手法を収束率の観点で理論比較した学習理論の研究であり、推論時のBest-of-Nも学習手法の比較対象にすぎず、推論システムへの技術的貢献は示されていないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2505.17288",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01",
+   "last_checked_at": "2026-12-01",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 31,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.52202/085713-0398",
+   "identity_tokens": [
+    "DOI:10.52202/085713-0398",
+    "10.52202/085713-0398"
+   ],
+   "title": "AHa-Bench: Benchmarking Audio Hallucinations in Large Audio-Language Models",
+   "reason": "一次要旨を確認した結果、本論文AHa-Benchは大規模音声言語モデルの聴覚ハルシネーションを意味的・音響的・混同型に分類して評価するベンチマークの構築と7モデルの評価であり、能力評価のみで推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://doi.org/10.52202/085713-0398",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01",
+   "last_checked_at": "2026-12-01",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 32,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ICCV51701.2025.00077",
+   "identity_tokens": [
+    "DOI:10.1109/ICCV51701.2025.00077",
+    "10.1109/ICCV51701.2025.00077"
+   ],
+   "title": "Structured Policy Optimization: Enhance Large Vision-Language Model via Self-Referenced Dialogue",
+   "reason": "一次資料（CVF補足資料とプログラム）を確認した結果、本論文のStructured Policy Optimizationは自己参照対話の軌跡に対するBradley-Terry型選好報酬で大規模視覚言語モデルを学習させるDPO系の選好最適化手法であり、推論機構やサービングへの貢献はない学習手法のためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/ICCV51701.2025.00077",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01",
+   "last_checked_at": "2026-12-01",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 34,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:c84e84db479470fc913210c34b66f83f45a57f11",
+   "identity_tokens": [
+    "SemanticScholar:c84e84db479470fc913210c34b66f83f45a57f11"
+   ],
+   "title": "The Context Trap: Why End-to-End Audio Language Models Fail Multi-turn Dialogues",
+   "reason": "一次要旨（ACL Anthology掲載PDF）を確認した結果、本論文は端到端音声言語モデルとASR・LLM・TTSのモジュール型システムを多ターン課題指向対話で比較し、文脈維持と話題追跡の失敗を分析した能力評価研究であり、推論システムの機構提案はないためunrelatedとした。",
+   "source_url": "https://www.semanticscholar.org/paper/c84e84db479470fc913210c34b66f83f45a57f11",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01",
+   "last_checked_at": "2026-12-01",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 36,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:3fe3c58ace42263d09777289a669eef2fd38c1de",
+   "identity_tokens": [
+    "SemanticScholar:3fe3c58ace42263d09777289a669eef2fd38c1de"
+   ],
+   "title": "Theory for Understanding Transformers: An Overview of Current Research",
+   "reason": "一次要旨を確認した結果、本論文はTransformerの学習ダイナミクス・表現力・文脈内学習・ホワイトボックスTransformer等の理論研究を概観するサーベイであり、推論実行の効率化機構は扱っていないためunrelatedとした。",
+   "source_url": "https://www.semanticscholar.org/paper/3fe3c58ace42263d09777289a669eef2fd38c1de",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01",
+   "last_checked_at": "2026-12-01",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 37,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:866b6142f38e23e60df68e65e7b4d73957ca97e8",
+   "identity_tokens": [
+    "SemanticScholar:866b6142f38e23e60df68e65e7b4d73957ca97e8"
+   ],
+   "title": "I NDEX G UARD : Index-only Backdoor Vetting for Secure Federated PEFT of Large Language Models",
+   "reason": "一次要旨（PMLR）を確認した結果、本論文IndexGuardは連合PEFTにおけるバックドア毒性対策として、クライアントが送るTop-K顕著更新インデックスの重なり幾何で異常グループを集約前に除く検証手法であり、対象は学習時のセキュリティで推論システムではないためunrelatedとした。",
+   "source_url": "https://www.semanticscholar.org/paper/866b6142f38e23e60df68e65e7b4d73957ca97e8",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01",
+   "last_checked_at": "2026-12-01",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 38,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:e2981b3c3b747b88ad8651b88080f415037cc1fc",
+   "identity_tokens": [
+    "SemanticScholar:e2981b3c3b747b88ad8651b88080f415037cc1fc"
+   ],
+   "title": "Causal Transformers: Improving the Robustness on Spurious Correlations",
+   "reason": "一次要旨を確認した結果、本論文のCausal Transformersは有向非循環グラフで指定した因果制約を注意の相互作用に課し、共変量シフトや疑似相関への頑健性と解釈可能性を高めるモデルクラスの提案であり、推論効率やサービング機構への貢献はないためunrelatedとした。",
+   "source_url": "https://www.semanticscholar.org/paper/e2981b3c3b747b88ad8651b88080f415037cc1fc",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01",
+   "last_checked_at": "2026-12-01",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 39,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:08588107b9e37f9601bb5c801aa46b918cc3c8ec",
+   "identity_tokens": [
+    "SemanticScholar:08588107b9e37f9601bb5c801aa46b918cc3c8ec"
+   ],
+   "title": "A Unified Architecture for Accelerating Distributed DNN Training in Heterogeneous GPU/CPU Clusters",
+   "reason": "一次要旨（OSDI '20論文PDF）を確認した結果、本論文BytePSは異種GPU/CPUクラスタの余剰CPUと帯域を勾配集約のSummation Serviceに使う分散DNN学習アーキテクチャであり、対象は学習の高速化のみで推論への具体的適用は示されていないためunrelatedとした。",
+   "source_url": "https://www.semanticscholar.org/paper/08588107b9e37f9601bb5c801aa46b918cc3c8ec",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01",
+   "last_checked_at": "2026-12-01",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 40,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "SemanticScholar:4468e5d3429b4d5537c78994b0c7bfcab67741dd",
+   "identity_tokens": [
+    "SemanticScholar:4468e5d3429b4d5537c78994b0c7bfcab67741dd"
+   ],
+   "title": "DeepSeek-V3.2-Exp: Boosting Long-Context Efficiency with DeepSeek Sparse Attention",
+   "reason": "一次要旨（DeepSeek公式技術報告）を確認した結果、本論文DeepSeek-V3.2-Expはlightning indexerで各クエリが参照すべきKVエントリを細粒度に選択するDeepSeek Sparse AttentionをMLA上に実装し、長文脈での学習・推論効率を品質をほぼ保ったまま大幅に改善する注意機構を提示しており、推論向けスパース注意への直接貢献があるためacceptとした。",
+   "source_url": "https://www.semanticscholar.org/paper/4468e5d3429b4d5537c78994b0c7bfcab67741dd",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01",
+   "last_checked_at": "2026-12-01",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 41,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "SemanticScholar:5962ff4e4adbdb52e45955cce6a76f56493cf70a",
+   "identity_tokens": [
+    "SemanticScholar:5962ff4e4adbdb52e45955cce6a76f56493cf70a"
+   ],
+   "title": "switch-GLAT: Multilingual Parallel Machine Translation Via Code-Switch Decoder",
+   "reason": "一次要旨（ICLR 2022論文PDF）を確認した結果、本論文switch-GLATはコードスイッチデコーダを持つ非自己回帰多言語翻訳モデルで、並列デコーダにより推論デコードを6.6倍高速化するが、主貢献は翻訳品質の改善であり、汎用のLLM推論・サービング機構として切り出された提案ではないためborderlineとした。",
+   "source_url": "https://www.semanticscholar.org/paper/5962ff4e4adbdb52e45955cce6a76f56493cf70a",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01",
+   "last_checked_at": "2026-12-01",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 42,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1016/j.csl.2026.102012",
+   "identity_tokens": [
+    "DOI:10.1016/j.csl.2026.102012",
+    "10.1016/j.csl.2026.102012"
+   ],
+   "title": "Compositional domain adaptation for automatic speech recognition with headwise selective attention merging",
+   "reason": "一次要旨（NSF PAR）を確認した結果、本論文は音声基盤モデルのドメイン適応更新を注意ヘッド単位のパラメータ演算で合成するHeadwise Selective Attention Mergeを提案し、児童ASR等でWERを改善する適応・モデリング研究であり、推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://doi.org/10.1016/j.csl.2026.102012",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01",
+   "last_checked_at": "2026-12-01",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 44,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:f0372756407ef0debda696ebad5314c18b928f5c",
+   "identity_tokens": [
+    "SemanticScholar:f0372756407ef0debda696ebad5314c18b928f5c"
+   ],
+   "title": "Deciphering Attention Mechanisms: Optimization and Fenchel Dual Solutions",
+   "reason": "一次要旨（OpenReview）を確認した結果、本論文は注意を推定問題の解法とみなし、そのFenchel双対から閉形式近似を導いてドット積注意を特殊ケースとして含む一般化注意の理論的枠組みを示す理論研究であり、推論実行の効率化機構は示されていないためunrelatedとした。",
+   "source_url": "https://www.semanticscholar.org/paper/f0372756407ef0debda696ebad5314c18b928f5c",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01",
+   "last_checked_at": "2026-12-01",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 47,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2512.22650",
+   "identity_tokens": [
+    "arXiv:2512.22650",
+    "2512.22650"
+   ],
+   "title": "Scaling Unverifiable Rewards: A Case Study on Visual Insights",
+   "reason": "一次要旨を確認した結果、本論文Selective TTSは検証可能な報酬がない多段階パイプライン向けに、固定計算予算の下で推論計算を段階間に配分し低品質分岐を早期に剪定するテスト時スケーリング枠組みであり、推論時計算配分には関わるが目的はエージェントの成果物品質向上でサービング効率の機構ではないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2512.22650",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01",
+   "last_checked_at": "2026-12-01",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 48,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2504.09130",
+   "identity_tokens": [
+    "arXiv:2504.09130",
+    "2504.09130"
+   ],
+   "title": "VisuoThink: Empowering LVLM Reasoning with Multimodal Tree Search",
+   "reason": "一次要旨を確認した結果、本論文VisuoThinkは視覚的補助と先読み木探索によるテスト時スケーリングで大規模視覚言語モデルの幾何・空間推論能力を高める推論時推論フレームワークであり、狙いは推論能力の向上で推論システムの効率・実行機構への貢献は示されていないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2504.09130",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01",
+   "last_checked_at": "2026-12-01",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 49,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "SemanticScholar:ed2850368f099d58a4e2370eada345ae2834dad5",
+   "identity_tokens": [
+    "SemanticScholar:ed2850368f099d58a4e2370eada345ae2834dad5"
+   ],
+   "title": "Compass: Encrypted Semantic Search with High Accuracy",
+   "reason": "一次要旨（USENIX OSDI '25）を確認した結果、本論文CompassはHNSWグラフ走査とOblivious RAMを共同設計し、暗号化埋め込みに対する意味検索を平文並みの精度と約1秒の遅延で実現する暗号化検索システムであり、プライバシー保護RAGの検索基盤には関連するがLLM推論自体の機構ではないためborderlineとした。",
+   "source_url": "https://www.semanticscholar.org/paper/ed2850368f099d58a4e2370eada345ae2834dad5",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01",
+   "last_checked_at": "2026-12-01",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 50,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:24353680ec824a4719951b4e72ddb34fada85742",
+   "identity_tokens": [
+    "SemanticScholar:24353680ec824a4719951b4e72ddb34fada85742"
+   ],
+   "title": "Overview of MSLR2022: A Shared Task on Multi-document Summarization for Literature Reviews",
+   "reason": "一次要旨を確認した結果、本論文は文献レビュー向け複数文書要約の共有タスクMSLR2022の概要報告であり、データセット提供と参加システムの評価・分析が内容で、推論システムへの技術的貢献はないためunrelatedとした。",
+   "source_url": "https://www.semanticscholar.org/paper/24353680ec824a4719951b4e72ddb34fada85742",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01",
+   "last_checked_at": "2026-12-01",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 51,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:ff8c08051ef15be0373682aa6919ac3cac9a5244",
+   "identity_tokens": [
+    "SemanticScholar:ff8c08051ef15be0373682aa6919ac3cac9a5244"
+   ],
+   "title": "Schwarz-Schur Involution: Lightspeed Differentiable Sparse Linear Solvers",
+   "reason": "一次要旨（PMLR）を確認した結果、本論文Schwarz-Schur Involutionは疎ラプラシアンを密テンソルへ凝縮しGPUのBLASで直接法疎線形ソルバを最大3桁高速化する数値計算手法であり、対象はPDE・科学計算向けソルバでLLM推論とは無関係のためunrelatedとした。",
+   "source_url": "https://www.semanticscholar.org/paper/ff8c08051ef15be0373682aa6919ac3cac9a5244",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01",
+   "last_checked_at": "2026-12-01",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 52,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2604.16457",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2604.16457",
+    "10.48550/arXiv.2604.16457"
+   ],
+   "title": "Spot-and-Scoot: Peeking Into Spot Instance Availability",
+   "reason": "一次要旨（arXiv API）を確認した結果、本論文はクラウドのスポットインスタンス可用性をプロビジョニング要求の成否から低コストに観測するDing-Dong Ditchと可用性予測特徴を提案するクラウド計測研究であり、LLM推論システムへの適用は示されていないためunrelatedとした。",
+   "source_url": "https://doi.org/10.48550/arXiv.2604.16457",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01",
+   "last_checked_at": "2026-12-01",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 53,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:7e80ab98decc8c80c9ca38788cf4bb6bb87f30d8",
+   "identity_tokens": [
+    "SemanticScholar:7e80ab98decc8c80c9ca38788cf4bb6bb87f30d8"
+   ],
+   "title": "Efficient Frame Selection for Long Video Understanding via Reinforcement Learning",
+   "reason": "一次資料（CVF補足資料）を確認した結果、本論文はCLIP特徴とkey-query注意スコアラからなる軽量セレクタを階層報酬の強化学習で訓練し、長動画理解の精度を上げるフレーム選択手法であり、目的は動画QAの能力向上で推論システムの機構提案ではないためunrelatedとした。",
+   "source_url": "https://www.semanticscholar.org/paper/7e80ab98decc8c80c9ca38788cf4bb6bb87f30d8",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01",
+   "last_checked_at": "2026-12-01",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 54,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "SemanticScholar:91e2ed54fd2f8b0d0781511e674f837f0d55a5de",
+   "identity_tokens": [
+    "SemanticScholar:91e2ed54fd2f8b0d0781511e674f837f0d55a5de"
+   ],
+   "title": "SecureRAG: End-to-End Secure Retrieval-Augmented Generation",
+   "reason": "一次要旨（NeurIPS 2025）を確認した結果、本論文SecureRAGは検索をFHE暗号化検索と属性ベース暗号によるアクセス制御に分離し、プロンプトインジェクションや埋め込み反転攻撃を抑えるエンドツーエンドの安全なRAGフレームワークであり、LLMのデプロイ基盤には関連するが推論効率の機構提案ではないためborderlineとした。",
+   "source_url": "https://www.semanticscholar.org/paper/91e2ed54fd2f8b0d0781511e674f837f0d55a5de",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01",
+   "last_checked_at": "2026-12-01",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 55,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "SemanticScholar:8e4ef98fef609660f3960b76cdcfd598e6666ee2",
+   "identity_tokens": [
+    "SemanticScholar:8e4ef98fef609660f3960b76cdcfd598e6666ee2"
+   ],
+   "title": "Simple, Scalable Reasoning via Iterated Summarization",
+   "reason": "一次要旨（ICML 2025）を確認した結果、本論文は長い推論過程を要約して文脈長制約を越えて思考時間を延ばす反復要約を検討し、backtrackingを保つ要約戦略でAIME精度を11%上げるテスト時介入であり、推論時の文脈圧縮には関わるが目的は推論能力の拡張でサービング効率の機構ではないためborderlineとした。",
+   "source_url": "https://www.semanticscholar.org/paper/8e4ef98fef609660f3960b76cdcfd598e6666ee2",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01",
+   "last_checked_at": "2026-12-01",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 56,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "SemanticScholar:0dfbf0b0c31433a1a6ff82a8b159dea3732fb8f9",
+   "identity_tokens": [
+    "SemanticScholar:0dfbf0b0c31433a1a6ff82a8b159dea3732fb8f9"
+   ],
+   "title": "Towards AI-Native Data Systems with the Semantic Operator Model and LOTUS",
+   "reason": "一次要旨を確認した結果、本論文は自然言語条件のフィルタ・結合・集約を行う意味演算子の形式化と、その実行コストを精度保証付きで下げる最適化枠組みをLOTUSシステムで示すデータシステム研究であり、LLM呼び出しの実行最適化には関わるが主対象はデータ処理の抽象化でLLMサービング機構ではないためborderlineとした。",
+   "source_url": "https://www.semanticscholar.org/paper/0dfbf0b0c31433a1a6ff82a8b159dea3732fb8f9",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01",
+   "last_checked_at": "2026-12-01",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 57,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1016/j.csl.2024.101765",
+   "identity_tokens": [
+    "DOI:10.1016/j.csl.2024.101765",
+    "10.1016/j.csl.2024.101765"
+   ],
+   "title": "Widening the bottleneck of lexical choice for non-autoregressive translation",
+   "reason": "一次要旨（ScienceDirect）を確認した結果、本論文は知識蒸留データと生データの乖離による低頻度語の語彙選択誤りを、KL項追加・逆蒸留・単言語データ活用という学習側の手法で改善する非自己回帰翻訳の研究であり、推論コストを増やさないとはいえ貢献は翻訳品質の学習改善にあるためunrelatedとした。",
+   "source_url": "https://doi.org/10.1016/j.csl.2024.101765",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01",
+   "last_checked_at": "2026-12-01",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 58,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:88cc97c0467ead27de2513ae2c4af97be4caf483",
+   "identity_tokens": [
+    "SemanticScholar:88cc97c0467ead27de2513ae2c4af97be4caf483"
+   ],
+   "title": "Large Knowledge Model: From Papers to a Scientific Reasoning Landscape",
+   "reason": "一次要旨（arXiv）を確認した結果、本論文Large Knowledge Modelは論文を根拠付き推論グラフへ変換し、質問・ワークフロー・証拠の3つのランドスケープで科学的検索やQAを支援する知識基盤であり、LLM推論システムへの技術的貢献はないためunrelatedとした。",
+   "source_url": "https://www.semanticscholar.org/paper/88cc97c0467ead27de2513ae2c4af97be4caf483",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01",
+   "last_checked_at": "2026-12-01",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 59,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:9a3039e19943a5df45cbbdab5f9b40c9d98946a4",
+   "identity_tokens": [
+    "SemanticScholar:9a3039e19943a5df45cbbdab5f9b40c9d98946a4"
+   ],
+   "title": "Fingerprint Identification of Generative Models Using a MultiFormer Ensemble Approach",
+   "reason": "一次要旨（CEURワーキングノート）を確認した結果、本論文はImageCLEFのGANフィンガープリント課題に向け、BLIP2とDINOv2を組み合わせたMultiFormerアンサンブルで結核CT画像から生成モデルの指紋を識別する医用画像タスクの参加報告であり、LLM推論とは無関係のためunrelatedとした。",
+   "source_url": "https://www.semanticscholar.org/paper/9a3039e19943a5df45cbbdab5f9b40c9d98946a4",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01",
+   "last_checked_at": "2026-12-01",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 60,
+   "origin": "discovery_worklist"
+  }
+ ]
+}

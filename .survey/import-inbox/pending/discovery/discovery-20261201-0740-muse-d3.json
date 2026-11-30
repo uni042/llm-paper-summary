@@ -1,0 +1,335 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261201-cont2-d3",
+  "reference_main_sha": "b02dfb88c4e13b636b88c824f34cf683175bd425",
+  "record_count": 18,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/978-3-030-63820-7_83",
+      "identity_tokens": [
+        "DOI:10.1007/978-3-030-63820-7_83"
+      ],
+      "title": "Word-Level Error Correction in Non-autoregressive Neural Machine Translation",
+      "reason": "非自己回帰機械翻訳にカプセル層と単語レベル誤り訂正を加えて翻訳品質を上げるモデル改良であり、評価対象はWMT翻訳タスクのBLEUで、LLM推論のサービング・キャッシュ・カーネル等のシステム技術への貢献はabstractに確認できないため対象外とする",
+      "source_url": "https://doi.org/10.1007/978-3-030-63820-7_83",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01",
+      "last_checked_at": "2026-12-01",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 61,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ACCESS.2026.3728165",
+      "identity_tokens": [
+        "DOI:10.1109/ACCESS.2026.3728165"
+      ],
+      "title": "From Cybersecurity News to Vulnerability Records: Neural Information Extraction for Vulnerability Tracking",
+      "reason": "サイバーセキュリティニュースから脆弱性レコードを抽出する情報抽出タスクと専門家検証済みコーパスの構築を扱う論文であり、対象はセキュリティ分野の応用で、LLM推論システムへの技術的貢献はabstractに確認できないため対象外とする",
+      "source_url": "https://doi.org/10.1109/ACCESS.2026.3728165",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01",
+      "last_checked_at": "2026-12-01",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 62,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:dfa71a8213fca571ebac97143de0adb1996f4cc3",
+      "identity_tokens": [
+        "SemanticScholar:dfa71a8213fca571ebac97143de0adb1996f4cc3"
+      ],
+      "title": "D IFFERENTIAL S MOOTHING M ITIGATES S HARPENING AND",
+      "reason": "強化学習による微調整で生じる出力多様性の崩壊に対し、differential smoothingという報酬修正手法を理論と実験で示す学習手法の論文であり、推論時の計算・メモリ効率を扱うシステム技術ではないため対象外とする",
+      "source_url": "https://www.semanticscholar.org/paper/dfa71a8213fca571ebac97143de0adb1996f4cc3",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01",
+      "last_checked_at": "2026-12-01",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 66,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:ecbdfac0d158aba6a26235ec6c4fd47cd89a05df",
+      "identity_tokens": [
+        "SemanticScholar:ecbdfac0d158aba6a26235ec6c4fd47cd89a05df"
+      ],
+      "title": "C ONSCIOUSNESS -I NSPIRED S PATIO -T EMPORAL A B - STRACTION FOR B ETTER G ENERALIZATION",
+      "reason": "人間の意識的計画に着想を得たモデルベース強化学習Skipperが時空間抽象化でタスクを分解しゼロショット汎化を改善する研究であり、LLM推論システムとは無関係の強化学習手法であるため対象外とする",
+      "source_url": "https://www.semanticscholar.org/paper/ecbdfac0d158aba6a26235ec6c4fd47cd89a05df",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01",
+      "last_checked_at": "2026-12-01",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 67,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.13214",
+      "identity_tokens": [
+        "arXiv:2510.13214"
+      ],
+      "title": "Adaptive Reasoning Executor: A Collaborative Agent System for Efficient Reasoning",
+      "reason": "小規模LLMの初期回答を大規模LLMが検証し、正解ならそのまま採用する協調エージェント構成で大規模LLMの計算コストを50%以上削減するが、機構はエージェントレベルの振り分けでありサービング内部のメモリ管理やスケジューリング技術ではないため境界とする",
+      "source_url": "https://arxiv.org/abs/2510.13214",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01",
+      "last_checked_at": "2026-12-01",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 68,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3767295.3803622",
+      "identity_tokens": [
+        "DOI:10.1145/3767295.3803622"
+      ],
+      "title": "AIMS: Cost-Efficient LLM-Based Agent Deployment in Hybrid Cloud-Edge Environments",
+      "reason": "エージェントのサブタスク単位でローカルSLMとクラウドLLMへの配置を決める軽量スケジューラAIMSを提案し、HybridLLM比で精度とSLM利用率を改善したもので、LLMエージェントのハイブリッドクラウド・エッジ配置と推論コスト最適化への直接の貢献であるため対象とする",
+      "source_url": "https://doi.org/10.1145/3767295.3803622",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01",
+      "last_checked_at": "2026-12-01",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 70,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "SemanticScholar:2e55d85c9c61ddce584cebd2f98fcc53ecf8d113",
+      "identity_tokens": [
+        "SemanticScholar:2e55d85c9c61ddce584cebd2f98fcc53ecf8d113"
+      ],
+      "title": "Token-PD: Portfolio-Optimal KV-Cache Eviction for Multi-Tenant LLM Inference",
+      "reason": "マルチテナントLLM推論におけるKVキャッシュのトークン単位エビクションをオンライン・ナップサック問題として定式化し、primal-dual法によるToken-PDをvLLMへ統合してピークメモリ最大60%削減とスループット1.3倍を示した、KVキャッシュ管理への直接の貢献であるため対象とする",
+      "source_url": "https://www.semanticscholar.org/paper/2e55d85c9c61ddce584cebd2f98fcc53ecf8d113",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01",
+      "last_checked_at": "2026-12-01",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 71,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2512.00083",
+      "identity_tokens": [
+        "arXiv:2512.00083"
+      ],
+      "title": "LLaMCAT: Optimizing Large Language Model Inference with Cache Arbitration and Throttling",
+      "reason": "LLM推論のラストレベルキャッシュに着目し、MSHRと負荷分散を意識したキャッシュ調停とスレッドスロットリングの組合せでKVキャッシュアクセスのストールを抑え1.26〜1.58倍の高速化を示した、推論向けキャッシュ階層最適化への直接の貢献であるため対象とする",
+      "source_url": "https://arxiv.org/abs/2512.00083",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01",
+      "last_checked_at": "2026-12-01",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 73,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/s11581-025-06607-4",
+      "identity_tokens": [
+        "DOI:10.1007/s11581-025-06607-4"
+      ],
+      "title": "An enhanced prognostication of lithium-ion batteries degradation trajectory and remaining useful life based on Mamba-MoE model",
+      "reason": "リチウムイオン電池の劣化軌跡と残存寿命をMambaとMoEを組み合わせたモデルで予測する応用研究であり、MoEは時系列予測モデルの構成要素として使われているにすぎず、LLM推論システムへの技術的貢献はないため対象外とする",
+      "source_url": "https://doi.org/10.1007/s11581-025-06607-4",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01",
+      "last_checked_at": "2026-12-01",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 77,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:d8ff28f8b9690cd29d6eb08ea2fa761163fc045b",
+      "identity_tokens": [
+        "SemanticScholar:d8ff28f8b9690cd29d6eb08ea2fa761163fc045b"
+      ],
+      "title": "C ONFLICT B ANK : A Benchmark for Evaluating Knowledge Conﬂicts in Large Language Models",
+      "reason": "LLMの知識競合を検索知識・モデル内部知識・両者の相互作用の3側面から系統的に評価するベンチマークConflictBankの構築と能力評価の論文であり、推論システム技術の提案はabstractに確認できないため対象外とする",
+      "source_url": "https://www.semanticscholar.org/paper/d8ff28f8b9690cd29d6eb08ea2fa761163fc045b",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01",
+      "last_checked_at": "2026-12-01",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 78,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.52202/079017-1727",
+      "identity_tokens": [
+        "DOI:10.52202/079017-1727"
+      ],
+      "title": "What Rotary Position Embedding Can Tell Us: Identifying Query and Key Weights Corresponding to Basic Syntactic or High-level Semantic Information",
+      "reason": "RoPEのクエリ・キー重みペアの角度が基礎的統語情報と高次意味情報にどう対応するかを理論と実験で分析する解釈可能性の研究で、応用も微調整時の重みマスキングによる学習パラメータ削減であり、推論システムへの技術的貢献ではないため対象外とする",
+      "source_url": "https://doi.org/10.52202/079017-1727",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01",
+      "last_checked_at": "2026-12-01",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 80,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:ec28cb6f488a0e7f0d67f62a70a142f4601b7f7f",
+      "identity_tokens": [
+        "SemanticScholar:ec28cb6f488a0e7f0d67f62a70a142f4601b7f7f"
+      ],
+      "title": "Scaling Laws vs Model Architectures : How does Inductive Bias Inﬂuence Scaling? An Extensive Empirical Study on Language Tasks",
+      "reason": "TransformerやSwitch Transformer、Performer等10種のアーキテクチャについてスケーリング挙動と帰納バイアスの影響を実証比較した研究であり、事前学習・転移側の評価が中心で推論システム技術の提案はabstractに確認できないため対象外とする",
+      "source_url": "https://www.semanticscholar.org/paper/ec28cb6f488a0e7f0d67f62a70a142f4601b7f7f",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01",
+      "last_checked_at": "2026-12-01",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 81,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:0d94462ec6a87e2243a8e86d2e6b5dffe67819f2",
+      "identity_tokens": [
+        "SemanticScholar:0d94462ec6a87e2243a8e86d2e6b5dffe67819f2"
+      ],
+      "title": "SkillNet: A Sparsely Activated Model for General-Purpose Natural Language Understanding",
+      "reason": "定義済みスキルに応じてパラメータを疎に活性化し複数のNLUタスクを単一モデルで扱うSkillNet-NLUの提案であり、対象は自然言語理解のマルチタスク学習で、LLM推論のサービングやメモリ効率に関する技術ではないため対象外とする",
+      "source_url": "https://www.semanticscholar.org/paper/0d94462ec6a87e2243a8e86d2e6b5dffe67819f2",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01",
+      "last_checked_at": "2026-12-01",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 82,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.18653/2026.emnlp-main.2280",
+      "identity_tokens": [
+        "DOI:10.18653/2026.emnlp-main.2280"
+      ],
+      "title": "HS-SFT: Hybrid Sparse Supervised Fine-tuning for Offline LLM KV Cache Eviction",
+      "reason": "長文脈LLMのKVキャッシュ・エビクションを教師あり微調整で学習するオフライン方策HS-SFTを提案し、ストリーミングヘッドの局所ウィンドウ配分を予算配分損失とともに学習して高圧縮率でも既存エビクションを上回った、KVキャッシュ削減への直接の貢献であるため対象とする",
+      "source_url": "https://doi.org/10.18653/2026.emnlp-main.2280",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01",
+      "last_checked_at": "2026-12-01",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 84,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/LCA.2026.3679449",
+      "identity_tokens": [
+        "DOI:10.1109/LCA.2026.3679449"
+      ],
+      "title": "Xami: Expert-Aware Adaptive Compression for Mixture-of-Experts on Sparse Tensor Cores",
+      "reason": "MoEの専門家ごとの活性化頻度の偏りを利用して構造化スパース度を専門家別に変える圧縮Xamiを2:4スパーステンソルコア上で実行し、均一圧縮より高い圧縮率と競合する推論スループットを両立した、MoE推論の圧縮への直接の貢献であるため対象とする",
+      "source_url": "https://doi.org/10.1109/LCA.2026.3679449",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01",
+      "last_checked_at": "2026-12-01",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 85,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "SemanticScholar:4924762a91304a4f6689f1d4c6ebcd903c38dde1",
+      "identity_tokens": [
+        "SemanticScholar:4924762a91304a4f6689f1d4c6ebcd903c38dde1"
+      ],
+      "title": "NanoFlow: Towards Optimal Large Language Model Serving Throughput",
+      "reason": "LLMサービングが多くのワークロードで計算律速であることを示し、入力をナノバッチへ分割して異種資源を単一デバイス内で重ね合わせるNanoFlowで最先端サービング比1.91倍のスループットを示した、サービング実行方式への直接の貢献であるため対象とする",
+      "source_url": "https://www.semanticscholar.org/paper/4924762a91304a4f6689f1d4c6ebcd903c38dde1",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01",
+      "last_checked_at": "2026-12-01",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 86,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "SemanticScholar:1ab5b79f167e0b3e98255d048a88446179a98c6e",
+      "identity_tokens": [
+        "SemanticScholar:1ab5b79f167e0b3e98255d048a88446179a98c6e"
+      ],
+      "title": "A new paging problem for Mixture-of-Experts LLMs - extended version",
+      "reason": "MoE型LLMで頻繁に使う専門家を高速キャッシュへ保持する問題を新しいページング問題として定式化し、競合比の下界と層ベースのLRU拡張を提示したもので、MoE推論における専門家キャッシュ管理への直接の貢献であるため対象とする",
+      "source_url": "https://www.semanticscholar.org/paper/1ab5b79f167e0b3e98255d048a88446179a98c6e",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01",
+      "last_checked_at": "2026-12-01",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 88,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.52202/085713-0390",
+      "identity_tokens": [
+        "DOI:10.52202/085713-0390"
+      ],
+      "title": "Localist Topographic Expert Routing: A Barrel Cortex-Inspired Modular Network for Sensorimotor Processing",
+      "reason": "げっ歯類のバレル皮質に着想を得て、触覚センサごとに専用モジュールへ信号を振り分ける脳型ネットワークで3D触覚物体分類を行う研究であり、専門家ルーティングは感覚運動処理のためのものでLLM推論システムとは無関係であるため対象外とする",
+      "source_url": "https://doi.org/10.52202/085713-0390",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01",
+      "last_checked_at": "2026-12-01",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 90,
+      "origin": "discovery_worklist"
+    }
+  ]
+}
