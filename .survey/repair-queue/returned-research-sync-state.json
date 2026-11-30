@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "1748c73a9c9998332e32d4765e1829f0ec794e26",
+  "base_commit": "19e299b5ed6151594fd5dc7d951c1062eeea1bce",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -1498,6 +1498,8 @@
     "2026-2610.12327-sparsedecoding-decoding-aware-pruning-for-accurate-and-efficient-llm-inference.json",
     "2026-2610.12338-vfold-symmetry-aware-cross-layer-value-cache-compression.json",
     "2026-2610.12570-contextual-correction-of-parallel-drafts-for-speculative-decoding.json",
+    "2026-2610.12939-surfing-the-activation-wave-analyzing-the-information-and-geometry-of-llm-hidden-states-for-speculative-decoding.json",
+    "2026-2610.12959-video-codec-guided-training-free-token-compression-for-video-large-language-models.json",
     "2026-2610.13060-kv-repurpose-a-testbed-for-evaluating-non-prefix-kv-cache-reuse.json",
     "2026-2610.13325-taking-tokenization-off-the-host-for-agentic-llm-serving.json",
     "2026-2610.13328-duorate-two-rate-per-expert-precision-allocation-for-mixture-of-experts-serving.json",
@@ -1508,6 +1510,7 @@
     "2026-2610.13778-replayssm-cache-ssm-inputs-not-state.json",
     "2026-2610.13982-prime-frequency-aware-unified-pruning-and-merging-for-moe-compression.json",
     "2026-2610.13990-dosa-dots-sparse-attention.json",
+    "2026-2610.14074-one-model-multiple-compute-budgets-multi-ratio-conceptmoe-for-flexible-compute-across-turns.json",
     "2026-2610.14162-next-concept-modeling-fast-parallel-coarse-to-fine-text-generation.json",
     "2026-2610.14277-echo-error-compensated-4-bit-tensor-parallel-communication-for-llm-training-and-inference.json",
     "2026-2610.14389-measuring-the-inference-energy-efficiency-of-open-weight-llms-across-benchmarks-reasoning-modes-and-hardware.json",
@@ -1519,11 +1522,13 @@
     "2026-2610.14804-agentweave-efficient-distributed-agent-serving-via-flow-decomposition.json",
     "2026-2610.14934-fidelityq-preserving-predictive-fidelity-in-ultra-low-bit-language-model-quantization.json",
     "2026-2610.15095-swarm-telepathy-prefill-free-kv-cache-transfer-across-families.json",
+    "2026-2610.15139-when-dynamic-scaling-fails-a-scale-state-feedback-governs-recurrent-state-quantization-in-linear-attention-and-ssm-llms.json",
     "2026-2610.15259-recap-calibrating-low-bit-reasoning-models-on-the-history-they-read.json",
     "2026-2610.15324-tempokv-predictive-kv-cache-quantization-for-autoregressive-video-generation.json",
     "2026-2610.15366-compositional-performance-modeling-of-llm-inference-clusters-with-hierarchical-kv-caching.json",
     "2026-2610.15372-fewer-bits-more-tries-recovering-capability-under-memory-constraints.json",
     "2026-2610.15384-e8-lattice-key-quantization-for-low-bit-kv-cache-compression.json",
+    "2026-2610.15398-ga-svd-generation-aware-singular-value-decomposition-for-llm-compression.json",
     "2026-2610.15417-specfit-not-all-draft-tokens-cost-the-same-in-offloaded-moe-inference.json",
     "2026-2610.15509-cachelink-functional-kv-transport-for-zero-prefill-cross-model-context-handoff.json",
     "2026-2610.15514-sarathi-decoupled-data-free-probing-and-adaptive-reconstruction-for-structured-llm-pruning.json",
@@ -57975,6 +57980,51 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2610.12939": {
+      "order": [
+        "2026-11-30T00:32:59+00:00",
+        "2026-2610.12939-surfing-the-activation-wave-analyzing-the-information-and-geometry-of-llm-hidden-states-for-speculative-decoding.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.12959": {
+      "order": [
+        "2026-11-30T00:34:09+00:00",
+        "2026-2610.12959-video-codec-guided-training-free-token-compression-for-video-large-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.14074": {
+      "order": [
+        "2026-11-30T00:35:19+00:00",
+        "2026-2610.14074-one-model-multiple-compute-budgets-multi-ratio-conceptmoe-for-flexible-compute-across-turns.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.15139": {
+      "order": [
+        "2026-11-30T00:36:30+00:00",
+        "2026-2610.15139-when-dynamic-scaling-fails-a-scale-state-feedback-governs-recurrent-state-quantization-in-linear-attention-and-ssm-llms.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.15398": {
+      "order": [
+        "2026-11-30T00:37:40+00:00",
+        "2026-2610.15398-ga-svd-generation-aware-singular-value-decomposition-for-llm-compression.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -72616,6 +72666,21 @@
     "arxiv:2610.09212": [
       "papers/inference/16-weight-quantization-compression/2026-2610.09212-curvetq-rotation-free-trellis-quantization-of-llm-weights-via-curvature-.md",
       "papers/inference/16-weight-quantization-compression/2026-2610.09212-curvetq-rotation-free-trellis-quantization-of-llm-weights-via-curvature-.md"
+    ],
+    "arxiv:2610.12939": [
+      "papers/inference/05-speculative-decoding-moe/2026-2610.12939-surfing-the-activation-wave-analyzing-the-information-and-geometry-of-ll.md"
+    ],
+    "arxiv:2610.12959": [
+      "papers/inference/99-other-inference-systems/2026-2610.12959-video-codec-guided-training-free-token-compression-for-video-large-langu.md"
+    ],
+    "arxiv:2610.14074": [
+      "papers/inference/99-other-inference-systems/2026-2610.14074-one-model-multiple-compute-budgets-multi-ratio-conceptmoe-for-flexible-c.md"
+    ],
+    "arxiv:2610.15139": [
+      "papers/inference/99-other-inference-systems/2026-2610.15139-when-dynamic-scaling-fails-a-scale-state-feedback-governs-recurrent-stat.md"
+    ],
+    "arxiv:2610.15398": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2610.15398-ga-svd-generation-aware-singular-value-decomposition-for-llm-compression.md"
     ]
   }
 }

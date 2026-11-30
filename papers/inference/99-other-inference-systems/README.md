@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（885本）
+## 自動生成の論文一覧（888本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -103,6 +103,10 @@
 - **2026-06 · [Do Transformers Need Three Projections? Systematic Study of QKV Variants](2026-2606.04032-do-transformers-need-three-projections-systematic-study-of-qkv-variants.md)**  
   実装：[✓](https://github.com/anushamadan02/Do-Transformers-Need-3-Projections) ・ リポジトリ内被引用：2  
   標準的なTransformerの注意機構では、入力表現Xを三つの独立した行列で変換し、問い合わせ（Query; Q）、鍵（Key; K）、値（Value; V）を生成する。鍵と値を同一射影にすると、推論時にKだけを保持してVとしても再利用でき、標準的なQKVに比べてKVキャッシュを50%削減できる。
+
+- **2026-06 · [AdaCodec: A Predictive Visual Code for Video MLLMs](2026-2606.02569-adacodec-a-predictive-visual-code-for-video-mllms.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  著者らは再生用動画符号化の考え方を、動画の画素を忠実に再生するためではなく、言語モデルが必要とする視覚情報を少ないトークンで伝えるために再設計した。Qwen3-VL-8Bを基盤とする原著の11種類の動画理解評価では、比較可能な視覚トークン予算で各評価の基準方式を上回った。
 
 - **2026-05 · [The Shape of Overthinking: Backtracking Bursts in Long Reasoning Traces](2026-2605.27965-the-shape-of-overthinking-backtracking-bursts-in-long-reasoning-traces.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
@@ -291,10 +295,6 @@
 - **2026-06 · [Extreme Low-Bit Inference in Reasoning Models: Failure Modes and Targeted Recovery](2026-2606.02011-extreme-low-bit-inference-in-reasoning-models-failure-modes-and-targeted.md)**  
   実装：[✓](https://github.com/brain-lab-research/quantized-reasoning) ・ リポジトリ内被引用：1  
   2ビット推論の失敗を推論過程の崩れとして診断し、半精度の計画と繰り返し救済を崩れた領域だけへ入れることで、MATH-500の正解率を8Bで17.2から74.2パーセントへ、32Bで65.0から87.2パーセントへ回復させた。
-
-- **2026-06 · [AdaCodec: A Predictive Visual Code for Video MLLMs](2026-2606.02569-adacodec-a-predictive-visual-code-for-video-mllms.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  著者らは再生用動画符号化の考え方を、動画の画素を忠実に再生するためではなく、言語モデルが必要とする視覚情報を少ないトークンで伝えるために再設計した。Qwen3-VL-8Bを基盤とする原著の11種類の動画理解評価では、比較可能な視覚トークン予算で各評価の基準方式を上回った。
 
 - **2026-05 · [XtraMAC: An Efficient MAC Architecture for Mixed-Precision LLM Inference on FPGA](2026-2605.06052-xtramac-an-efficient-mac-architecture-for-mixed-precision-llm-inference-.md)**  
   実装：[✓](https://github.com/Xtra-Computing/XtraMAC) ・ リポジトリ内被引用：1  
@@ -586,9 +586,17 @@
   実装：[✓](https://github.com/RocoreMatrix/YANchor) ・ リポジトリ内被引用：0  
   回帰圧縮と局所注意に、重要度で残す検索可能な記憶アンカーを加え、生成時間は長さに比例しメモリは一定のまま、AIME平均82.93パーセントの長距離推論を実現する4B級モデル。
 
+- **2026-10 · [When Dynamic Scaling Fails: A Scale-State Feedback Governs Recurrent-State Quantization in Linear-Attention and SSM LLMs](2026-2610.15139-when-dynamic-scaling-fails-a-scale-state-feedback-governs-recurrent-stat.md)**  
+  実装：[✓](https://avalon-s.github.io/dynamic-scaling-fails/) ・ リポジトリ内被引用：0  
+  再帰状態の量子化が短い評価では安全に見えて長いデコードで崩れる現象を、曝露長という軸で測定し、動的スケーリングの破綻がスケールと状態のフィードバックであることを介入実験で示し、外れ値対策よりスケールの封じ込めが効くことを明らかにした分析研究。
+
 - **2026-10 · [Weighted State Souping for Efficient Long-Context Retrieval](2026-2610.25621-weighted-state-souping-for-efficient-long-context-retrieval.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   キャッシュしたチャンク状態をクエリ依存の重みで合成する方式で、混み合った長文脈でも選択的検索を保ち、上位N件だけ使うスパース版では符号化コストを文脈長ほぼ非依存にする。
+
+- **2026-10 · [Video Codec-Guided Training-Free Token Compression for Video Large Language Models](2026-2610.12959-video-codec-guided-training-free-token-compression-for-video-large-langu.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  視覚トークン圧縮の決定コストに着目し、動画コーデックの残差で保護候補を絞り、動きベクトルを参照連鎖で伝播させて時間マージの候補を局所化することで、FlashVID同等の性能のまま特徴比較回数を最大96.6%削減した学習不要の研究。
 
 - **2026-10 · [V-CoLA: Vision Token Compression with Linear Attention](2026-2610.11251-v-cola-vision-token-compression-with-linear-attention.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -649,6 +657,10 @@
 - **2026-10 · [Orthros: Phase-Aware Heterogeneous Attention for Efficient Transformers](2026-2610.13735-orthros-phase-aware-heterogeneous-attention-for-efficient-transformers.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   アテンションの使い分けを層ではなくプリフィルとデコードのフェーズへ移し、全トークンはスライディングウィンドウ、予測位置だけフルアテンションで処理することで、100万トークンのプリフィルを21.9倍速くしながら128Kの針探し検索をほぼ完璧に保つ統合モジュール。
+
+- **2026-10 · [One Model, Multiple Compute Budgets: Multi-Ratio ConceptMoE for Flexible Compute Across Turns](2026-2610.14074-one-model-multiple-compute-budgets-multi-ratio-conceptmoe-for-flexible-c.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  マルチターン対話のターンごとに変わる計算需要へ、大きさの違うモデルを使い分けるのではなく、トークンを意味単位へ圧縮する比率を切り替えて1つのモデルで応える方式。共有バックボーンのまま圧縮率2・4・8を使い分けられるため、モデル切替時に必要だった履歴の作り直しが発生せず、混合比率の推論では精度を上げながら計算量を大きく減らせる。
 
 - **2026-10 · [Next-Concept Modeling: Fast, Parallel Coarse-to-Fine Text Generation](2026-2610.14162-next-concept-modeling-fast-parallel-coarse-to-fine-text-generation.md)**  
   実装：[✓](https://github.com/HazyResearch/ncm) ・ リポジトリ内被引用：0  

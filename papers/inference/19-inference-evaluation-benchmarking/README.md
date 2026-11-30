@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（311本）
+## 自動生成の論文一覧（312本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -341,6 +341,10 @@
 - **2026-10 · [How Far Are We From On-Device VLM Inference? A Measurement Study on Edge NPUs](2026-2610.40039-how-far-are-we-from-on-device-vlm-inference-a-measurement-study-on-edge-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   端末の神経処理装置で六つの視覚言語モデルをカーネル単位で測り、注意はソフトマックスが支配して行列装置が空転すること、線形注意の利得は配置変換で消えること、逐次生成の勝敗は注意の行列並列度で決まることを示し、課題ごとの甘い解像度を提案した測定研究である。
+
+- **2026-10 · [GA-SVD: Generation-aware Singular Value Decomposition for LLM Compression](2026-2610.15398-ga-svd-generation-aware-singular-value-decomposition-for-llm-compression.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  SVD低ランク圧縮が生成タスクで弱い問題に対し、生徒自身の生成軌跡から得た蒸留勾配で出力側の感度を測る両側白色化と、進化探索による全体ランク配分を組み合わせ、Mistral-7Bの20%圧縮でSVD-LLM比パープレキシティ50.4→37.8、MMLU 39.8→47.9を達成した研究。
 
 - **2026-10 · [Fewer Bits, More Tries: Recovering Capability Under Memory Constraints](2026-2610.15372-fewer-bits-more-tries-recovering-capability-under-memory-constraints.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

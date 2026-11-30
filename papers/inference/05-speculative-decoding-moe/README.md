@@ -5,7 +5,7 @@ Speculative decodingで1回のtarget LLM実行から複数tokenを確定し、�
 MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexpert数や重み転送量も増えやすいため、受理されそうなdraftだけを選ぶ、必要expertを先読みする、GPU常駐expertを優先する等の研究も含める。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（507本）
+## 自動生成の論文一覧（508本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/05-speculative-decoding-moe/)
 
@@ -15,7 +15,7 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 ### 注目：直近12か月・リポジトリ内で被引用（2025-12〜2026-11）
 
 - **2026-02 · [DFlash: Block Diffusion for Flash Speculative Decoding](2026-2602.06036-dflash-block-diffusion-for-flash-speculative-decoding.md)**  
-  実装：[✓](https://github.com/z-lab/dflash) ・ リポジトリ内被引用：134  
+  実装：[✓](https://github.com/z-lab/dflash) ・ リポジトリ内被引用：135  
   対象 隠れ featuresで条件付けしたblock-diffusion drafterが候補列を1回で並列生成し、投機ドラフト自身の逐次待ちを除くDFlash。
 
 - **2026-07 · [DSpark: Confidence-Scheduled Speculative Decoding with Semi-Autoregressive Generation](2026-2607.05147-dspark-confidence-scheduled-speculative-decoding.md)**  
@@ -875,6 +875,10 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 - **2026-10 · [T2D: Target-to-Draft Model Pruning & Adaptation for Efficient Speculative Decoding](2026-2610.34103-t2d-target-to-draft-model-pruning-adaptation-for-efficient-speculative-d.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ドラフトモデルの形状を人手指定から外し、遅延予測と整合損失と悪化ペナルティの共同最適化で対象モデル自身から枝刈りして作る、投機的デコード専用のドラフト構築法。
+
+- **2026-10 · [Surfing the Activation Wave: Analyzing the Information and Geometry of LLM Hidden States for Speculative Decoding](2026-2610.12939-surfing-the-activation-wave-analyzing-the-information-and-geometry-of-ll.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  投機的デコードでドラフトモデルへ渡す対象モデルの層の選び方を、行列エントロピーとCKA遷移で原理化し、エントロピー最大化のビーム探索ELSIが固定ヒューリスティクスを平均受理トークン数で上回ることと、層の数より選び方が重要であることを示した分析・手法研究。
 
 - **2026-10 · [SP²ec: Adaptive Self-Speculative Decoding for Vision-Language Models](2026-2610.18735-sp-ec-adaptive-self-speculative-decoding-for-vision-language-models.md)**  
   実装：[✓](https://github.com/hyuqi/sp2ec) ・ リポジトリ内被引用：0  
@@ -2041,7 +2045,7 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 ### 5年前（2021-12〜2022-11）
 
 - **2022-11 · [Fast Inference from Transformers via Speculative Decoding](2022-2211.17192-speculative-decoding.md)**  
-  実装：✓ ・ リポジトリ内被引用：847  
+  実装：✓ ・ リポジトリ内被引用：848  
   軽量モデルの複数トークン提案を対象モデルで並列検証し、出力分布を変えずに直列復号回数を削減する投機的復号の基礎研究。
 
 - **2022-03 · [Speculative Decoding: Exploiting Speculative Execution for Accelerating Seq2seq Generation](2022-2203.16487-speculative-decoding-exploiting-speculative-execution-for-accelerating-s.md)**  
