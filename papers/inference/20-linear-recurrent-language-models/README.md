@@ -32,7 +32,7 @@
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（66本）
+## 自動生成の論文一覧（67本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/20-linear-recurrent-language-models/)
 
@@ -110,6 +110,10 @@
 - **2026-05 · [Don't Read Everything: A Curvature-Conditioned Query for Linear Attention](2026-2606.01294-don-t-read-everything-a-curvature-conditioned-query-for-linear-attention.md)**  
   実装：[✓](https://github.com/ledong0110/ccq) ・ リポジトリ内被引用：0  
   線形注意（Linear 注意機構）は、通常のsoftmax注意のように過去トークン全体との注意行列を毎回計算する代わりに、過去の鍵・値の情報を固定サイズの再帰状態へ蓄積する。
+
+- **2026-05 · [DASH: Fast Differentiable Architecture Search for Hybrid Attention in Minutes on a Single GPU](2026-2605.20936-dash-fast-differentiable-architecture-search-for-hybrid-attention-in-min.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  モデル重みを凍結し層別演算子ロジットのみを微分可能探索することで、単一GPU約20分で高性能なハイブリッド注意構造を発見する。
 
 - **2026-05 · [Blurry Window Attention](2026-2606.09862-blurry-window-attention.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -238,7 +242,7 @@
 ### 4年前（2023-01〜2023-12）
 
 - **2023-12 · [Mamba: Linear-Time Sequence Modeling with Selective State Spaces](2023-2312.00752-mamba-selective-state-space-linear-time-inference.md)**  
-  実装：[✓](https://github.com/state-spaces/mamba) ・ リポジトリ内被引用：371  
+  実装：[✓](https://github.com/state-spaces/mamba) ・ リポジトリ内被引用：372  
   入力依存の選択的状態空間層とGPU向け融合走査を統合し、注意機構なしでTransformer級品質と4〜5倍の生成スループットを両立する。
 
 - **2023-05 · [RWKV: Reinventing RNNs for the Transformer Era](2023-2305.13048-rwkv-reinventing-rnns-for-the-transformer-era.md)**  

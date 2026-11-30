@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（397本）
+## 自動生成の論文一覧（398本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -697,6 +697,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-07 · [BrownoutMoE: Structure-Aware Expert Grouping for Efficient and Accurate LLM Web-based Services](2026-2607.04164-brownoutmoe-structure-aware-expert-grouping-for-efficient-and-accurate-l.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   BrownoutMoEは、混合専門家モデル（Mixture of エキスパート、MoE）の推論配信において、低頻度の専門家をまとめて計算量とメモリ転送を減らす際の精度低下を抑える方式である。
+
+- **2026-07 · [At-the-Roofline Sparse Tensor Contractions on Vector Processors for Transformer Inference](2026-2607.25504-at-the-roofline-sparse-tensor-contractions-on-vector-processors-for-tran.md)**  
+  実装：[✓](https://github.com/pulp-platform/spatz) ・ リポジトリ内被引用：0  
+  Gustavson型スパース積和の展開累算状態をVRF外の多チャネル専用メモリへ分離し、RVV融合命令とアドレス後置インクリメントでルーフライン性能を引き出す。
 
 - **2026-07 · [A Modern Multimodal Assistant on a 6 GB 2011 GPU: Stage-Validated, All-GPU CUDA Inference for Fermi](2026-2607.14568-a-modern-multimodal-assistant-on-a-6-gb-2011-gpu-stage-validated-all-gpu.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

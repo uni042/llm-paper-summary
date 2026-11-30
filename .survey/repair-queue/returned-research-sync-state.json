@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "acb39789afe8bc93abb51f8d80a989355d8f009e",
+  "base_commit": "70efcfe8a4b8f430fd867f815f3f48e944c07a3b",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -1077,6 +1077,7 @@
     "2026-2605.19260-aquaui-visual-token-reduction-for-gui-agents-with-adaptive-quadtrees.json",
     "2026-2605.19322-dynatok-temporally-adaptive-and-positional-bias-aware-token-compression-for-video-llms.json",
     "2026-2605.19506-eventprune-cascaded-event-assisted-token-pruning-for-efficient-first-person-dynamic-spatial-reasoning.json",
+    "2026-2605.20936-dash-fast-differentiable-architecture-search-for-hybrid-attention-in-min.json",
     "2026-2605.20936-dash-fast-differentiable-architecture-search-for-hybrid-attention-in-minutes-on-a-single-gpu.json",
     "2026-2605.21325-fast-and-stable-triangular-inversion-for-delta-rule-linear-transformers.json",
     "2026-2605.22269-mukv-multi-grained-kv-cache-compression-for-long-streaming-video.json",
@@ -1123,6 +1124,7 @@
     "2026-2606.04402-not-all-errors-are-equal-consequence-aware-reasoning-compute-allocation.json",
     "2026-2606.04594-ekka-automated-diagnosis-of-silent-errors-in-llm-inference.json",
     "2026-2606.04945-star-quant-state-time-consistent-post-training-quantization-for-diffusion-large-language-models.json",
+    "2026-2606.04974-said-accelerating-diffusion-based-language-models-via-scaffold-aware-ite.json",
     "2026-2606.04974-said-accelerating-diffusion-based-language-models-via-scaffold-aware-iterative-decoding.json",
     "2026-2606.05232-differentiable-efficient-operator-search.json",
     "2026-2606.05981-inverting-the-streaming-diffusion-bottleneck-video-rate-mllm-conditioned-edit-diffusion-on-a-consumer-gpu.json",
@@ -1207,6 +1209,7 @@
     "2026-2607.04302-hifa4-training-free-4-bit-flashattention-on-ascend-hif4-npus-for-llm-inference.json",
     "2026-2607.04371-nemotron-labs-3-puzzle-75b-a9b-compressing-hybrid-moe-llms.json",
     "2026-2607.04443-wan-streamer-v0-2-higher-resolution-same-latency.json",
+    "2026-2607.04593-torino-token-reduction-via-interpretable-concept-overlap-in-vision-langu.json",
     "2026-2607.04593-torino-token-reduction-via-interpretable-concept-overlap-in-vision-language-models.json",
     "2026-2607.04668-elastic-gang-per-token-membership-change-for-a-hard-barriered-llm-inference-gang-co-scheduled-with-os-processes.json",
     "2026-2607.04676-spccl-a-sparsity-aware-collective-communication-library-for-gpu-platform.json",
@@ -1275,11 +1278,13 @@
     "2026-2607.23115-gleam-adaptive-network-efficient-cuda-api-remoting-for-cross-device-gpu-sharing-over-lans.json",
     "2026-2607.23264-x-stage-modeling-post-issue-backpressure-in-gpu-communication-computation-fusion.json",
     "2026-2607.23265-wavezip-wavelet-driven-space-time-decoupling-for-video-token-condensation.json",
+    "2026-2607.23373-ultravit-latency-optimized-on-device-vision-encoder-for-large-vision-lan.json",
     "2026-2607.23373-ultravit-latency-optimized-on-device-vision-encoder-for-large-vision-language-models.json",
     "2026-2607.23445-omni-prune-query-aware-unified-token-pruning-for-efficient-omnimodal-large-language-models.json",
     "2026-2607.24148-a-motion-aware-vector-quantization-framework-with-centroid-reuse-for-efficient-vla-inference.json",
     "2026-2607.25018-conformal-cascade-distribution-free-accuracy-guarantees-for-multi-tier-llm-inference.json",
     "2026-2607.25335-every-time-i-hire-a-linguist-inference-costs-go-down-on-linguistic-rules-as-effective.json",
+    "2026-2607.25504-at-the-roofline-sparse-tensor-contractions-on-vector-processors-for-tran.json",
     "2026-2607.25504-at-the-roofline-sparse-tensor-contractions-on-vector-processors-for-transformer-inference.json",
     "2026-2607.25669-omnidelta-skill-driven-budget-allocation-for-token-compression-in-omni-llms.json",
     "2026-2607.26076-fincacheserve-dependency-consistent-answer-reuse-for-cost-efficient-rag-serving-over-mutable-enterprise-documents.json",
@@ -58503,38 +58508,11 @@
     },
     "arXiv:2607.04593": {
       "order": [
-        "2026-11-30T08:47:33+00:00",
-        "retry-research-e1c91b9b8345--2026-2607.04593-torino-token-reduction-via-interpretable-concept-overlap-in-vision-language-models.json"
+        "2026-11-30T18:03:26+00:00",
+        "2026-2607.04593-torino-token-reduction-via-interpretable-concept-overlap-in-vision-langu.json"
       ],
-      "status": "blocked_quality",
-      "result": {
-        "schema_version": 1,
-        "artifact_type": "research",
-        "status": "blocked_quality",
-        "source_sha256": "e869ba820ca15e52453c541aee1ee8ff7b86ff6c035aa5c909d6d2dc32abcf5a",
-        "normalized_source_sha256": null,
-        "japanese_normalized": false,
-        "blocked_path": ".survey/import-inbox/blocked/research/retry-research-e1c91b9b8345--2026-2607.04593-torino-token-reduction-via-interpretable-concept-overlap-in-vision-language-models.md",
-        "canonical_id": "arXiv:2607.04593",
-        "worker_completed_at": "2026-11-30T13:00:00+09:00",
-        "worker_run_key": "muse-20261130-c1b1-w4",
-        "quality_metrics": {
-          "quality_gate_version": "2026-10-07-v1",
-          "body_chars": 4193,
-          "body_paragraphs": 17,
-          "method_chars": 1259,
-          "method_paragraphs": 4,
-          "evaluation_chars": 472,
-          "limitation_chars": 251,
-          "insufficiency_flags": [
-            "評価説明量 472 < 500"
-          ]
-        },
-        "failures": [
-          "説明不足トリガー: 評価説明量 472 < 500"
-        ],
-        "processed_at": "2026-11-30T08:47:33+00:00"
-      },
+      "status": "imported",
+      "result": null,
       "return_count": 4
     },
     "arXiv:2607.08027": {
@@ -58656,74 +58634,20 @@
     },
     "arXiv:2607.23373": {
       "order": [
-        "2026-11-30T08:47:30+00:00",
-        "retry-research-a25189540f08--2026-2607.23373-ultravit-latency-optimized-on-device-vision-encoder-for-large-vision-language-models.json"
+        "2026-11-30T18:04:46+00:00",
+        "2026-2607.23373-ultravit-latency-optimized-on-device-vision-encoder-for-large-vision-lan.json"
       ],
-      "status": "blocked_quality",
-      "result": {
-        "schema_version": 1,
-        "artifact_type": "research",
-        "status": "blocked_quality",
-        "source_sha256": "04adb89f3379bbb9e18ba743cb19667787fc45fd999f16cbebb436df80667cc3",
-        "normalized_source_sha256": null,
-        "japanese_normalized": false,
-        "blocked_path": ".survey/import-inbox/blocked/research/retry-research-a25189540f08--2026-2607.23373-ultravit-latency-optimized-on-device-vision-encoder-for-large-vision-language-models.md",
-        "canonical_id": "arXiv:2607.23373",
-        "worker_completed_at": "2026-11-30T12:45:00+09:00",
-        "worker_run_key": "muse-20261130-c1b1-w3",
-        "quality_metrics": {
-          "quality_gate_version": "2026-10-07-v1",
-          "body_chars": 4084,
-          "body_paragraphs": 17,
-          "method_chars": 1419,
-          "method_paragraphs": 4,
-          "evaluation_chars": 463,
-          "limitation_chars": 263,
-          "insufficiency_flags": [
-            "評価説明量 463 < 500"
-          ]
-        },
-        "failures": [
-          "説明不足トリガー: 評価説明量 463 < 500"
-        ],
-        "processed_at": "2026-11-30T08:47:30+00:00"
-      },
+      "status": "imported",
+      "result": null,
       "return_count": 4
     },
     "arXiv:2607.25504": {
       "order": [
-        "2026-11-30T08:46:08+00:00",
-        "retry-research-73ba36a362dd--2026-2607.25504-at-the-roofline-sparse-tensor-contractions-on-vector-processors-for-transformer-inference.json"
+        "2026-11-30T18:06:06+00:00",
+        "2026-2607.25504-at-the-roofline-sparse-tensor-contractions-on-vector-processors-for-tran.json"
       ],
-      "status": "blocked_quality",
-      "result": {
-        "schema_version": 1,
-        "artifact_type": "research",
-        "status": "blocked_quality",
-        "source_sha256": "251e79face2b4fca8cbfd624dcdd3396cefad226dec656b00af3a475c516ce2f",
-        "normalized_source_sha256": null,
-        "japanese_normalized": false,
-        "blocked_path": ".survey/import-inbox/blocked/research/retry-research-73ba36a362dd--2026-2607.25504-at-the-roofline-sparse-tensor-contractions-on-vector-processors-for-transformer-inference.md",
-        "canonical_id": "arXiv:2607.25504",
-        "worker_completed_at": "2026-11-30T12:40:00+09:00",
-        "worker_run_key": "muse-20261130-c1b1-w3",
-        "quality_metrics": {
-          "quality_gate_version": "2026-10-07-v1",
-          "body_chars": 4138,
-          "body_paragraphs": 17,
-          "method_chars": 1347,
-          "method_paragraphs": 4,
-          "evaluation_chars": 493,
-          "limitation_chars": 284,
-          "insufficiency_flags": [
-            "評価説明量 493 < 500"
-          ]
-        },
-        "failures": [
-          "説明不足トリガー: 評価説明量 493 < 500"
-        ],
-        "processed_at": "2026-11-30T08:46:08+00:00"
-      },
+      "status": "imported",
+      "result": null,
       "return_count": 4
     },
     "arXiv:2604.23553": {
@@ -58755,38 +58679,11 @@
     },
     "arXiv:2605.20936": {
       "order": [
-        "2026-11-30T08:44:38+00:00",
-        "retry-research-3f21ba0a446d--2026-2605.20936-dash-fast-differentiable-architecture-search-for-hybrid-attention-in-minutes-on-a-single-gpu.json"
+        "2026-11-30T18:00:47+00:00",
+        "2026-2605.20936-dash-fast-differentiable-architecture-search-for-hybrid-attention-in-min.json"
       ],
-      "status": "blocked_quality",
-      "result": {
-        "schema_version": 1,
-        "artifact_type": "research",
-        "status": "blocked_quality",
-        "source_sha256": "eb58b1e200ab73e56ad9454ee1f30db3c7915c3fac137032835cfb98c037ea77",
-        "normalized_source_sha256": null,
-        "japanese_normalized": false,
-        "blocked_path": ".survey/import-inbox/blocked/research/retry-research-3f21ba0a446d--2026-2605.20936-dash-fast-differentiable-architecture-search-for-hybrid-attention-in-minutes-on-a-single-gpu.md",
-        "canonical_id": "arXiv:2605.20936",
-        "worker_completed_at": "2026-11-30T13:05:00+09:00",
-        "worker_run_key": "muse-20261130-c1b2-w3",
-        "quality_metrics": {
-          "quality_gate_version": "2026-10-07-v1",
-          "body_chars": 4427,
-          "body_paragraphs": 20,
-          "method_chars": 1518,
-          "method_paragraphs": 6,
-          "evaluation_chars": 481,
-          "limitation_chars": 335,
-          "insufficiency_flags": [
-            "評価説明量 481 < 500"
-          ]
-        },
-        "failures": [
-          "説明不足トリガー: 評価説明量 481 < 500"
-        ],
-        "processed_at": "2026-11-30T08:44:38+00:00"
-      },
+      "status": "imported",
+      "result": null,
       "return_count": 4
     },
     "arXiv:2605.21325": {
@@ -58827,38 +58724,11 @@
     },
     "arXiv:2606.04974": {
       "order": [
-        "2026-11-30T08:46:11+00:00",
-        "retry-research-78edcaf64d68--2026-2606.04974-said-accelerating-diffusion-based-language-models-via-scaffold-aware-iterative-decoding.json"
+        "2026-11-30T18:02:06+00:00",
+        "2026-2606.04974-said-accelerating-diffusion-based-language-models-via-scaffold-aware-ite.json"
       ],
-      "status": "blocked_quality",
-      "result": {
-        "schema_version": 1,
-        "artifact_type": "research",
-        "status": "blocked_quality",
-        "source_sha256": "21c087d90739c7e90fa483c6b5b1ecc3da9a5ccd608b96741281bff43b6a6988",
-        "normalized_source_sha256": null,
-        "japanese_normalized": false,
-        "blocked_path": ".survey/import-inbox/blocked/research/retry-research-78edcaf64d68--2026-2606.04974-said-accelerating-diffusion-based-language-models-via-scaffold-aware-iterative-decoding.md",
-        "canonical_id": "arXiv:2606.04974",
-        "worker_completed_at": "2026-11-30T12:49:18+09:00",
-        "worker_run_key": "muse-20261130-c1b2-w2",
-        "quality_metrics": {
-          "quality_gate_version": "2026-10-07-v1",
-          "body_chars": 4577,
-          "body_paragraphs": 22,
-          "method_chars": 1837,
-          "method_paragraphs": 7,
-          "evaluation_chars": 454,
-          "limitation_chars": 340,
-          "insufficiency_flags": [
-            "評価説明量 454 < 500"
-          ]
-        },
-        "failures": [
-          "説明不足トリガー: 評価説明量 454 < 500"
-        ],
-        "processed_at": "2026-11-30T08:46:11+00:00"
-      },
+      "status": "imported",
+      "result": null,
       "return_count": 4
     },
     "arXiv:2606.06098": {
@@ -75612,6 +75482,21 @@
     ],
     "arxiv:2506.16655": [
       "papers/inference/23-model-routing-cascades/2025-2506.16655-arch-router-aligning-llm-routing-with-human-preferences.md"
+    ],
+    "arxiv:2605.20936": [
+      "papers/inference/20-linear-recurrent-language-models/2026-2605.20936-dash-fast-differentiable-architecture-search-for-hybrid-attention-in-min.md"
+    ],
+    "arxiv:2606.04974": [
+      "papers/inference/22-diffusion-decoding-efficiency/2026-2606.04974-said-accelerating-diffusion-based-language-models-via-scaffold-aware-ite.md"
+    ],
+    "arxiv:2607.04593": [
+      "papers/inference/04-conditional-computation/2026-2607.04593-torino-token-reduction-via-interpretable-concept-overlap-in-vision-langu.md"
+    ],
+    "arxiv:2607.23373": [
+      "papers/inference/08-edge-on-device-llm-systems/2026-2607.23373-ultravit-latency-optimized-on-device-vision-encoder-for-large-vision-lan.md"
+    ],
+    "arxiv:2607.25504": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2607.25504-at-the-roofline-sparse-tensor-contractions-on-vector-processors-for-tran.md"
     ]
   }
 }

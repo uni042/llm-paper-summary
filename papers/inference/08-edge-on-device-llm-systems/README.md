@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（160本）
+## 自動生成の論文一覧（161本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -229,6 +229,10 @@
 - **2026-07 · [Voltron: Enabling Elastic Multi-Device Execution of LLM Inference for Empowered Edge Intelligence](2026-2607.07046-voltron-enabling-elastic-multi-device-execution-of-llm-inference-for-emp.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   近くの複数デバイスを束ね、層ごとの並列方式と精度を環境に合わせて計画し、実行中の変動にも伸縮して応じるエッジ向けLLM推論枠組み。品質目標を守りながら単一デバイスより最大16.5パーセント高い精度を達成。
+
+- **2026-07 · [UltraViT: Latency-Optimized On-device Vision Encoder for Large Vision-Language Models](2026-2607.23373-ultravit-latency-optimized-on-device-vision-encoder-for-large-vision-lan.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  Galaxy S25 Ultra実機NPUの遅延実測に基づいて段階ごとに異種空間ミキサを組み合わせたピラミッド視覚エンコーダと密蒸留・LLM生成事前学習により、FastVLM比1.7倍速と高精度な端末LVLM推論を実現する。
 
 - **2026-07 · [Transition-Aware Backend Dispatch for Edge LLM Inference](2026-2607.17415-transition-aware-backend-dispatch-for-edge-llm-inference.md)**  
   実装：[✓](https://anonymous.4open.science/r/power_aware_edge_inference_public-3B71/README.md) ・ リポジトリ内被引用：0  

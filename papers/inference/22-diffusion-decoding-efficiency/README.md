@@ -29,7 +29,7 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（46本）
+## 自動生成の論文一覧（47本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/22-diffusion-decoding-efficiency/)
 
@@ -139,6 +139,10 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
 - **2026-06 · [Walk fast but be careful: Understanding Parallel Sampling in Masked Diffusion](2026-2606.22976-walk-fast-but-be-careful-understanding-parallel-sampling-in-masked-diffu.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   グラフ上のランダムウォークで並列開示の誤差を条件付き依存として分離測定し、エントロピー基準が構造依存で一様に最適でないことを示した上で、分離子を開示する二分サンプラーで対数ステップの厳密な並列生成を実現するマスク拡散の研究。
+
+- **2026-06 · [SAID: Accelerating Diffusion-Based Language Models via Scaffold-Aware Iterative Decoding](2026-2606.04974-said-accelerating-diffusion-based-language-models-via-scaffold-aware-ite.md)**  
+  実装：[✓](https://github.com/TH-AI-Lab-PKU/SAID) ・ リポジトリ内被引用：0  
+  拡散言語モデルのデノイジングを偶数位置の骨格構築と奇数位置の1回・階層的詳細補完へ再配分し、追加学習なしで最大9.10倍の推論高速化を実現する。
 
 - **2026-06 · [AsyncLane: Decoupling Refinement from Advancement in Diffusion Language Model Decoding](2026-2606.08411-asynclane-decoupling-refinement-from-advancement-in-diffusion-language-m.md)**  
   実装：[✓](https://github.com/renyingxuan/AsyncLane) ・ リポジトリ内被引用：0  
