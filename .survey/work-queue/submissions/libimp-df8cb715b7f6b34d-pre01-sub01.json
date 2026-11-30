@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Upright DRAM on Logic: Edge-Connected Memory Cubes for Bandwidth-Bound LLM Inference",
+      "source_url": "https://arxiv.org/abs/2611.35524",
+      "year": 2026,
+      "published": "2026-11-26",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Token generation in large language models is often limited by memory bandwidth, because every step fetches model weights and the key-value history. High-bandwidth memory (HBM) stacks dynamic random-access memory (DRAM) dies to meet this demand, yet HBM beside a single-reticle logic die is bounded by the die perimeter, and HBM above the logic faces coupled cooling and power-feed constraints. Upright packages such as Z-Angle Memory and massive orthogonal stacking assembly (MOSAIC) turn DRAM dies on edge to gain area-wide links and cooling gaps. However, one shared edge then carries power, commands and data, so heat and voltage drop govern bandwidth, and the many narrow channels may congest the on-chip mesh. The proposed processor therefore places liquid-cooled cubes of edge-bonded DRAM dies on a reticle-scale logic die and maps the data of each core to the channels above it. We size this design with a design space exploration that joins cooling, power distribution, wiring, assembly and inference latency. With demonstrated bump pitches, the coarse edge contacts hold the processor at 2.6 TB/s against 8.9 TB/s for HBM beside the logic. With projected pitches, it reaches 45.2 TB/s, capped by supply voltage drop, against 14.9 TB/s. For three models of 8 to 70 billion parameters targeting 12 ms per token, it delivers 2.1-2.4x the decode throughput of HBM beside the logic with host step time calibrated to H100 runs (2.0-3.4x over 0-4 ms), at similar first-token latency and equal compute.",
+      "identifiers": [
+        "SemanticScholar:f0b39d6e46ea0a9a775de57308f979caccfafc28"
+      ],
+      "semantic_scholar_id": "f0b39d6e46ea0a9a775de57308f979caccfafc28",
+      "canonical_id": "arXiv:2611.35524",
+      "arxiv_id": "2611.35524",
+      "authors": [
+        "Yi-Chen Long",
+        "Xiao-Yu Hao",
+        "Hong-Yang Pan",
+        "Jian-Yi Cheng",
+        "Chen Bai",
+        "Ke-Ren Zhu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 4,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文は帯域律速なLLM推論を対象に、論理ダイ上にエッジ接続DRAMキューブを直立配置するメモリアーキテクチャを提案し、冷却・電力・配線を含む設計空間探索でHBM配置とのデコードスループット比較を示しており、推論向けハードウェア・メモリ階層へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "TaRo: Temporal Reuse of Top-Ranked KV Cache Entries for Efficient Streaming Video-Language Models",
+      "source_url": "https://arxiv.org/abs/2611.35568",
+      "year": 2026,
+      "published": "2026-11-26",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Selective attention reduces the number of key-value (KV) entries used by streaming video-language models, but finding those entries can still require repeated search over a growing history. As frames accumulate, both absolute latency and its increase with history length matter for streaming efficiency. We propose TaRo, a training-free method that reuses KV candidate banks at corresponding visual-token positions across frames while retaining the complete KV history. The current query rescores bank candidates together with the current frame's causal keys to select the top-k entries for attention. Full-history search refreshes a bank when query similarity falls below a threshold or the bank reaches an age limit. Evaluated on two models using subsets of OVO-Bench and StreamingBench, TaRo achieves 1.37x to 3.58x LLM-prefill speedups over ReKV, with accuracy changes ranging from -4.60 to +6.59 percentage points. Compared with Exact Top-k, TaRo also exhibits smaller latency growth as KV history increases.",
+      "identifiers": [
+        "SemanticScholar:5a4f3fe56959f93c224fd9ae8b4c7bf21aa5224f"
+      ],
+      "semantic_scholar_id": "5a4f3fe56959f93c224fd9ae8b4c7bf21aa5224f",
+      "canonical_id": "arXiv:2611.35568",
+      "arxiv_id": "2611.35568",
+      "authors": [
+        "Soomin Lee",
+        "Omkar Prabhune",
+        "Arghadip Das",
+        "V. Raghunathan",
+        "Younghyun Kim"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 4,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はストリーミング動画言語モデルの選択的注意において、フレーム間でKV候補バンクを再利用して増加するKV履歴への探索コストを抑えるTaRoを提案し、LLMプリフィルの高速化を実測しており、KVキャッシュの選択・再利用機構へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "Tree Speculative Decoding with In-Call KV Repair on a Commercial Static-Graph NPU",
+      "source_url": "https://arxiv.org/abs/2611.35587",
+      "year": 2026,
+      "published": "2026-11-26",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Tree speculative decoding verifies many draft branches in one target call, but common implementations assume dynamic query shapes and direct control over the KV cache. Static-graph NPUs offer neither: each compiled graph fixes its query length, and the runtime owns the physical KV layout. We propose a tree verifier for this setting that packs repair rows and tree rows into one fixed 32-row call. Per-token rotary tables and an ancestor mask express the tree, and an exact-watermark rule re-scores accepted tokens whose KV is out of canonical order inside the next call, so no separate cache-movement call is needed. On the Rebellions ATOM+ NPU with the DFlash drafter, removing chunk-boundary replay first raises the linear baseline from 59.3 to 92.3 tokens/s. In a pre-specified study on 120 GSM8K questions, the tree verifier with a grouped 32-row projection head beats the fastest linear baseline by 12.2% on Qwen3-4B (95% CI 10.7-13.8%) and by 13.2% on Qwen3-8B (CI 12.1-14.4%), and it cuts board energy per token by 10.0% and 11.1%. Changing the compiled verification shape also changes floating-point outputs on 55 of 120 questions for 4B and 9 for 8B, and a matched-prefix diagnostic traces the one lost 4B answer to the query-shape change alone.",
+      "identifiers": [
+        "SemanticScholar:2325ce86f4c10c2242280a5cdf229fad8b25121c"
+      ],
+      "semantic_scholar_id": "2325ce86f4c10c2242280a5cdf229fad8b25121c",
+      "canonical_id": "arXiv:2611.35587",
+      "arxiv_id": "2611.35587",
+      "authors": [
+        "Sungwon Woo",
+        "Seyeon Kim"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 4,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文は静的グラフNPU上で木投機的デコードを実現するため、修復行と木行を固定長呼び出しへ詰め込みKVの正規順序ずれを次回呼び出し内で再スコアリングする検証器を提案し、実機で速度とエネルギーの改善を実測しており、投機的デコードとKV管理へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "TokenSimV3: Full-Stack Simulation for Agentic LLM Serving and Hardware-Software Co-Design",
+      "source_url": "https://arxiv.org/abs/2611.35704",
+      "year": 2026,
+      "published": "2026-11-26",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Evaluating large language model (LLM) serving policies and emerging hardware architectures directly on physical multi-node clusters is slow and prohibitively expensive. Simulation provides a fast alternative, yet existing simulators largely target single-node execution with flat memory and independent requests, offering little help in real deployments governed by distributed communication, multi-tier KV Cache management, and stateful agentic workflows. We present TokenSimV3, a fast, extensible full-stack simulator for multi-node agentic and disaggregated LLM serving. First, TokenSimV3 reproduces the distributed agent serving environment across heterogeneous attention models and a three-tier KV Cache hierarchy spanning GPU memory, host DRAM, and shared cluster storage. Second, to avoid exhaustive profiling, TokenSimV3 unifies sparse local measurements with physical scaling laws to extrapolate across million-token contexts and multi-node collectives. Validated on production GB200/GB300 clusters, TokenSimV3 predicts multi-node agent throughput within 7.1%-9.9% error and single-node time-to-first-token within 0.20%-7.47% error up to 1M context, while running up to 57x faster than existing serving simulators and 553x faster than packet-level network simulators. We further use TokenSimV3 to uncover system design insights across programmable KV Cache policies, Prefill-Decode and Attention-FFN disaggregation, Groq LPX accelerators, and High-Bandwidth Flash (HBF) storage. TokenSimV3 is publicly available at https://github.com/pku-lemonade/TokenSim.",
+      "identifiers": [
+        "SemanticScholar:cea4e69f708babf2ac4703ebc8984c7789ed6f15"
+      ],
+      "semantic_scholar_id": "cea4e69f708babf2ac4703ebc8984c7789ed6f15",
+      "canonical_id": "arXiv:2611.35704",
+      "arxiv_id": "2611.35704",
+      "authors": [
+        "Zhuo-Hang Bian",
+        "Song-Han Huang",
+        "Zhuo-Ran Li",
+        "Fei-Yang Wu",
+        "Cheng-Kai Sheng",
+        "Teng Ma",
+        "Yun Liang",
+        "You-Wei Zhuo"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 4,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はマルチノードのエージェント型・分離型LLMサービングと3階層KVキャッシュを再現するフルスタックシミュレータTokenSimV3を提案し、実クラスタでの予測精度と高速性を検証しており、推論基盤のシミュレーションへ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "RebaseKV: Hiding Prefill Latency in Multi-Agent LLMs via Optimistic Cache Alignment",
+      "source_url": "https://arxiv.org/abs/2611.35764",
+      "year": 2026,
+      "published": "2026-11-26",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "In multi-agent LLM systems, agent-specific role instructions shift a largely shared context and invalidate exact prefix caching, so every handoff places a full prefill on the time-to-first-token (TTFT) critical path. We introduce RebaseKV, a training-free serving method based on Optimistic Cache Alignment. At an agent transition, RebaseKV decodes from a position-adjusted cache inherited from the preceding agent while the exact cache for the new prompt is built concurrently on the same GPU; after a short optimistic window, it replays the drafted tokens on the fresh cache and continues standard decoding, so the inherited state only hides latency. With the exact prefill running concurrently, RebaseKV delivers the first token of each handoff 2.95x faster than full recomputation in a five-agent GSM8K pipeline (46 vs. 135 ms) and 2.54x faster with Qwen3-8B, with no stall and negligible end-to-end overhead. Routing format-fixing agents, such as an answer-first decision maker, to the exact path makes accuracy statistically indistinguishable from recomputation while the other handoffs keep the low TTFT. We further prove that stale-state divergence is confined to the optimistic window, bound the prefix divergence in logit space, and give a certificate for greedy-token agreement.",
+      "identifiers": [
+        "SemanticScholar:d37cce42603d4c4f5fa00269dbc73cf3f15fb52f"
+      ],
+      "semantic_scholar_id": "d37cce42603d4c4f5fa00269dbc73cf3f15fb52f",
+      "canonical_id": "arXiv:2611.35764",
+      "arxiv_id": "2611.35764",
+      "authors": [
+        "Jia-Yu Qin",
+        "S. AnkithM",
+        "Harpreet Kaur",
+        "Ke Zhai",
+        "Sumit Negi",
+        "Chang-You Chen"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 4,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はマルチエージェントLLMで役割指示の差し替えがプリフィックスキャッシュを無効化する問題に対し、前任エージェントのキャッシュを楽観的に流用しながら正確なキャッシュを並行構築するRebaseKVを提案し、引き継ぎ時TTFTの高速化を実測しており、プリフィックスキャッシュ機構へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-df8cb715b7f6",
+    "round": "libimp-df8cb715b7f6b34d-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 9,
+    "round_submission_count": 2,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-df8cb715b7f6b34d-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-df8cb715b7f6b34d-pre01.json",
+    "receipt": "sha256:7c8d402da3f348ceb22facb30026b128dad0db0cd231c7817d3338c100f2e4e9"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-df8cb715b7f6",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
