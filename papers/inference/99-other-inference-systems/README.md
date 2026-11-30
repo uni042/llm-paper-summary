@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（929本）
+## 自動生成の論文一覧（932本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -2568,6 +2568,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   単一ブロックの再帰＋階層メモリ、スパース注意と専門家ルーティング、位置符号化なしの構造誘導を組み合わせたトランスフォーマーで、同等計算量のまま長文脈精度と構造汎化を上げるアーキテクチャ提案。
 
+- **2025-10 · [PPE: Positional Preservation Embedding for Token Compression in Multimodal Large Language Models](2025-2510.22936-ppe-positional-preservation-embedding-for-token-compression-in-multimoda.md)**  
+  実装：[✓](https://github.com/MouxiaoHuang/PPE) ・ リポジトリ内被引用：0  
+  回転位置埋め込みの次元を分割して1つの圧縮視覚トークンへ複数の元の位置を持たせるパラメータなしの演算子により、視覚トークンを55%から94%減らしても配置や時間順序を保ち、文字読み取りなどで従来のトークンマージを大きく上回る精度を維持した。
+
 - **2025-10 · [MossNet: Mixture of State-Space Experts is a Multi-Head Attention](2025-2510.26182-mossnet-mixture-of-state-space-experts-is-a-multi-head-attention.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   複数の状態空間専門家の混合が線形化したmulti-head 注意機構の形に展開できることを示し、従来の単一状態のSSMより表現力を高める。8x200M+モデルは2.8兆トークン学習後、top-2（活性477M）で7課題平均53.5%、Qwen2.5-0.5Bの47.7%を上回るが、学習トークン数・モデル構造が異なる。
@@ -2676,6 +2680,10 @@
   実装：[✓](https://github.com/sugarhh/ENSI) ・ リポジトリ内被引用：0  
   CKKSとBitNetの共同設計で、乗算なしの行列積、再学習不要のシグモイド注意、RMSNorm内蔵のブートストラップにより、非対話型の秘匿推論を高速化する枠組み。
 
+- **2025-09 · [Cortex: Achieving Low-Latency, Cost-Efficient Remote Data Access For LLM via Semantic-Aware Knowledge Caching](2025-2509.17360-cortex-achieving-low-latency-cost-efficient-remote-data-access-for-llm-v.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  LLMエージェントの遠隔ツール取得結果を、近似近傍探索と小規模LLMの意味判定の2段で意味的に再利用する知識キャッシュで、検索負荷で最大3.6倍のスループットと85%超のヒット率を正確さを落とさず達成したシステム。
+
 - **2025-09 · [AxLLM: accelerator architecture for large language models with computation reuse capability](2025-2509.22512-axllm-accelerator-architecture-for-large-language-models-with-computatio.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   量子化で重みの値の種類が絞られる点を利用し、重み値ごとの乗算結果をキャッシュして再利用するアクセラレータAxLLMを提案し、再利用率87パーセント以上・平均1.7倍の高速化・消費電力約28パーセント減を、再学習なし・無損失で示した研究。
@@ -2739,6 +2747,10 @@
 - **2025-07 · [GeLaCo: An Evolutionary Approach to Layer Compression](2025-2507.10059-gelaco-an-evolutionary-approach-to-layer-compression.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   層崩壊の融合案を進化的に探索する圧縮手法。残差寄与の類似度とKLを適応度に、融合係数まで含めて最適化し、圧縮率と品質のパレート前線も推定する。Llama系で比較対象をほぼ一貫して上回る。
+
+- **2025-07 · [Enhancing RAG Efficiency with Adaptive Context Compression](2025-2507.22931-enhancing-rag-efficiency-with-adaptive-context-compression.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  文書を重要な情報が前方に寄る多粒度の埋め込み列へオフライン圧縮し、推論時はセレクタが埋め込みを段階的に入れて十分な時点で止めることで質問ごとに圧縮率を変え、通常のRAG比で4倍超の高速化と平均Match 35.23を両立した文脈圧縮の枠組み。
 
 - **2025-07 · [DOTResize: Reducing LLM Width via Discrete Optimal Transport-based Neuron Merging](2025-2507.04517-dotresize-reducing-llm-width-via-discrete-optimal-transport-based-neuron.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
