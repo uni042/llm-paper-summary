@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（895本）
+## 自動生成の論文一覧（898本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -722,6 +722,10 @@
   実装：[✓](https://github.com/ReichtumQian/DualDeltaNet) ・ リポジトリ内被引用：0  
   線形注意の固定サイズ状態に対し、キー側の値補正に加えて値の特徴からアドレスを再編成する値側デルタ則を導入し、針探し想起を大きく改善しつつデコードの演算密度も上げる両面補正の再帰モデル。
 
+- **2026-10 · [Direct Pass@$k$ Optimization for Thought Pruning: Balancing Quality and Diversity in Test-Time Reasoning](2026-2610.31667-direct-pass-k-optimization-for-thought-pruning-balancing-quality-and-div.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  多数の推論候補を途中で絞る枝刈りで、品質重視と多様性重視の板挟みを、残した集合のpass@kそのものを目的関数にして解き、成否の相関を潜在ガウスモデルで学んで貪欲に選ぶことで、8モデルで既存の枝刈り手法を上回ったテスト時計算の削減手法。
+
 - **2026-10 · [DiffuPlex: Accelerating Full-Duplex Spoken Dialog Models via Rolling Masked Diffusion](2026-2610.12214-diffuplex-accelerating-full-duplex-spoken-dialog-models-via-rolling-mask.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   全二重音声対話で80ミリ秒ごとに必要だったバックボーン計算を、マスク付き未来予測で複数フレーム分まとめて行い、信頼できる接頭辞だけを再生しながらユーザー発話との不一致では未再生分だけを書き直すことで、対話の振る舞いを保ちながら実時間で1.46倍から1.59倍に高速化した研究。
@@ -754,6 +758,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   KVキャッシュの再構成誤差ではなく受け手の注意と予測の振る舞いを学習信号にして、別モデルへプリフィルなしで文脈を引き継ぐCacheLinkを提案し、4モデルペア全てで最良の平均性能と32Kで最大7.27倍の引き継ぎ高速化を示す研究。
 
+- **2026-10 · [Building a Nested LADDER for LLM Unstructured Post-Training Pruning](2026-2610.28773-building-a-nested-ladder-for-llm-unstructured-post-training-pruning.md)**  
+  実装：[✓](https://anonymous.4open.science/r/ladder/) ・ リポジトリ内被引用：0  
+  非構造化枝刈りの層別スパース率配分を、現在のモデルで実測した限界ダメージの小さい層から少しずつ確定していく増分方式で決め、予算間で正確に入れ子になるマスク列と、70%以上の高スパース率での頑健性を得る配分プロトコル。
+
 - **2026-10 · [Breaking the Space Barrier and its Application to Language Model Inference](2026-2610.09139-breaking-the-space-barrier-and-its-application-to-language-model-inferen.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   制約付き復号の経路一意性という理論結果から、強制テキストの無償化と表なしマスクと並列検証を持つ推論エンジンを構成し、ノートPCで構造化出力を高速化する研究。
@@ -761,6 +769,10 @@
 - **2026-10 · [Breaking Diffusion: Parallel Reasoning with Draft Refinement](2026-2610.26542-breaking-diffusion-parallel-reasoning-with-draft-refinement.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   拡散の逆遷移を捨て、完全な下書きを並列に書き直し、トークン自身の証拠を割り引いたキャビティエネルギーで候補を採否する推論方式で、6MモデルがCountdown-5で44.4パーセント、Sudoku-Extremeで93.9パーセントを記録する。
+
+- **2026-10 · [Beyond 4 bits: Data-Centric Post-training Quantization and Recovery](2026-2610.28537-beyond-4-bits-data-centric-post-training-quantization-and-recovery.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  2ビット量子化でスカラー方式が崩壊する条件を系統的に調べ、ベクトルコードブック表現、タスク整合キャリブレーション、コードブックのみの蒸留回復を組み合わせることで、量子化認識学習の約半分の計算で精度を回復させる実践レシピを提示した研究。
 
 - **2026-10 · [Balanced State Subspaces with Spectral Rank Allocation for Mamba-2 State Compression](2026-2610.36617-balanced-state-subspaces-with-spectral-rank-allocation-for-mamba-2-state.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

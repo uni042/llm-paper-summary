@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（150本）
+## 自動生成の論文一覧（151本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -153,6 +153,10 @@
 - **2026-10 · [HeteroVDiff: Pipelining Video Diffusion across Mobile NPU and GPU with Shared Weights](2026-2610.16244-heterovdiff-pipelining-video-diffusion-across-mobile-npu-and-gpu-with-sh.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   動画拡散モデルのノイズ除去をスマホのNPUとGPUにまたがらせる際、重みの複製と切り分け粒度の問題を、INT8重みの単一コピー共有とブロック境界での一回だけの切り分けで解き、Galaxy S25実機でNPU単独比1.35〜1.50倍のストリームスループットと約48%の重みメモリ削減を実測した研究。
+
+- **2026-10 · [Compressing Onboard Language Models for Space Robots under a Behavioral-Fidelity Requirement](2026-2610.29302-compressing-onboard-language-models-for-space-robots-under-a-behavioral-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  宇宙ロボット搭載モデル向けに、AWQ・GPTQ・AutoRoundの量子化済みモジュールを線形層ごとに組み合わせ、置換の採否を最終出力分布と参照モデルとのKLが下がるかどうかだけで決める、ラベル不要の量子化器合成方式。
 
 - **2026-09 · [TierKV: Long-Context On-Device LLMs via Predictive Multi-Tier KV Caching](2026-2609.21172-tierkv-long-context-on-device-llms-via-predictive-multi-tier-kv-caching.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

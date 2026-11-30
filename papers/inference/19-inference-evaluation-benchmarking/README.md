@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（312本）
+## 自動生成の論文一覧（313本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -44,6 +44,10 @@
   実装：[✓](https://github.com/viridisGreen/EarlyTom) ・ リポジトリ内被引用：3  
   既存の圧縮方式の多くは、視覚符号化器が全トークンを処理し終えた後に間引く。単一NVIDIA A100上のLLaVA-OneVision-7Bでは、言語モデルへ入る視覚トークンを元の10%に保つ条件で、最初のトークンまでの時間（Time to First Token; TTFT）が889.9ミリ秒から336.2ミリ秒へ短縮し、約2.65倍の逆数比となる。
 
+- **2026-04 · [Early Stopping for Large Reasoning Models via Confidence Dynamics](2026-2604.04930-early-stopping-for-large-reasoning-models-via-confidence-dynamics.md)**  
+  実装：[✓](https://github.com/sudoparsa/CoDE-Stop) ・ リポジトリ内被引用：3  
+  中間回答の確信度の時系列から、届いた推論は閾値で、不発な推論は不安定さの蓄積で止める学習不要の早期終了で、トークン量を25から50パーセント削りながら釣り合いを最も良くした。
+
 - **2026-03 · [Token Reduction via Local and Global Contexts Optimization for Efficient Video Large Language Models](2026-2603.01400-token-reduction-via-local-and-global-contexts-optimization-for-efficient.md)**  
   実装：✓ ・ リポジトリ内被引用：3  
   AOT（local-global Anchor Optimal Transport）は、動画対応の大規模言語モデル（Video LLM）の入力に含まれる視覚トークンを、追加学習なしで削減する方式である。LLaVA-OneVision-7Bの無圧縮平均58.4に対し、視覚トークン10%保持のAOTは平均57.0で、元性能の97.6%を維持した。
@@ -71,10 +75,6 @@
 - **2026-04 · [Reasoning Language Model Inference Serving Unveiled: An Empirical Study](2025-2510.18672-reasoning-language-model-inference-serving-unveiled.md)**  
   実装：[✓](https://github.com/lqinfdim/RLMServing) ・ リポジトリ内被引用：2  
   推論大規模言語モデルは通常の言語モデルと異なり、キャッシュ使用量が大きく変動し、少数の遅い要求が処理全体を引き延ばす。著者らは評価枠組みASUとベンチマークASU-Perfを導入し、複数のサービング最適化がモデル規模や負荷によって効いたり逆効果になったりすることを、実機評価と到着負荷の再現で示す。
-
-- **2026-04 · [Early Stopping for Large Reasoning Models via Confidence Dynamics](2026-2604.04930-early-stopping-for-large-reasoning-models-via-confidence-dynamics.md)**  
-  実装：[✓](https://github.com/sudoparsa/CoDE-Stop) ・ リポジトリ内被引用：2  
-  中間回答の確信度の時系列から、届いた推論は閾値で、不発な推論は不安定さの蓄積で止める学習不要の早期終了で、トークン量を25から50パーセント削りながら釣り合いを最も良くした。
 
 - **2026-03 · [DyLLM: Efficient Diffusion LLM Inference via Saliency-based Token Selection and Partial Attention](2026-2603.08026-dyllm-efficient-diffusion-llm-inference-via-saliency-based-token-selecti.md)**  
   実装：[✓](https://github.com/scale-snu/DyLLM) ・ リポジトリ内被引用：2  
@@ -369,6 +369,10 @@
 - **2026-10 · [CALM: Consistency-Aware Logit Masking in Decoding Space for Mitigating Overthinking of Large Reasoning Models](2026-2610.25908-calm-consistency-aware-logit-masking-in-decoding-space-for-mitigating-ov.md)**  
   実装：[✓](https://github.com/szu-tera/CALM.git) ・ リポジトリ内被引用：0  
   試行回答の連続一致を検出した後も生成を打ち切らず、行動遷移点トークンのロジットを抑えることで冗長な再検討を減らし、トークンを約2割削減しながら精度を保つ学習不要のデコード手法。
+
+- **2026-10 · [Cache Locally, Recompute Selectively for Streaming Video Understanding](2026-2610.29229-cache-locally-recompute-selectively-for-streaming-video-understanding.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  ストリーミング動画理解で、アイドル時間に短い注意ウィンドウで安くプリフィルしてKVを貯め、質問が来たら全層で頻繁に検索されたクエリ関連トークンだけを再計算してキャッシュを上書きすることで、文脈ミスマッチを直しながら総計算量まで減らす学習不要の方式。
 
 - **2026-10 · [A Case Study of a Multi-Agent Kernel-Optimization Loop That Learns a New AI Accelerator](2026-2610.38329-a-case-study-of-a-multi-agent-kernel-optimization-loop-that-learns-a-new.md)**  
   実装：[✓](https://github.com/bgchun-fs/multi-agent-kernel-gen-loop) ・ リポジトリ内被引用：0  

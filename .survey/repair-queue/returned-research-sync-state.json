@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "3a37653d6d55db2c9098fb7d569326550ed1dec8",
+  "base_commit": "21043e94624cb819264f0a4951cc1751e2e04b9c",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -1657,13 +1657,17 @@
     "2026-2610.28223-local-inference-of-llms-on-long-contexts-a-data-systems-perspective.json",
     "2026-2610.28355-beyond-the-point-mass-acceptance-derived-weights-and-distributional-losses-for-speculative-decoding.json",
     "2026-2610.28441-stratified-sparse-attention-reducing-the-sparse-to-dense-gap-at-extreme-sparsity.json",
+    "2026-2610.28537-beyond-4-bits-data-centric-post-training-quantization-and-recovery.json",
     "2026-2610.28576-the-token-energy-law-of-llm-decode-active-bytes-and-realized-time-account-for-joules-per-token.json",
     "2026-2610.28577-cache-engineering-for-agents.json",
     "2026-2610.28619-adaptive-multi-token-prediction-how-far-should-we-go.json",
     "2026-2610.28671-accelerating-cpu-speculative-decoding-via-unified-graph-execution-and-transactional-kv-isolation.json",
+    "2026-2610.28773-building-a-nested-ladder-for-llm-unstructured-post-training-pruning.json",
     "2026-2610.28947-is-2-4-sparsity-still-worth-it-semi-structured-sparsity-versus-quantization-in-llm-inference.json",
     "2026-2610.29013-target-regeneration-shrinks-the-gains-of-draft-training-objectives-in-speculative-decoding.json",
     "2026-2610.29210-understanding-target-probability-reuse-in-speculative-decoding.json",
+    "2026-2610.29229-cache-locally-recompute-selectively-for-streaming-video-understanding.json",
+    "2026-2610.29302-compressing-onboard-language-models-for-space-robots-under-a-behavioral-fidelity-requirement.json",
     "2026-2610.29489-reorienting-the-vector-axis-restructuring-flashattention-for-long-vector-processors.json",
     "2026-2610.29527-rcsd-reinforcement-and-continual-learning-for-domain-specific-speculative-decoding.json",
     "2026-2610.29544-risk-kv-quality-aware-selective-kv-cache-reconstruction-for-distributed-llm-inference.json",
@@ -1688,6 +1692,7 @@
     "2026-2610.31338-valuspec-plug-and-play-candidate-valuation-before-target-verification-for-tree-based-speculative-decoding.json",
     "2026-2610.31433-drift-says-when-budget-says-how-much-rate-controlled-kv-re-selection-for-long-form-multimodal-generation.json",
     "2026-2610.31479-evaluating-the-applicability-of-llm-inference-optimizations-on-apple-silicon.json",
+    "2026-2610.31667-direct-pass-k-optimization-for-thought-pruning-balancing-quality-and-diversity-in-test-time-reasoning.json",
     "2026-2610.31827-kvstream-adaptive-parallel-storage-management-for-kv-caching-in-large-scale-llm-serving.json",
     "2026-2610.31840-specmem-accelerating-agentic-tool-calling-via-live-memory-management.json",
     "2026-2610.31897-learning-structured-sparsity-for-large-models-bridging-model-compressibility-and-efficient-inference.json",
@@ -58125,6 +58130,51 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2610.28537": {
+      "order": [
+        "2026-11-30T01:10:32+00:00",
+        "2026-2610.28537-beyond-4-bits-data-centric-post-training-quantization-and-recovery.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.28773": {
+      "order": [
+        "2026-11-30T01:11:43+00:00",
+        "2026-2610.28773-building-a-nested-ladder-for-llm-unstructured-post-training-pruning.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.29229": {
+      "order": [
+        "2026-11-30T01:12:54+00:00",
+        "2026-2610.29229-cache-locally-recompute-selectively-for-streaming-video-understanding.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.29302": {
+      "order": [
+        "2026-11-30T01:14:05+00:00",
+        "2026-2610.29302-compressing-onboard-language-models-for-space-robots-under-a-behavioral-fidelity-requirement.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.31667": {
+      "order": [
+        "2026-11-30T01:15:17+00:00",
+        "2026-2610.31667-direct-pass-k-optimization-for-thought-pruning-balancing-quality-and-diversity-in-test-time-reasoning.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -72826,6 +72876,21 @@
     "arxiv:2610.26891": [
       "papers/inference/09-kernel-runtime-compilation/2026-2610.26891-pw-pruning-phase-aware-expert-selection-for-speech-centric-omni-modal-mo.md",
       "papers/inference/09-kernel-runtime-compilation/2026-2610.26891-pw-pruning-phase-aware-expert-selection-for-speech-centric-omni-modal-mo.md"
+    ],
+    "arxiv:2610.28537": [
+      "papers/inference/99-other-inference-systems/2026-2610.28537-beyond-4-bits-data-centric-post-training-quantization-and-recovery.md"
+    ],
+    "arxiv:2610.28773": [
+      "papers/inference/99-other-inference-systems/2026-2610.28773-building-a-nested-ladder-for-llm-unstructured-post-training-pruning.md"
+    ],
+    "arxiv:2610.29229": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2610.29229-cache-locally-recompute-selectively-for-streaming-video-understanding.md"
+    ],
+    "arxiv:2610.29302": [
+      "papers/inference/08-edge-on-device-llm-systems/2026-2610.29302-compressing-onboard-language-models-for-space-robots-under-a-behavioral-.md"
+    ],
+    "arxiv:2610.31667": [
+      "papers/inference/99-other-inference-systems/2026-2610.31667-direct-pass-k-optimization-for-thought-pruning-balancing-quality-and-div.md"
     ]
   }
 }
