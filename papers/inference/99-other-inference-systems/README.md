@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（884本）
+## 自動生成の論文一覧（885本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -781,6 +781,10 @@
 - **2026-09 · [Rank-Aware Speculative Sampling for Diffusion Draft Trees](2026-2610.02251-rank-aware-speculative-sampling-for-diffusion-draft-trees.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   拡散ドラフト木の検証で、候補を平均変位に沿って順位付けし全変動距離を最小化する順位重みで選ぶことで、対象分布の厳密さを保ったまま受理確率と対象呼出し効率を上げる検証規則。
+
+- **2026-09 · [Query Independent Variable Rate Visual Token Coding](2026-2610.00204-query-independent-variable-rate-visual-token-coding.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  視覚トークンを捨てずにトークンごとのビット数を変える可変レート符号化RDTok。実測の歪み・レート曲線上で予算配分を動的計画法で厳密に解き、クエリ非依存のため別質問への持ち越しでも劣化しない。等ビットで一様レートや枝刈りを上回る出力保持を示した。
 
 - **2026-09 · [Post-Training Ternarization of Qwen3-4B: Capability, Effective Bit Budget, Storage Compression, and Deployment](2026-2609.01962-post-training-ternarization-of-qwen3-4b-capability-effective-bit-budget-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

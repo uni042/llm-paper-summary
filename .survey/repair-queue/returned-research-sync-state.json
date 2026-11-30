@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "d7cefd624532db97c3970ecd0d7a0a7827fff83c",
+  "base_commit": "e223d9db925eaabc9b1a4341dd5f425c83bb9eff",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -1385,6 +1385,7 @@
     "2026-2609.40127-learning-functional-subspaces-for-neural-network-compression.json",
     "2026-2609.40247-herschel-continuous-optimization-of-production-llm-inference-through-on-demand-profiling.json",
     "2026-2610.00049-fast-polynomial-transcendentals-for-llms.json",
+    "2026-2610.00204-query-independent-variable-rate-visual-token-coding.json",
     "2026-2610.00267-therme-predictive-management-of-shared-thermal-headroom-for-sustained-llm-inference-on-thermally-constrained-edge-socs.json",
     "2026-2610.00497-gumbel-straight-flow-distilling-autoregressive-models-into-one-step-flow-maps.json",
     "2026-2610.00671-megaflux-skew-resilient-moe-megakernels-via-pipelined-expert-replication.json",
@@ -1400,9 +1401,11 @@
     "2026-2610.02670-leap-learning-efficient-action-proposals-for-llm-agents.json",
     "2026-2610.02713-wakekv-reactive-reversible-kv-residency-for-heads-that-change-their-minds.json",
     "2026-2610.02732-servetwin-a-benchmark-validated-simulator-for-distributed-llm-architecture-exploration.json",
+    "2026-2610.02766-exact-memory-time-optimization-for-prefix-cached-language-model-serving.json",
     "2026-2610.02800-bitnest-bit-nested-speculative-decoding-for-memory-efficient-llm-inference-acceleration.json",
     "2026-2610.02815-is-kv-online-low-rank-kv-cache-compression-via-block-incremental-svd.json",
     "2026-2610.02816-gated-slot-attention-2-two-sided-associative-memory-correction-in-linear-attention.json",
+    "2026-2610.02951-dynamic-expert-pruning-for-multi-agent-systems.json",
     "2026-2610.02953-slimkv-joint-token-feature-kv-cache-compression-with-reconstruction-free-beacon-attention.json",
     "2026-2610.03007-avokv-e-payload-aware-kv-cache-eviction-for-long-reasoning.json",
     "2026-2610.03027-tailoring-the-quantization-space-for-1-bit-kv-cache-compression.json",
@@ -1465,11 +1468,13 @@
     "2026-2610.08463-unreal-unifying-retrieval-and-long-context-with-a-single-model.json",
     "2026-2610.08527-phba-prefix-state-hybrid-block-attention.json",
     "2026-2610.08811-kvfetch-temporal-prefetching-for-the-missing-half-of-kv-cache-compression.json",
+    "2026-2610.08820-task-oriented-key-layer-kv-communication-for-efficient-latent-multi-agent-collaboration.json",
     "2026-2610.08858-lrcc-generalizing-low-rank-compression-with-conditional-computation.json",
     "2026-2610.09025-spin-shadow-predictive-indexer-for-sparse-attention.json",
     "2026-2610.09074-tap-efficient-long-horizon-agent-pruning-via-trajectory-anchored-recovery.json",
     "2026-2610.09139-breaking-the-space-barrier-and-its-application-to-language-model-inference.json",
     "2026-2610.09202-few-bits-one-law-toward-w2a4kv2.json",
+    "2026-2610.09212-curvetq-rotation-free-trellis-quantization-of-llm-weights-via-curvature-weighted-search.json",
     "2026-2610.09342-shared-low-rank-basis-factorization-for-data-free-mixture-of-experts-compression.json",
     "2026-2610.09424-democratizing-moe-inference-on-commodity-gpus-with-comoe.json",
     "2026-2610.09778-reproducible-llm-inference-benchmarking-a-sequential-isolation-protocol-for-regression-testing.json",
@@ -57925,6 +57930,51 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2610.00204": {
+      "order": [
+        "2026-11-30T00:20:43+00:00",
+        "2026-2610.00204-query-independent-variable-rate-visual-token-coding.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.02766": {
+      "order": [
+        "2026-11-30T00:22:25+00:00",
+        "2026-2610.02766-exact-memory-time-optimization-for-prefix-cached-language-model-serving.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.02951": {
+      "order": [
+        "2026-11-30T00:24:07+00:00",
+        "2026-2610.02951-dynamic-expert-pruning-for-multi-agent-systems.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.08820": {
+      "order": [
+        "2026-11-30T00:25:49+00:00",
+        "2026-2610.08820-task-oriented-key-layer-kv-communication-for-efficient-latent-multi-agent-collaboration.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.09212": {
+      "order": [
+        "2026-11-30T00:27:32+00:00",
+        "2026-2610.09212-curvetq-rotation-free-trellis-quantization-of-llm-weights-via-curvature-weighted-search.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -72546,6 +72596,21 @@
     "arxiv:2610.00049": [
       "papers/inference/09-kernel-runtime-compilation/2026-2610.00049-fast-polynomial-transcendentals-for-llms.md",
       "papers/inference/09-kernel-runtime-compilation/2026-2610.00049-fast-polynomial-transcendentals-for-llms.md"
+    ],
+    "arxiv:2610.00204": [
+      "papers/inference/99-other-inference-systems/2026-2610.00204-query-independent-variable-rate-visual-token-coding.md"
+    ],
+    "arxiv:2610.02766": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2610.02766-exact-memory-time-optimization-for-prefix-cached-language-model-serving.md"
+    ],
+    "arxiv:2610.02951": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2610.02951-dynamic-expert-pruning-for-multi-agent-systems.md"
+    ],
+    "arxiv:2610.08820": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2610.08820-task-oriented-key-layer-kv-communication-for-efficient-latent-multi-agen.md"
+    ],
+    "arxiv:2610.09212": [
+      "papers/inference/16-weight-quantization-compression/2026-2610.09212-curvetq-rotation-free-trellis-quantization-of-llm-weights-via-curvature-.md"
     ]
   }
 }

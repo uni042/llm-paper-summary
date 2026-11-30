@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（309本）
+## 自動生成の論文一覧（311本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -115,6 +115,10 @@
 - **2026-08 · [SABER: Stability-Aware Early Exit for LLM Reasoning via Adversarial Branch Probing](2026-2608.27963-saber-stability-aware-early-exit-for-llm-reasoning-via-adversarial-branc.md)**  
   実装：[✓](https://github.com/Bl1nding/SABER) ・ リポジトリ内被引用：1  
   推論の途中で「前の推論は間違い」と揺さぶる短い分岐を伸ばし、答えが揺らがなければ収束したとみなして早期終了する方式で、推論トークンを3から4割削りながら正解率を保った。
+
+- **2026-08 · [RUTA: Principled Visual Token Allocation via Rate-Utility Optimization](2026-2608.04132-ruta-principled-visual-token-allocation-via-rate-utility-optimization.md)**  
+  実装：[✓](https://github.com/Multimedia-Analytics-Laboratory/RUTA) ・ リポジトリ内被引用：1  
+  視覚トークンの削減を率と効用の最適化として定式化し、質問に合わせて候補を絞り、保持確率の合計への罰則で入力ごとに個数を学ばせ、落とした分の情報を錨へ吸収させることで、全トークンの数パーセントで性能の9割前後を保つ削減方式。
 
 - **2026-08 · [LLMRouter: Unified Infrastructure for Developing, Evaluating, and Deploying LLM Routers](2026-2608.06867-llmrouter-unified-infrastructure-for-developing-evaluating-and-deploying.md)**  
   実装：[✓](https://github.com/ulab-uiuc/LLMRouter) ・ リポジトリ内被引用：1  
@@ -342,6 +346,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   小さい・低ビットのモデルを並列に複数回試行しテストで検証して選ぶことで、失われた一発正解率の多くを回復できることを示し、7Bの8回試行が32Bの1回にメモリ約4分の1で匹敵・上回ることを実測する分析研究。
 
+- **2026-10 · [Dynamic Expert Pruning for Multi-Agent Systems](2026-2610.02951-dynamic-expert-pruning-for-multi-agent-systems.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  エージェントのシステムプロンプトとタスク入力から、そのリクエスト専用のエキスパート保持マスクを軽量予測器が1回のフォワードで予測し、静的枝刈りが崩壊する保持率25%でも使える精度を保つ動的エキスパート枝刈り。
+
 - **2026-10 · [DoubtLess: Training-Free Contrastive Decoding for Efficient Reasoning](2026-2610.18862-doubtless-training-free-contrastive-decoding-for-efficient-reasoning.md)**  
   実装：[✓](https://github.com/leoluolol/DoubtLess) ・ リポジトリ内被引用：0  
   小さい推論モデルに簡潔な読みと冗長な読みの二通りで途中経過を読ませ、そのロジット差で大きいモデルを毎ステップ誘導し、学習なしで思考連鎖を31%短縮しながら正解率を保つ対照デコード。
@@ -377,6 +385,10 @@
 - **2026-09 · [Task-Oriented Visual Feature Compression via Residual Vector Quantization for Device-Edge Multimodal Inference](2026-2609.37090-task-oriented-visual-feature-compression-via-residual-vector-quantizatio.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   デバイス・エッジ協調推論で送る視覚特徴を、クエリ関連度で偏らせたクラスタリング集約と残差ベクトル量子化で1特徴98ビットの索引列へ圧縮し、量子化誤差補償で品質を回復することで、先行TOFCの半分以下のペイロードで同等のタスク性能を保つ特徴圧縮。
+
+- **2026-09 · [Task-Oriented Key-Layer KV Communication for Efficient Latent Multi-Agent Collaboration](2026-2610.08820-task-oriented-key-layer-kv-communication-for-efficient-latent-multi-agen.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  マルチエージェント潜在通信で、受信側の推論軌跡の歪みが最小になる単一層のKVキャッシュだけを送り、同じ層から潜在推論を始める学習不要の枠組みKITE。全層通信比で通信量28〜36倍削減、最大3倍高速化、精度は最大23.3ポイント向上した。
 
 - **2026-09 · [STAR-Pro: Stage-Wise Token Adaptive Reduction with Progressive Refinement for Efficient Large Vision-Language Models](2026-2609.05916-star-pro-stage-wise-token-adaptive-reduction-with-progressive-refinement.md)**  
   実装：[✓](https://github.com/EasonAI-5589/starpro) ・ リポジトリ内被引用：0  
@@ -481,10 +493,6 @@
 - **2026-08 · [Task-Aware Spectral Pruning: A Mixture-of-Masks Framework for Efficient LLM Inference](2026-2609.29499-task-aware-spectral-pruning-a-mixture-of-masks-framework-for-efficient-l.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   スペクトル記述子が課題別除去損害を予測できるかを事前に判定し、通過時だけ課題族ごとの依存閉鎖マスクを構築してターン単位で振り分ける枝刈りで、70Bの計算量43パーセント削減時に保持率97.7パーセントとデコード1.44倍を両立する。
-
-- **2026-08 · [RUTA: Principled Visual Token Allocation via Rate-Utility Optimization](2026-2608.04132-ruta-principled-visual-token-allocation-via-rate-utility-optimization.md)**  
-  実装：[✓](https://github.com/Multimedia-Analytics-Laboratory/RUTA) ・ リポジトリ内被引用：0  
-  視覚トークンの削減を率と効用の最適化として定式化し、質問に合わせて候補を絞り、保持確率の合計への罰則で入力ごとに個数を学ばせ、落とした分の情報を錨へ吸収させることで、全トークンの数パーセントで性能の9割前後を保つ削減方式。
 
 - **2026-08 · [RLCascadeRouter: Quality-Estimator-Free Cascade Routing via Reinforcement Learning](2026-2608.15817-rlcascaderouter-quality-estimator-free-cascade-routing-via-reinforcement.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
