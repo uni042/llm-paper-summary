@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8a664857d47cb3bb-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:8e4ef98fef609660f3960b76cdcfd598e6666ee2",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:8e4ef98fef609660f3960b76cdcfd598e6666ee2",
+    "identity_tokens": [
+      "SemanticScholar:8e4ef98fef609660f3960b76cdcfd598e6666ee2"
+    ],
+    "reason": "一次要旨（ICML 2025）を確認した結果、本論文は長い推論過程を要約して文脈長制約を越えて思考時間を延ばす反復要約を検討し、backtrackingを保つ要約戦略でAIME精度を11%上げるテスト時介入であり、推論時の文脈圧縮には関わるが目的は推論能力の拡張でサービング効率の機構ではないためborderlineとした。",
+    "first_checked_at": "2026-11-30T22:55:34+00:00",
+    "last_checked_at": "2026-11-30T22:55:34+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Simple, Scalable Reasoning via Iterated Summarization"
+  },
+  "processed_at": "2026-11-30T22:55:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8a664857d47c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-00043752303a7f7f-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2505.24273",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2505.24273",
+    "identity_tokens": [
+      "arXiv:2505.24273"
+    ],
+    "reason": "要旨を確認した結果、本論文はLLMの推論能力を支えるbacktracking（過去ステップの再訪・修正）がSFTのウォームアップとRLの相互作用でどう形成されるかを8つの推論タスクで分析する学習ダイナミクスの研究であり、推論実行時のシステム機構への貢献は要旨に示されていないため対象外とした。",
+    "first_checked_at": "2026-11-30T22:55:33+00:00",
+    "last_checked_at": "2026-11-30T22:55:33+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "How Much Backtracking is Enough? Exploring the Interplay of SFT and RL in Enhancing LLM Reasoning"
+  },
+  "processed_at": "2026-11-30T22:55:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-00043752303a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

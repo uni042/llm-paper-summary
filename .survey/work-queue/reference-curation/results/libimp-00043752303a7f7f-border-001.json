@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-00043752303a7f7f-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:99bd8e5e3096911e91ea39900a0eedd2dbd4f0cb",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:99bd8e5e3096911e91ea39900a0eedd2dbd4f0cb",
+    "identity_tokens": [
+      "SemanticScholar:99bd8e5e3096911e91ea39900a0eedd2dbd4f0cb"
+    ],
+    "reason": "一次要旨（ICLR 2025 proceedings）を確認した結果、本論文は話者・言語・タスク等の文脈に応じてモジュール単位のマスクを推論時に動的に決めるcontext-aware dynamic pruningで音声基盤モデルの推論時間を約30%削減するが、対象はLLMではなく音声基盤モデルであり、LLMサービング機構への直接の適用は示されていないためborderlineとした。",
+    "first_checked_at": "2026-11-30T22:55:32+00:00",
+    "last_checked_at": "2026-11-30T22:55:32+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Context-aware Dynamic Pruning for Speech Foundation Models"
+  },
+  "processed_at": "2026-11-30T22:55:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-00043752303a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ba17f02e0cf71e10-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/access.2025.3538599",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/access.2025.3538599",
+    "identity_tokens": [
+      "DOI:10.1109/access.2025.3538599"
+    ],
+    "reason": "要旨を確認した結果、本論文は相互作用するLLMエージェントの意思決定をベイズ社会学習と合理的無注意の枠組みで解釈可能にモデル化し、バイアスや群集行動を解析する理論研究であり、対象はエージェント行動の理論であって推論・サービング機構への貢献は要旨にないため対象外とした。",
+    "first_checked_at": "2026-11-30T22:55:34+00:00",
+    "last_checked_at": "2026-11-30T22:55:34+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Interacting Large Language Model Agents Bayesian Social Learning Based Interpretable Models"
+  },
+  "processed_at": "2026-11-30T22:55:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ba17f02e0cf7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

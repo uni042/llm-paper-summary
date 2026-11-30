@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0c762be00b79a939-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:e2981b3c3b747b88ad8651b88080f415037cc1fc",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:e2981b3c3b747b88ad8651b88080f415037cc1fc",
+    "identity_tokens": [
+      "SemanticScholar:e2981b3c3b747b88ad8651b88080f415037cc1fc"
+    ],
+    "reason": "一次要旨を確認した結果、本論文のCausal Transformersは有向非循環グラフで指定した因果制約を注意の相互作用に課し、共変量シフトや疑似相関への頑健性と解釈可能性を高めるモデルクラスの提案であり、推論効率やサービング機構への貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-11-30T22:55:33+00:00",
+    "last_checked_at": "2026-11-30T22:55:33+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Causal Transformers: Improving the Robustness on Spurious Correlations"
+  },
+  "processed_at": "2026-11-30T22:55:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0c762be00b79",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

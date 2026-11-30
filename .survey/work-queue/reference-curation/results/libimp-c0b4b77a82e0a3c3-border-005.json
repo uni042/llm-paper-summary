@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c0b4b77a82e0a3c3-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2510.13214",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2510.13214",
+    "identity_tokens": [
+      "arXiv:2510.13214"
+    ],
+    "reason": "小規模LLMの初期回答を大規模LLMが検証し、正解ならそのまま採用する協調エージェント構成で大規模LLMの計算コストを50%以上削減するが、機構はエージェントレベルの振り分けでありサービング内部のメモリ管理やスケジューリング技術ではないため境界とする",
+    "first_checked_at": "2026-11-30T22:55:34+00:00",
+    "last_checked_at": "2026-11-30T22:55:34+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Adaptive Reasoning Executor: A Collaborative Agent System for Efficient Reasoning"
+  },
+  "processed_at": "2026-11-30T22:55:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c0b4b77a82e0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0c762be00b79a939-border-019",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:91e2ed54fd2f8b0d0781511e674f837f0d55a5de",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:91e2ed54fd2f8b0d0781511e674f837f0d55a5de",
+    "identity_tokens": [
+      "SemanticScholar:91e2ed54fd2f8b0d0781511e674f837f0d55a5de"
+    ],
+    "reason": "一次要旨（NeurIPS 2025）を確認した結果、本論文SecureRAGは検索をFHE暗号化検索と属性ベース暗号によるアクセス制御に分離し、プロンプトインジェクションや埋め込み反転攻撃を抑えるエンドツーエンドの安全なRAGフレームワークであり、LLMのデプロイ基盤には関連するが推論効率の機構提案ではないためborderlineとした。",
+    "first_checked_at": "2026-11-30T22:55:33+00:00",
+    "last_checked_at": "2026-11-30T22:55:33+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "SecureRAG: End-to-End Secure Retrieval-Augmented Generation"
+  },
+  "processed_at": "2026-11-30T22:55:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0c762be00b79",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

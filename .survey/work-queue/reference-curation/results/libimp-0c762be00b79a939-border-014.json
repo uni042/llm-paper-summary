@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0c762be00b79a939-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:ed2850368f099d58a4e2370eada345ae2834dad5",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:ed2850368f099d58a4e2370eada345ae2834dad5",
+    "identity_tokens": [
+      "SemanticScholar:ed2850368f099d58a4e2370eada345ae2834dad5"
+    ],
+    "reason": "一次要旨（USENIX OSDI '25）を確認した結果、本論文CompassはHNSWグラフ走査とOblivious RAMを共同設計し、暗号化埋め込みに対する意味検索を平文並みの精度と約1秒の遅延で実現する暗号化検索システムであり、プライバシー保護RAGの検索基盤には関連するがLLM推論自体の機構ではないためborderlineとした。",
+    "first_checked_at": "2026-11-30T22:55:33+00:00",
+    "last_checked_at": "2026-11-30T22:55:33+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Compass: Encrypted Semantic Search with High Accuracy"
+  },
+  "processed_at": "2026-11-30T22:55:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0c762be00b79",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

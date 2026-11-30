@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8a664857d47cb3bb-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:88cc97c0467ead27de2513ae2c4af97be4caf483",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:88cc97c0467ead27de2513ae2c4af97be4caf483",
+    "identity_tokens": [
+      "SemanticScholar:88cc97c0467ead27de2513ae2c4af97be4caf483"
+    ],
+    "reason": "一次要旨（arXiv）を確認した結果、本論文Large Knowledge Modelは論文を根拠付き推論グラフへ変換し、質問・ワークフロー・証拠の3つのランドスケープで科学的検索やQAを支援する知識基盤であり、LLM推論システムへの技術的貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-11-30T22:55:34+00:00",
+    "last_checked_at": "2026-11-30T22:55:34+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Large Knowledge Model: From Papers to a Scientific Reasoning Landscape"
+  },
+  "processed_at": "2026-11-30T22:55:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8a664857d47c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

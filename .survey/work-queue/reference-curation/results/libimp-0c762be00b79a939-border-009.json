@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0c762be00b79a939-border-009",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:5962ff4e4adbdb52e45955cce6a76f56493cf70a",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:5962ff4e4adbdb52e45955cce6a76f56493cf70a",
+    "identity_tokens": [
+      "SemanticScholar:5962ff4e4adbdb52e45955cce6a76f56493cf70a"
+    ],
+    "reason": "一次要旨（ICLR 2022論文PDF）を確認した結果、本論文switch-GLATはコードスイッチデコーダを持つ非自己回帰多言語翻訳モデルで、並列デコーダにより推論デコードを6.6倍高速化するが、主貢献は翻訳品質の改善であり、汎用のLLM推論・サービング機構として切り出された提案ではないためborderlineとした。",
+    "first_checked_at": "2026-11-30T22:55:33+00:00",
+    "last_checked_at": "2026-11-30T22:55:33+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "switch-GLAT: Multilingual Parallel Machine Translation Via Code-Switch Decoder"
+  },
+  "processed_at": "2026-11-30T22:55:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0c762be00b79",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

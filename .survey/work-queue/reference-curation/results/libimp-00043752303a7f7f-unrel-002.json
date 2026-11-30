@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-00043752303a7f7f-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:49daaaadd88c6fd11035ca84a168b7b3db28b459",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:49daaaadd88c6fd11035ca84a168b7b3db28b459",
+    "identity_tokens": [
+      "SemanticScholar:49daaaadd88c6fd11035ca84a168b7b3db28b459"
+    ],
+    "reason": "一次要旨（arXiv:2302.02599）を確認した結果、本論文MAPは基盤モデルの分散学習に向け、演算子ごとのメモリ・計算統計を記号的プロファイラで取得しintra-op並列の実行計画を自動生成するPyTorchコンパイラであり、対象は学習時の並列化のみで推論実行への具体的適用は示されていないため対象外とした。",
+    "first_checked_at": "2026-11-30T22:55:33+00:00",
+    "last_checked_at": "2026-11-30T22:55:33+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "MAP: Memory-aware Automated Intra-op Parallel Training For Foundation Models"
+  },
+  "processed_at": "2026-11-30T22:55:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-00043752303a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

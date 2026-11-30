@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8a664857d47cb3bb-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:9a3039e19943a5df45cbbdab5f9b40c9d98946a4",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:9a3039e19943a5df45cbbdab5f9b40c9d98946a4",
+    "identity_tokens": [
+      "SemanticScholar:9a3039e19943a5df45cbbdab5f9b40c9d98946a4"
+    ],
+    "reason": "一次要旨（CEURワーキングノート）を確認した結果、本論文はImageCLEFのGANフィンガープリント課題に向け、BLIP2とDINOv2を組み合わせたMultiFormerアンサンブルで結核CT画像から生成モデルの指紋を識別する医用画像タスクの参加報告であり、LLM推論とは無関係のためunrelatedとした。",
+    "first_checked_at": "2026-11-30T22:55:34+00:00",
+    "last_checked_at": "2026-11-30T22:55:34+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Fingerprint Identification of Generative Models Using a MultiFormer Ensemble Approach"
+  },
+  "processed_at": "2026-11-30T22:55:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8a664857d47c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

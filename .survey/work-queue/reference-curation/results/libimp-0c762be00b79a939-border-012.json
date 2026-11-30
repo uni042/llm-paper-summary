@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0c762be00b79a939-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2512.22650",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2512.22650",
+    "identity_tokens": [
+      "arXiv:2512.22650"
+    ],
+    "reason": "一次要旨を確認した結果、本論文Selective TTSは検証可能な報酬がない多段階パイプライン向けに、固定計算予算の下で推論計算を段階間に配分し低品質分岐を早期に剪定するテスト時スケーリング枠組みであり、推論時計算配分には関わるが目的はエージェントの成果物品質向上でサービング効率の機構ではないためborderlineとした。",
+    "first_checked_at": "2026-11-30T22:55:33+00:00",
+    "last_checked_at": "2026-11-30T22:55:33+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Scaling Unverifiable Rewards: A Case Study on Visual Insights"
+  },
+  "processed_at": "2026-11-30T22:55:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0c762be00b79",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

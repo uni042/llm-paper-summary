@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-00043752303a7f7f-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2410.21236",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2410.21236",
+    "identity_tokens": [
+      "arXiv:2410.21236"
+    ],
+    "reason": "要旨を確認した結果、本論文FIRE samplingは推論時の生成で良質な応答を効率的に見つけるサンプリング法を提案し生成品質を高めるが、主たる効果は数学・コード等の応答品質であり、スループットやメモリ等のサービング指標での推論システム貢献は要旨上明確でないためborderlineとした。",
+    "first_checked_at": "2026-11-30T22:55:33+00:00",
+    "last_checked_at": "2026-11-30T22:55:33+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Flaming-hot Initiation with Regular Execution Sampling for Large Language Models"
+  },
+  "processed_at": "2026-11-30T22:55:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-00043752303a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
