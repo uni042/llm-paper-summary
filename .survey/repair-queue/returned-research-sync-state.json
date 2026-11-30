@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "67f723cb0524414d252eed16e25bbfffa2b9b7c5",
+  "base_commit": "1606338d47f65fbbc109ba9720b922b7012bf88a",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -902,15 +902,18 @@
     "2026-2604.22583-adaptive-head-budgeting-for-efficient-multi-head-attention.json",
     "2026-2604.22881-mtserve-efficient-serving-for-generative-recommendation-models-with-hier.json",
     "2026-2604.23108-mixture-of-heterogeneous-grouped-experts-for-language-modeling.json",
+    "2026-2604.23553-clusterfusion-expanding-cluster-level-fusion-to-full-transformer-block-decoding.json",
     "2026-2604.23717-headrouter-dynamic-head-weight-routing-for-task-adaptive-audio-token-pruning.json",
     "2026-2604.23994-when-to-commit-towards-variable-size-self-contained-blocks-for-discrete-diffusion-language-models.json",
     "2026-2604.25317-fusioncim-accelerating-llm-inference-with-fusion-driven-computing-in-memory-architecture.json",
+    "2026-2604.25724-scalable-inference-architectures-for-compound-ai-systems-a-production-deployment-study.json",
     "2026-2604.26039-ramp-runtime-aware-megakernel-polymorphism-for-mixture-of-experts.json",
     "2026-2604.26103-amma-a-multi-chiplet-memory-centric-architecture-for-low-latency-1m-context-attention-serving.json",
     "2026-2604.26209-breaking-the-autoregressive-chain-hyper-parallel-decoding-for-efficient-llm-based-attribute-value-extraction.json",
     "2026-2604.26294-folding-tensor-and-sequence-parallelism-for-memory-efficient-transformers.json",
     "2026-2604.26378-coquant-joint-weight-activation-subspace-projection-for-mixed-precision-llms.json",
     "2026-2604.26881-faasmoe-a-serverless-framework-for-multi-tenant-mixture-of-experts-serving.json",
+    "2026-2604.28175-strait-perceiving-priority-and-interference-in-ml-inference-serving.json",
     "2026-2605.00519-silicon-showdown-performance-efficiency-and-ecosystem-barriers-in-consumer-grade-llm-inference.json",
     "2026-2605.00555-sim-fa-a-gpgpu-simulator-framework-for-fine-grained-asynchronous-pipeline-analysis.json",
     "2026-2605.01058-leap-layer-wise-exit-aware-pretraining-for-efficient-transformer-inference.json",
@@ -974,6 +977,8 @@
     "2026-2605.19260-aquaui-visual-token-reduction-for-gui-agents-with-adaptive-quadtrees.json",
     "2026-2605.19322-dynatok-temporally-adaptive-and-positional-bias-aware-token-compression-for-video-llms.json",
     "2026-2605.19506-eventprune-cascaded-event-assisted-token-pruning-for-efficient-first-person-dynamic-spatial-reasoning.json",
+    "2026-2605.20936-dash-fast-differentiable-architecture-search-for-hybrid-attention-in-minutes-on-a-single-gpu.json",
+    "2026-2605.21325-fast-and-stable-triangular-inversion-for-delta-rule-linear-transformers.json",
     "2026-2605.22269-mukv-multi-grained-kv-cache-compression-for-long-streaming-video.json",
     "2026-2605.22428-exploiting-multicast-for-accelerating-collective-communication.json",
     "2026-2605.23057-requestrouter-request-boundary-routing-for-efficient-single-gpu-llm-inference.json",
@@ -58582,6 +58587,78 @@
         "processed_at": "2026-11-30T03:57:20+00:00"
       },
       "return_count": 2
+    },
+    "arXiv:2604.23553": {
+      "order": [
+        "2026-11-30T04:02:14+00:00",
+        "2026-2604.23553-clusterfusion-expanding-cluster-level-fusion-to-full-transformer-block-decoding.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2604.25724": {
+      "order": [
+        "2026-11-30T04:03:55+00:00",
+        "2026-2604.25724-scalable-inference-architectures-for-compound-ai-systems-a-production-deployment-study.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2604.28175": {
+      "order": [
+        "2026-11-30T04:05:37+00:00",
+        "2026-2604.28175-strait-perceiving-priority-and-interference-in-ml-inference-serving.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2605.20936": {
+      "order": [
+        "2026-11-30T04:05:40+00:00",
+        "2026-2605.20936-dash-fast-differentiable-architecture-search-for-hybrid-attention-in-minutes-on-a-single-gpu.json"
+      ],
+      "status": "blocked_quality",
+      "result": {
+        "schema_version": 1,
+        "artifact_type": "research",
+        "status": "blocked_quality",
+        "source_sha256": "eb58b1e200ab73e56ad9454ee1f30db3c7915c3fac137032835cfb98c037ea77",
+        "normalized_source_sha256": null,
+        "japanese_normalized": false,
+        "blocked_path": ".survey/import-inbox/blocked/research/2026-2605.20936-dash-fast-differentiable-architecture-search-for-hybrid-attention-in-minutes-on-a-single-gpu.md",
+        "canonical_id": "arXiv:2605.20936",
+        "worker_completed_at": "2026-11-30T13:05:00+09:00",
+        "worker_run_key": "muse-20261130-c1b2-w3",
+        "quality_metrics": {
+          "quality_gate_version": "2026-10-07-v1",
+          "body_chars": 4427,
+          "body_paragraphs": 20,
+          "method_chars": 1518,
+          "method_paragraphs": 6,
+          "evaluation_chars": 481,
+          "limitation_chars": 335,
+          "insufficiency_flags": [
+            "評価説明量 481 < 500"
+          ]
+        },
+        "failures": [
+          "説明不足トリガー: 評価説明量 481 < 500"
+        ],
+        "processed_at": "2026-11-30T04:05:40+00:00"
+      },
+      "return_count": 1
+    },
+    "arXiv:2605.21325": {
+      "order": [
+        "2026-11-30T04:07:22+00:00",
+        "2026-2605.21325-fast-and-stable-triangular-inversion-for-delta-rule-linear-transformers.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -73391,6 +73468,18 @@
     "arxiv:2607.19547": [
       "papers/inference/99-other-inference-systems/2026-2607.19547-chronostitch-training-free-composition-of-visual-kv-memories-for-long-ho.md",
       "papers/inference/99-other-inference-systems/2026-2607.19547-chronostitch-training-free-composition-of-visual-kv-memories-for-long-ho.md"
+    ],
+    "arxiv:2604.23553": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2604.23553-clusterfusion-expanding-cluster-level-fusion-to-full-transformer-block-d.md"
+    ],
+    "arxiv:2604.25724": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2604.25724-scalable-inference-architectures-for-compound-ai-systems-a-production-de.md"
+    ],
+    "arxiv:2604.28175": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2604.28175-strait-perceiving-priority-and-interference-in-ml-inference-serving.md"
+    ],
+    "arxiv:2605.21325": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2605.21325-fast-and-stable-triangular-inversion-for-delta-rule-linear-transformers.md"
     ]
   }
 }

@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（385本）
+## 自動生成の論文一覧（387本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -171,6 +171,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2025-12 · [MemEvolve: Meta-Evolution of Agent Memory Systems](2025-2512.18746-memevolve-meta-evolution-of-agent-memory-systems.md)**  
   実装：[✓](https://github.com/bingreeky/MemEvolve) ・ リポジトリ内被引用：2  
   しかし既存の自己改善型エージェントでは、記憶をどの形式で要約するか、どこへ保存するか、いつ検索するか、どの記憶を忘れるかといった記憶機構の設計自体は人手で固定されていることが多い。
+
+- **2026-11 · [Fast and Stable Triangular Inversion for Delta-Rule Linear Transformers](2026-2605.21325-fast-and-stable-triangular-inversion-for-delta-rule-linear-transformers.md)**  
+  実装：[✓](https://github.com/huawei-csl/gdn-tri-inverse) ・ リポジトリ内被引用：1  
+  デルタルール線形Transformerのボトルネックである三角逆行列を体系的に解析し、安定で高速な混合再帰法MXRと層融合MegaKernelによりNPU上でカーネル最大4.3倍の高速化を精度を保って達成した研究。
 
 - **2026-10 · [SparseDecoding: Decoding-Aware Pruning for Accurate and Efficient LLM Inference](2026-2610.12327-sparsedecoding-decoding-aware-pruning-for-accurate-and-efficient-llm-inf.md)**  
   実装：[✓](https://wang-qitong.github.io/SparseDecoding) ・ リポジトリ内被引用：1  
@@ -897,6 +901,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-04 · [Continuous Semantic Caching for Low-Cost LLM Serving](2026-2604.20021-continuous-semantic-caching-for-low-cost-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   キャッシュの容量は有限であり、どの応答を保存すれば推論費用と不一致費用の合計を小さくできるかが問題になる。提案の中心は、近い問い合わせを代表点へまとめるε-netによる離散化と、観測された一部の推論費用から周辺の費用を推定するカーネルリッジ回帰（カーネル ridge regression; KRR）である。
+
+- **2026-04 · [ClusterFusion++: Expanding Cluster-Level Fusion to Full Transformer-Block Decoding](2026-2604.23553-clusterfusion-expanding-cluster-level-fusion-to-full-transformer-block-d.md)**  
+  実装：[✓](https://github.com/superk668/ClusterFusionPlus) ・ リポジトリ内被引用：0  
+  クラスタ単位の協調で融合範囲をTransformerブロック全体のデコードへ広げ、中間テンソルのチップ外往復と起動費用を消すことで、Pythia系モデルで最大1.34倍のデコード高速化を得たカーネル実装。
 
 - **2026-04 · [Active Imitation Learning for Thermal- and Kernel-Aware LFM Inference on 3D S-NUCA Many-Cores](2026-2604.11948-active-imitation-learning-for-thermal-and-kernel-aware-lfm-inference-on-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

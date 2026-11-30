@@ -35,10 +35,15 @@
   "selection_reason": "ClusterFusion++はスレッドブロッククラスタとオンチップのブロック間集合通信を使い、LayerNormからMLPまでTransformerデコーダブロック全体を単一カーネルへ融合しCUDAグラフと組み合わせてデコードの断片化実行とオフチップ中間テンソル書き出しを削減する、デコードカーネル最適化として直接貢献する。",
   "semantic_scholar_id": "b0e918587afc4e036d1837b7c27b370686229ce6",
   "source_url": "https://arxiv.org/abs/2604.23553",
-  "status": "ready",
+  "status": "superseded",
   "title": "ClusterFusion++: Expanding Cluster-Level Fusion to Full Transformer-Block Decoding",
   "type": "research",
   "venue": "arXiv.org",
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-11-30T04:10:07+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/09-kernel-runtime-compilation/2026-2604.23553-clusterfusion-expanding-cluster-level-fusion-to-full-transformer-block-d.md",
+  "represented_canonical_id": "arXiv:2604.23553",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

@@ -3,7 +3,7 @@
 複数requestを複数GPU / nodeで処理するLLM servingについて、request順、batch、prefill / decodeのGPU配分、KV再利用・転送、request移動などを調整し、latencyとresource効率を改善する研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（710本）
+## 自動生成の論文一覧（712本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/11-llm-serving-scheduling-disaggregation/)
 
@@ -1498,6 +1498,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   GPU通信へ無損失圧縮を融合し、点対点通信の分割送信とNCCL内融合によって通信量と余分なメモリアクセスを減らす方式。
 
+- **2026-04 · [Strait: Perceiving Priority and Interference in ML Inference Serving](2026-2604.28175-strait-perceiving-priority-and-interference-in-ml-inference-serving.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  データ転送の競合と演算干渉を分けて予測し、その予測で締切を破らないバッチだけを投入する優先度つきスケジューリングにより、高優先度タスクの締切違反率を1.02から11.18ポイント下げた推論サービングシステム。
+
 - **2026-04 · [SLO-Guard: Crash-Aware, Budget-Consistent Autotuning for SLO-Constrained LLM Serving](2026-2604.17627-slo-guard-crash-aware-budget-consistent-autotuning-for-slo-constrained-l.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   落下する設定を制約違反として学習へ組み込む二段の自動調整で、vLLM設定探索の最良遅延は変えずに、固定の試行予算を速い領域へ一貫して配分できるようにする研究。
@@ -1509,6 +1513,10 @@
 - **2026-04 · [Scheduling the Unschedulable: Taming Black-Box LLM Inference at Scale](2026-2604.06970-scheduling-the-unschedulable-taming-black-box-llm-inference-at-scale.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   内部が見えない言語モデル接口の手前で利用者が行う制御を配分・順序付け・過負荷制御の三層に分け、出力長の粗い事前推定が無いと短い要求の尾遅延が約五・八倍に膨らむこと、三層の完全構成が均衡・高混雑で完了率と期限充足率をともに一〇〇パーセントに保つことを模擬提供者の実験で示した。
+
+- **2026-04 · [Scalable Inference Architectures for Compound AI Systems: A Production Deployment Study](2026-2604.25724-scalable-inference-architectures-for-compound-ai-systems-a-production-de.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  複合AIシステムのファンアウトや連鎖コールドスタートを本番で測り、モデル単位の独立スケーリングと協調事前ウォームで尾側遅延を50%超減らし最大約3.9倍のスループットと30から40%の費用削減を得た、本番配備の研究。
 
 - **2026-04 · [Privacy-Preserving LLMs Routing](2026-2604.15728-privacy-preserving-llms-routing.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -2415,7 +2423,7 @@
 ### 3年前（2023-12〜2024-11）
 
 - **2023-12 · [SGLang: Efficient Execution of Structured Language Model Programs](2023-2312.07104-sglang-efficient-execution-structured-language-model-programs.md)**  
-  実装：[✓](https://github.com/sgl-project/sglang) ・ リポジトリ内被引用：926  
+  実装：[✓](https://github.com/sgl-project/sglang) ・ リポジトリ内被引用：927  
   複数のLLM呼び出しや条件分岐をランタイムが1つのプログラムとして理解し、共有接頭辞のKV再利用・並列実行・構造化出力生成をまとめて効率化する推論システム。
 
 - **2024-07 · [DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving](2024-2401.09670-distserve-disaggregating-prefill-decoding-goodput.md)**  
@@ -2761,7 +2769,7 @@
 ### 4年前（2022-12〜2023-11）
 
 - **2023-09 · [Efficient Memory Management for Large Language Model Serving with PagedAttention](2023-2309.06180-vllm-pagedattention-efficient-memory-management.md)**  
-  実装：[✓](https://github.com/vllm-project/vllm) ・ リポジトリ内被引用：2081  
+  実装：[✓](https://github.com/vllm-project/vllm) ・ リポジトリ内被引用：2082  
   vLLMは、要求ごとに大きな連続領域を予約していたKVキャッシュを固定長ブロックへ分解し、論理的な並びとGPU上の物理配置を分離する。必要なブロックだけ動的に割り当て、同じ接頭辞のKVを共有することで、限られたGPUメモリへより多くの要求を同時に載せる。
 
 - **2023-11 · [Splitwise: Efficient Generative LLM Inference Using Phase Splitting](2023-2311.18677-splitwise-efficient-generative-llm-inference-phase-splitting.md)**  
