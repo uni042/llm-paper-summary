@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-11-30T22:18:42+00:00",
-  "record_count": 10751,
+  "updated_at": "2026-11-30T22:22:16+00:00",
+  "record_count": 10760,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -167691,6 +167691,141 @@
       ],
       "borderline_recheck_count": 0,
       "title": "MoE-Infinity: Offloading-Efficient MoE Model Serving"
+    },
+    "arXiv:2611.37857": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.37857",
+      "identity_tokens": [
+        "arXiv:2611.37857"
+      ],
+      "reason": "要旨を確認した結果、本論文はモデルの内部活性を読む小型分類器ICPでサイバー悪用をリアルタイム検出する安全性監視が主題であり、vLLM・SGLangへの統合とスループット低下0.6%の実測は監視機構の配備コスト評価にとどまる。推論システム自体への貢献が薄いためborderlineとした。",
+      "first_checked_at": "2026-11-30T22:22:16+00:00",
+      "last_checked_at": "2026-11-30T22:22:16+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Monitoring Activations for Real-Time Detection of Cyber Misuse"
+    },
+    "arXiv:2611.37419": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.37419",
+      "identity_tokens": [
+        "arXiv:2611.37419"
+      ],
+      "reason": "要旨を確認した結果、本論文はVideo-LLMの視覚KVキャッシュ剪定について、精度が保たれても予測の振る舞いが大きく漂移することを示す評価研究であり、新しい剪定・キャッシュ機構の提案ではない。KVキャッシュ運用の評価観点としては関連するが推論システムへの技術的貢献が薄いためborderlineとした。",
+      "first_checked_at": "2026-11-30T22:22:16+00:00",
+      "last_checked_at": "2026-11-30T22:22:16+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Generic, Not Wrong: Behavioural Drift under Visual KV-Cache Pruning"
+    },
+    "arXiv:2611.37273": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.37273",
+      "identity_tokens": [
+        "arXiv:2611.37273"
+      ],
+      "reason": "要旨を確認した結果、本論文はLLaMA 7B・Mistral 7B・Qwen2.5-7Bの共有KVヘッド数・スライディングウィンドウ・語彙サイズがKVキャッシュメモリ量とデコード遅延へ与える影響を単一GPUで実測した比較研究であり、新規の推論機構は提案していない。計測知見は有用だが直接貢献が薄いためborderlineとした。",
+      "first_checked_at": "2026-11-30T22:22:16+00:00",
+      "last_checked_at": "2026-11-30T22:22:16+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Shared KV Heads, Sliding Windows, and Vocabulary Size: Measured Memory and Retrieval Trade-offs in LLaMA 7B, Mistral 7B, and Qwen2.5-7B"
+    },
+    "arXiv:2611.37031": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.37031",
+      "identity_tokens": [
+        "arXiv:2611.37031"
+      ],
+      "reason": "要旨を確認した結果、本論文はマルチモーダル文脈内学習でデモンストレーションの計算効果を注意ルーティングと値のずれとして再構成し、デモ除去後もゼロショット並みの推論コストで精度を保つICL-Rを提案する。推論時コスト削減と関係はするが主題はモデル手法としての文脈内学習の再構成であり、推論システム機構への貢献は間接的なためborderlineとした。",
+      "first_checked_at": "2026-11-30T22:22:16+00:00",
+      "last_checked_at": "2026-11-30T22:22:16+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ICL-R: Reconstructing the Computational Effects of Demonstrations for Implicit Multimodal In-Context Learning"
+    },
+    "arXiv:2611.36831": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.36831",
+      "identity_tokens": [
+        "arXiv:2611.36831"
+      ],
+      "reason": "要旨を確認した結果、本論文はLLMサービングの構成・コード最適化をAIコーディングエージェントへ委ねる際のGPUベンチマーク待ちを、性能シミュレータA2Simで代替してtime-to-efficiencyを短縮するA2Optimizerを提案する。サービング最適化の周辺基盤ではあるが、サービング実行機構そのものへの直接貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-11-30T22:22:16+00:00",
+      "last_checked_at": "2026-11-30T22:22:16+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A2Optimizer: Accelerating Time-to-Efficiency of LLM Serving with Agents"
+    },
+    "arXiv:2611.36539": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.36539",
+      "identity_tokens": [
+        "arXiv:2611.36539"
+      ],
+      "reason": "要旨を確認した結果、本論文は推論時探索において木探索のバックトラック可能性を保ちながら層ごとの幅制約で探索空間増大を線形に抑えるWLTSを提案する。デコード時の探索制御ではあるが目的は推論精度と探索予算配分であり、サービングや実行系の効率機構への貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-11-30T22:22:16+00:00",
+      "last_checked_at": "2026-11-30T22:22:16+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Backtracking with Linear-in-Depth Search-Space Growth: Width-Limited Tree Search for Large Language Models"
+    },
+    "arXiv:2611.36361": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.36361",
+      "identity_tokens": [
+        "arXiv:2611.36361"
+      ],
+      "reason": "要旨を確認した結果、本論文はロボットのWorld-Actionモデルの非同期推論で生じる生成ずれを、投機的デコードに着想を得た草案検証と再計画で閉ループ補正するSAVE-WAMを提案する。検証機構の発想はLLMの投機的デコードと共通するが対象はロボット制御であり、LLM推論システムへの直接貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-11-30T22:22:16+00:00",
+      "last_checked_at": "2026-11-30T22:22:16+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SAVE-WAM: Speculative Action Verification with Environment Feedback for Asynchronous World-Action Models"
+    },
+    "arXiv:2611.35599": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.35599",
+      "identity_tokens": [
+        "arXiv:2611.35599"
+      ],
+      "reason": "要旨を確認した結果、本論文は低軌道上の軌道計算基盤でLLMサービングを行う際の軌道力学・通信・計算を連成シミュレーションするAsterMindを提案する。サービング容量のモデリングではあるが対象は未実在の軌道配備環境の計画評価であり、実サービング機構への直接貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-11-30T22:22:16+00:00",
+      "last_checked_at": "2026-11-30T22:22:16+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "AsterMind V1: Exploring Space Intelligence"
+    },
+    "arXiv:2611.35407": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.35407",
+      "identity_tokens": [
+        "arXiv:2611.35407"
+      ],
+      "reason": "要旨を確認した結果、本論文はスパースMoEモデルのトークン・層単位ルーティングを可視化する分析プラットフォームMoEXVizの提案であり、MoE推論の解釈支援としては関連するが、推論の実行効率やスケジューリング機構への技術的貢献は確認できないためborderlineとした。",
+      "first_checked_at": "2026-11-30T22:22:16+00:00",
+      "last_checked_at": "2026-11-30T22:22:16+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MoEXViz: Interactive Visualizations of Sparse Mixture-of-Experts"
     }
   }
 }

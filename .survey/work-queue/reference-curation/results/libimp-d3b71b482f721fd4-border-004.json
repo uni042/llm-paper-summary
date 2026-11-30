@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d3b71b482f721fd4-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.37273",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.37273",
+    "identity_tokens": [
+      "arXiv:2611.37273"
+    ],
+    "reason": "要旨を確認した結果、本論文はLLaMA 7B・Mistral 7B・Qwen2.5-7Bの共有KVヘッド数・スライディングウィンドウ・語彙サイズがKVキャッシュメモリ量とデコード遅延へ与える影響を単一GPUで実測した比較研究であり、新規の推論機構は提案していない。計測知見は有用だが直接貢献が薄いためborderlineとした。",
+    "first_checked_at": "2026-11-30T22:22:16+00:00",
+    "last_checked_at": "2026-11-30T22:22:16+00:00",
+    "linked_from": [
+      "latest_search arxiv_api"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Shared KV Heads, Sliding Windows, and Vocabulary Size: Measured Memory and Retrieval Trade-offs in LLaMA 7B, Mistral 7B, and Qwen2.5-7B"
+  },
+  "processed_at": "2026-11-30T22:22:16+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d3b71b482f72",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

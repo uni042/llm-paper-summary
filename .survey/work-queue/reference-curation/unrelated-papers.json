@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-11-30T17:35:45+00:00",
-  "record_count": 19561,
+  "updated_at": "2026-11-30T22:22:17+00:00",
+  "record_count": 19576,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -279160,10 +279160,12 @@
         "id:arXiv:2611.36896",
         "url:https://arxiv.org/abs/2611.36896"
       ],
-      "reason": "Web資料から植物成長記述を生成して3D植生シミュレーション資産を作るエージェント応用研究（PlantWeaver）であり、LLM推論システムの効率化は対象外。",
+      "reason": "タイトル自体が植物個体群のシミュレーション用アセット生成フレームワークであることを明示しており、対象は農業・植物学応用であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
       "first_checked_at": "2026-11-30T17:35:43+00:00",
-      "last_checked_at": "2026-11-30T17:35:43+00:00",
-      "linked_from": [],
+      "last_checked_at": "2026-11-30T22:22:15+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
       "title": "PlantWeaver: Growing Simulation-Ready Plant Populations with Botanically Grounded Agents"
     },
     "arXiv:2611.37160": {
@@ -279174,10 +279176,12 @@
         "id:arXiv:2611.37160",
         "url:https://arxiv.org/abs/2611.37160"
       ],
-      "reason": "3D点群処理用の畳み込みなし連続座標位相アテンションバックボーン（PhasorPT）の提案であり、LLM推論・学習システムとは無関係。",
+      "reason": "タイトル自体が3次元点群Transformerの形状表現手法であることを明示しており、対象は点群認識のモデルアーキテクチャであってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
       "first_checked_at": "2026-11-30T17:35:43+00:00",
-      "last_checked_at": "2026-11-30T17:35:43+00:00",
-      "linked_from": [],
+      "last_checked_at": "2026-11-30T22:22:15+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
       "title": "PhasorPT: Continuous Geometry for Convolution-Free Point Transformers"
     },
     "arXiv:2611.36099": {
@@ -279188,25 +279192,13 @@
         "id:arXiv:2611.36099",
         "url:https://arxiv.org/abs/2611.36099"
       ],
-      "reason": "ストリーミング3Dシーン再構成（LingBot-Map 2.0）でキーフレームを再統合するGCR手法であり、LLM推論システム研究ではない。",
+      "reason": "タイトル自体がストリーミング3次元再構成モデルの改良であることを明示しており、対象は3次元視覚の再構成タスクであってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
       "first_checked_at": "2026-11-30T17:35:43+00:00",
-      "last_checked_at": "2026-11-30T17:35:43+00:00",
-      "linked_from": [],
-      "title": "Reconsolidatable Streaming 3D Reconstruction"
-    },
-    "arXiv:2611.36361": {
-      "classification": "unrelated",
-      "canonical_id": "arXiv:2611.36361",
-      "identity_tokens": [
-        "arXiv:2611.36361",
-        "id:arXiv:2611.36361",
-        "url:https://arxiv.org/abs/2611.36361"
+      "last_checked_at": "2026-11-30T22:22:15+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
       ],
-      "reason": "非同期World-Actionロボット方策の行動逸脱を環境観測フィードバックで検証・再計画するSAVE-WAMであり、LLM推論計算効率化ではない。",
-      "first_checked_at": "2026-11-30T17:35:43+00:00",
-      "last_checked_at": "2026-11-30T17:35:43+00:00",
-      "linked_from": [],
-      "title": "SAVE-WAM: Speculative Action Verification with Environment Feedback for Asynchronous World-Action Models"
+      "title": "Reconsolidatable Streaming 3D Reconstruction"
     },
     "arXiv:2611.35783": {
       "classification": "unrelated",
@@ -279216,10 +279208,12 @@
         "id:arXiv:2611.35783",
         "url:https://arxiv.org/abs/2611.35783"
       ],
-      "reason": "Markdown記述とMCPで構造化マルチエージェント資産生成をゼロコードオーケストレーションするWeaveMXであり、推論システム・メモリ最適化ではない。",
+      "reason": "要旨を確認した結果、本論文は複雑なデジタルアセット生成のためのマルチエージェントシステムをMarkdown宣言で編成するWeaveMXというエージェント開発基盤であり、LLM推論・サービングの実行機構を対象とするものではないためunrelatedとした。",
       "first_checked_at": "2026-11-30T17:35:43+00:00",
-      "last_checked_at": "2026-11-30T17:35:43+00:00",
-      "linked_from": [],
+      "last_checked_at": "2026-11-30T22:22:16+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
       "title": "WeaveMX: Zero-Code Orchestration of Structured Multi-Agent Systems for Asset Generation"
     },
     "arXiv:2611.35724": {
@@ -279230,10 +279224,12 @@
         "id:arXiv:2611.35724",
         "url:https://arxiv.org/abs/2611.35724"
       ],
-      "reason": "嗅覚VR向けに言語記述から匂いマップを生成する際のプロンプト最適化検証研究であり、LLM推論システム研究とは無関係。",
+      "reason": "タイトル自体が言語記述からのLLM推論による匂いマップ構築であることを明示しており、対象は嗅覚のデジタル化という応用研究であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
       "first_checked_at": "2026-11-30T17:35:43+00:00",
-      "last_checked_at": "2026-11-30T17:35:43+00:00",
-      "linked_from": [],
+      "last_checked_at": "2026-11-30T22:22:15+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
       "title": "Odor Map by LLM Inference of Verbal Descriptions"
     },
     "arXiv:2602.12281": {
@@ -279325,6 +279321,230 @@
         "papers/inference/99-other-inference-systems/2025-2506.15841-mem1-learning-to-synergize-memory-and-reasoning-for-efficient-long-horiz.md"
       ],
       "title": "Dense Process Supervision for Search Agents via Fact Utility Estimation"
+    },
+    "arXiv:2611.37299": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.37299",
+      "identity_tokens": [
+        "arXiv:2611.37299"
+      ],
+      "reason": "タイトル自体がTREC 2026の動画質問応答トラックへの参加システム報告であることを明示しており、対象は動画QAタスクの応用・評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-30T22:22:15+00:00",
+      "last_checked_at": "2026-11-30T22:22:15+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Multi-Resolution Parallel Scaling for Video Question Answering at TREC 2026"
+    },
+    "arXiv:2611.36989": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.36989",
+      "identity_tokens": [
+        "arXiv:2611.36989"
+      ],
+      "reason": "タイトル自体がリモートセンシング画像のオープンボキャブラリセグメンテーション手法であることを明示しており、対象は地球観測画像の応用タスクであってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-30T22:22:15+00:00",
+      "last_checked_at": "2026-11-30T22:22:15+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "PhraseSAM: Phrase Selection and Class Correction for Open-Vocabulary Remote Sensing Segmentation"
+    },
+    "arXiv:2611.36939": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.36939",
+      "identity_tokens": [
+        "arXiv:2611.36939"
+      ],
+      "reason": "タイトル自体が日本語焦点助詞に関する自然言語推論でのLLM能力分析であることを明示しており、対象は言語学的な能力評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-30T22:22:15+00:00",
+      "last_checked_at": "2026-11-30T22:22:15+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Analyzing Large Language Models on Japanese Focus Particle Inference"
+    },
+    "arXiv:2611.36803": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.36803",
+      "identity_tokens": [
+        "arXiv:2611.36803"
+      ],
+      "reason": "タイトル自体が有機反応機構の表現と構造検証のための言語設計であることを明示しており、対象は化学分野の応用であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-30T22:22:15+00:00",
+      "last_checked_at": "2026-11-30T22:22:15+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "UMR: A Lean-Style Language for Representation and Structural Verification of Organic Reaction Mechanisms"
+    },
+    "arXiv:2611.36616": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.36616",
+      "identity_tokens": [
+        "arXiv:2611.36616"
+      ],
+      "reason": "タイトル自体がAI医療メモ転記の誤り伝播に関する対照実験研究であることを明示しており、対象は医療文書処理の信頼性評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-30T22:22:15+00:00",
+      "last_checked_at": "2026-11-30T22:22:15+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Error Propagation in AI Medical Note Transcription: A Controlled Perturbation Study"
+    },
+    "arXiv:2611.36367": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.36367",
+      "identity_tokens": [
+        "arXiv:2611.36367"
+      ],
+      "reason": "タイトル自体が触媒表面の吸着配置を振動スペクトルから推定するエージェント応用であることを明示しており、対象は電気化学・触媒科学の応用であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-30T22:22:15+00:00",
+      "last_checked_at": "2026-11-30T22:22:15+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Agentic Inference of Adsorbate Configurations on Catalyst Surfaces from Vibrational Spectra"
+    },
+    "arXiv:2611.36154": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.36154",
+      "identity_tokens": [
+        "arXiv:2611.36154"
+      ],
+      "reason": "タイトル自体が人間とAIの協働シナジーの定量化研究であることを明示しており、対象は人間-AI協働の行動科学的分析であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-30T22:22:15+00:00",
+      "last_checked_at": "2026-11-30T22:22:15+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Quantifying Human-AI Synergy"
+    },
+    "arXiv:2611.35508": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.35508",
+      "identity_tokens": [
+        "arXiv:2611.35508"
+      ],
+      "reason": "タイトル自体がECマルチモーダル検索におけるVLMランキング手法であることを明示しており、対象は電子商取引の検索応用であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-11-30T22:22:15+00:00",
+      "last_checked_at": "2026-11-30T22:22:15+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "From Visual Similarity to Exact Match: Joint Mining of Product and User Interactions for VLM Ranking in E-commerce Multimodal Search"
+    },
+    "arXiv:2611.37942": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.37942",
+      "identity_tokens": [
+        "arXiv:2611.37942"
+      ],
+      "reason": "要旨を確認した結果、本論文はRLVR後学習のメモリ効率化（勾配・オプティマイザ状態の基底射影ActGRAと16bit重みの誤差保持）が主題であり、推論は同一重みを流用する副次的言及にとどまる。学習単独の効率化で推論システムへの具体的適用が確認できないためunrelatedとした。",
+      "first_checked_at": "2026-11-30T22:22:16+00:00",
+      "last_checked_at": "2026-11-30T22:22:16+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090"
+    },
+    "arXiv:2611.36774": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.36774",
+      "identity_tokens": [
+        "arXiv:2611.36774"
+      ],
+      "reason": "要旨を確認した結果、本論文は組織のポリシー文書群から矛盾する条項ペアを埋め込み検索とLLM検証の2段で検出するCLASHという文書監査応用であり、LLMは判定器として使われるだけで推論・サービングのシステム機構への貢献は確認できないためunrelatedとした。",
+      "first_checked_at": "2026-11-30T22:22:16+00:00",
+      "last_checked_at": "2026-11-30T22:22:16+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "CLASH: Detecting Contradictions in Multi-Document Policy Corpora with a Two-Stage LLM framework"
+    },
+    "arXiv:2611.36552": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.36552",
+      "identity_tokens": [
+        "arXiv:2611.36552"
+      ],
+      "reason": "要旨を確認した結果、本論文はMCPサーバ群のツールチェーンに潜むセキュリティ欠陥を静的解析とLLM支援で大規模に監査するSCAN-MCPというセキュリティ分析応用であり、LLM推論・サービングのシステム機構を対象とするものではないためunrelatedとした。",
+      "first_checked_at": "2026-11-30T22:22:16+00:00",
+      "last_checked_at": "2026-11-30T22:22:16+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Agent Smith in Action: Internet-scale, Automated Security Analysis of MCP Tools"
+    },
+    "arXiv:2611.36259": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.36259",
+      "identity_tokens": [
+        "arXiv:2611.36259"
+      ],
+      "reason": "要旨を確認した結果、本論文は語義曖昧性解消（WSD）の精度をエージェント型LLMパイプラインで高めるBALANCERというNLPタスク応用であり、推論システムの機構・効率化を対象とするものではないためunrelatedとした。",
+      "first_checked_at": "2026-11-30T22:22:16+00:00",
+      "last_checked_at": "2026-11-30T22:22:16+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "BALANCER: Balanced Agentic Learning via Adaptive dyNamic Context ExtRaction for Hard Word Sense Disambiguation"
+    },
+    "arXiv:2611.36231": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.36231",
+      "identity_tokens": [
+        "arXiv:2611.36231"
+      ],
+      "reason": "要旨を確認した結果、本論文は人間の読解で知られる情報量効果がLLMのサプライザルや生成に現れるかを調べる心理言語学的な能力分析であり、推論システムの機構や効率化への貢献は確認できないためunrelatedとした。",
+      "first_checked_at": "2026-11-30T22:22:16+00:00",
+      "last_checked_at": "2026-11-30T22:22:16+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Unpredictable But Expected: Informativity Effects in Large Language Models"
+    },
+    "arXiv:2611.36031": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.36031",
+      "identity_tokens": [
+        "arXiv:2611.36031"
+      ],
+      "reason": "要旨を確認した結果、本論文はLLMベース推薦基盤モデルの推論時CoTをSFT段階で改善するR2-SFTという学習手法であり、対象は推薦タスクの精度であって推論システムの効率機構ではないためunrelatedとした。",
+      "first_checked_at": "2026-11-30T22:22:16+00:00",
+      "last_checked_at": "2026-11-30T22:22:16+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Beyond Post-hoc Rationales: Improving Reasoning SFT for LLM-based Recommendation"
+    },
+    "arXiv:2611.35669": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.35669",
+      "identity_tokens": [
+        "arXiv:2611.35669"
+      ],
+      "reason": "要旨を確認した結果、本論文は行動特性を特権的教師信号として推論能力を自己蒸留で学習させるτ-OPSDという学習手法であり、推論は学習対象の能力を指すもので推論システムの効率機構への適用は確認できないためunrelatedとした。",
+      "first_checked_at": "2026-11-30T22:22:16+00:00",
+      "last_checked_at": "2026-11-30T22:22:16+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Behavioral Traits as Privileged Supervision for Self-Distilled Reasoning"
+    },
+    "arXiv:2611.35594": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.35594",
+      "identity_tokens": [
+        "arXiv:2611.35594"
+      ],
+      "reason": "要旨を確認した結果、本論文は多言語ユーザーの言語背景に応じた応答言語選択というパーソナライゼーションの能力評価ベンチマークPULSEと整列手法の研究であり、推論システムの機構・効率化を対象とするものではないためunrelatedとした。",
+      "first_checked_at": "2026-11-30T22:22:16+00:00",
+      "last_checked_at": "2026-11-30T22:22:16+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Do LLMs Speak the User's Language? A Study of Personalized Language Selection in Multilingual LLMs"
     }
   }
 }

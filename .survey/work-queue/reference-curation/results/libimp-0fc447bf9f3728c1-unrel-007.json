@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0fc447bf9f3728c1-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2611.36616",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2611.36616",
+    "identity_tokens": [
+      "arXiv:2611.36616"
+    ],
+    "reason": "タイトル自体がAI医療メモ転記の誤り伝播に関する対照実験研究であることを明示しており、対象は医療文書処理の信頼性評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+    "first_checked_at": "2026-11-30T22:22:15+00:00",
+    "last_checked_at": "2026-11-30T22:22:15+00:00",
+    "linked_from": [
+      "latest_search arxiv_api"
+    ],
+    "title": "Error Propagation in AI Medical Note Transcription: A Controlled Perturbation Study"
+  },
+  "processed_at": "2026-11-30T22:22:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0fc447bf9f37",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
