@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "5ea7bda80b88adf9f3930ddabf38df98a6a4375c",
+  "base_commit": "242be2ae63a9d9d72ca5af0991eea747dc81372a",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -107,13 +107,16 @@
     "0000-c628deb0da62-discovering-important-experts-for-mixture-of-experts-models-pruning-through-a-theoretical-perspective.json",
     "0000-c62b8e2ab730-phase-scoped-query-layouts-for-reference-preserving-speculative-decoding.json",
     "0000-c67f95485dce-scope-boosting-llm-efficiency-with-scoped-position-encoding.json",
+    "0000-d2978f34ccfa-reasoning-under-uncertainty-efficient-llm-inference-via-unsupervised-confidence-dilution-and-convergent-adaptive-samplin.json",
     "0000-d2ff8abe23fb-t-owards-p-rivacy-p-reserving-llm-i-nference-via-c-ollaborative-o-bfuscation-t-echnical-r-eport.json",
     "0000-d3680518ecb7-fistapruner-layer-wise-post-training-pruning-for-large-language-models.json",
     "0000-d3d38642ea10-o-rp-q-uant-g-eometric-o-rthogonal-r-esidual-p-rojection-for-m-ultiplier-f-ree-p-ower-of-t-wo-t-ransformer-q-uantization.json",
     "0000-d7562782eec1-bie-bi-exponent-block-floating-point-for-large-language-models-quantization.json",
+    "0000-df278a30ff81-vista-llm-decoupled-query-guided-visual-token-pruning-for-efficient-long-video-large-language-models.json",
     "0000-dfdc64e55769-boosting-long-context-information-seeking-via-query-guided-activation-refilling.json",
     "0000-e2ef0dd2ed4d-flare-fine-grained-length-aware-routing-for-resource-efficient-heterogeneous-llm-serving.json",
     "0000-e69ef400b29d-towards-efficient-and-effective-diffusion-language-model-inference-via-semantic-aware-adaptive-denoising.json",
+    "0000-e6f6b46aa46d-conformal-llm-routing-with-distribution-free-safety-guarantees.json",
     "0000-e72658ea1043-acbq-adaptive-cross-block-quantization-of-large-language-models.json",
     "0000-e92f51352226-l-ess-i-s-m-ore-t-raining-f-ree-s-parse-a-ttention-with-g-lobal-l-ocality-for-e-fficient-r-easoning.json",
     "0000-ebb210d8b588-atq-activation-transformation-forweight-activation-quantization-of-large-language-models.json",
@@ -322,10 +325,12 @@
     "2024-246cb5647f8b-pfgemv-utilization-maximizing-architecture-in-fast-matrixvector-multiplication-for-gpt2-inference.json",
     "2024-25dc8f5e1d17-importance-weighted-multi-draft-speculative-sampling.json",
     "2024-26667446fd09-cmn-a-co-designed-neural-architecture-search-for-efficient-computing-in-memory-based-mixture-of-experts.json",
+    "2024-41bad074b1b0-xinference-making-large-model-serving-easy.json",
     "2024-468b43887ef3-how-speculative-can-speculative-decoding-be.json",
     "2024-8be7c3fc01e1-low-rank-approximation-for-sparse-attention-in-multi-modal-llms.json",
     "2024-b333410eff96-dynamic-layer-skipping-for-large-language-models-on-natural-language-understanding-tasks-and-machine-translation-using-r.json",
     "2024-ce454f0d0a1b-on-the-way-to-lossless-compression-of-language-transformers-exploring-cross-domain-properties-of-quantization.json",
+    "2024-d6194162ff96-pim-gpt-a-hybrid-process-in-memory-accelerator-for-autoregressive-transformers.json",
     "2024-e4d953294da1-car-an-efficient-kv-cache-reuse-system-for-large-language-model-inference.json",
     "2024-f00175abf388-large-language-model-inference-acceleration-based-on-hybrid-model-branch-prediction.json",
     "2024-f2a8773c290e-glitches-gpu-fpga-llm-inference-through-a-collaborative-heterogeneous-system.json",
@@ -59247,6 +59252,51 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "DOI:10.18653/v1/2025.emnlp-main.1638": {
+      "order": [
+        "2026-11-30T06:20:25+00:00",
+        "0000-d2978f34ccfa-reasoning-under-uncertainty-efficient-llm-inference-via-unsupervised-confidence-dilution-and-convergent-adaptive-samplin.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.18653/v1/2026.acl-long.601": {
+      "order": [
+        "2026-11-30T06:21:47+00:00",
+        "0000-df278a30ff81-vista-llm-decoupled-query-guided-visual-token-pruning-for-efficient-long-video-large-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.18653/v1/2026.acl-srw.70": {
+      "order": [
+        "2026-11-30T06:23:10+00:00",
+        "0000-e6f6b46aa46d-conformal-llm-routing-with-distribution-free-safety-guarantees.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.18653/v1/2024.emnlp-demo.30": {
+      "order": [
+        "2026-11-30T06:24:33+00:00",
+        "2024-41bad074b1b0-xinference-making-large-model-serving-easy.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.1038/s44335-024-00004-2": {
+      "order": [
+        "2026-11-30T06:25:55+00:00",
+        "2024-d6194162ff96-pim-gpt-a-hybrid-process-in-memory-accelerator-for-autoregressive-transformers.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -74247,6 +74297,21 @@
     "doi:10.1109/access.2026.3738900": [
       "papers/inference/99-other-inference-systems/2026-ae2bcd97f21e-mba-efficient-hardware-accelerator-for-mxfp4-quantization-via-learnable-.md",
       "papers/inference/99-other-inference-systems/2026-ae2bcd97f21e-mba-efficient-hardware-accelerator-for-mxfp4-quantization-via-learnable-.md"
+    ],
+    "doi:10.18653/v1/2025.emnlp-main.1638": [
+      "papers/inference/99-other-inference-systems/2025-d2978f34ccfa-reasoning-under-uncertainty-efficient-llm-inference-via-unsupervised-con.md"
+    ],
+    "doi:10.18653/v1/2026.acl-long.601": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-df278a30ff81-vista-llm-decoupled-query-guided-visual-token-pruning-for-efficient-long.md"
+    ],
+    "doi:10.18653/v1/2026.acl-srw.70": [
+      "papers/inference/99-other-inference-systems/2026-e6f6b46aa46d-conformal-llm-routing-with-distribution-free-safety-guarantees.md"
+    ],
+    "doi:10.18653/v1/2024.emnlp-demo.30": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2024-41bad074b1b0-xinference-making-large-model-serving-easy.md"
+    ],
+    "doi:10.1038/s44335-024-00004-2": [
+      "papers/inference/17-pim-near-data-acceleration/2024-d6194162ff96-pim-gpt-a-hybrid-process-in-memory-accelerator-for-autoregressive-transf.md"
     ]
   }
 }

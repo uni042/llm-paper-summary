@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（925本）
+## 自動生成の論文一覧（927本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -1153,6 +1153,10 @@
 - **2026-07 · [CrisPrune: Combining Contextual Relevance and Intrinsic Saliency for Efficient Visual Token Pruning in MLLMs](2026-4c0debf4203a-crisprune-combining-contextual-relevance-and-intrinsic-saliency-for-effi.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   視覚顕著性の頑健な正規化、二源のテキスト関連、行列式点過程による多様性つき選択を組み合わせた学習不要の視覚トークン枝刈りで、LLaVA-NeXTの視覚トークン94.4%削減とFLOPs13分の1化を性能97%維持で実現する方式CrisPrune。
+
+- **2026-07 · [Conformal LLM Routing with Distribution-Free Safety Guarantees](2026-e6f6b46aa46d-conformal-llm-routing-with-distribution-free-safety-guarantees.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  安いモデルへの振り分け失敗率に分布自由な保証を与える共形ルーティング。ゲートの予測とClopper-Pearson型キャリブレーションでしきい値を選び、MMLUで90%を安いモデルへ送り費用87%削減でも違反率を目標内に保つ。
 
 - **2026-07 · [CLARO: Controlled Attribute-Driven Reasoning Optimization for Efficient Chain-of-Thought](2026-682e6def443e-claro-controlled-attribute-driven-reasoning-optimization-for-efficient-c.md)**  
   実装：[✓](https://github.com/odedsc/CLARO) ・ リポジトリ内被引用：0  
@@ -2503,6 +2507,10 @@
 - **2025-11 · [Revisiting Pruning vs Quantization for Small Language Models](2025-863c1324e5f3-revisiting-pruning-vs-quantization-for-small-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   小型言語モデル6種で枝刈り2方式と量子化2方式を7言語・7課題で統一比較し、同等圧縮率では量子化が忠実度と精度を大きく保ち、大規模モデルでの枝刈りの優劣関係が小型モデルでは逆転することを示した分析研究。
+
+- **2025-11 · [Reasoning under Uncertainty: Efficient LLM Inference via Unsupervised Confidence Dilution and Convergent Adaptive Sampling](2025-d2978f34ccfa-reasoning-under-uncertainty-efficient-llm-inference-via-unsupervised-con.md)**  
+  実装：[✓](https://github.com/sznnzs/Trustworthy-LLM-Reasoning) ・ リポジトリ内被引用：0  
+  意味的冗長さを割り引いて自己信頼度を教師なし較正するDASDと、重み付き回答分布の優位・安定を検出してサンプリングを打ち切るCAWSの組合せで、推論時のサンプル数を64から15〜19程度へ減らし、精度を保ったまま推論コストを70%以上削減する。
 
 - **2025-11 · [LAPA: Log-Domain Prediction-Driven Dynamic Sparsity Accelerator for Transformer Model](2025-2512.07855-lapa-log-domain-prediction-driven-dynamic-sparsity-accelerator-for-trans.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

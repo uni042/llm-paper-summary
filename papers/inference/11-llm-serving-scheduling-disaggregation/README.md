@@ -3,7 +3,7 @@
 複数requestを複数GPU / nodeで処理するLLM servingについて、request順、batch、prefill / decodeのGPU配分、KV再利用・転送、request移動などを調整し、latencyとresource効率を改善する研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（715本）
+## 自動生成の論文一覧（717本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/11-llm-serving-scheduling-disaggregation/)
 
@@ -1261,6 +1261,10 @@
 - **2026-07 · [Wan-Streamer v0.2: Higher Resolution, Same Latency](2026-2607.04443-wan-streamer-v0-2-higher-resolution-same-latency.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   対話映像の解像度を192かける336から640かける368へ上げながら、シンカーを単一GPUに残し映像潜在生成だけをUlysses型文脈並列の複数GPUパフォーマーへ移すことで、モデル側遅延約200ミリ秒を保つストリーミング音声映像モデルの改版。
+
+- **2026-07 · [Vista-LLM: Decoupled Query-Guided Visual Token Pruning for Efficient Long-Video Large Language Models](2026-df278a30ff81-vista-llm-decoupled-query-guided-visual-token-pruning-for-efficient-long.md)**  
+  実装：[✓](https://github.com/lizhenyu-123/Vista-LLM) ・ リポジトリ内被引用：0  
+  LLM投入前にクエリ誘導で視覚トークンを間引く分離型枝刈りVista-LLM。動的予算配分、Q-Formerによる意味スカウト、構造アンカーへの集約補償で、Flash 注意機構互換のままトークン最大90%削減と生成2.01倍高速化を両立する。
 
 - **2026-07 · [Structured Pruning of Large Language Models via Power Transformation and Sign-Preserving Score Aggregation with Adaptive Feature Retention](2026-2607.08027-structured-pruning-of-large-language-models-via-power-transformation-and.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -2713,6 +2717,10 @@
 - **2024-04 · [Performance Characterization of Expert Router for Scalable LLM Inference](2024-2404.15153-performance-characterization-of-expert-router-for-scalable-llm-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   MoE層内部で複数のFFNエキスパートをtop-k選択する方式とは異なり、リクエスト全体を一つの独立したLLMへルーティングする。評価には8基のNVIDIA H100（各80GB）を搭載したDGX H100を用い、Llama 3 70Bと8Bの量子化・非量子化構成を比較する。
+
+- **2024-11 · [Xinference: Making Large Model Serving Easy](2024-41bad074b1b0-xinference-making-large-model-serving-easy.md)**  
+  実装：[✓](https://github.com/xorbitsai/inference) ・ リポジトリ内被引用：0  
+  コード記述なしの起動と全ライフサイクル管理、複数推論エンジン統合、アクター方式の複製管理と自前の継続バッチングで、素のエンジン比3.64%以内の損失と16複製までのほぼ線形な拡張を両立する大規模モデルサービング基盤Xinference。
 
 - **2024-11 · [Multilayer Dataflow: Orchestrate Butterfly Sparsity to Accelerate Attention Computation](2024-2411.00734-multilayer-dataflow-orchestrate-butterfly-sparsity-to-accelerate-attenti.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
