@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261130-c1-prescreen-b05::chunk-0001-of-0002",
+  "reference_main_sha": "48ea2bd4aaedcfa40a76e9c987152ef6dd97747b",
+  "record_count": 20,
+  "origin": "research_prescreen_relevance",
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3705956.3705968",
+      "identity_tokens": [
+        "DOI:10.1145/3705956.3705968",
+        "10.1145/3705956.3705968"
+      ],
+      "title": "Enhancing HyperAttention: A Novel Approach for Improved Algorithmic Efficiency",
+      "reason": "High Performance Computing and Cluster Technologies Conference 掲載の『Enhancing HyperAttention』はアテンション計算の近似による効率化を主題とするが、ACM 側の取得経路がすべて遮断され一次全文を確認できないため、機構や評価の裏付けが取れない境界として記録する。",
+      "source_url": "https://doi.org/10.1145/3705956.3705968",
+      "body_check": "research_prescreen_oa_recovery: OpenAlex のランディング（doi.org → dl.acm.org）を確認し、ACM ランディングページと PDF 直リンク（dl.acm.org/doi/pdf/10.1145/3705956.3705968）の両方を試したが、いずれも HTTP 403 で取得できず本文未読",
+      "first_checked_at": "2026-11-30",
+      "last_checked_at": "2026-11-30",
+      "linked_from": "worker-worklist-45.json",
+      "origin": "research_prescreen_relevance",
+      "worklist_rank": 161
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3649329.3655677",
+      "identity_tokens": [
+        "DOI:10.1145/3649329.3655677",
+        "10.1145/3649329.3655677"
+      ],
+      "title": "Partially-Structured Transformer Pruning with Patch-Limited XOR-Gate Compression for Stall-Free Sparse-Model Access",
+      "reason": "Design Automation Conference 掲載の本論文は Transformer の部分構造化プルーニングと XOR ゲート圧縮によるスパースモデルアクセスを扱い、推論ハードウェアとの関連がうかがえるものの、一次全文が取得できず圧縮手法の具体性を確認できないため境界として記録する。",
+      "source_url": "https://doi.org/10.1145/3649329.3655677",
+      "body_check": "research_prescreen_oa_recovery: OpenAlex のランディング（doi.org → dl.acm.org）を確認し、ACM ランディングページと PDF 直リンク（dl.acm.org/doi/pdf/10.1145/3649329.3655677）の両方を試したが、いずれも HTTP 403 で取得できず本文未読",
+      "first_checked_at": "2026-11-30",
+      "last_checked_at": "2026-11-30",
+      "linked_from": "worker-worklist-30.json",
+      "origin": "research_prescreen_relevance",
+      "worklist_rank": 162
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3768168",
+      "identity_tokens": [
+        "DOI:10.1145/3768168",
+        "10.1145/3768168"
+      ],
+      "title": "Ultrafast Generative AI by Ultradense 3D Integration: A Case Study on LLM-based Edge Inference",
+      "reason": "ACM Transactions on Design Automation of Electronic Systems 掲載の本論文は超高密度3D集積によるエッジ LLM 推論のケーススタディであり、推論アクセラレーションの観点で関連するが、一次全文が取得できず集積方式と評価条件を裏付けられないため境界として記録する。",
+      "source_url": "https://doi.org/10.1145/3768168",
+      "body_check": "research_prescreen_oa_recovery: OpenAlex のランディング（doi.org → dl.acm.org）を確認したがランディング取得自体が失敗（HTTP 0）し、ACM ランディング直リンクと PDF 直リンク（dl.acm.org/doi/pdf/10.1145/3768168）も HTTP 403 で取得できず本文未読",
+      "first_checked_at": "2026-11-30",
+      "last_checked_at": "2026-11-30",
+      "linked_from": "worker-worklist-30.json",
+      "origin": "research_prescreen_relevance",
+      "worklist_rank": 137
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3711896.3737187",
+      "identity_tokens": [
+        "DOI:10.1145/3711896.3737187",
+        "10.1145/3711896.3737187"
+      ],
+      "title": "ADMIRE: ADaptive method to enhance Multiple Image REsolutions in text-rich multi-image understanding",
+      "reason": "Knowledge Discovery and Data Mining（KDD）掲載の ADMIRE はテキストリッチなマルチイメージ理解における解像度適応を扱い、視覚言語モデルの推論効率と関わる可能性があるが、一次全文が取得できず手法の位置づけを確認できないため境界として記録する。",
+      "source_url": "https://doi.org/10.1145/3711896.3737187",
+      "body_check": "research_prescreen_oa_recovery: OpenAlex のランディング（doi.org → dl.acm.org）を確認したがランディング取得が失敗（HTTP 0）し、ACM ランディング直リンクと PDF 直リンク（dl.acm.org/doi/pdf/10.1145/3711896.3737187）も HTTP 403 で取得できず本文未読",
+      "first_checked_at": "2026-11-30",
+      "last_checked_at": "2026-11-30",
+      "linked_from": "worker-worklist-00.json",
+      "origin": "research_prescreen_relevance",
+      "worklist_rank": 139
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/TASLPRO.2025.3629289",
+      "identity_tokens": [
+        "DOI:10.1109/TASLPRO.2025.3629289",
+        "10.1109/TASLPRO.2025.3629289"
+      ],
+      "title": "Read Between the Tokens: Differentiable Text Pruning via Perturbed Top-$k$ Selection",
+      "reason": "IEEE Transactions on Audio, Speech, and Language Processing 掲載の本論文は摂動付き top-k 選択による微分可能なテキストプルーニングを提案し、トークン削減の観点で推論効率化と関連するが、ペイウォールのため一次全文が取得できず Research の根拠が得られない境界として記録する。",
+      "source_url": "https://doi.org/10.1109/TASLPRO.2025.3629289",
+      "body_check": "research_prescreen_oa_recovery: OpenAlex のランディングから IEEE Xplore の文献ページ（document 11262812）に到達し、stamp および stampPDF 経路を試したが HTTP 202 の空 HTML のみが返り、2回目の stampPDF 再試行でも 302/HTML（ペイウォール、非 OA 誌）で PDF を取得できず本文未読",
+      "first_checked_at": "2026-11-30",
+      "last_checked_at": "2026-11-30",
+      "linked_from": "worker-worklist-00.json",
+      "origin": "research_prescreen_relevance",
+      "worklist_rank": 142
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1016/j.aiopen.2025.01.002",
+      "identity_tokens": [
+        "DOI:10.1016/j.aiopen.2025.01.002",
+        "10.1016/j.aiopen.2025.01.002"
+      ],
+      "title": "Optimal RoPE extension via Bayesian Optimization for training-free length generalization",
+      "reason": "AI Open 掲載の本論文はベイズ最適化による RoPE 拡張で学習不要の長さ汎化を図るもので、長文脈推論の文脈長拡張と関連するが、ScienceDirect 側が遮断され一次全文を取得できないため、拡張手法の詳細を確認できない境界として記録する。",
+      "source_url": "https://doi.org/10.1016/j.aiopen.2025.01.002",
+      "body_check": "research_prescreen_oa_recovery: OpenAlex のランディングから Elsevier linkinghub（PII S2666651025000026）へ到達したが返るのは HTML のみで、ScienceDirect の pdfft 経路は HTTP 403（ボットブロック）のため PDF を取得できず本文未読。AI Open は OA 誌だが今回の経路では到達できなかった",
+      "first_checked_at": "2026-11-30",
+      "last_checked_at": "2026-11-30",
+      "linked_from": "worker-worklist-45.json",
+      "origin": "research_prescreen_relevance",
+      "worklist_rank": 134
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3828523.3857082",
+      "identity_tokens": [
+        "DOI:10.1145/3828523.3857082",
+        "10.1145/3828523.3857082"
+      ],
+      "title": "STRIDE: Efficient Secure Transformer Inference via Inter-Operator Protocol and Operator Co-Design",
+      "reason": "ACM SIGOPS Annual Technical Conference 掲載の STRIDE は演算子間プロトコルと演算子協調設計によるセキュアな Transformer 推論を扱い、機密推論の効率化として関連するが、一次全文が取得できずプロトコル設計を確認できないため境界として記録する。",
+      "source_url": "https://doi.org/10.1145/3828523.3857082",
+      "body_check": "research_prescreen_oa_recovery: OpenAlex のランディング（doi.org → dl.acm.org）を確認し、ACM ランディングページと PDF 直リンク（dl.acm.org/doi/pdf/10.1145/3828523.3857082）の両方を試したが、いずれも HTTP 403 で取得できず本文未読",
+      "first_checked_at": "2026-11-30",
+      "last_checked_at": "2026-11-30",
+      "linked_from": "worker-worklist-30.json",
+      "origin": "research_prescreen_relevance",
+      "worklist_rank": 44
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3767308.3836332",
+      "identity_tokens": [
+        "DOI:10.1145/3767308.3836332",
+        "10.1145/3767308.3836332"
+      ],
+      "title": "OmniDTBC: Dynamic Token Budget Compression for Video-Audio Large Language Model",
+      "reason": "ACM International Conference on Multimedia 掲載の OmniDTBC は動画・音声 LLM 向けの動的トークン予算圧縮を扱い、マルチモーダル推論のトークン削減と関連するが、一次全文が取得できず圧縮ポリシーの詳細を確認できないため境界として記録する。",
+      "source_url": "https://doi.org/10.1145/3767308.3836332",
+      "body_check": "research_prescreen_oa_recovery: OpenAlex のランディング（doi.org → dl.acm.org）を確認し、ACM ランディングページは HTTP 403、PDF 直リンク（dl.acm.org/doi/pdf/10.1145/3767308.3836332）は応答なし（HTTP 0）で PDF を取得できず本文未読",
+      "first_checked_at": "2026-11-30",
+      "last_checked_at": "2026-11-30",
+      "linked_from": "worker-worklist-00.json",
+      "origin": "research_prescreen_relevance",
+      "worklist_rank": 45
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3799682.3840724",
+      "identity_tokens": [
+        "DOI:10.1145/3799682.3840724",
+        "10.1145/3799682.3840724"
+      ],
+      "title": "SemCoT: A Semantic Step-level Reasoning Optimization Approach for Collaborative Chain-of-Thoughts",
+      "reason": "ACM International Conference on Information and Knowledge Management（CIKM）掲載の SemCoT は協調的 Chain-of-Thought における意味的ステップレベルの推論最適化を扱い、推論コスト削減と関連しうるが、一次全文が取得できず最適化手法を確認できないため境界として記録する。",
+      "source_url": "https://doi.org/10.1145/3799682.3840724",
+      "body_check": "research_prescreen_oa_recovery: OpenAlex のランディング（doi.org → dl.acm.org）を確認し、ACM ランディングページと PDF 直リンク（dl.acm.org/doi/pdf/10.1145/3799682.3840724）の両方を試したが、いずれも HTTP 403 で取得できず本文未読",
+      "first_checked_at": "2026-11-30",
+      "last_checked_at": "2026-11-30",
+      "linked_from": "worker-worklist-00.json",
+      "origin": "research_prescreen_relevance",
+      "worklist_rank": 46
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3799682.3840849",
+      "identity_tokens": [
+        "DOI:10.1145/3799682.3840849",
+        "10.1145/3799682.3840849"
+      ],
+      "title": "CriticRouter: Criticality-aware Step Router for Small-Large Collaborative Reasoning",
+      "reason": "CIKM 掲載の CriticRouter は小モデルと大モデルの協調推論における重要度認識ステップルータを提案し、協調推論のルーティングとして関連するが、一次全文が取得できずルーティング基準の詳細を確認できないため境界として記録する。",
+      "source_url": "https://doi.org/10.1145/3799682.3840849",
+      "body_check": "research_prescreen_oa_recovery: OpenAlex のランディング（doi.org → dl.acm.org）を確認したがランディング取得が失敗（HTTP 0）し、ACM ランディング直リンクは HTTP 403、PDF 直リンクも応答なしで PDF を取得できず本文未読",
+      "first_checked_at": "2026-11-30",
+      "last_checked_at": "2026-11-30",
+      "linked_from": "worker-worklist-30.json",
+      "origin": "research_prescreen_relevance",
+      "worklist_rank": 46
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3795866.3844455",
+      "identity_tokens": [
+        "DOI:10.1145/3795866.3844455",
+        "10.1145/3795866.3844455"
+      ],
+      "title": "CFMoE: Cache-Friendly Mixture of Experts Model Serving System on Edge Devices",
+      "reason": "International Conference on Mobile Computing and Networking（MobiCom）掲載の CFMoE はエッジデバイス向けのキャッシュフレンドリな MoE サービングシステムであり、推論サービングの中核主題に近いが、一次全文が取得できずキャッシュ設計を確認できないため境界として記録する。",
+      "source_url": "https://doi.org/10.1145/3795866.3844455",
+      "body_check": "research_prescreen_oa_recovery: OpenAlex のランディング（doi.org → dl.acm.org）を確認し、ACM ランディングページと PDF 直リンク（dl.acm.org/doi/pdf/10.1145/3795866.3844455）の両方を試したが、いずれも HTTP 403 で取得できず本文未読",
+      "first_checked_at": "2026-11-30",
+      "last_checked_at": "2026-11-30",
+      "linked_from": "worker-worklist-45.json",
+      "origin": "research_prescreen_relevance",
+      "worklist_rank": 51
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3856827",
+      "identity_tokens": [
+        "DOI:10.1145/3856827",
+        "10.1145/3856827"
+      ],
+      "title": "EcoMLC: An Energy-Efficient Machine Learning Compilation Framework via Cache Reuse and Frequency Scaling",
+      "reason": "ACM Transactions on Architecture and Code Optimization（TACO）掲載の EcoMLC はキャッシュ再利用と周波数スケーリングによる省エネ ML コンパイルフレームワークで、推論コンパイルの効率化と関連するが、一次全文が取得できず最適化手法を確認できないため境界として記録する。",
+      "source_url": "https://doi.org/10.1145/3856827",
+      "body_check": "research_prescreen_oa_recovery: OpenAlex のランディング（doi.org → dl.acm.org）を確認し、ACM ランディングページは HTTP 403、PDF 直リンク（dl.acm.org/doi/pdf/10.1145/3856827）も HTTP 403 で PDF を取得できず本文未読",
+      "first_checked_at": "2026-11-30",
+      "last_checked_at": "2026-11-30",
+      "linked_from": "worker-worklist-00.json",
+      "origin": "research_prescreen_relevance",
+      "worklist_rank": 61
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/electronics15173865",
+      "identity_tokens": [
+        "DOI:10.3390/electronics15173865",
+        "10.3390/electronics15173865"
+      ],
+      "title": "MorphCloud-LLM: Elastic Spot-Instance-Aware LLM Serving with Transparent Preemption Recovery and Speculative Decoding Continuity",
+      "reason": "Electronics 掲載の MorphCloud-LLM はスポットインスタンスを意識した弾力的 LLM サービングとプリエンプション回復・投機的デコーディング継続を扱い、サービング基盤として関連するが、MDPI 側が遮断され一次全文を取得できないため境界として記録する。",
+      "source_url": "https://doi.org/10.3390/electronics15173865",
+      "body_check": "research_prescreen_oa_recovery: OpenAlex のランディング（mdpi.com）を確認し、MDPI ランディングページと /pdf 直リンクを試したが HTTP 403 で、ブラウザヘッダと Referer を付けた再試行でも HTTP 403 のまま PDF を取得できず本文未読",
+      "first_checked_at": "2026-11-30",
+      "last_checked_at": "2026-11-30",
+      "linked_from": "worker-worklist-30.json",
+      "origin": "research_prescreen_relevance",
+      "worklist_rank": 70
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3770743.3804105",
+      "identity_tokens": [
+        "DOI:10.1145/3770743.3804105",
+        "10.1145/3770743.3804105"
+      ],
+      "title": "FuseDot: A Multiplication-Fused Dot Product Accelerator for Efficient LLM Inference",
+      "reason": "Design Automation Conference 掲載の FuseDot は乗算融合ドット積アクセラレータによる LLM 推論の効率化を扱い、推論ハードウェアとして関連するが、一次全文が取得できずアクセラレータ構成と評価を確認できないため境界として記録する。",
+      "source_url": "https://doi.org/10.1145/3770743.3804105",
+      "body_check": "research_prescreen_oa_recovery: OpenAlex のランディング（doi.org → dl.acm.org）を確認し、ACM ランディングページは HTTP 403、PDF 直リンク（dl.acm.org/doi/pdf/10.1145/3770743.3804105）は応答なし（HTTP 0）で PDF を取得できず本文未読",
+      "first_checked_at": "2026-11-30",
+      "last_checked_at": "2026-11-30",
+      "linked_from": "worker-worklist-00.json",
+      "origin": "research_prescreen_relevance",
+      "worklist_rank": 78
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3770743.3804169",
+      "identity_tokens": [
+        "DOI:10.1145/3770743.3804169",
+        "10.1145/3770743.3804169"
+      ],
+      "title": "An Adaptive Prediction of Tokens Fluctuation for Decoupled Prefetching to Accelerate Long-Context LLM Decoding",
+      "reason": "Design Automation Conference 掲載の本論文はトークン変動の適応的予測による分離プリフェッチで長文脈 LLM デコードを高速化するもので、デコード最適化として関連するが、一次全文が取得できず予測・プリフェッチ機構を確認できないため境界として記録する。",
+      "source_url": "https://doi.org/10.1145/3770743.3804169",
+      "body_check": "research_prescreen_oa_recovery: OpenAlex のランディング（doi.org → dl.acm.org）を確認し、ACM ランディングページと PDF 直リンク（dl.acm.org/doi/pdf/10.1145/3770743.3804169）の両方を試したが、いずれも HTTP 403 で取得できず本文未読",
+      "first_checked_at": "2026-11-30",
+      "last_checked_at": "2026-11-30",
+      "linked_from": "worker-worklist-30.json",
+      "origin": "research_prescreen_relevance",
+      "worklist_rank": 78
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3816433",
+      "identity_tokens": [
+        "DOI:10.1145/3816433",
+        "10.1145/3816433"
+      ],
+      "title": "CPU-GPU Workload Distribution during Throughput-Oriented LLM Inference on Single-GPU Systems",
+      "reason": "ACM Transactions on Architecture and Code Optimization（TACO）掲載の本論文は単一 GPU システムでのスループット指向 LLM 推論における CPU-GPU ワークロード分散を扱い、異種実行の最適化として関連するが、一次全文が取得できず分散方針を確認できないため境界として記録する。",
+      "source_url": "https://doi.org/10.1145/3816433",
+      "body_check": "research_prescreen_oa_recovery: OpenAlex のランディング（doi.org → dl.acm.org）を確認したがランディング取得が失敗（HTTP 0）し、ACM ランディング直リンクと PDF 直リンク（dl.acm.org/doi/pdf/10.1145/3816433）も HTTP 403 で取得できず本文未読",
+      "first_checked_at": "2026-11-30",
+      "last_checked_at": "2026-11-30",
+      "linked_from": "worker-worklist-45.json",
+      "origin": "research_prescreen_relevance",
+      "worklist_rank": 90
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3767295.3769346",
+      "identity_tokens": [
+        "DOI:10.1145/3767295.3769346",
+        "10.1145/3767295.3769346"
+      ],
+      "title": "TailorLLM: Collaborative End-Cloud Inference of Large and Small Language Models Based on Low-Rank Adaptation",
+      "reason": "European Conference on Computer Systems（EuroSys）掲載の TailorLLM は低ランク適応に基づく大・小言語モデルの端末・クラウド協調推論を扱い、協調推論システムとして関連するが、一次全文が取得できず協調方式の詳細を確認できないため境界として記録する。",
+      "source_url": "https://doi.org/10.1145/3767295.3769346",
+      "body_check": "research_prescreen_oa_recovery: OpenAlex のランディング（doi.org → dl.acm.org）を確認し、ACM ランディングページは HTTP 403、PDF 直リンク（dl.acm.org/doi/pdf/10.1145/3767295.3769346）は応答なし（HTTP 0）で PDF を取得できず本文未読",
+      "first_checked_at": "2026-11-30",
+      "last_checked_at": "2026-11-30",
+      "linked_from": "worker-worklist-00.json",
+      "origin": "research_prescreen_relevance",
+      "worklist_rank": 98
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3746467.3801501",
+      "identity_tokens": [
+        "DOI:10.1145/3746467.3801501",
+        "10.1145/3746467.3801501"
+      ],
+      "title": "iGenOrch: Intelligent Orchestration Framework for Multi-Model LLM Inference on Edge Platforms",
+      "reason": "ACM Southeast Conference 掲載の iGenOrch はエッジプラットフォーム上のマルチモデル LLM 推論オーケストレーションを扱い、エッジ推論基盤として関連しうるが、一次全文が取得できずオーケストレーション手法を確認できないため境界として記録する。",
+      "source_url": "https://doi.org/10.1145/3746467.3801501",
+      "body_check": "research_prescreen_oa_recovery: OpenAlex のランディング（doi.org → dl.acm.org）を確認したがランディング取得が失敗（HTTP 0）し、ACM ランディング直リンクと PDF 直リンク（dl.acm.org/doi/pdf/10.1145/3746467.3801501）も HTTP 403 で取得できず本文未読",
+      "first_checked_at": "2026-11-30",
+      "last_checked_at": "2026-11-30",
+      "linked_from": "worker-worklist-45.json",
+      "origin": "research_prescreen_relevance",
+      "worklist_rank": 98
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1609/aaai.v40i31.39789",
+      "identity_tokens": [
+        "DOI:10.1609/aaai.v40i31.39789",
+        "10.1609/aaai.v40i31.39789"
+      ],
+      "title": "DIAA: A Decoding-Efficient Inference Acceleration Approach for On-Device Large Language Models",
+      "reason": "AAAI Conference on Artificial Intelligence 掲載の DIAA はオンデバイス大規模言語モデル向けのデコード効率のよい推論高速化手法であり、エッジデバイス推論として関連するが、AAAI OJS のボットチェックにより一次全文を取得できないため境界として記録する。",
+      "source_url": "https://doi.org/10.1609/aaai.v40i31.39789",
+      "body_check": "research_prescreen_oa_recovery: OpenAlex のランディングから AAAI OJS の記事ページ（ojs.aaai.org/index.php/AAAI/article/view/39789）に到達し、ダウンロード URL の推測経路も試したが、OJS が Anubis ボットチェック（\"Making sure you're not a bot!\"）の背後にあり、迂回は行わず取得不可として本文未読",
+      "first_checked_at": "2026-11-30",
+      "last_checked_at": "2026-11-30",
+      "linked_from": "worker-worklist-30.json",
+      "origin": "research_prescreen_relevance",
+      "worklist_rank": 106
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1609/aaai.v40i34.40105",
+      "identity_tokens": [
+        "DOI:10.1609/aaai.v40i34.40105",
+        "10.1609/aaai.v40i34.40105"
+      ],
+      "title": "HitKV: Activation Frequency Knows Which Tokens Are Important",
+      "reason": "AAAI Conference on Artificial Intelligence 掲載の HitKV は活性化頻度に基づく KV キャッシュ向けトークン重要度判定を扱い、KV キャッシュ管理の中核主題に近いが、AAAI OJS のボットチェックにより一次全文を取得できないため境界として記録する。",
+      "source_url": "https://doi.org/10.1609/aaai.v40i34.40105",
+      "body_check": "research_prescreen_oa_recovery: OpenAlex のランディングから AAAI OJS の記事ページ（ojs.aaai.org/index.php/AAAI/article/view/40105）に到達し、ダウンロード URL の推測経路も試したが、OJS が Anubis ボットチェック（\"Making sure you're not a bot!\"）の背後にあり、迂回は行わず取得不可として本文未読",
+      "first_checked_at": "2026-11-30",
+      "last_checked_at": "2026-11-30",
+      "linked_from": "worker-worklist-45.json",
+      "origin": "research_prescreen_relevance",
+      "worklist_rank": 106
+    }
+  ],
+  "parent_run_key": "muse-20261130-c1-prescreen-b05",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 29
+}
