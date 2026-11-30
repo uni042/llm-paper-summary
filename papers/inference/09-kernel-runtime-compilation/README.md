@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（388本）
+## 自動生成の論文一覧（389本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -1486,6 +1486,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：[✓](https://github.com/tobna/TaylorShift) ・ リポジトリ内被引用：0  
   ソフトマックスの2次テイラー近似とテンソル積による再順序付けで、全トークン相互作用を保ちながら注意を線形時間化する方式を提案し、移行点の理論と実測の一致と精度低下なしを示した研究。
 
+- **2024-02 · [Less is KEN: a Universal and Simple Non-Parametric Pruning Algorithm for Large Language Models](2024-2402.03142-less-is-ken-a-universal-and-simple-non-parametric-pruning-algorithm-for-.md)**  
+  実装：[✓](https://github.com/itsmattei/KEN) ・ リポジトリ内被引用：0  
+  微調整済み行列の行ごとの値の分布をカーネル密度推定で捉え、分布に合うパラメータだけを残して他を事前学習値へ戻すことで、7モデルで最低25%のパラメータを実質的に削りながら分類性能を保ち、残した分だけを保存できるようにした汎用枝刈り手法。
+
 - **2024-02 · [Compass: A Decentralized Scheduler for Latency-Sensitive ML Workflows](2024-2402.17652-compass-a-decentralized-scheduler-for-latency-sensitive-ml-workflows.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   モデル配置を織り込むタスク配置とGPUキャッシュ管理を統合した完全分散型スケジューラで、混在する機械学習ワークフローの平均遅延をHEFTの18.0秒から2.5秒へ下げ、キャッシュヒット率99パーセントを出す。
@@ -1593,12 +1597,12 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   深層学習の演算を高速なGPUカーネルにするには、数式を記述するだけでは足りない。入力配列のどの部分をまとめて読み出し、何回再利用し、どのスレッドに配り、いつ共有メモリへ移すかによって性能が大きく変わる。既存のcuBLASやcuDNNが対象とする標準演算なら高性能な実装を利用できるが、新しい行列演算や不規則な参照を伴う演算では、そのまま使えない。
 
 - **2019-10 · [Structured Pruning of Large Language Models](2019-1910.04732-structured-pruning-of-large-language-models.md)**  
-  実装：[✓](https://github.com/asappresearch/flop) ・ リポジトリ内被引用：63  
+  実装：[✓](https://github.com/asappresearch/flop) ・ リポジトリ内被引用：64  
   FLOP（Factorized Low-rank Pruning、因子化低ランク枝刈り）は、重みを個別にゼロ化する非構造的な枝刈りでは、パラメータ数を減らしても一般的な計算装置で速度が上がりにくいという問題に取り組む。
 
 ### 9年前（2017-12〜2018-11）
 
 - **2018-05 · [Online normalizer calculation for softmax](2018-1805.02867-online-normalizer-calculation-for-softmax.md)**  
-  実装：[✓](https://github.com/NVIDIA/online-softmax) ・ リポジトリ内被引用：84  
+  実装：[✓](https://github.com/NVIDIA/online-softmax) ・ リポジトリ内被引用：85  
   本論文は、数値的に安全なソフトマックスの出力を変えずに、入力配列を読み直す回数を減らす「オンライン正規化子（online normalizer）」を提案する。著者らのTesla V100での単精度実装では、ソフトマックス単体で最大約1.3倍の高速化が報告される。
 <!-- survey:auto:end -->

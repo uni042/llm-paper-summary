@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（907本）
+## 自動生成の論文一覧（909本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -3294,6 +3294,10 @@
   実装：[✓](https://github.com/HLSTransform/submission) ・ リポジトリ内被引用：0  
   Llama 2系の小規模モデルを高位合成と8ビット量子化でFPGAへ実装し、トークンあたりエネルギーをCPU比12.75分の1、GPU比8.25分の1へ下げながら、CPUの2.46倍の速度を保った省電力推論の実証。
 
+- **2024-04 · [CATP: Cross-Attention Token Pruning for Accuracy Preserved Multimodal Model Inference](2024-2404.08567-catp-cross-attention-token-pruning-for-accuracy-preserved-multimodal-mod.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  Q-Formerのクロス注意確率への投票でクエリトークンの重要度を決めてLLMデコーダへの入力を枝刈りし、既存の枝刈り基準より精度低下を抑えたマルチモーダル推論の圧縮方式。ただし速度実測はなく精度低下自体は大きい。
+
 - **2024-03 · [IM-Unpack: Training and Inference with Arbitrarily Low Precision Integers](2024-2403.07339-im-unpack-training-and-inference-with-arbitrarily-low-precision-integers.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   整数化自体は無害で低ビットへの制限だけが外れ値で壊れることを切り分け、大きな整数を行や列の桁分解で低ビット化して元の行列積と厳密に一致させ、七十億級モデルの線形層で膨張率約一・二七倍に抑えたと報告した。
@@ -3521,6 +3525,10 @@
 - **2022-11 · [DBA: Efficient Transformer With Dynamic Bilinear Low-Rank Attention](2022-2211.16368-dba-efficient-transformer-with-dynamic-bilinear-low-rank-attention.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   DBA（動的 Bilinear Low-Rank 注意機構）は、通常のTransformer注意計算における系列長nと特徴次元dの二つの大きさを同時に小さくする方式である。長さ4,096のbyte-level text分類では通常Transformerに対する相対速度6.1倍、ピークメモリ比0.09を報告する。
+
+- **2022-11 · [Zero-Shot Dynamic Quantization for Transformer Inference](2022-2211.09744-zero-shot-dynamic-quantization-for-transformer-inference.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  推論時にトークン最大値の四分位範囲から外れ値の境界を動的に決めて活性値を切り捨てることで、学習もキャリブレーションもなしにBERT系モデルの8ビット量子化の精度低下の大半を回復する方式。
 
 - **2022-10 · [QuaLA-MiniLM: a Quantized Length Adaptive MiniLM](2022-2210.17114-quala-minilm-a-quantized-length-adaptive-minilm.md)**  
   実装：[✓](https://github.com/intel/intel-extension-for-transformers/tree/main/examples/huggingface/pytorch/question-answering/dynamic) ・ リポジトリ内被引用：0  

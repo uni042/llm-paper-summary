@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（316本）
+## 自動生成の論文一覧（317本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -1241,6 +1241,10 @@
 - **2024-04 · [Softmax Attention with Constant Cost per Token](2024-2404.05843-softmax-attention-with-constant-cost-per-token.md)**  
   実装：[✓](https://github.com/glassroom/heinsen_attention) ・ リポジトリ内被引用：0  
   クエリとキーの類似度を指数の内積の対数へ変えて注意を線形化し、固定サイズの隠れ状態の更新だけでトークンあたり定数費用の注意を実現する方式。
+
+- **2024-02 · [Reusing Softmax Hardware Unit for GELU Computation in Transformers](2024-2402.10118-reusing-softmax-hardware-unit-for-gelu-computation-in-transformers.md)**  
+  実装：[✓](https://github.com/ic-lab-duth/SIMD-Softmax.git) ・ リポジトリ内被引用：0  
+  活性化関数の近似形が2要素ソフトマックスと一致することに着目し、既存のソフトマックス回路を小さく改変して活性化も並列計算できるようにすることで、別回路構成より面積6.1パーセント減と電力11.9パーセント減を精度低下なしに得た統合ハードウェアユニット。
 
 ### 4年前（2022-12〜2023-11）
 

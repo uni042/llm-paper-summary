@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "ab2440b85d64b75a5d11061742746614d1a4e574",
+  "base_commit": "70e42f3312bd46e5b605b20ddc44515d99b1dc74",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -126,6 +126,7 @@
     "2022-2209.09130-samp-a-model-inference-toolkit-of-post-training-quantization-for-text-processing-via-self-adaptive-mixed-precision.json",
     "2022-2210.17114-quala-minilm-a-quantized-length-adaptive-minilm.json",
     "2022-2211.07715-fast-distilbert-on-cpus.json",
+    "2022-2211.09744-zero-shot-dynamic-quantization-for-transformer-inference.json",
     "2022-2212.07634-gradient-based-intra-attention-pruning-on-pre-trained-language-models.json",
     "2022-51ecca33c669-dtqatten-leveraging-dynamic-token-based-quantization-for-efficient-attention-architecture.json",
     "2023-2301.10448-pre-computed-memory-or-on-the-fly-encoding-a-hybrid-approach-to-retrieval-augmentation-makes-the-most-of-your-compute.json",
@@ -171,9 +172,11 @@
     "2024-2401.10652-autochunk-automated-activation-chunk-for-memory-efficient-long-sequence-inference.json",
     "2024-2401.12961-eloquent-a-more-robust-transmission-scheme-for-llm-token-streaming.json",
     "2024-2402.00913-institutional-platform-for-secure-self-service-large-language-model-exploration.json",
+    "2024-2402.03142-less-is-ken-a-universal-and-simple-non-parametric-pruning-algorithm-for-large-language-models.json",
     "2024-2402.03480-trillion-parameter-ai-serving-infrastructure-for-scientific-discovery-a-survey-and-vision.json",
     "2024-2402.08958-towards-next-level-post-training-quantization-of-hyper-scale-transformers.json",
     "2024-2402.09773-nuteprune-efficient-progressive-pruning-with-numerous-teachers-for-large-language-models.json",
+    "2024-2402.10118-reusing-softmax-hardware-unit-for-gelu-computation-in-transformers.json",
     "2024-2402.14808-relayattention-for-efficient-large-language-model-serving-with-long-system-prompts.json",
     "2024-2402.17652-compass-a-decentralized-scheduler-for-latency-sensitive-ml-workflows.json",
     "2024-2403.02920-taylorshift-shifting-the-complexity-of-self-attention-from-squared-to-linear-and-back.json",
@@ -184,6 +187,7 @@
     "2024-2404.04708-efficient-sparse-processing-in-memory-architecture-espim-for-machine-learning-inference.json",
     "2024-2404.05843-softmax-attention-with-constant-cost-per-token.json",
     "2024-2404.06709-cqil-inference-latency-optimization-with-concurrent-computation-of-quasi-independent-layers.json",
+    "2024-2404.08567-catp-cross-attention-token-pruning-for-accuracy-preserved-multimodal-model-inference.json",
     "2024-2404.10896-from-a-lossless-1-5-1-compression-algorithm-for-llama2-7b-weights-to-variable-precision-variable-range-compressed-numeri.json",
     "2024-2404.15420-xc-cache-cross-attending-to-cached-context-for-efficient-llm-inference.json",
     "2024-2404.16158-the-feasibility-of-implementing-large-scale-transformers-on-multi-fpga-platforms.json",
@@ -58786,6 +58790,42 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2211.09744": {
+      "order": [
+        "2026-11-30T04:43:20+00:00",
+        "2022-2211.09744-zero-shot-dynamic-quantization-for-transformer-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2402.03142": {
+      "order": [
+        "2026-11-30T04:45:06+00:00",
+        "2024-2402.03142-less-is-ken-a-universal-and-simple-non-parametric-pruning-algorithm-for-large-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2402.10118": {
+      "order": [
+        "2026-11-30T04:46:49+00:00",
+        "2024-2402.10118-reusing-softmax-hardware-unit-for-gelu-computation-in-transformers.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2404.08567": {
+      "order": [
+        "2026-11-30T04:48:32+00:00",
+        "2024-2404.08567-catp-cross-attention-token-pruning-for-accuracy-preserved-multimodal-model-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -73647,6 +73687,18 @@
     "arxiv:2512.19720": [
       "papers/inference/99-other-inference-systems/2025-2512.19720-per-axis-weight-deltas-for-frequent-model-updates.md",
       "papers/inference/99-other-inference-systems/2025-2512.19720-per-axis-weight-deltas-for-frequent-model-updates.md"
+    ],
+    "arxiv:2211.09744": [
+      "papers/inference/99-other-inference-systems/2022-2211.09744-zero-shot-dynamic-quantization-for-transformer-inference.md"
+    ],
+    "arxiv:2402.03142": [
+      "papers/inference/09-kernel-runtime-compilation/2024-2402.03142-less-is-ken-a-universal-and-simple-non-parametric-pruning-algorithm-for-.md"
+    ],
+    "arxiv:2402.10118": [
+      "papers/inference/19-inference-evaluation-benchmarking/2024-2402.10118-reusing-softmax-hardware-unit-for-gelu-computation-in-transformers.md"
+    ],
+    "arxiv:2404.08567": [
+      "papers/inference/99-other-inference-systems/2024-2404.08567-catp-cross-attention-token-pruning-for-accuracy-preserved-multimodal-mod.md"
     ]
   }
 }
