@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（905本）
+## 自動生成の論文一覧（907本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -1982,6 +1982,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   単なる量子化誤差の研究ではなく、Ascendの演算子テンプレートライブラリCATLASSへ、量子化された重み配置、逆量子化、行列積を組み込み、不要な形式変換を避ける実行経路を構築する点が推論基盤上の寄与である。実測の前処理（プリフィル）では、バッチ32のFP16遅延5419msがINT8で3611msへ減少し、1.50倍の高速化となる。
 
+- **2025-12 · [Per-Axis Weight Deltas for Frequent Model Updates](2025-2512.19720-per-axis-weight-deltas-for-frequent-model-updates.md)**  
+  実装：[✓](https://github.com/kuiumdjiev/Per-Axis-Weight-Deltas-for-Frequent-Model-Updates) ・ リポジトリ内被引用：0  
+  微調整差分を符号1ビットと行・列ごとのスケールで表し、出力合わせで学習することで、保存量を約5.24分の1にしながらスカラー方式と未圧縮の両方を平均精度で上回り、切替えの読込も速くした。
+
 - **2025-12 · [Parallel Decoder Transformer: Planner-Conditioned Latent Coordination for Model-Intrinsic Parallel Generation](2025-2512.10054-parallel-decoder-transformer-planner-conditioned-latent-coordination-for.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   Parallel Decoder Transformer（PDT）は、モデル自身に三つの持続的な自己回帰生成前線を持たせる構造を提案する。重要な品質境界：本稿が確認した2026年7月18日改訂v3は、設計、実装、学習計画、評価プロトコルを記した研究であり、学習済みモデルの品質改善や実機速度向上を報告していない。
@@ -2792,6 +2796,10 @@
   実装：[✓](https://github.com/Tongyi-Zhiwen/QwenLong-CPRS) ・ リポジトリ内被引用：0  
   生成モデルの前段で、自然言語の指示に沿って長文脈から必要なトークンだけを多粒度で残す圧縮モデルにより、プリフィル費用を下げながら長文脈性能を上げる方式。
 
+- **2025-05 · [PSC: Extending Context Window of Large Language Models via Phase Shift Calibration](2025-2505.12423-psc-extending-context-window-of-large-language-models-via-phase-shift-ca.md)**  
+  実装：[✓](https://github.com/WNQzhu/PSC) ・ リポジトリ内被引用：0  
+  RoPE拡張が事前に決めた周波数と最適周波数のずれを位相ずれと捉え、ヘッド単位のブロック対角MLPで埋め込みを事前に較正する小さなモジュールを追加することで、PIやYaRNやLongRoPEをさらに改善し、64k文脈でも困惑度を下げた文脈拡張の手法。
+
 - **2025-05 · [Multilingual Brain Surgeon: Large Language Models Can be Compressed Leaving No Language Behind](2025-2404.04748-multilingual-brain-surgeon-large-language-models-can-be-compressed-leavi.md)**  
   実装：[✓](https://github.com/X-LANCE/MBS) ・ リポジトリ内被引用：0  
   Multilingual Brain Surgeon（MBS）は、LLMの重み量子化や枝刈りで使うキャリブレーションデータを英語だけから選ぶと、事前学習時に割合が小さい言語の品質が大きく悪化する問題を扱う。
@@ -3317,7 +3325,7 @@
 ### 4年前（2022-12〜2023-11）
 
 - **2023-08 · [YaRN: Efficient Context Window Extension of Large Language Models](2023-2309.00071-yarn-efficient-context-window-extension-of-large-language-models.md)**  
-  実装：[✓](https://github.com/jquesnelle/yarn) ・ リポジトリ内被引用：149  
+  実装：[✓](https://github.com/jquesnelle/yarn) ・ リポジトリ内被引用：150  
   大規模言語モデルの回転位置埋め込み（Rotary Position Embedding、RoPE）は、クエリとキーを位置に応じた角度だけ回転し、両者の内積が相対位置を反映するように設計される。128Kまでのパスキー検索では7B・13Bとも平均正答率99.4%を報告する。
 
 - **2023-10 · [Ring Attention with Blockwise Transformers for Near-Infinite Context](2023-2310.01889-ring-attention-blockwise-transformers.md)**  

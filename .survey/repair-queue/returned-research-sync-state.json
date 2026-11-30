@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "6e5064e8caa6fbf1fbb61cb340c2038c4c4a857c",
+  "base_commit": "a4ac6269fae0b7adba1bcb2bc3ea19a4fb2f925c",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -384,6 +384,7 @@
     "2025-2505.10951-subgcache-accelerating-graph-based-rag-with-subgraph-level-kv-cache.json",
     "2025-2505.11040-efficient-attention-via-pre-scoring-prioritizing-informative-keys-in-transformers.json",
     "2025-2505.12044-flashbias-fast-computation-of-attention-with-bias.json",
+    "2025-2505.12423-psc-extending-context-window-of-large-language-models-via-phase-shift-calibration.json",
     "2025-2505.14620-enhancing-learned-knowledge-in-lora-adapters-through-efficient-contrastive-decoding-on-ascend-npus.json",
     "2025-2505.15154-prolonged-reasoning-is-not-all-you-need-certainty-based-adaptive-routing-for-efficient-llm-mllm-reasoning.json",
     "2025-2505.16221-lightrouter-towards-efficient-llm-collaboration-with-minimal-overhead.json",
@@ -456,6 +457,7 @@
     "2025-2508.08289-attention-as-conditioning-what-classical-learning-theory-predicts-about-linear-transformers.json",
     "2025-2508.09173-camel-energy-aware-llm-inference-on-resource-constrained-devices.json",
     "2025-2508.09471-eggs-ptp-an-expander-graph-guided-structured-post-training-pruning-method-for-large-language-models.json",
+    "2025-2508.10370-emamba-efficient-acceleration-framework-for-mamba-models-in-edge-computing.json",
     "2025-2508.12590-energy-efficient-wireless-llm-inference-via-uncertainty-and-importance-aware-speculative-decoding.json",
     "2025-2508.15044-reward-shifted-speculative-sampling-is-an-efficient-test-time-weak-to-strong-aligner.json",
     "2025-2508.15813-scope-a-generative-approach-for-llm-prompt-compression.json",
@@ -567,12 +569,14 @@
     "2025-2512.07855-lapa-log-domain-prediction-driven-dynamic-sparsity-accelerator-for-transformer-model.json",
     "2025-2512.08365-magneton-optimizing-energy-efficiency-of-ml-systems-via-differential-energy-debugging.json",
     "2025-2512.09010-towards-lossless-ultimate-vision-token-compression-for-vlms.json",
+    "2025-2512.09304-racam-enhancing-dram-with-reuse-aware-computation-and-automated-mapping-for-ml-inference.json",
     "2025-2512.09927-token-expand-merge-training-free-token-compression-for-vision-language-action-models.json",
     "2025-2512.10922-sparseswaps-tractable-llm-pruning-mask-refinement-at-scale.json",
     "2025-2512.11135-network-and-compiler-optimizations-for-efficient-linear-algebra-kernels-in-private-transformer-inference.json",
     "2025-2512.11221-adaptive-soft-rolling-kv-freeze-with-entropy-guided-recovery-sublinear-memory-growth-for-efficient-llm-inference.json",
     "2025-2512.11411-sliced-relu-attention-quasi-linear-contextual-expressivity-via-sorting.json",
     "2025-2512.11534-hfs-holistic-query-aware-frame-selection-for-efficient-video-understanding.json",
+    "2025-2512.11851-kv-cache-recycling-to-expand-usable-context-capacity-in-low-parameter-llms.json",
     "2025-2512.12560-streamingassistant-efficient-visual-token-pruning-for-accelerating-online-video-understanding.json",
     "2025-2512.12701-efficient-vision-language-reasoning-via-adaptive-token-pruning.json",
     "2025-2512.13494-skipcat-rank-maximized-low-rank-compression-of-large-language-models-via-shared-projection-and-block-skipping.json",
@@ -584,6 +588,7 @@
     "2025-2512.16855-toggle-temporal-logic-guided-large-language-model-compression-for-edge.json",
     "2025-2512.17108-atom-efficient-on-device-video-language-pipelines-through-modular-reuse.json",
     "2025-2512.19443-d2pruner-debiased-importance-and-structural-diversity-for-mllm-token-pruning.json",
+    "2025-2512.19720-per-axis-weight-deltas-for-frequent-model-updates.json",
     "2025-2512.20184-reaching-agreement-among-reasoning-llm-agents.json",
     "2025-2512.20198-designing-spatial-architectures-for-sparse-attention-star-accelerator-via-cross-stage-tiling.json",
     "2025-2512.20276-actionflow-a-pipelined-action-acceleration-for-vision-language-models-on-edge.json",
@@ -58736,6 +58741,51 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2505.12423": {
+      "order": [
+        "2026-11-30T04:32:44+00:00",
+        "2025-2505.12423-psc-extending-context-window-of-large-language-models-via-phase-shift-calibration.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2508.10370": {
+      "order": [
+        "2026-11-30T04:34:06+00:00",
+        "2025-2508.10370-emamba-efficient-acceleration-framework-for-mamba-models-in-edge-computing.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2512.09304": {
+      "order": [
+        "2026-11-30T04:35:28+00:00",
+        "2025-2512.09304-racam-enhancing-dram-with-reuse-aware-computation-and-automated-mapping-for-ml-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2512.11851": {
+      "order": [
+        "2026-11-30T04:36:50+00:00",
+        "2025-2512.11851-kv-cache-recycling-to-expand-usable-context-capacity-in-low-parameter-llms.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2512.19720": {
+      "order": [
+        "2026-11-30T04:38:12+00:00",
+        "2025-2512.19720-per-axis-weight-deltas-for-frequent-model-updates.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -73577,6 +73627,21 @@
     "arxiv:2606.06098": [
       "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2606.06098-ir3de-a-linear-router-for-large-language-models.md",
       "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2606.06098-ir3de-a-linear-router-for-large-language-models.md"
+    ],
+    "arxiv:2505.12423": [
+      "papers/inference/99-other-inference-systems/2025-2505.12423-psc-extending-context-window-of-large-language-models-via-phase-shift-ca.md"
+    ],
+    "arxiv:2508.10370": [
+      "papers/inference/08-edge-on-device-llm-systems/2025-2508.10370-emamba-efficient-acceleration-framework-for-mamba-models-in-edge-computi.md"
+    ],
+    "arxiv:2512.09304": [
+      "papers/inference/15-inference-simulation-emulation/2025-2512.09304-racam-enhancing-dram-with-reuse-aware-computation-and-automated-mapping-.md"
+    ],
+    "arxiv:2512.11851": [
+      "papers/inference/07-kv-cache-optimization-compression/2025-2512.11851-kv-cache-recycling-to-expand-usable-context-capacity-in-low-parameter-ll.md"
+    ],
+    "arxiv:2512.19720": [
+      "papers/inference/99-other-inference-systems/2025-2512.19720-per-axis-weight-deltas-for-frequent-model-updates.md"
     ]
   }
 }

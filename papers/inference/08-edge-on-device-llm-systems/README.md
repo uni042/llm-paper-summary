@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（151本）
+## 自動生成の論文一覧（152本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -515,6 +515,10 @@
 - **2025-09 · [Context-Driven Performance Modeling for Causal Inference Operators on Neural Processing Units](2025-2509.25155-context-driven-performance-modeling-for-causal-inference-operators-on-ne.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   本論文は、長い文脈を扱う言語モデルの演算を小型端末の神経処理装置（NPU）へ移したとき、理論計算量が小さい方式ほど速いとは限らない問題を検証する。論文の表VIでは長文条件の標準因果注意が停止率96.7%、キャッシュ効率7.7%であるのに対し、Toeplitzは別の長さ条件で停止率36.4%、キャッシュ効率87.9%を示す。
+
+- **2025-08 · [eMamba: Efficient Acceleration Framework for Mamba Models in Edge Computing](2025-2508.10370-emamba-efficient-acceleration-framework-for-mamba-models-in-edge-computi.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  マンバの正規化と非線形演算をハードウェア向きの近似へ置き換え、隠れ状態だけを特別扱いする量子化とアーキテクチャ探索を組み合わせたエッジ向け加速枠組みで、エフピージーエー実機で遅延5.62分の1とスループット9.95倍を、同等の精度を保ちながら達成した。
 
 - **2025-08 · [Efficient Edge LLMs Deployment via HessianAware Quantization and CPU GPU Collaborative](2025-2508.07329-efficient-edge-llms-deployment-via-hessianaware-quantization-and-cpu-gpu.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

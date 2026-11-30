@@ -23,7 +23,7 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - [09-kernel-runtime-compilation](../09-kernel-runtime-compilation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（143本）
+## 自動生成の論文一覧（144本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/15-inference-simulation-emulation/)
 
@@ -397,6 +397,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2025-12 · [RAPID-LLM: Runtime Analysis of Parallel Infrastructure for Distributed LLM Training and Inference](2025-2512.19606-rapid-llm-runtime-analysis-of-parallel-infrastructure-for-distributed-ll.md)**  
   実装：[✓](https://github.com/nanocad-lab/Rapid-LLM) ・ リポジトリ内被引用：0  
   RAPID-LLMは、大規模言語モデル（LLM）の分散学習と推論について、モデル構造、並列化方式、GPU仕様、通信網構成を与えると実行時間を予測する基盤である。A100とH100における学習・推論124条件の実測値に対し、全体の平均絶対百分率誤差（Mean Absolute Percentage Error; MAPE）は10.0%である。
+
+- **2025-12 · [RACAM: Enhancing DRAM with Reuse-Aware Computation and Automated Mapping for ML Inference](2025-2512.09304-racam-enhancing-dram-with-reuse-aware-computation-and-automated-mapping-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  DRAM内ビットシリアル計算に局所性バッファでのビット再利用、内部ブロードキャスト、自動マッピングを加え、LLM推論のデコードを中心にGPU比で最大112倍、面積あたりでProteus比200倍超をシミュレーションで示した。
 
 - **2025-12 · [DCO: Dynamic Cache Orchestration for LLM Accelerators through Predictive Management](2025-2512.07312-dco-dynamic-cache-orchestration-for-llm-accelerators-through-predictive-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

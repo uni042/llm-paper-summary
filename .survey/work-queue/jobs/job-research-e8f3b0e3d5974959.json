@@ -35,10 +35,15 @@
   "selection_reason": "過去プロンプトのKV状態を文埋め込みで検索し新しい入力の接頭辞と一致した場合に再利用して生成を続けるKVキャッシュリサイクリングを小規模LLMで実装し、前方重なりがある条件で一貫した高速化と出力忠実度の維持を示しており、KVキャッシュ再利用による推論高速化に直接貢献する。",
   "semantic_scholar_id": "97f115dcf75fa9f310c56c1135ec4dc74bf12833",
   "source_url": "https://arxiv.org/abs/2512.11851",
-  "status": "ready",
+  "status": "superseded",
   "title": "KV Cache Recycling to Expand Usable Context Capacity in Low Parameter LLMs",
   "type": "research",
   "venue": "International journal of research and scientific innovation",
   "workflow_version": 10,
-  "year": 2025
+  "year": 2025,
+  "superseded_at": "2026-11-30T04:40:26+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/07-kv-cache-optimization-compression/2025-2512.11851-kv-cache-recycling-to-expand-usable-context-capacity-in-low-parameter-ll.md",
+  "represented_canonical_id": "arXiv:2512.11851",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }
