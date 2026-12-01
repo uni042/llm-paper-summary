@@ -1,0 +1,575 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-37239b265acd55d2-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-37239b265acd",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/icaiic68212.2026.11454167",
+    "DOI:10.23919/date56975.2023.10137196",
+    "arXiv:2401.11243",
+    "arXiv:2406.03092",
+    "arXiv:2409.04940",
+    "arXiv:2410.21262"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 6,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "19b6c247c627cd1ae6d6ccbc5630fa941b5a76f2",
+  "raw_search_result_count": 6,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 6,
+  "provider_progress": {
+    "requested_count": 6,
+    "status_counts": {
+      "allowed": 6,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-01T23:05:26.097440+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/icaiic68212.2026.11454167",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.23919/date56975.2023.10137196",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2401.11243",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2406.03092",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2409.04940",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2410.21262",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "LRP-QViT: Mixed-Precision Vision Transformer Quantization via Layer-wise Relevance Propagation",
+      "source_url": "https://arxiv.org/abs/2401.11243",
+      "year": 2024,
+      "published": "2024-01-20",
+      "venue": "arXiv.org",
+      "citation_count": 21,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Vision transformers (ViTs) have demonstrated remarkable performance across various visual tasks. However, ViT models suffer from substantial computational and memory requirements, making it challenging to deploy them on resource-constrained platforms. Quantization is a popular approach for reducing model size, but most studies mainly focus on equal bit-width quantization for the entire network, resulting in sub-optimal solutions. While there are few works on mixed precision quantization (MPQ) for ViTs, they typically rely on search space-based methods or employ mixed precision arbitrarily. In this paper, we introduce LRP-QViT, an explainability-based method for assigning mixed-precision bit allocations to different layers based on their importance during classification. Specifically, to measure the contribution score of each layer in predicting the target class, we employ the Layer-wise Relevance Propagation (LRP) method. LRP assigns local relevance at the output layer and propagates it through all layers, distributing the relevance until it reaches the input layers. These relevance scores serve as indicators for computing the layer contribution score. Additionally, we have introduced a clipped channel-wise quantization aimed at eliminating outliers from post-LayerNorm activations to alleviate severe inter-channel variations. To validate and assess our approach, we employ LRP-QViT across ViT, DeiT, and Swin transformer models on various datasets. Our experimental findings demonstrate that both our fixed-bit and mixed-bit post-training quantization methods surpass existing models in the context of 4-bit and 6-bit quantization.",
+      "identifiers": [
+        "SemanticScholar:f996d5ee3b8ad3c60510862a92fd72c6a41777e0"
+      ],
+      "semantic_scholar_id": "f996d5ee3b8ad3c60510862a92fd72c6a41777e0",
+      "canonical_id": "arXiv:2401.11243",
+      "arxiv_id": "2401.11243",
+      "doi": "10.48550/arXiv.2401.11243",
+      "authors": [
+        "Navin Ranjan",
+        "Andreas E. Savakis"
+      ],
+      "priority": 21,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 21,
+        "citation_count": 21,
+        "total": 21,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1046,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "BLAST: Block-Level Adaptive Structured Matrices for Efficient Deep Neural Network Inference",
+      "source_url": "https://arxiv.org/abs/2410.21262",
+      "year": 2024,
+      "published": "2024-10-28",
+      "venue": "Neural Information Processing Systems",
+      "citation_count": 6,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large-scale foundation models have demonstrated exceptional performance in language and vision tasks. However, the numerous dense matrix-vector operations involved in these large networks pose significant computational challenges during inference. To address these challenges, we introduce the Block-Level Adaptive STructured (BLAST) matrix, designed to learn and leverage efficient structures prevalent in the weight matrices of linear layers within deep learning models. Compared to existing structured matrices, the BLAST matrix offers substantial flexibility, as it can represent various types of structures that are either learned from data or computed from pre-existing weight matrices. We demonstrate the efficiency of using the BLAST matrix for compressing both language and vision tasks, showing that (i) for medium-sized models such as ViT and GPT-2, training with BLAST weights boosts performance while reducing complexity by 70% and 40%, respectively; and (ii) for large foundation models such as Llama-7B and DiT-XL, the BLAST matrix achieves a 2x compression while exhibiting the lowest performance degradation among all tested structured matrices. Our code is available at https://github.com/changwoolee/BLAST.",
+      "identifiers": [
+        "SemanticScholar:3c031c914241fc5f2fffd16c10569f55dec5912e"
+      ],
+      "semantic_scholar_id": "3c031c914241fc5f2fffd16c10569f55dec5912e",
+      "canonical_id": "arXiv:2410.21262",
+      "arxiv_id": "2410.21262",
+      "doi": "10.48550/arXiv.2410.21262",
+      "authors": [
+        "Changwoo Lee",
+        "S. Kwon",
+        "Qing Qu",
+        "Hun-Seok Kim"
+      ],
+      "priority": 16,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 6,
+        "citation_count": 6,
+        "total": 16,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 764,
+        "matched_prestigious_venue": "Neural Information Processing Systems"
+      }
+    },
+    {
+      "title": "RAWAtten: Reconfigurable Accelerator for Window Attention in Hierarchical Vision Transformers",
+      "source_url": "https://doi.org/10.23919/DATE56975.2023.10137196",
+      "year": 2023,
+      "published": "2023-04-01",
+      "venue": "Design, Automation and Test in Europe",
+      "citation_count": 13,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "After the success of the transformer networks on natural language processing (NLP), the application of transformers to computer vision has followed suit to deliver unprecedented performance gains on vision tasks including image recognition and object detection. The multi-head self-attention (MSA) is the key component in transformers, allowing the models to learn the amount of attention paid to each input position. In particular, hierarchical vision transformers (HVTs) utilize window-based MSA to capture the benefits of the attention mechanism at various scales for further accuracy enhancements. Despite its strong modeling capability, MSA involves complex operations that make transformers prohibitively costly for hardware deployment. Existing hardware accelerators have mainly focused on the MSA workloads in NLP applications, but HVTs involve different parameter dimensions, input sizes, and data reuse opportunities. Therefore, we design the RAWAtten architecture to target the window-based MSA workloads in HVT models. Each w-core in RAWAtten contains near-memory compute engines for linear layers, MAC arrays for intermediate matrix multiplications, and a lightweight reconfigurable softmax. The w-cores can be combined at runtime to perform hierarchical processing to accommodate varying model parameters. Compared to the baseline GPU, RAWAtten at 40nm provides 2.4x average speedup for running the window-MSA workloads in Swin transformer models while consuming only a fraction of GPU power. In addition, RAWAtten achieves 2x area efficiency compared to prior ASIC accelerator for window-MSA.",
+      "identifiers": [
+        "SemanticScholar:9206937af91ad069f21aab60c4f38e01d1c01cdd"
+      ],
+      "semantic_scholar_id": "9206937af91ad069f21aab60c4f38e01d1c01cdd",
+      "doi": "10.23919/DATE56975.2023.10137196",
+      "canonical_id": "DOI:10.23919/DATE56975.2023.10137196",
+      "authors": [
+        "Wan-Tong Li",
+        "Yan-Dong Luo",
+        "Shi-Meng Yu"
+      ],
+      "priority": 13,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 13,
+        "citation_count": 13,
+        "total": 13,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1340,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "An Analog and Digital Hybrid Attention Accelerator for Transformers with Charge-based In-memory Computing",
+      "source_url": "https://arxiv.org/abs/2409.04940",
+      "year": 2024,
+      "published": "2024-09-08",
+      "venue": "2024 IEEE European Solid-State Electronics Research Conference (ESSERC)",
+      "citation_count": 12,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The attention mechanism is a key computing kernel of Transformers, calculating pairwise correlations across the entire input sequence. The computing complexity and frequent memory access in computing self-attention put a huge burden on the system especially when the sequence length increases. This paper presents an analog and digital hybrid processor to accelerate the attention mechanism for transformers in 65 nm CMOS technology. We propose an analog computing-in-memory (CIM) core, which prunes 75% of low-score tokens on average during runtime at ultra-low power and delay. Additionally, a digital processor performs precise computations only for 25% unpruned tokens selected by the analog CIM core, preventing accuracy degradation. Measured results show peak energy efficiency of 14.8 and 1.65 TOPS/W, and peak area efficiency of 976.6 and 79.4GOPS mm2 in the analog core and the system-on-chip (SoC), respectively.",
+      "identifiers": [
+        "SemanticScholar:524ae4f389f3a032c1dc27203c4257b09ae47435"
+      ],
+      "semantic_scholar_id": "524ae4f389f3a032c1dc27203c4257b09ae47435",
+      "canonical_id": "arXiv:2409.04940",
+      "arxiv_id": "2409.04940",
+      "doi": "10.1109/ESSERC62670.2024.10719540",
+      "authors": [
+        "Ashkan Moradifirouzabadi",
+        "Divya Sri Dodla",
+        "Min-Gu Kang"
+      ],
+      "priority": 12,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 12,
+        "citation_count": 12,
+        "total": 12,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 814,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "FragRel: Exploiting Fragment-level Relations in the External Memory of Large Language Models",
+      "source_url": "https://arxiv.org/abs/2406.03092",
+      "year": 2024,
+      "published": "2024-06-05",
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "To process contexts with unlimited length using Large Language Models (LLMs), recent studies explore hierarchically managing the long text. Only several text fragments are taken from the external memory and passed into the temporary working memory, i.e., LLM's context window. However, existing approaches isolatedly handle the text fragments without considering their structural connections, thereby suffering limited capability on texts with intensive inter-relations, e.g., coherent stories and code repositories. This work attempts to resolve this by exploiting the fragment-level relations in external memory. First, we formulate the fragment-level relations and present several instantiations for different text types. Next, we introduce a relation-aware fragment assessment criteria upon previous independent fragment assessment. Finally, we present the fragment-connected Hierarchical Memory based LLM. We validate the benefits of involving these relations on long story understanding, repository-level code generation, and long-term chatting.",
+      "identifiers": [
+        "SemanticScholar:ca0df686daf086421363760eacd94d3bc79eb27b"
+      ],
+      "semantic_scholar_id": "ca0df686daf086421363760eacd94d3bc79eb27b",
+      "canonical_id": "arXiv:2406.03092",
+      "arxiv_id": "2406.03092",
+      "doi": "10.48550/arXiv.2406.03092",
+      "authors": [
+        "Xi-Hang Yue",
+        "Linchao Zhu",
+        "Yi Yang"
+      ],
+      "priority": 12,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 12,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 909,
+        "matched_prestigious_venue": "Association for Computational Linguistics"
+      }
+    },
+    {
+      "title": "Design and Verification of a Query-Aware External Memory Pipeline for Small Language Models",
+      "source_url": "https://doi.org/10.1109/ICAIIC68212.2026.11454167",
+      "year": 2026,
+      "published": "2026-02-24",
+      "venue": "Digital Signal Processing and Signal Processing Education Workshop",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "While the utilization of Small Language Models (sLMs) has recently expanded, the limited context window of approximately 2,048 tokens serves as a critical bottleneck in long-term memory tasks. Conventional truncation or simple summarization techniques lead to information loss and distortion, causing the “catastrophic forgetting” problem. This study proposes a “Query-Aware External Memory Pipeline” inspired by the human “Selective Attention” mechanism to address this issue. This methodology combines importance extraction with embedding-based filtering to dynamically retrieve only key information relevant to the query. Extensive experiments using the 2WikiMultiHopQA dataset ($\\mathrm{N} = 500$, 10 iterations) demonstrate that the proposed method achieves a Fact Recovery rate of 72.00%, a 6-fold improvement over the truncation method. Furthermore, it validates high applicability in limited-context sLM environments through a 79 % reduction in tokens and a 43 % reduction in inference time. Comparative experiments between Gemma2 and Llama2 models also confirmed the method's versatility and reliability.",
+      "identifiers": [
+        "SemanticScholar:980c55a303ad819d5ec9e70222dae550fee5a00d"
+      ],
+      "semantic_scholar_id": "980c55a303ad819d5ec9e70222dae550fee5a00d",
+      "doi": "10.1109/ICAIIC68212.2026.11454167",
+      "canonical_id": "DOI:10.1109/ICAIIC68212.2026.11454167",
+      "authors": [
+        "Seowan Kim",
+        "Sungmoon Park",
+        "Hwansuk Choi",
+        "Nam-hyun Yoo",
+        "Jin-Hong Yang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 280,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2401.11243",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2401.11243",
+        "id:SemanticScholar:f996d5ee3b8ad3c60510862a92fd72c6a41777e0",
+        "id:arXiv:2401.11243",
+        "title:lrpqvit mixedprecision vision transformer quantization via layerwise relevance propagation",
+        "url:https://arxiv.org/abs/2401.11243"
+      ],
+      "record": {
+        "title": "LRP-QViT: Mixed-Precision Vision Transformer Quantization via Layer-wise Relevance Propagation",
+        "source_url": "https://arxiv.org/abs/2401.11243",
+        "year": 2024,
+        "published": "2024-01-20",
+        "venue": "arXiv.org",
+        "citation_count": 21,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Vision transformers (ViTs) have demonstrated remarkable performance across various visual tasks. However, ViT models suffer from substantial computational and memory requirements, making it challenging to deploy them on resource-constrained platforms. Quantization is a popular approach for reducing model size, but most studies mainly focus on equal bit-width quantization for the entire network, resulting in sub-optimal solutions. While there are few works on mixed precision quantization (MPQ) for ViTs, they typically rely on search space-based methods or employ mixed precision arbitrarily. In this paper, we introduce LRP-QViT, an explainability-based method for assigning mixed-precision bit allocations to different layers based on their importance during classification. Specifically, to measure the contribution score of each layer in predicting the target class, we employ the Layer-wise Relevance Propagation (LRP) method. LRP assigns local relevance at the output layer and propagates it through all layers, distributing the relevance until it reaches the input layers. These relevance scores serve as indicators for computing the layer contribution score. Additionally, we have introduced a clipped channel-wise quantization aimed at eliminating outliers from post-LayerNorm activations to alleviate severe inter-channel variations. To validate and assess our approach, we employ LRP-QViT across ViT, DeiT, and Swin transformer models on various datasets. Our experimental findings demonstrate that both our fixed-bit and mixed-bit post-training quantization methods surpass existing models in the context of 4-bit and 6-bit quantization.",
+        "identifiers": [
+          "SemanticScholar:f996d5ee3b8ad3c60510862a92fd72c6a41777e0"
+        ],
+        "semantic_scholar_id": "f996d5ee3b8ad3c60510862a92fd72c6a41777e0",
+        "canonical_id": "arXiv:2401.11243",
+        "arxiv_id": "2401.11243",
+        "doi": "10.48550/arXiv.2401.11243",
+        "authors": [
+          "Navin Ranjan",
+          "Andreas E. Savakis"
+        ],
+        "priority": 21,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 21,
+          "citation_count": 21,
+          "total": 21,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 1046,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2410.21262",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2410.21262",
+        "id:SemanticScholar:3c031c914241fc5f2fffd16c10569f55dec5912e",
+        "id:arXiv:2410.21262",
+        "title:blast blocklevel adaptive structured matrices for efficient deep neural network inference",
+        "url:https://arxiv.org/abs/2410.21262"
+      ],
+      "record": {
+        "title": "BLAST: Block-Level Adaptive Structured Matrices for Efficient Deep Neural Network Inference",
+        "source_url": "https://arxiv.org/abs/2410.21262",
+        "year": 2024,
+        "published": "2024-10-28",
+        "venue": "Neural Information Processing Systems",
+        "citation_count": 6,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large-scale foundation models have demonstrated exceptional performance in language and vision tasks. However, the numerous dense matrix-vector operations involved in these large networks pose significant computational challenges during inference. To address these challenges, we introduce the Block-Level Adaptive STructured (BLAST) matrix, designed to learn and leverage efficient structures prevalent in the weight matrices of linear layers within deep learning models. Compared to existing structured matrices, the BLAST matrix offers substantial flexibility, as it can represent various types of structures that are either learned from data or computed from pre-existing weight matrices. We demonstrate the efficiency of using the BLAST matrix for compressing both language and vision tasks, showing that (i) for medium-sized models such as ViT and GPT-2, training with BLAST weights boosts performance while reducing complexity by 70% and 40%, respectively; and (ii) for large foundation models such as Llama-7B and DiT-XL, the BLAST matrix achieves a 2x compression while exhibiting the lowest performance degradation among all tested structured matrices. Our code is available at https://github.com/changwoolee/BLAST.",
+        "identifiers": [
+          "SemanticScholar:3c031c914241fc5f2fffd16c10569f55dec5912e"
+        ],
+        "semantic_scholar_id": "3c031c914241fc5f2fffd16c10569f55dec5912e",
+        "canonical_id": "arXiv:2410.21262",
+        "arxiv_id": "2410.21262",
+        "doi": "10.48550/arXiv.2410.21262",
+        "authors": [
+          "Changwoo Lee",
+          "S. Kwon",
+          "Qing Qu",
+          "Hun-Seok Kim"
+        ],
+        "priority": 16,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 10,
+          "citations": 6,
+          "citation_count": 6,
+          "total": 16,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 764,
+          "matched_prestigious_venue": "Neural Information Processing Systems"
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.23919/date56975.2023.10137196",
+      "identity_tokens": [
+        "id:DOI:10.23919/date56975.2023.10137196",
+        "id:SemanticScholar:9206937af91ad069f21aab60c4f38e01d1c01cdd",
+        "title:rawatten reconfigurable accelerator for window attention in hierarchical vision transformers",
+        "url:https://doi.org/10.23919/DATE56975.2023.10137196"
+      ],
+      "record": {
+        "title": "RAWAtten: Reconfigurable Accelerator for Window Attention in Hierarchical Vision Transformers",
+        "source_url": "https://doi.org/10.23919/DATE56975.2023.10137196",
+        "year": 2023,
+        "published": "2023-04-01",
+        "venue": "Design, Automation and Test in Europe",
+        "citation_count": 13,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "After the success of the transformer networks on natural language processing (NLP), the application of transformers to computer vision has followed suit to deliver unprecedented performance gains on vision tasks including image recognition and object detection. The multi-head self-attention (MSA) is the key component in transformers, allowing the models to learn the amount of attention paid to each input position. In particular, hierarchical vision transformers (HVTs) utilize window-based MSA to capture the benefits of the attention mechanism at various scales for further accuracy enhancements. Despite its strong modeling capability, MSA involves complex operations that make transformers prohibitively costly for hardware deployment. Existing hardware accelerators have mainly focused on the MSA workloads in NLP applications, but HVTs involve different parameter dimensions, input sizes, and data reuse opportunities. Therefore, we design the RAWAtten architecture to target the window-based MSA workloads in HVT models. Each w-core in RAWAtten contains near-memory compute engines for linear layers, MAC arrays for intermediate matrix multiplications, and a lightweight reconfigurable softmax. The w-cores can be combined at runtime to perform hierarchical processing to accommodate varying model parameters. Compared to the baseline GPU, RAWAtten at 40nm provides 2.4x average speedup for running the window-MSA workloads in Swin transformer models while consuming only a fraction of GPU power. In addition, RAWAtten achieves 2x area efficiency compared to prior ASIC accelerator for window-MSA.",
+        "identifiers": [
+          "SemanticScholar:9206937af91ad069f21aab60c4f38e01d1c01cdd"
+        ],
+        "semantic_scholar_id": "9206937af91ad069f21aab60c4f38e01d1c01cdd",
+        "doi": "10.23919/DATE56975.2023.10137196",
+        "canonical_id": "DOI:10.23919/DATE56975.2023.10137196",
+        "authors": [
+          "Wan-Tong Li",
+          "Yan-Dong Luo",
+          "Shi-Meng Yu"
+        ],
+        "priority": 13,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 13,
+          "citation_count": 13,
+          "total": 13,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 1340,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2409.04940",
+      "identity_tokens": [
+        "id:DOI:10.1109/esserc62670.2024.10719540",
+        "id:SemanticScholar:524ae4f389f3a032c1dc27203c4257b09ae47435",
+        "id:arXiv:2409.04940",
+        "title:an analog and digital hybrid attention accelerator for transformers with chargebased inmemory computing",
+        "url:https://arxiv.org/abs/2409.04940"
+      ],
+      "record": {
+        "title": "An Analog and Digital Hybrid Attention Accelerator for Transformers with Charge-based In-memory Computing",
+        "source_url": "https://arxiv.org/abs/2409.04940",
+        "year": 2024,
+        "published": "2024-09-08",
+        "venue": "2024 IEEE European Solid-State Electronics Research Conference (ESSERC)",
+        "citation_count": 12,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "The attention mechanism is a key computing kernel of Transformers, calculating pairwise correlations across the entire input sequence. The computing complexity and frequent memory access in computing self-attention put a huge burden on the system especially when the sequence length increases. This paper presents an analog and digital hybrid processor to accelerate the attention mechanism for transformers in 65 nm CMOS technology. We propose an analog computing-in-memory (CIM) core, which prunes 75% of low-score tokens on average during runtime at ultra-low power and delay. Additionally, a digital processor performs precise computations only for 25% unpruned tokens selected by the analog CIM core, preventing accuracy degradation. Measured results show peak energy efficiency of 14.8 and 1.65 TOPS/W, and peak area efficiency of 976.6 and 79.4GOPS mm2 in the analog core and the system-on-chip (SoC), respectively.",
+        "identifiers": [
+          "SemanticScholar:524ae4f389f3a032c1dc27203c4257b09ae47435"
+        ],
+        "semantic_scholar_id": "524ae4f389f3a032c1dc27203c4257b09ae47435",
+        "canonical_id": "arXiv:2409.04940",
+        "arxiv_id": "2409.04940",
+        "doi": "10.1109/ESSERC62670.2024.10719540",
+        "authors": [
+          "Ashkan Moradifirouzabadi",
+          "Divya Sri Dodla",
+          "Min-Gu Kang"
+        ],
+        "priority": 12,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 12,
+          "citation_count": 12,
+          "total": 12,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 814,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2406.03092",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2406.03092",
+        "id:SemanticScholar:ca0df686daf086421363760eacd94d3bc79eb27b",
+        "id:arXiv:2406.03092",
+        "title:fragrel exploiting fragmentlevel relations in the external memory of large language models",
+        "url:https://arxiv.org/abs/2406.03092"
+      ],
+      "record": {
+        "title": "FragRel: Exploiting Fragment-level Relations in the External Memory of Large Language Models",
+        "source_url": "https://arxiv.org/abs/2406.03092",
+        "year": 2024,
+        "published": "2024-06-05",
+        "venue": "Annual Meeting of the Association for Computational Linguistics",
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "To process contexts with unlimited length using Large Language Models (LLMs), recent studies explore hierarchically managing the long text. Only several text fragments are taken from the external memory and passed into the temporary working memory, i.e., LLM's context window. However, existing approaches isolatedly handle the text fragments without considering their structural connections, thereby suffering limited capability on texts with intensive inter-relations, e.g., coherent stories and code repositories. This work attempts to resolve this by exploiting the fragment-level relations in external memory. First, we formulate the fragment-level relations and present several instantiations for different text types. Next, we introduce a relation-aware fragment assessment criteria upon previous independent fragment assessment. Finally, we present the fragment-connected Hierarchical Memory based LLM. We validate the benefits of involving these relations on long story understanding, repository-level code generation, and long-term chatting.",
+        "identifiers": [
+          "SemanticScholar:ca0df686daf086421363760eacd94d3bc79eb27b"
+        ],
+        "semantic_scholar_id": "ca0df686daf086421363760eacd94d3bc79eb27b",
+        "canonical_id": "arXiv:2406.03092",
+        "arxiv_id": "2406.03092",
+        "doi": "10.48550/arXiv.2406.03092",
+        "authors": [
+          "Xi-Hang Yue",
+          "Linchao Zhu",
+          "Yi Yang"
+        ],
+        "priority": 12,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 10,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 12,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 909,
+          "matched_prestigious_venue": "Association for Computational Linguistics"
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/icaiic68212.2026.11454167",
+      "identity_tokens": [
+        "id:DOI:10.1109/icaiic68212.2026.11454167",
+        "id:SemanticScholar:980c55a303ad819d5ec9e70222dae550fee5a00d",
+        "title:design and verification of a queryaware external memory pipeline for small language models",
+        "url:https://doi.org/10.1109/ICAIIC68212.2026.11454167"
+      ],
+      "record": {
+        "title": "Design and Verification of a Query-Aware External Memory Pipeline for Small Language Models",
+        "source_url": "https://doi.org/10.1109/ICAIIC68212.2026.11454167",
+        "year": 2026,
+        "published": "2026-02-24",
+        "venue": "Digital Signal Processing and Signal Processing Education Workshop",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "While the utilization of Small Language Models (sLMs) has recently expanded, the limited context window of approximately 2,048 tokens serves as a critical bottleneck in long-term memory tasks. Conventional truncation or simple summarization techniques lead to information loss and distortion, causing the “catastrophic forgetting” problem. This study proposes a “Query-Aware External Memory Pipeline” inspired by the human “Selective Attention” mechanism to address this issue. This methodology combines importance extraction with embedding-based filtering to dynamically retrieve only key information relevant to the query. Extensive experiments using the 2WikiMultiHopQA dataset ($\\mathrm{N} = 500$, 10 iterations) demonstrate that the proposed method achieves a Fact Recovery rate of 72.00%, a 6-fold improvement over the truncation method. Furthermore, it validates high applicability in limited-context sLM environments through a 79 % reduction in tokens and a 43 % reduction in inference time. Comparative experiments between Gemma2 and Llama2 models also confirmed the method's versatility and reliability.",
+        "identifiers": [
+          "SemanticScholar:980c55a303ad819d5ec9e70222dae550fee5a00d"
+        ],
+        "semantic_scholar_id": "980c55a303ad819d5ec9e70222dae550fee5a00d",
+        "doi": "10.1109/ICAIIC68212.2026.11454167",
+        "canonical_id": "DOI:10.1109/ICAIIC68212.2026.11454167",
+        "authors": [
+          "Seowan Kim",
+          "Sungmoon Park",
+          "Hwansuk Choi",
+          "Nam-hyun Yoo",
+          "Jin-Hong Yang"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 280,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:0bf2ee902fbacd84612281cad2ac48b9d2e09f0156c1210186407f66ca032fb9",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

@@ -1,0 +1,412 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-b647673c870b9c98-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-b647673c870b",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2211.04515",
+    "arXiv:2512.21884",
+    "arXiv:2606.02836",
+    "arXiv:2611.04222"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 4,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "19b6c247c627cd1ae6d6ccbc5630fa941b5a76f2",
+  "raw_search_result_count": 4,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 4,
+  "provider_progress": {
+    "requested_count": 4,
+    "status_counts": {
+      "allowed": 4,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-01T23:05:32.642470+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2211.04515",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2512.21884",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2606.02836",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.04222",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "GC-MoE: Overlapping Expert-Parallel Token Dispatch with FP8/FP4 Grouped GEMM via CUDA Green Contexts",
+      "source_url": "https://arxiv.org/abs/2611.04222",
+      "year": 2026,
+      "published": "2026-11-03",
+      "venue": null,
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Under expert parallelism, mixture-of-experts (MoE) layers pay all-to-all token dispatch, grouped GEMMs, and a combine step in every layer. In decode each rank holds only 1-256 tokens: dispatch latency and weight traffic dominate while tensor-core utilization is inherently low. In fused operators such as DeepGEMM's Mega MoE, dispatch and computation overlap only by sharing every SM: dispatch warps compete with TMA/MMA and epilogue warps for registers, shared memory, and issue slots; every phase shares one CTA resource budget, synchronization spans the whole SM array, and every replay ends with a workspace-clean pass and a cross-rank barrier. We present GC-MoE, an open-source FP8/FP4 MoE inference operator for NVIDIA Hopper and Blackwell GPUs that uses CUDA Green Contexts to split the device into a small communication partition and a large compute partition. Each role gets its own kernel, resource budget, and synchronization domain, so dispatch and GEMM tune independently. A three-node CUDA Graph (four on Hopper with fused shared experts) launches the dispatch and grouped-GEMM kernels as concurrent roots; a token-ring handshake starts computation on the first filled ring blocks, and double-buffered receive counters remove the trailing cross-rank barrier between replays. The compute partition runs operand-swapped tcgen05 block-scaled MMA on Blackwell and register-A WGMMA with in-register FP4 decoding on Hopper, with fused SwiGLU, requantization, and optional shared experts. On 8 H20 GPUs GC-MoE accelerates DeepSeek-V4.1-Flash decode by 1.188x on average on both the routed and shared-expert suites (peaks 1.296x and 1.353x); on 8 B300 GPUs it accelerates GLM-5.2 and DeepSeek-V4.1-Flash by 1.106x (1.123x with fused shared experts, peak 1.209x), beating Mega MoE at all 54 measured points at matched accuracy. GC-MoE reserves only 20 of 148 SMs on B300 for dispatch.",
+      "identifiers": [
+        "SemanticScholar:1e4397e54e5d9dcb0c51d7e44658c61305d027fe"
+      ],
+      "semantic_scholar_id": "1e4397e54e5d9dcb0c51d7e44658c61305d027fe",
+      "canonical_id": "arXiv:2611.04222",
+      "arxiv_id": "2611.04222",
+      "authors": [
+        "Yong Li",
+        "Kan Liu",
+        "Tao Lan"
+      ],
+      "priority": 102,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 102,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 28,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Quantpipe: Applying Adaptive Post-Training Quantization For Distributed Transformer Pipelines In Dynamic Edge Environments",
+      "source_url": "https://arxiv.org/abs/2211.04515",
+      "year": 2022,
+      "published": "2022-11-08",
+      "venue": "IEEE International Conference on Acoustics, Speech, and Signal Processing",
+      "citation_count": 10,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Pipeline parallelism has achieved great success in deploying large-scale transformer models in cloud environments, but has received less attention in edge environments. Unlike in cloud scenarios with high-speed and stable network inter-connects, dynamic bandwidth in edge systems can degrade distributed pipeline performance. We address this issue with QuantPipe, a communication-efficient distributed edge system that introduces post-training quantization (PTQ) to compress the communicated tensors. QuantPipe uses adaptive PTQ to change bitwidths in response to bandwidth dynamics, maintaining transformer pipeline performance while incurring limited inference accuracy loss. We further improve the accuracy with a directed-search analytical clipping for integer quantization method (DS-ACIQ), which bridges the gap between estimated and real data distributions. Experimental results show that QuantPipe adapts to dynamic bandwidth to maintain pipeline performance while achieving a practical model accuracy using a wide range of quantization bitwidths, e.g., improving accuracy under 2-bit quantization by 15.85% on ImageNet compared to naive quantization.",
+      "identifiers": [
+        "SemanticScholar:af0258f132e37da7a44481a41942e038f84f8cbc"
+      ],
+      "semantic_scholar_id": "af0258f132e37da7a44481a41942e038f84f8cbc",
+      "canonical_id": "arXiv:2211.04515",
+      "arxiv_id": "2211.04515",
+      "doi": "10.1109/ICASSP49357.2023.10096632",
+      "authors": [
+        "Hong Wang",
+        "Connor Imes",
+        "Souvik Kundu",
+        "P. Beerel",
+        "S. Crago",
+        "John Paul Walters"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 10,
+        "citation_count": 10,
+        "total": 10,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1484,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Fast Transformer Inference on ARM-Based HMPSoCs",
+      "source_url": "https://arxiv.org/abs/2606.02836",
+      "year": 2026,
+      "published": "2026-06-01",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Transformer models have set new performance standards for machine learning (ML) tasks. However, their resource-intensive deployment on resource-constrained edge devices for cloud-free, on-chip transformer inference remains challenging. The ARM Compute Library (ARM-CL) framework provides low-latency CNN inference on ARM-based edge devices but lacks support for transformer inference. In this work, we implement several new transformer kernels in ARM-CL to support native transformer execution. Our extended ARM-CL achieves up to three times faster transformer inference compared to state-of-the-art CPU/GPU implementations on an ARM-based embedded board. Furthermore, heterogeneous multi-processor system-on-chips (HMPSoCs) powering edge devices provide both embedded CPUs and GPUs. We introduce cooperative CPU-GPU transformer inference, which executes memory-intensive operations on the CPU while utilizing the GPU for highly parallelizable, compute-intensive operations. This cooperative execution, implemented with minimal overhead, further reduces transformer inference latency by up to 15.72% compared to the best single-processor inference on ARM-CL.",
+      "identifiers": [
+        "SemanticScholar:32928c11f52157653777b0f973afcbbc2be5b08a"
+      ],
+      "semantic_scholar_id": "32928c11f52157653777b0f973afcbbc2be5b08a",
+      "canonical_id": "arXiv:2606.02836",
+      "arxiv_id": "2606.02836",
+      "doi": "10.48550/arXiv.2606.02836",
+      "authors": [
+        "Hang Xu",
+        "Yi-Xian Shen",
+        "Thanassis Giannetsos",
+        "Anuj Pathania"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 183,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Optimizing Resource Allocation for Geographically-Distributed Inference by Large Language Models",
+      "source_url": "https://arxiv.org/abs/2512.21884",
+      "year": 2025,
+      "published": "2025-11-01",
+      "venue": "Performance evaluation (Print)",
+      "citation_count": 3,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models (LLMs) have produced exceptional performance in many artificial intelligence tasks. Modern LLMs pre-trained on large datasets have demonstrated promising utility for diverse applications. However, to achieve state-of-the-art accuracy, such models often need to contain more than 50 billion parameters, which makes it expensive to work with these models due to the requirement of expensive hardware such as high-end GPUs. To expand access to LLMs, several research groups have open-sourced their pre-trained LLMs. However, the sheer size of these models makes it difficult to adopt them, even if no training is needed. Prior studies have shown that the bottleneck of running LLMs is not in the computation speed, but in the GPU memory. A 100B-parameter model will require 200 GB of GPU memory to load the model parameters at the standard half precision, and many LLMs are even larger. Providing this much GPU memory is financially challenging for many users. Recently, a model-parallel approach has been proposed to address the above challenge through resource pooling across distributed devices. This approach distributes a model to multiple devices at the granularity of transformer blocks (a.k.a. pipeline parallelism) or neurons (a.k.a. tensor parallelism) to run large models on devices with small GPUs. In particular, has shown that pipeline parallelism can be used to run LLM inference tasks on geographically distributed servers, each with only a few GB of GPU memory, at a much faster rate than local parameter offloading. This is achieved by letting each server host a subset of consecutive blocks, and each inference request is routed through a chain of servers that collectively host the entire model. In this work, we consider LLM inference over geographically distributed servers using pipeline parallelism and clientcentric communication, as illustrated in Fig. 1. Although the feasibility of such systems has been validated in, there is a lack of fundamental understanding of how to optimally manage their performance. The current solution in based on heuristics for resource allocation. It remains open how to optimize the performance of such systems, while taking into account the unique characteristics of GPUs and LLM inference tasks. This work aims to fill this gap by rigorously formulating and addressing the block placement and request routing problem, using PETALS as a concrete example.",
+      "identifiers": [
+        "SemanticScholar:c33ba90b9cb6a830968f042656a4848d02bd91b2"
+      ],
+      "semantic_scholar_id": "c33ba90b9cb6a830968f042656a4848d02bd91b2",
+      "canonical_id": "arXiv:2512.21884",
+      "arxiv_id": "2512.21884",
+      "doi": "10.1016/j.peva.2025.102527",
+      "authors": [
+        "Ting-Yang Sun",
+        "Ting He",
+        "Bo Ji",
+        "Parimal Parag"
+      ],
+      "priority": 3,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 3,
+        "citation_count": 3,
+        "total": 3,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 395,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2611.04222",
+      "identity_tokens": [
+        "id:SemanticScholar:1e4397e54e5d9dcb0c51d7e44658c61305d027fe",
+        "id:arXiv:2611.04222",
+        "title:gcmoe overlapping expertparallel token dispatch with fp8fp4 grouped gemm via cuda green contexts",
+        "url:https://arxiv.org/abs/2611.04222"
+      ],
+      "record": {
+        "title": "GC-MoE: Overlapping Expert-Parallel Token Dispatch with FP8/FP4 Grouped GEMM via CUDA Green Contexts",
+        "source_url": "https://arxiv.org/abs/2611.04222",
+        "year": 2026,
+        "published": "2026-11-03",
+        "venue": null,
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Under expert parallelism, mixture-of-experts (MoE) layers pay all-to-all token dispatch, grouped GEMMs, and a combine step in every layer. In decode each rank holds only 1-256 tokens: dispatch latency and weight traffic dominate while tensor-core utilization is inherently low. In fused operators such as DeepGEMM's Mega MoE, dispatch and computation overlap only by sharing every SM: dispatch warps compete with TMA/MMA and epilogue warps for registers, shared memory, and issue slots; every phase shares one CTA resource budget, synchronization spans the whole SM array, and every replay ends with a workspace-clean pass and a cross-rank barrier. We present GC-MoE, an open-source FP8/FP4 MoE inference operator for NVIDIA Hopper and Blackwell GPUs that uses CUDA Green Contexts to split the device into a small communication partition and a large compute partition. Each role gets its own kernel, resource budget, and synchronization domain, so dispatch and GEMM tune independently. A three-node CUDA Graph (four on Hopper with fused shared experts) launches the dispatch and grouped-GEMM kernels as concurrent roots; a token-ring handshake starts computation on the first filled ring blocks, and double-buffered receive counters remove the trailing cross-rank barrier between replays. The compute partition runs operand-swapped tcgen05 block-scaled MMA on Blackwell and register-A WGMMA with in-register FP4 decoding on Hopper, with fused SwiGLU, requantization, and optional shared experts. On 8 H20 GPUs GC-MoE accelerates DeepSeek-V4.1-Flash decode by 1.188x on average on both the routed and shared-expert suites (peaks 1.296x and 1.353x); on 8 B300 GPUs it accelerates GLM-5.2 and DeepSeek-V4.1-Flash by 1.106x (1.123x with fused shared experts, peak 1.209x), beating Mega MoE at all 54 measured points at matched accuracy. GC-MoE reserves only 20 of 148 SMs on B300 for dispatch.",
+        "identifiers": [
+          "SemanticScholar:1e4397e54e5d9dcb0c51d7e44658c61305d027fe"
+        ],
+        "semantic_scholar_id": "1e4397e54e5d9dcb0c51d7e44658c61305d027fe",
+        "canonical_id": "arXiv:2611.04222",
+        "arxiv_id": "2611.04222",
+        "authors": [
+          "Yong Li",
+          "Kan Liu",
+          "Tao Lan"
+        ],
+        "priority": 102,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 102,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 28,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2211.04515",
+      "identity_tokens": [
+        "id:DOI:10.1109/icassp49357.2023.10096632",
+        "id:SemanticScholar:af0258f132e37da7a44481a41942e038f84f8cbc",
+        "id:arXiv:2211.04515",
+        "title:quantpipe applying adaptive posttraining quantization for distributed transformer pipelines in dynamic edge environments",
+        "url:https://arxiv.org/abs/2211.04515"
+      ],
+      "record": {
+        "title": "Quantpipe: Applying Adaptive Post-Training Quantization For Distributed Transformer Pipelines In Dynamic Edge Environments",
+        "source_url": "https://arxiv.org/abs/2211.04515",
+        "year": 2022,
+        "published": "2022-11-08",
+        "venue": "IEEE International Conference on Acoustics, Speech, and Signal Processing",
+        "citation_count": 10,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Pipeline parallelism has achieved great success in deploying large-scale transformer models in cloud environments, but has received less attention in edge environments. Unlike in cloud scenarios with high-speed and stable network inter-connects, dynamic bandwidth in edge systems can degrade distributed pipeline performance. We address this issue with QuantPipe, a communication-efficient distributed edge system that introduces post-training quantization (PTQ) to compress the communicated tensors. QuantPipe uses adaptive PTQ to change bitwidths in response to bandwidth dynamics, maintaining transformer pipeline performance while incurring limited inference accuracy loss. We further improve the accuracy with a directed-search analytical clipping for integer quantization method (DS-ACIQ), which bridges the gap between estimated and real data distributions. Experimental results show that QuantPipe adapts to dynamic bandwidth to maintain pipeline performance while achieving a practical model accuracy using a wide range of quantization bitwidths, e.g., improving accuracy under 2-bit quantization by 15.85% on ImageNet compared to naive quantization.",
+        "identifiers": [
+          "SemanticScholar:af0258f132e37da7a44481a41942e038f84f8cbc"
+        ],
+        "semantic_scholar_id": "af0258f132e37da7a44481a41942e038f84f8cbc",
+        "canonical_id": "arXiv:2211.04515",
+        "arxiv_id": "2211.04515",
+        "doi": "10.1109/ICASSP49357.2023.10096632",
+        "authors": [
+          "Hong Wang",
+          "Connor Imes",
+          "Souvik Kundu",
+          "P. Beerel",
+          "S. Crago",
+          "John Paul Walters"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 10,
+          "citation_count": 10,
+          "total": 10,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 1484,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2606.02836",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2606.02836",
+        "id:SemanticScholar:32928c11f52157653777b0f973afcbbc2be5b08a",
+        "id:arXiv:2606.02836",
+        "title:fast transformer inference on armbased hmpsocs",
+        "url:https://arxiv.org/abs/2606.02836"
+      ],
+      "record": {
+        "title": "Fast Transformer Inference on ARM-Based HMPSoCs",
+        "source_url": "https://arxiv.org/abs/2606.02836",
+        "year": 2026,
+        "published": "2026-06-01",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Transformer models have set new performance standards for machine learning (ML) tasks. However, their resource-intensive deployment on resource-constrained edge devices for cloud-free, on-chip transformer inference remains challenging. The ARM Compute Library (ARM-CL) framework provides low-latency CNN inference on ARM-based edge devices but lacks support for transformer inference. In this work, we implement several new transformer kernels in ARM-CL to support native transformer execution. Our extended ARM-CL achieves up to three times faster transformer inference compared to state-of-the-art CPU/GPU implementations on an ARM-based embedded board. Furthermore, heterogeneous multi-processor system-on-chips (HMPSoCs) powering edge devices provide both embedded CPUs and GPUs. We introduce cooperative CPU-GPU transformer inference, which executes memory-intensive operations on the CPU while utilizing the GPU for highly parallelizable, compute-intensive operations. This cooperative execution, implemented with minimal overhead, further reduces transformer inference latency by up to 15.72% compared to the best single-processor inference on ARM-CL.",
+        "identifiers": [
+          "SemanticScholar:32928c11f52157653777b0f973afcbbc2be5b08a"
+        ],
+        "semantic_scholar_id": "32928c11f52157653777b0f973afcbbc2be5b08a",
+        "canonical_id": "arXiv:2606.02836",
+        "arxiv_id": "2606.02836",
+        "doi": "10.48550/arXiv.2606.02836",
+        "authors": [
+          "Hang Xu",
+          "Yi-Xian Shen",
+          "Thanassis Giannetsos",
+          "Anuj Pathania"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 183,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2512.21884",
+      "identity_tokens": [
+        "id:DOI:10.1016/j.peva.2025.102527",
+        "id:SemanticScholar:c33ba90b9cb6a830968f042656a4848d02bd91b2",
+        "id:arXiv:2512.21884",
+        "title:optimizing resource allocation for geographicallydistributed inference by large language models",
+        "url:https://arxiv.org/abs/2512.21884"
+      ],
+      "record": {
+        "title": "Optimizing Resource Allocation for Geographically-Distributed Inference by Large Language Models",
+        "source_url": "https://arxiv.org/abs/2512.21884",
+        "year": 2025,
+        "published": "2025-11-01",
+        "venue": "Performance evaluation (Print)",
+        "citation_count": 3,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large language models (LLMs) have produced exceptional performance in many artificial intelligence tasks. Modern LLMs pre-trained on large datasets have demonstrated promising utility for diverse applications. However, to achieve state-of-the-art accuracy, such models often need to contain more than 50 billion parameters, which makes it expensive to work with these models due to the requirement of expensive hardware such as high-end GPUs. To expand access to LLMs, several research groups have open-sourced their pre-trained LLMs. However, the sheer size of these models makes it difficult to adopt them, even if no training is needed. Prior studies have shown that the bottleneck of running LLMs is not in the computation speed, but in the GPU memory. A 100B-parameter model will require 200 GB of GPU memory to load the model parameters at the standard half precision, and many LLMs are even larger. Providing this much GPU memory is financially challenging for many users. Recently, a model-parallel approach has been proposed to address the above challenge through resource pooling across distributed devices. This approach distributes a model to multiple devices at the granularity of transformer blocks (a.k.a. pipeline parallelism) or neurons (a.k.a. tensor parallelism) to run large models on devices with small GPUs. In particular, has shown that pipeline parallelism can be used to run LLM inference tasks on geographically distributed servers, each with only a few GB of GPU memory, at a much faster rate than local parameter offloading. This is achieved by letting each server host a subset of consecutive blocks, and each inference request is routed through a chain of servers that collectively host the entire model. In this work, we consider LLM inference over geographically distributed servers using pipeline parallelism and clientcentric communication, as illustrated in Fig. 1. Although the feasibility of such systems has been validated in, there is a lack of fundamental understanding of how to optimally manage their performance. The current solution in based on heuristics for resource allocation. It remains open how to optimize the performance of such systems, while taking into account the unique characteristics of GPUs and LLM inference tasks. This work aims to fill this gap by rigorously formulating and addressing the block placement and request routing problem, using PETALS as a concrete example.",
+        "identifiers": [
+          "SemanticScholar:c33ba90b9cb6a830968f042656a4848d02bd91b2"
+        ],
+        "semantic_scholar_id": "c33ba90b9cb6a830968f042656a4848d02bd91b2",
+        "canonical_id": "arXiv:2512.21884",
+        "arxiv_id": "2512.21884",
+        "doi": "10.1016/j.peva.2025.102527",
+        "authors": [
+          "Ting-Yang Sun",
+          "Ting He",
+          "Bo Ji",
+          "Parimal Parag"
+        ],
+        "priority": 3,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 3,
+          "citation_count": 3,
+          "total": 3,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 395,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:1545eebd3876d6c35d3ab70cffd00c490e382c5f2940d8e6eab825caf21ef7d2",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

@@ -1,0 +1,594 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-bdc729e18ebec0b3-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-bdc729e18ebe",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/icsict62049.2024.10831003",
+    "DOI:10.1109/tpds.2024.3466913",
+    "arXiv:2512.11769",
+    "arXiv:2606.12154",
+    "arXiv:2609.27453",
+    "arXiv:2611.04715"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 6,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "19b6c247c627cd1ae6d6ccbc5630fa941b5a76f2",
+  "raw_search_result_count": 6,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 6,
+  "provider_progress": {
+    "requested_count": 6,
+    "status_counts": {
+      "allowed": 6,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-01T23:05:26.352130+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/icsict62049.2024.10831003",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1109/tpds.2024.3466913",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2512.11769",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2606.12154",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2609.27453",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.04715",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "The Brain That Goes Quiet: Serving a Large Model's Knowledge at 131 Tokens per Second on an 8 GB Laptop by Removing the Large Model from the Runtime Path",
+      "source_url": "https://arxiv.org/abs/2606.12154",
+      "year": 2026,
+      "published": "2026-06-10",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "In earlier work I showed that a 35B-class Mixture-of-Experts model can be loaded and executed on a consumer laptop with 8 GB of GPU memory. That result solved a placement problem and immediately exposed a different one: even correctly placed, the large model needed roughly four seconds to answer, because it was still being invoked at every query. This paper documents what happened when I stopped invoking it. During an offline phase, the large model reads source documents and writes verified answer entries into a structured knowledge store; at runtime, only a lightweight router, a deterministic renderer, and a 1B-class model are active. On the same 8 GB laptop, end-to-end response time fell from approximately 4,465 ms to 518 ms, effective end-to-end throughput rose from 15.7 to 131 tokens per second, and the small model's streaming decode rate held at 226-237 tokens per second with a time-to-first-token of 29-62 ms. The bottleneck is structural: three different large models (Qwen, Gemma, and GLM class) all showed the same multi-second runtime cost, and all three produced usable knowledge stores offline. On a 563-entry store built from seventeen real documents, keyword routing collapsed to 1.5% top-1 accuracy while BM25-based routing reached 92.8% (99.4% top-3), and a confidence gate raised effective top-1 to 98.0% by escalating 12.3% of queries. Exact-match fidelity of the small model ranged from 9/9 to 0/9 across envelope formats carrying identical content. A 16-case verification gate blocked all ten corrupted entries while admitting all six supported ones.",
+      "identifiers": [
+        "SemanticScholar:52bdce9b0e24fb11b1abc04387639de5f08d00dc"
+      ],
+      "semantic_scholar_id": "52bdce9b0e24fb11b1abc04387639de5f08d00dc",
+      "canonical_id": "arXiv:2606.12154",
+      "arxiv_id": "2606.12154",
+      "doi": "10.48550/arXiv.2606.12154",
+      "authors": [
+        "Myeong-Su Jo"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 174,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Implementation and Evaluation of BitNet Inference on a CGLA by Signed-Int4 Instructions",
+      "source_url": "https://arxiv.org/abs/2609.27453",
+      "year": 2026,
+      "published": "2026-09-23",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language model (LLM) inference transfers model weights and activations for every generated token, making memory traffic and its energy cost part of the decode path. BitNet b1.58 represents its low-bit weights by ternary values and uses integer activations. However, this arithmetic does not match conventional int8 or floating-point general matrix multiplication, and existing BitNet accelerators implement it in specialized datapaths. We instead map this operation to a CPU-Grounded Linear Array (CGLA), a programmable ASIC with explicit direct memory access, local memories, and reusable compiler-visible integer lanes. The mapping adds OP_SMA4 as a reusable signed-int4 multiply-accumulate instruction rather than a BitNet-only datapath. Each ternary weight occupies one signed 4-bit lane. Each int8 activation is split into two signed-int4 fragments and reconstructed by shift-and-add. Frequency scaling of the 145 MHz FPGA measurement to an 840 MHz 28 nm CGLA achieved 0.390 ns per signed-int4 product. We showed that CGLA-offloaded BitNet C++ execution measures 2.52 tokens/s.",
+      "identifiers": [
+        "SemanticScholar:5937610d02c52d4932b20fd69caeb1badc4d2325"
+      ],
+      "semantic_scholar_id": "5937610d02c52d4932b20fd69caeb1badc4d2325",
+      "canonical_id": "arXiv:2609.27453",
+      "arxiv_id": "2609.27453",
+      "doi": "10.48550/arXiv.2609.27453",
+      "authors": [
+        "Takuto Ando",
+        "Yasuhiko Nakashima"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 69,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "ZeroGR: Filtering-First Constrained Decoding for Generative Recommendation",
+      "source_url": "https://arxiv.org/abs/2611.04715",
+      "year": 2026,
+      "published": "2026-11-03",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Generative recommendation is gaining traction in production, retrieving items by generating their identifiers one token at a time. The generated sequences must identify relevant catalog items, so constrained decoding couples relevance scoring with validity filtering. Because most possible sequences are invalid, scoring before filtering wastes computation on candidates that will be discarded. Our evaluation shows that filtering first can avoid this work with negligible impact on recommendation quality. We present ZeroGR, a filtering-first constrained decoding system for generative recommendation. ZeroGR uses a step-sliced filtering index to reduce GPU memory use by tailoring data representations to each decoding step. Its execution engine adopts shared-slot execution to accelerate data exchange across stages and hybrid projection to adapt computation to workload patterns, thereby reducing execution overhead. During index refreshes, ZeroGR applies layout-guided streaming construction to speed up updates and limit serving interference. Extensive evaluation shows that ZeroGR accelerates the filtering and scoring pipeline by up to $9.9\\times$ over representative baselines while reducing GPU index memory use and accelerating index reconstruction.",
+      "identifiers": [
+        "SemanticScholar:16de6b412045196105734f9264bfd364f38fe3d0"
+      ],
+      "semantic_scholar_id": "16de6b412045196105734f9264bfd364f38fe3d0",
+      "canonical_id": "arXiv:2611.04715",
+      "arxiv_id": "2611.04715",
+      "authors": [
+        "Xiang-Rui Yang",
+        "Jia-Wei Yang",
+        "Liang Zeng",
+        "Da-Qian Ding",
+        "Zi-Qian Liu",
+        "Bing Tian",
+        "Cheng Peng",
+        "Yun-Feng Zhao",
+        "Fang-Peng Zhang",
+        "Jia-Qi Liu",
+        "Xiao Liang",
+        "Yi-Ming Qiu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 28,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "BLURR: A Boosted Low-Resource Inference for Vision-Language-Action Model",
+      "source_url": "https://arxiv.org/abs/2512.11769",
+      "year": 2025,
+      "published": "2025-12-12",
+      "venue": "The Web Conference",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Vision-Language-Action (VLA) models enable impressive zero-shot manipulation, but their inference stacks are often too heavy for responsive web demos or high-frequency robot control on commodity hardware. We present BLURR, a lightweight inference wrapper that plugs into existing VLA controllers without retraining. Instantiated on pi0, BLURR keeps the original checkpoints and observation interfaces, and accelerates control by combining an instruction-prefix KV cache, mixed-precision execution, and a single-step rollout schedule. Our demo lets attendees switch between controllers and toggle inference options in real time while watching SimplerEnv episodes. We will release the BLURR implementation and integration scripts as open source at https://github.com/JijiKing-Sam/BLURR-A-Boosted-Low-Resource-Inference-for-Vision-Language-Action-Model upon publication.",
+      "identifiers": [
+        "SemanticScholar:c4daeee72edbe5ecd48d48ba25dd7139dbfd6d8d"
+      ],
+      "semantic_scholar_id": "c4daeee72edbe5ecd48d48ba25dd7139dbfd6d8d",
+      "canonical_id": "arXiv:2512.11769",
+      "arxiv_id": "2512.11769",
+      "doi": "10.1145/3774905.3793142",
+      "authors": [
+        "Xiao-Yu Ma",
+        "Zheng-Qing Yuan",
+        "Zhe-Yuan Zhang",
+        "Kai-Wen Shi",
+        "Li-Chao Sun",
+        "Yan-Fang Ye"
+      ],
+      "priority": 4,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 4,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 354,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Efficient Schedule Construction for Distributed Execution of Large DNN Models",
+      "source_url": "https://doi.org/10.1109/TPDS.2024.3466913",
+      "year": 2024,
+      "published": "2024-12-01",
+      "venue": "IEEE Transactions on Parallel and Distributed Systems",
+      "citation_count": 3,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Increasingly complex and diverse deep neural network (DNN) models necessitate distributing the execution across multiple devices for training and inference tasks, and also require carefully planned schedules for performance. However, existing practices often rely on predefined schedules that may not fully exploit the benefits of emerging diverse model-aware operator placement strategies. Handcrafting high-efficiency schedules can be challenging due to the large and varying schedule space. This paper presents Tessel, an automated system that searches for efficient schedules for distributed DNN training and inference for diverse operator placement strategies. To reduce search costs, Tessel leverages the insight that the most efficient schedules often exhibit repetitive pattern (repetend) across different data inputs. This leads to a two-phase approach: repetend construction and schedule completion. By exploring schedules for various operator placement strategies, Tessel significantly improves both training and inference performance. Experiments with representative DNN models demonstrate that Tessel achieves up to 5.5× training performance speedup and up to 38% inference latency reduction.",
+      "identifiers": [
+        "SemanticScholar:a6cdfcd4273afd4be4d765fe7c65962e36eae63c"
+      ],
+      "semantic_scholar_id": "a6cdfcd4273afd4be4d765fe7c65962e36eae63c",
+      "doi": "10.1109/TPDS.2024.3466913",
+      "canonical_id": "DOI:10.1109/TPDS.2024.3466913",
+      "authors": [
+        "Zhiqi Lin",
+        "You-Shan Miao",
+        "Guanbin Xu",
+        "Cheng Li",
+        "Olli Saarikivi",
+        "Saeed Maleki",
+        "Fan Yang"
+      ],
+      "priority": 3,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 3,
+        "citation_count": 3,
+        "total": 3,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 730,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "SALTS: An Efficient and Flexible Self-Attention Accelerator with Long Token Support on FPGA",
+      "source_url": "https://doi.org/10.1109/ICSICT62049.2024.10831003",
+      "year": 2024,
+      "published": "2024-10-22",
+      "venue": "IEEE International Conference on Solid-State and Integrated Circuit Technology",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Transformers are trending in multiple machine-learning areas. However, as the state-of-the-art Transformer models call for a longer input token series, the performance degradation in self-attention modules becomes indispensable. In this paper, we propose SALTS, an FPGA-based hardware accelerator tailored for self-attention modules with long input tokens. We developed a highly flexible and reconfigurable hardware template for agile accelerator generation and deployment, featuring integer-only inference and long token support. Our best accelerator deployed on the Xilinx ZCU102 FPGA board reached 385.5 GOPS inference throughput and 39.08 GOPS/W energy efficiency. The energy efficiency outperforms CPU, GPU, and similar work by 81.42×, 5.99×, and 6.40×, respectively.",
+      "identifiers": [
+        "SemanticScholar:89dc518d625151d926935860b0970d1dce18d417"
+      ],
+      "semantic_scholar_id": "89dc518d625151d926935860b0970d1dce18d417",
+      "doi": "10.1109/ICSICT62049.2024.10831003",
+      "canonical_id": "DOI:10.1109/ICSICT62049.2024.10831003",
+      "authors": [
+        "Kai-Qi Chen",
+        "Xinhua Shi",
+        "Jun Han"
+      ],
+      "priority": 2,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 2,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 770,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2606.12154",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2606.12154",
+        "id:SemanticScholar:52bdce9b0e24fb11b1abc04387639de5f08d00dc",
+        "id:arXiv:2606.12154",
+        "title:the brain that goes quiet serving a large models knowledge at 131 tokens per second on an 8 gb laptop by removing the large model from the runtime path",
+        "url:https://arxiv.org/abs/2606.12154"
+      ],
+      "record": {
+        "title": "The Brain That Goes Quiet: Serving a Large Model's Knowledge at 131 Tokens per Second on an 8 GB Laptop by Removing the Large Model from the Runtime Path",
+        "source_url": "https://arxiv.org/abs/2606.12154",
+        "year": 2026,
+        "published": "2026-06-10",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "In earlier work I showed that a 35B-class Mixture-of-Experts model can be loaded and executed on a consumer laptop with 8 GB of GPU memory. That result solved a placement problem and immediately exposed a different one: even correctly placed, the large model needed roughly four seconds to answer, because it was still being invoked at every query. This paper documents what happened when I stopped invoking it. During an offline phase, the large model reads source documents and writes verified answer entries into a structured knowledge store; at runtime, only a lightweight router, a deterministic renderer, and a 1B-class model are active. On the same 8 GB laptop, end-to-end response time fell from approximately 4,465 ms to 518 ms, effective end-to-end throughput rose from 15.7 to 131 tokens per second, and the small model's streaming decode rate held at 226-237 tokens per second with a time-to-first-token of 29-62 ms. The bottleneck is structural: three different large models (Qwen, Gemma, and GLM class) all showed the same multi-second runtime cost, and all three produced usable knowledge stores offline. On a 563-entry store built from seventeen real documents, keyword routing collapsed to 1.5% top-1 accuracy while BM25-based routing reached 92.8% (99.4% top-3), and a confidence gate raised effective top-1 to 98.0% by escalating 12.3% of queries. Exact-match fidelity of the small model ranged from 9/9 to 0/9 across envelope formats carrying identical content. A 16-case verification gate blocked all ten corrupted entries while admitting all six supported ones.",
+        "identifiers": [
+          "SemanticScholar:52bdce9b0e24fb11b1abc04387639de5f08d00dc"
+        ],
+        "semantic_scholar_id": "52bdce9b0e24fb11b1abc04387639de5f08d00dc",
+        "canonical_id": "arXiv:2606.12154",
+        "arxiv_id": "2606.12154",
+        "doi": "10.48550/arXiv.2606.12154",
+        "authors": [
+          "Myeong-Su Jo"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 174,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2609.27453",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2609.27453",
+        "id:SemanticScholar:5937610d02c52d4932b20fd69caeb1badc4d2325",
+        "id:arXiv:2609.27453",
+        "title:implementation and evaluation of bitnet inference on a cgla by signedint4 instructions",
+        "url:https://arxiv.org/abs/2609.27453"
+      ],
+      "record": {
+        "title": "Implementation and Evaluation of BitNet Inference on a CGLA by Signed-Int4 Instructions",
+        "source_url": "https://arxiv.org/abs/2609.27453",
+        "year": 2026,
+        "published": "2026-09-23",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large language model (LLM) inference transfers model weights and activations for every generated token, making memory traffic and its energy cost part of the decode path. BitNet b1.58 represents its low-bit weights by ternary values and uses integer activations. However, this arithmetic does not match conventional int8 or floating-point general matrix multiplication, and existing BitNet accelerators implement it in specialized datapaths. We instead map this operation to a CPU-Grounded Linear Array (CGLA), a programmable ASIC with explicit direct memory access, local memories, and reusable compiler-visible integer lanes. The mapping adds OP_SMA4 as a reusable signed-int4 multiply-accumulate instruction rather than a BitNet-only datapath. Each ternary weight occupies one signed 4-bit lane. Each int8 activation is split into two signed-int4 fragments and reconstructed by shift-and-add. Frequency scaling of the 145 MHz FPGA measurement to an 840 MHz 28 nm CGLA achieved 0.390 ns per signed-int4 product. We showed that CGLA-offloaded BitNet C++ execution measures 2.52 tokens/s.",
+        "identifiers": [
+          "SemanticScholar:5937610d02c52d4932b20fd69caeb1badc4d2325"
+        ],
+        "semantic_scholar_id": "5937610d02c52d4932b20fd69caeb1badc4d2325",
+        "canonical_id": "arXiv:2609.27453",
+        "arxiv_id": "2609.27453",
+        "doi": "10.48550/arXiv.2609.27453",
+        "authors": [
+          "Takuto Ando",
+          "Yasuhiko Nakashima"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 69,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.04715",
+      "identity_tokens": [
+        "id:SemanticScholar:16de6b412045196105734f9264bfd364f38fe3d0",
+        "id:arXiv:2611.04715",
+        "title:zerogr filteringfirst constrained decoding for generative recommendation",
+        "url:https://arxiv.org/abs/2611.04715"
+      ],
+      "record": {
+        "title": "ZeroGR: Filtering-First Constrained Decoding for Generative Recommendation",
+        "source_url": "https://arxiv.org/abs/2611.04715",
+        "year": 2026,
+        "published": "2026-11-03",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Generative recommendation is gaining traction in production, retrieving items by generating their identifiers one token at a time. The generated sequences must identify relevant catalog items, so constrained decoding couples relevance scoring with validity filtering. Because most possible sequences are invalid, scoring before filtering wastes computation on candidates that will be discarded. Our evaluation shows that filtering first can avoid this work with negligible impact on recommendation quality. We present ZeroGR, a filtering-first constrained decoding system for generative recommendation. ZeroGR uses a step-sliced filtering index to reduce GPU memory use by tailoring data representations to each decoding step. Its execution engine adopts shared-slot execution to accelerate data exchange across stages and hybrid projection to adapt computation to workload patterns, thereby reducing execution overhead. During index refreshes, ZeroGR applies layout-guided streaming construction to speed up updates and limit serving interference. Extensive evaluation shows that ZeroGR accelerates the filtering and scoring pipeline by up to $9.9\\times$ over representative baselines while reducing GPU index memory use and accelerating index reconstruction.",
+        "identifiers": [
+          "SemanticScholar:16de6b412045196105734f9264bfd364f38fe3d0"
+        ],
+        "semantic_scholar_id": "16de6b412045196105734f9264bfd364f38fe3d0",
+        "canonical_id": "arXiv:2611.04715",
+        "arxiv_id": "2611.04715",
+        "authors": [
+          "Xiang-Rui Yang",
+          "Jia-Wei Yang",
+          "Liang Zeng",
+          "Da-Qian Ding",
+          "Zi-Qian Liu",
+          "Bing Tian",
+          "Cheng Peng",
+          "Yun-Feng Zhao",
+          "Fang-Peng Zhang",
+          "Jia-Qi Liu",
+          "Xiao Liang",
+          "Yi-Ming Qiu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 28,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2512.11769",
+      "identity_tokens": [
+        "id:DOI:10.1145/3774905.3793142",
+        "id:SemanticScholar:c4daeee72edbe5ecd48d48ba25dd7139dbfd6d8d",
+        "id:arXiv:2512.11769",
+        "title:blurr a boosted lowresource inference for visionlanguageaction model",
+        "url:https://arxiv.org/abs/2512.11769"
+      ],
+      "record": {
+        "title": "BLURR: A Boosted Low-Resource Inference for Vision-Language-Action Model",
+        "source_url": "https://arxiv.org/abs/2512.11769",
+        "year": 2025,
+        "published": "2025-12-12",
+        "venue": "The Web Conference",
+        "citation_count": 4,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Vision-Language-Action (VLA) models enable impressive zero-shot manipulation, but their inference stacks are often too heavy for responsive web demos or high-frequency robot control on commodity hardware. We present BLURR, a lightweight inference wrapper that plugs into existing VLA controllers without retraining. Instantiated on pi0, BLURR keeps the original checkpoints and observation interfaces, and accelerates control by combining an instruction-prefix KV cache, mixed-precision execution, and a single-step rollout schedule. Our demo lets attendees switch between controllers and toggle inference options in real time while watching SimplerEnv episodes. We will release the BLURR implementation and integration scripts as open source at https://github.com/JijiKing-Sam/BLURR-A-Boosted-Low-Resource-Inference-for-Vision-Language-Action-Model upon publication.",
+        "identifiers": [
+          "SemanticScholar:c4daeee72edbe5ecd48d48ba25dd7139dbfd6d8d"
+        ],
+        "semantic_scholar_id": "c4daeee72edbe5ecd48d48ba25dd7139dbfd6d8d",
+        "canonical_id": "arXiv:2512.11769",
+        "arxiv_id": "2512.11769",
+        "doi": "10.1145/3774905.3793142",
+        "authors": [
+          "Xiao-Yu Ma",
+          "Zheng-Qing Yuan",
+          "Zhe-Yuan Zhang",
+          "Kai-Wen Shi",
+          "Li-Chao Sun",
+          "Yan-Fang Ye"
+        ],
+        "priority": 4,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 4,
+          "citation_count": 4,
+          "total": 4,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 354,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/tpds.2024.3466913",
+      "identity_tokens": [
+        "id:DOI:10.1109/tpds.2024.3466913",
+        "id:SemanticScholar:a6cdfcd4273afd4be4d765fe7c65962e36eae63c",
+        "title:efficient schedule construction for distributed execution of large dnn models",
+        "url:https://doi.org/10.1109/TPDS.2024.3466913"
+      ],
+      "record": {
+        "title": "Efficient Schedule Construction for Distributed Execution of Large DNN Models",
+        "source_url": "https://doi.org/10.1109/TPDS.2024.3466913",
+        "year": 2024,
+        "published": "2024-12-01",
+        "venue": "IEEE Transactions on Parallel and Distributed Systems",
+        "citation_count": 3,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Increasingly complex and diverse deep neural network (DNN) models necessitate distributing the execution across multiple devices for training and inference tasks, and also require carefully planned schedules for performance. However, existing practices often rely on predefined schedules that may not fully exploit the benefits of emerging diverse model-aware operator placement strategies. Handcrafting high-efficiency schedules can be challenging due to the large and varying schedule space. This paper presents Tessel, an automated system that searches for efficient schedules for distributed DNN training and inference for diverse operator placement strategies. To reduce search costs, Tessel leverages the insight that the most efficient schedules often exhibit repetitive pattern (repetend) across different data inputs. This leads to a two-phase approach: repetend construction and schedule completion. By exploring schedules for various operator placement strategies, Tessel significantly improves both training and inference performance. Experiments with representative DNN models demonstrate that Tessel achieves up to 5.5× training performance speedup and up to 38% inference latency reduction.",
+        "identifiers": [
+          "SemanticScholar:a6cdfcd4273afd4be4d765fe7c65962e36eae63c"
+        ],
+        "semantic_scholar_id": "a6cdfcd4273afd4be4d765fe7c65962e36eae63c",
+        "doi": "10.1109/TPDS.2024.3466913",
+        "canonical_id": "DOI:10.1109/TPDS.2024.3466913",
+        "authors": [
+          "Zhiqi Lin",
+          "You-Shan Miao",
+          "Guanbin Xu",
+          "Cheng Li",
+          "Olli Saarikivi",
+          "Saeed Maleki",
+          "Fan Yang"
+        ],
+        "priority": 3,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 3,
+          "citation_count": 3,
+          "total": 3,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 730,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/icsict62049.2024.10831003",
+      "identity_tokens": [
+        "id:DOI:10.1109/icsict62049.2024.10831003",
+        "id:SemanticScholar:89dc518d625151d926935860b0970d1dce18d417",
+        "title:salts an efficient and flexible selfattention accelerator with long token support on fpga",
+        "url:https://doi.org/10.1109/ICSICT62049.2024.10831003"
+      ],
+      "record": {
+        "title": "SALTS: An Efficient and Flexible Self-Attention Accelerator with Long Token Support on FPGA",
+        "source_url": "https://doi.org/10.1109/ICSICT62049.2024.10831003",
+        "year": 2024,
+        "published": "2024-10-22",
+        "venue": "IEEE International Conference on Solid-State and Integrated Circuit Technology",
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Transformers are trending in multiple machine-learning areas. However, as the state-of-the-art Transformer models call for a longer input token series, the performance degradation in self-attention modules becomes indispensable. In this paper, we propose SALTS, an FPGA-based hardware accelerator tailored for self-attention modules with long input tokens. We developed a highly flexible and reconfigurable hardware template for agile accelerator generation and deployment, featuring integer-only inference and long token support. Our best accelerator deployed on the Xilinx ZCU102 FPGA board reached 385.5 GOPS inference throughput and 39.08 GOPS/W energy efficiency. The energy efficiency outperforms CPU, GPU, and similar work by 81.42×, 5.99×, and 6.40×, respectively.",
+        "identifiers": [
+          "SemanticScholar:89dc518d625151d926935860b0970d1dce18d417"
+        ],
+        "semantic_scholar_id": "89dc518d625151d926935860b0970d1dce18d417",
+        "doi": "10.1109/ICSICT62049.2024.10831003",
+        "canonical_id": "DOI:10.1109/ICSICT62049.2024.10831003",
+        "authors": [
+          "Kai-Qi Chen",
+          "Xinhua Shi",
+          "Jun Han"
+        ],
+        "priority": 2,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 2,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 770,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:9a6a5dbada82925ec48fb3d69c2d3a7d8ba0be48afb30dbaa83962125c9907ad",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

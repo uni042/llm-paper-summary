@@ -1,0 +1,509 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-13a0a4b91b6d9b88-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-13a0a4b91b6d",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2411.10285",
+    "arXiv:2610.11226",
+    "arXiv:2610.31198",
+    "arXiv:2611.04152",
+    "arXiv:2611.08713"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 5,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "19b6c247c627cd1ae6d6ccbc5630fa941b5a76f2",
+  "raw_search_result_count": 5,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 5,
+  "provider_progress": {
+    "requested_count": 5,
+    "status_counts": {
+      "allowed": 5,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-01T23:05:26.087705+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2411.10285",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2610.11226",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2610.31198",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.04152",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.08713",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Different Tasks, Different Timesteps: Temporal Task-Aware Quantization for Diffusion Language Models",
+      "source_url": "https://arxiv.org/abs/2610.31198",
+      "year": 2026,
+      "published": "2026-10-22",
+      "venue": null,
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Diffusion Language Models (DLMs) introduce unique quantization challenges due to their iterative denoising process. In this work, we reveal that quantization sensitivity is both taskand time-dependent, with different downstream tasks exhibiting distinct precision requirements across denoising steps. We further show that these patterns can be predicted without groundtruth labels or task-specific evaluation metrics. Building on these findings, we introduce T 2Quant, a task and time-aware mixedprecision quantization framework that uses a label-free sensitivity signal to optimally allocate activation precision across denoising steps under a fixed bit-width budget. Extensive experiments across three DLMs and six benchmarks demonstrate that T 2Quant consistently improves the average accuracy of existing quantization methods, achieving gains of up to 6.7 percentage points under the same budget.",
+      "identifiers": [
+        "SemanticScholar:6fdc48c470e1595be8456498732375c6f73f25a9"
+      ],
+      "semantic_scholar_id": "6fdc48c470e1595be8456498732375c6f73f25a9",
+      "canonical_id": "arXiv:2610.31198",
+      "arxiv_id": "2610.31198",
+      "authors": [
+        "Ofek Avivi",
+        "Eliron Rahimi",
+        "A. Mendelson",
+        "Chaim Baskin"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 40,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "When Lower Reconstruction Loss Hurts: Distributionally Robust Refinement for Low-Bit LLM Quantization",
+      "source_url": "https://arxiv.org/abs/2610.11226",
+      "year": 2026,
+      "published": "2026-10-08",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Weight-only post-training quantization (PTQ) relies heavily on reconstruction loss minimization to preserve model quality at low precision. We show that the weights favored by minimizing this loss need not yield better model performance on new tasks. In fact, we find that lower reconstruction loss can even degrade model performance on the same calibration data. Our analysis further shows that weights with lower reconstruction loss on calibration data can have higher loss than other weights when the distribution of input activations changes. Motivated by these observations and our analysis, we propose Distributionally Robust Quantization (DRQ), a post-hoc refinement process that minimizes worst-case reconstruction loss over a constrained set of input activation distributions. DRQ refines the integer codes representing quantized weights within the existing quantization grid, keeping quantization parameters and inference operators unchanged. Extensive experiments show that DRQ improves models quantized by six representative PTQ methods, including AWQ, GPTQ, and ParoQuant, and delivers gains across both dense and mixture-of-experts large language models. These results establish DRQ as a general post-hoc refinement framework for weight-only PTQ, achieving better downstream performance without adding inference overhead.",
+      "identifiers": [
+        "SemanticScholar:d65319166719bc019e26ba85e99df913661c5c82"
+      ],
+      "semantic_scholar_id": "d65319166719bc019e26ba85e99df913661c5c82",
+      "canonical_id": "arXiv:2610.11226",
+      "arxiv_id": "2610.11226",
+      "authors": [
+        "Yan-Long Zhao",
+        "Xiao-Yuan Cheng",
+        "Hui-Hang Liu",
+        "Bai-Hua He",
+        "Xin-Yu Zhang",
+        "H. Zhu",
+        "Wenlong Chen",
+        "Liu-Ping Zeng",
+        "Zhuo Sun"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 54,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "PACT: Certifying What Is Written in Parallel Decoding of Diffusion Language Models",
+      "source_url": "https://arxiv.org/abs/2611.04152",
+      "year": 2026,
+      "published": "2026-11-03",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Parallel decoding speeds up masked diffusion language models by writing several tokens per forward pass. Published commit rules choose these tokens by testing the predicted distributions. Under sampling the written tokens are drawn, and these tests do not see them. We find that answer quality follows the reliability of the tokens actually written. An answer's log probability splits into this reliability and the dependence within each step. We propose PACT, a training-free commit rule that draws the tokens first, certifies the set it will write and spaces the positions of each step apart. This certificate holds at every temperature, and we show that no rule with the same guarantee commits more positions. Experiments use four models of the LLaDA and Dream families and HumanEval, MBPP, GSM8K, MATH500 and IFEval benchmarks. PACT reaches the quality of published commit rules with fewer forward passes. Spacing removes positions from each step, yet it usually lowers the total cost because later steps then write more tokens. At the same speed, published decoders also write a word twice in a row far more often than PACT. These results suggest that commit rules should certify the tokens they write. Code is available at https://github.com/LiZaiyuan0619/PACT.",
+      "identifiers": [
+        "SemanticScholar:e6135f34a48e47df048bd493db109f4ca2357e6a"
+      ],
+      "semantic_scholar_id": "e6135f34a48e47df048bd493db109f4ca2357e6a",
+      "canonical_id": "arXiv:2611.04152",
+      "arxiv_id": "2611.04152",
+      "authors": [
+        "Yan-Chao Li",
+        "Yu-Su Zhang",
+        "Jia-Qing Xie",
+        "Yi Ban",
+        "Ben Gao",
+        "Zhong-Yu Huang",
+        "Tian-Fan Fu",
+        "Yu-Qiang Li"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 28,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "ResServe: Accurate and Efficient FP4 LLM Inference with Residue Compensation",
+      "source_url": "https://arxiv.org/abs/2611.08713",
+      "year": 2026,
+      "published": "2026-11-05",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Block-scaled 4-bit floating-point (FP4) quantization reduces large language model inference costs but can degrade task quality. Higher-precision computation can mitigate this loss at the expense of some of the efficiency gains from FP4 inference. Narrow matrix computations common in decoding often leave spare hardware capacity for low-cost precision recovery. ResServe combines an FP4 activation base with an FP4-quantized residue representing information lost during quantization. It uses this spare capacity to compute the residue's contribution and combines results on-chip, avoiding extra result transfers. We apply this principle to linear layers and decode attention, while selective compensation limits added work when processing input prompts. On NVIDIA B200, compensated linear kernels using the NVFP4 format improve numerical precision while retaining latency close to uncompensated execution for the evaluated operations with few rows. In the evaluated NVFP4 inference configurations, ResServe adds at most 3.4% request-latency overhead over W4A4 and reduces request latency by 22.4-53.3% relative to W4A8. Across five models, code-generation accuracy improves over same-format uncompensated inference, with mean relative gains of 15.04% for NVFP4 and 53.57% for MXFP4.",
+      "identifiers": [
+        "SemanticScholar:5ade23eb050ee761b0f923d823bcc7f250f0749c"
+      ],
+      "semantic_scholar_id": "5ade23eb050ee761b0f923d823bcc7f250f0749c",
+      "canonical_id": "arXiv:2611.08713",
+      "arxiv_id": "2611.08713",
+      "authors": [
+        "Shuo Rong",
+        "Rui-Bo Fan",
+        "Jia-Wen Wen",
+        "Xiao-Xia Chu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 26,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Systolic Arrays and Structured Pruning Co-design for Efficient Transformers in Edge Systems",
+      "source_url": "https://arxiv.org/abs/2411.10285",
+      "year": 2024,
+      "published": "2024-11-15",
+      "venue": "ACM Great Lakes Symposium on VLSI",
+      "citation_count": 8,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Efficient deployment of resource-intensive transformers on edge devices necessitates cross-stack optimization. We thus study the interrelation between structured pruning and systolic acceleration, matching the size of pruned blocks with the systolic array dimensions. In this setting, computations of pruned weight blocks can be skipped, reducing run-time and energy consumption, but potentially impacting quality of service (QoS). To evaluate the trade-offs between systolic array size and sparsity opportunities, we present a novel co-design framework that integrates algorithmic optimization, system simulation, and hardware design. Targeting speech recognition and machine translation using transformers as case study, we analyze how configuration choices across the stack affect performance metrics. Results demonstrate that structured pruning on systems featuring systolic array acceleration can effectively increase performance, while maintaining high QoS levels. Up to 44% system-wide speedups due to structured pruning and quantization were measured, with only 1.4% word error rate degradation on the standard LibriSpeech dataset.",
+      "identifiers": [
+        "SemanticScholar:6e5b2f24de0a8d4079c59829fb2ecb2fe8f8481c"
+      ],
+      "semantic_scholar_id": "6e5b2f24de0a8d4079c59829fb2ecb2fe8f8481c",
+      "canonical_id": "arXiv:2411.10285",
+      "arxiv_id": "2411.10285",
+      "doi": "10.1145/3716368.3735158",
+      "authors": [
+        "Pedro Palacios",
+        "Rafael Medina",
+        "Jean-Luc Rouas",
+        "G. Ansaloni",
+        "David Atienza"
+      ],
+      "priority": 8,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 8,
+        "citation_count": 8,
+        "total": 8,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 746,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2610.31198",
+      "identity_tokens": [
+        "id:SemanticScholar:6fdc48c470e1595be8456498732375c6f73f25a9",
+        "id:arXiv:2610.31198",
+        "title:different tasks different timesteps temporal taskaware quantization for diffusion language models",
+        "url:https://arxiv.org/abs/2610.31198"
+      ],
+      "record": {
+        "title": "Different Tasks, Different Timesteps: Temporal Task-Aware Quantization for Diffusion Language Models",
+        "source_url": "https://arxiv.org/abs/2610.31198",
+        "year": 2026,
+        "published": "2026-10-22",
+        "venue": null,
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Diffusion Language Models (DLMs) introduce unique quantization challenges due to their iterative denoising process. In this work, we reveal that quantization sensitivity is both taskand time-dependent, with different downstream tasks exhibiting distinct precision requirements across denoising steps. We further show that these patterns can be predicted without groundtruth labels or task-specific evaluation metrics. Building on these findings, we introduce T 2Quant, a task and time-aware mixedprecision quantization framework that uses a label-free sensitivity signal to optimally allocate activation precision across denoising steps under a fixed bit-width budget. Extensive experiments across three DLMs and six benchmarks demonstrate that T 2Quant consistently improves the average accuracy of existing quantization methods, achieving gains of up to 6.7 percentage points under the same budget.",
+        "identifiers": [
+          "SemanticScholar:6fdc48c470e1595be8456498732375c6f73f25a9"
+        ],
+        "semantic_scholar_id": "6fdc48c470e1595be8456498732375c6f73f25a9",
+        "canonical_id": "arXiv:2610.31198",
+        "arxiv_id": "2610.31198",
+        "authors": [
+          "Ofek Avivi",
+          "Eliron Rahimi",
+          "A. Mendelson",
+          "Chaim Baskin"
+        ],
+        "priority": 101,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 101,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 40,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2610.11226",
+      "identity_tokens": [
+        "id:SemanticScholar:d65319166719bc019e26ba85e99df913661c5c82",
+        "id:arXiv:2610.11226",
+        "title:when lower reconstruction loss hurts distributionally robust refinement for lowbit llm quantization",
+        "url:https://arxiv.org/abs/2610.11226"
+      ],
+      "record": {
+        "title": "When Lower Reconstruction Loss Hurts: Distributionally Robust Refinement for Low-Bit LLM Quantization",
+        "source_url": "https://arxiv.org/abs/2610.11226",
+        "year": 2026,
+        "published": "2026-10-08",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Weight-only post-training quantization (PTQ) relies heavily on reconstruction loss minimization to preserve model quality at low precision. We show that the weights favored by minimizing this loss need not yield better model performance on new tasks. In fact, we find that lower reconstruction loss can even degrade model performance on the same calibration data. Our analysis further shows that weights with lower reconstruction loss on calibration data can have higher loss than other weights when the distribution of input activations changes. Motivated by these observations and our analysis, we propose Distributionally Robust Quantization (DRQ), a post-hoc refinement process that minimizes worst-case reconstruction loss over a constrained set of input activation distributions. DRQ refines the integer codes representing quantized weights within the existing quantization grid, keeping quantization parameters and inference operators unchanged. Extensive experiments show that DRQ improves models quantized by six representative PTQ methods, including AWQ, GPTQ, and ParoQuant, and delivers gains across both dense and mixture-of-experts large language models. These results establish DRQ as a general post-hoc refinement framework for weight-only PTQ, achieving better downstream performance without adding inference overhead.",
+        "identifiers": [
+          "SemanticScholar:d65319166719bc019e26ba85e99df913661c5c82"
+        ],
+        "semantic_scholar_id": "d65319166719bc019e26ba85e99df913661c5c82",
+        "canonical_id": "arXiv:2610.11226",
+        "arxiv_id": "2610.11226",
+        "authors": [
+          "Yan-Long Zhao",
+          "Xiao-Yuan Cheng",
+          "Hui-Hang Liu",
+          "Bai-Hua He",
+          "Xin-Yu Zhang",
+          "H. Zhu",
+          "Wenlong Chen",
+          "Liu-Ping Zeng",
+          "Zhuo Sun"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 54,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.04152",
+      "identity_tokens": [
+        "id:SemanticScholar:e6135f34a48e47df048bd493db109f4ca2357e6a",
+        "id:arXiv:2611.04152",
+        "title:pact certifying what is written in parallel decoding of diffusion language models",
+        "url:https://arxiv.org/abs/2611.04152"
+      ],
+      "record": {
+        "title": "PACT: Certifying What Is Written in Parallel Decoding of Diffusion Language Models",
+        "source_url": "https://arxiv.org/abs/2611.04152",
+        "year": 2026,
+        "published": "2026-11-03",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Parallel decoding speeds up masked diffusion language models by writing several tokens per forward pass. Published commit rules choose these tokens by testing the predicted distributions. Under sampling the written tokens are drawn, and these tests do not see them. We find that answer quality follows the reliability of the tokens actually written. An answer's log probability splits into this reliability and the dependence within each step. We propose PACT, a training-free commit rule that draws the tokens first, certifies the set it will write and spaces the positions of each step apart. This certificate holds at every temperature, and we show that no rule with the same guarantee commits more positions. Experiments use four models of the LLaDA and Dream families and HumanEval, MBPP, GSM8K, MATH500 and IFEval benchmarks. PACT reaches the quality of published commit rules with fewer forward passes. Spacing removes positions from each step, yet it usually lowers the total cost because later steps then write more tokens. At the same speed, published decoders also write a word twice in a row far more often than PACT. These results suggest that commit rules should certify the tokens they write. Code is available at https://github.com/LiZaiyuan0619/PACT.",
+        "identifiers": [
+          "SemanticScholar:e6135f34a48e47df048bd493db109f4ca2357e6a"
+        ],
+        "semantic_scholar_id": "e6135f34a48e47df048bd493db109f4ca2357e6a",
+        "canonical_id": "arXiv:2611.04152",
+        "arxiv_id": "2611.04152",
+        "authors": [
+          "Yan-Chao Li",
+          "Yu-Su Zhang",
+          "Jia-Qing Xie",
+          "Yi Ban",
+          "Ben Gao",
+          "Zhong-Yu Huang",
+          "Tian-Fan Fu",
+          "Yu-Qiang Li"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 28,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.08713",
+      "identity_tokens": [
+        "id:SemanticScholar:5ade23eb050ee761b0f923d823bcc7f250f0749c",
+        "id:arXiv:2611.08713",
+        "title:resserve accurate and efficient fp4 llm inference with residue compensation",
+        "url:https://arxiv.org/abs/2611.08713"
+      ],
+      "record": {
+        "title": "ResServe: Accurate and Efficient FP4 LLM Inference with Residue Compensation",
+        "source_url": "https://arxiv.org/abs/2611.08713",
+        "year": 2026,
+        "published": "2026-11-05",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Block-scaled 4-bit floating-point (FP4) quantization reduces large language model inference costs but can degrade task quality. Higher-precision computation can mitigate this loss at the expense of some of the efficiency gains from FP4 inference. Narrow matrix computations common in decoding often leave spare hardware capacity for low-cost precision recovery. ResServe combines an FP4 activation base with an FP4-quantized residue representing information lost during quantization. It uses this spare capacity to compute the residue's contribution and combines results on-chip, avoiding extra result transfers. We apply this principle to linear layers and decode attention, while selective compensation limits added work when processing input prompts. On NVIDIA B200, compensated linear kernels using the NVFP4 format improve numerical precision while retaining latency close to uncompensated execution for the evaluated operations with few rows. In the evaluated NVFP4 inference configurations, ResServe adds at most 3.4% request-latency overhead over W4A4 and reduces request latency by 22.4-53.3% relative to W4A8. Across five models, code-generation accuracy improves over same-format uncompensated inference, with mean relative gains of 15.04% for NVFP4 and 53.57% for MXFP4.",
+        "identifiers": [
+          "SemanticScholar:5ade23eb050ee761b0f923d823bcc7f250f0749c"
+        ],
+        "semantic_scholar_id": "5ade23eb050ee761b0f923d823bcc7f250f0749c",
+        "canonical_id": "arXiv:2611.08713",
+        "arxiv_id": "2611.08713",
+        "authors": [
+          "Shuo Rong",
+          "Rui-Bo Fan",
+          "Jia-Wen Wen",
+          "Xiao-Xia Chu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 26,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2411.10285",
+      "identity_tokens": [
+        "id:DOI:10.1145/3716368.3735158",
+        "id:SemanticScholar:6e5b2f24de0a8d4079c59829fb2ecb2fe8f8481c",
+        "id:arXiv:2411.10285",
+        "title:systolic arrays and structured pruning codesign for efficient transformers in edge systems",
+        "url:https://arxiv.org/abs/2411.10285"
+      ],
+      "record": {
+        "title": "Systolic Arrays and Structured Pruning Co-design for Efficient Transformers in Edge Systems",
+        "source_url": "https://arxiv.org/abs/2411.10285",
+        "year": 2024,
+        "published": "2024-11-15",
+        "venue": "ACM Great Lakes Symposium on VLSI",
+        "citation_count": 8,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Efficient deployment of resource-intensive transformers on edge devices necessitates cross-stack optimization. We thus study the interrelation between structured pruning and systolic acceleration, matching the size of pruned blocks with the systolic array dimensions. In this setting, computations of pruned weight blocks can be skipped, reducing run-time and energy consumption, but potentially impacting quality of service (QoS). To evaluate the trade-offs between systolic array size and sparsity opportunities, we present a novel co-design framework that integrates algorithmic optimization, system simulation, and hardware design. Targeting speech recognition and machine translation using transformers as case study, we analyze how configuration choices across the stack affect performance metrics. Results demonstrate that structured pruning on systems featuring systolic array acceleration can effectively increase performance, while maintaining high QoS levels. Up to 44% system-wide speedups due to structured pruning and quantization were measured, with only 1.4% word error rate degradation on the standard LibriSpeech dataset.",
+        "identifiers": [
+          "SemanticScholar:6e5b2f24de0a8d4079c59829fb2ecb2fe8f8481c"
+        ],
+        "semantic_scholar_id": "6e5b2f24de0a8d4079c59829fb2ecb2fe8f8481c",
+        "canonical_id": "arXiv:2411.10285",
+        "arxiv_id": "2411.10285",
+        "doi": "10.1145/3716368.3735158",
+        "authors": [
+          "Pedro Palacios",
+          "Rafael Medina",
+          "Jean-Luc Rouas",
+          "G. Ansaloni",
+          "David Atienza"
+        ],
+        "priority": 8,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 8,
+          "citation_count": 8,
+          "total": 8,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 746,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:4a4ceab8c6efb6a7edd1506a3b3d14f29c86c3f88034310be7322d7afc0f2b99",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
