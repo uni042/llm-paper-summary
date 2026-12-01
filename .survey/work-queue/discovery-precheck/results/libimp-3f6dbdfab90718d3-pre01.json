@@ -1,0 +1,835 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-3f6dbdfab90718d3-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-3f6dbdfab907",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/icca66035.2025.11430741",
+    "DOI:10.1109/ihmsc70922.2026.00019",
+    "arXiv:2509.17072",
+    "arXiv:2511.04036",
+    "arXiv:2603.19635",
+    "arXiv:2603.27469",
+    "arXiv:2605.18807",
+    "arXiv:2610.03135",
+    "arXiv:2611.14246"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 9,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "479ac9fc28864907f6abf3a80aadb8ccd3755b46",
+  "raw_search_result_count": 9,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 9,
+  "provider_progress": {
+    "requested_count": 9,
+    "status_counts": {
+      "allowed": 9,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-01T03:47:38.619560+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/icca66035.2025.11430741",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1109/ihmsc70922.2026.00019",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2509.17072",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2511.04036",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2603.19635",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2603.27469",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2605.18807",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2610.03135",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.14246",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "KV Cache Quantization for Self-Forcing Video Generation: A 33-Method Empirical Study",
+      "source_url": "https://arxiv.org/abs/2603.27469",
+      "year": 2026,
+      "published": "2026-03-29",
+      "venue": "arXiv.org",
+      "citation_count": 3,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Self-forcing video generation extends a short-horizon video model to longer rollouts by repeatedly feeding generated content back in as context. This scaling path immediately exposes a systems bottleneck: the key-value (KV) cache grows with rollout length, so longer videos require not only better generation quality but also substantially better memory behavior. We present a comprehensive empirical study of KV-cache compression for self-forcing video generation on a Wan2.1-based Self-Forcing stack. Our study covers 33 quantization and cache-policy variants, 610 prompt-level observations, and 63 benchmark-level summaries across two evaluation settings: MovieGen for single-shot 10-second generation and StoryEval for longer narrative-style stability. We jointly evaluate peak VRAM, runtime, realized compression ratio, VBench imaging quality, BF16-referenced fidelity (SSIM, LPIPS, PSNR), and terminal drift. Three findings are robust. First, the strongest practical operating region is a FlowCache-inspired soft-prune INT4 adaptation, which reaches 5.42-5.49x compression while reducing peak VRAM from 19.28 GB to about 11.7 GB with only modest runtime overhead. Second, the highest-fidelity compressed methods, especially PRQ_INT4 and QUAROT_KV_INT4, are not the best deployment choices because they preserve quality at severe runtime or memory cost. Third, nominal compression alone is not sufficient: several methods shrink KV storage but still exceed BF16 peak VRAM because the current integration reconstructs or retains large BF16 buffers during attention and refresh stages. The result is a benchmark harness, analysis workflow, and empirical map of which KV-cache ideas are practical today and which are promising research directions for better memory integration. Code, data products, and the presentation dashboard are available at https://github.com/suraj-ranganath/kv-quant-longhorizon/.",
+      "identifiers": [
+        "SemanticScholar:175d5b3c08a01fbc3ef67d468fbadc13e4d6a2ea"
+      ],
+      "semantic_scholar_id": "175d5b3c08a01fbc3ef67d468fbadc13e4d6a2ea",
+      "canonical_id": "arXiv:2603.27469",
+      "arxiv_id": "2603.27469",
+      "doi": "10.48550/arXiv.2603.27469",
+      "authors": [
+        "Suraj Ranganath",
+        "V. Menon",
+        "Anish Patnaik"
+      ],
+      "priority": 103,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 3,
+        "citation_count": 3,
+        "total": 103,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 247,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "BEAVER: A Training-Free Hierarchical Prompt Compression Method via Structure-Aware Page Selection",
+      "source_url": "https://arxiv.org/abs/2603.19635",
+      "year": 2026,
+      "published": "2026-03-20",
+      "venue": "arXiv.org",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The exponential expansion of context windows in LLMs has unlocked capabilities for long-document understanding but introduced severe bottlenecks in inference latency and information utilization. Existing compression methods often suffer from high training costs or semantic fragmentation due to aggressive token pruning. In this paper, we propose BEAVER, a novel training-free framework that shifts compression from linear token removal to structure-aware hierarchical selection. BEAVER maximizes hardware parallelism by mapping variable-length contexts into dense page-level tensors via dual-path pooling, and preserves discourse integrity through a hybrid planner combining semantic and lexical dual-branch selection with sentence smoothing. Extensive evaluations on four long-context benchmarks demonstrate that BEAVER achieves comparable performance to state-of-the-art (SOTA) methods like LongLLMLingua. Notably, on the RULER benchmark, BEAVER maintains high fidelity in multi-needle retrieval where baselines deteriorate. Regarding efficiency, BEAVER reduces latency by 26.4x on 128k contexts, offering a scalable solution for high-throughput applications. Our code is available at https://cslikai.cn/BEAVER/.",
+      "identifiers": [
+        "SemanticScholar:3c65be4c1e17350aba5e80145df39c38a0a8b520"
+      ],
+      "semantic_scholar_id": "3c65be4c1e17350aba5e80145df39c38a0a8b520",
+      "canonical_id": "arXiv:2603.19635",
+      "arxiv_id": "2603.19635",
+      "doi": "10.48550/arXiv.2603.19635",
+      "authors": [
+        "Zheng Hu",
+        "Kai Li",
+        "Da-Peng Fu",
+        "Chang Zeng",
+        "Yue Li",
+        "Yuan-Hao Tang",
+        "Jian-Qiang Huang"
+      ],
+      "priority": 102,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 102,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 256,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Page-EntroKV: Hardware-Aligned, Entropy-Weighted KV-Cache Eviction under Grouped-Query Attention",
+      "source_url": "https://arxiv.org/abs/2610.03135",
+      "year": 2026,
+      "published": "2026-10-02",
+      "venue": null,
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Serving long-context autoregressive language models is constrained by the key-value (KV) cache. Most dynamic eviction methods score token importance per query head and choose tokens independently. This fits poorly with grouped-query attention (GQA), where several query heads share one physical KV buffer: divergent per-head selections force the serving engine to retain the union of their choices - inflating the cache by up to the group ratio r - while arithmetic mean pooling dilutes the specialized retrieval heads that carry factual recall. We introduce Page-EntroKV, a formal framework for KV-cache eviction operating at the granularity GQA serving actually allocates. Heads within each physical group are pooled by weights derived from sink-isolated collision (Renyi-2) entropy - one inner product per head, computed once at prefill with no calibration - so sink heads cannot masquerade as retrieval heads. Pooled scores are projected onto PagedAttention page frames, and eviction executes at the hardware tuple (layer, group, page). We formalize the union overhead ratio (UOR) and intra-group disagreement, prove an exact identity linking them for two-head groups alongside two-sided bounds at every group ratio, prove strict budget preservation and a finite-context needle-retention bound that arithmetic mean pooling provably violates, and give exact per-layer page accounting. On a pilot architecture (Qwen2.5-1.5B-Instruct, r=6), head-independent replay over 2,240 group measurements yields union overhead up to 4.75x at a 2% budget, while Page-EntroKV holds UOR exactly 1.000; sink isolation removes a 13x sink masquerade; needle recall is 100% versus 0% for mean pooling at a 20% budget; retained cardinality is exact for every page size; and QA and code tasks remain solvable at 20% retention.",
+      "identifiers": [
+        "SemanticScholar:bdbb62efe716d2d5ba4e9e9b3d96945cbbd319e1"
+      ],
+      "semantic_scholar_id": "bdbb62efe716d2d5ba4e9e9b3d96945cbbd319e1",
+      "canonical_id": "arXiv:2610.03135",
+      "arxiv_id": "2610.03135",
+      "authors": [
+        "S. Inbasekaran"
+      ],
+      "priority": 102,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 102,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 60,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Block-Based Double Decoders",
+      "source_url": "https://arxiv.org/abs/2605.18807",
+      "year": 2026,
+      "published": "2026-05-11",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Encoder-decoder models offer substantial inference-time savings over decoder-only models, but their pretraining objectives suffer from sparse supervision and dynamic sequence lengths, keeping them out of practice at scale. We propose block-based double decoders, a novel transformer architecture that utilizes doubly-causal block-based attention masks to train with full loss supervision and static sequence packing, combining decoder-only training efficiency with encoder-decoder inference efficiency. In scaling law experiments, block-based double decoders strongly outperform encoder-decoders and closely track decoder-only models across scales. At inference time, they cut KV-cache memory and per-token compute by at least 2/3 without sacrificing prefill caching or other existing inference optimizations available to decoder-only models.",
+      "identifiers": [
+        "SemanticScholar:3373a4b7eab1c01f7dfd81bbe18882e72b6e84c9"
+      ],
+      "semantic_scholar_id": "3373a4b7eab1c01f7dfd81bbe18882e72b6e84c9",
+      "canonical_id": "arXiv:2605.18807",
+      "arxiv_id": "2605.18807",
+      "doi": "10.48550/arXiv.2605.18807",
+      "authors": [
+        "Asher Labovich",
+        "Benjamin Bradley",
+        "Vanessa Alexander",
+        "Chaitanya Harsha"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 204,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Modal-Aware Heterogeneous KV Cache Quantization for Vision-Language Models",
+      "source_url": "https://doi.org/10.1109/IHMSC70922.2026.00019",
+      "year": 2026,
+      "published": "2026-08-01",
+      "venue": "International Conference on Intelligent Human-Machine Systems and Cybernetics",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Vision-language models (VLMs) face significant memory pressure during inference due to the growing keyvalue (KV) cache, which is dominated by visual tokens from high-resolution image inputs. Existing KV cache quantization methods treat all tokens uniformly, ignoring the fundamental statistical difference between visual tokens and text tokens in VLMs. We present MA-TurboQuant, a modality-aware heterogeneous quantization framework that generalizes uniform TurboQuant by allowing visual and textual KV entries to use different bit allocations. Our analysis shows that visual tokens exhibit higher quantization tolerance: 96% of visual tokens receive attention weights below 10-3, and their 2-bit attention-output cosine similarity is 0.9313, which is higher than 0.9099 for text tokens. Experiments on Qwen3-VL-8B with TextVQA reveal a clear allocation asymmetry: preserving textual KV precision yields larger accuracy recovery than preserving visual KV precision. The visual $\\mathbf{3 K}+\\mathbf{2 V}$ and textual $\\mathbf{4 K}+\\mathbf{4 V}$ allocation recovers approximately 58% of the exact accuracy gap between uniform $\\mathbf{3 K}+\\mathbf{2 V}$ and uniform $\\mathbf{4 K}+\\mathbf{4 V}$, while using 3.10 average KV bits compared with 4.00 bits for uniform $\\mathbf{4 K + 4 V}$.",
+      "identifiers": [
+        "SemanticScholar:6353d66535683f63972a6d2e4ecce8e6ee33d976"
+      ],
+      "semantic_scholar_id": "6353d66535683f63972a6d2e4ecce8e6ee33d976",
+      "doi": "10.1109/IHMSC70922.2026.00019",
+      "canonical_id": "DOI:10.1109/IHMSC70922.2026.00019",
+      "authors": [
+        "Jia Wei",
+        "Cheng-Yu Lin",
+        "Yong-Chuan Tang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 122,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "SinkState: On-the-Fly SVD of Recurrent States for Efficient Hybrid LLM Serving",
+      "source_url": "https://arxiv.org/abs/2611.14246",
+      "year": 2026,
+      "published": "2026-11-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Hybrid models combine softmax attention with linear attention, which compresses history into fixed-size recurrent states to balance model quality and inference efficiency. However, linear attention has not pushed this compression to its limit: we find that the queries, keys, and values of linear layers concentrate in a stable, low-dimensional subspace, a phenomenon we call the linear attention sink, so each state is effectively low-rank, with a rank that varies across states. Yet existing serving systems keep these redundant states dense, reading and rewriting them in full at every decoding step, so their memory traffic grows with the batch size and dominates the decoding cost. Thus SinkState stores each recurrent state in an adaptive low-rank form throughout inference with buffered updates and a local SVD restricted to the top subspace. SinkState further consolidates the remaining components asynchronously on the CPU. On four hybrid models with Mamba-2 and Gated DeltaNet (GDN) layers, from 4B to 120B parameters, SinkState reduces the peak memory of recurrent states by up to 2.6x (1.9x on average) and speeds up decoding by up to 1.58x (1.25x on average) over Mamba-SSM and FLA, while maintaining accuracy.",
+      "identifiers": [
+        "SemanticScholar:b1bc09abc5c684aca92a868da31e6369788e5749"
+      ],
+      "semantic_scholar_id": "b1bc09abc5c684aca92a868da31e6369788e5749",
+      "canonical_id": "arXiv:2611.14246",
+      "arxiv_id": "2611.14246",
+      "authors": [
+        "Hao-Lin Jiang",
+        "Wei Li",
+        "Zhong-Zhu Zhou",
+        "Jin-Wen Pan",
+        "Santosh Pandey",
+        "Hang Liu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 21,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "SnipSnap: A Joint Compression Format and Dataflow Co-Optimization Framework for Efficient Sparse LLM Accelerator Design",
+      "source_url": "https://arxiv.org/abs/2509.17072",
+      "year": 2025,
+      "published": "2025-09-21",
+      "venue": "Asia and South Pacific Design Automation Conference",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The growing scale of large language models (LLMs) has intensified demands on computation and memory, making efficient inference a key challenge. While sparsity can reduce these costs, existing design space exploration (DSE) frameworks often overlook compression formats, a key factor for leveraging sparsity on accelerators. This paper proposes SnipSnap, a joint compression format and dataflow co-optimization framework for efficient sparse LLM accelerator design. SnipSnap introduces: (1) a hierarchical compression format encoding to expand the design space; (2) an adaptive compression engine for selecting formats under diverse sparsity; and (3) a progressive co-search work-flow that jointly optimizes dataflow and compression formats. SnipSnap achieves 18.24% average memory energy savings via format optimization, along with $2248.3 \\times$ and $21.0 \\times$ speedups over Sparseloop and DiMO-Sparse frameworks, respectively.",
+      "identifiers": [
+        "SemanticScholar:2bbf1e0d07501f6a1826795b502ebdd6556913e1"
+      ],
+      "semantic_scholar_id": "2bbf1e0d07501f6a1826795b502ebdd6556913e1",
+      "canonical_id": "arXiv:2509.17072",
+      "arxiv_id": "2509.17072",
+      "doi": "10.1109/ASP-DAC66049.2026.11420607",
+      "authors": [
+        "Jun-Yi Wu",
+        "Chao Fang",
+        "Zhong-Feng Wang"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 436,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "PICNIC: Silicon Photonic Interconnected Chiplets with Computational Network and In-memory Computing for LLM Inference Acceleration",
+      "source_url": "https://arxiv.org/abs/2511.04036",
+      "year": 2025,
+      "published": "2025-11-06",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "This paper presents a 3D-stacked chiplets based large language model (LLM) inference accelerator, consisting of non-volatile in-memory-computing processing elements (PEs) and Inter-PE Computational Network (IPCN), interconnected via silicon photonic to effectively address the communication bottlenecks. A LLM mapping scheme was developed to optimize hardware scheduling and workload mapping. Simulation results show it achieves $3.95\\times$ speedup and $30\\times$ efficiency improvement over the Nvidia A100 before chiplet clustering and power gating scheme (CCPG). Additionally, the system achieves further scalability and efficiency improvement with the implementation of CCPG to accommodate larger models, attaining $57\\times$ efficiency improvement over Nvidia H100 at similar throughput.",
+      "identifiers": [
+        "SemanticScholar:ce4b0910bf3bdeb193448ec40b19d17a1da25257"
+      ],
+      "semantic_scholar_id": "ce4b0910bf3bdeb193448ec40b19d17a1da25257",
+      "canonical_id": "arXiv:2511.04036",
+      "arxiv_id": "2511.04036",
+      "doi": "10.48550/arXiv.2511.04036",
+      "authors": [
+        "Yue Jiet Chong",
+        "Yi-Min Wang",
+        "Zhen Wu",
+        "Xuan-Yao Fong"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 390,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Performance Optimization of LLM-Based Agentic Workloads in Kubernetes Environments: Bottlenecks, Root Causes, and Solutions",
+      "source_url": "https://doi.org/10.1109/ICCA66035.2025.11430741",
+      "year": 2025,
+      "published": "2025-12-22",
+      "venue": "International Conferences on Computing Advancements",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large Language Model-based AI agents deployed in Kubernetes containerized environments face unique performance bottlenecks that differ fundamentally from traditional applications. This paper presents a comprehensive analysis of critical bottlenecks affecting LLM agent workloads, including GPU memory constraints, container orchestration overhead, storage I/O limitations, and inter-agent communication inefficiencies. Through systematic evaluation of production deployments and optimization strategies, we identify root causes and provide actionable solutions. Our findings demonstrate that proper GPU memory management, storage optimization, and intelligent workload orchestration achieve 2-5x throughput improvements, 33x faster cold starts, and 60",
+      "identifiers": [
+        "SemanticScholar:26a91edd963b484cde873d92abad2819daf9d6e1"
+      ],
+      "semantic_scholar_id": "26a91edd963b484cde873d92abad2819daf9d6e1",
+      "doi": "10.1109/ICCA66035.2025.11430741",
+      "canonical_id": "DOI:10.1109/ICCA66035.2025.11430741",
+      "authors": [
+        "Akshay Mittal",
+        "Goutam Tadi"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 344,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2603.27469",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2603.27469",
+        "id:SemanticScholar:175d5b3c08a01fbc3ef67d468fbadc13e4d6a2ea",
+        "id:arXiv:2603.27469",
+        "title:kv cache quantization for selfforcing video generation a 33method empirical study",
+        "url:https://arxiv.org/abs/2603.27469"
+      ],
+      "record": {
+        "title": "KV Cache Quantization for Self-Forcing Video Generation: A 33-Method Empirical Study",
+        "source_url": "https://arxiv.org/abs/2603.27469",
+        "year": 2026,
+        "published": "2026-03-29",
+        "venue": "arXiv.org",
+        "citation_count": 3,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Self-forcing video generation extends a short-horizon video model to longer rollouts by repeatedly feeding generated content back in as context. This scaling path immediately exposes a systems bottleneck: the key-value (KV) cache grows with rollout length, so longer videos require not only better generation quality but also substantially better memory behavior. We present a comprehensive empirical study of KV-cache compression for self-forcing video generation on a Wan2.1-based Self-Forcing stack. Our study covers 33 quantization and cache-policy variants, 610 prompt-level observations, and 63 benchmark-level summaries across two evaluation settings: MovieGen for single-shot 10-second generation and StoryEval for longer narrative-style stability. We jointly evaluate peak VRAM, runtime, realized compression ratio, VBench imaging quality, BF16-referenced fidelity (SSIM, LPIPS, PSNR), and terminal drift. Three findings are robust. First, the strongest practical operating region is a FlowCache-inspired soft-prune INT4 adaptation, which reaches 5.42-5.49x compression while reducing peak VRAM from 19.28 GB to about 11.7 GB with only modest runtime overhead. Second, the highest-fidelity compressed methods, especially PRQ_INT4 and QUAROT_KV_INT4, are not the best deployment choices because they preserve quality at severe runtime or memory cost. Third, nominal compression alone is not sufficient: several methods shrink KV storage but still exceed BF16 peak VRAM because the current integration reconstructs or retains large BF16 buffers during attention and refresh stages. The result is a benchmark harness, analysis workflow, and empirical map of which KV-cache ideas are practical today and which are promising research directions for better memory integration. Code, data products, and the presentation dashboard are available at https://github.com/suraj-ranganath/kv-quant-longhorizon/.",
+        "identifiers": [
+          "SemanticScholar:175d5b3c08a01fbc3ef67d468fbadc13e4d6a2ea"
+        ],
+        "semantic_scholar_id": "175d5b3c08a01fbc3ef67d468fbadc13e4d6a2ea",
+        "canonical_id": "arXiv:2603.27469",
+        "arxiv_id": "2603.27469",
+        "doi": "10.48550/arXiv.2603.27469",
+        "authors": [
+          "Suraj Ranganath",
+          "V. Menon",
+          "Anish Patnaik"
+        ],
+        "priority": 103,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 3,
+          "citation_count": 3,
+          "total": 103,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 247,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2603.19635",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2603.19635",
+        "id:SemanticScholar:3c65be4c1e17350aba5e80145df39c38a0a8b520",
+        "id:arXiv:2603.19635",
+        "title:beaver a trainingfree hierarchical prompt compression method via structureaware page selection",
+        "url:https://arxiv.org/abs/2603.19635"
+      ],
+      "record": {
+        "title": "BEAVER: A Training-Free Hierarchical Prompt Compression Method via Structure-Aware Page Selection",
+        "source_url": "https://arxiv.org/abs/2603.19635",
+        "year": 2026,
+        "published": "2026-03-20",
+        "venue": "arXiv.org",
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "The exponential expansion of context windows in LLMs has unlocked capabilities for long-document understanding but introduced severe bottlenecks in inference latency and information utilization. Existing compression methods often suffer from high training costs or semantic fragmentation due to aggressive token pruning. In this paper, we propose BEAVER, a novel training-free framework that shifts compression from linear token removal to structure-aware hierarchical selection. BEAVER maximizes hardware parallelism by mapping variable-length contexts into dense page-level tensors via dual-path pooling, and preserves discourse integrity through a hybrid planner combining semantic and lexical dual-branch selection with sentence smoothing. Extensive evaluations on four long-context benchmarks demonstrate that BEAVER achieves comparable performance to state-of-the-art (SOTA) methods like LongLLMLingua. Notably, on the RULER benchmark, BEAVER maintains high fidelity in multi-needle retrieval where baselines deteriorate. Regarding efficiency, BEAVER reduces latency by 26.4x on 128k contexts, offering a scalable solution for high-throughput applications. Our code is available at https://cslikai.cn/BEAVER/.",
+        "identifiers": [
+          "SemanticScholar:3c65be4c1e17350aba5e80145df39c38a0a8b520"
+        ],
+        "semantic_scholar_id": "3c65be4c1e17350aba5e80145df39c38a0a8b520",
+        "canonical_id": "arXiv:2603.19635",
+        "arxiv_id": "2603.19635",
+        "doi": "10.48550/arXiv.2603.19635",
+        "authors": [
+          "Zheng Hu",
+          "Kai Li",
+          "Da-Peng Fu",
+          "Chang Zeng",
+          "Yue Li",
+          "Yuan-Hao Tang",
+          "Jian-Qiang Huang"
+        ],
+        "priority": 102,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 102,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 256,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2610.03135",
+      "identity_tokens": [
+        "id:SemanticScholar:bdbb62efe716d2d5ba4e9e9b3d96945cbbd319e1",
+        "id:arXiv:2610.03135",
+        "title:pageentrokv hardwarealigned entropyweighted kvcache eviction under groupedquery attention",
+        "url:https://arxiv.org/abs/2610.03135"
+      ],
+      "record": {
+        "title": "Page-EntroKV: Hardware-Aligned, Entropy-Weighted KV-Cache Eviction under Grouped-Query Attention",
+        "source_url": "https://arxiv.org/abs/2610.03135",
+        "year": 2026,
+        "published": "2026-10-02",
+        "venue": null,
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Serving long-context autoregressive language models is constrained by the key-value (KV) cache. Most dynamic eviction methods score token importance per query head and choose tokens independently. This fits poorly with grouped-query attention (GQA), where several query heads share one physical KV buffer: divergent per-head selections force the serving engine to retain the union of their choices - inflating the cache by up to the group ratio r - while arithmetic mean pooling dilutes the specialized retrieval heads that carry factual recall. We introduce Page-EntroKV, a formal framework for KV-cache eviction operating at the granularity GQA serving actually allocates. Heads within each physical group are pooled by weights derived from sink-isolated collision (Renyi-2) entropy - one inner product per head, computed once at prefill with no calibration - so sink heads cannot masquerade as retrieval heads. Pooled scores are projected onto PagedAttention page frames, and eviction executes at the hardware tuple (layer, group, page). We formalize the union overhead ratio (UOR) and intra-group disagreement, prove an exact identity linking them for two-head groups alongside two-sided bounds at every group ratio, prove strict budget preservation and a finite-context needle-retention bound that arithmetic mean pooling provably violates, and give exact per-layer page accounting. On a pilot architecture (Qwen2.5-1.5B-Instruct, r=6), head-independent replay over 2,240 group measurements yields union overhead up to 4.75x at a 2% budget, while Page-EntroKV holds UOR exactly 1.000; sink isolation removes a 13x sink masquerade; needle recall is 100% versus 0% for mean pooling at a 20% budget; retained cardinality is exact for every page size; and QA and code tasks remain solvable at 20% retention.",
+        "identifiers": [
+          "SemanticScholar:bdbb62efe716d2d5ba4e9e9b3d96945cbbd319e1"
+        ],
+        "semantic_scholar_id": "bdbb62efe716d2d5ba4e9e9b3d96945cbbd319e1",
+        "canonical_id": "arXiv:2610.03135",
+        "arxiv_id": "2610.03135",
+        "authors": [
+          "S. Inbasekaran"
+        ],
+        "priority": 102,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 102,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 60,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2605.18807",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2605.18807",
+        "id:SemanticScholar:3373a4b7eab1c01f7dfd81bbe18882e72b6e84c9",
+        "id:arXiv:2605.18807",
+        "title:blockbased double decoders",
+        "url:https://arxiv.org/abs/2605.18807"
+      ],
+      "record": {
+        "title": "Block-Based Double Decoders",
+        "source_url": "https://arxiv.org/abs/2605.18807",
+        "year": 2026,
+        "published": "2026-05-11",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Encoder-decoder models offer substantial inference-time savings over decoder-only models, but their pretraining objectives suffer from sparse supervision and dynamic sequence lengths, keeping them out of practice at scale. We propose block-based double decoders, a novel transformer architecture that utilizes doubly-causal block-based attention masks to train with full loss supervision and static sequence packing, combining decoder-only training efficiency with encoder-decoder inference efficiency. In scaling law experiments, block-based double decoders strongly outperform encoder-decoders and closely track decoder-only models across scales. At inference time, they cut KV-cache memory and per-token compute by at least 2/3 without sacrificing prefill caching or other existing inference optimizations available to decoder-only models.",
+        "identifiers": [
+          "SemanticScholar:3373a4b7eab1c01f7dfd81bbe18882e72b6e84c9"
+        ],
+        "semantic_scholar_id": "3373a4b7eab1c01f7dfd81bbe18882e72b6e84c9",
+        "canonical_id": "arXiv:2605.18807",
+        "arxiv_id": "2605.18807",
+        "doi": "10.48550/arXiv.2605.18807",
+        "authors": [
+          "Asher Labovich",
+          "Benjamin Bradley",
+          "Vanessa Alexander",
+          "Chaitanya Harsha"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 204,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/ihmsc70922.2026.00019",
+      "identity_tokens": [
+        "id:DOI:10.1109/ihmsc70922.2026.00019",
+        "id:SemanticScholar:6353d66535683f63972a6d2e4ecce8e6ee33d976",
+        "title:modalaware heterogeneous kv cache quantization for visionlanguage models",
+        "url:https://doi.org/10.1109/IHMSC70922.2026.00019"
+      ],
+      "record": {
+        "title": "Modal-Aware Heterogeneous KV Cache Quantization for Vision-Language Models",
+        "source_url": "https://doi.org/10.1109/IHMSC70922.2026.00019",
+        "year": 2026,
+        "published": "2026-08-01",
+        "venue": "International Conference on Intelligent Human-Machine Systems and Cybernetics",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Vision-language models (VLMs) face significant memory pressure during inference due to the growing keyvalue (KV) cache, which is dominated by visual tokens from high-resolution image inputs. Existing KV cache quantization methods treat all tokens uniformly, ignoring the fundamental statistical difference between visual tokens and text tokens in VLMs. We present MA-TurboQuant, a modality-aware heterogeneous quantization framework that generalizes uniform TurboQuant by allowing visual and textual KV entries to use different bit allocations. Our analysis shows that visual tokens exhibit higher quantization tolerance: 96% of visual tokens receive attention weights below 10-3, and their 2-bit attention-output cosine similarity is 0.9313, which is higher than 0.9099 for text tokens. Experiments on Qwen3-VL-8B with TextVQA reveal a clear allocation asymmetry: preserving textual KV precision yields larger accuracy recovery than preserving visual KV precision. The visual $\\mathbf{3 K}+\\mathbf{2 V}$ and textual $\\mathbf{4 K}+\\mathbf{4 V}$ allocation recovers approximately 58% of the exact accuracy gap between uniform $\\mathbf{3 K}+\\mathbf{2 V}$ and uniform $\\mathbf{4 K}+\\mathbf{4 V}$, while using 3.10 average KV bits compared with 4.00 bits for uniform $\\mathbf{4 K + 4 V}$.",
+        "identifiers": [
+          "SemanticScholar:6353d66535683f63972a6d2e4ecce8e6ee33d976"
+        ],
+        "semantic_scholar_id": "6353d66535683f63972a6d2e4ecce8e6ee33d976",
+        "doi": "10.1109/IHMSC70922.2026.00019",
+        "canonical_id": "DOI:10.1109/IHMSC70922.2026.00019",
+        "authors": [
+          "Jia Wei",
+          "Cheng-Yu Lin",
+          "Yong-Chuan Tang"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 122,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.14246",
+      "identity_tokens": [
+        "id:SemanticScholar:b1bc09abc5c684aca92a868da31e6369788e5749",
+        "id:arXiv:2611.14246",
+        "title:sinkstate onthefly svd of recurrent states for efficient hybrid llm serving",
+        "url:https://arxiv.org/abs/2611.14246"
+      ],
+      "record": {
+        "title": "SinkState: On-the-Fly SVD of Recurrent States for Efficient Hybrid LLM Serving",
+        "source_url": "https://arxiv.org/abs/2611.14246",
+        "year": 2026,
+        "published": "2026-11-10",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Hybrid models combine softmax attention with linear attention, which compresses history into fixed-size recurrent states to balance model quality and inference efficiency. However, linear attention has not pushed this compression to its limit: we find that the queries, keys, and values of linear layers concentrate in a stable, low-dimensional subspace, a phenomenon we call the linear attention sink, so each state is effectively low-rank, with a rank that varies across states. Yet existing serving systems keep these redundant states dense, reading and rewriting them in full at every decoding step, so their memory traffic grows with the batch size and dominates the decoding cost. Thus SinkState stores each recurrent state in an adaptive low-rank form throughout inference with buffered updates and a local SVD restricted to the top subspace. SinkState further consolidates the remaining components asynchronously on the CPU. On four hybrid models with Mamba-2 and Gated DeltaNet (GDN) layers, from 4B to 120B parameters, SinkState reduces the peak memory of recurrent states by up to 2.6x (1.9x on average) and speeds up decoding by up to 1.58x (1.25x on average) over Mamba-SSM and FLA, while maintaining accuracy.",
+        "identifiers": [
+          "SemanticScholar:b1bc09abc5c684aca92a868da31e6369788e5749"
+        ],
+        "semantic_scholar_id": "b1bc09abc5c684aca92a868da31e6369788e5749",
+        "canonical_id": "arXiv:2611.14246",
+        "arxiv_id": "2611.14246",
+        "authors": [
+          "Hao-Lin Jiang",
+          "Wei Li",
+          "Zhong-Zhu Zhou",
+          "Jin-Wen Pan",
+          "Santosh Pandey",
+          "Hang Liu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 21,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2509.17072",
+      "identity_tokens": [
+        "id:DOI:10.1109/asp-dac66049.2026.11420607",
+        "id:SemanticScholar:2bbf1e0d07501f6a1826795b502ebdd6556913e1",
+        "id:arXiv:2509.17072",
+        "title:snipsnap a joint compression format and dataflow cooptimization framework for efficient sparse llm accelerator design",
+        "url:https://arxiv.org/abs/2509.17072"
+      ],
+      "record": {
+        "title": "SnipSnap: A Joint Compression Format and Dataflow Co-Optimization Framework for Efficient Sparse LLM Accelerator Design",
+        "source_url": "https://arxiv.org/abs/2509.17072",
+        "year": 2025,
+        "published": "2025-09-21",
+        "venue": "Asia and South Pacific Design Automation Conference",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "The growing scale of large language models (LLMs) has intensified demands on computation and memory, making efficient inference a key challenge. While sparsity can reduce these costs, existing design space exploration (DSE) frameworks often overlook compression formats, a key factor for leveraging sparsity on accelerators. This paper proposes SnipSnap, a joint compression format and dataflow co-optimization framework for efficient sparse LLM accelerator design. SnipSnap introduces: (1) a hierarchical compression format encoding to expand the design space; (2) an adaptive compression engine for selecting formats under diverse sparsity; and (3) a progressive co-search work-flow that jointly optimizes dataflow and compression formats. SnipSnap achieves 18.24% average memory energy savings via format optimization, along with $2248.3 \\times$ and $21.0 \\times$ speedups over Sparseloop and DiMO-Sparse frameworks, respectively.",
+        "identifiers": [
+          "SemanticScholar:2bbf1e0d07501f6a1826795b502ebdd6556913e1"
+        ],
+        "semantic_scholar_id": "2bbf1e0d07501f6a1826795b502ebdd6556913e1",
+        "canonical_id": "arXiv:2509.17072",
+        "arxiv_id": "2509.17072",
+        "doi": "10.1109/ASP-DAC66049.2026.11420607",
+        "authors": [
+          "Jun-Yi Wu",
+          "Chao Fang",
+          "Zhong-Feng Wang"
+        ],
+        "priority": 1,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 1,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 436,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2511.04036",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2511.04036",
+        "id:SemanticScholar:ce4b0910bf3bdeb193448ec40b19d17a1da25257",
+        "id:arXiv:2511.04036",
+        "title:picnic silicon photonic interconnected chiplets with computational network and inmemory computing for llm inference acceleration",
+        "url:https://arxiv.org/abs/2511.04036"
+      ],
+      "record": {
+        "title": "PICNIC: Silicon Photonic Interconnected Chiplets with Computational Network and In-memory Computing for LLM Inference Acceleration",
+        "source_url": "https://arxiv.org/abs/2511.04036",
+        "year": 2025,
+        "published": "2025-11-06",
+        "venue": "arXiv.org",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "This paper presents a 3D-stacked chiplets based large language model (LLM) inference accelerator, consisting of non-volatile in-memory-computing processing elements (PEs) and Inter-PE Computational Network (IPCN), interconnected via silicon photonic to effectively address the communication bottlenecks. A LLM mapping scheme was developed to optimize hardware scheduling and workload mapping. Simulation results show it achieves $3.95\\times$ speedup and $30\\times$ efficiency improvement over the Nvidia A100 before chiplet clustering and power gating scheme (CCPG). Additionally, the system achieves further scalability and efficiency improvement with the implementation of CCPG to accommodate larger models, attaining $57\\times$ efficiency improvement over Nvidia H100 at similar throughput.",
+        "identifiers": [
+          "SemanticScholar:ce4b0910bf3bdeb193448ec40b19d17a1da25257"
+        ],
+        "semantic_scholar_id": "ce4b0910bf3bdeb193448ec40b19d17a1da25257",
+        "canonical_id": "arXiv:2511.04036",
+        "arxiv_id": "2511.04036",
+        "doi": "10.48550/arXiv.2511.04036",
+        "authors": [
+          "Yue Jiet Chong",
+          "Yi-Min Wang",
+          "Zhen Wu",
+          "Xuan-Yao Fong"
+        ],
+        "priority": 1,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 1,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 390,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/icca66035.2025.11430741",
+      "identity_tokens": [
+        "id:DOI:10.1109/icca66035.2025.11430741",
+        "id:SemanticScholar:26a91edd963b484cde873d92abad2819daf9d6e1",
+        "title:performance optimization of llmbased agentic workloads in kubernetes environments bottlenecks root causes and solutions",
+        "url:https://doi.org/10.1109/ICCA66035.2025.11430741"
+      ],
+      "record": {
+        "title": "Performance Optimization of LLM-Based Agentic Workloads in Kubernetes Environments: Bottlenecks, Root Causes, and Solutions",
+        "source_url": "https://doi.org/10.1109/ICCA66035.2025.11430741",
+        "year": 2025,
+        "published": "2025-12-22",
+        "venue": "International Conferences on Computing Advancements",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large Language Model-based AI agents deployed in Kubernetes containerized environments face unique performance bottlenecks that differ fundamentally from traditional applications. This paper presents a comprehensive analysis of critical bottlenecks affecting LLM agent workloads, including GPU memory constraints, container orchestration overhead, storage I/O limitations, and inter-agent communication inefficiencies. Through systematic evaluation of production deployments and optimization strategies, we identify root causes and provide actionable solutions. Our findings demonstrate that proper GPU memory management, storage optimization, and intelligent workload orchestration achieve 2-5x throughput improvements, 33x faster cold starts, and 60",
+        "identifiers": [
+          "SemanticScholar:26a91edd963b484cde873d92abad2819daf9d6e1"
+        ],
+        "semantic_scholar_id": "26a91edd963b484cde873d92abad2819daf9d6e1",
+        "doi": "10.1109/ICCA66035.2025.11430741",
+        "canonical_id": "DOI:10.1109/ICCA66035.2025.11430741",
+        "authors": [
+          "Akshay Mittal",
+          "Goutam Tadi"
+        ],
+        "priority": 1,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 1,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 344,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:588dfee3c92d764c0538a54b135f454e736250cc177851c93b5473186950981b",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

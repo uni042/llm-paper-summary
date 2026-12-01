@@ -1,0 +1,261 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-09ff57fcace75b60-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-09ff57fcace7",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1117/12.3061241",
+    "DOI:10.1145/3801489.3806912",
+    "arXiv:2310.09385",
+    "arXiv:2606.22968"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 4,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": false,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "479ac9fc28864907f6abf3a80aadb8ccd3755b46",
+  "raw_search_result_count": 4,
+  "retrieval_duplicate_filtered_count": 2,
+  "represented_paper_match_filtered_count": 1,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 2,
+  "provider_progress": {
+    "requested_count": 4,
+    "status_counts": {
+      "allowed": 2,
+      "filtered_by_snapshot": 2,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-01T03:47:45.106393+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1117/12.3061241",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1145/3801489.3806912",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "title:wisp waste and interferencesuppressed distributed speculative llm serving at the edge via dynamic drafting and sloaware batching"
+    },
+    {
+      "requested_id": "arXiv:2310.09385",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "represented_paper_match",
+      "matched_paper_key": "paper:title:feb94825b78e99d6e08574fc5be17ab19125723c1ac92af56e629897eff946bb",
+      "match_type": "exact_title_hash"
+    },
+    {
+      "requested_id": "arXiv:2606.22968",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "MOCAP: Wafer-Scale-Chip-Oriented Memory-Orchestrated Chunked Pipelining Framework for Prefill-Only LLM Inference",
+      "source_url": "https://arxiv.org/abs/2606.22968",
+      "year": 2026,
+      "published": "2026-06-22",
+      "venue": "Advanced Parallel Programming Technologies",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models (LLMs) are increasingly used in prefill-only workloads, where end-to-end latency is dominated by the prefill phase. For long-context prefill, communication overhead grows with sequence length and quickly becomes a bottleneck on conventional GPU systems, making wafer-scale chips (WSCs) a promising substrate due to their high communication bandwidth and large aggregate compute and memory capacity. A natural way to accelerate prefill is to partition a long input sequence into multiple chunks and execute them in a finer-grained pipeline across devices. However, directly applying this idea to long-context prefill on WSCs remains challenging. First, causal dependency across chunks causes KV cache to accumulate unevenly across pipeline stages, creating severe memory imbalance and limiting the feasible sequence length. Second, later chunks require more attention computation because each chunk depends on preceding chunks, leading to chunk-level latency imbalance. To address these challenges, we present MOCAP, a memory-orchestrated chunked pipelining framework for prefill-only LLM inference on WSCs. MOCAP introduces Memory-Balanced KV Reallocation (MBKR) to alleviate memory imbalance by redistributing KV cache across pipeline stages, thereby extending the feasible sequence length. It further incorporates Latency-Balanced Chunk Partitioning (LBCP) to balance chunk execution cost under both attention-cost growth and KV reallocation overhead, improving pipeline efficiency. Experimental results show that, compared with GPipe, MOCAP achieves 76.4\\% lower end-to-end latency and 3.24$\\times$ higher throughput on average. MOCAP also extends the maximum supported sequence length by up to 1.31$\\times$ compared with Terapipe.",
+      "identifiers": [
+        "SemanticScholar:3c23cb2049820eebae2ef8f1426621e598a2231b"
+      ],
+      "semantic_scholar_id": "3c23cb2049820eebae2ef8f1426621e598a2231b",
+      "canonical_id": "arXiv:2606.22968",
+      "arxiv_id": "2606.22968",
+      "doi": "10.48550/arXiv.2606.22968",
+      "authors": [
+        "Zichuan Wang",
+        "Hui-Zheng Wang",
+        "Yuheng Xiao",
+        "Hao-Nan Zuo",
+        "Tai-Quan Wei",
+        "Jin-Yi Deng",
+        "Chao Li",
+        "Yang Hu",
+        "Shou-Yi Yin"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 162,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Research on LLM speculative inference in training-inference integrated computing infrastructure scenarios",
+      "source_url": "https://doi.org/10.1117/12.3061241",
+      "year": 2025,
+      "published": "2025-04-25",
+      "venue": "Other Conferences",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Recent advances in Large Language Models (LLMs) have highlighted critical challenges in inference cost optimization and resource utilization efficiency. Current AI computing centers face a significant imbalance in resource utilization, with CPU resources often underutilized (30-50% usage) while GPU resources remain costly. To address these challenges, this paper proposes a novel CPU-GPU collaborative speculative inference framework for LLMs. The framework achieves efficient resource utilization by deploying Small Language Models (SLMs) on CPUs working in conjunction with LLMs on GPUs. We implemented and validated our system on a platform equipped with 4th Generation Intel Xeon processors and H800 GPU, focusing on key performance parameters including batch size, input length, and output length. Our comprehensive experiments with different model combinations (68M/160M SLM paired with 7B LLM) demonstrate significant improvements in system throughput and effective CPU resource utilization while maintaining inference quality. The results show up to 1.25× speedup in throughput and increased CPU utilization from 30% to over 70%. Through extensive performance analysis across various configurations, we identified optimal operational parameters and resource allocation strategies. This research provides a practical solution for LLM inference optimization and offers valuable insights for improving resource utilization efficiency in AI computing infrastructure.",
+      "identifiers": [
+        "SemanticScholar:534c7b0c2c0ba1646169ff875cef845e5c051049"
+      ],
+      "semantic_scholar_id": "534c7b0c2c0ba1646169ff875cef845e5c051049",
+      "doi": "10.1117/12.3061241",
+      "canonical_id": "DOI:10.1117/12.3061241",
+      "authors": [
+        "Ze-Ya Zhu",
+        "Meng-Yu Sun",
+        "Enrong Zheng",
+        "Meng-Ru Cai"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 585,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2606.22968",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2606.22968",
+        "id:SemanticScholar:3c23cb2049820eebae2ef8f1426621e598a2231b",
+        "id:arXiv:2606.22968",
+        "title:mocap waferscalechiporiented memoryorchestrated chunked pipelining framework for prefillonly llm inference",
+        "url:https://arxiv.org/abs/2606.22968"
+      ],
+      "record": {
+        "title": "MOCAP: Wafer-Scale-Chip-Oriented Memory-Orchestrated Chunked Pipelining Framework for Prefill-Only LLM Inference",
+        "source_url": "https://arxiv.org/abs/2606.22968",
+        "year": 2026,
+        "published": "2026-06-22",
+        "venue": "Advanced Parallel Programming Technologies",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large language models (LLMs) are increasingly used in prefill-only workloads, where end-to-end latency is dominated by the prefill phase. For long-context prefill, communication overhead grows with sequence length and quickly becomes a bottleneck on conventional GPU systems, making wafer-scale chips (WSCs) a promising substrate due to their high communication bandwidth and large aggregate compute and memory capacity. A natural way to accelerate prefill is to partition a long input sequence into multiple chunks and execute them in a finer-grained pipeline across devices. However, directly applying this idea to long-context prefill on WSCs remains challenging. First, causal dependency across chunks causes KV cache to accumulate unevenly across pipeline stages, creating severe memory imbalance and limiting the feasible sequence length. Second, later chunks require more attention computation because each chunk depends on preceding chunks, leading to chunk-level latency imbalance. To address these challenges, we present MOCAP, a memory-orchestrated chunked pipelining framework for prefill-only LLM inference on WSCs. MOCAP introduces Memory-Balanced KV Reallocation (MBKR) to alleviate memory imbalance by redistributing KV cache across pipeline stages, thereby extending the feasible sequence length. It further incorporates Latency-Balanced Chunk Partitioning (LBCP) to balance chunk execution cost under both attention-cost growth and KV reallocation overhead, improving pipeline efficiency. Experimental results show that, compared with GPipe, MOCAP achieves 76.4\\% lower end-to-end latency and 3.24$\\times$ higher throughput on average. MOCAP also extends the maximum supported sequence length by up to 1.31$\\times$ compared with Terapipe.",
+        "identifiers": [
+          "SemanticScholar:3c23cb2049820eebae2ef8f1426621e598a2231b"
+        ],
+        "semantic_scholar_id": "3c23cb2049820eebae2ef8f1426621e598a2231b",
+        "canonical_id": "arXiv:2606.22968",
+        "arxiv_id": "2606.22968",
+        "doi": "10.48550/arXiv.2606.22968",
+        "authors": [
+          "Zichuan Wang",
+          "Hui-Zheng Wang",
+          "Yuheng Xiao",
+          "Hao-Nan Zuo",
+          "Tai-Quan Wei",
+          "Jin-Yi Deng",
+          "Chao Li",
+          "Yang Hu",
+          "Shou-Yi Yin"
+        ],
+        "priority": 101,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 101,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 162,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1117/12.3061241",
+      "identity_tokens": [
+        "id:DOI:10.1117/12.3061241",
+        "id:SemanticScholar:534c7b0c2c0ba1646169ff875cef845e5c051049",
+        "title:research on llm speculative inference in traininginference integrated computing infrastructure scenarios",
+        "url:https://doi.org/10.1117/12.3061241"
+      ],
+      "record": {
+        "title": "Research on LLM speculative inference in training-inference integrated computing infrastructure scenarios",
+        "source_url": "https://doi.org/10.1117/12.3061241",
+        "year": 2025,
+        "published": "2025-04-25",
+        "venue": "Other Conferences",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Recent advances in Large Language Models (LLMs) have highlighted critical challenges in inference cost optimization and resource utilization efficiency. Current AI computing centers face a significant imbalance in resource utilization, with CPU resources often underutilized (30-50% usage) while GPU resources remain costly. To address these challenges, this paper proposes a novel CPU-GPU collaborative speculative inference framework for LLMs. The framework achieves efficient resource utilization by deploying Small Language Models (SLMs) on CPUs working in conjunction with LLMs on GPUs. We implemented and validated our system on a platform equipped with 4th Generation Intel Xeon processors and H800 GPU, focusing on key performance parameters including batch size, input length, and output length. Our comprehensive experiments with different model combinations (68M/160M SLM paired with 7B LLM) demonstrate significant improvements in system throughput and effective CPU resource utilization while maintaining inference quality. The results show up to 1.25× speedup in throughput and increased CPU utilization from 30% to over 70%. Through extensive performance analysis across various configurations, we identified optimal operational parameters and resource allocation strategies. This research provides a practical solution for LLM inference optimization and offers valuable insights for improving resource utilization efficiency in AI computing infrastructure.",
+        "identifiers": [
+          "SemanticScholar:534c7b0c2c0ba1646169ff875cef845e5c051049"
+        ],
+        "semantic_scholar_id": "534c7b0c2c0ba1646169ff875cef845e5c051049",
+        "doi": "10.1117/12.3061241",
+        "canonical_id": "DOI:10.1117/12.3061241",
+        "authors": [
+          "Ze-Ya Zhu",
+          "Meng-Yu Sun",
+          "Enrong Zheng",
+          "Meng-Ru Cai"
+        ],
+        "priority": 0,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 0,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 585,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:eed25bb8ef9b41a1e8c7dc97537e7ac37c25cd126bcde7b60dda46a438111b06",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
