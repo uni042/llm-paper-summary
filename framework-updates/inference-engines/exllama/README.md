@@ -26,6 +26,13 @@ ExLlamaV2には期間内の本質的更新がなく、後継のExLlamaV3を同�
 
 固定的に「このlayerは全部CPU」と決めるのではなく、GPU memory残量や利用状況に合わせて一部expert・cacheをCPUへ移すため、VRAM容量とPCIe / CPU RAM bandwidthのtrade-offを細かく調整できる。
 
+## 2026-12-01 — ExLlamaV3 v1.6.8（正式版）
+
+- **draft modelとtarget modelで別々のoffloading設定**を持てるようにした。投機的デコードでdraft側とtarget側のVRAM / CPU配置を独立に調整できるため、VRAM配分の自由度が上がる。あわせてCPU offloading自体の改善も明記されている。
+- **新モデル対応**: Inkling（Inkling2LoopForConditionalGeneration）とHYV4Flash（HYV4FlashForConditionalGeneration）。Gemma4-assistant使用時のtensor parallelism（TP）modeも許可された。
+- **最適化**: release noteは「Lots of optimization」としてthroughput比較chartを掲げるが、本文に条件付きの数値はなく、chart画像から速度倍率を読み取って記録はしない。その他多数のbugfixを含む。breaking changeの明記なし。
+- [公式release](https://github.com/turboderp-org/exllamav3/releases/tag/v1.6.8)
+
 ## 2026-11-14 — ExLlamaV3 v1.6.7（正式版）
 
 - split-device量子化の問題修正、checkpointing改善、pipelined prefill。

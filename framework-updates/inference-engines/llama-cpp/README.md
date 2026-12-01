@@ -100,6 +100,18 @@ b11888からb11912までの差分を追加。すべてpre-release開発ビルド
 
 一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b11901 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11905 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11909 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11910 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11912
 
+## 2026-12-01 — llama.cpp b12871〜b12909（開発ビルド）
+
+b12870の続き。開発ビルドは b12909（2026-12-01 22:12 UTC）まで進んだ。いずれもpre-releaseの開発ビルドであり正式版ではない。番号の範囲であって全番号にreleaseがある意味ではない。重要変更だけを拾う（b12870→b12909の差分は39 commit）。
+
+- **Vulkan: FP8とscaled matmulに対応**（PR #29791）。低精度weightの行列積をVulkan backendでもscaled形式で扱えるようにする拡張で、量子化経路のbackend間差を縮める変更。あわせて **GQA batchがtile行数を超える場合のsplit-K有効化**（PR #32097）と、IQ1 / IQ2 / IQ3のgrid tableをstorage bufferから読む変更（PR #32915、b12909のrelease本体）。
+- **KV cache: SWA（sliding window attention）cellの共有再利用**（PR #32309）。複数sequenceで共有されるSWA cellを、全sequenceでmaskされた時点で初めて再利用するようにし、共有cellの早期再利用による誤りを避けつつcache圧を下げる。あわせてKV cache rotation向けのgraph node予算付け（PR #33382）。
+- **CUDA: vec Flash Attention kernelがK/Vをkv_rows経由で読むよう変更**（PR #32520）と、f16変換の同経路最適化（PR #33427）。短い行向けsoft_max / sum_rowsの1 thread / row化（PR #33187）も含む。いずれも速度倍率は公表されていない。
+- **新backend・経路拡張**: 実験的HRX backend（PR #32700、TinyStories-15Mでの実験段階と明記）、SYCLのGDN Replay対応（PR #32944）、OpenCLのscaled mm対応（PR #33240）、ggml-cpuのMamba-2 SSM scanのRVV vector化（PR #32448）。新モデル対応としてApertus v1.5 text（PR #32880）が入ったが、対応追加自体は主要能力の変更として扱わない。
+- その他、convertでのGPT-OSS expert weight破損の修正（PR #32546、correctness修正）、ggufのNUL byteを含むkey / tensor名の拒否（PR #33355）等を含む。正式版はv1.1.0のまま。
+
+一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b12909 ; https://github.com/ggml-org/llama.cpp/compare/b12870...b12909
+
 ## 2026-11-30 — llama.cpp b12850〜b12870（開発ビルド）
 
 b12849の続き。開発ビルドは b12870（2026-11-30 21:26 UTC）まで進んだ。いずれもpre-releaseの開発ビルドであり正式版ではない。番号の範囲であって全番号にreleaseがある意味ではない。重要変更だけを拾う（b12849→b12870の差分は21 commit）。

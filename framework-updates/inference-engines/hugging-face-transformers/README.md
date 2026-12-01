@@ -23,6 +23,12 @@ Hugging Face Transformersの主要な機能・性能更新を継続的に記録�
 
 ## 主要更新
 
+### 2026-12-01 — v5.25.0（released）
+
+- **kernelsが既定依存・既定有効化（breaking）**: `kernels` packageがTransformersのbase dependencyになり、`from_pretrained` の `use_kernels` 既定がTrueへ変わった。RMSNorm・RoPE・activation・Mamba / FLA等の対応layerはHub kernelを自動で読み込むようになり、特にlinear attention系model（Qwen3.5等）で効果が大きいとされる。Flash Attentionも、flash-attn package未導入時はHub kernelへ自動fallbackするため `attn_implementation="flash_attention_2"` を追加installなしで使える。従来挙動へ戻すには `use_kernels=False` を渡す。条件付きの速度倍率はrelease noteにないため記録しない。[PR #47773](https://github.com/huggingface/transformers/pull/47773)
+- **linear attention層のkernel化seam公開**: causal conv1d・Mamba scan・Mamba2 SSDの3 stepをkernelizableな継ぎ目として公開し、vLLM等のruntimeが `kernelize` で自前kernelへ差し替えられるようにした（breaking側に分類）。あわせてMoEでのtensor parallelism（TP）は非推奨化（PR #50897）、continuous batchingのFlash Attention自動切替は半精度model限定へ変更（PR #51475）。
+- 新モデル追加（Ergo、Kolibri 1.1、MiniCPM5-15B-A2.5B、PI0.5、Param2Moe、LLaVA-OneVision-1.5、Ovis2.5等）も含むが、本ページの方針どおり対応追加自体は記録対象とせず、上記の一般経路の変更だけを記録する。[release](https://github.com/huggingface/transformers/releases/tag/v5.25.0)
+
 ### 2026-07-15 — v5.14.0（released）
 
 - **StaticCache利用時のSDPA prefillをFlashAttention kernelへdispatch**: 固定サイズのKV cacheであるStaticCacheを使う場合でも、prompt全体を処理するprefill phaseでFlashAttention系kernelを選べるようにした。

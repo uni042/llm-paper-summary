@@ -2,7 +2,7 @@
 
 主要LLMフレームワークで起きた、**推論速度・学習速度・memory使用量・GPU間通信・offload方式を実質的に変える更新**を、このページから追えるように継続管理する。
 
-- フレームワーク差分の最終確認: **2026-11-30**
+- フレームワーク差分の最終確認: **2026-12-01**
 - 用語・可読性の最終監査: **2026-09-07**
 
 この2つは分けて扱う。2026-10-02の差分確認で、TensorRT Edge-LLMとvLLM-Omniを独立した継続監視対象へ追加した。TensorRT-LLM / vLLM本体とは別ページで、edge / physical-AI推論とomni-modality multi-stage serving固有の主要更新を追跡する。
@@ -68,6 +68,13 @@
 ---
 
 ## 最新更新
+
+### 2026-12-02 — llama.cpp開発ビルド b12909まで／ExLlamaV3 v1.6.8／Transformers v5.25.0
+
+- **llama.cpp開発ビルド b12871〜b12909（2026-12-01 UTC）**: VulkanのFP8 / scaled matmul対応とGQA向けsplit-K、SWA KV cellの共有再利用、CUDA vec Flash Attentionのkv_rows経由読出し、実験的HRX backend等。正式版はv1.1.0のまま、速度倍率は未公表。[llama.cpp](inference-engines/llama-cpp/)
+- **ExLlamaV3 v1.6.8（2026-12-01 UTC、正式版）**: draft / targetで別々のoffloading設定、CPU offloading改善、Inkling / HYV4Flash対応、Gemma4-assistantでのTP許可等。速度倍率は未公表（chartのみ）。[ExLlama](inference-engines/exllama/)
+- **Hugging Face Transformers v5.25.0（2026-12-01 UTC、正式版）**: kernelsが既定依存・既定有効化されHub kernel自動読込とFlash Attentionの自動fallbackが既定経路に（breaking、戻すには `use_kernels=False`）。linear attention層のkernel化seam公開、MoEのTP非推奨化等。新モデル追加は本ページ方針により記録対象外。[Transformers](inference-engines/hugging-face-transformers/)
+- **モデル新規公開は0件**。HF上の既存repo修正（google cellgemma、mistralai Mistral-Multimodal-Embed-1B / Voxtral-Mini-4B-Realtime-Arabic、moonshotai Kimi-K3、nvidia Kumo-Anomaly / CodonFM / Nemotron-Labs-Image、baidu Unlimited系）は新規LLM公開として記録しない。vLLM v0.34.0 / SGLang v0.5.23 / TensorRT-LLM v1.3.0 / Ollama v0.40.19（v0.40.20-rc0は公開候補版のみ）/ LMDeploy v0.18.0 / vLLM-Omni v0.34.0 / MLX v0.32.5 / MLX-LM v0.32.2 / DeepSpeed v0.20.2 / OpenVINO GenAI 2026.5.0.0 / ROCm 7.14.0 が引き続き最新正式版。
 
 ### 2026-12-01 — llama.cpp開発ビルド b12870まで／OpenVINO GenAI 2026.5.0.0
 
