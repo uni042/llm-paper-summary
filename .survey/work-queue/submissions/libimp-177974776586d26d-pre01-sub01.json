@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Doc-REFRAG: Rethinking Multimodal Document Retrieval-Augmented Generation",
+      "source_url": "https://arxiv.org/abs/2608.30163",
+      "year": 2026,
+      "published": "2026-08-31",
+      "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Real-world knowledge resides in multimodal documents, necessitating retrieval-augmented generation (RAG) for accurate question answering. However, existing multimodal RAG models are primarily designed for single-image or closed-document settings and exhibit limited accuracy in realistic multi-image scenarios. Moreover, processing numerous retrieved images incurs substantial computational overhead from irrelevant visual tokens. To address these challenges, we introduce DocLongRAG, a large-scale dataset of 343K question--answer pairs, each associated with an average of 37.4 retrieved images to reflect authentic RAG workflows. Building on this dataset, we propose Doc-REFRAG, a question-guided framework that compresses visual tokens into coarse chunks and selectively expands question-relevant ones via a lightweight RL-based selector. Experiments on six benchmarks show that Doc-REFRAG outperforms eleven strong baselines, achieving state-of-the-art accuracy with significantly lower inference latency. Our resources are available at https://github.com/Collab-Gen/Doc-REFRAG.",
+      "identifiers": [
+        "SemanticScholar:74169e42605565208767f983b42120bc56111213"
+      ],
+      "semantic_scholar_id": "74169e42605565208767f983b42120bc56111213",
+      "canonical_id": "arXiv:2608.30163",
+      "arxiv_id": "2608.30163",
+      "doi": "10.48550/arXiv.2608.30163",
+      "authors": [
+        "Ruofan Hu",
+        "Sheng Xu",
+        "Min-Jie Hong",
+        "Xiao-Da Yang",
+        "Sa-Shuai Zhou",
+        "Ke Lei",
+        "Tao Jin",
+        "Zhou Zhao"
+      ],
+      "priority": 111,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 10,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 111,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 92,
+        "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+      },
+      "reason": "マルチモーダルRAGで検索画像の視覚トークンを質問誘導で粗いチャンクへ圧縮し関連部分だけを選択的に展開するDoc-REFRAGにより、無関係な視覚トークンの計算オーバーヘッドを削減し推論遅延を有意に低下させており、推論時トークン圧縮の直接の貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-177974776586",
+    "round": "libimp-177974776586d26d-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-177974776586d26d-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-177974776586d26d-pre01.json",
+    "receipt": "sha256:678cd57d799da3e4826caf8686beba9ed88130a365b5ebf1e066a884bba226d3"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-177974776586",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

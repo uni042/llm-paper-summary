@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "MARS: Multimodal Adaptive Reasoning Model for Avoiding Overthinking",
+      "source_url": "https://doi.org/10.1609/aaai.v40i41.40753",
+      "year": 2026,
+      "published": "2026-03-14",
+      "venue": "AAAI Conference on Artificial Intelligence",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Multimodal Large Language Models (MLLMs) have shown advanced performance in vision-language tasks. However, existing multimodal reasoning models often suffer from excessive reasoning steps, leading to high computational costs and inefficiency. In this paper, we propose the Multimodal Adaptive Reasoning Model (MARS), which enables adaptive adjustment of the reasoning strategy based on question difficulty. Specifically, MARS adopts a three-stage training framework based on our constructed training dataset (MART): 1) CoT Masking Learning to enhance reasoning logicality by predicting masked reasoning steps. 2) Adaptive Reasoning Instruction Learning to train the model to skip or keep reasoning steps according to difficulty levels. 3) CoT Lightweight Reinforcement Learning with the Information Bottleneck Principle based GRPO algorithm to reduce CoT length while maintaining performance and generalizability. Results on both in-domain and out-of-domain datasets show that MARS significantly reduces the CoT length (90.2% decrease) while improving accuracy (0.54%), outperforming existing SOTA open-source and proprietary MLLMs.",
+      "identifiers": [
+        "SemanticScholar:61b6db5dcbe28dada03cd4f20ad86fffcd0ded53"
+      ],
+      "semantic_scholar_id": "61b6db5dcbe28dada03cd4f20ad86fffcd0ded53",
+      "doi": "10.1609/aaai.v40i41.40753",
+      "canonical_id": "DOI:10.1609/aaai.v40i41.40753",
+      "authors": [
+        "Tan Yue",
+        "Qiong Wu",
+        "Dong-Yan Zhao"
+      ],
+      "priority": 104,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 104,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 262,
+        "matched_prestigious_venue": null
+      },
+      "reason": "質問難度に応じて推論ステップを省略・保持する適応的推論をMLLMに学習させるMARSは、CoT長を90.2%短縮しつつ精度を維持・向上させており、過剰思考を抑える推論時計算削減の直接手法である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-b1def742631e",
+    "round": "libimp-b1def742631efb9a-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-b1def742631efb9a-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-b1def742631efb9a-pre01.json",
+    "receipt": "sha256:0a38ecbfecc34f309277738f78e96ca5deb8cdd20a3340117fb4ed28fbde0724"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-b1def742631e",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

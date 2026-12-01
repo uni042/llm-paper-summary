@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Modality-Aware Zero-Shot Pruning and Sparse Attention for Efficient Multimodal Edge Inference",
+      "source_url": "https://arxiv.org/abs/2604.08971",
+      "year": 2026,
+      "published": "2026-04-10",
+      "venue": "arXiv.org",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Edge devices increasingly run multimodal sensing pipelines that must remain accurate despite fluctuating power budgets and unpredictable sensor dropout. Existing pruning methods fail under these conditions: they generally require fine-tuning after compression, consuming over $10\\times$ the deployment energy, and they assign static importance scores that are blind to which sensors are present. We present the SentryFuse framework, which addresses both challenges jointly through two key components. First, SentryGate learns modality-conditioned importance scores during training via first-order saliency supervision and then prunes attention heads and feed-forward channels at deployment without fine-tuning. Second, SentryAttend replaces dense self-attention, a key bottleneck in contemporary multimodal architectures, with sparse grouped-query attention, yielding a net 15% reduction in GFLOPs across three different multimodal architectures. Across three applications and multimodal backbones, SentryGate achieves a 12.7% average accuracy improvement over the strongest pruning baseline, and upto to 18% under modality dropout conditions. Together, SentryFuse reduces memory by 28.2% and lowers latency by up to $1.63\\times$ without further fine-tuning, establishing modality-aware zero-shot compression as a practical path to multimodal intelligence on heterogeneous edge hardware.",
+      "identifiers": [
+        "SemanticScholar:6d370ea175463c01a8964e3598f7bc9b3fbbd284"
+      ],
+      "semantic_scholar_id": "6d370ea175463c01a8964e3598f7bc9b3fbbd284",
+      "canonical_id": "arXiv:2604.08971",
+      "arxiv_id": "2604.08971",
+      "doi": "10.48550/arXiv.2604.08971",
+      "authors": [
+        "Yue-Yuan Sui",
+        "Payal Mohapatra",
+        "Doğaç Eldenk",
+        "Hao Yang",
+        "Yi-Ting Zhang",
+        "Hao-Yan Zhang",
+        "Qi Zhu",
+        "Stephen Xia"
+      ],
+      "priority": 102,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 102,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 235,
+        "matched_prestigious_venue": null
+      },
+      "reason": "エッジ向けマルチモーダル推論で、モダリティ条件付き重要度による微調整なしプルーニングとスパースGrouped Query Attentionを組み合わせ、GFLOPs15%減・メモリ28.2%減・レイテンシ最大1.63倍改善を実測した推論効率化である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Grouped query attention supported with graph-based query clustering",
+      "source_url": "https://doi.org/10.1016/j.knosys.2026.115311",
+      "year": 2026,
+      "published": "2026-03-01",
+      "venue": "Knowledge-Based Systems",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": null,
+      "identifiers": [
+        "SemanticScholar:9b3e8ff5c315bb58d260616a0b71d7d757c851b3"
+      ],
+      "semantic_scholar_id": "9b3e8ff5c315bb58d260616a0b71d7d757c851b3",
+      "doi": "10.1016/j.knosys.2026.115311",
+      "canonical_id": "DOI:10.1016/j.knosys.2026.115311",
+      "authors": [
+        "Ling Zheng",
+        "Yu-Jia Zhang",
+        "Liang Shen",
+        "Chong Miao",
+        "Qiang Shen"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 275,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Grouped Query Attentionでクエリをグラフクラスタリングにより近さでまとめKVペア共有と融合を適応化し、デコーダ推論の高速化とモデルパラメータ削減を狙う注意機構の直接改良である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "VLA-ACL: Action-Consistent Visual Token Pruning for Efficient Vision-Language-Action Models",
+      "source_url": "https://arxiv.org/abs/2610.08133",
+      "year": 2026,
+      "published": "2026-10-06",
+      "venue": null,
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Vision-Language-Action (VLA) models achieve strong robotic manipulation performance but incur high computational costs from processing long token sequences at every control step, limiting real-time deployment. Visual token pruning offers a direct solution, as visual patches dominate the input sequence and contain considerable redundancy. Existing approaches, however, either rely on indirect training-free heuristics, such as attention scores and motion thresholds, or require costly fine-tuning of the base VLA model. We introduce VLA-ACL (Action Consistency Learning), which learns a lightweight visual token pruning policy through action-level supervision while keeping the base VLA model entirely frozen. The training objective encourages actions produced from pruned visual contexts to remain consistent with the full-context teacher, with ground-truth actions as auxiliary supervision. This directly ties token selection to its effect on the downstream control output. Experiments on LIBERO and real-world manipulation tasks show that VLA-ACL prunes up to 87.5% of visual tokens while retaining competitive performance, reduces computation by up to 75%, and achieves a 1.5x inference speedup. These results establish a stronger performance-efficiency trade-off than existing frozen-VLA pruning methods and demonstrate the value of action-level supervision for visual token selection. Code is available at https://github.com/du-owen/VLA-ACL.",
+      "identifiers": [
+        "SemanticScholar:7578503b06613a30bcb06248ad9fdb933ee21c9f"
+      ],
+      "semantic_scholar_id": "7578503b06613a30bcb06248ad9fdb933ee21c9f",
+      "canonical_id": "arXiv:2610.08133",
+      "arxiv_id": "2610.08133",
+      "authors": [
+        "Owen Du",
+        "Yang Yue",
+        "Jie Zhang",
+        "Jia-Qi Pi",
+        "Chi-Bene Chen",
+        "Gao Huang"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 56,
+        "matched_prestigious_venue": null
+      },
+      "reason": "凍結したVLAモデルの視覚トークンを行動一貫性学習で最大87.5%削減し、計算量75%減と推論1.5倍高速化を実測した、ロボット制御推論向けトークンプルーニングである。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-7f6dca9aa67f",
+    "round": "libimp-7f6dca9aa67f1869-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 3,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-7f6dca9aa67f1869-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-7f6dca9aa67f1869-pre01.json",
+    "receipt": "sha256:3580450b4a7fbc57884b1315bb390821771f6d9ff471fc03b9149d7b35b093d9"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-7f6dca9aa67f",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

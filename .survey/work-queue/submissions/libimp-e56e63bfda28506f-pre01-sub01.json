@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Auto: The AGI Compiler",
+      "source_url": "https://arxiv.org/abs/2607.04542",
+      "year": 2026,
+      "published": "2026-07-05",
+      "venue": "arXiv.org",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Every LLM agent run re-derives its behavior token by token on a frontier model: brilliant, expensive, slow, and unbounded. We present Auto, a compiler that records live agent behavior, measures which parts are secretly deterministic, extracts them into verified programs or distilled specialists, and emits cognition binaries: WebAssembly artifacts whose manifests carry measured guarantees and whose declared capabilities are physically enforced by the sandbox. A tiered runtime executes compiled behavior behind conformally calibrated guards; guard trips deopt to the reference agent, and the captured trace recompiles back down, so nothing is figured out twice. We use\"AGI compiler\"in one narrow, testable sense: a system that autonomously converts novel experience into permanent, verified, near-free skill while measuring what it does not know. On AUTO-BENCH, a benchmark we introduce and pre-register, 87.1% of 560 recorded frontier-agent spans are witnessed-deterministic (three of the four censused task families measure 100.0%). On a 300-item stream with three scheduled distribution shifts, the closed loop compiles three artifact generations and drives marginal cost from 59 to 2 micro-dollars per item (6.4x end-to-end) at 96.9% parity on witnessed inputs with zero errors. The same stream also quantifies the failure modes: a loose guard silently mislabels 48.9% of compiled answers, and an unfaithful deopt reference causes the verification gate to refuse recompilation. Calibration and reference fidelity, not model capability, decide whether cheap stays correct. Code: https://github.com/RightNow-AI/auto",
+      "identifiers": [
+        "SemanticScholar:1acd1fc2d682d957a7c3662acee7edc5fe8e2926"
+      ],
+      "semantic_scholar_id": "1acd1fc2d682d957a7c3662acee7edc5fe8e2926",
+      "canonical_id": "arXiv:2607.04542",
+      "arxiv_id": "2607.04542",
+      "doi": "10.48550/arXiv.2607.04542",
+      "authors": [
+        "Jaber Jaber",
+        "Osama Jaber"
+      ],
+      "priority": 102,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 102,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 149,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Autoはエージェントの決定論的振る舞いを検証済みWebAssemblyプログラムへコンパイルし階層ランタイムとガード付きフォールバックで実行することで、フロンティアモデルへのトークン単位推論の限界コストを大幅に下げる推論実行系である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "PastForward: Faster On-Device GUI Agents via Computational Experience Reuse",
+      "source_url": "https://arxiv.org/abs/2609.32166",
+      "year": 2026,
+      "published": "2026-09-26",
+      "venue": "arXiv.org",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Running GUI agents on edge devices can keep sensitive screens and interaction histories local, but the computational cost of inference at every action step makes deployment challenging. Existing GUI agent systems either perform full vision-language model (VLM) inference at each action step or reuse coarse-grained knowledge matched to prior tasks. However, dynamic mobile environments and user tasks make it difficult to fully utilize prior task executions without additional fine-tuning or task-specific offline exploration. To address this challenge, we present PastForward, a system that accelerates GUI agents through validated, fine-grained reuse of computational experience accumulated during ordinary task execution. During decoding, PastForward retrieves prior output sequences as device-adaptive multi-token proposals and verifies them in a single VLM forward pass. Across action steps, it uses prior GUI transitions to begin next-step inference while the device executes the current action, retains the early computation only when the predicted screen matches the observed screen, and carries reusable KV states forward. We evaluate PastForward on AndroidWorld workloads derived from real mobile usage patterns using multiple VLM backbones across server and edge platforms. On device, PastForward achieves action-step latency speedups of 1.63-2.36$\\times$ while maintaining task success rates.",
+      "identifiers": [
+        "SemanticScholar:7077beb6d24de94bf431d461336cf0dafd98df41"
+      ],
+      "semantic_scholar_id": "7077beb6d24de94bf431d461336cf0dafd98df41",
+      "canonical_id": "arXiv:2609.32166",
+      "arxiv_id": "2609.32166",
+      "doi": "10.48550/arXiv.2609.32166",
+      "authors": [
+        "Taehwan Park",
+        "Chang-Min Lee",
+        "Hayeon Lee",
+        "Taesik Gong"
+      ],
+      "priority": 102,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 102,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 66,
+        "matched_prestigious_venue": null
+      },
+      "reason": "PastForwardはオンデバイスGUIエージェント向けに過去の出力系列を複数トークン提案として単一VLMフォワードで検証し、KV状態の持ち越しと次ステップ推論の先行実行で推論を高速化するシステムであり直接の推論高速化貢献がある。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "SuCo: Sufficiency-guided Continuous Adaptive Reasoning",
+      "source_url": "https://arxiv.org/abs/2606.17687",
+      "year": 2026,
+      "published": "2026-06-16",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Despite remarkable performance on complex tasks, Large Reasoning Models (LRMs) often generate excessively long Chain-of-Thoughts (CoT), inflating computational costs even for simple queries. Existing efforts to mitigate this inefficiency typically rely on discrete reasoning modes or fixed budget tiers, lacking a principled criterion of when reasoning is sufficient. In this work, we introduce Minimal Sufficient CoT (MSC), defined as the shortest prefix of a CoT trajectory which is adequate for producing the correct answer. We empirically show that MSC not only reduces reasoning tokens, but also improves accuracy across difficulty levels. Building on MSC, we propose Sufficiency-guided Continuous Adaptive Reasoning (SuCo), a two-stage training framework for autonomous reasoning control along a continuous spectrum. In stage 1, MSC-Aligned Fine-Tuning (MFT) constructs MSC data using problem-adaptive sufficiency thresholds that naturally scale with question difficulty, then fine-tunes the model to internalize concise yet sufficient reasoning patterns. In stage 2, Sufficiency-Aware Policy Optimization (SAPO) further optimizes the model through reinforcement learning with dynamic complexity tracking and sufficiency-aware rewards that penalize both over- and under-thinking. Extensive experiments across mathematics, code, and science benchmarks show that SuCo consistently achieves improvements in both accuracy and reasoning efficiency.",
+      "identifiers": [
+        "SemanticScholar:25c85399924b6dff5c2e0492a7c513ef30ebf618"
+      ],
+      "semantic_scholar_id": "25c85399924b6dff5c2e0492a7c513ef30ebf618",
+      "canonical_id": "arXiv:2606.17687",
+      "arxiv_id": "2606.17687",
+      "doi": "10.48550/arXiv.2606.17687",
+      "authors": [
+        "Jiahao Wang",
+        "Bin Liang",
+        "Chen-Hao Hu",
+        "Longhui Zhang",
+        "Xue-Bo Liu",
+        "Min Zhang",
+        "Jing Li",
+        "Xue-Long Li"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 168,
+        "matched_prestigious_venue": null
+      },
+      "reason": "SuCoは最小十分CoTの概念で推論トークン数を削減し精度も改善する適応的推論制御を学習により内在化させ、推論時の計算コスト削減を最終目的とするため直接の推論効率化貢献がある。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-e56e63bfda28",
+    "round": "libimp-e56e63bfda28506f-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 3,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-e56e63bfda28506f-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-e56e63bfda28506f-pre01.json",
+    "receipt": "sha256:b2a061399ce0c3beb5effa8241a461088c373a19564536f7a3de7471739fed62"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-e56e63bfda28",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

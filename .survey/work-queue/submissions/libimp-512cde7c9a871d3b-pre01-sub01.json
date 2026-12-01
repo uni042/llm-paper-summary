@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "UvA-DARE (Digital Academic Repository) EASTER: Learning to Split Transformers at the Edge Robustly",
+      "source_url": "https://www.semanticscholar.org/paper/239589a76e90688d92a3f9e487054f95554f8b07",
+      "year": null,
+      "published": null,
+      "venue": null,
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": null,
+      "identifiers": [
+        "SemanticScholar:239589a76e90688d92a3f9e487054f95554f8b07"
+      ],
+      "semantic_scholar_id": "239589a76e90688d92a3f9e487054f95554f8b07",
+      "canonical_id": "SemanticScholar:239589a76e90688d92a3f9e487054f95554f8b07",
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": null,
+        "matched_prestigious_venue": null
+      },
+      "reason": "EASTERはデバイス故障を前提にTransformerの分散配置戦略を学習し、ViT・GPT-2・Vicunaを複数エッジデバイスへ分割してメモリ効率とエンドツーエンド推論レイテンシを故障下でも維持・改善する分散推論手法である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-512cde7c9a87",
+    "round": "libimp-512cde7c9a871d3b-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-512cde7c9a871d3b-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-512cde7c9a871d3b-pre01.json",
+    "receipt": "sha256:c9d002551eb8a100fbc8276f972cc1a91230a4c779f3ddceabf8a6b8c18ad8f9"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-512cde7c9a87",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
