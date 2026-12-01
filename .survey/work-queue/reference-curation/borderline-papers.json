@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-01T17:41:20+00:00",
-  "record_count": 11097,
+  "updated_at": "2026-12-01T17:44:28+00:00",
+  "record_count": 11103,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -173017,6 +173017,96 @@
       ],
       "borderline_recheck_count": 0,
       "title": "UN-η: An offline adaptive normalization method for deploying transformers"
+    },
+    "arXiv:2611.03103": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.03103",
+      "identity_tokens": [
+        "arXiv:2611.03103"
+      ],
+      "reason": "VLAモデルの推論遅延がロボットタスク成功率へ与える影響をタスク種別・対象速度・実行モード別に体系計測し成功率予測モデルを構築したベンチマークVLALagBenchだが、対象はロボット制御ポリシーであり推論システム側の機構提案はない。",
+      "first_checked_at": "2026-12-01T17:44:27+00:00",
+      "last_checked_at": "2026-12-01T17:44:27+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "VLALagBench: Understanding When and Why VLA Inference Latency Matters"
+    },
+    "DOI:10.1109/tnsm.2026.3708677": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tnsm.2026.3708677",
+      "identity_tokens": [
+        "DOI:10.1109/tnsm.2026.3708677"
+      ],
+      "reason": "エンド-エッジ-クラウド構成でのLLM配置場所・初期化数と推論タスクオフロードを確率ネットワーク計算とマルチエージェント深層強化学習で共同最適化するが、実システム実装ではなくシミュレーション評価のみで、サービング機構そのものへの貢献は薄い。",
+      "first_checked_at": "2026-12-01T17:44:27+00:00",
+      "last_checked_at": "2026-12-01T17:44:27+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LLM Deployment Strategies on Mobile Edge Servers for Dynamic Uncertain User Requests"
+    },
+    "DOI:10.23919/ifipnetworking70592.2026.11578439": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.23919/ifipnetworking70592.2026.11578439",
+      "identity_tokens": [
+        "DOI:10.23919/ifipnetworking70592.2026.11578439"
+      ],
+      "reason": "エッジサーバ上でDLモデルを共有バックボーンとタスク別ヘッドへ分解し、異種リクエストのクロスタスクバッチングとスパース性対応適応スケジューラで推論スループット最大2.21倍・遅延最大82%削減を実証した実システムだが、対象は汎用DLモデルでありLLMサービングへの直接適用は示されていない。",
+      "first_checked_at": "2026-12-01T17:44:27+00:00",
+      "last_checked_at": "2026-12-01T17:44:27+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SMOOTH: Scalable Multitask Offloading with Backbone Sharing"
+    },
+    "DOI:10.1109/rtas61025.2024.00037": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/rtas61025.2024.00037",
+      "identity_tokens": [
+        "DOI:10.1109/rtas61025.2024.00037"
+      ],
+      "reason": "リアルタイム多重DNN推論向けに、CPUメモリへの透過的なスワップスケジューリングでGPUメモリ容量を拡張しつつタイミング保証を両立させるメモリ管理フレームワークRT-Swapだが、対象は小規模リアルタイムDNNでありLLM推論での評価はない。",
+      "first_checked_at": "2026-12-01T17:44:27+00:00",
+      "last_checked_at": "2026-12-01T17:44:27+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "RT-Swap: Addressing GPU Memory Bottlenecks for Real-Time Multi-DNN Inference"
+    },
+    "arXiv:2611.41820": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.41820",
+      "identity_tokens": [
+        "arXiv:2611.41820",
+        "id:arXiv:2611.41820",
+        "url:https://arxiv.org/abs/2611.41820"
+      ],
+      "reason": "Qwen3.8-Flash-Next FP8をvLLMで4基のA100上に自己ホストし並行Lean証明エージェントを48時間運用する報告だが、主貢献は定理証明アリーナ向けエージェントハーネスであり汎用LLMサービング最適化ではない。",
+      "first_checked_at": "2026-12-01T17:44:28+00:00",
+      "last_checked_at": "2026-12-01T17:44:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model"
+    },
+    "arXiv:2611.40946": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.40946",
+      "identity_tokens": [
+        "arXiv:2611.40946",
+        "id:arXiv:2611.40946",
+        "url:https://arxiv.org/abs/2611.40946"
+      ],
+      "reason": "非同期スキルスケジューリングと出力整合型投機的デコードで実時間性を高める手法を含むが、対象がロボット操作エージェントの行動計画・DAgger学習であり汎用LLM推論基盤とは境界領域。",
+      "first_checked_at": "2026-12-01T17:44:28+00:00",
+      "last_checked_at": "2026-12-01T17:44:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "RA-RT: Robot Agents in Real Time via Learned Asynchronous Skill Scheduling"
     }
   }
 }
