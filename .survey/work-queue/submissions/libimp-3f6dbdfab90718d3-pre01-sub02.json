@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "SinkState: On-the-Fly SVD of Recurrent States for Efficient Hybrid LLM Serving",
+      "source_url": "https://arxiv.org/abs/2611.14246",
+      "year": 2026,
+      "published": "2026-11-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Hybrid models combine softmax attention with linear attention, which compresses history into fixed-size recurrent states to balance model quality and inference efficiency. However, linear attention has not pushed this compression to its limit: we find that the queries, keys, and values of linear layers concentrate in a stable, low-dimensional subspace, a phenomenon we call the linear attention sink, so each state is effectively low-rank, with a rank that varies across states. Yet existing serving systems keep these redundant states dense, reading and rewriting them in full at every decoding step, so their memory traffic grows with the batch size and dominates the decoding cost. Thus SinkState stores each recurrent state in an adaptive low-rank form throughout inference with buffered updates and a local SVD restricted to the top subspace. SinkState further consolidates the remaining components asynchronously on the CPU. On four hybrid models with Mamba-2 and Gated DeltaNet (GDN) layers, from 4B to 120B parameters, SinkState reduces the peak memory of recurrent states by up to 2.6x (1.9x on average) and speeds up decoding by up to 1.58x (1.25x on average) over Mamba-SSM and FLA, while maintaining accuracy.",
+      "identifiers": [
+        "SemanticScholar:b1bc09abc5c684aca92a868da31e6369788e5749"
+      ],
+      "semantic_scholar_id": "b1bc09abc5c684aca92a868da31e6369788e5749",
+      "canonical_id": "arXiv:2611.14246",
+      "arxiv_id": "2611.14246",
+      "authors": [
+        "Hao-Lin Jiang",
+        "Wei Li",
+        "Zhong-Zhu Zhou",
+        "Jin-Wen Pan",
+        "Santosh Pandey",
+        "Hang Liu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 21,
+        "matched_prestigious_venue": null
+      },
+      "reason": "ハイブリッドモデルの線形注意の再帰状態が低ランクに集中する性質を使い、推論中ずっと低ランク形式で状態を保持するSinkStateにより再帰状態メモリ最大2.6倍削減とデコード最大1.58倍高速化を実モデルで示すサービング手法であるため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "SnipSnap: A Joint Compression Format and Dataflow Co-Optimization Framework for Efficient Sparse LLM Accelerator Design",
+      "source_url": "https://arxiv.org/abs/2509.17072",
+      "year": 2025,
+      "published": "2025-09-21",
+      "venue": "Asia and South Pacific Design Automation Conference",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The growing scale of large language models (LLMs) has intensified demands on computation and memory, making efficient inference a key challenge. While sparsity can reduce these costs, existing design space exploration (DSE) frameworks often overlook compression formats, a key factor for leveraging sparsity on accelerators. This paper proposes SnipSnap, a joint compression format and dataflow co-optimization framework for efficient sparse LLM accelerator design. SnipSnap introduces: (1) a hierarchical compression format encoding to expand the design space; (2) an adaptive compression engine for selecting formats under diverse sparsity; and (3) a progressive co-search work-flow that jointly optimizes dataflow and compression formats. SnipSnap achieves 18.24% average memory energy savings via format optimization, along with $2248.3 \\times$ and $21.0 \\times$ speedups over Sparseloop and DiMO-Sparse frameworks, respectively.",
+      "identifiers": [
+        "SemanticScholar:2bbf1e0d07501f6a1826795b502ebdd6556913e1"
+      ],
+      "semantic_scholar_id": "2bbf1e0d07501f6a1826795b502ebdd6556913e1",
+      "canonical_id": "arXiv:2509.17072",
+      "arxiv_id": "2509.17072",
+      "doi": "10.1109/ASP-DAC66049.2026.11420607",
+      "authors": [
+        "Jun-Yi Wu",
+        "Chao Fang",
+        "Zhong-Feng Wang"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 436,
+        "matched_prestigious_venue": null
+      },
+      "reason": "スパースLLMアクセラレータ向けに圧縮フォーマット符号化とデータフローを共同最適化するSnipSnapを提案し、フォーマット最適化でメモリエネルギー18.24%削減と既存DSE比の高速化を示しており、推論アクセラレータ設計への直接貢献が確認できるため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "PICNIC: Silicon Photonic Interconnected Chiplets with Computational Network and In-memory Computing for LLM Inference Acceleration",
+      "source_url": "https://arxiv.org/abs/2511.04036",
+      "year": 2025,
+      "published": "2025-11-06",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "This paper presents a 3D-stacked chiplets based large language model (LLM) inference accelerator, consisting of non-volatile in-memory-computing processing elements (PEs) and Inter-PE Computational Network (IPCN), interconnected via silicon photonic to effectively address the communication bottlenecks. A LLM mapping scheme was developed to optimize hardware scheduling and workload mapping. Simulation results show it achieves $3.95\\times$ speedup and $30\\times$ efficiency improvement over the Nvidia A100 before chiplet clustering and power gating scheme (CCPG). Additionally, the system achieves further scalability and efficiency improvement with the implementation of CCPG to accommodate larger models, attaining $57\\times$ efficiency improvement over Nvidia H100 at similar throughput.",
+      "identifiers": [
+        "SemanticScholar:ce4b0910bf3bdeb193448ec40b19d17a1da25257"
+      ],
+      "semantic_scholar_id": "ce4b0910bf3bdeb193448ec40b19d17a1da25257",
+      "canonical_id": "arXiv:2511.04036",
+      "arxiv_id": "2511.04036",
+      "doi": "10.48550/arXiv.2511.04036",
+      "authors": [
+        "Yue Jiet Chong",
+        "Yi-Min Wang",
+        "Zhen Wu",
+        "Xuan-Yao Fong"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 390,
+        "matched_prestigious_venue": null
+      },
+      "reason": "シリコンフォトニクス相互接続チップレットと不揮発性インメモリ計算PEで通信ボトルネックに対処するLLM推論アクセラレータPICNICを提案し、マッピング最適化込みでA100比3.95倍高速化・30倍効率改善をシミュレーションで示しているため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Performance Optimization of LLM-Based Agentic Workloads in Kubernetes Environments: Bottlenecks, Root Causes, and Solutions",
+      "source_url": "https://doi.org/10.1109/ICCA66035.2025.11430741",
+      "year": 2025,
+      "published": "2025-12-22",
+      "venue": "International Conferences on Computing Advancements",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large Language Model-based AI agents deployed in Kubernetes containerized environments face unique performance bottlenecks that differ fundamentally from traditional applications. This paper presents a comprehensive analysis of critical bottlenecks affecting LLM agent workloads, including GPU memory constraints, container orchestration overhead, storage I/O limitations, and inter-agent communication inefficiencies. Through systematic evaluation of production deployments and optimization strategies, we identify root causes and provide actionable solutions. Our findings demonstrate that proper GPU memory management, storage optimization, and intelligent workload orchestration achieve 2-5x throughput improvements, 33x faster cold starts, and 60",
+      "identifiers": [
+        "SemanticScholar:26a91edd963b484cde873d92abad2819daf9d6e1"
+      ],
+      "semantic_scholar_id": "26a91edd963b484cde873d92abad2819daf9d6e1",
+      "doi": "10.1109/ICCA66035.2025.11430741",
+      "canonical_id": "DOI:10.1109/ICCA66035.2025.11430741",
+      "authors": [
+        "Akshay Mittal",
+        "Goutam Tadi"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 344,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Kubernetes上のLLMエージェントワークロードについてGPUメモリ制約・オーケストレーション負荷・ストレージI/O・通信非効率を実運用評価で分析し、GPUメモリ管理とワークロード編成でスループット2-5倍・コールドスタート33倍高速化を示すため、推論基盤運用への直接貢献がある。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-3f6dbdfab907",
+    "round": "libimp-3f6dbdfab90718d3-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 9,
+    "round_submission_count": 2,
+    "round_submission_index": 2,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-3f6dbdfab90718d3-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-3f6dbdfab90718d3-pre01.json",
+    "receipt": "sha256:588dfee3c92d764c0538a54b135f454e736250cc177851c93b5473186950981b"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-3f6dbdfab907",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

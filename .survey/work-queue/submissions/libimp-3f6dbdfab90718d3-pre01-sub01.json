@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "KV Cache Quantization for Self-Forcing Video Generation: A 33-Method Empirical Study",
+      "source_url": "https://arxiv.org/abs/2603.27469",
+      "year": 2026,
+      "published": "2026-03-29",
+      "venue": "arXiv.org",
+      "citation_count": 3,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Self-forcing video generation extends a short-horizon video model to longer rollouts by repeatedly feeding generated content back in as context. This scaling path immediately exposes a systems bottleneck: the key-value (KV) cache grows with rollout length, so longer videos require not only better generation quality but also substantially better memory behavior. We present a comprehensive empirical study of KV-cache compression for self-forcing video generation on a Wan2.1-based Self-Forcing stack. Our study covers 33 quantization and cache-policy variants, 610 prompt-level observations, and 63 benchmark-level summaries across two evaluation settings: MovieGen for single-shot 10-second generation and StoryEval for longer narrative-style stability. We jointly evaluate peak VRAM, runtime, realized compression ratio, VBench imaging quality, BF16-referenced fidelity (SSIM, LPIPS, PSNR), and terminal drift. Three findings are robust. First, the strongest practical operating region is a FlowCache-inspired soft-prune INT4 adaptation, which reaches 5.42-5.49x compression while reducing peak VRAM from 19.28 GB to about 11.7 GB with only modest runtime overhead. Second, the highest-fidelity compressed methods, especially PRQ_INT4 and QUAROT_KV_INT4, are not the best deployment choices because they preserve quality at severe runtime or memory cost. Third, nominal compression alone is not sufficient: several methods shrink KV storage but still exceed BF16 peak VRAM because the current integration reconstructs or retains large BF16 buffers during attention and refresh stages. The result is a benchmark harness, analysis workflow, and empirical map of which KV-cache ideas are practical today and which are promising research directions for better memory integration. Code, data products, and the presentation dashboard are available at https://github.com/suraj-ranganath/kv-quant-longhorizon/.",
+      "identifiers": [
+        "SemanticScholar:175d5b3c08a01fbc3ef67d468fbadc13e4d6a2ea"
+      ],
+      "semantic_scholar_id": "175d5b3c08a01fbc3ef67d468fbadc13e4d6a2ea",
+      "canonical_id": "arXiv:2603.27469",
+      "arxiv_id": "2603.27469",
+      "doi": "10.48550/arXiv.2603.27469",
+      "authors": [
+        "Suraj Ranganath",
+        "V. Menon",
+        "Anish Patnaik"
+      ],
+      "priority": 103,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 3,
+        "citation_count": 3,
+        "total": 103,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 247,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Self-Forcing方式の動画生成でロールアウト長の伸長に伴い増大するKVキャッシュを対象に、33種の量子化・キャッシュ方策を610件の観測で実測比較し、INT4適応で5.4倍圧縮とピークVRAM 19.28GB→約11.7GBを示すKVキャッシュ圧縮の実証研究であるため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "BEAVER: A Training-Free Hierarchical Prompt Compression Method via Structure-Aware Page Selection",
+      "source_url": "https://arxiv.org/abs/2603.19635",
+      "year": 2026,
+      "published": "2026-03-20",
+      "venue": "arXiv.org",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The exponential expansion of context windows in LLMs has unlocked capabilities for long-document understanding but introduced severe bottlenecks in inference latency and information utilization. Existing compression methods often suffer from high training costs or semantic fragmentation due to aggressive token pruning. In this paper, we propose BEAVER, a novel training-free framework that shifts compression from linear token removal to structure-aware hierarchical selection. BEAVER maximizes hardware parallelism by mapping variable-length contexts into dense page-level tensors via dual-path pooling, and preserves discourse integrity through a hybrid planner combining semantic and lexical dual-branch selection with sentence smoothing. Extensive evaluations on four long-context benchmarks demonstrate that BEAVER achieves comparable performance to state-of-the-art (SOTA) methods like LongLLMLingua. Notably, on the RULER benchmark, BEAVER maintains high fidelity in multi-needle retrieval where baselines deteriorate. Regarding efficiency, BEAVER reduces latency by 26.4x on 128k contexts, offering a scalable solution for high-throughput applications. Our code is available at https://cslikai.cn/BEAVER/.",
+      "identifiers": [
+        "SemanticScholar:3c65be4c1e17350aba5e80145df39c38a0a8b520"
+      ],
+      "semantic_scholar_id": "3c65be4c1e17350aba5e80145df39c38a0a8b520",
+      "canonical_id": "arXiv:2603.19635",
+      "arxiv_id": "2603.19635",
+      "doi": "10.48550/arXiv.2603.19635",
+      "authors": [
+        "Zheng Hu",
+        "Kai Li",
+        "Da-Peng Fu",
+        "Chang Zeng",
+        "Yue Li",
+        "Yuan-Hao Tang",
+        "Jian-Qiang Huang"
+      ],
+      "priority": 102,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 102,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 256,
+        "matched_prestigious_venue": null
+      },
+      "reason": "長文脈推論の遅延ボトルネックに対し、学習不要の階層プロンプト圧縮BEAVERがページ単位テンソル化と構造認識ページ選択で128k文脈のレイテンシを26.4倍削減しており、推論レイテンシ削減への具体的な機構が確認できるため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Page-EntroKV: Hardware-Aligned, Entropy-Weighted KV-Cache Eviction under Grouped-Query Attention",
+      "source_url": "https://arxiv.org/abs/2610.03135",
+      "year": 2026,
+      "published": "2026-10-02",
+      "venue": null,
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Serving long-context autoregressive language models is constrained by the key-value (KV) cache. Most dynamic eviction methods score token importance per query head and choose tokens independently. This fits poorly with grouped-query attention (GQA), where several query heads share one physical KV buffer: divergent per-head selections force the serving engine to retain the union of their choices - inflating the cache by up to the group ratio r - while arithmetic mean pooling dilutes the specialized retrieval heads that carry factual recall. We introduce Page-EntroKV, a formal framework for KV-cache eviction operating at the granularity GQA serving actually allocates. Heads within each physical group are pooled by weights derived from sink-isolated collision (Renyi-2) entropy - one inner product per head, computed once at prefill with no calibration - so sink heads cannot masquerade as retrieval heads. Pooled scores are projected onto PagedAttention page frames, and eviction executes at the hardware tuple (layer, group, page). We formalize the union overhead ratio (UOR) and intra-group disagreement, prove an exact identity linking them for two-head groups alongside two-sided bounds at every group ratio, prove strict budget preservation and a finite-context needle-retention bound that arithmetic mean pooling provably violates, and give exact per-layer page accounting. On a pilot architecture (Qwen2.5-1.5B-Instruct, r=6), head-independent replay over 2,240 group measurements yields union overhead up to 4.75x at a 2% budget, while Page-EntroKV holds UOR exactly 1.000; sink isolation removes a 13x sink masquerade; needle recall is 100% versus 0% for mean pooling at a 20% budget; retained cardinality is exact for every page size; and QA and code tasks remain solvable at 20% retention.",
+      "identifiers": [
+        "SemanticScholar:bdbb62efe716d2d5ba4e9e9b3d96945cbbd319e1"
+      ],
+      "semantic_scholar_id": "bdbb62efe716d2d5ba4e9e9b3d96945cbbd319e1",
+      "canonical_id": "arXiv:2610.03135",
+      "arxiv_id": "2610.03135",
+      "authors": [
+        "S. Inbasekaran"
+      ],
+      "priority": 102,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 102,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 60,
+        "matched_prestigious_venue": null
+      },
+      "reason": "GQAサービングで物理KVバッファを共有する制約に合わせ、エントロピー重み付きプーリングとPagedAttentionページフレーム単位の追い出しを行うPage-EntroKVを提案しており、長文脈サービングのKVキャッシュ管理への直接貢献が確認できるため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Block-Based Double Decoders",
+      "source_url": "https://arxiv.org/abs/2605.18807",
+      "year": 2026,
+      "published": "2026-05-11",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Encoder-decoder models offer substantial inference-time savings over decoder-only models, but their pretraining objectives suffer from sparse supervision and dynamic sequence lengths, keeping them out of practice at scale. We propose block-based double decoders, a novel transformer architecture that utilizes doubly-causal block-based attention masks to train with full loss supervision and static sequence packing, combining decoder-only training efficiency with encoder-decoder inference efficiency. In scaling law experiments, block-based double decoders strongly outperform encoder-decoders and closely track decoder-only models across scales. At inference time, they cut KV-cache memory and per-token compute by at least 2/3 without sacrificing prefill caching or other existing inference optimizations available to decoder-only models.",
+      "identifiers": [
+        "SemanticScholar:3373a4b7eab1c01f7dfd81bbe18882e72b6e84c9"
+      ],
+      "semantic_scholar_id": "3373a4b7eab1c01f7dfd81bbe18882e72b6e84c9",
+      "canonical_id": "arXiv:2605.18807",
+      "arxiv_id": "2605.18807",
+      "doi": "10.48550/arXiv.2605.18807",
+      "authors": [
+        "Asher Labovich",
+        "Benjamin Bradley",
+        "Vanessa Alexander",
+        "Chaitanya Harsha"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 204,
+        "matched_prestigious_venue": null
+      },
+      "reason": "二重に因果的なブロック注意マスクを持つblock-based double decodersは、decoder-only並みの学習効率を保ちながら推論時にKVキャッシュメモリとトークンあたり計算を少なくとも2/3削減すると示されており、推論効率化を目的とするアーキテクチャ貢献であるため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Modal-Aware Heterogeneous KV Cache Quantization for Vision-Language Models",
+      "source_url": "https://doi.org/10.1109/IHMSC70922.2026.00019",
+      "year": 2026,
+      "published": "2026-08-01",
+      "venue": "International Conference on Intelligent Human-Machine Systems and Cybernetics",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Vision-language models (VLMs) face significant memory pressure during inference due to the growing keyvalue (KV) cache, which is dominated by visual tokens from high-resolution image inputs. Existing KV cache quantization methods treat all tokens uniformly, ignoring the fundamental statistical difference between visual tokens and text tokens in VLMs. We present MA-TurboQuant, a modality-aware heterogeneous quantization framework that generalizes uniform TurboQuant by allowing visual and textual KV entries to use different bit allocations. Our analysis shows that visual tokens exhibit higher quantization tolerance: 96% of visual tokens receive attention weights below 10-3, and their 2-bit attention-output cosine similarity is 0.9313, which is higher than 0.9099 for text tokens. Experiments on Qwen3-VL-8B with TextVQA reveal a clear allocation asymmetry: preserving textual KV precision yields larger accuracy recovery than preserving visual KV precision. The visual $\\mathbf{3 K}+\\mathbf{2 V}$ and textual $\\mathbf{4 K}+\\mathbf{4 V}$ allocation recovers approximately 58% of the exact accuracy gap between uniform $\\mathbf{3 K}+\\mathbf{2 V}$ and uniform $\\mathbf{4 K}+\\mathbf{4 V}$, while using 3.10 average KV bits compared with 4.00 bits for uniform $\\mathbf{4 K + 4 V}$.",
+      "identifiers": [
+        "SemanticScholar:6353d66535683f63972a6d2e4ecce8e6ee33d976"
+      ],
+      "semantic_scholar_id": "6353d66535683f63972a6d2e4ecce8e6ee33d976",
+      "doi": "10.1109/IHMSC70922.2026.00019",
+      "canonical_id": "DOI:10.1109/IHMSC70922.2026.00019",
+      "authors": [
+        "Jia Wei",
+        "Cheng-Yu Lin",
+        "Yong-Chuan Tang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 122,
+        "matched_prestigious_venue": null
+      },
+      "reason": "VLM推論で視覚トークンが支配するKVキャッシュに対し、視覚トークンの量子化耐性が高いという実測分析に基づきモダリティ別ビット配分を行うMA-TurboQuantを提案し、平均3.10ビットで精度回復を示すKVキャッシュ量子化手法であるため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-3f6dbdfab907",
+    "round": "libimp-3f6dbdfab90718d3-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 9,
+    "round_submission_count": 2,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-3f6dbdfab90718d3-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-3f6dbdfab90718d3-pre01.json",
+    "receipt": "sha256:588dfee3c92d764c0538a54b135f454e736250cc177851c93b5473186950981b"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-3f6dbdfab907",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

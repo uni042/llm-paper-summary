@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "CUrator: An Efficient LLM Execution Engine with Optimized Integration of CUDA Libraries",
+      "source_url": "https://doi.org/10.1145/3696443.3708944",
+      "year": 2025,
+      "published": "2025-03-01",
+      "venue": "IEEE/ACM International Symposium on Code Generation and Optimization",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large Language Models (LLMs) have recently emerged as a state-of-the-art learning model with a wide range of applications in diverse computing environments. Among the various computational operations that comprise the LLM, the GEneral Matrix Multiplication (GEMM) operation is the most frequently utilized operation within the LLM. GEMM libraries such as cuBLAS and CUTLASS provide a variety of optimization techniques to achieve optimal GEMM performance in GPU-enabled computing environments. In particular, the CUTLASS open-source library for GPUs within the CUDA programming environment provides users with the capability to optimize templates for high performance. Previous research has demonstrated the effectiveness of CUTLASS-based GEMMs in improving the performance of real-world deep neural networks on various deep learning platforms. However, these studies have not considered different model parameters for modern LLMs nor have they explored the impact of diverse GPU computing environments. This paper presents CUrator, an efficient LLM execution engine that can achieve optimal end-to-end LLM performance using both cuBLAS and CUTLASS libraries on different GPUs for modern LLMs such as BERT, GPT, and Llama. CUrator first generates CUTLASS-/cuBLAS-friendly graph IRs of various LLMs on the TVM framework to maximize mapping coverage. On the CUTLASS mapping path, it performs a comprehensive search for programmable tuning parameters in the CUTLASS library with the objective of deriving optimal kernels for all GEMMs within each LLM. CUrator further introduces two optimization techniques: 1) build-time reduction key initialization support for CUTLASS Split-K GEMMs, and 2) Split-K support for CUTLASS Batch GEMMs. Finally, CUrator selects the best performing mapping path between cuBLAS and CUTLASS paths. The experimental results show that CUrator achieves inference speedups of 1.50× and 4.99×, respectively, for representative LLMs on the A100 GPU in the single and half precision, compared to the baseline. We strongly believe that the CUrator framework can provide the best direction for next-generation tuning frameworks by showing the maximum end-to-end performance of various LLMs on various GPUs.",
+      "identifiers": [
+        "SemanticScholar:e74477f6c865639edfca390bb75291a5918c0f15"
+      ],
+      "semantic_scholar_id": "e74477f6c865639edfca390bb75291a5918c0f15",
+      "doi": "10.1145/3696443.3708944",
+      "canonical_id": "DOI:10.1145/3696443.3708944",
+      "authors": [
+        "Yoonkyung Lee",
+        "Yong-Seung Yu",
+        "Yongjun Park"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 640,
+        "matched_prestigious_venue": null
+      },
+      "reason": "LLMのGEMMについてcuBLAS／CUTLASS両経路のカーネル探索とSplit-K最適化を行い、TVM上でLLMごとに最適な実行を構成する実行エンジンCUratorを提案した、LLM実行カーネル最適化の直接の貢献であるため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-b30a6488317e",
+    "round": "libimp-b30a6488317eb380-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-b30a6488317eb380-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-b30a6488317eb380-pre01.json",
+    "receipt": "sha256:0e8b7f76f900881812e6f07e9d61d52bc56e4fed8789e9c46c0de3669a1f7971"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-b30a6488317e",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
