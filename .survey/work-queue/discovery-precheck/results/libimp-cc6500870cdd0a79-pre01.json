@@ -1,0 +1,390 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-cc6500870cdd0a79-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-cc6500870cdd",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1145/3735654.3735937",
+    "arXiv:2506.01827",
+    "arXiv:2510.05529",
+    "arXiv:2511.17235"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 4,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "4d14c97935beecdb0baeb6aa2e2cd871b876b13d",
+  "raw_search_result_count": 4,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 4,
+  "provider_progress": {
+    "requested_count": 4,
+    "status_counts": {
+      "allowed": 4,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-01T22:46:16.783545+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1145/3735654.3735937",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2506.01827",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2510.05529",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2511.17235",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "NX-CGRA: A Programmable Hardware Accelerator for Core Transformer Algorithms on Edge Devices",
+      "source_url": "https://arxiv.org/abs/2511.17235",
+      "year": 2025,
+      "published": "2025-11-21",
+      "venue": "Design, Automation and Test in Europe",
+      "citation_count": 3,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The increasing diversity and complexity of transformer workloads at the edge present significant challenges in balancing performance, energy efficiency, and architectural flexibility. This paper introduces NX-CGRA, a programmable hardware accelerator designed to support a range of transformer inference algorithms, including both linear and non-linear functions. Unlike fixed-function accelerators optimized for narrow use cases, NX-CGRA employs a coarse-grained reconfigurable array (CGRA) architecture with software-driven programmability, enabling efficient execution across varied kernel patterns. The architecture is evaluated using representative benchmarks derived from real-world transformer models, demonstrating high overall efficiency and favorable energy-area tradeoffs across different classes of operations. These results indicate the potential of NX-CGRA as a scalable and adaptable hardware solution for edge transformer deployment under constrained power and silicon budgets.",
+      "identifiers": [
+        "SemanticScholar:d76cb9ef0f652f453b401195a70d2b758610fe5f"
+      ],
+      "semantic_scholar_id": "d76cb9ef0f652f453b401195a70d2b758610fe5f",
+      "canonical_id": "arXiv:2511.17235",
+      "arxiv_id": "2511.17235",
+      "doi": "10.23919/DATE69613.2026.11539188",
+      "authors": [
+        "Rohit Prasad"
+      ],
+      "priority": 3,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 3,
+        "citation_count": 3,
+        "total": 3,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 375,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Memory Access Characterization of Large Language Models in CPU Environment and its Potential Impacts",
+      "source_url": "https://arxiv.org/abs/2506.01827",
+      "year": 2025,
+      "published": "2025-06-02",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "As machine learning algorithms are shown to be an increasingly valuable tool, the demand for their access has grown accordingly. Oftentimes, it is infeasible to run inference with larger models without an accelerator, which may be unavailable in environments that have constraints such as energy consumption, security, or cost. To increase the availability of these models, we aim to improve the LLM inference speed on a CPU-only environment by modifying the cache architecture. To determine what improvements could be made, we conducted two experiments using Llama.cpp and the QWEN model: running various cache configurations and evaluating their performance, and outputting a trace of the memory footprint. Using these experiments, we investigate the memory access patterns and performance characteristics to identify potential optimizations.",
+      "identifiers": [
+        "SemanticScholar:bd1fe593d63a1367ebae50e05e45134530246556"
+      ],
+      "semantic_scholar_id": "bd1fe593d63a1367ebae50e05e45134530246556",
+      "canonical_id": "arXiv:2506.01827",
+      "arxiv_id": "2506.01827",
+      "doi": "10.48550/arXiv.2506.01827",
+      "authors": [
+        "Spencer Banasik"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 547,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "H1B-KV: Hybrid One-Bit Caches for Memory-Efficient Large Language Model Inference",
+      "source_url": "https://arxiv.org/abs/2510.05529",
+      "year": 2025,
+      "published": "2025-10-07",
+      "venue": "2025 IEEE MIT Undergraduate Research Technology Conference (URTC)",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Autoregressive decoding in large language models (LLMs) requires caching a growing list of past key-value (KV) pairs, making long-context inference a memory-bound problem. While recent methods have explored quantizing the cache, evicting tokens, or using binary sketches for keys (e.g., Loki), these approaches often provide an incomplete solution by leaving one component (like values) uncompressed or by discarding context information. This paper introduces the Hybrid One-Bit KV Cache (H1B-KV), a comprehensive compression scheme that radically reduces memory usage without sacrificing context. H1B-KV represents each key vector using a 1-bit binary sketch, enabling hardware-friendly bitwise attention, and further compresses value vectors using 4-bit quantization. This holistic, hybrid approach allows a 7-billion parameter LLM to handle an 8k-token context with under 60 MB of cache memory-a 70x reduction. We demonstrate that after a lightweight finetuning, H1B-KV matches full-precision performance not only on perplexity benchmarks but also on complex downstream tasks like mathematical reasoning (GSM8K), multi-task understanding (MMLU), and code generation (HumanEval). Our results show H1B-KV significantly outperforms leading quantization (KIVI), token eviction (SparseLLM), and key-only sketching (Loki) methods in quality-per-byte, establishing it as a robust solution for deploying LLMs in memory-constrained environments.",
+      "identifiers": [
+        "SemanticScholar:2ed32bfddfafa47929b64738364dd5702baa2487"
+      ],
+      "semantic_scholar_id": "2ed32bfddfafa47929b64738364dd5702baa2487",
+      "canonical_id": "arXiv:2510.05529",
+      "arxiv_id": "2510.05529",
+      "doi": "10.1109/URTC68753.2025.11533071",
+      "authors": [
+        "Harshil Vejendla"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 420,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Buffer Management for Out-of-GPU LLM Execution",
+      "source_url": "https://doi.org/10.1145/3735654.3735937",
+      "year": 2025,
+      "published": "2025-06-22",
+      "venue": "DEEM@SIGMOD",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The rapid advancement of large language models (LLMs) has caused their parameter sizes to grow beyond the memory capacity of a single GPU. Although distributed inference across multiple GPUs is a solution in enterprise settings, it remains inaccessible for most non-commercial users. Thus, there is a growing demand to run LLMs on a single GPU when the model does not fit entirely in GPU memory. A common approach is to offload parts of the model from the GPU to the CPU during inference. However, repeatedly transferring parameters between these devices incurs significant overhead. To address this challenge, we propose a new buffer management policy, LIRS-M, which maximizes buffer hits and minimizes data transfer. Experimental results show that our approach achieves a 2.0× speedup compared to StoA offloading techniques while delivering robust buffer-hit performance.",
+      "identifiers": [
+        "SemanticScholar:edbd76b885f4f13b77cb11f841b87a4b8ac248de"
+      ],
+      "semantic_scholar_id": "edbd76b885f4f13b77cb11f841b87a4b8ac248de",
+      "doi": "10.1145/3735654.3735937",
+      "canonical_id": "DOI:10.1145/3735654.3735937",
+      "authors": [
+        "Jia-Shen Cao",
+        "Joy Arulraj",
+        "H. Kim"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 527,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2511.17235",
+      "identity_tokens": [
+        "id:DOI:10.23919/date69613.2026.11539188",
+        "id:SemanticScholar:d76cb9ef0f652f453b401195a70d2b758610fe5f",
+        "id:arXiv:2511.17235",
+        "title:nxcgra a programmable hardware accelerator for core transformer algorithms on edge devices",
+        "url:https://arxiv.org/abs/2511.17235"
+      ],
+      "record": {
+        "title": "NX-CGRA: A Programmable Hardware Accelerator for Core Transformer Algorithms on Edge Devices",
+        "source_url": "https://arxiv.org/abs/2511.17235",
+        "year": 2025,
+        "published": "2025-11-21",
+        "venue": "Design, Automation and Test in Europe",
+        "citation_count": 3,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "The increasing diversity and complexity of transformer workloads at the edge present significant challenges in balancing performance, energy efficiency, and architectural flexibility. This paper introduces NX-CGRA, a programmable hardware accelerator designed to support a range of transformer inference algorithms, including both linear and non-linear functions. Unlike fixed-function accelerators optimized for narrow use cases, NX-CGRA employs a coarse-grained reconfigurable array (CGRA) architecture with software-driven programmability, enabling efficient execution across varied kernel patterns. The architecture is evaluated using representative benchmarks derived from real-world transformer models, demonstrating high overall efficiency and favorable energy-area tradeoffs across different classes of operations. These results indicate the potential of NX-CGRA as a scalable and adaptable hardware solution for edge transformer deployment under constrained power and silicon budgets.",
+        "identifiers": [
+          "SemanticScholar:d76cb9ef0f652f453b401195a70d2b758610fe5f"
+        ],
+        "semantic_scholar_id": "d76cb9ef0f652f453b401195a70d2b758610fe5f",
+        "canonical_id": "arXiv:2511.17235",
+        "arxiv_id": "2511.17235",
+        "doi": "10.23919/DATE69613.2026.11539188",
+        "authors": [
+          "Rohit Prasad"
+        ],
+        "priority": 3,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 3,
+          "citation_count": 3,
+          "total": 3,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 375,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2506.01827",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2506.01827",
+        "id:SemanticScholar:bd1fe593d63a1367ebae50e05e45134530246556",
+        "id:arXiv:2506.01827",
+        "title:memory access characterization of large language models in cpu environment and its potential impacts",
+        "url:https://arxiv.org/abs/2506.01827"
+      ],
+      "record": {
+        "title": "Memory Access Characterization of Large Language Models in CPU Environment and its Potential Impacts",
+        "source_url": "https://arxiv.org/abs/2506.01827",
+        "year": 2025,
+        "published": "2025-06-02",
+        "venue": "arXiv.org",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "As machine learning algorithms are shown to be an increasingly valuable tool, the demand for their access has grown accordingly. Oftentimes, it is infeasible to run inference with larger models without an accelerator, which may be unavailable in environments that have constraints such as energy consumption, security, or cost. To increase the availability of these models, we aim to improve the LLM inference speed on a CPU-only environment by modifying the cache architecture. To determine what improvements could be made, we conducted two experiments using Llama.cpp and the QWEN model: running various cache configurations and evaluating their performance, and outputting a trace of the memory footprint. Using these experiments, we investigate the memory access patterns and performance characteristics to identify potential optimizations.",
+        "identifiers": [
+          "SemanticScholar:bd1fe593d63a1367ebae50e05e45134530246556"
+        ],
+        "semantic_scholar_id": "bd1fe593d63a1367ebae50e05e45134530246556",
+        "canonical_id": "arXiv:2506.01827",
+        "arxiv_id": "2506.01827",
+        "doi": "10.48550/arXiv.2506.01827",
+        "authors": [
+          "Spencer Banasik"
+        ],
+        "priority": 1,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 1,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 547,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2510.05529",
+      "identity_tokens": [
+        "id:DOI:10.1109/urtc68753.2025.11533071",
+        "id:SemanticScholar:2ed32bfddfafa47929b64738364dd5702baa2487",
+        "id:arXiv:2510.05529",
+        "title:h1bkv hybrid onebit caches for memoryefficient large language model inference",
+        "url:https://arxiv.org/abs/2510.05529"
+      ],
+      "record": {
+        "title": "H1B-KV: Hybrid One-Bit Caches for Memory-Efficient Large Language Model Inference",
+        "source_url": "https://arxiv.org/abs/2510.05529",
+        "year": 2025,
+        "published": "2025-10-07",
+        "venue": "2025 IEEE MIT Undergraduate Research Technology Conference (URTC)",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Autoregressive decoding in large language models (LLMs) requires caching a growing list of past key-value (KV) pairs, making long-context inference a memory-bound problem. While recent methods have explored quantizing the cache, evicting tokens, or using binary sketches for keys (e.g., Loki), these approaches often provide an incomplete solution by leaving one component (like values) uncompressed or by discarding context information. This paper introduces the Hybrid One-Bit KV Cache (H1B-KV), a comprehensive compression scheme that radically reduces memory usage without sacrificing context. H1B-KV represents each key vector using a 1-bit binary sketch, enabling hardware-friendly bitwise attention, and further compresses value vectors using 4-bit quantization. This holistic, hybrid approach allows a 7-billion parameter LLM to handle an 8k-token context with under 60 MB of cache memory-a 70x reduction. We demonstrate that after a lightweight finetuning, H1B-KV matches full-precision performance not only on perplexity benchmarks but also on complex downstream tasks like mathematical reasoning (GSM8K), multi-task understanding (MMLU), and code generation (HumanEval). Our results show H1B-KV significantly outperforms leading quantization (KIVI), token eviction (SparseLLM), and key-only sketching (Loki) methods in quality-per-byte, establishing it as a robust solution for deploying LLMs in memory-constrained environments.",
+        "identifiers": [
+          "SemanticScholar:2ed32bfddfafa47929b64738364dd5702baa2487"
+        ],
+        "semantic_scholar_id": "2ed32bfddfafa47929b64738364dd5702baa2487",
+        "canonical_id": "arXiv:2510.05529",
+        "arxiv_id": "2510.05529",
+        "doi": "10.1109/URTC68753.2025.11533071",
+        "authors": [
+          "Harshil Vejendla"
+        ],
+        "priority": 1,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 1,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 420,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1145/3735654.3735937",
+      "identity_tokens": [
+        "id:DOI:10.1145/3735654.3735937",
+        "id:SemanticScholar:edbd76b885f4f13b77cb11f841b87a4b8ac248de",
+        "title:buffer management for outofgpu llm execution",
+        "url:https://doi.org/10.1145/3735654.3735937"
+      ],
+      "record": {
+        "title": "Buffer Management for Out-of-GPU LLM Execution",
+        "source_url": "https://doi.org/10.1145/3735654.3735937",
+        "year": 2025,
+        "published": "2025-06-22",
+        "venue": "DEEM@SIGMOD",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "The rapid advancement of large language models (LLMs) has caused their parameter sizes to grow beyond the memory capacity of a single GPU. Although distributed inference across multiple GPUs is a solution in enterprise settings, it remains inaccessible for most non-commercial users. Thus, there is a growing demand to run LLMs on a single GPU when the model does not fit entirely in GPU memory. A common approach is to offload parts of the model from the GPU to the CPU during inference. However, repeatedly transferring parameters between these devices incurs significant overhead. To address this challenge, we propose a new buffer management policy, LIRS-M, which maximizes buffer hits and minimizes data transfer. Experimental results show that our approach achieves a 2.0× speedup compared to StoA offloading techniques while delivering robust buffer-hit performance.",
+        "identifiers": [
+          "SemanticScholar:edbd76b885f4f13b77cb11f841b87a4b8ac248de"
+        ],
+        "semantic_scholar_id": "edbd76b885f4f13b77cb11f841b87a4b8ac248de",
+        "doi": "10.1145/3735654.3735937",
+        "canonical_id": "DOI:10.1145/3735654.3735937",
+        "authors": [
+          "Jia-Shen Cao",
+          "Joy Arulraj",
+          "H. Kim"
+        ],
+        "priority": 0,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 0,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 527,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:9d2db16bff30ed6fbead1a8e56c69d8e9ff63c98d00e561aa3713e4e201399c1",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

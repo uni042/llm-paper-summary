@@ -1,0 +1,233 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-c653204594340015-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-c65320459434",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "SemanticScholar:0c0ace90cb398b60e096db8b8fac21267cb3a8d3",
+    "arXiv:2510.02810"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 2,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "4d14c97935beecdb0baeb6aa2e2cd871b876b13d",
+  "raw_search_result_count": 2,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 2,
+  "provider_progress": {
+    "requested_count": 2,
+    "status_counts": {
+      "allowed": 2,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-01T22:46:02.021998+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "SemanticScholar:0c0ace90cb398b60e096db8b8fac21267cb3a8d3",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2510.02810",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Dissecting Transformers: A CLEAR Perspective towards Green AI",
+      "source_url": "https://arxiv.org/abs/2510.02810",
+      "year": 2025,
+      "published": "2025-10-03",
+      "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+      "citation_count": 3,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The rapid adoption of Large Language Models (LLMs) has raised significant environmental concerns. Unlike the one-time cost of training, LLM inference occurs continuously and dominates the AI energy footprint. Yet most sustainability studies report only coarse model-level metrics, treating energy efficiency as an afterthought rather than a primary objective. Addressing the limitation, we propose Component-Level Energy Assessment via Repetitions CLEAR, to overcome temporal mismatch between microsecond scale component execution and millisecond(ms) scale monitoring of energy sensors. Using CLEAR, we evaluate 15 models spanning four architecture types, keeping component-wise energy variance below 9.5% while capturing over 90% of total energy as individual components. We present the first comprehensive, fine-grained energy analysis of Transformer components across key parameters such as batch size, attention heads, hidden dimension, KV cache, and attention variants. Our findings reveal that Attention consumes significantly more Energy per FLOP as compared to the entire model, indicating that FLOPs alone fail to capture true component-level energy cost. CLEAR enables reliable fine-grained energy measurements and provides a strong formal foundation for predictive modelling of energy consumption.",
+      "identifiers": [
+        "SemanticScholar:753a9f0083daf882bfbf38b29e0b8afd81e18e3c"
+      ],
+      "semantic_scholar_id": "753a9f0083daf882bfbf38b29e0b8afd81e18e3c",
+      "canonical_id": "arXiv:2510.02810",
+      "arxiv_id": "2510.02810",
+      "doi": "10.48550/arXiv.2510.02810",
+      "authors": [
+        "Hemang Jain",
+        "Shailender Goyal",
+        "Divyansh Pandey",
+        "Karthik Vaidhyanathan"
+      ],
+      "priority": 13,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 3,
+        "citation_count": 3,
+        "total": 13,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 424,
+        "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+      }
+    },
+    {
+      "title": "SentenceVAE: Faster, Longer and More Accurate Inference with Next-sentence Prediction for Large Language Models",
+      "source_url": "https://www.semanticscholar.org/paper/0c0ace90cb398b60e096db8b8fac21267cb3a8d3",
+      "year": null,
+      "published": null,
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": null,
+      "identifiers": [
+        "SemanticScholar:0c0ace90cb398b60e096db8b8fac21267cb3a8d3"
+      ],
+      "semantic_scholar_id": "0c0ace90cb398b60e096db8b8fac21267cb3a8d3",
+      "canonical_id": "SemanticScholar:0c0ace90cb398b60e096db8b8fac21267cb3a8d3",
+      "authors": [
+        "Hong-Jun An",
+        "Yi-Fan Chen",
+        "Xiao-Zhen Qiao",
+        "Zhe Sun",
+        "Xue-Long Li"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": null,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2510.02810",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2510.02810",
+        "id:SemanticScholar:753a9f0083daf882bfbf38b29e0b8afd81e18e3c",
+        "id:arXiv:2510.02810",
+        "title:dissecting transformers a clear perspective towards green ai",
+        "url:https://arxiv.org/abs/2510.02810"
+      ],
+      "record": {
+        "title": "Dissecting Transformers: A CLEAR Perspective towards Green AI",
+        "source_url": "https://arxiv.org/abs/2510.02810",
+        "year": 2025,
+        "published": "2025-10-03",
+        "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+        "citation_count": 3,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "The rapid adoption of Large Language Models (LLMs) has raised significant environmental concerns. Unlike the one-time cost of training, LLM inference occurs continuously and dominates the AI energy footprint. Yet most sustainability studies report only coarse model-level metrics, treating energy efficiency as an afterthought rather than a primary objective. Addressing the limitation, we propose Component-Level Energy Assessment via Repetitions CLEAR, to overcome temporal mismatch between microsecond scale component execution and millisecond(ms) scale monitoring of energy sensors. Using CLEAR, we evaluate 15 models spanning four architecture types, keeping component-wise energy variance below 9.5% while capturing over 90% of total energy as individual components. We present the first comprehensive, fine-grained energy analysis of Transformer components across key parameters such as batch size, attention heads, hidden dimension, KV cache, and attention variants. Our findings reveal that Attention consumes significantly more Energy per FLOP as compared to the entire model, indicating that FLOPs alone fail to capture true component-level energy cost. CLEAR enables reliable fine-grained energy measurements and provides a strong formal foundation for predictive modelling of energy consumption.",
+        "identifiers": [
+          "SemanticScholar:753a9f0083daf882bfbf38b29e0b8afd81e18e3c"
+        ],
+        "semantic_scholar_id": "753a9f0083daf882bfbf38b29e0b8afd81e18e3c",
+        "canonical_id": "arXiv:2510.02810",
+        "arxiv_id": "2510.02810",
+        "doi": "10.48550/arXiv.2510.02810",
+        "authors": [
+          "Hemang Jain",
+          "Shailender Goyal",
+          "Divyansh Pandey",
+          "Karthik Vaidhyanathan"
+        ],
+        "priority": 13,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 10,
+          "citations": 3,
+          "citation_count": 3,
+          "total": 13,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 424,
+          "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+        }
+      }
+    },
+    {
+      "primary_identity": "id:SemanticScholar:0c0ace90cb398b60e096db8b8fac21267cb3a8d3",
+      "identity_tokens": [
+        "id:SemanticScholar:0c0ace90cb398b60e096db8b8fac21267cb3a8d3",
+        "title:sentencevae faster longer and more accurate inference with nextsentence prediction for large language models",
+        "url:https://www.semanticscholar.org/paper/0c0ace90cb398b60e096db8b8fac21267cb3a8d3"
+      ],
+      "record": {
+        "title": "SentenceVAE: Faster, Longer and More Accurate Inference with Next-sentence Prediction for Large Language Models",
+        "source_url": "https://www.semanticscholar.org/paper/0c0ace90cb398b60e096db8b8fac21267cb3a8d3",
+        "year": null,
+        "published": null,
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": null,
+        "identifiers": [
+          "SemanticScholar:0c0ace90cb398b60e096db8b8fac21267cb3a8d3"
+        ],
+        "semantic_scholar_id": "0c0ace90cb398b60e096db8b8fac21267cb3a8d3",
+        "canonical_id": "SemanticScholar:0c0ace90cb398b60e096db8b8fac21267cb3a8d3",
+        "authors": [
+          "Hong-Jun An",
+          "Yi-Fan Chen",
+          "Xiao-Zhen Qiao",
+          "Zhe Sun",
+          "Xue-Long Li"
+        ],
+        "priority": 0,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 0,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": null,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:8f89a85907db426e84f3ae6a70f56c3ccebb80d2138446f1632668791e21bd0d",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

@@ -1,0 +1,226 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-b8cc770dab7cf2c4-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-b8cc770dab7c",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1117/12.3135043",
+    "arXiv:2602.13804"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 2,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "4d14c97935beecdb0baeb6aa2e2cd871b876b13d",
+  "raw_search_result_count": 2,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 2,
+  "provider_progress": {
+    "requested_count": 2,
+    "status_counts": {
+      "allowed": 2,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-01T22:46:16.451385+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1117/12.3135043",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2602.13804",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Attention in Constant Time: Vashista Sparse Attention for Long-Context Decoding with Exponential Guarantees",
+      "source_url": "https://arxiv.org/abs/2602.13804",
+      "year": 2026,
+      "published": "2026-02-14",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models spend most of their inference cost on attention over long contexts, yet empirical behavior suggests that only a small subset of tokens meaningfully contributes to each query. We formalize this phenomenon by modeling attention as a projection onto the convex hull of key vectors and analyzing its entropic (softmax-like) relaxation. Our main theoretical contribution is a face-stability theorem showing that, under a strict complementarity margin (a support gap (\\Delta) certified by KKT multipliers), entropic attention concentrates on a constant-size active face: the total mass assigned to inactive tokens decays exponentially as (\\exp(-\\Omega(\\Delta/\\varepsilon))), while the error on the active face scales linearly in the temperature/regularization parameter (\\varepsilon). This yields a practical criterion for when sparse long-context decoding is safe and provides a principled knob to trade accuracy for compute. Building on these guarantees, we introduce Vashista Sparse Attention, a drop-in mechanism that maintains a small candidate set per query through a paging-style context selection strategy compatible with modern inference stacks. Across long-context evaluations, we observe stable constant-size effective support, strong wall-clock speedups, and minimal quality degradation in the regimes predicted by the support-gap diagnostics. Finally, we discuss deployment implications for privacy-sensitive and air-gapped settings, where interchangeable attention modules enable predictable latency and cost without external retrieval dependencies.",
+      "identifiers": [
+        "SemanticScholar:9114e1ef025bd57533d704b39fd04e75ea0aed0c"
+      ],
+      "semantic_scholar_id": "9114e1ef025bd57533d704b39fd04e75ea0aed0c",
+      "canonical_id": "arXiv:2602.13804",
+      "arxiv_id": "2602.13804",
+      "doi": "10.48550/arXiv.2602.13804",
+      "authors": [
+        "Vashista Nobaub"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 290,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Lightweight compression and inference performance optimization methods for large models aimed at engineering deployment",
+      "source_url": "https://doi.org/10.1117/12.3135043",
+      "year": 2026,
+      "published": "2026-10-19",
+      "venue": "The International Conference on Computer Vision, Algorithm and Image Processing",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The huge amount of parameters, high memory occupation, long reasoning delay and difficult adaptation of hardware environment have become important factors that restrict large models from entering the engineering site and edge equipment. In order to solve the above problems, this article proposes a large model lightweight compression and reasoning performance optimization method for engineering deployment. Based on the importance of parameters, this method integrates pruning, quantification and distillation compression models. Simultaneously optimize the reasoning strategies such as KV Cache management and operator fusion to improve the response speed and throughput under limited hardware. The experiment builds a test environment based on the 7B parameter-level universal language model, and compares it from the aspects of model size, memory occupation, first Token delay, generation throughput and task accuracy. The results show that the proposed method reduces the model file size to 32.4% of the original model, reduces the peak memory occupation by 51.7%, and increases the average generation throughput by about 1.91 times when the accuracy of engineering question answering task is only reduced by 1.6 percentage points. Joint compression and reasoning optimization can achieve a good balance between performance maintenance and resource saving, which can provide reference for the application of large-scale model in industrial field, privatization deployment and edge intelligent system.",
+      "identifiers": [
+        "SemanticScholar:33546ef4a7d9fe1948873e959f366bc818a50be2"
+      ],
+      "semantic_scholar_id": "33546ef4a7d9fe1948873e959f366bc818a50be2",
+      "doi": "10.1117/12.3135043",
+      "canonical_id": "DOI:10.1117/12.3135043",
+      "authors": [
+        "Rong Li",
+        "Bao-Lan Liang",
+        "Qiong-Mei Wen"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 43,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2602.13804",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2602.13804",
+        "id:SemanticScholar:9114e1ef025bd57533d704b39fd04e75ea0aed0c",
+        "id:arXiv:2602.13804",
+        "title:attention in constant time vashista sparse attention for longcontext decoding with exponential guarantees",
+        "url:https://arxiv.org/abs/2602.13804"
+      ],
+      "record": {
+        "title": "Attention in Constant Time: Vashista Sparse Attention for Long-Context Decoding with Exponential Guarantees",
+        "source_url": "https://arxiv.org/abs/2602.13804",
+        "year": 2026,
+        "published": "2026-02-14",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large language models spend most of their inference cost on attention over long contexts, yet empirical behavior suggests that only a small subset of tokens meaningfully contributes to each query. We formalize this phenomenon by modeling attention as a projection onto the convex hull of key vectors and analyzing its entropic (softmax-like) relaxation. Our main theoretical contribution is a face-stability theorem showing that, under a strict complementarity margin (a support gap (\\Delta) certified by KKT multipliers), entropic attention concentrates on a constant-size active face: the total mass assigned to inactive tokens decays exponentially as (\\exp(-\\Omega(\\Delta/\\varepsilon))), while the error on the active face scales linearly in the temperature/regularization parameter (\\varepsilon). This yields a practical criterion for when sparse long-context decoding is safe and provides a principled knob to trade accuracy for compute. Building on these guarantees, we introduce Vashista Sparse Attention, a drop-in mechanism that maintains a small candidate set per query through a paging-style context selection strategy compatible with modern inference stacks. Across long-context evaluations, we observe stable constant-size effective support, strong wall-clock speedups, and minimal quality degradation in the regimes predicted by the support-gap diagnostics. Finally, we discuss deployment implications for privacy-sensitive and air-gapped settings, where interchangeable attention modules enable predictable latency and cost without external retrieval dependencies.",
+        "identifiers": [
+          "SemanticScholar:9114e1ef025bd57533d704b39fd04e75ea0aed0c"
+        ],
+        "semantic_scholar_id": "9114e1ef025bd57533d704b39fd04e75ea0aed0c",
+        "canonical_id": "arXiv:2602.13804",
+        "arxiv_id": "2602.13804",
+        "doi": "10.48550/arXiv.2602.13804",
+        "authors": [
+          "Vashista Nobaub"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 290,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1117/12.3135043",
+      "identity_tokens": [
+        "id:DOI:10.1117/12.3135043",
+        "id:SemanticScholar:33546ef4a7d9fe1948873e959f366bc818a50be2",
+        "title:lightweight compression and inference performance optimization methods for large models aimed at engineering deployment",
+        "url:https://doi.org/10.1117/12.3135043"
+      ],
+      "record": {
+        "title": "Lightweight compression and inference performance optimization methods for large models aimed at engineering deployment",
+        "source_url": "https://doi.org/10.1117/12.3135043",
+        "year": 2026,
+        "published": "2026-10-19",
+        "venue": "The International Conference on Computer Vision, Algorithm and Image Processing",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "The huge amount of parameters, high memory occupation, long reasoning delay and difficult adaptation of hardware environment have become important factors that restrict large models from entering the engineering site and edge equipment. In order to solve the above problems, this article proposes a large model lightweight compression and reasoning performance optimization method for engineering deployment. Based on the importance of parameters, this method integrates pruning, quantification and distillation compression models. Simultaneously optimize the reasoning strategies such as KV Cache management and operator fusion to improve the response speed and throughput under limited hardware. The experiment builds a test environment based on the 7B parameter-level universal language model, and compares it from the aspects of model size, memory occupation, first Token delay, generation throughput and task accuracy. The results show that the proposed method reduces the model file size to 32.4% of the original model, reduces the peak memory occupation by 51.7%, and increases the average generation throughput by about 1.91 times when the accuracy of engineering question answering task is only reduced by 1.6 percentage points. Joint compression and reasoning optimization can achieve a good balance between performance maintenance and resource saving, which can provide reference for the application of large-scale model in industrial field, privatization deployment and edge intelligent system.",
+        "identifiers": [
+          "SemanticScholar:33546ef4a7d9fe1948873e959f366bc818a50be2"
+        ],
+        "semantic_scholar_id": "33546ef4a7d9fe1948873e959f366bc818a50be2",
+        "doi": "10.1117/12.3135043",
+        "canonical_id": "DOI:10.1117/12.3135043",
+        "authors": [
+          "Rong Li",
+          "Bao-Lan Liang",
+          "Qiong-Mei Wen"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 43,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:d4e39a1d0a1ea5441e0b6fed9c9b5df12f3ed8e5b0b23944f979a8b48ab555e0",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

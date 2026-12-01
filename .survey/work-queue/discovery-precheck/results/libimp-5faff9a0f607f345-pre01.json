@@ -1,0 +1,414 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-5faff9a0f607f345-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-5faff9a0f607",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/access.2026.3696226",
+    "DOI:10.1109/lca.2026.3679449",
+    "DOI:10.1145/3770743.3804313",
+    "DOI:10.23919/date64628.2025.10993031",
+    "arXiv:2407.15866"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 5,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": false,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "4d14c97935beecdb0baeb6aa2e2cd871b876b13d",
+  "raw_search_result_count": 5,
+  "retrieval_duplicate_filtered_count": 1,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 4,
+  "provider_progress": {
+    "requested_count": 5,
+    "status_counts": {
+      "allowed": 4,
+      "filtered_by_snapshot": 1,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-01T22:46:03.707918+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/access.2026.3696226",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1109/lca.2026.3679449",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "title:xami expertaware adaptive compression for mixtureofexperts on sparse tensor cores"
+    },
+    {
+      "requested_id": "DOI:10.1145/3770743.3804313",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.23919/date64628.2025.10993031",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2407.15866",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Weaver: Stratified Expert Scheduling for Memory-Constrained MoE Inference",
+      "source_url": "https://doi.org/10.1145/3770743.3804313",
+      "year": 2026,
+      "published": "2026-07-26",
+      "venue": "Design Automation Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Mixture-of-Experts (MoE) models have achieved remarkable performance through sparse expert activation, yet deployment on resource-constrained platforms faces severe memory challenges as their parameter size exceeds device capacity, necessitating CPU offloading. While existing systems optimize data movement and leverage CPU computation during MoE layers, they leave the CPU underutilized during GPU attention computation. We present Weaver, a stratified scheduling framework that exploits this idle window through score-stratified expert treatment. Our key insight reveals asymmetric expert importance: low-scoring experts tolerate input approximation while high-scoring ones remain accuracy-critical. Weaver proactively executes predicted low-score experts on CPU during attention using prior-layer inputs, initiates stratified prefetching for high-score experts, and reactively balances remaining workload across heterogeneous resources. Evaluations on three representative MoE models demonstrate 1.47–3.58× average speedup over state-of-the-art accuracy-preserving offloading systems while maintaining model quality.",
+      "identifiers": [
+        "SemanticScholar:47d2c9792d75bddb57e42c45ead25032e63aceb1"
+      ],
+      "semantic_scholar_id": "47d2c9792d75bddb57e42c45ead25032e63aceb1",
+      "doi": "10.1145/3770743.3804313",
+      "canonical_id": "DOI:10.1145/3770743.3804313",
+      "authors": [
+        "Han Li",
+        "Jing-Wei Sun",
+        "Jun-Qing Lin",
+        "Guang-Zhong Sun"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 128,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "SmartQuant: CXL-based AI Model Store in Support of Runtime Configurable Weight Quantization",
+      "source_url": "https://arxiv.org/abs/2407.15866",
+      "year": 2024,
+      "published": "2024-07-17",
+      "venue": "IEEE computer architecture letters",
+      "citation_count": 5,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Recent studies have revealed that, during the inference on generative AI models such as transformer, the importance of different weights exhibits substantial context-dependent variations. This naturally manifests a promising potential of adaptively configuring weight quantization to improve the generative AI inference efficiency. Although configurable weight quantization can readily leverage the hardware support of variable-precision arithmetics in modern GPU and AI accelerators, little prior research has studied how one could exploit variable weight quantization to proportionally improve the AI model memory access speed and energy efficiency. Motivated by the rapidly maturing CXL ecosystem, this work develops a CXL-based design solution to fill this gap. The key is to allow CXL memory controllers play an active role in supporting and exploiting runtime configurable weight quantization. Using transformer as a representative generative AI model, we carried out experiments that well demonstrate the effectiveness of the proposed design solution.",
+      "identifiers": [
+        "SemanticScholar:665f01bcc5ec4c515620574947871f674b1ceb73"
+      ],
+      "semantic_scholar_id": "665f01bcc5ec4c515620574947871f674b1ceb73",
+      "canonical_id": "arXiv:2407.15866",
+      "arxiv_id": "2407.15866",
+      "doi": "10.48550/arXiv.2407.15866",
+      "authors": [
+        "Rui Xie",
+        "Asad Ul Haq",
+        "Lin-Sen Ma",
+        "K. Sun",
+        "Sanchari Sen",
+        "Swagath Venkataramani",
+        "Liu Liu",
+        "Tong Zhang"
+      ],
+      "priority": 5,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 5,
+        "citation_count": 5,
+        "total": 5,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 867,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "HyAtten: Hybrid Photonic-Digital Architecture for Accelerating Attention Mechanism",
+      "source_url": "https://doi.org/10.23919/DATE64628.2025.10993031",
+      "year": 2025,
+      "published": "2025-03-31",
+      "venue": "Design, Automation and Test in Europe",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The wide adoption and substantial computational resource requirements of attention-based Transformers have spurred the demand for efficient hardware accelerators. Unlike digital-based accelerators, there is growing interest in exploring photonics due to its high energy efficiency and ultra-fast processing speeds. However, the significant signal conversion overhead limits the performance of photonic-based accelerators. In this work, we propose HyAtten, a photonic-based attention accelerator with minimize signal conversion overhead. HyAtten incorporates a signal comparator to classify signals into two categories based on whether they can be processed by low-resolution converters. HyAtten integrates low-resolution converters to process all low-resolution signals, thereby boosting the parallelism of photonic computing. For signals requiring high-resolution conversion, Hy-Atten uses digital circuits instead of signal converters to reduce area and latency overhead. Compared to state-of-the-art photonic-based Transformer accelerator, HyAtten achieves 9.8x performance/area and 2.2 x energy-efficiency/area improvement.",
+      "identifiers": [
+        "SemanticScholar:6614f99cb486b8223b9aabe8c721a87150580314"
+      ],
+      "semantic_scholar_id": "6614f99cb486b8223b9aabe8c721a87150580314",
+      "doi": "10.23919/DATE64628.2025.10993031",
+      "canonical_id": "DOI:10.23919/DATE64628.2025.10993031",
+      "authors": [
+        "Hui-Ze Li",
+        "Dan Chen",
+        "Tulika Mitra"
+      ],
+      "priority": 2,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 2,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 610,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Hardware-Friendly Fully Quantized Mamba-2 Model and Its FPGA-Based Accelerator",
+      "source_url": "https://doi.org/10.1109/ACCESS.2026.3696226",
+      "year": 2026,
+      "published": null,
+      "venue": "IEEE Access",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "In this paper, we propose a fully quantized Mamba-2 model to enable efficient large language model (LLM) processing for edge AI. As a promising next-generation architecture, Mamba offers a scalable alternative to Transformer-based models with better suitability for edge AI. In the proposed model, the weights and activations are quantized to ternary and 8-bit integer (INT8) precision, respectively, eliminating the need for floating-point operations. Additionally, the non-linear functions included in the original Mamba model, such as SiLU, softplus, exponential, and normalization functions, are replaced with hardware-friendly alternatives, including ReLU, power-of-two functions, and table-lookup-based normalization. These substitutions substantially reduce computational and hardware complexity while largely preserving model accuracy through the proposed two-stage quantization-aware training. Furthermore, we propose an FPGA-based accelerator tailored to the proposed fully quantized Mamba-2 model. The proposed accelerator is implemented on an Ultra96-V2 board and consists primarily of a LUT-based vector-matrix multiplication unit and a DSP-based vector-vector multiplication unit. The former computes the products of INT8-precision vectors and ternary-precision matrices, whereas the latter computes the products of INT8-precision vectors. Implementation and measurement results show that the proposed accelerator achieves a 17% reduction in the FPGA resource cost and a 3.6-fold improvement in energy efficiency compared with conventional FPGA-based LLM accelerators, owing to the hardware-friendly design.",
+      "identifiers": [
+        "SemanticScholar:38d1566144e3c86deb1cfc62c29ca1ae69928971"
+      ],
+      "semantic_scholar_id": "38d1566144e3c86deb1cfc62c29ca1ae69928971",
+      "doi": "10.1109/ACCESS.2026.3696226",
+      "canonical_id": "DOI:10.1109/ACCESS.2026.3696226",
+      "authors": [
+        "H. Fuketa",
+        "M. Hioki"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 153,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.1145/3770743.3804313",
+      "identity_tokens": [
+        "id:DOI:10.1145/3770743.3804313",
+        "id:SemanticScholar:47d2c9792d75bddb57e42c45ead25032e63aceb1",
+        "title:weaver stratified expert scheduling for memoryconstrained moe inference",
+        "url:https://doi.org/10.1145/3770743.3804313"
+      ],
+      "record": {
+        "title": "Weaver: Stratified Expert Scheduling for Memory-Constrained MoE Inference",
+        "source_url": "https://doi.org/10.1145/3770743.3804313",
+        "year": 2026,
+        "published": "2026-07-26",
+        "venue": "Design Automation Conference",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Mixture-of-Experts (MoE) models have achieved remarkable performance through sparse expert activation, yet deployment on resource-constrained platforms faces severe memory challenges as their parameter size exceeds device capacity, necessitating CPU offloading. While existing systems optimize data movement and leverage CPU computation during MoE layers, they leave the CPU underutilized during GPU attention computation. We present Weaver, a stratified scheduling framework that exploits this idle window through score-stratified expert treatment. Our key insight reveals asymmetric expert importance: low-scoring experts tolerate input approximation while high-scoring ones remain accuracy-critical. Weaver proactively executes predicted low-score experts on CPU during attention using prior-layer inputs, initiates stratified prefetching for high-score experts, and reactively balances remaining workload across heterogeneous resources. Evaluations on three representative MoE models demonstrate 1.47–3.58× average speedup over state-of-the-art accuracy-preserving offloading systems while maintaining model quality.",
+        "identifiers": [
+          "SemanticScholar:47d2c9792d75bddb57e42c45ead25032e63aceb1"
+        ],
+        "semantic_scholar_id": "47d2c9792d75bddb57e42c45ead25032e63aceb1",
+        "doi": "10.1145/3770743.3804313",
+        "canonical_id": "DOI:10.1145/3770743.3804313",
+        "authors": [
+          "Han Li",
+          "Jing-Wei Sun",
+          "Jun-Qing Lin",
+          "Guang-Zhong Sun"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 128,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2407.15866",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2407.15866",
+        "id:SemanticScholar:665f01bcc5ec4c515620574947871f674b1ceb73",
+        "id:arXiv:2407.15866",
+        "title:smartquant cxlbased ai model store in support of runtime configurable weight quantization",
+        "url:https://arxiv.org/abs/2407.15866"
+      ],
+      "record": {
+        "title": "SmartQuant: CXL-based AI Model Store in Support of Runtime Configurable Weight Quantization",
+        "source_url": "https://arxiv.org/abs/2407.15866",
+        "year": 2024,
+        "published": "2024-07-17",
+        "venue": "IEEE computer architecture letters",
+        "citation_count": 5,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Recent studies have revealed that, during the inference on generative AI models such as transformer, the importance of different weights exhibits substantial context-dependent variations. This naturally manifests a promising potential of adaptively configuring weight quantization to improve the generative AI inference efficiency. Although configurable weight quantization can readily leverage the hardware support of variable-precision arithmetics in modern GPU and AI accelerators, little prior research has studied how one could exploit variable weight quantization to proportionally improve the AI model memory access speed and energy efficiency. Motivated by the rapidly maturing CXL ecosystem, this work develops a CXL-based design solution to fill this gap. The key is to allow CXL memory controllers play an active role in supporting and exploiting runtime configurable weight quantization. Using transformer as a representative generative AI model, we carried out experiments that well demonstrate the effectiveness of the proposed design solution.",
+        "identifiers": [
+          "SemanticScholar:665f01bcc5ec4c515620574947871f674b1ceb73"
+        ],
+        "semantic_scholar_id": "665f01bcc5ec4c515620574947871f674b1ceb73",
+        "canonical_id": "arXiv:2407.15866",
+        "arxiv_id": "2407.15866",
+        "doi": "10.48550/arXiv.2407.15866",
+        "authors": [
+          "Rui Xie",
+          "Asad Ul Haq",
+          "Lin-Sen Ma",
+          "K. Sun",
+          "Sanchari Sen",
+          "Swagath Venkataramani",
+          "Liu Liu",
+          "Tong Zhang"
+        ],
+        "priority": 5,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 5,
+          "citation_count": 5,
+          "total": 5,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 867,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.23919/date64628.2025.10993031",
+      "identity_tokens": [
+        "id:DOI:10.23919/date64628.2025.10993031",
+        "id:SemanticScholar:6614f99cb486b8223b9aabe8c721a87150580314",
+        "title:hyatten hybrid photonicdigital architecture for accelerating attention mechanism",
+        "url:https://doi.org/10.23919/DATE64628.2025.10993031"
+      ],
+      "record": {
+        "title": "HyAtten: Hybrid Photonic-Digital Architecture for Accelerating Attention Mechanism",
+        "source_url": "https://doi.org/10.23919/DATE64628.2025.10993031",
+        "year": 2025,
+        "published": "2025-03-31",
+        "venue": "Design, Automation and Test in Europe",
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "The wide adoption and substantial computational resource requirements of attention-based Transformers have spurred the demand for efficient hardware accelerators. Unlike digital-based accelerators, there is growing interest in exploring photonics due to its high energy efficiency and ultra-fast processing speeds. However, the significant signal conversion overhead limits the performance of photonic-based accelerators. In this work, we propose HyAtten, a photonic-based attention accelerator with minimize signal conversion overhead. HyAtten incorporates a signal comparator to classify signals into two categories based on whether they can be processed by low-resolution converters. HyAtten integrates low-resolution converters to process all low-resolution signals, thereby boosting the parallelism of photonic computing. For signals requiring high-resolution conversion, Hy-Atten uses digital circuits instead of signal converters to reduce area and latency overhead. Compared to state-of-the-art photonic-based Transformer accelerator, HyAtten achieves 9.8x performance/area and 2.2 x energy-efficiency/area improvement.",
+        "identifiers": [
+          "SemanticScholar:6614f99cb486b8223b9aabe8c721a87150580314"
+        ],
+        "semantic_scholar_id": "6614f99cb486b8223b9aabe8c721a87150580314",
+        "doi": "10.23919/DATE64628.2025.10993031",
+        "canonical_id": "DOI:10.23919/DATE64628.2025.10993031",
+        "authors": [
+          "Hui-Ze Li",
+          "Dan Chen",
+          "Tulika Mitra"
+        ],
+        "priority": 2,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 2,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 610,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/access.2026.3696226",
+      "identity_tokens": [
+        "id:DOI:10.1109/access.2026.3696226",
+        "id:SemanticScholar:38d1566144e3c86deb1cfc62c29ca1ae69928971",
+        "title:hardwarefriendly fully quantized mamba2 model and its fpgabased accelerator",
+        "url:https://doi.org/10.1109/ACCESS.2026.3696226"
+      ],
+      "record": {
+        "title": "Hardware-Friendly Fully Quantized Mamba-2 Model and Its FPGA-Based Accelerator",
+        "source_url": "https://doi.org/10.1109/ACCESS.2026.3696226",
+        "year": 2026,
+        "published": null,
+        "venue": "IEEE Access",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "In this paper, we propose a fully quantized Mamba-2 model to enable efficient large language model (LLM) processing for edge AI. As a promising next-generation architecture, Mamba offers a scalable alternative to Transformer-based models with better suitability for edge AI. In the proposed model, the weights and activations are quantized to ternary and 8-bit integer (INT8) precision, respectively, eliminating the need for floating-point operations. Additionally, the non-linear functions included in the original Mamba model, such as SiLU, softplus, exponential, and normalization functions, are replaced with hardware-friendly alternatives, including ReLU, power-of-two functions, and table-lookup-based normalization. These substitutions substantially reduce computational and hardware complexity while largely preserving model accuracy through the proposed two-stage quantization-aware training. Furthermore, we propose an FPGA-based accelerator tailored to the proposed fully quantized Mamba-2 model. The proposed accelerator is implemented on an Ultra96-V2 board and consists primarily of a LUT-based vector-matrix multiplication unit and a DSP-based vector-vector multiplication unit. The former computes the products of INT8-precision vectors and ternary-precision matrices, whereas the latter computes the products of INT8-precision vectors. Implementation and measurement results show that the proposed accelerator achieves a 17% reduction in the FPGA resource cost and a 3.6-fold improvement in energy efficiency compared with conventional FPGA-based LLM accelerators, owing to the hardware-friendly design.",
+        "identifiers": [
+          "SemanticScholar:38d1566144e3c86deb1cfc62c29ca1ae69928971"
+        ],
+        "semantic_scholar_id": "38d1566144e3c86deb1cfc62c29ca1ae69928971",
+        "doi": "10.1109/ACCESS.2026.3696226",
+        "canonical_id": "DOI:10.1109/ACCESS.2026.3696226",
+        "authors": [
+          "H. Fuketa",
+          "M. Hioki"
+        ],
+        "priority": 0,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 0,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 153,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:e92c10f724ac6f72cfa9201f4677d79f56c917e6c3d4ddec0091f6f01d1373f7",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
