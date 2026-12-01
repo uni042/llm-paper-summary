@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "MORTIS: Compiler-Guided KV-Cache Management for LLM Agent Programs",
+      "source_url": "https://arxiv.org/abs/2611.08638",
+      "year": 2026,
+      "published": "2026-11-05",
+      "venue": null,
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Existing agent serving systems divide each prompt into a reusable prefix and an opaque suffix, managing the KV-cache at this coarse granularity without distinguishing the components within each part. We observe that prompt components differ in which LLM calls share their values and how long those values remain reusable, a property we term intra-prompt heterogeneity. Our key insight is that, in frameworks that generate prompts from typed LLM function calls, these components correspond to program variables, allowing compiler analysis to recover their sharing patterns and lifetimes. We present MORTIS, a compiler-serving co-design that combines this analysis with runtime observations to improve KV-cache management. MORTIS reorders prompt components to expose additional prefix reuse and uses their predicted reuse and lifetimes to guide cache retention, eviction, and prefetching. Our evaluation shows that MORTIS achieves up to 1.99x job completion time (JCT) speedup and 1.97x throughput improvement over SGLang, with geometric-mean speedups of 1.45x and 1.49x, respectively.",
+      "identifiers": [
+        "SemanticScholar:df68073080516bf2262b99de88ac5e7229ad3426"
+      ],
+      "semantic_scholar_id": "df68073080516bf2262b99de88ac5e7229ad3426",
+      "canonical_id": "arXiv:2611.08638",
+      "arxiv_id": "2611.08638",
+      "authors": [
+        "Xiao-Yu Ma",
+        "Jayanaka L. Dantanarayana",
+        "Kashmira Savini",
+        "Bai-Chuan Li",
+        "Ling-Jia Tang",
+        "Jason Mars"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 26,
+        "matched_prestigious_venue": null
+      },
+      "reason": "型付きLLM関数呼び出しから生成されるプロンプト構成要素の共有パターンと寿命をコンパイラ解析で回復し、KVキャッシュの保持・退避・プリフェッチを導くコンパイラ・サービング協調設計で、SGLang比で最大1.99倍のジョブ完了時間短縮を報告している",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Latent Phase-Shift Rollback: Inference-Time Error Correction via Residual Stream Monitoring and KV-Cache Steering",
+      "source_url": "https://arxiv.org/abs/2604.18567",
+      "year": 2026,
+      "published": "2026-04-20",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models frequently commit unrecoverable reasoning errors mid-generation: once a wrong step is taken, subsequent tokens compound the mistake rather than correct it. We introduce $\\textbf{Latent Phase-Shift Rollback}$ (LPSR): at each generation step, we monitor the residual stream at a critical layer lcrit, detect abrupt directional reversals (phase shifts) via a cosine-similarity $+$ entropy dual gate, and respond by rolling back the KV-cache and injecting a pre-computed steering vector. No fine-tuning, gradient computation, or additional forward passes are required. LPSR achieves $\\mathbf{44.0\\%}$ on MATH-500 with an 8B model versus $28.8\\%$ for standard AR ($+15.2$ pp; McNemar $\\chi^2 = 66.96$, $p<10^{-15}$). Critically, prompted self-correction, the most natural inference-time baseline, scores only $19.8\\%$, below standard AR; LPSR exceeds it by $+24.2$ pp ($\\chi^2 = 89.4$, $p \\approx 0$). LPSR also outperforms Best-of-16 ($+7.8$ pp) at $5.4\\times$ lower token cost, and surpasses a standard 70B model ($35.2\\%$) with $8.75\\times$ fewer parameters at ${\\sim}3\\times$ the token budget. A 32-layer sweep reveals a novel \\textbf{detection-correction dissociation}: error-detection AUC peaks at layer~14 ($0.718$) but task accuracy peaks at layer~16 ($44.0\\%$ vs.\\ $29.2\\%$), demonstrating that optimal monitoring depth differs for detection and correction.",
+      "identifiers": [
+        "SemanticScholar:ed6e7b9ab20d76493ec573469d715cbcf5ff43a8"
+      ],
+      "semantic_scholar_id": "ed6e7b9ab20d76493ec573469d715cbcf5ff43a8",
+      "canonical_id": "arXiv:2604.18567",
+      "arxiv_id": "2604.18567",
+      "doi": "10.48550/arXiv.2604.18567",
+      "authors": [
+        "Manan Gupta",
+        "Dhruv Kumar"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 225,
+        "matched_prestigious_venue": null
+      },
+      "reason": "残差ストリームの方向反転を検出してKVキャッシュをロールバックしステアリングベクトルを注入する学習不要の推論時誤り訂正で、Best-of-16より5.4倍低いトークンコストで上回る精度を示す推論時デコード手法である",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Decoupled Attention Fusion: Accelerating RAG with Efficient KV Cache Reuse",
+      "source_url": "https://arxiv.org/abs/2607.21599",
+      "year": 2026,
+      "published": "2026-05-03",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Retrieval-Augmented Generation (RAG) effectively mitigates hallucinations in Large Language Models (LLMs) but suffers from prohibitive Time-To-First-Token (TTFT) latency in long-context scenarios. Reusing pre-computed document KV caches addresses this but introduces a distribution mismatch, where offline caches lack the inter-document attention patterns required for coherent reasoning. CacheBlend reduces recomputation via selective attention, but suffers severe accuracy degradation at longer contexts. To address these challenges, we propose Decoupled Attention Fusion (DAF), a framework that maintains high accuracy while significantly reducing recomputation overhead. DAF decouples the attention process into three integrated stages: important-token self-attention to restore missing inter-document attention, question-document self-attention for standard inference, and a state fusion that concatenates their outputs to synthesize the final hidden states. By decoupling these operations into dense patterns, DAF is natively compatible with Flash-Attention kernels, maximizing hardware utilization without requiring complex attention masks. Experiments show that DAF delivers up to 2 times speedup over CacheBlend and 5.6 times over full recomputation with vLLM on long-context benchmarks, without sacrificing accuracy.",
+      "identifiers": [
+        "SemanticScholar:e5f47a1f30dd724f3fbe2703784ead21d3e93dda"
+      ],
+      "semantic_scholar_id": "e5f47a1f30dd724f3fbe2703784ead21d3e93dda",
+      "canonical_id": "arXiv:2607.21599",
+      "arxiv_id": "2607.21599",
+      "doi": "10.48550/arXiv.2607.21599",
+      "authors": [
+        "Xiabao Wu",
+        "Wen-Tao Liu",
+        "Yong-Chao Liu",
+        "Jia-Jun Zheng"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 212,
+        "matched_prestigious_venue": null
+      },
+      "reason": "オフライン文書KVキャッシュ再利用時の分布不整合に対し注意を3段階に分離・融合して再計算を削減し、FlashAttention互換のままTTFTを最大2倍改善するRAG向けKVキャッシュ再利用フレームワークである",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "BiKV: Bi-granularity KV-Cache Optimization with Adjacent-layer Reuse and Modality-Specific Pruning",
+      "source_url": "https://doi.org/10.1109/IJCNN69854.2026.11729243",
+      "year": 2026,
+      "published": "2026-06-01",
+      "venue": "IEEE International Joint Conference on Neural Network",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Multimodal large language models require efficient inference under complex and long-context scenarios. KV-cache is widely used to accelerate decoding and reduce memory consumption. However, existing approaches often fail to accurately identify critical tokens, overlook inter-layer redundancy, and ignore modality-specific characteristics. To address these limitations, we propose BiKV, a unified KV-cache optimization framework that jointly operates at inter-layer and intra-layer levels. At the inter-layer level, BiKV reuses key–value pairs across highly similar adjacent layers to eliminate redundant computation. At the intra-layer level, it leverages cross-modal attention to select informative tokens, ensuring the preservation of essential multimodal information. Experiments on representative long-context tasks from the MileBench benchmark demonstrate that BiKV significantly reduces memory usage and inference latency while maintaining competitive reasoning performance, validating its effectiveness for efficient multimodal inference. We will make our data/code available upon acceptance.",
+      "identifiers": [
+        "SemanticScholar:9fe98a1394fd9d59c6e549848b81f9543ea46074"
+      ],
+      "semantic_scholar_id": "9fe98a1394fd9d59c6e549848b81f9543ea46074",
+      "doi": "10.1109/IJCNN69854.2026.11729243",
+      "canonical_id": "DOI:10.1109/IJCNN69854.2026.11729243",
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 183,
+        "matched_prestigious_venue": null
+      },
+      "reason": "隣接層間のKV再利用とモダリティ特化のトークン枝刈りを統合したマルチモーダルLLM向けKVキャッシュ最適化で、長文脈タスクでメモリ使用量と推論遅延を削減している",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Light Wings: More Efficient Speculative Decoding Via Linear Attention",
+      "source_url": "https://doi.org/10.1109/IJCNN69854.2026.11729976",
+      "year": 2026,
+      "published": "2026-06-01",
+      "venue": "IEEE International Joint Conference on Neural Network",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Speculative decoding (SD) accelerates large language model (LLM) inference through introducing a fast draft model to propose candidate token sequences. However, conventional draft models employ softmax-based attention for capturing original transformers, incurring quadratic time and memory complexity during prefilling. Given the limited resources assigned to drafters, this design restricts their scalability in long-context scenarios. To this end, we propose a new drafter architecture built on linear attention, which achieves linear computational complexity. Specifically, our method maintains a fixed-size key-value cache during autoregressive generation, enabling efficient, scalable inference with minimal overhead. We evaluated the proposed approach on multiple model scales and benchmarks, demonstrating comparable token acceptance rates and downstream performance to standard attention mechanisms, while achieving an average 2.62× speed-up. The implementations are provided in [1].",
+      "identifiers": [
+        "SemanticScholar:472e5016b337c0e9bd093ab14591d0f777119e78"
+      ],
+      "semantic_scholar_id": "472e5016b337c0e9bd093ab14591d0f777119e78",
+      "doi": "10.1109/IJCNN69854.2026.11729976",
+      "canonical_id": "DOI:10.1109/IJCNN69854.2026.11729976",
+      "authors": [
+        "Jia-Ping Wang",
+        "Yi-Fan Xu",
+        "Yi-Fan Chen",
+        "Jian-Wen Li"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 183,
+        "matched_prestigious_venue": null
+      },
+      "reason": "ドラフトモデルに線形注意を採用して固定サイズKVキャッシュで自己回帰生成を行う投機的デコード用ドラフタアーキテクチャで、受理率を維持しつつ平均2.62倍の高速化を達成している",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-111e63a11947",
+    "round": "libimp-111e63a11947319b-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 12,
+    "round_submission_count": 3,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-111e63a11947319b-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-111e63a11947319b-pre01.json",
+    "receipt": "sha256:cdd54b1b1f55bce32637b54dd960eca08b49c5160d1ebf617ff197fa7661533d"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-111e63a11947",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Task-Aware Cloud-End Offloading for Vision-Language Model Serving via Dynamic Modality-Specific Adapter Scheduling",
+      "source_url": "https://doi.org/10.1145/3774904.3792127",
+      "year": 2026,
+      "published": "2026-04-12",
+      "venue": "The Web Conference",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large-scale vision-language models enable powerful cross-modal understanding and generation, driving rapidly growing demand for online inference services. However, cloud-centric serving often suffers from high latency, rising costs, and network dependency, while purely on-device deployment is constrained by limited memory and reduced accuracy on complex tasks. To address this accuracy–latency–cost trilemma, we propose ShiftVL, a task-aware end–cloud serving framework that shifts suitable execution to the end device with a cloud fallback. ShiftVL serves high-frequency requests on an end-side small VLM enhanced with ViTexLoRA, a modality-disentangled parameter-efficient tuning method that preserves cross-modal alignment, while routing low-frequency or complex requests to a cloud-hosted large VLM for higher accuracy. Under tight device budgets, ShiftVL employs a predictive adapter scheduler that combines LRU-style caching with imitation learning to pre-load task-specific adapters. Experiments with InternVL models show that ShiftVL reduces cloud cost by up to 76.3% and latency by up to 42.9% while maintaining high multi-task accuracy, demonstrating its practicality for real-world vision-language model serving.",
+      "identifiers": [
+        "SemanticScholar:42be9a295eb56c46aa783905b55ae3f24e8d1cb6"
+      ],
+      "semantic_scholar_id": "42be9a295eb56c46aa783905b55ae3f24e8d1cb6",
+      "doi": "10.1145/3774904.3792127",
+      "canonical_id": "DOI:10.1145/3774904.3792127",
+      "authors": [
+        "Zian Wang",
+        "Ziyi Wang",
+        "Jie Xing",
+        "Ya-Ya Wei",
+        "Zi-Yan Zhong",
+        "Lan-Shan Zhang"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 233,
+        "matched_prestigious_venue": null
+      },
+      "reason": "ShiftVLはVLMサービングのクラウド集中による遅延・コスト増に対し、端末側小VLMとクラウド大VLMへのタスク対応オフロード、モダリティ分離LoRA、LRUと模倣学習を組み合わせた予測的adapterスケジューリングでクラウドコスト最大76.3%・遅延42.9%削減を実測するサービングフレームワークであり、推論サービングへの直接貢献がある。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Split-GEMM: Mitigating Routing-Induced Imbalance for MoE Serving on 3D-Stacked Near-Memory Processing",
+      "source_url": "https://doi.org/10.1109/LCA.2026.3730894",
+      "year": 2026,
+      "published": "2026-07-01",
+      "venue": "IEEE computer architecture letters",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Mixture-of-Experts (MoE) LLMs route each token to a few expert FFNs, making decode-time expert execution bandwidth-sensitive and vulnerable to routing imbalance. Logic-die near-memory processing (NMP) provides high memory bandwidth and capacity for expert-weight storage and access, but scaled-out NMP serving with expert-level mappings suffers from routing-induced load imbalance across chips, leaving some chips overloaded while others idle. Increasing Expert Tensor Parallelism (ETP) can reduce imbalance, but exposes intra-/inter-chip communication. We propose Split-GEMM, a fine-grained mapping strategy that decomposes expert FFNs into GEMM-level pipeline stages and schedules expert-local tiles in fixed-size tile groups. By balancing chip-level work and communicating intermediate-activation shards, Split-GEMM achieves up to a 2.58× speedup over the best evaluated EP/ETP baseline.",
+      "identifiers": [
+        "SemanticScholar:5256d49c36db7fdb077fde3369ab3dd363e4077c"
+      ],
+      "semantic_scholar_id": "5256d49c36db7fdb077fde3369ab3dd363e4077c",
+      "doi": "10.1109/LCA.2026.3730894",
+      "canonical_id": "DOI:10.1109/LCA.2026.3730894",
+      "authors": [
+        "K. Koo",
+        "H. Na",
+        "Wonjun Lee",
+        "Hyungdeok Lee",
+        "Yousub Jung",
+        "Il-Hyu Kim",
+        "Euicheol Lim",
+        "Jungwook Choi"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 153,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Split-GEMMは3D積層ニアメモリ処理上でのMoEサービングにおいて、ルーティング不均衡によるチップ間負荷偏りを、expert FFNをGEMMレベルのパイプライン段階へ分解しタイル単位でスケジューリングすることで緩和し、デコード時expert実行で最大2.58倍の高速化を示す、MoE推論そのものへの直接貢献。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-a924e157760c",
+    "round": "libimp-a924e157760ce5c0-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-a924e157760ce5c0-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-a924e157760ce5c0-pre01.json",
+    "receipt": "sha256:0599bb166a6274adfa0d6eb66215d5abc0aea734917ce40745aeb101d8cbd025"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-a924e157760c",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

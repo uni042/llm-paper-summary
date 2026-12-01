@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "MoE-Sched: Enabling Efficient FPGA Deployment of Mixture-of-Experts Vision Transformers via Coordinated Scheduling",
+      "source_url": "https://doi.org/10.1109/TVLSI.2025.3604705",
+      "year": 2026,
+      "published": "2026-01-01",
+      "venue": "IEEE Transactions on Very Large Scale Integration (vlsi) Systems",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Compared to traditional Vision Transformers (ViT), Mixture-of-Experts ViTs (MoE-ViTs) are introduced to scale model size without a proportional increase in computational complexity, making them a new research focus. Given the high performance and reconfigurability, field-programmable gate array (FPGA)-based accelerators for MoE-ViTs emerge, delivering substantial gains over general-purpose processors. However, existing accelerators often fall short of efficiently managing the highly dynamic and sparse computation patterns, resulting in suboptimal tradeoffs between resource utilization and performance. To address the inefficiencies in deploying MoE-ViTs on FPGAs, we present MoE-Sched, a novel end-to-end accelerator that embraces a scheduling-centric design philosophy. Rather than optimizing isolated kernels, MoE-Sched coordinates multilevel scheduling, from fine-grained intrakernel streaming to module reuse and multidie mapping, to holistically balance latency, bandwidth (BW), and resource usage. We further integrate a hardware-aware quantization scheme tailored for streaming attention and sparse expert execution, preserving accuracy while minimizing overhead. Experimental results demonstrate that our accelerator achieves nearly 100 frames/s on M3ViT-tiny, a $3.13\\times $ improvement in throughput, and over 75% energy reduction compared to state-of-the-art (SOTA) FPGA MoE accelerators, while maintaining less than 1% accuracy loss across vision benchmarks. Our implementation will be open-sourced.",
+      "identifiers": [
+        "SemanticScholar:d74a252ebf5182cd0f6afa1e0458b03ee1343e3a"
+      ],
+      "semantic_scholar_id": "d74a252ebf5182cd0f6afa1e0458b03ee1343e3a",
+      "doi": "10.1109/TVLSI.2025.3604705",
+      "canonical_id": "DOI:10.1109/TVLSI.2025.3604705",
+      "authors": [
+        "Jiale Dong",
+        "Wenqi Lou",
+        "Hao Wu",
+        "Zhen-Dong Zheng",
+        "Yun-Ji Qin",
+        "Lei Gong",
+        "Chao Wang",
+        "Xue-Hai Zhou"
+      ],
+      "priority": 104,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 104,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 334,
+        "matched_prestigious_venue": null
+      },
+      "reason": "MoE-ViTのFPGA推論デプロイを対象に、カーネル内ストリーミングからモジュール再利用・マルチダイ配置までを協調させる多層スケジューリングと、ストリーミング注意・疎なエキスパート実行向けハードウェア対応量子化を提案しており、MoE推論の実行基盤への直接のシステム貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-30fe1d1acd7e",
+    "round": "libimp-30fe1d1acd7e1e97-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-30fe1d1acd7e1e97-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-30fe1d1acd7e1e97-pre01.json",
+    "receipt": "sha256:3aa8d0a8a19ef973e189cd114d7babc5e5e1ce91bd7ccc9844ea16c0519fe78d"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-30fe1d1acd7e",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

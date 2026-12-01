@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Routing by Analogy: kNN-Augmented Expert Assignment for Mixture-of-Experts",
+      "source_url": "https://arxiv.org/abs/2601.02144",
+      "year": 2026,
+      "published": "2026-01-05",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Mixture-of-Experts (MoE) architectures scale large language models efficiently by employing a parametric ``router''to dispatch tokens to a sparse subset of experts. Typically, this router is trained once and then frozen, rendering routing decisions brittle under distribution shifts. We address this limitation by introducing kNN-MoE, a retrieval-augmented routing framework that reuses locally optimal expert assignments from a memory of similar past cases. This memory is constructed offline by directly optimizing token-wise routing logits to maximize the likelihood on a reference set. Crucially, we use the average similarity of retrieved neighbors as a confidence-driven mixing coefficient, thus allowing the method to fall back to the frozen router when no relevant cases are found. Experiments show that kNN-MoE outperforms the zero-shot baseline and is competitive with computationally intensive supervised fine-tuning.",
+      "identifiers": [
+        "SemanticScholar:ffb739130e013f6a2f1835aa3364344127c034f7"
+      ],
+      "semantic_scholar_id": "ffb739130e013f6a2f1835aa3364344127c034f7",
+      "canonical_id": "arXiv:2601.02144",
+      "arxiv_id": "2601.02144",
+      "doi": "10.48550/arXiv.2601.02144",
+      "authors": [
+        "Boxuan Lyu",
+        "Soichiro Murakami",
+        "Hidetaka Kamigaito",
+        "Peinan Zhang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 330,
+        "matched_prestigious_venue": null
+      },
+      "reason": "MoEのパラメトリックルータを推論時にkNN検索で補強し、過去事例の最適エキスパート割当を再利用するkNN-MoEを提案。分布シフト下でルーティングを堅牢化するMoE推論のルーティング機構そのものへの直接貢献。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-8ef9808f568c",
+    "round": "libimp-8ef9808f568c21b0-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-8ef9808f568c21b0-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-8ef9808f568c21b0-pre01.json",
+    "receipt": "sha256:5eda22b85516b7c740112d78f1ad8754d06e2f0578d2287ea6967c80f8c70380"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-8ef9808f568c",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

@@ -2,9 +2,9 @@
   "schema_version": 2,
   "artifact_type": "discovery_run",
   "worker_id": "antigravity-local",
-  "run_key": "antigravity-20261202-0235-r01::chunk-0001-of-0003",
+  "run_key": "antigravity-20261202-0235-r01::provider-gap",
   "reference_main_sha": "6f18d4df61f52c44bbe90b18b18a5caceaf12cdf",
-  "record_count": 20,
+  "record_count": 15,
   "records": [
     {
       "classification": "accept",
@@ -16,22 +16,6 @@
       "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
       "reason": "RLVRにおいて量子化・重み摂動・staleness等による学習機と推論サンプラーの乖離を解消するため、サンプラー側の隠れ状態・ロジット・MoEルーティング決定を学習時フォワードへ再生するSampler Replayを提案しており、分散RL推論・学習システムに直結する。",
       "source_url": "https://arxiv.org/abs/2611.41862",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-01T17:33:52+00:00",
-      "last_checked_at": "2026-12-01T17:33:52+00:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2611.41820",
-      "identity_tokens": [
-        "id:arXiv:2611.41820",
-        "url:https://arxiv.org/abs/2611.41820"
-      ],
-      "title": "A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model",
-      "reason": "Qwen3.8-Flash-Next FP8をvLLMで4基のA100上に自己ホストし並行Lean証明エージェントを48時間運用する報告だが、主貢献は定理証明アリーナ向けエージェントハーネスであり汎用LLMサービング最適化ではない。",
-      "source_url": "https://arxiv.org/abs/2611.41820",
       "body_check": "abstract_screen_only; body_not_read",
       "first_checked_at": "2026-12-01T17:33:52+00:00",
       "last_checked_at": "2026-12-01T17:33:52+00:00",
@@ -64,22 +48,6 @@
       "title": "From Overhead to Memory: Consolidating Visual Evidence into Timestamps for Temporal-Aware Token Compression in Streaming Video LLMs",
       "reason": "ストリーミング動画LLM向けに時間変化を保護しつつ類似視覚トークンを統合するCoverFoldと、既存タイムスタンプ注意経路へ破棄トークン情報を退避するTimestamp Evidence ConsolidationでKVキャッシュ増大を抑える。",
       "source_url": "https://arxiv.org/abs/2611.41777",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-01T17:33:52+00:00",
-      "last_checked_at": "2026-12-01T17:33:52+00:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
-      "classification": "unrelated",
-      "canonical_id": "arXiv:2611.41722",
-      "identity_tokens": [
-        "id:arXiv:2611.41722",
-        "url:https://arxiv.org/abs/2611.41722"
-      ],
-      "title": "Stable3R: Streaming 3D Reconstruction with Stable Geometric References",
-      "reason": "因果注意とKVキャッシュをストリーミング3D幾何再構成へ適用し初期フレームの姿勢バイアスを抑えるコンピュータビジョン研究であり、LLM推論・学習システムではない。",
-      "source_url": "https://arxiv.org/abs/2611.41722",
       "body_check": "abstract_screen_only; body_not_read",
       "first_checked_at": "2026-12-01T17:33:52+00:00",
       "last_checked_at": "2026-12-01T17:33:52+00:00",
@@ -151,22 +119,6 @@
       "origin": "discovery_latest_search"
     },
     {
-      "classification": "unrelated",
-      "canonical_id": "arXiv:2611.40597",
-      "identity_tokens": [
-        "id:arXiv:2611.40597",
-        "url:https://arxiv.org/abs/2611.40597"
-      ],
-      "title": "GeoRecall: Streaming Spatial Reasoning through Cross-Level Geometry and Historical Evidence Re-reading",
-      "reason": "RGB映像ストリームに対する空間質問応答向けに多層幾何特徴と視覚表現を統合する3D空間VLMアーキテクチャ研究であり、汎用LLM推論システム最適化ではない。",
-      "source_url": "https://arxiv.org/abs/2611.40597",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-01T17:33:52+00:00",
-      "last_checked_at": "2026-12-01T17:33:52+00:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
       "classification": "accept",
       "canonical_id": "arXiv:2611.40486",
       "identity_tokens": [
@@ -183,22 +135,6 @@
       "origin": "discovery_latest_search"
     },
     {
-      "classification": "unrelated",
-      "canonical_id": "arXiv:2611.40472",
-      "identity_tokens": [
-        "id:arXiv:2611.40472",
-        "url:https://arxiv.org/abs/2611.40472"
-      ],
-      "title": "EcoVid: Efficient Code to Video with a Token-Saving and Geometry-Aware Agent Harness",
-      "reason": "解説動画生成コードのタイミング制御や幾何重なり検査を決定論的ランタイムへ移してトークン消費を減らす動画生成エージェント応用であり、LLM推論基盤ではない。",
-      "source_url": "https://arxiv.org/abs/2611.40472",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-01T17:33:52+00:00",
-      "last_checked_at": "2026-12-01T17:33:52+00:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
       "classification": "accept",
       "canonical_id": "arXiv:2611.40469",
       "identity_tokens": [
@@ -208,22 +144,6 @@
       "title": "KVSeal: Serving Long-Context LLMs with Losslessly Compressed KV Caches",
       "reason": "長文脈LLMサービングで精度劣化なくKVキャッシュ容量を削減するため、BF16指数部の集中を利用した固定長符号と有界エスケープ領域で常駐KVページをオンライン無損失圧縮するKVSealを提案している。",
       "source_url": "https://arxiv.org/abs/2611.40469",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-01T17:33:52+00:00",
-      "last_checked_at": "2026-12-01T17:33:52+00:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2611.40946",
-      "identity_tokens": [
-        "id:arXiv:2611.40946",
-        "url:https://arxiv.org/abs/2611.40946"
-      ],
-      "title": "RA-RT: Robot Agents in Real Time via Learned Asynchronous Skill Scheduling",
-      "reason": "非同期スキルスケジューリングと出力整合型投機的デコードで実時間性を高める手法を含むが、対象がロボット操作エージェントの行動計画・DAgger学習であり汎用LLM推論基盤とは境界領域。",
-      "source_url": "https://arxiv.org/abs/2611.40946",
       "body_check": "abstract_screen_only; body_not_read",
       "first_checked_at": "2026-12-01T17:33:52+00:00",
       "last_checked_at": "2026-12-01T17:33:52+00:00",
@@ -330,5 +250,23 @@
   "parent_run_key": "antigravity-20261202-0235-r01",
   "chunk_index": 1,
   "chunk_count": 3,
-  "source_record_count": 53
+  "source_record_count": 53,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261202-0235-antigravity-r01--chunk-0001-of-0003.json",
+  "provider_gap_ids": [
+    "arXiv:2611.40182",
+    "arXiv:2611.40301",
+    "arXiv:2611.40457",
+    "arXiv:2611.40469",
+    "arXiv:2611.40486",
+    "arXiv:2611.40538",
+    "arXiv:2611.40679",
+    "arXiv:2611.41045",
+    "arXiv:2611.41127",
+    "arXiv:2611.41395",
+    "arXiv:2611.41446",
+    "arXiv:2611.41720",
+    "arXiv:2611.41777",
+    "arXiv:2611.41819",
+    "arXiv:2611.41862"
+  ]
 }

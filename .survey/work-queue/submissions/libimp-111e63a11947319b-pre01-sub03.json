@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "BridgeKV: Large-Model Prefill and Small-Model Decoding for LLM Inference via KV Cache Translation",
+      "source_url": "https://arxiv.org/abs/2611.11761",
+      "year": 2026,
+      "published": "2026-11-09",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "LLM inference has two phases with different bottlenecks: LLM prefill runs once per request and is compute-intensive. Decoding repeats for every output token and is limited by memory bandwidth. To address the challenges associated with this issue, different solutions have been proposed. All of these solutions use the same model for both prefill and decode phases. We propose BridgeKV, which uses a larger model for prefill and a smaller model of the same family for decoding. A lightweight KV-stitching module translates the larger model's prompt cache into the smaller model's cache layout. It handles differences in cache shape and representation through learned local layer mixing and separate nonlinear maps for keys and values. With both models frozen, we train the module to align their caches and make the smaller model follow the larger model's next-token predictions. A second training stage adds low-rank adapters when further task adaptation is needed. Across six model pairs and five datasets, BridgeKV outperforms fine-tuned small-model baselines with matched trainable parameter budgets in all 30 settings. It closes up to 80% of the quality gap to using the larger model for both phases. On one A40 GPU, Llama-3.1-Instruct-8B to Llama-3.2-Instruct-1B achieves 3.0X faster requests than the larger model alone, with latency close to the smaller model alone. BridgeKV can improve the hardware and system solutions that separate prefill and decode phases across GPUs. A separate serving simulation models request arrivals, queues, and cache transfer. For Llama-3.1-Instruct-70B to Llama-3.2-Instruct-1B, it predicts up to 33.86X faster requests and 27.5X lower energy use than using the larger model for both prefill and decode phases.",
+      "identifiers": [
+        "SemanticScholar:a35d6d13f13d4a5ef17b97f1d713090c2f9c757a"
+      ],
+      "semantic_scholar_id": "a35d6d13f13d4a5ef17b97f1d713090c2f9c757a",
+      "canonical_id": "arXiv:2611.11761",
+      "arxiv_id": "2611.11761",
+      "authors": [
+        "P. Behnam",
+        "Debopam Sanyal",
+        "Pranav Ponnusamy",
+        "Kusum Meda Ravi",
+        "Pranav Sastry",
+        "Mani Chandana Bandaru",
+        "Alind Khare",
+        "Myungjin Lee",
+        "Alexey Tumanov"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 22,
+        "matched_prestigious_venue": null
+      },
+      "reason": "prefillを大モデル・decodeを小モデルに分離し、学習したKVステッチングモジュールで大モデルのプロンプトキャッシュを小モデルのキャッシュレイアウトへ変換する分離推論手法で、推論システムへの直接貢献が具体的に示されている",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "HBM Direct-KV Cache Processing in Compute-in-Memory Architectures: Decoupling for Accelerated LLM Inference",
+      "source_url": "https://doi.org/10.1109/IMCEC66174.2025.11331697",
+      "year": 2025,
+      "published": "2025-12-05",
+      "venue": "IEEE Advanced Information Management, Communicates, Electronic and Automation Control Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The rapid development of Large Language Models (LLMs) has driven higher demands for their inference efficiency. As a key component of Transformer model inference, KV Cache has become a performance bottleneck due to its huge memory bandwidth and memory access latency [1]. This paper proposes an HBM Direct-KV Cache processing solution based on the Compute-in-Memory (CIM) architecture, aiming to significantly accelerate the LLM inference process through novel PD separation (Process-Data Separation) and EP separation (ExecutionPipeline Separation) technologies. We design and implement direct calculation of KV Cache data inside HBM, avoiding frequent data transmission between HBM and computing units [2]. PD separation decouples the KV Cache data processing logic from the main model calculation flow, allowing KV Cache operations to be executed in parallel on dedicated processing units inside HBM [3]. EP separation further refines the KV The cache processing pipeline decomposes different computation stages into independent execution units, achieving 2.3 times higher parallelism than PagedAttention. Through theoretical analysis, performance modeling, and pseudocode implementation, we demonstrate the significant potential of this approach in reducing memory bandwidth requirements, lowering memory access latency, and improving inference throughput.",
+      "identifiers": [
+        "SemanticScholar:42156ab3a8be065eeecfbf142b34d02df9ea89c3"
+      ],
+      "semantic_scholar_id": "42156ab3a8be065eeecfbf142b34d02df9ea89c3",
+      "doi": "10.1109/IMCEC66174.2025.11331697",
+      "canonical_id": "DOI:10.1109/IMCEC66174.2025.11331697",
+      "authors": [
+        "Lei Wang",
+        "Da Gao",
+        "Yang Wang"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 361,
+        "matched_prestigious_venue": null
+      },
+      "reason": "HBM内部でKVキャッシュを直接処理するCompute-in-Memoryアーキテクチャを提案し、処理-データ分離と実行パイプライン分離でHBMと計算ユニット間のデータ転送を回避してLLM推論を高速化するハードウェア手法である",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-111e63a11947",
+    "round": "libimp-111e63a11947319b-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 12,
+    "round_submission_count": 3,
+    "round_submission_index": 3,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-111e63a11947319b-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-111e63a11947319b-pre01.json",
+    "receipt": "sha256:cdd54b1b1f55bce32637b54dd960eca08b49c5160d1ebf617ff197fa7661533d"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-111e63a11947",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

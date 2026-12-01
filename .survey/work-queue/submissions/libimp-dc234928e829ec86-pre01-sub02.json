@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Dynamic Offloading Optimization for Multi-Pim LLM Inference",
+      "source_url": "https://doi.org/10.1109/ICCE-Asia67487.2025.11263662",
+      "year": 2025,
+      "published": "2025-10-27",
+      "venue": "2025 IEEE/IEIE International Conference on Consumer Electronics-Asia (ICCE-Asia)",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The growing demand for energy-efficient on-device AI in consumer appliances is drawing significant attention to Processing-In-Memory (PIM) architectures. This trend is largely driven by the proliferation of Large Language Models (LLMs). While these models have enabled remarkable advances in reasoning and generative tasks, they increasingly face the memory wall problem, where data movement between processors and memory dominates both latency and energy consumption. Processing-In-Memory (PIM) architectures have emerged as a promising solution by executing memory-intensive workloads directly within memory, thereby reducing data transfer overhead. However, efficient integration of PIM into existing heterogeneous systems requires careful management of data transfers between host processors and PIM devices, as well as scheduling policies for inference graph execution. This paper introduces a Node-Aware tensor offloading method that leverages topological analysis of the model computational graph to capture tensor layout relationships across consumer nodes. An Affinity-Based device scheduling algorithm is also proposed, which uses a shared hash table to align operand tensors with their execution device for each operation kernel, eliminating redundant inter-device communication. Experimental results demonstrate that the proposed method extends a GDDR6-based PIM emulation framework integrated with ONNX Runtime to support 4D matrix multiplication. The optimizations achieve up to 15.63× and 29.3× latency reduction for QK and SV multiplications in the prefill stage, resulting in 93.6% and 94.0% energy savings, respectively. Additionally, in the decoding stage, execution time is reduced by 1.09× and 2.01×, resulting in 8.3% and 50.4% energy savings, respectively.",
+      "identifiers": [
+        "SemanticScholar:72764e047fdd8829c17ce01e3f141be61a4843e0"
+      ],
+      "semantic_scholar_id": "72764e047fdd8829c17ce01e3f141be61a4843e0",
+      "doi": "10.1109/ICCE-Asia67487.2025.11263662",
+      "canonical_id": "DOI:10.1109/ICCE-Asia67487.2025.11263662",
+      "authors": [
+        "Jeonghoon Kang",
+        "Jae-nam Ko",
+        "Taeho Hwang",
+        "Kyu Hyun Choi"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 400,
+        "matched_prestigious_venue": null
+      },
+      "reason": "複数PIMデバイスへのLLM推論オフロードについて、計算グラフのトポロジー解析に基づくテンソル配置と親和性ベースのデバイススケジューリングを提案し、prefill段階のQK・SV乗算の遅延を最大15.63倍・29.3倍削減しているため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "LoRA-PIM: In-Memory Delta-Weight Injection for Multi-Adapter LLM Serving",
+      "source_url": "https://doi.org/10.1109/ISOCC66390.2025.11329773",
+      "year": 2025,
+      "published": "2025-10-15",
+      "venue": "International SoC Design Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Low-Rank Adaptation (LoRA) converts a single large language model (LLM) into thousands of domain-specialized experts by adding ≤ 1% trainable weight “deltas.” State-of-practice serving systems still copy these adapters from host to GPU memory, incurring 8–20 ms swap latency and wasting energy on data movement. We introduce LoRA-PIM, the novel architecture that merges LoRA deltas with base weights inside a processing-in-memory (PIM) DRAM. Each sense-amplifier slice embeds an 8-bit masked XOR/ADD unit that overlays quantized delta-banks onto the currently activated row without extra cycles. Simulated in 32nm eDRAM, LoRA-PIM reduces adapter-switch latency from 9.6ms (GPU + S-LoRA) to 50μs (-99.5%) and cuts per-token energy by 70% on Llama-2-7B with 16 tasks, while adding only 2% bank area and preserving model accuracy. Our results demonstrate that in-memory delta application is a promising, path toward scalable, energy-efficient LLM serving.",
+      "identifiers": [
+        "SemanticScholar:406c91c1b24f433a5f5fb9e3efbc9e73648e7217"
+      ],
+      "semantic_scholar_id": "406c91c1b24f433a5f5fb9e3efbc9e73648e7217",
+      "doi": "10.1109/ISOCC66390.2025.11329773",
+      "canonical_id": "DOI:10.1109/ISOCC66390.2025.11329773",
+      "authors": [
+        "Soeun Choi",
+        "Jaehyeong Sim"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 412,
+        "matched_prestigious_venue": null
+      },
+      "reason": "PIM DRAM内でLoRAデルタ重みをベース重みに重ねるLoRA-PIMにより、マルチアダプタLLMサービングのアダプタ切替遅延を9.6msから50μsへ短縮し、トークン当たりエネルギーを70%削減しているため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-dc234928e829",
+    "round": "libimp-dc234928e829ec86-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 7,
+    "round_submission_count": 2,
+    "round_submission_index": 2,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-dc234928e829ec86-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-dc234928e829ec86-pre01.json",
+    "receipt": "sha256:14b42769aa9a079335de943f12f60438ae5aa9a20d47cfdaee6d75d6efd42bf5"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-dc234928e829",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
