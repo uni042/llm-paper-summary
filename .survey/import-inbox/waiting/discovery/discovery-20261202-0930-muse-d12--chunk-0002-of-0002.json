@@ -1,0 +1,123 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261202-d12::chunk-0002-of-0002",
+  "reference_main_sha": "3f9bb93bafcb09c5b80e829f30c90a8376d0213b",
+  "record_count": 6,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1117/12.3135043",
+      "identity_tokens": [
+        "DOI:10.1117/12.3135043",
+        "https://doi.org/10.1117/12.3135043"
+      ],
+      "title": "Lightweight compression and inference performance optimization methods for large models aimed at engineering deployment",
+      "reason": "パラメータ重要度に基づく枝刈り・量子化・蒸留の統合圧縮に、KVキャッシュ管理と演算子融合による推論戦略の最適化を組み合わせ、7Bモデルでファイルサイズを32.4%へ削減しピークメモリ51.7%減・生成スループット約1.91倍を精度低下1.6ポイントで達成しており、大規模モデルの推論性能最適化への直接貢献が確認できるためacceptとする。",
+      "source_url": "https://doi.org/10.1117/12.3135043",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T09:30:00+09:00",
+      "last_checked_at": "2026-12-02T09:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 354
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2305.19982",
+      "identity_tokens": [
+        "arXiv:2305.19982",
+        "https://arxiv.org/abs/2305.19982"
+      ],
+      "title": "Adam Accumulation to Reduce Memory Footprints of both Activations and Gradients for Large-scale DNN Training",
+      "reason": "Adam Accumulationは勾配を最適化器状態へ直接統合してミクロバッチ間で蓄積することで、学習時の活性化メモリと勾配メモリの双方を最大23%削減する最適化器の工夫であり、対象は大規模DNN学習のメモリボトルネックのみで、推論への適用は示されていないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2305.19982",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T09:30:00+09:00",
+      "last_checked_at": "2026-12-02T09:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 356
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.01500",
+      "identity_tokens": [
+        "arXiv:2601.01500",
+        "https://arxiv.org/abs/2601.01500"
+      ],
+      "title": "DiT-HC: Enabling Efficient Training of Visual Generation Model DiT on HPC-oriented CPU Cluster",
+      "reason": "DiT-HCは通信なしテンソル並列や最適化GEMMカーネル、MPIバックエンドにより視覚生成モデルDiTの学習を次世代HPC CPUクラスタで大規模化する学習システムであり、対象は生成モデルの学習基盤であってLLM推論システムとは無関係のため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2601.01500",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T09:30:00+09:00",
+      "last_checked_at": "2026-12-02T09:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 357
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2602.13804",
+      "identity_tokens": [
+        "arXiv:2602.13804",
+        "https://arxiv.org/abs/2602.13804"
+      ],
+      "title": "Attention in Constant Time: Vashista Sparse Attention for Long-Context Decoding with Exponential Guarantees",
+      "reason": "Vashista Sparse Attentionは注意がキー凸包の低次元面へ集中することの顔安定性定理で疎化の安全性を保証し、ページング式の候補集合選択による定数時間の疎注意を現代的な推論スタックへ差し込み可能な形で実装して長文脈デコードの高速化を示しており、LLMデコードへの直接の技術的貢献が確認できるためacceptとする。",
+      "source_url": "https://arxiv.org/abs/2602.13804",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T09:30:00+09:00",
+      "last_checked_at": "2026-12-02T09:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 358
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.06956",
+      "identity_tokens": [
+        "arXiv:2604.06956",
+        "https://arxiv.org/abs/2604.06956"
+      ],
+      "title": "NestPipe: Large-Scale Recommendation Training on 1,500+ Accelerators via Nested Pipelining",
+      "reason": "NestPipeは二重バッファと凍結ウィンドウの入れ子パイプラインで、1,500超のアクセラレータにおける推薦モデルの埋め込み学習のルックアップとAll2All通信のボトルネックを解消する大規模学習フレームワークであり、学習専用かつ推薦ドメインの最適化のため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2604.06956",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T09:30:00+09:00",
+      "last_checked_at": "2026-12-02T09:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 359
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.31460",
+      "identity_tokens": [
+        "arXiv:2605.31460",
+        "https://arxiv.org/abs/2605.31460"
+      ],
+      "title": "On-Device Robotic Planning: Eliminating Inference Redundancy for Efficient Decision-Making",
+      "reason": "REISは連続観測が同一行動やサブゴールを繰り返す時間的冗長性に着目し、軽量な場面ゲーティングとKV誘導のアフォーダンスルーティングで不要な推論を抑え、LLM/VLMロボットポリシーの推論レイテンシを削減するが、対象は具身ロボット計画のポリシー枠組みであり汎用LLMサービング機構ではないため境界とする。",
+      "source_url": "https://arxiv.org/abs/2605.31460",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T09:30:00+09:00",
+      "last_checked_at": "2026-12-02T09:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 360
+    }
+  ],
+  "parent_run_key": "muse-20261202-d12",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 26
+}

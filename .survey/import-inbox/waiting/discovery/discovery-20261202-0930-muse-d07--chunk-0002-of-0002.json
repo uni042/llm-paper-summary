@@ -1,0 +1,150 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261202-d07::chunk-0002-of-0002",
+  "reference_main_sha": "3f9bb93bafcb09c5b80e829f30c90a8376d0213b",
+  "record_count": 8,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2610.26171",
+      "identity_tokens": [
+        "arXiv:2610.26171",
+        "2610.26171"
+      ],
+      "title": "CEMA-Router: Infrastructure-Aware Batch Routing for LLM Inference in Cloud-Edge Systems",
+      "reason": "CEMA-Routerはクラウド‐エッジ混在環境でのLLM推論バッチルーティングを、モデル品質損失・金銭コスト・エネルギー・ストラグラー支配のバッチ完了時間の多目的探索として定式化し、largest-request-firstの負荷配慮シーディングと評価器誘導の修復を持つmemeticアルゴリズムで解く実装済みシステムである。RouterBenchトレースと実テストベッドで重み付き目的を最大86%削減しエネルギーと完了時間も改善しており、推論リクエストのルーティング・スケジューリングそのものが主題である。",
+      "source_url": "https://arxiv.org/abs/2610.26171",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T09:30:00+09:00",
+      "last_checked_at": "2026-12-02T09:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 203,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.00915",
+      "identity_tokens": [
+        "arXiv:2611.00915",
+        "2611.00915"
+      ],
+      "title": "Elastic Precision: Software-Hardware Co-Design of a Mixed-Precision Architecture for Long-Context LLM Inference",
+      "reason": "Elastic Precision（Coffee）は長文脈LLM推論向けの実行時精度割当てアーキテクチャで、固定した平均ビット幅予算の下、GEMMタイルの両入力の統計から出力誤差を推定してサブアレイごとに入力ビット幅を選択し、推定と転送・計算を重ねてストールを抑え、同じ読み出し経路で注意誘導のKV読み出しも行いメモリトラフィックを削減する。長文脈デコードでPLENA比最大2.55倍のスループットと2.61倍のエネルギー効率を投影しており、対象がLLM推論の量子化実行機構そのものである。",
+      "source_url": "https://arxiv.org/abs/2611.00915",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T09:30:00+09:00",
+      "last_checked_at": "2026-12-02T09:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 204,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.05234",
+      "identity_tokens": [
+        "arXiv:2611.05234",
+        "2611.05234"
+      ],
+      "title": "ARLoop: Fully-Open Pre-trained Looped Transformers with Attention Residuals",
+      "reason": "ARLoopはループTransformerの残差接続を深さ方向の注意（attention residuals）へ置き換えたモデルアーキテクチャで、0.6B／1.2Bの事前学習で数学・コードタスクの精度を改善する。パラメータ効率はアーキテクチャ設計によるもので、評価は事前学習品質に限られ、推論実行の機構や効率への具体的貢献は要旨で示されていない。",
+      "source_url": "https://arxiv.org/abs/2611.05234",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T09:30:00+09:00",
+      "last_checked_at": "2026-12-02T09:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 205,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.09721",
+      "identity_tokens": [
+        "arXiv:2611.09721",
+        "2611.09721"
+      ],
+      "title": "MemoryDojo: Benchmarking Poisoning Through LLM Agent Memory",
+      "reason": "MemoryDojoはLLMエージェントのメモリシステムへ悪性指示が保存・伝播するメモリポイズニングの影響を、155件のマルチセッション軌跡と5種のメモリシステムで測るセキュリティベンチマークであり、対象はエージェントメモリの安全性であって推論システムの効率・実行機構ではない。",
+      "source_url": "https://arxiv.org/abs/2611.09721",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T09:30:00+09:00",
+      "last_checked_at": "2026-12-02T09:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 206,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.16661",
+      "identity_tokens": [
+        "arXiv:2611.16661",
+        "2611.16661"
+      ],
+      "title": "Reducing Batch Makespan for LLM Agent Workloads through Inference-Environment Coordination",
+      "reason": "本論文はLLM推論と環境インタラクションを交互に行うエージェントタスクのバッチ実行に対し、ハイブリッドLLM向けにKVキャッシュと再帰状態へのGPUメモリ配分を決めるワークロードベース資源モデル、キャッシュ再利用を促す軌跡配慮ルーティング／スケジューリング、環境容量制約下でサンプル受け入れと実行を分離するChain-Advancing Action Schedulingを組み合わせ、Ling-3.0／3.1-Flashの実評価でバッチmakespanを10.4〜65.0%削減する。推論側のメモリ配分・ルーティング・スケジューリング機構が主題である。",
+      "source_url": "https://arxiv.org/abs/2611.16661",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T09:30:00+09:00",
+      "last_checked_at": "2026-12-02T09:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 207,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3721146.3721955",
+      "identity_tokens": [
+        "DOI:10.1145/3721146.3721955",
+        "10.1145/3721146.3721955"
+      ],
+      "title": "Understanding Oversubscribed Memory Management for Deep Learning Training",
+      "reason": "本論文はGPUメモリ容量を超える深層学習の学習ワークロードで統合仮想メモリ（UVM）のオーバーサブスクリプションがページフォルト処理や移行トラフィックを通じて学習性能へ与える影響を分析する研究であり、対象は汎用DL学習のメモリ管理であってLLM推論ではない。",
+      "source_url": "https://doi.org/10.1145/3721146.3721955",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T09:30:00+09:00",
+      "last_checked_at": "2026-12-02T09:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 208,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.11306",
+      "identity_tokens": [
+        "arXiv:2407.11306",
+        "2407.11306"
+      ],
+      "title": "PADRe: A Unifying Polynomial Attention Drop-in Replacement for Efficient Vision Transformer",
+      "reason": "PADReは多項式関数とHadamard積等のハードウェアフレンドリーな演算で自己注意を置き換え、線形の計算・メモリコストで注意を11〜43倍高速化する統一フレームワークで、HyenaやMamba等もその特殊形として位置づける。注意計算の効率化機構そのものは推論高速化技術だが、評価は画像分類・物体検出・点群検出の視覚タスクに限られLLM推論への適用は示されていないためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2407.11306",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T09:30:00+09:00",
+      "last_checked_at": "2026-12-02T09:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 209,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.02184",
+      "identity_tokens": [
+        "arXiv:2505.02184",
+        "2505.02184"
+      ],
+      "title": "Leveraging LLMs to Automate Energy-Aware Refactoring of Parallel Scientific Codes",
+      "reason": "LASSI-EEはLLMをコード生成ツールとして使い、電力プロファイリングと自己修正フィードバックで並列科学コードをエネルギー効率の良い形へ自動リファクタリングするフレームワークであり、効率化の対象は科学計算コードであってLLM自身の推論システムではない。",
+      "source_url": "https://arxiv.org/abs/2505.02184",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T09:30:00+09:00",
+      "last_checked_at": "2026-12-02T09:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 210,
+      "origin": "discovery_worklist"
+    }
+  ],
+  "parent_run_key": "muse-20261202-d07",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 28
+}

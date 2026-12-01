@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-db76c8c4c9faae26-border-006",
+  "operation": "mark_borderline",
+  "canonical_id": "arXiv:2601.17443",
+  "reason": "本論文はオンデバイスLLMのパーソナライズ用に過去対話から蒸留したユーザーメモリをプロンプトへ連結する方式に対し、メモリを類似度でクラスタリングしてクラスタ内マージで圧縮し、メモリトークン数を減らしつつ意味的衝突による品質劣化を抑える手法を提案する。文脈トークン削減は推論コストに触れるが、対象はプロンプト側のユーザーメモリ管理と生成品質でありKVキャッシュ等の実行時メモリ機構ではないためborderlineとする。",
+  "title": "Clustering-driven Memory Compression for On-device Large Language Models",
+  "identity_tokens": [
+    "arXiv:2601.17443",
+    "2601.17443"
+  ],
+  "linked_from": [
+    "w",
+    "o",
+    "r",
+    "k",
+    "e",
+    "r",
+    "-",
+    "w",
+    "o",
+    "r",
+    "k",
+    "l",
+    "i",
+    "s",
+    "t",
+    "-",
+    "0",
+    "0",
+    ".",
+    "j",
+    "s",
+    "o",
+    "n"
+  ],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-db76c8c4c9fa",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
