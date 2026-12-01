@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "CoFiE: Coarse-to-Fine Evidence Selection for Efficient Streaming Video Understanding",
+      "source_url": "https://arxiv.org/abs/2609.03675",
+      "year": 2026,
+      "published": "2026-09-03",
+      "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Streaming video understanding requires Vision Language Models (VLLMs) to process growing video streams and answer user questions under tight latency constraints. Existing methods improve efficiency through token pruning and memory-bank schemes, but mainly reduce visual tokens after visual encoding. Consequently, downstream token pruning alone cannot substantially reduce end-to-end latency because the expensive frame encoding cost has already been incurred. We propose CoFiE, a Coarse-to-Fine Evidence Selection framework that decouples evidence selection into a coarse, query-agnostic filtering stage before the vision encoder and a fine, query-specific refinement stage during LLM prefill. CoFiE introduces Novelty-Guided Frame Filtering to retain visually distinctive candidate frames and Query-Specific Evidence Refinement to select the frames most relevant to the user query. This design removes substantial redundancy before frame encoding while preserving query-specific refinement once semantic information becomes available. Experiments show that CoFiE establishes a new state-of-the-art accuracy-efficiency trade-off across multiple video understanding benchmarks, reaching 78.86% accuracy on StreamingBench and 68.72% on OvO-Bench, with improvements of up to 3.15% over prior methods. Even with up to 80% evidence-frame filtering, CoFiE outperforms strong open-source multimodal models while improving end-to-end inference latency by up to 2.54 times.",
+      "identifiers": [
+        "SemanticScholar:d40fa3e2a1b33fc5bdea9788b5fd999e7bd9bfc7"
+      ],
+      "semantic_scholar_id": "d40fa3e2a1b33fc5bdea9788b5fd999e7bd9bfc7",
+      "canonical_id": "arXiv:2609.03675",
+      "arxiv_id": "2609.03675",
+      "doi": "10.18653/2026.emnlp-main.518",
+      "authors": [
+        "Jing-Chi Jiang",
+        "Yi-Ran Ling",
+        "Ruo-Nan Li",
+        "Dimitrios Stamoulis",
+        "Jie Liu"
+      ],
+      "priority": 111,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 10,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 111,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 89,
+        "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+      },
+      "reason": "視覚エンコーダ前の粗いフレーム選別とLLMプリフィル中のクエリ特化選別に分離し、高コストなフレーム符号化自体を回避してストリーミング動画理解のエンドツーエンド遅延を下げる推論効率化手法。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Large Models for Small Devices: Recent Advances and Empirical Analysis of Edge AI Deployment",
+      "source_url": "https://arxiv.org/abs/2608.15693",
+      "year": 2026,
+      "published": "2026-08-16",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Running large AI models on resource-constrained edge devices requires model compression to reduce model size and computation. What compresses well, however, need not deploy well. We survey dozens of recent works that report compression results on real hardware and extract practical deployment guidelines from them. Following these guidelines, we deploy compact language and image models on GPU, CPU, and Raspberry Pi platforms across question answering and image segmentation. No single technique wins across tasks. For question answering, Qwen3.5 0.8B reaches 93.85 SQuAD F1 and 92 EM under Q5_K_M GGUF quantization, while structured pruning at the same precision costs 16 F1 at a 1% ratio. For segmentation, the ranking reverses: default quantization leaves parameters and MACs unchanged, whereas pruning cuts model size by nearly 80% at near-constant mIoU. Pruning can even inflate the deployed artifact by 21-49% by breaking k-quant super-block alignment; combined with longer, less format-compliant outputs, this raises Raspberry Pi latency up to 3.4x. Compression can also manufacture the appearance of competence rather than destroy it visibly: one LoRA-recovered variant stays fully parseable and holds 71% strict BoolQ accuracy while sending 97 of 100 predictions to a single class, at 52.6% balanced accuracy. We explain these effects through neural-flow graph analysis and prefill-decode-level latency decomposition, and condense them into task-specific deployment research directions. The right technique depends on the task, the model, and the hardware. Our experiment code and artifacts are open-sourced at https://github.com/Arnavvvkumar/deployment",
+      "identifiers": [
+        "SemanticScholar:0bd73fdfd2f6a5862a9da5133a37dc3f0fb52f40"
+      ],
+      "semantic_scholar_id": "0bd73fdfd2f6a5862a9da5133a37dc3f0fb52f40",
+      "canonical_id": "arXiv:2608.15693",
+      "arxiv_id": "2608.15693",
+      "doi": "10.48550/arXiv.2608.15693",
+      "authors": [
+        "Subhransu Das",
+        "Jia-Ming Cheng",
+        "Arnav Kumar",
+        "Sadia Afrose",
+        "Ming-Zhe Han",
+        "Michael Silagy",
+        "Shreya Palande",
+        "Brijesh Soni",
+        "Rajiv Ramnath"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 107,
+        "matched_prestigious_venue": null
+      },
+      "reason": "数十件の圧縮研究を実ハードウェア観点で調査し、GGUF量子化や構造化プルーニングをGPU/CPU/Raspberry Piへ実際に展開して遅延・サイズを実測した、エッジデバイス上の大規模モデル推論展開の実証分析。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Calibration-Aware Uncertainty Cascades for Efficient Heterogeneous Model Collaboration",
+      "source_url": "https://arxiv.org/abs/2609.11446",
+      "year": 2026,
+      "published": "2026-09-10",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Heterogeneous model collaboration seeks to exploit the complementary strengths of different models to balance predictive performance and inference cost. Existing approaches typically rely either on trained routers, which tie routing decisions to a fixed task and model pool, or on raw-confidence cascades, whose thresholds lack consistent reliability semantics across heterogeneous models. Consequently, these approaches adapt poorly to changing model pools and deployment budgets. We propose Calibration-Aware Uncertainty Cascades (CAUC), a simple post-hoc framework that independently calibrates each model's confidence and selects deployment policies using validation data. The resulting calibrated confidence scores establish a common reliability scale for accepting an early prediction, invoking a stronger model, or selectively combining model outputs. This unified decision criterion decouples deployment policies from any particular model pool or operating budget. We further show theoretically that calibration gives confidence thresholds an explicit selective-risk interpretation, whereas uncalibrated scores offer no comparable reliability guarantee. Extensive experiments demonstrate that, across six language benchmarks, CAUC achieves an average relative accuracy improvement of 1.9% over strong-model-only inference while avoiding approximately 47% of strong-model calls. On image classification benchmarks, it maintains or improves predictive performance while reducing measured GFLOPs by up to 57%.",
+      "identifiers": [
+        "SemanticScholar:924f0103b268fd417eb56af3fcf9560fca9a361f"
+      ],
+      "semantic_scholar_id": "924f0103b268fd417eb56af3fcf9560fca9a361f",
+      "canonical_id": "arXiv:2609.11446",
+      "arxiv_id": "2609.11446",
+      "doi": "10.48550/arXiv.2609.11446",
+      "authors": [
+        "Yi-Lin Zhang",
+        "Han Jiang",
+        "Cai Xu",
+        "Ying Liu",
+        "Wei Zhao"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 82,
+        "matched_prestigious_venue": null
+      },
+      "reason": "較正済み不確実性で各モデルの信頼度を共通尺度化し、早期受理・強いモデルへのエスカレーション・出力統合を選択するカスケードにより、モデルプールや予算が変わっても推論コストと精度を調整できる異種モデル協調の展開方策。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "ContextRender: From Execution Dependencies to Agent Context",
+      "source_url": "https://arxiv.org/abs/2609.37743",
+      "year": 2026,
+      "published": "2026-09-29",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "LLM agents performing long-horizon tasks accumulate tool results that later steps may need. Passing the full history to every invocation is costly even when it fits within the context window, while reducing it risks omitting needed information. Existing context management methods can overlook how earlier tool results are used in subsequent execution, leaving needed information out of context. We introduce ContextRender, which manages context through a persistent graph of execution dependencies. We develop Tool-Flow Analysis to track how later operations reuse information from earlier tool results, providing a signal called observed reuse. A renderer combines this signal with recency and semantic relevance to select results within a fixed history budget, retaining omitted results for later use. Across AppWorld and 8-objective QA with three execution models, ContextRender outperforms the evaluated context management baselines using a 6K history budget, well below the models'maximum context windows. Within this budget, it achieves task performance close to or above that of passing the full history while reducing mean inference cost by 10.2%-32.2% relative to Full history. Ablations show that observed reuse improves task performance and retention of results reused later.",
+      "identifiers": [
+        "SemanticScholar:6fec821ef55db09223f6e2a699a50af0fdbf0ca8"
+      ],
+      "semantic_scholar_id": "6fec821ef55db09223f6e2a699a50af0fdbf0ca8",
+      "canonical_id": "arXiv:2609.37743",
+      "arxiv_id": "2609.37743",
+      "doi": "10.48550/arXiv.2609.37743",
+      "authors": [
+        "Kashmira Savini",
+        "Jayanaka L. Dantanarayana",
+        "Ling-Jia Tang",
+        "Jason Mars"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 63,
+        "matched_prestigious_venue": null
+      },
+      "reason": "ツール結果間の実行依存グラフから観測された再利用信号を追跡し、6K履歴予算内で選別してフル履歴比で平均推論コストを10.2〜32.2%削減するエージェント向け文脈レンダリング手法。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "EntroRouter: Learning Efficient Model Routing via Entropy Regulation",
+      "source_url": "https://arxiv.org/abs/2606.29424",
+      "year": 2026,
+      "published": "2026-06-28",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Model routing balances solution accuracy and computational cost by selecting among models of varying capabilities. While recent multi-round frameworks interleave reasoning and planning, we identify a structural failure mode termed Trust Region Collapse. We demonstrate that the deep coupling of reasoning and routing, exacerbated by the dominance of strong pre-training priors under sparse supervision, leads to degenerate local optima where capable experts are systematically suppressed. To decouple these processes, we propose $\\textbf{EntroRouter}$, a single-round routing framework that treats entropy regulation as a core objective. We first initialize the policy via Soft Supervision, fitting a distribution of suitable models to establish a high-entropy prior for exploration. Subsequently, we stabilize Reinforcement Learning using a Soft Anchor, which utilizes offline capability estimates to orchestrate controlled entropy contraction within a safe trust region. Extensive experiments demonstrate that EntroRouter retains 98.3% of the strongest expert's accuracy while reducing computational costs by 48.25%.",
+      "identifiers": [
+        "SemanticScholar:9ea5030b0196e1eaacb5d9285ea4dfc6792cf81e"
+      ],
+      "semantic_scholar_id": "9ea5030b0196e1eaacb5d9285ea4dfc6792cf81e",
+      "canonical_id": "arXiv:2606.29424",
+      "arxiv_id": "2606.29424",
+      "doi": "10.48550/arXiv.2606.29424",
+      "authors": [
+        "Kai-Yi Zhang",
+        "Xue-Liang Zhao",
+        "Zhuo-Cheng Gong",
+        "Wei Wu",
+        "Yankai Lin"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 156,
+        "matched_prestigious_venue": null
+      },
+      "reason": "モデルルーティングにおけるTrust Region Collapseを特定し、エントロピー調整とSoft Anchorで単一ラウンドルーティングを安定化し、最強エキスパートの98.3%の精度を保ちつつ計算コストを48.25%削減する、推論時のモデル選択への直接貢献。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-2de15d35b143",
+    "round": "libimp-2de15d35b143a0c3-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 12,
+    "round_submission_count": 3,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-2de15d35b143a0c3-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-2de15d35b143a0c3-pre01.json",
+    "receipt": "sha256:eabc47c8c3ef484a06bde2ae2f48af4ef8c17179652faee269e2209bba93ae14"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-2de15d35b143",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

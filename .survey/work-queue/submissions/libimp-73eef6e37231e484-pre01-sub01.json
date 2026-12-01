@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Sparse Distillation: Speeding Up Text Classification by Using Bigger Models",
+      "source_url": "https://doi.org/10.48550/arXiv.2110.08536",
+      "year": 2021,
+      "published": null,
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": null,
+      "identifiers": [
+        "SemanticScholar:48d297c773b4b4e0b5516d41304fc27e2193274f"
+      ],
+      "semantic_scholar_id": "48d297c773b4b4e0b5516d41304fc27e2193274f",
+      "doi": "10.48550/arXiv.2110.08536",
+      "canonical_id": "DOI:10.48550/arXiv.2110.08536",
+      "authors": [
+        "Qinyuan Ye",
+        "Madian Khabsa",
+        "M. Lewis",
+        "Sinong Wang",
+        "Xiang Ren",
+        "Aaron Jaech"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1979,
+        "matched_prestigious_venue": null
+      },
+      "reason": "教師モデルをn-gram埋め込み主体の大きく疎な生徒モデルへ蒸留し、テキスト分類で教師性能の97%を保ちながらGPU・CPU推論を最大600倍高速化しており、推論時計算コスト削減への直接的で具体的な貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-73eef6e37231",
+    "round": "libimp-73eef6e37231e484-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-73eef6e37231e484-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-73eef6e37231e484-pre01.json",
+    "receipt": "sha256:edb296de161a95d73d0594aaf0179e3d38a6b9876652984d9e3f5dba55ec7cd5"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-73eef6e37231",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

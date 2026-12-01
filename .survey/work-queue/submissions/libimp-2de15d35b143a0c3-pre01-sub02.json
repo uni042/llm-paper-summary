@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "When Words Predict Workload",
+      "source_url": "https://arxiv.org/abs/2607.04951",
+      "year": 2026,
+      "published": "2026-07-06",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Standard distributed \\ac{llm} schedulers rely on static token counts or rolling latency averages, making them susceptible to failures on statutorily constrained text. On \\ac{epo} claims governed by Article 84 \\ac{epc}, linguistic rigidity makes human and machine authorship statistically indistinguishable. Resolving this ambiguity mid-flight forces dynamic multi-model ensemble expansion, triggering unpredictable KV-cache and weight-allocation spikes that saturate consumer-grade edge GPU VRAM and cause severe \\ac{oom} crashes. To prevent hardware collapse, we propose a CPU-side Linguistic Resource Forecasting (LRF) gateway. The gateway extracts a 16-dimensional text-structure vector and applies an XGBoost predictor to forecast trap-band membership. The resulting escalation probability ($\\Pesc$) is evaluated against a dynamic, closed-form routing threshold ($\\Tauroute(t)$) computed via real-time latency telemetry. Requests are safely routed to either a local Qwen2.5-7B edge worker or a remote contrastive ensemble (Qwen2.5 7B + 32B) on an NVIDIA H100 \\emph{before} any edge GPU memory is allocated. In a 6,000-request live trial, the LRF gateway reduced the operational misroute fraction ($R_{\\mathrm{mis}}$) to $0.087$--$0.095$, an order of magnitude below the token-count baseline ($0.849$). Peak edge VRAM remained safely bounded at $\\SI{4.82}{\\gibi\\byte}$ (under the $\\SI{8}{\\gibi\\byte}$ ceiling) across a $27\\times$ variation in \\ac{wan} delay. The predictor achieved a live-trial AUROC of $0.84$, and the dynamic $\\Tauroute(t)$ controller yielded an $8.2\\%$ relative reduction in misroutes compared to an equivalent static threshold.",
+      "identifiers": [
+        "SemanticScholar:2f142681029b87f8448e9cf515cf290b122e84b3"
+      ],
+      "semantic_scholar_id": "2f142681029b87f8448e9cf515cf290b122e84b3",
+      "canonical_id": "arXiv:2607.04951",
+      "arxiv_id": "2607.04951",
+      "doi": "10.48550/arXiv.2607.04951",
+      "authors": [
+        "Anubhab Banerjee"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 148,
+        "matched_prestigious_venue": null
+      },
+      "reason": "16次元テキスト構造ベクトルとXGBoostでエスカレーション確率を予測し、GPUメモリ割当前にローカルQwen2.5-7Bと遠隔H100アンサンブルへ振り分けるLRFゲートウェイで、KVキャッシュ急増によるエッジGPUのOOMを防ぐ分散LLMスケジューリング手法。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Agreement Before Diversity: Verification-First Complementarity for Heterogeneous Language-Model Coordination",
+      "source_url": "https://arxiv.org/abs/2608.04618",
+      "year": 2026,
+      "published": "2026-08-05",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Heterogeneous language-model ensembles expand the space of candidate responses, yet they lack a principled criterion for when a newly generated answer should supersede an already supported one. We decouple candidate headroom from replacement authority, rendering the latter as an explicit, auditable object. Our proposed method, Agreement-Before-Diversity (ABD), is a frozen, label-free decision rule: an anchor answer is retained if two additional trusted samples corroborate it under a fixed equivalence relation; otherwise, it is replaced by a heterogeneous synthesis. For this gating mechanism, we prove two exact identities. The first shows that the accuracy gap relative to unconditional synthesis is determined jointly by the agreement coverage and the anchor's advantage on the protected subset. The second shows that the gap relative to never synthesizing reflects a contrast between authorized recovery and authorized destruction. Neither identity assumes independence or calibrated confidence, and the expected inference cost is approximately eight minus five times the coverage in number of calls. Under blind, exact-ID evaluation, ABD achieves 59.43% on the complete LiveCodeBench-v6 (vs. 52.57% for Single9 and 52.00% for HAC; n = 175) and 75.00% on an untouched GPQA-Diamond split (both controls at 72.78%; n = 180). Furthermore, these identities localize every aggregate difference to an enumerable protected stratum: no discordant items occur among the 3 protected cases on LiveCodeBench, where coverage bounds the gate's contribution to 1.71 points a priori; 13 versus 8 discordant cases among 132 on GPQA-Diamond; and 12 versus 0 among 71 under a frozen anchor perturbation. Diversity supplies potential; verification structure supplies authority.",
+      "identifiers": [
+        "SemanticScholar:3dd57632a42bf01190c3c47d1079f0791b146b53"
+      ],
+      "semantic_scholar_id": "3dd57632a42bf01190c3c47d1079f0791b146b53",
+      "canonical_id": "arXiv:2608.04618",
+      "arxiv_id": "2608.04618",
+      "doi": "10.48550/arXiv.2608.04618",
+      "authors": [
+        "Rui-Tong Li",
+        "Bin-Jie Guo",
+        "Ai-Sheng Mo",
+        "Guo-Wei Su",
+        "Jie Li",
+        "Ru Zhang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 118,
+        "matched_prestigious_venue": null
+      },
+      "reason": "2つの追加サンプルがアンカー回答を裏付ける場合にのみ合成を回避する検証優先の決定規則ABDにより、異種モデルアンサンブルの呼び出し回数（期待コスト約8−5×coverage回）を抑えつつ精度を保つ推論時協調手法。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "CoBa: Cost-Effective Test-Time Scaling via Compute-Balanced Routing",
+      "source_url": "https://arxiv.org/abs/2608.07424",
+      "year": 2026,
+      "published": "2026-08-07",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Test-time scaling is often implemented by spending more compute along one axis: sampling more solutions, extending a chain of thought, or applying a stronger evaluator. Under a fixed inference budget, these choices compete. This paper formulates test-time reasoning as a compute-allocation problem in which a system must decide whether the next unit of compute should be spent on generation, verification, or stopping. We introduce CoBa, a compute-balanced routing policy that first obtains a small set of candidates, applies cheap verification broadly, and routes uncertain or high-value candidates to stronger verification. On 3,129 example-generator evaluations spanning MATH-500, AIME 2024/2025, AMC 2023, and procedural symbolic reasoning, CoBa-Routed-Strong reaches 85.13% macro accuracy, statistically matching a self-evaluation weighted-voting proxy at 85.20% while using 49.1% fewer parameter-weighted tokens. It also matches best-of-16 majority voting within 0.01 macro-accuracy points while using 58.9% fewer parameter-weighted tokens; paired tests retain a small best-of-16 edge at substantially higher cost. Paired bootstrap tests show significant gains over single-sample decoding, while the remaining gap to the pool oracle exposes headroom for sharper routing. For local reasoning systems, test-time scaling becomes a question of where the next computation is most valuable.",
+      "identifiers": [
+        "SemanticScholar:ad4e860595dfe8755aad242b91b91043f379f78f"
+      ],
+      "semantic_scholar_id": "ad4e860595dfe8755aad242b91b91043f379f78f",
+      "canonical_id": "arXiv:2608.07424",
+      "arxiv_id": "2608.07424",
+      "doi": "10.48550/arXiv.2608.07424",
+      "authors": [
+        "Yan Zhou",
+        "Yue Ouyang",
+        "Kaiyang Zheng",
+        "Sun-Cheng Xiang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 116,
+        "matched_prestigious_venue": null
+      },
+      "reason": "固定推論予算の下で次の計算を生成・検証・停止のどこへ配分するかを決めるCoBaルーティングにより、best-of-16多数決と同等の精度をパラメータ重み付きトークン58.9%減で達成するテスト時スケーリングの計算配分手法。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "VLA-ULAP: Interleaving Cloud VLA Calls with Ultra-Lightweight Local Action Prediction at the Edge",
+      "source_url": "https://arxiv.org/abs/2609.18663",
+      "year": 2026,
+      "published": "2026-09-16",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Billion-parameter vision-language-action (VLA) policies run either onboard, consuming substantial power, or on remote servers, adding communication latency. To address these drawbacks and better balance latency and onboard energy consumption, we propose VLA-ULAP. It partitions inference across decision times, interleaving remote VLA calls with predictions from an Ultra-Lightweight Local Action Predictor (ULAP). A single ULAP has $\\sim$7.4M parameters including the frozen vision encoder. It combines current views, proprioception, and executed action history to predict chunks in one pass. Trained independently, it requires no VLA hidden states, online verification, or server round trips. On Jetson Orin Nano, ULAP takes 20.7 ms and 0.122 J of idle-subtracted energy per inference, versus 289.3 ms and 40.46 J for GR00T on RTX A6000. Across four simulated base-policy/benchmark pairs, VLA-ULAP removes 45.3-77.3% of VLA calls while retaining 95.0-98.5% of baseline success rates at selected operating points. On VLA-JEPA, VLA-ULAP also surpasses local acceleration alternatives, using an estimated 49.4% less inference time and 51.5% less GPU energy per successful episode than ACT, and 77.5% less time and 80.7% less energy than SP-VLA at higher success rates. In physical SO-101 trials, it similarly removes 70.3-71.9% of VLA calls without observed success-rate loss at seen or held-out placements. Measured device costs imply 64.6-66.4% less inference time and 70.1-71.7% less idle-subtracted energy per successful episode at these call counts. Beyond these savings, faster responses help VLA-ULAP exceed $\\pi_{0.5}$'s success rate by 11.0 and 15.5 percentage points (pp) on two tasks in latency-aware LIBERO-Safety simulation while approximately halving VLA calls.",
+      "identifiers": [
+        "SemanticScholar:30553c3030aa7966ebb641a3c716646f8cecd3cc"
+      ],
+      "semantic_scholar_id": "30553c3030aa7966ebb641a3c716646f8cecd3cc",
+      "canonical_id": "arXiv:2609.18663",
+      "arxiv_id": "2609.18663",
+      "doi": "10.48550/arXiv.2609.18663",
+      "authors": [
+        "De-Yu Cao",
+        "Ryuji Oi",
+        "Kosuke Matsushima",
+        "Yuxuan Pan",
+        "Zi-Heng Wang",
+        "D. Fujiki",
+        "Atsutake Kosuge"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 76,
+        "matched_prestigious_venue": null
+      },
+      "reason": "約7.4Mパラメータの超軽量ローカル予測器ULAPをJetson Orin Nano上で20.7msで動かし、クラウドVLA呼び出しとインターリーブして呼び出しの45.3〜77.3%を除去する、エッジ・クラウド間の推論分割手法。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Downstream-Aware Context Selection for Online In-Context Reinforcement Learning",
+      "source_url": "https://arxiv.org/abs/2609.33166",
+      "year": 2026,
+      "published": "2026-09-27",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "In-context reinforcement learning (ICRL) enables large language model agents to adapt to new environments using their interaction history without updating model parameters. However, repeatedly conditioning on growing histories can lead to substantial token cost. We propose a bounded-history context-management framework that predicts the task-dependent downstream effect of removing historical interactions to guide history selection and determine a decision-dependent context budget. Formally, our framework uses the full rolling history as a reference. The predictor evaluates removal effects, defines a deletion ordering, and applies a shared selection criterion to determine how much history to retain at each decision. We evaluate the method in closed-loop SUMO driving under held-out in-distribution, unseen-domain, and unseen-route settings, and in ScienceWorld under a continual ICRL protocol. Relative to a baseline using the full context, our method reduces total token usage by 25.7%, 25.8%, and 23.2% across the three driving settings while maintaining comparable closed-loop driving performance. In ScienceWorld, it reduces total token usage by 52.1% compared to full context and uses 30.2% and 37.8% fewer tokens than the Recent and Similarity baselines, respectively, while maintaining performance.",
+      "identifiers": [
+        "SemanticScholar:166a16a42cef9a6ec80d38ab8773980ef6b53104"
+      ],
+      "semantic_scholar_id": "166a16a42cef9a6ec80d38ab8773980ef6b53104",
+      "canonical_id": "arXiv:2609.33166",
+      "arxiv_id": "2609.33166",
+      "doi": "10.48550/arXiv.2609.33166",
+      "authors": [
+        "Rui-Han A. Li",
+        "Shang-Tong Zhang",
+        "Rohan Chandra"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 65,
+        "matched_prestigious_venue": null
+      },
+      "reason": "履歴要素の削除が下流判断へ与える影響を予測して文脈保持量を決める有界履歴管理により、フル文脈比で総トークン使用量を23〜52%削減する、パラメータ更新なしの推論時文脈選択手法。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-2de15d35b143",
+    "round": "libimp-2de15d35b143a0c3-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 12,
+    "round_submission_count": 3,
+    "round_submission_index": 2,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-2de15d35b143a0c3-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-2de15d35b143a0c3-pre01.json",
+    "receipt": "sha256:eabc47c8c3ef484a06bde2ae2f48af4ef8c17179652faee269e2209bba93ae14"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-2de15d35b143",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

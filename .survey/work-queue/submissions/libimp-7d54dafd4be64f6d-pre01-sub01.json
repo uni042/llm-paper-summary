@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Generalizing Test-time Compute-optimal Scaling as an Optimizable Graph",
+      "source_url": "https://arxiv.org/abs/2511.00086",
+      "year": 2025,
+      "published": "2025-10-29",
+      "venue": "arXiv.org",
+      "citation_count": 5,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Test-Time Scaling (TTS) improves large language models (LLMs) by allocating additional computation during inference, typically through parallel, sequential, or hybrid scaling. However, prior studies often assume fixed collaboration architectures (e.g., topologies) and single-model usage, overlooking that optimal architectures and model combinations can vary across tasks. Therefore, we study the novel problem of searching for compute-optimal model combinations and architectures in TTS under a fixed budget. We formalize it as a multi-LLM collaboration graph, where nodes encode roles and LLM model assignments, and edges capture information flow. This problem is challenging because (i) the combinatorial search space is prohibitively large, and (ii) task-specific requirements demand tailored designs. To address these, we reformulate the problem as probabilistic graph optimization and, through pilot experiments, derive three empirical insights into TTS collaboration graphs. Guided by these insights, we propose Agent-REINFORCE, an LLM-agent-augmented framework that mirrors the REINFORCE pipeline by mapping sampling-gradient-update to sampling-feedback-update, where feedback serves as a textual gradient to update the probabilistic graph and efficiently search for optimal multi-LLM collaboration graphs. Experiments show that Agent-REINFORCE outperforms both traditional and LLM-based baselines in sample efficiency and search performance, and effectively identifies optimal graphs under joint objectives of accuracy and inference latency.",
+      "identifiers": [
+        "SemanticScholar:09dbb47fee67f8c686c9b3bd1f734ba2de170bff"
+      ],
+      "semantic_scholar_id": "09dbb47fee67f8c686c9b3bd1f734ba2de170bff",
+      "canonical_id": "arXiv:2511.00086",
+      "arxiv_id": "2511.00086",
+      "doi": "10.48550/arXiv.2511.00086",
+      "authors": [
+        "Fali Wang",
+        "Jihai Chen",
+        "Shuhua Yang",
+        "Run-Xue Bao",
+        "Tian-Xiang Zhao",
+        "Zhi-Wei Zhang",
+        "Xian-Feng Tang",
+        "Hui Liu",
+        "Qi He",
+        "Su-Hang Wang"
+      ],
+      "priority": 5,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 5,
+        "citation_count": 5,
+        "total": 5,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 398,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Test-Time Scalingにおいて固定の推論計算予算の下で複数LLMの役割割当と情報フローを表す協調グラフをAgent-REINFORCEで探索し、精度と推論遅延の共同目的で最適化する枠組みであり、推論時計算配分の最適化という推論システムへの直接の貢献が具体的に確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "COCOSSim: A Cycle-Accurate Simulator for Heterogeneous Systolic Array Architectures",
+      "source_url": "https://doi.org/10.1109/ISPASS64960.2025.00025",
+      "year": 2025,
+      "published": "2025-05-11",
+      "venue": "IEEE International Symposium on Performance Analysis of Systems and Software",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Performance modeling is an essential tool for enabling cost-effective and efficient exploration of architectural and microarchitectural design decisions for hardware development. However, existing simulators face limitations in architectural flexibility, memory hierarchy modeling, and support for modern accelerators that cater to the computational demands of contemporary machine learning models, where non-linear operations like softmax and other vectorized activations have become increasingly important. To address these gaps, we present COCOSSim, a cycleaccurate performance simulator designed for evaluating architectural and microarchitectural modifications in heterogeneous systolic array-based accelerators. COCOSSim supports a wide range of neural network inference workloads, integrating systolic arrays with vector units for non-linear operations and DRAMSim3 for memory modeling. By offering a PyTorch frontend for seamless model integration, flexibility in scheduling strategies, and the ability to make architectural and microarchitectural modifications, COCOSSim enables detailed performance analysis and design exploration. When validated against the Google TPU v3, COCOSSim achieves an average error rate of 13 %. Additionally, COCOSSim is highly scalable and offers simulation speeds an order of magnitude faster than prior work while providing significantly greater flexibility and enhanced modeling capabilities. We present two case studies demonstrating how COCOSSim can be used to evaluate architectural modifications to modern heterogeneous accelerators: model parallelism and operation fusion.",
+      "identifiers": [
+        "SemanticScholar:e3d2ba0b12bc9f4cec618844e89daaf062fa92e8"
+      ],
+      "semantic_scholar_id": "e3d2ba0b12bc9f4cec618844e89daaf062fa92e8",
+      "doi": "10.1109/ISPASS64960.2025.00025",
+      "canonical_id": "DOI:10.1109/ISPASS64960.2025.00025",
+      "authors": [
+        "Mansi Choudhary",
+        "Chris Kjellqvist",
+        "Jia-Ao Ma",
+        "L. Wills"
+      ],
+      "priority": 4,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 4,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 569,
+        "matched_prestigious_venue": null
+      },
+      "reason": "COCOSSimはヘテロジニアスなシストリックアレイ加速器向けのサイクル精密シミュレータで、ニューラルネット推論ワークロードを対象にメモリ階層（DRAMSim3連携）・スケジューリング戦略・演算融合やモデル並列の設計探索を可能にし、Google TPU v3で平均誤差13%の検証も示されており、推論基盤の計測・シミュレーションへの直接の貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-7d54dafd4be6",
+    "round": "libimp-7d54dafd4be64f6d-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-7d54dafd4be64f6d-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-7d54dafd4be64f6d-pre01.json",
+    "receipt": "sha256:e91967a019a408dbb3d7c6a966d6ecb9ce7584a26fffc6b87697affbb1af720e"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-7d54dafd4be6",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

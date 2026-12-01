@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Benchmarking Compound AI Applications for Hardware-Software Co-Design",
+      "source_url": "https://arxiv.org/abs/2604.09593",
+      "year": 2026,
+      "published": "2026-03-04",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Compound AI applications, composed from interactions between Large Language Models (LLMs), Machine Learning (ML) models, external tools and data sources are quickly becoming an integral workload in datacenters. Their diverse sub-components and use-cases present a large configuration-space across the deployment stack -- ranging from applications and serving software down to hardware -- each of which may influence the application performance, deployment cost, and/or resource consumption. Despite their rapid adoption, however, the systems community lacks a standardized benchmark for analyzing this complicated design-space and guiding in system design. In this work, we present our benchmarking suite used for cross-stack analysis of Compound AI applications. Using this, we derive key takeaways and design principles spanning several layers of the stack for hardware-software co-design to unlock higher resource-efficiency.",
+      "identifiers": [
+        "SemanticScholar:b754e2ef52148a38d2f368a2602c6ff55e15ecf5"
+      ],
+      "semantic_scholar_id": "b754e2ef52148a38d2f368a2602c6ff55e15ecf5",
+      "canonical_id": "arXiv:2604.09593",
+      "arxiv_id": "2604.09593",
+      "doi": "10.48550/arXiv.2604.09593",
+      "authors": [
+        "Paramuth Samuthrsindh",
+        "A. Cervantes",
+        "Varun Gohil",
+        "G. Chaudhry",
+        "Christina Delimitrou",
+        "Adam Belay"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 272,
+        "matched_prestigious_venue": null
+      },
+      "reason": "LLM・MLモデル・ツール・データソースから構成される複合AIアプリケーションをデータセンタの提供スタック横断で計測するベンチマークスイートを提示し、ハードウェア・ソフトウェア協調設計の指針を導いており、推論基盤の計測への直接の貢献がある。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Taking Shortcuts for Categorical VQA Using Super Neurons",
+      "source_url": "https://arxiv.org/abs/2603.10781",
+      "year": 2026,
+      "published": "2026-03-11",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Sparse Attention Vectors (SAVs) have emerged as an excellent training-free alternative to supervised finetuning or low-rank adaptation to improve the performance of Vision Language Models (VLMs). At their heart, SAVs select a few accurate attention heads for a task of interest and use them as classifiers, rather than relying on the model's prediction. In a similar spirit, we find that directly probing the raw activations of the VLM, in the form of scalar values, is sufficient to yield accurate classifiers on diverse visually grounded downstream tasks. Shifting focus from attention vectors to scalar activations dramatically increases the search space for accurate parameters, allowing us to find more discriminative neurons immediately from the first generated token. We call such activations Super Neurons (SNs). In this probing setting, we discover that enough SNs appear in the shallower layers of the large language model to allow for extreme early exiting from the first layer of the model at the first generated token. Compared to the original network, SNs robustly improve the classification performance while achieving a speedup of up to 5.10x.",
+      "identifiers": [
+        "SemanticScholar:b94d5c1caa3fcec5544f7763c10a0efc645a1814"
+      ],
+      "semantic_scholar_id": "b94d5c1caa3fcec5544f7763c10a0efc645a1814",
+      "canonical_id": "arXiv:2603.10781",
+      "arxiv_id": "2603.10781",
+      "doi": "10.48550/arXiv.2603.10781",
+      "authors": [
+        "Pierre Musacchio",
+        "Jae-Yong Jeong",
+        "Dahun Kim",
+        "Jaesik Park"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 265,
+        "matched_prestigious_venue": null
+      },
+      "reason": "VLMの生の活性化を分類器として用いるSuper Neuronsにより、第1層・最初の生成トークン時点で極端な早期終了を可能にし、分類性能を保ちながら最大5.10倍の推論高速化を示しており、VLM推論の早期終了機構への直接の貢献がある。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Entropy Centroids as Intrinsic Rewards for Test-Time Scaling",
+      "source_url": "https://arxiv.org/abs/2604.26173",
+      "year": 2026,
+      "published": "2026-04-28",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "An effective way to scale up test-time compute of large language models is to sample multiple responses and then select the best one, as in Grok Heavy and Gemini Deep Think. Existing selection methods often rely on external reward models, which requires training a strong reward model and introduces additional computation overhead. As an alternative, previous approaches have explored intrinsic signals, such as confidence and entropy, but these signals are noisy with naive aggregation. In this work, we observe that high-entropy tokens tend to cluster into consecutive groups during inference, providing a more stable notion of model uncertainty than individual tokens. Together, these clusters reveal temporal patterns of model uncertainty throughout the inference process. Motivated by this observation, we propose to use the temporal structure of uncertainty as an intrinsic reward. To this end, we first formalize the basic unit of segment-level uncertainty as the High Entropy Phase (HEP), a variable-length segment that begins at a high-entropy token and ends when consecutive low-entropy tokens appear. We then define the Entropy Centroid, inspired by the concept of the center of mass in physics, as the weighted average position of all HEPs along the trajectory. Intuitively, a lower centroid indicates early exploration followed by confident generation, which we find often corresponds to higher response quality. Based on this insight, we propose the Lowest Centroid method, which selects the response with the lowest entropy centroid among multiple candidates. Experiments on mathematics, code generation, logical reasoning, and agentic tasks, across model scales ranging from 14B to 480B, show that Lowest Centroid consistently outperforms existing baselines and delivers stable gains as model size increases. Code is available at https://github.com/hkust-nlp/entropy-centroid.",
+      "identifiers": [
+        "SemanticScholar:251e3e0ceae1b66aaed0bcafc7d65371b8bbe78a"
+      ],
+      "semantic_scholar_id": "251e3e0ceae1b66aaed0bcafc7d65371b8bbe78a",
+      "canonical_id": "arXiv:2604.26173",
+      "arxiv_id": "2604.26173",
+      "doi": "10.48550/arXiv.2604.26173",
+      "authors": [
+        "Wen-Shuo Zhao",
+        "Qi Zhu",
+        "Xingshan Zeng",
+        "Fei Mi",
+        "Li-Feng Shang",
+        "Yi R. Fung"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 217,
+        "matched_prestigious_venue": null
+      },
+      "reason": "複数応答サンプリングからの選択に外部報酬モデルを使わず、高エントロピー区間の重心という推論過程由来の内在信号を報酬として用いるテスト時スケーリング手法であり、追加モデルなしでテスト時計算の選択効率を高める推論時機構への直接の貢献がある。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Tempus: A Temporally Scalable Resource-Invariant GEMM Streaming Framework for Versal AI Edge",
+      "source_url": "https://arxiv.org/abs/2605.00536",
+      "year": 2026,
+      "published": "2026-05-01",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Scaling laws for Large Language Models (LLMs) establish that model quality improves with computational scale, yet edge deployment imposes strict constraints on compute, memory, and power. Since General Matrix Multiplication (GEMM) accounts for up to 90% of inference time, efficient GEMM acceleration is critical for edge AI. The Adaptive Intelligent Engines available in the AMD Versal adaptive SoCs are well suited for this task, but existing state-of-the-art (SOTA) frameworks maximize performance through spatial scaling, distributing workloads across hundreds of cores -- an approach that fails on resource-limited edge SoCs due to physical implementation failures, bandwidth saturation, and excessive resource consumption. We propose Tempus, a Resource-Invariant Temporal GEMM framework for the AMD Versal AI Edge SoC. Rather than expanding hardware resources with matrix size, Tempus employs a fixed compute block of 16 AIE-ML cores, achieving scalability through iterative graph execution and algorithmic data tiling and replication in the Programmable Logic. High-speed cascade streaming ensures low-latency partial sum reduction at Initiation Interval (II) of 1, while a deadlock-free DATAFLOW protocol maximizes transfer-compute overlap and PLIO reuse. Evaluated on GEMM workloads, Tempus achieves 607 GOPS at 10.677 W total on-chip power. By characterizing system-level efficiency through the Platform-Aware Utility (PAU) metric, we prove that Tempus achieves a 211.2x higher prominence factor than the leading spatial SOTA (ARIES). Furthermore, the framework maintains a 0.00% utilization of URAM/DSP, yielding 22.0x core frugality, 7.1x power frugality, and a 6.3x reduction in I/O demand, establishing a sustainable, scalable foundation for edge LLM inference.",
+      "identifiers": [
+        "SemanticScholar:e6574ec0d8771b34f6b64de97fe82906026660ff"
+      ],
+      "semantic_scholar_id": "e6574ec0d8771b34f6b64de97fe82906026660ff",
+      "canonical_id": "arXiv:2605.00536",
+      "arxiv_id": "2605.00536",
+      "doi": "10.48550/arXiv.2605.00536",
+      "authors": [
+        "Mahdieh Grailoo",
+        "J. Núñez-Yáñez"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 214,
+        "matched_prestigious_venue": null
+      },
+      "reason": "LLM推論時間の大半を占めるGEMMをAMD Versal AI Edge上で固定した16コアの時間的スケーリングで実行するTempusは、リソース不変なGEMMストリーミングと低遅延な部分和削減を実現しており、エッジ推論カーネルへの直接の貢献がある。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-b37521ad6fab",
+    "round": "libimp-b37521ad6fab9f27-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 4,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-b37521ad6fab9f27-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-b37521ad6fab9f27-pre01.json",
+    "receipt": "sha256:0ae3c873926caa1d9cead1e43b9d8cf4c4e101c3da86d20a7de7be29567373c3"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-b37521ad6fab",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Adaptive Entropy-Sparing for Efficient Reasoning",
+      "source_url": "https://arxiv.org/abs/2611.11901",
+      "year": 2026,
+      "published": "2026-11-09",
+      "venue": null,
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large Reasoning Models (LRMs) produce explicit chains of thought to improve transparency, but they frequently overthink, generating long yet inefficient reasoning chains that inflate computational costs and risk introducing errors. While numerous reinforcement learning methods struggle to penalize verbosity to achieve conciseness, they typically apply the penalty uniformly across lengthy sequences, which leads to credit confounding, that is, the failure to distinguish essential reasoning steps from superfluous ones. In this paper, we study a measurable proxy for this confounding: high-entropy tokens that often coincide with surface transition points where reasoning re-enters verification. Based on this insight, we propose Adaptive Entropy-Sparing (AES), which selectively spares high-entropy tokens that occur before an efficient in-group reference, while penalizing overlength high-entropy suffix tokens associated with superfluous branching. Our AES thereby navigates the suppression-exploration trade-off, reducing overthinking while preserving average reasoning accuracy. We also present an entropy-length model that motivates why local uncertainty can serve as a proxy for future reasoning cost. Across eight reasoning benchmarks, AES reduces reasoning length by up to 52.9% while increasing mean accuracy by up to 3.8% over the base models, consistently outperforming existing efficiency-oriented methods. Our code is available at https://github.com/MobiusDai/AES.",
+      "identifiers": [
+        "SemanticScholar:bb2dddcea3e2551212b39d828821321a60203e00"
+      ],
+      "semantic_scholar_id": "bb2dddcea3e2551212b39d828821321a60203e00",
+      "canonical_id": "arXiv:2611.11901",
+      "arxiv_id": "2611.11901",
+      "authors": [
+        "Cong Jiang",
+        "Xiao-Feng Zhang",
+        "Tomas Ko",
+        "Zheng Zhang"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 22,
+        "matched_prestigious_venue": null
+      },
+      "reason": "大規模推論モデルの過剰思考に対し高エントロピートークンを手掛かりに効率的な参照より前のトークンを温存し冗長な分岐を罰する適応的エントロピー温存AESを提案し、精度を保ちながら推論チェーンの計算コストを削減しており効率的推論への直接貢献が確認できるため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-2264ca73fa0e",
+    "round": "libimp-2264ca73fa0e40b2-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-2264ca73fa0e40b2-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-2264ca73fa0e40b2-pre01.json",
+    "receipt": "sha256:3d2d7fcc68b58ef79fb136f2e17930eba6fb19e99d0ee3a469d10206deebafea"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-2264ca73fa0e",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

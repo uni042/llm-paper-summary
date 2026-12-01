@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Dense Video Understanding with Gated Residual Tokenization",
+      "source_url": "https://arxiv.org/abs/2509.14199",
+      "year": 2025,
+      "published": "2025-09-17",
+      "venue": "arXiv.org",
+      "citation_count": 9,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "High temporal resolution is essential for capturing fine-grained details in video understanding. However, current video large language models (VLLMs) and benchmarks mostly rely on low-frame-rate sampling, such as uniform sampling or keyframe selection, discarding dense temporal information. This compromise avoids the high cost of tokenizing every frame, which otherwise leads to redundant computation and linear token growth as video length increases. While this trade-off works for slowly changing content, it fails for tasks like lecture comprehension, where information appears in nearly every frame and requires precise temporal alignment. To address this gap, we introduce Dense Video Understanding (DVU), which enables high-FPS video comprehension by reducing both tokenization time and token overhead. Existing benchmarks are also limited, as their QA pairs focus on coarse content changes. We therefore propose DIVE (Dense Information Video Evaluation), the first benchmark designed for dense temporal reasoning. To make DVU practical, we present Gated Residual Tokenization (GRT), a two-stage framework: (1) Motion-Compensated Inter-Gated Tokenization uses pixel-level motion estimation to skip static regions during tokenization, achieving sub-linear growth in token count and compute. (2) Semantic-Scene Intra-Tokenization Merging fuses tokens across static regions within a scene, further reducing redundancy while preserving dynamic semantics. Experiments on DIVE show that GRT outperforms larger VLLM baselines and scales positively with FPS. These results highlight the importance of dense temporal information and demonstrate that GRT enables efficient, scalable high-FPS video understanding.",
+      "identifiers": [
+        "SemanticScholar:a21c1be1dc9324f158e96da133f73d4c11c7569a"
+      ],
+      "semantic_scholar_id": "a21c1be1dc9324f158e96da133f73d4c11c7569a",
+      "canonical_id": "arXiv:2509.14199",
+      "arxiv_id": "2509.14199",
+      "doi": "10.48550/arXiv.2509.14199",
+      "authors": [
+        "Haichao Zhang",
+        "Wen-Hao Chai",
+        "Shwai He",
+        "Ang Li",
+        "Yun Fu"
+      ],
+      "priority": 9,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 9,
+        "citation_count": 9,
+        "total": 9,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 440,
+        "matched_prestigious_venue": null
+      },
+      "reason": "動画LLM向けに動き補償で静的領域のトークン化を省きトークン数と計算を準線形に抑え、場面内トークン融合で冗長性を削るGated Residual Tokenizationであり、推論時のトークン削減に直接貢献するため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Descriptor: Benchmark Dataset for Generative AI on Edge Devices (BeDGED)",
+      "source_url": "https://doi.org/10.1109/IEEEDATA.2025.3552083",
+      "year": 2025,
+      "published": null,
+      "venue": "IEEE Data Descriptions",
+      "citation_count": 8,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The rise of large language models (LLMs) has transformed natural language processing (NLP) and generative artificial intelligence (AI) applications. However, deploying these transformer-based models in resource-constrained environments poses a significant challenge due to their high computational and memory demands. To address this, we introduce in this article generative AI (GenAI) on the Edge, a comprehensive benchmarking dataset designed to evaluate the performance of LLMs deployed on edge devices. Leveraging a distributed testbed of Raspberry Pi 5 devices orchestrated with lightweight Kubernetes (K3s), the dataset captures a broad range of performance metrics essential for assessing the feasibility of local inference in constrained environments. These metrics include detailed measurements of throughput, inference latency, memory utilization, and computational efficiency, along with granular timing data for key stages of the inference pipeline—sample, prefill, and decode phases. We systematically evaluate LLMs of varying sizes under real-world deployment scenarios, with a particular emphasis on CPU-based edge platforms. By conducting multiple runs of conversation-based evaluations, GenAI on the Edge provides actionable insights into the tradeoffs between performance and resource efficiency, enabling better decision-making for LLM deployment in edge environments. IEEE SOCIETY/COUNCIL Communications Society (ComSoc) DATA TYPE/LOCATION Structured Text Data (CSV); Leeds, U.K. DATA DOI/PID 10.21227/7d08-8655",
+      "identifiers": [
+        "SemanticScholar:bc8fcd76dff245d08f7e7cf5c319025bb94c08cc"
+      ],
+      "semantic_scholar_id": "bc8fcd76dff245d08f7e7cf5c319025bb94c08cc",
+      "doi": "10.1109/IEEEDATA.2025.3552083",
+      "canonical_id": "DOI:10.1109/IEEEDATA.2025.3552083",
+      "authors": [
+        "Zeinab Nezami",
+        "Maryam Hafeez",
+        "K. Djemame",
+        "S. A. R. Zaidi",
+        "Jie Xu"
+      ],
+      "priority": 8,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 8,
+        "citation_count": 8,
+        "total": 8,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 518,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Raspberry Pi 5とK3sのエッジテストベッドでLLMのスループット・推論遅延・メモリ使用量に加えprefill/decode段階の詳細タイミングを計測するBeDGEDベンチマークデータセットであり、エッジ推論の計測基盤に直接貢献するため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-2e64e79b9ad7",
+    "round": "libimp-2e64e79b9ad7c8cc-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-2e64e79b9ad7c8cc-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-2e64e79b9ad7c8cc-pre01.json",
+    "receipt": "sha256:0e900602d5729f7d18dede482731aa6e81d28c3175610cf93496989216aca073"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-2e64e79b9ad7",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
