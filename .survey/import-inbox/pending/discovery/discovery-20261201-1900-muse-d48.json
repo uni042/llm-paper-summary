@@ -1,0 +1,418 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-final-20261201-d48",
+ "reference_main_sha": "0da5280215884da37fab2adb74658981048190c8",
+ "record_count": 24,
+ "records": [
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2601.02144",
+   "identity_tokens": [
+    "arXiv:2601.02144"
+   ],
+   "title": "Routing by Analogy: kNN-Augmented Expert Assignment for Mixture-of-Experts",
+   "reason": "MoEのパラメトリックルータを推論時にkNN検索で補強し、過去事例の最適エキスパート割当を再利用するkNN-MoEを提案。分布シフト下でルーティングを堅牢化するMoE推論のルーティング機構そのものへの直接貢献。",
+   "source_url": "https://arxiv.org/abs/2601.02144",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 483
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.11622",
+   "identity_tokens": [
+    "arXiv:2602.11622"
+   ],
+   "title": "Evolutionary Router Feature Generation for Zero-Shot Graph Anomaly Detection with Mixture-of-Experts",
+   "reason": "ゼロショットグラフ異常検出が目的で、GNNエキスパートのルータ特徴を進化的に生成する手法。対象はグラフ異常検出という応用であり、LLM推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2602.11622",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 483
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2603.05046",
+   "identity_tokens": [
+    "arXiv:2603.05046"
+   ],
+   "title": "NeuronMoE: Neuron-Guided Mixture-of-Experts for Efficient Multilingual LLM Extension",
+   "reason": "言語特化ニューロンの分析に基づき層ごとにエキスパート数を割り当て、多言語拡張MoEのパラメータを約40%削減するNeuronMoE。MoE構成の効率化ではあるが主目的は低リソース言語へのモデル拡張（学習・構築）であり、推論サービングへの適用は示されていない。",
+   "source_url": "https://arxiv.org/abs/2603.05046",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 484
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2604.27818",
+   "identity_tokens": [
+    "arXiv:2604.27818"
+   ],
+   "title": "MASCing: Configurable Mixture-of-Experts Behavior via Activation Steering Masks",
+   "reason": "MoEのルーティングlogitから安全関連エキスパートを特定し、推論時にステアリングマスクでエキスパート選択を偏らせるMASCing。推論時のルーティング制御機構ではあるが目的は安全性挙動の設定であり、推論効率・スループットへの貢献ではない。",
+   "source_url": "https://arxiv.org/abs/2604.27818",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 484
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.04449",
+   "identity_tokens": [
+    "arXiv:2605.04449"
+   ],
+   "title": "GEM: Graph-Enhanced Mixture-of-Experts with ReAct Agents for Dialogue State Tracking",
+   "reason": "対話状態追跡（MultiWOZ）向けにGNNとT5をルーティングするGEMフレームワーク。対話理解タスクの精度向上が目的の応用であり、推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2605.04449",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 485
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.14289",
+   "identity_tokens": [
+    "arXiv:2605.14289"
+   ],
+   "title": "MetaMoE: Diversity-Aware Proxy Selection for Privacy-Preserving Mixture-of-Experts Unification",
+   "reason": "公開プロキシデータで個別学習済みエキスパートを単一MoEへ統合するプライバシー保護型の学習フレームワーク。学習・統合手法であり推論システムの対象外。",
+   "source_url": "https://arxiv.org/abs/2605.14289",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 485
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.17577",
+   "identity_tokens": [
+    "arXiv:2605.17577"
+   ],
+   "title": "TAME: Test-Time Adversarial Prompt Tuning via Mixture-of-Experts for Vision-Language Models",
+   "reason": "VLMの敵対的摂動への頑健性をテスト時プロンプト調整で高める防御手法。推論時適応ではあるが目的はロバスト性であり、推論効率化への貢献ではない。",
+   "source_url": "https://arxiv.org/abs/2605.17577",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 485
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.21100",
+   "identity_tokens": [
+    "arXiv:2606.21100"
+   ],
+   "title": "Factor-Aware Mixture-of-Experts with Pretrained Encoder for Combinatorial Generalization",
+   "reason": "視覚ロボット操作の拡散ポリシーに因子対応MoEアダプタを組み合わせるFAME。ロボット制御の汎化が目的の応用で、LLM推論システムとは無関係。",
+   "source_url": "https://arxiv.org/abs/2606.21100",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 486
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.21215",
+   "identity_tokens": [
+    "arXiv:2606.21215"
+   ],
+   "title": "Speaker Identity in Non-Verbal Vocalizations: Conditional Distillation and Mixture of Experts Approach",
+   "reason": "非言語発声に対する話者照合の研究で、Data2Vec+ECAPA-TDNNにMoEを併用。音声生体認証という応用タスクであり推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2606.21215",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 486
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.25665",
+   "identity_tokens": [
+    "arXiv:2606.25665"
+   ],
+   "title": "Learning Subset-Shared Invariances for Domain Generalization with Mixture-of-Experts",
+   "reason": "ドメイン汎化のため部分集合共有不変性をMoEで実装する学習手法。画像分類の汎化性能が目的で、推論システムの対象外。",
+   "source_url": "https://arxiv.org/abs/2606.25665",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 486
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.00820",
+   "identity_tokens": [
+    "arXiv:2608.00820"
+   ],
+   "title": "LooperMuscle: Fast and Stable Learning of Humanoid Whole-Body Tracking via Structured Mixture-of-Experts",
+   "reason": "ヒューマノイド全身トラッキングの強化学習を高速化するLooperMuscle。ロボット制御ポリシーの学習効率の話であり、LLM推論とは無関係。",
+   "source_url": "https://arxiv.org/abs/2608.00820",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 487
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.15102",
+   "identity_tokens": [
+    "arXiv:2608.15102"
+   ],
+   "title": "A Declarative-Procedural Perspective on Expert Routing in Bilingual Mixture-of-Experts Language Models",
+   "reason": "二言語MoE言語モデルのエキスパートルーティングに言語学的構造が現れるかをプローブで分析した解釈性研究。推論システムへの技術的貢献はない。",
+   "source_url": "https://arxiv.org/abs/2608.15102",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 488
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.26043",
+   "identity_tokens": [
+    "arXiv:2608.26043"
+   ],
+   "title": "Robust CurveMoE: Multi-Norm Adversarial Defense for Mixture-of-Experts Models via Mode Connectivity",
+   "reason": "複数ノルムの敵対的攻撃への防御をモード接続で構成するRobust CurveMoE。画像分類のロバスト性が目的で推論効率とは無関係。",
+   "source_url": "https://arxiv.org/abs/2608.26043",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 488
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.11908",
+   "identity_tokens": [
+    "arXiv:2610.11908"
+   ],
+   "title": "Cost-Aware Mixture-of-Experts Coordination for Model Markets",
+   "reason": "モデル市場でゲーティングにより異種エキスパートを協調させる経済・配分フレームワーク。レイテンシ由来コストは扱うが対象は市場メカニズム設計であり、LLM推論サービングの技術ではない。",
+   "source_url": "https://arxiv.org/abs/2610.11908",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 488
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2409.18412",
+   "identity_tokens": [
+    "arXiv:2409.18412"
+   ],
+   "title": "SciDFM: A Large Language Model with Mixture-of-Experts for Science",
+   "reason": "科学分野向けにゼロから学習したMoE LLM（SciDFM）そのものの提案で、科学ベンチマーク性能が主眼。推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2409.18412",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 490
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2410.23836",
+   "identity_tokens": [
+    "arXiv:2410.23836"
+   ],
+   "title": "Stereo-Talker: Audio-driven 3D Human Synthesis with Prior-Guided Mixture-of-Experts",
+   "reason": "音声駆動3D人物動画合成システムStereo-Talkerで、拡散生成にprior-guided MoEを採用。動画生成という応用であり推論システムの対象外。",
+   "source_url": "https://arxiv.org/abs/2410.23836",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 491
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2507.18464",
+   "identity_tokens": [
+    "arXiv:2507.18464"
+   ],
+   "title": "DriftMoE: A Mixture of Experts Approach to Handle Concept Drifts",
+   "reason": "コンセプトドリフト下のデータストリーム学習向けオンラインMoE（Hoeffding木エキスパート）。ストリーム学習の適応手法でありLLM推論とは無関係。",
+   "source_url": "https://arxiv.org/abs/2507.18464",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 491
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.10919",
+   "identity_tokens": [
+    "arXiv:2509.10919"
+   ],
+   "title": "Lightweight Metadata-Aware Mixture-of-Experts Masked Autoencoder for Earth Observation",
+   "reason": "地球観測基盤モデル向けのメタデータ対応MoEマスクドオートエンコーダ。リモートセンシング表現学習が目的の応用で、推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2509.10919",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 491
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/CVPRW67362.2025.00169",
+   "identity_tokens": [
+    "DOI:10.1109/CVPRW67362.2025.00169"
+   ],
+   "title": "FedDG-MoE: Test-Time Mixture-of-Experts Fusion for Federated Domain Generalization",
+   "reason": "連合ドメイン汎化向けにViTへKronecker積MoEアダプタを導入するFedDG-MoE。学習時の通信・計算削減と汎化が目的のビジョン応用で、LLM推論システムの対象外。",
+   "source_url": "https://doi.org/10.1109/CVPRW67362.2025.00169",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 489
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.21437/interspeech.2023-1465",
+   "identity_tokens": [
+    "DOI:10.21437/interspeech.2023-1465"
+   ],
+   "title": "Improving End-to-End Modeling For Mandarin-English Code-Switching Using Lightweight Switch-Routing Mixture-of-Experts",
+   "reason": "中英コードスイッチ音声認識向けの軽量Switch-Routing MoEで、推論時間（RTF）を31.39%削減。推論効率の実測改善はあるが対象はASRモデルであり、LLM推論システムへの直接貢献は限定的。",
+   "source_url": "https://doi.org/10.21437/interspeech.2023-1465",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 489
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.3390/math13203250",
+   "identity_tokens": [
+    "DOI:10.3390/math13203250"
+   ],
+   "title": "Beyond Spurious Cues: Adaptive Multi-Modal Fusion via Mixture-of-Experts for Robust Sarcasm Detection",
+   "reason": "マルチモーダル皮肉検出のためのMM-MoE。感情計算の分類タスク応用であり、推論システムへの貢献はない。",
+   "source_url": "https://doi.org/10.3390/math13203250",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 490
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3765519",
+   "identity_tokens": [
+    "DOI:10.1145/3765519"
+   ],
+   "title": "MEAN: Mixture-of-Experts Neural Receiver - Architecture and Performance Analysis",
+   "reason": "無線ニューラルレシーバをSNR別エキスパートのハードゲートMoEで動的化し実行時計算量と消費電力を抑えるMEAN。対象は通信受信機でありLLM推論システムとは無関係。",
+   "source_url": "https://doi.org/10.1145/3765519",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 492
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.3390/electronics14214256",
+   "identity_tokens": [
+    "DOI:10.3390/electronics14214256"
+   ],
+   "title": "Improving the Downstream Performance of Mixture-of-Experts Transformers via Weak Vanilla Transformers",
+   "reason": "MoE Transformerの下流タスク性能をバニラモデルからの転移能力蒸留で改善する学習手法。事前学習・微調整の話であり推論システムの対象外。",
+   "source_url": "https://doi.org/10.3390/electronics14214256",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 492
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ASE63991.2025.00332",
+   "identity_tokens": [
+    "DOI:10.1109/ASE63991.2025.00332"
+   ],
+   "title": "Unseen Data Detection using Routing Entropy in Mixture-of-Experts for Autonomous Vehicles",
+   "reason": "自動運転のセマンティックセグメンテーション用MoEのルーティングエントロピーで分布外データを検出する手法。知覚モデルのOOD検出という応用で、推論システムへの貢献はない。",
+   "source_url": "https://doi.org/10.1109/ASE63991.2025.00332",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 492
+  }
+ ]
+}

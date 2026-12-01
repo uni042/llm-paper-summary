@@ -1,0 +1,503 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-final-20261201-d46",
+ "reference_main_sha": "0da5280215884da37fab2adb74658981048190c8",
+ "record_count": 29,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2605.29075",
+   "identity_tokens": [
+    "arXiv:2605.29075"
+   ],
+   "title": "Knowledge Offloading: Decomposing LLMs into Sparse Backbones and Memory Modules",
+   "reason": "事前学習済みLLMを疎な共有バックボーンとLoRA・学習済みKVキャッシュからなる外部メモリモジュールへ分解するKOFFを提案するが、評価はperplexityとMMLUの維持が中心で、推論時のメモリ削減や高速化の実測は示されておらず、知識のモジュール化が主目的であるため。",
+   "source_url": "https://arxiv.org/abs/2605.29075",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 463
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2607.25936",
+   "identity_tokens": [
+    "arXiv:2607.25936"
+   ],
+   "title": "From Role Prompt to Infinite Thinking: Exploiting Persona Conditioning for Inference Cost Attacks in LLMs",
+   "reason": "ペルソナ一貫性を悪用して過剰生成を誘発し推論コストを最大207倍に増幅させる攻撃RolePlayの提案であり、推論コストの攻撃面の分析としては関連するが、防御や推論効率化の機構そのものは提示していないため。",
+   "source_url": "https://arxiv.org/abs/2607.25936",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 463
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2611.09424",
+   "identity_tokens": [
+    "arXiv:2611.09424"
+   ],
+   "title": "MINE: Entropy-coded Memory-efficient Inference for Large Language Models",
+   "reason": "重みの非一様分布を利用するGPUエントロピー符号化dtANS-LLMにより単一ストリーム推論のメモリ律速を緩和し、vLLMプラグインとして実装してRTX 4060 Tiで2.52倍の高速化を実測しているため。",
+   "source_url": "https://arxiv.org/abs/2611.09424",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 464
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.21275/sr25409073105",
+   "identity_tokens": [
+    "DOI:10.21275/sr25409073105"
+   ],
+   "title": "Optimizing Transformer Models for Low-Latency Inference: Techniques, Architectures, and Code Implementations",
+   "reason": "枝刈り・量子化・効率的注意・TensorRT等の低遅延Transformer推論最適化手法を概観するレビューであり、対象範囲に直接関わるが新規機構の提案や実測評価はないため。",
+   "source_url": "https://doi.org/10.21275/sr25409073105",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 464
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.3389/fhpcp.2024.1458674",
+   "identity_tokens": [
+    "DOI:10.3389/fhpcp.2024.1458674"
+   ],
+   "title": "Addressing GPU memory limitations for Graph Neural Networks in High-Energy Physics applications",
+   "reason": "高エネルギー物理学（Exa.TrkX）のGNN学習におけるGPUメモリ不足と負荷不均衡へのサンプラ戦略であり、HEP応用の学習問題でLLM推論とは無関係なため。",
+   "source_url": "https://doi.org/10.3389/fhpcp.2024.1458674",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 464
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2503.23186",
+   "identity_tokens": [
+    "arXiv:2503.23186"
+   ],
+   "title": "Optimizing Distributed Training Approaches for Scaling Neural Networks",
+   "reason": "CIFAR-100画像分類でのデータ並列・モデル並列等の分散学習戦略の比較分析であり、対象は学習スループットと収束のみで推論ではないため。",
+   "source_url": "https://arxiv.org/abs/2503.23186",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 465
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1109/HDIS60872.2023.10499636",
+   "identity_tokens": [
+    "DOI:10.1109/HDIS60872.2023.10499636"
+   ],
+   "title": "Leftover: Improving Large Language Model Inference Efficiency by Leveraging Idle Resources",
+   "reason": "遊休・プリエンプティブル資源を活用して遅延不感なLLM推論タスクを処理する推論システムLeftoverを、モデルコンパイル・配置・タスクスケジューリングまで含めて実装し、資源利用率を最大11.28倍に改善しているため。",
+   "source_url": "https://doi.org/10.1109/HDIS60872.2023.10499636",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 465
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/TNSE.2025.3607331",
+   "identity_tokens": [
+    "DOI:10.1109/TNSE.2025.3607331"
+   ],
+   "title": "Parallel Gradient Computation and Synchronization: Enhancing the Efficiency of Distributed Training for LLMs",
+   "reason": "複数データセンター間でのLLM分散学習における勾配計算と同期の並列化（PGCS/BLP）が対象で、学習効率化のみであるため。",
+   "source_url": "https://doi.org/10.1109/TNSE.2025.3607331",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 465
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.32996/jcsts.2025.7.5.15",
+   "identity_tokens": [
+    "DOI:10.32996/jcsts.2025.7.5.15"
+   ],
+   "title": "Distributed Training Frameworks for Large Language Models: Architectures, Challenges, and Innovations",
+   "reason": "Megatron-LMやDeepSpeed等のLLM分散学習フレームワークのアーキテクチャと課題を分析する総説であり、推論は対象外であるため。",
+   "source_url": "https://doi.org/10.32996/jcsts.2025.7.5.15",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 466
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/CANDAR68384.2025.00011",
+   "identity_tokens": [
+    "DOI:10.1109/CANDAR68384.2025.00011"
+   ],
+   "title": "Optimizing Pipeline Parallelism for Deep Learning with Activation Checkpointing",
+   "reason": "パイプライン並列と活性化チェックポイントによるDNN学習の分割・チェックポイント選択の動的計画法であり、学習スループット改善のみが対象であるため。",
+   "source_url": "https://doi.org/10.1109/CANDAR68384.2025.00011",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 466
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ICCC68654.2025.11438202",
+   "identity_tokens": [
+    "DOI:10.1109/ICCC68654.2025.11438202"
+   ],
+   "title": "DRLBPSS: Deep Reinforcement Learning-Based Parallel Strategy Search with Inference Acceleration for Large Language Models",
+   "reason": "主眼はMindSpore上の分散学習並列戦略の強化学習探索（学習効率1.1〜1.3倍）であり、推論加速はLookup Attentionによる推論時間約66%削減という副次的要素に留まるため。",
+   "source_url": "https://doi.org/10.1109/ICCC68654.2025.11438202",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 466
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1109/ICCE-Asia67487.2025.11263662",
+   "identity_tokens": [
+    "DOI:10.1109/ICCE-Asia67487.2025.11263662"
+   ],
+   "title": "Dynamic Offloading Optimization for Multi-Pim LLM Inference",
+   "reason": "複数PIMデバイスへのLLM推論オフロードについて、計算グラフのトポロジー解析に基づくテンソル配置と親和性ベースのデバイススケジューリングを提案し、prefill段階のQK・SV乗算の遅延を最大15.63倍・29.3倍削減しているため。",
+   "source_url": "https://doi.org/10.1109/ICCE-Asia67487.2025.11263662",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 467
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1109/ISOCC66390.2025.11329773",
+   "identity_tokens": [
+    "DOI:10.1109/ISOCC66390.2025.11329773"
+   ],
+   "title": "LoRA-PIM: In-Memory Delta-Weight Injection for Multi-Adapter LLM Serving",
+   "reason": "PIM DRAM内でLoRAデルタ重みをベース重みに重ねるLoRA-PIMにより、マルチアダプタLLMサービングのアダプタ切替遅延を9.6msから50μsへ短縮し、トークン当たりエネルギーを70%削減しているため。",
+   "source_url": "https://doi.org/10.1109/ISOCC66390.2025.11329773",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 467
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2610.05833",
+   "identity_tokens": [
+    "arXiv:2610.05833"
+   ],
+   "title": "Request Order Matters: Cache-History Sensitivity in Selective KV-Cache Reuse for Rolling Agents",
+   "reason": "ローリングエージェント向けに文書単位の選択的再計算による非プレフィックスKVキャッシュ再利用を提案し、同一再計算予算で回答の順序依存変動を69.0%から26.1%へ抑えつつ中央値TTFTを約5.7倍高速化しているため。",
+   "source_url": "https://arxiv.org/abs/2610.05833",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 467
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2606.11145",
+   "identity_tokens": [
+    "arXiv:2606.11145"
+   ],
+   "title": "OpenPCC: Open and Confidential LLM Serving on Commodity TEEs",
+   "reason": "汎用TEE上で機密LLMサービングを実現するOpenPCCをオープンソース実装し、Llama-3 8BのvLLMワークロードでエンドツーエンドに特性評価してTEE自体のコストと分離して示しているため。",
+   "source_url": "https://arxiv.org/abs/2606.11145",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 468
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2611.01077",
+   "identity_tokens": [
+    "arXiv:2611.01077"
+   ],
+   "title": "Multi-Turn Semantic Caching for Low-Cost LLM Serving",
+   "reason": "マルチターン会話の意味キャッシュについて再利用リスクを判定フィードバックから学習し、許容可能な再利用で生成コストの35〜41%を回避してサービング遅延を19〜35%削減しているため。",
+   "source_url": "https://arxiv.org/abs/2611.01077",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 468
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ISQED65160.2025.11014475",
+   "identity_tokens": [
+    "DOI:10.1109/ISQED65160.2025.11014475"
+   ],
+   "title": "Piecewise-Linear Approximation of Self-Attention and Its Accuracy-Aware Training for Area-Efficient Vision Transformer Inference Accelerator",
+   "reason": "自己注意の乗算とSoftmaxへの区分線形近似による面積効率の良い推論アクセラレータ回路だが、評価対象はCIFAR-10のVision Transformer画像分類であり、LLM推論への適用は示されていないため。",
+   "source_url": "https://doi.org/10.1109/ISQED65160.2025.11014475",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 468
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2409.15849",
+   "identity_tokens": [
+    "arXiv:2409.15849"
+   ],
+   "title": "Twin Network Augmentation: A Novel Training Strategy for Improved Spiking Neural Networks and Efficient Weight Quantization",
+   "reason": "SNNの学習戦略Twin Network Augmentationと三値重み量子化による画像分類性能の改善が対象で、LLM推論システムとは無関係なため。",
+   "source_url": "https://arxiv.org/abs/2409.15849",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 469
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1016/j.suscom.2026.101333",
+   "identity_tokens": [
+    "DOI:10.1016/j.suscom.2026.101333"
+   ],
+   "title": "A forecasting-based perception layer for energy-aware resource management in LLM serving deployed on high-performance computing clusters",
+   "reason": "HPCクラスタ上のLLMサービング向けにGPU電力テレメトリの時系列予測層を構築しエネルギー配分への接続を示すが、実証はGRU等の予測精度（MAE 7.97W等）の比較が中心で、サービング機構そのものへの介入や遅延・スループット改善の実測はないため。",
+   "source_url": "https://doi.org/10.1016/j.suscom.2026.101333",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 469
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.16233",
+   "identity_tokens": [
+    "arXiv:2602.16233"
+   ],
+   "title": "DistributedEstimator: Distributed Training of Quantum Neural Networks via Circuit Cutting",
+   "reason": "回路切断による量子ニューラルネットワークの分散学習パイプラインの計測研究であり、古典的なLLM推論システムではないため。",
+   "source_url": "https://arxiv.org/abs/2602.16233",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 470
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1016/j.future.2023.10.025",
+   "identity_tokens": [
+    "DOI:10.1016/j.future.2023.10.025"
+   ],
+   "title": "pommDNN: Performance optimal GPU memory management for deep neural network training",
+   "reason": "DNN学習におけるGPUメモリ管理とバッチサイズ制約の最適化（pommDNN）が対象で、学習専用のメモリ管理であるため。",
+   "source_url": "https://doi.org/10.1016/j.future.2023.10.025",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 470
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.01369",
+   "identity_tokens": [
+    "arXiv:2602.01369"
+   ],
+   "title": "Exposing and Defending the Achilles' Heel of Video Mixture-of-Experts",
+   "reason": "動画理解MoEに対するルータ・専門家への敵対的攻撃と敵対的学習による防御が対象で、推論システムの効率化機構ではないため。",
+   "source_url": "https://arxiv.org/abs/2602.01369",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 470
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2601.15021",
+   "identity_tokens": [
+    "arXiv:2601.15021"
+   ],
+   "title": "Mixture-of-Experts Models in Vision: Routing, Optimization, and Generalization",
+   "reason": "CIFAR-10画像分類におけるMoE分類ヘッドの挙動と汎化の分析であり、素朴な条件付きルーティングでは推論高速化が得られないと自ら報告する研究であるため。",
+   "source_url": "https://arxiv.org/abs/2601.15021",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 471
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2606.14243",
+   "identity_tokens": [
+    "arXiv:2606.14243"
+   ],
+   "title": "Decoupled Mixture-of-Experts for Parametric Knowledge Injection",
+   "reason": "外部知識を独立更新可能な専門家モジュールへ変換するDMoEは、最終層FFNへの接続でKVキャッシュ再利用を保つなど推論への配慮を含むが、主目的は知識注入の品質であり推論効率の改善実測は示されていないため。",
+   "source_url": "https://arxiv.org/abs/2606.14243",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 471
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/IJCNN60899.2024.10651105",
+   "identity_tokens": [
+    "DOI:10.1109/IJCNN60899.2024.10651105"
+   ],
+   "title": "MoNet: A Mixture of Experts Solution for Multilingual and Low-Resource ASR Challenges",
+   "reason": "多言語・低資源ASRの認識精度（WER）を改善するMoEモデルMoNetの提案であり、推論システムの効率化機構ではないため。",
+   "source_url": "https://doi.org/10.1109/IJCNN60899.2024.10651105",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 471
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/LWC.2026.3651417",
+   "identity_tokens": [
+    "DOI:10.1109/LWC.2026.3651417"
+   ],
+   "title": "Scaling Text-Based Semantic Communication Systems With Heterogeneous Mixture of Experts",
+   "reason": "テキスト意味通信向けに異種専門家プールとチャネル適応ゲーティングで推論コストと意味精度を両立させるHMoE-SCだが、対象はQuora質問ペア分類の通信システム設計であり、LLM推論基盤への直接の適用は示されていないため。",
+   "source_url": "https://doi.org/10.1109/LWC.2026.3651417",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 472
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2403.11549",
+   "identity_tokens": [
+    "arXiv:2403.11549"
+   ],
+   "title": "Boosting Continual Learning of Vision-Language Models via Mixture-of-Experts Adapters",
+   "reason": "視覚言語モデルの継続学習における忘却緩和と学習パラメータ削減が対象で、推論時の効率化ではないため。",
+   "source_url": "https://arxiv.org/abs/2403.11549",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 472
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1038/s41467-026-69369-1",
+   "identity_tokens": [
+    "DOI:10.1038/s41467-026-69369-1"
+   ],
+   "title": "iMOE: prediction of second-life battery degradation trajectory using interpretable mixture of experts",
+   "reason": "解釈可能なMoEによる二次利用EV電池の劣化軌跡予測という電池工学応用であり、LLM推論システムとは無関係なため。",
+   "source_url": "https://doi.org/10.1038/s41467-026-69369-1",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 472
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.02178",
+   "identity_tokens": [
+    "arXiv:2604.02178"
+   ],
+   "title": "The Expert Strikes Back: Interpreting Mixture-of-Experts Language Models at Expert Level",
+   "reason": "MoE言語モデルの専門家レベルの解釈可能性（単意味性・専門化の分析）が対象で、推論システムへの技術的貢献はないため。",
+   "source_url": "https://arxiv.org/abs/2604.02178",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T19:00:00+09:00",
+   "last_checked_at": "2026-12-01T19:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 473
+  }
+ ]
+}
