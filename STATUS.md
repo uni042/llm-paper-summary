@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-01 14:18:03 JST**
+> 自動生成: **2026-12-01 15:27:08 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -13,9 +13,9 @@
 |---|---:|
 | 収録候補論文数 | **1749** |
 | 未claim Research job | **1749** |
-| 直近24hのResearch処理完了 | **109** |
+| 直近24hのResearch処理完了 | **61** |
 | 最終Research処理完了 | **12-01 12:33:23 JST** |
-| 最終Discovery探索完了 | **12-01 14:12:36 JST** |
+| 最終Discovery探索完了 | **12-01 15:00:00 JST** |
 | 整合性異常 | **0** |
 
 ## 16KB未満論文サマリーの再監査
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-01 11:08:53 JST（3時間9分前）** |
+| 最終maintenance完了 | **12-01 11:08:53 JST（4時間18分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
@@ -137,18 +137,18 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 | 指標 | 現在値 |
 |---|---:|
 | 直近6hのResearch完了 | **24** |
-| 直近6hのDiscovery run | **32** |
-| 直近6hのDiscovery本文確認・分類 | **381** |
+| 直近6hのDiscovery run | **42** |
+| 直近6hのDiscovery本文確認・分類 | **513** |
 | 最終Research完了 | **12-01 12:33:23 JST** |
-| 最終Discovery完了 | **12-01 14:12:36 JST** |
+| 最終Discovery完了 | **12-01 15:00:00 JST** |
 
 ### 最新Library-first run
 
 - Research: **12-01 12:33:23 JST** / worker — / run muse-final-20261201-r1 / 成果 **6件**
   - evidence: .survey/import-inbox/results/research/2025-2512.00083-llamcat-optimizing-large-language-model-inference-with-cache-arbitration-and-throttling.json
-- Discovery: **12-01 14:12:36 JST** / worker muse / run muse-final-20261201-d12::chunk-0001-of-0002
-  - 本文確認・分類 **20件** / accept **1件** / unrelated+borderline **19件**
-  - evidence: .survey/import-inbox/results/discovery/discovery-20261201-1300-muse-d12--chunk-0001-of-0002.json
+- Discovery: **12-01 15:00:00 JST** / worker muse / run muse-final-20261201-d20::chunk-0001-of-0002
+  - 本文確認・分類 **20件** / accept **0件** / unrelated+borderline **20件**
+  - evidence: .survey/import-inbox/waiting/discovery/discovery-20261201-1500-muse-d20--chunk-0001-of-0002.json
 
 ### Codex探索成果の反映状況
 
