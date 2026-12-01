@@ -1,0 +1,1036 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-c50b078a05f8ab34-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-c50b078a05f8",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2611.39144",
+    "arXiv:2611.39190",
+    "arXiv:2611.39201",
+    "arXiv:2611.39311",
+    "arXiv:2611.39396",
+    "arXiv:2611.39543",
+    "arXiv:2611.39694",
+    "arXiv:2611.39751",
+    "arXiv:2611.39994",
+    "arXiv:2611.40037",
+    "arXiv:2611.40264"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 11,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "2bd411b03511b1ecf6621c4b508cfc2f468dd3d9",
+  "raw_search_result_count": 11,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 11,
+  "provider_progress": {
+    "requested_count": 11,
+    "status_counts": {
+      "allowed": 11,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-01T22:26:04.118187+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2611.39144",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.39190",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.39201",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.39311",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.39396",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.39543",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.39694",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.39751",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.39994",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.40037",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.40264",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "ZenMargin: Margin-Refined Two-Limb FP4 Attention for Long-Context Language Models",
+      "source_url": "https://arxiv.org/abs/2611.39144",
+      "year": 2026,
+      "published": "2026-11-28",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Long-context LLM serving faces a frustrating trade-off on 4-bit tensor cores: uniform 4-bit attention degrades long-range retrieval, while selective FP16 fallback forces systems to keep a full-precision KV cache and leaves decoding unaccelerated. We show that no FP16 backup is needed. Analyzing why 4-bit retrieval fails reveals two root causes: quantization error concentrates along a few dominant key directions, creating strongly correlated score errors, and retrieval heads operate with narrow score margins where modest 4-bit noise flips the winning key. ZenMargin resolves both directly in 4-bit precision. It smooths keys with causal centering and a lightweight Hadamard transform, then splits every KV pair into a primary 4-bit tensor and a residual 4-bit tensor under a shared scale (two-limb NVFP4). During prefill, an online margin gate reads only the primary 4-bit limb for 95-99% of blocks and refines the remaining 1-5% of near-peak blocks natively on FP4 tensor cores; during decoding, ZenMargin-Cache reuses the exact same split layout with zero repacking. Across six open LLMs on a single RTX 5090 (up to 128K context), ZenMargin is simultaneously fast, compact, and faithful. It reaches 867-967 TFLOPS on real activations (4.0-4.4x FlashAttention-2, 1.5-1.6x SageAttention2++, and faster than FlashInfer NVFP4), holds flat throughput across diffuse and code workloads with zero degradation cliff, and speeds up 64K time-to-first-token by up to 1.9x. By cutting KV-cache memory 44% below BF16 while reading mostly the primary 4-bit limb, ZenMargin-Cache lifts 32-layer single-GPU serving throughput 2.1-2.9x over FlashInfer BF16, and outperforms FlashInfer FP8, across both long-input and incremental-flush Long-CoT workloads. Without retraining, it matches BF16 accuracy across full 13-task RULER (up to 67.6K) and LongBench.",
+      "identifiers": [
+        "SemanticScholar:ed50ba58f1b04e01654b63312d3384fb06125690"
+      ],
+      "semantic_scholar_id": "ed50ba58f1b04e01654b63312d3384fb06125690",
+      "canonical_id": "arXiv:2611.39144",
+      "arxiv_id": "2611.39144",
+      "authors": [
+        "Ying-Wei Song",
+        "T. Zhu",
+        "Kelly Peng",
+        "Yuan Gao",
+        "Huan-Rui Yang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "CMPQ: Compensatory Quantization via Input-Aware Hessian Damping",
+      "source_url": "https://arxiv.org/abs/2611.39190",
+      "year": 2026,
+      "published": "2026-11-29",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "As large language models (LLMs) scale, post-training weight quantization (PTQ) has become a standard tool for deploying them on commodity hardware with little loss in quality. However, existing quantization solvers such as GPTQ calibrate each weight matrix against a corrupted signal: the calibration input observed at any deep layer is the output of the cumulative quantized chain, not a clean full-precision reference. We propose CMPQ (Compensatory Quantization), which reframes the corruption as evidence about which input directions have become unreliable and tells the solver to stop spending its compensation budget on them. CMPQ measures the divergence between the quantized and full-precision input and uses it to reshape the curvature that GPTQ already relies on, redirecting compensation onto weights attached to clean input subspaces and cutting the propagation path of upstream noise. On the Qwen3 family at three sizes (4B / 8B / 14B), CMPQ improves over GPTQ and is competitive with GPTAQ at 3-bit; at 2-bit, where GPTQ and AWQ collapse to near-random accuracy, it outperforms all baselines.",
+      "identifiers": [
+        "SemanticScholar:66c4661c1779e3b64b47c89323f6f672b8604d74"
+      ],
+      "semantic_scholar_id": "66c4661c1779e3b64b47c89323f6f672b8604d74",
+      "canonical_id": "arXiv:2611.39190",
+      "arxiv_id": "2611.39190",
+      "authors": [
+        "Deng Pan",
+        "Grigorii Khvatskii",
+        "Xiao-Bao Huang",
+        "Pei-Yu Li",
+        "Shang-Qian Gao",
+        "Ting Hua",
+        "Nitesh V. Chawla"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "NestMSQ: Nested Multi-State Quantization for Fast and Accurate LLM Prefill and Decoding",
+      "source_url": "https://arxiv.org/abs/2611.39201",
+      "year": 2026,
+      "published": "2026-11-29",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Nested quantization of large language models embeds lower-precision models in the bits of a higher-precision one, so one checkpoint serves requests with different latency and accuracy needs without deploying a separate model for each precision. We present NestMSQ (Nested Multi-State Quantization), a post-training quantization (PTQ) method whose INT8 checkpoint provides 4-bit weights for speed and 8-bit weights for accuracy, each with low-bit activations for arithmetic-heavy long prefill (W4A4, W8A8) or with 16-bit activations for bandwidth-heavy low-batch decoding (W4A16, W8A16). The shared checkpoint can switch precision per request and between prefill and decoding without loading another model. During calibration, different weight and activation precisions give the four modes different layer inputs and rounding errors. Compensation-based PTQ offsets rounding errors by adjusting weights still to be quantized. Nested weight precisions already favor different adjustments, while varying activation precision also makes the modes evaluate these errors on different inputs. NestMSQ therefore calibrates each mode on its own inputs and keeps its preferred adjustments separate while choosing each INT8 weight jointly for all modes. Compared with sharing inputs and adjustments, this closes 73% of the W4A4 perplexity gap to a separately quantized model. Across two 8B models, the nested checkpoint stays within 1.3 average-accuracy points of separately quantized models in every mode. For single requests, W4A16 decoding after a W4A4 prefill keeps W4A4 speed and matches W4A16 accuracy on MATH-500. When long-input W4A4 prefill costs accuracy, W8A8 prefill with W4A16 decoding stays within 2.6 points of BF16 on three tasks at 1.96 to 2.61 times its output throughput. This flexibility extends to continuous-batching serving, where precision adapts as the number of parallel requests changes.",
+      "identifiers": [
+        "SemanticScholar:2129cac5d0282a1dab8b050657a5d34f7def74a9"
+      ],
+      "semantic_scholar_id": "2129cac5d0282a1dab8b050657a5d34f7def74a9",
+      "canonical_id": "arXiv:2611.39201",
+      "arxiv_id": "2611.39201",
+      "authors": [
+        "Simon Kurz",
+        "S. Buschjäger",
+        "Basile Lewandowski",
+        "Lydia Y. Chen",
+        "Jian-Jia Chen"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "FastDC: Efficient Execution of Hallucination Detection and Correction for Large Language Models",
+      "source_url": "https://arxiv.org/abs/2611.39311",
+      "year": 2026,
+      "published": "2026-11-29",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Detecting hallucinations and other errors in LLM-generated responses is essential for accuracy-critical applications, such as financial analysis and healthcare. Sampling-based hallucination detection and evidence-based correction turn a single answer into a pipeline of interdependent language-model calls. However, the evaluation and verification required by these workflows increase the cost and latency of producing a final answer, motivating more efficient execution. This pipeline contains two useful forms of redundancy: independently sampled responses can share identical token prefixes, while corrections often retain portions of the original answer. We present FastDC, an inference serving system for efficient execution of hallucination detection and correction. It shares model computation across identical prefixes during detection and query generation, and verifies existing text as speculative candidates during correction. FastDC overlaps correction checks while preserving revision order and separates attention execution to reduce interference with detection. Experiments with Qwen2.5-14B demonstrate $1.55\\times$ and $1.22\\times$ throughput speedups for short and long answers, respectively. Mean job completion time falls by 34.4% and 18.4%, and GPU execution time by 36.2% and 25.7%, respectively.",
+      "identifiers": [
+        "SemanticScholar:0d385466398fc9f39462bfe61a3036ef7ea57b55"
+      ],
+      "semantic_scholar_id": "0d385466398fc9f39462bfe61a3036ef7ea57b55",
+      "canonical_id": "arXiv:2611.39311",
+      "arxiv_id": "2611.39311",
+      "authors": [
+        "Jiang-Neng Li",
+        "Xian-Zhi Zeng",
+        "Peiqi Yin",
+        "Wen-Chao Zhou",
+        "Gao Cong",
+        "Cheng Long"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Distributed Inference of Mixers via Pipelined Lookup-table Encoding",
+      "source_url": "https://arxiv.org/abs/2611.39396",
+      "year": 2026,
+      "published": "2026-11-29",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Pipeline-parallel inference distributes the layers of a neural network over co-located edge devices, and every split point transmits the complete or compressed intermediate activation. In this paper, we introduce a framework for pipeline-distributed inference of Mixer models that transmits one short integer code per token. Motivated by table-lookup inference, the proposed \\method{} places every split point between the token-mixing and the channel-mixing sublayers of a Mixer layer. The sending device computes the token mixing and encodes every row of its output with a learned linear projection and fixed per-dimension thresholds. For short codes, the receiving device reads the channel-mixing output of every row from a table indexed by its code, which also absorbs the computations of a nonlinear decoder. For longer codes, for which the table would not fit in the memory of the receiving device, it decodes every row and computes the channel-mixing sublayer as an ordinary layer. In our experiments with MLP-Mixer-B/16 on image classification tasks and with Tiny Time Mixers on time-series forecasting tasks, we show that \\method{} provides a trade-off between compression and accuracy. With two devices, codes of $48$ bits per token, which transmit $512\\times$ fewer bits than FP32 activations for MLP-Mixer-B/16, reduce the accuracy by at most $1.55\\%$ and increase the forecasting error by at most $2.1\\%$, and stronger compression leads to gradually larger losses.",
+      "identifiers": [
+        "SemanticScholar:f465a894b95bb8f1492655a7d9de7abea1bda3b2"
+      ],
+      "semantic_scholar_id": "f465a894b95bb8f1492655a7d9de7abea1bda3b2",
+      "canonical_id": "arXiv:2611.39396",
+      "arxiv_id": "2611.39396",
+      "authors": [
+        "Alexandros Iosifidis"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "SplitVerify: CPU-GPU Speculative Verification for Exact Long-Context Decoding",
+      "source_url": "https://arxiv.org/abs/2611.39543",
+      "year": 2026,
+      "published": "2026-11-29",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "When a long context's KV cache exceeds GPU memory capacity, it must be offloaded to host memory and transferred over PCIe, which often becomes the performance bottleneck. Speculative decoding amortizes this transfer cost across multiple drafted tokens. However, some existing systems either transfer the entire offloaded KV cache to the GPU for each verification step or perform approximate attention on the CPU. The former leaves the CPU underutilized, despite its ability to read KV cache 6-12 times faster than PCIe, while the latter compromises model accuracy. We observe that speculative decoding's verification phase creates an opportunity for efficient CPU attention by increasing memory reuse: verification processes $\\gamma+1$ tokens at a time, allowing the CPU to reuse each fetched KV block across multiple query tokens. In this paper, we present SplitVerify, which partitions each layer's verification attention between the host CPU and GPU, allowing the CPU to attend to a portion of the offloaded KV cache in place. We develop a simple cost model to determine when CPU-GPU partitioning is beneficial and how to optimally divide attention computation between the two processors. Since SplitVerify modifies only the verification phase, it is compatible with any drafter and preserves exactness by computing full attention over the entire KV cache. On A100 and H100 servers with 128K-token contexts, SplitVerify achieves up to 2.5 times higher decoding throughput than our reimplementation of SpecStream and up to 4.3 times higher throughput than TriForce, using TriForce's own evaluated model.",
+      "identifiers": [
+        "SemanticScholar:18ee99ff4bde4746f0034032f4d9c3d21681d8fc"
+      ],
+      "semantic_scholar_id": "18ee99ff4bde4746f0034032f4d9c3d21681d8fc",
+      "canonical_id": "arXiv:2611.39543",
+      "arxiv_id": "2611.39543",
+      "authors": [
+        "R. AswinRaj"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents",
+      "source_url": "https://arxiv.org/abs/2611.39694",
+      "year": 2026,
+      "published": "2026-11-29",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Looped Transformers scale computational depth at a fixed parameter count, yet their key--value (KV) cache grows linearly with recursion depth under standard attention. Because recursions process the same sequence, their KV representations may encode shared and recursion-specific information. By learning memory-sharing policies during pretraining, we find that under simulated storage pressure, early KV representations are broadly reused while intermediate representations remain useful. This motivates separating KV representations into a shared base and compact stage-specific latents. Extending base sharing across physical layers improves model quality while reducing KV storage. We propose Token-Anchored Latent Attention (TALA), which derives a single base latent from each token's initial representation, shares it across all layers and recursions, and complements it with compact stage latents. Each physical layer decodes the base and current stage into keys and values and adds them before attention. Compared with vanilla looped Transformers in equal-token pretraining, TALA achieves approximately $12\\times$ KV cache compression and uses 28.4% fewer training FLOPs, while attaining lower validation NLL and higher mean scores on commonsense and RULER-NIAH benchmarks. Our IsoFLOPs scaling experiments demonstrate consistent superiority over all three baselines across budgets, with no predicted crossover in fitted compute-optimal frontiers. Training trajectories show that TALA achieves $1.92\\times$ the training compute efficiency of vanilla looped Transformers at a matched training NLL. Its advantages grow under aggressive KV compression and extend to conventional Transformers. Our mechanistic analyses suggest that shared token latents absorb reusable token-specific matching functions, reducing representational redundancy and freeing stage latent capacity for contextual information.",
+      "identifiers": [
+        "SemanticScholar:78ebcc4de72d9b7c4fd26c728cf6eaeda3549ba8"
+      ],
+      "semantic_scholar_id": "78ebcc4de72d9b7c4fd26c728cf6eaeda3549ba8",
+      "canonical_id": "arXiv:2611.39694",
+      "arxiv_id": "2611.39694",
+      "authors": [
+        "De-Hong Zheng",
+        "Tong Zhu",
+        "Yun-Kai Chai",
+        "Xiao-Yang Chen",
+        "Ze-Feng He",
+        "Zhe Xu",
+        "Xu-Yang Hu",
+        "Xin-Yu Zhang",
+        "Zong-Liang Wu",
+        "Zhong-Zhi Zhang",
+        "Ya-Fu Li",
+        "Yu Cheng"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "HBFWeave: Coordinating DRAM and High Bandwidth Flash for Sparse LLM Inference",
+      "source_url": "https://arxiv.org/abs/2611.39751",
+      "year": 2026,
+      "published": "2026-11-29",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Long-context sparse attention reduces computation and read traffic, but the full KV cache must still be stored. High-bandwidth Flash (HBF) provides the needed capacity, but irregular sparse KV accesses can waste data in Flash page reads and cause plane imbalance. Continuous KV writes can stall reads during Flash program and stress endurance. To address these challenges, we present HBFWeave, a mixed DRAM-HBF system. It replaces a few Flash dies with DRAM to cache frequently reused KV pages while retaining most Flash capacity and read bandwidth. HBFWeave uses reuse-aware admission to reduce Flash reads within this cache budget and ready-plane scheduling to serve residual misses without waiting behind busy planes. Read-prioritized program waves and request-grouped blocks further limit write interference and garbage-collection (GC) copying. Across four sparse models and 16 workloads, HBFWeave achieves an average throughput speedup of 2.65$\\times$ and P50/P90 TPOT speedups of 2.55$\\times$/3.81$\\times$ over HBF-only.",
+      "identifiers": [
+        "SemanticScholar:07de2cae6f325591ea7715b554a726375f3b9e09"
+      ],
+      "semantic_scholar_id": "07de2cae6f325591ea7715b554a726375f3b9e09",
+      "canonical_id": "arXiv:2611.39751",
+      "arxiv_id": "2611.39751",
+      "authors": [
+        "Teng-Hao Zhao",
+        "Shu-Zhang Zhong",
+        "Hong-Kai Liao",
+        "Zi-Zhuo Fu",
+        "Tong-Bin Zhao",
+        "Yi-Fan Zhou",
+        "Wei-Kai Xu",
+        "Meng Li"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Glimpse: Exploiting Draft Attention for Bandwidth-Efficient Verification in Mobile Edge Speculative Decoding",
+      "source_url": "https://arxiv.org/abs/2611.39994",
+      "year": 2026,
+      "published": "2026-11-29",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models (LLMs) deployed on edge devices face a severe memory-bandwidth bottleneck during autoregressive decoding, which is further worsened by the ever-growing KV cache of emerging agentic workloads. Tree-based speculative decoding (SD) only shifts this bottleneck to verification, where the full prefix KV cache must be reloaded at every step. We observe that most prefix tokens contribute negligibly to verification yet cost the same to load, while the draft model's attention scores offer a free importance proxy for selective KV loading. Building on this insight, we present Glimpse, an algorithm-hardware co-design that turns draft attention into verification bandwidth savings for mobile edge speculative decoding. At the algorithm level, Glimpse introduces a two-pass verification scheme. A lossy pass loads only the top-ranked prefix chunks guided by accumulated draft scores, while a periodic lossless pass merges the lossy-accepted chain with a reduced draft tree into one full-attention re-verification, restoring the target model's greedy output and amortizing its bandwidth cost over many accepted tokens. At the hardware level, Glimpse extends a conventional edge NPU with a lightweight Importance Selection Unit that performs on-chip score accumulation and top-K chunk selection at negligible overhead. Evaluated on six target LLMs and three benchmarks against the state-of-the-art (SotA) EAGLE-3, Glimpse delivers 1.33-1.74x speedup and 1.40-1.76x energy efficiency across 2K-64K contexts, with only 2.7% area overhead over the baseline edge NPU.",
+      "identifiers": [
+        "SemanticScholar:2c50f0bf59df82c63a86acea38f1a6686c386cc8"
+      ],
+      "semantic_scholar_id": "2c50f0bf59df82c63a86acea38f1a6686c386cc8",
+      "canonical_id": "arXiv:2611.39994",
+      "arxiv_id": "2611.39994",
+      "authors": [
+        "Chao Fang",
+        "Xiao-Dong Liu",
+        "Robin Geens",
+        "Xiao-Ling Yi",
+        "Arne Symons",
+        "Yu-Qi Jiang",
+        "M. Verhelst"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Meet the Future Halfway: Foresight-Guided Speculative Decoding for Looped Transformers",
+      "source_url": "https://arxiv.org/abs/2611.40037",
+      "year": 2026,
+      "published": "2026-11-29",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Looped transformers gain effective depth through repeated use of shared layers, but sequential recurrence makes autoregressive generation expensive. Existing self-speculative pipelines overlap shallow prediction with full-depth verification, while their lookahead remains token-wise. We propose \\textbf{LoopAhead}, a training-free decoding framework that uses early bonus logits to sustain longer drafts and advance them through the pipeline as blocks. An online draft automaton incorporates first-stage top-$k$ predictions before final verification completes, supplying fresh contextual candidates for compact draft trees. Shallow verification selects token sequences whose computed states advance together through the remaining loops in a block wavefront pipeline, overlapping drafting with verification. Across six models and five benchmarks, our method achieves average speedups of $3.75$--$7.97\\times$ over SGLang autoregressive decoding under greedy generation. Code: https://github.com/whucs21Mzy/loopahead.",
+      "identifiers": [
+        "SemanticScholar:c2dfc2703f2410976f93c444b532378da8797320"
+      ],
+      "semantic_scholar_id": "c2dfc2703f2410976f93c444b532378da8797320",
+      "canonical_id": "arXiv:2611.40037",
+      "arxiv_id": "2611.40037",
+      "authors": [
+        "Zi-Yang Ma",
+        "Zi-Hong Zhang",
+        "Ting-Hao Dong",
+        "Zu-Chao Li",
+        "Le-Fei Zhang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "PrefixChain: Compact Prefix Caching for Hybrid LLMs",
+      "source_url": "https://arxiv.org/abs/2611.40264",
+      "year": 2026,
+      "published": "2026-11-30",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Hybrid LLMs combine linear attention with full attention to bound memory growth during long-context inference. Each linear-attention layer summarizes token history in a fixed-size recurrent state instead of a growing KV cache. However, this design creates a severe capacity bottleneck for prefix caching. Because recurrent states are overwritten in place, rolling back to prefixes requires saving bulky state checkpoints repeatedly. We introduce PrefixChain, a compact prefix caching system for hybrid LLMs. Our key insight is that recurrent states evolve across tokens with strong inter-state redundancy, as each linear-attention step decays the prior state before applying an incremental update. Inspired by inter-frame video coding, PrefixChain organizes checkpoints into closed-loop chains of anchor I-states and low-rank residual P-states, allocating per-head ranks via offline readout-error profiling. To serve chains efficiently online, PrefixChain pipelines layer-grouped encoding asynchronously off the forward path, reconstructs multi-step chains in a single fused GPU kernel, and coordinates dependency-aware eviction with the KV cache. Across three hybrid LLMs and four workloads, PrefixChain shrinks checkpoints by $31.3\\times$ to $55.7\\times$ with negligible quality loss and reduces mean TTFT by up to $5.03\\times$ over state-of-the-art serving systems, such as SGLang, vLLM, and Marconi, while incurring low online encoding overhead.",
+      "identifiers": [
+        "SemanticScholar:8af270901646277c77cd9fb7d59970d94f3cad47"
+      ],
+      "semantic_scholar_id": "8af270901646277c77cd9fb7d59970d94f3cad47",
+      "canonical_id": "arXiv:2611.40264",
+      "arxiv_id": "2611.40264",
+      "authors": [
+        "Geng-Lin Wang",
+        "Wang-Song Yin",
+        "Lie-Kang Zeng",
+        "Yeerzhati Abudunuer",
+        "Hao-Xuan Xu",
+        "Zhen-Yu Yan",
+        "Guo-Liang Xing"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2611.39144",
+      "identity_tokens": [
+        "id:SemanticScholar:ed50ba58f1b04e01654b63312d3384fb06125690",
+        "id:arXiv:2611.39144",
+        "title:zenmargin marginrefined twolimb fp4 attention for longcontext language models",
+        "url:https://arxiv.org/abs/2611.39144"
+      ],
+      "record": {
+        "title": "ZenMargin: Margin-Refined Two-Limb FP4 Attention for Long-Context Language Models",
+        "source_url": "https://arxiv.org/abs/2611.39144",
+        "year": 2026,
+        "published": "2026-11-28",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Long-context LLM serving faces a frustrating trade-off on 4-bit tensor cores: uniform 4-bit attention degrades long-range retrieval, while selective FP16 fallback forces systems to keep a full-precision KV cache and leaves decoding unaccelerated. We show that no FP16 backup is needed. Analyzing why 4-bit retrieval fails reveals two root causes: quantization error concentrates along a few dominant key directions, creating strongly correlated score errors, and retrieval heads operate with narrow score margins where modest 4-bit noise flips the winning key. ZenMargin resolves both directly in 4-bit precision. It smooths keys with causal centering and a lightweight Hadamard transform, then splits every KV pair into a primary 4-bit tensor and a residual 4-bit tensor under a shared scale (two-limb NVFP4). During prefill, an online margin gate reads only the primary 4-bit limb for 95-99% of blocks and refines the remaining 1-5% of near-peak blocks natively on FP4 tensor cores; during decoding, ZenMargin-Cache reuses the exact same split layout with zero repacking. Across six open LLMs on a single RTX 5090 (up to 128K context), ZenMargin is simultaneously fast, compact, and faithful. It reaches 867-967 TFLOPS on real activations (4.0-4.4x FlashAttention-2, 1.5-1.6x SageAttention2++, and faster than FlashInfer NVFP4), holds flat throughput across diffuse and code workloads with zero degradation cliff, and speeds up 64K time-to-first-token by up to 1.9x. By cutting KV-cache memory 44% below BF16 while reading mostly the primary 4-bit limb, ZenMargin-Cache lifts 32-layer single-GPU serving throughput 2.1-2.9x over FlashInfer BF16, and outperforms FlashInfer FP8, across both long-input and incremental-flush Long-CoT workloads. Without retraining, it matches BF16 accuracy across full 13-task RULER (up to 67.6K) and LongBench.",
+        "identifiers": [
+          "SemanticScholar:ed50ba58f1b04e01654b63312d3384fb06125690"
+        ],
+        "semantic_scholar_id": "ed50ba58f1b04e01654b63312d3384fb06125690",
+        "canonical_id": "arXiv:2611.39144",
+        "arxiv_id": "2611.39144",
+        "authors": [
+          "Ying-Wei Song",
+          "T. Zhu",
+          "Kelly Peng",
+          "Yuan Gao",
+          "Huan-Rui Yang"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.39190",
+      "identity_tokens": [
+        "id:SemanticScholar:66c4661c1779e3b64b47c89323f6f672b8604d74",
+        "id:arXiv:2611.39190",
+        "title:cmpq compensatory quantization via inputaware hessian damping",
+        "url:https://arxiv.org/abs/2611.39190"
+      ],
+      "record": {
+        "title": "CMPQ: Compensatory Quantization via Input-Aware Hessian Damping",
+        "source_url": "https://arxiv.org/abs/2611.39190",
+        "year": 2026,
+        "published": "2026-11-29",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "As large language models (LLMs) scale, post-training weight quantization (PTQ) has become a standard tool for deploying them on commodity hardware with little loss in quality. However, existing quantization solvers such as GPTQ calibrate each weight matrix against a corrupted signal: the calibration input observed at any deep layer is the output of the cumulative quantized chain, not a clean full-precision reference. We propose CMPQ (Compensatory Quantization), which reframes the corruption as evidence about which input directions have become unreliable and tells the solver to stop spending its compensation budget on them. CMPQ measures the divergence between the quantized and full-precision input and uses it to reshape the curvature that GPTQ already relies on, redirecting compensation onto weights attached to clean input subspaces and cutting the propagation path of upstream noise. On the Qwen3 family at three sizes (4B / 8B / 14B), CMPQ improves over GPTQ and is competitive with GPTAQ at 3-bit; at 2-bit, where GPTQ and AWQ collapse to near-random accuracy, it outperforms all baselines.",
+        "identifiers": [
+          "SemanticScholar:66c4661c1779e3b64b47c89323f6f672b8604d74"
+        ],
+        "semantic_scholar_id": "66c4661c1779e3b64b47c89323f6f672b8604d74",
+        "canonical_id": "arXiv:2611.39190",
+        "arxiv_id": "2611.39190",
+        "authors": [
+          "Deng Pan",
+          "Grigorii Khvatskii",
+          "Xiao-Bao Huang",
+          "Pei-Yu Li",
+          "Shang-Qian Gao",
+          "Ting Hua",
+          "Nitesh V. Chawla"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 2,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.39201",
+      "identity_tokens": [
+        "id:SemanticScholar:2129cac5d0282a1dab8b050657a5d34f7def74a9",
+        "id:arXiv:2611.39201",
+        "title:nestmsq nested multistate quantization for fast and accurate llm prefill and decoding",
+        "url:https://arxiv.org/abs/2611.39201"
+      ],
+      "record": {
+        "title": "NestMSQ: Nested Multi-State Quantization for Fast and Accurate LLM Prefill and Decoding",
+        "source_url": "https://arxiv.org/abs/2611.39201",
+        "year": 2026,
+        "published": "2026-11-29",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Nested quantization of large language models embeds lower-precision models in the bits of a higher-precision one, so one checkpoint serves requests with different latency and accuracy needs without deploying a separate model for each precision. We present NestMSQ (Nested Multi-State Quantization), a post-training quantization (PTQ) method whose INT8 checkpoint provides 4-bit weights for speed and 8-bit weights for accuracy, each with low-bit activations for arithmetic-heavy long prefill (W4A4, W8A8) or with 16-bit activations for bandwidth-heavy low-batch decoding (W4A16, W8A16). The shared checkpoint can switch precision per request and between prefill and decoding without loading another model. During calibration, different weight and activation precisions give the four modes different layer inputs and rounding errors. Compensation-based PTQ offsets rounding errors by adjusting weights still to be quantized. Nested weight precisions already favor different adjustments, while varying activation precision also makes the modes evaluate these errors on different inputs. NestMSQ therefore calibrates each mode on its own inputs and keeps its preferred adjustments separate while choosing each INT8 weight jointly for all modes. Compared with sharing inputs and adjustments, this closes 73% of the W4A4 perplexity gap to a separately quantized model. Across two 8B models, the nested checkpoint stays within 1.3 average-accuracy points of separately quantized models in every mode. For single requests, W4A16 decoding after a W4A4 prefill keeps W4A4 speed and matches W4A16 accuracy on MATH-500. When long-input W4A4 prefill costs accuracy, W8A8 prefill with W4A16 decoding stays within 2.6 points of BF16 on three tasks at 1.96 to 2.61 times its output throughput. This flexibility extends to continuous-batching serving, where precision adapts as the number of parallel requests changes.",
+        "identifiers": [
+          "SemanticScholar:2129cac5d0282a1dab8b050657a5d34f7def74a9"
+        ],
+        "semantic_scholar_id": "2129cac5d0282a1dab8b050657a5d34f7def74a9",
+        "canonical_id": "arXiv:2611.39201",
+        "arxiv_id": "2611.39201",
+        "authors": [
+          "Simon Kurz",
+          "S. Buschjäger",
+          "Basile Lewandowski",
+          "Lydia Y. Chen",
+          "Jian-Jia Chen"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 2,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.39311",
+      "identity_tokens": [
+        "id:SemanticScholar:0d385466398fc9f39462bfe61a3036ef7ea57b55",
+        "id:arXiv:2611.39311",
+        "title:fastdc efficient execution of hallucination detection and correction for large language models",
+        "url:https://arxiv.org/abs/2611.39311"
+      ],
+      "record": {
+        "title": "FastDC: Efficient Execution of Hallucination Detection and Correction for Large Language Models",
+        "source_url": "https://arxiv.org/abs/2611.39311",
+        "year": 2026,
+        "published": "2026-11-29",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Detecting hallucinations and other errors in LLM-generated responses is essential for accuracy-critical applications, such as financial analysis and healthcare. Sampling-based hallucination detection and evidence-based correction turn a single answer into a pipeline of interdependent language-model calls. However, the evaluation and verification required by these workflows increase the cost and latency of producing a final answer, motivating more efficient execution. This pipeline contains two useful forms of redundancy: independently sampled responses can share identical token prefixes, while corrections often retain portions of the original answer. We present FastDC, an inference serving system for efficient execution of hallucination detection and correction. It shares model computation across identical prefixes during detection and query generation, and verifies existing text as speculative candidates during correction. FastDC overlaps correction checks while preserving revision order and separates attention execution to reduce interference with detection. Experiments with Qwen2.5-14B demonstrate $1.55\\times$ and $1.22\\times$ throughput speedups for short and long answers, respectively. Mean job completion time falls by 34.4% and 18.4%, and GPU execution time by 36.2% and 25.7%, respectively.",
+        "identifiers": [
+          "SemanticScholar:0d385466398fc9f39462bfe61a3036ef7ea57b55"
+        ],
+        "semantic_scholar_id": "0d385466398fc9f39462bfe61a3036ef7ea57b55",
+        "canonical_id": "arXiv:2611.39311",
+        "arxiv_id": "2611.39311",
+        "authors": [
+          "Jiang-Neng Li",
+          "Xian-Zhi Zeng",
+          "Peiqi Yin",
+          "Wen-Chao Zhou",
+          "Gao Cong",
+          "Cheng Long"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 2,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.39396",
+      "identity_tokens": [
+        "id:SemanticScholar:f465a894b95bb8f1492655a7d9de7abea1bda3b2",
+        "id:arXiv:2611.39396",
+        "title:distributed inference of mixers via pipelined lookuptable encoding",
+        "url:https://arxiv.org/abs/2611.39396"
+      ],
+      "record": {
+        "title": "Distributed Inference of Mixers via Pipelined Lookup-table Encoding",
+        "source_url": "https://arxiv.org/abs/2611.39396",
+        "year": 2026,
+        "published": "2026-11-29",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Pipeline-parallel inference distributes the layers of a neural network over co-located edge devices, and every split point transmits the complete or compressed intermediate activation. In this paper, we introduce a framework for pipeline-distributed inference of Mixer models that transmits one short integer code per token. Motivated by table-lookup inference, the proposed \\method{} places every split point between the token-mixing and the channel-mixing sublayers of a Mixer layer. The sending device computes the token mixing and encodes every row of its output with a learned linear projection and fixed per-dimension thresholds. For short codes, the receiving device reads the channel-mixing output of every row from a table indexed by its code, which also absorbs the computations of a nonlinear decoder. For longer codes, for which the table would not fit in the memory of the receiving device, it decodes every row and computes the channel-mixing sublayer as an ordinary layer. In our experiments with MLP-Mixer-B/16 on image classification tasks and with Tiny Time Mixers on time-series forecasting tasks, we show that \\method{} provides a trade-off between compression and accuracy. With two devices, codes of $48$ bits per token, which transmit $512\\times$ fewer bits than FP32 activations for MLP-Mixer-B/16, reduce the accuracy by at most $1.55\\%$ and increase the forecasting error by at most $2.1\\%$, and stronger compression leads to gradually larger losses.",
+        "identifiers": [
+          "SemanticScholar:f465a894b95bb8f1492655a7d9de7abea1bda3b2"
+        ],
+        "semantic_scholar_id": "f465a894b95bb8f1492655a7d9de7abea1bda3b2",
+        "canonical_id": "arXiv:2611.39396",
+        "arxiv_id": "2611.39396",
+        "authors": [
+          "Alexandros Iosifidis"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 2,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.39543",
+      "identity_tokens": [
+        "id:SemanticScholar:18ee99ff4bde4746f0034032f4d9c3d21681d8fc",
+        "id:arXiv:2611.39543",
+        "title:splitverify cpugpu speculative verification for exact longcontext decoding",
+        "url:https://arxiv.org/abs/2611.39543"
+      ],
+      "record": {
+        "title": "SplitVerify: CPU-GPU Speculative Verification for Exact Long-Context Decoding",
+        "source_url": "https://arxiv.org/abs/2611.39543",
+        "year": 2026,
+        "published": "2026-11-29",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "When a long context's KV cache exceeds GPU memory capacity, it must be offloaded to host memory and transferred over PCIe, which often becomes the performance bottleneck. Speculative decoding amortizes this transfer cost across multiple drafted tokens. However, some existing systems either transfer the entire offloaded KV cache to the GPU for each verification step or perform approximate attention on the CPU. The former leaves the CPU underutilized, despite its ability to read KV cache 6-12 times faster than PCIe, while the latter compromises model accuracy. We observe that speculative decoding's verification phase creates an opportunity for efficient CPU attention by increasing memory reuse: verification processes $\\gamma+1$ tokens at a time, allowing the CPU to reuse each fetched KV block across multiple query tokens. In this paper, we present SplitVerify, which partitions each layer's verification attention between the host CPU and GPU, allowing the CPU to attend to a portion of the offloaded KV cache in place. We develop a simple cost model to determine when CPU-GPU partitioning is beneficial and how to optimally divide attention computation between the two processors. Since SplitVerify modifies only the verification phase, it is compatible with any drafter and preserves exactness by computing full attention over the entire KV cache. On A100 and H100 servers with 128K-token contexts, SplitVerify achieves up to 2.5 times higher decoding throughput than our reimplementation of SpecStream and up to 4.3 times higher throughput than TriForce, using TriForce's own evaluated model.",
+        "identifiers": [
+          "SemanticScholar:18ee99ff4bde4746f0034032f4d9c3d21681d8fc"
+        ],
+        "semantic_scholar_id": "18ee99ff4bde4746f0034032f4d9c3d21681d8fc",
+        "canonical_id": "arXiv:2611.39543",
+        "arxiv_id": "2611.39543",
+        "authors": [
+          "R. AswinRaj"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 2,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.39694",
+      "identity_tokens": [
+        "id:SemanticScholar:78ebcc4de72d9b7c4fd26c728cf6eaeda3549ba8",
+        "id:arXiv:2611.39694",
+        "title:breaking the kv cache bottleneck in looped transformers with shared token latents",
+        "url:https://arxiv.org/abs/2611.39694"
+      ],
+      "record": {
+        "title": "Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents",
+        "source_url": "https://arxiv.org/abs/2611.39694",
+        "year": 2026,
+        "published": "2026-11-29",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Looped Transformers scale computational depth at a fixed parameter count, yet their key--value (KV) cache grows linearly with recursion depth under standard attention. Because recursions process the same sequence, their KV representations may encode shared and recursion-specific information. By learning memory-sharing policies during pretraining, we find that under simulated storage pressure, early KV representations are broadly reused while intermediate representations remain useful. This motivates separating KV representations into a shared base and compact stage-specific latents. Extending base sharing across physical layers improves model quality while reducing KV storage. We propose Token-Anchored Latent Attention (TALA), which derives a single base latent from each token's initial representation, shares it across all layers and recursions, and complements it with compact stage latents. Each physical layer decodes the base and current stage into keys and values and adds them before attention. Compared with vanilla looped Transformers in equal-token pretraining, TALA achieves approximately $12\\times$ KV cache compression and uses 28.4% fewer training FLOPs, while attaining lower validation NLL and higher mean scores on commonsense and RULER-NIAH benchmarks. Our IsoFLOPs scaling experiments demonstrate consistent superiority over all three baselines across budgets, with no predicted crossover in fitted compute-optimal frontiers. Training trajectories show that TALA achieves $1.92\\times$ the training compute efficiency of vanilla looped Transformers at a matched training NLL. Its advantages grow under aggressive KV compression and extend to conventional Transformers. Our mechanistic analyses suggest that shared token latents absorb reusable token-specific matching functions, reducing representational redundancy and freeing stage latent capacity for contextual information.",
+        "identifiers": [
+          "SemanticScholar:78ebcc4de72d9b7c4fd26c728cf6eaeda3549ba8"
+        ],
+        "semantic_scholar_id": "78ebcc4de72d9b7c4fd26c728cf6eaeda3549ba8",
+        "canonical_id": "arXiv:2611.39694",
+        "arxiv_id": "2611.39694",
+        "authors": [
+          "De-Hong Zheng",
+          "Tong Zhu",
+          "Yun-Kai Chai",
+          "Xiao-Yang Chen",
+          "Ze-Feng He",
+          "Zhe Xu",
+          "Xu-Yang Hu",
+          "Xin-Yu Zhang",
+          "Zong-Liang Wu",
+          "Zhong-Zhi Zhang",
+          "Ya-Fu Li",
+          "Yu Cheng"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 2,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.39751",
+      "identity_tokens": [
+        "id:SemanticScholar:07de2cae6f325591ea7715b554a726375f3b9e09",
+        "id:arXiv:2611.39751",
+        "title:hbfweave coordinating dram and high bandwidth flash for sparse llm inference",
+        "url:https://arxiv.org/abs/2611.39751"
+      ],
+      "record": {
+        "title": "HBFWeave: Coordinating DRAM and High Bandwidth Flash for Sparse LLM Inference",
+        "source_url": "https://arxiv.org/abs/2611.39751",
+        "year": 2026,
+        "published": "2026-11-29",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Long-context sparse attention reduces computation and read traffic, but the full KV cache must still be stored. High-bandwidth Flash (HBF) provides the needed capacity, but irregular sparse KV accesses can waste data in Flash page reads and cause plane imbalance. Continuous KV writes can stall reads during Flash program and stress endurance. To address these challenges, we present HBFWeave, a mixed DRAM-HBF system. It replaces a few Flash dies with DRAM to cache frequently reused KV pages while retaining most Flash capacity and read bandwidth. HBFWeave uses reuse-aware admission to reduce Flash reads within this cache budget and ready-plane scheduling to serve residual misses without waiting behind busy planes. Read-prioritized program waves and request-grouped blocks further limit write interference and garbage-collection (GC) copying. Across four sparse models and 16 workloads, HBFWeave achieves an average throughput speedup of 2.65$\\times$ and P50/P90 TPOT speedups of 2.55$\\times$/3.81$\\times$ over HBF-only.",
+        "identifiers": [
+          "SemanticScholar:07de2cae6f325591ea7715b554a726375f3b9e09"
+        ],
+        "semantic_scholar_id": "07de2cae6f325591ea7715b554a726375f3b9e09",
+        "canonical_id": "arXiv:2611.39751",
+        "arxiv_id": "2611.39751",
+        "authors": [
+          "Teng-Hao Zhao",
+          "Shu-Zhang Zhong",
+          "Hong-Kai Liao",
+          "Zi-Zhuo Fu",
+          "Tong-Bin Zhao",
+          "Yi-Fan Zhou",
+          "Wei-Kai Xu",
+          "Meng Li"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 2,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.39994",
+      "identity_tokens": [
+        "id:SemanticScholar:2c50f0bf59df82c63a86acea38f1a6686c386cc8",
+        "id:arXiv:2611.39994",
+        "title:glimpse exploiting draft attention for bandwidthefficient verification in mobile edge speculative decoding",
+        "url:https://arxiv.org/abs/2611.39994"
+      ],
+      "record": {
+        "title": "Glimpse: Exploiting Draft Attention for Bandwidth-Efficient Verification in Mobile Edge Speculative Decoding",
+        "source_url": "https://arxiv.org/abs/2611.39994",
+        "year": 2026,
+        "published": "2026-11-29",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large language models (LLMs) deployed on edge devices face a severe memory-bandwidth bottleneck during autoregressive decoding, which is further worsened by the ever-growing KV cache of emerging agentic workloads. Tree-based speculative decoding (SD) only shifts this bottleneck to verification, where the full prefix KV cache must be reloaded at every step. We observe that most prefix tokens contribute negligibly to verification yet cost the same to load, while the draft model's attention scores offer a free importance proxy for selective KV loading. Building on this insight, we present Glimpse, an algorithm-hardware co-design that turns draft attention into verification bandwidth savings for mobile edge speculative decoding. At the algorithm level, Glimpse introduces a two-pass verification scheme. A lossy pass loads only the top-ranked prefix chunks guided by accumulated draft scores, while a periodic lossless pass merges the lossy-accepted chain with a reduced draft tree into one full-attention re-verification, restoring the target model's greedy output and amortizing its bandwidth cost over many accepted tokens. At the hardware level, Glimpse extends a conventional edge NPU with a lightweight Importance Selection Unit that performs on-chip score accumulation and top-K chunk selection at negligible overhead. Evaluated on six target LLMs and three benchmarks against the state-of-the-art (SotA) EAGLE-3, Glimpse delivers 1.33-1.74x speedup and 1.40-1.76x energy efficiency across 2K-64K contexts, with only 2.7% area overhead over the baseline edge NPU.",
+        "identifiers": [
+          "SemanticScholar:2c50f0bf59df82c63a86acea38f1a6686c386cc8"
+        ],
+        "semantic_scholar_id": "2c50f0bf59df82c63a86acea38f1a6686c386cc8",
+        "canonical_id": "arXiv:2611.39994",
+        "arxiv_id": "2611.39994",
+        "authors": [
+          "Chao Fang",
+          "Xiao-Dong Liu",
+          "Robin Geens",
+          "Xiao-Ling Yi",
+          "Arne Symons",
+          "Yu-Qi Jiang",
+          "M. Verhelst"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 2,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.40037",
+      "identity_tokens": [
+        "id:SemanticScholar:c2dfc2703f2410976f93c444b532378da8797320",
+        "id:arXiv:2611.40037",
+        "title:meet the future halfway foresightguided speculative decoding for looped transformers",
+        "url:https://arxiv.org/abs/2611.40037"
+      ],
+      "record": {
+        "title": "Meet the Future Halfway: Foresight-Guided Speculative Decoding for Looped Transformers",
+        "source_url": "https://arxiv.org/abs/2611.40037",
+        "year": 2026,
+        "published": "2026-11-29",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Looped transformers gain effective depth through repeated use of shared layers, but sequential recurrence makes autoregressive generation expensive. Existing self-speculative pipelines overlap shallow prediction with full-depth verification, while their lookahead remains token-wise. We propose \\textbf{LoopAhead}, a training-free decoding framework that uses early bonus logits to sustain longer drafts and advance them through the pipeline as blocks. An online draft automaton incorporates first-stage top-$k$ predictions before final verification completes, supplying fresh contextual candidates for compact draft trees. Shallow verification selects token sequences whose computed states advance together through the remaining loops in a block wavefront pipeline, overlapping drafting with verification. Across six models and five benchmarks, our method achieves average speedups of $3.75$--$7.97\\times$ over SGLang autoregressive decoding under greedy generation. Code: https://github.com/whucs21Mzy/loopahead.",
+        "identifiers": [
+          "SemanticScholar:c2dfc2703f2410976f93c444b532378da8797320"
+        ],
+        "semantic_scholar_id": "c2dfc2703f2410976f93c444b532378da8797320",
+        "canonical_id": "arXiv:2611.40037",
+        "arxiv_id": "2611.40037",
+        "authors": [
+          "Zi-Yang Ma",
+          "Zi-Hong Zhang",
+          "Ting-Hao Dong",
+          "Zu-Chao Li",
+          "Le-Fei Zhang"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 2,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.40264",
+      "identity_tokens": [
+        "id:SemanticScholar:8af270901646277c77cd9fb7d59970d94f3cad47",
+        "id:arXiv:2611.40264",
+        "title:prefixchain compact prefix caching for hybrid llms",
+        "url:https://arxiv.org/abs/2611.40264"
+      ],
+      "record": {
+        "title": "PrefixChain: Compact Prefix Caching for Hybrid LLMs",
+        "source_url": "https://arxiv.org/abs/2611.40264",
+        "year": 2026,
+        "published": "2026-11-30",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Hybrid LLMs combine linear attention with full attention to bound memory growth during long-context inference. Each linear-attention layer summarizes token history in a fixed-size recurrent state instead of a growing KV cache. However, this design creates a severe capacity bottleneck for prefix caching. Because recurrent states are overwritten in place, rolling back to prefixes requires saving bulky state checkpoints repeatedly. We introduce PrefixChain, a compact prefix caching system for hybrid LLMs. Our key insight is that recurrent states evolve across tokens with strong inter-state redundancy, as each linear-attention step decays the prior state before applying an incremental update. Inspired by inter-frame video coding, PrefixChain organizes checkpoints into closed-loop chains of anchor I-states and low-rank residual P-states, allocating per-head ranks via offline readout-error profiling. To serve chains efficiently online, PrefixChain pipelines layer-grouped encoding asynchronously off the forward path, reconstructs multi-step chains in a single fused GPU kernel, and coordinates dependency-aware eviction with the KV cache. Across three hybrid LLMs and four workloads, PrefixChain shrinks checkpoints by $31.3\\times$ to $55.7\\times$ with negligible quality loss and reduces mean TTFT by up to $5.03\\times$ over state-of-the-art serving systems, such as SGLang, vLLM, and Marconi, while incurring low online encoding overhead.",
+        "identifiers": [
+          "SemanticScholar:8af270901646277c77cd9fb7d59970d94f3cad47"
+        ],
+        "semantic_scholar_id": "8af270901646277c77cd9fb7d59970d94f3cad47",
+        "canonical_id": "arXiv:2611.40264",
+        "arxiv_id": "2611.40264",
+        "authors": [
+          "Geng-Lin Wang",
+          "Wang-Song Yin",
+          "Lie-Kang Zeng",
+          "Yeerzhati Abudunuer",
+          "Hao-Xuan Xu",
+          "Zhen-Yu Yan",
+          "Guo-Liang Xing"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:c2216904f81c410da29db078997c4ee898d8aab013f9223fd282982e6daf2edd",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
