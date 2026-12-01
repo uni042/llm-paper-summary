@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1a92e2f1532df2fa-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.22242",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.22242",
+    "identity_tokens": [
+      "arXiv:2604.22242"
+    ],
+    "reason": "Bandicootはテンプレートメタプログラミングで融合GPUカーネルをコンパイル時に生成し、実行時オーバーヘッドなしにメモリ帯域を飽和させる汎用GPU線形代数ツールキットであり、カーネル融合は推論実行にも使える技術要素だが、LLM推論での評価や推論特化の機構は一次要旨にないため境界とする。",
+    "first_checked_at": "2026-12-01T22:47:56+00:00",
+    "last_checked_at": "2026-12-01T22:47:56+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Fast GPU Linear Algebra via Compile Time Expression Fusion"
+  },
+  "processed_at": "2026-12-01T22:47:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1a92e2f1532d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

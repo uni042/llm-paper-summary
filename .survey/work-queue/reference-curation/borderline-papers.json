@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-01T22:42:42+00:00",
-  "record_count": 11206,
+  "updated_at": "2026-12-01T22:47:58+00:00",
+  "record_count": 11218,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -175320,6 +175320,186 @@
       ],
       "borderline_recheck_count": 0,
       "title": "ShatterQuant: Breaking Uniform Precision with Block-Wise Mixed-Precision on a Systolic Transformer Hardware Accelerator"
+    },
+    "arXiv:2405.03067": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2405.03067",
+      "identity_tokens": [
+        "arXiv:2405.03067"
+      ],
+      "reason": "AdopterはDSLでモデルアーキテクチャを表現し、DLカーネル統合の変換規則をソースコードへ自動適用して学習速度を22.7%改善しGPUメモリを10.5%削減するが、対象はHugging Faceの汎用DLモデル199件と学習中心の最適化であり、LLM推論サービングやデコードへの具体的な適用は一次要旨で確認できないため境界とする。",
+      "first_checked_at": "2026-12-01T22:47:55+00:00",
+      "last_checked_at": "2026-12-01T22:47:55+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Automated Deep Learning Optimization via DSL-Based Source Code Transformation"
+    },
+    "arXiv:2602.01801": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.01801",
+      "identity_tokens": [
+        "arXiv:2602.01801"
+      ],
+      "reason": "FAST-ARは自己回帰動画拡散の推論ボトルネックに対し、時間対応でKVキャッシュを圧縮するTempCacheとANNによるクロス注意・自己注意の疎化を組み合わせ5〜10倍の高速化とピークメモリの安定化を示すが、対象は動画拡散モデルとワールドモデルでありLLMサービングではないため境界とする。",
+      "first_checked_at": "2026-12-01T22:47:56+00:00",
+      "last_checked_at": "2026-12-01T22:47:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Fast Autoregressive Video Diffusion and World Models with Temporal Cache Compression and Sparse Attention"
+    },
+    "arXiv:2601.02868": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.02868",
+      "identity_tokens": [
+        "arXiv:2601.02868"
+      ],
+      "reason": "CodeMEMはAST誘導でリポジトリ文脈とセッション履歴をコード中心に保持・更新し、忘却検出で指示追従を改善するLLM支援コード生成のメモリ管理であり、トークン効率や推論レイテンシへの言及はあるものの、対象はアプリケーション層の文脈管理であって推論・サービング機構そのものではないため境界とする。",
+      "first_checked_at": "2026-12-01T22:47:56+00:00",
+      "last_checked_at": "2026-12-01T22:47:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CodeMEM: AST-Guided Adaptive Memory for Repository-Level Iterative Code Generation"
+    },
+    "arXiv:2606.04527": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.04527",
+      "identity_tokens": [
+        "arXiv:2606.04527"
+      ],
+      "reason": "Echo-InfinityはKVキャッシュの事前定義スケジュールやヒューリスティック圧縮を、注意とゲーティングで更新される学習可能なMemory Queryへ置き換え、任意長履歴を定数コストで圧縮してリアルタイム無限動画生成を行うが、対象は動画DiTでメモリ機構自体も学習と一体であるため、LLM推論への直接適用は確認できず境界とする。",
+      "first_checked_at": "2026-12-01T22:47:56+00:00",
+      "last_checked_at": "2026-12-01T22:47:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Echo-Infinity: Learning Evolving Memory for Real-Time Infinite Video Generation"
+    },
+    "arXiv:2605.16638": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.16638",
+      "identity_tokens": [
+        "arXiv:2605.16638"
+      ],
+      "reason": "TTE-Flashは明示的CoT生成を潜在thinkトークンへ置き換え、推論コストを定数に抑えながら推論配慮型のマルチモーダル埋め込みを生成する表現モデルであり、推論コスト削減の発想はあるものの主目的は埋め込み表現の品質向上で、LLMのデコードやサービング機構への貢献ではないため境界とする。",
+      "first_checked_at": "2026-12-01T22:47:56+00:00",
+      "last_checked_at": "2026-12-01T22:47:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "TTE-Flash: Accelerating Reasoning-based Multimodal Representations via Think-Then-Embed Tokens"
+    },
+    "arXiv:2603.05147": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.05147",
+      "identity_tokens": [
+        "arXiv:2603.05147"
+      ],
+      "reason": "Act, Think or Abstainは視覚言語埋め込みへ適合した混合ガウスモデル等の複雑度信号でVLAの実行を即時実行・推論・停止へ動的に振り分け、無駄な計算と分布外での破滅的失敗を減らす枠組みだが、貢献の中心はタスク複雑度の推定と失敗検出であり、推論実行系の高速化機構ではないため境界とする。",
+      "first_checked_at": "2026-12-01T22:47:56+00:00",
+      "last_checked_at": "2026-12-01T22:47:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Act, Think or Abstain: Complexity-Aware Adaptive Inference for Vision-Language-Action Models"
+    },
+    "arXiv:2610.19656": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.19656",
+      "identity_tokens": [
+        "arXiv:2610.19656"
+      ],
+      "reason": "PICESは摂動した行動チャンクとの差分から実行ホライズンを候補ごとに選び、ポリシー呼び出し回数を減らして推論コストを償却しJetson上で最大2.3倍の高速化を示すが、対象はロボットVLAポリシーの行動チャンク実行制御であり、LLM推論基盤の機構ではないため境界とする。",
+      "first_checked_at": "2026-12-01T22:47:56+00:00",
+      "last_checked_at": "2026-12-01T22:47:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Accelerating VLA Inference with Perturbation Informed Execution"
+    },
+    "arXiv:2604.22242": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.22242",
+      "identity_tokens": [
+        "arXiv:2604.22242"
+      ],
+      "reason": "Bandicootはテンプレートメタプログラミングで融合GPUカーネルをコンパイル時に生成し、実行時オーバーヘッドなしにメモリ帯域を飽和させる汎用GPU線形代数ツールキットであり、カーネル融合は推論実行にも使える技術要素だが、LLM推論での評価や推論特化の機構は一次要旨にないため境界とする。",
+      "first_checked_at": "2026-12-01T22:47:56+00:00",
+      "last_checked_at": "2026-12-01T22:47:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Fast GPU Linear Algebra via Compile Time Expression Fusion"
+    },
+    "arXiv:2501.12634": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2501.12634",
+      "identity_tokens": [
+        "arXiv:2501.12634"
+      ],
+      "reason": "SoMaはテンソル中心記法でDRAM通信スケジューリング空間を表現し、層融合とプリフェッチ/ストアのタイミング最適化でDNNアクセラレータの性能を2.11倍にしエネルギーコストを37.3%削減するコンパイラであり、LLMの設計空間探索にも用いるが対象は汎用DNNアクセラレータであってLLMサービング機構ではないため境界とする。",
+      "first_checked_at": "2026-12-01T22:47:56+00:00",
+      "last_checked_at": "2026-12-01T22:47:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SoMa: Identifying, Exploring, and Understanding the DRAM Communication Scheduling Space for DNN Accelerators"
+    },
+    "arXiv:2602.07529": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.07529",
+      "identity_tokens": [
+        "arXiv:2602.07529"
+      ],
+      "reason": "MedVerseは医療推論をPetriネット型DAGへ再構成し、位相認識注意と並列実行専用の推論エンジンで並列デコードを実現してレイテンシ1.3倍・スループット1.7倍を改善するが、データ生成・モデル・実行系が医療推論専用に強く結合しており、汎用LLM推論への貢献としての切り分けが弱いため境界とする。",
+      "first_checked_at": "2026-12-01T22:47:56+00:00",
+      "last_checked_at": "2026-12-01T22:47:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MedVerse: Efficient and Reliable Medical Reasoning via DAG-Structured Parallel Execution"
+    },
+    "arXiv:2212.08146": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2212.08146",
+      "identity_tokens": [
+        "arXiv:2212.08146"
+      ],
+      "reason": "Kernel-as-a-ServiceはGPUカーネルをサーバレス関数として呼び出し、GPUメモリ管理とプール全体へのスケジューリングで競合時に最大50倍のスループットと16倍のレイテンシ改善を示す基盤だが、評価はTVMコンパイラとBLAS等の汎用GPUワークロードでLLMサービング特化の機構ではないため境界とする。",
+      "first_checked_at": "2026-12-01T22:47:56+00:00",
+      "last_checked_at": "2026-12-01T22:47:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Kernel-as-a-Service: A Serverless Interface to GPUs"
+    },
+    "arXiv:2605.31460": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.31460",
+      "identity_tokens": [
+        "arXiv:2605.31460"
+      ],
+      "reason": "REISは連続観測が同一行動やサブゴールを繰り返す時間的冗長性に着目し、軽量な場面ゲーティングとKV誘導のアフォーダンスルーティングで不要な推論を抑え、LLM/VLMロボットポリシーの推論レイテンシを削減するが、対象は具身ロボット計画のポリシー枠組みであり汎用LLMサービング機構ではないため境界とする。",
+      "first_checked_at": "2026-12-01T22:47:57+00:00",
+      "last_checked_at": "2026-12-01T22:47:57+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "On-Device Robotic Planning: Eliminating Inference Redundancy for Efficient Decision-Making"
     }
   }
 }

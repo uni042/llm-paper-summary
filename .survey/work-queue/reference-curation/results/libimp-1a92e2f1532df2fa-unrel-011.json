@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1a92e2f1532df2fa-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2106.14568",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2106.14568",
+    "identity_tokens": [
+      "arXiv:2106.14568"
+    ],
+    "reason": "FreeTicketsは動的疎学習で得た疎サブネットワークのアンサンブルにより学習・推論の効率と精度を両立させる手法だが、評価はResNet50とImageNetの画像分類であり、対象は一般的な深層アンサンブルの学習法であってLLM推論システムへの貢献は確認できないため対象外とする。",
+    "first_checked_at": "2026-12-01T22:47:56+00:00",
+    "last_checked_at": "2026-12-01T22:47:56+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Deep Ensembling with No Overhead for either Training or Testing: The All-Round Blessings of Dynamic Sparsity"
+  },
+  "processed_at": "2026-12-01T22:47:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1a92e2f1532d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

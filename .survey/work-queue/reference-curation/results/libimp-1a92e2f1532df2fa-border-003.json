@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1a92e2f1532df2fa-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.01801",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.01801",
+    "identity_tokens": [
+      "arXiv:2602.01801"
+    ],
+    "reason": "FAST-ARは自己回帰動画拡散の推論ボトルネックに対し、時間対応でKVキャッシュを圧縮するTempCacheとANNによるクロス注意・自己注意の疎化を組み合わせ5〜10倍の高速化とピークメモリの安定化を示すが、対象は動画拡散モデルとワールドモデルでありLLMサービングではないため境界とする。",
+    "first_checked_at": "2026-12-01T22:47:56+00:00",
+    "last_checked_at": "2026-12-01T22:47:56+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Fast Autoregressive Video Diffusion and World Models with Temporal Cache Compression and Sparse Attention"
+  },
+  "processed_at": "2026-12-01T22:47:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1a92e2f1532d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-01T22:42:42+00:00",
-  "record_count": 20781,
+  "updated_at": "2026-12-01T22:47:58+00:00",
+  "record_count": 20796,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -298396,6 +298396,281 @@
         "w"
       ],
       "title": "RL Post-Training Diffusion Language Models Along Their Own Generation Paths"
+    },
+    "DOI:10.3389/fcomp.2025.1626899": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3389/fcomp.2025.1626899",
+      "identity_tokens": [
+        "DOI:10.3389/fcomp.2025.1626899"
+      ],
+      "reason": "固定theta値がRoPEへ与える影響を文字レベルGPTとTiny Shakespeare等のデータセットで系統評価した研究であり、新しい推論機構の提案はなく、推論速度が約半分になる等のハイパーパラメータ感度の観測が主内容で、LLM推論システムへの技術的貢献は確認できないため対象外とする。",
+      "first_checked_at": "2026-12-01T22:47:56+00:00",
+      "last_checked_at": "2026-12-01T22:47:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "title": "Exploring the impact of fixed theta values in RoPE on character-level language model performance and efficiency"
+    },
+    "arXiv:2602.07526": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.07526",
+      "identity_tokens": [
+        "arXiv:2602.07526"
+      ],
+      "reason": "MSNはDouyin検索ランキングへ導入された推薦モデル向けのメモリ型疎活性化スケーリングであり、Product-Key Memoryによる個人化表現の取得と推薦精度の向上が目的で、疎演算子の効率化も推薦モデルの学習・推論内部に閉じており、LLM推論システムへの適用は確認できないため対象外とする。",
+      "first_checked_at": "2026-12-01T22:47:56+00:00",
+      "last_checked_at": "2026-12-01T22:47:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "title": "MSN: A Memory-based Sparse Activation Scaling Framework for Large-scale Industrial Recommendation"
+    },
+    "arXiv:2106.14568": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2106.14568",
+      "identity_tokens": [
+        "arXiv:2106.14568"
+      ],
+      "reason": "FreeTicketsは動的疎学習で得た疎サブネットワークのアンサンブルにより学習・推論の効率と精度を両立させる手法だが、評価はResNet50とImageNetの画像分類であり、対象は一般的な深層アンサンブルの学習法であってLLM推論システムへの貢献は確認できないため対象外とする。",
+      "first_checked_at": "2026-12-01T22:47:56+00:00",
+      "last_checked_at": "2026-12-01T22:47:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "title": "Deep Ensembling with No Overhead for either Training or Testing: The All-Round Blessings of Dynamic Sparsity"
+    },
+    "DOI:10.1145/3575693.3575725": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3575693.3575725",
+      "identity_tokens": [
+        "DOI:10.1145/3575693.3575725"
+      ],
+      "reason": "Bettyは冗長性埋め込みグラフ分割とメモリ認識分割によりGNN学習のメモリボトルネックを解消し、大規模GNN学習を単一GPUでも可能にする学習専用システムであり、推論への具体的な適用は一次要旨に示されていない凍結範囲（学習単独の高速化）のため対象外とする。",
+      "first_checked_at": "2026-12-01T22:47:56+00:00",
+      "last_checked_at": "2026-12-01T22:47:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "title": "Betty: Enabling Large-Scale GNN Training with Batch-Level Graph Partitioning"
+    },
+    "arXiv:2011.12895": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2011.12895",
+      "identity_tokens": [
+        "arXiv:2011.12895"
+      ],
+      "reason": "TLeagueは競争的自己対戦型マルチエージェント強化学習の大規模学習をKubernetes上のハイブリッドクラスタで実行する学習フレームワークであり、StarCraft II等の学習スループットが対象で、LLM推論やモデルサービングへの貢献は一切確認できないため対象外とする。",
+      "first_checked_at": "2026-12-01T22:47:56+00:00",
+      "last_checked_at": "2026-12-01T22:47:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "title": "TLeague: A Framework for Competitive Self-Play based Distributed Multi-Agent Reinforcement Learning"
+    },
+    "DOI:10.1145/3725843.3756097": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3725843.3756097",
+      "identity_tokens": [
+        "DOI:10.1145/3725843.3756097"
+      ],
+      "reason": "GateBleedはIntel AMXのパワーゲーティングに起因するタイミングサイドチャネルを悪用し、メンバーシップ推論やMoEルーティング漏洩を行うハードウェア攻撃とその脅威モデルを明らかにするセキュリティ研究であり、推論を高速化・効率化する技術的貢献ではないため対象外とする。",
+      "first_checked_at": "2026-12-01T22:47:56+00:00",
+      "last_checked_at": "2026-12-01T22:47:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "title": "GateBleed: Exploiting On-Core Accelerator Power Gating for High Performance and Stealthy Attacks on AI"
+    },
+    "arXiv:2510.08152": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.08152",
+      "identity_tokens": [
+        "arXiv:2510.08152"
+      ],
+      "reason": "DACIP-RCはビジネス会話の読解課題生成による継続的な指示事前学習で小型LLMのドメイン適応とゼロショット汎化を改善する学習手法であり、対象は事前学習データの作り方であって、推論コスト削減や推論システムの機構への貢献は確認できないため対象外とする。",
+      "first_checked_at": "2026-12-01T22:47:56+00:00",
+      "last_checked_at": "2026-12-01T22:47:56+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "title": "DACIP-RC: Domain Adaptive Continual Instruction Pre-Training via Reading Comprehension on Business Conversations"
+    },
+    "DOI:10.1109/icip46576.2022.9898025": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/icip46576.2022.9898025",
+      "identity_tokens": [
+        "DOI:10.1109/icip46576.2022.9898025"
+      ],
+      "reason": "タイトル自体が動画品質評価（Video Quality Assessment）という映像応用タスクを主題として明示しており、局所共有注意のTransformerはその応用手法の位置づけであるため、LLM推論システムへの直接貢献ではない異分野応用としてタイトル走査で除外した。",
+      "first_checked_at": "2026-12-01T22:47:57+00:00",
+      "last_checked_at": "2026-12-01T22:47:57+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Efficient Transformer with Locally Shared Attention for Video Quality Assessment"
+    },
+    "arXiv:2508.03668": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2508.03668",
+      "identity_tokens": [
+        "arXiv:2508.03668"
+      ],
+      "reason": "タイトル自体がクリックスルー率予測（Click-Through Rate Prediction）という広告推薦応用を主題として明示しており、Attention Sinkの利用はその応用モデルの精度改善の位置づけであるため、LLM推論システムへの直接貢献ではない異分野応用としてタイトル走査で除外した。",
+      "first_checked_at": "2026-12-01T22:47:57+00:00",
+      "last_checked_at": "2026-12-01T22:47:57+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "CTR-Sink: Attention Sink for Language Models in Click-Through Rate Prediction"
+    },
+    "DOI:10.1109/iccc62609.2024.10942266": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/iccc62609.2024.10942266",
+      "identity_tokens": [
+        "DOI:10.1109/iccc62609.2024.10942266"
+      ],
+      "reason": "タイトル自体が長時間動画からのてんかん発作の自動検出（Seizure Detection）という医療・生体信号応用を主題として明示しており、時空間・注意機構はその検出手法の位置づけであるため、LLM推論システムへの直接貢献ではない異分野応用としてタイトル走査で除外した。",
+      "first_checked_at": "2026-12-01T22:47:57+00:00",
+      "last_checked_at": "2026-12-01T22:47:57+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "STSE-xLSTM: A Deep Learning Framework for Automated Seizure Detection in Long Video Sequences Using Spatio-Temporal and Attention Mechanisms"
+    },
+    "arXiv:2305.19982": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2305.19982",
+      "identity_tokens": [
+        "arXiv:2305.19982"
+      ],
+      "reason": "Adam Accumulationは勾配を最適化器状態へ直接統合してミクロバッチ間で蓄積することで、学習時の活性化メモリと勾配メモリの双方を最大23%削減する最適化器の工夫であり、対象は大規模DNN学習のメモリボトルネックのみで、推論への適用は示されていないため対象外とする。",
+      "first_checked_at": "2026-12-01T22:47:57+00:00",
+      "last_checked_at": "2026-12-01T22:47:57+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "title": "Adam Accumulation to Reduce Memory Footprints of both Activations and Gradients for Large-scale DNN Training"
+    },
+    "arXiv:2601.01500": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.01500",
+      "identity_tokens": [
+        "arXiv:2601.01500"
+      ],
+      "reason": "DiT-HCは通信なしテンソル並列や最適化GEMMカーネル、MPIバックエンドにより視覚生成モデルDiTの学習を次世代HPC CPUクラスタで大規模化する学習システムであり、対象は生成モデルの学習基盤であってLLM推論システムとは無関係のため対象外とする。",
+      "first_checked_at": "2026-12-01T22:47:57+00:00",
+      "last_checked_at": "2026-12-01T22:47:57+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "title": "DiT-HC: Enabling Efficient Training of Visual Generation Model DiT on HPC-oriented CPU Cluster"
+    },
+    "arXiv:2604.06956": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.06956",
+      "identity_tokens": [
+        "arXiv:2604.06956"
+      ],
+      "reason": "NestPipeは二重バッファと凍結ウィンドウの入れ子パイプラインで、1,500超のアクセラレータにおける推薦モデルの埋め込み学習のルックアップとAll2All通信のボトルネックを解消する大規模学習フレームワークであり、学習専用かつ推薦ドメインの最適化のため対象外とする。",
+      "first_checked_at": "2026-12-01T22:47:57+00:00",
+      "last_checked_at": "2026-12-01T22:47:57+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "title": "NestPipe: Large-Scale Recommendation Training on 1,500+ Accelerators via Nested Pipelining"
+    },
+    "DOI:10.3390/electronics15040759": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3390/electronics15040759",
+      "identity_tokens": [
+        "DOI:10.3390/electronics15040759"
+      ],
+      "reason": "タイトル自体が協調フィルタリング（推薦）への応用を主題として明示しており、Taylor線形注意はその応用手法の位置づけであるため、LLM推論システムへの直接貢献ではない異分野応用としてタイトル走査で除外した。",
+      "first_checked_at": "2026-12-01T22:47:57+00:00",
+      "last_checked_at": "2026-12-01T22:47:57+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "TLFormer: Scalable Taylor Linear Attention in Transformer for Collaborative Filtering"
+    },
+    "DOI:10.64898/2026.07.06.736700": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.64898/2026.07.06.736700",
+      "identity_tokens": [
+        "DOI:10.64898/2026.07.06.736700"
+      ],
+      "reason": "タイトル自体が生物学ドメインの基盤モデルへの継続事前学習を主題として明示しており、バイオ分野のモデル学習研究であってLLM推論システムへの直接貢献はないため、タイトル走査で除外した。",
+      "first_checked_at": "2026-12-01T22:47:57+00:00",
+      "last_checked_at": "2026-12-01T22:47:57+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Biological Continued Pretraining Reshapes the Capability Profile of a Foundation Model Without Catastrophic Forgetting"
     }
   }
 }

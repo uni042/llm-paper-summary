@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1a92e2f1532df2fa-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.16638",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.16638",
+    "identity_tokens": [
+      "arXiv:2605.16638"
+    ],
+    "reason": "TTE-Flashは明示的CoT生成を潜在thinkトークンへ置き換え、推論コストを定数に抑えながら推論配慮型のマルチモーダル埋め込みを生成する表現モデルであり、推論コスト削減の発想はあるものの主目的は埋め込み表現の品質向上で、LLMのデコードやサービング機構への貢献ではないため境界とする。",
+    "first_checked_at": "2026-12-01T22:47:56+00:00",
+    "last_checked_at": "2026-12-01T22:47:56+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "TTE-Flash: Accelerating Reasoning-based Multimodal Representations via Think-Then-Embed Tokens"
+  },
+  "processed_at": "2026-12-01T22:47:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1a92e2f1532d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

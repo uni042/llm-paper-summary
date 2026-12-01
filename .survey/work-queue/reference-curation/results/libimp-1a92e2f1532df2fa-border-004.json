@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1a92e2f1532df2fa-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2601.02868",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2601.02868",
+    "identity_tokens": [
+      "arXiv:2601.02868"
+    ],
+    "reason": "CodeMEMはAST誘導でリポジトリ文脈とセッション履歴をコード中心に保持・更新し、忘却検出で指示追従を改善するLLM支援コード生成のメモリ管理であり、トークン効率や推論レイテンシへの言及はあるものの、対象はアプリケーション層の文脈管理であって推論・サービング機構そのものではないため境界とする。",
+    "first_checked_at": "2026-12-01T22:47:56+00:00",
+    "last_checked_at": "2026-12-01T22:47:56+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "CodeMEM: AST-Guided Adaptive Memory for Repository-Level Iterative Code Generation"
+  },
+  "processed_at": "2026-12-01T22:47:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1a92e2f1532d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

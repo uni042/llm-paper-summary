@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1a92e2f1532df2fa-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2011.12895",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2011.12895",
+    "identity_tokens": [
+      "arXiv:2011.12895"
+    ],
+    "reason": "TLeagueは競争的自己対戦型マルチエージェント強化学習の大規模学習をKubernetes上のハイブリッドクラスタで実行する学習フレームワークであり、StarCraft II等の学習スループットが対象で、LLM推論やモデルサービングへの貢献は一切確認できないため対象外とする。",
+    "first_checked_at": "2026-12-01T22:47:56+00:00",
+    "last_checked_at": "2026-12-01T22:47:56+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "TLeague: A Framework for Competitive Self-Play based Distributed Multi-Agent Reinforcement Learning"
+  },
+  "processed_at": "2026-12-01T22:47:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1a92e2f1532d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

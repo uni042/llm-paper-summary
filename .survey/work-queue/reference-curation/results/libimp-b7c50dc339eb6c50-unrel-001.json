@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b7c50dc339eb6c50-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/icip46576.2022.9898025",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/icip46576.2022.9898025",
+    "identity_tokens": [
+      "DOI:10.1109/icip46576.2022.9898025"
+    ],
+    "reason": "タイトル自体が動画品質評価（Video Quality Assessment）という映像応用タスクを主題として明示しており、局所共有注意のTransformerはその応用手法の位置づけであるため、LLM推論システムへの直接貢献ではない異分野応用としてタイトル走査で除外した。",
+    "first_checked_at": "2026-12-01T22:47:57+00:00",
+    "last_checked_at": "2026-12-01T22:47:57+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Efficient Transformer with Locally Shared Attention for Video Quality Assessment"
+  },
+  "processed_at": "2026-12-01T22:47:57+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b7c50dc339eb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

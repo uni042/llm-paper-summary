@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b8cc770dab7cf2c4-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.06956",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.06956",
+    "identity_tokens": [
+      "arXiv:2604.06956"
+    ],
+    "reason": "NestPipeは二重バッファと凍結ウィンドウの入れ子パイプラインで、1,500超のアクセラレータにおける推薦モデルの埋め込み学習のルックアップとAll2All通信のボトルネックを解消する大規模学習フレームワークであり、学習専用かつ推薦ドメインの最適化のため対象外とする。",
+    "first_checked_at": "2026-12-01T22:47:57+00:00",
+    "last_checked_at": "2026-12-01T22:47:57+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "NestPipe: Large-Scale Recommendation Training on 1,500+ Accelerators via Nested Pipelining"
+  },
+  "processed_at": "2026-12-01T22:47:57+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b8cc770dab7c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
