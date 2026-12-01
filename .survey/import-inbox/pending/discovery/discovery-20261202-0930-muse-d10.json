@@ -1,0 +1,350 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "reference_main_sha": "3f9bb93bafcb09c5b80e829f30c90a8376d0213b",
+ "run_key": "muse-20261202-d10",
+ "record_count": 20,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:8268f2312602bccd0d8d91aa28737843e428c3f3",
+   "identity_tokens": [
+    "SemanticScholar:8268f2312602bccd0d8d91aa28737843e428c3f3",
+    "8268f2312602bccd0d8d91aa28737843e428c3f3"
+   ],
+   "title": "Fine-tuning giant neural networks on commodity hardware with automatic pipeline model parallelism",
+   "reason": "FTPipeは、単一のcommodity GPUに収まらない巨大モデルのファインチューニングを対象に、モデルを層単位でない任意の計算ブロックへ分割するMixed-pipeによる自動パイプライン並列化でBERT-340M・GPT2-1.5B・T5-3Bの学習を最大3倍高速化するシステムであり、対象は学習（ファインチューニング）の高速化のみで、推論実行への具体的適用は要旨に示されていないため対象外である。",
+   "source_url": "https://www.semanticscholar.org/paper/8268f2312602bccd0d8d91aa28737843e428c3f3",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T09:30:00+09:00",
+   "last_checked_at": "2026-12-02T09:30:00+09:00",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 272,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2311.09198",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2311.09198",
+    "10.48550/arXiv.2311.09198"
+   ],
+   "title": "Never Lost in the Middle: Improving Large Language Models via Attention Strengthening Question Answering",
+   "reason": "本論文は長文脈QAの「lost in the middle」問題に対し、Attention Strengthening Multi-doc QA（ASM QA）という専用タスクでモデルを学習させるposition-agnostic decompositional trainingを提案し、マルチドキュメントQAの精度を上げる研究であり、推論時の実行機構・注意計算・メモリへの変更はなく、学習による能力改善のみを扱うため対象外である。",
+   "source_url": "https://doi.org/10.48550/arXiv.2311.09198",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T09:30:00+09:00",
+   "last_checked_at": "2026-12-02T09:30:00+09:00",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 273,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1016/j.eswa.2025.127582",
+   "identity_tokens": [
+    "DOI:10.1016/j.eswa.2025.127582",
+    "10.1016/j.eswa.2025.127582"
+   ],
+   "title": "STAF-LLM: A scalable and task-adaptive fine-tuning framework for large language models in medical domain",
+   "reason": "STAF-LLMは医療ドメイン適応のための2段階ファインチューニング枠組みであり、12の医療タスクでAdaLoRAにより専門家モデルを学習し、タスク誘導ルータで専門知識を選択・融合してICDコーディング等の医療タスク精度を上げるもので、主目的は医療応用の学習であり推論システムへの技術的貢献はないため対象外である。",
+   "source_url": "https://doi.org/10.1016/j.eswa.2025.127582",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T09:30:00+09:00",
+   "last_checked_at": "2026-12-02T09:30:00+09:00",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 274,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1016/j.knosys.2021.108075",
+   "identity_tokens": [
+    "DOI:10.1016/j.knosys.2021.108075",
+    "10.1016/j.knosys.2021.108075"
+   ],
+   "title": "Mixhead: Breaking the low-rank bottleneck in multi-head attention language models",
+   "reason": "Mixheadはmulti-head attentionの低ランクボトルネックに対し、学習可能な混合重みで複数ヘッドを混合して注意重み行列のランクと表現力を高めるアーキテクチャ改良であり、評価も言語モデリング・機械翻訳・BERTファインチューニングの精度であり、推論の計算量・メモリ・レイテンシ削減の機構は提案されていないため対象外である。",
+   "source_url": "https://doi.org/10.1016/j.knosys.2021.108075",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T09:30:00+09:00",
+   "last_checked_at": "2026-12-02T09:30:00+09:00",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 275,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.26599/bdma.2024.9020068",
+   "identity_tokens": [
+    "DOI:10.26599/bdma.2024.9020068",
+    "10.26599/bdma.2024.9020068"
+   ],
+   "title": "Federated Transfer Learning for On-Device LLMs Efficient Fine Tuning Optimization",
+   "reason": "本論文はオンデバイスLLMの連合転移学習によるファインチューニング最適化であり、LoRA変種FoRAを全線形層へ適用し量子化を組み合わせて医療ドメインでプライバシーを保ちながら学習する手法で、対象は学習過程の最適化であり、推論時の実行効率化機構ではないため対象外である。",
+   "source_url": "https://doi.org/10.26599/bdma.2024.9020068",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T09:30:00+09:00",
+   "last_checked_at": "2026-12-02T09:30:00+09:00",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 276,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "SemanticScholar:c5f5bbaae382b8271b4923f9c98a8984dd674200",
+   "identity_tokens": [
+    "SemanticScholar:c5f5bbaae382b8271b4923f9c98a8984dd674200",
+    "c5f5bbaae382b8271b4923f9c98a8984dd674200"
+   ],
+   "title": "DS-LLM: Leveraging Dynamical Systems to Enhance Both Training and Inference of Large Language Models",
+   "reason": "DS-LLMはLLMの線形層や注意の重み付き和をHamiltonian構成の最適化問題へ写像し、アナログなdynamical systemマシン（DSマシン）のnatural annealingで推論を127倍高速化すると主張する枠組みで、推論高速化への直接の機構提案はあるものの、新興アナログハードウェア前提で評価は小規模モデルに限られ、実LLMサービングへの適用可能性が未検証なためborderlineとする。",
+   "source_url": "https://www.semanticscholar.org/paper/c5f5bbaae382b8271b4923f9c98a8984dd674200",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T09:30:00+09:00",
+   "last_checked_at": "2026-12-02T09:30:00+09:00",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 277,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1007/s11227-023-05183-6",
+   "identity_tokens": [
+    "DOI:10.1007/s11227-023-05183-6",
+    "10.1007/s11227-023-05183-6"
+   ],
+   "title": "CoFB: latency-constrained co-scheduling of flows and batches for deep learning inference service on the CPU–GPU system",
+   "reason": "CoFBは深層学習推論サービスを対象に、NICと協調する軽量フロー・スケジューリング、リクエスト並べ替えとバッチング、干渉を考慮した並行バッチ調整を組み合わせ、テールレイテンシ制約下でTriton比最大2.69倍の負荷を捌くサービングシステムであり、推論スケジューリングへの直接貢献はあるが、評価対象はLLMでない従来型DL推論サービスでありLLMサービングへの適用は示されていないためborderlineとする。",
+   "source_url": "https://doi.org/10.1007/s11227-023-05183-6",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T09:30:00+09:00",
+   "last_checked_at": "2026-12-02T09:30:00+09:00",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 278,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.52202/075280-2275",
+   "identity_tokens": [
+    "DOI:10.52202/075280-2275",
+    "10.52202/075280-2275"
+   ],
+   "title": "Accelerated On-Device Forward Neural Network Training with Module-Wise Descending Asynchronism",
+   "reason": "AsyncFGDはオンデバイス学習を対象に、forward gradient descentの層間依存（forward locking）をモジュール単位の古いパラメータで非同期化し並列計算とメモリ削減を図る学習フレームワークであり、評価もAGX Orin上の学習であり、推論実行の高速化を目的としていないため対象外である。",
+   "source_url": "https://doi.org/10.52202/075280-2275",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T09:30:00+09:00",
+   "last_checked_at": "2026-12-02T09:30:00+09:00",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 280,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/icassp55912.2026.11463308",
+   "identity_tokens": [
+    "DOI:10.1109/icassp55912.2026.11463308",
+    "10.1109/icassp55912.2026.11463308"
+   ],
+   "title": "Segmentwise Pruning in Audio-Language Models",
+   "reason": "本論文は音声言語モデル（Qwen2-Audio等）を対象に、音声エンコーダ出力への注意に基づき推論時に音声トークンを時間セグメント単位で枝刈りし、トークンを1/4に削減して計算量を下げる学習不要の手法を提案する。推論時トークン削減の機構自体は推論効率化に当たるが、対象は音声理解タスク専用で、LLMサービングやテキスト推論への適用は示されていないためborderlineとする。",
+   "source_url": "https://doi.org/10.1109/icassp55912.2026.11463308",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T09:30:00+09:00",
+   "last_checked_at": "2026-12-02T09:30:00+09:00",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 284,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2602.04717",
+   "identity_tokens": [
+    "arXiv:2602.04717",
+    "2602.04717"
+   ],
+   "title": "Evolutionary Mapping of Neural Networks to Spatial Accelerators",
+   "reason": "本論文は空間アクセラレータへのNNマッピングをブラックボックス最適化として定式化し、進化的・hardware-in-the-loopなマッピングでIntel Loihi 2上のスパースMLP推論のレイテンシを最大35%削減する枠組みであり、推論配置の自動化という観点は推論システムに関連するが、対象はニューロモルフィック素子上の小規模MLPでありLLM推論への適用は示されていないためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2602.04717",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T09:30:00+09:00",
+   "last_checked_at": "2026-12-02T09:30:00+09:00",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 286,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2611.05636",
+   "identity_tokens": [
+    "arXiv:2611.05636",
+    "2611.05636"
+   ],
+   "title": "Route to Remember: Adaptive Memory Selection for LLM Agents",
+   "reason": "Route to RememberはLLMエージェントの長期メモリを対象に、文脈として保持するテキストメモリと、on-policy self-distillationで知識をパラメータへ内在化するweight memoryとをverify-then-regenerateルータで振り分け、クエリあたりの読込トークンを削減する研究であり、推論コスト削減への言及はあるが主眼はエージェントメモリの想起性能と学習レシピであり、推論システム機構としての貢献は薄いためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2611.05636",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T09:30:00+09:00",
+   "last_checked_at": "2026-12-02T09:30:00+09:00",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 287,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1016/j.eswa.2024.125841",
+   "identity_tokens": [
+    "DOI:10.1016/j.eswa.2024.125841",
+    "10.1016/j.eswa.2024.125841"
+   ],
+   "title": "An analysis on language transfer of pre-trained language model with cross-lingual post-training",
+   "reason": "本論文（Language Chameleonの雑誌版）は事前学習済み言語モデルの言語転移をcross-lingual post-training（XPT）で分析し、韓国語という低リソース言語への転移効率を評価・プロービング実験で示す研究であり、扱うのは学習による言語能力の転移分析のみで、推論システムへの貢献はないため対象外である。",
+   "source_url": "https://doi.org/10.1016/j.eswa.2024.125841",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T09:30:00+09:00",
+   "last_checked_at": "2026-12-02T09:30:00+09:00",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 288,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:445c97a448436ba435017808657ed85e704e31eb",
+   "identity_tokens": [
+    "SemanticScholar:445c97a448436ba435017808657ed85e704e31eb",
+    "445c97a448436ba435017808657ed85e704e31eb"
+   ],
+   "title": "A Framework for Training Large Language Models for Code Generation via Proximal Policy Optimization",
+   "reason": "本論文はコード生成LLMのPPO強化学習のための学習フレームワークであり、Rayによるactor/critic/reference/rewardの4モデルのGPU配置抽象化と、生成コードを実行するFaaSサンドボックスでStarCoder2-3Bを学習する基盤を提案するもので、vLLMをrolloutに利用するものの目的はRL学習基盤であり推論サービングの高速化ではないため対象外である。",
+   "source_url": "https://www.semanticscholar.org/paper/445c97a448436ba435017808657ed85e704e31eb",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T09:30:00+09:00",
+   "last_checked_at": "2026-12-02T09:30:00+09:00",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 290,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.24012",
+   "identity_tokens": [
+    "arXiv:2509.24012",
+    "2509.24012"
+   ],
+   "title": "Pretraining Scaling Laws for Generative Evaluations of Language Models",
+   "reason": "本論文は生成評価（数学・ソフトウェア工学タスクのpass@k）に対する事前学習スケーリング則を、計算量・パラメータ数とトークン数・正解尤度の3種の共変量で定式化し予測可能性を分析する研究であり、学習規模と能力の関係の分析のみで推論実行機構への貢献はないため対象外である。",
+   "source_url": "https://arxiv.org/abs/2509.24012",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T09:30:00+09:00",
+   "last_checked_at": "2026-12-02T09:30:00+09:00",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 291,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2409.00997",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2409.00997",
+    "10.48550/arXiv.2409.00997"
+   ],
+   "title": "DataSculpt: Crafting Data Landscapes for LLM Post-Training through Multi-objective Partitioning",
+   "reason": "DataSculptは長文脈学習のための学習データ編成フレームワークであり、関連性・均質性等の多目的組合せ最適化として訓練データをクラスタリングと貪欲探索で文脈窓へ連結し、長文脈学習の性能を上げる研究で、対象は学習データ管理のみであり推論時の文脈処理機構ではないため対象外である。",
+   "source_url": "https://doi.org/10.48550/arXiv.2409.00997",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T09:30:00+09:00",
+   "last_checked_at": "2026-12-02T09:30:00+09:00",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 292,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:7fb19d851b8e6259b38c2322ad521c758754a5c4",
+   "identity_tokens": [
+    "SemanticScholar:7fb19d851b8e6259b38c2322ad521c758754a5c4",
+    "7fb19d851b8e6259b38c2322ad521c758754a5c4"
+   ],
+   "title": "Optimizing Fine-Tuning Efficiency: Gradient Subspace Tracking on Grassmann Manifolds for Large Language Models",
+   "reason": "SubTrackは全パラメータファインチューニングを対象に、勾配行列の低ランク部分空間をGrassmann多様体上でrank-1更新により追跡し、GaLore比で学習時間を削減するメモリ効率的な最適化手法であり、扱うのは学習時のオプティマイザ状態と勾配の圧縮のみで推論への適用はないため対象外である。",
+   "source_url": "https://www.semanticscholar.org/paper/7fb19d851b8e6259b38c2322ad521c758754a5c4",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T09:30:00+09:00",
+   "last_checked_at": "2026-12-02T09:30:00+09:00",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 293,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ICCD65941.2025.00062",
+   "identity_tokens": [
+    "DOI:10.1109/ICCD65941.2025.00062",
+    "10.1109/ICCD65941.2025.00062"
+   ],
+   "title": "A Dynamic Virtual Memory Management System for LLMs on AI Chips",
+   "reason": "本論文はAscend NPUの仮想メモリ管理APIを用い、PyTorch拡張のcaching allocator内にGC・割当・分割・再割当・小ブロック融合を実装してメモリ断片化率を平均10%から6%へ下げる実行時メモリ管理を提案する。LLMの学習・推論実行のメモリ管理への直接の機構ではあるが、4ページの短報で指標は断片化率のみ、推論固有の効果（KVキャッシュ等）が分離して示されていないためborderlineとする。",
+   "source_url": "https://doi.org/10.1109/ICCD65941.2025.00062",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T09:30:00+09:00",
+   "last_checked_at": "2026-12-02T09:30:00+09:00",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 296,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.48550/arXiv.2407.21670",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2407.21670",
+    "10.48550/arXiv.2407.21670"
+   ],
+   "title": "Universal Approximation Theory: Foundations for Parallelism in Neural Networks",
+   "reason": "本論文は普遍近似定理に基づく並列化戦略と、層数を増やしても推論時間が増えないと主張する並列ネットワークPara-Formerを提案する理論研究であり、推論時間への言及はあるが対象は一般のニューラルネットワークの表現理論であり、LLM推論システムとしての実装・評価は示されていないためborderlineとする。",
+   "source_url": "https://doi.org/10.48550/arXiv.2407.21670",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T09:30:00+09:00",
+   "last_checked_at": "2026-12-02T09:30:00+09:00",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 297,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "SemanticScholar:dcac89dbdf383f9dc7f40e041f1c1be014f592a8",
+   "identity_tokens": [
+    "SemanticScholar:dcac89dbdf383f9dc7f40e041f1c1be014f592a8",
+    "dcac89dbdf383f9dc7f40e041f1c1be014f592a8"
+   ],
+   "title": "Behind the Prompt: The Environmental Impact of LLM Inference",
+   "reason": "Behind the Prompt（How Hungry is AI?）は商用データセンターに配備された30モデルのLLM推論について、公開API性能データと地域別環境係数からプロンプト単位のエネルギー・水・炭素フットプリントを推計するベンチマーク枠組みを提案する計測研究であり、推論基盤の計測には当たるが、推論効率を改善する機構の提案はなく環境会計が主目的のためborderlineとする。",
+   "source_url": "https://www.semanticscholar.org/paper/dcac89dbdf383f9dc7f40e041f1c1be014f592a8",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T09:30:00+09:00",
+   "last_checked_at": "2026-12-02T09:30:00+09:00",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 298,
+   "origin": "discovery_worklist"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1007/s10994-025-06885-z",
+   "identity_tokens": [
+    "DOI:10.1007/s10994-025-06885-z",
+    "10.1007/s10994-025-06885-z"
+   ],
+   "title": "Addressing task conflicts in LLMs multi-task fine-tuning with task-specific subnetwork refinement",
+   "reason": "TSSRはマルチタスクinstruction tuningにおけるタスク競合に対し、activation patchingでタスク固有の注意ヘッド・サブネットワークを特定し、その部分だけへ勾配を適用する学習フレームワークであり、計算削減も学習時の勾配更新に対するもので、推論実行への機構提案ではないため対象外である。",
+   "source_url": "https://doi.org/10.1007/s10994-025-06885-z",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T09:30:00+09:00",
+   "last_checked_at": "2026-12-02T09:30:00+09:00",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 299,
+   "origin": "discovery_worklist"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261202-d07-title",
+ "reference_main_sha": "3f9bb93bafcb09c5b80e829f30c90a8376d0213b",
+ "record_count": 2,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.3390/electronics15040759",
+   "identity_tokens": [
+    "DOI:10.3390/electronics15040759",
+    "10.3390/electronics15040759"
+   ],
+   "title": "TLFormer: Scalable Taylor Linear Attention in Transformer for Collaborative Filtering",
+   "reason": "タイトル自体が協調フィルタリング（推薦）への応用を主題として明示しており、Taylor線形注意はその応用手法の位置づけであるため、LLM推論システムへの直接貢献ではない異分野応用としてタイトル走査で除外した。",
+   "source_url": "https://doi.org/10.3390/electronics15040759",
+   "body_check": "title_screen_only; abstract_not_read; body_not_read",
+   "first_checked_at": "2026-12-02T09:30:00+09:00",
+   "last_checked_at": "2026-12-02T09:30:00+09:00",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 187,
+   "origin": "discovery_worklist_title_sweep"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.64898/2026.07.06.736700",
+   "identity_tokens": [
+    "DOI:10.64898/2026.07.06.736700",
+    "10.64898/2026.07.06.736700"
+   ],
+   "title": "Biological Continued Pretraining Reshapes the Capability Profile of a Foundation Model Without Catastrophic Forgetting",
+   "reason": "タイトル自体が生物学ドメインの基盤モデルへの継続事前学習を主題として明示しており、バイオ分野のモデル学習研究であってLLM推論システムへの直接貢献はないため、タイトル走査で除外した。",
+   "source_url": "https://doi.org/10.64898/2026.07.06.736700",
+   "body_check": "title_screen_only; abstract_not_read; body_not_read",
+   "first_checked_at": "2026-12-02T09:30:00+09:00",
+   "last_checked_at": "2026-12-02T09:30:00+09:00",
+   "linked_from": "worker-worklist-00.json",
+   "worklist_rank": 188,
+   "origin": "discovery_worklist_title_sweep"
+  }
+ ]
+}
