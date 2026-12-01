@@ -1,0 +1,238 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-2e64e79b9ad7c8cc-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-2e64e79b9ad7",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/ieeedata.2025.3552083",
+    "arXiv:2509.14199"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 2,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "599f27f34a16cc63cb42de1854f4f3c192276261",
+  "raw_search_result_count": 2,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 2,
+  "provider_progress": {
+    "requested_count": 2,
+    "status_counts": {
+      "allowed": 2,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-01T06:48:36.499849+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/ieeedata.2025.3552083",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2509.14199",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Dense Video Understanding with Gated Residual Tokenization",
+      "source_url": "https://arxiv.org/abs/2509.14199",
+      "year": 2025,
+      "published": "2025-09-17",
+      "venue": "arXiv.org",
+      "citation_count": 9,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "High temporal resolution is essential for capturing fine-grained details in video understanding. However, current video large language models (VLLMs) and benchmarks mostly rely on low-frame-rate sampling, such as uniform sampling or keyframe selection, discarding dense temporal information. This compromise avoids the high cost of tokenizing every frame, which otherwise leads to redundant computation and linear token growth as video length increases. While this trade-off works for slowly changing content, it fails for tasks like lecture comprehension, where information appears in nearly every frame and requires precise temporal alignment. To address this gap, we introduce Dense Video Understanding (DVU), which enables high-FPS video comprehension by reducing both tokenization time and token overhead. Existing benchmarks are also limited, as their QA pairs focus on coarse content changes. We therefore propose DIVE (Dense Information Video Evaluation), the first benchmark designed for dense temporal reasoning. To make DVU practical, we present Gated Residual Tokenization (GRT), a two-stage framework: (1) Motion-Compensated Inter-Gated Tokenization uses pixel-level motion estimation to skip static regions during tokenization, achieving sub-linear growth in token count and compute. (2) Semantic-Scene Intra-Tokenization Merging fuses tokens across static regions within a scene, further reducing redundancy while preserving dynamic semantics. Experiments on DIVE show that GRT outperforms larger VLLM baselines and scales positively with FPS. These results highlight the importance of dense temporal information and demonstrate that GRT enables efficient, scalable high-FPS video understanding.",
+      "identifiers": [
+        "SemanticScholar:a21c1be1dc9324f158e96da133f73d4c11c7569a"
+      ],
+      "semantic_scholar_id": "a21c1be1dc9324f158e96da133f73d4c11c7569a",
+      "canonical_id": "arXiv:2509.14199",
+      "arxiv_id": "2509.14199",
+      "doi": "10.48550/arXiv.2509.14199",
+      "authors": [
+        "Haichao Zhang",
+        "Wen-Hao Chai",
+        "Shwai He",
+        "Ang Li",
+        "Yun Fu"
+      ],
+      "priority": 9,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 9,
+        "citation_count": 9,
+        "total": 9,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 440,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Descriptor: Benchmark Dataset for Generative AI on Edge Devices (BeDGED)",
+      "source_url": "https://doi.org/10.1109/IEEEDATA.2025.3552083",
+      "year": 2025,
+      "published": null,
+      "venue": "IEEE Data Descriptions",
+      "citation_count": 8,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The rise of large language models (LLMs) has transformed natural language processing (NLP) and generative artificial intelligence (AI) applications. However, deploying these transformer-based models in resource-constrained environments poses a significant challenge due to their high computational and memory demands. To address this, we introduce in this article generative AI (GenAI) on the Edge, a comprehensive benchmarking dataset designed to evaluate the performance of LLMs deployed on edge devices. Leveraging a distributed testbed of Raspberry Pi 5 devices orchestrated with lightweight Kubernetes (K3s), the dataset captures a broad range of performance metrics essential for assessing the feasibility of local inference in constrained environments. These metrics include detailed measurements of throughput, inference latency, memory utilization, and computational efficiency, along with granular timing data for key stages of the inference pipeline—sample, prefill, and decode phases. We systematically evaluate LLMs of varying sizes under real-world deployment scenarios, with a particular emphasis on CPU-based edge platforms. By conducting multiple runs of conversation-based evaluations, GenAI on the Edge provides actionable insights into the tradeoffs between performance and resource efficiency, enabling better decision-making for LLM deployment in edge environments. IEEE SOCIETY/COUNCIL Communications Society (ComSoc) DATA TYPE/LOCATION Structured Text Data (CSV); Leeds, U.K. DATA DOI/PID 10.21227/7d08-8655",
+      "identifiers": [
+        "SemanticScholar:bc8fcd76dff245d08f7e7cf5c319025bb94c08cc"
+      ],
+      "semantic_scholar_id": "bc8fcd76dff245d08f7e7cf5c319025bb94c08cc",
+      "doi": "10.1109/IEEEDATA.2025.3552083",
+      "canonical_id": "DOI:10.1109/IEEEDATA.2025.3552083",
+      "authors": [
+        "Zeinab Nezami",
+        "Maryam Hafeez",
+        "K. Djemame",
+        "S. A. R. Zaidi",
+        "Jie Xu"
+      ],
+      "priority": 8,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 8,
+        "citation_count": 8,
+        "total": 8,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 518,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2509.14199",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2509.14199",
+        "id:SemanticScholar:a21c1be1dc9324f158e96da133f73d4c11c7569a",
+        "id:arXiv:2509.14199",
+        "title:dense video understanding with gated residual tokenization",
+        "url:https://arxiv.org/abs/2509.14199"
+      ],
+      "record": {
+        "title": "Dense Video Understanding with Gated Residual Tokenization",
+        "source_url": "https://arxiv.org/abs/2509.14199",
+        "year": 2025,
+        "published": "2025-09-17",
+        "venue": "arXiv.org",
+        "citation_count": 9,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "High temporal resolution is essential for capturing fine-grained details in video understanding. However, current video large language models (VLLMs) and benchmarks mostly rely on low-frame-rate sampling, such as uniform sampling or keyframe selection, discarding dense temporal information. This compromise avoids the high cost of tokenizing every frame, which otherwise leads to redundant computation and linear token growth as video length increases. While this trade-off works for slowly changing content, it fails for tasks like lecture comprehension, where information appears in nearly every frame and requires precise temporal alignment. To address this gap, we introduce Dense Video Understanding (DVU), which enables high-FPS video comprehension by reducing both tokenization time and token overhead. Existing benchmarks are also limited, as their QA pairs focus on coarse content changes. We therefore propose DIVE (Dense Information Video Evaluation), the first benchmark designed for dense temporal reasoning. To make DVU practical, we present Gated Residual Tokenization (GRT), a two-stage framework: (1) Motion-Compensated Inter-Gated Tokenization uses pixel-level motion estimation to skip static regions during tokenization, achieving sub-linear growth in token count and compute. (2) Semantic-Scene Intra-Tokenization Merging fuses tokens across static regions within a scene, further reducing redundancy while preserving dynamic semantics. Experiments on DIVE show that GRT outperforms larger VLLM baselines and scales positively with FPS. These results highlight the importance of dense temporal information and demonstrate that GRT enables efficient, scalable high-FPS video understanding.",
+        "identifiers": [
+          "SemanticScholar:a21c1be1dc9324f158e96da133f73d4c11c7569a"
+        ],
+        "semantic_scholar_id": "a21c1be1dc9324f158e96da133f73d4c11c7569a",
+        "canonical_id": "arXiv:2509.14199",
+        "arxiv_id": "2509.14199",
+        "doi": "10.48550/arXiv.2509.14199",
+        "authors": [
+          "Haichao Zhang",
+          "Wen-Hao Chai",
+          "Shwai He",
+          "Ang Li",
+          "Yun Fu"
+        ],
+        "priority": 9,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 9,
+          "citation_count": 9,
+          "total": 9,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 440,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/ieeedata.2025.3552083",
+      "identity_tokens": [
+        "id:DOI:10.1109/ieeedata.2025.3552083",
+        "id:SemanticScholar:bc8fcd76dff245d08f7e7cf5c319025bb94c08cc",
+        "title:descriptor benchmark dataset for generative ai on edge devices bedged",
+        "url:https://doi.org/10.1109/IEEEDATA.2025.3552083"
+      ],
+      "record": {
+        "title": "Descriptor: Benchmark Dataset for Generative AI on Edge Devices (BeDGED)",
+        "source_url": "https://doi.org/10.1109/IEEEDATA.2025.3552083",
+        "year": 2025,
+        "published": null,
+        "venue": "IEEE Data Descriptions",
+        "citation_count": 8,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "The rise of large language models (LLMs) has transformed natural language processing (NLP) and generative artificial intelligence (AI) applications. However, deploying these transformer-based models in resource-constrained environments poses a significant challenge due to their high computational and memory demands. To address this, we introduce in this article generative AI (GenAI) on the Edge, a comprehensive benchmarking dataset designed to evaluate the performance of LLMs deployed on edge devices. Leveraging a distributed testbed of Raspberry Pi 5 devices orchestrated with lightweight Kubernetes (K3s), the dataset captures a broad range of performance metrics essential for assessing the feasibility of local inference in constrained environments. These metrics include detailed measurements of throughput, inference latency, memory utilization, and computational efficiency, along with granular timing data for key stages of the inference pipeline—sample, prefill, and decode phases. We systematically evaluate LLMs of varying sizes under real-world deployment scenarios, with a particular emphasis on CPU-based edge platforms. By conducting multiple runs of conversation-based evaluations, GenAI on the Edge provides actionable insights into the tradeoffs between performance and resource efficiency, enabling better decision-making for LLM deployment in edge environments. IEEE SOCIETY/COUNCIL Communications Society (ComSoc) DATA TYPE/LOCATION Structured Text Data (CSV); Leeds, U.K. DATA DOI/PID 10.21227/7d08-8655",
+        "identifiers": [
+          "SemanticScholar:bc8fcd76dff245d08f7e7cf5c319025bb94c08cc"
+        ],
+        "semantic_scholar_id": "bc8fcd76dff245d08f7e7cf5c319025bb94c08cc",
+        "doi": "10.1109/IEEEDATA.2025.3552083",
+        "canonical_id": "DOI:10.1109/IEEEDATA.2025.3552083",
+        "authors": [
+          "Zeinab Nezami",
+          "Maryam Hafeez",
+          "K. Djemame",
+          "S. A. R. Zaidi",
+          "Jie Xu"
+        ],
+        "priority": 8,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 8,
+          "citation_count": 8,
+          "total": 8,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 518,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:0e900602d5729f7d18dede482731aa6e81d28c3175610cf93496989216aca073",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

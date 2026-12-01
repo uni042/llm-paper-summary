@@ -1,0 +1,1135 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-2de15d35b143a0c3-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-2de15d35b143",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2606.29424",
+    "arXiv:2607.04951",
+    "arXiv:2608.04618",
+    "arXiv:2608.07424",
+    "arXiv:2608.15693",
+    "arXiv:2609.03675",
+    "arXiv:2609.11446",
+    "arXiv:2609.18663",
+    "arXiv:2609.33166",
+    "arXiv:2609.37012",
+    "arXiv:2609.37743",
+    "arXiv:2609.37772"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 12,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "599f27f34a16cc63cb42de1854f4f3c192276261",
+  "raw_search_result_count": 12,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 12,
+  "provider_progress": {
+    "requested_count": 12,
+    "status_counts": {
+      "allowed": 12,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-01T06:48:34.596013+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2606.29424",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2607.04951",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2608.04618",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2608.07424",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2608.15693",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2609.03675",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2609.11446",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2609.18663",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2609.33166",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2609.37012",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2609.37743",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2609.37772",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "CoFiE: Coarse-to-Fine Evidence Selection for Efficient Streaming Video Understanding",
+      "source_url": "https://arxiv.org/abs/2609.03675",
+      "year": 2026,
+      "published": "2026-09-03",
+      "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Streaming video understanding requires Vision Language Models (VLLMs) to process growing video streams and answer user questions under tight latency constraints. Existing methods improve efficiency through token pruning and memory-bank schemes, but mainly reduce visual tokens after visual encoding. Consequently, downstream token pruning alone cannot substantially reduce end-to-end latency because the expensive frame encoding cost has already been incurred. We propose CoFiE, a Coarse-to-Fine Evidence Selection framework that decouples evidence selection into a coarse, query-agnostic filtering stage before the vision encoder and a fine, query-specific refinement stage during LLM prefill. CoFiE introduces Novelty-Guided Frame Filtering to retain visually distinctive candidate frames and Query-Specific Evidence Refinement to select the frames most relevant to the user query. This design removes substantial redundancy before frame encoding while preserving query-specific refinement once semantic information becomes available. Experiments show that CoFiE establishes a new state-of-the-art accuracy-efficiency trade-off across multiple video understanding benchmarks, reaching 78.86% accuracy on StreamingBench and 68.72% on OvO-Bench, with improvements of up to 3.15% over prior methods. Even with up to 80% evidence-frame filtering, CoFiE outperforms strong open-source multimodal models while improving end-to-end inference latency by up to 2.54 times.",
+      "identifiers": [
+        "SemanticScholar:d40fa3e2a1b33fc5bdea9788b5fd999e7bd9bfc7"
+      ],
+      "semantic_scholar_id": "d40fa3e2a1b33fc5bdea9788b5fd999e7bd9bfc7",
+      "canonical_id": "arXiv:2609.03675",
+      "arxiv_id": "2609.03675",
+      "doi": "10.18653/2026.emnlp-main.518",
+      "authors": [
+        "Jing-Chi Jiang",
+        "Yi-Ran Ling",
+        "Ruo-Nan Li",
+        "Dimitrios Stamoulis",
+        "Jie Liu"
+      ],
+      "priority": 111,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 10,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 111,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 89,
+        "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+      }
+    },
+    {
+      "title": "Large Models for Small Devices: Recent Advances and Empirical Analysis of Edge AI Deployment",
+      "source_url": "https://arxiv.org/abs/2608.15693",
+      "year": 2026,
+      "published": "2026-08-16",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Running large AI models on resource-constrained edge devices requires model compression to reduce model size and computation. What compresses well, however, need not deploy well. We survey dozens of recent works that report compression results on real hardware and extract practical deployment guidelines from them. Following these guidelines, we deploy compact language and image models on GPU, CPU, and Raspberry Pi platforms across question answering and image segmentation. No single technique wins across tasks. For question answering, Qwen3.5 0.8B reaches 93.85 SQuAD F1 and 92 EM under Q5_K_M GGUF quantization, while structured pruning at the same precision costs 16 F1 at a 1% ratio. For segmentation, the ranking reverses: default quantization leaves parameters and MACs unchanged, whereas pruning cuts model size by nearly 80% at near-constant mIoU. Pruning can even inflate the deployed artifact by 21-49% by breaking k-quant super-block alignment; combined with longer, less format-compliant outputs, this raises Raspberry Pi latency up to 3.4x. Compression can also manufacture the appearance of competence rather than destroy it visibly: one LoRA-recovered variant stays fully parseable and holds 71% strict BoolQ accuracy while sending 97 of 100 predictions to a single class, at 52.6% balanced accuracy. We explain these effects through neural-flow graph analysis and prefill-decode-level latency decomposition, and condense them into task-specific deployment research directions. The right technique depends on the task, the model, and the hardware. Our experiment code and artifacts are open-sourced at https://github.com/Arnavvvkumar/deployment",
+      "identifiers": [
+        "SemanticScholar:0bd73fdfd2f6a5862a9da5133a37dc3f0fb52f40"
+      ],
+      "semantic_scholar_id": "0bd73fdfd2f6a5862a9da5133a37dc3f0fb52f40",
+      "canonical_id": "arXiv:2608.15693",
+      "arxiv_id": "2608.15693",
+      "doi": "10.48550/arXiv.2608.15693",
+      "authors": [
+        "Subhransu Das",
+        "Jia-Ming Cheng",
+        "Arnav Kumar",
+        "Sadia Afrose",
+        "Ming-Zhe Han",
+        "Michael Silagy",
+        "Shreya Palande",
+        "Brijesh Soni",
+        "Rajiv Ramnath"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 107,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Calibration-Aware Uncertainty Cascades for Efficient Heterogeneous Model Collaboration",
+      "source_url": "https://arxiv.org/abs/2609.11446",
+      "year": 2026,
+      "published": "2026-09-10",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Heterogeneous model collaboration seeks to exploit the complementary strengths of different models to balance predictive performance and inference cost. Existing approaches typically rely either on trained routers, which tie routing decisions to a fixed task and model pool, or on raw-confidence cascades, whose thresholds lack consistent reliability semantics across heterogeneous models. Consequently, these approaches adapt poorly to changing model pools and deployment budgets. We propose Calibration-Aware Uncertainty Cascades (CAUC), a simple post-hoc framework that independently calibrates each model's confidence and selects deployment policies using validation data. The resulting calibrated confidence scores establish a common reliability scale for accepting an early prediction, invoking a stronger model, or selectively combining model outputs. This unified decision criterion decouples deployment policies from any particular model pool or operating budget. We further show theoretically that calibration gives confidence thresholds an explicit selective-risk interpretation, whereas uncalibrated scores offer no comparable reliability guarantee. Extensive experiments demonstrate that, across six language benchmarks, CAUC achieves an average relative accuracy improvement of 1.9% over strong-model-only inference while avoiding approximately 47% of strong-model calls. On image classification benchmarks, it maintains or improves predictive performance while reducing measured GFLOPs by up to 57%.",
+      "identifiers": [
+        "SemanticScholar:924f0103b268fd417eb56af3fcf9560fca9a361f"
+      ],
+      "semantic_scholar_id": "924f0103b268fd417eb56af3fcf9560fca9a361f",
+      "canonical_id": "arXiv:2609.11446",
+      "arxiv_id": "2609.11446",
+      "doi": "10.48550/arXiv.2609.11446",
+      "authors": [
+        "Yi-Lin Zhang",
+        "Han Jiang",
+        "Cai Xu",
+        "Ying Liu",
+        "Wei Zhao"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 82,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "ContextRender: From Execution Dependencies to Agent Context",
+      "source_url": "https://arxiv.org/abs/2609.37743",
+      "year": 2026,
+      "published": "2026-09-29",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "LLM agents performing long-horizon tasks accumulate tool results that later steps may need. Passing the full history to every invocation is costly even when it fits within the context window, while reducing it risks omitting needed information. Existing context management methods can overlook how earlier tool results are used in subsequent execution, leaving needed information out of context. We introduce ContextRender, which manages context through a persistent graph of execution dependencies. We develop Tool-Flow Analysis to track how later operations reuse information from earlier tool results, providing a signal called observed reuse. A renderer combines this signal with recency and semantic relevance to select results within a fixed history budget, retaining omitted results for later use. Across AppWorld and 8-objective QA with three execution models, ContextRender outperforms the evaluated context management baselines using a 6K history budget, well below the models'maximum context windows. Within this budget, it achieves task performance close to or above that of passing the full history while reducing mean inference cost by 10.2%-32.2% relative to Full history. Ablations show that observed reuse improves task performance and retention of results reused later.",
+      "identifiers": [
+        "SemanticScholar:6fec821ef55db09223f6e2a699a50af0fdbf0ca8"
+      ],
+      "semantic_scholar_id": "6fec821ef55db09223f6e2a699a50af0fdbf0ca8",
+      "canonical_id": "arXiv:2609.37743",
+      "arxiv_id": "2609.37743",
+      "doi": "10.48550/arXiv.2609.37743",
+      "authors": [
+        "Kashmira Savini",
+        "Jayanaka L. Dantanarayana",
+        "Ling-Jia Tang",
+        "Jason Mars"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 63,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "EntroRouter: Learning Efficient Model Routing via Entropy Regulation",
+      "source_url": "https://arxiv.org/abs/2606.29424",
+      "year": 2026,
+      "published": "2026-06-28",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Model routing balances solution accuracy and computational cost by selecting among models of varying capabilities. While recent multi-round frameworks interleave reasoning and planning, we identify a structural failure mode termed Trust Region Collapse. We demonstrate that the deep coupling of reasoning and routing, exacerbated by the dominance of strong pre-training priors under sparse supervision, leads to degenerate local optima where capable experts are systematically suppressed. To decouple these processes, we propose $\\textbf{EntroRouter}$, a single-round routing framework that treats entropy regulation as a core objective. We first initialize the policy via Soft Supervision, fitting a distribution of suitable models to establish a high-entropy prior for exploration. Subsequently, we stabilize Reinforcement Learning using a Soft Anchor, which utilizes offline capability estimates to orchestrate controlled entropy contraction within a safe trust region. Extensive experiments demonstrate that EntroRouter retains 98.3% of the strongest expert's accuracy while reducing computational costs by 48.25%.",
+      "identifiers": [
+        "SemanticScholar:9ea5030b0196e1eaacb5d9285ea4dfc6792cf81e"
+      ],
+      "semantic_scholar_id": "9ea5030b0196e1eaacb5d9285ea4dfc6792cf81e",
+      "canonical_id": "arXiv:2606.29424",
+      "arxiv_id": "2606.29424",
+      "doi": "10.48550/arXiv.2606.29424",
+      "authors": [
+        "Kai-Yi Zhang",
+        "Xue-Liang Zhao",
+        "Zhuo-Cheng Gong",
+        "Wei Wu",
+        "Yankai Lin"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 156,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "When Words Predict Workload",
+      "source_url": "https://arxiv.org/abs/2607.04951",
+      "year": 2026,
+      "published": "2026-07-06",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Standard distributed \\ac{llm} schedulers rely on static token counts or rolling latency averages, making them susceptible to failures on statutorily constrained text. On \\ac{epo} claims governed by Article 84 \\ac{epc}, linguistic rigidity makes human and machine authorship statistically indistinguishable. Resolving this ambiguity mid-flight forces dynamic multi-model ensemble expansion, triggering unpredictable KV-cache and weight-allocation spikes that saturate consumer-grade edge GPU VRAM and cause severe \\ac{oom} crashes. To prevent hardware collapse, we propose a CPU-side Linguistic Resource Forecasting (LRF) gateway. The gateway extracts a 16-dimensional text-structure vector and applies an XGBoost predictor to forecast trap-band membership. The resulting escalation probability ($\\Pesc$) is evaluated against a dynamic, closed-form routing threshold ($\\Tauroute(t)$) computed via real-time latency telemetry. Requests are safely routed to either a local Qwen2.5-7B edge worker or a remote contrastive ensemble (Qwen2.5 7B + 32B) on an NVIDIA H100 \\emph{before} any edge GPU memory is allocated. In a 6,000-request live trial, the LRF gateway reduced the operational misroute fraction ($R_{\\mathrm{mis}}$) to $0.087$--$0.095$, an order of magnitude below the token-count baseline ($0.849$). Peak edge VRAM remained safely bounded at $\\SI{4.82}{\\gibi\\byte}$ (under the $\\SI{8}{\\gibi\\byte}$ ceiling) across a $27\\times$ variation in \\ac{wan} delay. The predictor achieved a live-trial AUROC of $0.84$, and the dynamic $\\Tauroute(t)$ controller yielded an $8.2\\%$ relative reduction in misroutes compared to an equivalent static threshold.",
+      "identifiers": [
+        "SemanticScholar:2f142681029b87f8448e9cf515cf290b122e84b3"
+      ],
+      "semantic_scholar_id": "2f142681029b87f8448e9cf515cf290b122e84b3",
+      "canonical_id": "arXiv:2607.04951",
+      "arxiv_id": "2607.04951",
+      "doi": "10.48550/arXiv.2607.04951",
+      "authors": [
+        "Anubhab Banerjee"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 148,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Agreement Before Diversity: Verification-First Complementarity for Heterogeneous Language-Model Coordination",
+      "source_url": "https://arxiv.org/abs/2608.04618",
+      "year": 2026,
+      "published": "2026-08-05",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Heterogeneous language-model ensembles expand the space of candidate responses, yet they lack a principled criterion for when a newly generated answer should supersede an already supported one. We decouple candidate headroom from replacement authority, rendering the latter as an explicit, auditable object. Our proposed method, Agreement-Before-Diversity (ABD), is a frozen, label-free decision rule: an anchor answer is retained if two additional trusted samples corroborate it under a fixed equivalence relation; otherwise, it is replaced by a heterogeneous synthesis. For this gating mechanism, we prove two exact identities. The first shows that the accuracy gap relative to unconditional synthesis is determined jointly by the agreement coverage and the anchor's advantage on the protected subset. The second shows that the gap relative to never synthesizing reflects a contrast between authorized recovery and authorized destruction. Neither identity assumes independence or calibrated confidence, and the expected inference cost is approximately eight minus five times the coverage in number of calls. Under blind, exact-ID evaluation, ABD achieves 59.43% on the complete LiveCodeBench-v6 (vs. 52.57% for Single9 and 52.00% for HAC; n = 175) and 75.00% on an untouched GPQA-Diamond split (both controls at 72.78%; n = 180). Furthermore, these identities localize every aggregate difference to an enumerable protected stratum: no discordant items occur among the 3 protected cases on LiveCodeBench, where coverage bounds the gate's contribution to 1.71 points a priori; 13 versus 8 discordant cases among 132 on GPQA-Diamond; and 12 versus 0 among 71 under a frozen anchor perturbation. Diversity supplies potential; verification structure supplies authority.",
+      "identifiers": [
+        "SemanticScholar:3dd57632a42bf01190c3c47d1079f0791b146b53"
+      ],
+      "semantic_scholar_id": "3dd57632a42bf01190c3c47d1079f0791b146b53",
+      "canonical_id": "arXiv:2608.04618",
+      "arxiv_id": "2608.04618",
+      "doi": "10.48550/arXiv.2608.04618",
+      "authors": [
+        "Rui-Tong Li",
+        "Bin-Jie Guo",
+        "Ai-Sheng Mo",
+        "Guo-Wei Su",
+        "Jie Li",
+        "Ru Zhang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 118,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "CoBa: Cost-Effective Test-Time Scaling via Compute-Balanced Routing",
+      "source_url": "https://arxiv.org/abs/2608.07424",
+      "year": 2026,
+      "published": "2026-08-07",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Test-time scaling is often implemented by spending more compute along one axis: sampling more solutions, extending a chain of thought, or applying a stronger evaluator. Under a fixed inference budget, these choices compete. This paper formulates test-time reasoning as a compute-allocation problem in which a system must decide whether the next unit of compute should be spent on generation, verification, or stopping. We introduce CoBa, a compute-balanced routing policy that first obtains a small set of candidates, applies cheap verification broadly, and routes uncertain or high-value candidates to stronger verification. On 3,129 example-generator evaluations spanning MATH-500, AIME 2024/2025, AMC 2023, and procedural symbolic reasoning, CoBa-Routed-Strong reaches 85.13% macro accuracy, statistically matching a self-evaluation weighted-voting proxy at 85.20% while using 49.1% fewer parameter-weighted tokens. It also matches best-of-16 majority voting within 0.01 macro-accuracy points while using 58.9% fewer parameter-weighted tokens; paired tests retain a small best-of-16 edge at substantially higher cost. Paired bootstrap tests show significant gains over single-sample decoding, while the remaining gap to the pool oracle exposes headroom for sharper routing. For local reasoning systems, test-time scaling becomes a question of where the next computation is most valuable.",
+      "identifiers": [
+        "SemanticScholar:ad4e860595dfe8755aad242b91b91043f379f78f"
+      ],
+      "semantic_scholar_id": "ad4e860595dfe8755aad242b91b91043f379f78f",
+      "canonical_id": "arXiv:2608.07424",
+      "arxiv_id": "2608.07424",
+      "doi": "10.48550/arXiv.2608.07424",
+      "authors": [
+        "Yan Zhou",
+        "Yue Ouyang",
+        "Kaiyang Zheng",
+        "Sun-Cheng Xiang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 116,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "VLA-ULAP: Interleaving Cloud VLA Calls with Ultra-Lightweight Local Action Prediction at the Edge",
+      "source_url": "https://arxiv.org/abs/2609.18663",
+      "year": 2026,
+      "published": "2026-09-16",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Billion-parameter vision-language-action (VLA) policies run either onboard, consuming substantial power, or on remote servers, adding communication latency. To address these drawbacks and better balance latency and onboard energy consumption, we propose VLA-ULAP. It partitions inference across decision times, interleaving remote VLA calls with predictions from an Ultra-Lightweight Local Action Predictor (ULAP). A single ULAP has $\\sim$7.4M parameters including the frozen vision encoder. It combines current views, proprioception, and executed action history to predict chunks in one pass. Trained independently, it requires no VLA hidden states, online verification, or server round trips. On Jetson Orin Nano, ULAP takes 20.7 ms and 0.122 J of idle-subtracted energy per inference, versus 289.3 ms and 40.46 J for GR00T on RTX A6000. Across four simulated base-policy/benchmark pairs, VLA-ULAP removes 45.3-77.3% of VLA calls while retaining 95.0-98.5% of baseline success rates at selected operating points. On VLA-JEPA, VLA-ULAP also surpasses local acceleration alternatives, using an estimated 49.4% less inference time and 51.5% less GPU energy per successful episode than ACT, and 77.5% less time and 80.7% less energy than SP-VLA at higher success rates. In physical SO-101 trials, it similarly removes 70.3-71.9% of VLA calls without observed success-rate loss at seen or held-out placements. Measured device costs imply 64.6-66.4% less inference time and 70.1-71.7% less idle-subtracted energy per successful episode at these call counts. Beyond these savings, faster responses help VLA-ULAP exceed $\\pi_{0.5}$'s success rate by 11.0 and 15.5 percentage points (pp) on two tasks in latency-aware LIBERO-Safety simulation while approximately halving VLA calls.",
+      "identifiers": [
+        "SemanticScholar:30553c3030aa7966ebb641a3c716646f8cecd3cc"
+      ],
+      "semantic_scholar_id": "30553c3030aa7966ebb641a3c716646f8cecd3cc",
+      "canonical_id": "arXiv:2609.18663",
+      "arxiv_id": "2609.18663",
+      "doi": "10.48550/arXiv.2609.18663",
+      "authors": [
+        "De-Yu Cao",
+        "Ryuji Oi",
+        "Kosuke Matsushima",
+        "Yuxuan Pan",
+        "Zi-Heng Wang",
+        "D. Fujiki",
+        "Atsutake Kosuge"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 76,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Downstream-Aware Context Selection for Online In-Context Reinforcement Learning",
+      "source_url": "https://arxiv.org/abs/2609.33166",
+      "year": 2026,
+      "published": "2026-09-27",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "In-context reinforcement learning (ICRL) enables large language model agents to adapt to new environments using their interaction history without updating model parameters. However, repeatedly conditioning on growing histories can lead to substantial token cost. We propose a bounded-history context-management framework that predicts the task-dependent downstream effect of removing historical interactions to guide history selection and determine a decision-dependent context budget. Formally, our framework uses the full rolling history as a reference. The predictor evaluates removal effects, defines a deletion ordering, and applies a shared selection criterion to determine how much history to retain at each decision. We evaluate the method in closed-loop SUMO driving under held-out in-distribution, unseen-domain, and unseen-route settings, and in ScienceWorld under a continual ICRL protocol. Relative to a baseline using the full context, our method reduces total token usage by 25.7%, 25.8%, and 23.2% across the three driving settings while maintaining comparable closed-loop driving performance. In ScienceWorld, it reduces total token usage by 52.1% compared to full context and uses 30.2% and 37.8% fewer tokens than the Recent and Similarity baselines, respectively, while maintaining performance.",
+      "identifiers": [
+        "SemanticScholar:166a16a42cef9a6ec80d38ab8773980ef6b53104"
+      ],
+      "semantic_scholar_id": "166a16a42cef9a6ec80d38ab8773980ef6b53104",
+      "canonical_id": "arXiv:2609.33166",
+      "arxiv_id": "2609.33166",
+      "doi": "10.48550/arXiv.2609.33166",
+      "authors": [
+        "Rui-Han A. Li",
+        "Shang-Tong Zhang",
+        "Rohan Chandra"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 65,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "CADOC: Cache-Aware Dynamic Object Context for Long-Horizon Agents",
+      "source_url": "https://arxiv.org/abs/2609.37012",
+      "year": 2026,
+      "published": "2026-09-29",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "For a long-horizon agent, context is the bottleneck: the history is resent with every request, the window caps task length, and reasoning degrades as the history grows. Replacing structured objects with compact retrieval Cards shortens the prompt and keeps the exact originals retrievable, but editing the history can break prefix-cache reuse, and prior recoverable methods time their edits by forecasts of future reuse or by preset intervals. We propose CADOC (Cache-Aware Dynamic Object Context), an online algorithm that replaces structured objects with compact Cards while preserving exact, on-demand retrieval of their original contents. CADOC schedules replacements in batches by balancing accumulated waiting cost against shared cache-reconstruction cost. Its scheduling rule follows from an economic order quantity trade-off, recovers the optimal integer batch under stationary assumptions. Across evaluation, CADOC consistently achieves the lowest aggregate input cost among the compared configurations, which reduces input cost by approximately 40\\% on average while maintaining task performance close to full context. CADOC thus provides a cost-derived approach to compressible context management, demonstrating that efficient compression depends not only on shortening prompts but also on scheduling edits to preserve cache reuse.",
+      "identifiers": [
+        "SemanticScholar:6843d6a364cc35ffbdc40b213775a8ac13fdd9a9"
+      ],
+      "semantic_scholar_id": "6843d6a364cc35ffbdc40b213775a8ac13fdd9a9",
+      "canonical_id": "arXiv:2609.37012",
+      "arxiv_id": "2609.37012",
+      "doi": "10.48550/arXiv.2609.37012",
+      "authors": [
+        "Jun-Jie Yao",
+        "Zhang-Chen Zhou",
+        "Zhi-qin John Xu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 63,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Urgent Actions Go First: Urgency-Aware Denoising for Real-Time VLA Control",
+      "source_url": "https://arxiv.org/abs/2609.37772",
+      "year": 2026,
+      "published": "2026-09-29",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Diffusion and flow-matching Vision-Language-Action (VLA) policies generate action chunks through iterative denoising, incurring substantial inference latency that severely limits real-time robotic control. Existing acceleration methods treat an action chunk as a monolithic computational unit, ignoring a crucial physical reality of receding-horizon control: actions are generated jointly but consumed sequentially, resulting in inherently heterogeneous execution urgencies. We exploit this asymmetry to introduce Urgency-Aware Denoising (UAD), a novel inference-time framework that allocates denoising computation according to when each action is physically needed. UAD releases time-critical urgent actions after fewer denoising steps while overlapping the continued background refinement of tail actions with physical execution. However, heterogeneous denoising introduces two key challenges: early-release errors in urgent actions and trajectory inconsistency in tail actions. UAD elegantly resolves both through two core mechanisms: Trajectory Reconciliation, which reconstructs unified internal state evolution to restore joint denoising coherence without additional model evaluations, and Ghost Action Correction, which leverages non-executed ghost continuations to dynamically compensate for early-release errors across remaining executable actions. Extensive evaluations across multiple VLA architectures, simulation benchmarks, and real-world manipulation tasks demonstrate that UAD achieves up to a 1.89x speedup in average action availability latency while maintaining comparable success rates to vanilla inference with optimal denoising budget, offering a more favorable success-latency trade-off than state-of-the-art VLA acceleration baselines.",
+      "identifiers": [
+        "SemanticScholar:f072031700fe933e90b1ccf5c977613cc5e32057"
+      ],
+      "semantic_scholar_id": "f072031700fe933e90b1ccf5c977613cc5e32057",
+      "canonical_id": "arXiv:2609.37772",
+      "arxiv_id": "2609.37772",
+      "doi": "10.48550/arXiv.2609.37772",
+      "authors": [
+        "Zi-Bo Wang",
+        "Hao-Chen Han",
+        "Peng-Zhen Ren",
+        "Ming-Tong Dai",
+        "Fang-Ming Liu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 63,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2609.03675",
+      "identity_tokens": [
+        "id:DOI:10.18653/2026.emnlp-main.518",
+        "id:SemanticScholar:d40fa3e2a1b33fc5bdea9788b5fd999e7bd9bfc7",
+        "id:arXiv:2609.03675",
+        "title:cofie coarsetofine evidence selection for efficient streaming video understanding",
+        "url:https://arxiv.org/abs/2609.03675"
+      ],
+      "record": {
+        "title": "CoFiE: Coarse-to-Fine Evidence Selection for Efficient Streaming Video Understanding",
+        "source_url": "https://arxiv.org/abs/2609.03675",
+        "year": 2026,
+        "published": "2026-09-03",
+        "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Streaming video understanding requires Vision Language Models (VLLMs) to process growing video streams and answer user questions under tight latency constraints. Existing methods improve efficiency through token pruning and memory-bank schemes, but mainly reduce visual tokens after visual encoding. Consequently, downstream token pruning alone cannot substantially reduce end-to-end latency because the expensive frame encoding cost has already been incurred. We propose CoFiE, a Coarse-to-Fine Evidence Selection framework that decouples evidence selection into a coarse, query-agnostic filtering stage before the vision encoder and a fine, query-specific refinement stage during LLM prefill. CoFiE introduces Novelty-Guided Frame Filtering to retain visually distinctive candidate frames and Query-Specific Evidence Refinement to select the frames most relevant to the user query. This design removes substantial redundancy before frame encoding while preserving query-specific refinement once semantic information becomes available. Experiments show that CoFiE establishes a new state-of-the-art accuracy-efficiency trade-off across multiple video understanding benchmarks, reaching 78.86% accuracy on StreamingBench and 68.72% on OvO-Bench, with improvements of up to 3.15% over prior methods. Even with up to 80% evidence-frame filtering, CoFiE outperforms strong open-source multimodal models while improving end-to-end inference latency by up to 2.54 times.",
+        "identifiers": [
+          "SemanticScholar:d40fa3e2a1b33fc5bdea9788b5fd999e7bd9bfc7"
+        ],
+        "semantic_scholar_id": "d40fa3e2a1b33fc5bdea9788b5fd999e7bd9bfc7",
+        "canonical_id": "arXiv:2609.03675",
+        "arxiv_id": "2609.03675",
+        "doi": "10.18653/2026.emnlp-main.518",
+        "authors": [
+          "Jing-Chi Jiang",
+          "Yi-Ran Ling",
+          "Ruo-Nan Li",
+          "Dimitrios Stamoulis",
+          "Jie Liu"
+        ],
+        "priority": 111,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 10,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 111,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 89,
+          "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2608.15693",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2608.15693",
+        "id:SemanticScholar:0bd73fdfd2f6a5862a9da5133a37dc3f0fb52f40",
+        "id:arXiv:2608.15693",
+        "title:large models for small devices recent advances and empirical analysis of edge ai deployment",
+        "url:https://arxiv.org/abs/2608.15693"
+      ],
+      "record": {
+        "title": "Large Models for Small Devices: Recent Advances and Empirical Analysis of Edge AI Deployment",
+        "source_url": "https://arxiv.org/abs/2608.15693",
+        "year": 2026,
+        "published": "2026-08-16",
+        "venue": "arXiv.org",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Running large AI models on resource-constrained edge devices requires model compression to reduce model size and computation. What compresses well, however, need not deploy well. We survey dozens of recent works that report compression results on real hardware and extract practical deployment guidelines from them. Following these guidelines, we deploy compact language and image models on GPU, CPU, and Raspberry Pi platforms across question answering and image segmentation. No single technique wins across tasks. For question answering, Qwen3.5 0.8B reaches 93.85 SQuAD F1 and 92 EM under Q5_K_M GGUF quantization, while structured pruning at the same precision costs 16 F1 at a 1% ratio. For segmentation, the ranking reverses: default quantization leaves parameters and MACs unchanged, whereas pruning cuts model size by nearly 80% at near-constant mIoU. Pruning can even inflate the deployed artifact by 21-49% by breaking k-quant super-block alignment; combined with longer, less format-compliant outputs, this raises Raspberry Pi latency up to 3.4x. Compression can also manufacture the appearance of competence rather than destroy it visibly: one LoRA-recovered variant stays fully parseable and holds 71% strict BoolQ accuracy while sending 97 of 100 predictions to a single class, at 52.6% balanced accuracy. We explain these effects through neural-flow graph analysis and prefill-decode-level latency decomposition, and condense them into task-specific deployment research directions. The right technique depends on the task, the model, and the hardware. Our experiment code and artifacts are open-sourced at https://github.com/Arnavvvkumar/deployment",
+        "identifiers": [
+          "SemanticScholar:0bd73fdfd2f6a5862a9da5133a37dc3f0fb52f40"
+        ],
+        "semantic_scholar_id": "0bd73fdfd2f6a5862a9da5133a37dc3f0fb52f40",
+        "canonical_id": "arXiv:2608.15693",
+        "arxiv_id": "2608.15693",
+        "doi": "10.48550/arXiv.2608.15693",
+        "authors": [
+          "Subhransu Das",
+          "Jia-Ming Cheng",
+          "Arnav Kumar",
+          "Sadia Afrose",
+          "Ming-Zhe Han",
+          "Michael Silagy",
+          "Shreya Palande",
+          "Brijesh Soni",
+          "Rajiv Ramnath"
+        ],
+        "priority": 101,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 101,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 107,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2609.11446",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2609.11446",
+        "id:SemanticScholar:924f0103b268fd417eb56af3fcf9560fca9a361f",
+        "id:arXiv:2609.11446",
+        "title:calibrationaware uncertainty cascades for efficient heterogeneous model collaboration",
+        "url:https://arxiv.org/abs/2609.11446"
+      ],
+      "record": {
+        "title": "Calibration-Aware Uncertainty Cascades for Efficient Heterogeneous Model Collaboration",
+        "source_url": "https://arxiv.org/abs/2609.11446",
+        "year": 2026,
+        "published": "2026-09-10",
+        "venue": "arXiv.org",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Heterogeneous model collaboration seeks to exploit the complementary strengths of different models to balance predictive performance and inference cost. Existing approaches typically rely either on trained routers, which tie routing decisions to a fixed task and model pool, or on raw-confidence cascades, whose thresholds lack consistent reliability semantics across heterogeneous models. Consequently, these approaches adapt poorly to changing model pools and deployment budgets. We propose Calibration-Aware Uncertainty Cascades (CAUC), a simple post-hoc framework that independently calibrates each model's confidence and selects deployment policies using validation data. The resulting calibrated confidence scores establish a common reliability scale for accepting an early prediction, invoking a stronger model, or selectively combining model outputs. This unified decision criterion decouples deployment policies from any particular model pool or operating budget. We further show theoretically that calibration gives confidence thresholds an explicit selective-risk interpretation, whereas uncalibrated scores offer no comparable reliability guarantee. Extensive experiments demonstrate that, across six language benchmarks, CAUC achieves an average relative accuracy improvement of 1.9% over strong-model-only inference while avoiding approximately 47% of strong-model calls. On image classification benchmarks, it maintains or improves predictive performance while reducing measured GFLOPs by up to 57%.",
+        "identifiers": [
+          "SemanticScholar:924f0103b268fd417eb56af3fcf9560fca9a361f"
+        ],
+        "semantic_scholar_id": "924f0103b268fd417eb56af3fcf9560fca9a361f",
+        "canonical_id": "arXiv:2609.11446",
+        "arxiv_id": "2609.11446",
+        "doi": "10.48550/arXiv.2609.11446",
+        "authors": [
+          "Yi-Lin Zhang",
+          "Han Jiang",
+          "Cai Xu",
+          "Ying Liu",
+          "Wei Zhao"
+        ],
+        "priority": 101,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 101,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 82,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2609.37743",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2609.37743",
+        "id:SemanticScholar:6fec821ef55db09223f6e2a699a50af0fdbf0ca8",
+        "id:arXiv:2609.37743",
+        "title:contextrender from execution dependencies to agent context",
+        "url:https://arxiv.org/abs/2609.37743"
+      ],
+      "record": {
+        "title": "ContextRender: From Execution Dependencies to Agent Context",
+        "source_url": "https://arxiv.org/abs/2609.37743",
+        "year": 2026,
+        "published": "2026-09-29",
+        "venue": "arXiv.org",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "LLM agents performing long-horizon tasks accumulate tool results that later steps may need. Passing the full history to every invocation is costly even when it fits within the context window, while reducing it risks omitting needed information. Existing context management methods can overlook how earlier tool results are used in subsequent execution, leaving needed information out of context. We introduce ContextRender, which manages context through a persistent graph of execution dependencies. We develop Tool-Flow Analysis to track how later operations reuse information from earlier tool results, providing a signal called observed reuse. A renderer combines this signal with recency and semantic relevance to select results within a fixed history budget, retaining omitted results for later use. Across AppWorld and 8-objective QA with three execution models, ContextRender outperforms the evaluated context management baselines using a 6K history budget, well below the models'maximum context windows. Within this budget, it achieves task performance close to or above that of passing the full history while reducing mean inference cost by 10.2%-32.2% relative to Full history. Ablations show that observed reuse improves task performance and retention of results reused later.",
+        "identifiers": [
+          "SemanticScholar:6fec821ef55db09223f6e2a699a50af0fdbf0ca8"
+        ],
+        "semantic_scholar_id": "6fec821ef55db09223f6e2a699a50af0fdbf0ca8",
+        "canonical_id": "arXiv:2609.37743",
+        "arxiv_id": "2609.37743",
+        "doi": "10.48550/arXiv.2609.37743",
+        "authors": [
+          "Kashmira Savini",
+          "Jayanaka L. Dantanarayana",
+          "Ling-Jia Tang",
+          "Jason Mars"
+        ],
+        "priority": 101,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 101,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 63,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2606.29424",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2606.29424",
+        "id:SemanticScholar:9ea5030b0196e1eaacb5d9285ea4dfc6792cf81e",
+        "id:arXiv:2606.29424",
+        "title:entrorouter learning efficient model routing via entropy regulation",
+        "url:https://arxiv.org/abs/2606.29424"
+      ],
+      "record": {
+        "title": "EntroRouter: Learning Efficient Model Routing via Entropy Regulation",
+        "source_url": "https://arxiv.org/abs/2606.29424",
+        "year": 2026,
+        "published": "2026-06-28",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Model routing balances solution accuracy and computational cost by selecting among models of varying capabilities. While recent multi-round frameworks interleave reasoning and planning, we identify a structural failure mode termed Trust Region Collapse. We demonstrate that the deep coupling of reasoning and routing, exacerbated by the dominance of strong pre-training priors under sparse supervision, leads to degenerate local optima where capable experts are systematically suppressed. To decouple these processes, we propose $\\textbf{EntroRouter}$, a single-round routing framework that treats entropy regulation as a core objective. We first initialize the policy via Soft Supervision, fitting a distribution of suitable models to establish a high-entropy prior for exploration. Subsequently, we stabilize Reinforcement Learning using a Soft Anchor, which utilizes offline capability estimates to orchestrate controlled entropy contraction within a safe trust region. Extensive experiments demonstrate that EntroRouter retains 98.3% of the strongest expert's accuracy while reducing computational costs by 48.25%.",
+        "identifiers": [
+          "SemanticScholar:9ea5030b0196e1eaacb5d9285ea4dfc6792cf81e"
+        ],
+        "semantic_scholar_id": "9ea5030b0196e1eaacb5d9285ea4dfc6792cf81e",
+        "canonical_id": "arXiv:2606.29424",
+        "arxiv_id": "2606.29424",
+        "doi": "10.48550/arXiv.2606.29424",
+        "authors": [
+          "Kai-Yi Zhang",
+          "Xue-Liang Zhao",
+          "Zhuo-Cheng Gong",
+          "Wei Wu",
+          "Yankai Lin"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 156,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2607.04951",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2607.04951",
+        "id:SemanticScholar:2f142681029b87f8448e9cf515cf290b122e84b3",
+        "id:arXiv:2607.04951",
+        "title:when words predict workload",
+        "url:https://arxiv.org/abs/2607.04951"
+      ],
+      "record": {
+        "title": "When Words Predict Workload",
+        "source_url": "https://arxiv.org/abs/2607.04951",
+        "year": 2026,
+        "published": "2026-07-06",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Standard distributed \\ac{llm} schedulers rely on static token counts or rolling latency averages, making them susceptible to failures on statutorily constrained text. On \\ac{epo} claims governed by Article 84 \\ac{epc}, linguistic rigidity makes human and machine authorship statistically indistinguishable. Resolving this ambiguity mid-flight forces dynamic multi-model ensemble expansion, triggering unpredictable KV-cache and weight-allocation spikes that saturate consumer-grade edge GPU VRAM and cause severe \\ac{oom} crashes. To prevent hardware collapse, we propose a CPU-side Linguistic Resource Forecasting (LRF) gateway. The gateway extracts a 16-dimensional text-structure vector and applies an XGBoost predictor to forecast trap-band membership. The resulting escalation probability ($\\Pesc$) is evaluated against a dynamic, closed-form routing threshold ($\\Tauroute(t)$) computed via real-time latency telemetry. Requests are safely routed to either a local Qwen2.5-7B edge worker or a remote contrastive ensemble (Qwen2.5 7B + 32B) on an NVIDIA H100 \\emph{before} any edge GPU memory is allocated. In a 6,000-request live trial, the LRF gateway reduced the operational misroute fraction ($R_{\\mathrm{mis}}$) to $0.087$--$0.095$, an order of magnitude below the token-count baseline ($0.849$). Peak edge VRAM remained safely bounded at $\\SI{4.82}{\\gibi\\byte}$ (under the $\\SI{8}{\\gibi\\byte}$ ceiling) across a $27\\times$ variation in \\ac{wan} delay. The predictor achieved a live-trial AUROC of $0.84$, and the dynamic $\\Tauroute(t)$ controller yielded an $8.2\\%$ relative reduction in misroutes compared to an equivalent static threshold.",
+        "identifiers": [
+          "SemanticScholar:2f142681029b87f8448e9cf515cf290b122e84b3"
+        ],
+        "semantic_scholar_id": "2f142681029b87f8448e9cf515cf290b122e84b3",
+        "canonical_id": "arXiv:2607.04951",
+        "arxiv_id": "2607.04951",
+        "doi": "10.48550/arXiv.2607.04951",
+        "authors": [
+          "Anubhab Banerjee"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 148,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2608.04618",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2608.04618",
+        "id:SemanticScholar:3dd57632a42bf01190c3c47d1079f0791b146b53",
+        "id:arXiv:2608.04618",
+        "title:agreement before diversity verificationfirst complementarity for heterogeneous languagemodel coordination",
+        "url:https://arxiv.org/abs/2608.04618"
+      ],
+      "record": {
+        "title": "Agreement Before Diversity: Verification-First Complementarity for Heterogeneous Language-Model Coordination",
+        "source_url": "https://arxiv.org/abs/2608.04618",
+        "year": 2026,
+        "published": "2026-08-05",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Heterogeneous language-model ensembles expand the space of candidate responses, yet they lack a principled criterion for when a newly generated answer should supersede an already supported one. We decouple candidate headroom from replacement authority, rendering the latter as an explicit, auditable object. Our proposed method, Agreement-Before-Diversity (ABD), is a frozen, label-free decision rule: an anchor answer is retained if two additional trusted samples corroborate it under a fixed equivalence relation; otherwise, it is replaced by a heterogeneous synthesis. For this gating mechanism, we prove two exact identities. The first shows that the accuracy gap relative to unconditional synthesis is determined jointly by the agreement coverage and the anchor's advantage on the protected subset. The second shows that the gap relative to never synthesizing reflects a contrast between authorized recovery and authorized destruction. Neither identity assumes independence or calibrated confidence, and the expected inference cost is approximately eight minus five times the coverage in number of calls. Under blind, exact-ID evaluation, ABD achieves 59.43% on the complete LiveCodeBench-v6 (vs. 52.57% for Single9 and 52.00% for HAC; n = 175) and 75.00% on an untouched GPQA-Diamond split (both controls at 72.78%; n = 180). Furthermore, these identities localize every aggregate difference to an enumerable protected stratum: no discordant items occur among the 3 protected cases on LiveCodeBench, where coverage bounds the gate's contribution to 1.71 points a priori; 13 versus 8 discordant cases among 132 on GPQA-Diamond; and 12 versus 0 among 71 under a frozen anchor perturbation. Diversity supplies potential; verification structure supplies authority.",
+        "identifiers": [
+          "SemanticScholar:3dd57632a42bf01190c3c47d1079f0791b146b53"
+        ],
+        "semantic_scholar_id": "3dd57632a42bf01190c3c47d1079f0791b146b53",
+        "canonical_id": "arXiv:2608.04618",
+        "arxiv_id": "2608.04618",
+        "doi": "10.48550/arXiv.2608.04618",
+        "authors": [
+          "Rui-Tong Li",
+          "Bin-Jie Guo",
+          "Ai-Sheng Mo",
+          "Guo-Wei Su",
+          "Jie Li",
+          "Ru Zhang"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 118,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2608.07424",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2608.07424",
+        "id:SemanticScholar:ad4e860595dfe8755aad242b91b91043f379f78f",
+        "id:arXiv:2608.07424",
+        "title:coba costeffective testtime scaling via computebalanced routing",
+        "url:https://arxiv.org/abs/2608.07424"
+      ],
+      "record": {
+        "title": "CoBa: Cost-Effective Test-Time Scaling via Compute-Balanced Routing",
+        "source_url": "https://arxiv.org/abs/2608.07424",
+        "year": 2026,
+        "published": "2026-08-07",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Test-time scaling is often implemented by spending more compute along one axis: sampling more solutions, extending a chain of thought, or applying a stronger evaluator. Under a fixed inference budget, these choices compete. This paper formulates test-time reasoning as a compute-allocation problem in which a system must decide whether the next unit of compute should be spent on generation, verification, or stopping. We introduce CoBa, a compute-balanced routing policy that first obtains a small set of candidates, applies cheap verification broadly, and routes uncertain or high-value candidates to stronger verification. On 3,129 example-generator evaluations spanning MATH-500, AIME 2024/2025, AMC 2023, and procedural symbolic reasoning, CoBa-Routed-Strong reaches 85.13% macro accuracy, statistically matching a self-evaluation weighted-voting proxy at 85.20% while using 49.1% fewer parameter-weighted tokens. It also matches best-of-16 majority voting within 0.01 macro-accuracy points while using 58.9% fewer parameter-weighted tokens; paired tests retain a small best-of-16 edge at substantially higher cost. Paired bootstrap tests show significant gains over single-sample decoding, while the remaining gap to the pool oracle exposes headroom for sharper routing. For local reasoning systems, test-time scaling becomes a question of where the next computation is most valuable.",
+        "identifiers": [
+          "SemanticScholar:ad4e860595dfe8755aad242b91b91043f379f78f"
+        ],
+        "semantic_scholar_id": "ad4e860595dfe8755aad242b91b91043f379f78f",
+        "canonical_id": "arXiv:2608.07424",
+        "arxiv_id": "2608.07424",
+        "doi": "10.48550/arXiv.2608.07424",
+        "authors": [
+          "Yan Zhou",
+          "Yue Ouyang",
+          "Kaiyang Zheng",
+          "Sun-Cheng Xiang"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 116,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2609.18663",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2609.18663",
+        "id:SemanticScholar:30553c3030aa7966ebb641a3c716646f8cecd3cc",
+        "id:arXiv:2609.18663",
+        "title:vlaulap interleaving cloud vla calls with ultralightweight local action prediction at the edge",
+        "url:https://arxiv.org/abs/2609.18663"
+      ],
+      "record": {
+        "title": "VLA-ULAP: Interleaving Cloud VLA Calls with Ultra-Lightweight Local Action Prediction at the Edge",
+        "source_url": "https://arxiv.org/abs/2609.18663",
+        "year": 2026,
+        "published": "2026-09-16",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Billion-parameter vision-language-action (VLA) policies run either onboard, consuming substantial power, or on remote servers, adding communication latency. To address these drawbacks and better balance latency and onboard energy consumption, we propose VLA-ULAP. It partitions inference across decision times, interleaving remote VLA calls with predictions from an Ultra-Lightweight Local Action Predictor (ULAP). A single ULAP has $\\sim$7.4M parameters including the frozen vision encoder. It combines current views, proprioception, and executed action history to predict chunks in one pass. Trained independently, it requires no VLA hidden states, online verification, or server round trips. On Jetson Orin Nano, ULAP takes 20.7 ms and 0.122 J of idle-subtracted energy per inference, versus 289.3 ms and 40.46 J for GR00T on RTX A6000. Across four simulated base-policy/benchmark pairs, VLA-ULAP removes 45.3-77.3% of VLA calls while retaining 95.0-98.5% of baseline success rates at selected operating points. On VLA-JEPA, VLA-ULAP also surpasses local acceleration alternatives, using an estimated 49.4% less inference time and 51.5% less GPU energy per successful episode than ACT, and 77.5% less time and 80.7% less energy than SP-VLA at higher success rates. In physical SO-101 trials, it similarly removes 70.3-71.9% of VLA calls without observed success-rate loss at seen or held-out placements. Measured device costs imply 64.6-66.4% less inference time and 70.1-71.7% less idle-subtracted energy per successful episode at these call counts. Beyond these savings, faster responses help VLA-ULAP exceed $\\pi_{0.5}$'s success rate by 11.0 and 15.5 percentage points (pp) on two tasks in latency-aware LIBERO-Safety simulation while approximately halving VLA calls.",
+        "identifiers": [
+          "SemanticScholar:30553c3030aa7966ebb641a3c716646f8cecd3cc"
+        ],
+        "semantic_scholar_id": "30553c3030aa7966ebb641a3c716646f8cecd3cc",
+        "canonical_id": "arXiv:2609.18663",
+        "arxiv_id": "2609.18663",
+        "doi": "10.48550/arXiv.2609.18663",
+        "authors": [
+          "De-Yu Cao",
+          "Ryuji Oi",
+          "Kosuke Matsushima",
+          "Yuxuan Pan",
+          "Zi-Heng Wang",
+          "D. Fujiki",
+          "Atsutake Kosuge"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 76,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2609.33166",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2609.33166",
+        "id:SemanticScholar:166a16a42cef9a6ec80d38ab8773980ef6b53104",
+        "id:arXiv:2609.33166",
+        "title:downstreamaware context selection for online incontext reinforcement learning",
+        "url:https://arxiv.org/abs/2609.33166"
+      ],
+      "record": {
+        "title": "Downstream-Aware Context Selection for Online In-Context Reinforcement Learning",
+        "source_url": "https://arxiv.org/abs/2609.33166",
+        "year": 2026,
+        "published": "2026-09-27",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "In-context reinforcement learning (ICRL) enables large language model agents to adapt to new environments using their interaction history without updating model parameters. However, repeatedly conditioning on growing histories can lead to substantial token cost. We propose a bounded-history context-management framework that predicts the task-dependent downstream effect of removing historical interactions to guide history selection and determine a decision-dependent context budget. Formally, our framework uses the full rolling history as a reference. The predictor evaluates removal effects, defines a deletion ordering, and applies a shared selection criterion to determine how much history to retain at each decision. We evaluate the method in closed-loop SUMO driving under held-out in-distribution, unseen-domain, and unseen-route settings, and in ScienceWorld under a continual ICRL protocol. Relative to a baseline using the full context, our method reduces total token usage by 25.7%, 25.8%, and 23.2% across the three driving settings while maintaining comparable closed-loop driving performance. In ScienceWorld, it reduces total token usage by 52.1% compared to full context and uses 30.2% and 37.8% fewer tokens than the Recent and Similarity baselines, respectively, while maintaining performance.",
+        "identifiers": [
+          "SemanticScholar:166a16a42cef9a6ec80d38ab8773980ef6b53104"
+        ],
+        "semantic_scholar_id": "166a16a42cef9a6ec80d38ab8773980ef6b53104",
+        "canonical_id": "arXiv:2609.33166",
+        "arxiv_id": "2609.33166",
+        "doi": "10.48550/arXiv.2609.33166",
+        "authors": [
+          "Rui-Han A. Li",
+          "Shang-Tong Zhang",
+          "Rohan Chandra"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 65,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2609.37012",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2609.37012",
+        "id:SemanticScholar:6843d6a364cc35ffbdc40b213775a8ac13fdd9a9",
+        "id:arXiv:2609.37012",
+        "title:cadoc cacheaware dynamic object context for longhorizon agents",
+        "url:https://arxiv.org/abs/2609.37012"
+      ],
+      "record": {
+        "title": "CADOC: Cache-Aware Dynamic Object Context for Long-Horizon Agents",
+        "source_url": "https://arxiv.org/abs/2609.37012",
+        "year": 2026,
+        "published": "2026-09-29",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "For a long-horizon agent, context is the bottleneck: the history is resent with every request, the window caps task length, and reasoning degrades as the history grows. Replacing structured objects with compact retrieval Cards shortens the prompt and keeps the exact originals retrievable, but editing the history can break prefix-cache reuse, and prior recoverable methods time their edits by forecasts of future reuse or by preset intervals. We propose CADOC (Cache-Aware Dynamic Object Context), an online algorithm that replaces structured objects with compact Cards while preserving exact, on-demand retrieval of their original contents. CADOC schedules replacements in batches by balancing accumulated waiting cost against shared cache-reconstruction cost. Its scheduling rule follows from an economic order quantity trade-off, recovers the optimal integer batch under stationary assumptions. Across evaluation, CADOC consistently achieves the lowest aggregate input cost among the compared configurations, which reduces input cost by approximately 40\\% on average while maintaining task performance close to full context. CADOC thus provides a cost-derived approach to compressible context management, demonstrating that efficient compression depends not only on shortening prompts but also on scheduling edits to preserve cache reuse.",
+        "identifiers": [
+          "SemanticScholar:6843d6a364cc35ffbdc40b213775a8ac13fdd9a9"
+        ],
+        "semantic_scholar_id": "6843d6a364cc35ffbdc40b213775a8ac13fdd9a9",
+        "canonical_id": "arXiv:2609.37012",
+        "arxiv_id": "2609.37012",
+        "doi": "10.48550/arXiv.2609.37012",
+        "authors": [
+          "Jun-Jie Yao",
+          "Zhang-Chen Zhou",
+          "Zhi-qin John Xu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 63,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2609.37772",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2609.37772",
+        "id:SemanticScholar:f072031700fe933e90b1ccf5c977613cc5e32057",
+        "id:arXiv:2609.37772",
+        "title:urgent actions go first urgencyaware denoising for realtime vla control",
+        "url:https://arxiv.org/abs/2609.37772"
+      ],
+      "record": {
+        "title": "Urgent Actions Go First: Urgency-Aware Denoising for Real-Time VLA Control",
+        "source_url": "https://arxiv.org/abs/2609.37772",
+        "year": 2026,
+        "published": "2026-09-29",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Diffusion and flow-matching Vision-Language-Action (VLA) policies generate action chunks through iterative denoising, incurring substantial inference latency that severely limits real-time robotic control. Existing acceleration methods treat an action chunk as a monolithic computational unit, ignoring a crucial physical reality of receding-horizon control: actions are generated jointly but consumed sequentially, resulting in inherently heterogeneous execution urgencies. We exploit this asymmetry to introduce Urgency-Aware Denoising (UAD), a novel inference-time framework that allocates denoising computation according to when each action is physically needed. UAD releases time-critical urgent actions after fewer denoising steps while overlapping the continued background refinement of tail actions with physical execution. However, heterogeneous denoising introduces two key challenges: early-release errors in urgent actions and trajectory inconsistency in tail actions. UAD elegantly resolves both through two core mechanisms: Trajectory Reconciliation, which reconstructs unified internal state evolution to restore joint denoising coherence without additional model evaluations, and Ghost Action Correction, which leverages non-executed ghost continuations to dynamically compensate for early-release errors across remaining executable actions. Extensive evaluations across multiple VLA architectures, simulation benchmarks, and real-world manipulation tasks demonstrate that UAD achieves up to a 1.89x speedup in average action availability latency while maintaining comparable success rates to vanilla inference with optimal denoising budget, offering a more favorable success-latency trade-off than state-of-the-art VLA acceleration baselines.",
+        "identifiers": [
+          "SemanticScholar:f072031700fe933e90b1ccf5c977613cc5e32057"
+        ],
+        "semantic_scholar_id": "f072031700fe933e90b1ccf5c977613cc5e32057",
+        "canonical_id": "arXiv:2609.37772",
+        "arxiv_id": "2609.37772",
+        "doi": "10.48550/arXiv.2609.37772",
+        "authors": [
+          "Zi-Bo Wang",
+          "Hao-Chen Han",
+          "Peng-Zhen Ren",
+          "Ming-Tong Dai",
+          "Fang-Ming Liu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 63,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:eabc47c8c3ef484a06bde2ae2f48af4ef8c17179652faee269e2209bba93ae14",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
