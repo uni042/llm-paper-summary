@@ -35,10 +35,15 @@
   "selection_reason": "要旨を確認した結果、本論文はマルチエージェントLLMで役割指示の差し替えがプリフィックスキャッシュを無効化する問題に対し、前任エージェントのキャッシュを楽観的に流用しながら正確なキャッシュを並行構築するRebaseKVを提案し、引き継ぎ時TTFTの高速化を実測しており、プリフィックスキャッシュ機構へ直接貢献するためacceptとした。",
   "semantic_scholar_id": "d37cce42603d4c4f5fa00269dbc73cf3f15fb52f",
   "source_url": "https://arxiv.org/abs/2611.35764",
-  "status": "ready",
+  "status": "superseded",
   "title": "RebaseKV: Hiding Prefill Latency in Multi-Agent LLMs via Optimistic Cache Alignment",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-01T04:08:40+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/14-agentic-inference-serving-runtime/2026-2611.35764-rebasekv-hiding-prefill-latency-in-multi-agent-llms-via-optimistic-cache.md",
+  "represented_canonical_id": "arXiv:2611.35764",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

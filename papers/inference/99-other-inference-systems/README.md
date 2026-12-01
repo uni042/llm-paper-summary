@@ -360,6 +360,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   検索拡張をテキストではなくKVキャッシュのページ単位で行い、ブックマークトークンの表現で重要ページを検索する学習可能な検索器と、疎なKVへの適応訓練で、KV予算2Kでも全注意を上回る長文脈処理を実現したRetroLM。
 
+- **2026-03 · [QCFuse: Query-Centric Cache Fusion for Efficient RAG Inference](2026-2604.08585-qcfuse-query-centric-cache-fusion-for-efficient-rag-inference.md)**  
+  実装：[✓](https://github.com/uYanJX/QCFuse-Demo) ・ リポジトリ内被引用：1  
+  チャンク要約アンカーで文脈を持たせたクエリと重要層1層の注意分析で再計算トークンを選び、KVキャッシュ融合をパイプライン化することで、全計算比で最大2倍のTTFT高速化と同等精度での40%の遅延削減を得たRAG推論システム。
+
 - **2026-03 · [Multi-Head Low-Rank Attention](2026-2603.02188-multi-head-low-rank-attention.md)**  
   実装：[✓](https://github.com/SongtaoLiu0823/MLRA) ・ リポジトリ内被引用：1  
   長文脈の自己回帰型言語モデルでは、次トークンを出すたびに過去トークンのキー・値（KV）キャッシュを高帯域メモリ（HBM）から演算器近傍へ読み込む。多頭潜在注意（Multi-Head Latent 注意機構; MLA）はKVを低次元の潜在状態へ圧縮することで転送量を減らすが、元のMLAでは潜在KVが一つの共有状態として保持される。
@@ -1645,10 +1649,6 @@
 - **2026-03 · [ReLope: KL-Regularized LoRA Probes for Multimodal LLM Routing](2026-2603.24787-relope-kl-regularized-lora-probes-for-multimodal-llm-routing.md)**  
   実装：[✓](https://github.com/Spinozaaa/ReLope) ・ リポジトリ内被引用：0  
   画像で弱まる隠れ状態の正解信号を、注意集約とKL正則化付きLoRAで作り直し、マルチモーダルモデルのルーティングAUCを標準プローブから平均4ポイント以上引き上げる。
-
-- **2026-03 · [QCFuse: Query-Centric Cache Fusion for Efficient RAG Inference](2026-2604.08585-qcfuse-query-centric-cache-fusion-for-efficient-rag-inference.md)**  
-  実装：[✓](https://github.com/uYanJX/QCFuse-Demo) ・ リポジトリ内被引用：0  
-  チャンク要約アンカーで文脈を持たせたクエリと重要層1層の注意分析で再計算トークンを選び、KVキャッシュ融合をパイプライン化することで、全計算比で最大2倍のTTFT高速化と同等精度での40%の遅延削減を得たRAG推論システム。
 
 - **2026-03 · [Prompt Compression in Production Task Orchestration: A Pre-Registered Randomized Trial](2026-2603.23525-prompt-compression-in-production-task-orchestration-a-pre-registered-ran.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -3841,7 +3841,7 @@
 ### 8年前（2019-01〜2019-12）
 
 - **2019-09 · [Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism](2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md)**  
-  実装：[✓](https://github.com/NVIDIA/Megatron-LM) ・ リポジトリ内被引用：418  
+  実装：[✓](https://github.com/NVIDIA/Megatron-LM) ・ リポジトリ内被引用：419  
   この論文の対象は、巨大な言語モデルの学習時に、モデル重み・勾配・最適化器状態が単一GPUのメモリに収まらない問題である。従来のモデル全体を別の言語や専用コンパイラで書き直す方法とは異なり、PyTorchの既存Transformer実装へ少数の集約通信を挿入する設計である。
 
 - **2019-04 · [Mask-Predict: Parallel Decoding of Conditional Masked Language Models](2019-1904.09324-mask-predict-parallel-decoding-of-conditional-masked-language-models.md)**  
