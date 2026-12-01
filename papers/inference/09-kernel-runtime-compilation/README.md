@@ -1092,6 +1092,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：5  
   LiquidGEMM は、重みを4ビット、活性を8ビットに量子化するW4A8構成の一般行列積（General Matrix Multiplication; GEMM）を高速化するGPUカーネルである。
 
+- **2025-02 · [WaferLLM: Large Language Model Inference at Wafer Scale](2025-2502.04563-waferllm-large-language-model-inference-at-wafer-scale.md)**  
+  実装：[✓](https://github.com/MeshInfra/WaferLLM) ・ リポジトリ内被引用：5  
+  ウェハスケールチップの85万コアと分散したオンチップメモリを使い切るため、ハードウェア特性をPLMRモデルとして定式化し、メッシュ向けの行列演算とシフト型KVキャッシュ管理を設計した初のウェハスケールLLM推論システム。A100上のSGLangと比べて推論全体が10〜20倍高速になった。
+
 - **2025-12 · [Dynamic Large Concept Models: Latent Reasoning in an Adaptive Semantic Space](2025-2512.24617-dynamic-large-concept-models-latent-reasoning-in-an-adaptive-semantic-sp.md)**  
   実装：✓ ・ リポジトリ内被引用：4  
   原著は平均4トークンを1概念へ圧縮するR=4の条件を中心に、通常の1.3B Transformerと、概念段に容量を再配分した2.3B DLCMを比較した。両者の推論浮動小数点演算量（FLOPs）を近づけた条件で、12種類のゼロショット課題の平均正解率は41.23%から43.92%へ2.69ポイント改善した。
@@ -1115,10 +1119,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2025-04 · [SD2: Self-Distilled Sparse Drafters](2025-2504.08838-sd2-self-distilled-sparse-drafters.md)**  
   実装：✓ ・ リポジトリ内被引用：4  
   投機的復号では、小さなドラフトモデルが数トークンを先に生成し、大きなターゲットモデルが候補をまとめて検証する。ドラフトが軽くてもターゲットと予測が合わなければ、受理されるトークン数が減り、高速化の利得が消える。逆に高精度なドラフトが重すぎれば、候補生成の逐次時間が支配的になる。受理長、理論MAC削減、実機の遅延改善は異なる評価軸として区別する。
-
-- **2025-02 · [WaferLLM: Large Language Model Inference at Wafer Scale](2025-2502.04563-waferllm-large-language-model-inference-at-wafer-scale.md)**  
-  実装：[✓](https://github.com/MeshInfra/WaferLLM) ・ リポジトリ内被引用：4  
-  ウェハスケールチップの85万コアと分散したオンチップメモリを使い切るため、ハードウェア特性をPLMRモデルとして定式化し、メッシュ向けの行列演算とシフト型KVキャッシュ管理を設計した初のウェハスケールLLM推論システム。A100上のSGLangと比べて推論全体が10〜20倍高速になった。
 
 - **2025-12 · [Kitsune: Enabling Dataflow Execution on GPUs with Spatial Pipelines](2025-2502.18403-kitsune-enabling-dataflow-execution-on-gpus-with-spatial-pipelines.md)**  
   実装：✓ ・ リポジトリ内被引用：3  
@@ -1387,7 +1387,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   Pythonの即時実行の柔軟性を残して演算グラフを実行時に取り出し、TritonやC++へコンパイルする仕組みを設計・評価した。
 
 - **2024-06 · [S-LoRA: Serving Thousands of Concurrent LoRA Adapters](2024-2311.03285-s-lora-serving-thousands-of-concurrent-lora-adapters.md)**  
-  実装：[✓](https://github.com/S-LoRA/S-LoRA) ・ リポジトリ内被引用：62  
+  実装：[✓](https://github.com/S-LoRA/S-LoRA) ・ リポジトリ内被引用：63  
   しかし、数千の個別化モデルを同時提供する場合、アダプタの保存先、要求ごとの重み切替、系列長に応じて伸びる鍵・値キャッシュ、異なる低ランク行列を使う要求のバッチ化が問題になる。アダプタを基盤モデルへ統合して個別のモデル重みを作る方式では、基盤部分を要求間で共有してまとめて計算する機会を失う。
 
 - **2024-12 · [Flex Attention: A Programming Model for Generating Optimized Attention Kernels](2024-2412.05496-flexattention-a-programming-model-for-generating-optimized-attention-kernels.md)**  

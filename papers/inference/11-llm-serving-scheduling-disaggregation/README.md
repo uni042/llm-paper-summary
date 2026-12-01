@@ -3,7 +3,7 @@
 複数requestを複数GPU / nodeで処理するLLM servingについて、request順、batch、prefill / decodeのGPU配分、KV再利用・転送、request移動などを調整し、latencyとresource効率を改善する研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（730本）
+## 自動生成の論文一覧（732本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/11-llm-serving-scheduling-disaggregation/)
 
@@ -1329,6 +1329,10 @@
 - **2026-06 · [MOSAIC: Efficient Mixture-of-Agent Scheduling via Adaptive Aggregation and Inference Concurrency](2026-2606.03014-mosaic-efficient-mixture-of-agent-scheduling-via-adaptive-aggregation-an.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   混合エージェント推論で生じる専門家の人気偏りと生成長のばらつきを観測し、整数線形計画による配置・複製、出力長予測による実行順序付け、一致した質問での集約省略を組み合わせて、4基のGPUで2.7〜3.4倍の高速化を正解率をほぼ保って達成した研究。
+
+- **2026-06 · [MOCAP: Wafer-Scale-Chip-Oriented Memory-Orchestrated Chunked Pipelining Framework for Prefill-Only LLM Inference](2026-2606.22968-mocap-wafer-scale-chip-oriented-memory-orchestrated-chunked-pipelining-f.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  ウェハスケールチップ上のプリフィル専用長文脈LLM推論において、固定前後半ステージ対によるKVキャッシュ再配置（MBKR）と動的計画法＋焼きなましによる非均一チャンク分割（LBCP）を組み合わせ、GPipe比で遅延76.4%減・スループット3.24倍、Terapipe比で最大系列長1.31倍を達成したMOCAP。
 
 - **2026-06 · [LiveServe: Interaction-Aware Serving for Real-Time Omni-Modal LLMs](2026-2606.22983-liveserve-interaction-aware-serving-for-real-time-omni-modal-llms.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -2802,6 +2806,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   1兆パラメータ級モデルを科学研究へ提供する基盤について、答えだけではない埋め込みや中間表現へのアクセスを含む三つの推論形態と八つの課題群を整理し、柔軟さと効率を両立する基盤への投資を提言する調査と将来像。
 
+- **2024-02 · [LoraRetriever: Input-Aware LoRA Retrieval and Composition for Mixed Tasks in the Wild](2024-2402.09997-loraretriever-input-aware-lora-retrieval-and-composition-for-mixed-tasks.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  動的に増減するLoRAプールから入力プロンプトに応じて上位k個のLoRAを指示付き埋め込み検索器で動的に選択し、Mixture/融合統合とLoRAマッピング行列による異種バッチ一括推論で混在タスクの精度とスループットを両立するLoraRetriever。
+
 - **2024-01 · [OTAS: An Elastic Transformer Serving System via Token Adaptation](2024-2401.05031-otas-an-elastic-transformer-serving-system-via-token-adaptation.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   モデル版を増やさず、プロンプトトークンの追加と冗長トークンの統合で精度と速度を1モデルのまま調整するトークン適応と、SLOが似たクエリの選択的バッチング、効用最大化の動的計画法を組み合わせた弾力的トランスフォーマーサービング方式。
@@ -2809,7 +2817,7 @@
 ### 4年前（2023-01〜2023-12）
 
 - **2023-09 · [Efficient Memory Management for Large Language Model Serving with PagedAttention](2023-2309.06180-vllm-pagedattention-efficient-memory-management.md)**  
-  実装：[✓](https://github.com/vllm-project/vllm) ・ リポジトリ内被引用：2110  
+  実装：[✓](https://github.com/vllm-project/vllm) ・ リポジトリ内被引用：2111  
   vLLMは、要求ごとに大きな連続領域を予約していたKVキャッシュを固定長ブロックへ分解し、論理的な並びとGPU上の物理配置を分離する。必要なブロックだけ動的に割り当て、同じ接頭辞のKVを共有することで、限られたGPUメモリへより多くの要求を同時に載せる。
 
 - **2023-12 · [SGLang: Efficient Execution of Structured Language Model Programs](2023-2312.07104-sglang-efficient-execution-structured-language-model-programs.md)**  

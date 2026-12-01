@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（162本）
+## 自動生成の論文一覧（163本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -317,6 +317,10 @@
 - **2026-04 · [MUXQ: Mixed-to-Uniform Precision MatriX Quantization via Low-Rank Outlier Decomposition](2026-2604.04701-muxq-mixed-to-uniform-precision-matrix-quantization-via-low-rank-outlier.md)**  
   実装：[✓](https://github.com/GillchLee/MUXQ) ・ リポジトリ内被引用：0  
   活性値の外れ値チャネルを本体と低ランク補助行列へ分解して大きさを分散させ、混合精度を使わない一様な整数量子化で半精度に近い困惑度を保つ量子化手法。GPT-2の3規模で素朴な量子化を一貫して上回ることを示した研究。
+
+- **2026-04 · [Modality-Aware Zero-Shot Pruning and Sparse Attention for Efficient Multimodal Edge Inference](2026-2604.08971-modality-aware-zero-shot-pruning-and-sparse-attention-for-efficient-mult.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  モダリティ欠損マスクに応じてアテンションヘッド・FFN・Sparse-MoE内部チャネルを微調整なしでゼロショット枝刈りするSentryGateとスパースGQAのSentryAttendを統合し、エッジ実機でメモリ28.2%減・遅延最大1.63倍短縮・枝刈り精度12.7%改善を達成したSentryFuse。
 
 - **2026-04 · [EdgeFM: Efficient Edge Inference for Vision-Language Models](2026-2604.27476-edgefm-efficient-edge-inference-for-vision-language-models.md)**  
   実装：[✓](https://github.com/windog-labs/edge-fm-x) ・ リポジトリ内被引用：0  

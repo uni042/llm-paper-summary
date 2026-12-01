@@ -5,7 +5,7 @@
 MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり、この系統では主にTransformer本体の実行深度や処理対象tokenを動的に変える。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（259本）
+## 自動生成の論文一覧（262本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/04-conditional-computation/)
 
@@ -270,6 +270,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   実装：✓ ・ リポジトリ内被引用：1  
   CLAA（Cross-層 注意機構 Aggregation）は、層ごとに重要度順位が大きく変わるという現象を先に検証し、選別層の直前の複数層の重要度を各トークンについて最大値で集約する。
 
+- **2026-01 · [The Path of Least Resistance: Guiding LLM Reasoning Trajectories with Prefix Consensus](2026-2601.21494-the-path-of-least-resistance-guiding-llm-reasoning-trajectories-with-pre.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  自己整合性デコードにおいて冒頭の短い推論プレフィックスをTF-IDFと階層クラスタリングで分類し支配的クラスタのみを最後まで展開することで、精度を保ったままトークン消費を最大60%・実時間遅延を最大50%削減する学習不要の推論時手法PoLR。
+
 - **2026-01 · [SyncThink: A Training-Free Strategy to Align Inference Termination with Reasoning Saturation](2026-2601.03649-syncthink-a-training-free-strategy-to-align-inference-termination-with-r.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   SyncThinkは、思考過程を明示的に生成する推論特化言語モデルに対し、追加学習なしで推論を早期終了させる復号制御方式である。
@@ -464,6 +468,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   実装：✓ ・ リポジトリ内被引用：0  
   VideoRouterは、固定の視覚トークン予算を「広く浅く」か「重要な場面へ厚く」かに配分する方式を質問ごとに決める。
 
+- **2026-05 · [VecCISC: Improving Confidence-Informed Self-Consistency with Reasoning Trace Clustering and Candidate Answer Selection](2026-2605.08070-veccisc-improving-confidence-informed-self-consistency-with-reasoning-tr.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  信頼度重み付き自己整合性（CISC）の批評家LLM呼び出し負荷を削減するため、回答別に集約した推論軌道埋め込みをクラスタリングして重心近傍の代表軌道のみを評価し、全体トークン消費を47%削減しつつCISC以上の精度を保つVecCISC。
+
 - **2026-05 · [LRCP: Low-Rank Compressibility Guided Visual Token Pruning for Efficient LVLMs](2026-2605.15621-lrcp-low-rank-compressibility-guided-visual-token-pruning-for-efficient-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   視覚トークンの低ランク構造を主成分分析で捉え、支配的部分空間で説明できない射影残差の大きいトークンを残して他を統合することで、学習なしに視覚トークンを約9割削っても性能をほぼ保つ枝刈り方式。
@@ -535,6 +543,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 - **2026-03 · [Dynamic sparsity in tree-structured feed-forward layers at scale](2026-2604.08565-dynamic-sparsity-in-tree-structured-feed-forward-layers-at-scale.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   二分木の硬いルーティングでトークンごとに1経路だけを計算するFFF層が、10億パラメータ超の言語モデルでも密な層と同等の品質を保つことと、学習中に経路が自動で枝刈りされる現象を示した大規模検証。
+
+- **2026-03 · [BEAVER: A Training-Free Hierarchical Prompt Compression Method via Structure-Aware Page Selection](2026-2603.19635-beaver-a-training-free-hierarchical-prompt-compression-method-via-struct.md)**  
+  実装：[✓](https://cslikai.cn/BEAVER/) ・ リポジトリ内被引用：0  
+  長文脈プロンプトを自然境界つきの2次元ページテンソルへ構造化し、文脈内ITF付き二経路プーリングと意味・語彙・構造事前分布を組み合わせた学習不要の選択によって、128k文脈を1.20秒（LongLLMLingua比26.4倍高速）で圧縮しつつRULER平均83.7を記録するBEAVER。
 
 - **2026-03 · [Balancing Saliency and Coverage: Semantic Prominence-Aware Budgeting for Visual Token Compression in VLMs](2026-2603.14892-balancing-saliency-and-coverage-semantic-prominence-aware-budgeting-for-.md)**  
   実装：[✓](https://github.com/jayaylee/PromPrune) ・ リポジトリ内被引用：0  
@@ -979,7 +991,7 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   MovieChatは、固定長の短期記憶を逐次更新し、古いフレームを類似度に応じて統合した長期記憶へ送ることで、この問題を扱う。原著図1は、224×224画素のフレームを標本抽出なしで処理する視覚側の条件で、24GB GPU上で10,000フレーム超を扱えると報告する。
 
 - **2023-05 · [Let's Sample Step by Step: Adaptive-Consistency for Efficient Reasoning and Coding with LLMs](2023-2305.11860-let-s-sample-step-by-step-adaptive-consistency-for-efficient-reasoning-a.md)**  
-  実装：[✓](https://sample-step-by-step.info) ・ リポジトリ内被引用：25  
+  実装：[✓](https://sample-step-by-step.info) ・ リポジトリ内被引用：26  
   大規模言語モデル（LLM）で多段階推論の精度を上げる自己整合性（自己整合性）は、同じ質問に対して複数の思考連鎖を標本化し、最終回答を多数決する方式である。最大7.9倍の節約は個別条件の値であり、全条件平均ではない。
 
 - **2023-03 · [CoLT5: Faster Long-Range Transformers with Conditional Computation](2023-2303.09752-colt5-faster-long-range-transformers-with-conditional-computation.md)**  
