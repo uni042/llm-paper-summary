@@ -1,0 +1,231 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-3307dbc21610c630-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-3307dbc21610",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/access.2026.3678895",
+    "DOI:10.1109/icnp65844.2025.11192399"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 2,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "300fbbf60180fb03832815380974cb92765d5f5a",
+  "raw_search_result_count": 2,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 2,
+  "provider_progress": {
+    "requested_count": 2,
+    "status_counts": {
+      "allowed": 2,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-01T17:46:29.223519+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/access.2026.3678895",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1109/icnp65844.2025.11192399",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Software–Hardware Co-Design for Real-Time Speech Translation on Resource-Constrained NPUs",
+      "source_url": "https://doi.org/10.1109/ACCESS.2026.3678895",
+      "year": 2026,
+      "published": null,
+      "venue": "IEEE Access",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "This paper presents a software–hardware co-design strategy for real-time streaming speech translation on resource-constrained NPUs. The proposed system is implemented on the alpha 11 AI Processor 4K Gen3 for 2026 OLED LG TVs, utilizing a single 1.8 TOPS NPU core out of the chip’s total 4.5 TOPS capacity. We optimize the deployment of large-scale Whisper and OPUS models through several key techniques: an asynchronous pipeline with Voice Activity Detection (VAD) and double-buffering; encoder-side KV projection relocation to eliminate redundant cross-attention computations; a hardware-aware mixed-precision quantization scheme; and memory access alignment tailored to the NPU microarchitecture. Validation on actual silicon demonstrates that our system processes a 5.12-second audio input in approximately 1.4 seconds, achieving a Real-Time Factor (RTF) of 0.276. Operating within a 620 MB memory footprint, this work provides a scalable solution for deploying high-performance foundation models on embedded System-on-a-Chip (SoC) environments without additional hardware costs.",
+      "identifiers": [
+        "SemanticScholar:7b62daf735610d04dd622a835d087df49d13cc02"
+      ],
+      "semantic_scholar_id": "7b62daf735610d04dd622a835d087df49d13cc02",
+      "doi": "10.1109/ACCESS.2026.3678895",
+      "canonical_id": "DOI:10.1109/ACCESS.2026.3678895",
+      "authors": [
+        "Geunjae Choi",
+        "Hong-Hyul Shin",
+        "Changjong Shin",
+        "Ellen Jieun Oh",
+        "Nojun Kwak"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 153,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Poster: Vortex: Efficient Decentralized Vector Overlay for Similarity Search and Delivery",
+      "source_url": "https://doi.org/10.1109/ICNP65844.2025.11192399",
+      "year": 2025,
+      "published": "2025-09-22",
+      "venue": "IEEE International Conference on Network Protocols",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Nearest-neighbor search over embeddings has become a core primitive for AI and LLM-centric workloads. However, prevailing vector databases remain centralized or cluster-bound, introducing single control points, privacy vulnerabilities, and cost/latency bottlenecks. We present Vortex, a decentralized vector overlay that delivers planet-scale approximate nearest neighbor (ANN) search without a centralized control plane. Vortex integrates three key components: (1) Distributed Learned Hashing (DLH), which collaboratively learns piecewise similarity-preserving hash functions to map semantically related vectors to nearby key ranges while balancing load; (2) a Distributed Hash Table (DHT) for scalable, fault-tolerant routing and churn resilience; and (3) a co-designed Distributed HNSW (DHNSW) index for high-recall, low-latency search on each peer. Preliminary results show that Vortex matches the accuracy and latency of leading centralized systems while reducing per-peer index memory requirements by two orders of magnitude and eliminating any central coordinator—enabling fully decentralized, self-organizing ANN overlay for next-generation AI systems.",
+      "identifiers": [
+        "SemanticScholar:72ae4822e60fa80050040ef6ef38e2f4d6454741"
+      ],
+      "semantic_scholar_id": "72ae4822e60fa80050040ef6ef38e2f4d6454741",
+      "doi": "10.1109/ICNP65844.2025.11192399",
+      "canonical_id": "DOI:10.1109/ICNP65844.2025.11192399",
+      "authors": [
+        "Sheng-Ze Wang",
+        "Yi Liu",
+        "Chen Qian"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 435,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.1109/access.2026.3678895",
+      "identity_tokens": [
+        "id:DOI:10.1109/access.2026.3678895",
+        "id:SemanticScholar:7b62daf735610d04dd622a835d087df49d13cc02",
+        "title:softwarehardware codesign for realtime speech translation on resourceconstrained npus",
+        "url:https://doi.org/10.1109/ACCESS.2026.3678895"
+      ],
+      "record": {
+        "title": "Software–Hardware Co-Design for Real-Time Speech Translation on Resource-Constrained NPUs",
+        "source_url": "https://doi.org/10.1109/ACCESS.2026.3678895",
+        "year": 2026,
+        "published": null,
+        "venue": "IEEE Access",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "This paper presents a software–hardware co-design strategy for real-time streaming speech translation on resource-constrained NPUs. The proposed system is implemented on the alpha 11 AI Processor 4K Gen3 for 2026 OLED LG TVs, utilizing a single 1.8 TOPS NPU core out of the chip’s total 4.5 TOPS capacity. We optimize the deployment of large-scale Whisper and OPUS models through several key techniques: an asynchronous pipeline with Voice Activity Detection (VAD) and double-buffering; encoder-side KV projection relocation to eliminate redundant cross-attention computations; a hardware-aware mixed-precision quantization scheme; and memory access alignment tailored to the NPU microarchitecture. Validation on actual silicon demonstrates that our system processes a 5.12-second audio input in approximately 1.4 seconds, achieving a Real-Time Factor (RTF) of 0.276. Operating within a 620 MB memory footprint, this work provides a scalable solution for deploying high-performance foundation models on embedded System-on-a-Chip (SoC) environments without additional hardware costs.",
+        "identifiers": [
+          "SemanticScholar:7b62daf735610d04dd622a835d087df49d13cc02"
+        ],
+        "semantic_scholar_id": "7b62daf735610d04dd622a835d087df49d13cc02",
+        "doi": "10.1109/ACCESS.2026.3678895",
+        "canonical_id": "DOI:10.1109/ACCESS.2026.3678895",
+        "authors": [
+          "Geunjae Choi",
+          "Hong-Hyul Shin",
+          "Changjong Shin",
+          "Ellen Jieun Oh",
+          "Nojun Kwak"
+        ],
+        "priority": 0,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 0,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 153,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/icnp65844.2025.11192399",
+      "identity_tokens": [
+        "id:DOI:10.1109/icnp65844.2025.11192399",
+        "id:SemanticScholar:72ae4822e60fa80050040ef6ef38e2f4d6454741",
+        "title:poster vortex efficient decentralized vector overlay for similarity search and delivery",
+        "url:https://doi.org/10.1109/ICNP65844.2025.11192399"
+      ],
+      "record": {
+        "title": "Poster: Vortex: Efficient Decentralized Vector Overlay for Similarity Search and Delivery",
+        "source_url": "https://doi.org/10.1109/ICNP65844.2025.11192399",
+        "year": 2025,
+        "published": "2025-09-22",
+        "venue": "IEEE International Conference on Network Protocols",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Nearest-neighbor search over embeddings has become a core primitive for AI and LLM-centric workloads. However, prevailing vector databases remain centralized or cluster-bound, introducing single control points, privacy vulnerabilities, and cost/latency bottlenecks. We present Vortex, a decentralized vector overlay that delivers planet-scale approximate nearest neighbor (ANN) search without a centralized control plane. Vortex integrates three key components: (1) Distributed Learned Hashing (DLH), which collaboratively learns piecewise similarity-preserving hash functions to map semantically related vectors to nearby key ranges while balancing load; (2) a Distributed Hash Table (DHT) for scalable, fault-tolerant routing and churn resilience; and (3) a co-designed Distributed HNSW (DHNSW) index for high-recall, low-latency search on each peer. Preliminary results show that Vortex matches the accuracy and latency of leading centralized systems while reducing per-peer index memory requirements by two orders of magnitude and eliminating any central coordinator—enabling fully decentralized, self-organizing ANN overlay for next-generation AI systems.",
+        "identifiers": [
+          "SemanticScholar:72ae4822e60fa80050040ef6ef38e2f4d6454741"
+        ],
+        "semantic_scholar_id": "72ae4822e60fa80050040ef6ef38e2f4d6454741",
+        "doi": "10.1109/ICNP65844.2025.11192399",
+        "canonical_id": "DOI:10.1109/ICNP65844.2025.11192399",
+        "authors": [
+          "Sheng-Ze Wang",
+          "Yi Liu",
+          "Chen Qian"
+        ],
+        "priority": 0,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 0,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 435,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:0bcaa529254ffc25521e7c372890bbea0cd2ce902166a23486e4fa8876e8471f",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

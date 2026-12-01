@@ -1,0 +1,1079 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-111e63a11947319b-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-111e63a11947",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1016/j.jpdc.2026.105374",
+    "DOI:10.1109/ijcnn69854.2026.11729243",
+    "DOI:10.1109/ijcnn69854.2026.11729976",
+    "DOI:10.1109/imcec66174.2025.11331697",
+    "DOI:10.1145/3770743.3804204",
+    "DOI:10.1145/3799682.3840901",
+    "DOI:10.3390/jlpea16040052",
+    "arXiv:2604.18567",
+    "arXiv:2607.21599",
+    "arXiv:2611.08638",
+    "arXiv:2611.10240",
+    "arXiv:2611.11761"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 12,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "300fbbf60180fb03832815380974cb92765d5f5a",
+  "raw_search_result_count": 12,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 12,
+  "provider_progress": {
+    "requested_count": 12,
+    "status_counts": {
+      "allowed": 12,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-01T17:46:27.212054+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1016/j.jpdc.2026.105374",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1109/ijcnn69854.2026.11729243",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1109/ijcnn69854.2026.11729976",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1109/imcec66174.2025.11331697",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1145/3770743.3804204",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1145/3799682.3840901",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.3390/jlpea16040052",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2604.18567",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2607.21599",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.08638",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.10240",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.11761",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "MORTIS: Compiler-Guided KV-Cache Management for LLM Agent Programs",
+      "source_url": "https://arxiv.org/abs/2611.08638",
+      "year": 2026,
+      "published": "2026-11-05",
+      "venue": null,
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Existing agent serving systems divide each prompt into a reusable prefix and an opaque suffix, managing the KV-cache at this coarse granularity without distinguishing the components within each part. We observe that prompt components differ in which LLM calls share their values and how long those values remain reusable, a property we term intra-prompt heterogeneity. Our key insight is that, in frameworks that generate prompts from typed LLM function calls, these components correspond to program variables, allowing compiler analysis to recover their sharing patterns and lifetimes. We present MORTIS, a compiler-serving co-design that combines this analysis with runtime observations to improve KV-cache management. MORTIS reorders prompt components to expose additional prefix reuse and uses their predicted reuse and lifetimes to guide cache retention, eviction, and prefetching. Our evaluation shows that MORTIS achieves up to 1.99x job completion time (JCT) speedup and 1.97x throughput improvement over SGLang, with geometric-mean speedups of 1.45x and 1.49x, respectively.",
+      "identifiers": [
+        "SemanticScholar:df68073080516bf2262b99de88ac5e7229ad3426"
+      ],
+      "semantic_scholar_id": "df68073080516bf2262b99de88ac5e7229ad3426",
+      "canonical_id": "arXiv:2611.08638",
+      "arxiv_id": "2611.08638",
+      "authors": [
+        "Xiao-Yu Ma",
+        "Jayanaka L. Dantanarayana",
+        "Kashmira Savini",
+        "Bai-Chuan Li",
+        "Ling-Jia Tang",
+        "Jason Mars"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 26,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Latent Phase-Shift Rollback: Inference-Time Error Correction via Residual Stream Monitoring and KV-Cache Steering",
+      "source_url": "https://arxiv.org/abs/2604.18567",
+      "year": 2026,
+      "published": "2026-04-20",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models frequently commit unrecoverable reasoning errors mid-generation: once a wrong step is taken, subsequent tokens compound the mistake rather than correct it. We introduce $\\textbf{Latent Phase-Shift Rollback}$ (LPSR): at each generation step, we monitor the residual stream at a critical layer lcrit, detect abrupt directional reversals (phase shifts) via a cosine-similarity $+$ entropy dual gate, and respond by rolling back the KV-cache and injecting a pre-computed steering vector. No fine-tuning, gradient computation, or additional forward passes are required. LPSR achieves $\\mathbf{44.0\\%}$ on MATH-500 with an 8B model versus $28.8\\%$ for standard AR ($+15.2$ pp; McNemar $\\chi^2 = 66.96$, $p<10^{-15}$). Critically, prompted self-correction, the most natural inference-time baseline, scores only $19.8\\%$, below standard AR; LPSR exceeds it by $+24.2$ pp ($\\chi^2 = 89.4$, $p \\approx 0$). LPSR also outperforms Best-of-16 ($+7.8$ pp) at $5.4\\times$ lower token cost, and surpasses a standard 70B model ($35.2\\%$) with $8.75\\times$ fewer parameters at ${\\sim}3\\times$ the token budget. A 32-layer sweep reveals a novel \\textbf{detection-correction dissociation}: error-detection AUC peaks at layer~14 ($0.718$) but task accuracy peaks at layer~16 ($44.0\\%$ vs.\\ $29.2\\%$), demonstrating that optimal monitoring depth differs for detection and correction.",
+      "identifiers": [
+        "SemanticScholar:ed6e7b9ab20d76493ec573469d715cbcf5ff43a8"
+      ],
+      "semantic_scholar_id": "ed6e7b9ab20d76493ec573469d715cbcf5ff43a8",
+      "canonical_id": "arXiv:2604.18567",
+      "arxiv_id": "2604.18567",
+      "doi": "10.48550/arXiv.2604.18567",
+      "authors": [
+        "Manan Gupta",
+        "Dhruv Kumar"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 225,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Decoupled Attention Fusion: Accelerating RAG with Efficient KV Cache Reuse",
+      "source_url": "https://arxiv.org/abs/2607.21599",
+      "year": 2026,
+      "published": "2026-05-03",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Retrieval-Augmented Generation (RAG) effectively mitigates hallucinations in Large Language Models (LLMs) but suffers from prohibitive Time-To-First-Token (TTFT) latency in long-context scenarios. Reusing pre-computed document KV caches addresses this but introduces a distribution mismatch, where offline caches lack the inter-document attention patterns required for coherent reasoning. CacheBlend reduces recomputation via selective attention, but suffers severe accuracy degradation at longer contexts. To address these challenges, we propose Decoupled Attention Fusion (DAF), a framework that maintains high accuracy while significantly reducing recomputation overhead. DAF decouples the attention process into three integrated stages: important-token self-attention to restore missing inter-document attention, question-document self-attention for standard inference, and a state fusion that concatenates their outputs to synthesize the final hidden states. By decoupling these operations into dense patterns, DAF is natively compatible with Flash-Attention kernels, maximizing hardware utilization without requiring complex attention masks. Experiments show that DAF delivers up to 2 times speedup over CacheBlend and 5.6 times over full recomputation with vLLM on long-context benchmarks, without sacrificing accuracy.",
+      "identifiers": [
+        "SemanticScholar:e5f47a1f30dd724f3fbe2703784ead21d3e93dda"
+      ],
+      "semantic_scholar_id": "e5f47a1f30dd724f3fbe2703784ead21d3e93dda",
+      "canonical_id": "arXiv:2607.21599",
+      "arxiv_id": "2607.21599",
+      "doi": "10.48550/arXiv.2607.21599",
+      "authors": [
+        "Xiabao Wu",
+        "Wen-Tao Liu",
+        "Yong-Chao Liu",
+        "Jia-Jun Zheng"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 212,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "BiKV: Bi-granularity KV-Cache Optimization with Adjacent-layer Reuse and Modality-Specific Pruning",
+      "source_url": "https://doi.org/10.1109/IJCNN69854.2026.11729243",
+      "year": 2026,
+      "published": "2026-06-01",
+      "venue": "IEEE International Joint Conference on Neural Network",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Multimodal large language models require efficient inference under complex and long-context scenarios. KV-cache is widely used to accelerate decoding and reduce memory consumption. However, existing approaches often fail to accurately identify critical tokens, overlook inter-layer redundancy, and ignore modality-specific characteristics. To address these limitations, we propose BiKV, a unified KV-cache optimization framework that jointly operates at inter-layer and intra-layer levels. At the inter-layer level, BiKV reuses key–value pairs across highly similar adjacent layers to eliminate redundant computation. At the intra-layer level, it leverages cross-modal attention to select informative tokens, ensuring the preservation of essential multimodal information. Experiments on representative long-context tasks from the MileBench benchmark demonstrate that BiKV significantly reduces memory usage and inference latency while maintaining competitive reasoning performance, validating its effectiveness for efficient multimodal inference. We will make our data/code available upon acceptance.",
+      "identifiers": [
+        "SemanticScholar:9fe98a1394fd9d59c6e549848b81f9543ea46074"
+      ],
+      "semantic_scholar_id": "9fe98a1394fd9d59c6e549848b81f9543ea46074",
+      "doi": "10.1109/IJCNN69854.2026.11729243",
+      "canonical_id": "DOI:10.1109/IJCNN69854.2026.11729243",
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 183,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Light Wings: More Efficient Speculative Decoding Via Linear Attention",
+      "source_url": "https://doi.org/10.1109/IJCNN69854.2026.11729976",
+      "year": 2026,
+      "published": "2026-06-01",
+      "venue": "IEEE International Joint Conference on Neural Network",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Speculative decoding (SD) accelerates large language model (LLM) inference through introducing a fast draft model to propose candidate token sequences. However, conventional draft models employ softmax-based attention for capturing original transformers, incurring quadratic time and memory complexity during prefilling. Given the limited resources assigned to drafters, this design restricts their scalability in long-context scenarios. To this end, we propose a new drafter architecture built on linear attention, which achieves linear computational complexity. Specifically, our method maintains a fixed-size key-value cache during autoregressive generation, enabling efficient, scalable inference with minimal overhead. We evaluated the proposed approach on multiple model scales and benchmarks, demonstrating comparable token acceptance rates and downstream performance to standard attention mechanisms, while achieving an average 2.62× speed-up. The implementations are provided in [1].",
+      "identifiers": [
+        "SemanticScholar:472e5016b337c0e9bd093ab14591d0f777119e78"
+      ],
+      "semantic_scholar_id": "472e5016b337c0e9bd093ab14591d0f777119e78",
+      "doi": "10.1109/IJCNN69854.2026.11729976",
+      "canonical_id": "DOI:10.1109/IJCNN69854.2026.11729976",
+      "authors": [
+        "Jia-Ping Wang",
+        "Yi-Fan Xu",
+        "Yi-Fan Chen",
+        "Jian-Wen Li"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 183,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "ECPrefix: Erasure-Coded Prefix KV Cache for Optimizing Load Balancing in Large Language Model Serving",
+      "source_url": "https://doi.org/10.1145/3770743.3804204",
+      "year": 2026,
+      "published": "2026-07-26",
+      "venue": "Design Automation Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Prefix KV cache is widely used to accelerate LLM serving by trading more storage for less computation, and state-of-the-art methods often replicate hotspot caches for load balancing. However, we observe that the few nodes that have cache replicas still lead to severe load imbalance. This paper presents ECPrefix: a new prefix KV cache framework based on erasure coding (instead of replication), which distributes encoded blocks of hot prefix caches (organized as profile-guided objects) across nodes, along with adaptive striping and pipelined reading optimizations. Evaluation shows that ECPrefix reduces TTFT by up to 52.3% over existing systems.",
+      "identifiers": [
+        "SemanticScholar:c3f249ddd0b5e22e3aa7341118cec4e8f55540c6"
+      ],
+      "semantic_scholar_id": "c3f249ddd0b5e22e3aa7341118cec4e8f55540c6",
+      "doi": "10.1145/3770743.3804204",
+      "canonical_id": "DOI:10.1145/3770743.3804204",
+      "authors": [
+        "Fei-Fan Liu",
+        "Yu-Chong Hu",
+        "Ming-Qi Li",
+        "Lin Wang",
+        "Chen-Xuan Yao",
+        "Zheng-Hao Yu",
+        "Dan Feng"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 128,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Task-Adaptive Speculative Decoding for Efficient LLM Inference",
+      "source_url": "https://doi.org/10.1016/j.jpdc.2026.105374",
+      "year": 2026,
+      "published": "2026-10-01",
+      "venue": "Journal of Parallel and Distributed Computing",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": null,
+      "identifiers": [
+        "SemanticScholar:5e84ce7d601a82842771517bf7d19a2529bd0548"
+      ],
+      "semantic_scholar_id": "5e84ce7d601a82842771517bf7d19a2529bd0548",
+      "doi": "10.1016/j.jpdc.2026.105374",
+      "canonical_id": "DOI:10.1016/j.jpdc.2026.105374",
+      "authors": [
+        "Dan-Ying Ge",
+        "Jian-Hua Gao",
+        "Shang Liu",
+        "Qi-Zhi Jiang",
+        "Wei-Xing Ji"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 61,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Characterizing KV-Cache Performance in Large Language Model Inference: Context Length, Attention Architecture, and GPU Memory Residency",
+      "source_url": "https://doi.org/10.3390/jlpea16040052",
+      "year": 2026,
+      "published": "2026-11-03",
+      "venue": "Journal of Low Power Electronics and Applications",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models (LLMs) commonly employ key–value (KV) caching to avoid recomputing previous attention states during autoregressive inference. However, its measured performance benefit depends on workload characteristics and the memory environment. This study presents a controlled systems characterization across input context length, model-specific grouped-query attention configurations, and GPU-memory residency. Experiments use Qwen2.5-3B and SmolLM3-3B under verified fully resident conditions with fixed 128-token generation, prompt lengths from 128 to 2048 tokens, randomized cache-enabled/cache-disabled execution, GPU telemetry, and repeated paired validation. End-to-end generation speedup increases from 1.34× to 8.31× for Qwen2.5-3B and from 1.28× to 8.62× for SmolLM3-3B. At 2048 prompt tokens, 30 randomized paired trials confirm mean speedups of 8.10× and 8.51×, corresponding to runtime reductions of 87.65% and 88.25%, while physical GPU-memory utilization remains below 61%. SmolLM3-3B requires twice the theoretical KV-cache storage per token, yet both models show comparable context-dependent scaling in the fully resident regime. Because the models differ in characteristics beyond KV-head count, this cross-model comparison is descriptive and does not attribute the observed performance difference causally to GQA configuration. A separate Mistral-7B case study shows that apparent end-to-end speedup changes substantially under memory pressure; the underlying memory-system mechanism is not isolated. These results establish cache-related end-to-end generation speedup as workload- and system-dependent and demonstrate that meaningful benchmarking requires reporting context length, cache configuration, model and cache footprints, physical accelerator-memory residency, runtime, throughput, and relevant GPU-memory conditions during each inference experiment.",
+      "identifiers": [
+        "SemanticScholar:e99420799f638186acbda74c4d60e214a5455b78"
+      ],
+      "semantic_scholar_id": "e99420799f638186acbda74c4d60e214a5455b78",
+      "doi": "10.3390/jlpea16040052",
+      "canonical_id": "DOI:10.3390/jlpea16040052",
+      "authors": [
+        "Abed Al Raoof K. Bsoul",
+        "Yazan Alshboul"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 28,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "LuWu: Adaptive Layer-wise Heterogeneous KV Cache Quantization",
+      "source_url": "https://doi.org/10.1145/3799682.3840901",
+      "year": 2026,
+      "published": "2026-11-06",
+      "venue": "Proceedings of the 35th ACM International Conference on Information and Knowledge Management",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The KV cache is essential for efficient autoregressive inference in Large Language Models (LLMs), but its memory cost increases with context length, layer depth, and request concurrency, limiting long-context and high-throughput serving, particularly in Computing Power Network (CPN) environments. KV cache quantization reduces this cost by lowering the storage bit-width of keys and values. However, existing methods often rely on uniform precision or static mixed-precision policies, which cannot fully capture layer-wise differences in quantization sensitivity or decoding-time changes in precision requirements. This paper proposes LuWu, an adaptive layer-wise heterogeneous KV cache quantization method. LuWu first performs offline calibration to measure attention-output errors under different K/V precision pairs, clusters layers with similar error response patterns, prunes unsuitable candidate configurations, and searches an initial heterogeneous precision configuration under accuracy and bit-width objectives. During online inference, LuWu uses the Layer Activity Score (LAS) to adjust the precision of selected layers, while a hierarchical residual-code representation supports efficient promotion and demotion between precision levels. Experiments on representative reasoning, long-context, and language modeling tasks show that LuWu achieves a favorable accuracy--bitwidth trade-off. Compared with representative state-of-the-art K8V8 baselines, LuWu reduces the average equivalent bit-width by 29.5%--38.1% while maintaining competitive inference accuracy. These results highlight the effectiveness of adaptive layer-wise heterogeneous quantization for memory-efficient LLM inference.",
+      "identifiers": [
+        "SemanticScholar:c4816db877fc70964d0f9cd76b3b350a78aab73e"
+      ],
+      "semantic_scholar_id": "c4816db877fc70964d0f9cd76b3b350a78aab73e",
+      "doi": "10.1145/3799682.3840901",
+      "canonical_id": "DOI:10.1145/3799682.3840901",
+      "authors": [
+        "He-Xuan Lv",
+        "Yu-Hai Zhao",
+        "Yuan Li"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 25,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "PACE: Keeping the Right Tokens in the KV Cache Is Not Enough for Long-Horizon LLM Agents",
+      "source_url": "https://arxiv.org/abs/2611.10240",
+      "year": 2026,
+      "published": "2026-11-06",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Long-horizon LLM agents accumulate sessions of up to millions of tokens, far more key-value (KV) cache than one GPU holds, so serving systems keep a small budget of tokens and evict the rest. Eviction methods differ in which tokens they keep but share one goal: that the tokens a later step needs are still cached. We show this is not enough. In 100K-token coding sessions on Qwen3-8B with a 2,048-token budget, a planner-guided policy that keeps over 99% of the needed tokens resident still fails late steps increasingly often: its accuracy falls from 93% to 64% as the gap between a definition and its use grows from 2K to 90K tokens, at residency 0.996. The needed tokens are resident but unretrievable: what grows is their rotary-position distance to the query. We present PACE (Planner-Aware Context Engine), a KV-cache engine that couples plan-aware retention, in which the agent's planner tells the cache which context future steps will read, with bounded positions, which renumber kept tokens so their rotary distance to the query stays below 8K at any session length. In a pre-registered evaluation on fresh tasks, PACE passes 97% of hidden unit tests at 100K tokens, against 42% for H2O and 3% for SnapKV under the same budget, and needs both components: either alone reaches 63% (the combination beats each, p<10^-4). The result holds with length: in 1M- and 2M-token sessions on one 24 GB GPU, with definitions written 0.9M and 1.8M tokens before use, PACE passes 99% and 100% of checks and recalls every session fact, while bounded positions without foresight falls from 33% to 13%; PACE holds under 0.7 GB of KV state where the full cache would need 147-295 GB. Renumbering is exact, costs no measurable perplexity, and adds 9% wall time. On Mistral-7B, whose coding ability caps it at 40% even with nothing evicted, PACE stays at that ceiling while retention alone falls below it.",
+      "identifiers": [
+        "SemanticScholar:e40382459b2b4d02687d6572ed2f2b2fcd52d85c"
+      ],
+      "semantic_scholar_id": "e40382459b2b4d02687d6572ed2f2b2fcd52d85c",
+      "canonical_id": "arXiv:2611.10240",
+      "arxiv_id": "2611.10240",
+      "authors": [
+        "Suman Chatterjee"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 25,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "BridgeKV: Large-Model Prefill and Small-Model Decoding for LLM Inference via KV Cache Translation",
+      "source_url": "https://arxiv.org/abs/2611.11761",
+      "year": 2026,
+      "published": "2026-11-09",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "LLM inference has two phases with different bottlenecks: LLM prefill runs once per request and is compute-intensive. Decoding repeats for every output token and is limited by memory bandwidth. To address the challenges associated with this issue, different solutions have been proposed. All of these solutions use the same model for both prefill and decode phases. We propose BridgeKV, which uses a larger model for prefill and a smaller model of the same family for decoding. A lightweight KV-stitching module translates the larger model's prompt cache into the smaller model's cache layout. It handles differences in cache shape and representation through learned local layer mixing and separate nonlinear maps for keys and values. With both models frozen, we train the module to align their caches and make the smaller model follow the larger model's next-token predictions. A second training stage adds low-rank adapters when further task adaptation is needed. Across six model pairs and five datasets, BridgeKV outperforms fine-tuned small-model baselines with matched trainable parameter budgets in all 30 settings. It closes up to 80% of the quality gap to using the larger model for both phases. On one A40 GPU, Llama-3.1-Instruct-8B to Llama-3.2-Instruct-1B achieves 3.0X faster requests than the larger model alone, with latency close to the smaller model alone. BridgeKV can improve the hardware and system solutions that separate prefill and decode phases across GPUs. A separate serving simulation models request arrivals, queues, and cache transfer. For Llama-3.1-Instruct-70B to Llama-3.2-Instruct-1B, it predicts up to 33.86X faster requests and 27.5X lower energy use than using the larger model for both prefill and decode phases.",
+      "identifiers": [
+        "SemanticScholar:a35d6d13f13d4a5ef17b97f1d713090c2f9c757a"
+      ],
+      "semantic_scholar_id": "a35d6d13f13d4a5ef17b97f1d713090c2f9c757a",
+      "canonical_id": "arXiv:2611.11761",
+      "arxiv_id": "2611.11761",
+      "authors": [
+        "P. Behnam",
+        "Debopam Sanyal",
+        "Pranav Ponnusamy",
+        "Kusum Meda Ravi",
+        "Pranav Sastry",
+        "Mani Chandana Bandaru",
+        "Alind Khare",
+        "Myungjin Lee",
+        "Alexey Tumanov"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 22,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "HBM Direct-KV Cache Processing in Compute-in-Memory Architectures: Decoupling for Accelerated LLM Inference",
+      "source_url": "https://doi.org/10.1109/IMCEC66174.2025.11331697",
+      "year": 2025,
+      "published": "2025-12-05",
+      "venue": "IEEE Advanced Information Management, Communicates, Electronic and Automation Control Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The rapid development of Large Language Models (LLMs) has driven higher demands for their inference efficiency. As a key component of Transformer model inference, KV Cache has become a performance bottleneck due to its huge memory bandwidth and memory access latency [1]. This paper proposes an HBM Direct-KV Cache processing solution based on the Compute-in-Memory (CIM) architecture, aiming to significantly accelerate the LLM inference process through novel PD separation (Process-Data Separation) and EP separation (ExecutionPipeline Separation) technologies. We design and implement direct calculation of KV Cache data inside HBM, avoiding frequent data transmission between HBM and computing units [2]. PD separation decouples the KV Cache data processing logic from the main model calculation flow, allowing KV Cache operations to be executed in parallel on dedicated processing units inside HBM [3]. EP separation further refines the KV The cache processing pipeline decomposes different computation stages into independent execution units, achieving 2.3 times higher parallelism than PagedAttention. Through theoretical analysis, performance modeling, and pseudocode implementation, we demonstrate the significant potential of this approach in reducing memory bandwidth requirements, lowering memory access latency, and improving inference throughput.",
+      "identifiers": [
+        "SemanticScholar:42156ab3a8be065eeecfbf142b34d02df9ea89c3"
+      ],
+      "semantic_scholar_id": "42156ab3a8be065eeecfbf142b34d02df9ea89c3",
+      "doi": "10.1109/IMCEC66174.2025.11331697",
+      "canonical_id": "DOI:10.1109/IMCEC66174.2025.11331697",
+      "authors": [
+        "Lei Wang",
+        "Da Gao",
+        "Yang Wang"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 361,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2611.08638",
+      "identity_tokens": [
+        "id:SemanticScholar:df68073080516bf2262b99de88ac5e7229ad3426",
+        "id:arXiv:2611.08638",
+        "title:mortis compilerguided kvcache management for llm agent programs",
+        "url:https://arxiv.org/abs/2611.08638"
+      ],
+      "record": {
+        "title": "MORTIS: Compiler-Guided KV-Cache Management for LLM Agent Programs",
+        "source_url": "https://arxiv.org/abs/2611.08638",
+        "year": 2026,
+        "published": "2026-11-05",
+        "venue": null,
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Existing agent serving systems divide each prompt into a reusable prefix and an opaque suffix, managing the KV-cache at this coarse granularity without distinguishing the components within each part. We observe that prompt components differ in which LLM calls share their values and how long those values remain reusable, a property we term intra-prompt heterogeneity. Our key insight is that, in frameworks that generate prompts from typed LLM function calls, these components correspond to program variables, allowing compiler analysis to recover their sharing patterns and lifetimes. We present MORTIS, a compiler-serving co-design that combines this analysis with runtime observations to improve KV-cache management. MORTIS reorders prompt components to expose additional prefix reuse and uses their predicted reuse and lifetimes to guide cache retention, eviction, and prefetching. Our evaluation shows that MORTIS achieves up to 1.99x job completion time (JCT) speedup and 1.97x throughput improvement over SGLang, with geometric-mean speedups of 1.45x and 1.49x, respectively.",
+        "identifiers": [
+          "SemanticScholar:df68073080516bf2262b99de88ac5e7229ad3426"
+        ],
+        "semantic_scholar_id": "df68073080516bf2262b99de88ac5e7229ad3426",
+        "canonical_id": "arXiv:2611.08638",
+        "arxiv_id": "2611.08638",
+        "authors": [
+          "Xiao-Yu Ma",
+          "Jayanaka L. Dantanarayana",
+          "Kashmira Savini",
+          "Bai-Chuan Li",
+          "Ling-Jia Tang",
+          "Jason Mars"
+        ],
+        "priority": 101,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 101,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 26,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2604.18567",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2604.18567",
+        "id:SemanticScholar:ed6e7b9ab20d76493ec573469d715cbcf5ff43a8",
+        "id:arXiv:2604.18567",
+        "title:latent phaseshift rollback inferencetime error correction via residual stream monitoring and kvcache steering",
+        "url:https://arxiv.org/abs/2604.18567"
+      ],
+      "record": {
+        "title": "Latent Phase-Shift Rollback: Inference-Time Error Correction via Residual Stream Monitoring and KV-Cache Steering",
+        "source_url": "https://arxiv.org/abs/2604.18567",
+        "year": 2026,
+        "published": "2026-04-20",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large language models frequently commit unrecoverable reasoning errors mid-generation: once a wrong step is taken, subsequent tokens compound the mistake rather than correct it. We introduce $\\textbf{Latent Phase-Shift Rollback}$ (LPSR): at each generation step, we monitor the residual stream at a critical layer lcrit, detect abrupt directional reversals (phase shifts) via a cosine-similarity $+$ entropy dual gate, and respond by rolling back the KV-cache and injecting a pre-computed steering vector. No fine-tuning, gradient computation, or additional forward passes are required. LPSR achieves $\\mathbf{44.0\\%}$ on MATH-500 with an 8B model versus $28.8\\%$ for standard AR ($+15.2$ pp; McNemar $\\chi^2 = 66.96$, $p<10^{-15}$). Critically, prompted self-correction, the most natural inference-time baseline, scores only $19.8\\%$, below standard AR; LPSR exceeds it by $+24.2$ pp ($\\chi^2 = 89.4$, $p \\approx 0$). LPSR also outperforms Best-of-16 ($+7.8$ pp) at $5.4\\times$ lower token cost, and surpasses a standard 70B model ($35.2\\%$) with $8.75\\times$ fewer parameters at ${\\sim}3\\times$ the token budget. A 32-layer sweep reveals a novel \\textbf{detection-correction dissociation}: error-detection AUC peaks at layer~14 ($0.718$) but task accuracy peaks at layer~16 ($44.0\\%$ vs.\\ $29.2\\%$), demonstrating that optimal monitoring depth differs for detection and correction.",
+        "identifiers": [
+          "SemanticScholar:ed6e7b9ab20d76493ec573469d715cbcf5ff43a8"
+        ],
+        "semantic_scholar_id": "ed6e7b9ab20d76493ec573469d715cbcf5ff43a8",
+        "canonical_id": "arXiv:2604.18567",
+        "arxiv_id": "2604.18567",
+        "doi": "10.48550/arXiv.2604.18567",
+        "authors": [
+          "Manan Gupta",
+          "Dhruv Kumar"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 225,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2607.21599",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2607.21599",
+        "id:SemanticScholar:e5f47a1f30dd724f3fbe2703784ead21d3e93dda",
+        "id:arXiv:2607.21599",
+        "title:decoupled attention fusion accelerating rag with efficient kv cache reuse",
+        "url:https://arxiv.org/abs/2607.21599"
+      ],
+      "record": {
+        "title": "Decoupled Attention Fusion: Accelerating RAG with Efficient KV Cache Reuse",
+        "source_url": "https://arxiv.org/abs/2607.21599",
+        "year": 2026,
+        "published": "2026-05-03",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Retrieval-Augmented Generation (RAG) effectively mitigates hallucinations in Large Language Models (LLMs) but suffers from prohibitive Time-To-First-Token (TTFT) latency in long-context scenarios. Reusing pre-computed document KV caches addresses this but introduces a distribution mismatch, where offline caches lack the inter-document attention patterns required for coherent reasoning. CacheBlend reduces recomputation via selective attention, but suffers severe accuracy degradation at longer contexts. To address these challenges, we propose Decoupled Attention Fusion (DAF), a framework that maintains high accuracy while significantly reducing recomputation overhead. DAF decouples the attention process into three integrated stages: important-token self-attention to restore missing inter-document attention, question-document self-attention for standard inference, and a state fusion that concatenates their outputs to synthesize the final hidden states. By decoupling these operations into dense patterns, DAF is natively compatible with Flash-Attention kernels, maximizing hardware utilization without requiring complex attention masks. Experiments show that DAF delivers up to 2 times speedup over CacheBlend and 5.6 times over full recomputation with vLLM on long-context benchmarks, without sacrificing accuracy.",
+        "identifiers": [
+          "SemanticScholar:e5f47a1f30dd724f3fbe2703784ead21d3e93dda"
+        ],
+        "semantic_scholar_id": "e5f47a1f30dd724f3fbe2703784ead21d3e93dda",
+        "canonical_id": "arXiv:2607.21599",
+        "arxiv_id": "2607.21599",
+        "doi": "10.48550/arXiv.2607.21599",
+        "authors": [
+          "Xiabao Wu",
+          "Wen-Tao Liu",
+          "Yong-Chao Liu",
+          "Jia-Jun Zheng"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 212,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/ijcnn69854.2026.11729243",
+      "identity_tokens": [
+        "id:DOI:10.1109/ijcnn69854.2026.11729243",
+        "id:SemanticScholar:9fe98a1394fd9d59c6e549848b81f9543ea46074",
+        "title:bikv bigranularity kvcache optimization with adjacentlayer reuse and modalityspecific pruning",
+        "url:https://doi.org/10.1109/IJCNN69854.2026.11729243"
+      ],
+      "record": {
+        "title": "BiKV: Bi-granularity KV-Cache Optimization with Adjacent-layer Reuse and Modality-Specific Pruning",
+        "source_url": "https://doi.org/10.1109/IJCNN69854.2026.11729243",
+        "year": 2026,
+        "published": "2026-06-01",
+        "venue": "IEEE International Joint Conference on Neural Network",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Multimodal large language models require efficient inference under complex and long-context scenarios. KV-cache is widely used to accelerate decoding and reduce memory consumption. However, existing approaches often fail to accurately identify critical tokens, overlook inter-layer redundancy, and ignore modality-specific characteristics. To address these limitations, we propose BiKV, a unified KV-cache optimization framework that jointly operates at inter-layer and intra-layer levels. At the inter-layer level, BiKV reuses key–value pairs across highly similar adjacent layers to eliminate redundant computation. At the intra-layer level, it leverages cross-modal attention to select informative tokens, ensuring the preservation of essential multimodal information. Experiments on representative long-context tasks from the MileBench benchmark demonstrate that BiKV significantly reduces memory usage and inference latency while maintaining competitive reasoning performance, validating its effectiveness for efficient multimodal inference. We will make our data/code available upon acceptance.",
+        "identifiers": [
+          "SemanticScholar:9fe98a1394fd9d59c6e549848b81f9543ea46074"
+        ],
+        "semantic_scholar_id": "9fe98a1394fd9d59c6e549848b81f9543ea46074",
+        "doi": "10.1109/IJCNN69854.2026.11729243",
+        "canonical_id": "DOI:10.1109/IJCNN69854.2026.11729243",
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 183,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/ijcnn69854.2026.11729976",
+      "identity_tokens": [
+        "id:DOI:10.1109/ijcnn69854.2026.11729976",
+        "id:SemanticScholar:472e5016b337c0e9bd093ab14591d0f777119e78",
+        "title:light wings more efficient speculative decoding via linear attention",
+        "url:https://doi.org/10.1109/IJCNN69854.2026.11729976"
+      ],
+      "record": {
+        "title": "Light Wings: More Efficient Speculative Decoding Via Linear Attention",
+        "source_url": "https://doi.org/10.1109/IJCNN69854.2026.11729976",
+        "year": 2026,
+        "published": "2026-06-01",
+        "venue": "IEEE International Joint Conference on Neural Network",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Speculative decoding (SD) accelerates large language model (LLM) inference through introducing a fast draft model to propose candidate token sequences. However, conventional draft models employ softmax-based attention for capturing original transformers, incurring quadratic time and memory complexity during prefilling. Given the limited resources assigned to drafters, this design restricts their scalability in long-context scenarios. To this end, we propose a new drafter architecture built on linear attention, which achieves linear computational complexity. Specifically, our method maintains a fixed-size key-value cache during autoregressive generation, enabling efficient, scalable inference with minimal overhead. We evaluated the proposed approach on multiple model scales and benchmarks, demonstrating comparable token acceptance rates and downstream performance to standard attention mechanisms, while achieving an average 2.62× speed-up. The implementations are provided in [1].",
+        "identifiers": [
+          "SemanticScholar:472e5016b337c0e9bd093ab14591d0f777119e78"
+        ],
+        "semantic_scholar_id": "472e5016b337c0e9bd093ab14591d0f777119e78",
+        "doi": "10.1109/IJCNN69854.2026.11729976",
+        "canonical_id": "DOI:10.1109/IJCNN69854.2026.11729976",
+        "authors": [
+          "Jia-Ping Wang",
+          "Yi-Fan Xu",
+          "Yi-Fan Chen",
+          "Jian-Wen Li"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 183,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1145/3770743.3804204",
+      "identity_tokens": [
+        "id:DOI:10.1145/3770743.3804204",
+        "id:SemanticScholar:c3f249ddd0b5e22e3aa7341118cec4e8f55540c6",
+        "title:ecprefix erasurecoded prefix kv cache for optimizing load balancing in large language model serving",
+        "url:https://doi.org/10.1145/3770743.3804204"
+      ],
+      "record": {
+        "title": "ECPrefix: Erasure-Coded Prefix KV Cache for Optimizing Load Balancing in Large Language Model Serving",
+        "source_url": "https://doi.org/10.1145/3770743.3804204",
+        "year": 2026,
+        "published": "2026-07-26",
+        "venue": "Design Automation Conference",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Prefix KV cache is widely used to accelerate LLM serving by trading more storage for less computation, and state-of-the-art methods often replicate hotspot caches for load balancing. However, we observe that the few nodes that have cache replicas still lead to severe load imbalance. This paper presents ECPrefix: a new prefix KV cache framework based on erasure coding (instead of replication), which distributes encoded blocks of hot prefix caches (organized as profile-guided objects) across nodes, along with adaptive striping and pipelined reading optimizations. Evaluation shows that ECPrefix reduces TTFT by up to 52.3% over existing systems.",
+        "identifiers": [
+          "SemanticScholar:c3f249ddd0b5e22e3aa7341118cec4e8f55540c6"
+        ],
+        "semantic_scholar_id": "c3f249ddd0b5e22e3aa7341118cec4e8f55540c6",
+        "doi": "10.1145/3770743.3804204",
+        "canonical_id": "DOI:10.1145/3770743.3804204",
+        "authors": [
+          "Fei-Fan Liu",
+          "Yu-Chong Hu",
+          "Ming-Qi Li",
+          "Lin Wang",
+          "Chen-Xuan Yao",
+          "Zheng-Hao Yu",
+          "Dan Feng"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 128,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1016/j.jpdc.2026.105374",
+      "identity_tokens": [
+        "id:DOI:10.1016/j.jpdc.2026.105374",
+        "id:SemanticScholar:5e84ce7d601a82842771517bf7d19a2529bd0548",
+        "title:taskadaptive speculative decoding for efficient llm inference",
+        "url:https://doi.org/10.1016/j.jpdc.2026.105374"
+      ],
+      "record": {
+        "title": "Task-Adaptive Speculative Decoding for Efficient LLM Inference",
+        "source_url": "https://doi.org/10.1016/j.jpdc.2026.105374",
+        "year": 2026,
+        "published": "2026-10-01",
+        "venue": "Journal of Parallel and Distributed Computing",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": null,
+        "identifiers": [
+          "SemanticScholar:5e84ce7d601a82842771517bf7d19a2529bd0548"
+        ],
+        "semantic_scholar_id": "5e84ce7d601a82842771517bf7d19a2529bd0548",
+        "doi": "10.1016/j.jpdc.2026.105374",
+        "canonical_id": "DOI:10.1016/j.jpdc.2026.105374",
+        "authors": [
+          "Dan-Ying Ge",
+          "Jian-Hua Gao",
+          "Shang Liu",
+          "Qi-Zhi Jiang",
+          "Wei-Xing Ji"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 61,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.3390/jlpea16040052",
+      "identity_tokens": [
+        "id:DOI:10.3390/jlpea16040052",
+        "id:SemanticScholar:e99420799f638186acbda74c4d60e214a5455b78",
+        "title:characterizing kvcache performance in large language model inference context length attention architecture and gpu memory residency",
+        "url:https://doi.org/10.3390/jlpea16040052"
+      ],
+      "record": {
+        "title": "Characterizing KV-Cache Performance in Large Language Model Inference: Context Length, Attention Architecture, and GPU Memory Residency",
+        "source_url": "https://doi.org/10.3390/jlpea16040052",
+        "year": 2026,
+        "published": "2026-11-03",
+        "venue": "Journal of Low Power Electronics and Applications",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large language models (LLMs) commonly employ key–value (KV) caching to avoid recomputing previous attention states during autoregressive inference. However, its measured performance benefit depends on workload characteristics and the memory environment. This study presents a controlled systems characterization across input context length, model-specific grouped-query attention configurations, and GPU-memory residency. Experiments use Qwen2.5-3B and SmolLM3-3B under verified fully resident conditions with fixed 128-token generation, prompt lengths from 128 to 2048 tokens, randomized cache-enabled/cache-disabled execution, GPU telemetry, and repeated paired validation. End-to-end generation speedup increases from 1.34× to 8.31× for Qwen2.5-3B and from 1.28× to 8.62× for SmolLM3-3B. At 2048 prompt tokens, 30 randomized paired trials confirm mean speedups of 8.10× and 8.51×, corresponding to runtime reductions of 87.65% and 88.25%, while physical GPU-memory utilization remains below 61%. SmolLM3-3B requires twice the theoretical KV-cache storage per token, yet both models show comparable context-dependent scaling in the fully resident regime. Because the models differ in characteristics beyond KV-head count, this cross-model comparison is descriptive and does not attribute the observed performance difference causally to GQA configuration. A separate Mistral-7B case study shows that apparent end-to-end speedup changes substantially under memory pressure; the underlying memory-system mechanism is not isolated. These results establish cache-related end-to-end generation speedup as workload- and system-dependent and demonstrate that meaningful benchmarking requires reporting context length, cache configuration, model and cache footprints, physical accelerator-memory residency, runtime, throughput, and relevant GPU-memory conditions during each inference experiment.",
+        "identifiers": [
+          "SemanticScholar:e99420799f638186acbda74c4d60e214a5455b78"
+        ],
+        "semantic_scholar_id": "e99420799f638186acbda74c4d60e214a5455b78",
+        "doi": "10.3390/jlpea16040052",
+        "canonical_id": "DOI:10.3390/jlpea16040052",
+        "authors": [
+          "Abed Al Raoof K. Bsoul",
+          "Yazan Alshboul"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 28,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1145/3799682.3840901",
+      "identity_tokens": [
+        "id:DOI:10.1145/3799682.3840901",
+        "id:SemanticScholar:c4816db877fc70964d0f9cd76b3b350a78aab73e",
+        "title:luwu adaptive layerwise heterogeneous kv cache quantization",
+        "url:https://doi.org/10.1145/3799682.3840901"
+      ],
+      "record": {
+        "title": "LuWu: Adaptive Layer-wise Heterogeneous KV Cache Quantization",
+        "source_url": "https://doi.org/10.1145/3799682.3840901",
+        "year": 2026,
+        "published": "2026-11-06",
+        "venue": "Proceedings of the 35th ACM International Conference on Information and Knowledge Management",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "The KV cache is essential for efficient autoregressive inference in Large Language Models (LLMs), but its memory cost increases with context length, layer depth, and request concurrency, limiting long-context and high-throughput serving, particularly in Computing Power Network (CPN) environments. KV cache quantization reduces this cost by lowering the storage bit-width of keys and values. However, existing methods often rely on uniform precision or static mixed-precision policies, which cannot fully capture layer-wise differences in quantization sensitivity or decoding-time changes in precision requirements. This paper proposes LuWu, an adaptive layer-wise heterogeneous KV cache quantization method. LuWu first performs offline calibration to measure attention-output errors under different K/V precision pairs, clusters layers with similar error response patterns, prunes unsuitable candidate configurations, and searches an initial heterogeneous precision configuration under accuracy and bit-width objectives. During online inference, LuWu uses the Layer Activity Score (LAS) to adjust the precision of selected layers, while a hierarchical residual-code representation supports efficient promotion and demotion between precision levels. Experiments on representative reasoning, long-context, and language modeling tasks show that LuWu achieves a favorable accuracy--bitwidth trade-off. Compared with representative state-of-the-art K8V8 baselines, LuWu reduces the average equivalent bit-width by 29.5%--38.1% while maintaining competitive inference accuracy. These results highlight the effectiveness of adaptive layer-wise heterogeneous quantization for memory-efficient LLM inference.",
+        "identifiers": [
+          "SemanticScholar:c4816db877fc70964d0f9cd76b3b350a78aab73e"
+        ],
+        "semantic_scholar_id": "c4816db877fc70964d0f9cd76b3b350a78aab73e",
+        "doi": "10.1145/3799682.3840901",
+        "canonical_id": "DOI:10.1145/3799682.3840901",
+        "authors": [
+          "He-Xuan Lv",
+          "Yu-Hai Zhao",
+          "Yuan Li"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 25,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.10240",
+      "identity_tokens": [
+        "id:SemanticScholar:e40382459b2b4d02687d6572ed2f2b2fcd52d85c",
+        "id:arXiv:2611.10240",
+        "title:pace keeping the right tokens in the kv cache is not enough for longhorizon llm agents",
+        "url:https://arxiv.org/abs/2611.10240"
+      ],
+      "record": {
+        "title": "PACE: Keeping the Right Tokens in the KV Cache Is Not Enough for Long-Horizon LLM Agents",
+        "source_url": "https://arxiv.org/abs/2611.10240",
+        "year": 2026,
+        "published": "2026-11-06",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Long-horizon LLM agents accumulate sessions of up to millions of tokens, far more key-value (KV) cache than one GPU holds, so serving systems keep a small budget of tokens and evict the rest. Eviction methods differ in which tokens they keep but share one goal: that the tokens a later step needs are still cached. We show this is not enough. In 100K-token coding sessions on Qwen3-8B with a 2,048-token budget, a planner-guided policy that keeps over 99% of the needed tokens resident still fails late steps increasingly often: its accuracy falls from 93% to 64% as the gap between a definition and its use grows from 2K to 90K tokens, at residency 0.996. The needed tokens are resident but unretrievable: what grows is their rotary-position distance to the query. We present PACE (Planner-Aware Context Engine), a KV-cache engine that couples plan-aware retention, in which the agent's planner tells the cache which context future steps will read, with bounded positions, which renumber kept tokens so their rotary distance to the query stays below 8K at any session length. In a pre-registered evaluation on fresh tasks, PACE passes 97% of hidden unit tests at 100K tokens, against 42% for H2O and 3% for SnapKV under the same budget, and needs both components: either alone reaches 63% (the combination beats each, p<10^-4). The result holds with length: in 1M- and 2M-token sessions on one 24 GB GPU, with definitions written 0.9M and 1.8M tokens before use, PACE passes 99% and 100% of checks and recalls every session fact, while bounded positions without foresight falls from 33% to 13%; PACE holds under 0.7 GB of KV state where the full cache would need 147-295 GB. Renumbering is exact, costs no measurable perplexity, and adds 9% wall time. On Mistral-7B, whose coding ability caps it at 40% even with nothing evicted, PACE stays at that ceiling while retention alone falls below it.",
+        "identifiers": [
+          "SemanticScholar:e40382459b2b4d02687d6572ed2f2b2fcd52d85c"
+        ],
+        "semantic_scholar_id": "e40382459b2b4d02687d6572ed2f2b2fcd52d85c",
+        "canonical_id": "arXiv:2611.10240",
+        "arxiv_id": "2611.10240",
+        "authors": [
+          "Suman Chatterjee"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 25,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.11761",
+      "identity_tokens": [
+        "id:SemanticScholar:a35d6d13f13d4a5ef17b97f1d713090c2f9c757a",
+        "id:arXiv:2611.11761",
+        "title:bridgekv largemodel prefill and smallmodel decoding for llm inference via kv cache translation",
+        "url:https://arxiv.org/abs/2611.11761"
+      ],
+      "record": {
+        "title": "BridgeKV: Large-Model Prefill and Small-Model Decoding for LLM Inference via KV Cache Translation",
+        "source_url": "https://arxiv.org/abs/2611.11761",
+        "year": 2026,
+        "published": "2026-11-09",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "LLM inference has two phases with different bottlenecks: LLM prefill runs once per request and is compute-intensive. Decoding repeats for every output token and is limited by memory bandwidth. To address the challenges associated with this issue, different solutions have been proposed. All of these solutions use the same model for both prefill and decode phases. We propose BridgeKV, which uses a larger model for prefill and a smaller model of the same family for decoding. A lightweight KV-stitching module translates the larger model's prompt cache into the smaller model's cache layout. It handles differences in cache shape and representation through learned local layer mixing and separate nonlinear maps for keys and values. With both models frozen, we train the module to align their caches and make the smaller model follow the larger model's next-token predictions. A second training stage adds low-rank adapters when further task adaptation is needed. Across six model pairs and five datasets, BridgeKV outperforms fine-tuned small-model baselines with matched trainable parameter budgets in all 30 settings. It closes up to 80% of the quality gap to using the larger model for both phases. On one A40 GPU, Llama-3.1-Instruct-8B to Llama-3.2-Instruct-1B achieves 3.0X faster requests than the larger model alone, with latency close to the smaller model alone. BridgeKV can improve the hardware and system solutions that separate prefill and decode phases across GPUs. A separate serving simulation models request arrivals, queues, and cache transfer. For Llama-3.1-Instruct-70B to Llama-3.2-Instruct-1B, it predicts up to 33.86X faster requests and 27.5X lower energy use than using the larger model for both prefill and decode phases.",
+        "identifiers": [
+          "SemanticScholar:a35d6d13f13d4a5ef17b97f1d713090c2f9c757a"
+        ],
+        "semantic_scholar_id": "a35d6d13f13d4a5ef17b97f1d713090c2f9c757a",
+        "canonical_id": "arXiv:2611.11761",
+        "arxiv_id": "2611.11761",
+        "authors": [
+          "P. Behnam",
+          "Debopam Sanyal",
+          "Pranav Ponnusamy",
+          "Kusum Meda Ravi",
+          "Pranav Sastry",
+          "Mani Chandana Bandaru",
+          "Alind Khare",
+          "Myungjin Lee",
+          "Alexey Tumanov"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 22,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/imcec66174.2025.11331697",
+      "identity_tokens": [
+        "id:DOI:10.1109/imcec66174.2025.11331697",
+        "id:SemanticScholar:42156ab3a8be065eeecfbf142b34d02df9ea89c3",
+        "title:hbm directkv cache processing in computeinmemory architectures decoupling for accelerated llm inference",
+        "url:https://doi.org/10.1109/IMCEC66174.2025.11331697"
+      ],
+      "record": {
+        "title": "HBM Direct-KV Cache Processing in Compute-in-Memory Architectures: Decoupling for Accelerated LLM Inference",
+        "source_url": "https://doi.org/10.1109/IMCEC66174.2025.11331697",
+        "year": 2025,
+        "published": "2025-12-05",
+        "venue": "IEEE Advanced Information Management, Communicates, Electronic and Automation Control Conference",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "The rapid development of Large Language Models (LLMs) has driven higher demands for their inference efficiency. As a key component of Transformer model inference, KV Cache has become a performance bottleneck due to its huge memory bandwidth and memory access latency [1]. This paper proposes an HBM Direct-KV Cache processing solution based on the Compute-in-Memory (CIM) architecture, aiming to significantly accelerate the LLM inference process through novel PD separation (Process-Data Separation) and EP separation (ExecutionPipeline Separation) technologies. We design and implement direct calculation of KV Cache data inside HBM, avoiding frequent data transmission between HBM and computing units [2]. PD separation decouples the KV Cache data processing logic from the main model calculation flow, allowing KV Cache operations to be executed in parallel on dedicated processing units inside HBM [3]. EP separation further refines the KV The cache processing pipeline decomposes different computation stages into independent execution units, achieving 2.3 times higher parallelism than PagedAttention. Through theoretical analysis, performance modeling, and pseudocode implementation, we demonstrate the significant potential of this approach in reducing memory bandwidth requirements, lowering memory access latency, and improving inference throughput.",
+        "identifiers": [
+          "SemanticScholar:42156ab3a8be065eeecfbf142b34d02df9ea89c3"
+        ],
+        "semantic_scholar_id": "42156ab3a8be065eeecfbf142b34d02df9ea89c3",
+        "doi": "10.1109/IMCEC66174.2025.11331697",
+        "canonical_id": "DOI:10.1109/IMCEC66174.2025.11331697",
+        "authors": [
+          "Lei Wang",
+          "Da Gao",
+          "Yang Wang"
+        ],
+        "priority": 0,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 0,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 361,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:cdd54b1b1f55bce32637b54dd960eca08b49c5160d1ebf617ff197fa7661533d",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

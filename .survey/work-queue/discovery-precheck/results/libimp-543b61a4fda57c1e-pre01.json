@@ -1,0 +1,251 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-543b61a4fda57c1e-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-543b61a4fda5",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2505.02351",
+    "arXiv:2511.21413"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 2,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "300fbbf60180fb03832815380974cb92765d5f5a",
+  "raw_search_result_count": 2,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 2,
+  "provider_progress": {
+    "requested_count": 2,
+    "status_counts": {
+      "allowed": 2,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-01T17:46:27.198438+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2505.02351",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2511.21413",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Automated Dynamic AI Inference Scaling on HPC-Infrastructure: Integrating Kubernetes, Slurm and vLLM",
+      "source_url": "https://arxiv.org/abs/2511.21413",
+      "year": 2025,
+      "published": "2025-11-26",
+      "venue": "Proceedings of the 1st International Workshop on Next-Gen Middleware for MLOps in Distributed Systems",
+      "citation_count": 3,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Due to rising demands for Artificial Inteligence (AI) inference, especially in higher education, novel solutions utilising existing infrastructure are emerging. The utilisation of High-Performance Computing (HPC) has become a prevalent approach for the implementation of such solutions. However, the classical operating model of HPC does not adapt well to the requirements of synchronous, user-facing dynamic AI application workloads. In this paper, we propose our solution that serves LLMs by integrating vLLM, Slurm and Kubernetes on the supercomputer RAMSES. The initial benchmark indicates that the proposed architecture scales efficiently for 100, 500 and 1000 concurrent requests, incurring only an overhead of approximately 500 ms in terms of end-to-end latency.",
+      "identifiers": [
+        "SemanticScholar:586e904c0aa94c9424f93748a0227220cc69a17d"
+      ],
+      "semantic_scholar_id": "586e904c0aa94c9424f93748a0227220cc69a17d",
+      "canonical_id": "arXiv:2511.21413",
+      "arxiv_id": "2511.21413",
+      "doi": "10.1145/3774902.3776632",
+      "authors": [
+        "Tim Trappen",
+        "Robert Keßler",
+        "R. Pabel",
+        "V. Achter",
+        "S. Wesner"
+      ],
+      "priority": 3,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 3,
+        "citation_count": 3,
+        "total": 3,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 370,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Opt-GPTQ: An Optimized GPTQ Combining Sparse Attention and Quantization Techniques",
+      "source_url": "https://arxiv.org/abs/2505.02351",
+      "year": 2025,
+      "published": "2025-05-04",
+      "venue": "2025 IEEE Smart World Congress (SWC)",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "In the field of deep learning, traditional attention mechanisms face significant challenges related to high computational complexity and large memory consumption when processing long sequence data. To address these limitations, we propose Opt-GPTQ, an optimized Gradient-based Post Training Quantization (GPTQ) combining the Grouped Query Attention (GQA) mechanism with paging memory management, optimizing the traditional Multi-Head Attention (MHA) mechanism by grouping query heads and sharing key-value vectors. Optimized GQA (Opt-GQA) effectively reduces computational complexity, minimizes memory fragmentation, and enhances memory utilization for large-scale models. Opt-GPTQ is optimized for Data Center Units (DCUs) and integrated into the vLLM model to maximize hardware efficiency. It customizes GPU kernels to further enhance attention computation by reducing memory access latency and boosting parallel computing capabilities. Opt-GQA integrates Attention with Linear Biases (ALiBi) to reduce overhead and enhance long-sequence processing. Experimental results show that Opt-GPTQ significantly reduces computation time and memory usage while improving model performance.",
+      "identifiers": [
+        "SemanticScholar:3eebd5ac4982eb54d581e38702716e9c9063a4e0"
+      ],
+      "semantic_scholar_id": "3eebd5ac4982eb54d581e38702716e9c9063a4e0",
+      "canonical_id": "arXiv:2505.02351",
+      "arxiv_id": "2505.02351",
+      "doi": "10.1109/SWC65939.2025.00187",
+      "authors": [
+        "Jie Kong",
+        "Junxiang Zhang",
+        "Ji-Heng Xu",
+        "Ya-Long Li",
+        "Shouhua Zhang",
+        "Jie-Han Zhou",
+        "Yuhai Liu",
+        "Peng Liang",
+        "Quan Zhang",
+        "Lu Jiang"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 576,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2511.21413",
+      "identity_tokens": [
+        "id:DOI:10.1145/3774902.3776632",
+        "id:SemanticScholar:586e904c0aa94c9424f93748a0227220cc69a17d",
+        "id:arXiv:2511.21413",
+        "title:automated dynamic ai inference scaling on hpcinfrastructure integrating kubernetes slurm and vllm",
+        "url:https://arxiv.org/abs/2511.21413"
+      ],
+      "record": {
+        "title": "Automated Dynamic AI Inference Scaling on HPC-Infrastructure: Integrating Kubernetes, Slurm and vLLM",
+        "source_url": "https://arxiv.org/abs/2511.21413",
+        "year": 2025,
+        "published": "2025-11-26",
+        "venue": "Proceedings of the 1st International Workshop on Next-Gen Middleware for MLOps in Distributed Systems",
+        "citation_count": 3,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Due to rising demands for Artificial Inteligence (AI) inference, especially in higher education, novel solutions utilising existing infrastructure are emerging. The utilisation of High-Performance Computing (HPC) has become a prevalent approach for the implementation of such solutions. However, the classical operating model of HPC does not adapt well to the requirements of synchronous, user-facing dynamic AI application workloads. In this paper, we propose our solution that serves LLMs by integrating vLLM, Slurm and Kubernetes on the supercomputer RAMSES. The initial benchmark indicates that the proposed architecture scales efficiently for 100, 500 and 1000 concurrent requests, incurring only an overhead of approximately 500 ms in terms of end-to-end latency.",
+        "identifiers": [
+          "SemanticScholar:586e904c0aa94c9424f93748a0227220cc69a17d"
+        ],
+        "semantic_scholar_id": "586e904c0aa94c9424f93748a0227220cc69a17d",
+        "canonical_id": "arXiv:2511.21413",
+        "arxiv_id": "2511.21413",
+        "doi": "10.1145/3774902.3776632",
+        "authors": [
+          "Tim Trappen",
+          "Robert Keßler",
+          "R. Pabel",
+          "V. Achter",
+          "S. Wesner"
+        ],
+        "priority": 3,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 3,
+          "citation_count": 3,
+          "total": 3,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 370,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2505.02351",
+      "identity_tokens": [
+        "id:DOI:10.1109/swc65939.2025.00187",
+        "id:SemanticScholar:3eebd5ac4982eb54d581e38702716e9c9063a4e0",
+        "id:arXiv:2505.02351",
+        "title:optgptq an optimized gptq combining sparse attention and quantization techniques",
+        "url:https://arxiv.org/abs/2505.02351"
+      ],
+      "record": {
+        "title": "Opt-GPTQ: An Optimized GPTQ Combining Sparse Attention and Quantization Techniques",
+        "source_url": "https://arxiv.org/abs/2505.02351",
+        "year": 2025,
+        "published": "2025-05-04",
+        "venue": "2025 IEEE Smart World Congress (SWC)",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "In the field of deep learning, traditional attention mechanisms face significant challenges related to high computational complexity and large memory consumption when processing long sequence data. To address these limitations, we propose Opt-GPTQ, an optimized Gradient-based Post Training Quantization (GPTQ) combining the Grouped Query Attention (GQA) mechanism with paging memory management, optimizing the traditional Multi-Head Attention (MHA) mechanism by grouping query heads and sharing key-value vectors. Optimized GQA (Opt-GQA) effectively reduces computational complexity, minimizes memory fragmentation, and enhances memory utilization for large-scale models. Opt-GPTQ is optimized for Data Center Units (DCUs) and integrated into the vLLM model to maximize hardware efficiency. It customizes GPU kernels to further enhance attention computation by reducing memory access latency and boosting parallel computing capabilities. Opt-GQA integrates Attention with Linear Biases (ALiBi) to reduce overhead and enhance long-sequence processing. Experimental results show that Opt-GPTQ significantly reduces computation time and memory usage while improving model performance.",
+        "identifiers": [
+          "SemanticScholar:3eebd5ac4982eb54d581e38702716e9c9063a4e0"
+        ],
+        "semantic_scholar_id": "3eebd5ac4982eb54d581e38702716e9c9063a4e0",
+        "canonical_id": "arXiv:2505.02351",
+        "arxiv_id": "2505.02351",
+        "doi": "10.1109/SWC65939.2025.00187",
+        "authors": [
+          "Jie Kong",
+          "Junxiang Zhang",
+          "Ji-Heng Xu",
+          "Ya-Long Li",
+          "Shouhua Zhang",
+          "Jie-Han Zhou",
+          "Yuhai Liu",
+          "Peng Liang",
+          "Quan Zhang",
+          "Lu Jiang"
+        ],
+        "priority": 0,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 0,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 576,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:a5f60ed6ecc37186445962239cf89b30fb49e1a6182e7b857330a64378bc92ce",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
