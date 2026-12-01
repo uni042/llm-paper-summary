@@ -1,0 +1,155 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-9447e4e84c4fbf86-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-9447e4e84c4f",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2305.17333"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 1,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "0d0a92d6c00295c91002a89314bd85cbc31d5a9a",
+  "raw_search_result_count": 1,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 1,
+  "provider_progress": {
+    "requested_count": 1,
+    "status_counts": {
+      "allowed": 1,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-01T19:11:59.375228+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2305.17333",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Fine-Tuning Language Models with Just Forward Passes",
+      "source_url": "https://arxiv.org/abs/2305.17333",
+      "year": 2023,
+      "published": "2023-05-27",
+      "venue": "Neural Information Processing Systems",
+      "citation_count": 553,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Fine-tuning language models (LMs) has yielded success on diverse downstream tasks, but as LMs grow in size, backpropagation requires a prohibitively large amount of memory. Zeroth-order (ZO) methods can in principle estimate gradients using only two forward passes but are theorized to be catastrophically slow for optimizing large models. In this work, we propose a memory-efficient zerothorder optimizer (MeZO), adapting the classical ZO-SGD method to operate in-place, thereby fine-tuning LMs with the same memory footprint as inference. For example, with a single A100 80GB GPU, MeZO can train a 30-billion parameter model, whereas fine-tuning with backpropagation can train only a 2.7B LM with the same budget. We conduct comprehensive experiments across model types (masked and autoregressive LMs), model scales (up to 66B), and downstream tasks (classification, multiple-choice, and generation). Our results demonstrate that (1) MeZO significantly outperforms in-context learning and linear probing; (2) MeZO achieves comparable performance to fine-tuning with backpropagation across multiple tasks, with up to 12x memory reduction and up to 2x GPU-hour reduction in our implementation; (3) MeZO is compatible with both full-parameter and parameter-efficient tuning techniques such as LoRA and prefix tuning; (4) MeZO can effectively optimize non-differentiable objectives (e.g., maximizing accuracy or F1). We support our empirical findings with theoretical insights, highlighting how adequate pre-training and task prompts enable MeZO to fine-tune huge models, despite classical ZO analyses suggesting otherwise.",
+      "identifiers": [
+        "SemanticScholar:ad4b365630f1c13d74d78f0f5d8cee87ef356d41"
+      ],
+      "semantic_scholar_id": "ad4b365630f1c13d74d78f0f5d8cee87ef356d41",
+      "canonical_id": "arXiv:2305.17333",
+      "arxiv_id": "2305.17333",
+      "doi": "10.48550/arXiv.2305.17333",
+      "authors": [
+        "Sadhika Malladi",
+        "Tianyu Gao",
+        "Eshaan Nichani",
+        "Alex Damian",
+        "J. Lee",
+        "Danqi Chen",
+        "Sanjeev Arora"
+      ],
+      "priority": 563,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 553,
+        "citation_count": 553,
+        "total": 563,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1284,
+        "matched_prestigious_venue": "Neural Information Processing Systems"
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2305.17333",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2305.17333",
+        "id:SemanticScholar:ad4b365630f1c13d74d78f0f5d8cee87ef356d41",
+        "id:arXiv:2305.17333",
+        "title:finetuning language models with just forward passes",
+        "url:https://arxiv.org/abs/2305.17333"
+      ],
+      "record": {
+        "title": "Fine-Tuning Language Models with Just Forward Passes",
+        "source_url": "https://arxiv.org/abs/2305.17333",
+        "year": 2023,
+        "published": "2023-05-27",
+        "venue": "Neural Information Processing Systems",
+        "citation_count": 553,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Fine-tuning language models (LMs) has yielded success on diverse downstream tasks, but as LMs grow in size, backpropagation requires a prohibitively large amount of memory. Zeroth-order (ZO) methods can in principle estimate gradients using only two forward passes but are theorized to be catastrophically slow for optimizing large models. In this work, we propose a memory-efficient zerothorder optimizer (MeZO), adapting the classical ZO-SGD method to operate in-place, thereby fine-tuning LMs with the same memory footprint as inference. For example, with a single A100 80GB GPU, MeZO can train a 30-billion parameter model, whereas fine-tuning with backpropagation can train only a 2.7B LM with the same budget. We conduct comprehensive experiments across model types (masked and autoregressive LMs), model scales (up to 66B), and downstream tasks (classification, multiple-choice, and generation). Our results demonstrate that (1) MeZO significantly outperforms in-context learning and linear probing; (2) MeZO achieves comparable performance to fine-tuning with backpropagation across multiple tasks, with up to 12x memory reduction and up to 2x GPU-hour reduction in our implementation; (3) MeZO is compatible with both full-parameter and parameter-efficient tuning techniques such as LoRA and prefix tuning; (4) MeZO can effectively optimize non-differentiable objectives (e.g., maximizing accuracy or F1). We support our empirical findings with theoretical insights, highlighting how adequate pre-training and task prompts enable MeZO to fine-tune huge models, despite classical ZO analyses suggesting otherwise.",
+        "identifiers": [
+          "SemanticScholar:ad4b365630f1c13d74d78f0f5d8cee87ef356d41"
+        ],
+        "semantic_scholar_id": "ad4b365630f1c13d74d78f0f5d8cee87ef356d41",
+        "canonical_id": "arXiv:2305.17333",
+        "arxiv_id": "2305.17333",
+        "doi": "10.48550/arXiv.2305.17333",
+        "authors": [
+          "Sadhika Malladi",
+          "Tianyu Gao",
+          "Eshaan Nichani",
+          "Alex Damian",
+          "J. Lee",
+          "Danqi Chen",
+          "Sanjeev Arora"
+        ],
+        "priority": 563,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 10,
+          "citations": 553,
+          "citation_count": 553,
+          "total": 563,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 1284,
+          "matched_prestigious_venue": "Neural Information Processing Systems"
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:64e05554cd3758b01eb29a3a376893b998fded83f8fb368a171cf4c415baa1b9",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
