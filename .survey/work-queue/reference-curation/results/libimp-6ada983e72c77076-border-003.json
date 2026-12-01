@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6ada983e72c77076-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2511.08360",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2511.08360",
+    "identity_tokens": [
+      "arXiv:2511.08360"
+    ],
+    "reason": "SLOPEは構造化スパーシティと低ビット量子化の併用による精度悪化を角度整列の学習時正則化で抑え、ResNet-18で約20倍のモデルサイズ削減と元精度の約99%維持を示す圧縮フレームワークだが、評価は画像分類・検出・セグメンテーションのCVモデルで推論レイテンシ等の実測はなく、LLM推論圧縮への適用も確認できないため境界とする。",
+    "first_checked_at": "2026-12-01T23:03:00+00:00",
+    "last_checked_at": "2026-12-01T23:03:00+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Extreme Model Compression with Structured Sparsity at Low Precision"
+  },
+  "processed_at": "2026-12-01T23:03:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6ada983e72c7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

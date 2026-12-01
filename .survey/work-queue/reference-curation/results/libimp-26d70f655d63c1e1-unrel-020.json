@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-26d70f655d63c1e1-unrel-020",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2605.05097",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2605.05097",
+    "identity_tokens": [
+      "arXiv:2605.05097"
+    ],
+    "reason": "MeminiはBenna-Fusi型の多時間スケール動力学を持つ連想メモリでLLMの外部記憶を自己適応させる概念設計（実験評価なしのワークショップ論文）であり、推論システムのメモリ管理機構としての具体化・評価はないため対象外とする。",
+    "first_checked_at": "2026-12-01T23:02:59+00:00",
+    "last_checked_at": "2026-12-01T23:02:59+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Continual Knowledge Updating in LLM Systems: Learning Through Multi-Timescale Memory Dynamics"
+  },
+  "processed_at": "2026-12-01T23:02:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-26d70f655d63",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

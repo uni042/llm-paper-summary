@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c784c31a07f91577-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/tnsm.2026.3728016",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/tnsm.2026.3728016",
+    "identity_tokens": [
+      "DOI:10.1109/tnsm.2026.3728016"
+    ],
+    "reason": "Fumerは同期型分散学習の周期的なオン・オフ型バーストトラフィックに対し、In-band Network TelemetryとFFTによる信号分離で混雑窓を予測し通信をアイドル期間へ先行シフトさせるデータセンタネットワーク最適化であり、対象は学習通信の平滑化であってLLM推論システムではないため対象外とする。",
+    "first_checked_at": "2026-12-01T23:03:01+00:00",
+    "last_checked_at": "2026-12-01T23:03:01+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Fumer: Proactive Time-Shifting for Synchronized Periodic Traffic in Distributed Training"
+  },
+  "processed_at": "2026-12-01T23:03:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c784c31a07f9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

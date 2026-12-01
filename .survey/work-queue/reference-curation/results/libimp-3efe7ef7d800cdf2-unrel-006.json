@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3efe7ef7d800cdf2-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2609.39882",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2609.39882",
+    "identity_tokens": [
+      "arXiv:2609.39882"
+    ],
+    "reason": "PaCEは対象ペルソナと望ましい応答の内部方向の差を用いて重みを編集し、指定ペルソナを想起しにくくするペルソナ・アンラーニングとそのベンチマークPersonaUnlearnBenchの研究であり、モデル行動の制御が目的で推論システムへの技術的貢献は確認できないため対象外とする。",
+    "first_checked_at": "2026-12-01T23:02:59+00:00",
+    "last_checked_at": "2026-12-01T23:02:59+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "LLM Persona Unlearning"
+  },
+  "processed_at": "2026-12-01T23:02:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3efe7ef7d800",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

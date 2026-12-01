@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3a2f3676f804662b-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:716e5970c99aaff68b0be37c3eda0390e2e82199",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:716e5970c99aaff68b0be37c3eda0390e2e82199",
+    "identity_tokens": [
+      "716e5970c99aaff68b0be37c3eda0390e2e82199",
+      "SemanticScholar:716e5970c99aaff68b0be37c3eda0390e2e82199"
+    ],
+    "reason": "タイトル自体がグラフに対するglobal self-attentionというグラフ学習応用を主題として明示しており、LLM推論システムへの直接貢献ではない異分野（グラフ表現学習）であるためタイトル走査で除外した。",
+    "first_checked_at": "2026-12-01T23:02:59+00:00",
+    "last_checked_at": "2026-12-01T23:02:59+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Edge-augmented Graph Transformers: Global Self-attention is Enough for Graphs"
+  },
+  "processed_at": "2026-12-01T23:02:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3a2f3676f804",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

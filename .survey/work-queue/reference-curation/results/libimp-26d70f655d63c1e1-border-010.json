@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-26d70f655d63c1e1-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.04900",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.04900",
+    "identity_tokens": [
+      "arXiv:2602.04900"
+    ],
+    "reason": "本論文はKueue・Dynamic Accelerator Slicer・llm-d／Gateway API Inference Extensionを組み合わせたKubernetes上のGenAI推論（Whisperバッチ＋LLM要約）を実装・評価しTTFT尾部レイテンシ改善等を示す推論基盤の計測であるが、新規のサービング機構の提案ではなく既存コンポーネントの統合評価が中心なため境界とする。",
+    "first_checked_at": "2026-12-01T23:02:59+00:00",
+    "last_checked_at": "2026-12-01T23:02:59+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Evaluating Kubernetes Performance for GenAI Inference: From Automatic Speech Recognition to LLM Summarization"
+  },
+  "processed_at": "2026-12-01T23:02:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-26d70f655d63",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d97169dba4f350f0-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2402.04852",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2402.04852",
+    "identity_tokens": [
+      "arXiv:2402.04852"
+    ],
+    "reason": "aLLM4TSはLLMを時系列表現学習へ適応させる枠組みで、時系列予測を自己教師ありのマルチパッチ予測として再定式化しパッチ単位デコード層で下流タスク性能を上げる応用研究であり、対象は時系列データの表現学習でLLM推論システムへの適用は確認できないため対象外とする。",
+    "first_checked_at": "2026-12-01T23:03:02+00:00",
+    "last_checked_at": "2026-12-01T23:03:02+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Multi-Patch Prediction: Adapting LLMs for Time Series Representation Learning"
+  },
+  "processed_at": "2026-12-01T23:03:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d97169dba4f3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bdc729e18ebec0b3-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.09788",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.09788",
+    "identity_tokens": [
+      "arXiv:2610.09788"
+    ],
+    "reason": "LatentGRMはルーブリック評価の軌跡を意味チャンク化と圧縮で潜在連続軌跡へ畳み込み、テキスト評価を生成せずに報酬モデルの判定推論時間を6.1〜7.0倍短縮するが、主たる貢献は生成型報酬モデリングというモデル側の潜在推論手法であり、推論システムの機構ではなく判定品質の維持が中心であるため境界とする。",
+    "first_checked_at": "2026-12-01T23:03:01+00:00",
+    "last_checked_at": "2026-12-01T23:03:01+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Judging in Latent Space: Efficient Generative Reward Modeling via Semantics-Preserving Compression"
+  },
+  "processed_at": "2026-12-01T23:03:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bdc729e18ebe",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

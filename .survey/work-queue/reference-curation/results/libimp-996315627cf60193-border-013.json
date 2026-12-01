@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-996315627cf60193-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.09080",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.09080",
+    "identity_tokens": [
+      "arXiv:2602.09080"
+    ],
+    "reason": "RecursiveVLMはRecursive Connectorと単調再帰損失でパラメータを再帰的に再利用し、資源制約デバイスでは少ないループで結果を出す配置適応型のマルチモーダルモデルアーキテクチャだが、主目的は視覚言語表現の品質向上であり、LLMサービングやデコード機構への直接適用は確認できないため境界とする。",
+    "first_checked_at": "2026-12-01T23:03:00+00:00",
+    "last_checked_at": "2026-12-01T23:03:00+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Looping Back to Move Forward: Recursive Transformers for Efficient and Flexible Large Multimodal Models"
+  },
+  "processed_at": "2026-12-01T23:03:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-996315627cf6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f8ab754c0b050522-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.14368",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.14368",
+    "identity_tokens": [
+      "arXiv:2605.14368"
+    ],
+    "reason": "DiHALは連続拡散言語モデルで拡散を挿入する隠れ状態インターフェースを表現幾何の代理指標で選びtransformer前段を拡散へ置換する生成アーキテクチャ研究だが、一次要旨の評価は検証損失と診断条件中心で、推論速度・コスト・メモリへの効果が示されないため境界とする。",
+    "first_checked_at": "2026-12-01T23:03:02+00:00",
+    "last_checked_at": "2026-12-01T23:03:02+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Where Should Diffusion Enter a Language Model? Geometry-Guided Hidden-State Replacement"
+  },
+  "processed_at": "2026-12-01T23:03:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f8ab754c0b05",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

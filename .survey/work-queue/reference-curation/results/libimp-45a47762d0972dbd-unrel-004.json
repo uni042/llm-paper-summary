@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-45a47762d0972dbd-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.3390/info16080688",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.3390/info16080688",
+    "identity_tokens": [
+      "DOI:10.3390/info16080688"
+    ],
+    "reason": "本論文はLLMアンサンブルの手法・応用・課題を概観するサーベイだが、一次要旨が扱うのは頑健性・汎化・解釈可能性等のモデル能力面であり、複数モデル推論のサービング機構やコスト最適化の技術的貢献は示されないため対象外とする。",
+    "first_checked_at": "2026-12-01T23:02:59+00:00",
+    "last_checked_at": "2026-12-01T23:02:59+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Ensemble Large Language Models: A Survey"
+  },
+  "processed_at": "2026-12-01T23:02:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-45a47762d097",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

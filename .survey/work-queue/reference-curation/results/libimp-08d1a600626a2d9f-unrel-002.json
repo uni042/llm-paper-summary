@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-08d1a600626a2d9f-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:d626659cba8f4c9c2738652c650989e9033596bb",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:d626659cba8f4c9c2738652c650989e9033596bb",
+    "identity_tokens": [
+      "SemanticScholar:d626659cba8f4c9c2738652c650989e9033596bb",
+      "https://www.semanticscholar.org/paper/d626659cba8f4c9c2738652c650989e9033596bb"
+    ],
+    "reason": "本論文（BERTer）はSMART正則化、クロス埋め込みSiamese構造、早期終了等を組み合わせてBERTを感情分析・パラフレーズ検出・文意味類似度の3タスクへ微調整し精度と効率を上げる検討であり、対象はBERTのタスク適応であってLLM推論システムの機構ではないため対象外とする。",
+    "first_checked_at": "2026-12-01T23:02:58+00:00",
+    "last_checked_at": "2026-12-01T23:02:58+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "PradrewBert: The Efficient One"
+  },
+  "processed_at": "2026-12-01T23:02:58+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-08d1a600626a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

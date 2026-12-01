@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-799d32d9a4e636b3-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2512.03637",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2512.03637",
+    "identity_tokens": [
+      "arXiv:2512.03637"
+    ],
+    "reason": "タイトル自体が音響スペクトログラムTransformerの自己教師あり事前学習という音声信号処理応用を主題として明示しており、LLM推論システムとは異分野の応用であるためタイトル走査で除外した。",
+    "first_checked_at": "2026-12-01T23:03:00+00:00",
+    "last_checked_at": "2026-12-01T23:03:00+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "AaSP: Aliasing-Aware Self-Supervised Pre-Training for Audio Spectrogram Transformers"
+  },
+  "processed_at": "2026-12-01T23:03:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-799d32d9a4e6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

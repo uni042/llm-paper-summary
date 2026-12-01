@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-242128135b1de14c-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2603.06081",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2603.06081",
+    "identity_tokens": [
+      "arXiv:2603.06081"
+    ],
+    "reason": "Lyapunov Probesは力学系の安定性理論でLLM・MLLMの幻覚を捉え、摂動下での信頼度減衰を制約として学習した軽量プローブで幻覚を検出する研究であり、対象は出力の信頼性検出であって推論を効率化する機構への貢献は確認できないため対象外とする。",
+    "first_checked_at": "2026-12-01T23:02:59+00:00",
+    "last_checked_at": "2026-12-01T23:02:59+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Lyapunov Probes for Hallucination Detection in Large Foundation Models"
+  },
+  "processed_at": "2026-12-01T23:02:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-242128135b1d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

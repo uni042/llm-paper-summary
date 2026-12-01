@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-996315627cf60193-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.04948",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.04948",
+    "identity_tokens": [
+      "arXiv:2603.04948"
+    ],
+    "reason": "∇-Reasonerはトークンlogitsへの微分可能最適化（DTO）をデコードループへ組み込み、尤度と報酬モデルの勾配で生成を逐次洗練しモデル呼び出しを10〜40%削減するが、主目的は数学推論の精度向上であり追加の勾配計算を伴うテスト時推論法であって、サービング基盤の機構ではないため境界とする。",
+    "first_checked_at": "2026-12-01T23:03:00+00:00",
+    "last_checked_at": "2026-12-01T23:03:00+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "∇-Reasoner: LLM Reasoning via Test-Time Gradient Descent in Latent Space"
+  },
+  "processed_at": "2026-12-01T23:03:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-996315627cf6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

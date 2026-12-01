@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c784c31a07f91577-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.22110",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.22110",
+    "identity_tokens": [
+      "arXiv:2608.22110"
+    ],
+    "reason": "本研究はApple Neural Engine上のCore ML配備経路で、fp16／int8／三値の重みエンコーディングがアクセラレータ配置・メモリトラフィック・単一トークンforwardレイテンシへ与える影響をコンパイラ計画と実測で示すオンデバイス推論の計測研究であり、推論配置に関する知見はあるが新しい推論システム機構の提案ではないため境界とする。",
+    "first_checked_at": "2026-12-01T23:03:01+00:00",
+    "last_checked_at": "2026-12-01T23:03:01+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "How Weight Encoding Affects Language Model Placement and Performance on the Apple Neural Engine"
+  },
+  "processed_at": "2026-12-01T23:03:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c784c31a07f9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

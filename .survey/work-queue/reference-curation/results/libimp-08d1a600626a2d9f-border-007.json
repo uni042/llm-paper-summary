@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-08d1a600626a2d9f-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2405.04206",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2405.04206",
+    "identity_tokens": [
+      "arXiv:2405.04206"
+    ],
+    "reason": "NOVAは非線形演算をNoC内で実行できるベクトルユニットを既存ニューロアクセラレータへ重ね、エッジ向けに注意層を効率的にマッピングして電力効率を最大37.8倍改善するハードウェア提案であり、注意機構の高速化ではあるものの対象は汎用ニューラルネットワークのエッジ推論でLLM推論への具体的な適用は確認できないため境界とする。",
+    "first_checked_at": "2026-12-01T23:02:58+00:00",
+    "last_checked_at": "2026-12-01T23:02:58+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "NOVA: NoC-based Vector Unit for Mapping Attention Layers on a CNN Accelerator"
+  },
+  "processed_at": "2026-12-01T23:02:58+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-08d1a600626a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

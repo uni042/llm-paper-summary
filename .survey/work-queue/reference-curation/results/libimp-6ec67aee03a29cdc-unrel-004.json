@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6ec67aee03a29cdc-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2203.14517",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2203.14517",
+    "identity_tokens": [
+      "arXiv:2203.14517"
+    ],
+    "reason": "タイトル自体が点群対応付けという3次元コンピュータビジョンの幾何処理課題を明示しており、Transformerはその対応推定のためのモデルであって、LLM推論システムの技術要素はタイトルに含まれないためタイトル走査で対象外とする。",
+    "first_checked_at": "2026-12-01T23:03:00+00:00",
+    "last_checked_at": "2026-12-01T23:03:00+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "REGTR: End-to-end Point Cloud Correspondences with Transformers"
+  },
+  "processed_at": "2026-12-01T23:03:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6ec67aee03a2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

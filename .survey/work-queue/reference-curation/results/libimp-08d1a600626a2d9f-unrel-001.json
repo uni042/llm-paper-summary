@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-08d1a600626a2d9f-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:5e730692a22e37b173b7a4c670225016a092ebe7",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:5e730692a22e37b173b7a4c670225016a092ebe7",
+    "identity_tokens": [
+      "SemanticScholar:5e730692a22e37b173b7a4c670225016a092ebe7",
+      "https://www.semanticscholar.org/paper/5e730692a22e37b173b7a4c670225016a092ebe7"
+    ],
+    "reason": "Con-CMLMは条件付きマスク言語モデルへ対照損失（Contrastive Common Mask／Dropout）を加えて非自己回帰翻訳の多峰性問題を緩和し、WMT各方向でBLEUを改善する学習目的の改良であり、対象は機械翻訳モデルの学習であってLLM推論・サービングのシステム機構ではないため対象外とする。",
+    "first_checked_at": "2026-12-01T23:02:58+00:00",
+    "last_checked_at": "2026-12-01T23:02:58+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Contrastive Conditional Masked Language Model for Non-autoregressive Neural Machine Translation"
+  },
+  "processed_at": "2026-12-01T23:02:58+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-08d1a600626a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

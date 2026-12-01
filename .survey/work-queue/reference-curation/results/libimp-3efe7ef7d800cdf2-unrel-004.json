@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3efe7ef7d800cdf2-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.09730",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.09730",
+    "identity_tokens": [
+      "arXiv:2606.09730"
+    ],
+    "reason": "SearchSwarmは深層調査タスクでメインエージェントがサブエージェントへ委任する能力を、ハーネス生成軌跡の教師あり微調整でモデルへ内面化する学習研究であり、コンテキスト予算の節約はエージェント能力としての委任判断の話で、推論サービングや実行時メモリ管理の技術ではないため対象外とする。",
+    "first_checked_at": "2026-12-01T23:02:59+00:00",
+    "last_checked_at": "2026-12-01T23:02:59+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "SearchSwarm: Towards Delegation Intelligence in Agentic LLMs for Long-Horizon Deep Research"
+  },
+  "processed_at": "2026-12-01T23:02:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3efe7ef7d800",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

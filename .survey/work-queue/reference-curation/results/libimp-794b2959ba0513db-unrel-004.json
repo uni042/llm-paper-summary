@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-794b2959ba0513db-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1016/j.mejo.2026.107136",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1016/j.mejo.2026.107136",
+    "identity_tokens": [
+      "DOI:10.1016/j.mejo.2026.107136"
+    ],
+    "reason": "タイトル自体がスパイキングTransformerの学習アーキテクチャを明示しており、対象は学習専用の省エネルギー化であってLLM推論システムではないことがタイトルから明白なためタイトル走査で対象外とする。",
+    "first_checked_at": "2026-12-01T23:03:00+00:00",
+    "last_checked_at": "2026-12-01T23:03:00+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "An energy-efficient spike-aware training architecture for spiking transformers"
+  },
+  "processed_at": "2026-12-01T23:03:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-794b2959ba05",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d97169dba4f350f0-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.52202/079017-2943",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.52202/079017-2943",
+    "identity_tokens": [
+      "DOI:10.52202/079017-2943"
+    ],
+    "reason": "初期膜電位（IMP）を学習可能にしてスパイク発火パターンを増やし、LTS手法とlabel smooth TET損失でSNNの学習収束と精度を上げる（ImageNetで+4.05%等）NeurIPS 2024の研究であり、対象はSNNの膜ダイナミクスと学習目的関数でLLM推論システムへの貢献はないため対象外とする。",
+    "first_checked_at": "2026-12-01T23:03:02+00:00",
+    "last_checked_at": "2026-12-01T23:03:02+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Rethinking the Membrane Dynamics and Optimization Objectives of Spiking Neural Networks"
+  },
+  "processed_at": "2026-12-01T23:03:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d97169dba4f3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

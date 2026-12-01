@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6ada983e72c77076-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2505.11170",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2505.11170",
+    "identity_tokens": [
+      "arXiv:2505.11170"
+    ],
+    "reason": "ガウス重みサンプリングによる疑似量子化学習でFP6までの低精度パラメータでもGPT-2やLLaMA-2の事前学習をBF16基準並みに安定させる学習手法であり、量子化は学習時の表現に関するもので、推論時の量子化デプロイや推論評価は扱われていないため対象外とする。",
+    "first_checked_at": "2026-12-01T23:03:00+00:00",
+    "last_checked_at": "2026-12-01T23:03:00+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Gaussian Weight Sampling for Scalable, Efficient and Stable Pseudo-Quantization Training"
+  },
+  "processed_at": "2026-12-01T23:03:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6ada983e72c7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bdc729e18ebec0b3-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2209.02478",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2209.02478",
+    "identity_tokens": [
+      "arXiv:2209.02478"
+    ],
+    "reason": "Mimoseは入力テンソルサイズの動的変化に合わせてテンソルチェックポインティング計画をオンラインで生成しGPUメモリ予算内で学習スループットを上げる学習用メモリプランナであり、対象は明示的に学習過程のみで、推論実行への適用は確認できないため対象外とする。",
+    "first_checked_at": "2026-12-01T23:03:01+00:00",
+    "last_checked_at": "2026-12-01T23:03:01+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Mimose: An Input-Aware Checkpointing Planner for Efficient Training on GPU"
+  },
+  "processed_at": "2026-12-01T23:03:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bdc729e18ebe",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

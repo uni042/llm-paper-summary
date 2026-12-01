@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-242128135b1de14c-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.24140",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.24140",
+    "identity_tokens": [
+      "arXiv:2605.24140"
+    ],
+    "reason": "HyperGuideは双曲空間へ埋め込んだ推論状態の遷移方向を予測して仮想トークンとしてデコーダへ挿入し、分岐展開や候補再順位付けなしに単一軌跡で生成して探索型ベースラインより生成トークンを大幅に削減するが、状態エンコーダ等の学習を前提とする推論過程の誘導法でありサービング機構ではないため境界とする。",
+    "first_checked_at": "2026-12-01T23:02:59+00:00",
+    "last_checked_at": "2026-12-01T23:02:59+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "HyperGuide: Hyperbolic Guidance for Efficient Multi-Step Reasoning in Large Language Models"
+  },
+  "processed_at": "2026-12-01T23:02:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-242128135b1d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

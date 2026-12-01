@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-996315627cf60193-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.18612",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.18612",
+    "identity_tokens": [
+      "arXiv:2604.18612"
+    ],
+    "reason": "Agent-GWOはGrey Wolf Optimizerの指導者追随機構でプロンプトテンプレートとデコードハイパーパラメータを協調最適化し推論精度と安定性を高める自動プロンプト最適化であり、対象はプロンプト探索による推論品質であって推論システムの効率機構への貢献は確認できないため対象外とする。",
+    "first_checked_at": "2026-12-01T23:03:00+00:00",
+    "last_checked_at": "2026-12-01T23:03:00+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Agent-GWO: Collaborative Agents for Dynamic Prompt Optimization in Large Language Models"
+  },
+  "processed_at": "2026-12-01T23:03:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-996315627cf6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

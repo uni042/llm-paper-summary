@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-26d70f655d63c1e1-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.12537",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.12537",
+    "identity_tokens": [
+      "arXiv:2604.12537"
+    ],
+    "reason": "MODIXは情報密度に応じて位置インデックスのストライドを調整しVLMのマルチモーダル推論精度を上げる位置符号化の改良であり、注意配分の狙いは精度であって推論計算量やサービング効率の削減ではないため対象外とする。",
+    "first_checked_at": "2026-12-01T23:02:59+00:00",
+    "last_checked_at": "2026-12-01T23:02:59+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "MODIX: A Training-Free Multimodal Information-Driven Positional Index Scaling for Vision-Language Models"
+  },
+  "processed_at": "2026-12-01T23:02:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-26d70f655d63",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

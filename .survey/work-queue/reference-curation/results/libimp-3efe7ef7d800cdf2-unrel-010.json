@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3efe7ef7d800cdf2-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.00161",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.00161",
+    "identity_tokens": [
+      "arXiv:2604.00161"
+    ],
+    "reason": "Q-Maskは因果クエリ駆動マスクデコーダで問い合わせテキストの空間領域を先に生成してからOCR出力を行う視覚的CoTと、TextAnchor-Bench／TextAnchor-26Mによるテキストアンカリング改善であり、OCR向けVLMの能力向上が目的で推論効率の機構ではないため対象外とする。",
+    "first_checked_at": "2026-12-01T23:02:59+00:00",
+    "last_checked_at": "2026-12-01T23:02:59+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Q-Mask: Query-driven Causal Masks for Text Anchoring in OCR-Oriented Vision-Language Models"
+  },
+  "processed_at": "2026-12-01T23:02:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3efe7ef7d800",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

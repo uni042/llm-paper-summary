@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3efe7ef7d800cdf2-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.03953",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.03953",
+    "identity_tokens": [
+      "arXiv:2605.03953"
+    ],
+    "reason": "SATFormerは第1層の値射影V1へのアクセスを文脈依存ゲートで選択するSelective Access Transformerで、検索集約的ベンチマークで精度を改善しスループットとメモリはベースライン近傍を維持するが、主たる成果は検証損失とゼロショット精度の改善であり、推論レイテンシやメモリの削減を実測で示していないため境界とする。",
+    "first_checked_at": "2026-12-01T23:02:59+00:00",
+    "last_checked_at": "2026-12-01T23:02:59+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "SATFormer: Learning When to Use Early Value Residuals in Transformers"
+  },
+  "processed_at": "2026-12-01T23:02:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3efe7ef7d800",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

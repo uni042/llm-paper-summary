@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f8ab754c0b050522-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.18200",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.18200",
+    "identity_tokens": [
+      "arXiv:2604.18200"
+    ],
+    "reason": "MLTFRは複数LLMのトークン埋め込みをMoEで統合し逐次推薦モデルへ注入する推薦応用であり、ルーティングの対象は推薦モデルの知識統合であってLLM推論の実行時処理ではないため、異分野応用として対象外とする。",
+    "first_checked_at": "2026-12-01T23:03:02+00:00",
+    "last_checked_at": "2026-12-01T23:03:02+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Multi-LLM Token Filtering and Routing for Sequential Recommendation"
+  },
+  "processed_at": "2026-12-01T23:03:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f8ab754c0b05",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

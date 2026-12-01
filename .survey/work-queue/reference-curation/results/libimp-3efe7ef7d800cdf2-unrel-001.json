@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3efe7ef7d800cdf2-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.09544",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.09544",
+    "identity_tokens": [
+      "arXiv:2604.09544"
+    ],
+    "reason": "有害応答生成を担う疎なパラメータ集合を同定・剪定し、害の種類間で共有されることを示す安全性の機構分析であり、剪定は無害能力の維持を目的とした安全介入であって、LLM推論の速度・メモリ・サービング効率を改善する推論システム技術ではないため対象外とする。",
+    "first_checked_at": "2026-12-01T23:02:59+00:00",
+    "last_checked_at": "2026-12-01T23:02:59+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Large Language Models Generate Harmful Responses Using a Distinct Mechanism, Shared Across Harm Types"
+  },
+  "processed_at": "2026-12-01T23:02:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3efe7ef7d800",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

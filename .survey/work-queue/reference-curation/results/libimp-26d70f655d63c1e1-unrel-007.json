@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-26d70f655d63c1e1-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2603.03857",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2603.03857",
+    "identity_tokens": [
+      "arXiv:2603.03857"
+    ],
+    "reason": "DeepScanは階層スキャン・再焦点化・証拠強化推論でLVLMの視覚的根拠付け精度（V*等）を上げる学習不要の推論時手法であり、狙いは視覚理解の正確さであって推論システムのスループットやメモリ効率ではないため対象外とする。",
+    "first_checked_at": "2026-12-01T23:02:59+00:00",
+    "last_checked_at": "2026-12-01T23:02:59+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "DeepScan: A Training-Free Framework for Visually Grounded Reasoning in Large Vision-Language Models"
+  },
+  "processed_at": "2026-12-01T23:02:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-26d70f655d63",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

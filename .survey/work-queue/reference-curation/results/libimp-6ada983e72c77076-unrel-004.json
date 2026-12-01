@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6ada983e72c77076-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2402.16347",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2402.16347",
+    "identity_tokens": [
+      "arXiv:2402.16347"
+    ],
+    "reason": "CodeSはText-to-SQL専用に増分事前学習した1B〜15Bのオープンな言語モデル系列で、SpiderやBIRDで精度とロバスト性を競うタスク特化モデルの構築が主内容であり、推論システムへの技術的貢献はモデル系列の提示に伴う言及に留まるため対象外とする。",
+    "first_checked_at": "2026-12-01T23:03:00+00:00",
+    "last_checked_at": "2026-12-01T23:03:00+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "CodeS: Towards Building Open-source Language Models for Text-to-SQL"
+  },
+  "processed_at": "2026-12-01T23:03:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6ada983e72c7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

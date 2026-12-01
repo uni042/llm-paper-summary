@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3a2f3676f804662b-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1016/j.eswa.2026.133466",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1016/j.eswa.2026.133466",
+    "identity_tokens": [
+      "DOI:10.1016/j.eswa.2026.133466"
+    ],
+    "reason": "タイトル自体が大規模グラフ上のtemporal GNN学習をdecoder-only Transformerで置き換えるグラフ学習研究を明示しており、LLM推論システムの対象ではないためタイトル走査で除外した。",
+    "first_checked_at": "2026-12-01T23:02:59+00:00",
+    "last_checked_at": "2026-12-01T23:02:59+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Retrofitting temporal GNN training with decoder-only Transformers on large-scale graphs"
+  },
+  "processed_at": "2026-12-01T23:02:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3a2f3676f804",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

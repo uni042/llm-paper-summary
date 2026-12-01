@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b647673c870b9c98-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2402.01169",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2402.01169",
+    "identity_tokens": [
+      "arXiv:2402.01169"
+    ],
+    "reason": "GELUをReLUへ置換してSwin Transformerの完全整数量子化を可能にし推論遅延を11%以上改善する手法だが、対象は画像分類用視覚Transformerに固有の量子化でありLLM推論への一般性は示されないためborderlineとする。",
+    "first_checked_at": "2026-12-01T23:03:01+00:00",
+    "last_checked_at": "2026-12-01T23:03:01+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Faster Inference of Integer SWIN Transformer by Removing the GELU Activation"
+  },
+  "processed_at": "2026-12-01T23:03:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b647673c870b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
