@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bfa2038857eb22b6-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:de45b511f76e4bd30ce7a9c36adc1e09199b67fd",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:de45b511f76e4bd30ce7a9c36adc1e09199b67fd",
+    "identity_tokens": [
+      "SemanticScholar:de45b511f76e4bd30ce7a9c36adc1e09199b67fd"
+    ],
+    "reason": "ContextSniperはリポジトリ級プログラム修復エージェント向けに三層コードメモリと意図認識コンテキストゲートで証拠パケットを絞り総トークンを51.5%削減するが、対象はコーディングエージェントのコンテキスト取得層でありLLM推論エンジン自体の機構ではない。",
+    "first_checked_at": "2026-12-01T06:25:29+00:00",
+    "last_checked_at": "2026-12-01T06:25:29+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "ContextSniper: Token-Efficient Code Memory for Repository-Level Program Repair"
+  },
+  "processed_at": "2026-12-01T06:25:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bfa2038857eb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

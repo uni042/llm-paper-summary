@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e56e63bfda28506f-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.05559",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.05559",
+    "identity_tokens": [
+      "arXiv:2606.05559"
+    ],
+    "reason": "CLaaSはデプロイ中エージェントの経験リプレイによるオンライン継続学習をチャットAPI背後で提供する学習サービスであり、推論効率化の機構を持たない。",
+    "first_checked_at": "2026-12-01T06:25:30+00:00",
+    "last_checked_at": "2026-12-01T06:25:30+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "CLaaS: Continual learning as a service for sample efficient online learning"
+  },
+  "processed_at": "2026-12-01T06:25:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e56e63bfda28",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

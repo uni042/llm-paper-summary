@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7700a9234474336b-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.16122",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.16122",
+    "identity_tokens": [
+      "arXiv:2606.16122"
+    ],
+    "reason": "視覚グラウンディング付き思考は推論トレース中に点やボックスで視覚的根拠を明示させる学習パイプラインであり、検証可能性と推論能力が目的で推論実行効率の機構ではない。",
+    "first_checked_at": "2026-12-01T06:25:29+00:00",
+    "last_checked_at": "2026-12-01T06:25:29+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Thinking with Visual Grounding"
+  },
+  "processed_at": "2026-12-01T06:25:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7700a9234474",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6b6711b4311a2808-border-018",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.11627",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.11627",
+    "identity_tokens": [
+      "arXiv:2606.11627"
+    ],
+    "reason": "オンポリシー蒸留で特権コンテキストを学生へ内在化し推論時にコンテキスト不要とする発想は推論時入力削減に触れるが、本論文の主眼はコンテキスト再導入時の性能劣化を防ぐNo-Context Anchoringという学習側の頑健化である。",
+    "first_checked_at": "2026-12-01T06:25:28+00:00",
+    "last_checked_at": "2026-12-01T06:25:28+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "When Context Returns: Toward Robust Internalization in On-Policy Distillation"
+  },
+  "processed_at": "2026-12-01T06:25:28+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6b6711b4311a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

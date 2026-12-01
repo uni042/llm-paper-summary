@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b1def742631efb9a-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2601.02411",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2601.02411",
+    "identity_tokens": [
+      "arXiv:2601.02411"
+    ],
+    "reason": "スパイキング状態空間モデルで注意の二次計算を線形時間化し、エネルギー消費を96.1%削減する効率的モデルだが、対象は交通・産業監視の時系列予測という応用領域であり、LLM推論システムへの適用は示されていない。",
+    "first_checked_at": "2026-12-01T06:25:29+00:00",
+    "last_checked_at": "2026-12-01T06:25:29+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "SpikySpace: A Spiking State Space Model for Energy-Efficient Time Series Forecasting"
+  },
+  "processed_at": "2026-12-01T06:25:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b1def742631e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

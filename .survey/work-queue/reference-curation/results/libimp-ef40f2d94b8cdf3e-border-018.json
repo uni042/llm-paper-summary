@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ef40f2d94b8cdf3e-border-018",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.08589",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.08589",
+    "identity_tokens": [
+      "arXiv:2603.08589"
+    ],
+    "reason": "テキスト・マスク・参照等の条件に応じて拡散トークンを4専門家へスパースに割り当てるCARE-Editは画像編集の干渉やアーティファクト低減が主目的であり、専門家の動的割当てはあるが推論効率の改善量はabstractで示されていない。",
+    "first_checked_at": "2026-12-01T06:25:30+00:00",
+    "last_checked_at": "2026-12-01T06:25:30+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "CARE-Edit: Condition-Aware Routing of Experts for Contextual Image Editing"
+  },
+  "processed_at": "2026-12-01T06:25:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ef40f2d94b8c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

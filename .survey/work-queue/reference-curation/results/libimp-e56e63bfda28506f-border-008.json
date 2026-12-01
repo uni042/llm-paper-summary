@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e56e63bfda28506f-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2607.13099",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2607.13099",
+    "identity_tokens": [
+      "arXiv:2607.13099"
+    ],
+    "reason": "WaterMoEはMoEルータの専門家選択へ摂動を埋め込む透かし手法で推論ループ内で動作しオーバーヘッドは小さいが、目的は透かしであり推論効率化への貢献ではない。",
+    "first_checked_at": "2026-12-01T06:25:30+00:00",
+    "last_checked_at": "2026-12-01T06:25:30+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "WaterMoE: Expert-Routing-based Watermarking for High Fidelity and Efficiency"
+  },
+  "processed_at": "2026-12-01T06:25:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e56e63bfda28",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0cae43267293367c-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.15412",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.15412",
+    "identity_tokens": [
+      "arXiv:2610.15412"
+    ],
+    "reason": "推論モデルの内部表現から次トークン候補の長期的価値を線形プローブで復号しトークン選択介入も示すが、主眼は表現解析でありデコード機構としての効率改善の具体性は限定的なため",
+    "first_checked_at": "2026-12-01T06:25:28+00:00",
+    "last_checked_at": "2026-12-01T06:25:28+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "From Candidate Tokens to Final Outcomes: Decoding Relative Long-Horizon Candidate Value from Reasoning Model Representations"
+  },
+  "processed_at": "2026-12-01T06:25:28+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0cae43267293",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ef40f2d94b8cdf3e-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2607.02607",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2607.02607",
+    "identity_tokens": [
+      "arXiv:2607.02607"
+    ],
+    "reason": "デコーダ内に潜在視覚キャッシュを挿入し動画推論中の視覚接地の減衰を防ぐが、キャッシュは対照学習とGRPOで学習される潜在表現でありKVキャッシュ等の推論機構の最適化ではなく、主目的は動画推論の精度向上である。",
+    "first_checked_at": "2026-12-01T06:25:30+00:00",
+    "last_checked_at": "2026-12-01T06:25:30+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Latent Visual Cache for Video Reasoning"
+  },
+  "processed_at": "2026-12-01T06:25:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ef40f2d94b8c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7f6dca9aa67f1869-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.03591",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.03591",
+    "identity_tokens": [
+      "arXiv:2604.03591"
+    ],
+    "reason": "低コストプロファイリングでGPUワークロードの性能・電力特性を分類し周波数キャップ挙動の予測プロファイリング時間を89%削減するが、対象はHPC全般の計測でありLLM推論基盤への適用は示されていない。",
+    "first_checked_at": "2026-12-01T06:25:29+00:00",
+    "last_checked_at": "2026-12-01T06:25:29+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Minos: Systematically Classifying Performance and Power Characteristics of GPU Workloads on HPC Clusters"
+  },
+  "processed_at": "2026-12-01T06:25:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7f6dca9aa67f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

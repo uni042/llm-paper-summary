@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-38abdb6ee217a14b-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2603.14389",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2603.14389",
+    "identity_tokens": [
+      "arXiv:2603.14389"
+    ],
+    "reason": "対象はRLVR学習におけるGRPOのクリッピング不安定性であり、確率勾配への分離減衰で学習の探索と安定性を改善する訓練最適化手法で、推論時の計算やサービングへの貢献は示されていない。",
+    "first_checked_at": "2026-12-01T06:25:28+00:00",
+    "last_checked_at": "2026-12-01T06:25:28+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "From logπ to π: Taming Divergence in Soft Clipping via Bilateral Decoupled Decay of Probability Gradient Weight"
+  },
+  "processed_at": "2026-12-01T06:25:28+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-38abdb6ee217",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ef40f2d94b8cdf3e-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2605.08441",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2605.08441",
+    "identity_tokens": [
+      "arXiv:2605.08441"
+    ],
+    "reason": "DUETはRLVR学習ステップのロールアウト生成予算をプロンプト配分と早期打切りで制御する手法で、トークン生成は学習の内部手段であり最終目的は強化学習の効率化であって推論サービングではない。",
+    "first_checked_at": "2026-12-01T06:25:30+00:00",
+    "last_checked_at": "2026-12-01T06:25:30+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "DUET: Optimize Token-Budget Allocation for Reinforcement Learning with Verifiable Rewards"
+  },
+  "processed_at": "2026-12-01T06:25:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ef40f2d94b8c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

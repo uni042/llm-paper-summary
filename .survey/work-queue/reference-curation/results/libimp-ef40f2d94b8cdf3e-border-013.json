@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ef40f2d94b8cdf3e-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2601.04854",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2601.04854",
+    "identity_tokens": [
+      "arXiv:2601.04854"
+    ],
+    "reason": "トークン選択を埋め込み空間での連続予測と最近傍射影による遅延確定へ置き換える生成パラダイムの提案であり、デコード方式に直結するもののabstractの主眼は生成の定式化の代替提示で、推論速度やメモリ効率の具体的改善は確認できない。",
+    "first_checked_at": "2026-12-01T06:25:30+00:00",
+    "last_checked_at": "2026-12-01T06:25:30+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Projected Autoregression: Autoregressive Language Generation in Continuous State Space"
+  },
+  "processed_at": "2026-12-01T06:25:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ef40f2d94b8c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

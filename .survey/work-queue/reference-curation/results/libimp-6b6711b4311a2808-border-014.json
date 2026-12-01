@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6b6711b4311a2808-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.07776",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.07776",
+    "identity_tokens": [
+      "arXiv:2604.07776"
+    ],
+    "reason": "ウェブエージェント能力の構造化蒸留で9B学生モデルをローカル配備可能にし高コストなフロンティアAPI依存を減らす狙いはあるが、実体は教師軌跡による教師あり学習であり推論システム側の圧縮・実行手法は示されていない。",
+    "first_checked_at": "2026-12-01T06:25:28+00:00",
+    "last_checked_at": "2026-12-01T06:25:28+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Structured Distillation of Web Agent Capabilities Enables Generalization"
+  },
+  "processed_at": "2026-12-01T06:25:28+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6b6711b4311a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

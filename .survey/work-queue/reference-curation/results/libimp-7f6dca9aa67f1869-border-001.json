@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7f6dca9aa67f1869-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:cbb9202fe8053c0ea25c264a0f12d3919e5b70f2",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:cbb9202fe8053c0ea25c264a0f12d3919e5b70f2",
+    "identity_tokens": [
+      "SemanticScholar:cbb9202fe8053c0ea25c264a0f12d3919e5b70f2"
+    ],
+    "reason": "EM-LLMのKVキャッシュをイベント単位に分割する階層的エピソード記憶へ、ヘッド単位のイベント境界検出を加える推論時メモリ機構だが、新規分の効果は検索性能向上の示唆に留まり推論効率の直接計測が弱いため保留寄りとした。",
+    "first_checked_at": "2026-12-01T06:25:29+00:00",
+    "last_checked_at": "2026-12-01T06:25:29+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "H IERARCHICAL E PISODIC M EMORY IN LLM S VIA M ULTI -S CALE E VENT O RGANIZATION"
+  },
+  "processed_at": "2026-12-01T06:25:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7f6dca9aa67f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
