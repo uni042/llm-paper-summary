@@ -1634,6 +1634,10 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
   実装：[✓](https://github.com/ShiLuohe/SpecFormer) ・ リポジトリ内被引用：1  
   投機的復号は小さなモデルが複数トークンを先読みし、大きな目標モデルで一括検証することにより、目標モデルを直列に呼び出す回数を減らす。著者はQwenおよびLlama系で評価し、特定の草案予算制約下では従来のHASSやEAGLE-3より高い総トークン処理速度を示した。
 
+- **2025-11 · [Offloaded Reasoning: Efficient Inference for Large Language Models via Modular Reasoning and Refinement](2025-22e4ee053815-offloaded-reasoning-efficient-inference-for-large-language-models-via-mo.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  推論過程の生成を1.5Bの軽量モデルへ委譲し、大規模モデルはトレースの消費と回答生成（ORRではトレースの改善も）に専念させることで、Math500で最大約7.5倍の高速化と精度維持を両立するモジュール型推論方式。
+
 - **2025-11 · [NEZHA: A Zero-sacrifice and Hyperspeed Decoding Architecture for Generative Recommendations](2025-2511.18793-nezha-a-zero-sacrifice-and-hyperspeed-decoding-architecture-for-generati.md)**  
   実装：[✓](https://github.com/Applied-Machine-Learning-Lab/WWW2026_NEZHA) ・ リポジトリ内被引用：1  
   候補を広く集めるために多数のビームを保持して逐次復号すると、出力は3トークン程度でも主モデルを何度も呼び出すため遅延が大きい。外部ドラフトモデルを必要とせず、識別子の位置を表すプレースホルダーと、選択した前トークンを反映する状態遷移によって、意味識別子の順序依存性を維持する。
@@ -1709,10 +1713,6 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 - **2025-11 · [Striking the Right Balance between Compute and Copy: Improving LLM Inferencing Under Speculative Decoding](2025-2511.12031-striking-the-right-balance-between-compute-and-copy-improving-llm-infere.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   BMC（Balancing メモリ and Compute）は、LLMの復号時にキー・値キャッシュ（key-value キャッシュ; KVキャッシュ）を拡張する際のメモリ再確保・コピー費用と、未使用のキャッシュ領域を含む余分な注意計算を交換する方式である。
-
-- **2025-11 · [Offloaded Reasoning: Efficient Inference for Large Language Models via Modular Reasoning and Refinement](2025-22e4ee053815-offloaded-reasoning-efficient-inference-for-large-language-models-via-mo.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  推論過程の生成を1.5Bの軽量モデルへ委譲し、大規模モデルはトレースの消費と回答生成（ORRではトレースの改善も）に専念させることで、Math500で最大約7.5倍の高速化と精度維持を両立するモジュール型推論方式。
 
 - **2025-11 · [FractalLLM: Lossless Self-Speculative Decoding with Layer Embedded Self-Compression](2025-2d13577b2303-fractalllm-lossless-self-speculative-decoding-with-layer-embedded-self-c.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
