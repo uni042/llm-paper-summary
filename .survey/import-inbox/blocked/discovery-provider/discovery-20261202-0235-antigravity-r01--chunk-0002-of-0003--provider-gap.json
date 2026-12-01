@@ -2,9 +2,9 @@
   "schema_version": 2,
   "artifact_type": "discovery_run",
   "worker_id": "antigravity-local",
-  "run_key": "antigravity-20261202-0235-r01::chunk-0002-of-0003",
+  "run_key": "antigravity-20261202-0235-r01::provider-gap",
   "reference_main_sha": "6f18d4df61f52c44bbe90b18b18a5caceaf12cdf",
-  "record_count": 20,
+  "record_count": 11,
   "records": [
     {
       "classification": "accept",
@@ -181,175 +181,24 @@
       "last_checked_at": "2026-12-01T17:33:52+00:00",
       "linked_from": [],
       "origin": "discovery_latest_search"
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2611.36930",
-      "identity_tokens": [
-        "id:arXiv:2611.36930",
-        "url:https://arxiv.org/abs/2611.36930"
-      ],
-      "title": "ESEA: Error-Aware Sparse Expert Allocation for Efficient Diffusion MoE Inference",
-      "reason": "エキスパート類似度による重み補正とDPで総エキスパート予算を動的配分する学習不要のMoE推論最適化だが、主な評価・定式化が拡散MoEモデルのデノイジング過程に特化している。",
-      "source_url": "https://arxiv.org/abs/2611.36930",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-01T17:33:52+00:00",
-      "last_checked_at": "2026-12-01T17:33:52+00:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
-      "classification": "unrelated",
-      "canonical_id": "arXiv:2611.37160",
-      "identity_tokens": [
-        "id:arXiv:2611.37160",
-        "url:https://arxiv.org/abs/2611.37160"
-      ],
-      "title": "PhasorPT: Continuous Geometry for Convolution-Free Point Transformers",
-      "reason": "連続座標フェーザ表現を用いて3D点群処理から疎畳み込みを排除するPoint Transformerのビジョンモデル提案であり、LLM推論・学習システムではない。",
-      "source_url": "https://arxiv.org/abs/2611.37160",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-01T17:33:52+00:00",
-      "last_checked_at": "2026-12-01T17:33:52+00:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
-      "classification": "unrelated",
-      "canonical_id": "arXiv:2104.00680",
-      "identity_tokens": [
-        "id:arXiv:2104.00680",
-        "url:https://arxiv.org/abs/2104.00680"
-      ],
-      "title": "LoFTR: Detector-Free Local Feature Matching with Transformers",
-      "reason": "自己・交差注意を用いて画像間の局所特徴対応を密に推定するコンピュータビジョン手法LoFTRであり、LLM推論・学習システムの対象外。",
-      "source_url": "https://arxiv.org/abs/2104.00680",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-01T17:33:52+00:00",
-      "last_checked_at": "2026-12-01T17:33:52+00:00",
-      "linked_from": [
-        "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md",
-        "papers/inference/99-other-inference-systems/2020-2009.14794-rethinking-attention-with-performers.md"
-      ],
-      "origin": "worklist_discovery_review"
-    },
-    {
-      "classification": "unrelated",
-      "canonical_id": "arXiv:2211.05778",
-      "identity_tokens": [
-        "id:arXiv:2211.05778",
-        "url:https://arxiv.org/abs/2211.05778"
-      ],
-      "title": "InternImage: Exploring Large-Scale Vision Foundation Models with Deformable Convolutions",
-      "reason": "Deformable Convolutionを中核演算子とする大規模CNN視覚基盤モデルInternImageの提案であり、LLM推論・学習システムではない。",
-      "source_url": "https://arxiv.org/abs/2211.05778",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-01T17:33:52+00:00",
-      "last_checked_at": "2026-12-01T17:33:52+00:00",
-      "linked_from": [
-        "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md",
-        "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md"
-      ],
-      "origin": "worklist_discovery_review"
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "arXiv:1904.04971",
-      "identity_tokens": [
-        "id:arXiv:1904.04971",
-        "url:https://arxiv.org/abs/1904.04971"
-      ],
-      "title": "CondConv: Conditionally Parameterized Convolutions for Efficient Inference",
-      "reason": "入力サンプルごとに畳み込みカーネルを条件付き混合して推論効率を高める初期CondConv研究であり、動的ルーティングの源流だがCNN視覚分類向けでLLM対象ではない。",
-      "source_url": "https://arxiv.org/abs/1904.04971",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-01T17:33:52+00:00",
-      "last_checked_at": "2026-12-01T17:33:52+00:00",
-      "linked_from": [
-        "papers/inference/11-llm-serving-scheduling-disaggregation/2019-1901.10430-pay-less-attention-with-lightweight-and-dynamic-convolutions.md",
-        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
-      ],
-      "origin": "worklist_discovery_review"
-    },
-    {
-      "classification": "unrelated",
-      "canonical_id": "arXiv:2104.11178",
-      "identity_tokens": [
-        "id:arXiv:2104.11178",
-        "url:https://arxiv.org/abs/2104.11178"
-      ],
-      "title": "VATT: Transformers for Multimodal Self-Supervised Learning from Raw Video, Audio and Text",
-      "reason": "動画・音声・テキスト生信号から対照学習するマルチモーダル事前学習モデルVATTであり、LLMの推論・学習システム基盤最適化を扱っていない。",
-      "source_url": "https://arxiv.org/abs/2104.11178",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-01T17:33:52+00:00",
-      "last_checked_at": "2026-12-01T17:33:52+00:00",
-      "linked_from": [
-        "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md",
-        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
-      ],
-      "origin": "worklist_discovery_review"
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2203.14263",
-      "identity_tokens": [
-        "id:arXiv:2203.14263",
-        "url:https://arxiv.org/abs/2203.14263"
-      ],
-      "title": "A General Survey on Attention Mechanisms in Deep Learning",
-      "reason": "深層学習全般の注意機構を分類・整理する一般サーベイであり、LLM推論最適化やKVキャッシュ等のシステム研究に特化したサーベイではない。",
-      "source_url": "https://arxiv.org/abs/2203.14263",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-01T17:33:52+00:00",
-      "last_checked_at": "2026-12-01T17:33:52+00:00",
-      "linked_from": [
-        "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md",
-        "papers/inference/99-other-inference-systems/2020-2004.11886-lite-transformer-with-long-short-range-attention.md"
-      ],
-      "origin": "worklist_discovery_review"
-    },
-    {
-      "classification": "unrelated",
-      "canonical_id": "arXiv:2104.03466",
-      "identity_tokens": [
-        "id:arXiv:2104.03466",
-        "url:https://arxiv.org/abs/2104.03466"
-      ],
-      "title": "Learning Graph Structures With Transformer for Multivariate Time-Series Anomaly Detection in IoT",
-      "reason": "IoT多変量時系列の異常検知向けにグラフ構造学習と多枝注意を組み合わせたGTAモデルの応用研究であり、LLMシステム範囲外。",
-      "source_url": "https://arxiv.org/abs/2104.03466",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-01T17:33:52+00:00",
-      "last_checked_at": "2026-12-01T17:33:52+00:00",
-      "linked_from": [
-        "papers/inference/11-llm-serving-scheduling-disaggregation/2019-1901.10430-pay-less-attention-with-lightweight-and-dynamic-convolutions.md",
-        "papers/inference/99-other-inference-systems/2020-2004.11886-lite-transformer-with-long-short-range-attention.md"
-      ],
-      "origin": "worklist_discovery_review"
-    },
-    {
-      "classification": "unrelated",
-      "canonical_id": "arXiv:2306.07303",
-      "identity_tokens": [
-        "id:arXiv:2306.07303",
-        "url:https://arxiv.org/abs/2306.07303"
-      ],
-      "title": "A Comprehensive Survey on Applications of Transformers for Deep Learning Tasks",
-      "reason": "NLP・CV・音声・IoTなど各分野におけるTransformerの応用事例を俯瞰するサーベイであり、LLM推論・学習システム研究ではない。",
-      "source_url": "https://arxiv.org/abs/2306.07303",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-01T17:33:52+00:00",
-      "last_checked_at": "2026-12-01T17:33:52+00:00",
-      "linked_from": [
-        "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md",
-        "papers/inference/13-sparse-attention/2021-2103.14636-a-practical-survey-on-faster-and-lighter-transformers.md"
-      ],
-      "origin": "worklist_discovery_review"
     }
   ],
   "parent_run_key": "antigravity-20261202-0235-r01",
   "chunk_index": 2,
   "chunk_count": 3,
-  "source_record_count": 53
+  "source_record_count": 53,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261202-0235-antigravity-r01--chunk-0002-of-0003.json",
+  "provider_gap_ids": [
+    "arXiv:2611.38572",
+    "arXiv:2611.38629",
+    "arXiv:2611.38735",
+    "arXiv:2611.39144",
+    "arXiv:2611.39543",
+    "arXiv:2611.39751",
+    "arXiv:2611.39925",
+    "arXiv:2611.39994",
+    "arXiv:2611.40037",
+    "arXiv:2611.40049",
+    "arXiv:2611.40668"
+  ]
 }
