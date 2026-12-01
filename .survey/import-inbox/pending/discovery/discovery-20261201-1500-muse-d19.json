@@ -1,0 +1,520 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-final-20261201-d19",
+  "reference_main_sha": "17efc6f8a520459e5296740e29a6898a704e107d",
+  "record_count": 30,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ASE63991.2025.00139",
+      "identity_tokens": [
+        "DOI:10.1109/ASE63991.2025.00139"
+      ],
+      "title": "When Faster Isn’t Greener: The Hidden Costs of LLM-Based Code Optimization",
+      "reason": "EvalPerfの118課題でLLMによるコード最適化の性能・正しさ・エネルギー収支とBreak-Even Pointを評価した研究であり、推論機構やサービング方式の提案ではなく能力・コスト評価に留まるため対象外。",
+      "source_url": "https://doi.org/10.1109/ASE63991.2025.00139",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 193
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICASS69550.2026.11547637",
+      "identity_tokens": [
+        "DOI:10.1109/ICASS69550.2026.11547637"
+      ],
+      "title": "Smart-VISION: A Deep Learning Based Real-Time Violence Detection System for CCTV Surveillance",
+      "reason": "ResNet50でCCTV映像から暴力・喧嘩を検出しクラウド経由で警報する監視応用Smart-VISIONであり、LLM推論システムへの技術的貢献はないため対象外。",
+      "source_url": "https://doi.org/10.1109/ICASS69550.2026.11547637",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 193
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3786148.3788638",
+      "identity_tokens": [
+        "DOI:10.1145/3786148.3788638"
+      ],
+      "title": "Bridging the gap between industry and academia: sustainability in LLM-assisted software engineering",
+      "reason": "SILASワークショップの報告としてLLM支援ソフトウェア工学の持続可能性に関する産学間の指標や成熟度の差を論じるもので、推論効率化の具体的な機構は示されていないため対象外。",
+      "source_url": "https://doi.org/10.1145/3786148.3788638",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 194
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2507.14447",
+      "identity_tokens": [
+        "arXiv:2507.14447"
+      ],
+      "title": "Routine: A Structural Planning Framework for LLM Agent System in Enterprise",
+      "reason": "企業向けエージェントの多段ツール呼び出しを構造化するRoutine計画フレームワークで、実行精度の向上が目的であり推論計算やサービング効率への貢献はないため対象外。",
+      "source_url": "https://arxiv.org/abs/2507.14447",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 194
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.11585",
+      "identity_tokens": [
+        "arXiv:2601.11585"
+      ],
+      "title": "Entropic Context Shaping: Information-Theoretic Filtering for Context-Aware LLM Agents",
+      "reason": "回答分布の変化で文脈の有用性を測るEntropic Context ShapingはLongMemEval等で文脈選択精度を上げるが、推論コストやレイテンシの削減を実測しておらず推論システムへの貢献は間接的で薄いため保留。",
+      "source_url": "https://arxiv.org/abs/2601.11585",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 194
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.08276",
+      "identity_tokens": [
+        "arXiv:2602.08276"
+      ],
+      "title": "Toward Formalizing LLM-Based Agent Designs through Structural Context Modeling and Semantic Dynamics Analysis",
+      "reason": "LLMエージェントを文脈構造から形式的にモデル化するStructural Context Modelと設計ワークフローの提案であり、推論実行機構や効率化とは無関係なため対象外。",
+      "source_url": "https://arxiv.org/abs/2602.08276",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 195
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.12778",
+      "identity_tokens": [
+        "arXiv:2602.12778"
+      ],
+      "title": "Aspect-Based Sentiment Analysis for Future Tourism Experiences: A BERT-MoE Framework for Persian User Reviews",
+      "reason": "ペルシャ語観光レビューの側面別感情分析にBERTとTop-Kルーティングを適用した応用研究で、GPU消費電力の低下は付随的であり主目的は観光ドメインの分類精度であるため対象外。",
+      "source_url": "https://arxiv.org/abs/2602.12778",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 195
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.07482",
+      "identity_tokens": [
+        "arXiv:2603.07482"
+      ],
+      "title": "Interpretable-by-Design Transformers via Architectural Stream Independence",
+      "reason": "トークン流と意味流を分離するLate Fusion Architectureで解釈可能性を建築的に担保する研究であり、推論速度やメモリ効率の改善を目的としていないため対象外。",
+      "source_url": "https://arxiv.org/abs/2603.07482",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 195
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.01853",
+      "identity_tokens": [
+        "arXiv:2605.01853"
+      ],
+      "title": "Spatiotemporal Hidden-State Dynamics as a Signature of Internal Reasoning in Large Language Models",
+      "reason": "推論モデルの隠れ状態遷移から正しさの信号StALTを読み取る分析研究であり、デコードやサービングを高速化する機構の提案ではないため対象外。",
+      "source_url": "https://arxiv.org/abs/2605.01853",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 196
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.10235",
+      "identity_tokens": [
+        "arXiv:2605.10235"
+      ],
+      "title": "Route Before Retrieve: Activating Latent Routing Abilities of LLMs for RAG vs. Long-Context Selection",
+      "reason": "メタデータからRAGとロングコンテキストのどちらを使うか事前に振り分けるPre-Routeはコスト効率を狙うが、対象は検索戦略の選択でありサービング基盤自体の機構や実測レイテンシ改善は示されていないため保留。",
+      "source_url": "https://arxiv.org/abs/2605.10235",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 196
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.28828",
+      "identity_tokens": [
+        "arXiv:2605.28828"
+      ],
+      "title": "Micro-Macro Retrieval: Reducing Long-Form Hallucination in Large Language Models",
+      "reason": "生成中に粗粒度検索と重要情報の再利用を組み合わせ長文ハルシネーションを減らすMicro-Macro Retrievalであり、目的は事実正確性で推論効率化ではないため対象外。",
+      "source_url": "https://arxiv.org/abs/2605.28828",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 196
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.06203",
+      "identity_tokens": [
+        "arXiv:2606.06203"
+      ],
+      "title": "Dense Contexts Are Hard Contexts: Lexical Density Limits Effective Context in LLMs",
+      "reason": "語彙密度が高い文脈で有効コンテキスト長が縮む現象をneedle型ベンチマークで計測した分析であり、推論システムへの対策や機構の提案はないため対象外。",
+      "source_url": "https://arxiv.org/abs/2606.06203",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 197
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.23690",
+      "identity_tokens": [
+        "arXiv:2606.23690"
+      ],
+      "title": "Beyond the Autoregressive Horizon: A Comprehensive Survey of Diffusion Models, World Modelling, and State Space Models for Code",
+      "reason": "コード生成における拡散モデル・世界モデル・状態空間モデルの展望を論じるサーベイで、LLM推論システムの具体的な効率化技術を扱っていないため対象外。",
+      "source_url": "https://arxiv.org/abs/2606.23690",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 197
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.14108",
+      "identity_tokens": [
+        "arXiv:2607.14108"
+      ],
+      "title": "Eta Given Delta: Defining LLM Tool Efficiency With Marginal Tool Utility",
+      "reason": "エージェント軌跡内のツール呼び出しの有用性をMarginal Tool Utilityで事後評価する指標の提案であり、推論実行の効率化機構ではないため対象外。",
+      "source_url": "https://arxiv.org/abs/2607.14108",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 197
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2608.22110",
+      "identity_tokens": [
+        "arXiv:2608.22110"
+      ],
+      "title": "How Weight Encoding Affects Language Model Placement and Performance on the Apple Neural Engine",
+      "reason": "Apple Neural Engine上のCore ML配置が重み符号化で変わることを、fp16・int8・二値ルックアップ表の三値重みとメモリコントローラ計測で示し、int8で前方レイテンシ1.9倍改善を実測したオンデバイス推論の直接的知見であるため採用。",
+      "source_url": "https://arxiv.org/abs/2608.22110",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 198
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2609.00710",
+      "identity_tokens": [
+        "arXiv:2609.00710"
+      ],
+      "title": "Prediction-Assisted Pricing and Admission for LLM APIs with Stochastic Token Consumption",
+      "reason": "トークン消費が確率的なLLM APIについて、予測区間とオンライン信頼区間を組み合わせ資源シャドウ価格で価格付けと受付制御を行うPrediction-Clipped UCBを提案し、共有計算資源とプレミアムモデル容量の競合を扱うサービング運用の直接的貢献であるため採用。",
+      "source_url": "https://arxiv.org/abs/2609.00710",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 198
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.03093",
+      "identity_tokens": [
+        "arXiv:2610.03093"
+      ],
+      "title": "LS-AR: Future-Predictive Latent Steering in Autoregressive LLMs",
+      "reason": "目標ステアリングをトークンデコードから分離するLS-ARはスループット約35%向上とピークVRAM52.8%削減を報告するが、評価は長期検索やBlocksworld等の能力課題が中心で推論システムとしての汎用性が不明瞭なため保留。",
+      "source_url": "https://arxiv.org/abs/2610.03093",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 198
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.06255",
+      "identity_tokens": [
+        "arXiv:2610.06255"
+      ],
+      "title": "LLM Non-Determinism in Deterministic Processes: A Controlled Variation Space for Constraining the Propagation of Non-Determinism",
+      "reason": "決定性エンベロープと出口検査でLLM出力のばらつきを規制ソフトウェア開発プロセス内に収めるControlled Non-Determinismであり、推論機構や効率とは無関係なため対象外。",
+      "source_url": "https://arxiv.org/abs/2610.06255",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 199
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.39331",
+      "identity_tokens": [
+        "arXiv:2610.39331"
+      ],
+      "title": "Telling Is Not Seeing: Textual Personas Rarely Make Vision-Language Models Answer Like the People They Describe",
+      "reason": "視覚障害等のペルソナをVLMに与えても人の見え方を再現できないことを14モデルで検証した能力評価であり、推論システムへの貢献はないため対象外。",
+      "source_url": "https://arxiv.org/abs/2610.39331",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 199
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:0818a4f642763c3c88eb893bfa7930f991a95165",
+      "identity_tokens": [
+        "SemanticScholar:0818a4f642763c3c88eb893bfa7930f991a95165"
+      ],
+      "title": "Research on the Construction and Resource Optimization of a UAV Command Information System Based on Large Language Models",
+      "reason": "LLaMA2系モデルをクラウド175B・エッジ70B・端末7Bと階層配置しILGWOで資源配分を最適化して遅延34.2%削減を報告するが、主目的はUAV指揮情報システムという応用構築でありLLM推論技術自体の貢献は薄いため保留。",
+      "source_url": "https://www.semanticscholar.org/paper/0818a4f642763c3c88eb893bfa7930f991a95165",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 199
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2310.01154",
+      "identity_tokens": [
+        "arXiv:2310.01154"
+      ],
+      "title": "Modularity in Deep Learning: A Survey",
+      "reason": "深層学習全般のモジュール性をデータ・タスク・モデルの3軸で概観する汎用サーベイであり、LLM推論に特化した機構や効率化は扱われていないため対象外。",
+      "source_url": "https://arxiv.org/abs/2310.01154",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 200
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2210.02396",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2210.02396"
+      ],
+      "title": "Temporally Consistent Video Transformer for Long-Term Video Prediction",
+      "reason": "入力列圧縮で長期一貫性を高める動画生成Transformer TECOの研究であり、サンプリング時間の短縮も動画生成モデル固有のものでLLM推論とは無関係なため対象外。",
+      "source_url": "https://doi.org/10.48550/arXiv.2210.02396",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 200
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2205.10238",
+      "identity_tokens": [
+        "arXiv:2205.10238"
+      ],
+      "title": "Visualizing and Explaining Language Models",
+      "reason": "言語モデルの可視化・説明手法を紹介する解釈可能性の概説であり、推論実行の効率化技術ではないため対象外。",
+      "source_url": "https://arxiv.org/abs/2205.10238",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 200
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2406.10254",
+      "identity_tokens": [
+        "arXiv:2406.10254"
+      ],
+      "title": "Towards Signal Processing In Large Language Models",
+      "reason": "LLM内部活性にフーリエ的時周波数分解を導入する信号処理的アーキテクチャ研究で、効果は学習時の収束高速化と性能であり推論効率化を目的としていないため対象外。",
+      "source_url": "https://arxiv.org/abs/2406.10254",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 201
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.19356",
+      "identity_tokens": [
+        "arXiv:2503.19356"
+      ],
+      "title": "Can Vision-Language Models Answer Face to Face Questions in the Real-World?",
+      "reason": "カメラとマイク越しのリアルタイム対面質問応答を測るQualcomm Interactive Video DatasetというVLM能力ベンチマークであり、推論システムへの貢献はないため対象外。",
+      "source_url": "https://arxiv.org/abs/2503.19356",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 201
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.04140",
+      "identity_tokens": [
+        "arXiv:2510.04140"
+      ],
+      "title": "Selective Expert Guidance for Effective and Diverse Exploration in Reinforcement Learning of LLMs",
+      "reason": "検証可能報酬による強化学習で専門家の誘導を重要局面に絞るMENTORはLLMの学習・探索手法であり、推論時の効率化ではないため対象外。",
+      "source_url": "https://arxiv.org/abs/2510.04140",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 201
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2411.17207",
+      "identity_tokens": [
+        "arXiv:2411.17207"
+      ],
+      "title": "On the Efficiency of NLP-Inspired Methods for Tabular Deep Learning",
+      "reason": "NLP手法を取り入れた表形式深層学習モデルの性能と計算効率を検討した研究であり、対象は表データモデルでLLM推論システムではないため対象外。",
+      "source_url": "https://arxiv.org/abs/2411.17207",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 202
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2310.07225",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2310.07225"
+      ],
+      "title": "Exploring the Landscape of Large Language Models In Medical Question Answering: Observations and Open Questions",
+      "reason": "ポーランド医師国家試験874問で16種のLLMの医療質問応答精度を比較したベンチマーク研究であり、推論システムへの技術的貢献はないため対象外。",
+      "source_url": "https://doi.org/10.48550/arXiv.2310.07225",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 202
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2503.09027",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2503.09027"
+      ],
+      "title": "Measure Twice, Cut Once: Grasping Video Structures and Event Semantics with LLMs for Video Temporal Localization",
+      "reason": "構造トークン生成等で動画LLMを微調整し自然言語クエリの時間的局在化を行うMeCoであり、動画理解タスクの精度改善が目的で推論効率化ではないため対象外。",
+      "source_url": "https://doi.org/10.48550/arXiv.2503.09027",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 202
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:eefcce569465604341708f99dbf22cb5c0db83af",
+      "identity_tokens": [
+        "SemanticScholar:eefcce569465604341708f99dbf22cb5c0db83af"
+      ],
+      "title": "Mind the Agent: A Comprehensive Survey on Large Language Model-Based Agent Safety",
+      "reason": "メモリ汚染や多エージェント失敗などLLMエージェントの安全性脅威と防御・ベンチマークを分類するサーベイであり、推論システムの効率化とは無関係なため対象外。",
+      "source_url": "https://www.semanticscholar.org/paper/eefcce569465604341708f99dbf22cb5c0db83af",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 203
+    }
+  ]
+}
