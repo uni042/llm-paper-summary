@@ -1,7 +1,7 @@
 # Scheduled worker :45 worklist
 
 Worker: `scheduled-chat-45`  
-Generated: `2026-12-01T04:39:57+00:00`
+Generated: `2026-12-01T04:51:49+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -13,16 +13,15 @@ Generated: `2026-12-01T04:39:57+00:00`
 
 ## 未処理 Research / Audit
 
-ready総数: **18** / 未claim総数: **18** / このworker向け: **6**
+ready総数: **17** / 未claim総数: **17** / このworker向け: **5**
 
 | # | score | 種別 | identity | title | source | 想定配置先 |
 |---:|---:|---|---|---|---|---|
 | 1 | 74 | audit | arXiv:2503.03777 | FlexInfer: Breaking Memory Constraint via Flexible and Efficient Offloading for On-Device LLM Inference | [primary](https://arxiv.org/abs/2503.03777) | `papers/inference/01-offload-hierarchical-memory/2025-2503.03777-flexinfer-flexible-efficient-on-device-offloading.md` |
 | 2 | 27 | research | arXiv:2505.11415 | MoE-CAP: Benchmarking Cost, Accuracy and Performance of Sparse Mixture-of-Experts Systems | [primary](https://arxiv.org/abs/2505.11415) | `papers/inference/99-other-inference-systems/2025-2505.11415-moe-cap-benchmarking-cost-accuracy-and-performance-of-sparse-mixture-of-experts-systems.md` |
 | 3 | 10 | research | DOI:10.1016/j.compeleceng.2026.111505 | Component-aware self-speculative decoding for hybrid language models: An architectural viability study | [primary](https://doi.org/10.1016/j.compeleceng.2026.111505) | `papers/inference/99-other-inference-systems/2026-component-aware-self-speculative-decoding-hybrid-language-models.md` |
-| 4 | 10 | research | arXiv:2604.12376 | Cooperative Memory Paging with Keyword Bookmarks for Long-Horizon LLM Conversations | [primary](https://arxiv.org/abs/2604.12376) | `papers/inference/99-other-inference-systems/2026-2604.12376-cooperative-memory-paging-with-keyword-bookmarks-for-long-horizon-llm-conversations.md` |
-| 5 | 0 | research | arXiv:2512.24713 | FPGA Co-Design for Efficient N:M Sparse and Quantized Model Inference | [primary](https://arxiv.org/abs/2512.24713) | `papers/inference/99-other-inference-systems/2025-2512.24713-fpga-co-design-for-efficient-n-m-sparse-and-quantized-model-inference.md` |
-| 6 | 0 | research | SemanticScholar:acaaa08dba4a23b0b68a2c455ded10f7146674b6 | UvA-DARE (Digital Academic Repository) Reward-Guided Speculative Decoding for Efficient LLM Reasoning | [primary](https://www.semanticscholar.org/paper/acaaa08dba4a23b0b68a2c455ded10f7146674b6) | `papers/inference/99-other-inference-systems/0000-a7044071c51b-uva-dare-digital-academic-repository-reward-guided-speculative-decoding-for-efficient-llm-reasoning.md` |
+| 4 | 10 | research | DOI:10.18653/2026.emnlp-main.2280 | HS-SFT: Hybrid Sparse Supervised Fine-tuning for Offline LLM KV Cache Eviction | [primary](https://doi.org/10.18653/2026.emnlp-main.2280) | `papers/inference/99-other-inference-systems/0000-837e6cdf2f89-hs-sft-hybrid-sparse-supervised-fine-tuning-for-offline-llm-kv-cache-eviction.md` |
+| 5 | 0 | research | SemanticScholar:0c3001da91dd77f7b906026bd6f5c4b44a1ec575 | Edinburgh Research Explorer Dynamic memory compression Retrofitting LLMs for accelerated inference | [primary](https://www.semanticscholar.org/paper/0c3001da91dd77f7b906026bd6f5c4b44a1ec575) | `papers/inference/99-other-inference-systems/0000-514f83264c8b-edinburgh-research-explorer-dynamic-memory-compression-retrofitting-llms-for-accelerated-inference.md` |
 
 ## リスト入り判定待ち Discovery候補
 

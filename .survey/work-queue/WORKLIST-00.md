@@ -1,7 +1,7 @@
 # Scheduled worker :00 worklist
 
 Worker: `scheduled-chat-00`  
-Generated: `2026-12-01T04:39:57+00:00`
+Generated: `2026-12-01T04:51:49+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -13,16 +13,16 @@ Generated: `2026-12-01T04:39:57+00:00`
 
 ## 未処理 Research / Audit
 
-ready総数: **18** / 未claim総数: **18** / このworker向け: **6**
+ready総数: **17** / 未claim総数: **17** / このworker向け: **6**
 
 | # | score | 種別 | identity | title | source | 想定配置先 |
 |---:|---:|---|---|---|---|---|
 | 1 | 102 | research | arXiv:2604.06798 | MoBiE: Efficient Inference of Mixture of Binary Experts under Post-Training Quantization | [primary](https://arxiv.org/abs/2604.06798) | `papers/inference/99-other-inference-systems/2026-2604.06798-mobie-efficient-inference-of-mixture-of-binary-experts-under-post-training-quantization.md` |
 | 2 | 72 | audit | arXiv:2504.03775 | FlowKV: A Disaggregated Inference Framework with Low-Latency KV Cache Transfer and Load-Aware Scheduling | [primary](https://arxiv.org/abs/2504.03775) | `papers/inference/11-llm-serving-scheduling-disaggregation/2025-2504.03775-flowkv-low-latency-transfer-load-aware.md` |
 | 3 | 20 | research | DOI:10.1109/TCAD.2024.3438995 | EASTER: Learning to Split Transformers at the Edge Robustly | [primary](https://doi.org/10.1109/TCAD.2024.3438995) | `papers/inference/99-other-inference-systems/2024-98ba30692c49-easter-learning-to-split-transformers-at-the-edge-robustly.md` |
-| 4 | 10 | research | arXiv:2611.37738 | Scaling Engram Inference with Tiered CXL Memory and Cross-Block Execution | [primary](https://arxiv.org/abs/2611.37738) | `papers/inference/99-other-inference-systems/2026-2611.37738-scaling-engram-inference-with-tiered-cxl-memory-and-cross-block-execution.md` |
-| 5 | 10 | research | DOI:10.18653/2026.emnlp-main.2280 | HS-SFT: Hybrid Sparse Supervised Fine-tuning for Offline LLM KV Cache Eviction | [primary](https://doi.org/10.18653/2026.emnlp-main.2280) | `papers/inference/99-other-inference-systems/0000-837e6cdf2f89-hs-sft-hybrid-sparse-supervised-fine-tuning-for-offline-llm-kv-cache-eviction.md` |
-| 6 | 0 | research | SemanticScholar:0c3001da91dd77f7b906026bd6f5c4b44a1ec575 | Edinburgh Research Explorer Dynamic memory compression Retrofitting LLMs for accelerated inference | [primary](https://www.semanticscholar.org/paper/0c3001da91dd77f7b906026bd6f5c4b44a1ec575) | `papers/inference/99-other-inference-systems/0000-514f83264c8b-edinburgh-research-explorer-dynamic-memory-compression-retrofitting-llms-for-accelerated-inference.md` |
+| 4 | 10 | research | DOI:10.37394/23205.2026.25.21 | Inference-Time Compute Allocation in LLMs: Dynamic Depth and Token Selection for Efficient Problem Solving | [primary](https://doi.org/10.37394/23205.2026.25.21) | `papers/inference/99-other-inference-systems/2026-4affd4cfa548-inference-time-compute-allocation-in-llms-dynamic-depth-and-token-selection-for-efficient-problem-solving.md` |
+| 5 | 4 | research | DOI:10.1109/TON.2025.3645806 | Optimizing Mixture-of-Experts Inference Time via Model Deployment and Communication Scheduling | [primary](https://doi.org/10.1109/TON.2025.3645806) | `papers/inference/99-other-inference-systems/0000-669983a19a92-optimizing-mixture-of-experts-inference-time-via-model-deployment-and-communication-scheduling.md` |
+| 6 | 0 | research | SemanticScholar:1c052dc64b887eb0bc785e5f6518239a0dac95cd | Verification: Exploiting Information Gain for Speculative Decoding | [primary](https://www.semanticscholar.org/paper/1c052dc64b887eb0bc785e5f6518239a0dac95cd) | `papers/inference/99-other-inference-systems/0000-f8c915c11b49-verification-exploiting-information-gain-for-speculative-decoding.md` |
 
 ## リスト入り判定待ち Discovery候補
 
