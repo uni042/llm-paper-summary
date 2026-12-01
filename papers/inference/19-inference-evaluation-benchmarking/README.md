@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（338本）
+## 自動生成の論文一覧（339本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -209,6 +209,10 @@
 - **2026-11 · [Understanding the Energy Cost of Quantized Agents on Shared GPUs](2026-2610.41672-understanding-the-energy-cost-of-quantized-agents-on-shared-gpus.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   失敗分も含めた検証済み完了当たりのエネルギーで量子化を測り直し、固定した呼び出しでは10〜25%安い4ビット形式が実実行では余分な作業と未完了で49%高くなる一方、キャッシュ競合のある40GB配置では空きメモリの効果で安くなり、最安の精度は同時実行数と配置で変わることを実機で示した。
+
+- **2026-11 · [Ternix: Learning and Deploying Ternary Language Models with Shared Scaling](2026-2611.36480-ternix-learning-and-deploying-ternary-language-models-with-shared-scalin.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  三値接続にグループスケーリングと全出力行共有のソーススケーリングを組み合わせてオンライン蒸留で同時学習し、コンパクト符号化とテーブル参照計算でCPU実行まで最適化することで、9B級モデルを2.53GBのファイルでノートPCのCPU上32.19トークン毎秒で動かし、7ベンチマーク平均でBF16教師の76.9%の能力を保った研究。
 
 - **2026-11 · [SpecCompact: Accelerating LLM Agent Context Compaction with Slot-Parallel Semantic Speculative Verification](2026-2611.06876-speccompact-accelerating-llm-agent-context-compaction-with-slot-parallel.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

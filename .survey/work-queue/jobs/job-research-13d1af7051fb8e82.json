@@ -35,10 +35,15 @@
   "selection_reason": "要旨を確認した結果、本論文はGPU近傍の大容量メモリとして高帯域フラッシュ（HBF）をLLM推論の重み配置先に使う際の読み出し擾乱によるリフレッシュを、ページ単位の選択的リフレッシュとGC連携で管理するHBFreshを提案し、推論遅延の改善をシミュレーションで示しており、推論向けメモリ階層へ直接貢献するためacceptとした。",
   "semantic_scholar_id": "e1af36f849436b0f9b3d9a4e4b9136aa478f7e5e",
   "source_url": "https://arxiv.org/abs/2611.36929",
-  "status": "ready",
+  "status": "superseded",
   "title": "HBFresh: Selective Refresh Management for LLM Inference on High-Bandwidth Flash",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-01T04:21:23+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/15-inference-simulation-emulation/2026-2611.36929-hbfresh-selective-refresh-management-for-llm-inference-on-high-bandwidth.md",
+  "represented_canonical_id": "arXiv:2611.36929",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }
