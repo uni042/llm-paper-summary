@@ -24,7 +24,7 @@
 - [10-kv-cache-offload-recomputation](../10-kv-cache-offload-recomputation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（119本）
+## 自動生成の論文一覧（120本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/14-agentic-inference-serving-runtime/)
 
@@ -330,6 +330,10 @@
 - **2026-07 · [HACO: Hedged Agent Computing for Reliable LLM Systems](2026-2607.19215-haco-hedged-agent-computing-for-reliable-llm-systems.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   役割呼び出しごとに品質・成功確率・遅延の見積もりから目標信頼度を満たす最小の冗長実行集合を選び、実行痕跡で候補と回線の見積もりを更新することで、劣化した実行ゾーンから自動で離れるエージェント実行制御の研究。
+
+- **2026-07 · [ContextSniper: AntTrail's Token-Efficient Code Memory for Repository-Level Program Repair](2026-2607.01916-contextsniper-anttrail-s-token-efficient-code-memory-for-repository-leve.md)**  
+  実装：[✓](https://github.com/Calluking/ContextSniper) ・ リポジトリ内被引用：0  
+  リポジトリ修復エージェント向けに3階層AGFS記憶・4信号ハイブリッド検索・意図認識型出力ゲート・2段階同期を備えた介入層 ContextSniper を提案し、ホストエージェントの推論ループを変えずにSWE-bench Lite/Proで総トークンを40〜51.5%・コストを最大36.4%削減した。
 
 - **2026-07 · [Compute Globally, Materialize Locally: The Memory Contract of Sparse Event-KV](2026-2607.23693-compute-globally-materialize-locally-the-memory-contract-of-sparse-event-kv.md)**  
   実装：[✓](https://github.com/oklen/Compute-Globally-Materialize-Locally) ・ リポジトリ内被引用：0  

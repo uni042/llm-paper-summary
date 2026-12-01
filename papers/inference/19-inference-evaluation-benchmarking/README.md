@@ -933,7 +933,7 @@
 ### 2年前（2025-01〜2025-12）
 
 - **2025-03 · [Stop Overthinking: A Survey on Efficient Reasoning for Large Language Models](2025-2503.16419-stop-overthinking-a-survey-on-efficient-reasoning-for-large-language-mod.md)**  
-  実装：[✓](https://github.com/Eclipsess/Awesome-Efficient-Reasoning-LLMs) ・ リポジトリ内被引用：68  
+  実装：[✓](https://github.com/Eclipsess/Awesome-Efficient-Reasoning-LLMs) ・ リポジトリ内被引用：69  
   本論文は、推論に特化した大規模言語モデルが長い思考連鎖（Chain-of-Thought; CoT）を生成することで正答率を高める一方、単純な質問にも冗長な検証や反復を行ってしまう「過剰思考」を減らす研究を整理したサーベイである。
 
 - **2025-02 · [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](2025-2502.05171-scaling-up-test-time-compute-with-latent-reasoning-a-recurrent-depth-app.md)**  
@@ -1024,6 +1024,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   決まった層で視覚トークンを一様に間引く詰め込み口を作り、注意の働きで情報を残るトークンへ移す自己圧縮を学習させる方式で、LLaVA-1.5-7Bの計算量を53.7%、キー値キャッシュを56.7%減らしながら性能の98.2%を保持した。
 
+- **2025-12 · [Understanding and Harnessing Sparsity in Unified Multimodal Models](2025-2512.02351-understanding-and-harnessing-sparsity-in-unified-multimodal-models.md)**  
+  実装：[✓](https://github.com/Shwai-He/SparseUnifiedModel) ・ リポジトリ内被引用：1  
+  統合マルチモーダルモデルの部品ごとの圧縮耐性を学習なし枝刈りで測り分け、弱い生成部品はニューロンをエキスパートへ分けて半分だけ活性化するMoE適応で、BAGELのGenEvalを無圧縮以上へ回復させる分析と適応法。
+
 - **2025-11 · [TimeViper: A Hybrid Mamba-Transformer Vision-Language Model for Efficient Long Video Understanding](2025-2511.16595-timeviper-a-hybrid-mamba-transformer-vision-language-model-for-efficient.md)**  
   実装：[✓](https://github.com/xiaomi-research/timeviper) ・ リポジトリ内被引用：1  
   1時間の動画を毎秒1枚、1フレーム768トークンで表現すると約276万トークンになり、通常の全注意では処理費用とメモリが大きい。TimeViperは、状態空間モデル（State Space モデル; SSM）のMamba-2とTransformerの注意層を混ぜた基盤を使い、さらに言語モデルの途中で視覚トークンを圧縮する。
@@ -1067,10 +1071,6 @@
 - **2025-12 · [Viability and Performance of a Private LLM Server for SMBs: A Benchmark Analysis of Qwen3-30B on Consumer-Grade Hardware](2025-2512.23029-viability-and-performance-of-a-private-llm-server-for-smbs-a-benchmark-a.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   RTX 5090を1基使う自社サーバーで量子化Qwen3-30Bを実測した分析研究。品質はMMLU83パーセントでクラウドに近い一方、同時利用が増えると1人あたり効率が急落し、実用範囲は軽い同時利用に限られることを示す。
-
-- **2025-12 · [Understanding and Harnessing Sparsity in Unified Multimodal Models](2025-2512.02351-understanding-and-harnessing-sparsity-in-unified-multimodal-models.md)**  
-  実装：[✓](https://github.com/Shwai-He/SparseUnifiedModel) ・ リポジトリ内被引用：0  
-  統合マルチモーダルモデルの部品ごとの圧縮耐性を学習なし枝刈りで測り分け、弱い生成部品はニューロンをエキスパートへ分けて半分だけ活性化するMoE適応で、BAGELのGenEvalを無圧縮以上へ回復させる分析と適応法。
 
 - **2025-12 · [Sliced ReLU attention: Quasi-linear contextual expressivity via sorting](2025-2512.11411-sliced-relu-attention-quasi-linear-contextual-expressivity-via-sorting.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

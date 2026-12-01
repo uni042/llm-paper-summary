@@ -5,7 +5,7 @@
 MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり、この系統では主にTransformer本体の実行深度や処理対象tokenを動的に変える。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（266本）
+## 自動生成の論文一覧（269本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/04-conditional-computation/)
 
@@ -456,6 +456,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   実装：✓ ・ リポジトリ内被引用：0  
   文・自己懐疑・段落の多粒度境界と蒸留で選んだ少数隠れ層プローブ、非対称停止規則により推論モデルの過剰思考トークンを最大24.8%削減する。
 
+- **2026-06 · [SuCo: Sufficiency-guided Continuous Adaptive Reasoning](2026-2606.17687-suco-sufficiency-guided-continuous-adaptive-reasoning.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  正解確率の幾何平均で定義する最小十分思考連鎖（MSC）と、難易度パーセンタイルに応じた適応閾値・動的複雑性プール付きRL（MFT+SAPO）により離散モードなしで思考長を連続制御する SuCo を提案し、8ベンチマークで応答長を約75%削減しつつ精度も14〜17%相対向上させた。
+
 - **2026-06 · [Stop When Further Reasoning Won't Help: Attention-State Adaptive Generation in Reasoning Models](2026-2606.15070-stop-when-further-reasoning-won-t-help-attention-state-adaptive-generati.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   中間答えの確信度と注意エントロピーの低下を合わせて推論の収束を見極める早期終了と介入の方式で、推論モデルの正解率を上げながら生成トークンを約4割減らした。
@@ -487,6 +491,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 - **2026-05 · [GRIP-VLM: Group-Relative Importance Pruning for Efficient Vision-Language Models](2026-2605.13375-grip-vlm-group-relative-importance-pruning-for-efficient-vision-language.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   GRIP-VLM（Group-Relative Importance Pruning for Efficient Vision-Language Models）は、視覚言語モデル（VLM）へ渡す大量の画像トークンを、入力ごと・層ごと・保持予算ごとに選び直す手法である。
+
+- **2026-05 · [G$^2$TR: Generation-Guided Visual Token Reduction for Separate-Encoder Unified Multimodal Models](2026-2605.12309-g-2-tr-generation-guided-visual-token-reduction-for-separate-encoder-uni.md)**  
+  実装：[✓](https://github.com/lijunxian111/G2TR) ・ リポジトリ内被引用：0  
+  分離型エンコーダUMMにおいて生成側VAE潜在とのコサイン類似度で理解側ViTトークンの重要度を評価し、空間バランス選択と特徴マージをLLMプリフィル直前に行う学習不要・Flash-注意機構互換手法 G2TR を提案し、KVキャッシュ1.90倍削減・プリフィルFLOPs 1.94倍削減しつつ画像理解と画像編集の両品質を高水準に維持した。
 
 - **2026-05 · [Fre-Res: Frequency-Residual Video Token Compression for Efficient Video MLLMs](2026-2605.16366-fre-res-frequency-residual-video-token-compression-for-efficient-video-m.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -571,6 +579,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 - **2026-02 · [POP: Online Structural Pruning Enables Efficient Inference of Large Foundation Models](2026-2602.06822-pop-online-structural-pruning-enables-efficient-inference-of-large-found.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   入力処理でチャネルを保持・候補・削除へ三分割し、生成中は候補の中だけでマスクを作り直す学習なしの動的構造枝刈りで、Llama2-7Bを密比1.14倍（削減20%）から1.38倍（削減40%）へ速くし、追加計算は全結合の2.85%、事前準備はゼロを実現した。
+
+- **2026-02 · [PETS: A Principled Framework Towards Optimal Trajectory Allocation for Efficient Test-Time Self-Consistency](2026-2602.16745-pets-a-principled-framework-towards-optimal-trajectory-allocation-for-ef.md)**  
+  実装：[✓](https://github.com/ZDCSlab/PETS) ・ リポジトリ内被引用：0  
+  無限予算多数決との一致率を最大化する軌跡配分最適化フレームワーク PETS を提案し、クラウドソーシング帰着型のオフラインOKG配分と4サンプル事前判定によるオンライン一括配分により、GPQAで完全自己一貫性に要する軌跡数を最大75%（オフライン）・55%（オンライン）削減した。
 
 - **2026-02 · [DySL-VLA: Efficient Vision-Language-Action Model Inference via Dynamic-Static Layer-Skipping for Robot Manipulation](2026-2602.22896-dysl-vla-efficient-vision-language-action-model-inference-via-dynamic-st.md)**  
   実装：[✓](https://github.com/PKU-SEC-Lab/DYSL_VLA) ・ リポジトリ内被引用：0  
