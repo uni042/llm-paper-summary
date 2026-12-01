@@ -1,7 +1,7 @@
 # Scheduled worker :00 worklist
 
 Worker: `scheduled-chat-00`  
-Generated: `2026-12-01T04:07:12+00:00`
+Generated: `2026-12-01T04:19:12+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -13,7 +13,7 @@ Generated: `2026-12-01T04:07:12+00:00`
 
 ## 未処理 Research / Audit
 
-ready総数: **38** / 未claim総数: **38** / このworker向け: **13**
+ready総数: **28** / 未claim総数: **28** / このworker向け: **10**
 
 | # | score | 種別 | identity | title | source | 想定配置先 |
 |---:|---:|---|---|---|---|---|
@@ -23,18 +23,15 @@ ready総数: **38** / 未claim総数: **38** / このworker向け: **13**
 | 4 | 10 | research | DOI:10.1016/j.compeleceng.2026.111505 | Component-aware self-speculative decoding for hybrid language models: An architectural viability study | [primary](https://doi.org/10.1016/j.compeleceng.2026.111505) | `papers/inference/99-other-inference-systems/2026-component-aware-self-speculative-decoding-hybrid-language-models.md` |
 | 5 | 10 | research | arXiv:2611.37426 | GPUFREELINSCALELLM: Architecting Memory Hierarchy for Scalable LLM Inference on SIMD Multicores | [primary](https://arxiv.org/abs/2611.37426) | `papers/inference/99-other-inference-systems/2026-2611.37426-gpufreelinscalellm-architecting-memory-hierarchy-for-scalable-llm-inference-on-simd-multicores.md` |
 | 6 | 10 | research | arXiv:2611.37708 | ServeCast: Predicting LLM Serving Throughput and Latency Across Models from Microbenchmarks | [primary](https://arxiv.org/abs/2611.37708) | `papers/inference/99-other-inference-systems/2026-2611.37708-servecast-predicting-llm-serving-throughput-and-latency-across-models-from-microbenchmarks.md` |
-| 7 | 10 | research | arXiv:2611.35568 | TaRo: Temporal Reuse of Top-Ranked KV Cache Entries for Efficient Streaming Video-Language Models | [primary](https://arxiv.org/abs/2611.35568) | `papers/inference/99-other-inference-systems/2026-2611.35568-taro-temporal-reuse-of-top-ranked-kv-cache-entries-for-efficient-streaming-video-language-models.md` |
-| 8 | 10 | research | arXiv:2611.35764 | RebaseKV: Hiding Prefill Latency in Multi-Agent LLMs via Optimistic Cache Alignment | [primary](https://arxiv.org/abs/2611.35764) | `papers/inference/99-other-inference-systems/2026-2611.35764-rebasekv-hiding-prefill-latency-in-multi-agent-llms-via-optimistic-cache-alignment.md` |
-| 9 | 10 | research | arXiv:2611.36290 | SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents | [primary](https://arxiv.org/abs/2611.36290) | `papers/inference/99-other-inference-systems/2026-2611.36290-specgui-co-designing-phase-specialised-speculative-decoding-and-visual-token-pruning-for-efficient-gui-agents.md` |
-| 10 | 10 | research | arXiv:2611.36649 | EviCastKV: Query-Conditioned Multimodal KV Cache Compression | [primary](https://arxiv.org/abs/2611.36649) | `papers/inference/99-other-inference-systems/2026-2611.36649-evicastkv-query-conditioned-multimodal-kv-cache-compression.md` |
-| 11 | 10 | research | DOI:10.37394/23205.2026.25.21 | Inference-Time Compute Allocation in LLMs: Dynamic Depth and Token Selection for Efficient Problem Solving | [primary](https://doi.org/10.37394/23205.2026.25.21) | `papers/inference/99-other-inference-systems/2026-4affd4cfa548-inference-time-compute-allocation-in-llms-dynamic-depth-and-token-selection-for-efficient-problem-solving.md` |
-| 12 | 4 | research | DOI:10.1109/TON.2025.3645806 | Optimizing Mixture-of-Experts Inference Time via Model Deployment and Communication Scheduling | [primary](https://doi.org/10.1109/TON.2025.3645806) | `papers/inference/99-other-inference-systems/0000-669983a19a92-optimizing-mixture-of-experts-inference-time-via-model-deployment-and-communication-scheduling.md` |
-| 13 | 0 | research | SemanticScholar:1c052dc64b887eb0bc785e5f6518239a0dac95cd | Verification: Exploiting Information Gain for Speculative Decoding | [primary](https://www.semanticscholar.org/paper/1c052dc64b887eb0bc785e5f6518239a0dac95cd) | `papers/inference/99-other-inference-systems/0000-f8c915c11b49-verification-exploiting-information-gain-for-speculative-decoding.md` |
+| 7 | 10 | research | arXiv:2611.36649 | EviCastKV: Query-Conditioned Multimodal KV Cache Compression | [primary](https://arxiv.org/abs/2611.36649) | `papers/inference/99-other-inference-systems/2026-2611.36649-evicastkv-query-conditioned-multimodal-kv-cache-compression.md` |
+| 8 | 10 | research | arXiv:2604.12376 | Cooperative Memory Paging with Keyword Bookmarks for Long-Horizon LLM Conversations | [primary](https://arxiv.org/abs/2604.12376) | `papers/inference/99-other-inference-systems/2026-2604.12376-cooperative-memory-paging-with-keyword-bookmarks-for-long-horizon-llm-conversations.md` |
+| 9 | 0 | research | arXiv:2512.24713 | FPGA Co-Design for Efficient N:M Sparse and Quantized Model Inference | [primary](https://arxiv.org/abs/2512.24713) | `papers/inference/99-other-inference-systems/2025-2512.24713-fpga-co-design-for-efficient-n-m-sparse-and-quantized-model-inference.md` |
+| 10 | 0 | research | SemanticScholar:acaaa08dba4a23b0b68a2c455ded10f7146674b6 | UvA-DARE (Digital Academic Repository) Reward-Guided Speculative Decoding for Efficient LLM Reasoning | [primary](https://www.semanticscholar.org/paper/acaaa08dba4a23b0b68a2c455ded10f7146674b6) | `papers/inference/99-other-inference-systems/0000-a7044071c51b-uva-dare-digital-academic-repository-reward-guided-speculative-decoding-for-efficient-llm-reasoning.md` |
 
 ## リスト入り判定待ち Discovery候補
 
-未判定総数: **121087** / このworker向け: **500**
-事前選別: **quarantine** / 暫定隔離 **33016** / 監査再投入 **0** / 機械規則適用後 **117428** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
+未判定総数: **121093** / このworker向け: **500**
+事前選別: **quarantine** / 暫定隔離 **33017** / 監査再投入 **0** / 機械規則適用後 **117434** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
 
 | # | priority | 系統内引用最多 | 系統内引用合計 | identity | title | published | venue | 全被引用 | 参照関係 | 系統候補 | source |
 |---:|---:|---:|---:|---|---|---|---|---:|---:|---|---|

@@ -1,7 +1,7 @@
 # Scheduled worker :30 worklist
 
 Worker: `scheduled-chat-30`  
-Generated: `2026-12-01T04:07:12+00:00`
+Generated: `2026-12-01T04:19:12+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -13,7 +13,7 @@ Generated: `2026-12-01T04:07:12+00:00`
 
 ## 未処理 Research / Audit
 
-ready総数: **38** / 未claim総数: **38** / このworker向け: **13**
+ready総数: **28** / 未claim総数: **28** / このworker向け: **9**
 
 | # | score | 種別 | identity | title | source | 想定配置先 |
 |---:|---:|---|---|---|---|---|
@@ -23,18 +23,14 @@ ready総数: **38** / 未claim総数: **38** / このworker向け: **13**
 | 4 | 10 | research | arXiv:2611.36893 | WEAVE: Compressing State Changes Along Native Evolution in Linear Attention LLMs | [primary](https://arxiv.org/abs/2611.36893) | `papers/inference/99-other-inference-systems/2026-2611.36893-weave-compressing-state-changes-along-native-evolution-in-linear-attention-llms.md` |
 | 5 | 10 | research | arXiv:2611.37439 | Parallel-Parallel Speculative Decoding | [primary](https://arxiv.org/abs/2611.37439) | `papers/inference/99-other-inference-systems/2026-2611.37439-parallel-parallel-speculative-decoding.md` |
 | 6 | 10 | research | arXiv:2611.37738 | Scaling Engram Inference with Tiered CXL Memory and Cross-Block Execution | [primary](https://arxiv.org/abs/2611.37738) | `papers/inference/99-other-inference-systems/2026-2611.37738-scaling-engram-inference-with-tiered-cxl-memory-and-cross-block-execution.md` |
-| 7 | 10 | research | arXiv:2611.35587 | Tree Speculative Decoding with In-Call KV Repair on a Commercial Static-Graph NPU | [primary](https://arxiv.org/abs/2611.35587) | `papers/inference/99-other-inference-systems/2026-2611.35587-tree-speculative-decoding-with-in-call-kv-repair-on-a-commercial-static-graph-npu.md` |
-| 8 | 10 | research | arXiv:2611.36044 | A Masked Future Is Not a Hidden Future: Keeping MXFP8 Attention Causal | [primary](https://arxiv.org/abs/2611.36044) | `papers/inference/99-other-inference-systems/2026-2611.36044-a-masked-future-is-not-a-hidden-future-keeping-mxfp8-attention-causal.md` |
-| 9 | 10 | research | arXiv:2611.36349 | KVFocus: A Perturbation-Theoretic Token-Risk Score for Selective KV Cache Reuse in RAG | [primary](https://arxiv.org/abs/2611.36349) | `papers/inference/99-other-inference-systems/2026-2611.36349-kvfocus-a-perturbation-theoretic-token-risk-score-for-selective-kv-cache-reuse-in-rag.md` |
-| 10 | 10 | research | arXiv:2611.36722 | Mind the Gap: Minimizing Bubbles in Pipeline-Parallel LLM Serving | [primary](https://arxiv.org/abs/2611.36722) | `papers/inference/99-other-inference-systems/2026-2611.36722-mind-the-gap-minimizing-bubbles-in-pipeline-parallel-llm-serving.md` |
-| 11 | 10 | research | arXiv:2604.12376 | Cooperative Memory Paging with Keyword Bookmarks for Long-Horizon LLM Conversations | [primary](https://arxiv.org/abs/2604.12376) | `papers/inference/99-other-inference-systems/2026-2604.12376-cooperative-memory-paging-with-keyword-bookmarks-for-long-horizon-llm-conversations.md` |
-| 12 | 0 | research | arXiv:2512.24713 | FPGA Co-Design for Efficient N:M Sparse and Quantized Model Inference | [primary](https://arxiv.org/abs/2512.24713) | `papers/inference/99-other-inference-systems/2025-2512.24713-fpga-co-design-for-efficient-n-m-sparse-and-quantized-model-inference.md` |
-| 13 | 0 | research | SemanticScholar:acaaa08dba4a23b0b68a2c455ded10f7146674b6 | UvA-DARE (Digital Academic Repository) Reward-Guided Speculative Decoding for Efficient LLM Reasoning | [primary](https://www.semanticscholar.org/paper/acaaa08dba4a23b0b68a2c455ded10f7146674b6) | `papers/inference/99-other-inference-systems/0000-a7044071c51b-uva-dare-digital-academic-repository-reward-guided-speculative-decoding-for-efficient-llm-reasoning.md` |
+| 7 | 10 | research | arXiv:2611.36722 | Mind the Gap: Minimizing Bubbles in Pipeline-Parallel LLM Serving | [primary](https://arxiv.org/abs/2611.36722) | `papers/inference/99-other-inference-systems/2026-2611.36722-mind-the-gap-minimizing-bubbles-in-pipeline-parallel-llm-serving.md` |
+| 8 | 10 | research | DOI:10.18653/2026.emnlp-main.2280 | HS-SFT: Hybrid Sparse Supervised Fine-tuning for Offline LLM KV Cache Eviction | [primary](https://doi.org/10.18653/2026.emnlp-main.2280) | `papers/inference/99-other-inference-systems/0000-837e6cdf2f89-hs-sft-hybrid-sparse-supervised-fine-tuning-for-offline-llm-kv-cache-eviction.md` |
+| 9 | 0 | research | SemanticScholar:0c3001da91dd77f7b906026bd6f5c4b44a1ec575 | Edinburgh Research Explorer Dynamic memory compression Retrofitting LLMs for accelerated inference | [primary](https://www.semanticscholar.org/paper/0c3001da91dd77f7b906026bd6f5c4b44a1ec575) | `papers/inference/99-other-inference-systems/0000-514f83264c8b-edinburgh-research-explorer-dynamic-memory-compression-retrofitting-llms-for-accelerated-inference.md` |
 
 ## リスト入り判定待ち Discovery候補
 
-未判定総数: **121087** / このworker向け: **500**
-事前選別: **quarantine** / 暫定隔離 **33016** / 監査再投入 **0** / 機械規則適用後 **117428** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
+未判定総数: **121093** / このworker向け: **500**
+事前選別: **quarantine** / 暫定隔離 **33017** / 監査再投入 **0** / 機械規則適用後 **117434** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
 
 | # | priority | 系統内引用最多 | 系統内引用合計 | identity | title | published | venue | 全被引用 | 参照関係 | 系統候補 | source |
 |---:|---:|---:|---:|---|---|---|---|---:|---:|---|---|

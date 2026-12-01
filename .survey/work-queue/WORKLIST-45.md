@@ -1,7 +1,7 @@
 # Scheduled worker :45 worklist
 
 Worker: `scheduled-chat-45`  
-Generated: `2026-12-01T04:07:12+00:00`
+Generated: `2026-12-01T04:19:12+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -13,7 +13,7 @@ Generated: `2026-12-01T04:07:12+00:00`
 
 ## 未処理 Research / Audit
 
-ready総数: **38** / 未claim総数: **38** / このworker向け: **12**
+ready総数: **28** / 未claim総数: **28** / このworker向け: **9**
 
 | # | score | 種別 | identity | title | source | 想定配置先 |
 |---:|---:|---|---|---|---|---|
@@ -22,18 +22,15 @@ ready総数: **38** / 未claim総数: **38** / このworker向け: **12**
 | 3 | 20 | research | DOI:10.1109/MM.2026.3669502 | Architecting Long-Context Large Language Model Acceleration With Packing–Prefetch Scheduler and Ultralarge Capacity On-Chip Memories | [primary](https://doi.org/10.1109/MM.2026.3669502) | `papers/inference/99-other-inference-systems/2026-d0644b8fd8dd-architecting-long-context-large-language-model-acceleration-with-packingprefetch-scheduler-and-ultralarge-capacity-on-ch.md` |
 | 4 | 10 | research | arXiv:2611.36929 | HBFresh: Selective Refresh Management for LLM Inference on High-Bandwidth Flash | [primary](https://arxiv.org/abs/2611.36929) | `papers/inference/99-other-inference-systems/2026-2611.36929-hbfresh-selective-refresh-management-for-llm-inference-on-high-bandwidth-flash.md` |
 | 5 | 10 | research | arXiv:2611.37527 | SnowballCost: A Systematic Measurement of the Impact of Ultra-Long Responses on Large Language Model Inference Services | [primary](https://arxiv.org/abs/2611.37527) | `papers/inference/99-other-inference-systems/2026-2611.37527-snowballcost-a-systematic-measurement-of-the-impact-of-ultra-long-responses-on-large-language-model-inference-services.md` |
-| 6 | 10 | research | arXiv:2611.35524 | Upright DRAM on Logic: Edge-Connected Memory Cubes for Bandwidth-Bound LLM Inference | [primary](https://arxiv.org/abs/2611.35524) | `papers/inference/99-other-inference-systems/2026-2611.35524-upright-dram-on-logic-edge-connected-memory-cubes-for-bandwidth-bound-llm-inference.md` |
-| 7 | 10 | research | arXiv:2611.35704 | TokenSimV3: Full-Stack Simulation for Agentic LLM Serving and Hardware-Software Co-Design | [primary](https://arxiv.org/abs/2611.35704) | `papers/inference/99-other-inference-systems/2026-2611.35704-tokensimv3-full-stack-simulation-for-agentic-llm-serving-and-hardware-software-co-design.md` |
-| 8 | 10 | research | arXiv:2611.36233 | Barter: Trading KV Retention for Workflow Progress in Tool-Interleaved LLM Serving | [primary](https://arxiv.org/abs/2611.36233) | `papers/inference/99-other-inference-systems/2026-2611.36233-barter-trading-kv-retention-for-workflow-progress-in-tool-interleaved-llm-serving.md` |
-| 9 | 10 | research | arXiv:2611.36480 | Ternix: Learning and Deploying Ternary Language Models with Shared Scaling | [primary](https://arxiv.org/abs/2611.36480) | `papers/inference/99-other-inference-systems/2026-2611.36480-ternix-learning-and-deploying-ternary-language-models-with-shared-scaling.md` |
-| 10 | 10 | research | arXiv:2611.07496 | ZYFA: Speed and Accuracy of FP8 FlashAttention on AMD CDNA4 | [primary](https://arxiv.org/abs/2611.07496) | `papers/inference/99-other-inference-systems/2026-2611.07496-zyfa-speed-and-accuracy-of-fp8-flashattention-on-amd-cdna4.md` |
-| 11 | 10 | research | DOI:10.18653/2026.emnlp-main.2280 | HS-SFT: Hybrid Sparse Supervised Fine-tuning for Offline LLM KV Cache Eviction | [primary](https://doi.org/10.18653/2026.emnlp-main.2280) | `papers/inference/99-other-inference-systems/0000-837e6cdf2f89-hs-sft-hybrid-sparse-supervised-fine-tuning-for-offline-llm-kv-cache-eviction.md` |
-| 12 | 0 | research | SemanticScholar:0c3001da91dd77f7b906026bd6f5c4b44a1ec575 | Edinburgh Research Explorer Dynamic memory compression Retrofitting LLMs for accelerated inference | [primary](https://www.semanticscholar.org/paper/0c3001da91dd77f7b906026bd6f5c4b44a1ec575) | `papers/inference/99-other-inference-systems/0000-514f83264c8b-edinburgh-research-explorer-dynamic-memory-compression-retrofitting-llms-for-accelerated-inference.md` |
+| 6 | 10 | research | arXiv:2611.36480 | Ternix: Learning and Deploying Ternary Language Models with Shared Scaling | [primary](https://arxiv.org/abs/2611.36480) | `papers/inference/99-other-inference-systems/2026-2611.36480-ternix-learning-and-deploying-ternary-language-models-with-shared-scaling.md` |
+| 7 | 10 | research | DOI:10.37394/23205.2026.25.21 | Inference-Time Compute Allocation in LLMs: Dynamic Depth and Token Selection for Efficient Problem Solving | [primary](https://doi.org/10.37394/23205.2026.25.21) | `papers/inference/99-other-inference-systems/2026-4affd4cfa548-inference-time-compute-allocation-in-llms-dynamic-depth-and-token-selection-for-efficient-problem-solving.md` |
+| 8 | 4 | research | DOI:10.1109/TON.2025.3645806 | Optimizing Mixture-of-Experts Inference Time via Model Deployment and Communication Scheduling | [primary](https://doi.org/10.1109/TON.2025.3645806) | `papers/inference/99-other-inference-systems/0000-669983a19a92-optimizing-mixture-of-experts-inference-time-via-model-deployment-and-communication-scheduling.md` |
+| 9 | 0 | research | SemanticScholar:1c052dc64b887eb0bc785e5f6518239a0dac95cd | Verification: Exploiting Information Gain for Speculative Decoding | [primary](https://www.semanticscholar.org/paper/1c052dc64b887eb0bc785e5f6518239a0dac95cd) | `papers/inference/99-other-inference-systems/0000-f8c915c11b49-verification-exploiting-information-gain-for-speculative-decoding.md` |
 
 ## リスト入り判定待ち Discovery候補
 
-未判定総数: **121087** / このworker向け: **500**
-事前選別: **quarantine** / 暫定隔離 **33016** / 監査再投入 **0** / 機械規則適用後 **117428** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
+未判定総数: **121093** / このworker向け: **500**
+事前選別: **quarantine** / 暫定隔離 **33017** / 監査再投入 **0** / 機械規則適用後 **117434** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
 
 | # | priority | 系統内引用最多 | 系統内引用合計 | identity | title | published | venue | 全被引用 | 参照関係 | 系統候補 | source |
 |---:|---:|---:|---:|---|---|---|---|---:|---:|---|---|
@@ -285,7 +282,7 @@ ready総数: **38** / 未claim総数: **38** / このworker向け: **12**
 | 246 | 101 | 1 | 3 | arXiv:2607.03991 | Knowing When to Stop: Predicting Execution-Consistency Convergence in Text-to-SQL | 2026-07-04 | arXiv.org | 1 | 3 |  | [source](https://arxiv.org/abs/2607.03991) |
 | 247 | 101 | 1 | 3 | arXiv:2607.10203 | Adaptive Compute in Latent World Models: When Depth Helps, Hurts, or Doesn't Matter | 2026-07-11 | arXiv.org | 1 | 3 |  | [source](https://arxiv.org/abs/2607.10203) |
 | 248 | 101 | 1 | 3 | arXiv:2608.04317 | Trident : How to Break Deep Reinforcement Learning Cyber Defenses (Agentic) | 2026-08-05 |  | 1 | 3 | LLM Serving / Scheduling / Disaggregation | [source](https://arxiv.org/abs/2608.04317) |
-| 249 | 101 | 1 | 3 | arXiv:2609.32166 | PastForward: Faster On-Device GUI Agents via Computational Experience Reuse | 2026-09-26 | arXiv.org | 1 | 4 | LLM Serving / Scheduling / Disaggregation | [source](https://arxiv.org/abs/2609.32166) |
+| 249 | 101 | 1 | 3 | arXiv:2609.32166 | PastForward: Faster On-Device GUI Agents via Computational Experience Reuse | 2026-09-26 | arXiv.org | 1 | 1 |  | [source](https://arxiv.org/abs/2609.32166) |
 | 250 | 101 | 1 | 3 | arXiv:2610.21359 | SWE-at-Scale: Scalable Issue Synthesis from Historical Bug Fixes | 2026-10-15 |  | 1 | 3 |  | [source](https://arxiv.org/abs/2610.21359) |
 | 251 | 98 | 1 | 3 | arXiv:2412.13736 | MedCoT: Medical Chain of Thought via Hierarchical Expert | 2024-12-18 | Conference on Empirical Methods in Natural Language Processing | 88 | 3 | 分散学習 / 混合専門家モデル / 自動シャーディング / SPMD | [source](https://arxiv.org/abs/2412.13736) |
 | 252 | 91 | 1 | 3 | arXiv:2402.09997 | LoraRetriever: Input-Aware LoRA Retrieval and Composition for Mixed Tasks in the Wild | 2024-02-15 | Annual Meeting of the Association for Computational Linguistics | 81 | 3 | Mixture-of-Experts / differentiable routing / parameter merging / modular learning | [source](https://arxiv.org/abs/2402.09997) |
