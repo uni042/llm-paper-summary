@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e0fb488c55d9a206-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.36930",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.36930",
+    "identity_tokens": [
+      "arXiv:2611.36930",
+      "id:arXiv:2611.36930",
+      "url:https://arxiv.org/abs/2611.36930"
+    ],
+    "reason": "エキスパート類似度による重み補正とDPで総エキスパート予算を動的配分する学習不要のMoE推論最適化だが、主な評価・定式化が拡散MoEモデルのデノイジング過程に特化している。",
+    "first_checked_at": "2026-11-30T17:35:43+00:00",
+    "last_checked_at": "2026-12-01T19:09:37+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "ESEA: Error-Aware Sparse Expert Allocation for Efficient Diffusion MoE Inference"
+  },
+  "processed_at": "2026-12-01T19:09:37+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e0fb488c55d9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e0fb488c55d9a206-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2104.00680",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2104.00680",
+    "identity_tokens": [
+      "arXiv:2104.00680",
+      "id:arXiv:2104.00680",
+      "url:https://arxiv.org/abs/2104.00680"
+    ],
+    "reason": "自己・交差注意を用いて画像間の局所特徴対応を密に推定するコンピュータビジョン手法LoFTRであり、LLM推論・学習システムの対象外。",
+    "first_checked_at": "2026-12-01T19:09:37+00:00",
+    "last_checked_at": "2026-12-01T19:09:37+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md",
+      "papers/inference/99-other-inference-systems/2020-2009.14794-rethinking-attention-with-performers.md"
+    ],
+    "title": "LoFTR: Detector-Free Local Feature Matching with Transformers"
+  },
+  "processed_at": "2026-12-01T19:09:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e0fb488c55d9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

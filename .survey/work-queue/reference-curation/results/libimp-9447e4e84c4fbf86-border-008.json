@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9447e4e84c4fbf86-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2107.07467",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2107.07467",
+    "identity_tokens": [
+      "arXiv:2107.07467",
+      "id:arXiv:2107.07467",
+      "url:https://arxiv.org/abs/2107.07467"
+    ],
+    "reason": "ゼロ不変群分割とHSPG最適化で1回限りの構造化枝刈り学習を行うOTOフレームワークだが、主にResNet/VGG/BERT向けで現代LLM推論・サービングとの接点は限定的。",
+    "first_checked_at": "2026-12-01T19:09:37+00:00",
+    "last_checked_at": "2026-12-01T19:09:37+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2019-1909.11556-reducing-transformer-depth-on-demand-with-structured-dropout.md",
+      "papers/inference/99-other-inference-systems/2020-2002.08307-compressing-bert-studying-the-effects-of-weight-pruning-on-transfer-lear.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Only Train Once: A One-Shot Neural Network Training And Pruning Framework"
+  },
+  "processed_at": "2026-12-01T19:09:37+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9447e4e84c4f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
