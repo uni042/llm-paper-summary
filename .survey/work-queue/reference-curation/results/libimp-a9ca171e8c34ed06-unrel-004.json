@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a9ca171e8c34ed06-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2602.10652",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2602.10652",
+    "identity_tokens": [
+      "arXiv:2602.10652"
+    ],
+    "reason": "UMEMはLLMエージェントの経験からの記憶抽出と記憶バンク管理をGRPOで共同最適化する自己進化フレームワークであり、扱う記憶はエージェントの意味的記憶であって推論基盤のメモリ管理ではないため",
+    "first_checked_at": "2026-12-01T04:49:39+00:00",
+    "last_checked_at": "2026-12-01T04:49:39+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "UMEM: Unified Memory Extraction and Management Framework for Generalizable Memory"
+  },
+  "processed_at": "2026-12-01T04:49:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a9ca171e8c34",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

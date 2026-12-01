@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f5967b390d2fcd22-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.21437/interspeech.2022-748",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.21437/interspeech.2022-748",
+    "identity_tokens": [
+      "DOI:10.21437/interspeech.2022-748"
+    ],
+    "reason": "NASで音声認識用attentionエンコーダを小型化しメモリ・計算コスト削減を狙うが、対象はE2E ASR専用エンコーダの探索でありLLM推論への直接貢献は薄いため",
+    "first_checked_at": "2026-12-01T04:49:40+00:00",
+    "last_checked_at": "2026-12-01T04:49:40+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "NAS-SCAE: Searching Compact Attention-based Encoders For End-to-end Automatic Speech Recognition"
+  },
+  "processed_at": "2026-12-01T04:49:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f5967b390d2f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

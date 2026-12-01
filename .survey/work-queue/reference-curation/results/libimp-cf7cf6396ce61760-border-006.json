@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cf7cf6396ce61760-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.12278",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.12278",
+    "identity_tokens": [
+      "arXiv:2602.12278"
+    ],
+    "reason": "注意機構とエンティティ検索で長文書向け検索モデルAttentionRetrieverを構築し検索精度を上げるが、対象はRAGの検索器自体でありLLM推論サービングの高速化機構ではないため。",
+    "first_checked_at": "2026-12-01T04:49:39+00:00",
+    "last_checked_at": "2026-12-01T04:49:39+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "AttentionRetriever: Attention Layers are Secretly Long Document Retrievers"
+  },
+  "processed_at": "2026-12-01T04:49:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cf7cf6396ce6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

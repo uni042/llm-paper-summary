@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cf7cf6396ce61760-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2404.00798",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2404.00798",
+    "identity_tokens": [
+      "arXiv:2404.00798"
+    ],
+    "reason": "共有メモリ経由の注意因数分解について、Luna等の外部メモリ型注意でメモリへ直接注意を向ける方式が最適でなく入力フィルタリングが性能を改善し得ると示すが、推論スループットやメモリ削減の実測を伴うシステム貢献ではないため。",
+    "first_checked_at": "2026-12-01T04:49:39+00:00",
+    "last_checked_at": "2026-12-01T04:49:39+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "On Difficulties of Attention Factorization through Shared Memory"
+  },
+  "processed_at": "2026-12-01T04:49:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cf7cf6396ce6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

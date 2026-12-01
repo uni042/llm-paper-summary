@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a9ca171e8c34ed06-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.02597",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.02597",
+    "identity_tokens": [
+      "arXiv:2602.02597"
+    ],
+    "reason": "ContextEvolveは要約・ナビゲーション・サンプリングの多エージェントによる文脈圧縮でシステムコード最適化の探索効率とトークン消費29%削減を狙うが、適用先はコード最適化エージェントの文脈運用でありLLM推論基盤そのものの機構ではないため",
+    "first_checked_at": "2026-12-01T04:49:39+00:00",
+    "last_checked_at": "2026-12-01T04:49:39+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "ContextEvolve: Multi-Agent Context Compression for Systems Code Optimization"
+  },
+  "processed_at": "2026-12-01T04:49:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a9ca171e8c34",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

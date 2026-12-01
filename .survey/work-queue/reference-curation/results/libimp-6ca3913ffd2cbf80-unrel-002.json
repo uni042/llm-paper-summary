@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6ca3913ffd2cbf80-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2603.18940",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2603.18940",
+    "identity_tokens": [
+      "arXiv:2603.18940"
+    ],
+    "reason": "CoT生成時のエントロピー軌跡形状から推論信頼性を診断し選択的予測へ使う信号の研究で、デコードやサービングの効率化機構は含まれず診断・評価のみのため対象外。",
+    "first_checked_at": "2026-12-01T04:49:39+00:00",
+    "last_checked_at": "2026-12-01T04:49:39+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Entropy trajectory shape predicts LLM reasoning reliability: A diagnostic study of uncertainty dynamics in chain-of-thought"
+  },
+  "processed_at": "2026-12-01T04:49:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6ca3913ffd2c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

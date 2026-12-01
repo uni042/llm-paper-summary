@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1febf492504a0052-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.03515",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.03515",
+    "identity_tokens": [
+      "arXiv:2510.03515"
+    ],
+    "reason": "RAPIDは推論の大バッチ化とオフポリシー更新で小規模言語モデルの強化学習の実行時間を11〜34%短縮する学習高速化アルゴリズムであり、目的は学習側にある。",
+    "first_checked_at": "2026-12-01T04:49:38+00:00",
+    "last_checked_at": "2026-12-01T04:49:38+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "RAPID: An Efficient Reinforcement Learning Algorithm for Small Language Models"
+  },
+  "processed_at": "2026-12-01T04:49:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1febf492504a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

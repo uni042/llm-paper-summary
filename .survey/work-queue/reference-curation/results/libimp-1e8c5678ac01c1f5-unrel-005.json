@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1e8c5678ac01c1f5-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2208.12097",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2208.12097",
+    "identity_tokens": [
+      "arXiv:2208.12097"
+    ],
+    "reason": "小規模研究室の資源でデンマーク語T5を学習するための学習手法と実践報告であり、推論効率化の機構は扱わないため。",
+    "first_checked_at": "2026-12-01T04:49:38+00:00",
+    "last_checked_at": "2026-12-01T04:49:38+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Training a T5 Using Lab-sized Resources"
+  },
+  "processed_at": "2026-12-01T04:49:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1e8c5678ac01",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

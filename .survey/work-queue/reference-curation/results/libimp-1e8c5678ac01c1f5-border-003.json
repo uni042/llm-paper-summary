@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1e8c5678ac01c1f5-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.23598",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.23598",
+    "identity_tokens": [
+      "arXiv:2610.23598"
+    ],
+    "reason": "長期エージェント記憶向けに時間区間を強化学習で特定する二チャネル検索TIDERを提案するが、対象は記憶検索の精度でありLLM推論基盤の遅延・スループット機構ではないため。",
+    "first_checked_at": "2026-12-01T04:49:38+00:00",
+    "last_checked_at": "2026-12-01T04:49:38+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "RL-Guided Temporal Localization for Dual-Channel Retrieval in Long-Horizon Agent Memory"
+  },
+  "processed_at": "2026-12-01T04:49:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1e8c5678ac01",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

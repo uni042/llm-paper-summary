@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f5967b390d2fcd22-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2409.11887",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2409.11887",
+    "identity_tokens": [
+      "arXiv:2409.11887"
+    ],
+    "reason": "DocMambaは文書理解の事前学習向けにSSMで線形計算量化し長文書処理の高速化とメモリ削減を示すが、主眼は文書タスクの事前学習モデルでありLLM推論サービングへの直接貢献は限定的なため",
+    "first_checked_at": "2026-12-01T04:49:40+00:00",
+    "last_checked_at": "2026-12-01T04:49:40+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "DocMamba: Efficient Document Pre-training with State Space Model"
+  },
+  "processed_at": "2026-12-01T04:49:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f5967b390d2f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

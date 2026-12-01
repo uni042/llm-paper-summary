@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-fc9bf8a95cb52a19-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2411.03644",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2411.03644",
+    "identity_tokens": [
+      "arXiv:2411.03644"
+    ],
+    "reason": "複数タスクを単一LLMでオンライン提供する際の多タスク学習でオーバーヘッドを最大90.9%削減するとするが、その中身はタスク選別と段階的微調整による学習枠組みであり、サービング時のスケジューリングや推論実行の機構ではないため",
+    "first_checked_at": "2026-12-01T04:49:40+00:00",
+    "last_checked_at": "2026-12-01T04:49:40+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Deploying Multi-task Online Server with Large Language Model"
+  },
+  "processed_at": "2026-12-01T04:49:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-fc9bf8a95cb5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

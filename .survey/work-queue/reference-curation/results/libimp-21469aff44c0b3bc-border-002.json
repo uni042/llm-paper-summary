@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-21469aff44c0b3bc-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2406.03768",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2406.03768",
+    "identity_tokens": [
+      "arXiv:2406.03768"
+    ],
+    "reason": "SVDベースの重みプルーニングがLLMのインコンテキスト学習性能をむしろ高める現象を暗黙的勾配降下の軌跡で理論解析した研究で、プルーニング自体は圧縮に関わるが主眼はICL性能向上の説明であり推論効率の実測はない",
+    "first_checked_at": "2026-12-01T04:49:38+00:00",
+    "last_checked_at": "2026-12-01T04:49:38+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Enhancing In-Context Learning Performance with just SVD-Based Weight Pruning: A Theoretical Perspective"
+  },
+  "processed_at": "2026-12-01T04:49:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-21469aff44c0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0baee5b831dc7a89-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2407.02775",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2407.02775",
+    "identity_tokens": [
+      "arXiv:2407.02775"
+    ],
+    "reason": "MLKD-BERTは多層知識蒸留でBERTを圧縮し生徒側の注意ヘッド数を柔軟化して推論時間短縮を示すが、対象はBERTのGLUE・抽出型QAでありLLM生成推論への適用は確認できないため。",
+    "first_checked_at": "2026-12-01T04:49:38+00:00",
+    "last_checked_at": "2026-12-01T04:49:38+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "MLKD-BERT: Multi-level Knowledge Distillation for Pre-trained Language Models"
+  },
+  "processed_at": "2026-12-01T04:49:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0baee5b831dc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

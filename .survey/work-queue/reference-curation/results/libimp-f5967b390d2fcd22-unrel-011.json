@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f5967b390d2fcd22-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2503.05721",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2503.05721",
+    "identity_tokens": [
+      "arXiv:2503.05721"
+    ],
+    "reason": "事前学習データの有害性低減フィルタリング戦略をベンチマーク評価する研究で、推論の高速化やサービング機構への貢献は扱われていないため",
+    "first_checked_at": "2026-12-01T04:49:40+00:00",
+    "last_checked_at": "2026-12-01T04:49:40+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "What Are They Filtering Out? An Experimental Benchmark of Filtering Strategies for Harm Reduction in Pretraining Datasets"
+  },
+  "processed_at": "2026-12-01T04:49:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f5967b390d2f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
