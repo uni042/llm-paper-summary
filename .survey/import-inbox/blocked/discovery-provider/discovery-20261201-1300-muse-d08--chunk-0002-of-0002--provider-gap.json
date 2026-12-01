@@ -1,0 +1,53 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-final-20261201-d08::provider-gap",
+  "reference_main_sha": "8586a6048dbfabe90c79480b339004a379b4d849",
+  "record_count": 2,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2407.10886",
+      "identity_tokens": [
+        "arXiv:2407.10886"
+      ],
+      "title": "SLIP: Securing LLMs IP Using Weights Decomposition",
+      "reason": "行列分解でモデルを安全だが高価な資源と脆弱だが安価な資源に分割するハイブリッド推論プロトコルSLIPを提案し、精度劣化ゼロ・低レイテンシ overheadでエッジ配備モデルのIP保護を実現する推論方式である。",
+      "source_url": "https://arxiv.org/abs/2407.10886",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 91
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2609.01798",
+      "identity_tokens": [
+        "arXiv:2609.01798"
+      ],
+      "title": "How Do Prompt Variations Affect Energy Consumption in On-Device LLMs?",
+      "reason": "モバイル端末上のLLM推論についてプロンプトの認知負荷と言い回しがエネルギーに与える影響をprefill/decode別に実測プロファイリングし、エネルギー品質フロンティアを示したオンデバイス推論の計測研究である。",
+      "source_url": "https://arxiv.org/abs/2609.01798",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 91
+    }
+  ],
+  "parent_run_key": "muse-final-20261201-d08",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 30,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261201-1300-muse-d08--chunk-0002-of-0002.json",
+  "provider_gap_ids": [
+    "arXiv:2407.10886",
+    "arXiv:2609.01798"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "DLP-LoRA: Efficient Task-Specific LoRA Fusion with a Dynamic, Lightweight Plugin for Large Language Models",
+      "source_url": "https://arxiv.org/abs/2410.01497",
+      "year": 2024,
+      "published": "2024-10-02",
+      "venue": "arXiv.org",
+      "citation_count": 3,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Recent advancements in Large Language Models (LLMs) have achieved robust performance across diverse tasks, but fine-tuning these models for specific domains remains resource-intensive. Parameter-Efficient Fine-Tuning (PEFT) methods like Low-Rank Adaptation (LoRA) address this challenge by fine-tuning a small subset of parameters. However, existing methods for fusing multiple LoRAs lack dynamic fusion based on contextual inputs and often increase inference time due to token-level operations. We propose DLP-LoRA, a Dynamic Lightweight Plugin that employs a mini-MLP module with only 5M parameters to dynamically fuse multiple LoRAs at the sentence level using top-p sampling strategies. This approach reduces inference time to less than twice that of single LoRA inference by leveraging parallel computation. Evaluations across 26 tasks-including multiple-choice questions and question answering-demonstrate that DLP-LoRA achieves an average accuracy of 92.34% on multiple-choice datasets and significant improvements in BLEU and ROUGE scores on QA datasets, outperforming different LLMs backbones under composite task settings. DLP-LoRA effectively balances performance and efficiency, making it a practical solution for dynamic multi-task adaptation in LLMs. Our code is available at https://github.com/MeCuping/DLP-LoRA.",
+      "identifiers": [
+        "SemanticScholar:8b369ecd23dc2c0ea8adf010fd7c938539fa8022"
+      ],
+      "semantic_scholar_id": "8b369ecd23dc2c0ea8adf010fd7c938539fa8022",
+      "canonical_id": "arXiv:2410.01497",
+      "arxiv_id": "2410.01497",
+      "doi": "10.48550/arXiv.2410.01497",
+      "authors": [
+        "Yuxuan Zhang",
+        "Rui-Zhe Li"
+      ],
+      "priority": 3,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 3,
+        "citation_count": 3,
+        "total": 3,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 790,
+        "matched_prestigious_venue": null
+      },
+      "reason": "DLP-LoRAは5Mパラメータのmini-MLPで複数LoRAを文レベルに動的融合し並列計算で推論時間を単一LoRAの2倍未満に抑える手法であり、マルチLoRA推論の効率化という直接的貢献がある。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-234885e32b88",
+    "round": "libimp-234885e32b889411-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-234885e32b889411-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-234885e32b889411-pre01.json",
+    "receipt": "sha256:31b415d0e1389b18d87427f0a51ae1ed23d89e987f310c53c27b8112f355c453"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-234885e32b88",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
