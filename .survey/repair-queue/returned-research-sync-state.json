@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "b2a4ff11d89e557aa5165f6b9d0fc8d4854c21bf",
+  "base_commit": "a8ffd896f01afd22c73ba475582e0c6316ed5d91",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -78,6 +78,7 @@
     "0000-7c4a0355f923-task-aware-block-pruning-with-output-distribution-signals-for-large-language-models.json",
     "0000-812fc13a8ba3-adamix-adaptive-mixing-for-short-and-long-reasoning-adapters.json",
     "0000-8203b84bd016-adaptive-layer-sparsity-for-large-language-models-via-activation-correlation-assessment.json",
+    "0000-837e6cdf2f89-hs-sft-hybrid-sparse-supervised-fine-tuning-for-offline-llm-kv-cache-eviction.json",
     "0000-84e681c2c88f-x-router-decoupling-knowledge-and-reasoning-for-cost-effective-llm-inference.json",
     "0000-863c1324e5f3-revisiting-pruning-vs-quantization-for-small-language-models.json",
     "0000-89ae46e494cf-jw-svd-bridging-the-cross-modal-mismatch-in-post-training-mllm-compression.json",
@@ -145,6 +146,7 @@
     "2022-2209.09130-samp-a-model-inference-toolkit-of-post-training-quantization-for-text-processing-via-self-adaptive-mixed-precision.json",
     "2022-2210.17114-quala-minilm-a-quantized-length-adaptive-minilm.json",
     "2022-2211.07715-fast-distilbert-on-cpus.json",
+    "2022-2211.09718-numerical-optimizations-for-weighted-low-rank-estimation-on-language-models.json",
     "2022-2211.09744-zero-shot-dynamic-quantization-for-transformer-inference.json",
     "2022-2212.07634-gradient-based-intra-attention-pruning-on-pre-trained-language-models.json",
     "2022-51ecca33c669-dtqatten-leveraging-dynamic-token-based-quantization-for-efficient-attention-architecture.json",
@@ -329,6 +331,7 @@
     "2024-41bad074b1b0-xinference-making-large-model-serving-easy.json",
     "2024-468b43887ef3-how-speculative-can-speculative-decoding-be.json",
     "2024-8be7c3fc01e1-low-rank-approximation-for-sparse-attention-in-multi-modal-llms.json",
+    "2024-98ba30692c49-easter-learning-to-split-transformers-at-the-edge-robustly.json",
     "2024-b333410eff96-dynamic-layer-skipping-for-large-language-models-on-natural-language-understanding-tasks-and-machine-translation-using-r.json",
     "2024-ce454f0d0a1b-on-the-way-to-lossless-compression-of-language-transformers-exploring-cross-domain-properties-of-quantization.json",
     "2024-d6194162ff96-pim-gpt-a-hybrid-process-in-memory-accelerator-for-autoregressive-transformers.json",
@@ -614,6 +617,7 @@
     "2025-2511.22176-focused-chain-of-thought-efficient-llm-reasoning-via-structured-input-information.json",
     "2025-2511.22599-discedge-distributed-context-management-for-large-language-models-at-the-edge.json",
     "2025-2511.23271-learning-a-single-token-to-replace-long-system-prompts-in-llms.json",
+    "2025-2512.00083-llamcat-optimizing-large-language-model-inference-with-cache-arbitration-and-throttling.json",
     "2025-2512.00335-efficient-kernel-mapping-and-comprehensive-system-evaluation-of-llm-acceleration-on-a-cgla.json",
     "2025-2512.01039-joint-partitioning-and-placement-of-foundation-models-for-real-time-edge-ai.json",
     "2025-2512.02351-understanding-and-harnessing-sparsity-in-unified-multimodal-models.json",
@@ -823,6 +827,7 @@
     "2026-2602.11937-extending-puzzle-for-mixture-of-experts-reasoning-models-with-applicatio.json",
     "2026-2602.12609-quept-quantized-elastic-precision-transformers-with-one-shot-calibration-for-multi-bit-switching.json",
     "2026-2602.12618-vision-token-reduction-via-attention-driven-self-compression-for-efficient-multimodal-large-language-models.json",
+    "2026-2602.13517-think-deep-not-just-long-measuring-llm-reasoning-effort-via-deep-thinking-tokens.json",
     "2026-2602.13595-the-quantization-trap-breaking-linear-scaling-laws-in-multi-hop-reasoning.json",
     "2026-2602.13665-hyfunc-accelerating-llm-based-function-calls-for-agentic-ai-through-hybrid-model-cascade-and-dynamic-templating.json",
     "2026-2602.13680-allmem-a-memory-centric-recipe-for-efficient-long-context-modeling.json",
@@ -59896,6 +59901,33 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2211.09718": {
+      "order": [
+        "2026-12-01T03:45:40+00:00",
+        "2022-2211.09718-numerical-optimizations-for-weighted-low-rank-estimation-on-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2512.00083": {
+      "order": [
+        "2026-12-01T03:46:34+00:00",
+        "2025-2512.00083-llamcat-optimizing-large-language-model-inference-with-cache-arbitration-and-throttling.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2602.13517": {
+      "order": [
+        "2026-12-01T03:47:27+00:00",
+        "2026-2602.13517-think-deep-not-just-long-measuring-llm-reasoning-effort-via-deep-thinking-tokens.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -75338,6 +75370,15 @@
     "semanticscholar:dd0bf73fe8f83673650030fbf6845121ca82cc05": [
       "papers/inference/16-weight-quantization-compression/2026-b998fcf375b2-ojbkq-objective-joint-babai-klein-based-quantization.md",
       "papers/inference/16-weight-quantization-compression/2026-b998fcf375b2-ojbkq-objective-joint-babai-klein-based-quantization.md"
+    ],
+    "arxiv:2211.09718": [
+      "papers/inference/99-other-inference-systems/2022-2211.09718-numerical-optimizations-for-weighted-low-rank-estimation-on-language-mod.md"
+    ],
+    "arxiv:2512.00083": [
+      "papers/inference/99-other-inference-systems/2025-2512.00083-llamcat-optimizing-large-language-model-inference-with-cache-arbitration.md"
+    ],
+    "arxiv:2602.13517": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2602.13517-think-deep-not-just-long-measuring-llm-reasoning-effort-via-deep-thinkin.md"
     ]
   }
 }

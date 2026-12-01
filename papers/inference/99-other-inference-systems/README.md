@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（961本）
+## 自動生成の論文一覧（963本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -2404,6 +2404,10 @@
   実装：[✓](https://github.com/ignorejjj/LongRefiner) ・ リポジトリ内被引用：1  
   検索文書を階層木へ起こし直し、問いの情報範囲に応じた局所得点と全域得点で節点を選ぶ精錬器で、全文投入より約十分の一のトークンで七課題すべて最高精度を達成した。
 
+- **2025-05 · [First Finish Search: Efficient Test-Time Scaling in Large Language Models](2025-2505.18149-first-finish-search-efficient-test-time-scaling-in-large-language-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  並列生成した推論トレースのうち最初に完了した最も短いものを即座に返すFirst Finish Searchを提案し、DeepSeek-R1のAIME平均で正解率82.23%を、多数決より少ない総トークン31.1Kで達成した。
+
 - **2025-05 · [DINGO: Constrained Inference for Diffusion LLMs](2025-2505.23061-dingo-constrained-inference-for-diffusion-llms.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   正規表現のオートマトン上で動的計画法を回し、ブロック並列予測でも分布を歪めずに確率最大の制約適合出力を厳密に求める、拡散言語モデル向けの制約付きデコード。
@@ -2571,6 +2575,10 @@
 - **2025-11 · [Reasoning under Uncertainty: Efficient LLM Inference via Unsupervised Confidence Dilution and Convergent Adaptive Sampling](2025-d2978f34ccfa-reasoning-under-uncertainty-efficient-llm-inference-via-unsupervised-con.md)**  
   実装：[✓](https://github.com/sznnzs/Trustworthy-LLM-Reasoning) ・ リポジトリ内被引用：0  
   意味的冗長さを割り引いて自己信頼度を教師なし較正するDASDと、重み付き回答分布の優位・安定を検出してサンプリングを打ち切るCAWSの組合せで、推論時のサンプル数を64から15〜19程度へ減らし、精度を保ったまま推論コストを70%以上削減する。
+
+- **2025-11 · [LLaMCAT: Optimizing Large Language Model Inference with Cache Arbitration and Throttling](2025-2512.00083-llamcat-optimizing-large-language-model-inference-with-cache-arbitration.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  最終レベルキャッシュのミス処理の詰まりに対し、公平な調停、多段スロットリング、ヒット推定に基づく優先調停を組み合わせ、ミス処理律速で1.26倍、キャッシュ容量律速で1.58倍の高速化を示したLLM推論ハードウェアの研究。
 
 - **2025-11 · [LAPA: Log-Domain Prediction-Driven Dynamic Sparsity Accelerator for Transformer Model](2025-2512.07855-lapa-log-domain-prediction-driven-dynamic-sparsity-accelerator-for-trans.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -2943,10 +2951,6 @@
 - **2025-05 · [LLM-MS: A Multi-Model LLM Search Engine](2025-fa0fa1f7bd52-llm-ms-a-multi-model-llm-search-engine.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   複数のオープンLLMへトークン予算を動的に配分する検索エンジンで、埋め込み類似度の採点で有望モデルへ生成を寄せて打ち切りを行うOUAと、UCB1バンディットで配分するMABにより、単体モデルより高い応答品質を少ないトークンで得る。
-
-- **2025-05 · [First Finish Search: Efficient Test-Time Scaling in Large Language Models](2025-2505.18149-first-finish-search-efficient-test-time-scaling-in-large-language-models.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  並列生成した推論トレースのうち最初に完了した最も短いものを即座に返すFirst Finish Searchを提案し、DeepSeek-R1のAIME平均で正解率82.23%を、多数決より少ない総トークン31.1Kで達成した。
 
 - **2025-05 · [Exploring Federated Pruning for Large Language Models](2025-2505.13547-exploring-federated-pruning-for-large-language-models.md)**  
   実装：[✓](https://github.com/Pengxin-Guo/FedPrLLM) ・ リポジトリ内被引用：0  
@@ -3729,6 +3733,10 @@
 - **2022-11 · [Zero-Shot Dynamic Quantization for Transformer Inference](2022-2211.09744-zero-shot-dynamic-quantization-for-transformer-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   推論時にトークン最大値の四分位範囲から外れ値の境界を動的に決めて活性値を切り捨てることで、学習もキャリブレーションもなしにBERT系モデルの8ビット量子化の精度低下の大半を回復する方式。
+
+- **2022-11 · [Numerical Optimizations for Weighted Low-rank Estimation on Language Models](2022-2211.09718-numerical-optimizations-for-weighted-low-rank-estimation-on-language-mod.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  パラメータごとのFisher情報で重み付けした低ランク近似を、切替点を解析解から決めるAdamSGDで解くことで、BERT圧縮で微調整なし平均69.3とSVDの39.0を大きく上回り、高圧縮率や既に小型のモデルへの追加圧縮でも優位を保った研究。
 
 - **2022-10 · [QuaLA-MiniLM: a Quantized Length Adaptive MiniLM](2022-2210.17114-quala-minilm-a-quantized-length-adaptive-minilm.md)**  
   実装：[✓](https://github.com/intel/intel-extension-for-transformers/tree/main/examples/huggingface/pytorch/question-answering/dynamic) ・ リポジトリ内被引用：0  
