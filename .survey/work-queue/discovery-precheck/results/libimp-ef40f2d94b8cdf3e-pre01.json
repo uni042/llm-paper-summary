@@ -1,0 +1,146 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-ef40f2d94b8cdf3e-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-ef40f2d94b8c",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2603.07815"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 1,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "c2861ae116a0de9c5812228e0333bce741a0cc57",
+  "raw_search_result_count": 1,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 1,
+  "provider_progress": {
+    "requested_count": 1,
+    "status_counts": {
+      "allowed": 1,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-01T06:28:30.887153+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2603.07815",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "HybridStitch: Token-Adaptive Model Stitching for Efficient Diffusion Generation",
+      "source_url": "https://arxiv.org/abs/2603.07815",
+      "year": 2026,
+      "published": "2026-03-08",
+      "venue": null,
+      "citation_count": 3,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Iterative diffusion generation requires different amounts of model capacity at different token positions. Prior model combinations allocate capacity by denoising step or by drafting and verification role. We present HybridStitch, a training-free framework that uses token-level feedback to select the model supplying each adopted update. Continuous image refinement and discrete language commitment operate on a shared generation state, while model-specific KV buffers provide attention context for selected queries. HybridStitch achieves 1.63--1.68$\\times$ faster image generation and 1.15--1.58$\\times$ diffusion large language model (dLLM) throughput on four main benchmarks. Estimated dLLM decode query cost decreases by 50--66% with comparable generation quality.",
+      "identifiers": [
+        "SemanticScholar:69c68efbeff559515d060deb97c75e184a7754c9"
+      ],
+      "semantic_scholar_id": "69c68efbeff559515d060deb97c75e184a7754c9",
+      "canonical_id": "arXiv:2603.07815",
+      "arxiv_id": "2603.07815",
+      "authors": [
+        "De-Sen Sun",
+        "Jason Hon",
+        "Jintao Zhang",
+        "Si-Hang Liu"
+      ],
+      "priority": 103,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 3,
+        "citation_count": 3,
+        "total": 103,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 268,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2603.07815",
+      "identity_tokens": [
+        "id:SemanticScholar:69c68efbeff559515d060deb97c75e184a7754c9",
+        "id:arXiv:2603.07815",
+        "title:hybridstitch tokenadaptive model stitching for efficient diffusion generation",
+        "url:https://arxiv.org/abs/2603.07815"
+      ],
+      "record": {
+        "title": "HybridStitch: Token-Adaptive Model Stitching for Efficient Diffusion Generation",
+        "source_url": "https://arxiv.org/abs/2603.07815",
+        "year": 2026,
+        "published": "2026-03-08",
+        "venue": null,
+        "citation_count": 3,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Iterative diffusion generation requires different amounts of model capacity at different token positions. Prior model combinations allocate capacity by denoising step or by drafting and verification role. We present HybridStitch, a training-free framework that uses token-level feedback to select the model supplying each adopted update. Continuous image refinement and discrete language commitment operate on a shared generation state, while model-specific KV buffers provide attention context for selected queries. HybridStitch achieves 1.63--1.68$\\times$ faster image generation and 1.15--1.58$\\times$ diffusion large language model (dLLM) throughput on four main benchmarks. Estimated dLLM decode query cost decreases by 50--66% with comparable generation quality.",
+        "identifiers": [
+          "SemanticScholar:69c68efbeff559515d060deb97c75e184a7754c9"
+        ],
+        "semantic_scholar_id": "69c68efbeff559515d060deb97c75e184a7754c9",
+        "canonical_id": "arXiv:2603.07815",
+        "arxiv_id": "2603.07815",
+        "authors": [
+          "De-Sen Sun",
+          "Jason Hon",
+          "Jintao Zhang",
+          "Si-Hang Liu"
+        ],
+        "priority": 103,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 3,
+          "citation_count": 3,
+          "total": 103,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 268,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:cb55fb7f0b9e4869ff26c4d1ab8053489497d2189a373ac226188b470cbac057",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

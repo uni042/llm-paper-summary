@@ -1,0 +1,167 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-f93cbe09b9f4d683-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-f93cbe09b9f4",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2110.03360"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 1,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "c2861ae116a0de9c5812228e0333bce741a0cc57",
+  "raw_search_result_count": 1,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 1,
+  "provider_progress": {
+    "requested_count": 1,
+    "status_counts": {
+      "allowed": 1,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-01T06:28:28.899456+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2110.03360",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Sparse MoEs meet Efficient Ensembles",
+      "source_url": "https://arxiv.org/abs/2110.03360",
+      "year": 2021,
+      "published": "2021-10-07",
+      "venue": "Trans. Mach. Learn. Res.",
+      "citation_count": 25,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Machine learning models based on the aggregated outputs of submodels, either at the activation or prediction levels, often exhibit strong performance compared to individual models. We study the interplay of two popular classes of such models: ensembles of neural networks and sparse mixture of experts (sparse MoEs). First, we show that the two approaches have complementary features whose combination is beneficial. This includes a comprehensive evaluation of sparse MoEs in uncertainty related benchmarks. Then, we present Efficient Ensemble of Experts (E$^3$), a scalable and simple ensemble of sparse MoEs that takes the best of both classes of models, while using up to 45% fewer FLOPs than a deep ensemble. Extensive experiments demonstrate the accuracy, log-likelihood, few-shot learning, robustness, and uncertainty improvements of E$^3$ over several challenging vision Transformer-based baselines. E$^3$ not only preserves its efficiency while scaling to models with up to 2.7B parameters, but also provides better predictive performance and uncertainty estimates for larger models.",
+      "identifiers": [
+        "SemanticScholar:c82e49aecd969ad7f5a1b797690d77cdf1821966"
+      ],
+      "semantic_scholar_id": "c82e49aecd969ad7f5a1b797690d77cdf1821966",
+      "canonical_id": "arXiv:2110.03360",
+      "arxiv_id": "2110.03360",
+      "doi": "10.48550/arXiv.2110.03360",
+      "authors": [
+        "J. Allingham",
+        "F. Wenzel",
+        "Zelda E. Mariet",
+        "Basil Mustafa",
+        "J. Puigcerver",
+        "N. Houlsby",
+        "Ghassen Jerfel",
+        "Vincent Fortuin",
+        "Balaji Lakshminarayanan",
+        "Jasper Snoek",
+        "Dustin Tran",
+        "Carlos Riquelme Ruiz",
+        "Rodolphe Jenatton"
+      ],
+      "priority": 25,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 25,
+        "citation_count": 25,
+        "total": 25,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1881,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2110.03360",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2110.03360",
+        "id:SemanticScholar:c82e49aecd969ad7f5a1b797690d77cdf1821966",
+        "id:arXiv:2110.03360",
+        "title:sparse moes meet efficient ensembles",
+        "url:https://arxiv.org/abs/2110.03360"
+      ],
+      "record": {
+        "title": "Sparse MoEs meet Efficient Ensembles",
+        "source_url": "https://arxiv.org/abs/2110.03360",
+        "year": 2021,
+        "published": "2021-10-07",
+        "venue": "Trans. Mach. Learn. Res.",
+        "citation_count": 25,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Machine learning models based on the aggregated outputs of submodels, either at the activation or prediction levels, often exhibit strong performance compared to individual models. We study the interplay of two popular classes of such models: ensembles of neural networks and sparse mixture of experts (sparse MoEs). First, we show that the two approaches have complementary features whose combination is beneficial. This includes a comprehensive evaluation of sparse MoEs in uncertainty related benchmarks. Then, we present Efficient Ensemble of Experts (E$^3$), a scalable and simple ensemble of sparse MoEs that takes the best of both classes of models, while using up to 45% fewer FLOPs than a deep ensemble. Extensive experiments demonstrate the accuracy, log-likelihood, few-shot learning, robustness, and uncertainty improvements of E$^3$ over several challenging vision Transformer-based baselines. E$^3$ not only preserves its efficiency while scaling to models with up to 2.7B parameters, but also provides better predictive performance and uncertainty estimates for larger models.",
+        "identifiers": [
+          "SemanticScholar:c82e49aecd969ad7f5a1b797690d77cdf1821966"
+        ],
+        "semantic_scholar_id": "c82e49aecd969ad7f5a1b797690d77cdf1821966",
+        "canonical_id": "arXiv:2110.03360",
+        "arxiv_id": "2110.03360",
+        "doi": "10.48550/arXiv.2110.03360",
+        "authors": [
+          "J. Allingham",
+          "F. Wenzel",
+          "Zelda E. Mariet",
+          "Basil Mustafa",
+          "J. Puigcerver",
+          "N. Houlsby",
+          "Ghassen Jerfel",
+          "Vincent Fortuin",
+          "Balaji Lakshminarayanan",
+          "Jasper Snoek",
+          "Dustin Tran",
+          "Carlos Riquelme Ruiz",
+          "Rodolphe Jenatton"
+        ],
+        "priority": 25,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 25,
+          "citation_count": 25,
+          "total": 25,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 1881,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:49830366aa3441d4a934fb1d6ef2776042f568d1efc073b0cff1de24ed089862",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

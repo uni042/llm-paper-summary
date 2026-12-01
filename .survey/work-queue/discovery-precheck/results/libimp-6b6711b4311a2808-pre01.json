@@ -1,0 +1,249 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-6b6711b4311a2808-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-6b6711b4311a",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2602.16745",
+    "arXiv:2605.12309"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 2,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "c2861ae116a0de9c5812228e0333bce741a0cc57",
+  "raw_search_result_count": 2,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 2,
+  "provider_progress": {
+    "requested_count": 2,
+    "status_counts": {
+      "allowed": 2,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-01T06:28:28.323180+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2602.16745",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2605.12309",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "PETS: A Principled Framework Towards Optimal Trajectory Allocation for Efficient Test-Time Self-Consistency",
+      "source_url": "https://arxiv.org/abs/2602.16745",
+      "year": 2026,
+      "published": "2026-02-18",
+      "venue": "arXiv.org",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Test-time scaling can improve model performance by aggregating stochastic reasoning trajectories. However, achieving sample-efficient test-time self-consistency under a limited budget remains an open challenge. We introduce PETS (Principled and Efficient Test-TimeSelf-Consistency), which initiates a principled study of trajectory allocation through an optimization framework. Central to our approach is the self-consistency rate, a new measure defined as agreement with the infinite-budget majority vote. This formulation makes sample-efficient test-time allocation theoretically grounded and amenable to rigorous analysis. We study both offline and online settings. In the offline regime, where all questions are known in advance, we connect trajectory allocation to crowdsourcing, a classic and well-developed area, by modeling reasoning traces as workers. This perspective allows us to leverage rich existing theory, yielding theoretical guarantees and an efficient majority-voting-based allocation algorithm. In the online streaming regime, where questions arrive sequentially and allocations must be made on the fly, we propose a novel method inspired by the offline framework. Our approach adapts budgets to question difficulty while preserving strong theoretical guarantees and computational efficiency. Experiments show that PETS consistently outperforms uniform allocation. On GPQA, PETS achieves perfect self-consistency in both settings while reducing the sampling budget by up to 75% (offline) and 55% (online) relative to uniform allocation. Code is available at https://github.com/ZDCSlab/PETS.",
+      "identifiers": [
+        "SemanticScholar:ccb5ee3e5e134c2298e29d910b89a603a7a5885e"
+      ],
+      "semantic_scholar_id": "ccb5ee3e5e134c2298e29d910b89a603a7a5885e",
+      "canonical_id": "arXiv:2602.16745",
+      "arxiv_id": "2602.16745",
+      "doi": "10.48550/arXiv.2602.16745",
+      "authors": [
+        "Zhan Liu",
+        "Huaizhi Qu",
+        "Xiaowei Yin",
+        "He Sun",
+        "Yan-Jun Han",
+        "Tian-Long Chen",
+        "Zhun Deng"
+      ],
+      "priority": 104,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 104,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 286,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "G2TR: Generation-Guided Visual Token Reduction for Separate-Encoder Unified Multimodal Models",
+      "source_url": "https://arxiv.org/abs/2605.12309",
+      "year": 2026,
+      "published": "2026-05-12",
+      "venue": "arXiv.org",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The development of separate-encoder Unified multimodal models (UMMs) comes with a rapidly growing inference cost due to dense visual token processing. In this paper, we focus on understanding-side visual token reduction for improving the efficiency of separate-encoder UMMs. While this topic has been widely studied for MLLMs, existing methods typically rely on attention scores, text-image similarity and so on, implicitly assuming that the final objective is discriminative reasoning. This assumption does not hold for UMMs, where understanding-side visual tokens must also preserve the model's capabilities for editing images. We propose G$^2$TR, a generation-guided visual token reduction framework for separate-encoder UMMs. Our key insight is that the generation branch provides a task-agnostic signal for identifying understanding-side visual tokens that are not only semantically relevant but also important for latent-space image reconstruction and generation. G$^2$TR estimates token importance from consistency with VAE latent, performs balanced token selection, and merges redundant tokens into retained representatives to reduce information loss. The method is training-free, plug-and-play, and applied only after the understanding encoding stage, making it compatible with existing UMM inference pipelines. Experiments on image understanding and editing benchmarks show that G$^2$TR substantially reduces visual tokens and prefill computation by 1.94x while maintaining both reasoning accuracy and editing quality, outperforming baselines on almost all benchmarks. Code is at: https://github.com/lijunxian111/G2TR.",
+      "identifiers": [
+        "SemanticScholar:6a667f1b2815acc837cee8f4768321572dfd6180"
+      ],
+      "semantic_scholar_id": "6a667f1b2815acc837cee8f4768321572dfd6180",
+      "canonical_id": "arXiv:2605.12309",
+      "arxiv_id": "2605.12309",
+      "doi": "10.48550/arXiv.2605.12309",
+      "authors": [
+        "Junxian Li",
+        "Kai Liu",
+        "Zizhong Ding",
+        "Zhi-Xin Wang",
+        "Zhi-Kai Chen",
+        "Ren-Jing Pei",
+        "Yulun Zhang"
+      ],
+      "priority": 104,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 104,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 203,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2602.16745",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2602.16745",
+        "id:SemanticScholar:ccb5ee3e5e134c2298e29d910b89a603a7a5885e",
+        "id:arXiv:2602.16745",
+        "title:pets a principled framework towards optimal trajectory allocation for efficient testtime selfconsistency",
+        "url:https://arxiv.org/abs/2602.16745"
+      ],
+      "record": {
+        "title": "PETS: A Principled Framework Towards Optimal Trajectory Allocation for Efficient Test-Time Self-Consistency",
+        "source_url": "https://arxiv.org/abs/2602.16745",
+        "year": 2026,
+        "published": "2026-02-18",
+        "venue": "arXiv.org",
+        "citation_count": 4,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Test-time scaling can improve model performance by aggregating stochastic reasoning trajectories. However, achieving sample-efficient test-time self-consistency under a limited budget remains an open challenge. We introduce PETS (Principled and Efficient Test-TimeSelf-Consistency), which initiates a principled study of trajectory allocation through an optimization framework. Central to our approach is the self-consistency rate, a new measure defined as agreement with the infinite-budget majority vote. This formulation makes sample-efficient test-time allocation theoretically grounded and amenable to rigorous analysis. We study both offline and online settings. In the offline regime, where all questions are known in advance, we connect trajectory allocation to crowdsourcing, a classic and well-developed area, by modeling reasoning traces as workers. This perspective allows us to leverage rich existing theory, yielding theoretical guarantees and an efficient majority-voting-based allocation algorithm. In the online streaming regime, where questions arrive sequentially and allocations must be made on the fly, we propose a novel method inspired by the offline framework. Our approach adapts budgets to question difficulty while preserving strong theoretical guarantees and computational efficiency. Experiments show that PETS consistently outperforms uniform allocation. On GPQA, PETS achieves perfect self-consistency in both settings while reducing the sampling budget by up to 75% (offline) and 55% (online) relative to uniform allocation. Code is available at https://github.com/ZDCSlab/PETS.",
+        "identifiers": [
+          "SemanticScholar:ccb5ee3e5e134c2298e29d910b89a603a7a5885e"
+        ],
+        "semantic_scholar_id": "ccb5ee3e5e134c2298e29d910b89a603a7a5885e",
+        "canonical_id": "arXiv:2602.16745",
+        "arxiv_id": "2602.16745",
+        "doi": "10.48550/arXiv.2602.16745",
+        "authors": [
+          "Zhan Liu",
+          "Huaizhi Qu",
+          "Xiaowei Yin",
+          "He Sun",
+          "Yan-Jun Han",
+          "Tian-Long Chen",
+          "Zhun Deng"
+        ],
+        "priority": 104,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 4,
+          "citation_count": 4,
+          "total": 104,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 286,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2605.12309",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2605.12309",
+        "id:SemanticScholar:6a667f1b2815acc837cee8f4768321572dfd6180",
+        "id:arXiv:2605.12309",
+        "title:g2tr generationguided visual token reduction for separateencoder unified multimodal models",
+        "url:https://arxiv.org/abs/2605.12309"
+      ],
+      "record": {
+        "title": "G2TR: Generation-Guided Visual Token Reduction for Separate-Encoder Unified Multimodal Models",
+        "source_url": "https://arxiv.org/abs/2605.12309",
+        "year": 2026,
+        "published": "2026-05-12",
+        "venue": "arXiv.org",
+        "citation_count": 4,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "The development of separate-encoder Unified multimodal models (UMMs) comes with a rapidly growing inference cost due to dense visual token processing. In this paper, we focus on understanding-side visual token reduction for improving the efficiency of separate-encoder UMMs. While this topic has been widely studied for MLLMs, existing methods typically rely on attention scores, text-image similarity and so on, implicitly assuming that the final objective is discriminative reasoning. This assumption does not hold for UMMs, where understanding-side visual tokens must also preserve the model's capabilities for editing images. We propose G$^2$TR, a generation-guided visual token reduction framework for separate-encoder UMMs. Our key insight is that the generation branch provides a task-agnostic signal for identifying understanding-side visual tokens that are not only semantically relevant but also important for latent-space image reconstruction and generation. G$^2$TR estimates token importance from consistency with VAE latent, performs balanced token selection, and merges redundant tokens into retained representatives to reduce information loss. The method is training-free, plug-and-play, and applied only after the understanding encoding stage, making it compatible with existing UMM inference pipelines. Experiments on image understanding and editing benchmarks show that G$^2$TR substantially reduces visual tokens and prefill computation by 1.94x while maintaining both reasoning accuracy and editing quality, outperforming baselines on almost all benchmarks. Code is at: https://github.com/lijunxian111/G2TR.",
+        "identifiers": [
+          "SemanticScholar:6a667f1b2815acc837cee8f4768321572dfd6180"
+        ],
+        "semantic_scholar_id": "6a667f1b2815acc837cee8f4768321572dfd6180",
+        "canonical_id": "arXiv:2605.12309",
+        "arxiv_id": "2605.12309",
+        "doi": "10.48550/arXiv.2605.12309",
+        "authors": [
+          "Junxian Li",
+          "Kai Liu",
+          "Zizhong Ding",
+          "Zhi-Xin Wang",
+          "Zhi-Kai Chen",
+          "Ren-Jing Pei",
+          "Yulun Zhang"
+        ],
+        "priority": 104,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 4,
+          "citation_count": 4,
+          "total": 104,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 203,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:f12190c6d66926788aecdeb7b07c623d3b8b419eb92e774a40e8a35e3140ca06",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
