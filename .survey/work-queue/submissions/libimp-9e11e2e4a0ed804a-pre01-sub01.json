@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "EFA-Trans: An Efficient and Flexible Acceleration Architecture for Transformers",
+      "source_url": "https://doi.org/10.3390/electronics11213550",
+      "year": 2022,
+      "published": "2022-10-31",
+      "venue": "Electronics",
+      "citation_count": 21,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The topic of transformers is rapidly emerging as one of the most important key primitives in neural networks. Unfortunately, most hardware designs for transformers are deficient, either hardly considering the configurability of the design or failing to realize the complete inference process of transformers. Specifically, few studies have paid attention to the compatibility of different computing paradigms. Thus, this paper presents EFA-Trans, a highly efficient and flexible hardware accelerator architecture for transformers. To reach high performance, we propose a configurable matrix computing array and leverage on-chip memories optimizations. In addition, with the design of nonlinear modules and fine-grained scheduling, our architecture can perform complete transformer inference. EFA-Trans is also compatible with dense and sparse patterns, which further expands its application scenarios. Moreover, a performance analytic model is abstracted to guide the determination of architecture parameter sets. Finally, our designs are developed by RTL and evaluated on Xilinx ZCU102. Experimental results demonstrate that EFA-Trans provides 23.74× and 7.58× improvement in energy efficiency compared with CPU and GPU, respectively. It also shows DSP efficiency is between 3.59× and 21.07× higher than others, outperforming existing advanced works.",
+      "identifiers": [
+        "SemanticScholar:feb28fbb089db734d2be8c03fb5a7ae962c3cb43"
+      ],
+      "semantic_scholar_id": "feb28fbb089db734d2be8c03fb5a7ae962c3cb43",
+      "doi": "10.3390/electronics11213550",
+      "canonical_id": "DOI:10.3390/electronics11213550",
+      "authors": [
+        "Xin Yang",
+        "Tao Su"
+      ],
+      "priority": 21,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 21,
+        "citation_count": 21,
+        "total": 21,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1492,
+        "matched_prestigious_venue": null
+      },
+      "reason": "EFA-Transは構成可能な行列計算アレイ、オンチップメモリ最適化、非線形モジュールと細粒度スケジューリングによりTransformerの完全な推論過程を実行できる効率的で柔軟なハードウェア加速アーキテクチャであり、Transformer推論加速への直接貢献が一次要旨で確認できるためacceptとする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-9e11e2e4a0ed",
+    "round": "libimp-9e11e2e4a0ed804a-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-9e11e2e4a0ed804a-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-9e11e2e4a0ed804a-pre01.json",
+    "receipt": "sha256:df68f92c58dd9aa284bf3b0801bb2ef7ea07b44b50375311cecdf62b02bce725"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-9e11e2e4a0ed",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

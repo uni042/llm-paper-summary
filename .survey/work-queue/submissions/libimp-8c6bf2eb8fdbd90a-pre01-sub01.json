@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Dual-Slot: From Serial Loops to Parallel Slots in Language Models",
+      "source_url": "https://arxiv.org/abs/2610.25086",
+      "year": 2026,
+      "published": "2026-10-18",
+      "venue": null,
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Looped language models increase computational depth by repeatedly applying shared layers, offering a way to improve model quality without adding parameters. However, sequential dependencies between loop iterations increase autoregressive decoding latency. We introduce Dual-Slot, an architecture that reorganizes serial looped computation into parallel latent and prediction slots. Rather than waiting for the current token's latent computation to finish, the prediction slot combines the previous token's deep latent state with the current representation, while the latent slot produces a state for the next decoding step. This shifts the latent dependency across adjacent tokens, replacing two sequential module invocations with a single paired invocation while preserving standard autoregressive generation. To preserve token-level parallelism during training, we use a small number of Jacobi iterations to refine latent states across the sequence in parallel. Experiments on Qwen-style dense and mixture-of-experts (MoE) models show consistent improvements in language modeling and average downstream accuracy. On the 1B dense model, Dual-Slot reduces Pile validation perplexity from 7.25 to 7.00 and improves average five-shot accuracy across nine task configurations by 2.26 percentage points. After supervised fine-tuning, it improves zero-shot GSM8K accuracy by 5.83 and 3.49 percentage points for the 1B dense and A0.6B MoE models, respectively. Across the evaluated batch sizes, Dual-Slot retains 93.1-96.5% of vanilla decoding throughput for the dense model and 98.1-99.6% for the MoE model.",
+      "identifiers": [
+        "SemanticScholar:8990bc0408f77775f2098670855c2353a9574204"
+      ],
+      "semantic_scholar_id": "8990bc0408f77775f2098670855c2353a9574204",
+      "canonical_id": "arXiv:2610.25086",
+      "arxiv_id": "2610.25086",
+      "authors": [
+        "Yi-Qing Hao",
+        "Zi-Tong Wang",
+        "Bo-Yi Zeng",
+        "He Li",
+        "Shi-Xiang Song",
+        "Fei Song",
+        "Yifan Liu",
+        "Ran Tao",
+        "Bryan Dai",
+        "Zhou-Han Lin"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 44,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Dual-Slotはループ型言語モデルの逐次ループ依存を潜在スロットと予測スロットへ再編し、自己回帰デコードのレイテンシ要因である逐次モジュール呼び出しを並列化しつつ、密・MoEモデルで通常デコードの93〜99%のスループットを保持すると示しており、LLM推論実行への直接貢献が確認できるためacceptとする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-8c6bf2eb8fdb",
+    "round": "libimp-8c6bf2eb8fdbd90a-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-8c6bf2eb8fdbd90a-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-8c6bf2eb8fdbd90a-pre01.json",
+    "receipt": "sha256:5be765475184275504188e6b0076b22c2e1d0b9382c8e52fc1f2e831a1b1c48d"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-8c6bf2eb8fdb",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

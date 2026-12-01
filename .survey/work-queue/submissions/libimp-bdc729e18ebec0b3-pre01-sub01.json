@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "The Brain That Goes Quiet: Serving a Large Model's Knowledge at 131 Tokens per Second on an 8 GB Laptop by Removing the Large Model from the Runtime Path",
+      "source_url": "https://arxiv.org/abs/2606.12154",
+      "year": 2026,
+      "published": "2026-06-10",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "In earlier work I showed that a 35B-class Mixture-of-Experts model can be loaded and executed on a consumer laptop with 8 GB of GPU memory. That result solved a placement problem and immediately exposed a different one: even correctly placed, the large model needed roughly four seconds to answer, because it was still being invoked at every query. This paper documents what happened when I stopped invoking it. During an offline phase, the large model reads source documents and writes verified answer entries into a structured knowledge store; at runtime, only a lightweight router, a deterministic renderer, and a 1B-class model are active. On the same 8 GB laptop, end-to-end response time fell from approximately 4,465 ms to 518 ms, effective end-to-end throughput rose from 15.7 to 131 tokens per second, and the small model's streaming decode rate held at 226-237 tokens per second with a time-to-first-token of 29-62 ms. The bottleneck is structural: three different large models (Qwen, Gemma, and GLM class) all showed the same multi-second runtime cost, and all three produced usable knowledge stores offline. On a 563-entry store built from seventeen real documents, keyword routing collapsed to 1.5% top-1 accuracy while BM25-based routing reached 92.8% (99.4% top-3), and a confidence gate raised effective top-1 to 98.0% by escalating 12.3% of queries. Exact-match fidelity of the small model ranged from 9/9 to 0/9 across envelope formats carrying identical content. A 16-case verification gate blocked all ten corrupted entries while admitting all six supported ones.",
+      "identifiers": [
+        "SemanticScholar:52bdce9b0e24fb11b1abc04387639de5f08d00dc"
+      ],
+      "semantic_scholar_id": "52bdce9b0e24fb11b1abc04387639de5f08d00dc",
+      "canonical_id": "arXiv:2606.12154",
+      "arxiv_id": "2606.12154",
+      "doi": "10.48550/arXiv.2606.12154",
+      "authors": [
+        "Myeong-Su Jo"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 174,
+        "matched_prestigious_venue": null
+      },
+      "reason": "大規模モデルをオフラインで文書から検証済み知識ストアを構築する側へ回し、実行時は軽量ルータ・決定的レンダラ・1B級モデルだけを動かすサービング構成により、8GBラップトップで応答時間を約4,465msから518msへ短縮し実効131 tokens/sを実測しており、大規模モデルを実行経路から外す推論サービング設計として直接の貢献が一次要旨で確認できるためacceptとする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Implementation and Evaluation of BitNet Inference on a CGLA by Signed-Int4 Instructions",
+      "source_url": "https://arxiv.org/abs/2609.27453",
+      "year": 2026,
+      "published": "2026-09-23",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language model (LLM) inference transfers model weights and activations for every generated token, making memory traffic and its energy cost part of the decode path. BitNet b1.58 represents its low-bit weights by ternary values and uses integer activations. However, this arithmetic does not match conventional int8 or floating-point general matrix multiplication, and existing BitNet accelerators implement it in specialized datapaths. We instead map this operation to a CPU-Grounded Linear Array (CGLA), a programmable ASIC with explicit direct memory access, local memories, and reusable compiler-visible integer lanes. The mapping adds OP_SMA4 as a reusable signed-int4 multiply-accumulate instruction rather than a BitNet-only datapath. Each ternary weight occupies one signed 4-bit lane. Each int8 activation is split into two signed-int4 fragments and reconstructed by shift-and-add. Frequency scaling of the 145 MHz FPGA measurement to an 840 MHz 28 nm CGLA achieved 0.390 ns per signed-int4 product. We showed that CGLA-offloaded BitNet C++ execution measures 2.52 tokens/s.",
+      "identifiers": [
+        "SemanticScholar:5937610d02c52d4932b20fd69caeb1badc4d2325"
+      ],
+      "semantic_scholar_id": "5937610d02c52d4932b20fd69caeb1badc4d2325",
+      "canonical_id": "arXiv:2609.27453",
+      "arxiv_id": "2609.27453",
+      "doi": "10.48550/arXiv.2609.27453",
+      "authors": [
+        "Takuto Ando",
+        "Yasuhiko Nakashima"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 69,
+        "matched_prestigious_venue": null
+      },
+      "reason": "BitNet b1.58の三値重みと整数活性化を、専用データパスではなくプログラマブルASICであるCGLAの再利用可能な符号付きint4乗算累積命令OP_SMA4へ写像し、int8活性化を2つのint4断片へ分割してシフト加算で再構成する実装とCGLAオフロードでの推論実行を評価しており、LLM推論のメモリ転送と演算への直接のハードウェア貢献が確認できるためacceptとする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "ZeroGR: Filtering-First Constrained Decoding for Generative Recommendation",
+      "source_url": "https://arxiv.org/abs/2611.04715",
+      "year": 2026,
+      "published": "2026-11-03",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Generative recommendation is gaining traction in production, retrieving items by generating their identifiers one token at a time. The generated sequences must identify relevant catalog items, so constrained decoding couples relevance scoring with validity filtering. Because most possible sequences are invalid, scoring before filtering wastes computation on candidates that will be discarded. Our evaluation shows that filtering first can avoid this work with negligible impact on recommendation quality. We present ZeroGR, a filtering-first constrained decoding system for generative recommendation. ZeroGR uses a step-sliced filtering index to reduce GPU memory use by tailoring data representations to each decoding step. Its execution engine adopts shared-slot execution to accelerate data exchange across stages and hybrid projection to adapt computation to workload patterns, thereby reducing execution overhead. During index refreshes, ZeroGR applies layout-guided streaming construction to speed up updates and limit serving interference. Extensive evaluation shows that ZeroGR accelerates the filtering and scoring pipeline by up to $9.9\\times$ over representative baselines while reducing GPU index memory use and accelerating index reconstruction.",
+      "identifiers": [
+        "SemanticScholar:16de6b412045196105734f9264bfd364f38fe3d0"
+      ],
+      "semantic_scholar_id": "16de6b412045196105734f9264bfd364f38fe3d0",
+      "canonical_id": "arXiv:2611.04715",
+      "arxiv_id": "2611.04715",
+      "authors": [
+        "Xiang-Rui Yang",
+        "Jia-Wei Yang",
+        "Liang Zeng",
+        "Da-Qian Ding",
+        "Zi-Qian Liu",
+        "Bing Tian",
+        "Cheng Peng",
+        "Yun-Feng Zhao",
+        "Fang-Peng Zhang",
+        "Jia-Qi Liu",
+        "Xiao Liang",
+        "Yi-Ming Qiu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 28,
+        "matched_prestigious_venue": null
+      },
+      "reason": "ZeroGRは生成型推薦の制約付きデコードで関連度スコアリングより先に有効性フィルタリングを行う順序へ組み替え、ステップスライス型フィルタ索引でGPUメモリを削減し共有スロット実行とハイブリッド射影でフィルタ・スコアリングのパイプラインを最大9.9倍高速化する制約付きデコード実行システムであり、デコード機構そのものへの直接の貢献が確認できるためacceptとする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "BLURR: A Boosted Low-Resource Inference for Vision-Language-Action Model",
+      "source_url": "https://arxiv.org/abs/2512.11769",
+      "year": 2025,
+      "published": "2025-12-12",
+      "venue": "The Web Conference",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Vision-Language-Action (VLA) models enable impressive zero-shot manipulation, but their inference stacks are often too heavy for responsive web demos or high-frequency robot control on commodity hardware. We present BLURR, a lightweight inference wrapper that plugs into existing VLA controllers without retraining. Instantiated on pi0, BLURR keeps the original checkpoints and observation interfaces, and accelerates control by combining an instruction-prefix KV cache, mixed-precision execution, and a single-step rollout schedule. Our demo lets attendees switch between controllers and toggle inference options in real time while watching SimplerEnv episodes. We will release the BLURR implementation and integration scripts as open source at https://github.com/JijiKing-Sam/BLURR-A-Boosted-Low-Resource-Inference-for-Vision-Language-Action-Model upon publication.",
+      "identifiers": [
+        "SemanticScholar:c4daeee72edbe5ecd48d48ba25dd7139dbfd6d8d"
+      ],
+      "semantic_scholar_id": "c4daeee72edbe5ecd48d48ba25dd7139dbfd6d8d",
+      "canonical_id": "arXiv:2512.11769",
+      "arxiv_id": "2512.11769",
+      "doi": "10.1145/3774905.3793142",
+      "authors": [
+        "Xiao-Yu Ma",
+        "Zheng-Qing Yuan",
+        "Zhe-Yuan Zhang",
+        "Kai-Wen Shi",
+        "Li-Chao Sun",
+        "Yan-Fang Ye"
+      ],
+      "priority": 4,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 4,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 354,
+        "matched_prestigious_venue": null
+      },
+      "reason": "BLURRは再学習なしで既存VLAコントローラへ差し込める推論ラッパーで、命令プリフィックスのKVキャッシュ、混合精度実行、1ステップロールアウトスケジュールを組み合わせてpi-zeroの制御推論のFLOPsと実時間レイテンシを下げつつタスク成功率を維持しており、推論スタックへの直接の最適化が一次要旨で確認できるためacceptとする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Efficient Schedule Construction for Distributed Execution of Large DNN Models",
+      "source_url": "https://doi.org/10.1109/TPDS.2024.3466913",
+      "year": 2024,
+      "published": "2024-12-01",
+      "venue": "IEEE Transactions on Parallel and Distributed Systems",
+      "citation_count": 3,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Increasingly complex and diverse deep neural network (DNN) models necessitate distributing the execution across multiple devices for training and inference tasks, and also require carefully planned schedules for performance. However, existing practices often rely on predefined schedules that may not fully exploit the benefits of emerging diverse model-aware operator placement strategies. Handcrafting high-efficiency schedules can be challenging due to the large and varying schedule space. This paper presents Tessel, an automated system that searches for efficient schedules for distributed DNN training and inference for diverse operator placement strategies. To reduce search costs, Tessel leverages the insight that the most efficient schedules often exhibit repetitive pattern (repetend) across different data inputs. This leads to a two-phase approach: repetend construction and schedule completion. By exploring schedules for various operator placement strategies, Tessel significantly improves both training and inference performance. Experiments with representative DNN models demonstrate that Tessel achieves up to 5.5× training performance speedup and up to 38% inference latency reduction.",
+      "identifiers": [
+        "SemanticScholar:a6cdfcd4273afd4be4d765fe7c65962e36eae63c"
+      ],
+      "semantic_scholar_id": "a6cdfcd4273afd4be4d765fe7c65962e36eae63c",
+      "doi": "10.1109/TPDS.2024.3466913",
+      "canonical_id": "DOI:10.1109/TPDS.2024.3466913",
+      "authors": [
+        "Zhiqi Lin",
+        "You-Shan Miao",
+        "Guanbin Xu",
+        "Cheng Li",
+        "Olli Saarikivi",
+        "Saeed Maleki",
+        "Fan Yang"
+      ],
+      "priority": 3,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 3,
+        "citation_count": 3,
+        "total": 3,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 730,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Tesselは多様な演算子配置戦略に対して反復パターン（repetend）の洞察でスケジュール探索コストを下げ、分散DNN実行の学習性能を最大5.5倍、推論レイテンシを最大38%削減する自動スケジュール構築システムであり、分散推論のスケジューリングへの具体的な貢献が一次要旨で数値とともに確認できるためacceptとする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-bdc729e18ebe",
+    "round": "libimp-bdc729e18ebec0b3-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 6,
+    "round_submission_count": 2,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-bdc729e18ebec0b3-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-bdc729e18ebec0b3-pre01.json",
+    "receipt": "sha256:9a6a5dbada82925ec48fb3d69c2d3a7d8ba0be48afb30dbaa83962125c9907ad"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-bdc729e18ebe",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

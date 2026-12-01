@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "SALTS: An Efficient and Flexible Self-Attention Accelerator with Long Token Support on FPGA",
+      "source_url": "https://doi.org/10.1109/ICSICT62049.2024.10831003",
+      "year": 2024,
+      "published": "2024-10-22",
+      "venue": "IEEE International Conference on Solid-State and Integrated Circuit Technology",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Transformers are trending in multiple machine-learning areas. However, as the state-of-the-art Transformer models call for a longer input token series, the performance degradation in self-attention modules becomes indispensable. In this paper, we propose SALTS, an FPGA-based hardware accelerator tailored for self-attention modules with long input tokens. We developed a highly flexible and reconfigurable hardware template for agile accelerator generation and deployment, featuring integer-only inference and long token support. Our best accelerator deployed on the Xilinx ZCU102 FPGA board reached 385.5 GOPS inference throughput and 39.08 GOPS/W energy efficiency. The energy efficiency outperforms CPU, GPU, and similar work by 81.42×, 5.99×, and 6.40×, respectively.",
+      "identifiers": [
+        "SemanticScholar:89dc518d625151d926935860b0970d1dce18d417"
+      ],
+      "semantic_scholar_id": "89dc518d625151d926935860b0970d1dce18d417",
+      "doi": "10.1109/ICSICT62049.2024.10831003",
+      "canonical_id": "DOI:10.1109/ICSICT62049.2024.10831003",
+      "authors": [
+        "Kai-Qi Chen",
+        "Xinhua Shi",
+        "Jun Han"
+      ],
+      "priority": 2,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 2,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 770,
+        "matched_prestigious_venue": null
+      },
+      "reason": "SALTSは長トークン入力に対応するself-attention専用FPGAアクセラレータで、整数のみの推論と再構成可能なハードウェアテンプレートによりZCU102上で385.5 GOPSの推論スループットと39.08 GOPS/Wを達成し、CPU比81.42倍のエネルギー効率を示しており、Transformer推論の注意機構への直接のハードウェア貢献が確認できるためacceptとする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-bdc729e18ebe",
+    "round": "libimp-bdc729e18ebec0b3-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 6,
+    "round_submission_count": 2,
+    "round_submission_index": 2,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-bdc729e18ebec0b3-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-bdc729e18ebec0b3-pre01.json",
+    "receipt": "sha256:9a6a5dbada82925ec48fb3d69c2d3a7d8ba0be48afb30dbaa83962125c9907ad"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-bdc729e18ebe",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
