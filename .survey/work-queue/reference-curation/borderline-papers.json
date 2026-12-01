@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-01T04:49:40+00:00",
-  "record_count": 10899,
+  "updated_at": "2026-12-01T05:01:09+00:00",
+  "record_count": 10910,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -170044,6 +170044,171 @@
       ],
       "borderline_recheck_count": 0,
       "title": "UpSafe°C: Upcycling for Controllable Safety in Large Language Models"
+    },
+    "arXiv:2410.10626": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.10626",
+      "identity_tokens": [
+        "arXiv:2410.10626"
+      ],
+      "reason": "言語固有エキスパートと跨言語ルーティング、後層のみ疎ルーティングするPost-MoE、言語族エキスパートによるパラメータ追加なしの拡張というMoE機構はMoE推論と関連するが、目的は医療LLMの50言語への汎化であり推論コストやサービング効率の検証はない。",
+      "first_checked_at": "2026-12-01T05:01:08+00:00",
+      "last_checked_at": "2026-12-01T05:01:08+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Efficiently Democratizing Medical LLMs for 50 Languages via a Mixture of Language Family Experts"
+    },
+    "DOI:10.18653/v1/2024.findings-emnlp.732": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2024.findings-emnlp.732",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2024.findings-emnlp.732"
+      ],
+      "reason": "RAGにおける位置バイアスが文脈への不均一な注意配分に由来することを分析し、文書インデックスを明示する指示で注意を向け直す方策を示す点は文脈利用と関連するが、手法はプロンプト指示のみで推論エンジンやメモリ機構への貢献は薄い。",
+      "first_checked_at": "2026-12-01T05:01:08+00:00",
+      "last_checked_at": "2026-12-01T05:01:08+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Can We Instruct LLMs to Compensate for Position Bias?"
+    },
+    "arXiv:2406.13161": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2406.13161",
+      "identity_tokens": [
+        "arXiv:2406.13161"
+      ],
+      "reason": "プロンプトをPython関数へ埋め込む言語APPLが非同期意味論を持つ並列化ランタイムで独立したLLM呼び出しを並列化し高速化する点はLLM実行と関連するが、主目的はプロンプトプログラムの記述・統合の抽象化であり推論エンジン内部の機構への貢献ではない。",
+      "first_checked_at": "2026-12-01T05:01:08+00:00",
+      "last_checked_at": "2026-12-01T05:01:08+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "APPL: A Prompt Programming Language for Harmonious Integration of Programs and Large Language Model Prompts"
+    },
+    "DOI:10.18653/v1/2025.acl-demo.19": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2025.acl-demo.19",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2025.acl-demo.19"
+      ],
+      "reason": "自動アラインメント手法群を統一インターフェースとワンクリック実行で統合するツールキットAutoAlignで、効率的推論と低資源学習の実装を含むと述べるものの、主目的はアラインメントの自動化であり具体的な推論機構やその効率検証は示されていない。",
+      "first_checked_at": "2026-12-01T05:01:08+00:00",
+      "last_checked_at": "2026-12-01T05:01:08+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "AutoAlign: Get Your LLM Aligned with Minimal Annotations"
+    },
+    "DOI:10.18653/v1/2025.emnlp-main.1170": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2025.emnlp-main.1170",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2025.emnlp-main.1170"
+      ],
+      "reason": "埋め込み層へ最小の平行移動変換だけを加えるTinyTEが全ファインチューニングの約0.0001%のパラメータで挙動を操舵できることを示す点は軽量な推論時変換と関連するが、評価の中心はPEFTとしての学習パラメータ効率でありサービング効率の検証はない。",
+      "first_checked_at": "2026-12-01T05:01:08+00:00",
+      "last_checked_at": "2026-12-01T05:01:08+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Language Models Can be Efficiently Steered via Minimal Embedding Layer Transformations"
+    },
+    "arXiv:2503.04596": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.04596",
+      "identity_tokens": [
+        "arXiv:2503.04596"
+      ],
+      "reason": "LLMアプリストア・エージェント・自前ホスト型LLMサービス・LLM搭載デバイスという応用パラダイムを、基盤・プロトコル・応用の3層で整理する総説であり、自前ホストやデバイス展開は推論基盤と関連するものの具体的な推論技術の提案はなく貢献は薄い。",
+      "first_checked_at": "2026-12-01T05:01:08+00:00",
+      "last_checked_at": "2026-12-01T05:01:08+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LLM Applications: Current Paradigms and the Next Frontier"
+    },
+    "arXiv:2608.24087": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.24087",
+      "identity_tokens": [
+        "arXiv:2608.24087"
+      ],
+      "reason": "生成途中で弱いエージェントが強いモデルへ制御を移すintra-generation delegationをベイズ最適停止として定式化するが、検証は理論解析と制御シミュレーションのみで実推論システムでのコスト実測がなく機構の具体性が薄いため境界とする。",
+      "first_checked_at": "2026-12-01T05:01:08+00:00",
+      "last_checked_at": "2026-12-01T05:01:08+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Knowing When to Ask for Help: Bayesian Self-Escalation in Hierarchical LLM Agents"
+    },
+    "arXiv:2601.11585": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.11585",
+      "identity_tokens": [
+        "arXiv:2601.11585"
+      ],
+      "reason": "回答分布の変化で文脈の有用性を測るEntropic Context ShapingはLongMemEval等で文脈選択精度を上げるが、推論コストやレイテンシの削減を実測しておらず推論システムへの貢献は間接的で薄いため保留。",
+      "first_checked_at": "2026-12-01T05:01:09+00:00",
+      "last_checked_at": "2026-12-01T05:01:09+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Entropic Context Shaping: Information-Theoretic Filtering for Context-Aware LLM Agents"
+    },
+    "arXiv:2605.10235": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.10235",
+      "identity_tokens": [
+        "arXiv:2605.10235"
+      ],
+      "reason": "メタデータからRAGとロングコンテキストのどちらを使うか事前に振り分けるPre-Routeはコスト効率を狙うが、対象は検索戦略の選択でありサービング基盤自体の機構や実測レイテンシ改善は示されていないため保留。",
+      "first_checked_at": "2026-12-01T05:01:09+00:00",
+      "last_checked_at": "2026-12-01T05:01:09+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Route Before Retrieve: Activating Latent Routing Abilities of LLMs for RAG vs. Long-Context Selection"
+    },
+    "arXiv:2610.03093": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.03093",
+      "identity_tokens": [
+        "arXiv:2610.03093"
+      ],
+      "reason": "目標ステアリングをトークンデコードから分離するLS-ARはスループット約35%向上とピークVRAM52.8%削減を報告するが、評価は長期検索やBlocksworld等の能力課題が中心で推論システムとしての汎用性が不明瞭なため保留。",
+      "first_checked_at": "2026-12-01T05:01:09+00:00",
+      "last_checked_at": "2026-12-01T05:01:09+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LS-AR: Future-Predictive Latent Steering in Autoregressive LLMs"
+    },
+    "SemanticScholar:0818a4f642763c3c88eb893bfa7930f991a95165": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:0818a4f642763c3c88eb893bfa7930f991a95165",
+      "identity_tokens": [
+        "SemanticScholar:0818a4f642763c3c88eb893bfa7930f991a95165"
+      ],
+      "reason": "LLaMA2系モデルをクラウド175B・エッジ70B・端末7Bと階層配置しILGWOで資源配分を最適化して遅延34.2%削減を報告するが、主目的はUAV指揮情報システムという応用構築でありLLM推論技術自体の貢献は薄いため保留。",
+      "first_checked_at": "2026-12-01T05:01:09+00:00",
+      "last_checked_at": "2026-12-01T05:01:09+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Research on the Construction and Resource Optimization of a UAV Command Information System Based on Large Language Models"
     }
   }
 }

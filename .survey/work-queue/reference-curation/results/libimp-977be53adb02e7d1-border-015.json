@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-977be53adb02e7d1-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.03093",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.03093",
+    "identity_tokens": [
+      "arXiv:2610.03093"
+    ],
+    "reason": "目標ステアリングをトークンデコードから分離するLS-ARはスループット約35%向上とピークVRAM52.8%削減を報告するが、評価は長期検索やBlocksworld等の能力課題が中心で推論システムとしての汎用性が不明瞭なため保留。",
+    "first_checked_at": "2026-12-01T05:01:09+00:00",
+    "last_checked_at": "2026-12-01T05:01:09+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "LS-AR: Future-Predictive Latent Steering in Autoregressive LLMs"
+  },
+  "processed_at": "2026-12-01T05:01:09+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-977be53adb02",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

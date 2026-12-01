@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-977be53adb02e7d1-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.10235",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.10235",
+    "identity_tokens": [
+      "arXiv:2605.10235"
+    ],
+    "reason": "メタデータからRAGとロングコンテキストのどちらを使うか事前に振り分けるPre-Routeはコスト効率を狙うが、対象は検索戦略の選択でありサービング基盤自体の機構や実測レイテンシ改善は示されていないため保留。",
+    "first_checked_at": "2026-12-01T05:01:09+00:00",
+    "last_checked_at": "2026-12-01T05:01:09+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Route Before Retrieve: Activating Latent Routing Abilities of LLMs for RAG vs. Long-Context Selection"
+  },
+  "processed_at": "2026-12-01T05:01:09+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-977be53adb02",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

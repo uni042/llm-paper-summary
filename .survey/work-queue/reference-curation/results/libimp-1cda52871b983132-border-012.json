@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1cda52871b983132-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2406.13161",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2406.13161",
+    "identity_tokens": [
+      "arXiv:2406.13161"
+    ],
+    "reason": "プロンプトをPython関数へ埋め込む言語APPLが非同期意味論を持つ並列化ランタイムで独立したLLM呼び出しを並列化し高速化する点はLLM実行と関連するが、主目的はプロンプトプログラムの記述・統合の抽象化であり推論エンジン内部の機構への貢献ではない。",
+    "first_checked_at": "2026-12-01T05:01:08+00:00",
+    "last_checked_at": "2026-12-01T05:01:08+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "APPL: A Prompt Programming Language for Harmonious Integration of Programs and Large Language Model Prompts"
+  },
+  "processed_at": "2026-12-01T05:01:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1cda52871b98",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

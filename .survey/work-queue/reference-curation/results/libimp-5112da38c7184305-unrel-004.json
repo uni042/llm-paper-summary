@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5112da38c7184305-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2406.10254",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2406.10254",
+    "identity_tokens": [
+      "arXiv:2406.10254"
+    ],
+    "reason": "LLM内部活性にフーリエ的時周波数分解を導入する信号処理的アーキテクチャ研究で、効果は学習時の収束高速化と性能であり推論効率化を目的としていないため対象外。",
+    "first_checked_at": "2026-12-01T05:01:08+00:00",
+    "last_checked_at": "2026-12-01T05:01:08+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Towards Signal Processing In Large Language Models"
+  },
+  "processed_at": "2026-12-01T05:01:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5112da38c718",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-977be53adb02e7d1-border-018",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:0818a4f642763c3c88eb893bfa7930f991a95165",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:0818a4f642763c3c88eb893bfa7930f991a95165",
+    "identity_tokens": [
+      "SemanticScholar:0818a4f642763c3c88eb893bfa7930f991a95165"
+    ],
+    "reason": "LLaMA2系モデルをクラウド175B・エッジ70B・端末7Bと階層配置しILGWOで資源配分を最適化して遅延34.2%削減を報告するが、主目的はUAV指揮情報システムという応用構築でありLLM推論技術自体の貢献は薄いため保留。",
+    "first_checked_at": "2026-12-01T05:01:09+00:00",
+    "last_checked_at": "2026-12-01T05:01:09+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Research on the Construction and Resource Optimization of a UAV Command Information System Based on Large Language Models"
+  },
+  "processed_at": "2026-12-01T05:01:09+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-977be53adb02",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

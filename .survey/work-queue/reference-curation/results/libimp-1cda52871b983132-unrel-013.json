@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1cda52871b983132-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2609.16076",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2609.16076",
+    "identity_tokens": [
+      "arXiv:2609.16076"
+    ],
+    "reason": "実行可能コードを物語融合や計装により検証可能な推論軌跡へ変換するデータ合成MIMICと、その実行状態を用いるCode-Instrumented RewardによるSFT・GRPO学習で推論能力を上げる研究であり、対象は学習データと学習であり推論実行の効率化ではない。",
+    "first_checked_at": "2026-12-01T05:01:08+00:00",
+    "last_checked_at": "2026-12-01T05:01:08+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "The Imitation Game: When LLMs Learn to Reason Like Programs via Code-Centric Reasoning Data Synthesis"
+  },
+  "processed_at": "2026-12-01T05:01:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1cda52871b98",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

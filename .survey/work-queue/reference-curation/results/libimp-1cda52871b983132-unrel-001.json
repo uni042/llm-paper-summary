@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1cda52871b983132-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2302.14120",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2302.14120",
+    "identity_tokens": [
+      "arXiv:2302.14120"
+    ],
+    "reason": "Conformerの時間畳み込みを対角状態空間（DSS）層へ置換するDSSformerを音声認識用エンコーダとして提案しSwitchboard等でWERを改善する内容で、対象は音声認識モデルの表現力でありLLM推論・サービング効率への技術的貢献はない。",
+    "first_checked_at": "2026-12-01T05:01:08+00:00",
+    "last_checked_at": "2026-12-01T05:01:08+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Diagonal State Space Augmented Transformers for Speech Recognition"
+  },
+  "processed_at": "2026-12-01T05:01:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1cda52871b98",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

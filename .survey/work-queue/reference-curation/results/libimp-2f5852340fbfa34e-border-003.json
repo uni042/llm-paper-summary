@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2f5852340fbfa34e-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.18653/v1/2025.emnlp-main.1170",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.18653/v1/2025.emnlp-main.1170",
+    "identity_tokens": [
+      "DOI:10.18653/v1/2025.emnlp-main.1170"
+    ],
+    "reason": "埋め込み層へ最小の平行移動変換だけを加えるTinyTEが全ファインチューニングの約0.0001%のパラメータで挙動を操舵できることを示す点は軽量な推論時変換と関連するが、評価の中心はPEFTとしての学習パラメータ効率でありサービング効率の検証はない。",
+    "first_checked_at": "2026-12-01T05:01:08+00:00",
+    "last_checked_at": "2026-12-01T05:01:08+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Language Models Can be Efficiently Steered via Minimal Embedding Layer Transformations"
+  },
+  "processed_at": "2026-12-01T05:01:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2f5852340fbf",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
