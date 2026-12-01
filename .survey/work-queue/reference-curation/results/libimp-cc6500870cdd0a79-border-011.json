@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cc6500870cdd0a79-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.48550/arxiv.2304.09781",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.48550/arxiv.2304.09781",
+    "identity_tokens": [
+      "DOI:10.48550/arxiv.2304.09781",
+      "arXiv:2304.09781"
+    ],
+    "reason": "大規模ML推論サービスのCO2排出削減を目的に、品質の異なるモデルの混在とGPU資源パーティショニングで性能・精度・排出量のバランスを取る推論サービングランタイムCloverの提案であり、推論サービングのスケジューリング技術としては具体的だが、対象はLLMに限らない汎用ML推論であり炭素排出が主目的のため境界とする。",
+    "first_checked_at": "2026-12-01T22:40:23+00:00",
+    "last_checked_at": "2026-12-01T22:40:23+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Green Carbon Footprint for Model Inference Serving via Exploiting Mixed-Quality Models and GPU Partitioning"
+  },
+  "processed_at": "2026-12-01T22:40:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cc6500870cdd",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

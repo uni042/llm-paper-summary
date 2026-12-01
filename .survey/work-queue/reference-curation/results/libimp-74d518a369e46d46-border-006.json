@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-74d518a369e46d46-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.3390/app16042113",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.3390/app16042113",
+    "identity_tokens": [
+      "DOI:10.3390/app16042113"
+    ],
+    "reason": "SQ-LoRAは安定ランクによるランク配分、4:8構造化スパース性、4bit NormalFloat等の3段量子化でエッジ向けにメモリ320MBと推論遅延10msを狙う圧縮枠組みだが、LoRA適応という学習側の仕組みと一体であり推論システムとしての機構貢献が薄いため境界とする。",
+    "first_checked_at": "2026-12-01T22:40:22+00:00",
+    "last_checked_at": "2026-12-01T22:40:22+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "SQ-LoRA: Memory-Efficient Language Model Compression Through Stable-Rank-Guided Quantization for Edge Computing Applications"
+  },
+  "processed_at": "2026-12-01T22:40:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-74d518a369e4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bc6eb3753aef8e55-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2410.12881",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2410.12881",
+    "identity_tokens": [
+      "arXiv:2410.12881"
+    ],
+    "reason": "MINDはOpenWebMathから数学対話型の合成事前学習コーパスMIND-OWMを生成し、事前学習データの構成方法でGSM8K等の数学推論精度を上げる研究であり、対象は事前学習データ生成のみで、推論時の実行機構・サービング・メモリへの貢献は要旨に一切ない。",
+    "first_checked_at": "2026-12-01T22:40:23+00:00",
+    "last_checked_at": "2026-12-01T22:40:23+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "MIND: Math Informed syNthetic Dialogues for Pretraining LLMs"
+  },
+  "processed_at": "2026-12-01T22:40:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bc6eb3753aef",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

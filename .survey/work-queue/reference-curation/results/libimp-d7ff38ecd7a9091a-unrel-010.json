@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d7ff38ecd7a9091a-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2609.36262",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2609.36262",
+    "identity_tokens": [
+      "arXiv:2609.36262"
+    ],
+    "reason": "LLMの事後学習でパラメータ更新が少数座標へ集中する現象を、対角Fisher情報量の観点から理論・実証で説明する学習ダイナミクスの分析研究であり、推論システムへの適用や効率化機構は要旨に確認できない。",
+    "first_checked_at": "2026-12-01T22:40:24+00:00",
+    "last_checked_at": "2026-12-01T22:40:24+00:00",
+    "linked_from": [
+      "worker-worklist-00.json discovery_review"
+    ],
+    "title": "Understanding LLM Parameter Update Sparsity through the Lens of Fisher"
+  },
+  "processed_at": "2026-12-01T22:40:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d7ff38ecd7a9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

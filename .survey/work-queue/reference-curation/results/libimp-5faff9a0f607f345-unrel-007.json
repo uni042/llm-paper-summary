@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5faff9a0f607f345-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:19b69dd6c37bba25c9f499828ebd38a49650af99",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:19b69dd6c37bba25c9f499828ebd38a49650af99",
+    "identity_tokens": [
+      "SemanticScholar:19b69dd6c37bba25c9f499828ebd38a49650af99",
+      "https://www.semanticscholar.org/paper/19b69dd6c37bba25c9f499828ebd38a49650af99"
+    ],
+    "reason": "データ統合におけるentity matchingやschema matchingなど7種のマッチングタスクを、汎用EncoderとMatcherにmixture-of-expertsで表現を強化する統一モデルUnicornで処理し、zero-shotの新規タスクにも対応させる論文である。対象はデータベースのマッチング応用であり、MoEは表現学習の部品に過ぎずLLM推論機構への貢献はないため対象外とした。",
+    "first_checked_at": "2026-12-01T22:40:21+00:00",
+    "last_checked_at": "2026-12-01T22:40:21+00:00",
+    "linked_from": [
+      "worker-worklist-00.json discovery_review"
+    ],
+    "title": "Unicorn: A Uniﬁed Multi-Tasking Matching Model"
+  },
+  "processed_at": "2026-12-01T22:40:21+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5faff9a0f607",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

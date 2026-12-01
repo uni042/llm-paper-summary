@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cc6500870cdd0a79-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.23459",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.23459",
+    "identity_tokens": [
+      "arXiv:2606.23459"
+    ],
+    "reason": "LLMが明示的な問い合わせなしに潜在的な制約を自発的に想起して行動する prospective memory を測定するベンチマークTriggerBenchの提案と評価結果の報告であり、モデル能力の評価のみで推論システムへの技術的貢献はないため対象外である。",
+    "first_checked_at": "2026-12-01T22:40:23+00:00",
+    "last_checked_at": "2026-12-01T22:40:23+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "TriggerBench: Investigating Prospective Memory for Large Language Models"
+  },
+  "processed_at": "2026-12-01T22:40:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cc6500870cdd",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-74d518a369e46d46-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1145/3769695.3771676",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1145/3769695.3771676",
+    "identity_tokens": [
+      "DOI:10.1145/3769695.3771676"
+    ],
+    "reason": "2台の民生GPUサーバと1GbEでResNet-18やGPT-2の分散学習のスケーラビリティと通信ボトルネックを実測した小規模クラスタ学習の feasibility 研究であり、対象は学習のみで推論への適用は示されていないため対象外である。",
+    "first_checked_at": "2026-12-01T22:40:22+00:00",
+    "last_checked_at": "2026-12-01T22:40:22+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "You've got a few GPUs, now what?! --- Experimenting with a Nano-Cluster for Distributed Training of AI Models"
+  },
+  "processed_at": "2026-12-01T22:40:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-74d518a369e4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

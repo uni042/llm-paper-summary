@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e62b1d6a3bc50d70-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1177/10943420251355115",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1177/10943420251355115",
+    "identity_tokens": [
+      "DOI:10.1177/10943420251355115"
+    ],
+    "reason": "低電力CPU上のTransformerエンコーダ量子化推論を特性評価し、線形層の支配性を示してARM・RISC-V向け混合整数精度行列積を開発した研究だが、対象はエンコーダ型モデルの特性評価が中心でデコーダ型LLMサービングへの適用は限定的なため境界とする。",
+    "first_checked_at": "2026-12-01T22:40:24+00:00",
+    "last_checked_at": "2026-12-01T22:40:24+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Characterization of quantized inference with transformer encoders on low power CPUs"
+  },
+  "processed_at": "2026-12-01T22:40:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e62b1d6a3bc5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

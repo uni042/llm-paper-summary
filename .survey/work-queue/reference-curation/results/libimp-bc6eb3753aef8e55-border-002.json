@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bc6eb3753aef8e55-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2507.01513",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2507.01513",
+    "identity_tokens": [
+      "arXiv:2507.01513"
+    ],
+    "reason": "SafePTRはマルチモーダルLLMのジェイルブレイク防御として、有害トークンが初期〜中間層の1%未満に集中する分析に基づき、推論時に有害トークンを枝刈りし後続層で良性特徴を復元する学習不要の機構を提案する。推論過程への介入ではあるが主目的は安全性であり、推論効率・スループットへの技術的貢献は副次的で薄いためborderlineとする。",
+    "first_checked_at": "2026-12-01T22:40:23+00:00",
+    "last_checked_at": "2026-12-01T22:40:23+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "SafePTR: Token-Level Jailbreak Defense in Multimodal LLMs via Prune-then-Restore Mechanism"
+  },
+  "processed_at": "2026-12-01T22:40:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bc6eb3753aef",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

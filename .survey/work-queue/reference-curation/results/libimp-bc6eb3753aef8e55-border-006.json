@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bc6eb3753aef8e55-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2503.01323",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2503.01323",
+    "identity_tokens": [
+      "arXiv:2503.01323"
+    ],
+    "reason": "CacheQuantは画像拡散モデルの推論高速化として、モデルキャッシングと量子化を動的計画法の最適キャッシュスケジュールで統合し分離誤差補正を加えてStable Diffusionで5.18倍高速化・4倍圧縮を達成する。キャッシュと量子化の統合最適化は推論高速化技術だが、対象が画像拡散モデルでLLM推論への適用は確認できないためborderlineとする。",
+    "first_checked_at": "2026-12-01T22:40:23+00:00",
+    "last_checked_at": "2026-12-01T22:40:23+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "CacheQuant: Comprehensively Accelerated Diffusion Models"
+  },
+  "processed_at": "2026-12-01T22:40:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bc6eb3753aef",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

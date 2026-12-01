@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-74d518a369e46d46-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.05615",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.05615",
+    "identity_tokens": [
+      "arXiv:2605.05615"
+    ],
+    "reason": "LLMSpaceはLEO衛星上のLLM推論について運用・内包カーボンと放射線耐性ハードウェア、prefill-decode特性を統合した炭素フットプリントモデルを提示するが、対象は衛星という特殊環境の環境影響評価であり推論効率化機構の提案ではないため境界とする。",
+    "first_checked_at": "2026-12-01T22:40:22+00:00",
+    "last_checked_at": "2026-12-01T22:40:22+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "LLMSpace: Carbon Footprint Modeling for Large Language Model Inference on LEO Satellites"
+  },
+  "processed_at": "2026-12-01T22:40:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-74d518a369e4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

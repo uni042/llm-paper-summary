@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5faff9a0f607f345-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.05222",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.05222",
+    "identity_tokens": [
+      "arXiv:2605.05222"
+    ],
+    "reason": "Transformerの層間残差更新にトークン単位の学習済みゲート（Token-Selective Attention）を入れ、トークンごとに計算深度を適応化してトークン・層演算の14〜23%削減と推論時スパース実行への転用による実時間高速化を示す。ただし検証は文字レベルの小規模言語モデルのみで、LLMサービング規模での効果は未確認のためborderlineとした。",
+    "first_checked_at": "2026-12-01T22:40:21+00:00",
+    "last_checked_at": "2026-12-01T22:40:21+00:00",
+    "linked_from": [
+      "worker-worklist-00.json discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Adaptive Computation Depth via Learned Token Routing in Transformers"
+  },
+  "processed_at": "2026-12-01T22:40:21+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5faff9a0f607",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

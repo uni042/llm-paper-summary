@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3d6e2e7fe305b19c-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.02942",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.02942",
+    "identity_tokens": [
+      "arXiv:2608.02942"
+    ],
+    "reason": "拡散言語モデルの少数ステップ蒸留において、生徒自身の軌跡からサンプルした状態と凍結した教師の整合性で各遷移の前進幅を適応的に決めるオンポリシー遷移蒸留OPTDによりデコードの品質・効率トレードオフを改善するが、貢献は推論高速化を目的とした学習手続きそのものであり、実行時システムの機構は提案されていないため境界とする。",
+    "first_checked_at": "2026-12-01T22:40:21+00:00",
+    "last_checked_at": "2026-12-01T22:40:21+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "OPTD: On-Policy Transition Distillation with Consistency-Guided Adaptive Compression for Few-Step Diffusion Language Models"
+  },
+  "processed_at": "2026-12-01T22:40:21+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3d6e2e7fe305",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e18016643de99577-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2512.14118",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2512.14118",
+    "identity_tokens": [
+      "arXiv:2512.14118"
+    ],
+    "reason": "CogMemは長期記憶・直接アクセス記憶・注意焦点の3層で文脈を再構成し、マルチターン推論で履歴の無制限な増大による計算コスト増と推論効率低下を抑える記憶アーキテクチャである。文脈増大の制御は推論コストに触れるが、主目的は推論の一貫性・品質でありシステムレベルの効率機構ではないためborderlineとする。",
+    "first_checked_at": "2026-12-01T22:40:24+00:00",
+    "last_checked_at": "2026-12-01T22:40:24+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "CogMem: A Cognitive Memory Architecture for Sustained Multi-Turn Reasoning in Large Language Models"
+  },
+  "processed_at": "2026-12-01T22:40:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e18016643de9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

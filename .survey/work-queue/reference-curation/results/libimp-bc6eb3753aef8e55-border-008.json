@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bc6eb3753aef8e55-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.08833",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.08833",
+    "identity_tokens": [
+      "arXiv:2610.08833"
+    ],
+    "reason": "CoDRはマスク拡散言語モデルのデコードにおいて、確定済みトークンの信頼度ドリフトをk分割プロービングで検出し再マスク・再生成する学習不要のデコード refinement を提案する。デコード手続きそのものへの介入だが主目的は生成精度の改善であり、フォワードパス削減も副次的効果に留まるためborderlineとする。",
+    "first_checked_at": "2026-12-01T22:40:23+00:00",
+    "last_checked_at": "2026-12-01T22:40:23+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "CoDR: Training-Free Confidence-Drift Remasking for Diffusion Language Models"
+  },
+  "processed_at": "2026-12-01T22:40:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bc6eb3753aef",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

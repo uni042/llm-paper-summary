@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e62b1d6a3bc50d70-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2408.15491",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2408.15491",
+    "identity_tokens": [
+      "arXiv:2408.15491"
+    ],
+    "reason": "Instruction-Aware Contextual CompressionはRAGで検索された文脈の情報量の低い部分を指示に基づいて除去し生成遅延2.2倍改善と文脈コスト50%削減を狙うが、主目的はRAGの応答品質と文脈処理であり推論メモリ削減は5%に留まるため境界とする。",
+    "first_checked_at": "2026-12-01T22:40:24+00:00",
+    "last_checked_at": "2026-12-01T22:40:24+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Enhancing and Accelerating Large Language Models via Instruction-Aware Contextual Compression"
+  },
+  "processed_at": "2026-12-01T22:40:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e62b1d6a3bc5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

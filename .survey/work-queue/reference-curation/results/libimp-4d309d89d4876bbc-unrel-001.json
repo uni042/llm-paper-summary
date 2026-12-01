@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4d309d89d4876bbc-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:7c712b8a31973fca5c55583ca70f8d3df5a7de25",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:7c712b8a31973fca5c55583ca70f8d3df5a7de25",
+    "identity_tokens": [
+      "7c712b8a31973fca5c55583ca70f8d3df5a7de25",
+      "SemanticScholar:7c712b8a31973fca5c55583ca70f8d3df5a7de25"
+    ],
+    "reason": "タイトル自体が「基座模型（基盤モデル）訓練におけるデータとモデルアーキテクチャ」を主題として明示しており、学習側のデータ・アーキテクチャ論に限定される学習単独の主題であるため、推論システムへの直接貢献はないものとしてタイトル走査で除外した。",
+    "first_checked_at": "2026-12-01T22:40:21+00:00",
+    "last_checked_at": "2026-12-01T22:40:21+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "基座模型训练中的数据与模型架构(Data and Model Architecture in Base Model Training)"
+  },
+  "processed_at": "2026-12-01T22:40:21+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4d309d89d487",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cc6500870cdd0a79-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2603.16731",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2603.16731",
+    "identity_tokens": [
+      "arXiv:2603.16731"
+    ],
+    "reason": "LLM事前学習における低精度EMAオプティマイザ状態の量子化が更新の丸めによる状態の陳腐化を招く過程をモデル化し、リセット周期の選び方を導く研究であり、対象は学習時のオプティマイザメモリのみで推論への適用は示されていないため対象外である。",
+    "first_checked_at": "2026-12-01T22:40:23+00:00",
+    "last_checked_at": "2026-12-01T22:40:23+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Understanding Quantization of Optimizer States in LLM Pre-training: Dynamics of State Staleness and Effectiveness of State Resets"
+  },
+  "processed_at": "2026-12-01T22:40:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cc6500870cdd",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

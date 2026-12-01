@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e62b1d6a3bc50d70-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:1811.00143",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:1811.00143",
+    "identity_tokens": [
+      "arXiv:1811.00143"
+    ],
+    "reason": "AlchemistはApple社内で分散深層学習の学習オーケストレーションを容易・高速・スケーラブルにするための内部サービスとその学習事例を述べたものであり、対象は学習基盤のみで推論への適用はないため対象外である。",
+    "first_checked_at": "2026-12-01T22:40:24+00:00",
+    "last_checked_at": "2026-12-01T22:40:24+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Democratizing Production-Scale Distributed Deep Learning"
+  },
+  "processed_at": "2026-12-01T22:40:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e62b1d6a3bc5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9b24121176a89391-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2204.10716",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2204.10716",
+    "identity_tokens": [
+      "arXiv:2204.10716"
+    ],
+    "reason": "タイトル自体が、医療請求コードであるICDコーディングという異分野応用へのTransformer適用を明示しており、LLM推論システムへの技術的貢献の主題ではないことがタイトルから明白なため、タイトル先行走査で対象外とする。",
+    "first_checked_at": "2026-12-01T22:40:22+00:00",
+    "last_checked_at": "2026-12-01T22:40:22+00:00",
+    "linked_from": [
+      "worker-worklist-00.json discovery_review"
+    ],
+    "title": "Hierarchical Label-wise Attention Transformer Model for Explainable ICD Coding"
+  },
+  "processed_at": "2026-12-01T22:40:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9b24121176a8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

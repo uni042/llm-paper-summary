@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3d6e2e7fe305b19c-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.11722",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.11722",
+    "identity_tokens": [
+      "arXiv:2606.11722"
+    ],
+    "reason": "残差ストリーム活性化の非ガウス性が解釈可能な方向の署名になることを示し、追加の辞書学習なしにICAで解釈可能な方向を発見する解釈可能性の研究であり、推論システムの効率化とは無関係なため対象外である。",
+    "first_checked_at": "2026-12-01T22:40:21+00:00",
+    "last_checked_at": "2026-12-01T22:40:21+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "ICA Lens: Interpreting Language Models Without Training Another Dictionary"
+  },
+  "processed_at": "2026-12-01T22:40:21+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3d6e2e7fe305",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
