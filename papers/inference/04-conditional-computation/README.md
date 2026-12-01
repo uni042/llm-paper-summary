@@ -5,7 +5,7 @@
 MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり、この系統では主にTransformer本体の実行深度や処理対象tokenを動的に変える。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（262本）
+## 自動生成の論文一覧（266本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/04-conditional-computation/)
 
@@ -328,6 +328,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   実装：✓ ・ リポジトリ内被引用：0  
   画素差を情報損失の代理にし、四分木の動的計画法でパッチの削除と統合と保持を予算内で決めることで、符号化の前に動画の冗長性を削りプリフィルを最大17倍速くする学習不要の方式。
 
+- **2026-10 · [Efficiently Learning To Reason or Not to Reason: Root-token Policy Optimization for Adaptive Thinking](2026-2610.17767-efficiently-learning-to-reason-or-not-to-reason-root-token-policy-optimi.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  思考タグ直後のルート分岐トークン1個のみに勾配を限定し後続軌跡を環境出力として扱うRoot-トークン Policy Optimization（RPO）を提案し、従来適応推論強化学習の約2%の訓練計算量と大幅なVRAM削減で難易度依存の適応的思考を学習可能にした。
+
 - **2026-10 · [Don't Ask the LLM: Visual Token Pruning with Spectral Structure and Semantic Relevance](2026-2610.38303-don-t-ask-the-llm-visual-token-pruning-with-spectral-structure-and-seman.md)**  
   実装：[✓](https://github.com/sejong-rcv/ST-Pruner) ・ リポジトリ内被引用：0  
   LLMへ入る前に、視覚特徴の低ランク構造への寄与を示すスペクトル顕著性と反転したパッチ・テキスト類似度を乗算融合して視覚トークンを選ぶ学習不要の枝刈り方式で、トークンを約9分の1に減らしても性能の95パーセント超を保ち3.2倍速くする。
@@ -399,6 +403,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 - **2026-08 · [CoverPrune: Coverage-Driven Token Pruning for 3D VLMs via Optimal Transport](2026-2608.13226-coverprune-coverage-driven-token-pruning-for-3d-vlms-via-optimal-transpo.md)**  
   実装：[✓](https://github.com/Brucess/CoverPrune) ・ リポジトリ内被引用：0  
   3次元視覚言語モデルの視覚トークン枝刈りを多様性最大化から視覚的証拠の被覆保存へ転換し、特徴・空間・時間のコストと情報量容量を持つ最適輸送と貪欲近似で、保持率5%でも崩れにくい学習不要の枝刈りを実現する研究。
+
+- **2026-08 · [AutoCRAT: Within-trajectory Joint Control of Stochasticity and Compute for LLM Reasoning](2026-2608.29988-autocrat-within-trajectory-joint-control-of-stochasticity-and-compute-fo.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  基盤モデル内部へ触れず意味的境界ごとに温度と推論トークン上限を同時更新するオフライン学習型の推論軌跡内ジョイント制御手法を提案し、再学習なし転移を含め推論トークン数を13.8〜52.7%削減しつつ精度を2.2〜4.0%向上させた。
 
 - **2026-08 · [Allocation Before Ranking: Decoupled Token Compression for OmniLLMs](2026-2608.01665-allocation-before-ranking-decoupled-token-compression-for-omnillms.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -552,6 +560,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   実装：[✓](https://github.com/jayaylee/PromPrune) ・ リポジトリ内被引用：0  
   特異値のスペクトルエントロピーで画像ごとの意味の広がりを測り、固定予算を顕著さと被覆へ振り分けて二段で選ぶことで、エルラバネクスト七ビーで計算量八十八パーセント削減と入力処理二十二パーセント高速化をしながら元の精度の九十七点五パーセントを保った。
 
+- **2026-02 · [Self-Verification Dilemma: Experience-Driven Suppression of Overused Checking in LLM Reasoning](2026-2602.03485-self-verification-dilemma-experience-driven-suppression-of-overused-chec.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  推論モデルの反省のうち40〜58%を占める自己検算の85〜95%が結論を変えない過剰確認である実態を解明し、過去の検算成否を蓄積した経験プールへのBM25検索と強い抑制プロンプト挿入により戦略転換を守りつつ冗長検算だけを抑える学習不要の推論時制御（EDS）を提案した。
+
 - **2026-02 · [QTALE: Quantization-Robust Token-Adaptive Layer Execution for LLMs](2026-2602.10431-qtale-quantization-robust-token-adaptive-layer-execution-for-llms.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   LLMの推論負荷を下げるには、重みを少ないビットで保持する量子化（量子化）と、トークンごとに不要なTransformer層を省く動的層実行（トークン-適応的 層 execution）が補完的である。
@@ -567,6 +579,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 - **2026-02 · [ConsensusDrop: Fusing Visual and Cross-Modal Saliency for Efficient Vision Language Models](2026-2602.00946-consensusdrop-fusing-visual-and-cross-modal-saliency-for-efficient-visio.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ConsensusDropは、言語モデルに入る前に質問依存の画像顕著性を近似して取得し、視覚エンコーダ由来の顕著性と統合する。原著Table 1では、LLaVA-1.5-7Bの視覚トークン576個を32個へ削減したとき、九つの画像ベンチマークの集計精度が基準モデルの90.5%となり、TTFTは106.4msから60.0ms（1.77倍）へ短縮された。
+
+- **2026-02 · [Ada-RS: Adaptive Rejection Sampling for Selective Thinking](2026-2602.19519-ada-rs-adaptive-rejection-sampling-for-selective-thinking.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  オンライン正答率に応じた適応長さペナルティ付き確率的棄却サンプリングをDPO/DAPOの候補選別へ組み込むアルゴリズム非依存の選択的思考枠組みを提案し、Eコマースツール呼び出しで思考発動率を最大95%削減・出力トークンを最大80%削減しつつ高精度を維持した。
 
 - **2026-01 · [Triage: Hierarchical Visual Budgeting for Efficient Video Reasoning in Vision-Language Models](2026-2601.22959-triage-hierarchical-visual-budgeting-for-efficient-video-reasoning-in-vi.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -591,7 +607,7 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   従来は注意重みを使って重要そうなトークンを残す方式が多かった。LLaVA-Next-7Bの画像トークンを2880から320へ削減した条件では、総推論時間が36分16秒から18分13秒、事前充填時間が22分51秒から7分38秒へ短縮し、鍵値キャッシュは1512.1MBから168.0MBへ減少した。
 
 - **2025-04 · [Dynamic Early Exit in Reasoning Models](2025-2504.15895-dynamic-early-exit-in-reasoning-models.md)**  
-  実装：[✓](https://github.com/iie-ycx/DEER) ・ リポジトリ内被引用：70  
+  実装：[✓](https://github.com/iie-ycx/DEER) ・ リポジトリ内被引用：71  
   DEERは推論途中で最終回答を試し、自己評価の確信度が高ければ思考連鎖を終了し、低ければ元地点から続行する。追加学習なしで過剰な再検討を減らす。
 
 - **2025-06 · [Beyond Attention or Similarity: Maximizing Conditional Diversity for Token Pruning in MLLMs](2025-2506.10967-beyond-attention-or-similarity-maximizing-conditional-diversity-for-toke.md)**  
@@ -603,7 +619,7 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   長い思考連鎖（Chain of Thought; CoT）を生成する推論モデルは、最初に正解へ到達しても別の推論経路を探索し、同じ問題を何度も検証することがある。オンラインで検証器を挿入したサービングシステムの最初のトークン遅延、処理率、VRAM消費、GPU時間を直接測定した結果ではない。
 
 - **2025-05 · [AdaptThink: Reasoning Models Can Learn When to Think](2025-2505.13417-adaptthink-reasoning-models-can-learn-when-to-think.md)**  
-  実装：[✓](https://github.com/THU-KEG/AdaptThink) ・ リポジトリ内被引用：27  
+  実装：[✓](https://github.com/THU-KEG/AdaptThink) ・ リポジトリ内被引用：28  
   AdaptThinkは、問題ごとに「思考あり（Thinking）」と「思考なし（NoThinking）」のどちらで回答するかをモデル自身が選択できるよう、強化学習（Reinforcement Learning; RL）で訓練する方式である。
 
 - **2025-03 · [Adaptive Layer-skipping in Pre-trained LLMs](2025-2503.23798-adaptive-layer-skipping-in-pre-trained-llms.md)**  

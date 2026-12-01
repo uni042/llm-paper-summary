@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "415cbc813220846d889789aadbb73fadb5b245e3",
+  "base_commit": "c6953f3a671ec6b7798f603eccab11b26d5cba10",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -796,6 +796,7 @@
     "2026-2602.03134-swiftvlm-efficient-vision-language-model-inference-via-cross-layer-token-bypass.json",
     "2026-2602.03295-pop-prefill-only-pruning-for-efficient-large-model-inference.json",
     "2026-2602.03359-meki-memory-based-expert-knowledge-injection-for-efficient-llm-scaling.json",
+    "2026-2602.03485-self-verification-dilemma-experience-driven-suppression-of-overused-chec.json",
     "2026-2602.04491-greedy-gnorm-a-gradient-matrix-norm-based-alternative-to-attention-entropy-for-head-pruning.json",
     "2026-2602.04919-gradually-compacting-large-language-models-for-reasoning-like-a-boiling-frog.json",
     "2026-2602.05395-optimal-bayesian-stopping-for-efficient-inference-of-consistent-llm-answers.json",
@@ -843,6 +844,7 @@
     "2026-2602.15563-1-bit-wonder-improving-qat-performance-in-the-low-bit-regime-through-k-means-quantization.json",
     "2026-2602.17254-trivance-latency-optimal-allreduce-by-shortcutting-multiport-networks.json",
     "2026-2602.18846-duet-vlm-dual-stage-unified-efficient-token-reduction-for-vlm-training-and-inference.json",
+    "2026-2602.19519-ada-rs-adaptive-rejection-sampling-for-selective-thinking.json",
     "2026-2602.19762-hexagon-mlir-an-ai-compilation-stack-for-qualcomm-s-neural-processing-units-npus.json",
     "2026-2602.19870-apet-approximation-error-guided-token-compression-for-efficient-vlms.json",
     "2026-2602.19938-a-replicate-and-quantize-strategy-for-plug-and-play-load-balancing-of-sparse-mixture-of-experts-llms.json",
@@ -1421,6 +1423,7 @@
     "2026-2608.28726-pro-router-token-aware-progressive-model-routing-with-adaptive-edge-cloud-collaboration-for-efficient-multimodal-llm-inf.json",
     "2026-2608.28859-the-halt-vector-internalizing-a-causal-steering-intervention-for-efficient-reasoning.json",
     "2026-2608.29618-multi-access-speculative-inference-uplink-or-downlink.json",
+    "2026-2608.29988-autocrat-within-trajectory-joint-control-of-stochasticity-and-compute-fo.json",
     "2026-2608.30310-tail-replay-escaping-the-curse-of-linear-attention-in-prefix-caching-for-hybrid-llms.json",
     "2026-2608.30439-event-driven-language-models-with-sparse-neural-activity-for-neuromorphic-hardware.json",
     "2026-2608.30509-chipsmore-compute-in-interconnect-and-memory-chiplets-for-multi-mode-multi-request-llm-inference-acceleration.json",
@@ -1733,6 +1736,7 @@
     "2026-2610.17531-towards-green-ai-evaluating-energy-efficiency-for-quantized-llm-inference.json",
     "2026-2610.17551-capacity-over-tflops-memory-centric-deployment-of-large-clinical-language-models-on-consumer-cpus.json",
     "2026-2610.17689-stable-token-level-scheduling-for-serverless-llm-inference.json",
+    "2026-2610.17767-efficiently-learning-to-reason-or-not-to-reason-root-token-policy-optimi.json",
     "2026-2610.17795-quota-based-aging-for-prediction-guided-scheduling-in-llm-serving.json",
     "2026-2610.17868-prefilling-dllm-v2-learned-chunk-routing-for-long-context-diffusion-language-models.json",
     "2026-2610.17917-batch-paced-fixed-budget-batch-decoding-in-discrete-diffusion-language-models.json",
@@ -60219,6 +60223,42 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2602.03485": {
+      "order": [
+        "2026-12-01T17:51:25+00:00",
+        "2026-2602.03485-self-verification-dilemma-experience-driven-suppression-of-overused-chec.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2602.19519": {
+      "order": [
+        "2026-12-01T17:51:27+00:00",
+        "2026-2602.19519-ada-rs-adaptive-rejection-sampling-for-selective-thinking.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2608.29988": {
+      "order": [
+        "2026-12-01T17:51:29+00:00",
+        "2026-2608.29988-autocrat-within-trajectory-joint-control-of-stochasticity-and-compute-fo.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.17767": {
+      "order": [
+        "2026-12-01T17:51:31+00:00",
+        "2026-2610.17767-efficiently-learning-to-reason-or-not-to-reason-root-token-policy-optimi.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -75789,6 +75829,18 @@
     "arxiv:2606.22968": [
       "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2606.22968-mocap-wafer-scale-chip-oriented-memory-orchestrated-chunked-pipelining-f.md",
       "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2606.22968-mocap-wafer-scale-chip-oriented-memory-orchestrated-chunked-pipelining-f.md"
+    ],
+    "arxiv:2602.03485": [
+      "papers/inference/04-conditional-computation/2026-2602.03485-self-verification-dilemma-experience-driven-suppression-of-overused-chec.md"
+    ],
+    "arxiv:2602.19519": [
+      "papers/inference/04-conditional-computation/2026-2602.19519-ada-rs-adaptive-rejection-sampling-for-selective-thinking.md"
+    ],
+    "arxiv:2608.29988": [
+      "papers/inference/04-conditional-computation/2026-2608.29988-autocrat-within-trajectory-joint-control-of-stochasticity-and-compute-fo.md"
+    ],
+    "arxiv:2610.17767": [
+      "papers/inference/04-conditional-computation/2026-2610.17767-efficiently-learning-to-reason-or-not-to-reason-root-token-policy-optimi.md"
     ]
   }
 }
