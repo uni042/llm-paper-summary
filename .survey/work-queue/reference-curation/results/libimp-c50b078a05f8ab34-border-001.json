@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c50b078a05f8ab34-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.40182",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.40182",
+    "identity_tokens": [
+      "arXiv:2611.40182"
+    ],
+    "reason": "要旨を確認した結果、本論文はCPU・GPUプラットフォーム上でLLM推論のエネルギー消費とスループットをGGUF量子化条件ごとに実測した特性評価研究であり、新規の推論機構は提案していない。推論基盤の計測知見としては関連するが直接貢献が薄いためborderlineとした。",
+    "first_checked_at": "2026-12-01T22:23:39+00:00",
+    "last_checked_at": "2026-12-01T22:23:39+00:00",
+    "linked_from": [
+      "latest_search arxiv_listing"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Characterizing Energy Consumption in Large Language Models through Design Space Exploration on CPU--GPU Platforms for AI Infrastructure Co-Design"
+  },
+  "processed_at": "2026-12-01T22:23:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c50b078a05f8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

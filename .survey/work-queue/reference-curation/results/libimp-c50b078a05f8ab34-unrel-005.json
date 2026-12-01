@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c50b078a05f8ab34-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2611.39696",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2611.39696",
+    "identity_tokens": [
+      "arXiv:2611.39696"
+    ],
+    "reason": "要旨を確認した結果、本論文はマイコン向け視覚ネットワークの分類・セグメンテーションに対する量子化対応自己蒸留DIAPASONという学習手法であり、対象は画像タスクの量子化学習であってLLM推論システムの実行機構ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-01T22:23:39+00:00",
+    "last_checked_at": "2026-12-01T22:23:39+00:00",
+    "linked_from": [
+      "latest_search arxiv_listing"
+    ],
+    "title": "DIAPASON: Quantization-Aware Self-Distillation for Classification and Dense Prediction on the GAP9 Microcontroller"
+  },
+  "processed_at": "2026-12-01T22:23:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c50b078a05f8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

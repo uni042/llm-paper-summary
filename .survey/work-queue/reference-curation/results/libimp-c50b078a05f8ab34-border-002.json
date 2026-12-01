@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c50b078a05f8ab34-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.40049",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.40049",
+    "identity_tokens": [
+      "arXiv:2611.40049"
+    ],
+    "reason": "要旨を確認した結果、本論文は軌道上データセンター衛星群でマルチターンLLMセッションを提供する際の、KV保持衛星のドリフトを織り込んだスケジューラAstraLLMをパケットレベルシミュレーションで評価する。サービングスケジューリングではあるが対象は未実在の軌道配備環境の計画評価であり直接貢献は薄いためborderlineとした。",
+    "first_checked_at": "2026-12-01T22:23:39+00:00",
+    "last_checked_at": "2026-12-01T22:23:39+00:00",
+    "linked_from": [
+      "latest_search arxiv_listing"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "AstraLLM: Serving Multi-Turn LLM Sessions Across Orbital Data-Center Satellites"
+  },
+  "processed_at": "2026-12-01T22:23:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c50b078a05f8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

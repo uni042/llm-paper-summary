@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-01T19:09:38+00:00",
-  "record_count": 20591,
+  "updated_at": "2026-12-01T22:23:40+00:00",
+  "record_count": 20624,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -294443,6 +294443,468 @@
         "papers/inference/13-sparse-attention/2021-2103.14636-a-practical-survey-on-faster-and-lighter-transformers.md"
       ],
       "title": "A Comprehensive Survey on Applications of Transformers for Deep Learning Tasks"
+    },
+    "arXiv:2611.41781": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.41781",
+      "identity_tokens": [
+        "arXiv:2611.41781"
+      ],
+      "reason": "要旨を確認した結果、本論文は画像生成モデルのMoE化で生じるSparsity Ceilingを表現学習の弱さに帰し、視覚エンコーダ整列で専門家分化を促すRepr-MoEという生成モデルアーキテクチャの学習研究であり、推論システムの実行機構を対象とするものではないためunrelatedとした。",
+      "first_checked_at": "2026-12-01T22:23:38+00:00",
+      "last_checked_at": "2026-12-01T22:23:38+00:00",
+      "linked_from": [
+        "latest_search arxiv_listing"
+      ],
+      "title": "Scaling Mixture-of-Experts Image Generators with Better Representations"
+    },
+    "arXiv:2611.41732": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.41732",
+      "identity_tokens": [
+        "arXiv:2611.41732"
+      ],
+      "reason": "要旨を確認した結果、本論文は個人化連合ファインチューニングにおけるLoRA集約の幾何学的整合と不確実性較正を扱うFLAMEの提案であり、主題は学習・適応手法であってLLM推論・サービングの効率機構への貢献は確認できないためunrelatedとした。",
+      "first_checked_at": "2026-12-01T22:23:38+00:00",
+      "last_checked_at": "2026-12-01T22:23:38+00:00",
+      "linked_from": [
+        "latest_search arxiv_listing"
+      ],
+      "title": "FLAME: Federated Laplace-Aligned Mixture of Experts for Personalized LLM Fine-Tuning"
+    },
+    "arXiv:2611.41324": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.41324",
+      "identity_tokens": [
+        "arXiv:2611.41324"
+      ],
+      "reason": "要旨を確認した結果、本論文は事前学習の途中でモデルを成長させるPACEという学習パラダイムと209B MoEモデルの学習報告であり、専門家並列の負荷均衡も学習効率化が目的である。推論システムへの具体的適用は確認できないためunrelatedとした。",
+      "first_checked_at": "2026-12-01T22:23:38+00:00",
+      "last_checked_at": "2026-12-01T22:23:38+00:00",
+      "linked_from": [
+        "latest_search arxiv_listing"
+      ],
+      "title": "InfiX-V1: New Progressive Training Paradigm towards Cost-Efficient Frontier Intelligence"
+    },
+    "arXiv:2611.41303": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.41303",
+      "identity_tokens": [
+        "arXiv:2611.41303"
+      ],
+      "reason": "要旨を確認した結果、本論文はブロックチェーン取引グラフに対する連合MoEによる不正アドレス screening というAML応用であり、MoEは分類器の構成要素として使われるだけでLLM推論・サービングの機構を対象とするものではないためunrelatedとした。",
+      "first_checked_at": "2026-12-01T22:23:38+00:00",
+      "last_checked_at": "2026-12-01T22:23:38+00:00",
+      "linked_from": [
+        "latest_search arxiv_listing"
+      ],
+      "title": "Keep Compliance in a Pseudonymous World: A Federated Mixture of Experts for Illicit-Address Screening"
+    },
+    "arXiv:2611.40926": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.40926",
+      "identity_tokens": [
+        "arXiv:2611.40926"
+      ],
+      "reason": "要旨を確認した結果、本論文はネイティブマルチモーダルMoEアーキテクチャYoutu-VL 2.0の設計と32Bモデルの事前学習報告であり、KVキャッシュやルーティングはモデル構成の要素にすぎず、推論システムの実行機構への技術的貢献は確認できないためunrelatedとした。",
+      "first_checked_at": "2026-12-01T22:23:38+00:00",
+      "last_checked_at": "2026-12-01T22:23:38+00:00",
+      "linked_from": [
+        "latest_search arxiv_listing"
+      ],
+      "title": "Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory"
+    },
+    "arXiv:2611.40625": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.40625",
+      "identity_tokens": [
+        "arXiv:2611.40625"
+      ],
+      "reason": "要旨を確認した結果、本論文はモーション耐性を持つEEGウェアラブルと6ビット量子化したEEGNetによる脳波分類のオンデバイス処理を扱うBCIハードウェア研究であり、対象はLLMではなく推論システムの機構への貢献は確認できないためunrelatedとした。",
+      "first_checked_at": "2026-12-01T22:23:38+00:00",
+      "last_checked_at": "2026-12-01T22:23:38+00:00",
+      "linked_from": [
+        "latest_search arxiv_listing"
+      ],
+      "title": "EdgeWizard: Motion-Resilient EEG Wearable with On-Device Processing"
+    },
+    "arXiv:2611.40384": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.40384",
+      "identity_tokens": [
+        "arXiv:2611.40384"
+      ],
+      "reason": "要旨を確認した結果、本論文は時系列分析へのMoE適用をルーティングと専門家設計の観点で整理したサーベイであり、対象は時系列モデリングの応用分野であってLLM推論・サービングの実行機構を扱うものではないためunrelatedとした。",
+      "first_checked_at": "2026-12-01T22:23:38+00:00",
+      "last_checked_at": "2026-12-01T22:23:38+00:00",
+      "linked_from": [
+        "latest_search arxiv_listing"
+      ],
+      "title": "Mixture-of-Experts for Time Series Analysis: Taxonomy, Progress, and Prospects"
+    },
+    "arXiv:2611.41840": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.41840",
+      "identity_tokens": [
+        "arXiv:2611.41840"
+      ],
+      "reason": "タイトル自体が病理組織画像の癌分類のための注意ベース特徴融合手法であることを明示しており、対象は医用画像分類の応用タスクであってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-12-01T22:23:38+00:00",
+      "last_checked_at": "2026-12-01T22:23:38+00:00",
+      "linked_from": [
+        "latest_search arxiv_listing"
+      ],
+      "title": "ABD-TDA:Attention-Based Deep and Topological Feature Fusion for Histopathological Cancer Classification"
+    },
+    "arXiv:2611.41409": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.41409",
+      "identity_tokens": [
+        "arXiv:2611.41409"
+      ],
+      "reason": "タイトル自体が生成推薦におけるセマンティックIDの並列デコード手法であることを明示しており、対象は推薦システムの応用タスクであってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-12-01T22:23:38+00:00",
+      "last_checked_at": "2026-12-01T22:23:38+00:00",
+      "linked_from": [
+        "latest_search arxiv_listing"
+      ],
+      "title": "LAMP: Language-Aligned Multi-Intent Parallel Decoding of Semantic IDs for Generative Recommendation"
+    },
+    "arXiv:2611.41102": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.41102",
+      "identity_tokens": [
+        "arXiv:2611.41102"
+      ],
+      "reason": "タイトル自体が音声認識モデルの推論コスト調整機能の報告であることを明示しており、対象はASRの応用モデルであってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-12-01T22:23:38+00:00",
+      "last_checked_at": "2026-12-01T22:23:38+00:00",
+      "linked_from": [
+        "latest_search arxiv_listing"
+      ],
+      "title": "VISAI OpenSpeech: An Encoder-Decoder ASR Model with Adjustable Inference Cost"
+    },
+    "arXiv:2611.40045": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.40045",
+      "identity_tokens": [
+        "arXiv:2611.40045"
+      ],
+      "reason": "タイトル自体が逐次推薦のための履歴蒸留手法であることを明示しており、対象は推薦システムの応用タスクであってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-12-01T22:23:38+00:00",
+      "last_checked_at": "2026-12-01T22:23:38+00:00",
+      "linked_from": [
+        "latest_search arxiv_listing"
+      ],
+      "title": "Explainability-Guided History Distillation for Efficient Sequential Recommendation"
+    },
+    "arXiv:2611.39878": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.39878",
+      "identity_tokens": [
+        "arXiv:2611.39878"
+      ],
+      "reason": "タイトル自体が複数カメラによる道路セグメンテーションのための注意手法であることを明示しており、対象は自動運転向け画像認識の応用タスクであってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-12-01T22:23:38+00:00",
+      "last_checked_at": "2026-12-01T22:23:38+00:00",
+      "linked_from": [
+        "latest_search arxiv_listing"
+      ],
+      "title": "Semantically Disentangled Attention for Multi-Camera Road Segmentation under Missing Camera Conditions"
+    },
+    "arXiv:2611.39745": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.39745",
+      "identity_tokens": [
+        "arXiv:2611.39745"
+      ],
+      "reason": "タイトル自体がEEGモデリングのためのスパイク駆動マスクオートエンコーダであることを明示しており、対象は脳波信号処理の応用研究であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-12-01T22:23:38+00:00",
+      "last_checked_at": "2026-12-01T22:23:38+00:00",
+      "linked_from": [
+        "latest_search arxiv_listing"
+      ],
+      "title": "SpikeEEGNet: Spike-Driven Masked Autoencoder for Efficient EEG Modeling"
+    },
+    "arXiv:2611.39737": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.39737",
+      "identity_tokens": [
+        "arXiv:2611.39737"
+      ],
+      "reason": "タイトル自体が視覚デコードのためのEEG信号の分離研究であることを明示しており、対象は脳波信号処理の応用研究であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-12-01T22:23:38+00:00",
+      "last_checked_at": "2026-12-01T22:23:38+00:00",
+      "linked_from": [
+        "latest_search arxiv_listing"
+      ],
+      "title": "Disentangling EEG Signals for Visual Decoding"
+    },
+    "arXiv:2611.39333": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.39333",
+      "identity_tokens": [
+        "arXiv:2611.39333"
+      ],
+      "reason": "タイトル自体がキャッシュベースのトークン統合による自動音声認識の効率化手法であることを明示しており、対象はASRの応用タスクであってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-12-01T22:23:38+00:00",
+      "last_checked_at": "2026-12-01T22:23:38+00:00",
+      "linked_from": [
+        "latest_search arxiv_listing"
+      ],
+      "title": "MergeASR: Efficient Automatic Speech Recognition with Lightweight Cache-Based Token Merging"
+    },
+    "arXiv:2611.37515": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.37515",
+      "identity_tokens": [
+        "arXiv:2611.37515"
+      ],
+      "reason": "タイトル自体が3次元医用画像セグメンテーションのための解剖学的事前学習であることを明示しており、対象は医用画像の応用タスクであってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-12-01T22:23:38+00:00",
+      "last_checked_at": "2026-12-01T22:23:38+00:00",
+      "linked_from": [
+        "latest_search arxiv_listing"
+      ],
+      "title": "GALA-3D: Self-Supervised Global and Local Anatomical Pretraining for Label-Efficient 3D Medical Image Segmentation"
+    },
+    "arXiv:2611.36759": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.36759",
+      "identity_tokens": [
+        "arXiv:2611.36759"
+      ],
+      "reason": "タイトル自体がアルツハイマー病関連の神経ダイナミクスをデコードするEEG基盤モデルのベンチマークであることを明示しており、対象は脳波の医療応用評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-12-01T22:23:38+00:00",
+      "last_checked_at": "2026-12-01T22:23:38+00:00",
+      "linked_from": [
+        "latest_search arxiv_listing"
+      ],
+      "title": "Benchmarking EEG Foundation Models for Decoding Alzheimer's Disease-Relevant Neural Dynamics"
+    },
+    "arXiv:2611.35066": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.35066",
+      "identity_tokens": [
+        "arXiv:2611.35066"
+      ],
+      "reason": "タイトル自体がベトナム語音声認識と学校暴力検出のためのエッジAIoTアーキテクチャであることを明示しており、対象は音声認識の応用システムであってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-12-01T22:23:38+00:00",
+      "last_checked_at": "2026-12-01T22:23:38+00:00",
+      "linked_from": [
+        "latest_search arxiv_listing"
+      ],
+      "title": "A Privacy-Preserving Edge AIoT Architecture for Multi-Dialect Vietnamese Speech Recognition and Early School Violence Detection"
+    },
+    "arXiv:2611.34959": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.34959",
+      "identity_tokens": [
+        "arXiv:2611.34959"
+      ],
+      "reason": "タイトル自体が運動イメージEEGデコードのための共分散推定ベンチマークであることを明示しており、対象は脳波デコードの応用研究であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-12-01T22:23:38+00:00",
+      "last_checked_at": "2026-12-01T22:23:38+00:00",
+      "linked_from": [
+        "latest_search arxiv_listing"
+      ],
+      "title": "Fixed modal compression makes delay-augmented covariance estimable for motor-imagery EEG decoding: a cross-disciplinary benchmark"
+    },
+    "arXiv:2611.39003": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.39003",
+      "identity_tokens": [
+        "arXiv:2611.39003"
+      ],
+      "reason": "要旨を確認した結果、本論文はCIFAR-10のNASベンチマークへ学習後量子化の実測を追加したPTQ-NAS-Benchとアーキテクチャ探索パイプラインであり、対象は小型画像分類アーキテクチャであってLLM推論システムへの貢献は確認できないためunrelatedとした。",
+      "first_checked_at": "2026-12-01T22:23:39+00:00",
+      "last_checked_at": "2026-12-01T22:23:39+00:00",
+      "linked_from": [
+        "latest_search arxiv_listing"
+      ],
+      "title": "PTQ-NAS-Bench: A Multi-Scheme Post-Training Quantization Benchmark for Hardware-Efficient Architecture and Scheme Co-Search"
+    },
+    "arXiv:2611.38614": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.38614",
+      "identity_tokens": [
+        "arXiv:2611.38614"
+      ],
+      "reason": "要旨を確認した結果、本論文はBF16書き戻しの凍結がアンラーニング後の忘却を4ビット量子化で復活させる脆弱性の監査研究であり、量子化は攻撃・評価の手段として現れるだけで推論効率や実行機構への貢献は確認できないためunrelatedとした。",
+      "first_checked_at": "2026-12-01T22:23:39+00:00",
+      "last_checked_at": "2026-12-01T22:23:39+00:00",
+      "linked_from": [
+        "latest_search arxiv_listing"
+      ],
+      "title": "BFloat16 Writeback Freezing Makes LLM Unlearning Fragile to Wide-Gap Four-Bit Quantization"
+    },
+    "arXiv:2611.38385": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.38385",
+      "identity_tokens": [
+        "arXiv:2611.38385"
+      ],
+      "reason": "要旨を確認した結果、本論文は小型MoEモデルとコーディングハーネスの組み合わせで解ける課題がどう変わるかをSWE-bench系で評価した能力評価研究であり、MoE推論の実行機構や効率化を対象とするものではないためunrelatedとした。",
+      "first_checked_at": "2026-12-01T22:23:39+00:00",
+      "last_checked_at": "2026-12-01T22:23:39+00:00",
+      "linked_from": [
+        "latest_search arxiv_listing"
+      ],
+      "title": "What Compact MoE Models Reveal About Coding Harnesses"
+    },
+    "arXiv:2611.38224": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.38224",
+      "identity_tokens": [
+        "arXiv:2611.38224"
+      ],
+      "reason": "要旨を確認した結果、本論文は低電力組み込みLSTM向けにアクティブビット数を制限する固定小数点量子化と乗算器なし演算回路を提案する研究であり、対象はLSTMのエッジ推論ハードウェアでLLM推論システムへの貢献は確認できないためunrelatedとした。",
+      "first_checked_at": "2026-12-01T22:23:39+00:00",
+      "last_checked_at": "2026-12-01T22:23:39+00:00",
+      "linked_from": [
+        "latest_search arxiv_listing"
+      ],
+      "title": "Multiplier-less Neural Network Inference for Low-Power Embedded LSTMs"
+    },
+    "arXiv:2611.37501": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.37501",
+      "identity_tokens": [
+        "arXiv:2611.37501"
+      ],
+      "reason": "要旨を確認した結果、本論文はV2X協調認識モデルの圧縮とバックエンドスケジューリングを二層最適化するCoptV2Xであり、対象は車載エッジの認識応用に固有の配備問題であってLLM推論システムへの貢献は確認できないためunrelatedとした。",
+      "first_checked_at": "2026-12-01T22:23:39+00:00",
+      "last_checked_at": "2026-12-01T22:23:39+00:00",
+      "linked_from": [
+        "latest_search arxiv_listing"
+      ],
+      "title": "CoptV2X: Coupling-Aware Bilevel Optimization for V2X Perception Model Compression and Backend Scheduling"
+    },
+    "arXiv:2611.37471": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.37471",
+      "identity_tokens": [
+        "arXiv:2611.37471"
+      ],
+      "reason": "要旨を確認した結果、本論文はプロダクトキー・メモリ等の疎なメモリアーキテクチャについて学習計算量と容量のスケーリング則を実測から fit した研究であり、対象は学習時のアーキテクチャ選択であって推論システムの実行機構への貢献は確認できないためunrelatedとした。",
+      "first_checked_at": "2026-12-01T22:23:39+00:00",
+      "last_checked_at": "2026-12-01T22:23:39+00:00",
+      "linked_from": [
+        "latest_search arxiv_listing"
+      ],
+      "title": "Scaling Laws for LLM Memory Sparsity"
+    },
+    "arXiv:2611.37093": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.37093",
+      "identity_tokens": [
+        "arXiv:2611.37093"
+      ],
+      "reason": "要旨を確認した結果、本論文は階層的セマンティックIDを用いる生成推薦のマスク拡散学習法HPDの提案であり、残差量子化は推薦アイテムの符号化に現れるだけで、LLM推論・サービングの機構を対象とするものではないためunrelatedとした。",
+      "first_checked_at": "2026-12-01T22:23:39+00:00",
+      "last_checked_at": "2026-12-01T22:23:39+00:00",
+      "linked_from": [
+        "latest_search arxiv_listing"
+      ],
+      "title": "Bidirectional Across Items, Sequential Within IDs: Hierarchy-Preserving Masked Discrete Diffusion for Generative Recommendation"
+    },
+    "arXiv:2611.36726": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.36726",
+      "identity_tokens": [
+        "arXiv:2611.36726"
+      ],
+      "reason": "要旨を確認した結果、本論文は翻訳用小型MoEにおける専門家間通信の有効性を検証し同一専門家の反復適用の効果を示したモデルアーキテクチャ研究であり、推論時の実行効率やサービング機構を対象とするものではないためunrelatedとした。",
+      "first_checked_at": "2026-12-01T22:23:39+00:00",
+      "last_checked_at": "2026-12-01T22:23:39+00:00",
+      "linked_from": [
+        "latest_search arxiv_listing"
+      ],
+      "title": "Same-Expert Iteration Improves a Translation MoE Where Expert Communication Does Not"
+    },
+    "arXiv:2611.36481": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.36481",
+      "identity_tokens": [
+        "arXiv:2611.36481"
+      ],
+      "reason": "要旨を確認した結果、本論文はLoRAベースMoEのファインチューニングで専門家の出力相関を直交化正則化で下げる学習フレームワークであり、主題は下流タスク適応の学習手法であって推論システムへの具体的適用は確認できないためunrelatedとした。",
+      "first_checked_at": "2026-12-01T22:23:39+00:00",
+      "last_checked_at": "2026-12-01T22:23:39+00:00",
+      "linked_from": [
+        "latest_search arxiv_listing"
+      ],
+      "title": "Collaboration through Diversity and Specialization via Orthogonality for Improved LoRA-based MoE"
+    },
+    "arXiv:2611.39830": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.39830",
+      "identity_tokens": [
+        "arXiv:2611.39830"
+      ],
+      "reason": "要旨を確認した結果、本論文は汎用音源分離のための時間・周波数軸MoEモデルTF-MoE-USSの提案であり、対象は音響信号処理の応用タスクで、MoEは分離モデルの構成要素にすぎずLLM推論システムへの貢献は確認できないためunrelatedとした。",
+      "first_checked_at": "2026-12-01T22:23:39+00:00",
+      "last_checked_at": "2026-12-01T22:23:39+00:00",
+      "linked_from": [
+        "latest_search arxiv_listing"
+      ],
+      "title": "TF-MoE-USS: Time-Frequency Mixture-of-Experts for Universal Sound Separation"
+    },
+    "arXiv:2611.39696": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.39696",
+      "identity_tokens": [
+        "arXiv:2611.39696"
+      ],
+      "reason": "要旨を確認した結果、本論文はマイコン向け視覚ネットワークの分類・セグメンテーションに対する量子化対応自己蒸留DIAPASONという学習手法であり、対象は画像タスクの量子化学習であってLLM推論システムの実行機構ではないためunrelatedとした。",
+      "first_checked_at": "2026-12-01T22:23:39+00:00",
+      "last_checked_at": "2026-12-01T22:23:39+00:00",
+      "linked_from": [
+        "latest_search arxiv_listing"
+      ],
+      "title": "DIAPASON: Quantization-Aware Self-Distillation for Classification and Dense Prediction on the GAP9 Microcontroller"
+    },
+    "arXiv:2611.39687": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.39687",
+      "identity_tokens": [
+        "arXiv:2611.39687"
+      ],
+      "reason": "要旨を確認した結果、本論文はSAMデコーダへMoEを組み込んだ継続セグメンテーションにおける専門家配分の不均衡と忘却を扱うROTEの提案であり、対象は医用画像セグメンテーションの継続学習であってLLM推論システムへの貢献は確認できないためunrelatedとした。",
+      "first_checked_at": "2026-12-01T22:23:39+00:00",
+      "last_checked_at": "2026-12-01T22:23:39+00:00",
+      "linked_from": [
+        "latest_search arxiv_listing"
+      ],
+      "title": "ROTE: Routing-Timescale Framework for Balanced Expert Allocation in MoE-Based Continual Segmentation"
+    },
+    "arXiv:2611.39032": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.39032",
+      "identity_tokens": [
+        "arXiv:2611.39032"
+      ],
+      "reason": "要旨を確認した結果、本論文はFP4学習における勾配の素材化と蓄積に伴うグローバルメモリ交通の削減を扱う学習カーネルの研究であり、推論は対象外で学習単独の高速化にあたるためunrelatedとした。",
+      "first_checked_at": "2026-12-01T22:23:39+00:00",
+      "last_checked_at": "2026-12-01T22:23:39+00:00",
+      "linked_from": [
+        "latest_search arxiv_listing"
+      ],
+      "title": "Reducing Memory Traffic in FP4 LLM Training"
+    },
+    "arXiv:2611.36205": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.36205",
+      "identity_tokens": [
+        "arXiv:2611.36205"
+      ],
+      "reason": "要旨を確認した結果、本論文は隠れ状態を複数グループへ射影して独立ルータを持つGrouped MoEアーキテクチャとその学習パラメータ化の提案であり、69B規模の学習結果が主題で、推論システムの実行機構への貢献は確認できないためunrelatedとした。",
+      "first_checked_at": "2026-12-01T22:23:39+00:00",
+      "last_checked_at": "2026-12-01T22:23:39+00:00",
+      "linked_from": [
+        "latest_search arxiv_listing"
+      ],
+      "title": "Grouped Mixture-of-Experts"
     }
   }
 }

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0739650652b2fb4b-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.40586",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.40586",
+    "identity_tokens": [
+      "arXiv:2611.40586"
+    ],
+    "reason": "要旨を確認した結果、本論文はモデル自身が道具を使って混合精度量子化構成を探索するSelfQuantの研究であり、低ビットチェックポイント自体はGPTQ比の改善を示すものの、主題は外部教師なしの自己量子化という手続きの検証で、量子化手法としての推論システム貢献は限定的なためborderlineとした。",
+    "first_checked_at": "2026-12-01T22:23:38+00:00",
+    "last_checked_at": "2026-12-01T22:23:38+00:00",
+    "linked_from": [
+      "latest_search arxiv_listing"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "SelfQuant: How Language Models Quantize Themselves Under a Fixed Memory Budget"
+  },
+  "processed_at": "2026-12-01T22:23:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0739650652b2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

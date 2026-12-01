@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-59bed4d80bb2e4c8-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2611.38224",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2611.38224",
+    "identity_tokens": [
+      "arXiv:2611.38224"
+    ],
+    "reason": "要旨を確認した結果、本論文は低電力組み込みLSTM向けにアクティブビット数を制限する固定小数点量子化と乗算器なし演算回路を提案する研究であり、対象はLSTMのエッジ推論ハードウェアでLLM推論システムへの貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-01T22:23:39+00:00",
+    "last_checked_at": "2026-12-01T22:23:39+00:00",
+    "linked_from": [
+      "latest_search arxiv_listing"
+    ],
+    "title": "Multiplier-less Neural Network Inference for Low-Power Embedded LSTMs"
+  },
+  "processed_at": "2026-12-01T22:23:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-59bed4d80bb2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

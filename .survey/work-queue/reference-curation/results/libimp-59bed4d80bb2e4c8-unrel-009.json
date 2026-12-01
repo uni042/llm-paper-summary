@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-59bed4d80bb2e4c8-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2611.37093",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2611.37093",
+    "identity_tokens": [
+      "arXiv:2611.37093"
+    ],
+    "reason": "要旨を確認した結果、本論文は階層的セマンティックIDを用いる生成推薦のマスク拡散学習法HPDの提案であり、残差量子化は推薦アイテムの符号化に現れるだけで、LLM推論・サービングの機構を対象とするものではないためunrelatedとした。",
+    "first_checked_at": "2026-12-01T22:23:39+00:00",
+    "last_checked_at": "2026-12-01T22:23:39+00:00",
+    "linked_from": [
+      "latest_search arxiv_listing"
+    ],
+    "title": "Bidirectional Across Items, Sequential Within IDs: Hierarchy-Preserving Masked Discrete Diffusion for Generative Recommendation"
+  },
+  "processed_at": "2026-12-01T22:23:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-59bed4d80bb2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

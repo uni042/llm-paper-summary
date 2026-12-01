@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ce6899db602bc5be-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.35270",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.35270",
+    "identity_tokens": [
+      "arXiv:2611.35270"
+    ],
+    "reason": "要旨を確認した結果、本論文はマルチLoRAサービングの先行研究62件の評価方法を実証的に調査し、vLLMベースラインの実体が複数に分かれ比較不能になっていることを示す研究であり、新規のサービング機構は提案していない。サービング評価の知見としては関連するが直接貢献は薄いためborderlineとした。",
+    "first_checked_at": "2026-12-01T22:23:39+00:00",
+    "last_checked_at": "2026-12-01T22:23:39+00:00",
+    "linked_from": [
+      "latest_search arxiv_listing"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "How Are Multi-Adapter LLM Serving Systems Evaluated? An Empirical Study of Baselines, Workloads and Artifacts in 62 Multi-LoRA Serving Papers"
+  },
+  "processed_at": "2026-12-01T22:23:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ce6899db602b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
