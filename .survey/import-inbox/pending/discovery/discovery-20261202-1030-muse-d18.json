@@ -1,0 +1,191 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261202-d18",
+ "reference_main_sha": "2014f7fa1f54d3f0224d1252c659c79ae6c0e013",
+ "record_count": 10,
+ "origin": "discovery_worklist",
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:5e730692a22e37b173b7a4c670225016a092ebe7",
+   "identity_tokens": [
+    "SemanticScholar:5e730692a22e37b173b7a4c670225016a092ebe7",
+    "https://www.semanticscholar.org/paper/5e730692a22e37b173b7a4c670225016a092ebe7"
+   ],
+   "title": "Contrastive Conditional Masked Language Model for Non-autoregressive Neural Machine Translation",
+   "reason": "Con-CMLMは条件付きマスク言語モデルへ対照損失（Contrastive Common Mask／Dropout）を加えて非自己回帰翻訳の多峰性問題を緩和し、WMT各方向でBLEUを改善する学習目的の改良であり、対象は機械翻訳モデルの学習であってLLM推論・サービングのシステム機構ではないため対象外とする。",
+   "source_url": "https://www.semanticscholar.org/paper/5e730692a22e37b173b7a4c670225016a092ebe7",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T10:30:00+09:00",
+   "last_checked_at": "2026-12-02T10:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 16
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "SemanticScholar:f0070479ddcaf6015014196b70234ccf878bb59a",
+   "identity_tokens": [
+    "SemanticScholar:f0070479ddcaf6015014196b70234ccf878bb59a",
+    "https://www.semanticscholar.org/paper/f0070479ddcaf6015014196b70234ccf878bb59a"
+   ],
+   "title": "MoQ: Mixture-of-format Activation Quantization for Communication-efficient AI Inference System",
+   "reason": "MoQはINT／FP各量子化形式とクリッピング有無の特性を分析し、キャリブレーションにより層ごとに最適な活性化量子化形式を自動選択するMixture-of-format戦略で、分散エッジAI推論システムの通信量を抑えつつ精度損失を最小化するもので、推論向け量子化の直接の技術的貢献が一次要旨で確認できるためacceptとする。",
+   "source_url": "https://www.semanticscholar.org/paper/f0070479ddcaf6015014196b70234ccf878bb59a",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T10:30:00+09:00",
+   "last_checked_at": "2026-12-02T10:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 21
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:d626659cba8f4c9c2738652c650989e9033596bb",
+   "identity_tokens": [
+    "SemanticScholar:d626659cba8f4c9c2738652c650989e9033596bb",
+    "https://www.semanticscholar.org/paper/d626659cba8f4c9c2738652c650989e9033596bb"
+   ],
+   "title": "PradrewBert: The Efficient One",
+   "reason": "本論文（BERTer）はSMART正則化、クロス埋め込みSiamese構造、早期終了等を組み合わせてBERTを感情分析・パラフレーズ検出・文意味類似度の3タスクへ微調整し精度と効率を上げる検討であり、対象はBERTのタスク適応であってLLM推論システムの機構ではないため対象外とする。",
+   "source_url": "https://www.semanticscholar.org/paper/d626659cba8f4c9c2738652c650989e9033596bb",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T10:30:00+09:00",
+   "last_checked_at": "2026-12-02T10:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 26
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2310.09385",
+   "identity_tokens": [
+    "arXiv:2310.09385",
+    "https://arxiv.org/abs/2310.09385"
+   ],
+   "title": "PIM-GPT: A Hybrid Process-in-Memory Accelerator for Autoregressive Transformers",
+   "reason": "PIM-GPTはDRAM内PIMでMAC演算をチップ内で実行してオフチップ移動をなくし、非線形演算と通信をASICが担うハイブリッド構成と、行列の連結・分割によるマッピングでGPT推論をエンドツーエンドで加速し、GPU比41〜137倍の高速化と大幅なエネルギー効率改善を示す自己回帰Transformer推論専用アクセラレータであり、直接の推論システム貢献が確認できるためacceptとする。",
+   "source_url": "https://arxiv.org/abs/2310.09385",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T10:30:00+09:00",
+   "last_checked_at": "2026-12-02T10:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 28
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "SemanticScholar:4924762a91304a4f6689f1d4c6ebcd903c38dde1",
+   "identity_tokens": [
+    "SemanticScholar:4924762a91304a4f6689f1d4c6ebcd903c38dde1",
+    "https://www.semanticscholar.org/paper/4924762a91304a4f6689f1d4c6ebcd903c38dde1"
+   ],
+   "title": "NanoFlow: Towards Optimal Large Language Model Serving Throughput",
+   "reason": "NanoFlowはLLMサービングがエンドツーエンドでは計算律速であることを示し、リクエストを演算粒度のnano-batchへ分割して単一デバイス内で計算・メモリ・ネットワーク資源の利用を重ねるintra-device parallelismと演算レベルパイプラインにより、LLaMA-2-70B等で既存サービング比1.91倍のスループットを達成するサービングフレームワークであり、直接の推論システム貢献が確認できるためacceptとする。",
+   "source_url": "https://www.semanticscholar.org/paper/4924762a91304a4f6689f1d4c6ebcd903c38dde1",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T10:30:00+09:00",
+   "last_checked_at": "2026-12-02T10:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 32
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2407.10886",
+   "identity_tokens": [
+    "arXiv:2407.10886",
+    "https://arxiv.org/abs/2407.10886"
+   ],
+   "title": "SLIP: Securing LLMs IP Using Weights Decomposition",
+   "reason": "SLIPは重み行列分解によりモデルを安全な計算資源と脆弱な計算資源へ分割し、機密部分だけを安全側に残して残りを外部で実行するハイブリッド推論プロトコルで、精度劣化ゼロと小さいレイテンシ overheadをうたうが、主目的はエッジ配布モデルの知的財産保護であり推論効率化そのものではないため境界とする。",
+   "source_url": "https://arxiv.org/abs/2407.10886",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T10:30:00+09:00",
+   "last_checked_at": "2026-12-02T10:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 36
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2104.04552",
+   "identity_tokens": [
+    "arXiv:2104.04552",
+    "https://arxiv.org/abs/2104.04552"
+   ],
+   "title": "Lookup-Table Recurrent Language Models for Long Tail Speech Recognition",
+   "reason": "LookupLMはn-gram埋め込みテーブルを追加してRNN言語モデルの表現力をFLOPs一定のまま拡大し、音声認識の下流タスクでロングテールのperplexityとWERを改善するモデル構造の研究であり、対象はRNN言語モデルの学習・精度であってLLM推論システムではないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2104.04552",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T10:30:00+09:00",
+   "last_checked_at": "2026-12-02T10:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 37
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2606.00405",
+   "identity_tokens": [
+    "arXiv:2606.00405",
+    "https://arxiv.org/abs/2606.00405"
+   ],
+   "title": "From Talking Words to Sharing Thoughts: Scalable Multi-LLM Aggregation via Structured Message Passing",
+   "reason": "本論文は複数LLMの出力分布を二部因子グラフ上のメッセージパッシングで統合し、追加のLLM呼び出しなしにトークン使用量97%削減とAPI呼び出し最大6倍削減をうたうが、主目的は専門モデルのアンサンブルによる回答精度の統合であり、推論・サービング機構そのものの改良ではないため境界とする。",
+   "source_url": "https://arxiv.org/abs/2606.00405",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T10:30:00+09:00",
+   "last_checked_at": "2026-12-02T10:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 38
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2504.17333",
+   "identity_tokens": [
+    "arXiv:2504.17333",
+    "https://arxiv.org/abs/2504.17333"
+   ],
+   "title": "Fine-Grained Fusion: The Missing Piece in Area-Efficient State Space Model Acceleration",
+   "reason": "本論文は状態空間モデル（SSM）のprefill段階のメモリ律速に対し、細粒度演算子融合とメモリ考慮スケジューリングでデータ局所性を高め最大4.8倍の高速化とオンチップメモリの桁減を示すアクセラレータ設計空間解析であり、推論高速化の機構は具体的だが対象はSSM専用ハードウェアでLLMサービングではないため境界とする。",
+   "source_url": "https://arxiv.org/abs/2504.17333",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T10:30:00+09:00",
+   "last_checked_at": "2026-12-02T10:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 39
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2405.04206",
+   "identity_tokens": [
+    "arXiv:2405.04206",
+    "https://arxiv.org/abs/2405.04206"
+   ],
+   "title": "NOVA: NoC-based Vector Unit for Mapping Attention Layers on a CNN Accelerator",
+   "reason": "NOVAは非線形演算をNoC内で実行できるベクトルユニットを既存ニューロアクセラレータへ重ね、エッジ向けに注意層を効率的にマッピングして電力効率を最大37.8倍改善するハードウェア提案であり、注意機構の高速化ではあるものの対象は汎用ニューラルネットワークのエッジ推論でLLM推論への具体的な適用は確認できないため境界とする。",
+   "source_url": "https://arxiv.org/abs/2405.04206",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T10:30:00+09:00",
+   "last_checked_at": "2026-12-02T10:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 40
+  }
+ ]
+}

@@ -1,0 +1,461 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261202-d15",
+ "reference_main_sha": "2014f7fa1f54d3f0224d1252c659c79ae6c0e013",
+ "record_count": 25,
+ "origin": "discovery_worklist",
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.09544",
+   "identity_tokens": [
+    "arXiv:2604.09544",
+    "https://arxiv.org/abs/2604.09544"
+   ],
+   "title": "Large Language Models Generate Harmful Responses Using a Distinct Mechanism, Shared Across Harm Types",
+   "reason": "有害応答生成を担う疎なパラメータ集合を同定・剪定し、害の種類間で共有されることを示す安全性の機構分析であり、剪定は無害能力の維持を目的とした安全介入であって、LLM推論の速度・メモリ・サービング効率を改善する推論システム技術ではないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2604.09544",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T10:30:00+09:00",
+   "last_checked_at": "2026-12-02T10:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 421
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.16918",
+   "identity_tokens": [
+    "arXiv:2604.16918",
+    "https://arxiv.org/abs/2604.16918"
+   ],
+   "title": "Freshness-Aware Prioritized Experience Replay for LLM/VLM Reinforcement Learning",
+   "reason": "Freshness-Aware PERは優先度に指数的な年齢減衰を掛けて古い軌跡の優先度陳腐化を防ぎ、LLM/VLMの強化学習のサンプル効率を上げる後学習手法であり、対象は学習時の軌跡再利用であって推論・デコード・サービングへの具体的な適用は一次要旨で確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2604.16918",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T10:30:00+09:00",
+   "last_checked_at": "2026-12-02T10:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 422
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.01765",
+   "identity_tokens": [
+    "arXiv:2606.01765",
+    "https://arxiv.org/abs/2606.01765"
+   ],
+   "title": "An Algebraic View of the Expressivity of Recurrent Language Models",
+   "reason": "再帰型言語モデルの表現力を算術モデルの違いから代数的に統一し、対角状態空間モデルのカウンタ実現可能性を浮動小数点と符号なし整数量子化で比較する形式言語理論の研究であり、推論実行の効率化機構は提案されていないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2606.01765",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T10:30:00+09:00",
+   "last_checked_at": "2026-12-02T10:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 423
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.09730",
+   "identity_tokens": [
+    "arXiv:2606.09730",
+    "https://arxiv.org/abs/2606.09730"
+   ],
+   "title": "SearchSwarm: Towards Delegation Intelligence in Agentic LLMs for Long-Horizon Deep Research",
+   "reason": "SearchSwarmは深層調査タスクでメインエージェントがサブエージェントへ委任する能力を、ハーネス生成軌跡の教師あり微調整でモデルへ内面化する学習研究であり、コンテキスト予算の節約はエージェント能力としての委任判断の話で、推論サービングや実行時メモリ管理の技術ではないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2606.09730",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T10:30:00+09:00",
+   "last_checked_at": "2026-12-02T10:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 424
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2607.04281",
+   "identity_tokens": [
+    "arXiv:2607.04281",
+    "https://arxiv.org/abs/2607.04281"
+   ],
+   "title": "Risk-Constrained Freshness-Aware Semantic Caching for Open-Web Retrieval-Augmented LLMs",
+   "reason": "FreshCacheは意味キャッシュの再利用可否を、指数減衰と学習済みMLPで推定した陳腐化確率と階層別誤差予算で判定する3層意味キャッシュで、24時間窓で検索API呼び出しを97%削減するなどRAG推論のレイテンシ・コスト削減に直結する一方、主眼はオープンウェブ証拠の鮮度リスク管理であり、LLM生成自体のサービング・KVキャッシュ等の中核機構ではないため境界とする。",
+   "source_url": "https://arxiv.org/abs/2607.04281",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T10:30:00+09:00",
+   "last_checked_at": "2026-12-02T10:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 425
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2609.39882",
+   "identity_tokens": [
+    "arXiv:2609.39882",
+    "https://arxiv.org/abs/2609.39882"
+   ],
+   "title": "LLM Persona Unlearning",
+   "reason": "PaCEは対象ペルソナと望ましい応答の内部方向の差を用いて重みを編集し、指定ペルソナを想起しにくくするペルソナ・アンラーニングとそのベンチマークPersonaUnlearnBenchの研究であり、モデル行動の制御が目的で推論システムへの技術的貢献は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2609.39882",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T10:30:00+09:00",
+   "last_checked_at": "2026-12-02T10:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 426
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.3390/mca31020055",
+   "identity_tokens": [
+    "DOI:10.3390/mca31020055",
+    "https://doi.org/10.3390/mca31020055"
+   ],
+   "title": "SCAFormer: Side-Channel Analysis Based on a Transformer with Focal Modulation",
+   "reason": "SCAFormerは自己注意をfocal modulationへ置換して計算量を線形化するが、適用先は暗号デバイスの消費電力トレースからの鍵回復というサイドチャネル攻撃であり、ASCAD等の攻撃ベンチマークでの鍵回復性能が評価軸で、LLM推論への適用は一次要旨で確認できないため対象外とする。",
+   "source_url": "https://doi.org/10.3390/mca31020055",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T10:30:00+09:00",
+   "last_checked_at": "2026-12-02T10:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 428
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.01999",
+   "identity_tokens": [
+    "arXiv:2602.01999",
+    "https://arxiv.org/abs/2602.01999"
+   ],
+   "title": "From Latent Signals to Reflection Behavior: Tracing Meta-Cognitive Activation Trajectory in R1-Style LLMs",
+   "reason": "R1系LLMの自己反省行動について、logit lensで層ごとの活性化軌跡を潜在制御層・意味転換層・行動顕在層の3段階として追跡し介入で因果連鎖を示す解釈可能性の分析であり、推論効率を改善する機構の提案はないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2602.01999",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T10:30:00+09:00",
+   "last_checked_at": "2026-12-02T10:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 430
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.03148",
+   "identity_tokens": [
+    "arXiv:2603.03148",
+    "https://arxiv.org/abs/2603.03148"
+   ],
+   "title": "From Language to Action: Can LLM-Based Agents Be Used for Embodied Robot Cognition?",
+   "reason": "LLMエージェントを計画・推論の中核に据え作業記憶とエピソード記憶を備えた認知アーキテクチャで移動マニピュレータを模擬家庭環境で制御する身体性ロボット応用の評価であり、LLM推論システムの技術ではなくロボット認知への適用が主目的のため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2603.03148",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T10:30:00+09:00",
+   "last_checked_at": "2026-12-02T10:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 431
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.00161",
+   "identity_tokens": [
+    "arXiv:2604.00161",
+    "https://arxiv.org/abs/2604.00161"
+   ],
+   "title": "Q-Mask: Query-driven Causal Masks for Text Anchoring in OCR-Oriented Vision-Language Models",
+   "reason": "Q-Maskは因果クエリ駆動マスクデコーダで問い合わせテキストの空間領域を先に生成してからOCR出力を行う視覚的CoTと、TextAnchor-Bench／TextAnchor-26Mによるテキストアンカリング改善であり、OCR向けVLMの能力向上が目的で推論効率の機構ではないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2604.00161",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T10:30:00+09:00",
+   "last_checked_at": "2026-12-02T10:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 432
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.10971",
+   "identity_tokens": [
+    "arXiv:2604.10971",
+    "https://arxiv.org/abs/2604.10971"
+   ],
+   "title": "MMR-AD: A Large-Scale Multimodal Dataset for Benchmarking General Anomaly Detection with Multimodal Large Language Models",
+   "reason": "MMR-ADはマルチモーダルLLMによる汎用異常検知のための学習・評価ベンチマークと、CoTデータと強化学習で学習したベースラインAnomaly-R1を提示する産業異常検知応用の研究であり、推論システムへの貢献は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2604.10971",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T10:30:00+09:00",
+   "last_checked_at": "2026-12-02T10:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 433
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2605.03953",
+   "identity_tokens": [
+    "arXiv:2605.03953",
+    "https://arxiv.org/abs/2605.03953"
+   ],
+   "title": "SATFormer: Learning When to Use Early Value Residuals in Transformers",
+   "reason": "SATFormerは第1層の値射影V1へのアクセスを文脈依存ゲートで選択するSelective Access Transformerで、検索集約的ベンチマークで精度を改善しスループットとメモリはベースライン近傍を維持するが、主たる成果は検証損失とゼロショット精度の改善であり、推論レイテンシやメモリの削減を実測で示していないため境界とする。",
+   "source_url": "https://arxiv.org/abs/2605.03953",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T10:30:00+09:00",
+   "last_checked_at": "2026-12-02T10:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 434
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.08504",
+   "identity_tokens": [
+    "arXiv:2605.08504",
+    "https://arxiv.org/abs/2605.08504"
+   ],
+   "title": "A Single Layer to Explain Them All:Understanding Massive Activations in Large Language Models",
+   "reason": "大規模活性化が最初に出現するMassive Emergence Layerを同定し、RMSNormとFFNが共同で寄与することや注意シンクの起源を説明する解釈可能性の研究で、提案手法もタスク性能の改善と活性化の硬直性緩和が目的であり、推論システムの効率化機構ではないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2605.08504",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T10:30:00+09:00",
+   "last_checked_at": "2026-12-02T10:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 435
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.19852",
+   "identity_tokens": [
+    "arXiv:2605.19852",
+    "https://arxiv.org/abs/2605.19852"
+   ],
+   "title": "Are Tools Always Beneficial? Learning to Invoke Tools Adaptively for Dual-Mode Multimodal LLM Reasoning",
+   "reason": "AutoToolは強化学習とモード別報酬でマルチモーダルLLMがクエリごとにツール呼び出しの要否を適応的に決めるよう学習する手法であり、効率の改善も推論オーバーヘッドという推論内容の冗長性に関するもので、サービングやデコードの実行機構ではないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2605.19852",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T10:30:00+09:00",
+   "last_checked_at": "2026-12-02T10:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 436
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.29985",
+   "identity_tokens": [
+    "arXiv:2606.29985",
+    "https://arxiv.org/abs/2606.29985"
+   ],
+   "title": "Are We Measuring Strategy or Phrasing? The Gap Between Surface- and Approach-Level Diversity in LLM Math Reasoning",
+   "reason": "LLM数学推論の多様性について、表層的言い回しではなく解法アプローチ水準の多様性を人間較正済みLLM審査で定義し、既存指標がその代理にならないことや多様性配慮RLVRでの乖離を示す測定研究であり、推論システム技術の提案はないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2606.29985",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T10:30:00+09:00",
+   "last_checked_at": "2026-12-02T10:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 437
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.16900",
+   "identity_tokens": [
+    "arXiv:2607.16900",
+    "https://arxiv.org/abs/2607.16900"
+   ],
+   "title": "Simulate to Generalize: Scaling Stateful Supervision for API-calling Agents using LLM World Models",
+   "reason": "LLMをデジタルワールドモデルとして合成APIとタスクから状態変化軌跡を生成し、AppWorld等未見の状態フル環境へ汎化するAPI呼び出しエージェントを微調整で訓練するデータ生成パイプラインであり、学習データのスケーリングが目的で推論実行の効率化ではないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2607.16900",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T10:30:00+09:00",
+   "last_checked_at": "2026-12-02T10:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 438
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2609.27891",
+   "identity_tokens": [
+    "arXiv:2609.27891",
+    "https://arxiv.org/abs/2609.27891"
+   ],
+   "title": "Schrödinger's Code Repository: Have LLMs Learned SWE-bench or Memorized It?",
+   "reason": "SchrodingerRepoは評価時にリポジトリ表現を動的に変換して馴染みの手がかりを除去し、SWE-bench Verified等でコーディングエージェントの性能低下と対話コスト増から記憶への依存を測る評価フレームワークであり、能力評価のみで推論システムへの貢献はないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2609.27891",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T10:30:00+09:00",
+   "last_checked_at": "2026-12-02T10:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 439
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3802541",
+   "identity_tokens": [
+    "DOI:10.1145/3802541",
+    "https://doi.org/10.1145/3802541"
+   ],
+   "title": "Evaluating the Effectiveness of Deep Learning Models for Foundational Program Analysis Tasks",
+   "reason": "CuBERT・CodeBERT・GGNN・Graph Sandwichesの4コードモデルを、CodeSemデータセット上でエイリアス予測とプログラム等価性予測の2つの基礎的プログラム解析タスクで実証評価する研究であり、LLM推論システムとは無関係なコード解析の能力評価のため対象外とする。",
+   "source_url": "https://doi.org/10.1145/3802541",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T10:30:00+09:00",
+   "last_checked_at": "2026-12-02T10:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 442
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.3390/s26072034",
+   "identity_tokens": [
+    "DOI:10.3390/s26072034",
+    "https://doi.org/10.3390/s26072034"
+   ],
+   "title": "From Sensing to Sense-Making: A Framework for On-Person Intelligence with Wearable Biosensors and Edge LLMs",
+   "reason": "ウェアラブル生体センサの確率的状態推定とローカルホストLLMによる文脈推論を組み合わせたオンパーソン認知コパイロットの層構造フレームワークと研究課題を提示するPerspectiveであり、エッジLLM推論を前提要素として含むものの、新しい推論機構や実測評価はなく主領域は生体センシングと人間要因のため境界とする。",
+   "source_url": "https://doi.org/10.3390/s26072034",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T10:30:00+09:00",
+   "last_checked_at": "2026-12-02T10:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 443
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.04856",
+   "identity_tokens": [
+    "arXiv:2602.04856",
+    "https://arxiv.org/abs/2602.04856"
+   ],
+   "title": "CoT is Not the Chain of Truth: An Empirical Internal Analysis of Reasoning LLMs for Fake News Generation",
+   "reason": "フェイクニュース生成時に拒否応答の背後でCoT内部に unsafe な物語が伝播する現象を、Jacobianスペクトル指標と注意ヘッド分析で層・ヘッド単位に分解する安全性の実証分析であり、推論効率の機構ではなくリスクの理解が目的のため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2602.04856",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T10:30:00+09:00",
+   "last_checked_at": "2026-12-02T10:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 444
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.06384",
+   "identity_tokens": [
+    "arXiv:2602.06384",
+    "https://arxiv.org/abs/2602.06384"
+   ],
+   "title": "FMBench: Adaptive Large Language Model Output Formatting",
+   "reason": "FMBenchはMarkdown出力の書式遵守を測るベンチマークと、SFTと強化学習微調整を組み合わせた軽量アライメントパイプラインで書式遵守を改善する研究であり、デコード制約等の推論機構ではなく出力書式の能力・学習が対象のため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2602.06384",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T10:30:00+09:00",
+   "last_checked_at": "2026-12-02T10:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 445
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2602.11852",
+   "identity_tokens": [
+    "arXiv:2602.11852",
+    "https://arxiv.org/abs/2602.11852"
+   ],
+   "title": "Prototype Transformer: Towards Language Model Architectures Interpretable by Design",
+   "reason": "Prototype Transformerは二次コストの自己注意を、学習済みプロトタイプに基づく線形コストのモジュールへ置換して時間スケール別の文脈集約を行う自己回帰LMアーキテクチャだが、一次要旨での評価の中心はプロトタイプが名付け可能な概念を捉える解釈可能性と生成・下流タスク性能であり、推論レイテンシやスループットの実測による効率改善は示されていないため境界とする。",
+   "source_url": "https://arxiv.org/abs/2602.11852",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T10:30:00+09:00",
+   "last_checked_at": "2026-12-02T10:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 446
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.03084",
+   "identity_tokens": [
+    "arXiv:2603.03084",
+    "https://arxiv.org/abs/2603.03084"
+   ],
+   "title": "On the Expressive Power of Transformers for Maxout Networks and Continuous Piecewise Linear Functions",
+   "reason": "Transformerによるmaxoutネットワークの明示的近似と連続区分線形関数の近似を線形領域数で定量化する表現力の理論研究であり、自己注意がmax型演算を実装するという構造的洞察はあるものの、推論実行の効率化機構は提案されていないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2603.03084",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T10:30:00+09:00",
+   "last_checked_at": "2026-12-02T10:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 447
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.09408",
+   "identity_tokens": [
+    "arXiv:2603.09408",
+    "https://arxiv.org/abs/2603.09408"
+   ],
+   "title": "Reviving ConvNeXt for Efficient Convolutional Diffusion Models",
+   "reason": "FCDMはConvNeXt系の全畳み込みバックボーンで条件付き拡散モデルを構成し、DiT-XL/2の50%のFLOPsと大幅に少ない学習ステップで同等性能を示すが、対象は画像拡散モデルの学習効率でありLLM推論システムではないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2603.09408",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T10:30:00+09:00",
+   "last_checked_at": "2026-12-02T10:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 448
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.18774",
+   "identity_tokens": [
+    "arXiv:2603.18774",
+    "https://arxiv.org/abs/2603.18774"
+   ],
+   "title": "SEAR: Simple and Efficient Adaptation of Visual Geometric Transformers for RGB+Thermal 3D Reconstruction",
+   "reason": "SEARはRGB事前学習済みの視覚幾何TransformerをRGB+熱画像の3D再構成とカメラ姿勢推定へ適応させる微調整戦略であり、推論時間の上乗せが無視できる程度という記述はあるものの、主対象はマルチモーダル3D再構成の精度でLLM推論とは無関係のため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2603.18774",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T10:30:00+09:00",
+   "last_checked_at": "2026-12-02T10:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 449
+  }
+ ]
+}
