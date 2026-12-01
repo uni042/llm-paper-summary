@@ -1,0 +1,503 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-final-20261201-d32",
+ "reference_main_sha": "b85be8abfca1b47d0f5a1fc9e0d8acfee9bf7296",
+ "record_count": 29,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2503.19574",
+   "identity_tokens": [
+    "arXiv:2503.19574"
+   ],
+   "title": "Context-Efficient Retrieval with Factual Decomposition",
+   "reason": "外部コーパスをatomic factsへ前処理して取得文量を抑えコンテキスト縮小と推論効率に触れるが、主貢献はQA性能向上であり推論システム機構の具体化は薄い。",
+   "source_url": "https://arxiv.org/abs/2503.19574",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T17:00:00+09:00",
+   "last_checked_at": "2026-12-01T17:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 323
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2508.02833",
+   "identity_tokens": [
+    "arXiv:2508.02833"
+   ],
+   "title": "TIC-GRPO: Provable and Efficient Optimization for Reinforcement Learning from Human Feedback",
+   "reason": "TIC-GRPOはRLHFにおけるGRPOの重要度重み・クリッピングの理論解析と学習安定化が対象で、推論サービングやデコードへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2508.02833",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T17:00:00+09:00",
+   "last_checked_at": "2026-12-01T17:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 323
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.08559",
+   "identity_tokens": [
+    "arXiv:2510.08559"
+   ],
+   "title": "SciVideoBench: Benchmarking Scientific Video Reasoning in Large Multimodal Models",
+   "reason": "SciVideoBenchは科学実験動画に対する大規模マルチモーダルモデルの推論能力を測るベンチマークであり、能力評価のみで推論システムへの技術貢献はない。",
+   "source_url": "https://arxiv.org/abs/2510.08559",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T17:00:00+09:00",
+   "last_checked_at": "2026-12-01T17:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 324
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/taslp.2022.3153264",
+   "identity_tokens": [
+    "DOI:10.1109/taslp.2022.3153264"
+   ],
+   "title": "Multi-Teacher Distillation With Single Model for Neural Machine Translation",
+   "reason": "単一教師のサブネットワーク変種による多教師蒸留はニューラル機械翻訳の学生モデルの学習手法であり、推論高速化機構ではなく学習側の改善である。",
+   "source_url": "https://doi.org/10.1109/taslp.2022.3153264",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T17:00:00+09:00",
+   "last_checked_at": "2026-12-01T17:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 324
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3711896.3737101",
+   "identity_tokens": [
+    "DOI:10.1145/3711896.3737101"
+   ],
+   "title": "REDEEMing Modality Information Loss: Retrieval-Guided Conditional Generation for Severely Modality Missing Learning",
+   "reason": "REDEEMはモダリティ欠損下のマルチモーダル分類で検索誘導により欠損モダリティを復元する学習フレームワークであり、LLM推論システムとは無関係である。",
+   "source_url": "https://doi.org/10.1145/3711896.3737101",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T17:00:00+09:00",
+   "last_checked_at": "2026-12-01T17:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 324
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.18653/v1/2024.emnlp-main.206",
+   "identity_tokens": [
+    "DOI:10.18653/v1/2024.emnlp-main.206"
+   ],
+   "title": "MTLS: Making Texts into Linguistic Symbols",
+   "reason": "MTLSはテキストを言語記号へ置換する事前学習で多言語能力を高める手法であり、推論効率やサービング機構への貢献はない。",
+   "source_url": "https://doi.org/10.18653/v1/2024.emnlp-main.206",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T17:00:00+09:00",
+   "last_checked_at": "2026-12-01T17:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 325
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.3390/bdcc9030061",
+   "identity_tokens": [
+    "DOI:10.3390/bdcc9030061"
+   ],
+   "title": "Transitioning from TinyML to Edge GenAI: A Review",
+   "reason": "TinyMLからEdge GenAIへの移行を論じ、資源制約デバイスへの生成AI配置や低遅延性はオンデバイス推論に関連するが、総説であり具体的な推論機構の提案はない。",
+   "source_url": "https://doi.org/10.3390/bdcc9030061",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T17:00:00+09:00",
+   "last_checked_at": "2026-12-01T17:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 325
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2205.10162",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2205.10162"
+   ],
+   "title": "AutoFedNLP: An efficient FedNLP framework",
+   "reason": "AutoFedNLP/FedAdapterは連合学習におけるアダプタ構成の自動化でFedNLPの学習速度を改善するもので、対象は学習であり推論システムではない。",
+   "source_url": "https://doi.org/10.48550/arXiv.2205.10162",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T17:00:00+09:00",
+   "last_checked_at": "2026-12-01T17:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 325
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2304.05497",
+   "identity_tokens": [
+    "arXiv:2304.05497"
+   ],
+   "title": "Revisiting single-gated Mixtures of Experts",
+   "reason": "単一ゲートMoEの再検討で推論時計算コストへの言及はあるが、主眼はルータ崩壊を避ける学習パイプラインとモデル構造であり、MoE推論サービング機構は示されていない。",
+   "source_url": "https://arxiv.org/abs/2304.05497",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T17:00:00+09:00",
+   "last_checked_at": "2026-12-01T17:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 326
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2402.01758",
+   "identity_tokens": [
+    "arXiv:2402.01758"
+   ],
+   "title": "Aalap: AI Assistant for Legal & Paralegal Functions in India",
+   "reason": "Aalapはインドの法律・パラリーガル業務向けにMistral 7Bをファインチューニングしたドメインアシスタントであり、推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2402.01758",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T17:00:00+09:00",
+   "last_checked_at": "2026-12-01T17:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 326
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2410.20997",
+   "identity_tokens": [
+    "arXiv:2410.20997"
+   ],
+   "title": "SepMamba: State-Space Models for Speaker Separation Using Mamba",
+   "reason": "SepMambaは双方向Mamba層による単一チャネル話者分離モデルで、計算量削減は音声分離タスク内の副次効果でありLLM推論システムへの適用はない。",
+   "source_url": "https://arxiv.org/abs/2410.20997",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T17:00:00+09:00",
+   "last_checked_at": "2026-12-01T17:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 326
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2504.08137",
+   "identity_tokens": [
+    "arXiv:2504.08137"
+   ],
+   "title": "Empowering Vector Architectures for ML: The CAMP Architecture for Matrix Multiplication",
+   "reason": "CAMPは量子化ニューラルネットの行列積をベクトル/SIMDアーキテクチャで高速化するマイクロアーキテクチャで、LLMを含む評価でスループットとエネルギー効率の大幅改善を示し推論カーネルへの直接貢献がある。",
+   "source_url": "https://arxiv.org/abs/2504.08137",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T17:00:00+09:00",
+   "last_checked_at": "2026-12-01T17:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 327
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2506.13331",
+   "identity_tokens": [
+    "arXiv:2506.13331"
+   ],
+   "title": "Mixture of Cognitive Reasoners: Modular Reasoning with Brain-Like Specialization",
+   "reason": "MiCRoは事前学習モデルの層を認知機能別のエキスパートへ分割し推論時にトークンをルーティングして出力を制御するが、目的は解釈可能性と推論能力であり推論効率の改善は示されていない。",
+   "source_url": "https://arxiv.org/abs/2506.13331",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T17:00:00+09:00",
+   "last_checked_at": "2026-12-01T17:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 327
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.21982",
+   "identity_tokens": [
+    "arXiv:2509.21982"
+   ],
+   "title": "RISK: A Framework for GUI Agents in E-commerce Risk Management",
+   "reason": "RISKはEコマースリスク管理向けGUIエージェントのデータセット・ベンチマーク・強化学習微調整の枠組みであり、ドメイン応用が主目的で推論システム貢献はない。",
+   "source_url": "https://arxiv.org/abs/2509.21982",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T17:00:00+09:00",
+   "last_checked_at": "2026-12-01T17:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 327
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.23576",
+   "identity_tokens": [
+    "arXiv:2510.23576"
+   ],
+   "title": "UrbanVLA: A Vision-Language-Action Model for Urban Micromobility",
+   "reason": "UrbanVLAは都市マイクロモビリティ向け配送ロボットの経路条件付き視覚言語行動モデルで、ナビゲーション能力の学習が対象であり推論システムとは無関係である。",
+   "source_url": "https://arxiv.org/abs/2510.23576",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T17:00:00+09:00",
+   "last_checked_at": "2026-12-01T17:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 328
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2407.02779",
+   "identity_tokens": [
+    "arXiv:2407.02779"
+   ],
+   "title": "Croppable Knowledge Graph Embedding",
+   "reason": "MEDは一度の学習で次元を切り取れる知識グラフ埋め込みの学習フレームワークであり、対象はKG補完モデルの学習効率でLLM推論ではない。",
+   "source_url": "https://arxiv.org/abs/2407.02779",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T17:00:00+09:00",
+   "last_checked_at": "2026-12-01T17:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 328
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2407.15714",
+   "identity_tokens": [
+    "arXiv:2407.15714"
+   ],
+   "title": "Mamba meets crack segmentation",
+   "reason": "CrackMambaはアスファルト・コンクリート・鋼材のひび割れセグメンテーション向けMambaブロックであり、インフラ検査応用が主目的で推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2407.15714",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T17:00:00+09:00",
+   "last_checked_at": "2026-12-01T17:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 328
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2410.23274",
+   "identity_tokens": [
+    "arXiv:2410.23274"
+   ],
+   "title": "Multi-student Diffusion Distillation for Better One-step Generators",
+   "reason": "Multi-Student Distillationは拡散教師を複数の単一ステップ生成器へ蒸留し小型化で推論を高速化するが、対象は画像拡散モデルの生成でありLLM推論システムへの直接適用は示されていない。",
+   "source_url": "https://arxiv.org/abs/2410.23274",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T17:00:00+09:00",
+   "last_checked_at": "2026-12-01T17:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 329
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2502.18108",
+   "identity_tokens": [
+    "arXiv:2502.18108"
+   ],
+   "title": "Uncertainty Quantification in Retrieval Augmented Question Answering",
+   "reason": "検索拡張QAにおけるパッセージ有用性の不確実性定量化が対象で、軽量な予測モデルはUQ推定の近似であり推論サービングや生成効率の機構ではない。",
+   "source_url": "https://arxiv.org/abs/2502.18108",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T17:00:00+09:00",
+   "last_checked_at": "2026-12-01T17:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 329
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2507.16088",
+   "identity_tokens": [
+    "arXiv:2507.16088"
+   ],
+   "title": "Applying Multimodal Learning to Classify Transient Detections Early (AppleCiDEr). I. Dataset, Methods, and Infrastructure",
+   "reason": "AppleCiDErはZTF/LSSTの天文トランジェントと変光星を早期分類するマルチモーダル基盤であり、天文学応用が主目的で推論システム貢献はない。",
+   "source_url": "https://arxiv.org/abs/2507.16088",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T17:00:00+09:00",
+   "last_checked_at": "2026-12-01T17:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 329
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2509.00877",
+   "identity_tokens": [
+    "arXiv:2509.00877"
+   ],
+   "title": "EviNote-RAG: Enhancing RAG Models via Answer-Supportive Evidence Notes",
+   "reason": "EviNote-RAGは根拠ノートを介するRAGワークフローで効率向上にも触れるが、主貢献は多ホップQAの精度・頑健性であり推論システム機構としての具体化は限定的である。",
+   "source_url": "https://arxiv.org/abs/2509.00877",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T17:00:00+09:00",
+   "last_checked_at": "2026-12-01T17:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 330
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.25598",
+   "identity_tokens": [
+    "arXiv:2509.25598"
+   ],
+   "title": "Hybrid Reward Normalization for Process-supervised Non-verifiable Agentic Tasks",
+   "reason": "PPR/ReNormは検証不可能なエージェントタスク向けプロセス報酬による強化学習手法であり、対象は学習時の報酬設計で推論システムではない。",
+   "source_url": "https://arxiv.org/abs/2509.25598",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T17:00:00+09:00",
+   "last_checked_at": "2026-12-01T17:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 330
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1007/s11227-025-07487-1",
+   "identity_tokens": [
+    "DOI:10.1007/s11227-025-07487-1"
+   ],
+   "title": "UCP: a unified framework for code generation with pseudocode-based multi-task learning and reinforcement alignment",
+   "reason": "UCPは疑似コードを用いた多タスク学習と強化学習アライメントでQwen2.5-Coderのコード生成能力を高める後学習手法であり、推論段階の自己補完も学習との整合が目的で推論効率機構ではない。",
+   "source_url": "https://doi.org/10.1007/s11227-025-07487-1",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T17:00:00+09:00",
+   "last_checked_at": "2026-12-01T17:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 330
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1016/j.neucom.2026.133890",
+   "identity_tokens": [
+    "DOI:10.1016/j.neucom.2026.133890"
+   ],
+   "title": "Delta-aware sparse identification with expert-gated residuals for interpretable dynamical systems",
+   "reason": "DIPS-GATEは産業CPSやロータクラフト等の力学系同定で解釈可能なスパース骨格とエキスパート残差を組み合わせる予測手法であり、LLM推論システムとは無関係である。",
+   "source_url": "https://doi.org/10.1016/j.neucom.2026.133890",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T17:00:00+09:00",
+   "last_checked_at": "2026-12-01T17:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 331
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ICDE65706.2026.00199",
+   "identity_tokens": [
+    "DOI:10.1109/ICDE65706.2026.00199"
+   ],
+   "title": "Table Question Answering via Adaptive Routing",
+   "reason": "SPARQはオフラインLLMによる表質問応答で適応的ルーティングにより遅延を最大10倍削減するが、ルーティング対象は表推論演算子であり応用フレームワークとしての色が強く推論基盤機構は限定的である。",
+   "source_url": "https://doi.org/10.1109/ICDE65706.2026.00199",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T17:00:00+09:00",
+   "last_checked_at": "2026-12-01T17:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 331
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ISPASS69572.2026.00062",
+   "identity_tokens": [
+    "DOI:10.1109/ISPASS69572.2026.00062"
+   ],
+   "title": "Towards System-2 AI: Workloads and Characterizations of Energy-Based Models",
+   "reason": "エネルギー基盤モデルのワークロード特性化としてサンプリングループの実行時間・メモリ挙動をCPU/GPU/TPUで計測しシステムボトルネックを示すが、対象はLLMではなく計測研究に留まる。",
+   "source_url": "https://doi.org/10.1109/ISPASS69572.2026.00062",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T17:00:00+09:00",
+   "last_checked_at": "2026-12-01T17:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 332
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ISoIRS70157.2026.11545322",
+   "identity_tokens": [
+    "DOI:10.1109/ISoIRS70157.2026.11545322"
+   ],
+   "title": "Survey and Roadmap for Efficiency-Accuracy Cooptimization Towards Embodied AI Chip Design",
+   "reason": "身体性AIチップの効率・精度協調最適化を論じMCU+NPU異種構成等に触れるが、総説・ロードマップであり対象は身体性AIのチップ設計でLLM推論機構の具体提案はない。",
+   "source_url": "https://doi.org/10.1109/ISoIRS70157.2026.11545322",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T17:00:00+09:00",
+   "last_checked_at": "2026-12-01T17:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 332
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1109/PIMRC69400.2026.11711747",
+   "identity_tokens": [
+    "DOI:10.1109/PIMRC69400.2026.11711747"
+   ],
+   "title": "Minimize Job Completion Time via Task Scheduling in Mixture-of-Agents Systems",
+   "reason": "ScheduleLLMはMixture-of-Agentsの推論ジョブをタスク分割しKVキャッシュ再構築オーバーヘッドを考慮した資源認識スケジューリングでジョブ完了時間を最大49.44%削減する、分散推論スケジューリングへの直接貢献である。",
+   "source_url": "https://doi.org/10.1109/PIMRC69400.2026.11711747",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T17:00:00+09:00",
+   "last_checked_at": "2026-12-01T17:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 332
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/YAC71005.2026.11616466",
+   "identity_tokens": [
+    "DOI:10.1109/YAC71005.2026.11616466"
+   ],
+   "title": "Survey on Edge MLLM Architectures",
+   "reason": "Edge MLLMアーキテクチャの総説でMobileVLM等の軽量化設計やクラウド配置の遅延課題を整理しオンデバイス推論に関連するが、総説であり新たな推論機構の提案はない。",
+   "source_url": "https://doi.org/10.1109/YAC71005.2026.11616466",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T17:00:00+09:00",
+   "last_checked_at": "2026-12-01T17:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 333
+  }
+ ]
+}
