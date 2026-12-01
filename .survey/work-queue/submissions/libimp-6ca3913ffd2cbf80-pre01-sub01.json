@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Self-Verification Dilemma: Experience-Driven Suppression of Overused Checking in LLM Reasoning",
+      "source_url": "https://arxiv.org/abs/2602.03485",
+      "year": 2026,
+      "published": "2026-02-03",
+      "venue": "arXiv.org",
+      "citation_count": 6,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large Reasoning Models (LRMs) achieve strong performance by generating long reasoning traces with reflection. Through a large-scale empirical analysis, we find that a substantial fraction of reflective steps consist of self-verification (recheck) that repeatedly confirm intermediate results. These rechecks occur frequently across models and benchmarks, yet the vast majority are confirmatory rather than corrective, rarely identifying errors and altering reasoning outcomes. This reveals a mismatch between how often self-verification is activated and how often it is actually useful. Motivated by this, we propose a novel, experience-driven test-time framework that reduces the overused verification. Our method detects the activation of recheck behavior, consults an offline experience pool of past verification outcomes, and estimates whether a recheck is likely unnecessary via efficient retrieval. When historical experience suggests unnecessary, a suppression signal redirects the model to proceed. Across multiple model and benchmarks, our approach reduces token usage up to 20.3% while maintaining the accuracy, and in some datasets even yields accuracy improvements.",
+      "identifiers": [
+        "SemanticScholar:8f5d45d275afe0ad4fae79a80972f4ac660b3285"
+      ],
+      "semantic_scholar_id": "8f5d45d275afe0ad4fae79a80972f4ac660b3285",
+      "canonical_id": "arXiv:2602.03485",
+      "arxiv_id": "2602.03485",
+      "doi": "10.48550/arXiv.2602.03485",
+      "authors": [
+        "Quan-Yu Long",
+        "K. Jiang",
+        "Jian-Da Chen",
+        "Xu Guo",
+        "Lei-Lei Gan",
+        "Wen-Ya Wang"
+      ],
+      "priority": 106,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 6,
+        "citation_count": 6,
+        "total": 106,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 301,
+        "matched_prestigious_venue": null
+      },
+      "reason": "大規模推論モデルの自己検証（recheck）の大半が確認的で無駄であることを実証し、経験プール検索で不要な再検証をテスト時に抑制してトークン使用量を最大20.3%削減する推論時フレームワークを提案しており、推論コスト削減への直接貢献がある。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Route-and-Reason: Energy-Efficient Scaling of LLM Reasoning via Reinforced Model Routing",
+      "source_url": "https://doi.org/10.1145/3774904.3793038",
+      "year": 2026,
+      "published": "2026-04-13",
+      "venue": "The Web Conference",
+      "citation_count": 3,
+      "citation_count_source": "semantic_scholar",
+      "abstract": null,
+      "identifiers": [
+        "SemanticScholar:935131ea3822e34412368040623036d2061d28f4"
+      ],
+      "semantic_scholar_id": "935131ea3822e34412368040623036d2061d28f4",
+      "doi": "10.1145/3774904.3793038",
+      "canonical_id": "DOI:10.1145/3774904.3793038",
+      "authors": [
+        "Chen-Yang Shao",
+        "Xinyang Liu",
+        "Yutang Lin",
+        "Feng-Li Xu",
+        "Yong Li"
+      ],
+      "priority": 103,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 3,
+        "citation_count": 3,
+        "total": 103,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 232,
+        "matched_prestigious_venue": null
+      },
+      "reason": "R2-Reasonerは強化学習で訓練したルータが複雑クエリをサブタスクへ分解し9種の異規模モデルへ割り当てることで、推論時のAPIコストを84.46%・エネルギー消費を71.14%削減するモデルルーティング機構であり、推論スケジューリングへの直接貢献がある。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Token Cost Optimization in an LLM Agent for JSON-Based System Modeling from Dialogue History",
+      "source_url": "https://doi.org/10.1109/SmartIndustryCon68821.2026.11493004",
+      "year": 2026,
+      "published": "2026-03-23",
+      "venue": "2026 International Russian Smart Industry Conference (SmartIndustryCon)",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "This paper considers an interactive LLM-based agent designed to construct a formal JSON model of a target system from a multi-turn dialogue with a user. For such an agent, we formulate a context management problem with an explicit separation between the textual dialogue history and the structured system state. We propose a cost-aware algorithm that automatically decides when to compress a part of the dialogue into an updated JSON state and then rely on this state instead of repeatedly sending a growing history fragment. The key idea is to compare the accumulated cost of transmitting the uncompressed dialogue segment with the estimated cost of a single state-update step, including both input and output tokens; an update is performed only when this ratio becomes economically favorable. The algorithm is implemented in a prototype agent based on the GigaChat model and evaluated on three modeling scenarios: client flows in an online school, financial flows in machine manufacturing, and a predator–prey population model. Across dialogues of length 20, 32, and 50 turns, the experiments demonstrate a reduction in total token consumption from 19.63 % to 59.54 % compared to a non-optimized baseline, while preserving the dialogue trajectory and perceived answer quality.",
+      "identifiers": [
+        "SemanticScholar:03f6a27b335f0449ca9ec6c2bc572b46267640a0"
+      ],
+      "semantic_scholar_id": "03f6a27b335f0449ca9ec6c2bc572b46267640a0",
+      "doi": "10.1109/SmartIndustryCon68821.2026.11493004",
+      "canonical_id": "DOI:10.1109/SmartIndustryCon68821.2026.11493004",
+      "authors": [
+        "Saveliy Lavrentiev",
+        "A. Dukhanov"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 253,
+        "matched_prestigious_venue": null
+      },
+      "reason": "LLMエージェントが対話履歴を繰り返し送信する代わりに、蓄積送信コストと状態更新コストの比でJSON状態への圧縮タイミングを決めるコスト-awareなコンテキスト管理アルゴリズムを提案し、推論時のトークン送信コスト削減を実測しているため直接貢献がある。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-6ca3913ffd2c",
+    "round": "libimp-6ca3913ffd2cbf80-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 3,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-6ca3913ffd2cbf80-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-6ca3913ffd2cbf80-pre01.json",
+    "receipt": "sha256:d556fc20601daa3676f27f4d2405da9d2e85924164d69808b595af13fbdfc5e1"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-6ca3913ffd2c",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

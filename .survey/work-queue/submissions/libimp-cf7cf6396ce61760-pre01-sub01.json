@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Taming the Exponential: A Fast Softmax Surrogate for Integer-Native Edge Inference",
+      "source_url": "https://arxiv.org/abs/2604.02292",
+      "year": 2026,
+      "published": "2026-04-02",
+      "venue": "International Conference on Field-Programmable Logic and Applications",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Softmax can become a computational bottleneck in the Transformer model's Multi-Head Attention (MHA) block, particularly in small models under low-precision inference, where exponentiation and normalization incur significant overhead. As such, we suggest using Head-Calibrated Clipped-Linear Softmax (HCCS), a bounded, monotone surrogate to the exponential softmax function, which uses a clipped linear mapping of the max centered attention logits. This approximation produces a stable probability distribution, maintains the ordering of the original logits and has non-negative values. HCCS differs from previous softmax surrogates as it includes a set of lightweight calibration parameters that are optimized offline based on a representative dataset and calibrated for each individual attention head to preserve the statistical properties of the individual heads. We describe a hardware-motivated implementation of HCCS for high-throughput scenarios targeting the AMD Versal AI Engines. The current reference implementations from AMD for this platform rely upon either bfloat16 arithmetic or LUTs to perform the exponential operation, which might limit the throughput of the platform and fail to utilize the high-throughput integer vector processing units of the AI Engine. In contrast, HCCS provides a natural mapping to the AI Engines'int8 multiply accumulate (MAC) units. To the best of our knowledge, this is the first int8 optimized softmax surrogate for AMD AI engines that significantly exceeds the speed performance of other reference implementations while maintaining competitive task accuracy on small or heavily quantized MHA workloads after quantization-aware retraining.",
+      "identifiers": [
+        "SemanticScholar:43614d773e21aaa720106ebc974f9e40c908df3b"
+      ],
+      "semantic_scholar_id": "43614d773e21aaa720106ebc974f9e40c908df3b",
+      "canonical_id": "arXiv:2604.02292",
+      "arxiv_id": "2604.02292",
+      "doi": "10.48550/arXiv.2604.02292",
+      "authors": [
+        "D. Danopoulos",
+        "Enrico Lupi",
+        "M. Kagan",
+        "M. Pierini"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 243,
+        "matched_prestigious_venue": null
+      },
+      "reason": "低精度エッジ推論でボトルネックとなる注意のソフトマックスに対し、頭ごとに校正したクリップ線形代替HCCSを提案しAMD Versal AI Engine向けの高スループット実装まで示すため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Efficient Grammar-Constrained Decoding via Parser Stack Classification",
+      "source_url": "https://arxiv.org/abs/2608.03065",
+      "year": 2026,
+      "published": "2026-08-04",
+      "venue": "Proceedings of the ACM on Software Engineering",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "LLMs are widely used to generate structured output like source code or JSON. Grammar-constrained decoding (GCD) can guarantee the syntactic validity of the generated output, by masking out tokens that violate rules specified by a context-free grammar. However, the online computational overhead of existing GCD methods, with latency typically scaling linearly with vocabulary size, limits the throughput of LLMs, especially for models with large vocabularies. To address this issue, we propose PSC, a novel grammar-constrained decoding method. By combining acceptance conditions of all vocabulary tokens into a single classifier of the parser stack during preprocessing, PSC can compute the complete vocabulary mask by checking the parser stack exactly once per decoding step, with time complexity independent of the vocabulary size. Experiments show that PSC computes masks up to 700× faster than baselines on complex programming language grammars, and up to 30× faster for schema-conformant JSON; end-to-end LLM throughput with PSC approaches that of unconstrained decoding. We analyze the preprocessing overhead for preprocessing providers and decoding users, and provide a break-even point analysis to help users decide whether to do preprocessing by themselves.",
+      "identifiers": [
+        "SemanticScholar:6f5b61a273bc263f06f18a65a8023d2de7bd3c46"
+      ],
+      "semantic_scholar_id": "6f5b61a273bc263f06f18a65a8023d2de7bd3c46",
+      "canonical_id": "arXiv:2608.03065",
+      "arxiv_id": "2608.03065",
+      "doi": "10.1145/3832172",
+      "authors": [
+        "Yong-Ming Li",
+        "Yihong Dong",
+        "Jia Li",
+        "Ge Li"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 119,
+        "matched_prestigious_venue": null
+      },
+      "reason": "文法制約デコードの語彙マスク計算をパーサスタック分類器へ事前統合するPSCにより、マスク計算を最大700倍高速化し制約なしデコードに近いLLMスループットを実現するため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "PURE: Post-hoc Unlocking and REfinement for Discrete Diffusion Decoding",
+      "source_url": "https://doi.org/10.18653/v1/2026.findings-acl.1234",
+      "year": 2026,
+      "published": null,
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Masked diffusion language models (MDLMs) enable efficient parallel decoding but are limited by a monotonic unmasking policy, where committed tokens cannot be revised. While remasking-based methods mitigate early errors, they mainly intervene during generation. In this work, we study post-hoc refinement of a completed draft and find that naive correction often fails because of contextual lock-in, a phenomenon in which local error patterns become self-reinforcing. To address this, we propose PURE (Post-hoc Unlocking and RE-finement), a training-free inference algorithm for two-phase decoding. PURE profiles confidence dynamics during drafting to identify unstable regions via an instability score ( ∆ i ), then unlocks them through deterministic window masking and stochastic leftward relaxation. On reasoning benchmarks, PURE substantially improves accuracy when applied to LLaDA-8B-Instruct, including a gain of +12.9 points over the baseline on GSM8K. These gains require only a small refinement budget, yielding a favorable compute-quality trade-off for discrete diffusion decoding.",
+      "identifiers": [
+        "SemanticScholar:6c33a32109fc1d13448177ccb734c7e881352822"
+      ],
+      "semantic_scholar_id": "6c33a32109fc1d13448177ccb734c7e881352822",
+      "doi": "10.18653/v1/2026.findings-acl.1234",
+      "canonical_id": "DOI:10.18653/v1/2026.findings-acl.1234",
+      "authors": [
+        "Yangryeol Park",
+        "Kun-Hui Lee",
+        "Hanback Choi",
+        "Cheoneum Park",
+        "Donghyeon Jeon",
+        "Inho Kang",
+        "Seung-Hoon Na"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 153,
+        "matched_prestigious_venue": "Association for Computational Linguistics"
+      },
+      "reason": "離散拡散言語モデルの完成ドラフトに対し、不安定領域を信頼度推移から特定して窓マスクで解き直す学習不要の二相デコード手法PUREを提案し、小さい精緻化予算で精度と計算量のトレードオフを改善するため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Non-Redundant and Hotness-Aware Caching for Low-Latency Retrieval-Augmented Generation",
+      "source_url": "https://doi.org/10.1109/ICDCSW72724.2026.00013",
+      "year": 2026,
+      "published": "2026-06-01",
+      "venue": "International Conference on Distributed Computing Systems Workshops",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Retrieval-Augmented Generation (RAG) has been widely adopted to improve the knowledge grounding of large language models by incorporating external documents during inference. Nevertheless, each query typically requires a vector database lookup, and repeated nearest-neighbor searches become a major source of response latency when RAG systems serve large numbers of requests. This paper proposes HAR-Cache, a lightweight caching mechanism that reduces retrieval overhead by reusing knowledge from previously observed or semantically similar queries. The design of HAR-Cache is centered on two observations: RAG workloads often contain strong query locality, and different queries may share a large portion of their retrieved documents. Based on these observations, HAR-Cache separates cached queries, query-to-document mappings, and document vectors into three independent layers, so that each vector is maintained only once, even when it is referenced by multiple queries. To further improve cache effectiveness under skewed access patterns, we design HAR, a hotness-aware FIFO-based replacement policy. HAR records query reuse with a compact 2-bit reference field and selects victims through a revisit mechanism, thereby favoring frequently reused queries without requiring costly queue reordering on cache hits. We evaluate HAR-Cache on representative RAG workloads. The results show that HAR-Cache substantially lowers retrieval latency, improves cache hit rate, and achieves higher throughput than FIFO-based caching, demonstrating that non-redundant storage and hotnessaware eviction can effectively improve the efficiency of practical RAG deployments.",
+      "identifiers": [
+        "SemanticScholar:469717d10dce61cfcb91b9288ae03526350cac4a"
+      ],
+      "semantic_scholar_id": "469717d10dce61cfcb91b9288ae03526350cac4a",
+      "doi": "10.1109/ICDCSW72724.2026.00013",
+      "canonical_id": "DOI:10.1109/ICDCSW72724.2026.00013",
+      "authors": [
+        "Zeyu Xie",
+        "Hong-Tao Wang",
+        "Yu-Ang Zhang",
+        "Pei-Quan Jin"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 183,
+        "matched_prestigious_venue": null
+      },
+      "reason": "RAG推論で繰り返されるベクトル検索の遅延に対し、クエリ・文書マッピング・文書ベクトルを分離して重複を避けるHAR-Cacheと人気度考慮の置換方針で検索遅延削減とスループット向上を示すため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "SCALE: Scalable Cross-Attention Learning with Extrapolation for Agentic Workflow Scheduling",
+      "source_url": "https://arxiv.org/abs/2606.06820",
+      "year": 2026,
+      "published": "2026-06-05",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Agentic Large Language Model (LLM) systems decompose complex tasks into workflow Directed Acyclic Graphs (DAGs) whose primitives must be scheduled on heterogeneous clusters. Existing deep reinforcement learning (DRL) schedulers are tied to a fixed cluster size and require retraining whenever the number of servers changes. We propose SCALE (Scalable Cross-Attention Learning with Extrapolation), a DRL scheduler that generalizes to unseen cluster scales without fine-tuning. SCALE employs a cross-attention pointer network where task features query against server features, so the architecture accepts any number of servers by construction. We observe, however, that permutation-invariant architecture alone does not guarantee good performance at new scales - the attention feature undergoes distribution shift as the server count grows. To counter this, we introduce Structured Representation Regularization (SRR): a decorrelation loss combined with a KL penalty toward the standard normal, which keeps feature statistics stable regardless of input size. Trained on 16 nodes and tested directly on 32 and 48 nodes, SCALE reduces average response time by 8.9% at N=48 relative to the same architecture without SRR, confirming that explicit regularization is necessary to close the scale-generalization gap.",
+      "identifiers": [
+        "SemanticScholar:bbcf30e06ebe348fd8c6202c8a6907bc70529489"
+      ],
+      "semantic_scholar_id": "bbcf30e06ebe348fd8c6202c8a6907bc70529489",
+      "canonical_id": "arXiv:2606.06820",
+      "arxiv_id": "2606.06820",
+      "doi": "10.48550/arXiv.2606.06820",
+      "authors": [
+        "Zhi-Fei Xu",
+        "Jierui Lan",
+        "Zi-Xuan Liang",
+        "Aiji Liang",
+        "Jin-Xi He"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 179,
+        "matched_prestigious_venue": null
+      },
+      "reason": "異種クラスタ上でLLMエージェントのワークフローDAGをスケジューリングする際、サーバ数に依存しない交差注意ポインタと表現正則化で未見規模へ汎化し応答時間を8.9%削減するスケジューラであるため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-cf7cf6396ce6",
+    "round": "libimp-cf7cf6396ce61760-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 8,
+    "round_submission_count": 2,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-cf7cf6396ce61760-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-cf7cf6396ce61760-pre01.json",
+    "receipt": "sha256:55728d83bd2f5969e5275a1aafbd4b458496f0722f437ed774c513e83c079f2b"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-cf7cf6396ce6",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

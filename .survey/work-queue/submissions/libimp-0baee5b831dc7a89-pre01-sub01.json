@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Real Time FPGA Based Transformers & VLMs for Vision Tasks: SOTA Designs and Optimizations",
+      "source_url": "https://arxiv.org/abs/2509.04162",
+      "year": 2025,
+      "published": "2025-09-04",
+      "venue": "arXiv.org",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Transformers and vision-language models (VLMs) have emerged as dominant architectures in computer vision and multimodal AI, offering state-of-the-art performance in tasks such as image classification, object detection, visual question answering, and caption generation. However, their high computational complexity, large memory footprints, and irregular data access patterns present significant challenges for deployment in latency- and power-constrained environments. Field-programmable gate arrays (FPGAs) provide an attractive hardware platform for such workloads due to their reconfigurability, fine-grained parallelism, and potential for energy-efficient acceleration. This paper presents a comprehensive review of design trade-offs, optimization strategies, and implementation challenges for FPGA-based inference of transformers and VLMs. We examine critical factors such as device-class selection, memory subsystem constraints, dataflow orchestration, quantization strategies, sparsity exploitation, and toolchain choices, alongside modality-specific issues unique to VLMs, including heterogeneous compute balancing and cross-attention memory management. Additionally, we discuss emerging trends in hardware-algorithm co-design, highlighting innovations in attention mechanisms, compression, and modular overlays to improve efficiency and adaptability. Practical issues such as runtime flexibility, verification overhead, and the absence of standardized FPGA multimodal benchmarks are also considered. Finally, we outline future directions toward scalable, portable, and reconfigurable FPGA solutions that adapt to evolving model architectures while sustaining high utilization and predictable performance. This synthesis offers both a technical foundation and a forward-looking perspective to help bridge the gap between advanced multimodal AI models and efficient FPGA deployment.",
+      "identifiers": [
+        "SemanticScholar:11dcd67b12e20dafcff5a8402d0c29d96a7ba465"
+      ],
+      "semantic_scholar_id": "11dcd67b12e20dafcff5a8402d0c29d96a7ba465",
+      "canonical_id": "arXiv:2509.04162",
+      "arxiv_id": "2509.04162",
+      "doi": "10.48550/arXiv.2509.04162",
+      "authors": [
+        "S. Sali",
+        "M. Méribout",
+        "A. Majeed"
+      ],
+      "priority": 2,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 2,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 453,
+        "matched_prestigious_venue": null
+      },
+      "reason": "TransformerとVLMのFPGA推論について、量子化・スパース性活用・メモリ階層・データフロー編成・クロスアテンションのメモリ管理まで、低遅延・低電力デプロイのための設計最適化を体系的に扱う推論基盤の総説である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-0baee5b831dc",
+    "round": "libimp-0baee5b831dc7a89-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-0baee5b831dc7a89-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-0baee5b831dc7a89-pre01.json",
+    "receipt": "sha256:0fbe7452edf6f9c77fb76a1092893669a1faed654bfd65d3fb3b5e238dd112af"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-0baee5b831dc",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

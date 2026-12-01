@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Efficient multi-tenant LoRA serving via SGMV-specific operator autotuning",
+      "source_url": "https://doi.org/10.1007/s44443-026-00937-7",
+      "year": 2026,
+      "published": "2026-06-15",
+      "venue": "Journal of King Saud University: Computer and Information Sciences",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Low-Rank Adaptation (LoRA) has become a mainstream technique for fine-tuning large language models (LLMs) on downstream tasks due to its memory efficiency. However, traditional inference architectures suffer from computational redundancy and low GPU utilization when serving multi-tenant LoRA models. To address these inefficiencies, this paper presents GD2O, an SGMV-specific operator autotuning framework for multi-tenant LoRA serving. GD2O uses a graph representation to organize the construction space of the non-standard Segmented Gather Matrix-Vector Multiplication (SGMV) operator and applies a hardware-aware Markov-style stochastic search to select tiling, caching, and virtual-thread scheduling configurations. The search is used as a practical heuristic for efficient exploration, not as a formal guarantee of global optimality. The text generation experiments on Llama-2 and two GPU architectures (NVIDIA A100 and RTX 4090) demonstrate that GD2O achieves a throughput improvement of 1.29–1.52×\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\times $$\\end{document} in multi-tenant LoRA serving.",
+      "identifiers": [
+        "SemanticScholar:ffca3a27e6367bacdd9c3f1bc77d52dde388a8c8"
+      ],
+      "semantic_scholar_id": "ffca3a27e6367bacdd9c3f1bc77d52dde388a8c8",
+      "doi": "10.1007/s44443-026-00937-7",
+      "canonical_id": "DOI:10.1007/s44443-026-00937-7",
+      "authors": [
+        "Chao Zhang",
+        "Gang Zhou",
+        "Teng Fu",
+        "Ji-Cang Lu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 169,
+        "matched_prestigious_venue": null
+      },
+      "reason": "マルチテナントLoRAサービング向けにSGMV演算子のタイル化・キャッシュ・仮想スレッド設定をグラフ表現とハードウェア考慮探索で自動調整するGD2Oを提案し、Llama-2で1.29〜1.52倍のスループット改善を示す直接的なサービング最適化であるため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "APQF: Agentic Profiling-Guided Structured Pruning and Mixed-Precision Quantization with Adaptive Fine-Tuning",
+      "source_url": "https://arxiv.org/abs/2608.05499",
+      "year": 2026,
+      "published": "2026-08-06",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Modern deep neural networks achieve strong performance, but their scale makes them costly and slow, especially on resource-constrained edge devices. Pruning and quantization address this, but rely on manual, expert choices and on algorithms that are hard to apply across architectures. Uniform settings also ignore how differently individual layers respond to compression, which costs accuracy. We introduce APQF, an agentic profiling-guided framework that combines structured pruning, mixed-precision quantization-aware training, and accuracy recovery in one automated pipeline. A profiling agent measures how cost is distributed across the model and how sensitive each part is to pruning, and this evidence drives per-layer pruning ratios, per-layer bit-widths, and the recovery strategy, all proposed by LLM planners and validated before execution. To our knowledge, APQF is the first framework to combine LLM-guided, profiling-grounded decisions with a fully training-aware pruning and quantization pipeline for both CNNs and vision transformers. We evaluate APQF on ResNet, VGG7, ViT, DeiT, and Swin using ImageNet-1k and CIFAR-10. On ImageNet it cuts compute to 5.6-7.7 percent of the original bit-operations, a 13-18x reduction, while keeping accuracy close to the baseline, and under a 200K-image budget it stays roughly 17 points higher in Top-1 than existing joint pruning and quantization methods. On CIFAR-10 it compresses further than that method on four of five architectures. On VGG7 it reaches 93.15 percent using only 0.41 percent of baseline bit-operations, the only method at that compression level to improve on its full-precision baseline. Ablations show that uniform compression loses the most accuracy at matched compute, and that withholding profiling data from the planner hurts every model. Six LLM planners, including free open-weight ones, all reach 97.4-97.9 percent on Swin-Tiny.",
+      "identifiers": [
+        "SemanticScholar:266a13a98fd271fc5f76acbdc1e155c18b6fc298"
+      ],
+      "semantic_scholar_id": "266a13a98fd271fc5f76acbdc1e155c18b6fc298",
+      "canonical_id": "arXiv:2608.05499",
+      "arxiv_id": "2608.05499",
+      "doi": "10.48550/arXiv.2608.05499",
+      "authors": [
+        "Sadegh Jafari",
+        "Mohiuddin Bilwal",
+        "Fansen Zhou",
+        "B. Gelder",
+        "Ali Jannesari"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 117,
+        "matched_prestigious_venue": null
+      },
+      "reason": "プロファイリングに基づき層ごとの枝刈り率と混合精度ビット幅を自動決定するAPQFで構造化枝刈りと量子化を統合し、エッジ向けに計算量を元の5.6〜7.7%まで削減するため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "The Model Knows When to Stop: Training-Free Early Stopping for Long-Context Reading",
+      "source_url": "https://arxiv.org/abs/2609.34590",
+      "year": 2026,
+      "published": "2026-09-28",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Language models often process long inputs sequentially in chunks, but continuing to read after sufficient evidence has been acquired wastes computation. Existing stopping mechanisms either learn sufficiency from internal activations or train an exit gate, while a simpler alternative asks the model whether it has read enough. We introduce Answer-Convergence Stopping (ACS), a training-free stopping rule that measures rather than asks. After each chunk, it probes the frozen model's current answer state and stops when that state is both confident and stable. The rule requires only output-side generation and token log probabilities, has no trained components, and uses one shared configuration across models and benchmarks. Because a stopping policy can save computation simply by stopping too early, we evaluate the stopping decision itself using evidence position where available. On the full LongBench-v2 with two frontier models, ACS is the only stopping policy that matches or exceeds full-reading accuracy. Furthermore, across 250 S-NIAH questions, the premature stopping rate for ACS across five models from two families ranges from 0% to 12%, compared to 8.4% to 45.6% for the verbalized gate. Taken together, ACS reveals that by properly utilizing the output signals of frozen models, we can achieve favorable behaviors like adaptive stopping without the need for additional training.",
+      "identifiers": [
+        "SemanticScholar:9305ca7902213b6c6b1ddad2c834f7e9dd2ca007"
+      ],
+      "semantic_scholar_id": "9305ca7902213b6c6b1ddad2c834f7e9dd2ca007",
+      "canonical_id": "arXiv:2609.34590",
+      "arxiv_id": "2609.34590",
+      "doi": "10.48550/arXiv.2609.34590",
+      "authors": [
+        "Muath Alyobi",
+        "Mohamed Eltahir",
+        "Almoayyad Abuljdail",
+        "Riyadh Almutawa",
+        "Tanveer Hussain",
+        "Naeemullah Khan"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 64,
+        "matched_prestigious_venue": null
+      },
+      "reason": "長文を塊ごとに読むLLM推論で、凍結モデルの回答の確信度と安定度から読み止めを判定する学習不要の早期停止ACSにより、精度を保ちつつ無駄な読み込み計算を削減するため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-cf7cf6396ce6",
+    "round": "libimp-cf7cf6396ce61760-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 8,
+    "round_submission_count": 2,
+    "round_submission_index": 2,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-cf7cf6396ce61760-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-cf7cf6396ce61760-pre01.json",
+    "receipt": "sha256:55728d83bd2f5969e5275a1aafbd4b458496f0722f437ed774c513e83c079f2b"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-cf7cf6396ce6",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
