@@ -1,0 +1,299 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-final-20261201-d51",
+ "reference_main_sha": "17361befafa2499ccadaadaf74ab94a8a348f021",
+ "record_count": 17,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:40891680185dd23b1270cb814ea555811c3b4618",
+   "identity_tokens": [
+    "SemanticScholar:40891680185dd23b1270cb814ea555811c3b4618"
+   ],
+   "title": "CR-MoE: Consistent Routed Mixture-of-Experts for Scaling Contrastive Learning",
+   "reason": "画像対照学習をMoEでスケールする学習手法であり、異なる拡張ビュー間でエキスパートルーティングの一貫性を保つ正則化が主眼である。対象はViTの画像表現事前学習であり、LLM推論システムへの直接の技術的貢献は確認できない。",
+   "source_url": "https://www.semanticscholar.org/paper/40891680185dd23b1270cb814ea555811c3b4618",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T21:00:00+09:00",
+   "last_checked_at": "2026-12-01T21:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 35
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:a3e387403880f28ba88f46308d13211fe410183e",
+   "identity_tokens": [
+    "SemanticScholar:a3e387403880f28ba88f46308d13211fe410183e"
+   ],
+   "title": "Espresso : Cost-Efficient Large Model Training by Exploiting GPU Heterogeneity in the Cloud",
+   "reason": "クラウド上の異種GPU配分（GPU allocator）とステージ配置により大規模モデル『学習』のコストをSLOを満たしつつ最大49.8%削減するプロビジョニング手法であり、推論サービングや推論実行系を対象としていない。",
+   "source_url": "https://www.semanticscholar.org/paper/a3e387403880f28ba88f46308d13211fe410183e",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T21:00:00+09:00",
+   "last_checked_at": "2026-12-01T21:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 39
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1016/j.knosys.2024.112141",
+   "identity_tokens": [
+    "DOI:10.1016/j.knosys.2024.112141"
+   ],
+   "title": "UN-η: An offline adaptive normalization method for deploying transformers",
+   "reason": "LayerNormを推論時に線形演算へ融合できるオフライン正規化へ置き換えてTransformer推論の低コスト化を狙うが、対象は言語・音声・視覚の一般Transformerであり、学習時の統計量設計と変動平滑化が前提のモデル側手法であって、LLM推論システム固有の機構ではないため境界判定とした。",
+   "source_url": "https://doi.org/10.1016/j.knosys.2024.112141",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T21:00:00+09:00",
+   "last_checked_at": "2026-12-01T21:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 37
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1109/LCA.2026.3679449",
+   "identity_tokens": [
+    "DOI:10.1109/LCA.2026.3679449"
+   ],
+   "title": "Xami: Expert-Aware Adaptive Compression for Mixture-of-Experts on Sparse Tensor Cores",
+   "reason": "MoE推論の全エキスパート保持によるメモリ支配に対し、層ごとの活性化分布をプロファイルしてエキスパートごとに2:4構造化スパース圧縮率を変えるexpert-aware圧縮を提案し、Sparse Tensor Core実行と両立して一様圧縮1.8倍に対し最大2.4倍の圧縮と競合する推論スループットを示しており、MoE推論への直接の技術的貢献がある。",
+   "source_url": "https://doi.org/10.1109/LCA.2026.3679449",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T21:00:00+09:00",
+   "last_checked_at": "2026-12-01T21:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 41
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "SemanticScholar:4924762a91304a4f6689f1d4c6ebcd903c38dde1",
+   "identity_tokens": [
+    "SemanticScholar:4924762a91304a4f6689f1d4c6ebcd903c38dde1"
+   ],
+   "title": "NanoFlow: Towards Optimal Large Language Model Serving Throughput",
+   "reason": "LLMサービングがメモリ律速ではなく計算律速であることを示し、入力をナノバッチへ分割して演算を複製・重ね合わせるデバイス内並列により異種資源を同時利用するサービングフレームワークで、LLaMA-2-70B等で既存エンジン比1.91倍のスループットを達成しており、推論システムへの直接貢献が明確である。",
+   "source_url": "https://www.semanticscholar.org/paper/4924762a91304a4f6689f1d4c6ebcd903c38dde1",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T21:00:00+09:00",
+   "last_checked_at": "2026-12-01T21:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 42
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1016/j.eswa.2025.130417",
+   "identity_tokens": [
+    "DOI:10.1016/j.eswa.2025.130417"
+   ],
+   "title": "Personalized federated learning with mixture of experts and conformal prediction for household energy forecasting",
+   "reason": "家庭エネルギー需要予測のための個人化連合学習にMoEとconformal predictionを組み合わせ、グローバルモデルとローカルモデルの動的統合と不確実性区間の提示を行う応用研究であり、予測対象は家庭の電力負荷であってLLM推論システムとは無関係である。",
+   "source_url": "https://doi.org/10.1016/j.eswa.2025.130417",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T21:00:00+09:00",
+   "last_checked_at": "2026-12-01T21:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 472
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1016/j.jobe.2025.115104",
+   "identity_tokens": [
+    "DOI:10.1016/j.jobe.2025.115104"
+   ],
+   "title": "Air conditioning load prediction using the automated model mixture of experts framework",
+   "reason": "商業ビルの空調負荷予測のために複数の予測モデルを主専門家・補助専門家として適応的に選択・重み付け統合するAMMoEフレームワークであり、建築エネルギー管理への応用で、LLM推論システムへの貢献はない。",
+   "source_url": "https://doi.org/10.1016/j.jobe.2025.115104",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T21:00:00+09:00",
+   "last_checked_at": "2026-12-01T21:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 473
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1016/j.knosys.2026.115892",
+   "identity_tokens": [
+    "DOI:10.1016/j.knosys.2026.115892"
+   ],
+   "title": "Correlation-guided mixture of experts prompt learning for long-tailed multi-label text classification",
+   "reason": "長尾多ラベルテキスト分類のためにラベル相関行列でルーティングする相関ガイド型MoEプレフィックスモデル（Prefix-cMoE）を提案するNLP応用研究であり、分類精度の改善が目的でLLM推論システムとは無関係である。",
+   "source_url": "https://doi.org/10.1016/j.knosys.2026.115892",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T21:00:00+09:00",
+   "last_checked_at": "2026-12-01T21:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 473
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2609.02204",
+   "identity_tokens": [
+    "arXiv:2609.02204"
+   ],
+   "title": "TAME: Temporal-Aware Mixture-of-Experts for Text–Video Retrieval",
+   "reason": "CLIP系テキスト・ビデオ検索にフレーム一貫ルーティングのスパースMoEとFrame-Temporalトークンを導入した検索応用モデルであり、MSR-VTT等での検索精度改善が目的で、LLM推論システムへの直接貢献はない。",
+   "source_url": "https://arxiv.org/abs/2609.02204",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T21:00:00+09:00",
+   "last_checked_at": "2026-12-01T21:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 474
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1016/j.eswa.2026.132399",
+   "identity_tokens": [
+    "DOI:10.1016/j.eswa.2026.132399"
+   ],
+   "title": "Wavelet mixture of experts for time series forecasting",
+   "reason": "ウェーブレット変換で周期・非定常特徴を捉え、チャネルクラスタリング型MoEで多チャネル依存を扱う時系列予測モデルWaveTS系の提案であり、時系列予測応用であって推論システムへの貢献はない。",
+   "source_url": "https://doi.org/10.1016/j.eswa.2026.132399",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T21:00:00+09:00",
+   "last_checked_at": "2026-12-01T21:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 474
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.11775",
+   "identity_tokens": [
+    "arXiv:2610.11775"
+   ],
+   "title": "RouterInterp: Understanding Superposed Specialisation in Mixture of Experts Routing",
+   "reason": "スパース自己符号化器の特徴量でMoEルーティング決定を予測・説明する解釈可能性手法であり、推論の高速化やサービング機構の提案ではなく、基盤モデルの内部分析に留まる。",
+   "source_url": "https://arxiv.org/abs/2610.11775",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T21:00:00+09:00",
+   "last_checked_at": "2026-12-01T21:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 474
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2307.05956",
+   "identity_tokens": [
+    "arXiv:2307.05956"
+   ],
+   "title": "Language-Routing Mixture of Experts for Multilingual and Code-Switching Speech Recognition",
+   "reason": "多言語・コードスイッチング音声認識のためにフレーム単位の言語ルーティングで言語専門家を学習するASRモデルであり、認識精度の改善を目的とする音声応用で、LLM推論システムへの直接貢献はない。",
+   "source_url": "https://arxiv.org/abs/2307.05956",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T21:00:00+09:00",
+   "last_checked_at": "2026-12-01T21:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 475
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2208.11290",
+   "identity_tokens": [
+    "arXiv:2208.11290"
+   ],
+   "title": "ADMoE: Anomaly Detection with Mixture-of-Experts from Noisy Labels",
+   "reason": "ノイズ付きラベル（機械ルールのリスクスコア等）から異常検知モデルを学習するMoEフレームワークであり、企業セキュリティデータを含む異常検知応用であって、推論システムとは無関係である。",
+   "source_url": "https://arxiv.org/abs/2208.11290",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T21:00:00+09:00",
+   "last_checked_at": "2026-12-01T21:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 475
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1609/aaai.v39i21.34430",
+   "identity_tokens": [
+    "DOI:10.1609/aaai.v39i21.34430"
+   ],
+   "title": "Mixture of Experts as Representation Learner for Deep Multi-View Clustering",
+   "reason": "マルチビュークラスタリングにゲーティング付きMoEを用い、均衡損失と専門家多様化で表現学習を行うDMVC-CEの提案であり、クラスタリング応用であってLLM推論システムへの貢献はない。",
+   "source_url": "https://doi.org/10.1609/aaai.v39i21.34430",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T21:00:00+09:00",
+   "last_checked_at": "2026-12-01T21:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 475
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2305.07572",
+   "identity_tokens": [
+    "arXiv:2305.07572"
+   ],
+   "title": "Towards Convergence Rates for Parameter Estimation in Gaussian-gated Mixture of Experts",
+   "reason": "ガウスゲートMoEにおける最尤推定の収束率をVoronoi損失で解析する統計理論の研究であり、推論システムの機構・実装・高速化への貢献はない。",
+   "source_url": "https://arxiv.org/abs/2305.07572",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T21:00:00+09:00",
+   "last_checked_at": "2026-12-01T21:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 476
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2503.07417",
+   "identity_tokens": [
+    "arXiv:2503.07417"
+   ],
+   "title": "GM-MoE: Low-Light Enhancement with Gated-Mechanism Mixture-of-Experts",
+   "reason": "低照度画像強調のために動的ゲートで3つの専門家ネットワークを調整する画像復元フレームワークであり、画像強調応用であって推論システムとは無関係である。",
+   "source_url": "https://arxiv.org/abs/2503.07417",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T21:00:00+09:00",
+   "last_checked_at": "2026-12-01T21:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 476
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/TNSRE.2023.3337802",
+   "identity_tokens": [
+    "DOI:10.1109/TNSRE.2023.3337802"
+   ],
+   "title": "Mixture of Experts for EEG-Based Seizure Subtype Classification",
+   "reason": "EEGに基づくてんかん発作サブタイプ分類に、不均衡サンプラーと手作業特徴量の事前知識を組み込んだMoEモデルを適用した医療応用研究であり、推論システムへの貢献はない。",
+   "source_url": "https://doi.org/10.1109/TNSRE.2023.3337802",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T21:00:00+09:00",
+   "last_checked_at": "2026-12-01T21:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 476
+  }
+ ]
+}

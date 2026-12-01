@@ -1,0 +1,180 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-final-20261201-d50",
+  "reference_main_sha": "17361befafa2499ccadaadaf74ab94a8a348f021",
+  "record_count": 10,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3820171.3806875",
+      "identity_tokens": [
+        "DOI:10.1145/3820171.3806875"
+      ],
+      "title": "SageServe: Optimizing LLM Serving on Cloud Data Centers with Forecast Aware Auto-Scaling",
+      "reason": "Microsoft Office 365の大規模LLMサービングワークロードを実測・特性化し、需要予測と整数線形計画法により、データセンタ間のリクエストルーティングとGPU VMのスケーリング・モデル配置を複数時間スケールで協調最適化するサービング基盤であり、LLMサービングシステムへの直接の技術的貢献がabstractで確認できるため。",
+      "source_url": "https://doi.org/10.1145/3820171.3806875",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T21:00:00+09:00",
+      "last_checked_at": "2026-12-01T21:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 1
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "SemanticScholar:26737389fd1c3ab8d0a5c9157c64be732c4684bd",
+      "identity_tokens": [
+        "SemanticScholar:26737389fd1c3ab8d0a5c9157c64be732c4684bd"
+      ],
+      "title": "BALANCE: Hybrid Autoregressive-Speculative LLM Inference in Wireless Edge Networks",
+      "reason": "エッジサーバに小モデルとLLMを併置し、ユーザごとに自己回帰デコードと投機的デコードを使い分けるハイブリッド推論フレームワークで、遅延とメモリのトレードオフの下でユーザ受付とモード割当てを最適化しており、無線エッジでのLLM推論システムへの直接の貢献がabstractで確認できるため。",
+      "source_url": "https://www.semanticscholar.org/paper/26737389fd1c3ab8d0a5c9157c64be732c4684bd",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T21:00:00+09:00",
+      "last_checked_at": "2026-12-01T21:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 3
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1016/j.future.2026.108735",
+      "identity_tokens": [
+        "DOI:10.1016/j.future.2026.108735"
+      ],
+      "title": "Data-driven optimization of GPU efficiency for distributed LLM-adapter serving",
+      "reason": "分散LLMアダプタサービングを対象に、デジタルツインと機械学習性能モデルでGPUごとの達成可能スループットを予測し、要求を処理できるGPU数を最小化するアダプタ配置を貪欲に求めるパイプラインであり、サービングのスケジューリング・配置への直接の貢献がabstractで確認できるため。",
+      "source_url": "https://doi.org/10.1016/j.future.2026.108735",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T21:00:00+09:00",
+      "last_checked_at": "2026-12-01T21:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 4
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "SemanticScholar:8f75ea35c30c188795ffc64afefbc4bf5c531fa4",
+      "identity_tokens": [
+        "SemanticScholar:8f75ea35c30c188795ffc64afefbc4bf5c531fa4"
+      ],
+      "title": "Dynamic Expert Quantization for Scalable Mixture-of-Experts Inference",
+      "reason": "単一GPUのHBM制約下でのMoE推論に向け、エキスパート利用の偏りと実行時状況に応じてエキスパートごとの量子化ビット幅を動的に変更する、実行時認識型の混合精度サービングシステムDynaExqを提案しており、MoE推論と推論向け量子化への直接の貢献がabstractで確認できるため。",
+      "source_url": "https://www.semanticscholar.org/paper/8f75ea35c30c188795ffc64afefbc4bf5c531fa4",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T21:00:00+09:00",
+      "last_checked_at": "2026-12-01T21:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 6
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "SemanticScholar:1e09ef02e0b8ce7d60e0c1ca2592bdec03877761",
+      "identity_tokens": [
+        "SemanticScholar:1e09ef02e0b8ce7d60e0c1ca2592bdec03877761"
+      ],
+      "title": "Eﬀicient One-shot Compression via Low-Rank Local Feature Distillation",
+      "reason": "活性化の低ランク性を利用し、SVD初期化と局所的な特徴蒸留によるワンショットの構造化プルーニングでMixtral-8x7BやPhi-2などを大規模再学習なしに圧縮し、VRAM削減と推論高速化を示す手法であり、推論向けモデル圧縮への直接の貢献がabstractで確認できるため。",
+      "source_url": "https://www.semanticscholar.org/paper/1e09ef02e0b8ce7d60e0c1ca2592bdec03877761",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T21:00:00+09:00",
+      "last_checked_at": "2026-12-01T21:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 7
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:a65f7012044c50531ff8c2403154962939a5a913",
+      "identity_tokens": [
+        "SemanticScholar:a65f7012044c50531ff8c2403154962939a5a913"
+      ],
+      "title": "Language as a Wave Phenomenon: Iso-Energetic Phase-Locking and Semantic Interference in Neural Networks",
+      "reason": "複素数値アーキテクチャPRISMを用いて潜在表現における位相の役割を分離・分析する表現学習／解釈性の研究であり、推論システムの効率化機構への技術的貢献はabstractから確認できないため。",
+      "source_url": "https://www.semanticscholar.org/paper/a65f7012044c50531ff8c2403154962939a5a913",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T21:00:00+09:00",
+      "last_checked_at": "2026-12-01T21:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 8
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:052ea761dfc1ea0e5891e92d9b18401e77d5f48e",
+      "identity_tokens": [
+        "SemanticScholar:052ea761dfc1ea0e5891e92d9b18401e77d5f48e"
+      ],
+      "title": "Abstracting Influence Paths for Explaining (Contextualization of) BERT Models",
+      "reason": "BERT内部の情報フローをinfluence patternとして抽出・可視化し、文法概念の文脈化を説明する解釈可能性の研究であり、推論の高速化やサービング機構への貢献ではないため。",
+      "source_url": "https://www.semanticscholar.org/paper/052ea761dfc1ea0e5891e92d9b18401e77d5f48e",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T21:00:00+09:00",
+      "last_checked_at": "2026-12-01T21:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 30
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:2228d0cb5eba5a09eb4505039841dedeb508a766",
+      "identity_tokens": [
+        "SemanticScholar:2228d0cb5eba5a09eb4505039841dedeb508a766"
+      ],
+      "title": "OB-GRAG: LLM Assisted Graph Creation and Querying via Domain Specific Ontology",
+      "reason": "ドメイン固有オントロジーを用いてLLMにプロパティグラフを構築させ、自然言語質問をCypherへ翻訳して照会するGraph RAGの方法論であり、推論システムの効率化ではなく知識管理へのLLM応用であるため。",
+      "source_url": "https://www.semanticscholar.org/paper/2228d0cb5eba5a09eb4505039841dedeb508a766",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T21:00:00+09:00",
+      "last_checked_at": "2026-12-01T21:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 21
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:39494e988553818741738ced4b86ce0f99e71c67",
+      "identity_tokens": [
+        "SemanticScholar:39494e988553818741738ced4b86ce0f99e71c67"
+      ],
+      "title": "Supplementary Materials for Efficient Fine-Tuning of Large Models via Nested Low-Rank Adaptation",
+      "reason": "パラメータ効率的微調整手法NoRA（入れ子型低ランク適応）の補足資料であり、本編の貢献も微調整時の学習可能パラメータ削減と初期化改善であって、推論システムへの直接の貢献ではないため。",
+      "source_url": "https://www.semanticscholar.org/paper/39494e988553818741738ced4b86ce0f99e71c67",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T21:00:00+09:00",
+      "last_checked_at": "2026-12-01T21:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 9
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:44ea27ace9070e6b1436167bc653887980a5cff6",
+      "identity_tokens": [
+        "SemanticScholar:44ea27ace9070e6b1436167bc653887980a5cff6"
+      ],
+      "title": "Supplementary Materials for AIRA: Activation-Informed Low-Rank Adaptation for Large Models",
+      "reason": "LoRA微調整の初期化・学習・ランク割当てに活性化情報を組み込む微調整手法AIRAの補足資料であり、貢献は学習時の適応の効率化であって推論機構への直接の貢献ではないため。",
+      "source_url": "https://www.semanticscholar.org/paper/44ea27ace9070e6b1436167bc653887980a5cff6",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T21:00:00+09:00",
+      "last_checked_at": "2026-12-01T21:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 11
+    }
+  ]
+}
