@@ -25,6 +25,7 @@ import discovery_relevance_prefilter
 import citation_graph
 import claim_state
 import paper_identity
+import paper_retirement_registry
 import reference_pool
 import forward_citation_state
 import forward_lineage_citation
@@ -191,6 +192,21 @@ def _borderline_reconsideration_candidates(
     return _dedupe_rows_by_identity(rows)
 
 
+def _retired_identities(root: Path) -> tuple[set[str], set[str]]:
+    """Return (record_identifiers, id_prefixed_tokens) for retired papers."""
+    registry = paper_retirement_registry.load_registry(root)
+    identifiers: set[str] = set()
+    tokens: set[str] = set()
+    for row in registry.get("records", {}).values():
+        if not isinstance(row, dict):
+            continue
+        aliases = row.get("verified_aliases") or []
+        probe = {"canonical_id": row.get("canonical_id"), "identifiers": aliases}
+        identifiers.update(paper_identity.record_identifiers(probe))
+        tokens.update(paper_identity.stable_identity_tokens(probe))
+    return identifiers, tokens
+
+
 def _research_candidates(root: Path) -> tuple[list[dict[str, Any]], int, list[dict[str, Any]]]:
     jobs = _jobs(root)
     claims = claim_state.current_claims(root)
@@ -209,10 +225,11 @@ def _research_candidates(root: Path) -> tuple[list[dict[str, Any]], int, list[di
     )
     # Ledger identifiers use e.g. "arxiv:...", while worklist identifiers
     # are namespaced as "id:arxiv:..."; compare normalized exact IDs.
+    _, retired_tokens = _retired_identities(root)
     relevance_excluded_ids = {
         "id:" + token for token in relevance_excluded
         if token and not token.startswith(("id:", "url:", "title-hash:"))
-    }
+    } | retired_tokens
     ready = [
         row
         for row in jobs
@@ -298,7 +315,8 @@ def _discovery_candidates(root: Path) -> tuple[list[dict[str, Any]], int]:
         root / reference_pool.DEFAULT_BORDERLINE_LEDGER,
         label="borderline-paper",
     )
-    excluded = represented | unrelated | borderline
+    retired_ids, _ = _retired_identities(root)
+    excluded = represented | unrelated | borderline | retired_ids
 
     cache = candidate_priority.load_cache(root)
     config = candidate_priority.load_config(root)

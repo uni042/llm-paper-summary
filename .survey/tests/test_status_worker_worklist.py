@@ -296,6 +296,69 @@ class WorkerWorklistIdentityTests(unittest.TestCase):
             module.write_outputs(root, payloads, output_dir=output)
             self.assertEqual(before, (output / "worker-worklist-45.json").read_bytes())
 
+    def test_retired_papers_excluded_from_research_and_discovery_candidates(self) -> None:
+        module = _load()
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            (root / ".survey/survey-state").mkdir(parents=True)
+            (root / ".survey/survey-state/paper-retirements.json").write_text(
+                json.dumps({
+                    "schema_version": 1,
+                    "records": {
+                        "arXiv:2501.99999": {
+                            "retirement_id": "ret-1",
+                            "canonical_id": "arXiv:2501.99999",
+                            "verified_aliases": ["arXiv:2501.99999"],
+                            "original_path": "papers/inference/99-other-inference-systems/2025-2501.99999-retired.md",
+                            "source_sha256": "0" * 64,
+                            "source_git_blob_sha": "0" * 40,
+                            "source_commit": "0" * 40,
+                            "classification": "unrelated",
+                            "reason": "withdrawn",
+                            "evidence": "test",
+                            "relevance_request_id": "req-1",
+                            "relevance_result_id": "res-1",
+                        }
+                    },
+                }),
+                encoding="utf-8",
+            )
+            job_dir = root / ".survey/work-queue/jobs"
+            job_dir.mkdir(parents=True)
+            (job_dir / "job-research-retired.json").write_text(
+                json.dumps({
+                    "job_id": "job-research-retired",
+                    "type": "research",
+                    "status": "ready",
+                    "canonical_id": "arXiv:2501.99999",
+                    "arxiv_id": "2501.99999",
+                    "title": "Retired paper",
+                    "source_url": "https://arxiv.org/abs/2501.99999",
+                }),
+                encoding="utf-8",
+            )
+            (root / ".survey/work-queue/forward-citation-sweep.json").write_text(
+                json.dumps({
+                    "schema_version": 1,
+                    "candidates": {
+                        "arXiv:2501.99999": {
+                            "canonical_id": "arXiv:2501.99999",
+                            "arxiv_id": "2501.99999",
+                            "title": "Retired forward candidate",
+                            "source_url": "https://arxiv.org/abs/2501.99999",
+                            "priority": 100,
+                        }
+                    },
+                }),
+                encoding="utf-8",
+            )
+
+            rows, ready_total, _ = module._research_candidates(root)
+            self.assertEqual(ready_total, 0)
+            self.assertEqual(rows, [])
+            disc_rows, _ = module._discovery_candidates(root)
+            self.assertEqual([r.get("canonical_id") for r in disc_rows], [])
+
 
 if __name__ == "__main__":
     unittest.main()

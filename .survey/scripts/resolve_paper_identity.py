@@ -33,7 +33,13 @@ def query_record(args: argparse.Namespace) -> dict[str, Any]:
     return row
 
 
-def resolve(repo_root: Path, record: dict[str, Any]) -> dict[str, Any]:
+def resolve(
+    repo_root: Path,
+    record: dict[str, Any],
+    *,
+    paper_index: dict[str, Any] | None = None,
+    retirement_registry: dict[str, Any] | None = None,
+) -> dict[str, Any]:
     stable_tokens = sorted(paper_identity.stable_identity_tokens(record))
     if not stable_tokens:
         raise ValueError(
@@ -41,7 +47,9 @@ def resolve(repo_root: Path, record: dict[str, Any]) -> dict[str, Any]:
             "openreview_id/source_url"
         )
 
-    retired = paper_retirement_registry.find_retirement(repo_root, record)
+    retired = paper_retirement_registry.find_retirement(
+        repo_root, record, registry=retirement_registry
+    )
     if retired is not None:
         return {
             "schema_version": 1,
@@ -55,7 +63,11 @@ def resolve(repo_root: Path, record: dict[str, Any]) -> dict[str, Any]:
             "retired_path": retired["original_path"],
         }
 
-    index = research_job_reconciliation.build_paper_index(repo_root)
+    index = (
+        paper_index
+        if paper_index is not None
+        else research_job_reconciliation.build_paper_index(repo_root)
+    )
     matches: dict[str, dict[str, Any]] = {}
     conflicts = index.get("token_conflicts") or {}
     by_token = index.get("by_token") or {}

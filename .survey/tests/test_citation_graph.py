@@ -77,6 +77,39 @@ class CitationGraphTest(unittest.TestCase):
         counts = citation_counts_from_view_records(views)
         self.assertEqual(counts["papers/inference/b.md"], 0)
 
+    def test_author_year_and_void_html_reference_splitting(self) -> None:
+        from backfill_citations import ArxivReferenceParser, bibliography_blocks
+
+        html = (
+            "<ul>"
+            "<li class='ltx_bibitem'>Vaswani et al. (2017)<br>Attention Is All You Need arXiv:1706.03762</li>"
+            "<li class='ltx_bibitem'>Dao et al. (2022)<img src='x.png'>FlashAttention arXiv:2205.14135</li>"
+            "</ul>"
+        )
+        parser = ArxivReferenceParser()
+        parser.feed(html)
+        self.assertEqual(len(parser.items), 2)
+
+        harvard = (
+            "\\begin{thebibliography}{9}\n"
+            "\\harvarditem[Vaswani et al.]{Vaswani, Shazeer}{2017}{vaswani2017} Attention.\n"
+            "\\harvarditem[Dao et al.]{Dao, Fu}{2022}{dao2022} FlashAttention.\n"
+            "\\end{thebibliography}\n"
+        )
+        self.assertEqual(len(bibliography_blocks(harvard)), 2)
+
+        biblatex = (
+            "\\entry{k1}{article}{}\\name{author}{1}{}{{}}\\endentry\n"
+            "\\entry{k2}{inproceedings}{}\\name{author}{1}{}{{}}\\endentry\n"
+        )
+        self.assertEqual(len(bibliography_blocks(biblatex)), 2)
+
+        nested_bibitem = (
+            "\\bibitem[{Vaswani et~al.}(2017)[short]]{v17} First paper.\n"
+            "\\bibitem[\\protect\\citeauthoryear{Dao}{Dao}{2022}]{d22} Second paper.\n"
+        )
+        self.assertEqual(len(bibliography_blocks(nested_bibitem)), 2)
+
 
 if __name__ == "__main__":
     unittest.main()

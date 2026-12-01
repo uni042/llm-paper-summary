@@ -1042,6 +1042,92 @@ source: https://arxiv.org/abs/2609.12345
         )
         self.assertNotIn("lineage_proposal", malformed)
 
+    def test_reaudit_and_resubmission_replace_existing_when_longer_and_index_built_once(self) -> None:
+        import os
+        from unittest import mock
+
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            paper_rel = "papers/inference/01-offload-hierarchical-memory/2026-2601.00002-sample.md"
+            paper_path = root / paper_rel
+            paper_path.parent.mkdir(parents=True)
+            short_body = "概要の日本語説明。" * 180
+            short_method = "入力を観測して内部状態を更新し、出力を選択する手法の説明。" * 55
+            short_eval = "比較条件と指標と結果を対応付けて評価する説明。" * 45
+            short_lim = "適用範囲と失敗条件を明示する。" * 15
+            old_text = f"""---
+canonical_id: arXiv:2601.00002
+arxiv_id: "2601.00002"
+arxiv_categories:
+  primary: cs.LG
+  cross_list: []
+title: Sample Paper
+summary: 日本語の概要。
+list_summary: 日本語の一覧要約。
+authors:
+  - Alice
+published: "2026-01-10"
+publication: arXiv:2601.00002
+publication_type: preprint
+publication_status: arXiv v1
+source: https://arxiv.org/abs/2601.00002
+sources:
+  - https://arxiv.org/abs/2601.00002
+implementation: PyTorch
+last_checked: "2026-11-30"
+code: null
+worker_completed_at: "2026-11-30T00:00:00+09:00"
+worker_run_key: test/r01
+---
+# Sample Paper
+
+## 概要
+{short_body}
+
+## 手法
+{short_method}
+
+## 評価
+{short_eval}
+
+## 限界
+{short_lim}
+"""
+            paper_path.write_text(old_text, encoding="utf-8")
+
+            pending_dir = root / ".survey/import-inbox/pending/research"
+            pending_dir.mkdir(parents=True)
+            # Even with a stale hash, longer content passes and replaces existing.
+            expanded_text = old_text.replace(
+                "## 概要\n" + short_body,
+                "## 概要\n" + short_body + ("追加の詳細な日本語解説文。" * 60),
+            ).replace(
+                "worker_run_key: test/r01",
+                "worker_run_key: test/r02\nunder16kb_reaudit_target_path: "
+                + paper_rel
+                + "\nunder16kb_reaudit_version: 2026-10-07-v1\nunder16kb_reaudit_passed: true\n"
+                + 'under16kb_reaudit_source_sha256: "'
+                + ("0" * 64)
+                + '"',
+            )
+            (pending_dir / "2026-2601.00002-reaudit.md").write_text(expanded_text, encoding="utf-8")
+
+            orig = Path.cwd()
+            try:
+                os.chdir(root)
+                with mock.patch.object(
+                    inbox.research_job_reconciliation,
+                    "build_paper_index",
+                    wraps=inbox.research_job_reconciliation.build_paper_index,
+                ) as spy_index:
+                    imported, terminal = inbox.process_research(root, max_items=10, defer_reaudit_queue_refresh=True)
+                    self.assertEqual((imported, terminal), (1, 1))
+                    # 1 call before the loop (+ at most 1 post-import reconcile), never per-item O(N*M).
+                    self.assertLessEqual(spy_index.call_count, 2)
+                self.assertIn("追加の詳細な日本語解説文", paper_path.read_text(encoding="utf-8"))
+            finally:
+                os.chdir(orig)
+
 
 if __name__ == "__main__":
     unittest.main()

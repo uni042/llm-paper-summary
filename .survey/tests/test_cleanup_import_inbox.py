@@ -249,6 +249,33 @@ title: PrefixBench
             finally:
                 os.chdir(original_cwd)
 
+    def test_cleanup_removes_nested_pending_research_duplicates(self) -> None:
+        original_cwd = Path.cwd()
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            try:
+                os.chdir(root)
+                nested_dir = root / ".survey/import-inbox/pending/research/f1"
+                nested_dir.mkdir(parents=True)
+                nested_md = nested_dir / "2026-2611.00001-dup.md"
+                nested_md.write_text(
+                    "---\ncanonical_id: arXiv:2611.00001\ntitle: Dup\nsource: https://arxiv.org/abs/2611.00001\n---\nbody\n",
+                    encoding="utf-8",
+                )
+                results_dir = root / ".survey/import-inbox/results/research"
+                results_dir.mkdir(parents=True)
+                (results_dir / "done.json").write_text(
+                    json.dumps({"status": "imported", "canonical_id": "arXiv:2611.00001"}),
+                    encoding="utf-8",
+                )
+
+                deleted = cleanup.cleanup_pending_research_junk(root)
+                self.assertEqual(deleted, 1)
+                self.assertFalse(nested_md.exists())
+                self.assertFalse(nested_dir.exists())
+            finally:
+                os.chdir(original_cwd)
+
 
 if __name__ == "__main__":
     unittest.main()

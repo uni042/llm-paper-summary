@@ -111,6 +111,42 @@ def cleanup_pending_research_junk(repo_root: Path) -> int:
         return 0
     deleted = 0
     for source in sorted(root.iterdir()):
+        if source.is_dir():
+            # Clean up nested duplicate Markdown files (e.g. f1..f9/) that are
+            # already represented/imported so they do not linger forever.
+            success_ids = _research_success_ids(repo_root)
+            for nested in sorted(source.rglob("*.md")):
+                try:
+                    raw = nested.read_text(encoding="utf-8", errors="replace")
+                    meta = inbox.parse_frontmatter(raw)
+                    cid = str(meta.get("canonical_id") or "").strip()
+                    record = dict(meta)
+                    record.setdefault("source_url", meta.get("source"))
+                    resolution = inbox.resolve_paper_identity.resolve(repo_root, record)
+                    is_represented = resolution.get("status") in {"represented", "retired"}
+                except Exception:
+                    cid = ""
+                    is_represented = False
+                if is_represented or (cid and cid in success_ids):
+                    _record_cleanup(
+                        repo_root,
+                        nested,
+                        "discarded_nested_pending_research_duplicate",
+                        {"canonical_id": cid or None},
+                    )
+                    nested.unlink(missing_ok=True)
+                    deleted += 1
+            for sub in sorted(source.rglob("*"), reverse=True):
+                if sub.is_dir():
+                    try:
+                        sub.rmdir()
+                    except OSError:
+                        pass
+            try:
+                source.rmdir()
+            except OSError:
+                pass
+            continue
         if not source.is_file() or source.suffix == ".md":
             continue
         preview = source.read_text(encoding="utf-8", errors="replace")[:300]

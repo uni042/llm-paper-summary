@@ -137,12 +137,18 @@ def identity(records):
             raise ValueError("Duplicate paper: " + r["canonical_id"])
         result[r["canonical_id"]] = {k: v for k, v in r.items() if k in ("path", "identifiers", "source_hash")}
     old = read(STATE + "paper-identity-index.json", {}) or {}
+    repo = repository_root()
+    live_moved_stubs = [
+        stub
+        for stub in old.get("ignored_moved_stubs", [])
+        if (repo / "papers" / "inference" / stub).is_file()
+    ]
     return {
         "schema_version": 3,
         "active_count": len(result),
         "papers": result,
         "identifier_to_canonical": aliases,
-        "ignored_moved_stubs": old.get("ignored_moved_stubs", []),
+        "ignored_moved_stubs": live_moved_stubs,
     }
 
 

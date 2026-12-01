@@ -272,7 +272,8 @@ def _latest_main_checkout_sha() -> str:
 
 
 def refresh_manifest(manifest_path: Path | str, output_path: Path | str,
-                     report_path: Path | str) -> dict:
+                     report_path: Path | str, *,
+                     allow_citation_drift: bool = False) -> dict:
     """Repin an immutable reviewed manifest while retaining only unchanged papers.
 
     This does not update paper hashes or identity evidence. Changed or occupied
@@ -338,9 +339,11 @@ def refresh_manifest(manifest_path: Path | str, output_path: Path | str,
             new_path = _path(new_rel, f"entry {index} new_path", must_exist=False, target=True)
             source = old_path.read_bytes()
             source_hash = _sha(source)
-            if item.get("expected_sha256") != source_hash:
-                raise MigrationError("source paper bytes changed; re-review this entry")
             meta, _body = survey.front(old_path)
+            if item.get("expected_sha256") != source_hash:
+                if not allow_citation_drift:
+                    raise MigrationError("source paper bytes changed; re-review this entry")
+                item = {**item, "expected_sha256": source_hash}
             normalized_cid = survey.norm_id(cid or "")
             if not normalized_cid or survey.norm_id(meta.get("canonical_id", "")) != normalized_cid:
                 raise MigrationError("canonical ID changed; re-review this entry")

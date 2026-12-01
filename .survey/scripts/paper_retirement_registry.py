@@ -73,11 +73,17 @@ def validate_registry(payload: Any) -> dict[str, Any]:
     return payload
 
 
-def find_retirement(root: Path, record: dict[str, Any]) -> dict[str, Any] | None:
+def find_retirement(
+    root: Path,
+    record: dict[str, Any],
+    *,
+    registry: dict[str, Any] | None = None,
+) -> dict[str, Any] | None:
     query_tokens = paper_identity.stable_identity_tokens(record)
     if not query_tokens:
         return None
-    registry = load_registry(root)
+    if registry is None:
+        registry = load_registry(root)
     matches: dict[str, dict[str, Any]] = {}
     for key, row in registry["records"].items():
         aliases = paper_identity.stable_identity_tokens({"identifiers": row["verified_aliases"]})

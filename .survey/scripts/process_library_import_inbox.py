@@ -57,6 +57,7 @@ import normalize_paper_japanese_terms  # noqa: E402
 import paper_quality_gate  # noqa: E402
 import refresh_under16kb_reaudit_queue as under16_reaudit  # noqa: E402
 import paper_identity  # noqa: E402
+import paper_retirement_registry  # noqa: E402
 import paper_taxonomy  # noqa: E402
 import research_job_reconciliation  # noqa: E402
 import reference_relevance_ledger  # noqa: E402
@@ -1037,6 +1038,53 @@ def select_research_sources(
     return reaudit[:max_reaudit] + ordinary
 
 
+def _candidate_improves_existing_paper(
+    repo_root: Path,
+    existing_path: Path,
+    new_raw: str,
+    new_audit: Any,
+) -> tuple[bool, dict[str, Any]]:
+    """Return whether a resubmitted Research summary expands the existing paper."""
+    if getattr(new_audit, "status", "FAIL") == "FAIL":
+        return False, {"reason": "new_audit_failed"}
+    old_bytes = existing_path.stat().st_size
+    new_bytes = len(new_raw.encode("utf-8"))
+    new_body = int(getattr(new_audit, "body_chars", 0) or 0)
+    new_detail = (
+        int(getattr(new_audit, "method_chars", 0) or 0)
+        + int(getattr(new_audit, "evaluation_chars", 0) or 0)
+        + int(getattr(new_audit, "limitation_chars", 0) or 0)
+    )
+    try:
+        old_raw = existing_path.read_text(encoding="utf-8")
+        old_audit = paper_quality_gate.inspect_rendered_paper(
+            repo_root,
+            repo_relative(existing_path, repo_root),
+            old_raw,
+        )
+        old_body = int(getattr(old_audit, "body_chars", 0) or 0)
+        old_detail = (
+            int(getattr(old_audit, "method_chars", 0) or 0)
+            + int(getattr(old_audit, "evaluation_chars", 0) or 0)
+            + int(getattr(old_audit, "limitation_chars", 0) or 0)
+        )
+    except Exception:
+        old_body = 0
+        old_detail = 0
+
+    improves = (new_body > old_body) or (
+        new_body >= old_body and (new_bytes > old_bytes or new_detail > old_detail)
+    )
+    return improves, {
+        "old_bytes": old_bytes,
+        "new_bytes": new_bytes,
+        "old_body_chars": old_body,
+        "new_body_chars": new_body,
+        "old_detail_chars": old_detail,
+        "new_detail_chars": new_detail,
+    }
+
+
 def process_research(
     repo_root: Path,
     max_items: int | None = None,
@@ -1050,6 +1098,16 @@ def process_research(
 
     sources = select_research_sources(
         list(PENDING_RESEARCH.glob("*.md")), max_items, max_reaudit
+    )
+    paper_index = (
+        research_job_reconciliation.build_paper_index(repo_root)
+        if sources
+        else None
+    )
+    retirement_registry = (
+        paper_retirement_registry.load_registry(repo_root)
+        if sources
+        else None
     )
     for source in sources:
         token = source_token(source)
@@ -1129,6 +1187,41 @@ def process_research(
                     else ("WARN" if audit.warnings else "PASS")
                 )
 
+            record = dict(meta)
+            record.setdefault("source_url", meta.get("source"))
+            resolution = resolve_paper_identity.resolve(
+                repo_root,
+                record,
+                paper_index=paper_index,
+                retirement_registry=retirement_registry,
+            )
+            if (
+                audit.status == "FAIL"
+                and resolution.get("status") == "represented"
+                and resolution.get("paper_path")
+            ):
+                self_path = str(resolution["paper_path"])
+                remaining_failures = [
+                    reason
+                    for reason in audit.failures
+                    if not str(reason).startswith(f"長文定型文の再利用を検出: {self_path} ")
+                ]
+                if len(remaining_failures) != len(audit.failures):
+                    # Only exempt self-overlap if the resubmission genuinely expands the paper.
+                    old_status = audit.status
+                    audit.failures = remaining_failures
+                    audit.status = (
+                        "FAIL"
+                        if audit.failures
+                        else ("WARN" if audit.warnings else "PASS")
+                    )
+                    if audit.status != "FAIL":
+                        improves, _ = _candidate_improves_existing_paper(
+                            repo_root, repo_root / self_path, raw, audit
+                        )
+                        if not improves:
+                            audit.status = old_status
+
             if audit.status == "FAIL":
                 blocked_path = block_payload(source, BLOCKED_RESEARCH)
                 replace_json(
@@ -1156,9 +1249,6 @@ def process_research(
                 terminal += 1
                 continue
 
-            record = dict(meta)
-            record.setdefault("source_url", meta.get("source"))
-            resolution = resolve_paper_identity.resolve(repo_root, record)
             if resolution["status"] == "retired":
                 source.unlink()
                 replace_json(
@@ -1219,25 +1309,39 @@ def process_research(
                     expected_blob_sha = str(
                         meta.get("under16kb_reaudit_source_git_blob_sha") or ""
                     ).strip()
-                    if not expected_hash and not expected_blob_sha:
-                        raise ValueError(
-                            "under16kb re-audit requires source SHA-256 or git blob SHA"
-                        )
-                    if expected_hash and expected_hash != current_hash:
-                        raise RuntimeError(
-                            "under16kb re-audit source changed since review (SHA-256): "
-                            f"{expected_hash} != {current_hash}"
-                        )
+                    hash_mismatch = bool(expected_hash and expected_hash != current_hash)
                     blob_matches, legacy_blob_used = verify_reaudit_blob_sha(
                         current_bytes, expected_blob_sha
                     )
-                    if expected_blob_sha and not blob_matches:
-                        raise RuntimeError(
-                            "under16kb re-audit source changed since review (git blob SHA): "
-                            f"{expected_blob_sha} != {current_blob_sha}"
+                    blob_mismatch = bool(expected_blob_sha and not blob_matches)
+                    missing_hashes = not expected_hash and not expected_blob_sha
+                    hash_mismatch_overridden = False
+                    content_comparison: dict[str, Any] | None = None
+                    if missing_hashes or hash_mismatch or blob_mismatch:
+                        improves, content_comparison = _candidate_improves_existing_paper(
+                            repo_root, target, raw, audit
                         )
+                        if not improves:
+                            if missing_hashes:
+                                raise ValueError(
+                                    "under16kb re-audit requires source SHA-256 or git blob SHA"
+                                )
+                            if hash_mismatch:
+                                raise RuntimeError(
+                                    "under16kb re-audit source changed since review (SHA-256): "
+                                    f"{expected_hash} != {current_hash}"
+                                )
+                            raise RuntimeError(
+                                "under16kb re-audit source changed since review (git blob SHA): "
+                                f"{expected_blob_sha} != {current_blob_sha}"
+                            )
+                        hash_mismatch_overridden = True
 
                     target.write_text(raw, encoding="utf-8")
+                    if paper_index is not None:
+                        research_job_reconciliation.register_paper_in_index(
+                            paper_index, target, repo_root
+                        )
                     source.unlink()
                     replace_json(
                         result_path,
@@ -1251,6 +1355,8 @@ def process_research(
                             "reaudit_update": True,
                             "reaudit_version": version,
                             "legacy_escaped_git_blob_sha_accepted": legacy_blob_used,
+                            "hash_mismatch_overridden_by_longer_content": hash_mismatch_overridden,
+                            "content_comparison": content_comparison,
                             "previous_paper_sha256": current_hash,
                             "previous_paper_git_blob_sha": current_blob_sha,
                             "audit_status": audit.status,
@@ -1264,6 +1370,45 @@ def process_research(
                     imported += 1
                     terminal += 1
                     continue
+
+                represented_path = str(resolution.get("paper_path") or "")
+                existing_target = repo_root / represented_path if represented_path else None
+                if existing_target is not None and existing_target.is_file():
+                    improves, content_comparison = _candidate_improves_existing_paper(
+                        repo_root, existing_target, raw, audit
+                    )
+                    if improves:
+                        current_bytes = existing_target.read_bytes()
+                        current_hash = sha256_bytes(current_bytes)
+                        existing_target.write_text(raw, encoding="utf-8")
+                        if paper_index is not None:
+                            research_job_reconciliation.register_paper_in_index(
+                                paper_index, existing_target, repo_root
+                            )
+                        source.unlink()
+                        replace_json(
+                            result_path,
+                            {
+                                "schema_version": 1,
+                                "artifact_type": "research",
+                                "status": "imported",
+                                "source_sha256": payload_hash,
+                                "canonical_id": meta.get("canonical_id"),
+                                "paper_path": represented_path,
+                                "replaced_existing": True,
+                                "content_comparison": content_comparison,
+                                "previous_paper_sha256": current_hash,
+                                "audit_status": audit.status,
+                                "japanese_normalized": japanese_normalized,
+                                "worker_completed_at": meta.get("worker_completed_at"),
+                                "worker_run_key": meta.get("worker_run_key"),
+                                "quality_metrics": research_quality_metrics(audit),
+                                "processed_at": now(),
+                            },
+                        )
+                        imported += 1
+                        terminal += 1
+                        continue
 
                 source.unlink()
                 replace_json(
@@ -1298,7 +1443,16 @@ def process_research(
                 target = alternate
 
             target.write_text(raw, encoding="utf-8")
-            post = resolve_paper_identity.resolve(repo_root, record)
+            if paper_index is not None:
+                research_job_reconciliation.register_paper_in_index(
+                    paper_index, target, repo_root
+                )
+            post = resolve_paper_identity.resolve(
+                repo_root,
+                record,
+                paper_index=paper_index,
+                retirement_registry=retirement_registry,
+            )
             if post["status"] != "represented" or post.get("paper_path") != repo_relative(target, repo_root):
                 target.unlink(missing_ok=True)
                 raise RuntimeError("post-write identity resolution did not resolve to the imported paper")

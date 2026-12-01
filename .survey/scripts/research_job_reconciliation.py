@@ -242,6 +242,58 @@ def build_paper_index(repo_root: Path) -> dict[str, Any]:
     }
 
 
+def register_paper_in_index(
+    paper_index: dict[str, Any],
+    path: Path,
+    repo_root: Path,
+) -> dict[str, Any] | None:
+    """Incrementally add or update one paper file in an existing index."""
+    paper = _inferred_paper_record(path, Path(repo_root).resolve())
+    if paper is None:
+        return None
+    by_path = paper_index.setdefault("by_path", {})
+    by_identifier = paper_index.setdefault("by_identifier", {})
+    by_token = paper_index.setdefault("by_token", {})
+    by_title_year = paper_index.setdefault("by_title_year", {})
+    identifier_conflicts = paper_index.setdefault("identifier_conflicts", {})
+    token_conflicts = paper_index.setdefault("token_conflicts", {})
+    title_year_conflicts = paper_index.setdefault("title_year_conflicts", {})
+
+    def add_lookup(
+        lookup: dict[str, dict[str, Any]],
+        conflicts: dict[str, list[dict[str, Any]]],
+        key: str,
+    ) -> None:
+        conflict = conflicts.get(key)
+        if conflict is not None:
+            filtered = [item for item in conflict if item.get("path") != paper.get("path")]
+            filtered.append(paper)
+            filtered.sort(key=lambda item: str(item.get("path") or ""))
+            conflicts[key] = filtered
+            return
+        prior = lookup.get(key)
+        if prior is None or prior.get("path") == paper.get("path"):
+            lookup[key] = paper
+            return
+        conflicts[key] = sorted(
+            [prior, paper],
+            key=lambda item: str(item.get("path") or ""),
+        )
+        lookup.pop(key, None)
+
+    if paper["path"] not in by_path:
+        paper_index["paper_count"] = int(paper_index.get("paper_count") or 0) + 1
+    by_path[paper["path"]] = paper
+    for identifier in paper["identifiers"]:
+        add_lookup(by_identifier, identifier_conflicts, identifier)
+    for token in paper["stable_identity_tokens"]:
+        add_lookup(by_token, token_conflicts, token)
+    title_year = _title_year_key(paper.get("title"), paper.get("year"))
+    if title_year:
+        add_lookup(by_title_year, title_year_conflicts, title_year)
+    return paper
+
+
 def match_represented_research_job(
     job: dict[str, Any],
     paper_index: dict[str, Any],

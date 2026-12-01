@@ -41,6 +41,26 @@ STATE_SCHEMA_VERSION = 1
 USER_AGENT = "llm-paper-summary-citation-backfill/1.0 (+https://github.com/uni042/llm-paper-summary)"
 
 
+VOID_HTML_TAGS = frozenset(
+    {
+        "area",
+        "base",
+        "br",
+        "col",
+        "embed",
+        "hr",
+        "img",
+        "input",
+        "link",
+        "meta",
+        "param",
+        "source",
+        "track",
+        "wbr",
+    }
+)
+
+
 class ArxivReferenceParser(HTMLParser):
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
@@ -56,7 +76,14 @@ class ArxivReferenceParser(HTMLParser):
             self.depth = 1
             return
         if self.current is not None:
-            self.depth += 1
+            if tag.lower() not in VOID_HTML_TAGS:
+                self.depth += 1
+            if tag == "a" and amap.get("href"):
+                self.current["hrefs"].append(amap["href"])
+
+    def handle_startendtag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        if self.current is not None:
+            amap = {k: v or "" for k, v in attrs}
             if tag == "a" and amap.get("href"):
                 self.current["hrefs"].append(amap["href"])
 
@@ -177,8 +204,38 @@ def arxiv_html_references(arxiv_id: str) -> tuple[list[dict[str, Any]], str]:
 
 
 def bibliography_blocks(text: str) -> list[str]:
-    blocks = re.split(r"\\bibitem(?:\[[^\]]*\])?\{[^}]+\}", text)
-    return [block.strip() for block in blocks[1:] if block.strip()]
+    # 1. Standard LaTeX \bibitem (including nested brackets in author-year labels)
+    bibitem_re = r"\\bibitem(?:\s*\[(?:[^\[\]]|\[[^\]]*\])*\])?\s*\{[^}]+\}"
+    if re.search(bibitem_re, text):
+        blocks = re.split(bibitem_re, text)
+        parsed = [block.strip() for block in blocks[1:] if block.strip()]
+        if parsed:
+            return parsed
+
+    # 2. Harvard author-year style \harvarditem[abbr]{full}{year}{key}
+    harvard_re = r"\\harvarditem(?:\s*\[(?:[^\[\]]|\[[^\]]*\])*\])?(?:\s*\{[^}]*\}){3}"
+    if re.search(harvard_re, text):
+        blocks = re.split(harvard_re, text)
+        parsed = [block.strip() for block in blocks[1:] if block.strip()]
+        if parsed:
+            return parsed
+
+    # 3. BibLaTeX .bbl \entry{key}{type}{...}...\endentry
+    biblatex_entries = re.findall(r"\\entry\{[^}]+\}\{[^}]+\}.*?\\endentry", text, re.S)
+    if biblatex_entries:
+        return [entry.strip() for entry in biblatex_entries if entry.strip()]
+
+    # 4. Fallback inside \begin{thebibliography}...\end{thebibliography}
+    env_blocks: list[str] = []
+    for section in re.findall(r"\\begin\{thebibliography\}.*?\\end\{thebibliography\}", text, re.S):
+        inner = re.sub(r"^\\begin\{thebibliography\}(?:\{[^}]*\})?", "", section, count=1).strip()
+        inner = re.sub(r"\\end\{thebibliography\}\s*$", "", inner).strip()
+        if re.search(r"\\item\b", inner):
+            parts = re.split(r"\\item\b(?:\s*\[(?:[^\[\]]|\[[^\]]*\])*\])?", inner)
+            env_blocks.extend(p.strip() for p in parts[1:] if p.strip())
+        elif inner:
+            env_blocks.extend(p.strip() for p in re.split(r"\n\s*\n", inner) if p.strip())
+    return env_blocks
 
 
 def source_archive_references(arxiv_id: str) -> tuple[list[dict[str, Any]], str]:
@@ -214,11 +271,12 @@ def source_archive_references(arxiv_id: str) -> tuple[list[dict[str, Any]], str]
 
     blocks: list[str] = []
     for text in texts:
-        if "\\bibitem" in text:
-            blocks.extend(bibliography_blocks(text))
-        elif "\\begin{thebibliography}" in text:
-            for section in re.findall(r"\\begin\{thebibliography\}.*?\\end\{thebibliography\}", text, re.S):
+        sections = re.findall(r"\\begin\{thebibliography\}.*?\\end\{thebibliography\}", text, re.S)
+        if sections:
+            for section in sections:
                 blocks.extend(bibliography_blocks(section))
+        elif "\\bibitem" in text or "\\harvarditem" in text or "\\entry{" in text:
+            blocks.extend(bibliography_blocks(text))
     if not blocks:
         raise ValueError("arXiv source archive contained no compiled/reference-section bibitems")
     return [{"text": block, "hrefs": []} for block in blocks], "arxiv-source-reference-section"
@@ -234,13 +292,21 @@ def extract_primary_references(meta: dict[str, Any]) -> tuple[list[dict[str, Any
     if not aid:
         raise ValueError("no supported primary reference extractor for non-arXiv paper")
     html_error = None
+    html_result: tuple[list[dict[str, Any]], str] | None = None
     try:
-        return arxiv_html_references(aid)
+        html_result = arxiv_html_references(aid)
+        if len(html_result[0]) >= 5:
+            return html_result
     except Exception as exc:
         html_error = f"{type(exc).__name__}: {exc}"
     try:
-        return source_archive_references(aid)
+        source_result = source_archive_references(aid)
+        if html_result is not None and len(html_result[0]) > len(source_result[0]):
+            return html_result
+        return source_result
     except Exception as exc:
+        if html_result is not None:
+            return html_result
         raise ValueError(f"arXiv HTML failed ({html_error}); source fallback failed ({type(exc).__name__}: {exc})") from exc
 
 
