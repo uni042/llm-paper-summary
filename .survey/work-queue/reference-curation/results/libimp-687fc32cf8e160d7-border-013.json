@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-687fc32cf8e160d7-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.05323",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.05323",
+    "identity_tokens": [
+      "arXiv:2610.05323"
+    ],
+    "reason": "文法制約デコードの候補集合を緑・赤に分け温度で再重み付けするコード透かし手法で、デコード過程への介入という点では推論技術に触れるが、狙いは透かし検出性能であり推論の高速化やメモリ削減の効果は示されていない。",
+    "first_checked_at": "2026-12-01T03:45:20+00:00",
+    "last_checked_at": "2026-12-01T03:45:20+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Grammar-Guided Code Watermarking with Green Temperature"
+  },
+  "processed_at": "2026-12-01T03:45:20+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-687fc32cf8e1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

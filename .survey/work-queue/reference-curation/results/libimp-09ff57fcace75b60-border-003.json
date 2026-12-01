@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-09ff57fcace75b60-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:46e2b8d6f21626c0596ad2e4620c10be780a51b9",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:46e2b8d6f21626c0596ad2e4620c10be780a51b9",
+    "identity_tokens": [
+      "SemanticScholar:46e2b8d6f21626c0596ad2e4620c10be780a51b9"
+    ],
+    "reason": "全結合層をMoE型ブロックに置換してパラメータとFLOPsを抑えるNanoMoEの提案だが、主眼は事前学習段階のパラメータ効率と表現力の理論であり、MoE推論のサービング機構や実測評価は含まれない。",
+    "first_checked_at": "2026-12-01T03:45:18+00:00",
+    "last_checked_at": "2026-12-01T03:45:18+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "N ANO M O E: S CALING M IXTURE OF E XPERTS TO I N - DIVIDUAL L AYERS FOR P ARAMETER -E FFICIENT D EEP L EARNING"
+  },
+  "processed_at": "2026-12-01T03:45:18+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-09ff57fcace7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

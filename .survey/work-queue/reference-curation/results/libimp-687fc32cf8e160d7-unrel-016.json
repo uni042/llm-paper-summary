@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-687fc32cf8e160d7-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2504.13490",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2504.13490",
+    "identity_tokens": [
+      "arXiv:2504.13490"
+    ],
+    "reason": "拡散モデルによる指示付き画像編集で、初期タイムステップの潜在表現から背景不整合を推定してシード候補を早期に選別するELECTの提案であり、計算削減は画像編集パイプライン内の候補選別に限られ、LLM推論システムとは対象が異なる。",
+    "first_checked_at": "2026-12-01T03:45:20+00:00",
+    "last_checked_at": "2026-12-01T03:45:20+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Early Timestep Zero-Shot Candidate Selection for Instruction-Guided Image Editing"
+  },
+  "processed_at": "2026-12-01T03:45:20+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-687fc32cf8e1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

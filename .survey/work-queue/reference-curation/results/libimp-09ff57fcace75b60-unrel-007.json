@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-09ff57fcace75b60-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:d9c8b379f62cc99d8ae59b5726456bb4dad05ac3",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:d9c8b379f62cc99d8ae59b5726456bb4dad05ac3",
+    "identity_tokens": [
+      "SemanticScholar:d9c8b379f62cc99d8ae59b5726456bb4dad05ac3"
+    ],
+    "reason": "TF-IDF検索と抽出型回答選択だけで動くオフライン質問応答システムの応用論文であり、LLM自体を使わず推論基盤への技術的貢献はない。",
+    "first_checked_at": "2026-12-01T03:45:18+00:00",
+    "last_checked_at": "2026-12-01T03:45:18+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Sustainable Extractive Question Answering for Resource-Constrained Personalized Document Assistants"
+  },
+  "processed_at": "2026-12-01T03:45:18+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-09ff57fcace7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

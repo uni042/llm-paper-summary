@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-687fc32cf8e160d7-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2609.07406",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2609.07406",
+    "identity_tokens": [
+      "arXiv:2609.07406"
+    ],
+    "reason": "暗黙的Chain-of-Thoughtの潜在状態が共有方向へ潰れるlatent rank collapseに対し、訓練時にスペクトル正則化WIDERを加える手法で、論文自体が推論時のデコード手順は不変と明記しており、推論システムへの直接の貢献はない訓練側の手法である。",
+    "first_checked_at": "2026-12-01T03:45:20+00:00",
+    "last_checked_at": "2026-12-01T03:45:20+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Think Wider: Mitigating Latent Rank Collapse in Implicit Chain-of-Thought Reasoning"
+  },
+  "processed_at": "2026-12-01T03:45:20+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-687fc32cf8e1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

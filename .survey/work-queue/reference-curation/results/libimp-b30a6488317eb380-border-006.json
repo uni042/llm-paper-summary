@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b30a6488317eb380-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.06906",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.06906",
+    "identity_tokens": [
+      "arXiv:2606.06906"
+    ],
+    "reason": "EASE-TTTは証拠チャンクを注意監督信号に変えるテスト時学習で長文脈QAの精度を上げる手法であり、推論時に追加の適応計算を要するうえ推論効率化ではなくQA性能が目的であるため。",
+    "first_checked_at": "2026-12-01T03:45:21+00:00",
+    "last_checked_at": "2026-12-01T03:45:21+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "EASE-TTT: Evidence-Aligned Selective Test-Time Training for Long-Context Question Answering"
+  },
+  "processed_at": "2026-12-01T03:45:21+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b30a6488317e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

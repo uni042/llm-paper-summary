@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-687fc32cf8e160d7-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.17909",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.17909",
+    "identity_tokens": [
+      "arXiv:2605.17909"
+    ],
+    "reason": "文法制約デコードやTEEを推論パイプライン内に組み込む実行時強制アーキテクチャだが、目的はエージェントAIのガバナンスと監査であり、効率化されるのはポリシー執行の遅延であって推論自体の速度や資源効率ではないため、関連はあるが貢献は周辺的である。",
+    "first_checked_at": "2026-12-01T03:45:20+00:00",
+    "last_checked_at": "2026-12-01T03:45:20+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Ethical Hyper-Velocity (EHV): A Hardware-Rooted Zero-Trust Runtime Enforcement Architecture for Agentic AI Systems"
+  },
+  "processed_at": "2026-12-01T03:45:20+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-687fc32cf8e1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-361b13dfbe47a2a3-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:49bbb17c48c8461dbae10e08b17a4d81cb654236",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:49bbb17c48c8461dbae10e08b17a4d81cb654236",
+    "identity_tokens": [
+      "SemanticScholar:49bbb17c48c8461dbae10e08b17a4d81cb654236"
+    ],
+    "reason": "特徴空間をグループ化してTransformerの計算量とパラメータ数を削減するGroup-Transformerを提案するが、検証はenwik8・text8の10M未満の小規模文字レベル言語モデルのみで、推論レイテンシやサービングでの評価がなく、LLM推論システムへの貢献は間接的で薄いためborderline。",
+    "first_checked_at": "2026-12-01T03:45:19+00:00",
+    "last_checked_at": "2026-12-01T03:45:19+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Group-Transformer: Towards A Lightweight Character-level Language Model"
+  },
+  "processed_at": "2026-12-01T03:45:19+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-361b13dfbe47",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

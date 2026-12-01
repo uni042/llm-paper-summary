@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f1a440999926af16-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:e58d8b717dfce4f37c5a4009c74c15915411442d",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:e58d8b717dfce4f37c5a4009c74c15915411442d",
+    "identity_tokens": [
+      "SemanticScholar:e58d8b717dfce4f37c5a4009c74c15915411442d"
+    ],
+    "reason": "MoEの専門家と疎ゲートを同時学習する弊害を避けるため、密ゲートから徐々に疎化するDTS-GateによるMoE学習方式の提案で、得られる高速化は検証パープレキシティ到達までの学習時間に対するもので、推論提供時の機構ではないため。",
+    "first_checked_at": "2026-12-01T03:45:22+00:00",
+    "last_checked_at": "2026-12-01T03:45:22+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Dense-to-Sparse Gate for Mixture-of-Experts"
+  },
+  "processed_at": "2026-12-01T03:45:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f1a440999926",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

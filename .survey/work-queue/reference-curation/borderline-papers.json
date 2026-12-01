@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-11-30T22:55:35+00:00",
-  "record_count": 10771,
+  "updated_at": "2026-12-01T03:45:22+00:00",
+  "record_count": 10814,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -168121,6 +168121,651 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Adaptive Reasoning Executor: A Collaborative Agent System for Efficient Reasoning"
+    },
+    "SemanticScholar:0ceeb784caf95d54dc6b77b4d2f5575a1ef9f46c": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:0ceeb784caf95d54dc6b77b4d2f5575a1ef9f46c",
+      "identity_tokens": [
+        "SemanticScholar:0ceeb784caf95d54dc6b77b4d2f5575a1ef9f46c"
+      ],
+      "reason": "階層型ワーキングメモリによる長文脈推論や永続ノートを備えたコーディングエージェント基盤Confucius SDKの提案だが、対象はエージェントの足場設計とSWE-Bench-Pro性能であり、LLM推論の実行効率機構そのものへの貢献は薄い。",
+      "first_checked_at": "2026-12-01T03:45:18+00:00",
+      "last_checked_at": "2026-12-01T03:45:18+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Confucius Code Agent: An Open-sourced AI Software Engineer at Industrial Scale"
+    },
+    "SemanticScholar:02bfed350f9cb99d82fe871feac640af9dba3e2a": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:02bfed350f9cb99d82fe871feac640af9dba3e2a",
+      "identity_tokens": [
+        "SemanticScholar:02bfed350f9cb99d82fe871feac640af9dba3e2a"
+      ],
+      "reason": "拡散モデルの秘匿推論を、多項式近似の緩和と無条件スコアによる補正で高速化する枠組みだが、対象は画像生成モデルのMPC/FHE推論であり、LLM推論システムへの直接の適用は示されていない。",
+      "first_checked_at": "2026-12-01T03:45:18+00:00",
+      "last_checked_at": "2026-12-01T03:45:18+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "S ECURE D IFFUSION M ODEL U NLOCKED : E FFICIENT I NFERENCE VIA S CORE D ISTILLATION"
+    },
+    "SemanticScholar:46e2b8d6f21626c0596ad2e4620c10be780a51b9": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:46e2b8d6f21626c0596ad2e4620c10be780a51b9",
+      "identity_tokens": [
+        "SemanticScholar:46e2b8d6f21626c0596ad2e4620c10be780a51b9"
+      ],
+      "reason": "全結合層をMoE型ブロックに置換してパラメータとFLOPsを抑えるNanoMoEの提案だが、主眼は事前学習段階のパラメータ効率と表現力の理論であり、MoE推論のサービング機構や実測評価は含まれない。",
+      "first_checked_at": "2026-12-01T03:45:18+00:00",
+      "last_checked_at": "2026-12-01T03:45:18+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "N ANO M O E: S CALING M IXTURE OF E XPERTS TO I N - DIVIDUAL L AYERS FOR P ARAMETER -E FFICIENT D EEP L EARNING"
+    },
+    "SemanticScholar:0d48b2ceec9910e7f7e91faa4d48c31db24f41da": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:0d48b2ceec9910e7f7e91faa4d48c31db24f41da",
+      "identity_tokens": [
+        "SemanticScholar:0d48b2ceec9910e7f7e91faa4d48c31db24f41da"
+      ],
+      "reason": "限られた文脈窓と継続学習の戦略を組み合わせて長文脈生成の処理効率を高める再考論文だが、推論時の具体的なメモリ・スケジューリング機構ではなく学習戦略の統合が中心で、推論システムへの貢献は間接的である。",
+      "first_checked_at": "2026-12-01T03:45:18+00:00",
+      "last_checked_at": "2026-12-01T03:45:18+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Rethinking Long Context Generation from the Continual Learning Perspective"
+    },
+    "SemanticScholar:49bbb17c48c8461dbae10e08b17a4d81cb654236": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:49bbb17c48c8461dbae10e08b17a4d81cb654236",
+      "identity_tokens": [
+        "SemanticScholar:49bbb17c48c8461dbae10e08b17a4d81cb654236"
+      ],
+      "reason": "特徴空間をグループ化してTransformerの計算量とパラメータ数を削減するGroup-Transformerを提案するが、検証はenwik8・text8の10M未満の小規模文字レベル言語モデルのみで、推論レイテンシやサービングでの評価がなく、LLM推論システムへの貢献は間接的で薄いためborderline。",
+      "first_checked_at": "2026-12-01T03:45:19+00:00",
+      "last_checked_at": "2026-12-01T03:45:19+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Group-Transformer: Towards A Lightweight Character-level Language Model"
+    },
+    "SemanticScholar:d1c42e46fa5d0809edb16dda9d350839db181899": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:d1c42e46fa5d0809edb16dda9d350839db181899",
+      "identity_tokens": [
+        "SemanticScholar:d1c42e46fa5d0809edb16dda9d350839db181899"
+      ],
+      "reason": "知識グラフ信号を使う構造化プルーニングでマルチモーダルLLMを簡素化し推論1.4倍高速化・精度89.2%維持を示すが、知識接地VQAに特化した短報規模の検討で圧縮率30%時点の効果も限定的であり、汎用的な推論圧縮手法としての貢献は薄いためborderline。",
+      "first_checked_at": "2026-12-01T03:45:19+00:00",
+      "last_checked_at": "2026-12-01T03:45:19+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Towards Leaner Architectures in Multimodal Language Models"
+    },
+    "DOI:10.52202/075280-2712": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.52202/075280-2712",
+      "identity_tokens": [
+        "DOI:10.52202/075280-2712"
+      ],
+      "reason": "Grouped Kernel Pruningにカーネル平滑性を組み込んだワンショット構造化プルーニングを提案し圧縮・高速化の利点は述べるものの、対象はCNNで主目的は敵対的頑健性の改善であり、LLM推論への適用や推論効率の実測がないためborderline。",
+      "first_checked_at": "2026-12-01T03:45:19+00:00",
+      "last_checked_at": "2026-12-01T03:45:19+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "One Less Reason for Filter Pruning: Gaining Free Adversarial Robustness with Structured Grouped Kernel Pruning"
+    },
+    "DOI:10.1016/j.inffus.2025.103711": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1016/j.inffus.2025.103711",
+      "identity_tokens": [
+        "DOI:10.1016/j.inffus.2025.103711"
+      ],
+      "reason": "CKKS準同型暗号とネットワーク構造を融合したプライバシー保護LSTM推論フレームワークで暗号化推論の実現可能性を示すが、対象は隠れ次元50程度の小型LSTMであり、LLM推論システムへの直接の適用・拡張性は確認できないためborderline。",
+      "first_checked_at": "2026-12-01T03:45:19+00:00",
+      "last_checked_at": "2026-12-01T03:45:19+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PrivLSTM: A privacy-preserving LSTM inference framework by fusing encryption and network structure for multi-sourced Data"
+    },
+    "arXiv:2609.00749": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.00749",
+      "identity_tokens": [
+        "arXiv:2609.00749"
+      ],
+      "reason": "長期間エージェントの文脈組み立てをDBのクエリ実行に見立て、キャッシュ認識オプティマイザでトークン量31%・LLM呼び出し23%削減するContextPipeだが、評価は予備的でKVキャッシュヒット率はむしろ低下し、中核はプロンプト構築層に留まるため。",
+      "first_checked_at": "2026-12-01T03:45:19+00:00",
+      "last_checked_at": "2026-12-01T03:45:19+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ContextPipe: Database-Inspired Context Assembly for Long-Horizon Agents"
+    },
+    "SemanticScholar:64b362b6b5da62dfffec300dd7dc99055891f6ea": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:64b362b6b5da62dfffec300dd7dc99055891f6ea",
+      "identity_tokens": [
+        "SemanticScholar:64b362b6b5da62dfffec300dd7dc99055891f6ea"
+      ],
+      "reason": "ReLU変調で構造化スパース性を学習しMoE化するReMはBERT-baseで推論FLOPsを最大93%削減するが、対象はBERT規模のモデルでLLMサービングやKVキャッシュ等の推論システム機構への適用は示されておらず、圧縮手法としての関連に留まるため。",
+      "first_checked_at": "2026-12-01T03:45:19+00:00",
+      "last_checked_at": "2026-12-01T03:45:19+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "R E M OD : L EARNING S TRUCTURED S PARSITY WITH R E LU M ODULATION"
+    },
+    "SemanticScholar:2f6dcb5ed91125f16473ad9d0dfc908debf915d1": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:2f6dcb5ed91125f16473ad9d0dfc908debf915d1",
+      "identity_tokens": [
+        "SemanticScholar:2f6dcb5ed91125f16473ad9d0dfc908debf915d1"
+      ],
+      "reason": "カテゴリ別パラメータ群のうち推論時に対象カテゴリ分だけをロードするIP-LLMは推論メモリ65%削減を掲げるが、viXra掲載の提案段階で大規模な実証やサービング実装の検証がなく、分割事前学習が前提の構想色が強いため。",
+      "first_checked_at": "2026-12-01T03:45:19+00:00",
+      "last_checked_at": "2026-12-01T03:45:19+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Infinite-parameter Large Language Model"
+    },
+    "SemanticScholar:f7d6099847f6d4fb0bb20f536734c61a95860b8b": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:f7d6099847f6d4fb0bb20f536734c61a95860b8b",
+      "identity_tokens": [
+        "SemanticScholar:f7d6099847f6d4fb0bb20f536734c61a95860b8b"
+      ],
+      "reason": "注意重みの累積が閾値を超える最小部分集合をmeaningful attentionと定義し、BookSum要約で実際に注意すべきトークン数が文脈長に対して劣線形にしか増えないことを示す分析であり、スパース化の示唆はあるが推論機構の実装や高速化の実測はない。",
+      "first_checked_at": "2026-12-01T03:45:20+00:00",
+      "last_checked_at": "2026-12-01T03:45:20+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "How Much Attention is \"All You Need\"?"
+    },
+    "arXiv:2605.17909": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.17909",
+      "identity_tokens": [
+        "arXiv:2605.17909"
+      ],
+      "reason": "文法制約デコードやTEEを推論パイプライン内に組み込む実行時強制アーキテクチャだが、目的はエージェントAIのガバナンスと監査であり、効率化されるのはポリシー執行の遅延であって推論自体の速度や資源効率ではないため、関連はあるが貢献は周辺的である。",
+      "first_checked_at": "2026-12-01T03:45:20+00:00",
+      "last_checked_at": "2026-12-01T03:45:20+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Ethical Hyper-Velocity (EHV): A Hardware-Rooted Zero-Trust Runtime Enforcement Architecture for Agentic AI Systems"
+    },
+    "DOI:10.1145/3799682.3839270": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3799682.3839270",
+      "identity_tokens": [
+        "DOI:10.1145/3799682.3839270"
+      ],
+      "reason": "サービング時の推論を尾遅延制約の下で扱い、量子化・蒸留・投機的デコード等を概説するチュートリアルであり、推論効率の技術群を直接扱うものの、独自のシステムや機構の提案・評価を含む研究論文ではない。",
+      "first_checked_at": "2026-12-01T03:45:20+00:00",
+      "last_checked_at": "2026-12-01T03:45:20+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Resource-Efficient Generative AI: Rethinking Knowledge Management and Delivery"
+    },
+    "arXiv:2610.05323": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.05323",
+      "identity_tokens": [
+        "arXiv:2610.05323"
+      ],
+      "reason": "文法制約デコードの候補集合を緑・赤に分け温度で再重み付けするコード透かし手法で、デコード過程への介入という点では推論技術に触れるが、狙いは透かし検出性能であり推論の高速化やメモリ削減の効果は示されていない。",
+      "first_checked_at": "2026-12-01T03:45:20+00:00",
+      "last_checked_at": "2026-12-01T03:45:20+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Grammar-Guided Code Watermarking with Green Temperature"
+    },
+    "SemanticScholar:eceaa1478b8988527bfde1e88d452ab48b7a549f": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:eceaa1478b8988527bfde1e88d452ab48b7a549f",
+      "identity_tokens": [
+        "SemanticScholar:eceaa1478b8988527bfde1e88d452ab48b7a549f"
+      ],
+      "reason": "LLM推論ランタイムの構築・維持を事例に挙げつつ、AIエージェントが基盤システム自体を設計・進化させる構想を論じるビジョン論文であり、推論ランタイムは題材の一つに留まり推論技術そのものの具体的な機構や性能改善の提案ではない。",
+      "first_checked_at": "2026-12-01T03:45:20+00:00",
+      "last_checked_at": "2026-12-01T03:45:20+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Self-Defining Systems"
+    },
+    "SemanticScholar:2ca293a3fbb8a09efa3597aa68b828bd6fc66741": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:2ca293a3fbb8a09efa3597aa68b828bd6fc66741",
+      "identity_tokens": [
+        "SemanticScholar:2ca293a3fbb8a09efa3597aa68b828bd6fc66741"
+      ],
+      "reason": "テンソルプログラムを準同型暗号プログラムへ自動ベクトル化するコンパイラRotomで、セキュア推論プロトコルを含むワークロードで従来比最大80倍を示すが、対象はHEテンソル計算一般であり、LLM推論への適用や推論システムとしての評価は限定的である。",
+      "first_checked_at": "2026-12-01T03:45:20+00:00",
+      "last_checked_at": "2026-12-01T03:45:20+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Bridging Usability and Performance: A Tensor Compiler for Autovectorizing Homomorphic Encryption"
+    },
+    "SemanticScholar:347ba031577708b910916dd4da01e6a1d5767702": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:347ba031577708b910916dd4da01e6a1d5767702",
+      "identity_tokens": [
+        "SemanticScholar:347ba031577708b910916dd4da01e6a1d5767702"
+      ],
+      "reason": "16ビット未満の固定小数点でtanh・sigmoid・GELU・softmax用exp等の活性化関数を高精度に実装するFPGA/ASIC向けハードウェア生成器であり、推論カーネルの部品にはなるが、LLM推論システムへの適用や推論全体の評価は示されていない。",
+      "first_checked_at": "2026-12-01T03:45:20+00:00",
+      "last_checked_at": "2026-12-01T03:45:20+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Activations in Low Precision with High Accuracy"
+    },
+    "DOI:10.1145/3767295.3803622": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3767295.3803622",
+      "identity_tokens": [
+        "DOI:10.1145/3767295.3803622"
+      ],
+      "reason": "『AIMS: Cost-Efficient LLM-Based Agent Deployment in Hybrid Cloud-Edge Environments』は推論システムに関する論文とみられるが、OpenAlexでhybrid OA表示だがPDF URLの提示がなくACMランディングページのみで本文に到達できず、arXiv版も存在しないため公開本文を取得できなかった（closed相当）。機構や評価を一次資料で裏付けられないため Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-12-01T03:45:20+00:00",
+      "last_checked_at": "2026-12-01T03:45:20+00:00",
+      "linked_from": [
+        "worker-worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "AIMS: Cost-Efficient LLM-Based Agent Deployment in Hybrid Cloud-Edge Environments"
+    },
+    "DOI:10.1145/3805622.3810733": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3805622.3810733",
+      "identity_tokens": [
+        "DOI:10.1145/3805622.3810733"
+      ],
+      "reason": "『SHARP: Semantic Head-Aware Representation Pruning for Efficient MLLMs』は推論システムに関する論文とみられるが、OpenAlexでhybrid OA表示だがPDF URLの提示がなくACMランディングページのみで本文に到達できず、arXiv版も存在しないため公開本文を取得できなかった（closed相当）。機構や評価を一次資料で裏付けられないため Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-12-01T03:45:20+00:00",
+      "last_checked_at": "2026-12-01T03:45:20+00:00",
+      "linked_from": [
+        "worker-worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SHARP: Semantic Head-Aware Representation Pruning for Efficient MLLMs"
+    },
+    "DOI:10.1109/wcnc61545.2025.10978306": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/wcnc61545.2025.10978306",
+      "identity_tokens": [
+        "DOI:10.1109/wcnc61545.2025.10978306"
+      ],
+      "reason": "『Active Prompt Caching in Edge Networks for Generative AI and LLMs: An RL-Based Approach』は推論システムに関する論文とみられるが、OpenAlexでclosed accessと確認され、公開PDF・著者版のいずれも見つからず本文を取得できなかった（OAなし）。機構や評価を一次資料で裏付けられないため Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-12-01T03:45:20+00:00",
+      "last_checked_at": "2026-12-01T03:45:20+00:00",
+      "linked_from": [
+        "worker-worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Active Prompt Caching in Edge Networks for Generative AI and LLMs: An RL-Based Approach"
+    },
+    "DOI:10.1145/3746262.3761975": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3746262.3761975",
+      "identity_tokens": [
+        "DOI:10.1145/3746262.3761975"
+      ],
+      "reason": "『Efficient and Accurate Post-Training Sparsification of Large Language Models with Proximal Operators』は推論システムに関する論文とみられるが、OpenAlexでgold OA表示だがPDF URLの提示がなくACMランディングページのみで本文に到達できず、公開本文を取得できなかった。機構や評価を一次資料で裏付けられないため Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-12-01T03:45:20+00:00",
+      "last_checked_at": "2026-12-01T03:45:20+00:00",
+      "linked_from": [
+        "worker-worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Efficient and Accurate Post-Training Sparsification of Large Language Models with Proximal Operators"
+    },
+    "DOI:10.1109/iacis65746.2025.11211334": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iacis65746.2025.11211334",
+      "identity_tokens": [
+        "DOI:10.1109/iacis65746.2025.11211334"
+      ],
+      "reason": "『Using Deep Learning Methods to Achieve Efficient Deployment and Resource Scheduling Optimization of Deepseek Large Models in Linux Systems』は推論システムに関する論文とみられるが、OpenAlexでclosed accessと確認され、公開本文を取得できなかった（OAなし）。機構や評価を一次資料で裏付けられないため Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-12-01T03:45:20+00:00",
+      "last_checked_at": "2026-12-01T03:45:20+00:00",
+      "linked_from": [
+        "worker-worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Using Deep Learning Methods to Achieve Efficient Deployment and Resource Scheduling Optimization of Deepseek Large Models in Linux Systems"
+    },
+    "SemanticScholar:1ab5b79f167e0b3e98255d048a88446179a98c6e": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:1ab5b79f167e0b3e98255d048a88446179a98c6e",
+      "identity_tokens": [
+        "SemanticScholar:1ab5b79f167e0b3e98255d048a88446179a98c6e"
+      ],
+      "reason": "『A new paging problem for Mixture-of-Experts LLMs - extended version』は推論システムに関する論文とみられるが、Semantic Scholar APIが429を返したため規則どおりS2経路を打ち切り、arXivタイトル検索でも対応する版が見つからず公開本文を取得できなかった。機構や評価を一次資料で裏付けられないため Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-12-01T03:45:20+00:00",
+      "last_checked_at": "2026-12-01T03:45:20+00:00",
+      "linked_from": [
+        "worker-worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A new paging problem for Mixture-of-Experts LLMs - extended version"
+    },
+    "DOI:10.1145/3770743.3803906": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3770743.3803906",
+      "identity_tokens": [
+        "DOI:10.1145/3770743.3803906"
+      ],
+      "reason": "『ExQuant: Global Expert Ranking-Guided Mixed-Precision Quantization for Efficient MoE Inference』は推論システムに関する論文とみられるが、OpenAlexにACM PDF URLの提示はあったが取得試行で接続が切断され本文を取得できず、代替の公開経路もなかった。機構や評価を一次資料で裏付けられないため Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-12-01T03:45:20+00:00",
+      "last_checked_at": "2026-12-01T03:45:20+00:00",
+      "linked_from": [
+        "worker-worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ExQuant: Global Expert Ranking-Guided Mixed-Precision Quantization for Efficient MoE Inference"
+    },
+    "DOI:10.1109/pimrc62392.2025.11274878": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/pimrc62392.2025.11274878",
+      "identity_tokens": [
+        "DOI:10.1109/pimrc62392.2025.11274878"
+      ],
+      "reason": "『Think Fast, Infer Smart: A Hybrid Distributed LLMs Inference at the Wireless Edge』は推論システムに関する論文とみられるが、OpenAlexでclosed accessと確認され、公開本文を取得できなかった（OAなし）。機構や評価を一次資料で裏付けられないため Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-12-01T03:45:20+00:00",
+      "last_checked_at": "2026-12-01T03:45:20+00:00",
+      "linked_from": [
+        "worker-worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Think Fast, Infer Smart: A Hybrid Distributed LLMs Inference at the Wireless Edge"
+    },
+    "SemanticScholar:4468e5d3429b4d5537c78994b0c7bfcab67741dd": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:4468e5d3429b4d5537c78994b0c7bfcab67741dd",
+      "identity_tokens": [
+        "SemanticScholar:4468e5d3429b4d5537c78994b0c7bfcab67741dd"
+      ],
+      "reason": "『DeepSeek-V3.2-Exp: Boosting Long-Context Efficiency with DeepSeek Sparse Attention』は推論システムに関する論文とみられるが、Semantic Scholar APIが429を返したため規則どおりS2経路を打ち切り、arXivの厳密タイトル検索でも一致する版が見つからず公開本文を取得できなかった。機構や評価を一次資料で裏付けられないため Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-12-01T03:45:20+00:00",
+      "last_checked_at": "2026-12-01T03:45:20+00:00",
+      "linked_from": [
+        "worker-worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "DeepSeek-V3.2-Exp: Boosting Long-Context Efficiency with DeepSeek Sparse Attention"
+    },
+    "DOI:10.1145/3795866.3844480": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3795866.3844480",
+      "identity_tokens": [
+        "DOI:10.1145/3795866.3844480"
+      ],
+      "reason": "『NPUGen: NPU as KV Generator for Stable Long-Context Mobile LLM Inference』は推論システムに関する論文とみられるが、OpenAlexでhybrid OA表示だがPDF URLの提示がなくACMランディングページのみで本文に到達できず、公開本文を取得できなかった。機構や評価を一次資料で裏付けられないため Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-12-01T03:45:20+00:00",
+      "last_checked_at": "2026-12-01T03:45:20+00:00",
+      "linked_from": [
+        "worker-worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "NPUGen: NPU as KV Generator for Stable Long-Context Mobile LLM Inference"
+    },
+    "DOI:10.1145/3770743.3803914": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3770743.3803914",
+      "identity_tokens": [
+        "DOI:10.1145/3770743.3803914"
+      ],
+      "reason": "『FreeBit: Unleashing the Performance Potential of Low-Bit LLMs through PIM』は推論システムに関する論文とみられるが、OpenAlexでhybrid OA表示だがPDF URLの提示がなくACMランディングページのみで本文に到達できず、公開本文を取得できなかった。機構や評価を一次資料で裏付けられないため Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-12-01T03:45:20+00:00",
+      "last_checked_at": "2026-12-01T03:45:20+00:00",
+      "linked_from": [
+        "worker-worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "FreeBit: Unleashing the Performance Potential of Low-Bit LLMs through PIM"
+    },
+    "DOI:10.1109/dac63849.2025.11133063": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/dac63849.2025.11133063",
+      "identity_tokens": [
+        "DOI:10.1109/dac63849.2025.11133063"
+      ],
+      "reason": "『Libra: A Hybrid-Sparse Attention Accelerator Featuring Multi-Level Workload Balance』は推論システムに関する論文とみられるが、OpenAlexでclosed accessと確認され、公開本文を取得できなかった（OAなし）。機構や評価を一次資料で裏付けられないため Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-12-01T03:45:20+00:00",
+      "last_checked_at": "2026-12-01T03:45:20+00:00",
+      "linked_from": [
+        "worker-worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Libra: A Hybrid-Sparse Attention Accelerator Featuring Multi-Level Workload Balance"
+    },
+    "SemanticScholar:2e55d85c9c61ddce584cebd2f98fcc53ecf8d113": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:2e55d85c9c61ddce584cebd2f98fcc53ecf8d113",
+      "identity_tokens": [
+        "SemanticScholar:2e55d85c9c61ddce584cebd2f98fcc53ecf8d113"
+      ],
+      "reason": "『Token-PD: Portfolio-Optimal KV-Cache Eviction for Multi-Tenant LLM Inference』は推論システムに関する論文とみられるが、Semantic Scholar APIが429を返したため規則どおりS2経路を打ち切り、arXiv版も存在せず公開本文を取得できなかった。機構や評価を一次資料で裏付けられないため Research の根拠が得られない境界として記録する。",
+      "first_checked_at": "2026-12-01T03:45:20+00:00",
+      "last_checked_at": "2026-12-01T03:45:20+00:00",
+      "linked_from": [
+        "worker-worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Token-PD: Portfolio-Optimal KV-Cache Eviction for Multi-Tenant LLM Inference"
+    },
+    "DOI:10.1145/3689031.3717481": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3689031.3717481",
+      "identity_tokens": [
+        "DOI:10.1145/3689031.3717481"
+      ],
+      "reason": "『SpInfer: Leveraging Low-Level Sparsity for Efficient Large Language Model Inference on GPUs』はEuroSys 2025 Best Paperで推論システムへの直接貢献が題目上も明確だが、Semantic Scholar上でHYBRID OA（CC BY-NC）表示のある公開本文はACM DL側が403で到達できず、arXiv版・著者リポジトリ版も見つからなかったため、機構や評価を一次資料で裏付けられず境界として記録する。",
+      "first_checked_at": "2026-12-01T03:45:20+00:00",
+      "last_checked_at": "2026-12-01T03:45:20+00:00",
+      "linked_from": [
+        "venue_direct_eurosys2025"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SpInfer: Leveraging Low-Level Sparsity for Efficient Large Language Model Inference on GPUs"
+    },
+    "arXiv:2510.19873": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.19873",
+      "identity_tokens": [
+        "arXiv:2510.19873"
+      ],
+      "reason": "対象はCUDAカーネル最適化の専門知識を小規模言語モデルへ移す推論グラフ型RAG（ReGraphT）であり、高速化されるのは生成されたCUDAコードで、LLM推論システム自体の機構やサービングへの適用は示されていないため。",
+      "first_checked_at": "2026-12-01T03:45:21+00:00",
+      "last_checked_at": "2026-12-01T03:45:21+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "From Large to Small: Transferring CUDA Optimization Expertise via Reasoning Graph"
+    },
+    "arXiv:2604.23277": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.23277",
+      "identity_tokens": [
+        "arXiv:2604.23277"
+      ],
+      "reason": "ハイブリッドグラフ事前分布で文を選ぶ学習不要の文脈圧縮は長文脈処理の費用低減を動機とするが、評価は文書QA等の精度中心で、推論スループットやレイテンシなど推論システムとしての効果測定がないため。",
+      "first_checked_at": "2026-12-01T03:45:21+00:00",
+      "last_checked_at": "2026-12-01T03:45:21+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "From Similarity to Structure: Training-free LLM Context Compression with Hybrid Graph Priors"
+    },
+    "arXiv:2505.11966": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.11966",
+      "identity_tokens": [
+        "arXiv:2505.11966"
+      ],
+      "reason": "生成検証器FlexiVeの検証予算配分とSolve-Detect-Verifyは推論時スケーリングの効率も扱うが、主目的は数学推論の精度向上であり、推論システムのスループットや資源効率の改善が中心ではないため。",
+      "first_checked_at": "2026-12-01T03:45:21+00:00",
+      "last_checked_at": "2026-12-01T03:45:21+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Solve-Detect-Verify: Inference-Time Scaling with Flexible Generative Verifier"
+    },
+    "arXiv:2503.13288": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.13288",
+      "identity_tokens": [
+        "arXiv:2503.13288"
+      ],
+      "reason": "φ-Decodingは先読みサンプリングと幅・深さ方向の枝刈りで推論時探索の効率も狙うが、主たる貢献は推論ステップ選択による推論精度の向上であり、デコード機構の高速化そのものではないため。",
+      "first_checked_at": "2026-12-01T03:45:21+00:00",
+      "last_checked_at": "2026-12-01T03:45:21+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ϕ-Decoding: Adaptive Foresight Sampling for Balanced Inference-Time Exploration and Exploitation"
+    },
+    "arXiv:2605.02427": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.02427",
+      "identity_tokens": [
+        "arXiv:2605.02427"
+      ],
+      "reason": "APPSはパワーサンプリングを粒子近似するデコード手法で精度と実行時間のトレードオフ改善をうたうが、狙いは学習なし推論で正解モードを見つける推論能力の向上が主で、サービング効率への寄与は副次的であるため。",
+      "first_checked_at": "2026-12-01T03:45:21+00:00",
+      "last_checked_at": "2026-12-01T03:45:21+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "The Model Knows, the Decoder Finds: Future Value Guided Particle Power Sampling"
+    },
+    "arXiv:2606.06906": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.06906",
+      "identity_tokens": [
+        "arXiv:2606.06906"
+      ],
+      "reason": "EASE-TTTは証拠チャンクを注意監督信号に変えるテスト時学習で長文脈QAの精度を上げる手法であり、推論時に追加の適応計算を要するうえ推論効率化ではなくQA性能が目的であるため。",
+      "first_checked_at": "2026-12-01T03:45:21+00:00",
+      "last_checked_at": "2026-12-01T03:45:21+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "EASE-TTT: Evidence-Aligned Selective Test-Time Training for Long-Context Question Answering"
+    },
+    "arXiv:2205.02340": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2205.02340",
+      "identity_tokens": [
+        "arXiv:2205.02340"
+      ],
+      "reason": "全文を読解した結果、本論文は語彙削減を伴う知識蒸留によるロシア語エンコーダ型言語モデルの学習時圧縮手法（圧縮17〜49倍、Russian SuperGLUE・SberQuAD等で評価）であり、モデル圧縮として推論効率に隣接するものの、LLM推論システム（サービング、デコード、KVキャッシュ、スケジューリング等）を対象としていないため Research 化しない境界として記録する。",
+      "first_checked_at": "2026-12-01T03:45:21+00:00",
+      "last_checked_at": "2026-12-01T03:45:21+00:00",
+      "linked_from": [
+        "worker-worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Knowledge Distillation of Russian Language Models with Reduction of Vocabulary"
+    },
+    "arXiv:2505.07787": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.07787",
+      "identity_tokens": [
+        "arXiv:2505.07787"
+      ],
+      "reason": "推論中に複数の推論経路が中間要約をルーティング経由で共有しPrefix Dominance Trapからの自己修正を促すLeaPは推論時機構ではあるが、目的は効率化ではなく推論精度の回復であり計算削減の貢献は示されていないため。",
+      "first_checked_at": "2026-12-01T03:45:22+00:00",
+      "last_checked_at": "2026-12-01T03:45:22+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Learning from Peers in Reasoning Models"
+    },
+    "arXiv:2605.06219": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.06219",
+      "identity_tokens": [
+        "arXiv:2605.06219"
+      ],
+      "reason": "複数推論トレースの集約をIsing型エネルギー最小化として定式化するJoint Consistencyは投票等の既存集約を包含するが、主眼はLLM-as-a-judgeによる回答品質の向上であり、近似で大規模化は図るものの推論コスト削減自体は主題ではないため。",
+      "first_checked_at": "2026-12-01T03:45:22+00:00",
+      "last_checked_at": "2026-12-01T03:45:22+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Joint Consistency: A Unified Test-Time Aggregation Framework via Energy Minimization"
+    },
+    "SemanticScholar:fdac495ffaa131f02bd88fd43e557adcacd53bb3": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:fdac495ffaa131f02bd88fd43e557adcacd53bb3",
+      "identity_tokens": [
+        "SemanticScholar:fdac495ffaa131f02bd88fd43e557adcacd53bb3"
+      ],
+      "reason": "過去クエリへの中間応答をthought memoryとして整理・検索し文脈長制約を超える外部知識でLLM生成を条件付けるThought-Retrieverは推論時の検索機構だが、主眼は検索精度と自己進化であり推論効率の改善は副次的に留まるため。",
+      "first_checked_at": "2026-12-01T03:45:22+00:00",
+      "last_checked_at": "2026-12-01T03:45:22+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "T HOUGHT -R ETRIEVER : D ON ’ T J UST R ETRIEVE R AW D ATA , R ETRIEVE T HOUGHTS"
+    },
+    "SemanticScholar:37e2caf82ec25f45425eca2019d9d4b2b64b93f0": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:37e2caf82ec25f45425eca2019d9d4b2b64b93f0",
+      "identity_tokens": [
+        "SemanticScholar:37e2caf82ec25f45425eca2019d9d4b2b64b93f0"
+      ],
+      "reason": "BERTSumの自己注意パターンを人間が発見して注意ヘッドへ注入し注意行列を疎化する手法は抽出要約での精度と解釈可能性が主眼であり、より小さいモデルへの適用もあるがLLM推論システム一般への効率貢献は限定的なため。",
+      "first_checked_at": "2026-12-01T03:45:22+00:00",
+      "last_checked_at": "2026-12-01T03:45:22+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Human Interpretation and Exploitation of Self-attention Patterns in Transformers: A Case Study in Extractive Summarization"
     }
   }
 }

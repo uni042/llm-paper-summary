@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-687fc32cf8e160d7-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:a05a614dc4c39a15f708149aa653fa1b696e928d",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:a05a614dc4c39a15f708149aa653fa1b696e928d",
+    "identity_tokens": [
+      "SemanticScholar:a05a614dc4c39a15f708149aa653fa1b696e928d"
+    ],
+    "reason": "BERTの文脈化埋め込み空間が分布意味論として一貫しているかを分析し、文中の位置が意味と無関係に埋め込みへ痕跡を残すことを示した表現分析の論文であり、能力・表現の評価のみで推論システムへの技術的貢献はない。",
+    "first_checked_at": "2026-12-01T03:45:20+00:00",
+    "last_checked_at": "2026-12-01T03:45:20+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "What do you mean, BERT?"
+  },
+  "processed_at": "2026-12-01T03:45:20+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-687fc32cf8e1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

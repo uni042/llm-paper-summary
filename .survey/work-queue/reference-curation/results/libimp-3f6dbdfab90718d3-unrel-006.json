@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3f6dbdfab90718d3-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:7039f7f662a55b49288a7db11e07a9cf4e465a8b",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:7039f7f662a55b49288a7db11e07a9cf4e465a8b",
+    "identity_tokens": [
+      "SemanticScholar:7039f7f662a55b49288a7db11e07a9cf4e465a8b"
+    ],
+    "reason": "事前学習モデルの並列学習を対象に、モデルデータをチャンク単位でCPU-GPU異種メモリへ動的配置するPatrickStarであり、目的は学習時のハードウェア要件低減で推論サービングの高速化ではないため。",
+    "first_checked_at": "2026-12-01T03:45:19+00:00",
+    "last_checked_at": "2026-12-01T03:45:19+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "PatrickStar: Parallel Training of Pre-trained Models via Chunk-based Memory Management"
+  },
+  "processed_at": "2026-12-01T03:45:19+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3f6dbdfab907",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

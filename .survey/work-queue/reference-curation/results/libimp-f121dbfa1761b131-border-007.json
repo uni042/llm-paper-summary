@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f121dbfa1761b131-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:fdac495ffaa131f02bd88fd43e557adcacd53bb3",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:fdac495ffaa131f02bd88fd43e557adcacd53bb3",
+    "identity_tokens": [
+      "SemanticScholar:fdac495ffaa131f02bd88fd43e557adcacd53bb3"
+    ],
+    "reason": "過去クエリへの中間応答をthought memoryとして整理・検索し文脈長制約を超える外部知識でLLM生成を条件付けるThought-Retrieverは推論時の検索機構だが、主眼は検索精度と自己進化であり推論効率の改善は副次的に留まるため。",
+    "first_checked_at": "2026-12-01T03:45:22+00:00",
+    "last_checked_at": "2026-12-01T03:45:22+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "T HOUGHT -R ETRIEVER : D ON ’ T J UST R ETRIEVE R AW D ATA , R ETRIEVE T HOUGHTS"
+  },
+  "processed_at": "2026-12-01T03:45:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f121dbfa1761",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

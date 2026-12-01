@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3f6dbdfab90718d3-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:64b362b6b5da62dfffec300dd7dc99055891f6ea",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:64b362b6b5da62dfffec300dd7dc99055891f6ea",
+    "identity_tokens": [
+      "SemanticScholar:64b362b6b5da62dfffec300dd7dc99055891f6ea"
+    ],
+    "reason": "ReLU変調で構造化スパース性を学習しMoE化するReMはBERT-baseで推論FLOPsを最大93%削減するが、対象はBERT規模のモデルでLLMサービングやKVキャッシュ等の推論システム機構への適用は示されておらず、圧縮手法としての関連に留まるため。",
+    "first_checked_at": "2026-12-01T03:45:19+00:00",
+    "last_checked_at": "2026-12-01T03:45:19+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "R E M OD : L EARNING S TRUCTURED S PARSITY WITH R E LU M ODULATION"
+  },
+  "processed_at": "2026-12-01T03:45:19+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3f6dbdfab907",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

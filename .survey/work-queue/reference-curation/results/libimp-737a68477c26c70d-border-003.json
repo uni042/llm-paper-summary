@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-737a68477c26c70d-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:347ba031577708b910916dd4da01e6a1d5767702",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:347ba031577708b910916dd4da01e6a1d5767702",
+    "identity_tokens": [
+      "SemanticScholar:347ba031577708b910916dd4da01e6a1d5767702"
+    ],
+    "reason": "16ビット未満の固定小数点でtanh・sigmoid・GELU・softmax用exp等の活性化関数を高精度に実装するFPGA/ASIC向けハードウェア生成器であり、推論カーネルの部品にはなるが、LLM推論システムへの適用や推論全体の評価は示されていない。",
+    "first_checked_at": "2026-12-01T03:45:20+00:00",
+    "last_checked_at": "2026-12-01T03:45:20+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Activations in Low Precision with High Accuracy"
+  },
+  "processed_at": "2026-12-01T03:45:20+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-737a68477c26",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

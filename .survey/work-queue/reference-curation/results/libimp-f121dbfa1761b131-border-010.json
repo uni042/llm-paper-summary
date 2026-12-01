@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f121dbfa1761b131-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:37e2caf82ec25f45425eca2019d9d4b2b64b93f0",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:37e2caf82ec25f45425eca2019d9d4b2b64b93f0",
+    "identity_tokens": [
+      "SemanticScholar:37e2caf82ec25f45425eca2019d9d4b2b64b93f0"
+    ],
+    "reason": "BERTSumの自己注意パターンを人間が発見して注意ヘッドへ注入し注意行列を疎化する手法は抽出要約での精度と解釈可能性が主眼であり、より小さいモデルへの適用もあるがLLM推論システム一般への効率貢献は限定的なため。",
+    "first_checked_at": "2026-12-01T03:45:22+00:00",
+    "last_checked_at": "2026-12-01T03:45:22+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Human Interpretation and Exploitation of Self-attention Patterns in Transformers: A Case Study in Extractive Summarization"
+  },
+  "processed_at": "2026-12-01T03:45:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f121dbfa1761",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
