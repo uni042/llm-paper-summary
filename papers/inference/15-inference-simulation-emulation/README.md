@@ -23,7 +23,7 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - [09-kernel-runtime-compilation](../09-kernel-runtime-compilation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（157本）
+## 自動生成の論文一覧（158本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/15-inference-simulation-emulation/)
 
@@ -189,6 +189,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2026-11 · [HBFresh: Selective Refresh Management for LLM Inference on High-Bandwidth Flash](2026-2611.36929-hbfresh-selective-refresh-management-for-llm-inference-on-high-bandwidth.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   健全なページを遅らせる選択的リフレッシュのGCタイミングを、配置と読み出し妨害履歴のマルコフモデルでリスク上限付きに決めることで、ページ書き込みを最良の静的方針より18.75〜60.6%減らし最悪遅延を73ミリ秒から17ミリ秒へ下げたHBF管理の研究。
+
+- **2026-11 · [GPUFREELINSCALELLM: Architecting Memory Hierarchy for Scalable LLM Inference on SIMD Multicores](2026-2611.37426-gpufreelinscalellm-architecting-memory-hierarchy-for-scalable-llm-infere.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  SIMD化したデコードの行列ベクトル積で律速になる私設L2のプリフェッチ適時性を、先読み距離と発行数を分離したD12/K1で改善し、DRAMコントローラをコア数とともに増やす階層構成により、64コアで最大127.55倍、完全なデコードステップで114.0倍の高速化をシミュレーションで示した研究。
 
 - **2026-11 · [A Differential Computing Accelerator for LLM Inference Leveraging Bit-Slice Transition Sparsity](2026-2611.34630-a-differential-computing-accelerator-for-llm-inference-leveraging-bit-sl.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -579,11 +583,11 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   Vidurは、大規模言語モデル（LLM）をどのGPUに何台配置し、どの並列化方式・バッチ化方式で処理するかを、候補ごとに実機で運転せず比較するためのシミュレータである。LLaMA2-7B/70B、InternLM-20B、Qwen-72Bを使った実機比較では、オンライン負荷での正規化要求遅延の誤差は最大でも9%未満と報告される。
 
 - **2024-08 · [LLMServingSim: A HW/SW Co-Simulation Infrastructure for LLM Inference Serving at Scale](2024-2408.05499-llmservingsim-a-hw-sw-co-simulation-infrastructure-for-llm-inference-ser.md)**  
-  実装：[✓](https://github.com/casys-kaist/llmservingsim) ・ リポジトリ内被引用：23  
+  実装：[✓](https://github.com/casys-kaist/llmservingsim) ・ リポジトリ内被引用：24  
   大規模言語モデルの推論基盤では、GPUや専用演算器の設計だけでなく、到着する要求の分布、バッチ化、KVキャッシュ管理、複数装置へのモデル分割が性能を左右する。論文は実GPU上の推論基盤に対する性能傾向の誤差を平均14.7%程度に抑え、既存の演算器シミュレータに対して34.7〜491倍の高速化を報告する。
 
 - **2024-11 · [APEX: An Extensible and Dynamism-Aware Simulator for Automated Parallel Execution in LLM Serving](2024-2411.17651-apex-an-extensible-and-dynamism-aware-simulator-for-automated-parallel-e.md)**  
-  実装：[✓](https://github.com/microsoft/apex_plus) ・ リポジトリ内被引用：16  
+  実装：[✓](https://github.com/microsoft/apex_plus) ・ リポジトリ内被引用：17  
   APEXは、大規模言語モデル（LLM）を複数GPUで提供する際に、どの並列化方式を組み合わせるべきかを実機へ総当たりで配備せず、CPU上のシミュレーションで比較するシステムである。
 
 - **2024-06 · [Demystifying AI Platform Design for Distributed Inference of Next-Generation LLM models](2024-2406.01698-demystifying-ai-platform-design-for-distributed-inference-of-next-generation-llm-models.md)**  

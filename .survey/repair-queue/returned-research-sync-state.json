@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "d41d5e6757cb2f3d4066673b024fc92f930805a5",
+  "base_commit": "0da5280215884da37fab2adb74658981048190c8",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -2203,6 +2203,11 @@
     "2026-2611.36722-mind-the-gap-minimizing-bubbles-in-pipeline-parallel-llm-serving.json",
     "2026-2611.36893-weave-compressing-state-changes-along-native-evolution-in-linear-attention-llms.json",
     "2026-2611.36929-hbfresh-selective-refresh-management-for-llm-inference-on-high-bandwidth-flash.json",
+    "2026-2611.37426-gpufreelinscalellm-architecting-memory-hierarchy-for-scalable-llm-inference-on-simd-multicores.json",
+    "2026-2611.37439-parallel-parallel-speculative-decoding.json",
+    "2026-2611.37527-snowballcost-a-systematic-measurement-of-the-impact-of-ultra-long-responses-on-llm-inference-services.json",
+    "2026-2611.37561-dmtp-a-better-first-token-for-block-drafting-via-mtp.json",
+    "2026-2611.37708-servecast-predicting-llm-serving-throughput-and-latency-across-models-from-microbenchmarks.json",
     "2026-2b611e85a822-layer-wise-heterogeneity-guided-heterogeneous-pruning-an-llm-compression-method.json",
     "2026-2bee00e318cb-lodar-layered-optimization-for-distributed-adaptive-llm-routing.json",
     "2026-2f321a2441b0-streamlining-long-chain-reasoning-via-differentiable-hierarchical-fusion.json",
@@ -60078,6 +60083,51 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2611.37426": {
+      "order": [
+        "2026-12-01T04:23:32+00:00",
+        "2026-2611.37426-gpufreelinscalellm-architecting-memory-hierarchy-for-scalable-llm-inference-on-simd-multicores.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.37439": {
+      "order": [
+        "2026-12-01T04:24:30+00:00",
+        "2026-2611.37439-parallel-parallel-speculative-decoding.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.37527": {
+      "order": [
+        "2026-12-01T04:25:28+00:00",
+        "2026-2611.37527-snowballcost-a-systematic-measurement-of-the-impact-of-ultra-long-responses-on-llm-inference-services.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.37561": {
+      "order": [
+        "2026-12-01T04:26:26+00:00",
+        "2026-2611.37561-dmtp-a-better-first-token-for-block-drafting-via-mtp.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.37708": {
+      "order": [
+        "2026-12-01T04:27:24+00:00",
+        "2026-2611.37708-servecast-predicting-llm-serving-throughput-and-latency-across-models-from-microbenchmarks.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -75592,6 +75642,21 @@
     "arxiv:2611.36929": [
       "papers/inference/15-inference-simulation-emulation/2026-2611.36929-hbfresh-selective-refresh-management-for-llm-inference-on-high-bandwidth.md",
       "papers/inference/15-inference-simulation-emulation/2026-2611.36929-hbfresh-selective-refresh-management-for-llm-inference-on-high-bandwidth.md"
+    ],
+    "arxiv:2611.37426": [
+      "papers/inference/15-inference-simulation-emulation/2026-2611.37426-gpufreelinscalellm-architecting-memory-hierarchy-for-scalable-llm-infere.md"
+    ],
+    "arxiv:2611.37439": [
+      "papers/inference/05-speculative-decoding-moe/2026-2611.37439-parallel-parallel-speculative-decoding.md"
+    ],
+    "arxiv:2611.37527": [
+      "papers/inference/99-other-inference-systems/2026-2611.37527-snowballcost-a-systematic-measurement-of-the-impact-of-ultra-long-respon.md"
+    ],
+    "arxiv:2611.37561": [
+      "papers/inference/05-speculative-decoding-moe/2026-2611.37561-dmtp-a-better-first-token-for-block-drafting-via-mtp.md"
+    ],
+    "arxiv:2611.37708": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2611.37708-servecast-predicting-llm-serving-throughput-and-latency-across-models-fr.md"
     ]
   }
 }

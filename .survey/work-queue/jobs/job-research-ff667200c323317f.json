@@ -35,10 +35,15 @@
   "selection_reason": "要旨を確認した結果、本論文はGPUを持たないSIMDマルチコア上でのLLM推論を対象に、私有L1/L2と共有L3からなるメモリ階層LinScaleLLMとL2プリフェッチ戦略を提案し、llama.cppのデコードステップ全体でシミュレーション評価してスケーラビリティを示しており、推論向けメモリ階層・カーネル実行へ直接貢献するためacceptとした。",
   "semantic_scholar_id": "46340e731df751eaf38906585b387c7e6e2d4e77",
   "source_url": "https://arxiv.org/abs/2611.37426",
-  "status": "ready",
+  "status": "superseded",
   "title": "GPUFREELINSCALELLM: Architecting Memory Hierarchy for Scalable LLM Inference on SIMD Multicores",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-01T04:29:02+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/15-inference-simulation-emulation/2026-2611.37426-gpufreelinscalellm-architecting-memory-hierarchy-for-scalable-llm-infere.md",
+  "represented_canonical_id": "arXiv:2611.37426",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

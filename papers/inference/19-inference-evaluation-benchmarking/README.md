@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（339本）
+## 自動生成の論文一覧（340本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -221,6 +221,10 @@
 - **2026-11 · [SHADOWPREFILL: Keeping Your Next Model Warm for Per-Step Model Routing in Agentic LLM Serving](2026-2611.13176-shadowprefill-keeping-your-next-model-warm-for-per-step-model-routing-in.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   モデル切り替えで失われるプリフィックス再利用を、選ばれていないモデルの余裕容量で文脈を影プリフィルして先回りすることで回復する方式。切り替え遅延を最大21.4パーセント、トークン費用を最大46.1パーセント削減する。
+
+- **2026-11 · [ServeCast: Predicting LLM Serving Throughput and Latency Across Models from Microbenchmarks](2026-2611.37708-servecast-predicting-llm-serving-throughput-and-latency-across-models-fr.md)**  
+  実装：[✓](https://github.com/servecast/servecast) ・ リポジトリ内被引用：0  
+  リクエストの生涯を追う性能モデルと3つの時間係数の転用により、別モデルの再プロファイルなしでサービング性能を予測し、スループット誤差6.4%、TTFT誤差11.9%でVidurを上回った予測モデルの研究。
 
 - **2026-11 · [SafeStart: Mitigating the Overlooked Safety Cost of Active Expert Reduction in MoE LLM Serving](2026-2611.06147-safestart-mitigating-the-overlooked-safety-cost-of-active-expert-reducti.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
