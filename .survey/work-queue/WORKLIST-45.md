@@ -1,7 +1,7 @@
 # Scheduled worker :45 worklist
 
 Worker: `scheduled-chat-45`  
-Generated: `2026-12-01T04:19:12+00:00`
+Generated: `2026-12-01T04:39:57+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -13,24 +13,21 @@ Generated: `2026-12-01T04:19:12+00:00`
 
 ## 未処理 Research / Audit
 
-ready総数: **28** / 未claim総数: **28** / このworker向け: **9**
+ready総数: **18** / 未claim総数: **18** / このworker向け: **6**
 
 | # | score | 種別 | identity | title | source | 想定配置先 |
 |---:|---:|---|---|---|---|---|
-| 1 | 101 | research | DOI:10.1145/3774904.3792337 | Energy-Efficient and Dequantization-Free Quantization of LLMs: A Spiking Neural Network Approach to Salient Value Mitigation | [primary](https://doi.org/10.1145/3774904.3792337) | `papers/inference/99-other-inference-systems/2026-93feb35fa88e-energy-efficient-and-dequantization-free-quantization-of-llms-a-spiking-neural-network-approach-to-salient-value-mitigat.md` |
-| 2 | 28 | research | arXiv:2410.10456 | Ada-K Routing: Boosting the Efficiency of MoE-based LLMs | [primary](https://arxiv.org/abs/2410.10456) | `papers/inference/99-other-inference-systems/2024-2410.10456-ada-k-routing-boosting-the-efficiency-of-moe-based-llms.md` |
-| 3 | 20 | research | DOI:10.1109/MM.2026.3669502 | Architecting Long-Context Large Language Model Acceleration With Packing–Prefetch Scheduler and Ultralarge Capacity On-Chip Memories | [primary](https://doi.org/10.1109/MM.2026.3669502) | `papers/inference/99-other-inference-systems/2026-d0644b8fd8dd-architecting-long-context-large-language-model-acceleration-with-packingprefetch-scheduler-and-ultralarge-capacity-on-ch.md` |
-| 4 | 10 | research | arXiv:2611.36929 | HBFresh: Selective Refresh Management for LLM Inference on High-Bandwidth Flash | [primary](https://arxiv.org/abs/2611.36929) | `papers/inference/99-other-inference-systems/2026-2611.36929-hbfresh-selective-refresh-management-for-llm-inference-on-high-bandwidth-flash.md` |
-| 5 | 10 | research | arXiv:2611.37527 | SnowballCost: A Systematic Measurement of the Impact of Ultra-Long Responses on Large Language Model Inference Services | [primary](https://arxiv.org/abs/2611.37527) | `papers/inference/99-other-inference-systems/2026-2611.37527-snowballcost-a-systematic-measurement-of-the-impact-of-ultra-long-responses-on-large-language-model-inference-services.md` |
-| 6 | 10 | research | arXiv:2611.36480 | Ternix: Learning and Deploying Ternary Language Models with Shared Scaling | [primary](https://arxiv.org/abs/2611.36480) | `papers/inference/99-other-inference-systems/2026-2611.36480-ternix-learning-and-deploying-ternary-language-models-with-shared-scaling.md` |
-| 7 | 10 | research | DOI:10.37394/23205.2026.25.21 | Inference-Time Compute Allocation in LLMs: Dynamic Depth and Token Selection for Efficient Problem Solving | [primary](https://doi.org/10.37394/23205.2026.25.21) | `papers/inference/99-other-inference-systems/2026-4affd4cfa548-inference-time-compute-allocation-in-llms-dynamic-depth-and-token-selection-for-efficient-problem-solving.md` |
-| 8 | 4 | research | DOI:10.1109/TON.2025.3645806 | Optimizing Mixture-of-Experts Inference Time via Model Deployment and Communication Scheduling | [primary](https://doi.org/10.1109/TON.2025.3645806) | `papers/inference/99-other-inference-systems/0000-669983a19a92-optimizing-mixture-of-experts-inference-time-via-model-deployment-and-communication-scheduling.md` |
-| 9 | 0 | research | SemanticScholar:1c052dc64b887eb0bc785e5f6518239a0dac95cd | Verification: Exploiting Information Gain for Speculative Decoding | [primary](https://www.semanticscholar.org/paper/1c052dc64b887eb0bc785e5f6518239a0dac95cd) | `papers/inference/99-other-inference-systems/0000-f8c915c11b49-verification-exploiting-information-gain-for-speculative-decoding.md` |
+| 1 | 74 | audit | arXiv:2503.03777 | FlexInfer: Breaking Memory Constraint via Flexible and Efficient Offloading for On-Device LLM Inference | [primary](https://arxiv.org/abs/2503.03777) | `papers/inference/01-offload-hierarchical-memory/2025-2503.03777-flexinfer-flexible-efficient-on-device-offloading.md` |
+| 2 | 27 | research | arXiv:2505.11415 | MoE-CAP: Benchmarking Cost, Accuracy and Performance of Sparse Mixture-of-Experts Systems | [primary](https://arxiv.org/abs/2505.11415) | `papers/inference/99-other-inference-systems/2025-2505.11415-moe-cap-benchmarking-cost-accuracy-and-performance-of-sparse-mixture-of-experts-systems.md` |
+| 3 | 10 | research | DOI:10.1016/j.compeleceng.2026.111505 | Component-aware self-speculative decoding for hybrid language models: An architectural viability study | [primary](https://doi.org/10.1016/j.compeleceng.2026.111505) | `papers/inference/99-other-inference-systems/2026-component-aware-self-speculative-decoding-hybrid-language-models.md` |
+| 4 | 10 | research | arXiv:2604.12376 | Cooperative Memory Paging with Keyword Bookmarks for Long-Horizon LLM Conversations | [primary](https://arxiv.org/abs/2604.12376) | `papers/inference/99-other-inference-systems/2026-2604.12376-cooperative-memory-paging-with-keyword-bookmarks-for-long-horizon-llm-conversations.md` |
+| 5 | 0 | research | arXiv:2512.24713 | FPGA Co-Design for Efficient N:M Sparse and Quantized Model Inference | [primary](https://arxiv.org/abs/2512.24713) | `papers/inference/99-other-inference-systems/2025-2512.24713-fpga-co-design-for-efficient-n-m-sparse-and-quantized-model-inference.md` |
+| 6 | 0 | research | SemanticScholar:acaaa08dba4a23b0b68a2c455ded10f7146674b6 | UvA-DARE (Digital Academic Repository) Reward-Guided Speculative Decoding for Efficient LLM Reasoning | [primary](https://www.semanticscholar.org/paper/acaaa08dba4a23b0b68a2c455ded10f7146674b6) | `papers/inference/99-other-inference-systems/0000-a7044071c51b-uva-dare-digital-academic-repository-reward-guided-speculative-decoding-for-efficient-llm-reasoning.md` |
 
 ## リスト入り判定待ち Discovery候補
 
-未判定総数: **121093** / このworker向け: **500**
-事前選別: **quarantine** / 暫定隔離 **33017** / 監査再投入 **0** / 機械規則適用後 **117434** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
+未判定総数: **121100** / このworker向け: **500**
+事前選別: **quarantine** / 暫定隔離 **33019** / 監査再投入 **0** / 機械規則適用後 **117441** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
 
 | # | priority | 系統内引用最多 | 系統内引用合計 | identity | title | published | venue | 全被引用 | 参照関係 | 系統候補 | source |
 |---:|---:|---:|---:|---|---|---|---|---:|---:|---|---|

@@ -1,7 +1,7 @@
 # Scheduled worker :30 worklist
 
 Worker: `scheduled-chat-30`  
-Generated: `2026-12-01T04:19:12+00:00`
+Generated: `2026-12-01T04:39:57+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -13,24 +13,21 @@ Generated: `2026-12-01T04:19:12+00:00`
 
 ## 未処理 Research / Audit
 
-ready総数: **28** / 未claim総数: **28** / このworker向け: **9**
+ready総数: **18** / 未claim総数: **18** / このworker向け: **6**
 
 | # | score | 種別 | identity | title | source | 想定配置先 |
 |---:|---:|---|---|---|---|---|
-| 1 | 101 | research | arXiv:2611.37561 | DMTP: A Better First Token for Block Drafting via MTP | [primary](https://arxiv.org/abs/2611.37561) | `papers/inference/99-other-inference-systems/2026-2611.37561-dmtp-a-better-first-token-for-block-drafting-via-mtp.md` |
-| 2 | 72 | audit | arXiv:2504.03775 | FlowKV: A Disaggregated Inference Framework with Low-Latency KV Cache Transfer and Load-Aware Scheduling | [primary](https://arxiv.org/abs/2504.03775) | `papers/inference/11-llm-serving-scheduling-disaggregation/2025-2504.03775-flowkv-low-latency-transfer-load-aware.md` |
-| 3 | 20 | research | DOI:10.1109/TCAD.2024.3438995 | EASTER: Learning to Split Transformers at the Edge Robustly | [primary](https://doi.org/10.1109/TCAD.2024.3438995) | `papers/inference/99-other-inference-systems/2024-98ba30692c49-easter-learning-to-split-transformers-at-the-edge-robustly.md` |
-| 4 | 10 | research | arXiv:2611.36893 | WEAVE: Compressing State Changes Along Native Evolution in Linear Attention LLMs | [primary](https://arxiv.org/abs/2611.36893) | `papers/inference/99-other-inference-systems/2026-2611.36893-weave-compressing-state-changes-along-native-evolution-in-linear-attention-llms.md` |
-| 5 | 10 | research | arXiv:2611.37439 | Parallel-Parallel Speculative Decoding | [primary](https://arxiv.org/abs/2611.37439) | `papers/inference/99-other-inference-systems/2026-2611.37439-parallel-parallel-speculative-decoding.md` |
-| 6 | 10 | research | arXiv:2611.37738 | Scaling Engram Inference with Tiered CXL Memory and Cross-Block Execution | [primary](https://arxiv.org/abs/2611.37738) | `papers/inference/99-other-inference-systems/2026-2611.37738-scaling-engram-inference-with-tiered-cxl-memory-and-cross-block-execution.md` |
-| 7 | 10 | research | arXiv:2611.36722 | Mind the Gap: Minimizing Bubbles in Pipeline-Parallel LLM Serving | [primary](https://arxiv.org/abs/2611.36722) | `papers/inference/99-other-inference-systems/2026-2611.36722-mind-the-gap-minimizing-bubbles-in-pipeline-parallel-llm-serving.md` |
-| 8 | 10 | research | DOI:10.18653/2026.emnlp-main.2280 | HS-SFT: Hybrid Sparse Supervised Fine-tuning for Offline LLM KV Cache Eviction | [primary](https://doi.org/10.18653/2026.emnlp-main.2280) | `papers/inference/99-other-inference-systems/0000-837e6cdf2f89-hs-sft-hybrid-sparse-supervised-fine-tuning-for-offline-llm-kv-cache-eviction.md` |
-| 9 | 0 | research | SemanticScholar:0c3001da91dd77f7b906026bd6f5c4b44a1ec575 | Edinburgh Research Explorer Dynamic memory compression Retrofitting LLMs for accelerated inference | [primary](https://www.semanticscholar.org/paper/0c3001da91dd77f7b906026bd6f5c4b44a1ec575) | `papers/inference/99-other-inference-systems/0000-514f83264c8b-edinburgh-research-explorer-dynamic-memory-compression-retrofitting-llms-for-accelerated-inference.md` |
+| 1 | 101 | research | DOI:10.1145/3774904.3792337 | Energy-Efficient and Dequantization-Free Quantization of LLMs: A Spiking Neural Network Approach to Salient Value Mitigation | [primary](https://doi.org/10.1145/3774904.3792337) | `papers/inference/99-other-inference-systems/2026-93feb35fa88e-energy-efficient-and-dequantization-free-quantization-of-llms-a-spiking-neural-network-approach-to-salient-value-mitigat.md` |
+| 2 | 28 | research | arXiv:2410.10456 | Ada-K Routing: Boosting the Efficiency of MoE-based LLMs | [primary](https://arxiv.org/abs/2410.10456) | `papers/inference/99-other-inference-systems/2024-2410.10456-ada-k-routing-boosting-the-efficiency-of-moe-based-llms.md` |
+| 3 | 20 | research | DOI:10.1109/MM.2026.3669502 | Architecting Long-Context Large Language Model Acceleration With Packing–Prefetch Scheduler and Ultralarge Capacity On-Chip Memories | [primary](https://doi.org/10.1109/MM.2026.3669502) | `papers/inference/99-other-inference-systems/2026-d0644b8fd8dd-architecting-long-context-large-language-model-acceleration-with-packingprefetch-scheduler-and-ultralarge-capacity-on-ch.md` |
+| 4 | 10 | research | DOI:10.37394/23205.2026.25.21 | Inference-Time Compute Allocation in LLMs: Dynamic Depth and Token Selection for Efficient Problem Solving | [primary](https://doi.org/10.37394/23205.2026.25.21) | `papers/inference/99-other-inference-systems/2026-4affd4cfa548-inference-time-compute-allocation-in-llms-dynamic-depth-and-token-selection-for-efficient-problem-solving.md` |
+| 5 | 4 | research | DOI:10.1109/TON.2025.3645806 | Optimizing Mixture-of-Experts Inference Time via Model Deployment and Communication Scheduling | [primary](https://doi.org/10.1109/TON.2025.3645806) | `papers/inference/99-other-inference-systems/0000-669983a19a92-optimizing-mixture-of-experts-inference-time-via-model-deployment-and-communication-scheduling.md` |
+| 6 | 0 | research | SemanticScholar:1c052dc64b887eb0bc785e5f6518239a0dac95cd | Verification: Exploiting Information Gain for Speculative Decoding | [primary](https://www.semanticscholar.org/paper/1c052dc64b887eb0bc785e5f6518239a0dac95cd) | `papers/inference/99-other-inference-systems/0000-f8c915c11b49-verification-exploiting-information-gain-for-speculative-decoding.md` |
 
 ## リスト入り判定待ち Discovery候補
 
-未判定総数: **121093** / このworker向け: **500**
-事前選別: **quarantine** / 暫定隔離 **33017** / 監査再投入 **0** / 機械規則適用後 **117434** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
+未判定総数: **121100** / このworker向け: **500**
+事前選別: **quarantine** / 暫定隔離 **33019** / 監査再投入 **0** / 機械規則適用後 **117441** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
 
 | # | priority | 系統内引用最多 | 系統内引用合計 | identity | title | published | venue | 全被引用 | 参照関係 | 系統候補 | source |
 |---:|---:|---:|---:|---|---|---|---|---:|---:|---|---|

@@ -1,7 +1,7 @@
 # Scheduled worker :00 worklist
 
 Worker: `scheduled-chat-00`  
-Generated: `2026-12-01T04:19:12+00:00`
+Generated: `2026-12-01T04:39:57+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -13,25 +13,21 @@ Generated: `2026-12-01T04:19:12+00:00`
 
 ## 未処理 Research / Audit
 
-ready総数: **28** / 未claim総数: **28** / このworker向け: **10**
+ready総数: **18** / 未claim総数: **18** / このworker向け: **6**
 
 | # | score | 種別 | identity | title | source | 想定配置先 |
 |---:|---:|---|---|---|---|---|
 | 1 | 102 | research | arXiv:2604.06798 | MoBiE: Efficient Inference of Mixture of Binary Experts under Post-Training Quantization | [primary](https://arxiv.org/abs/2604.06798) | `papers/inference/99-other-inference-systems/2026-2604.06798-mobie-efficient-inference-of-mixture-of-binary-experts-under-post-training-quantization.md` |
-| 2 | 74 | audit | arXiv:2503.03777 | FlexInfer: Breaking Memory Constraint via Flexible and Efficient Offloading for On-Device LLM Inference | [primary](https://arxiv.org/abs/2503.03777) | `papers/inference/01-offload-hierarchical-memory/2025-2503.03777-flexinfer-flexible-efficient-on-device-offloading.md` |
-| 3 | 27 | research | arXiv:2505.11415 | MoE-CAP: Benchmarking Cost, Accuracy and Performance of Sparse Mixture-of-Experts Systems | [primary](https://arxiv.org/abs/2505.11415) | `papers/inference/99-other-inference-systems/2025-2505.11415-moe-cap-benchmarking-cost-accuracy-and-performance-of-sparse-mixture-of-experts-systems.md` |
-| 4 | 10 | research | DOI:10.1016/j.compeleceng.2026.111505 | Component-aware self-speculative decoding for hybrid language models: An architectural viability study | [primary](https://doi.org/10.1016/j.compeleceng.2026.111505) | `papers/inference/99-other-inference-systems/2026-component-aware-self-speculative-decoding-hybrid-language-models.md` |
-| 5 | 10 | research | arXiv:2611.37426 | GPUFREELINSCALELLM: Architecting Memory Hierarchy for Scalable LLM Inference on SIMD Multicores | [primary](https://arxiv.org/abs/2611.37426) | `papers/inference/99-other-inference-systems/2026-2611.37426-gpufreelinscalellm-architecting-memory-hierarchy-for-scalable-llm-inference-on-simd-multicores.md` |
-| 6 | 10 | research | arXiv:2611.37708 | ServeCast: Predicting LLM Serving Throughput and Latency Across Models from Microbenchmarks | [primary](https://arxiv.org/abs/2611.37708) | `papers/inference/99-other-inference-systems/2026-2611.37708-servecast-predicting-llm-serving-throughput-and-latency-across-models-from-microbenchmarks.md` |
-| 7 | 10 | research | arXiv:2611.36649 | EviCastKV: Query-Conditioned Multimodal KV Cache Compression | [primary](https://arxiv.org/abs/2611.36649) | `papers/inference/99-other-inference-systems/2026-2611.36649-evicastkv-query-conditioned-multimodal-kv-cache-compression.md` |
-| 8 | 10 | research | arXiv:2604.12376 | Cooperative Memory Paging with Keyword Bookmarks for Long-Horizon LLM Conversations | [primary](https://arxiv.org/abs/2604.12376) | `papers/inference/99-other-inference-systems/2026-2604.12376-cooperative-memory-paging-with-keyword-bookmarks-for-long-horizon-llm-conversations.md` |
-| 9 | 0 | research | arXiv:2512.24713 | FPGA Co-Design for Efficient N:M Sparse and Quantized Model Inference | [primary](https://arxiv.org/abs/2512.24713) | `papers/inference/99-other-inference-systems/2025-2512.24713-fpga-co-design-for-efficient-n-m-sparse-and-quantized-model-inference.md` |
-| 10 | 0 | research | SemanticScholar:acaaa08dba4a23b0b68a2c455ded10f7146674b6 | UvA-DARE (Digital Academic Repository) Reward-Guided Speculative Decoding for Efficient LLM Reasoning | [primary](https://www.semanticscholar.org/paper/acaaa08dba4a23b0b68a2c455ded10f7146674b6) | `papers/inference/99-other-inference-systems/0000-a7044071c51b-uva-dare-digital-academic-repository-reward-guided-speculative-decoding-for-efficient-llm-reasoning.md` |
+| 2 | 72 | audit | arXiv:2504.03775 | FlowKV: A Disaggregated Inference Framework with Low-Latency KV Cache Transfer and Load-Aware Scheduling | [primary](https://arxiv.org/abs/2504.03775) | `papers/inference/11-llm-serving-scheduling-disaggregation/2025-2504.03775-flowkv-low-latency-transfer-load-aware.md` |
+| 3 | 20 | research | DOI:10.1109/TCAD.2024.3438995 | EASTER: Learning to Split Transformers at the Edge Robustly | [primary](https://doi.org/10.1109/TCAD.2024.3438995) | `papers/inference/99-other-inference-systems/2024-98ba30692c49-easter-learning-to-split-transformers-at-the-edge-robustly.md` |
+| 4 | 10 | research | arXiv:2611.37738 | Scaling Engram Inference with Tiered CXL Memory and Cross-Block Execution | [primary](https://arxiv.org/abs/2611.37738) | `papers/inference/99-other-inference-systems/2026-2611.37738-scaling-engram-inference-with-tiered-cxl-memory-and-cross-block-execution.md` |
+| 5 | 10 | research | DOI:10.18653/2026.emnlp-main.2280 | HS-SFT: Hybrid Sparse Supervised Fine-tuning for Offline LLM KV Cache Eviction | [primary](https://doi.org/10.18653/2026.emnlp-main.2280) | `papers/inference/99-other-inference-systems/0000-837e6cdf2f89-hs-sft-hybrid-sparse-supervised-fine-tuning-for-offline-llm-kv-cache-eviction.md` |
+| 6 | 0 | research | SemanticScholar:0c3001da91dd77f7b906026bd6f5c4b44a1ec575 | Edinburgh Research Explorer Dynamic memory compression Retrofitting LLMs for accelerated inference | [primary](https://www.semanticscholar.org/paper/0c3001da91dd77f7b906026bd6f5c4b44a1ec575) | `papers/inference/99-other-inference-systems/0000-514f83264c8b-edinburgh-research-explorer-dynamic-memory-compression-retrofitting-llms-for-accelerated-inference.md` |
 
 ## リスト入り判定待ち Discovery候補
 
-未判定総数: **121093** / このworker向け: **500**
-事前選別: **quarantine** / 暫定隔離 **33017** / 監査再投入 **0** / 機械規則適用後 **117434** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
+未判定総数: **121100** / このworker向け: **500**
+事前選別: **quarantine** / 暫定隔離 **33019** / 監査再投入 **0** / 機械規則適用後 **117441** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
 
 | # | priority | 系統内引用最多 | 系統内引用合計 | identity | title | published | venue | 全被引用 | 参照関係 | 系統候補 | source |
 |---:|---:|---:|---:|---|---|---|---|---:|---:|---|---|
