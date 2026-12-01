@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-01 16:19:55 JST**
+> 自動生成: **2026-12-01 21:10:05 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -15,7 +15,7 @@
 | 未claim Research job | **1813** |
 | 直近24hのResearch処理完了 | **61** |
 | 最終Research処理完了 | **12-01 12:33:23 JST** |
-| 最終Discovery探索完了 | **12-01 16:16:51 JST** |
+| 最終Discovery探索完了 | **12-01 21:00:00 JST** |
 | 整合性異常 | **0** |
 
 ## 16KB未満論文サマリーの再監査
@@ -116,14 +116,14 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-01 11:08:53 JST（5時間11分前）** |
+| 最終maintenance完了 | **12-01 21:09:59 JST（6秒前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
 | health errors / warnings | **0 / 0** |
 | metadata | **passed** |
 | metadata incomplete | **0** |
-| GC削除件数 | **454** |
+| GC削除件数 | **277** |
 | queue snapshot repaired | **true** |
 | index repairs | **0** |
 | quality regressions | **0** |
@@ -136,19 +136,19 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 現在値 |
 |---|---:|
-| 直近6hのResearch完了 | **24** |
-| 直近6hのDiscovery run | **82** |
-| 直近6hのDiscovery本文確認・分類 | **1004** |
+| 直近6hのResearch完了 | **0** |
+| 直近6hのDiscovery run | **79** |
+| 直近6hのDiscovery本文確認・分類 | **956** |
 | 最終Research完了 | **12-01 12:33:23 JST** |
-| 最終Discovery完了 | **12-01 16:16:51 JST** |
+| 最終Discovery完了 | **12-01 21:00:00 JST** |
 
 ### 最新Library-first run
 
 - Research: **12-01 12:33:23 JST** / worker — / run muse-final-20261201-r1 / 成果 **6件**
   - evidence: .survey/import-inbox/results/research/2025-2512.00083-llamcat-optimizing-large-language-model-inference-with-cache-arbitration-and-throttling.json
-- Discovery: **12-01 16:16:51 JST** / worker muse / run muse-final-20261201-d32::chunk-0001-of-0002
-  - 本文確認・分類 **20件** / accept **1件** / unrelated+borderline **19件**
-  - evidence: .survey/import-inbox/results/discovery/discovery-20261201-1700-muse-d32--chunk-0001-of-0002.json
+- Discovery: **12-01 21:00:00 JST** / worker muse / run muse-final-20261201-d50
+  - 本文確認・分類 **10件** / accept **5件** / unrelated+borderline **5件**
+  - evidence: .survey/import-inbox/waiting/discovery/discovery-20261201-2100-muse-d50.json
 
 ### Codex探索成果の反映状況
 
