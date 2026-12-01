@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4f2fef86659354c8-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.21437/interspeech.2025-1359",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.21437/interspeech.2025-1359",
+    "identity_tokens": [
+      "DOI:10.21437/interspeech.2025-1359"
+    ],
+    "reason": "ConformerのFFNを疎な音響専門家MoEへ置換し専門家1つだけを活性化して多言語ASRの容量を増やすが、推論コストは従来とほぼ同等で、狙いはASR性能であり推論効率化の機構は薄い。",
+    "first_checked_at": "2026-12-01T06:50:25+00:00",
+    "last_checked_at": "2026-12-01T06:50:25+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Switch Conformer with Universal Phonetic Experts for Multilingual ASR"
+  },
+  "processed_at": "2026-12-01T06:50:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4f2fef866593",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

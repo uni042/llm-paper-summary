@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f6531bbed40d0db6-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2506.01481",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2506.01481",
+    "identity_tokens": [
+      "arXiv:2506.01481"
+    ],
+    "reason": "TSGuardはAzure本番障害記録から構築した知識基盤と多エージェント推論でAIワークロードの障害診断を自動化し検証時間を63.4%短縮する運用支援システムであり、クラウドAI基盤の運用には関連するが推論実行・サービング自体の効率化ではない。",
+    "first_checked_at": "2026-12-01T06:50:28+00:00",
+    "last_checked_at": "2026-12-01T06:50:28+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "TSGuard: Automated User-Centric Incident Diagnosis for AI Workloads in the Cloud"
+  },
+  "processed_at": "2026-12-01T06:50:28+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f6531bbed40d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

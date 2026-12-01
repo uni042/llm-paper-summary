@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-73eef6e37231e484-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2204.09593",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2204.09593",
+    "identity_tokens": [
+      "arXiv:2204.09593"
+    ],
+    "reason": "Transformerの自己注意に局所構文文脈を捉えるoutlook注意COOLを追加する機構自体は注意機構に関連するが、評価は質問応答等のNLPタスク精度のみで、推論速度・メモリ・スループットへの効果は検証されていないため貢献は薄い。",
+    "first_checked_at": "2026-12-01T06:50:26+00:00",
+    "last_checked_at": "2026-12-01T06:50:26+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "COOL, a Context Outlooker, and its Application to Question Answering and other Natural Language Processing Tasks"
+  },
+  "processed_at": "2026-12-01T06:50:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-73eef6e37231",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

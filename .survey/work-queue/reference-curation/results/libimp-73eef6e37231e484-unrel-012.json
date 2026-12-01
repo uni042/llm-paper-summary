@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-73eef6e37231e484-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2410.06412",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2410.06412",
+    "identity_tokens": [
+      "arXiv:2410.06412"
+    ],
+    "reason": "てんかんiEEGの発作起始域同定という医療時系列分類に疎サンプリングを適用するSSSであり、医療応用専用の分類枠組みで、推論システムへの技術的貢献は確認できない。",
+    "first_checked_at": "2026-12-01T06:50:26+00:00",
+    "last_checked_at": "2026-12-01T06:50:26+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Stochastic Sparse Sampling: A Framework for Variable-Length Medical Time Series Classification"
+  },
+  "processed_at": "2026-12-01T06:50:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-73eef6e37231",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

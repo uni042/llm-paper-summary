@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-509a3ed4c7e66217-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2506.13892",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2506.13892",
+    "identity_tokens": [
+      "arXiv:2506.13892"
+    ],
+    "reason": "S6/Mambaの線形系列長スケーリングをAlgorithm Distillationの文脈内強化学習へ使う対象は連続制御のMeta-RL応用であり、LLM推論システムの効率化を目的とした研究ではないため対象外。",
+    "first_checked_at": "2026-12-01T06:50:26+00:00",
+    "last_checked_at": "2026-12-01T06:50:26+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Scaling Algorithm Distillation for Continuous Control with Mamba"
+  },
+  "processed_at": "2026-12-01T06:50:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-509a3ed4c7e6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

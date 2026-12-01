@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-96d9cb8f6d686382-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/ijcnn64981.2025.11227844",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/ijcnn64981.2025.11227844",
+    "identity_tokens": [
+      "DOI:10.1109/ijcnn64981.2025.11227844"
+    ],
+    "reason": "ドメイン教師BERTから小さい学生BERTへキーワード選択マスクで蒸留するKKDはメモリと計算量の大きいPLMの実応用困難を動機に小型化する点で圧縮に関連するが、主目的は法務・金融ドメイン適応であり推論効率の実測貢献が薄いため保留寄り。",
+    "first_checked_at": "2026-12-01T06:50:27+00:00",
+    "last_checked_at": "2026-12-01T06:50:27+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Optimized Domain-Specific Text Processing with Keyword Knowledge Distillation (KKD)"
+  },
+  "processed_at": "2026-12-01T06:50:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-96d9cb8f6d68",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

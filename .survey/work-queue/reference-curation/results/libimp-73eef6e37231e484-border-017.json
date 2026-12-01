@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-73eef6e37231e484-border-017",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2505.17296",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2505.17296",
+    "identity_tokens": [
+      "arXiv:2505.17296"
+    ],
+    "reason": "連続トークンを可変サイズでグループ化しロジスティック関数で位置を割り当てるSELFは、学習文脈長を超える長文脈でのLLM動作という推論時課題に関連するが、評価はLongBench等の精度のみでKVキャッシュ量やスループット等の推論システム効果は測られていない。",
+    "first_checked_at": "2026-12-01T06:50:26+00:00",
+    "last_checked_at": "2026-12-01T06:50:26+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "SELF: Self-Extend the Context Length With Logistic Growth Function"
+  },
+  "processed_at": "2026-12-01T06:50:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-73eef6e37231",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

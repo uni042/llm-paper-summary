@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4f2fef86659354c8-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:d4e1bb7c90607441103ef222806e9aa46610ad0c",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:d4e1bb7c90607441103ef222806e9aa46610ad0c",
+    "identity_tokens": [
+      "SemanticScholar:d4e1bb7c90607441103ef222806e9aa46610ad0c"
+    ],
+    "reason": "BERT系モデルをRaspberry PiやJetson等の組込み基盤8構成で実測し資源・精度トレードオフを示すオンデバイス推論の性能研究だが、新しい推論機構の提案はなく計測知見に留まる。",
+    "first_checked_at": "2026-12-01T06:50:25+00:00",
+    "last_checked_at": "2026-12-01T06:50:25+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Processing Natural Language on Embedded Devices: How Well Do Modern Models Perform?"
+  },
+  "processed_at": "2026-12-01T06:50:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4f2fef866593",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-01T06:46:35+00:00",
-  "record_count": 11040,
+  "updated_at": "2026-12-01T06:50:28+00:00",
+  "record_count": 11059,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -172161,6 +172161,291 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Retrieval-Augmented Mixture of LoRA Experts for Uploadable Machine Learning"
+    },
+    "DOI:10.1109/cvprw67362.2025.00405": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/cvprw67362.2025.00405",
+      "identity_tokens": [
+        "DOI:10.1109/cvprw67362.2025.00405"
+      ],
+      "reason": "LLMマルチエージェントの動的ルーティングとツール選択で計算複雑度の低減を謳うが、評価は数学・コード・SQLの課題精度中心で、サービングや推論コストの機構・実測は示されていない。",
+      "first_checked_at": "2026-12-01T06:50:25+00:00",
+      "last_checked_at": "2026-12-01T06:50:25+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Deciding the Path: Leveraging Multi-Agent Systems for Solving Complex Tasks"
+    },
+    "DOI:10.1109/eiecc67963.2025.11409632": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/eiecc67963.2025.11409632",
+      "identity_tokens": [
+        "DOI:10.1109/eiecc67963.2025.11409632"
+      ],
+      "reason": "AIクラスタのスケールアップ相互接続技術の進化と動向を整理するレビューであり、分散基盤として推論にも関連しうるが主対象はテンソル並列の分散学習で新規機構の提案はない。",
+      "first_checked_at": "2026-12-01T06:50:25+00:00",
+      "last_checked_at": "2026-12-01T06:50:25+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Scale-Up Interconnect Technology in AI Clusters: Architecture Evolution, Performance Analysis, and Development Trends"
+    },
+    "DOI:10.1109/etfa61755.2024.10710750": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/etfa61755.2024.10710750",
+      "identity_tokens": [
+        "DOI:10.1109/etfa61755.2024.10710750"
+      ],
+      "reason": "ProtoPruneはプロトタイプ認識型トークン枝刈りでViTのGFLOPsを37%削減し行動予測のスループットを上げるが、対象は人間ロボット協働の映像行動認識固有でLLM推論への直接適用ではない。",
+      "first_checked_at": "2026-12-01T06:50:25+00:00",
+      "last_checked_at": "2026-12-01T06:50:25+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Prototype-aware Feature Selection for Multi-view Action Prediction in Human-Robot Collaboration"
+    },
+    "DOI:10.1109/mlsp55844.2023.10285964": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/mlsp55844.2023.10285964",
+      "identity_tokens": [
+        "DOI:10.1109/mlsp55844.2023.10285964"
+      ],
+      "reason": "Wav2vec2エンコーダ密層を遺伝的アルゴリズムで枝刈りし40%削減する埋め込み向け圧縮だが、対象は音声認識モデル固有でLLM推論への汎用的な圧縮機構としての貢献は限定的である。",
+      "first_checked_at": "2026-12-01T06:50:25+00:00",
+      "last_checked_at": "2026-12-01T06:50:25+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Compressing Wav2vec2 for Embedded Applications"
+    },
+    "DOI:10.21437/interspeech.2025-1359": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.21437/interspeech.2025-1359",
+      "identity_tokens": [
+        "DOI:10.21437/interspeech.2025-1359"
+      ],
+      "reason": "ConformerのFFNを疎な音響専門家MoEへ置換し専門家1つだけを活性化して多言語ASRの容量を増やすが、推論コストは従来とほぼ同等で、狙いはASR性能であり推論効率化の機構は薄い。",
+      "first_checked_at": "2026-12-01T06:50:25+00:00",
+      "last_checked_at": "2026-12-01T06:50:25+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Switch Conformer with Universal Phonetic Experts for Multilingual ASR"
+    },
+    "SemanticScholar:d4e1bb7c90607441103ef222806e9aa46610ad0c": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:d4e1bb7c90607441103ef222806e9aa46610ad0c",
+      "identity_tokens": [
+        "SemanticScholar:d4e1bb7c90607441103ef222806e9aa46610ad0c"
+      ],
+      "reason": "BERT系モデルをRaspberry PiやJetson等の組込み基盤8構成で実測し資源・精度トレードオフを示すオンデバイス推論の性能研究だが、新しい推論機構の提案はなく計測知見に留まる。",
+      "first_checked_at": "2026-12-01T06:50:25+00:00",
+      "last_checked_at": "2026-12-01T06:50:25+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Processing Natural Language on Embedded Devices: How Well Do Modern Models Perform?"
+    },
+    "arXiv:2405.16836": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2405.16836",
+      "identity_tokens": [
+        "arXiv:2405.16836"
+      ],
+      "reason": "推論時に二分木を降下して部分ニューロンのみ使うFast Feed Forwardへ負荷分散とMaster Leafを加える点は推論時の計算削減機構に関連するが、主成果は分類精度向上と学習手順の簡素化で推論効率の実測貢献が薄いため保留寄り。",
+      "first_checked_at": "2026-12-01T06:50:26+00:00",
+      "last_checked_at": "2026-12-01T06:50:26+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Enhancing Fast Feed Forward Networks with Load Balancing and a Master Leaf Node"
+    },
+    "arXiv:2505.11416": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.11416",
+      "identity_tokens": [
+        "arXiv:2505.11416"
+      ],
+      "reason": "入力依存ゲーティングとTop-kマスクで活性ニューロンを選びFLOPsを削減するMID-Lは適応計算として推論削減に関連するが、MNISTやCIFAR等の小規模汎用ベンチマーク中心でLLM推論システムへの適用・実測が示されないため保留寄り。",
+      "first_checked_at": "2026-12-01T06:50:26+00:00",
+      "last_checked_at": "2026-12-01T06:50:26+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MID-L: Matrix-Interpolated Dropout Layer with Layer-wise Neuron Selection"
+    },
+    "arXiv:2508.03388": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2508.03388",
+      "identity_tokens": [
+        "arXiv:2508.03388"
+      ],
+      "reason": "ViTの冗長トークン集約で推論レイテンシを下げつつ相互情報量に基づく情報増強でテスト時適応の性能低下を抑えるETTAはトークン削減による推論高速化に関連するが、対象が画像ViTの分布適応でありLLM推論への直接適用ではないため保留寄り。",
+      "first_checked_at": "2026-12-01T06:50:26+00:00",
+      "last_checked_at": "2026-12-01T06:50:26+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Neutralizing Token Aggregation via Information Augmentation for Efficient Test-Time Adaptation"
+    },
+    "arXiv:2509.23946": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.23946",
+      "identity_tokens": [
+        "arXiv:2509.23946"
+      ],
+      "reason": "探索段階で計画を起草し決定的実行段階で遂行するExplore-Execute Chainはテスト時の戦略探索とトークン浪費削減を動機とするが、主貢献はSFT・RLで学習する推論構造と推論品質であり推論システム機構の実測がないため保留寄り。",
+      "first_checked_at": "2026-12-01T06:50:26+00:00",
+      "last_checked_at": "2026-12-01T06:50:26+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Explore-Execute Chain: Towards an Efficient Structured Reasoning Paradigm"
+    },
+    "arXiv:2204.09593": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2204.09593",
+      "identity_tokens": [
+        "arXiv:2204.09593"
+      ],
+      "reason": "Transformerの自己注意に局所構文文脈を捉えるoutlook注意COOLを追加する機構自体は注意機構に関連するが、評価は質問応答等のNLPタスク精度のみで、推論速度・メモリ・スループットへの効果は検証されていないため貢献は薄い。",
+      "first_checked_at": "2026-12-01T06:50:26+00:00",
+      "last_checked_at": "2026-12-01T06:50:26+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "COOL, a Context Outlooker, and its Application to Question Answering and other Natural Language Processing Tasks"
+    },
+    "arXiv:2410.13408": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.13408",
+      "identity_tokens": [
+        "arXiv:2410.13408"
+      ],
+      "reason": "複数LoRAの統合をランク拡張とみなすMoRはMoE式LoRAのパラメータ増と推論レイテンシ増への問題意識を持つが、主目的と評価は微調整の多タスク性能であり、推論システムとしての速度やメモリの実測は示されていない。",
+      "first_checked_at": "2026-12-01T06:50:26+00:00",
+      "last_checked_at": "2026-12-01T06:50:26+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MoR: Mixture of Ranks for Low-Rank Adaptation Tuning"
+    },
+    "arXiv:2505.17296": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.17296",
+      "identity_tokens": [
+        "arXiv:2505.17296"
+      ],
+      "reason": "連続トークンを可変サイズでグループ化しロジスティック関数で位置を割り当てるSELFは、学習文脈長を超える長文脈でのLLM動作という推論時課題に関連するが、評価はLongBench等の精度のみでKVキャッシュ量やスループット等の推論システム効果は測られていない。",
+      "first_checked_at": "2026-12-01T06:50:26+00:00",
+      "last_checked_at": "2026-12-01T06:50:26+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SELF: Self-Extend the Context Length With Logistic Growth Function"
+    },
+    "DOI:10.1109/iccc68654.2025.11437880": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iccc68654.2025.11437880",
+      "identity_tokens": [
+        "DOI:10.1109/iccc68654.2025.11437880"
+      ],
+      "reason": "語彙・意味ハイブリッドの二粒度検索で軽量RAGを目指すLS-HRAGは資源制約環境でのLLM応用システムに関連するが、主成果はRailwayQAでの検索精度と生成品質でサービングや推論実行の効率機構の実測が薄いため保留寄り。",
+      "first_checked_at": "2026-12-01T06:50:27+00:00",
+      "last_checked_at": "2026-12-01T06:50:27+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LS-HRAG: A Lightweight Retrieval-Augmented Generation Framework Based on Lexical and Semantic Hybrid RetrievLS"
+    },
+    "DOI:10.1109/ijcnn64981.2025.11227844": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ijcnn64981.2025.11227844",
+      "identity_tokens": [
+        "DOI:10.1109/ijcnn64981.2025.11227844"
+      ],
+      "reason": "ドメイン教師BERTから小さい学生BERTへキーワード選択マスクで蒸留するKKDはメモリと計算量の大きいPLMの実応用困難を動機に小型化する点で圧縮に関連するが、主目的は法務・金融ドメイン適応であり推論効率の実測貢献が薄いため保留寄り。",
+      "first_checked_at": "2026-12-01T06:50:27+00:00",
+      "last_checked_at": "2026-12-01T06:50:27+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Optimized Domain-Specific Text Processing with Keyword Knowledge Distillation (KKD)"
+    },
+    "DOI:10.1109/tnse.2026.3668404": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tnse.2026.3668404",
+      "identity_tokens": [
+        "DOI:10.1109/tnse.2026.3668404"
+      ],
+      "reason": "計算・通信・レイテンシ制約下のマルチモーダル動画知能をエッジ側制御やエッジクラウド協調・分散スケジューリングの観点で整理するサーベイで、分散推論基盤と関連はあるが動画知能応用が主対象でLLM推論への具体的貢献が薄いため保留寄り。",
+      "first_checked_at": "2026-12-01T06:50:27+00:00",
+      "last_checked_at": "2026-12-01T06:50:27+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Constraint-Driven Evolution of Multimodal Video Intelligence: A Network and System Perspective"
+    },
+    "arXiv:2504.06531": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2504.06531",
+      "identity_tokens": [
+        "arXiv:2504.06531"
+      ],
+      "reason": "生成AI時代のハードウェア・ソフトウェア協調設計の歴史と方向性を論じる展望論文で、推論基盤と関連するテーマを扱うものの、具体的な機構・実装・計測による技術的貢献はabstractから確認できない。",
+      "first_checked_at": "2026-12-01T06:50:28+00:00",
+      "last_checked_at": "2026-12-01T06:50:28+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Beyond Moore's Law: Harnessing the Redshift of Generative AI with Effective Hardware-Software Co-Design"
+    },
+    "arXiv:2504.20854": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2504.20854",
+      "identity_tokens": [
+        "arXiv:2504.20854"
+      ],
+      "reason": "Genieは実ネットワーク挙動が大規模MLワークロード性能へ与える影響をGPUなしで再現するテスト基盤でASTRA-simと連携するなど分散基盤の計測に関連するが、対象は大規模ML全般のネットワーク試験でありLLM推論固有の通信・スケジューリング機構は示されていない。",
+      "first_checked_at": "2026-12-01T06:50:28+00:00",
+      "last_checked_at": "2026-12-01T06:50:28+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Towards Easy and Realistic Network Infrastructure Testing for Large-scale Machine Learning"
+    },
+    "arXiv:2506.01481": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.01481",
+      "identity_tokens": [
+        "arXiv:2506.01481"
+      ],
+      "reason": "TSGuardはAzure本番障害記録から構築した知識基盤と多エージェント推論でAIワークロードの障害診断を自動化し検証時間を63.4%短縮する運用支援システムであり、クラウドAI基盤の運用には関連するが推論実行・サービング自体の効率化ではない。",
+      "first_checked_at": "2026-12-01T06:50:28+00:00",
+      "last_checked_at": "2026-12-01T06:50:28+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "TSGuard: Automated User-Centric Incident Diagnosis for AI Workloads in the Cloud"
     }
   }
 }
