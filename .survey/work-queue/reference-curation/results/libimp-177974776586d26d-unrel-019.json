@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-177974776586d26d-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.01180",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.01180",
+    "identity_tokens": [
+      "arXiv:2510.01180"
+    ],
+    "reason": "BroRLは検証可能報酬付き強化学習でサンプルあたりのロールアウト数を増やして探索を広げる学習スケーリング手法であり、学習計算の配分が主題で推論システムではない。",
+    "first_checked_at": "2026-12-01T06:29:48+00:00",
+    "last_checked_at": "2026-12-01T06:29:48+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "BroRL: Scaling Reinforcement Learning via Broadened Exploration"
+  },
+  "processed_at": "2026-12-01T06:29:48+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-177974776586",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f93cbe09b9f4d683-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2410.05970",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2410.05970",
+    "identity_tokens": [
+      "arXiv:2410.05970"
+    ],
+    "reason": "長文PDF読解のためテキスト・画像表現から関連箇所をスパースサンプリングするPDF-WuKongは処理量削減と関連するが、文書QAモデル内の機構であり独立した推論システム技術としての効率検証は限定的である。",
+    "first_checked_at": "2026-12-01T06:29:49+00:00",
+    "last_checked_at": "2026-12-01T06:29:49+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "PDF-WuKong: A Large Multimodal Model for Efficient Long PDF Reading with End-to-End Sparse Sampling"
+  },
+  "processed_at": "2026-12-01T06:29:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f93cbe09b9f4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

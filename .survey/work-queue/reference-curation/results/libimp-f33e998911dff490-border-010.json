@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f33e998911dff490-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2410.02902",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2410.02902",
+    "identity_tokens": [
+      "arXiv:2410.02902"
+    ],
+    "reason": "LLMジャッジを用いる最小ベイズリスクデコードでテスト時の指示追従を改善するデコード手法だが、候補生成と評価で計算量が増える品質改善策であり効率化ではない",
+    "first_checked_at": "2026-12-01T06:29:49+00:00",
+    "last_checked_at": "2026-12-01T06:29:49+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Better Instruction-Following Through Minimum Bayes Risk"
+  },
+  "processed_at": "2026-12-01T06:29:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f33e998911df",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
