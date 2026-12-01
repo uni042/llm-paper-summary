@@ -1,7 +1,7 @@
 # Scheduled worker :30 worklist
 
 Worker: `scheduled-chat-30`  
-Generated: `2026-12-01T03:55:02+00:00`
+Generated: `2026-12-01T04:07:12+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -13,29 +13,28 @@ Generated: `2026-12-01T03:55:02+00:00`
 
 ## 未処理 Research / Audit
 
-ready総数: **41** / 未claim総数: **41** / このworker向け: **14**
+ready総数: **38** / 未claim総数: **38** / このworker向け: **13**
 
 | # | score | 種別 | identity | title | source | 想定配置先 |
 |---:|---:|---|---|---|---|---|
-| 1 | 102 | research | arXiv:2604.06798 | MoBiE: Efficient Inference of Mixture of Binary Experts under Post-Training Quantization | [primary](https://arxiv.org/abs/2604.06798) | `papers/inference/99-other-inference-systems/2026-2604.06798-mobie-efficient-inference-of-mixture-of-binary-experts-under-post-training-quantization.md` |
-| 2 | 74 | audit | arXiv:2503.03777 | FlexInfer: Breaking Memory Constraint via Flexible and Efficient Offloading for On-Device LLM Inference | [primary](https://arxiv.org/abs/2503.03777) | `papers/inference/01-offload-hierarchical-memory/2025-2503.03777-flexinfer-flexible-efficient-on-device-offloading.md` |
-| 3 | 28 | research | arXiv:2410.10456 | Ada-K Routing: Boosting the Efficiency of MoE-based LLMs | [primary](https://arxiv.org/abs/2410.10456) | `papers/inference/99-other-inference-systems/2024-2410.10456-ada-k-routing-boosting-the-efficiency-of-moe-based-llms.md` |
-| 4 | 20 | research | DOI:10.1109/MM.2026.3669502 | Architecting Long-Context Large Language Model Acceleration With Packing–Prefetch Scheduler and Ultralarge Capacity On-Chip Memories | [primary](https://doi.org/10.1109/MM.2026.3669502) | `papers/inference/99-other-inference-systems/2026-d0644b8fd8dd-architecting-long-context-large-language-model-acceleration-with-packingprefetch-scheduler-and-ultralarge-capacity-on-ch.md` |
-| 5 | 10 | research | arXiv:2611.36929 | HBFresh: Selective Refresh Management for LLM Inference on High-Bandwidth Flash | [primary](https://arxiv.org/abs/2611.36929) | `papers/inference/99-other-inference-systems/2026-2611.36929-hbfresh-selective-refresh-management-for-llm-inference-on-high-bandwidth-flash.md` |
-| 6 | 10 | research | arXiv:2611.37527 | SnowballCost: A Systematic Measurement of the Impact of Ultra-Long Responses on Large Language Model Inference Services | [primary](https://arxiv.org/abs/2611.37527) | `papers/inference/99-other-inference-systems/2026-2611.37527-snowballcost-a-systematic-measurement-of-the-impact-of-ultra-long-responses-on-large-language-model-inference-services.md` |
-| 7 | 10 | research | arXiv:2611.35524 | Upright DRAM on Logic: Edge-Connected Memory Cubes for Bandwidth-Bound LLM Inference | [primary](https://arxiv.org/abs/2611.35524) | `papers/inference/99-other-inference-systems/2026-2611.35524-upright-dram-on-logic-edge-connected-memory-cubes-for-bandwidth-bound-llm-inference.md` |
-| 8 | 10 | research | arXiv:2611.35704 | TokenSimV3: Full-Stack Simulation for Agentic LLM Serving and Hardware-Software Co-Design | [primary](https://arxiv.org/abs/2611.35704) | `papers/inference/99-other-inference-systems/2026-2611.35704-tokensimv3-full-stack-simulation-for-agentic-llm-serving-and-hardware-software-co-design.md` |
-| 9 | 10 | research | arXiv:2611.36233 | Barter: Trading KV Retention for Workflow Progress in Tool-Interleaved LLM Serving | [primary](https://arxiv.org/abs/2611.36233) | `papers/inference/99-other-inference-systems/2026-2611.36233-barter-trading-kv-retention-for-workflow-progress-in-tool-interleaved-llm-serving.md` |
-| 10 | 10 | research | arXiv:2611.36480 | Ternix: Learning and Deploying Ternary Language Models with Shared Scaling | [primary](https://arxiv.org/abs/2611.36480) | `papers/inference/99-other-inference-systems/2026-2611.36480-ternix-learning-and-deploying-ternary-language-models-with-shared-scaling.md` |
-| 11 | 10 | research | arXiv:2611.07496 | ZYFA: Speed and Accuracy of FP8 FlashAttention on AMD CDNA4 | [primary](https://arxiv.org/abs/2611.07496) | `papers/inference/99-other-inference-systems/2026-2611.07496-zyfa-speed-and-accuracy-of-fp8-flashattention-on-amd-cdna4.md` |
-| 12 | 10 | research | DOI:10.18653/2026.emnlp-main.2280 | HS-SFT: Hybrid Sparse Supervised Fine-tuning for Offline LLM KV Cache Eviction | [primary](https://doi.org/10.18653/2026.emnlp-main.2280) | `papers/inference/99-other-inference-systems/0000-837e6cdf2f89-hs-sft-hybrid-sparse-supervised-fine-tuning-for-offline-llm-kv-cache-eviction.md` |
-| 13 | 0 | research | arXiv:2512.24713 | FPGA Co-Design for Efficient N:M Sparse and Quantized Model Inference | [primary](https://arxiv.org/abs/2512.24713) | `papers/inference/99-other-inference-systems/2025-2512.24713-fpga-co-design-for-efficient-n-m-sparse-and-quantized-model-inference.md` |
-| 14 | 0 | research | SemanticScholar:acaaa08dba4a23b0b68a2c455ded10f7146674b6 | UvA-DARE (Digital Academic Repository) Reward-Guided Speculative Decoding for Efficient LLM Reasoning | [primary](https://www.semanticscholar.org/paper/acaaa08dba4a23b0b68a2c455ded10f7146674b6) | `papers/inference/99-other-inference-systems/0000-a7044071c51b-uva-dare-digital-academic-repository-reward-guided-speculative-decoding-for-efficient-llm-reasoning.md` |
+| 1 | 101 | research | arXiv:2611.37561 | DMTP: A Better First Token for Block Drafting via MTP | [primary](https://arxiv.org/abs/2611.37561) | `papers/inference/99-other-inference-systems/2026-2611.37561-dmtp-a-better-first-token-for-block-drafting-via-mtp.md` |
+| 2 | 72 | audit | arXiv:2504.03775 | FlowKV: A Disaggregated Inference Framework with Low-Latency KV Cache Transfer and Load-Aware Scheduling | [primary](https://arxiv.org/abs/2504.03775) | `papers/inference/11-llm-serving-scheduling-disaggregation/2025-2504.03775-flowkv-low-latency-transfer-load-aware.md` |
+| 3 | 20 | research | DOI:10.1109/TCAD.2024.3438995 | EASTER: Learning to Split Transformers at the Edge Robustly | [primary](https://doi.org/10.1109/TCAD.2024.3438995) | `papers/inference/99-other-inference-systems/2024-98ba30692c49-easter-learning-to-split-transformers-at-the-edge-robustly.md` |
+| 4 | 10 | research | arXiv:2611.36893 | WEAVE: Compressing State Changes Along Native Evolution in Linear Attention LLMs | [primary](https://arxiv.org/abs/2611.36893) | `papers/inference/99-other-inference-systems/2026-2611.36893-weave-compressing-state-changes-along-native-evolution-in-linear-attention-llms.md` |
+| 5 | 10 | research | arXiv:2611.37439 | Parallel-Parallel Speculative Decoding | [primary](https://arxiv.org/abs/2611.37439) | `papers/inference/99-other-inference-systems/2026-2611.37439-parallel-parallel-speculative-decoding.md` |
+| 6 | 10 | research | arXiv:2611.37738 | Scaling Engram Inference with Tiered CXL Memory and Cross-Block Execution | [primary](https://arxiv.org/abs/2611.37738) | `papers/inference/99-other-inference-systems/2026-2611.37738-scaling-engram-inference-with-tiered-cxl-memory-and-cross-block-execution.md` |
+| 7 | 10 | research | arXiv:2611.35587 | Tree Speculative Decoding with In-Call KV Repair on a Commercial Static-Graph NPU | [primary](https://arxiv.org/abs/2611.35587) | `papers/inference/99-other-inference-systems/2026-2611.35587-tree-speculative-decoding-with-in-call-kv-repair-on-a-commercial-static-graph-npu.md` |
+| 8 | 10 | research | arXiv:2611.36044 | A Masked Future Is Not a Hidden Future: Keeping MXFP8 Attention Causal | [primary](https://arxiv.org/abs/2611.36044) | `papers/inference/99-other-inference-systems/2026-2611.36044-a-masked-future-is-not-a-hidden-future-keeping-mxfp8-attention-causal.md` |
+| 9 | 10 | research | arXiv:2611.36349 | KVFocus: A Perturbation-Theoretic Token-Risk Score for Selective KV Cache Reuse in RAG | [primary](https://arxiv.org/abs/2611.36349) | `papers/inference/99-other-inference-systems/2026-2611.36349-kvfocus-a-perturbation-theoretic-token-risk-score-for-selective-kv-cache-reuse-in-rag.md` |
+| 10 | 10 | research | arXiv:2611.36722 | Mind the Gap: Minimizing Bubbles in Pipeline-Parallel LLM Serving | [primary](https://arxiv.org/abs/2611.36722) | `papers/inference/99-other-inference-systems/2026-2611.36722-mind-the-gap-minimizing-bubbles-in-pipeline-parallel-llm-serving.md` |
+| 11 | 10 | research | arXiv:2604.12376 | Cooperative Memory Paging with Keyword Bookmarks for Long-Horizon LLM Conversations | [primary](https://arxiv.org/abs/2604.12376) | `papers/inference/99-other-inference-systems/2026-2604.12376-cooperative-memory-paging-with-keyword-bookmarks-for-long-horizon-llm-conversations.md` |
+| 12 | 0 | research | arXiv:2512.24713 | FPGA Co-Design for Efficient N:M Sparse and Quantized Model Inference | [primary](https://arxiv.org/abs/2512.24713) | `papers/inference/99-other-inference-systems/2025-2512.24713-fpga-co-design-for-efficient-n-m-sparse-and-quantized-model-inference.md` |
+| 13 | 0 | research | SemanticScholar:acaaa08dba4a23b0b68a2c455ded10f7146674b6 | UvA-DARE (Digital Academic Repository) Reward-Guided Speculative Decoding for Efficient LLM Reasoning | [primary](https://www.semanticscholar.org/paper/acaaa08dba4a23b0b68a2c455ded10f7146674b6) | `papers/inference/99-other-inference-systems/0000-a7044071c51b-uva-dare-digital-academic-repository-reward-guided-speculative-decoding-for-efficient-llm-reasoning.md` |
 
 ## リスト入り判定待ち Discovery候補
 
-未判定総数: **121078** / このworker向け: **500**
-事前選別: **quarantine** / 暫定隔離 **33013** / 監査再投入 **0** / 機械規則適用後 **117419** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
+未判定総数: **121087** / このworker向け: **500**
+事前選別: **quarantine** / 暫定隔離 **33016** / 監査再投入 **0** / 機械規則適用後 **117428** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
 
 | # | priority | 系統内引用最多 | 系統内引用合計 | identity | title | published | venue | 全被引用 | 参照関係 | 系統候補 | source |
 |---:|---:|---:|---:|---|---|---|---|---:|---:|---|---|
