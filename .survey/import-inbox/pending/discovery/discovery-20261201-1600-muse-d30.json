@@ -1,0 +1,503 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-final-20261201-d30",
+ "reference_main_sha": "4342b73a6948c03ae195cf47181b76bfac5c73f9",
+ "record_count": 29,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2503.04953",
+   "identity_tokens": [
+    "arXiv:2503.04953"
+   ],
+   "title": "Spectral Informed Mamba for Robust Point Cloud Processing",
+   "reason": "点群の分類・セグメンテーション向けに、グラフLaplacianのスペクトルで走査順序を決めるMamba＋Masked Autoencoderの学習手法であり、LLM推論システムへの技術的貢献はない。",
+   "source_url": "https://arxiv.org/abs/2503.04953",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 303
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2508.02853",
+   "identity_tokens": [
+    "arXiv:2508.02853"
+   ],
+   "title": "Modeling Annotator Disagreement with Demographic-Aware Experts and Synthetic Perspectives",
+   "reason": "主観的NLPタスクのアノテーター不一致を、人口統計でルーティングするDEM-MoEとLLM合成アノテーションでモデル化する研究であり、MoEは推論高速化ではなく視点表現のための構成で、推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2508.02853",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 303
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1007/s11227-026-08604-4",
+   "identity_tokens": [
+    "DOI:10.1007/s11227-026-08604-4"
+   ],
+   "title": "A comprehensive survey on cache-augmented retrieval-augmented generation: performance metrics and future directions",
+   "reason": "cache-augmented RAGのサーベイで、意味的KVキャッシュ等の分類とCacheRAG-Benchによる遅延・TTFT・スループット計測を扱いKVキャッシュ管理に直接関連するが、新規システム技術ではなく整理・評価中心のため貢献は間接的。",
+   "source_url": "https://doi.org/10.1007/s11227-026-08604-4",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 304
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/HPCA68181.2026.11408595",
+   "identity_tokens": [
+    "DOI:10.1109/HPCA68181.2026.11408595"
+   ],
+   "title": "CoCoTree: A Computation-Capable Architecture for Collective Communication in Scalable PIM",
+   "reason": "DIMM型PIMにおけるPE間集団通信をホスト経由なしに高速化するCoCoTreeアーキテクチャで、分散処理の通信基盤には関連するが、対象は汎用データ集約ワークロードでありLLM推論への適用は示されていない。",
+   "source_url": "https://doi.org/10.1109/HPCA68181.2026.11408595",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 304
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2203.03689",
+   "identity_tokens": [
+    "arXiv:2203.03689"
+   ],
+   "title": "WaveMix: Resource-efficient Token Mixing for Images",
+   "reason": "画像分類向けに2次元離散ウェーブレット変換でトークン混合を行うWaveMixアーキテクチャの学習・評価であり、対象はビジョンモデルであってLLM推論システムではない。",
+   "source_url": "https://arxiv.org/abs/2203.03689",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 304
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2405.12094",
+   "identity_tokens": [
+    "arXiv:2405.12094"
+   ],
+   "title": "Is Mamba Compatible with Trajectory Optimization in Offline Reinforcement Learning?",
+   "reason": "オフライン強化学習の軌跡最適化にMamba（Decision Mamba）が適合するかを実験的に検討した研究であり、推論効率化ではなくRLの系列モデリングが目的。",
+   "source_url": "https://arxiv.org/abs/2405.12094",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 305
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2410.07901",
+   "identity_tokens": [
+    "arXiv:2410.07901"
+   ],
+   "title": "Semi-supervised Video Desnowing Network via Temporal Decoupling Experts and Distribution-Driven Contrastive Regularization",
+   "reason": "大気散乱モデルに基づく時間分離エキスパート等で雪動画を復元する半教師ありビデオデスノーイングの研究であり、画像復元応用で推論システムとは無関係。",
+   "source_url": "https://arxiv.org/abs/2410.07901",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 305
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.16548",
+   "identity_tokens": [
+    "arXiv:2509.16548"
+   ],
+   "title": "SCAN: Self-Denoising Monte Carlo Annotation for Robust Process Reward Learning",
+   "reason": "SCANはモンテカルロ推定の合成アノテーションのノイズを自己除去してプロセス報酬モデル（PRM）の学習データを生成する枠組みであり、貢献は学習データ合成であって推論機構ではない。",
+   "source_url": "https://arxiv.org/abs/2509.16548",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 305
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.04230",
+   "identity_tokens": [
+    "arXiv:2510.04230"
+   ],
+   "title": "Pushing on Multilingual Reasoning Models with Language-Mixed Chain-of-Thought",
+   "reason": "英語と対象言語を混ぜたLanguage-Mixed CoTと韓国語データセットYi-Sangで多言語推論モデルを学習する研究であり、能力向上のための学習が主目的で推論効率化の機構はない。",
+   "source_url": "https://arxiv.org/abs/2510.04230",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 306
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2601.08679",
+   "identity_tokens": [
+    "arXiv:2601.08679"
+   ],
+   "title": "PersonaDual: Balancing Personalization and Objectivity via Adaptive Reasoning",
+   "reason": "PersonaDualはSFTとDualGRPOにより個人化推論と客観的推論のモード切替を学習する枠組みであり、パーソナライゼーションの挙動制御が目的で推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2601.08679",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 306
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.00728",
+   "identity_tokens": [
+    "arXiv:2606.00728"
+   ],
+   "title": "From Empathy to Personalized Empathy: Adapting Empathetic Strategies to Individual Users",
+   "reason": "長期対話における個人化された共感応答を扱うPersonaEmpデータセットと報酬モデリングPereGRMの研究であり、共感能力の評価・学習が目的で推論効率化とは無関係。",
+   "source_url": "https://arxiv.org/abs/2606.00728",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 306
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.10403",
+   "identity_tokens": [
+    "arXiv:2606.10403"
+   ],
+   "title": "KCSAT-ML: Probing Reasoning Models with Nationwide-Cohort Human Difficulty",
+   "reason": "韓国大学修学能力試験の数学問題と人間正答率からなるKCSAT-MLベンチマークで推論モデルを評価する研究であり、能力評価のみで推論システムへの技術的貢献はない。",
+   "source_url": "https://arxiv.org/abs/2606.10403",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 307
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2608.30163",
+   "identity_tokens": [
+    "arXiv:2608.30163"
+   ],
+   "title": "Doc-REFRAG: Rethinking Multimodal Document Retrieval-Augmented Generation",
+   "reason": "マルチモーダルRAGで検索画像の視覚トークンを質問誘導で粗いチャンクへ圧縮し関連部分だけを選択的に展開するDoc-REFRAGにより、無関係な視覚トークンの計算オーバーヘッドを削減し推論遅延を有意に低下させており、推論時トークン圧縮の直接の貢献が確認できる。",
+   "source_url": "https://arxiv.org/abs/2608.30163",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 307
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2609.35228",
+   "identity_tokens": [
+    "arXiv:2609.35228"
+   ],
+   "title": "Token-Disentangled Latent Test-Time Scaling for Vision-Language Reasoning",
+   "reason": "視覚言語推論の潜在テスト時スケーリングで、トークンの役割ごとに隠れ状態を推論時に精緻化する枠組みであり、デコード過程には関わるが目的は精度向上で効率化の効果は候補予算一致条件下の比較に留まる。",
+   "source_url": "https://arxiv.org/abs/2609.35228",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 307
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2404.07645",
+   "identity_tokens": [
+    "arXiv:2404.07645"
+   ],
+   "title": "Simba: Mamba augmented U-ShiftGCN for Skeletal Action Recognition in Videos",
+   "reason": "骨格座標の動画行動認識向けにMambaを組み込んだU-ShiftGCN（Simba）を提案する研究であり、対象は行動認識タスクでLLM推論システムとは無関係。",
+   "source_url": "https://arxiv.org/abs/2404.07645",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 308
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2406.08116",
+   "identity_tokens": [
+    "arXiv:2406.08116"
+   ],
+   "title": "Supportiveness-based Knowledge Rewriting for Retrieval-augmented Language Modeling",
+   "reason": "SKRは検索知識のsupportivenessを測りDPOで知識書き換えモデルを学習してRAG生成の信頼性を上げる手法であり、生成品質の改善が目的で推論効率化の機構はない。",
+   "source_url": "https://arxiv.org/abs/2406.08116",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 308
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2410.15262",
+   "identity_tokens": [
+    "arXiv:2410.15262"
+   ],
+   "title": "HyQE: Ranking Contexts with Hypothetical Query Embeddings",
+   "reason": "HyQEは検索文脈から仮説クエリ埋め込みを生成して文脈ランキングを行うRAGの枠組みで、LLMランカーのスケーラビリティ問題を避け推論時効率をうたうが、主貢献はランキング精度であり推論システム技術としての新規性は限定的。",
+   "source_url": "https://arxiv.org/abs/2410.15262",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 308
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2412.01800",
+   "identity_tokens": [
+    "arXiv:2412.01800"
+   ],
+   "title": "PhysGame: Uncovering Physical Commonsense Violations in Gameplay Videos",
+   "reason": "ゲームプレイ動画の物理常識違反を問うPhysGameベンチマークと指示チューニングデータでVideo LLMを評価・学習する研究であり、能力評価が中心で推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2412.01800",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 309
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2508.19532",
+   "identity_tokens": [
+    "arXiv:2508.19532"
+   ],
+   "title": "Alignment with Fill-In-the-Middle for Enhancing Code Generation",
+   "reason": "コードスニペットをASTで分割してDPOペアを増やしFill-In-the-Middle整合でコード生成を改善する学習手法であり、学習側の工夫のみで推論機構への貢献はない。",
+   "source_url": "https://arxiv.org/abs/2508.19532",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 309
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.01180",
+   "identity_tokens": [
+    "arXiv:2510.01180"
+   ],
+   "title": "BroRL: Scaling Reinforcement Learning via Broadened Exploration",
+   "reason": "BroRLは検証可能報酬付き強化学習でサンプルあたりのロールアウト数を増やして探索を広げる学習スケーリング手法であり、学習計算の配分が主題で推論システムではない。",
+   "source_url": "https://arxiv.org/abs/2510.01180",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 309
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2506.10821",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2506.10821"
+   ],
+   "title": "VideoDeepResearch: Long Video Understanding With Agentic Tool Using",
+   "reason": "VideoExplorerはサブ質問生成と時間的接地を繰り返すエージェント型長尺動画理解の枠組みと、その教師あり＋強化学習の学習パイプラインであり、動画理解能力が目的で推論効率化の機構はない。",
+   "source_url": "https://doi.org/10.48550/arXiv.2506.10821",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 310
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2305.13993",
+   "identity_tokens": [
+    "arXiv:2305.13993"
+   ],
+   "title": "Condensing Multilingual Knowledge with Lightweight Language-Specific Modules",
+   "reason": "言語固有モジュールを低ランク行列合成（LMS）で構成しFuse Distillationで単一共有モジュールへ凝縮して推論効率と直列化を改善する手法で、パラメータ削減の機構はあるが対象は多言語機械翻訳モデルの品質・拡張性が中心。",
+   "source_url": "https://arxiv.org/abs/2305.13993",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 310
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2309.00378",
+   "identity_tokens": [
+    "arXiv:2309.00378"
+   ],
+   "title": "Long-Term Ad Memorability: Understanding & Generating Memorable Ads",
+   "reason": "広告の長期記憶されやすさを測るLAMBDAデータセットと予測モデルHenry、記憶に残る広告生成を扱うマーケティング応用の研究であり、推論システムとは無関係。",
+   "source_url": "https://arxiv.org/abs/2309.00378",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 311
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2406.03495",
+   "identity_tokens": [
+    "arXiv:2406.03495"
+   ],
+   "title": "Grokking Modular Polynomials",
+   "reason": "モジュラ多項式のgrokkingについて解析的な重み解を構成し学習可能性を分類する学習理論の研究であり、推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2406.03495",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 311
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2406.16989",
+   "identity_tokens": [
+    "arXiv:2406.16989"
+   ],
+   "title": "Retrieval-Augmented Mixture of LoRA Experts for Uploadable Machine Learning",
+   "reason": "RAMoLEは入力に応じて複数のLoRAエキスパートを検索・合成する枠組みで、複数アダプタの推論時合成というサービング形態には関連するが、評価はタスク性能中心で遅延・スループット等の推論効率の検証はない。",
+   "source_url": "https://arxiv.org/abs/2406.16989",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 311
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2412.00927",
+   "identity_tokens": [
+    "arXiv:2412.00927"
+   ],
+   "title": "VISTA: Enhancing Long-Duration and High-Resolution Video Understanding by VIdeo SpatioTemporal Augmentation",
+   "reason": "VISTAは既存の動画キャプションデータを時空間合成して長尺・高解像度動画の指示データを生成しVideo LMMを微調整するデータ中心の研究であり、学習データ生成が目的で推論機構はない。",
+   "source_url": "https://arxiv.org/abs/2412.00927",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 312
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2412.09754",
+   "identity_tokens": [
+    "arXiv:2412.09754"
+   ],
+   "title": "ViCaS: A Dataset for Combining Holistic and Pixel-level Video Understanding using Captions with Grounded Segmentation",
+   "reason": "キャプションと接地セグメンテーションを備えた動画理解データセットViCaSの構築論文であり、データセット提供のみで推論システムへの技術的貢献はない。",
+   "source_url": "https://arxiv.org/abs/2412.09754",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 312
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2502.06244",
+   "identity_tokens": [
+    "arXiv:2502.06244"
+   ],
+   "title": "PiKE: Adaptive Data Mixing for Large-Scale Multi-Task Learning Under Low Gradient Conflicts",
+   "reason": "PiKEは大規模マルチタスク事前学習で勾配の正の相互作用に基づきデータ混合比を適応調整する学習アルゴリズムであり、学習側の最適化のみで推論とは無関係。",
+   "source_url": "https://arxiv.org/abs/2502.06244",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 312
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2506.09532",
+   "identity_tokens": [
+    "arXiv:2506.09532"
+   ],
+   "title": "Athena: Enhancing Multimodal Reasoning with Data-efficient Process Reward Models",
+   "reason": "Athena-PRMは弱・強補完器の予測一致で過程ラベルを生成しマルチモーダルプロセス報酬モデルをデータ効率よく学習する研究であり、貢献は報酬モデルの学習であって推論機構ではない。",
+   "source_url": "https://arxiv.org/abs/2506.09532",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 313
+  }
+ ]
+}

@@ -1,0 +1,520 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-final-20261201-d25",
+ "reference_main_sha": "4342b73a6948c03ae195cf47181b76bfac5c73f9",
+ "record_count": 30,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.16891",
+   "identity_tokens": [
+    "arXiv:2602.16891"
+   ],
+   "title": "OpenSage: Self-programming Agent Generation Engine",
+   "reason": "OpenSageはLLMがサブエージェントのトポロジーやツールセットを自己生成するエージェント開発キットであり、階層グラフ型メモリもエージェント構築支援が目的で、推論サービングやデコード効率への技術的貢献は確認できない。",
+   "source_url": "https://arxiv.org/abs/2602.16891",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 253
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.06777",
+   "identity_tokens": [
+    "arXiv:2604.06777"
+   ],
+   "title": "Walk the Talk: Bridging the Reasoning-Action Gap for Thinking with Images via Multimodal Agentic Policy Optimization",
+   "reason": "MAPOは画像ツールを呼ぶマルチモーダル推論の推論-行動乖離を強化学習で埋める学習手法であり、対象はモデルの推論能力向上であって推論システムの実行効率ではない。",
+   "source_url": "https://arxiv.org/abs/2604.06777",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 253
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2605.03713",
+   "identity_tokens": [
+    "arXiv:2605.03713"
+   ],
+   "title": "SPEC CPU2026: Characterization, Representativeness, and Cross-Suite Comparison",
+   "reason": "SPEC CPU2026の命令量・メモリフットプリント・命令キャッシュ負荷を9種のCPU基盤で特性評価しエージェントAIへの言及はあるが、LLM推論基盤固有の計測や最適化手法の提案ではなく一般CPUベンチマークの分析にとどまる。",
+   "source_url": "https://arxiv.org/abs/2605.03713",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 254
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2605.07180",
+   "identity_tokens": [
+    "arXiv:2605.07180"
+   ],
+   "title": "Learning Agent Routing From Early Experience",
+   "reason": "BoundaryRouterはクエリを軽量なLLM直接推論とフルエージェント実行のどちらへ回すかを初期経験メモリで決め遅延と計算コスト削減を狙うが、対象はエージェント利用可否の振り分けでありサービング内部のスケジューリング機構ではない。",
+   "source_url": "https://arxiv.org/abs/2605.07180",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 254
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.12167",
+   "identity_tokens": [
+    "arXiv:2605.12167"
+   ],
+   "title": "From Imagined Futures to Executable Actions: Mixture of Latent Actions for Robot Manipulation",
+   "reason": "MoLAは動画生成モデルが想像した未来映像を潜在アクションの混合でロボット操作の実行可能表現へ変換する制御インタフェースであり、応用先はロボットマニピュレーションでLLM推論効率とは無関係である。",
+   "source_url": "https://arxiv.org/abs/2605.12167",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 254
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2605.12309",
+   "identity_tokens": [
+    "arXiv:2605.12309"
+   ],
+   "title": "G2TR: Generation-Guided Visual Token Reduction for Separate-Encoder Unified Multimodal Models",
+   "reason": "G2TRは分離エンコーダ型統合マルチモーダルモデルで生成枝の信号を使い理解側の視覚トークンを削減し、稠密な視覚トークン処理による推論コスト増大を直接抑えるトークン削減手法である。",
+   "source_url": "https://arxiv.org/abs/2605.12309",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 255
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2605.29893",
+   "identity_tokens": [
+    "arXiv:2605.29893"
+   ],
+   "title": "Redundant or Necessary? A Benchmark for Detecting Redundant Steps in Agent Trajectories",
+   "reason": "RedundancyBenchはLLMエージェント軌跡中の計算資源を浪費する冗長ステップを検出するベンチマークで推論コスト問題に直結するが、提示されるのは軌跡データと検出器の評価であり実行を削減するシステム手法ではない。",
+   "source_url": "https://arxiv.org/abs/2605.29893",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 255
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.30307",
+   "identity_tokens": [
+    "arXiv:2605.30307"
+   ],
+   "title": "Grounded 3D-Aware Spatial Vision-Language Modeling",
+   "reason": "GR3Dは2Dグラウンディングと単眼3Dバウンディングボックス予測を備えた空間視覚言語モデルの能力構築であり、空間理解の精度が目的で推論処理の効率化機構は扱われていない。",
+   "source_url": "https://arxiv.org/abs/2605.30307",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 255
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.03920",
+   "identity_tokens": [
+    "arXiv:2606.03920"
+   ],
+   "title": "Benchmarking Visual State Tracking in Multimodal Video Understanding",
+   "reason": "VSTATは動画全体にわたる視覚状態追跡能力を834クリップと1500問で診断するマルチモーダルモデルのベンチマークであり、能力評価のみで推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2606.03920",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 256
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.31410",
+   "identity_tokens": [
+    "arXiv:2606.31410"
+   ],
+   "title": "Xiaomi-GUI-0 Technical Report",
+   "reason": "Xiaomi-GUI-0は実モバイル環境でタップやスワイプを行うGUIエージェントの学習と実環境での実行安定性評価の技術報告であり、推論基盤ではなくエージェント能力が対象である。",
+   "source_url": "https://arxiv.org/abs/2606.31410",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 256
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.06802",
+   "identity_tokens": [
+    "arXiv:2608.06802"
+   ],
+   "title": "Simple-OPD: Demystifying Warm-up for On-policy Distillation",
+   "reason": "Simple-OPDはオンポリシー蒸留のウォームアップ段階を教師互換CoTデータとLoRA適用の観点で解析する学習手法であり、推論時の処理効率を改善する機構ではない。",
+   "source_url": "https://arxiv.org/abs/2608.06802",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 256
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2602.03707",
+   "identity_tokens": [
+    "arXiv:2602.03707"
+   ],
+   "title": "OmniRAG-Agent: Agentic Omnimodal Reasoning for Low-Resource Long Audio-Video Question Answering",
+   "reason": "OmniRAG-Agentは長尺音声動画QAで短いフレームと音声断片だけを検索して稠密エンコーディングのコストを抑える予算配慮型の仕組みを含むが、主目的は低リソースQAの回答品質であり推論システム手法としての貢献は限定的である。",
+   "source_url": "https://arxiv.org/abs/2602.03707",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 257
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2602.16745",
+   "identity_tokens": [
+    "arXiv:2602.16745"
+   ],
+   "title": "PETS: A Principled Framework Towards Optimal Trajectory Allocation for Efficient Test-Time Self-Consistency",
+   "reason": "PETSは自己整合性率を定義し有限予算下で推論軌跡の配分をオフライン・オンライン両設定で最適化する、テスト時スケーリングのサンプル効率を直接高める推論時配分フレームワークである。",
+   "source_url": "https://arxiv.org/abs/2602.16745",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 257
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.22687",
+   "identity_tokens": [
+    "arXiv:2603.22687"
+   ],
+   "title": "GeoTikzBridge: Advancing Multimodal Code Generation for Geometric Perception and Reasoning",
+   "reason": "GeoTikzBridgeは幾何図形をTikZコード生成経由で知覚させるマルチモーダルモデルの学習とデータセット構築であり、幾何理解能力の向上が目的で推論効率とは無関係である。",
+   "source_url": "https://arxiv.org/abs/2603.22687",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 257
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.23791",
+   "identity_tokens": [
+    "arXiv:2603.23791"
+   ],
+   "title": "The Cognitive Firewall:Securing Browser Based AI Agents Against Indirect Prompt Injection Via Hybrid Edge Cloud Defense",
+   "reason": "Cognitive Firewallはブラウザエージェントへの間接プロンプトインジェクションをエッジとクラウドの3段防御で防ぐセキュリティ機構であり、分割配置は防御検査のためでLLM推論の高速化ではない。",
+   "source_url": "https://arxiv.org/abs/2603.23791",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 258
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2604.07776",
+   "identity_tokens": [
+    "arXiv:2604.07776"
+   ],
+   "title": "Structured Distillation of Web Agent Capabilities Enables Generalization",
+   "reason": "ウェブエージェント能力の構造化蒸留で9B学生モデルをローカル配備可能にし高コストなフロンティアAPI依存を減らす狙いはあるが、実体は教師軌跡による教師あり学習であり推論システム側の圧縮・実行手法は示されていない。",
+   "source_url": "https://arxiv.org/abs/2604.07776",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 258
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.22907",
+   "identity_tokens": [
+    "arXiv:2605.22907"
+   ],
+   "title": "VideoOdyssey: A Benchmark for Ultra-Long-Context and Omni-Modal Video Understanding",
+   "reason": "VideoOdysseyは超長尺・全モーダル動画理解を連続証明長という指標で測るベンチマークであり、能力評価のみで推論処理への技術的貢献はない。",
+   "source_url": "https://arxiv.org/abs/2605.22907",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 258
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.23216",
+   "identity_tokens": [
+    "arXiv:2605.23216"
+   ],
+   "title": "CaST-Bench: Benchmarking Causal Chain-Grounded Spatio-Temporal Reasoning for Video Question Answering",
+   "reason": "CaST-Benchは因果連鎖に基づく時空間根拠を伴う動画質問応答のベンチマークで、評価対象は視覚言語モデルの因果推論能力であり推論システムではない。",
+   "source_url": "https://arxiv.org/abs/2605.23216",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 259
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.31075",
+   "identity_tokens": [
+    "arXiv:2605.31075"
+   ],
+   "title": "Task-Focused Memorization for Multimodal Agents",
+   "reason": "TaskMemはマルチモーダルエージェントが将来タスクに有用な観測を選んで記憶する方策を強化学習で学ぶもので、対象はエージェントの長期記憶内容の選択でありLLM推論のメモリやKVキャッシュ機構ではない。",
+   "source_url": "https://arxiv.org/abs/2605.31075",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 259
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2606.11627",
+   "identity_tokens": [
+    "arXiv:2606.11627"
+   ],
+   "title": "When Context Returns: Toward Robust Internalization in On-Policy Distillation",
+   "reason": "オンポリシー蒸留で特権コンテキストを学生へ内在化し推論時にコンテキスト不要とする発想は推論時入力削減に触れるが、本論文の主眼はコンテキスト再導入時の性能劣化を防ぐNo-Context Anchoringという学習側の頑健化である。",
+   "source_url": "https://arxiv.org/abs/2606.11627",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 259
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.16122",
+   "identity_tokens": [
+    "arXiv:2606.16122"
+   ],
+   "title": "Thinking with Visual Grounding",
+   "reason": "視覚グラウンディング付き思考は推論トレース中に点やボックスで視覚的根拠を明示させる学習パイプラインであり、検証可能性と推論能力が目的で推論実行効率の機構ではない。",
+   "source_url": "https://arxiv.org/abs/2606.16122",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 260
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.18954",
+   "identity_tokens": [
+    "arXiv:2606.18954"
+   ],
+   "title": "GraphPO: Graph-based Policy Optimization for Reasoning Models",
+   "reason": "GraphPOは検証可能報酬による強化学習で推論ステップの共有をグラフ構造で捉える方策最適化の学習手法であり、冗長探索の削減も学習時の探索についてで推論サービングの貢献ではない。",
+   "source_url": "https://arxiv.org/abs/2606.18954",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 260
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2609.01245",
+   "identity_tokens": [
+    "arXiv:2609.01245"
+   ],
+   "title": "Explore More, Drift Less: Outcome-Only Reinforcement Learning Can Suffice for Long-Horizon Interactive Agents",
+   "reason": "成果のみの強化学習で長期的対話エージェントをポストトレーニングする際の信号枯渇と方策ドリフトへの対処であり、学習手法そのものが対象で推論システムへの直接貢献はない。",
+   "source_url": "https://arxiv.org/abs/2609.01245",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 260
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2609.16937",
+   "identity_tokens": [
+    "arXiv:2609.16937"
+   ],
+   "title": "Beyond Token-Local Imitation: Reward-Compatible Temporal Credit Assignment for On-Policy Distillation",
+   "reason": "γOPDはオンポリシー蒸留のトークン局所模倣を割引付き時間的クレジット割り当てで置き換える学習目的関数の提案であり、推論時の計算やメモリを削減する機構ではない。",
+   "source_url": "https://arxiv.org/abs/2609.16937",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 261
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3774904.3792272",
+   "identity_tokens": [
+    "DOI:10.1145/3774904.3792272"
+   ],
+   "title": "A Frequency-Aware Mixture of Heterogeneous Experts Framework for Knowledge Tracing",
+   "reason": "FA-KTは自己注意・Mamba・CNN・LSTMの異種エキスパート混合で学習者の知識状態を追跡し将来成績を予測する教育応用であり、エキスパート混合は学生モデリング用途でLLM推論のMoE実行とは無関係である。",
+   "source_url": "https://doi.org/10.1145/3774904.3792272",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 261
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3774904.3792291",
+   "identity_tokens": [
+    "DOI:10.1145/3774904.3792291"
+   ],
+   "title": "MePe: Rethinking Multimodal Chinese Idiom Reading Comprehension from a Metaphorical Perspective",
+   "reason": "MePeは中国語慣用句の比喩的意味を意味グラフと専門家混合で解くマルチモーダル読解タスクの手法であり、対象は慣用句理解の精度で推論システムへの貢献はない。",
+   "source_url": "https://doi.org/10.1145/3774904.3792291",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 261
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2601.04544",
+   "identity_tokens": [
+    "arXiv:2601.04544"
+   ],
+   "title": "TCAndon-Router: Adaptive Reasoning Router for Multi-Agent Collaboration",
+   "reason": "TCAndon-Routerはマルチエージェント協調で専門エージェントへ推論を振り分ける適応ルータで遅延とコストを意識するが、対象は業務ドメイン別のタスク割り当てでありLLMサービングのルーティング機構としての具体性は薄い。",
+   "source_url": "https://arxiv.org/abs/2601.04544",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 262
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2601.17569",
+   "identity_tokens": [
+    "arXiv:2601.17569"
+   ],
+   "title": "Improving User Privacy in Personalized Generation: Client-Side Retrieval-Augmented Modification of Server-Side Generated Speculations",
+   "reason": "P3はサーバ側モデルが生成したドラフトトークンを私的プロファイルを持つクライアント側小型モデルが検索連携で修正する対話的生成枠組みで、分割生成の構造は推論配置に触れるが主目的は個人化とプライバシー保護であり効率化の機構ではない。",
+   "source_url": "https://arxiv.org/abs/2601.17569",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 262
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2601.22647",
+   "identity_tokens": [
+    "arXiv:2601.22647"
+   ],
+   "title": "Test-Time Mixture of World Models for Embodied Agents in Dynamic Environments",
+   "reason": "TMoWはテスト時にワールドモデルへのルーティング関数を更新する専門混合を身体性エージェントへ拡張するが、適用先は動的環境での意思決定適応でありLLM推論基盤のMoE実行効率を扱うものではない。",
+   "source_url": "https://arxiv.org/abs/2601.22647",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 262
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2602.09940",
+   "identity_tokens": [
+    "arXiv:2602.09940"
+   ],
+   "title": "Instruct2Act: From Human Instruction to Actions Sequencing and Execution via Robot Action Network for Robotic Manipulation",
+   "reason": "Instruct2ActはBiLSTMと注意機構の軽量パイプラインをクラウドなしのオンデバイスで動かしロボット操作命令を実行するが、オンデバイス性はロボット制御の実装条件でありLLM推論の高速化手法としての新規機構は示されていない。",
+   "source_url": "https://arxiv.org/abs/2602.09940",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 263
+  }
+ ]
+}

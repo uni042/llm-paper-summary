@@ -1,0 +1,520 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-final-20261201-d28",
+ "reference_main_sha": "4342b73a6948c03ae195cf47181b76bfac5c73f9",
+ "record_count": 30,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2207.10430",
+   "identity_tokens": [
+    "arXiv:2207.10430"
+   ],
+   "title": "The Neural Race Reduction: Dynamics of Abstraction in Gated Networks",
+   "reason": "ゲート付き深層線形ネットワークの学習ダイナミクスをニューラルレースとして理論解析する研究で、推論実行やサービングの機構は扱われていない",
+   "source_url": "https://arxiv.org/abs/2207.10430",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 283
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2312.08985",
+   "identity_tokens": [
+    "arXiv:2312.08985"
+   ],
+   "title": "OMG: Towards Open-vocabulary Motion Generation via Mixture of Controllers",
+   "reason": "テキストから人間の動作を生成する拡散モデルOMGのゼロショット開語彙生成が対象であり、LLM推論システムへの適用はない",
+   "source_url": "https://arxiv.org/abs/2312.08985",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 283
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ACCESS.2021.3128742",
+   "identity_tokens": [
+    "DOI:10.1109/ACCESS.2021.3128742"
+   ],
+   "title": "BERT, XLNet or RoBERTa: The Best Transfer Learning Model to Detect Clickbaits",
+   "reason": "BERT・XLNet・RoBERTaを微調整してTwitter見出しのクリックベイトを検出する応用比較であり、推論効率化の機構は含まれない",
+   "source_url": "https://doi.org/10.1109/ACCESS.2021.3128742",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 284
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2503.18596",
+   "identity_tokens": [
+    "arXiv:2503.18596"
+   ],
+   "title": "LinkAlign: Scalable Schema Linking for Real-World Large-Scale Multi-Database Text-to-SQL",
+   "reason": "大規模マルチデータベースText-to-SQLにおけるスキーマリンク（データベース検索と表・列の接地）を改善する応用フレームワークで、モデル推論基盤への貢献はない",
+   "source_url": "https://arxiv.org/abs/2503.18596",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 284
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2407.11895",
+   "identity_tokens": [
+    "arXiv:2407.11895"
+   ],
+   "title": "OmniBind: Large-scale Omni Multimodal Representation via Binding Spaces",
+   "reason": "3D・音声・画像・言語の事前学習済み専門家モデルの表現空間を結合するOmniBindの表現学習であり、推論実行の高速化は扱われていない",
+   "source_url": "https://arxiv.org/abs/2407.11895",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 284
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2012.14768",
+   "identity_tokens": [
+    "arXiv:2012.14768"
+   ],
+   "title": "Understanding and Improving Encoder Layer Fusion in Sequence-to-Sequence Learning",
+   "reason": "Seq2Seqのエンコーダ層融合が効く理由を分析し埋め込み層のみを融合するSurfaceFusionを提案するが、目的はNLPタスクの精度であり推論システムの効率化ではない",
+   "source_url": "https://arxiv.org/abs/2012.14768",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 285
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2505.12415",
+   "identity_tokens": [
+    "arXiv:2505.12415"
+   ],
+   "title": "Table-R1: Region-based Reinforcement Learning for Table Understanding",
+   "reason": "表理解のために領域証拠を取り込む強化学習Table-R1（RE-SFTとTARPO）によるLLM学習手法であり、推論時の処理機構への貢献はない",
+   "source_url": "https://arxiv.org/abs/2505.12415",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 285
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2302.01425",
+   "identity_tokens": [
+    "arXiv:2302.01425"
+   ],
+   "title": "Fast, Differentiable and Sparse Top-k: a Convex Analysis Perspective",
+   "reason": "微分可能でスパースなtop-k演算子を凸解析で定式化する汎用演算子の研究で、MoEルーティングやサンプリングへの接続は考えられるものの推論システム上での実証はない",
+   "source_url": "https://arxiv.org/abs/2302.01425",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 285
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2309.08045",
+   "identity_tokens": [
+    "arXiv:2309.08045"
+   ],
+   "title": "Traveling Waves Encode the Recent Past and Enhance Sequence Learning",
+   "reason": "進行波で直近の系列を符号化するWave-RNNを提案し記憶タスクでの学習の速さを示す研究で、LLM推論の実行機構ではない",
+   "source_url": "https://arxiv.org/abs/2309.08045",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 286
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2402.05382",
+   "identity_tokens": [
+    "arXiv:2402.05382"
+   ],
+   "title": "Task-customized Masked Autoencoder via Mixture of Cluster-conditional Experts",
+   "reason": "クラスタ条件付き専門家の混合によるMAE事前学習MoCEで下流タスクへの転移を改善する学習手法であり、推論は対象外である",
+   "source_url": "https://arxiv.org/abs/2402.05382",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 286
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2407.09732",
+   "identity_tokens": [
+    "arXiv:2407.09732"
+   ],
+   "title": "Speech Slytherin: Examining the Performance and Efficiency of Mamba for Speech Separation, Recognition, and Synthesis",
+   "reason": "音声分離・認識・合成でMamba系モデルとTransformerの性能・メモリ・速度を比較し長尺音声での効率を示すが、対象は音声モデルでありLLMサービングへの直接貢献は薄い",
+   "source_url": "https://arxiv.org/abs/2407.09732",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 286
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1609/aaai.v37i12.26686",
+   "identity_tokens": [
+    "DOI:10.1609/aaai.v37i12.26686"
+   ],
+   "title": "Carburacy: Summarization Models Tuning and Comparison in Eco-Sustainable Regimes with a Novel Carbon-Aware Accuracy",
+   "reason": "炭素排出を織り込んだ精度指標Carburacyで要約用Transformerの環境コストを比較する評価研究で、計算コストの計測に触れるものの推論システム自体の技術ではない",
+   "source_url": "https://doi.org/10.1609/aaai.v37i12.26686",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 287
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2506.11672",
+   "identity_tokens": [
+    "arXiv:2506.11672"
+   ],
+   "title": "Dynamic Mixture of Curriculum LoRA Experts for Continual Multimodal Instruction Tuning",
+   "reason": "カリキュラムLoRA専門家の動的混合でマルチモーダルLLMの継続指示チューニングを行う学習手法であり、推論効率化は目的ではない",
+   "source_url": "https://arxiv.org/abs/2506.11672",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 287
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2404.15772",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2404.15772"
+   ],
+   "title": "Bi-Mamba4TS: Bidirectional Mamba for Time Series Forecasting",
+   "reason": "忘却ゲート付き双方向Mambaを長期時系列予測へ適用するモデルであり、予測応用が主目的でLLM推論基盤への貢献はない",
+   "source_url": "https://doi.org/10.48550/arXiv.2404.15772",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 287
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:e4a357656336c7cb870ce9f161d4aada7fe0069b",
+   "identity_tokens": [
+    "SemanticScholar:e4a357656336c7cb870ce9f161d4aada7fe0069b"
+   ],
+   "title": "Designing DNA With Tunable Regulatory Activity Using Discrete Diffusion",
+   "reason": "離散拡散D3により調節可能な調節活性を持つ制御DNA配列を設計するゲノミクス応用であり、LLM推論システムとは無関係である",
+   "source_url": "https://www.semanticscholar.org/paper/e4a357656336c7cb870ce9f161d4aada7fe0069b",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 288
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2504.13941",
+   "identity_tokens": [
+    "arXiv:2504.13941"
+   ],
+   "title": "Nemotron-CrossThink: Scaling Self-Learning beyond Math Reasoning",
+   "reason": "多領域コーパスを用いて自己学習を数学以外の推論へ広げるNemotron-CrossThinkの強化学習フレームワークで、学習側の手法であり推論機構は扱われていない",
+   "source_url": "https://arxiv.org/abs/2504.13941",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 288
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2406.16808",
+   "identity_tokens": [
+    "arXiv:2406.16808"
+   ],
+   "title": "Exploring the Capability of Mamba in Speech Applications",
+   "reason": "ASRや音声合成などの音声応用でMambaの能力をTransformer系と比較する評価が中心であり、推論システムへの技術的貢献は確認できない",
+   "source_url": "https://arxiv.org/abs/2406.16808",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 288
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2408.09859",
+   "identity_tokens": [
+    "arXiv:2408.09859"
+   ],
+   "title": "OccMamba: Semantic Occupancy Prediction with State Space Models",
+   "reason": "状態空間モデルで自動運転向けの意味的占有予測を行うOccMambaの知覚モデルであり、異分野応用に当たる",
+   "source_url": "https://arxiv.org/abs/2408.09859",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 289
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2505.19877",
+   "identity_tokens": [
+    "arXiv:2505.19877"
+   ],
+   "title": "Vad-R1: Towards Video Anomaly Reasoning via Perception-to-Cognition Chain-of-Thought",
+   "reason": "動画異常検知に知覚から認知へのChain-of-Thoughtを導入するVad-R1の提案で、異常推論タスク自体が対象であり推論基盤の効率化ではない",
+   "source_url": "https://arxiv.org/abs/2505.19877",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 289
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2507.15778",
+   "identity_tokens": [
+    "arXiv:2507.15778"
+   ],
+   "title": "Stabilizing Knowledge, Promoting Reasoning: Dual-Token Constraints for RLVR",
+   "reason": "トークンのエントロピーに応じた二重制約でRLVRを安定化するArcherは事後学習の手法であり、推論時のデコード機構ではない",
+   "source_url": "https://arxiv.org/abs/2507.15778",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 289
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2105.15089",
+   "identity_tokens": [
+    "arXiv:2105.15089"
+   ],
+   "title": "Analogous to Evolutionary Algorithm: Designing a Unified Sequence Model",
+   "reason": "進化アルゴリズムとの類推でVision Transformerを再解釈し画像分類を行うEATの研究であり、LLM推論とは無関係である",
+   "source_url": "https://arxiv.org/abs/2105.15089",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 290
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2410.03742",
+   "identity_tokens": [
+    "arXiv:2410.03742"
+   ],
+   "title": "Beyond Scalar Reward Model: Learning Generative Judge from Preference Data",
+   "reason": "選好データから生成型ジャッジCon-JをDPOで学習するアラインメント手法で、評価モデルの学習が主眼であり推論システムへの貢献はない",
+   "source_url": "https://arxiv.org/abs/2410.03742",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 290
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2412.14835",
+   "identity_tokens": [
+    "arXiv:2412.14835"
+   ],
+   "title": "Progressive Multimodal Reasoning via Active Retrieval",
+   "reason": "能動検索とMCTSを組み合わせ推論時に段階的な探索と注釈生成でマルチモーダル推論の精度を上げる枠組みだが、推論コスト削減やサービング機構の提案はない",
+   "source_url": "https://arxiv.org/abs/2412.14835",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 290
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3664647.3681683",
+   "identity_tokens": [
+    "DOI:10.1145/3664647.3681683"
+   ],
+   "title": "Leveraging Knowledge of Modality Experts for Incomplete Multimodal Learning",
+   "reason": "不完全なマルチモーダル感情認識のためにモダリティ専門家の知識を混合する学習フレームワークであり、感情認識応用が主目的である",
+   "source_url": "https://doi.org/10.1145/3664647.3681683",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 291
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2405.14260",
+   "identity_tokens": [
+    "arXiv:2405.14260"
+   ],
+   "title": "Graph Sparsification via Mixture of Graphs",
+   "reason": "ノードごとにスパース化専門家を選ぶMixture-of-GraphsでGNNのグラフスパース化を行う研究であり、対象はグラフ学習でLLM推論ではない",
+   "source_url": "https://arxiv.org/abs/2405.14260",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 291
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.16981",
+   "identity_tokens": [
+    "arXiv:2510.16981"
+   ],
+   "title": "MuonBP: Faster Muon via Block-Periodic Orthogonalization",
+   "reason": "Muon最適化器の直交化をブロック周期化して言語モデル学習時の通信量を減らす学習高速化であり、学習単独の高速化に当たる",
+   "source_url": "https://arxiv.org/abs/2510.16981",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 291
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1186/s40537-024-01001-9",
+   "identity_tokens": [
+    "DOI:10.1186/s40537-024-01001-9"
+   ],
+   "title": "CMMamba: channel mixing Mamba for time series forecasting",
+   "reason": "チャネル混合付き双方向Mambaを時系列予測へ適用する応用モデルであり、予測の精度と系列モデリングが主眼でLLM推論基盤への貢献はない",
+   "source_url": "https://doi.org/10.1186/s40537-024-01001-9",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 292
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2111.07631",
+   "identity_tokens": [
+    "arXiv:2111.07631"
+   ],
+   "title": "AI in Human-computer Gaming: Techniques, Challenges and Opportunities",
+   "reason": "AlphaGo以降の人対コンピュータゲームAIの技術・課題・展望を概観するサーベイであり、LLM推論システムの対象外である",
+   "source_url": "https://arxiv.org/abs/2111.07631",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 292
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2404.16030",
+   "identity_tokens": [
+    "arXiv:2404.16030"
+   ],
+   "title": "MoDE: CLIP Data Experts via Clustering",
+   "reason": "クラスタごとのCLIPデータ専門家を学習するMoDEは事前学習データ側の手法であり、推論時のアンサンブルも画像分類の精度目的で推論基盤への貢献はない",
+   "source_url": "https://arxiv.org/abs/2404.16030",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 292
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2410.02902",
+   "identity_tokens": [
+    "arXiv:2410.02902"
+   ],
+   "title": "Better Instruction-Following Through Minimum Bayes Risk",
+   "reason": "LLMジャッジを用いる最小ベイズリスクデコードでテスト時の指示追従を改善するデコード手法だが、候補生成と評価で計算量が増える品質改善策であり効率化ではない",
+   "source_url": "https://arxiv.org/abs/2410.02902",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T16:00:00+09:00",
+   "last_checked_at": "2026-12-01T16:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 293
+  }
+ ]
+}
