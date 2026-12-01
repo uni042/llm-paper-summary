@@ -1,0 +1,354 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-final-20261201-d22::chunk-0001-of-0002",
+  "reference_main_sha": "17efc6f8a520459e5296740e29a6898a704e107d",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.12856",
+      "identity_tokens": [
+        "arXiv:2512.12856"
+      ],
+      "title": "Forgetful but Faithful: A Cognitive Memory Architecture and Benchmark for Privacy-Aware Generative Agents",
+      "reason": "生成エージェント向けMemory-Aware Retention Schemaと6種の忘却ポリシーをFiFAベンチマークで評価するが、対象はエージェントの長期記憶管理とプライバシーでありLLMサービングやKVキャッシュ等の推論機構への直接貢献は薄いため",
+      "source_url": "https://arxiv.org/abs/2512.12856",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 223
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/IJCNN69854.2026.11730075",
+      "identity_tokens": [
+        "DOI:10.1109/IJCNN69854.2026.11730075"
+      ],
+      "title": "CPGR-Mem: Cross-Platform Graph-based Routing Memory for Multimodal Intelligent Agents",
+      "reason": "CPGR-Memは三層グラフと学習可能ルーティングでマルチモーダルエージェントの経験転移を行う記憶機構だが、LLM推論の実行効率ではなくエージェントのタスク遂行向け記憶検索が主目的のため",
+      "source_url": "https://doi.org/10.1109/IJCNN69854.2026.11730075",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 225
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/IPDPSW71298.2026.00116",
+      "identity_tokens": [
+        "DOI:10.1109/IPDPSW71298.2026.00116"
+      ],
+      "title": "EdgeCudaCoder: A Multi-Agent Framework to Generate Energy-Efficient CUDA Codes for Edge Computing Systems",
+      "reason": "EdgeCudaCoderはJetson上でCUDAコードを多エージェントで生成・実測しエネルギー制約を課すが、推論カーネル自体の新機構ではなくエッジ向けコード生成フレームワークが主対象のため",
+      "source_url": "https://doi.org/10.1109/IPDPSW71298.2026.00116",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 225
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.18653/v1/2026.acl-short.74",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.acl-short.74"
+      ],
+      "title": "Diving into the Decoding Space of Non-Autoregressive Models via Lexically Constrained Search",
+      "reason": "非自己回帰モデルのデコード空間を語彙制約付き機械翻訳で解析し、Grid Beam Searchに匹敵する探索型デコード手法LexMAPを提案しており、デコード効率と探索に関する直接の技術的貢献が確認できるため",
+      "source_url": "https://doi.org/10.18653/v1/2026.acl-short.74",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 225
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.65091/icicset.v3i1.88",
+      "identity_tokens": [
+        "DOI:10.65091/icicset.v3i1.88"
+      ],
+      "title": "Heterogeneous Distributed Parallel Processing via gRPC with Zero-Configuration UDP Worker Discovery",
+      "reason": "UDPブロードキャストによるゼロ設定ワーカー発見とgRPC分散並列処理の汎用フレームワークであり、モンテカルロや分散学習一般が対象でLLM推論システムへの具体的な適用や貢献は示されていないため",
+      "source_url": "https://doi.org/10.65091/icicset.v3i1.88",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 226
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2407.13135",
+      "identity_tokens": [
+        "arXiv:2407.13135"
+      ],
+      "title": "MLSA4Rec: Mamba Combined With Low-Rank Decomposed Self-Attention for Sequential Recommendation",
+      "reason": "MLSA4RecはMambaと低ランク分解自己注意を組み合わせた逐次推薦モデルであり、対象は電子商取引等の推薦精度と系列モデリングでLLM推論システムへの貢献ではないため",
+      "source_url": "https://arxiv.org/abs/2407.13135",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 226
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.29572",
+      "identity_tokens": [
+        "arXiv:2603.29572"
+      ],
+      "title": "Turbo4DGen: Ultra-Fast Acceleration for 4D Generation",
+      "reason": "Turbo4DGenは時空間キャッシュ再利用と意味認識型注意プルーニングで拡散型4D生成を9.7倍高速化するが、対象は多視点4Dコンテンツ生成でありLLM推論への直接適用は示されていないため",
+      "source_url": "https://arxiv.org/abs/2603.29572",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 227
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.01240",
+      "identity_tokens": [
+        "arXiv:2605.01240"
+      ],
+      "title": "Rhamba: Region-Aware Hybrid Attention-Mamba Framework for Self-Supervised Learning in Resting-State fMRI",
+      "reason": "Rhambaは安静時fMRI向けに解剖学的マスキングとAttention-Mambaを組み合わせた自己教師あり事前学習であり、統合失調症等の判別が目的の神経画像応用で推論システムとは無関係のため",
+      "source_url": "https://arxiv.org/abs/2605.01240",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 227
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.15080",
+      "identity_tokens": [
+        "arXiv:2606.15080"
+      ],
+      "title": "AdaMame: A Training Recipe for Adaptive Multilingual Reasoning",
+      "reason": "AdaMameはSFTとAdaMame-GRPOによる多言語数学推論の学習レシピであり、言語崩壊の改善が目的の学習単独の手法で推論効率化への貢献は示されていないため",
+      "source_url": "https://arxiv.org/abs/2606.15080",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 227
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.28573",
+      "identity_tokens": [
+        "arXiv:2607.28573"
+      ],
+      "title": "Rethinking Inference-Time Scaling in Local Computer-Use Agents: Failure Modes and Compute Tradeoffs",
+      "reason": "ローカルcomputer-use agentにおける推論時スケーリングをOSWorldで文脈・時間・構造・並列の観点から実証評価した研究であり、新たな推論機構の提案ではなく能力・失敗様式の評価が中心のため",
+      "source_url": "https://arxiv.org/abs/2607.28573",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 228
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.19003",
+      "identity_tokens": [
+        "arXiv:2608.19003"
+      ],
+      "title": "Structure, Association, and Decision Value: Representation-Based Difficulty Estimation for Adaptive Inference in African-Language NLI",
+      "reason": "アフリカ諸語NLIで内部表現統計による適応的推論向け難易度推定を検証するが、結果は否定的で凍結チェックポイントの評価に留まり、適応的推論機構としての具体的な貢献は薄いため",
+      "source_url": "https://arxiv.org/abs/2608.19003",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 228
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.05879",
+      "identity_tokens": [
+        "arXiv:2609.05879"
+      ],
+      "title": "Correct Tests Are Not Enough: Measuring and Training Oracle Conversion in Specification-Based Test Generation",
+      "reason": "仕様ベーステスト生成におけるoracle conversionを報酬分解とGRPO学習で扱う研究であり、対象はテスト入力・期待出力生成の学習でLLM推論システムへの直接貢献はないため",
+      "source_url": "https://arxiv.org/abs/2609.05879",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 228
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2609.09772",
+      "identity_tokens": [
+        "arXiv:2609.09772"
+      ],
+      "title": "SymbolicLight V2: Hybrid Neuromorphic Architecture and Sparse Execution for Low-Energy Language Inference",
+      "reason": "SymbolicLight V2はスパースイベント計算とsoftmaxなし局所注意をFPGA/ARMで実装し、有効行の重み収集とKVロードによりデコードスループットとトークン当たりエネルギーを改善しており、低エネルギー言語推論実行への直接貢献が確認できるため",
+      "source_url": "https://arxiv.org/abs/2609.09772",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 229
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.09056",
+      "identity_tokens": [
+        "arXiv:2610.09056"
+      ],
+      "title": "A Geometry-Based Capacity Theory for Finite-Feature Associative Memory",
+      "reason": "有限特徴Hebbian連想記憶の正確キー検索に関する幾何学的容量理論であり、合成・視覚・医用画像表現での検証が中心でLLM推論システムの機構やサービングへの貢献ではないため",
+      "source_url": "https://arxiv.org/abs/2610.09056",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 229
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.15412",
+      "identity_tokens": [
+        "arXiv:2610.15412"
+      ],
+      "title": "From Candidate Tokens to Final Outcomes: Decoding Relative Long-Horizon Candidate Value from Reasoning Model Representations",
+      "reason": "推論モデルの内部表現から次トークン候補の長期的価値を線形プローブで復号しトークン選択介入も示すが、主眼は表現解析でありデコード機構としての効率改善の具体性は限定的なため",
+      "source_url": "https://arxiv.org/abs/2610.15412",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 229
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.27524",
+      "identity_tokens": [
+        "arXiv:2610.27524"
+      ],
+      "title": "MemDev-Bench: Does Memory Help Code Agents?Benchmarking Memory Systems over Real Repository Histories",
+      "reason": "MemDev-Benchは実リポジトリ履歴上でコードエージェント向け記憶システムを評価するベンチマークであり、評価のみで推論システムへの技術的貢献は示されていないため",
+      "source_url": "https://arxiv.org/abs/2610.27524",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 230
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.00060",
+      "identity_tokens": [
+        "arXiv:2611.00060"
+      ],
+      "title": "Memorix: Managing Memory Selections for AI Agents",
+      "reason": "Memorixは版管理StoreとViewによりエージェントが読む記憶選択を事前計算して再利用する記憶システムだが、対象はプロジェクト文脈の選択・合成でありLLM推論実行やKV管理への直接貢献は薄いため",
+      "source_url": "https://arxiv.org/abs/2611.00060",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 230
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.01256",
+      "identity_tokens": [
+        "arXiv:2611.01256"
+      ],
+      "title": "LoRAForge: Co-Designing Post-Hoc Compression and Execution for Efficient Multi-LoRA Serving",
+      "reason": "LoRAForgeは事後圧縮した多数LoRAの保持ランク表現とランク特化実行を結び付け、FlashTSQRによる因子構築と専用ランタイムでマルチLoRAサービングのスループットを改善しており、サービングへの直接貢献が確認できるため",
+      "source_url": "https://arxiv.org/abs/2611.01256",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 230
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.09709",
+      "identity_tokens": [
+        "arXiv:2611.09709"
+      ],
+      "title": "RidgeFill: Training-Free Late-Layer Cache Fill for Faster Prefill",
+      "reason": "RidgeFillは下位層の状態から上位層入力を閉形式ridge回帰で予測して後段層のキャッシュを埋め、学習なしでプリフィルを短縮する手法であり、プリフィル高速化への直接貢献が具体的に示されているため",
+      "source_url": "https://arxiv.org/abs/2611.09709",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 231
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/TASLP.2023.3245407",
+      "identity_tokens": [
+        "DOI:10.1109/TASLP.2023.3245407"
+      ],
+      "title": "En-HACN: Enhancing Hybrid Architecture With Fast Attention and Capsule Network for End-to-end Speech Recognition",
+      "reason": "En-HACNは高速注意とカプセルネットワークによる音声認識のハイブリッドモデルであり、対象は音響・テキスト情報損失の改善というASRモデル精度でLLM推論システムとは無関係のため",
+      "source_url": "https://doi.org/10.1109/TASLP.2023.3245407",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 232
+    }
+  ],
+  "parent_run_key": "muse-final-20261201-d22",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 21
+}

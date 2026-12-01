@@ -1,0 +1,354 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-final-20261201-d16::chunk-0001-of-0002",
+  "reference_main_sha": "d93d76e42cd8821f4ee9141965ae5030c2176dd8",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2409.11887",
+      "identity_tokens": [
+        "arXiv:2409.11887"
+      ],
+      "title": "DocMamba: Efficient Document Pre-training with State Space Model",
+      "reason": "DocMambaは文書理解の事前学習向けにSSMで線形計算量化し長文書処理の高速化とメモリ削減を示すが、主眼は文書タスクの事前学習モデルでありLLM推論サービングへの直接貢献は限定的なため",
+      "source_url": "https://arxiv.org/abs/2409.11887",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 163
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2410.23956",
+      "identity_tokens": [
+        "arXiv:2410.23956"
+      ],
+      "title": "Multilingual Pretraining Using a Large Corpus Machine-Translated from a Single Source Language",
+      "reason": "機械翻訳したTransWeb-Eduコーパスで多言語LLMを事前学習する研究で、推論の高速化・メモリ削減・サービング機構への貢献はabstractに確認できないため",
+      "source_url": "https://arxiv.org/abs/2410.23956",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 163
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2504.17333",
+      "identity_tokens": [
+        "arXiv:2504.17333"
+      ],
+      "title": "Fine-Grained Fusion: The Missing Piece in Area-Efficient State Space Model Acceleration",
+      "reason": "SSMのprefill段階がメモリ律速である点を分析し、細粒度オペレータ融合と専用ハードウェアでMARCA等のSSM推論加速を体系的に拡張する直接的な推論加速の貢献があるため",
+      "source_url": "https://arxiv.org/abs/2504.17333",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 164
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.18071",
+      "identity_tokens": [
+        "arXiv:2505.18071"
+      ],
+      "title": "Extended Inductive Reasoning for Personalized Preference Inference from Behavioral Signals",
+      "reason": "個人化された選好推定におけるLLMの帰納的推論能力を扱う研究で、ここでのinferenceは選好推論を指し、推論システムの効率化機構は扱われていないため",
+      "source_url": "https://arxiv.org/abs/2505.18071",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 164
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2102.04353",
+      "identity_tokens": [
+        "arXiv:2102.04353"
+      ],
+      "title": "Unlocking Pixels for Reinforcement Learning via Implicit Attention",
+      "reason": "視覚環境の強化学習エージェント向けにimplicit attentionで高解像度入力を扱う研究で、LLM推論システムへの適用や効率化の貢献は確認できないため",
+      "source_url": "https://arxiv.org/abs/2102.04353",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 164
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2501.11286",
+      "identity_tokens": [
+        "arXiv:2501.11286"
+      ],
+      "title": "Hybrid Photonic-digital Accelerator for Attention Mechanism",
+      "reason": "Transformerのattention向けに信号変換オーバーヘッドを抑えたフォトニック・デジタル混成アクセラレータHyAttenを提案し、性能・エネルギー効率の改善を具体的に示すため",
+      "source_url": "https://arxiv.org/abs/2501.11286",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 165
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.06983",
+      "identity_tokens": [
+        "arXiv:2512.06983"
+      ],
+      "title": "On Memory: A comparison of memory mechanisms in world models",
+      "reason": "ワールドモデルの記憶符号化・注入機構をMemoryMazeで比較する研究で、対象は世界モデルの計画能力でありLLM推論システムの効率化ではないため",
+      "source_url": "https://arxiv.org/abs/2512.06983",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 165
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.21437/interspeech.2022-748",
+      "identity_tokens": [
+        "DOI:10.21437/interspeech.2022-748"
+      ],
+      "title": "NAS-SCAE: Searching Compact Attention-based Encoders For End-to-end Automatic Speech Recognition",
+      "reason": "NASで音声認識用attentionエンコーダを小型化しメモリ・計算コスト削減を狙うが、対象はE2E ASR専用エンコーダの探索でありLLM推論への直接貢献は薄いため",
+      "source_url": "https://doi.org/10.21437/interspeech.2022-748",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 165
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.23919/DATE64628.2025.10993031",
+      "identity_tokens": [
+        "DOI:10.23919/DATE64628.2025.10993031"
+      ],
+      "title": "HyAtten: Hybrid Photonic-Digital Architecture for Accelerating Attention Mechanism",
+      "reason": "DATE版HyAttenとして低解像度変換器とデジタル回路を併用しフォトニックattentionアクセラレータの変換オーバーヘッドを削減するハードウェア貢献が具体的に示されているため",
+      "source_url": "https://doi.org/10.23919/DATE64628.2025.10993031",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 166
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3390/rs17020206",
+      "identity_tokens": [
+        "DOI:10.3390/rs17020206"
+      ],
+      "title": "DRAF-Net: Dual-Branch Residual-Guided Multi-View Attention Fusion Network for Station-Level Numerical Weather Prediction Correction",
+      "reason": "気象数値予報の地点補正向けに二分岐attention融合網DRAF-Netを提案する気象応用研究で、推論システム効率化への貢献は確認できないため",
+      "source_url": "https://doi.org/10.3390/rs17020206",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 166
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2405.04206",
+      "identity_tokens": [
+        "arXiv:2405.04206"
+      ],
+      "title": "NOVA: NoC-based Vector Unit for Mapping Attention Layers on a CNN Accelerator",
+      "reason": "CNNアクセラレータのNoC内で非線形演算を実行するベクトルユニットNOVAによりattention層のマッピング効率を改善する、エッジ向けattention加速の直接貢献があるため",
+      "source_url": "https://arxiv.org/abs/2405.04206",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 166
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.15912",
+      "identity_tokens": [
+        "arXiv:2506.15912"
+      ],
+      "title": "Early Attentive Sparsification Accelerates Neural Speech Transcription",
+      "reason": "Whisper系音声転写で早期の時間領域スパース化により転写を加速する手法だが、対象は音声転写モデルの推論に限定されLLM推論システムへの汎用貢献は薄いため",
+      "source_url": "https://arxiv.org/abs/2506.15912",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 167
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2508.04128",
+      "identity_tokens": [
+        "arXiv:2508.04128"
+      ],
+      "title": "Neuro-MoBRE: Exploring Multi-subject Multi-task Intracranial Decoding via Explicit Heterogeneity Resolving",
+      "reason": "頭蓋内記録の脳信号デコーディング向けに脳領域別MoEで被験者間異質性を扱うBCI応用研究で、LLM推論効率化とは対象が異なるため",
+      "source_url": "https://arxiv.org/abs/2508.04128",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 167
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1101/2024.08.13.607787",
+      "identity_tokens": [
+        "DOI:10.1101/2024.08.13.607787"
+      ],
+      "title": "A Biologically Inspired Attention Model for Neural Signal Analysis",
+      "reason": "神経信号解析向けに自己注意を応用した生物学着想モデルSPARKSで解釈可能性とデコード精度を扱う神経科学研究であり、推論システムの貢献はないため",
+      "source_url": "https://doi.org/10.1101/2024.08.13.607787",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 167
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2106.08235",
+      "identity_tokens": [
+        "arXiv:2106.08235"
+      ],
+      "title": "PairConnect: A Compute-Efficient MLP Alternative to Attention",
+      "reason": "PairConnectは単語間相互作用を埋め込み参照で置換し、言語モデリングでTransformer同等性能を保ちながら推論時の計算コストを大幅に削減すると具体的に示すため",
+      "source_url": "https://arxiv.org/abs/2106.08235",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 168
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.05721",
+      "identity_tokens": [
+        "arXiv:2503.05721"
+      ],
+      "title": "What Are They Filtering Out? An Experimental Benchmark of Filtering Strategies for Harm Reduction in Pretraining Datasets",
+      "reason": "事前学習データの有害性低減フィルタリング戦略をベンチマーク評価する研究で、推論の高速化やサービング機構への貢献は扱われていないため",
+      "source_url": "https://arxiv.org/abs/2503.05721",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 168
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.18011",
+      "identity_tokens": [
+        "arXiv:2505.18011"
+      ],
+      "title": "Training with Pseudo-Code for Instruction Following",
+      "reason": "疑似コード表現で指示チューニングデータを拡張し指示追従能力を上げる学習手法であり、推論システムの効率化ではなくモデル能力の改善が目的のため",
+      "source_url": "https://arxiv.org/abs/2505.18011",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 168
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2507.19077",
+      "identity_tokens": [
+        "arXiv:2507.19077"
+      ],
+      "title": "Multi-Task Dense Prediction Fine-Tuning with Mixture of Fine-Grained Experts",
+      "reason": "視覚のマルチタスク密予測のファインチューニング向け細粒度MoEでタスク間バランスを扱う研究で、LLM推論の効率化への直接貢献は確認できないため",
+      "source_url": "https://arxiv.org/abs/2507.19077",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 169
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/ACCESS.2026.3696226",
+      "identity_tokens": [
+        "DOI:10.1109/ACCESS.2026.3696226"
+      ],
+      "title": "Hardware-Friendly Fully Quantized Mamba-2 Model and Its FPGA-Based Accelerator",
+      "reason": "Mamba-2の重みを三値・活性化をINT8へ全量子化し非線形関数もハードウェア友好化してFPGAアクセラレータでエッジLLM処理を実現する直接的な量子化・推論加速の貢献があるため",
+      "source_url": "https://doi.org/10.1109/ACCESS.2026.3696226",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 169
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ACCESS.2026.3721090",
+      "identity_tokens": [
+        "DOI:10.1109/ACCESS.2026.3721090"
+      ],
+      "title": "Quantum Attention Mechanisms: Architectures, Measurement Overhead, and Empirical Evidence",
+      "reason": "量子attention機構のサーベイとして測定オーバーヘッド等の資源現実性を整理するが、具体的なLLM推論システムの実装・効率改善の新規貢献は示されていないため",
+      "source_url": "https://doi.org/10.1109/ACCESS.2026.3721090",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 169
+    }
+  ],
+  "parent_run_key": "muse-final-20261201-d16",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 30
+}

@@ -1,0 +1,354 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-final-20261201-d18::chunk-0001-of-0002",
+  "reference_main_sha": "d93d76e42cd8821f4ee9141965ae5030c2176dd8",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2302.14120",
+      "identity_tokens": [
+        "arXiv:2302.14120"
+      ],
+      "title": "Diagonal State Space Augmented Transformers for Speech Recognition",
+      "reason": "Conformerの時間畳み込みを対角状態空間（DSS）層へ置換するDSSformerを音声認識用エンコーダとして提案しSwitchboard等でWERを改善する内容で、対象は音声認識モデルの表現力でありLLM推論・サービング効率への技術的貢献はない。",
+      "source_url": "https://arxiv.org/abs/2302.14120",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 183
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:cb583ed922c183f6d355433c5e812fd0eac4130a",
+      "identity_tokens": [
+        "SemanticScholar:cb583ed922c183f6d355433c5e812fd0eac4130a"
+      ],
+      "title": "A Survey of Large Language Models: Evolution, Architectures, Adaptation, Benchmarking, Applications, Challenges, and Societal Implications",
+      "reason": "LLMの進化・アーキテクチャ・PEFT等の適応・ベンチマーク・各分野への応用と社会的含意を網羅する総説で、推論コストへの言及は市場構造への影響という記述に留まり、推論システム固有の機構や効率化手法の提案はない。",
+      "source_url": "https://www.semanticscholar.org/paper/cb583ed922c183f6d355433c5e812fd0eac4130a",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 183
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.15607",
+      "identity_tokens": [
+        "arXiv:2505.15607"
+      ],
+      "title": "From Problem-Solving to Teaching Problem-Solving: Aligning LLMs with Pedagogy using Reinforcement Learning",
+      "reason": "答えを伏せる pedagogy を重視し、模擬生徒との対話によるオンライン強化学習で7Bチューターモデルを教育用途へ適応させる研究で、目的は教育アラインメントであり推論効率化ではない。",
+      "source_url": "https://arxiv.org/abs/2505.15607",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 184
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.07647",
+      "identity_tokens": [
+        "arXiv:2506.07647"
+      ],
+      "title": "Foundation Model Empowered Synesthesia of Machines (SoM): AI-Native Intelligent Multi-Modal Sensing-Communication Integration",
+      "reason": "6G向け感覚・通信統合SoMに対し基盤モデルを用いる設計枠組みを提示し、LLMによる経路損失・散乱体生成や無線トランシーバ設計を事例とする無線通信分野の研究で、LLM推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2506.07647",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 184
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:0dd29e0907722e9957681cd5f46ceb4fcd578536",
+      "identity_tokens": [
+        "SemanticScholar:0dd29e0907722e9957681cd5f46ceb4fcd578536"
+      ],
+      "title": "Adaptive Wavelet Transformer Network for 3D Shape Representation Learning",
+      "reason": "適応ウェーブレット変換で多重解像度分解を行いTransformerで形状特徴を強化する3次元形状表現学習ネットワークであり、対象は点群等の3D形状分類・表現であって言語モデル推論とは無関係である。",
+      "source_url": "https://www.semanticscholar.org/paper/0dd29e0907722e9957681cd5f46ceb4fcd578536",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 184
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2407.04690",
+      "identity_tokens": [
+        "arXiv:2407.04690"
+      ],
+      "title": "Missed Causes and Ambiguous Effects: Counterfactuals Pose Challenges for Interpreting Neural Networks",
+      "reason": "反事実的因果に依拠するニューラルネット解釈可能性手法が、独立に十分な複数原因の見落としと推移性の欠如という偏りを生むことを論じる理論的批判であり、推論システムの効率や実行機構への提案はない。",
+      "source_url": "https://arxiv.org/abs/2407.04690",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 185
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.10626",
+      "identity_tokens": [
+        "arXiv:2410.10626"
+      ],
+      "title": "Efficiently Democratizing Medical LLMs for 50 Languages via a Mixture of Language Family Experts",
+      "reason": "言語固有エキスパートと跨言語ルーティング、後層のみ疎ルーティングするPost-MoE、言語族エキスパートによるパラメータ追加なしの拡張というMoE機構はMoE推論と関連するが、目的は医療LLMの50言語への汎化であり推論コストやサービング効率の検証はない。",
+      "source_url": "https://arxiv.org/abs/2410.10626",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 185
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1016/j.xcrp.2024.102359",
+      "identity_tokens": [
+        "DOI:10.1016/j.xcrp.2024.102359"
+      ],
+      "title": "Leveraging large language models for peptide antibiotic design",
+      "reason": "LLMをペプチド抗生物質の設計・最適化・分子生成へ応用する動向をまとめた生物・化学分野のレビューで、対象は薬剤設計そのものであり推論システムへの技術的貢献はない。",
+      "source_url": "https://doi.org/10.1016/j.xcrp.2024.102359",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 185
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2024.findings-emnlp.732",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2024.findings-emnlp.732"
+      ],
+      "title": "Can We Instruct LLMs to Compensate for Position Bias?",
+      "reason": "RAGにおける位置バイアスが文脈への不均一な注意配分に由来することを分析し、文書インデックスを明示する指示で注意を向け直す方策を示す点は文脈利用と関連するが、手法はプロンプト指示のみで推論エンジンやメモリ機構への貢献は薄い。",
+      "source_url": "https://doi.org/10.18653/v1/2024.findings-emnlp.732",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 186
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.21608",
+      "identity_tokens": [
+        "arXiv:2505.21608"
+      ],
+      "title": "How does Misinformation Affect Large Language Model Behaviors and Preferences?",
+      "reason": "1,034万件規模の誤情報ベンチマークMisBenchを構築し、知識競合や文体変化に対するLLMの振る舞いと選好を評価し検出手法RtDを添える能力評価研究で、推論システムへの直接貢献はない。",
+      "source_url": "https://arxiv.org/abs/2505.21608",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 186
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2211.16504",
+      "identity_tokens": [
+        "arXiv:2211.16504"
+      ],
+      "title": "Improving Commonsense in Vision-Language Models via Knowledge Graph Riddles",
+      "reason": "ConceptNetの知識グラフを線形化して視覚言語データへ常識知識を注入する学習時データ拡張DANCEと検索型常識診断ベンチマークの提案であり、対象はVLモデルの学習データと常識能力で推論効率ではない。",
+      "source_url": "https://arxiv.org/abs/2211.16504",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 186
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2406.13161",
+      "identity_tokens": [
+        "arXiv:2406.13161"
+      ],
+      "title": "APPL: A Prompt Programming Language for Harmonious Integration of Programs and Large Language Model Prompts",
+      "reason": "プロンプトをPython関数へ埋め込む言語APPLが非同期意味論を持つ並列化ランタイムで独立したLLM呼び出しを並列化し高速化する点はLLM実行と関連するが、主目的はプロンプトプログラムの記述・統合の抽象化であり推論エンジン内部の機構への貢献ではない。",
+      "source_url": "https://arxiv.org/abs/2406.13161",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 187
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2604.17433",
+      "identity_tokens": [
+        "arXiv:2604.17433"
+      ],
+      "title": "Self-Consistency from Only Two Samples: CoT-PoT Ensembling for Efficient LLM Reasoning",
+      "reason": "自己整合性は多数サンプル集約で計算コストが高い問題に対し、CoTとPoTの2サンプルのハイブリッド集約と早期停止戦略で必要サンプル数を9.3倍削減し大半のタスクを2サンプルで処理可能にする、推論時サンプリングコストを直接削減する手法である。",
+      "source_url": "https://arxiv.org/abs/2604.17433",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 187
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.16076",
+      "identity_tokens": [
+        "arXiv:2609.16076"
+      ],
+      "title": "The Imitation Game: When LLMs Learn to Reason Like Programs via Code-Centric Reasoning Data Synthesis",
+      "reason": "実行可能コードを物語融合や計装により検証可能な推論軌跡へ変換するデータ合成MIMICと、その実行状態を用いるCode-Instrumented RewardによるSFT・GRPO学習で推論能力を上げる研究であり、対象は学習データと学習であり推論実行の効率化ではない。",
+      "source_url": "https://arxiv.org/abs/2609.16076",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 187
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.18538",
+      "identity_tokens": [
+        "arXiv:2502.18538"
+      ],
+      "title": "Revisiting Convolution Architecture in the Realm of DNA Foundation Models",
+      "reason": "DNA基盤モデル向けに膨張畳み込み・ゲート付き畳み込み・二分岐ゲーティングを持つCNNであるConvNovaを提案しヒストン関連等のDNAタスクで評価するゲノム分野の研究で、より高速という副次的性質があってもLLM推論への適用はない。",
+      "source_url": "https://arxiv.org/abs/2502.18538",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 188
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.52202/079017-1711",
+      "identity_tokens": [
+        "DOI:10.52202/079017-1711"
+      ],
+      "title": "Transformer Doctor: Diagnosing and Treating Vision Transformers",
+      "reason": "視覚Transformer内部のトークン間・トークン内の情報統合と結合エラーの仮説を立て、動的・静的な統合制約でエラーを是正して性能を上げるTransformer Doctorの提案であり、対象はViTの解釈と精度であって推論システムの効率ではない。",
+      "source_url": "https://doi.org/10.52202/079017-1711",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 188
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.05790",
+      "identity_tokens": [
+        "arXiv:2506.05790"
+      ],
+      "title": "Discrete Minds in a Continuous World: Do Language Models Know Time Passes?",
+      "reason": "トークン数から壁時計時間を推定するというToken-Time Hypothesisの検証や、緊急度に応じた応答長調整、時間圧力下のナビゲーション課題BombRushによりLLMの時間経過知覚を調べる能力探査であり、推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2506.05790",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 188
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.15595",
+      "identity_tokens": [
+        "arXiv:2510.15595"
+      ],
+      "title": "FlexiReID: Adaptive Mixture of Expert for Multi-Modal Person Re-Identification",
+      "reason": "RGB・赤外線・スケッチ・テキストの4モダリティで7種の検索を可能にする人物再識別FlexiReIDが適応MoEでモダリティ特徴を統合する応用研究であり、MoEの用途は再識別精度であってLLM推論ではない。",
+      "source_url": "https://arxiv.org/abs/2510.15595",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 189
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.18653/v1/2025.findings-emnlp.688",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2025.findings-emnlp.688"
+      ],
+      "title": "LimaCost: Data Valuation for Instruction Tuning of Large Language Models",
+      "reason": "LIMAデータの勾配近似に必要な量から指示チューニングデータの価値を測るLimaCostを提案しデータ選択へ用いる研究で、対象は学習データの品質評価と選択であり推論実行への貢献はない。",
+      "source_url": "https://doi.org/10.18653/v1/2025.findings-emnlp.688",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 189
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1016/j.ipm.2025.104353",
+      "identity_tokens": [
+        "DOI:10.1016/j.ipm.2025.104353"
+      ],
+      "title": "Multi-resolution leak detection based on shared expert MoE forecasting for natural gas pipelines",
+      "reason": "SCADA時系列予測と観測値の偏差で天然ガスパイプラインの漏洩を検知する、多重解像度予測器と共有エキスパートMoEからなるMR-SEMoEの応用研究であり、MoEの適用先はパイプライン監視であってLLM推論システムではない。",
+      "source_url": "https://doi.org/10.1016/j.ipm.2025.104353",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 189
+    }
+  ],
+  "parent_run_key": "muse-final-20261201-d18",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 28
+}

@@ -1,0 +1,354 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-final-20261201-d24::chunk-0001-of-0002",
+  "reference_main_sha": "17efc6f8a520459e5296740e29a6898a704e107d",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/CVPR52729.2023.01138",
+      "identity_tokens": [
+        "DOI:10.1109/CVPR52729.2023.01138"
+      ],
+      "title": "Mod-Squad: Designing Mixtures of Experts As Modular Multi-Task Learners",
+      "reason": "MoE層でタスクごとに少数の専門家だけを活性化し、その専門家集合を独立モデルとして切り出せる点はMoE推論と関連するが、主貢献はマルチタスク学習における協調と特化の訓練時マッチング最適化であり、推論サービング効率の検証は示されていない。",
+      "source_url": "https://doi.org/10.1109/CVPR52729.2023.01138",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 243
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2511.19986",
+      "identity_tokens": [
+        "arXiv:2511.19986"
+      ],
+      "title": "On-Demand Multi-Task Sparsity for Efficient Large-Model Deployment on Edge Devices",
+      "reason": "エッジ配備向けにタスク間で再利用できるブロック粒度の疎構造へ重みを分解し、次タスクに必要な差分ブロックだけを動的ロードすることでタスク切替時のI/Oとコールドスタート遅延を6.6倍改善しており、大規模モデルのオンデバイス配備への直接貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2511.19986",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 243
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1016/j.ress.2026.112213",
+      "identity_tokens": [
+        "DOI:10.1016/j.ress.2026.112213"
+      ],
+      "title": "From physics to machine learning and back: Part I - Learning with inductive biases in prognostics and health management (PHM)",
+      "reason": "対象は工学システムの故障検知・診断・予後を行うPHMであり、帰納バイアスを物理知識として組み込む機械学習のレビューで、LLM推論システムへの技術的適用先はabstractに示されていない。",
+      "source_url": "https://doi.org/10.1016/j.ress.2026.112213",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 244
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/TPAMI.2023.3263824",
+      "identity_tokens": [
+        "DOI:10.1109/TPAMI.2023.3263824"
+      ],
+      "title": "GFNet: Global Filter Networks for Visual Recognition",
+      "reason": "自己注意を2次元離散フーリエ変換と周波数領域の全域フィルタへ置換し対数線形計算量をうたう効率的アーキテクチャだが、対象は画像分類・密予測の視覚認識であり、LLM推論の注意やカーネルへの適用は具体化されていない。",
+      "source_url": "https://doi.org/10.1109/TPAMI.2023.3263824",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 244
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2605.08070",
+      "identity_tokens": [
+        "arXiv:2605.08070"
+      ],
+      "title": "VecCISC: Improving Confidence-Informed Self-Consistency with Reasoning Trace Clustering and Candidate Answer Selection",
+      "reason": "自己整合性推論で批判者LLMを全候補に呼ぶコストに対し、推論トレース間の意味的類似度で等価・退化・幻覚トレースを事前に除去し、批判対象を減らして総トークン使用量を47%削減しており、推論時推論の直接的なコスト削減である。",
+      "source_url": "https://arxiv.org/abs/2605.08070",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 244
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2602.19519",
+      "identity_tokens": [
+        "arXiv:2602.19519"
+      ],
+      "title": "Ada-RS: Adaptive Rejection Sampling for Selective Thinking",
+      "reason": "長さペナルティ付き報酬と適応的棄却サンプリングで選択的思考を学習させ、ツール利用LLMの平均出力トークンを最大80%、思考率を最大95%削減しており、遅延に敏感な配備での推論効率化が最終目的として具体的に示されている。",
+      "source_url": "https://arxiv.org/abs/2602.19519",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 245
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.14389",
+      "identity_tokens": [
+        "arXiv:2603.14389"
+      ],
+      "title": "From logπ to π: Taming Divergence in Soft Clipping via Bilateral Decoupled Decay of Probability Gradient Weight",
+      "reason": "対象はRLVR学習におけるGRPOのクリッピング不安定性であり、確率勾配への分離減衰で学習の探索と安定性を改善する訓練最適化手法で、推論時の計算やサービングへの貢献は示されていない。",
+      "source_url": "https://arxiv.org/abs/2603.14389",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 245
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.10743",
+      "identity_tokens": [
+        "arXiv:2608.10743"
+      ],
+      "title": "Mitigating Context Interference for Reliable and Efficient Search Agents",
+      "reason": "多ターン検索エージェントで最新検索文書が引き起こす文脈干渉を蒸留ベースの文脈リファイナで除去する機構は文脈管理として推論と関連するが、主目的は検索エージェントの信頼性向上で、トークン量や遅延など推論効率の定量的な改善はabstractにない。",
+      "source_url": "https://arxiv.org/abs/2608.10743",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 245
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.05126",
+      "identity_tokens": [
+        "arXiv:2605.05126"
+      ],
+      "title": "ConsisVLA-4D: Advancing Spatiotemporal Consistency in Efficient 3D-Perception and 4D-Reasoning for Robotic Manipulation",
+      "reason": "VLAの3次元知覚と4次元推論の時空間一貫性を高める枠組みで推論速度2.3〜2.4倍も報告されるが、主貢献はロボット操作向けの多視点意味・幾何一貫性の知覚設計であり、推論高速化は副次的な結果にとどまる。",
+      "source_url": "https://arxiv.org/abs/2605.05126",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 246
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2610.17767",
+      "identity_tokens": [
+        "arXiv:2610.17767"
+      ],
+      "title": "Efficiently Learning To Reason or Not to Reason: Root-token Policy Optimization for Adaptive Thinking",
+      "reason": "推論開始のルートトークンだけを強化学習し、クエリ難度に応じて思考タグを起動するかモデル自身が決める適応的思考機構で、過剰思考による一様な重い推論計算を避ける推論時計算配分の仕組みが具体的に示されている。",
+      "source_url": "https://arxiv.org/abs/2610.17767",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 246
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2601.19634",
+      "identity_tokens": [
+        "arXiv:2601.19634"
+      ],
+      "title": "AC^2-VLA: Action-Context-Aware Adaptive Computation in Vision-Language-Action Models for Efficient Robotic Manipulation",
+      "reason": "VLA推論の時間・空間・深さ方向の冗長性に対し、行動文脈に基づいてタイムステップ間の認知再利用、トークン剪定、モデル要素の選択的実行を適応的に行い、FLOPsを29.4%へ削減し1.79倍高速化しており、推論計算削減の直接手法である。",
+      "source_url": "https://arxiv.org/abs/2601.19634",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 247
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.14448",
+      "identity_tokens": [
+        "arXiv:2603.14448"
+      ],
+      "title": "Zoom to Essence: Trainless GUI Grounding by Inferring upon Interface Elements",
+      "reason": "対象はMLLM GUIエージェントの視覚グラウンディング能力であり、界面要素への段階的ズームで学習なしに要素特定精度を上げる手法で、推論スケーリングは精度向上の手段であって推論システムの効率化への貢献はない。",
+      "source_url": "https://arxiv.org/abs/2603.14448",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 247
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.26320",
+      "identity_tokens": [
+        "arXiv:2603.26320"
+      ],
+      "title": "DFM-VLA: Iterative Action Refinement for Robot Manipulation via Discrete Flow Matching",
+      "reason": "離散フローマッチングで行動トークン列を反復的に修正するVLAのデコード方式はデコード機構と関連するが、目的はロボット操作における初期トークン誤りの訂正による予測精度であり、推論効率やLLMデコードへの適用は示されていない。",
+      "source_url": "https://arxiv.org/abs/2603.26320",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 247
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2602.03230",
+      "identity_tokens": [
+        "arXiv:2602.03230"
+      ],
+      "title": "EventFlash: Towards Efficient MLLMs for Event-Based Vision",
+      "reason": "イベントストリームの時空間的疎性を利用し、適応的時間窓集約で時間トークンを圧縮し、疎密度誘導注意で空間トークンを選別することでMLLM推論のスループットを12.4倍に高めており、トークン疎化による推論高速化の直接手法である。",
+      "source_url": "https://arxiv.org/abs/2602.03230",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 248
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.28130",
+      "identity_tokens": [
+        "arXiv:2603.28130"
+      ],
+      "title": "MDPBench: A Benchmark for Multilingual Document Parsing in Real-World Scenarios",
+      "reason": "17言語・3400文書画像からなる多言語文書解析ベンチマークの構築とモデル評価のみで、推論システムへの技術的貢献は含まれていない。",
+      "source_url": "https://arxiv.org/abs/2603.28130",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 248
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.01348",
+      "identity_tokens": [
+        "arXiv:2604.01348"
+      ],
+      "title": "Procedural Knowledge at Scale Improves Reasoning",
+      "reason": "推論時に手続き的知識を検索して再利用するReasoning Memoryはテスト時スケーリングの機構だが、より高い推論予算で精度を上げることが目的で、同一精度での計算削減など推論効率化の貢献はabstractからは薄い。",
+      "source_url": "https://arxiv.org/abs/2604.01348",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 248
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1371/journal.pcsy.0000093",
+      "identity_tokens": [
+        "DOI:10.1371/journal.pcsy.0000093"
+      ],
+      "title": "Towards a foundational platform for generative agents in simulated city environment",
+      "reason": "都市計算・デジタルツインとLLMエージェントによる都市シミュレーション基盤のレビューと概念化であり、対象は都市の人間行動シミュレーションで、推論システムへの貢献はない。",
+      "source_url": "https://doi.org/10.1371/journal.pcsy.0000093",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 249
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.12492",
+      "identity_tokens": [
+        "arXiv:2605.12492"
+      ],
+      "title": "Pion: A Spectrum-Preserving Optimizer via Orthogonal Equivalence Transformation",
+      "reason": "直交同値変換で特異値を保存するPionはLLMの事前学習・微調整向け最適化手法であり、学習単独の改善で推論への適用はない。",
+      "source_url": "https://arxiv.org/abs/2605.12492",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 249
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.06922",
+      "identity_tokens": [
+        "arXiv:2601.06922"
+      ],
+      "title": "TreePS-RAG: Tree-based Process Supervision for Reinforcement Learning in Agentic RAG",
+      "reason": "エージェント型RAGの推論過程をロールアウト木としてオンライン強化学習するTreePS-RAGは、ステップ単位のクレジット割り当てという学習手法であり、推論時の検索・生成システムの効率化を目的としていない。",
+      "source_url": "https://arxiv.org/abs/2601.06922",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 250
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.28192",
+      "identity_tokens": [
+        "arXiv:2605.28192"
+      ],
+      "title": "Agentic Active Omni-Modal Perception for Multi-Hop Audio-Visual Reasoning",
+      "reason": "階層型オムニモーダルメモリと観察-反省-再計画ループを持つAOP-Agentは効率的エージェント枠組みを称するが、主内容は音響・視覚の多ホップ推論ベンチマークMOV-Benchと能動知覚による精度向上で、推論コスト削減の具体性は薄い。",
+      "source_url": "https://arxiv.org/abs/2605.28192",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 250
+    }
+  ],
+  "parent_run_key": "muse-final-20261201-d24",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 28
+}

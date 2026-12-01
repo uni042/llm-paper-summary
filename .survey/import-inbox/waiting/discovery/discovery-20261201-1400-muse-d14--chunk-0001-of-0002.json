@@ -1,0 +1,354 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-final-20261201-d14::chunk-0001-of-0002",
+  "reference_main_sha": "d93d76e42cd8821f4ee9141965ae5030c2176dd8",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.05253",
+      "identity_tokens": [
+        "arXiv:2606.05253"
+      ],
+      "title": "Alpha-RTL: Test-Time Training for RTL Hardware Optimization",
+      "reason": "RTL設計ごとにEDAフィードバックでLLMポリシーをテスト時強化学習しPPAを最適化する枠組みで、対象はハードウェア生成でありLLM推論の実行効率への貢献はabstractに示されていない",
+      "source_url": "https://arxiv.org/abs/2606.05253",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 143
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/TPAMI.2026.3718272",
+      "identity_tokens": [
+        "DOI:10.1109/TPAMI.2026.3718272"
+      ],
+      "title": "TinyMem: Condensing Multimodal Memory for Long-Form Video Action Detection",
+      "reason": "長尺動画向けに密な視覚埋め込みのメモリキャッシュを凝縮する手法でメモリ削減の発想はあるが、適用先は動画行動検出でありLLM推論システムへの直接適用や推論コスト評価は示されていない",
+      "source_url": "https://doi.org/10.1109/TPAMI.2026.3718272",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 143
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.14452",
+      "identity_tokens": [
+        "arXiv:2603.14452"
+      ],
+      "title": "Uni-MDTrack: Learning Decoupled Memory and Dynamic States for Parameter-Efficient Visual Tracking in All Modality",
+      "reason": "メモリ圧縮プロンプトと動的状態融合で視覚トラッキングの精度を上げるUni-MDTrackで、対象はRGB等のモダリティでの物体追跡タスクでありLLM推論効率化が目的ではない",
+      "source_url": "https://arxiv.org/abs/2603.14452",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 144
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.19728",
+      "identity_tokens": [
+        "arXiv:2604.19728"
+      ],
+      "title": "VLA Foundry: A Unified Framework for Training Vision-Language-Action Models",
+      "reason": "LLM・VLM・VLAの学習を単一コードベースで統一するVLA Foundryは学習パイプラインとシミュレータ評価の枠組みであり、推論サービングやデコード効率への貢献はない",
+      "source_url": "https://arxiv.org/abs/2604.19728",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 144
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.03329",
+      "identity_tokens": [
+        "arXiv:2606.03329"
+      ],
+      "title": "InfoMem: Training Long-Context Memory Agents with Answer-Conditioned Information Gain",
+      "reason": "チャンク単位メモリエージェントの最終メモリが正解の対数尤度をどれだけ上げるかを報酬にするInfoMemで、長文脈メモリ保持には関わるが貢献の中心はRL学習信号の設計であり推論時のメモリ機構自体は新設されていない",
+      "source_url": "https://arxiv.org/abs/2606.03329",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 144
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2607.01916",
+      "identity_tokens": [
+        "arXiv:2607.01916"
+      ],
+      "title": "ContextSniper: AntTrail's Token-Efficient Code Memory for Repository-Level Program Repair",
+      "reason": "リポジトリ修復エージェント向けにコードと行動メモリを3階層で索引し意図認識ゲートで証拠パケットを絞るContextSniperが、SWE-bench条件で総トークン使用量51.5%・コスト36.4%削減を実測しておりLLM推論時のコンテキスト削減に直接貢献する",
+      "source_url": "https://arxiv.org/abs/2607.01916",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 145
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.24816",
+      "identity_tokens": [
+        "arXiv:2610.24816"
+      ],
+      "title": "First-Order LoRA Training with Phone NPUs",
+      "reason": "スマートフォンNPUに推論時常駐する凍結重みを再利用してLoRAの入力勾配まで計算する仕組みだが、最終目的はオンデバイス微調整の高速化であり推論効率化ではない学習単独のシステムである",
+      "source_url": "https://arxiv.org/abs/2610.24816",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 145
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2111.07224",
+      "identity_tokens": [
+        "arXiv:2111.07224"
+      ],
+      "title": "Local Multi-Head Channel Self-Attention for Facial Expression Recognition",
+      "reason": "チャネル方向の局所自己注意LHCをCNNへ組み込みFER2013で表情認識精度を狙うモジュールで、適用先が顔表情認識という異分野タスクでありLLM推論への適用は示されていない",
+      "source_url": "https://arxiv.org/abs/2111.07224",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 145
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.07464",
+      "identity_tokens": [
+        "arXiv:2506.07464"
+      ],
+      "title": "DeepVideo-R1: Video Reinforcement Fine-Tuning via Difficulty-aware Regressive GRPO",
+      "reason": "GRPOの利得消失等を回帰型Reg-GRPOと難易度考慮拡張で直すDeepVideo-R1はVideoLLMの強化学習微調整による推論能力向上が目的で、推論システムの効率化ではない",
+      "source_url": "https://arxiv.org/abs/2506.07464",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 146
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2111.05498",
+      "identity_tokens": [
+        "arXiv:2111.05498"
+      ],
+      "title": "Attention Approximates Sparse Distributed Memory",
+      "reason": "Transformer注意がKanervaのスパース分散メモリを近似するという理論的対応をGPT-2で確認した解釈研究で、注意機構の理解には関わるが推論高速化やメモリ削減の具体的手法は提案されていない",
+      "source_url": "https://arxiv.org/abs/2111.05498",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 146
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2209.15466",
+      "identity_tokens": [
+        "arXiv:2209.15466"
+      ],
+      "title": "Sparsity-Constrained Optimal Transport",
+      "reason": "輸送計画の非零要素数に明示的制約を課すスパース最適輸送の提案で、動機付けとしてスパースMixture-of-Expertsでのマッチングへの応用が挙げられているが、MoE推論での実測や推論機構への組み込みはabstractに示されていない",
+      "source_url": "https://arxiv.org/abs/2209.15466",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 146
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2306.04532",
+      "identity_tokens": [
+        "arXiv:2306.04532"
+      ],
+      "title": "Long sequence Hopfield memory",
+      "reason": "非線形相互作用でHopfield型回帰ネットワークの系列記憶容量のスケーリング則を拡張する理論研究で、対象は連想メモリモデルでありLLM推論システムへの適用はない",
+      "source_url": "https://arxiv.org/abs/2306.04532",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 147
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.20127",
+      "identity_tokens": [
+        "arXiv:2502.20127"
+      ],
+      "title": "SoRFT: Issue Resolving with Subtask-oriented Reinforced Fine-Tuning",
+      "reason": "課題解決をファイル・関数・行特定と編集生成のサブタスクに分け拒否サンプリングSFTとPPOで学習するSoRFTは、SWE-Benchでの解決能力向上が目的で推論効率の手法ではない",
+      "source_url": "https://arxiv.org/abs/2502.20127",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 147
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2005.09561",
+      "identity_tokens": [
+        "arXiv:2005.09561"
+      ],
+      "title": "Normalized Attention Without Probability Cage",
+      "reason": "softmax注意の確率単体への制約を外し正規化へ置換する注意アーキテクチャの提案で、注意機構そのものの変更ではあるが推論速度・メモリ効率の評価はabstractになく汎用精度と頑健性が中心である",
+      "source_url": "https://arxiv.org/abs/2005.09561",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 147
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.3390/a15110419",
+      "identity_tokens": [
+        "DOI:10.3390/a15110419"
+      ],
+      "title": "Recent Developments in Low-Power AI Accelerators: A Survey",
+      "reason": "エッジで遅延と性能を改善するために設計された低電力AIアクセラレータの近年のアーキテクチャ動向を整理したサーベイで、推論実行ハードウェアそのものを対象としており推論基盤の知見に直接関わる",
+      "source_url": "https://doi.org/10.3390/a15110419",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 148
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2204.11218",
+      "identity_tokens": [
+        "arXiv:2204.11218"
+      ],
+      "title": "Learning to Win Lottery Tickets in BERT Transfer via Task-agnostic Mask Training",
+      "reason": "BERTの宝くじ仮説サブネットワークを事前学習目的でマスク学習し転移性能を保つ手法で、プルーニングによるモデル圧縮には関わるが狙いは転移学習性能の保持であり推論コスト削減の実測は示されていない",
+      "source_url": "https://arxiv.org/abs/2204.11218",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 148
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2205.14107",
+      "identity_tokens": [
+        "arXiv:2205.14107"
+      ],
+      "title": "Spartan: Differentiable Sparsity via Regularized Transportation",
+      "reason": "正則化最適輸送によるsoft top-kマスクと双対平均化で所定のスパース率のネットワークを学習するSpartanで、スパース化は推論圧縮と関連するが手法の中心は学習過程であり推論時の高速化評価はない",
+      "source_url": "https://arxiv.org/abs/2205.14107",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 148
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2310.07136",
+      "identity_tokens": [
+        "arXiv:2310.07136"
+      ],
+      "title": "Exponential Quantum Communication Advantage in Distributed Inference and Learning",
+      "reason": "デバイス容量を超えるモデルの分散推論・学習を量子ネットワーク上で行い通信量を指数的に減らせるという理論枠組みで、分散推論に直接言及するものの量子状態符号化前提の理論成果であり実用的なLLM推論基盤への適用可能性は限られる",
+      "source_url": "https://arxiv.org/abs/2310.07136",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 149
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2412.11404",
+      "identity_tokens": [
+        "arXiv:2412.11404"
+      ],
+      "title": "Attention with Dependency Parsing Augmentation for Fine-Grained Attribution",
+      "reason": "RAG生成文の各スパンに検索文書からの根拠を対応付ける細粒度帰属のため依存構文解析で注意を拡張する手法で、対象は生成内容の検証支援であり推論効率化ではない",
+      "source_url": "https://arxiv.org/abs/2412.11404",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 149
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.15450",
+      "identity_tokens": [
+        "arXiv:2503.15450"
+      ],
+      "title": "SkyLadder: Better and Faster Pretraining via Context Window Scheduling",
+      "reason": "短い文脈窓から長い文脈窓へ段階的に移すSkyLadderは固定トークン予算での事前学習効率と長文脈性能の両立が目的で、学習単独の高速化に当たり推論への貢献はない",
+      "source_url": "https://arxiv.org/abs/2503.15450",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 149
+    }
+  ],
+  "parent_run_key": "muse-final-20261201-d14",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 30
+}

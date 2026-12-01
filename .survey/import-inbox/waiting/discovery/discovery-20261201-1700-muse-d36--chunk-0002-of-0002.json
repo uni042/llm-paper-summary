@@ -1,0 +1,167 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-final-20261201-d36::chunk-0002-of-0002",
+  "reference_main_sha": "b85be8abfca1b47d0f5a1fc9e0d8acfee9bf7296",
+  "record_count": 9,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.07238",
+      "identity_tokens": [
+        "arXiv:2611.07238"
+      ],
+      "title": "How Do AI Agents Waste Your Money?",
+      "reason": "エージェント軌跡から除去可能なスパンをLLM審査で特定しトークン浪費を測る枠組みを提案し推論の41〜46%削減を介入で確認するが、対象はエージェント行動の計測分析であり推論システム自体の機構ではないため。",
+      "source_url": "https://arxiv.org/abs/2611.07238",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:00:00+09:00",
+      "last_checked_at": "2026-12-01T17:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 370
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.11901",
+      "identity_tokens": [
+        "arXiv:2611.11901"
+      ],
+      "title": "Adaptive Entropy-Sparing for Efficient Reasoning",
+      "reason": "大規模推論モデルの過剰思考に対し高エントロピートークンを手掛かりに効率的な参照より前のトークンを温存し冗長な分岐を罰する適応的エントロピー温存AESを提案し、精度を保ちながら推論チェーンの計算コストを削減しており効率的推論への直接貢献が確認できるため。",
+      "source_url": "https://arxiv.org/abs/2611.11901",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:00:00+09:00",
+      "last_checked_at": "2026-12-01T17:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 370
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ICNC59896.2024.10555983",
+      "identity_tokens": [
+        "DOI:10.1109/ICNC59896.2024.10555983"
+      ],
+      "title": "Communication Interchange for Artificial Intelligence Systems",
+      "reason": "AIシステム向け通信基盤としてマルチパス通信が応答性と効率を高めることをロボット工学の事例で論じるが、汎用ネットワーク通信の議論でありLLM推論システムへの具体的な適用機構は不明瞭であるため。",
+      "source_url": "https://doi.org/10.1109/ICNC59896.2024.10555983",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:00:00+09:00",
+      "last_checked_at": "2026-12-01T17:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 371
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2303.13739",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2303.13739"
+      ],
+      "title": "MoWE: Mixture of Weather Experts for Multiple Adverse Weather Removal",
+      "reason": "悪天候除去という画像復元タスク向けに天候認識ルータとマルチスケール専門家を持つWM-MoEを提案するもので、MoEは画像処理モデル内部の学習機構でありLLM推論システムへの貢献はないため。",
+      "source_url": "https://doi.org/10.48550/arXiv.2303.13739",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:00:00+09:00",
+      "last_checked_at": "2026-12-01T17:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 371
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2312.04693",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2312.04693"
+      ],
+      "title": "GraphMETRO: Mitigating Complex Distribution Shifts in GNNs via Mixture of Aligned Experts",
+      "reason": "グラフニューラルネットワークの分布シフト対策として整列した専門家の混合GraphMETROを提案する学習アーキテクチャであり、LLMのMoE推論やサービングへの貢献はないため。",
+      "source_url": "https://doi.org/10.48550/arXiv.2312.04693",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:00:00+09:00",
+      "last_checked_at": "2026-12-01T17:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 371
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2309.08551",
+      "identity_tokens": [
+        "arXiv:2309.08551"
+      ],
+      "title": "Augmenting Conformers With Structured State-Space Sequence Models For Online Speech Recognition",
+      "reason": "オンライン音声認識のConformerエンコーダへ構造化状態空間モデルS4を組み合わせる音響モデル改良であり、対象はASRの認識精度でLLM推論システムではないため。",
+      "source_url": "https://arxiv.org/abs/2309.08551",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:00:00+09:00",
+      "last_checked_at": "2026-12-01T17:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 372
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2311.05185",
+      "identity_tokens": [
+        "arXiv:2311.05185"
+      ],
+      "title": "Mixture of Weak & Strong Experts on Graphs",
+      "reason": "グラフ分類で弱いMLP専門家と強いGNN専門家を信頼度で切り替えるMowstの提案であり、グラフ学習の精度向上が目的でLLM推論への直接貢献はないため。",
+      "source_url": "https://arxiv.org/abs/2311.05185",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:00:00+09:00",
+      "last_checked_at": "2026-12-01T17:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 372
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2411.02124",
+      "identity_tokens": [
+        "arXiv:2411.02124"
+      ],
+      "title": "Adaptive Sparse Allocation with Mutual Choice & Feature Choice Sparse Autoencoders",
+      "reason": "スパースオートエンコーダのトークン・特徴マッチングを資源配分として再定式化する解釈可能性の研究であり、推論高速化やメモリ効率への貢献は確認できないため。",
+      "source_url": "https://arxiv.org/abs/2411.02124",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:00:00+09:00",
+      "last_checked_at": "2026-12-01T17:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 372
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2411.05830",
+      "identity_tokens": [
+        "arXiv:2411.05830"
+      ],
+      "title": "GitChameleon: Unmasking the Version-Switching Capabilities of Code Generation Models",
+      "reason": "ライブラリのバージョン条件付きコード生成能力を測るベンチマークGitChameleonとモデル評価であり、能力評価のみで推論システムへの貢献はないため。",
+      "source_url": "https://arxiv.org/abs/2411.05830",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:00:00+09:00",
+      "last_checked_at": "2026-12-01T17:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 373
+    }
+  ],
+  "parent_run_key": "muse-final-20261201-d36",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 29
+}

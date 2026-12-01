@@ -1,0 +1,184 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-final-20261201-d28::chunk-0002-of-0002",
+  "reference_main_sha": "4342b73a6948c03ae195cf47181b76bfac5c73f9",
+  "record_count": 10,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2105.15089",
+      "identity_tokens": [
+        "arXiv:2105.15089"
+      ],
+      "title": "Analogous to Evolutionary Algorithm: Designing a Unified Sequence Model",
+      "reason": "進化アルゴリズムとの類推でVision Transformerを再解釈し画像分類を行うEATの研究であり、LLM推論とは無関係である",
+      "source_url": "https://arxiv.org/abs/2105.15089",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T16:00:00+09:00",
+      "last_checked_at": "2026-12-01T16:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 290
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2410.03742",
+      "identity_tokens": [
+        "arXiv:2410.03742"
+      ],
+      "title": "Beyond Scalar Reward Model: Learning Generative Judge from Preference Data",
+      "reason": "選好データから生成型ジャッジCon-JをDPOで学習するアラインメント手法で、評価モデルの学習が主眼であり推論システムへの貢献はない",
+      "source_url": "https://arxiv.org/abs/2410.03742",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T16:00:00+09:00",
+      "last_checked_at": "2026-12-01T16:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 290
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2412.14835",
+      "identity_tokens": [
+        "arXiv:2412.14835"
+      ],
+      "title": "Progressive Multimodal Reasoning via Active Retrieval",
+      "reason": "能動検索とMCTSを組み合わせ推論時に段階的な探索と注釈生成でマルチモーダル推論の精度を上げる枠組みだが、推論コスト削減やサービング機構の提案はない",
+      "source_url": "https://arxiv.org/abs/2412.14835",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T16:00:00+09:00",
+      "last_checked_at": "2026-12-01T16:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 290
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3664647.3681683",
+      "identity_tokens": [
+        "DOI:10.1145/3664647.3681683"
+      ],
+      "title": "Leveraging Knowledge of Modality Experts for Incomplete Multimodal Learning",
+      "reason": "不完全なマルチモーダル感情認識のためにモダリティ専門家の知識を混合する学習フレームワークであり、感情認識応用が主目的である",
+      "source_url": "https://doi.org/10.1145/3664647.3681683",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T16:00:00+09:00",
+      "last_checked_at": "2026-12-01T16:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 291
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2405.14260",
+      "identity_tokens": [
+        "arXiv:2405.14260"
+      ],
+      "title": "Graph Sparsification via Mixture of Graphs",
+      "reason": "ノードごとにスパース化専門家を選ぶMixture-of-GraphsでGNNのグラフスパース化を行う研究であり、対象はグラフ学習でLLM推論ではない",
+      "source_url": "https://arxiv.org/abs/2405.14260",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T16:00:00+09:00",
+      "last_checked_at": "2026-12-01T16:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 291
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.16981",
+      "identity_tokens": [
+        "arXiv:2510.16981"
+      ],
+      "title": "MuonBP: Faster Muon via Block-Periodic Orthogonalization",
+      "reason": "Muon最適化器の直交化をブロック周期化して言語モデル学習時の通信量を減らす学習高速化であり、学習単独の高速化に当たる",
+      "source_url": "https://arxiv.org/abs/2510.16981",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T16:00:00+09:00",
+      "last_checked_at": "2026-12-01T16:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 291
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1186/s40537-024-01001-9",
+      "identity_tokens": [
+        "DOI:10.1186/s40537-024-01001-9"
+      ],
+      "title": "CMMamba: channel mixing Mamba for time series forecasting",
+      "reason": "チャネル混合付き双方向Mambaを時系列予測へ適用する応用モデルであり、予測の精度と系列モデリングが主眼でLLM推論基盤への貢献はない",
+      "source_url": "https://doi.org/10.1186/s40537-024-01001-9",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T16:00:00+09:00",
+      "last_checked_at": "2026-12-01T16:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 292
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2111.07631",
+      "identity_tokens": [
+        "arXiv:2111.07631"
+      ],
+      "title": "AI in Human-computer Gaming: Techniques, Challenges and Opportunities",
+      "reason": "AlphaGo以降の人対コンピュータゲームAIの技術・課題・展望を概観するサーベイであり、LLM推論システムの対象外である",
+      "source_url": "https://arxiv.org/abs/2111.07631",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T16:00:00+09:00",
+      "last_checked_at": "2026-12-01T16:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 292
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2404.16030",
+      "identity_tokens": [
+        "arXiv:2404.16030"
+      ],
+      "title": "MoDE: CLIP Data Experts via Clustering",
+      "reason": "クラスタごとのCLIPデータ専門家を学習するMoDEは事前学習データ側の手法であり、推論時のアンサンブルも画像分類の精度目的で推論基盤への貢献はない",
+      "source_url": "https://arxiv.org/abs/2404.16030",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T16:00:00+09:00",
+      "last_checked_at": "2026-12-01T16:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 292
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.02902",
+      "identity_tokens": [
+        "arXiv:2410.02902"
+      ],
+      "title": "Better Instruction-Following Through Minimum Bayes Risk",
+      "reason": "LLMジャッジを用いる最小ベイズリスクデコードでテスト時の指示追従を改善するデコード手法だが、候補生成と評価で計算量が増える品質改善策であり効率化ではない",
+      "source_url": "https://arxiv.org/abs/2410.02902",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T16:00:00+09:00",
+      "last_checked_at": "2026-12-01T16:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 293
+    }
+  ],
+  "parent_run_key": "muse-final-20261201-d28",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 30
+}

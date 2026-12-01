@@ -1,0 +1,354 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-final-20261201-d49::chunk-0001-of-0002",
+  "reference_main_sha": "bc2bf9cb82a4e6ccf24bf7d45b002dda7645e82b",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/TCSVT.2025.3577027",
+      "identity_tokens": [
+        "DOI:10.1109/TCSVT.2025.3577027"
+      ],
+      "title": "Uncertainty-Aware Mixture of Experts for Video Action Anticipation",
+      "reason": "日常生活動画の将来行動予測（action anticipation）に対して不確実性をモデル化するMoEフレームワークAntMoEの提案であり、対象は映像理解タスクの予測精度であってLLM推論システムへの貢献はない。",
+      "source_url": "https://doi.org/10.1109/TCSVT.2025.3577027",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T20:00:00+09:00",
+      "last_checked_at": "2026-12-01T20:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 493
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3623264.3624442",
+      "identity_tokens": [
+        "DOI:10.1145/3623264.3624442"
+      ],
+      "title": "Learning Robust and Scalable Motion Matching with Lipschitz Continuity and Sparse Mixture of Experts",
+      "reason": "ビデオゲームのキャラクターアニメーション生成手法モーションマッチングをスパースMoEとLipschitz連続な潜在空間で学習する研究であり、対象はゲームアニメーションの計算・メモリ削減でLLM推論とは無関係。",
+      "source_url": "https://doi.org/10.1145/3623264.3624442",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T20:00:00+09:00",
+      "last_checked_at": "2026-12-01T20:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 493
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2412.17507",
+      "identity_tokens": [
+        "arXiv:2412.17507"
+      ],
+      "title": "UME: Upcycling Mixture-of-Experts for Scalable and Efficient Automatic Speech Recognition",
+      "reason": "UMEは事前学習済みASRモデルのFFNをMoEへ変換するアップサイクリング手法で、主眼は学習時間の86.7%削減と誤り率改善であり、推論側は遅延が同等に留まるのみで推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2412.17507",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T20:00:00+09:00",
+      "last_checked_at": "2026-12-01T20:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 494
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.09504",
+      "identity_tokens": [
+        "arXiv:2503.09504"
+      ],
+      "title": "Double-Stage Feature-Level Clustering-Based Mixture of Experts Framework",
+      "reason": "DFCP-MoEは画像分類向けに特徴量クラスタリングと疑似ラベリングでMoEを学習するフレームワークであり、ノイズ耐性と分類精度が目的で推論システムの対象外。",
+      "source_url": "https://arxiv.org/abs/2503.09504",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T20:00:00+09:00",
+      "last_checked_at": "2026-12-01T20:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 494
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ASE63991.2025.00186",
+      "identity_tokens": [
+        "DOI:10.1109/ASE63991.2025.00186"
+      ],
+      "title": "Mixture-of-Experts Low-Rank Adaptation for Multilingual Code Summarization",
+      "reason": "MMLoRAは多言語コード要約のためのMoE型LoRA微調整手法で、勾配競合の解消という学習側の課題を扱っており、推論高速化への貢献はない。",
+      "source_url": "https://doi.org/10.1109/ASE63991.2025.00186",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T20:00:00+09:00",
+      "last_checked_at": "2026-12-01T20:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 494
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/CAC63892.2024.10865141",
+      "identity_tokens": [
+        "DOI:10.1109/CAC63892.2024.10865141"
+      ],
+      "title": "Semi-Process Noise Distillation for Continual Mixture-of-Experts Diffusion Models",
+      "reason": "NDE-Diffは拡散モデルの継続学習における壊滅的忘却へ対処する蒸留＋継続MoE手法であり、学習側の研究で推論システムとは無関係。",
+      "source_url": "https://doi.org/10.1109/CAC63892.2024.10865141",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T20:00:00+09:00",
+      "last_checked_at": "2026-12-01T20:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 495
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/DESSERT65323.2024.11122161",
+      "identity_tokens": [
+        "DOI:10.1109/DESSERT65323.2024.11122161"
+      ],
+      "title": "Integrating Mixture of Experts into Transformers Architecture to Control UAV Swarms",
+      "reason": "TransformerへのMoE統合によるUAV群（ドローンスウォーム）の制御効率化という応用研究であり、LLM推論システムへの貢献はない。",
+      "source_url": "https://doi.org/10.1109/DESSERT65323.2024.11122161",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T20:00:00+09:00",
+      "last_checked_at": "2026-12-01T20:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 495
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2204.09598",
+      "identity_tokens": [
+        "arXiv:2204.09598"
+      ],
+      "title": "Build a Robust QA System with Transformer-based Mixture of Experts",
+      "reason": "DistilBERT系QAモデルのドメイン外頑健性をMoEとデータ拡張で高める研究であり、質問応答モデルの能力・汎化が対象で推論システムの対象外。",
+      "source_url": "https://arxiv.org/abs/2204.09598",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T20:00:00+09:00",
+      "last_checked_at": "2026-12-01T20:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 495
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2508.17885",
+      "identity_tokens": [
+        "arXiv:2508.17885"
+      ],
+      "title": "ISALux: Illumination and Segmentation Aware Transformer Employing Mixture of Experts for Low Light Image Enhancement",
+      "reason": "ISALuxは低照度画像強調のための照度・セグメンテーション認識Transformerであり、画像復元タスクのモデル提案で推論システムとは無関係。",
+      "source_url": "https://arxiv.org/abs/2508.17885",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T20:00:00+09:00",
+      "last_checked_at": "2026-12-01T20:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 496
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.13093",
+      "identity_tokens": [
+        "arXiv:2509.13093"
+      ],
+      "title": "GLAD: Global-Local Aware Dynamic Mixture-of-Experts for Multi-Talker ASR",
+      "reason": "GLADは重なり音声のマルチトーカーASR向けに話者情報を融合する動的MoEアーキテクチャであり、音声認識モデルの精度研究で推論システムの対象外。",
+      "source_url": "https://arxiv.org/abs/2509.13093",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T20:00:00+09:00",
+      "last_checked_at": "2026-12-01T20:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 496
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.08629",
+      "identity_tokens": [
+        "arXiv:2510.08629"
+      ],
+      "title": "Dynamic Mixture-of-Experts for Visual Autoregressive Model",
+      "reason": "視覚自己回帰モデル（VAR）の画像生成において動的MoEルータで推論時FLOPsを20%削減し推論を11%高速化するが、対象は画像生成モデルでありLLM推論システムへの直接適用ではないため境界判定とする。",
+      "source_url": "https://arxiv.org/abs/2510.08629",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T20:00:00+09:00",
+      "last_checked_at": "2026-12-01T20:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 496
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ACCESS.2026.3654561",
+      "identity_tokens": [
+        "DOI:10.1109/ACCESS.2026.3654561"
+      ],
+      "title": "Case-Based Mixture of Experts Recommendation With Federated and Reinforcement Learning for Bias Reduction",
+      "reason": "ウェアラブルライフログを用いた推薦にケースベースMoE・連合学習・強化学習を組み合わせバイアス低減を図る応用研究であり、推論システムへの貢献はない。",
+      "source_url": "https://doi.org/10.1109/ACCESS.2026.3654561",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T20:00:00+09:00",
+      "last_checked_at": "2026-12-01T20:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 497
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/IJCNN64981.2025.11228559",
+      "identity_tokens": [
+        "DOI:10.1109/IJCNN64981.2025.11228559"
+      ],
+      "title": "MiDream: Multi-Domain Retrieval Enhancement with Mixture-of-Experts",
+      "reason": "MiDreamは複数ドメインにまたがる文書検索でドメインルーティングにより埋め込みの識別性を高める検索モデルであり、検索精度が対象で推論システムの対象外。",
+      "source_url": "https://doi.org/10.1109/IJCNN64981.2025.11228559",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T20:00:00+09:00",
+      "last_checked_at": "2026-12-01T20:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 497
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ISCSLP63861.2024.10800488",
+      "identity_tokens": [
+        "DOI:10.1109/ISCSLP63861.2024.10800488"
+      ],
+      "title": "Enhancing Mispronunciation Detection with WavLM and Mixture-of-Experts Network",
+      "reason": "WavLMとMoEによる発音誤り検出（CAPT向け）の研究であり、音声教育応用モデルの精度改善が目的で推論システムとは無関係。",
+      "source_url": "https://doi.org/10.1109/ISCSLP63861.2024.10800488",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T20:00:00+09:00",
+      "last_checked_at": "2026-12-01T20:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 498
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/TLA.2025.11119756",
+      "identity_tokens": [
+        "DOI:10.1109/TLA.2025.11119756"
+      ],
+      "title": "Enhancing RT-DETR Efficiency with Mixture of Experts Approach and Matrix Decomposition",
+      "reason": "RT-DETRのエンコーダへMoEと行列分解を導入し推論FLOPsを50%削減する物体検出モデルの効率化だが、対象は視覚検出モデルでありLLM推論システムへの直接貢献ではないため境界判定とする。",
+      "source_url": "https://doi.org/10.1109/TLA.2025.11119756",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T20:00:00+09:00",
+      "last_checked_at": "2026-12-01T20:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 498
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2501.00530",
+      "identity_tokens": [
+        "arXiv:2501.00530"
+      ],
+      "title": "Superposition in Transformers: A Novel Way of Building Mixture of Experts",
+      "reason": "Superposition in Transformersは微調整時の壊滅的忘却を防ぐため基底モデルと微調整モデルの隠れ表現を重ね合わせるアーキテクチャであり、目的は知識保持であって推論効率化ではない。",
+      "source_url": "https://arxiv.org/abs/2501.00530",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T20:00:00+09:00",
+      "last_checked_at": "2026-12-01T20:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 498
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.17400",
+      "identity_tokens": [
+        "arXiv:2511.17400"
+      ],
+      "title": "Sparse Mixture-of-Experts for Multi-Channel Imaging: Are All Channel Interactions Required?",
+      "reason": "多チャネル画像ViTのチャネル間注意の二次的FLOPs増大に対しスパースMoEで関連チャネルのみ選択する効率化だが、対象はセルペインティング等の画像基盤モデルでLLM推論システムへの直接貢献は限定的なため境界判定とする。",
+      "source_url": "https://arxiv.org/abs/2511.17400",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T20:00:00+09:00",
+      "last_checked_at": "2026-12-01T20:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 499
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.06449",
+      "identity_tokens": [
+        "arXiv:2512.06449"
+      ],
+      "title": "Enhancing Medical Cross-Modal Hashing Retrieval using Dropout-Voting Mixture-of-Experts Fusion",
+      "reason": "医療画像・テキスト間のクロスモーダルハッシュ検索にMoE融合を組み合わせるMCMFHの提案であり、医療検索応用が主目的で推論システムの対象外。",
+      "source_url": "https://arxiv.org/abs/2512.06449",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T20:00:00+09:00",
+      "last_checked_at": "2026-12-01T20:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 499
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2511.21413",
+      "identity_tokens": [
+        "arXiv:2511.21413"
+      ],
+      "title": "Automated Dynamic AI Inference Scaling on HPC-Infrastructure: Integrating Kubernetes, Slurm and vLLM",
+      "reason": "HPC基盤上でKubernetes・Slurm・vLLMを統合し、同時リクエスト数に応じた動的AI推論スケーリングを自動化するLLMサービング基盤の実装と評価であり、推論システムへの直接貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2511.21413",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T20:00:00+09:00",
+      "last_checked_at": "2026-12-01T20:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 499
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2505.02351",
+      "identity_tokens": [
+        "arXiv:2505.02351"
+      ],
+      "title": "Opt-GPTQ: An Optimized GPTQ Combining Sparse Attention and Quantization Techniques",
+      "reason": "Opt-GPTQはGPTQ量子化にGQAとページングメモリ管理を組み合わせ、vLLMへ統合してカスタムカーネルで注意計算とKVメモリ使用を最適化する推論向け量子化手法であり、推論システムへの直接貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2505.02351",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T20:00:00+09:00",
+      "last_checked_at": "2026-12-01T20:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 500
+    }
+  ],
+  "parent_run_key": "muse-final-20261201-d49",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 22
+}

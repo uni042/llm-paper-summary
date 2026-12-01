@@ -1,0 +1,354 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-final-20261201-d10::chunk-0001-of-0002",
+  "reference_main_sha": "8586a6048dbfabe90c79480b339004a379b4d849",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.01845",
+      "identity_tokens": [
+        "arXiv:2602.01845"
+      ],
+      "title": "No Generation without Representation: Efficient Causal Protein Language Models Enable Zero-Shot Fitness Estimation",
+      "reason": "タンパク質言語モデルProustはGQA等の工夫でProteinGymの適応度予測を少ない計算で達成するが、対象はタンパク質適応度推定という生物学応用であり、汎用LLM推論システムへの技術的貢献ではない。",
+      "source_url": "https://arxiv.org/abs/2602.01845",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 103
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.00675",
+      "identity_tokens": [
+        "arXiv:2603.00675"
+      ],
+      "title": "Specializing Foundation Models via Mixture of Low-Rank Experts for Comprehensive Head CT Analysis",
+      "reason": "MoLREはLoRAに低ランク専門家と軟ルーティングを加えるが、目的は頭部CTの75所見検出という医療診断タスクへの適応であり、推論サービングの効率化ではない。",
+      "source_url": "https://arxiv.org/abs/2603.00675",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 103
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.20704",
+      "identity_tokens": [
+        "arXiv:2603.20704"
+      ],
+      "title": "NDT: Non-Differential Transformer and Its Application to Sentiment Analysis",
+      "reason": "Non-Differential Transformerは注意成分の特化を感情分析で検証するアーキテクチャ検討であり、推論計算量削減やサービング機構の提示はない。",
+      "source_url": "https://arxiv.org/abs/2603.20704",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 104
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2605.05222",
+      "identity_tokens": [
+        "arXiv:2605.05222"
+      ],
+      "title": "Adaptive Computation Depth via Learned Token Routing in Transformers",
+      "reason": "Token-Selective Attentionはトークンごとのゲートで残差更新を止め、 token-layer演算を14〜23%削減し品質低下0.5%未満に抑える、推論時の適応的計算深度の直接的貢献である。",
+      "source_url": "https://arxiv.org/abs/2605.05222",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 104
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.07160",
+      "identity_tokens": [
+        "arXiv:2605.07160"
+      ],
+      "title": "TENNOR: Trustworthy Execution for Neural Networks through Obliviousness and Retrievals",
+      "reason": "TENNORはTEE下での学習時に疎化のアクセスパターン漏洩を二重obliviousプリミティブで防ぐ学習プライバシーシステムであり、推論処理系が対象ではない。",
+      "source_url": "https://arxiv.org/abs/2605.07160",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 104
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.24270",
+      "identity_tokens": [
+        "arXiv:2605.24270"
+      ],
+      "title": "Safety-Oriented Routing Analysis of Mixtral MoE Under Benign and Harmful Prompts",
+      "reason": "Mixtralの良性・有害プロンプト下の専門家ルーティングを活性化と勾配の2信号で分析し抑制介入を行う研究で、安全性分析に留まり推論システムの改善機構はない。",
+      "source_url": "https://arxiv.org/abs/2605.24270",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 105
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.30486",
+      "identity_tokens": [
+        "arXiv:2605.30486"
+      ],
+      "title": "Graph-Conditioned Mixture of Graph Neural Network Experts for Traffic Forecasting",
+      "reason": "GC-MoEは道路グラフのノードごとに凍結済み時空間GNN専門家を配分する交通予測フレームワークであり、応用先は交通予測でLLM推論とは無関係である。",
+      "source_url": "https://arxiv.org/abs/2605.30486",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 105
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2606.00405",
+      "identity_tokens": [
+        "arXiv:2606.00405"
+      ],
+      "title": "From Talking Words to Sharing Thoughts: Scalable Multi-LLM Aggregation via Structured Message Passing",
+      "reason": "複数LLM集約を二部因子グラフ上のメッセージパッシングで出力分布のみから行い、追加のLLM呼び出しなしにトークン使用量97%削減とAPI呼び出し最大6分の1化を達成する、マルチLLM推論コスト削減の直接的貢献である。",
+      "source_url": "https://arxiv.org/abs/2606.00405",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 105
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.24790",
+      "identity_tokens": [
+        "arXiv:2606.24790"
+      ],
+      "title": "Grad Detect: Gradient-Based Hallucination Detection in LLMs",
+      "reason": "Grad Detectは推論時の順伝播・逆伝播の層別勾配パターンから幻覚を検出する信頼性判定手法であり、推論の高速化や資源効率化への貢献ではない。",
+      "source_url": "https://arxiv.org/abs/2606.24790",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 106
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.02604",
+      "identity_tokens": [
+        "arXiv:2607.02604"
+      ],
+      "title": "DynaWM: A Base-VLA-Guided World Foundation Model for Moving-Object Manipulation",
+      "reason": "DynaWMはVLAモデルの行動チャンクを条件に動く物体の操作軌跡を再生成するロボット操作用世界モデルであり、LLM推論システムとは対象が異なる。",
+      "source_url": "https://arxiv.org/abs/2607.02604",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 106
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.38672",
+      "identity_tokens": [
+        "arXiv:2609.38672"
+      ],
+      "title": "Provable Test-Time Scaling for Beam Search in LLM Reasoning",
+      "reason": "CF-Beamはビーム探索の被覆係数依存を二乗からほぼ線形へ下げる理論保証を与えるテスト時探索の改良だが、提示は証明と数値確認が中心で実サービングでの速度・コスト実測がないため貢献の具体性が薄い。",
+      "source_url": "https://arxiv.org/abs/2609.38672",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 106
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.10786",
+      "identity_tokens": [
+        "arXiv:2610.10786"
+      ],
+      "title": "Plan-and-Patch: Diffusion Language Models for Agentic Planning",
+      "reason": "Plan-and-Patchは拡散言語モデルでエージェント計画を並列生成し部分修復する計画能力のフレームワークであり、推論効率化を目的としていない。",
+      "source_url": "https://arxiv.org/abs/2610.10786",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 107
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.19975",
+      "identity_tokens": [
+        "arXiv:2610.19975"
+      ],
+      "title": "LatentLoop: Scaling Looped MoE Models with Asymmetric Compute Allocation",
+      "reason": "LatentLoopはループ型MoEの初回訪問の系列を圧縮し節約分を隠れ次元へ再配分して予測計算量を削減するが、評価は学習予算下の検証NLLが中心で推論サービングでの実測がない。",
+      "source_url": "https://arxiv.org/abs/2610.19975",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 107
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.22217",
+      "identity_tokens": [
+        "arXiv:2610.22217"
+      ],
+      "title": "Skill-Decoupled On-Policy Expert Distillation for Unified Vision-Language Models",
+      "reason": "SCOPEDは能力別専門家をオンポリシー蒸留で統合する視覚言語モデルの学習手法であり、推論時には技能を明示しない学生モデルの訓練が成果である。",
+      "source_url": "https://arxiv.org/abs/2610.22217",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 107
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.26676",
+      "identity_tokens": [
+        "arXiv:2610.26676"
+      ],
+      "title": "Which Model for Which Role? Cost-Efficient Pareto Recommendation for LLM Agentic Workflows",
+      "reason": "CC-Gittinsはエージェントワークフローの役割別モデル割当を品質・配備コストのパレート推奨として探索コスト約10%で得るが、対象は割当探索の最適化であり推論実行系自体の機構ではない。",
+      "source_url": "https://arxiv.org/abs/2610.26676",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 108
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.30824",
+      "identity_tokens": [
+        "arXiv:2610.30824"
+      ],
+      "title": "Loop to Look Better: Learning Adaptive Depth for Question-Guided Perception in Vision-Language Models",
+      "reason": "LoopLookは視覚エンコーダの中〜後段を質問条件付きに反復し学習済み停止で深度を適応化するが、狙いは視覚証拠の質向上で計算削減の実測はなく、LLM推論系への適用も間接的である。",
+      "source_url": "https://arxiv.org/abs/2610.30824",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 108
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.31529",
+      "identity_tokens": [
+        "arXiv:2610.31529"
+      ],
+      "title": "An Empirical Study of Recent Large Language Models for Knowledge Graph to Text Generation on Standard Benchmarks",
+      "reason": "知識グラフからテキスト生成する課題で近年のLLMと微調整済み符号化復号モデルを標準ベンチマークで比較する実証評価であり、推論システムへの技術的貢献はない。",
+      "source_url": "https://arxiv.org/abs/2610.31529",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 108
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.36466",
+      "identity_tokens": [
+        "arXiv:2610.36466"
+      ],
+      "title": "Nemotron-Labs-Diffusion-Uni: Elastic Self-Refining Unified Diffusion LLM with Cross-Paradigm On-Policy Distillation",
+      "reason": "Nemotron-Labs-Diffusion-Uniはオンポリシー蒸留と漸進的自己洗練で視覚理解と生成を統一する拡散LLMのモデル能力研究であり、推論時の自己洗練も品質目的で効率化機構ではない。",
+      "source_url": "https://arxiv.org/abs/2610.36466",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 109
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.03526",
+      "identity_tokens": [
+        "arXiv:2611.03526"
+      ],
+      "title": "Library of Layers (LoL): Adaptively Ordering Transformer Layers at Runtime",
+      "reason": "Library of Layersは推論時にTransformerブロックの実行順序を動的に並べ替え、パラメータ効率とFLOPs効率のトレードオフを一般化するが、事前学習での競合性能の提示が中心で実推論の速度改善実測がない。",
+      "source_url": "https://arxiv.org/abs/2611.03526",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 109
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.07707",
+      "identity_tokens": [
+        "arXiv:2611.07707"
+      ],
+      "title": "CAMP: Context-Aware Mapping and Placement for LLMs on 3D-IMC Arrays",
+      "reason": "CAMPは3D-IMCアクセラレータ上で重みとKVキャッシュのメモリアクセスが支配的なLLM推論に対し、文脈を意識した重み配置で行列ベクトル積の並行度を上げ遅延とスループットを改善する、推論基盤への直接的貢献である。",
+      "source_url": "https://arxiv.org/abs/2611.07707",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 109
+    }
+  ],
+  "parent_run_key": "muse-final-20261201-d10",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 30
+}

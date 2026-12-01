@@ -1,0 +1,354 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-final-20261201-d47::chunk-0001-of-0002",
+  "reference_main_sha": "0da5280215884da37fab2adb74658981048190c8",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/TVLSI.2025.3604705",
+      "identity_tokens": [
+        "DOI:10.1109/TVLSI.2025.3604705"
+      ],
+      "title": "MoE-Sched: Enabling Efficient FPGA Deployment of Mixture-of-Experts Vision Transformers via Coordinated Scheduling",
+      "reason": "MoE-ViTのFPGA推論デプロイを対象に、カーネル内ストリーミングからモジュール再利用・マルチダイ配置までを協調させる多層スケジューリングと、ストリーミング注意・疎なエキスパート実行向けハードウェア対応量子化を提案しており、MoE推論の実行基盤への直接のシステム貢献が確認できる。",
+      "source_url": "https://doi.org/10.1109/TVLSI.2025.3604705",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T19:00:00+09:00",
+      "last_checked_at": "2026-12-01T19:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 473
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1038/s41598-026-40924-6",
+      "identity_tokens": [
+        "DOI:10.1038/s41598-026-40924-6"
+      ],
+      "title": "Pan-cancer frozen section classification using a soft mixture of experts vision transformer under weak supervision",
+      "reason": "術中凍結切片の全スライド画像から良性・悪性を分類する病理診断応用であり、Soft MoEはViTの精度向上モジュールとして使われているだけで、推論システムへの貢献はない。",
+      "source_url": "https://doi.org/10.1038/s41598-026-40924-6",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T19:00:00+09:00",
+      "last_checked_at": "2026-12-01T19:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 473
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.04712",
+      "identity_tokens": [
+        "arXiv:2605.04712"
+      ],
+      "title": "SPHERE: Mitigating the Loss of Spectral Plasticity in Mixture-of-Experts for Deep Reinforcement Learning",
+      "reason": "深層強化学習の継続学習における可塑性喪失をNTK理論で定式化しParsevalペナルティで緩和する学習手法であり、対象はMoEポリシーの学習 dynamics であって推論効率化ではない。",
+      "source_url": "https://arxiv.org/abs/2605.04712",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T19:00:00+09:00",
+      "last_checked_at": "2026-12-01T19:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 474
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.09258",
+      "identity_tokens": [
+        "arXiv:2602.09258"
+      ],
+      "title": "Generalizing GNNs with Tokenized Mixture of Experts",
+      "reason": "デプロイ済みGNNの分布シフト下での汎化と安定性を扱うSTEM-GNNの提案で、推論時ルーティングの脆さは汎化理論の文脈であり、推論システムの高速化・基盤技術ではない。",
+      "source_url": "https://arxiv.org/abs/2602.09258",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T19:00:00+09:00",
+      "last_checked_at": "2026-12-01T19:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 474
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.09355",
+      "identity_tokens": [
+        "arXiv:2605.09355"
+      ],
+      "title": "FLAME: Adaptive Mixture-of-Experts for Continual Multimodal Multi-Task Learning",
+      "reason": "マルチモーダルマルチタスクの事前学習と継続適応を両立させるMoE学習フレームワークであり、目的は新しいタスク・モダリティへの適応学習であって推論実行の効率化ではない。",
+      "source_url": "https://arxiv.org/abs/2605.09355",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T19:00:00+09:00",
+      "last_checked_at": "2026-12-01T19:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 474
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.17571",
+      "identity_tokens": [
+        "arXiv:2605.17571"
+      ],
+      "title": "Stable Routing for Mixture-of-Experts in Class-Incremental Learning",
+      "reason": "クラス増分学習でエキスパート拡張時のルーティングドリフトを抑えるStaR-MoEの提案であり、旧クラス知識の保持という学習課題が対象で、推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2605.17571",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T19:00:00+09:00",
+      "last_checked_at": "2026-12-01T19:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 475
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2405.14124",
+      "identity_tokens": [
+        "arXiv:2405.14124"
+      ],
+      "title": "Mixture of Experts Meets Prompt-Based Continual Learning",
+      "reason": "プロンプトベース継続学習の有効性を注意ブロック内のMoE構造として理論解析する論文であり、対象は継続学習の忘却防止であって推論システムではない。",
+      "source_url": "https://arxiv.org/abs/2405.14124",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T19:00:00+09:00",
+      "last_checked_at": "2026-12-01T19:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 475
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2410.10114",
+      "identity_tokens": [
+        "arXiv:2410.10114"
+      ],
+      "title": "Mixture of Experts Made Personalized: Federated Prompt Learning for Vision-Language Models",
+      "reason": "ビジョン言語モデルの連合プロンプト学習をMoEの見方で個人化するpFedMoAPの提案であり、連合学習の訓練手法であって推論基盤ではない。",
+      "source_url": "https://arxiv.org/abs/2410.10114",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T19:00:00+09:00",
+      "last_checked_at": "2026-12-01T19:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 475
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2406.20030",
+      "identity_tokens": [
+        "arXiv:2406.20030"
+      ],
+      "title": "LEMoE: Advanced Mixture of Experts Adaptor for Lifelong Model Editing of Large Language Models",
+      "reason": "LLMの生涯モデル編集（知識更新）のためのMoEアダプタLEMoEであり、KVアンカールーティングも編集時の一貫性確保が目的で、推論効率化を目的としていない。",
+      "source_url": "https://arxiv.org/abs/2406.20030",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T19:00:00+09:00",
+      "last_checked_at": "2026-12-01T19:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 476
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2410.02475",
+      "identity_tokens": [
+        "arXiv:2410.02475"
+      ],
+      "title": "Efficient Residual Learning with Mixture-of-Experts for Universal Dexterous Grasping",
+      "reason": "器用な把持のための残差方策学習とMoEを組み合わせたロボット学習手法ResDexであり、ロボティクス応用であって推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2410.02475",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T19:00:00+09:00",
+      "last_checked_at": "2026-12-01T19:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 476
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/CVPRW63382.2024.00641",
+      "identity_tokens": [
+        "DOI:10.1109/CVPRW63382.2024.00641"
+      ],
+      "title": "MoE-AGIQA: Mixture-of-Experts Boosted Visual Perception-Driven and Semantic-Aware Quality Assessment for AI-Generated Images",
+      "reason": "AI生成画像の品質評価（AGIQA）を行うモデルMoE-AGIQAの提案であり、知覚劣化と意味不整合の評価が目的の応用モデルで、推論システムとは無関係。",
+      "source_url": "https://doi.org/10.1109/CVPRW63382.2024.00641",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T19:00:00+09:00",
+      "last_checked_at": "2026-12-01T19:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 476
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.05426",
+      "identity_tokens": [
+        "arXiv:2506.05426"
+      ],
+      "title": "Mixture-of-Experts Meets In-Context Reinforcement Learning",
+      "reason": "インコンテキスト強化学習にトークン単位・タスク単位のMoEを導入するT2MIRの提案であり、RLエージェントの適応能力が対象で推論システムではない。",
+      "source_url": "https://arxiv.org/abs/2506.05426",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T19:00:00+09:00",
+      "last_checked_at": "2026-12-01T19:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 477
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2112.05820",
+      "identity_tokens": [
+        "arXiv:2112.05820"
+      ],
+      "title": "Building a great multi-lingual teacher with sparsely-gated mixture of experts for speech recognition",
+      "reason": "多言語音声認識ネットワークを疎ゲートMoEで大規模化しWERを改善するモデル規模拡張の研究であり、推論システムの効率化ではなくASR精度の向上が目的。",
+      "source_url": "https://arxiv.org/abs/2112.05820",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T19:00:00+09:00",
+      "last_checked_at": "2026-12-01T19:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 477
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/TMTT.2023.3341616",
+      "identity_tokens": [
+        "DOI:10.1109/TMTT.2023.3341616"
+      ],
+      "title": "Sparsely Gated Mixture of Experts Neural Network For Linearization of RF Power Amplifiers",
+      "reason": "RFパワーアンプのモデル化と線形化にMoEニューラルネットを使う無線工学応用であり、疎ゲートによる実行時複雑さ低減もPA線形化モデルの文脈に限られ、LLM推論システムとは無関係。",
+      "source_url": "https://doi.org/10.1109/TMTT.2023.3341616",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T19:00:00+09:00",
+      "last_checked_at": "2026-12-01T19:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 477
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.01967",
+      "identity_tokens": [
+        "arXiv:2602.01967"
+      ],
+      "title": "Mixture-of-Experts with Intermediate CTC Supervision for Accented Speech Recognition",
+      "reason": "アクセント付き音声認識のために中間CTC教師を備えたMoEアーキテクチャMoe-Ctcを提案するASRモデル研究であり、推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2602.01967",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T19:00:00+09:00",
+      "last_checked_at": "2026-12-01T19:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 478
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2411.01457",
+      "identity_tokens": [
+        "arXiv:2411.01457"
+      ],
+      "title": "Facet-Aware Multi-Head Mixture-of-Experts Model for Sequential Recommendation",
+      "reason": "逐次推薦のためにアイテムの多面的表現を多ヘッドMoEで扱うFAMEの提案であり、推薦システムのモデル精度が対象で推論基盤ではない。",
+      "source_url": "https://arxiv.org/abs/2411.01457",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T19:00:00+09:00",
+      "last_checked_at": "2026-12-01T19:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 478
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.03044",
+      "identity_tokens": [
+        "arXiv:2502.03044"
+      ],
+      "title": "RepLoRA: Reparameterizing Low-Rank Adaptation via the Perspective of Mixture of Experts",
+      "reason": "LoRAをMoEの観点から理論解析し再パラメータ化で微調整を高速化するRepLoRAの提案であり、対象はファインチューニングの学習効率であって推論ではない。",
+      "source_url": "https://arxiv.org/abs/2502.03044",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T19:00:00+09:00",
+      "last_checked_at": "2026-12-01T19:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 478
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2411.02115",
+      "identity_tokens": [
+        "arXiv:2411.02115"
+      ],
+      "title": "FedMoE-DA: Federated Mixture of Experts via Domain Aware Fine-Grained Aggregation",
+      "reason": "ドメイン認識型の細粒度集約を行う連合学習フレームワークFedMoE-DAであり、MoEの疎活性は連合学習の通信・訓練負担軽減の文脈で、推論サービング基盤ではない。",
+      "source_url": "https://arxiv.org/abs/2411.02115",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T19:00:00+09:00",
+      "last_checked_at": "2026-12-01T19:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 479
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2508.06318",
+      "identity_tokens": [
+        "arXiv:2508.06318"
+      ],
+      "title": "Mixture of Experts Guided by Gaussian Splatters Matters: A New Approach to Weakly-Supervised Video Anomaly Detection",
+      "reason": "弱教師あり動画異常検知にGaussian Splatting誘導MoEを使うGS-MoEの提案であり、監視動画の異常検知という応用タスクが目的で推論システムとは無関係。",
+      "source_url": "https://arxiv.org/abs/2508.06318",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T19:00:00+09:00",
+      "last_checked_at": "2026-12-01T19:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 479
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/TPAMI.2025.3597942",
+      "identity_tokens": [
+        "DOI:10.1109/TPAMI.2025.3597942"
+      ],
+      "title": "MoE-Adapters++: Toward More Efficient Continual Learning of Vision-Language Models Via Dynamic Mixture-of-Experts Adapters",
+      "reason": "ビジョン言語モデルの継続学習における忘却を防ぐパラメータ効率的訓練フレームワークMoE-Adapters++であり、対象は適応学習であって推論実行の効率化ではない。",
+      "source_url": "https://doi.org/10.1109/TPAMI.2025.3597942",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T19:00:00+09:00",
+      "last_checked_at": "2026-12-01T19:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 479
+    }
+  ],
+  "parent_run_key": "muse-final-20261201-d47",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 30
+}

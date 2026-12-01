@@ -1,0 +1,354 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-final-20261201-d12::chunk-0001-of-0002",
+  "reference_main_sha": "8586a6048dbfabe90c79480b339004a379b4d849",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.14702",
+      "identity_tokens": [
+        "arXiv:2510.14702"
+      ],
+      "title": "Cognitive-Aligned Spatio-Temporal Large Language Models For Next Point-of-Interest Prediction",
+      "reason": "CoASTはLLMを次地点（POI）推薦へ適用する枠組みで、空間時間軌跡データでの継続事前学習とSFT・RLによる認知整合が中身であり、推論・サービング効率への技術的貢献はない。",
+      "source_url": "https://arxiv.org/abs/2510.14702",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 123
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICTBIG64922.2024.10911728",
+      "identity_tokens": [
+        "DOI:10.1109/ICTBIG64922.2024.10911728"
+      ],
+      "title": "Natural Language Processing Revolution From Humble Beginnings to Deep Learning and Beyond",
+      "reason": "NLPの歴史とGPT-3・T5・BERT等の発展を概観する総説で、プルーニングへの言及も概観の一部にとどまり、推論システムへの具体的な技術提案はない。",
+      "source_url": "https://doi.org/10.1109/ICTBIG64922.2024.10911728",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 123
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arXiv.2410.04790",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2410.04790"
+      ],
+      "title": "GARLIC: LLM-Guided Dynamic Progress Control with Hierarchical Weighted Graph for Long Document QA",
+      "reason": "PECANはLLMの注意重みで構築した階層グラフと動的検索制御により長文QAの計算量をRAG並みに抑えるが、貢献の中心はQA向け検索パイプラインであり汎用推論システム技術ではないため。",
+      "source_url": "https://doi.org/10.48550/arXiv.2410.04790",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 124
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.02775",
+      "identity_tokens": [
+        "arXiv:2407.02775"
+      ],
+      "title": "MLKD-BERT: Multi-level Knowledge Distillation for Pre-trained Language Models",
+      "reason": "MLKD-BERTは多層知識蒸留でBERTを圧縮し生徒側の注意ヘッド数を柔軟化して推論時間短縮を示すが、対象はBERTのGLUE・抽出型QAでありLLM生成推論への適用は確認できないため。",
+      "source_url": "https://arxiv.org/abs/2407.02775",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 124
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.10486",
+      "identity_tokens": [
+        "arXiv:2407.10486"
+      ],
+      "title": "IDEAL: Leveraging Infinite and Dynamic Characterizations of Large Language Models for Query-focused Summarization",
+      "reason": "IDEALはQuery-focused Infini-attentionで長文要約の長さ対応を図るが、主目的はクエリ焦点要約の品質であり、注意機構も要約モデル内部の応用にとどまるため。",
+      "source_url": "https://arxiv.org/abs/2407.10486",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 124
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.23608",
+      "identity_tokens": [
+        "arXiv:2410.23608"
+      ],
+      "title": "Context-Aware Token Selection and Packing for Enhanced Vision Transformer",
+      "reason": "SPAは情報量のあるトークンの選択とパッキングでViTの計算コストを16.4%削減するが、対象は画像タスクのVision TransformerでありLLM推論への直接適用は示されていないため。",
+      "source_url": "https://arxiv.org/abs/2410.23608",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 125
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2509.04162",
+      "identity_tokens": [
+        "arXiv:2509.04162"
+      ],
+      "title": "Real Time FPGA Based Transformers & VLMs for Vision Tasks: SOTA Designs and Optimizations",
+      "reason": "TransformerとVLMのFPGA推論について、量子化・スパース性活用・メモリ階層・データフロー編成・クロスアテンションのメモリ管理まで、低遅延・低電力デプロイのための設計最適化を体系的に扱う推論基盤の総説である。",
+      "source_url": "https://arxiv.org/abs/2509.04162",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 125
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.24344",
+      "identity_tokens": [
+        "arXiv:2509.24344"
+      ],
+      "title": "Comparing Open-Source and Commercial LLMs for Domain-Specific Analysis and Reporting: Software Engineering Challenges and Design Trade-offs",
+      "reason": "財務報告分析へのオープンソース／商用LLM適用のケーススタディで、プロンプト設計やプライバシー等のソフトウェア工学的課題の比較が中心であり、推論技術への貢献はない。",
+      "source_url": "https://arxiv.org/abs/2509.24344",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 125
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2511.12922",
+      "identity_tokens": [
+        "arXiv:2511.12922"
+      ],
+      "title": "Tokenize Once, Recommend Anywhere: Unified Item Tokenization for Multi-domain LLM-based Recommendation",
+      "reason": "UniTokはMoEとコードブックによるアイテムトークン化でマルチドメイン推薦の汎化を図る手法であり、トークン化の目的は推薦品質であって推論効率化ではない。",
+      "source_url": "https://arxiv.org/abs/2511.12922",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 126
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ICEBE59045.2023.00019",
+      "identity_tokens": [
+        "DOI:10.1109/ICEBE59045.2023.00019"
+      ],
+      "title": "A Sparse Sinkhorn Transformer for Multi-Behaviour Recommendation",
+      "reason": "STMBRはSparse Sinkhorn Attentionで多行動推薦の計算コストとスケーラビリティ問題に対処するが、スパース注意の適用先・評価は推薦精度が主目的であるため。",
+      "source_url": "https://doi.org/10.1109/ICEBE59045.2023.00019",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 126
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICECA66444.2025.11383190",
+      "identity_tokens": [
+        "DOI:10.1109/ICECA66444.2025.11383190"
+      ],
+      "title": "The Carbon Footprint of Intelligence: The Environment cost of LLMs",
+      "reason": "公開された学習FLOPsからエネルギーとCO2排出量へ換算するパイプラインで15基盤モデルを評価する環境負荷の計測研究であり、対象は学習時の排出で推論システムへの貢献はない。",
+      "source_url": "https://doi.org/10.1109/ICECA66444.2025.11383190",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 126
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/WCSP62071.2024.10827036",
+      "identity_tokens": [
+        "DOI:10.1109/WCSP62071.2024.10827036"
+      ],
+      "title": "STGNNM: Spatial-Temporal Graph Neural Network with Mamba for Cellular Traffic Prediction",
+      "reason": "STGNNMは双方向Mambaとグラフ学習でセルラー通信トラフィックの長期予測精度を上げる応用モデルであり、推論システム技術ではない。",
+      "source_url": "https://doi.org/10.1109/WCSP62071.2024.10827036",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 127
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1186/s44398-025-00012-7",
+      "identity_tokens": [
+        "DOI:10.1186/s44398-025-00012-7"
+      ],
+      "title": "Advancing non-coding RNA annotation with RNA sequence foundation models: structure and function perspectives",
+      "reason": "RNA配列基盤モデルによる非コードRNAの構造・機能注釈を扱う生物学応用の総説であり、LLM推論システムとは無関係である。",
+      "source_url": "https://doi.org/10.1186/s44398-025-00012-7",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 127
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.32604/cmc.2025.072392",
+      "identity_tokens": [
+        "DOI:10.32604/cmc.2025.072392"
+      ],
+      "title": "Domain-Aware Transformer for Multi-Domain Neural Machine Translation",
+      "reason": "注意へMoEを導入したドメイン認識Transformerは多ドメイン機械翻訳の品質向上が目的であり、推論効率やサービングへの貢献は示されていない。",
+      "source_url": "https://doi.org/10.32604/cmc.2025.072392",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 127
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2405.15984",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2405.15984"
+      ],
+      "title": "Evaluating the Adversarial Robustness of Retrieval-Based In-Context Learning for Large Language Models",
+      "reason": "検索ベースIn-Context Learningの敵対的頑健性の評価と学習不要な防御DARDの研究で、能力・安全性評価の領域であり推論効率への直接貢献はない。",
+      "source_url": "https://doi.org/10.48550/arXiv.2405.15984",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 128
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2508.15495",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2508.15495"
+      ],
+      "title": "SynthCoder: A Synthetical Strategy to Tune LLMs for Code Completion",
+      "reason": "SynthCoderはFIMコード補完向けにASTマスキング等の学習コーパス構築と2段階学習を工夫する学習手法であり、推論時のトークン削減は副次的効果にとどまる。",
+      "source_url": "https://doi.org/10.48550/arXiv.2508.15495",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 128
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2312.06881",
+      "identity_tokens": [
+        "arXiv:2312.06881"
+      ],
+      "title": "DYAD: A Descriptive Yet Abjuring Density efficient approximation to linear neural network layers",
+      "reason": "DYADはTransformerの線形層を近疎行列構造で近似し高速・省メモリ化する層置換だが、実証はOPT・Pythiaの事前学習速度が中心で推論時の効果測定は示されていないため。",
+      "source_url": "https://arxiv.org/abs/2312.06881",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 128
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2401.01233",
+      "identity_tokens": [
+        "arXiv:2401.01233"
+      ],
+      "title": "GEN: A Practical Alternative to Graph Transformers for Long-Range Graph Modeling",
+      "reason": "GENは長距離グラフモデリング向けにGraph Transformerの代替を提案するグラフ学習手法であり、対象はグラフタスクでLLM推論とは無関係である。",
+      "source_url": "https://arxiv.org/abs/2401.01233",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 129
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2404.15681",
+      "identity_tokens": [
+        "arXiv:2404.15681"
+      ],
+      "title": "Automated Creation of Source Code Variants of a Cryptographic Hash Function Implementation Using Generative Pre-Trained Transformer Models",
+      "reason": "GPTモデルにSHA-1実装の変種を生成させる能力・安全性の検証研究であり、推論システムへの技術的貢献はない。",
+      "source_url": "https://arxiv.org/abs/2404.15681",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 129
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2412.10351",
+      "identity_tokens": [
+        "arXiv:2412.10351"
+      ],
+      "title": "VibrantVS: A high-resolution multi-task transformer for forest canopy height estimation",
+      "reason": "VibrantVSはNAIP航空画像から森林樹冠高を推定するリモートセンシング応用のViTモデルであり、推論システム技術ではない。",
+      "source_url": "https://arxiv.org/abs/2412.10351",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 129
+    }
+  ],
+  "parent_run_key": "muse-final-20261201-d12",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 30
+}

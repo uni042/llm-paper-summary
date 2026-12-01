@@ -1,0 +1,354 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-final-20261201-d21::chunk-0001-of-0002",
+  "reference_main_sha": "17efc6f8a520459e5296740e29a6898a704e107d",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:cbb9202fe8053c0ea25c264a0f12d3919e5b70f2",
+      "identity_tokens": [
+        "SemanticScholar:cbb9202fe8053c0ea25c264a0f12d3919e5b70f2"
+      ],
+      "title": "H IERARCHICAL E PISODIC M EMORY IN LLM S VIA M ULTI -S CALE E VENT O RGANIZATION",
+      "reason": "EM-LLMのKVキャッシュをイベント単位に分割する階層的エピソード記憶へ、ヘッド単位のイベント境界検出を加える推論時メモリ機構だが、新規分の効果は検索性能向上の示唆に留まり推論効率の直接計測が弱いため保留寄りとした。",
+      "source_url": "https://www.semanticscholar.org/paper/cbb9202fe8053c0ea25c264a0f12d3919e5b70f2",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 213
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:ed424596c1994b45ff71d2272bcf81f3ce8c730d",
+      "identity_tokens": [
+        "SemanticScholar:ed424596c1994b45ff71d2272bcf81f3ce8c730d"
+      ],
+      "title": "Comparative Analysis of Foundation Models for Hospital Integration",
+      "reason": "電子カルテの臨床予測15タスクでGPTとMambaの検証 perplexity と few-shot 精度を比較した病院応用評価であり、推論システムへの技術的貢献はない。",
+      "source_url": "https://www.semanticscholar.org/paper/ed424596c1994b45ff71d2272bcf81f3ce8c730d",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 213
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.13036",
+      "identity_tokens": [
+        "arXiv:2506.13036"
+      ],
+      "title": "Forecast-Then-Optimize Deep Learning Methods",
+      "reason": "時系列予測を最適化で補正するForecast-Then-Optimize枠組みの2016〜2025年サーベイで、対象は運用管理の予測精度と意思決定でありLLM推論システムではない。",
+      "source_url": "https://arxiv.org/abs/2506.13036",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 214
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.02976",
+      "identity_tokens": [
+        "arXiv:2606.02976"
+      ],
+      "title": "Memory Retrieval for Changing Preferences",
+      "reason": "対話履歴の各ターンの有用性をベイズ因子で測り記憶アクセスと選択を制御する推論時メモリ検索だが、目的は変化するユーザー嗜好への個人化精度で、レイテンシやコスト等の推論効率の検証はない。",
+      "source_url": "https://arxiv.org/abs/2606.02976",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 214
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.03591",
+      "identity_tokens": [
+        "arXiv:2604.03591"
+      ],
+      "title": "Minos: Systematically Classifying Performance and Power Characteristics of GPU Workloads on HPC Clusters",
+      "reason": "低コストプロファイリングでGPUワークロードの性能・電力特性を分類し周波数キャップ挙動の予測プロファイリング時間を89%削減するが、対象はHPC全般の計測でありLLM推論基盤への適用は示されていない。",
+      "source_url": "https://arxiv.org/abs/2604.03591",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 215
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.30294",
+      "identity_tokens": [
+        "arXiv:2608.30294"
+      ],
+      "title": "Dynamic Hub-and-Spoke Memory for Streaming Video Understanding",
+      "reason": "ストリーミング映像の遠方履歴を型付きテキスト記憶へ圧縮し質問関連サブセットを検索する学習不要のメモリ機構だが、評価は映像質問応答の精度のみで推論コストの実測はない。",
+      "source_url": "https://arxiv.org/abs/2608.30294",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 215
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.27844",
+      "identity_tokens": [
+        "arXiv:2603.27844"
+      ],
+      "title": "Model Capability Dominates: Inference-Time Optimization Lessons from AIMO 3",
+      "reason": "AIMO 3で多数決投票への多様プロンプト介入を試した実証報告で、結論はモデル能力が推論時最適化を上回るという能力評価であり、新しい推論システム技術の提案はない。",
+      "source_url": "https://arxiv.org/abs/2603.27844",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 216
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.04372",
+      "identity_tokens": [
+        "arXiv:2604.04372"
+      ],
+      "title": "Graph-to-Frame RAG: Visual-Space Knowledge Fusion for Training-Free and Auditable Video Reasoning",
+      "reason": "映像知識グラフの部分グラフを単一の推論フレームとして映像へ融合するGraph-to-Frame RAGで、目的は映像推論の精度と監査可能性であり、推論コストやメモリ管理への貢献は示されていない。",
+      "source_url": "https://arxiv.org/abs/2604.04372",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 216
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.10478",
+      "identity_tokens": [
+        "arXiv:2610.10478"
+      ],
+      "title": "Before They Can Solve: Predicting Post-Training Coding-Agent Performance from Base Models",
+      "reason": "事後学習済みエージェント軌跡の決定的ステップを使いベースモデルのコーディングエージェント適性を予測する3種のスクリーニング評価であり、能力評価のみで推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2610.10478",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 216
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1016/j.knosys.2026.115311",
+      "identity_tokens": [
+        "DOI:10.1016/j.knosys.2026.115311"
+      ],
+      "title": "Grouped query attention supported with graph-based query clustering",
+      "reason": "Grouped Query Attentionでクエリをグラフクラスタリングにより近さでまとめKVペア共有と融合を適応化し、デコーダ推論の高速化とモデルパラメータ削減を狙う注意機構の直接改良である。",
+      "source_url": "https://doi.org/10.1016/j.knosys.2026.115311",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 217
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2604.08971",
+      "identity_tokens": [
+        "arXiv:2604.08971"
+      ],
+      "title": "Modality-Aware Zero-Shot Pruning and Sparse Attention for Efficient Multimodal Edge Inference",
+      "reason": "エッジ向けマルチモーダル推論で、モダリティ条件付き重要度による微調整なしプルーニングとスパースGrouped Query Attentionを組み合わせ、GFLOPs15%減・メモリ28.2%減・レイテンシ最大1.63倍改善を実測した推論効率化である。",
+      "source_url": "https://arxiv.org/abs/2604.08971",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 217
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.18109",
+      "identity_tokens": [
+        "arXiv:2605.18109"
+      ],
+      "title": "TaskGround: Structured Executable Task Inference for Full-Scene Household Reasoning",
+      "reason": "家庭場面全体からタスク関連スライスへ接地して入力トークンコストを最大18倍削減する学習不要の文脈削減だが、主目的は家庭内エージェントのタスク成功率であり対象も汎用LLMサービングではない。",
+      "source_url": "https://arxiv.org/abs/2605.18109",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 217
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.05008",
+      "identity_tokens": [
+        "arXiv:2606.05008"
+      ],
+      "title": "M3Eval: Multi-Modal Memory Evaluation through Cognitively-Grounded Video Tasks",
+      "reason": "認知心理学に基づく映像タスクでマルチモーダルモデルの記憶の保持・忠実度・干渉耐性を測るベンチマークM3Evalの提案であり、能力評価のみで推論機構の提案はない。",
+      "source_url": "https://arxiv.org/abs/2606.05008",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 218
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.02074",
+      "identity_tokens": [
+        "arXiv:2609.02074"
+      ],
+      "title": "CHIME: Credit-Aware Hierarchical Memory Evolution for Long-Horizon Agentic Planning",
+      "reason": "計画と実行の別メモリバンクへ成果帰属を行ってから自己進化させるCHIMEは推論時に再利用経験を蓄積するメモリ機構だが、主結果は長期エージェント計画の課題性能であり推論効率の改善は副次的である。",
+      "source_url": "https://arxiv.org/abs/2609.02074",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 218
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.38147",
+      "identity_tokens": [
+        "arXiv:2609.38147"
+      ],
+      "title": "Thinking Before Thinking: Scaling Agentic Inference Through Meta-Reasoning",
+      "reason": "作業者と制御者に分け残り予算を評価して推論時計算を配分するメタ推論ハーネスだが、小予算ではオーバーヘッドが害になるなど効率ではなくエージェント課題性能の向上が主結果である。",
+      "source_url": "https://arxiv.org/abs/2609.38147",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 218
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2610.08133",
+      "identity_tokens": [
+        "arXiv:2610.08133"
+      ],
+      "title": "VLA-ACL: Action-Consistent Visual Token Pruning for Efficient Vision-Language-Action Models",
+      "reason": "凍結したVLAモデルの視覚トークンを行動一貫性学習で最大87.5%削減し、計算量75%減と推論1.5倍高速化を実測した、ロボット制御推論向けトークンプルーニングである。",
+      "source_url": "https://arxiv.org/abs/2610.08133",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 219
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.26615/978-954-452-072-4_112",
+      "identity_tokens": [
+        "DOI:10.26615/978-954-452-072-4_112"
+      ],
+      "title": "Pre-training a BERT with Curriculum Learning by Increasing Block-Size of Input Text",
+      "reason": "BERT事前学習で入力ブロックサイズを段階的に増やすカリキュラム学習により収束速度と下流性能を改善する学習手法であり、推論の高速化ではない。",
+      "source_url": "https://doi.org/10.26615/978-954-452-072-4_112",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 219
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3651890.3672228",
+      "identity_tokens": [
+        "DOI:10.1145/3651890.3672228"
+      ],
+      "title": "Accelerating Model Training in Multi-cluster Environments with Consumer-grade GPUs",
+      "reason": "コンシューマGPUのマルチクラスタ環境で勾配圧縮やスパース最適化によりモデル学習を高速化するStellaTrainであり、対象は学習スループットのみで推論ではない。",
+      "source_url": "https://doi.org/10.1145/3651890.3672228",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 219
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/MICRO61859.2024.00016",
+      "identity_tokens": [
+        "DOI:10.1109/MICRO61859.2024.00016"
+      ],
+      "title": "Fusion-3D: Integrated Acceleration for Instant 3D Reconstruction and Real-Time Rendering",
+      "reason": "NeRFの3段階パイプライン全体とマルチチップ階層タイリングを加速するFusion-3DはAR/VR向け3D再構成・レンダリング専用加速器で、LLM推論は対象外である。",
+      "source_url": "https://doi.org/10.1109/MICRO61859.2024.00016",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 220
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2106.10840",
+      "identity_tokens": [
+        "arXiv:2106.10840"
+      ],
+      "title": "Pay Better Attention to Attention: Head Selection in Multilingual and Multi-Domain Sequence Modeling",
+      "reason": "多言語・多ドメイン系列モデリングで共有ヘッドと特化ヘッドを自動学習する注意共有戦略であり、評価は翻訳・音声認識の汎化性能で推論効率への貢献はない。",
+      "source_url": "https://arxiv.org/abs/2106.10840",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 220
+    }
+  ],
+  "parent_run_key": "muse-final-20261201-d21",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 28
+}

@@ -1,0 +1,354 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-final-20261201-d11::chunk-0001-of-0002",
+  "reference_main_sha": "8586a6048dbfabe90c79480b339004a379b4d849",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2405.16579",
+      "identity_tokens": [
+        "arXiv:2405.16579"
+      ],
+      "title": "Automatically Generating Numerous Context-Driven SFT Data for LLMs across Diverse Granularity",
+      "reason": "AugConはContext-Split-TreeでSFT用クエリ・応答データを自動生成する学習データ構築法であり、推論時の処理効率やサービング機構への貢献はない。",
+      "source_url": "https://arxiv.org/abs/2405.16579",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 113
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2409.13202",
+      "identity_tokens": [
+        "arXiv:2409.13202"
+      ],
+      "title": "CITI: Enhancing Tool Utilizing Ability in Large Language Models without Sacrificing General Performance",
+      "reason": "CITIは勾配重要度に基づきツール利用能力を微調整で注入し汎用性能の劣化を抑える学習手法であり、推論システムの効率化機構ではない。",
+      "source_url": "https://arxiv.org/abs/2409.13202",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 113
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2501.02342",
+      "identity_tokens": [
+        "arXiv:2501.02342"
+      ],
+      "title": "Optimizing Small Language Models for In-Vehicle Function-Calling",
+      "reason": "車載エッジデバイス向けにPhi-3 miniへ構造化プルーニング・ヒーリング・量子化を適用し、軽量ランタイムでハードウェア加速なしに11 tokens/sのオンデバイス推論を実証しており、推論圧縮と端末推論の直接的貢献がある。",
+      "source_url": "https://arxiv.org/abs/2501.02342",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 114
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.10571",
+      "identity_tokens": [
+        "arXiv:2505.10571"
+      ],
+      "title": "On the Failure of Latent State Persistence in Large Language Models",
+      "reason": "数当てゲーム等で潜在状態の持続性（LSP）の欠如を定量化する能力評価・分析論文であり、推論システムへの技術的貢献はない。",
+      "source_url": "https://arxiv.org/abs/2505.10571",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 114
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.13753",
+      "identity_tokens": [
+        "arXiv:2509.13753"
+      ],
+      "title": "ST-LINK: Spatially-Aware Large Language Models for Spatio-Temporal Forecasting",
+      "reason": "ST-LINKはSE-AttentionとMRFFNで交通量予測を行う時空間予測へのLLM応用であり、対象は交通予測であって推論システムではない。",
+      "source_url": "https://arxiv.org/abs/2509.13753",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 114
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.17197",
+      "identity_tokens": [
+        "arXiv:2509.17197"
+      ],
+      "title": "SignalLLM: A General-Purpose LLM Agent Framework for Automated Signal Processing",
+      "reason": "SignalLLMはレーダ検出や活動認識など信号処理タスクを自動化するLLMエージェントフレームワークであり、異分野応用が主目的で推論基盤への貢献はない。",
+      "source_url": "https://arxiv.org/abs/2509.17197",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 115
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arXiv.2509.09438",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2509.09438"
+      ],
+      "title": "GrACE: A Generative Approach to Better Confidence Elicitation in Large Language Models",
+      "reason": "GrACEは最終隠れ状態と特殊トークン埋め込みの類似度で追加サンプリングなしに信頼度を出す機構を持ち、信頼度ベースのテスト時スケーリングで必要サンプル数を減らすが、主目的は信頼度校正であり推論効率の貢献は副次的である。",
+      "source_url": "https://doi.org/10.48550/arXiv.2509.09438",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 115
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2504.13558",
+      "identity_tokens": [
+        "arXiv:2504.13558"
+      ],
+      "title": "Transformers Can Overcome the Curse of Dimensionality: A Theoretical Study from an Approximation Perspective",
+      "reason": "Hölder関数クラスを1層自己注意Transformerで近似し次元の呪いを克服できるという近似理論の研究であり、推論システムへの適用はない。",
+      "source_url": "https://arxiv.org/abs/2504.13558",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 115
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ACCESS.2025.3605022",
+      "identity_tokens": [
+        "DOI:10.1109/ACCESS.2025.3605022"
+      ],
+      "title": "Adapting LLMs for Satellite Communications: Methodology, Challenges, and Impact",
+      "reason": "衛星通信分野へLLMを適応させる方法論と課題を論じるドメイン適応の論文であり、推論システムの機構への貢献はない。",
+      "source_url": "https://doi.org/10.1109/ACCESS.2025.3605022",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 116
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2408.15079",
+      "identity_tokens": [
+        "arXiv:2408.15079"
+      ],
+      "title": "BaichuanSEED: Sharing the Potential of ExtensivE Data Collection and Deduplication by Introducing a Competitive Large Language Model Baseline",
+      "reason": "BaichuanSEEDは事前学習データの収集・重み付けパイプラインと7Bモデルの事前学習・SFTの報告であり、学習側の成果で推論効率化ではない。",
+      "source_url": "https://arxiv.org/abs/2408.15079",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 116
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.08924",
+      "identity_tokens": [
+        "arXiv:2510.08924"
+      ],
+      "title": "AB-PINNs: adaptive-basis physics-informed neural networks for residual-driven domain decomposition",
+      "reason": "AB-PINNsは残差の高い領域へ部分領域を動的に追加する物理情報ニューラルネットの領域分割学習法であり、PDE解法が対象でLLM推論とは無関係である。",
+      "source_url": "https://arxiv.org/abs/2510.08924",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 116
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/app132212184",
+      "identity_tokens": [
+        "DOI:10.3390/app132212184"
+      ],
+      "title": "Construction of an Online Cloud Platform for Zhuang Speech Recognition and Translation with Edge-Computing-Based Deep Learning Algorithm",
+      "reason": "チワン語音声認識・翻訳のクラウド基盤で、FPGAによるエッジ加速でMHSA/FFN遅延と推論時間を削減する具体策はあるが、主目的は少数言語の音声翻訳プラットフォーム構築という応用である。",
+      "source_url": "https://doi.org/10.3390/app132212184",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 117
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2202.00834",
+      "identity_tokens": [
+        "arXiv:2202.00834"
+      ],
+      "title": "Nonlinear Initialization Methods for Low-Rank Neural Networks",
+      "reason": "低ランク再パラメータ化ネットワークの非線形初期化を提案しResNet等を学習する手法であり、学習時の初期化が対象で推論高速化の機構ではない。",
+      "source_url": "https://arxiv.org/abs/2202.00834",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 117
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2412.07171",
+      "identity_tokens": [
+        "arXiv:2412.07171"
+      ],
+      "title": "Breaking the Stage Barrier: A Novel Single-Stage Approach to Long Context Extension for Large Language Models",
+      "reason": "HARPEは注意ヘッドごとに異なるRoPE基本周波数を与える単一段階の継続事前学習で長文脈対応を付与するもので、RoPEは推論時にも効く機構だが提案の主眼は学習過程の簡略化であり推論システムへの直接貢献は薄い。",
+      "source_url": "https://arxiv.org/abs/2412.07171",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 117
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2412.15177",
+      "identity_tokens": [
+        "arXiv:2412.15177"
+      ],
+      "title": "Critical-Questions-of-Thought: Steering LLM reasoning with Argumentative Querying",
+      "reason": "トゥールミンの批判的質問でLLMの推論過程を誘導しMT-Benchの推論・数学性能を上げるプロンプト手法であり、能力改善が目的で推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2412.15177",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 118
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.17230",
+      "identity_tokens": [
+        "arXiv:2506.17230"
+      ],
+      "title": "MMET: A Multi-Input and Multi-Scale Transformer for Efficient PDEs Solving",
+      "reason": "MMETはHilbert曲線再直列化等でPDEを解く多入力・多スケールTransformerであり、対象は物理シミュレーションの解法であってLLM推論基盤ではない。",
+      "source_url": "https://arxiv.org/abs/2506.17230",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 118
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2507.05258",
+      "identity_tokens": [
+        "arXiv:2507.05258"
+      ],
+      "title": "Spatio-Temporal LLM: Reasoning about Environments and Actions",
+      "reason": "点群と動画に対する時空間プロンプトへのMLLMの理解を測るREAデータセットとベースラインの研究であり、能力評価とモデル理解が主で推論効率の機構はない。",
+      "source_url": "https://arxiv.org/abs/2507.05258",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 118
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2511.03830",
+      "identity_tokens": [
+        "arXiv:2511.03830"
+      ],
+      "title": "Divide, Cache, Conquer: Dichotomic Prompting for Efficient Multi-Label LLM-Based Classification",
+      "reason": "多ラベル分類を二分質問の列に分解しプレフィックスキャッシュと組み合わせて短文推論の効率を精度劣化なく大幅に高めるキャッシュ活用型推論手法であり、推論効率への直接的貢献が具体的である。",
+      "source_url": "https://arxiv.org/abs/2511.03830",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 119
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1049/ise2/7358963",
+      "identity_tokens": [
+        "DOI:10.1049/ise2/7358963"
+      ],
+      "title": "From Data to Deployment: A Comprehensive Analysis of Risks in Large Language Model Research and Development",
+      "reason": "LLMの研究開発ライフサイクル全体のリスクを分析する総説であり、推論システムの技術機構には触れない。",
+      "source_url": "https://doi.org/10.1049/ise2/7358963",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 119
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/BigData62323.2024.10825152",
+      "identity_tokens": [
+        "DOI:10.1109/BigData62323.2024.10825152"
+      ],
+      "title": "Domain-Aware LLM Routing During Generation",
+      "reason": "単一推論エンドポイント配下の複数専門家LLMに対し、生成中の文単位ドメイン判定でトークン生成を別モデルへ動的に再ルーティングするDynamic Expert Routerを提案しており、推論サービングのルーティング機構そのものが貢献である。",
+      "source_url": "https://doi.org/10.1109/BigData62323.2024.10825152",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 119
+    }
+  ],
+  "parent_run_key": "muse-final-20261201-d11",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 30
+}

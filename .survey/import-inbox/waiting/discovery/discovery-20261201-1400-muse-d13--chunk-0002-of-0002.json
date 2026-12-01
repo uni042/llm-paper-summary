@@ -1,0 +1,184 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-final-20261201-d13::chunk-0002-of-0002",
+  "reference_main_sha": "d93d76e42cd8821f4ee9141965ae5030c2176dd8",
+  "record_count": 10,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2511.18375",
+      "identity_tokens": [
+        "arXiv:2511.18375"
+      ],
+      "title": "Progressive Localisation in Localist LLMs",
+      "reason": "注意の局所性を層ごとに漸進させる構成はGPT-2の解釈可能性と性能の両立を検証するもので、効率化の主張や推論コストの評価はなく解釈可能性が主目的であるため",
+      "source_url": "https://arxiv.org/abs/2511.18375",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 140
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.14726",
+      "identity_tokens": [
+        "arXiv:2512.14726"
+      ],
+      "title": "Quantum Decision Transformers (QDT): Synergistic Entanglement and Interference for Offline Reinforcement Learning",
+      "reason": "Quantum Decision Transformersは量子着想の注意とフィードフォワードでオフライン強化学習の信用割当てを改善する制御タスク向けアーキテクチャであり、LLM推論とは無関係であるため",
+      "source_url": "https://arxiv.org/abs/2512.14726",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 140
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.14712",
+      "identity_tokens": [
+        "arXiv:2604.14712"
+      ],
+      "title": "SGA-MCTS: Decoupling Planning from Execution via Training-Free Atomic Experience Retrieval",
+      "reason": "SGA-MCTSはMCTS探索をオフラインでSGA原子へ蒸留しオンラインでは検索で再利用することで探索の推論時計算を償却しSystem 1速度での計画を狙うが、対象はエージェント計画の推論時探索であり汎用サービング機構ではないため",
+      "source_url": "https://arxiv.org/abs/2604.14712",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 140
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.10652",
+      "identity_tokens": [
+        "arXiv:2602.10652"
+      ],
+      "title": "UMEM: Unified Memory Extraction and Management Framework for Generalizable Memory",
+      "reason": "UMEMはLLMエージェントの経験からの記憶抽出と記憶バンク管理をGRPOで共同最適化する自己進化フレームワークであり、扱う記憶はエージェントの意味的記憶であって推論基盤のメモリ管理ではないため",
+      "source_url": "https://arxiv.org/abs/2602.10652",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 141
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.07404",
+      "identity_tokens": [
+        "arXiv:2603.07404"
+      ],
+      "title": "Adaptive Capacity Allocation for Vision Language Action Fine-tuning",
+      "reason": "LoRA-SPはVision Language Actionモデルのロボット適応に向けランク適応型のパラメータ効率微調整を行う学習手法であり、推論効率化を目的としていないため",
+      "source_url": "https://arxiv.org/abs/2603.07404",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 141
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2606.00279",
+      "identity_tokens": [
+        "arXiv:2606.00279"
+      ],
+      "title": "Bit-Exact AI Inference Verification Without Performance Tradeoffs",
+      "reason": "vLLMやHugging Face Transformers等の実推論エンジンが決定的だが不変でない出力を生む条件を実証し、同一ハードウェアなしに複数NVIDIA GPU向けLLM推論をビット正確に再計算するソフトウェアエミュレーションを示すなど、推論基盤の検証・計測への直接貢献があるため",
+      "source_url": "https://arxiv.org/abs/2606.00279",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 141
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.23840",
+      "identity_tokens": [
+        "arXiv:2603.23840"
+      ],
+      "title": "VehicleMemBench: An Executable Benchmark for Multi-User Long-Term Memory in In-Vehicle Agents",
+      "reason": "VehicleMemBenchは車載エージェントの多ユーザー長期記憶とツール使用を評価する実行可能ベンチマークであり、能力評価のみで推論システムへの技術的貢献はないため",
+      "source_url": "https://arxiv.org/abs/2603.23840",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 142
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.18771",
+      "identity_tokens": [
+        "arXiv:2601.18771"
+      ],
+      "title": "Dep-Search: Learning Dependency-Aware Reasoning Traces with Persistent Memory",
+      "reason": "Dep-Searchは依存関係を明示した検索・推論と永続メモリで多ホップ質問応答の精度を上げる推論能力枠組みであり、推論コスト削減やサービング機構の提案ではないため",
+      "source_url": "https://arxiv.org/abs/2601.18771",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 142
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.02597",
+      "identity_tokens": [
+        "arXiv:2602.02597"
+      ],
+      "title": "ContextEvolve: Multi-Agent Context Compression for Systems Code Optimization",
+      "reason": "ContextEvolveは要約・ナビゲーション・サンプリングの多エージェントによる文脈圧縮でシステムコード最適化の探索効率とトークン消費29%削減を狙うが、適用先はコード最適化エージェントの文脈運用でありLLM推論基盤そのものの機構ではないため",
+      "source_url": "https://arxiv.org/abs/2602.02597",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 142
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.23668",
+      "identity_tokens": [
+        "arXiv:2605.23668"
+      ],
+      "title": "OnePred: Next-Query Prediction via Recursive Intent Memory in Multi-Turn Conversations",
+      "reason": "OnePredは再帰的に更新される意図メモリだけを跨ターン文脈として保持し、ターン当たりコストを会話長から独立させトークン消費を最大22倍削減する点で文脈メモリ効率に関連するが、主目的は次クエリ予測タスクの品質向上であり汎用推論機構としての検証は限られるため",
+      "source_url": "https://arxiv.org/abs/2605.23668",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T14:00:00+09:00",
+      "last_checked_at": "2026-12-01T14:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 143
+    }
+  ],
+  "parent_run_key": "muse-final-20261201-d13",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 30
+}

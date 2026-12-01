@@ -1,0 +1,354 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-final-20261201-d23::chunk-0001-of-0002",
+  "reference_main_sha": "17efc6f8a520459e5296740e29a6898a704e107d",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1016/j.ipm.2026.104990",
+      "identity_tokens": [
+        "DOI:10.1016/j.ipm.2026.104990"
+      ],
+      "title": "MultiSent-RAG: A retrieval and memory-augmented system for multilingual sentiment processing",
+      "reason": "多言語感情分析専用に、構造化感情コーパス検索と埋め込み類似度で過去のラベル推論を再利用する意味キャッシュMultiSent-RAG-Cacheを組み合わせたRAGであり、推論再利用の要素はあるが対象が感情分類の精度改善に限定され汎用推論システムへの貢献は薄い。",
+      "source_url": "https://doi.org/10.1016/j.ipm.2026.104990",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 233
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/TASLP.2024.3364610",
+      "identity_tokens": [
+        "DOI:10.1109/TASLP.2024.3364610"
+      ],
+      "title": "The MorPhEMe Machine: An Addressable Neural Memory for Learning Knowledge-Regularized Deep Contextualized Chinese Embedding",
+      "reason": "中国語の形態・音韻知識で正則化した深層文脈埋め込みを外部アドレス可能メモリMorPhEMeで学習する埋め込み学習手法であり、推論時のメモリ管理やサービング効率への貢献はない。",
+      "source_url": "https://doi.org/10.1109/TASLP.2024.3364610",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 233
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/TIT.2023.3344656",
+      "identity_tokens": [
+        "DOI:10.1109/TIT.2023.3344656"
+      ],
+      "title": "Optimal Rates for Agnostic Distributed Learning",
+      "reason": "agnostic設定における分散カーネルリッジ回帰DKRRの過剰リスク最適レートを示す学習理論の成果であり、推論システムの機構や実行効率とは無関係である。",
+      "source_url": "https://doi.org/10.1109/TIT.2023.3344656",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 234
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "SemanticScholar:bc987eb89f1ce494c1482509366fc642e75988b2",
+      "identity_tokens": [
+        "SemanticScholar:bc987eb89f1ce494c1482509366fc642e75988b2"
+      ],
+      "title": "Immediate Communication for Distributed AI Tasks",
+      "reason": "DistFuseは依存関係がある推論フェーズでもデータ準備完了直後に通信を開始する細粒度の計算・通信オーバーラップで、Llama3-70B推論の通信レイテンシを最大44.3%削減しvLLM適用でも高速化を示しており、分散LLM推論への直接の技術的貢献が確認できる。",
+      "source_url": "https://www.semanticscholar.org/paper/bc987eb89f1ce494c1482509366fc642e75988b2",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 234
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2305.03949",
+      "identity_tokens": [
+        "arXiv:2305.03949"
+      ],
+      "title": "Label-Free Multi-Domain Machine Translation with Stage-wise Training",
+      "reason": "ドメインラベルなし多ドメイン機械翻訳を段階的学習とドメイン識別器・専門家集合で学習する翻訳モデルの学習手法であり、推論はドメインラベル不要という性質に触れるのみで推論システムの効率化機構はない。",
+      "source_url": "https://arxiv.org/abs/2305.03949",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 234
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2402.03158",
+      "identity_tokens": [
+        "arXiv:2402.03158"
+      ],
+      "title": "Optimal and Near-Optimal Adaptive Vector Quantization",
+      "reason": "適応的ベクトル量子化AVQの最適解を漸近的に改善した時間・空間計算量で求める理論アルゴリズムであり、用途列挙に重み圧縮が含まれるものの推論システムでの実装・評価はなく量子化理論そのものが対象であるため直接貢献は確認できない。",
+      "source_url": "https://arxiv.org/abs/2402.03158",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 235
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2405.02969",
+      "identity_tokens": [
+        "arXiv:2405.02969"
+      ],
+      "title": "Towards a Flexible and High-Fidelity Approach to Distributed DNN Training Emulation",
+      "reason": "NeuronaBoxは実ノードの一部実行とネットワーク・集合通信のエミュレーションで分散DNN学習ワークロードを再現する学習用エミュレータであり、対象は学習基盤の計測であって推論基盤ではない。",
+      "source_url": "https://arxiv.org/abs/2405.02969",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 235
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/IPDPS57955.2024.00055",
+      "identity_tokens": [
+        "DOI:10.1109/IPDPS57955.2024.00055"
+      ],
+      "title": "CachedArrays: Optimizing Data Movement for Heterogeneous Memory Systems",
+      "reason": "CachedArraysはNVRAM/DRAM異種メモリでのデータ階層配置をPolicy APIの意味ヒントで最適化する枠組みだが、評価はCNN等の大規模ML学習ワークロードであり、推論時の階層メモリ活用への直接の適用・評価は示されていない。",
+      "source_url": "https://doi.org/10.1109/IPDPS57955.2024.00055",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 235
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/TNSE.2025.3621342",
+      "identity_tokens": [
+        "DOI:10.1109/TNSE.2025.3621342"
+      ],
+      "title": "RobGenX: Uncertainty-Aware Inference in eXtreme Computing Power Networks",
+      "reason": "RobGenXはエクストリームエッジデバイスの計算容量の不確実性を確率制約付き二段階計画でモデル化し、生成AI推論の委譲先割り当てで推論完了率を最大58%改善する、コンピューティングパワーネットワーク向け推論スケジューリングの直接の貢献である。",
+      "source_url": "https://doi.org/10.1109/TNSE.2025.3621342",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 236
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/TON.2026.3658194",
+      "identity_tokens": [
+        "DOI:10.1109/TON.2026.3658194"
+      ],
+      "title": "Rail: ReArranging Inter-GPU Links for GPU-Centric Clusters",
+      "reason": "RailはNVLinkノード内ドメインの輻輳をRDMA側へ交通を振り替えるGPU間リンク再配置で集合通信バス帯域をNCCL比平均30.7%高めるが、問題設定と評価は大規模AI学習の集合通信に置かれており推論ワークロードでの検証はない。",
+      "source_url": "https://doi.org/10.1109/TON.2026.3658194",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 236
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:a48bb57151c529ac61344a60887ef6e1c12610b3",
+      "identity_tokens": [
+        "SemanticScholar:a48bb57151c529ac61344a60887ef6e1c12610b3"
+      ],
+      "title": "Leveraging Sparse Input and Sparse Models: Efficient Distributed Learning in Resource-Constrained Environments",
+      "reason": "入力画像と中間特徴のスパース化とIndependent Subnetwork Trainingで画像分類を分散学習するCPALの研究であり、対象は学習時の計算・帯域削減でLLM推論ではない。",
+      "source_url": "https://www.semanticscholar.org/paper/a48bb57151c529ac61344a60887ef6e1c12610b3",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 236
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:be26f36f94f9626fc6d04cacdf9e6c664bf9098d",
+      "identity_tokens": [
+        "SemanticScholar:be26f36f94f9626fc6d04cacdf9e6c664bf9098d"
+      ],
+      "title": "AttriMem: Attribution-Guided Process Feedback for Agent Memory Learning",
+      "reason": "AttriMemはLLMエージェントのメモリ構築方策を、最終回答へのトークン単位寄与から作るプロセスフィードバックで強化学習する手法であり、推論時のメモリ運用に関わるが貢献の中心は方策の学習であり推論実行系の効率機構ではない。",
+      "source_url": "https://www.semanticscholar.org/paper/be26f36f94f9626fc6d04cacdf9e6c664bf9098d",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 237
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.24437",
+      "identity_tokens": [
+        "arXiv:2505.24437"
+      ],
+      "title": "SwitchCodec: A High-Fidelity Nerual Audio Codec With Sparse Quantization",
+      "reason": "SwitchCodecは残差専門家ベクトル量子化REVQで低ビットレート時の劣化を抑えるニューラル音声コーデックであり、対象は音声圧縮モデルの品質であってLLM推論の量子化・圧縮ではない。",
+      "source_url": "https://arxiv.org/abs/2505.24437",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 237
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2511.16182",
+      "identity_tokens": [
+        "arXiv:2511.16182"
+      ],
+      "title": "Green Distributed AI Training: Orchestrating Compute Across Renewable-Powered Micro Datacenters",
+      "reason": "再生可能エネルギーの余剰に合わせてマイクロデータセンター間へワークロードを移行させる分散AI学習のオーケストレーション構想であり、対象は学習基盤のエネルギー運用で推論ではない。",
+      "source_url": "https://arxiv.org/abs/2511.16182",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 237
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ICSE-SEIP66354.2025.00013",
+      "identity_tokens": [
+        "DOI:10.1109/ICSE-SEIP66354.2025.00013"
+      ],
+      "title": "Evaluation of Tools and Frameworks for Machine Learning Model Serving",
+      "reason": "MLモデルサービングのオープンソースツール群を使いやすさ・柔軟性・拡張性・性能の観点で体系的に比較評価したソフトウェア工学研究であり、推論基盤の計測に当たるが新規のサービング機構の提案はない。",
+      "source_url": "https://doi.org/10.1109/ICSE-SEIP66354.2025.00013",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 238
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:0c634cc002c6af7cdf4b170759318e05580b07e8",
+      "identity_tokens": [
+        "SemanticScholar:0c634cc002c6af7cdf4b170759318e05580b07e8"
+      ],
+      "title": "Gated Position-based Attention for Neural Machine Translation",
+      "reason": "ニューラル機械翻訳で目的語トークンの品詞分類に基づき位置注意をゲートする翻訳品質向けの注意変種であり、推論計算量やサービング効率の改善を目的としていない。",
+      "source_url": "https://www.semanticscholar.org/paper/0c634cc002c6af7cdf4b170759318e05580b07e8",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 238
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:246f10a7a63e23f79a9bb9362003fce8957f56d7",
+      "identity_tokens": [
+        "SemanticScholar:246f10a7a63e23f79a9bb9362003fce8957f56d7"
+      ],
+      "title": "Dynamic Sparse Pre-Training of BERT",
+      "reason": "BERT事前学習を周期的な枝刈りと再配置で常時スパースに保ちFLOPsを削減するDynamic Sparse Pre-Trainingであり、高速化の対象は事前学習そのもので推論ではない。",
+      "source_url": "https://www.semanticscholar.org/paper/246f10a7a63e23f79a9bb9362003fce8957f56d7",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 239
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:28510434aa2de8dd48ca2de0929d6826addc7a26",
+      "identity_tokens": [
+        "SemanticScholar:28510434aa2de8dd48ca2de0929d6826addc7a26"
+      ],
+      "title": "SecPIMlet: Confidential Computing for Spatio-temporally Shared Processing-in-Memory",
+      "reason": "SecPIMletは言語モデル等のメモリ律速処理向けPIMを時空間共有可能にしスループットを高めるが、主たる貢献は機密コンピューティングの隔離・安全なCPU-PIM通信であり推論高速化は共有機構の副次効果に留まる。",
+      "source_url": "https://www.semanticscholar.org/paper/28510434aa2de8dd48ca2de0929d6826addc7a26",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 239
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:2bc4d745ea70b13d980b82b203430f08285c8b83",
+      "identity_tokens": [
+        "SemanticScholar:2bc4d745ea70b13d980b82b203430f08285c8b83"
+      ],
+      "title": "UvA-DARE (Digital Academic Repository) Make Pre-trained Model Reversible: From Parameter to Memory Efficient Fine-Tuning",
+      "reason": "MEFTは事前学習モデルを可逆化して活性化メモリを最大84%削減するパラメータ効率ファインチューニング手法であり、メモリ削減の対象は微調整時の勾配計算用キャッシュで推論時メモリではない。",
+      "source_url": "https://www.semanticscholar.org/paper/2bc4d745ea70b13d980b82b203430f08285c8b83",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 239
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:4a53181190d0f24facf66629b1fd3a67ff60d0c9",
+      "identity_tokens": [
+        "SemanticScholar:4a53181190d0f24facf66629b1fd3a67ff60d0c9"
+      ],
+      "title": "D ATA E FFICIENT P RE - TRAINING FOR L ANGUAGE M ODELS : A N E MPIRICAL S TUDY OF C OMPUTE E FFI - CIENCY AND L INGUISTIC C OMPETENCE",
+      "reason": "TinyStoriesとBabyLMという小規模精選データでのLlama系事前学習を言語能力と計算効率の観点で比較した実証研究であり、対象は事前学習のデータ効率で推論システムへの貢献はない。",
+      "source_url": "https://www.semanticscholar.org/paper/4a53181190d0f24facf66629b1fd3a67ff60d0c9",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T15:00:00+09:00",
+      "last_checked_at": "2026-12-01T15:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 240
+    }
+  ],
+  "parent_run_key": "muse-final-20261201-d23",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 27
+}

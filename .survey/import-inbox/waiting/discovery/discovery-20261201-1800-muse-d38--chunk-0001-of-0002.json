@@ -1,0 +1,354 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-final-20261201-d38::chunk-0001-of-0002",
+  "reference_main_sha": "87bec507154874ec9d2d349d40db9f64df2b2e5f",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.02835",
+      "identity_tokens": [
+        "arXiv:2512.02835"
+      ],
+      "title": "ReVSeg: Incentivizing the Reasoning Chain for Video Segmentation with Reinforcement Learning",
+      "reason": "ReVSegはVLMの推論チェーンを強化学習で最適化しビデオ物体セグメンテーションの精度と解釈可能性を上げる手法であり、対象は映像分割タスクの推論過程そのもので、LLM推論の速度・メモリ・サービング効率への技術的貢献はabstractに確認できない。",
+      "source_url": "https://arxiv.org/abs/2512.02835",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 383
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/s00146-024-01924-0",
+      "identity_tokens": [
+        "DOI:10.1007/s00146-024-01924-0"
+      ],
+      "title": "The shift of Artificial Intelligence research from academia to industry: implications and possible future directions",
+      "reason": "AI研究者の大学から大企業への移行が学術文化や研究の質・量へ与える影響を論じる社会・政策論考であり、推論機構やサービングシステムに関する技術要素は含まれない。",
+      "source_url": "https://doi.org/10.1007/s00146-024-01924-0",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 383
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1016/j.asoc.2025.113524",
+      "identity_tokens": [
+        "DOI:10.1016/j.asoc.2025.113524"
+      ],
+      "title": "Comprehensive survey of large models-driving intelligent decision making",
+      "reason": "GPT-4やLLaMA等の大規模モデルを医療・製造・農業等の意思決定へ応用する枠組みを整理したサーベイで、役割分類や書誌分析が中心であり、推論実行の高速化・メモリ削減といった推論システム技術は扱われていない。",
+      "source_url": "https://doi.org/10.1016/j.asoc.2025.113524",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 384
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/IPDPS64566.2025.00027",
+      "identity_tokens": [
+        "DOI:10.1109/IPDPS64566.2025.00027"
+      ],
+      "title": "AI and HPC Applications on Leadership Computing Platforms: Performance and Scalability Studies",
+      "reason": "Frontier・Aurora・Polarisの3種GPU基盤で12種のHPC/MLアプリの単一GPUから512ノードまでの性能移植性とスケーリングを実測した研究で基盤計測としては関連するが、対象は汎用HPC/MLアプリでありLLM推論サービング固有の機構や最適化は示されていない。",
+      "source_url": "https://doi.org/10.1109/IPDPS64566.2025.00027",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 384
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3664647.3680715",
+      "identity_tokens": [
+        "DOI:10.1145/3664647.3680715"
+      ],
+      "title": "One-shot-but-not-degraded Federated Learning",
+      "reason": "一括型連合学習で各クライアントモデルをMoEの専門家として保持し通信を1回に削減する学習手法であり、推論性能の劣化回避は学習集約の副次目標で、推論システム自体の効率化を目的としていない。",
+      "source_url": "https://doi.org/10.1145/3664647.3680715",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 384
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2204.11045",
+      "identity_tokens": [
+        "arXiv:2204.11045"
+      ],
+      "title": "Investigating Neural Architectures by Synthetic Dataset Design",
+      "reason": "合成データセットでU-Net等のニューラル構造が持つ非局所性や位置符号化の能力を診断するアーキテクチャ研究で、題材は深度推定であり推論実行系の効率化とは無関係である。",
+      "source_url": "https://arxiv.org/abs/2204.11045",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 385
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2401.12756",
+      "identity_tokens": [
+        "arXiv:2401.12756"
+      ],
+      "title": "What the Weight?! A Unified Framework for Zero-Shot Knowledge Composition",
+      "reason": "アダプタモジュールのゼロショット合成における選択・重み付け戦略を統一枠組みでベンチマークした研究で、主眼は知識合成の精度であり、合成時の効率言及も推論サービングやデコード高速化への貢献にはつながっていない。",
+      "source_url": "https://arxiv.org/abs/2401.12756",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 385
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2409.02421",
+      "identity_tokens": [
+        "arXiv:2409.02421"
+      ],
+      "title": "MusicMamba: A Dual-Feature Modeling Approach for Generating Chinese Traditional Music with Modal Precision",
+      "reason": "MambaとTransformerを組み合わせたDual-Feature構造で中国伝統音楽のMIDI生成を行う応用研究であり、Mambaは音楽生成モデルの構成要素として使われているだけでLLM推論システムへの適用は示されていない。",
+      "source_url": "https://arxiv.org/abs/2409.02421",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 385
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.11684",
+      "identity_tokens": [
+        "arXiv:2502.11684"
+      ],
+      "title": "MathFimer: Enhancing Mathematical Reasoning by Expanding Reasoning Steps through Fill-in-the-Middle Task",
+      "reason": "Fill-in-the-Middle形式で数学推論ステップを補完するMathFimer-7Bを学習し訓練データを拡張する手法で、GSM8K等の推論能力向上が目的であり、推論コスト削減ではなく学習データ生成の研究である。",
+      "source_url": "https://arxiv.org/abs/2502.11684",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 386
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.21464",
+      "identity_tokens": [
+        "arXiv:2503.21464"
+      ],
+      "title": "Harnessing Chain-of-Thought Metadata for Task Routing and Adversarial Prompt Detection",
+      "reason": "CoTの思考数NofTでプロンプト難易度を推定し、量子化・蒸留されたDeepSeekの1.7B/7B/14Bへ振り分ける本番向けルーティングを提案して遅延2%減を示すなどサービングに関連するが、効果は小さく敵対的プロンプト検出が半分を占め、推論システムへの貢献は限定的である。",
+      "source_url": "https://arxiv.org/abs/2503.21464",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 386
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2504.05135",
+      "identity_tokens": [
+        "arXiv:2504.05135"
+      ],
+      "title": "DA2Diff: Exploring Degradation-aware Adaptive Diffusion Priors for All-in-One Weather Restoration",
+      "reason": "CLIPの劣化認識プロンプトと動的専門家選択を拡散モデルへ組み込んだ悪天候画像復元の研究であり、対象は画像復元タスクでLLM推論基盤とは無関係である。",
+      "source_url": "https://arxiv.org/abs/2504.05135",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 386
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.06175",
+      "identity_tokens": [
+        "arXiv:2505.06175"
+      ],
+      "title": "Turbo-ICL: In-Context Learning-Based Turbo Equalization",
+      "reason": "Turbo-ICLはパイロットをin-context例とするTransformer検出器でMIMO無線受信機のチャネル推定を代替する通信信号処理の研究であり、LLMのin-context学習を推論システムとして扱うものではない。",
+      "source_url": "https://arxiv.org/abs/2505.06175",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 387
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2507.15130",
+      "identity_tokens": [
+        "arXiv:2507.15130"
+      ],
+      "title": "Enhancing Visual Planning with Auxiliary Tasks and Multi-token Prediction",
+      "reason": "VideoPlanは補助タスクとMulti-token PredictionでMLLMの映像計画精度を上げる学習手法であり、複数トークン予測は訓練目的関数の工夫として用いられ、デコード高速化や推論効率の評価は行われていない。",
+      "source_url": "https://arxiv.org/abs/2507.15130",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 387
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2511.00086",
+      "identity_tokens": [
+        "arXiv:2511.00086"
+      ],
+      "title": "Generalizing Test-time Compute-optimal Scaling as an Optimizable Graph",
+      "reason": "Test-Time Scalingにおいて固定の推論計算予算の下で複数LLMの役割割当と情報フローを表す協調グラフをAgent-REINFORCEで探索し、精度と推論遅延の共同目的で最適化する枠組みであり、推論時計算配分の最適化という推論システムへの直接の貢献が具体的に確認できる。",
+      "source_url": "https://arxiv.org/abs/2511.00086",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 387
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2511.13612",
+      "identity_tokens": [
+        "arXiv:2511.13612"
+      ],
+      "title": "P1: Mastering Physics Olympiads with Reinforcement Learning",
+      "reason": "P1は強化学習のみで訓練した物理オリンピック向け推論モデル群とPhysicsMinionsエージェントの能力報告であり、対象は科学推論の正答性能で推論実行効率の機構は含まれない。",
+      "source_url": "https://arxiv.org/abs/2511.13612",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 388
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/s10489-021-02269-7",
+      "identity_tokens": [
+        "DOI:10.1007/s10489-021-02269-7"
+      ],
+      "title": "A two-domain coordinated sentence similarity scheme for question-answering robots regarding unpredictable outliers and non-orthogonal categories",
+      "reason": "質問応答ロボット向けにBLEUによる構造ドメイン分析とMC-BERTによる意味ドメイン分析を協調させる中国語文類似度手法で、エネルギー取引・金融のQabot事例が対象のNLP応用であり推論システム効率化とは無関係である。",
+      "source_url": "https://doi.org/10.1007/s10489-021-02269-7",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 388
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/ISPASS64960.2025.00025",
+      "identity_tokens": [
+        "DOI:10.1109/ISPASS64960.2025.00025"
+      ],
+      "title": "COCOSSim: A Cycle-Accurate Simulator for Heterogeneous Systolic Array Architectures",
+      "reason": "COCOSSimはヘテロジニアスなシストリックアレイ加速器向けのサイクル精密シミュレータで、ニューラルネット推論ワークロードを対象にメモリ階層（DRAMSim3連携）・スケジューリング戦略・演算融合やモデル並列の設計探索を可能にし、Google TPU v3で平均誤差13%の検証も示されており、推論基盤の計測・シミュレーションへの直接の貢献が確認できる。",
+      "source_url": "https://doi.org/10.1109/ISPASS64960.2025.00025",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 388
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/TCSVT.2025.3558732",
+      "identity_tokens": [
+        "DOI:10.1109/TCSVT.2025.3558732"
+      ],
+      "title": "Structured Light Image Planar-Topography Feature Decomposition for Generalizable 3D Shape Measurement",
+      "reason": "SIDNetは構造化光画像を地形特徴と平面特徴へ分解して3次元形状計測の汎化性能を上げる計測ビジョンの研究であり、Tri-modality Mambaブロックも計測特徴融合のための構成要素で、LLM推論システムとは無関係である。",
+      "source_url": "https://doi.org/10.1109/TCSVT.2025.3558732",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 389
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2209.08326",
+      "identity_tokens": [
+        "arXiv:2209.08326"
+      ],
+      "title": "Parameter-Efficient Conformers via Sharing Sparsely-Gated Experts for End-to-End Speech Recognition",
+      "reason": "疎ゲートMoEでConformerブロックの容量を増やしつつブロック間パラメータ共有でパラメータを1/3に削減し訓練・推論時のメモリコスト低減を狙うが、対象は音声認識モデル自体のパラメータ効率であり、MoE推論やサービング機構への適用・評価は示されていないため関連は薄い。",
+      "source_url": "https://arxiv.org/abs/2209.08326",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 389
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2403.08040",
+      "identity_tokens": [
+        "arXiv:2403.08040"
+      ],
+      "title": "Low-Energy On-Device Personalization for MCUs",
+      "reason": "MicroTはMCU上での個人化学習を主目的とし、自己教師あり蒸留の微小特徴抽出器とユーザー設定可能なstage-decision早期終了推論で推論エネルギー14.17%減を示すなどオンデバイス推論に触れるが、中心はオンデバイス学習の省エネ化であり推論機構の寄与は補助的である。",
+      "source_url": "https://arxiv.org/abs/2403.08040",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 390
+    }
+  ],
+  "parent_run_key": "muse-final-20261201-d38",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 29
+}

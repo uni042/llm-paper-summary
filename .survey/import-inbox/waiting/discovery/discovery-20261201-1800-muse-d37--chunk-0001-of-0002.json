@@ -1,0 +1,354 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-final-20261201-d37::chunk-0001-of-0002",
+  "reference_main_sha": "87bec507154874ec9d2d349d40db9f64df2b2e5f",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2504.11079",
+      "identity_tokens": [
+        "arXiv:2504.11079"
+      ],
+      "title": "Scalability and Maintainability Challenges and Solutions in Machine Learning: Systematic Literature Review",
+      "reason": "MLシステム全般の拡張性・保守性を124論文の系統的レビューで整理しモデル配備段階も扱うが、LLM推論サービング固有の機構や計測への直接貢献は薄いため。",
+      "source_url": "https://arxiv.org/abs/2504.11079",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 373
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.24387",
+      "identity_tokens": [
+        "arXiv:2509.24387"
+      ],
+      "title": "AdaNav: Adaptive Reasoning with Uncertainty for Vision-Language Navigation",
+      "reason": "視覚言語ナビゲーションでAction Entropyに基づき推論を動的に発動し不要な計算を抑える適応的推論機構を持つが、主目的は具身ナビゲーションの成功率向上であり推論基盤への適用は間接的であるため。",
+      "source_url": "https://arxiv.org/abs/2509.24387",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 373
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2511.14045",
+      "identity_tokens": [
+        "arXiv:2511.14045"
+      ],
+      "title": "Auditing Data Membership in Reinforcement Learning With Verifiable Rewards",
+      "reason": "検証可能報酬付き強化学習の学習データ所属を発散挙動から監査するDIBAの提案であり、推論時の処理効率やサービング機構には寄与しないため。",
+      "source_url": "https://arxiv.org/abs/2511.14045",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 374
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/IEEEDATA.2025.3552083",
+      "identity_tokens": [
+        "DOI:10.1109/IEEEDATA.2025.3552083"
+      ],
+      "title": "Descriptor: Benchmark Dataset for Generative AI on Edge Devices (BeDGED)",
+      "reason": "Raspberry Pi 5とK3sのエッジテストベッドでLLMのスループット・推論遅延・メモリ使用量に加えprefill/decode段階の詳細タイミングを計測するBeDGEDベンチマークデータセットであり、エッジ推論の計測基盤に直接貢献するため。",
+      "source_url": "https://doi.org/10.1109/IEEEDATA.2025.3552083",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 374
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2507.21138",
+      "identity_tokens": [
+        "arXiv:2507.21138"
+      ],
+      "title": "TTS-1 Technical Report",
+      "reason": "1.6BのTTS-1がリアルタイム音声合成とオンデバイス利用を掲げ低遅延48kHz生成を行うが、主眼は音声合成品質と表現力であり汎用推論システム機構の提案ではないため。",
+      "source_url": "https://arxiv.org/abs/2507.21138",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 374
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.02294",
+      "identity_tokens": [
+        "arXiv:2510.02294"
+      ],
+      "title": "F2LLM Technical Report: Matching SOTA Embedding Performance with 6 Million Open-Source Data",
+      "reason": "基盤モデルを600万件のオープンな対照データで微調整した埋め込みモデル群F2LLMのMTEB性能報告であり、推論サービングの効率化機構ではないため。",
+      "source_url": "https://arxiv.org/abs/2510.02294",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 375
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.06373",
+      "identity_tokens": [
+        "arXiv:2512.06373"
+      ],
+      "title": "VG-Refiner: Towards Tool-Refined Referring Grounded Reasoning via Agentic Reinforcement Learning",
+      "reason": "ツール出力の誤りをthink-rethink機構と精緻化報酬で訂正する視覚グラウンディング向けエージェント強化学習VG-Refinerであり、推論コストやサービング効率への貢献はないため。",
+      "source_url": "https://arxiv.org/abs/2512.06373",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 375
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ISCSLP63861.2024.10800511",
+      "identity_tokens": [
+        "DOI:10.1109/ISCSLP63861.2024.10800511"
+      ],
+      "title": "ConMamba: A Convolution-Augmented Mamba Encoder Model for Efficient End-to-End ASR Systems",
+      "reason": "Conformerの自己注意をMamba層へ置換し長尺音声で効率と頑健性を高めるASRエンコーダConMambaであり、効率化は音声認識モデル固有でLLM推論系への一般性が限られるため。",
+      "source_url": "https://doi.org/10.1109/ISCSLP63861.2024.10800511",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 375
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3665252.3665263",
+      "identity_tokens": [
+        "DOI:10.1145/3665252.3665263"
+      ],
+      "title": "Unicorn: A Unified Multi-Tasking Matching Model",
+      "reason": "文字列・タプル・知識グラフ実体の同一判定を単一EncoderとMatcherと専門家混合で統一するデータマッチングモデルUnicornであり、推論システムとは無関係なデータ統合課題のため。",
+      "source_url": "https://doi.org/10.1145/3665252.3665263",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 376
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2404.13282",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2404.13282"
+      ],
+      "title": "Wills Aligner: A Robust Multi-Subject Brain Representation Learner",
+      "reason": "複数被験者のfMRIを解剖学的に整列し脳専門家アダプタで協調する脳視覚デコーディングWills Alignerであり、神経科学応用であって推論システムへの貢献はないため。",
+      "source_url": "https://doi.org/10.48550/arXiv.2404.13282",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 376
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:18f4a1a78a826bcd5ec3eb1546304c5a6534a87b",
+      "identity_tokens": [
+        "SemanticScholar:18f4a1a78a826bcd5ec3eb1546304c5a6534a87b"
+      ],
+      "title": "Improving Generalization with Approximate Factored Value Functions",
+      "reason": "非構造MDPを報酬因数分解で近似し因数化価値関数表現AFaRで強化学習の標本効率とProcgenでの汎化を改善する学習手法であり、LLM推論の実行効率とは無関係のため。",
+      "source_url": "https://www.semanticscholar.org/paper/18f4a1a78a826bcd5ec3eb1546304c5a6534a87b",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 377
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2307.00135",
+      "identity_tokens": [
+        "arXiv:2307.00135"
+      ],
+      "title": "SMILE: Evaluation and Domain Adaptation for Social Media Language Understanding",
+      "reason": "ソーシャルメディア言語のベンチマークSMILE構築とトークナイザ学習・事前学習によるドメイン適応の評価であり、推論処理の高速化機構ではないため。",
+      "source_url": "https://arxiv.org/abs/2307.00135",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 377
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2403.10568",
+      "identity_tokens": [
+        "arXiv:2403.10568"
+      ],
+      "title": "MoPE: Mixture of Prompt Experts for Parameter-Efficient and Scalable Multimodal Fusion",
+      "reason": "インスタンス固有プロンプトを専門家混合で生成しマルチモーダル融合の精度を訓練可能パラメータ0.8%で達成するMoPEであり、目的は融合性能であって推論サービング効率ではないため。",
+      "source_url": "https://arxiv.org/abs/2403.10568",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 377
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2408.03337",
+      "identity_tokens": [
+        "arXiv:2408.03337"
+      ],
+      "title": "PsyDI: Towards a Personalized and Progressively In-depth Chatbot for Psychological Measurements",
+      "reason": "MBTI等の心理測定を多ターン対話と代理変数ランキング学習で行うチャットボットPsyDIであり、心理測定応用であって推論システムへの貢献はないため。",
+      "source_url": "https://arxiv.org/abs/2408.03337",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 378
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.09177",
+      "identity_tokens": [
+        "arXiv:2509.09177"
+      ],
+      "title": "Clip Your Sequences Fairly: Enforcing Length Fairness for Sequence-Level RL",
+      "reason": "系列レベル強化学習で重要度重みのクリッピングを長さ√Lで調整し長さ公平性を保つ学習法FSPOであり、学習最適化の安定化が目的で推論実行の効率化ではないため。",
+      "source_url": "https://arxiv.org/abs/2509.09177",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 378
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2509.14199",
+      "identity_tokens": [
+        "arXiv:2509.14199"
+      ],
+      "title": "Dense Video Understanding with Gated Residual Tokenization",
+      "reason": "動画LLM向けに動き補償で静的領域のトークン化を省きトークン数と計算を準線形に抑え、場面内トークン融合で冗長性を削るGated Residual Tokenizationであり、推論時のトークン削減に直接貢献するため。",
+      "source_url": "https://arxiv.org/abs/2509.14199",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 378
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.21144",
+      "identity_tokens": [
+        "arXiv:2509.21144"
+      ],
+      "title": "UniSS: Unified Expressive Speech-to-Speech Translation with Your Voice",
+      "reason": "話者同一性と感情を保つ単一段階の音声対音声翻訳UniSSと44.8k時間のデータセットUniSTの提案であり、翻訳モデル自体の性能が主眼で推論基盤の機構ではないため。",
+      "source_url": "https://arxiv.org/abs/2509.21144",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 379
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.22733",
+      "identity_tokens": [
+        "arXiv:2512.22733"
+      ],
+      "title": "FoldAct: Efficient and Stable Context Folding for Long-Horizon Search Agents",
+      "reason": "長期探索エージェントの文脈折り畳みを分離損失と文脈一貫性損失で安定化し訓練を5.19倍高速化するFoldActであり、文脈圧縮は推論時文脈管理と関連するが主目的は強化学習訓練の安定化であるため。",
+      "source_url": "https://arxiv.org/abs/2512.22733",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 379
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1016/j.comnet.2025.111501",
+      "identity_tokens": [
+        "DOI:10.1016/j.comnet.2025.111501"
+      ],
+      "title": "A chit-chat between Llama 2 and ChatGPT for the automated creation of exploits",
+      "reason": "Llama 2とChatGPTに対話させバッファオーバーフローのエクスプロイトコードを自動生成させるセキュリティ応用であり、推論システムの効率化には寄与しないため。",
+      "source_url": "https://doi.org/10.1016/j.comnet.2025.111501",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 379
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/CVPRW63382.2024.00031",
+      "identity_tokens": [
+        "DOI:10.1109/CVPRW63382.2024.00031"
+      ],
+      "title": "An End-to-End Approach for Handwriting Recognition: From Handwritten Text Lines to Complete Pages",
+      "reason": "空間冗長性を削るエンコーダと最適化した注意デコーダでメモリ使用量を最大65%削減する手書き文書認識DANCERであり、効率化は文書認識モデル固有の設計にとどまるため。",
+      "source_url": "https://doi.org/10.1109/CVPRW63382.2024.00031",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T18:00:00+09:00",
+      "last_checked_at": "2026-12-01T18:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 380
+    }
+  ],
+  "parent_run_key": "muse-final-20261201-d37",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 28
+}

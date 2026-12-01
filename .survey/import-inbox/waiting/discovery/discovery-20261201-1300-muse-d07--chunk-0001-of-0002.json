@@ -1,0 +1,354 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-final-20261201-d07::chunk-0001-of-0002",
+  "reference_main_sha": "8586a6048dbfabe90c79480b339004a379b4d849",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:d63365fe36ae856d734ee650aefaf7de38ba37f0",
+      "identity_tokens": [
+        "SemanticScholar:d63365fe36ae856d734ee650aefaf7de38ba37f0"
+      ],
+      "title": "Token-Level Pun Location Using Multi-Layer BERT with Mixture of Experts",
+      "reason": "ポルトガル語の駄洒落位置特定が目的で、BERTにMoE層を組み合わせPUNTUGUESEコーパスでpivot wordを分類する humor NLP応用であり、推論効率への貢献は示されていないため",
+      "source_url": "https://www.semanticscholar.org/paper/d63365fe36ae856d734ee650aefaf7de38ba37f0",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 73
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2410.04519",
+      "identity_tokens": [
+        "arXiv:2410.04519"
+      ],
+      "title": "RevMUX: Data Multiplexing with Reversible Adapters for Efficient LLM Batch Inference",
+      "reason": "複合入力へのデータ多重化と可逆アダプタによる復元でLLMバッチ推論の共有フォワードパス効率を高めるRevMUXを提案し、分類性能を保ちつつ推論効率向上を複数バックボーンで示しているため",
+      "source_url": "https://arxiv.org/abs/2410.04519",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 74
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:a7897952c642ba622f89369f748d219f4e773b92",
+      "identity_tokens": [
+        "SemanticScholar:a7897952c642ba622f89369f748d219f4e773b92"
+      ],
+      "title": "Agent Harnesses for GPU Kernel Optimization: A Taxonomy of Failure Modes and Design Implications",
+      "reason": "GPUカーネル最適化を行うコーディングエージェントの失敗様式をCodexとClaudeの実行痕跡から分類した harness設計の分析であり、カーネルや推論実行系自体の提案ではないため",
+      "source_url": "https://www.semanticscholar.org/paper/a7897952c642ba622f89369f748d219f4e773b92",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 74
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/ECIE65947.2025.11086814",
+      "identity_tokens": [
+        "DOI:10.1109/ECIE65947.2025.11086814"
+      ],
+      "title": "ETDH: Efficient Transformer Inference with Dynamic Head Selection in Collaborative Edge Environments",
+      "reason": "協調エッジ環境向けに注意ヘッドの動的選択とヘッド単位並列化、機器能力を意識したタスク割当を組み合わせるETDHで、Jetson系エッジ機器上のTransformer推論遅延を精度ほぼ維持で削減しているため",
+      "source_url": "https://doi.org/10.1109/ECIE65947.2025.11086814",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 75
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/BigData66926.2025.11402074",
+      "identity_tokens": [
+        "DOI:10.1109/BigData66926.2025.11402074"
+      ],
+      "title": "Dally: A Network-Placement Sensitive Cluster Scheduler for Deep Learning",
+      "reason": "分散深層学習の学習ジョブをネットワーク近接性で配置するGPUクラスタスケジューラDallyであり、対象は学習makespanと学習時通信遅延でLLM推論サービングではないため",
+      "source_url": "https://doi.org/10.1109/BigData66926.2025.11402074",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 75
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/s00371-026-04493-z",
+      "identity_tokens": [
+        "DOI:10.1007/s00371-026-04493-z"
+      ],
+      "title": "GDPNet: a hybrid GNN-Transformer with position–density-modulated attention for 3D point cloud semantic segmentation",
+      "reason": "3D点群の場面レベル意味セグメンテーションを主課題とし、位置・密度変調注意は点群形状の精度向上のためのもので、LLM推論システムへの適用や推論効率化を目的としていないため",
+      "source_url": "https://doi.org/10.1007/s00371-026-04493-z",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 76
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1016/j.patcog.2026.115089",
+      "identity_tokens": [
+        "DOI:10.1016/j.patcog.2026.115089"
+      ],
+      "title": "MoCoP: Modality-Collaborative Layer-Wise Pruning for Large Vision-Language Models",
+      "reason": "LVLMの層別プルーニングで視覚・テキスト間の跨モダリティ依存を見落とす問題に対し、モダリティ協調的な層グループ化と多視点の層重要度推定を行うMoCoPを提案し、高スパース率域で既存プルーニングを上回る圧縮を示しているため",
+      "source_url": "https://doi.org/10.1016/j.patcog.2026.115089",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 76
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/978-3-032-29912-3_9",
+      "identity_tokens": [
+        "DOI:10.1007/978-3-032-29912-3_9"
+      ],
+      "title": "Performance and Scalability Analysis of a MoE Model for MPDATA on Multi-GPU HPC System",
+      "reason": "地球物理流体シミュレーションMPDATAの時間発展をMoEサロゲートで予測する応用で、性能分析もその学習ワークフローのGPUスケーリングであり、LLM推論への貢献ではないため",
+      "source_url": "https://doi.org/10.1007/978-3-032-29912-3_9",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 76
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:86be6e69b2adb645d39b04d4f36cc65c60ca61aa",
+      "identity_tokens": [
+        "SemanticScholar:86be6e69b2adb645d39b04d4f36cc65c60ca61aa"
+      ],
+      "title": "Evaluating Quantization Methods for LLM Inference on Low-VRAM Consumer GPUs",
+      "reason": "VRAM 8GBのノートPC上でvLLMとllama.cppを用い量子化手法を実測比較した評価報告で、低VRAM推論には直接関連するが新規の量子化・実行手法の提案はないため",
+      "source_url": "https://www.semanticscholar.org/paper/86be6e69b2adb645d39b04d4f36cc65c60ca61aa",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 77
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "SemanticScholar:b7d123d56f238a50d79fef1bee17abb7b6f5a3af",
+      "identity_tokens": [
+        "SemanticScholar:b7d123d56f238a50d79fef1bee17abb7b6f5a3af"
+      ],
+      "title": "Optimal Brain Projection: Neural Network Compression using Mixtures of Subspaces",
+      "reason": "LLMの重み行列を低次元部分空間の和集合へ射影する圧縮枠組みOptimal Brain Projectionと二階テイラー由来のProjection Lossを提案し、Phi-1.5圧縮でLLMPruner改変版を上回りメモリとFLOPs削減を狙うため",
+      "source_url": "https://www.semanticscholar.org/paper/b7d123d56f238a50d79fef1bee17abb7b6f5a3af",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 77
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:eaaeeb368680497291d25fecaca4e45d3c83958a",
+      "identity_tokens": [
+        "SemanticScholar:eaaeeb368680497291d25fecaca4e45d3c83958a"
+      ],
+      "title": "Enabling Fast Uncertainty Estimation: Exploiting Structured Sparsity in Bayesian Transformers",
+      "reason": "Bayesian Transformerの構造的スパース性を進化計算とCPU/GPU/FPGA最適化で活かし不確実性推定付き推論を高速化するが、対象はBayesian RoBERTa等の不確実性推定でありLLMサービング一般への貢献は限定的なため",
+      "source_url": "https://www.semanticscholar.org/paper/eaaeeb368680497291d25fecaca4e45d3c83958a",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 78
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2605.17989",
+      "identity_tokens": [
+        "arXiv:2605.17989"
+      ],
+      "title": "Predictive Prefetching for Retrieval-Augmented Generation",
+      "reason": "RAGの同期的検索による遅延に対し、生成中の意味的前兆から検索要否と内容を予測して先読みする非同期検索枠組みで、エンドツーエンド遅延43.5%削減とTTFT 62.4%改善を品質維持で示しているため",
+      "source_url": "https://arxiv.org/abs/2605.17989",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 78
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2506.18952",
+      "identity_tokens": [
+        "arXiv:2506.18952"
+      ],
+      "title": "LLMs on a Budget? Say HOLA",
+      "reason": "エッジLLM向けに階層的投機的デコード、文脈適応型RAG、LoRA構造プルーニングと量子化を統合したHOLAで、Jetson Nano等での遅延とメモリ削減を示すエンドツーエンド最適化枠組みのため",
+      "source_url": "https://arxiv.org/abs/2506.18952",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 79
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/EITCE70137.2026.11634410",
+      "identity_tokens": [
+        "DOI:10.1109/EITCE70137.2026.11634410"
+      ],
+      "title": "Adaptive Task Scheduling for Edge Large Language Models Based on Multi-Source Sensing Context",
+      "reason": "エッジLLM向けに環境・ハードウェア・ネットワーク・タスクの多源センシング文脈を融合した適応タスクスケジューリングで、100〜800並行タスク時に推論遅延18.7〜26.3%削減と資源利用率21.5%改善を示しているため",
+      "source_url": "https://doi.org/10.1109/EITCE70137.2026.11634410",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 79
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2609.34942",
+      "identity_tokens": [
+        "arXiv:2609.34942"
+      ],
+      "title": "Resolution as a First-Class Decision: Task-Conditioned Routing for Efficient Multimodal Large Language Models",
+      "reason": "MLLMの高解像度視覚トークンによる二次的コストに対し、テキスト意味で条件付けする軽量ルータがクエリごとに最小十分な圧縮水準を決めるTCRRで、Qwen3-VL-8Bの視覚FLOPs 40.9%削減と遅延53.7%削減を示しているため",
+      "source_url": "https://arxiv.org/abs/2609.34942",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 79
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2601.21494",
+      "identity_tokens": [
+        "arXiv:2601.21494"
+      ],
+      "title": "The Path of Least Resistance: Guiding LLM Reasining Trajectories with Prefix Consensus",
+      "reason": "Self-Consistencyが全推論軌跡を展開する高コストに対し、短いprefixの一致で支配的クラスタを選び展開するPoLRにより、精度を保ちつつトークン使用量最大60%と遅延最大50%を削減する推論時手法のため",
+      "source_url": "https://arxiv.org/abs/2601.21494",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 80
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2608.29988",
+      "identity_tokens": [
+        "arXiv:2608.29988"
+      ],
+      "title": "AutoCRAT: Within-trajectory Joint Control of Stochasticity and Compute for LLM Reasoning",
+      "reason": "凍結バックボーンのデコード中に意味境界でのみサンプリング確率性と推論計算量を共同制御するAutoCRATで、静的設定比で推論トークン13.8〜52.7%削減と精度向上を両立しているため",
+      "source_url": "https://arxiv.org/abs/2608.29988",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 80
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.08003",
+      "identity_tokens": [
+        "arXiv:2604.08003"
+      ],
+      "title": "Rethinking Entropy Allocation in LLM-based ASR: Understanding the Dynamics between Speech Encoders and LLMs",
+      "reason": "LLMベースASRのエントロピー配分を分析し音声エンコーダとLLM間の学習段階を再設計する音声認識の学習戦略であり、推論遅延やサービング機構への直接貢献ではないため",
+      "source_url": "https://arxiv.org/abs/2604.08003",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 80
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.28919",
+      "identity_tokens": [
+        "arXiv:2605.28919"
+      ],
+      "title": "CosmicFish-HRM: Adaptive Reasoning via Hierarchical Recurrent Mechanisms in Compact Language Models",
+      "reason": "小型言語モデルに階層的反復推論と複雑度に応じた停止を組み込むCosmicFish-HRMで推論時の適応的深さを示すが、効率向上は仮説段階で非一様な推論ステップ配分の観察に留まるため",
+      "source_url": "https://arxiv.org/abs/2605.28919",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 81
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.27964",
+      "identity_tokens": [
+        "arXiv:2607.27964"
+      ],
+      "title": "Specification-Guided Synthesis of Deadlock-Free Communication Protocol Refinements with Large Language Models",
+      "reason": "多者セッション型の仕様でLLMにデッドロックフリーな通信プロトコル精緻化を合成させるSyntropyであり、対象はプロトコル合成の正しさでLLM推論効率ではないため",
+      "source_url": "https://arxiv.org/abs/2607.27964",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T13:00:00+09:00",
+      "last_checked_at": "2026-12-01T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 81
+    }
+  ],
+  "parent_run_key": "muse-final-20261201-d07",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 25
+}
