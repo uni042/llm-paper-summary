@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "7dd82ca87c8de722c980a0ccfa7decc54a194f3b",
+  "base_commit": "d93d76e42cd8821f4ee9141965ae5030c2176dd8",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -2048,6 +2048,7 @@
     "2026-2611.07232-recursive-sparse-attention-million-token-length-extrapolation-at-logarithmic-cost.json",
     "2026-2611.07256-triattention-unified-sparse-mixed-precision-attention-for-long-context-llm-inference.json",
     "2026-2611.07263-hyflash-a-prefix-memory-prior-for-on-device-speculative-decoding.json",
+    "2026-2611.07496-zyfa-speed-and-accuracy-of-fp8-flashattention-on-amd-cdna4.json",
     "2026-2611.07542-flashoffloading-low-latency-kv-cache-offloading-for-long-context-llm-serving.json",
     "2026-2611.07570-acsel-adaptive-configuration-search-for-hardware-constrained-llm-inference.json",
     "2026-2611.07593-tact-kv-tri-axis-cosine-transform-for-compressing-volumetric-kv-caches-in-medical-vlms.json",
@@ -2188,6 +2189,10 @@
     "2026-2611.34615-pipeaxes-decoupling-compute-and-communication-granularities-for-pipeline-parallel-llm-serving.json",
     "2026-2611.34630-a-differential-computing-accelerator-for-llm-inference-leveraging-bit-slice-transition-sparsity.json",
     "2026-2611.34776-dfly2-turbocharging-long-context-speculative-decoding-by-sharing-the-target-s-sparsity.json",
+    "2026-2611.35524-upright-dram-on-logic-edge-connected-memory-cubes-for-bandwidth-bound-llm-inference.json",
+    "2026-2611.35568-taro-temporal-reuse-of-top-ranked-kv-cache-entries-for-efficient-streaming-video-language-models.json",
+    "2026-2611.35587-tree-speculative-decoding-with-in-call-kv-repair-on-a-commercial-static-graph-npu.json",
+    "2026-2611.35704-tokensimv3-full-stack-simulation-for-agentic-llm-serving-and-hardware-software-co-design.json",
     "2026-2b611e85a822-layer-wise-heterogeneity-guided-heterogeneous-pruning-an-llm-compression-method.json",
     "2026-2bee00e318cb-lodar-layered-optimization-for-distributed-adaptive-llm-routing.json",
     "2026-2f321a2441b0-streamlining-long-chain-reasoning-via-differentiable-hierarchical-fusion.json",
@@ -59928,6 +59933,51 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2611.07496": {
+      "order": [
+        "2026-12-01T03:52:34+00:00",
+        "2026-2611.07496-zyfa-speed-and-accuracy-of-fp8-flashattention-on-amd-cdna4.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.35524": {
+      "order": [
+        "2026-12-01T03:53:48+00:00",
+        "2026-2611.35524-upright-dram-on-logic-edge-connected-memory-cubes-for-bandwidth-bound-llm-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.35568": {
+      "order": [
+        "2026-12-01T03:55:03+00:00",
+        "2026-2611.35568-taro-temporal-reuse-of-top-ranked-kv-cache-entries-for-efficient-streaming-video-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.35587": {
+      "order": [
+        "2026-12-01T03:56:17+00:00",
+        "2026-2611.35587-tree-speculative-decoding-with-in-call-kv-repair-on-a-commercial-static-graph-npu.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.35704": {
+      "order": [
+        "2026-12-01T03:57:31+00:00",
+        "2026-2611.35704-tokensimv3-full-stack-simulation-for-agentic-llm-serving-and-hardware-software-co-design.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -75382,6 +75432,21 @@
     "arxiv:2602.13517": [
       "papers/inference/19-inference-evaluation-benchmarking/2026-2602.13517-think-deep-not-just-long-measuring-llm-reasoning-effort-via-deep-thinkin.md",
       "papers/inference/19-inference-evaluation-benchmarking/2026-2602.13517-think-deep-not-just-long-measuring-llm-reasoning-effort-via-deep-thinkin.md"
+    ],
+    "arxiv:2611.07496": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2611.07496-zyfa-speed-and-accuracy-of-fp8-flashattention-on-amd-cdna4.md"
+    ],
+    "arxiv:2611.35524": [
+      "papers/inference/15-inference-simulation-emulation/2026-2611.35524-upright-dram-on-logic-edge-connected-memory-cubes-for-bandwidth-bound-ll.md"
+    ],
+    "arxiv:2611.35568": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2611.35568-taro-temporal-reuse-of-top-ranked-kv-cache-entries-for-efficient-streami.md"
+    ],
+    "arxiv:2611.35587": [
+      "papers/inference/05-speculative-decoding-moe/2026-2611.35587-tree-speculative-decoding-with-in-call-kv-repair-on-a-commercial-static-.md"
+    ],
+    "arxiv:2611.35704": [
+      "papers/inference/15-inference-simulation-emulation/2026-2611.35704-tokensimv3-full-stack-simulation-for-agentic-llm-serving-and-hardware-so.md"
     ]
   }
 }

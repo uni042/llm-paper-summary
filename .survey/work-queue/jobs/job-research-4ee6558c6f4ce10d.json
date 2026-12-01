@@ -35,10 +35,15 @@
   "selection_reason": "要旨を確認した結果、本論文は静的グラフNPU上で木投機的デコードを実現するため、修復行と木行を固定長呼び出しへ詰め込みKVの正規順序ずれを次回呼び出し内で再スコアリングする検証器を提案し、実機で速度とエネルギーの改善を実測しており、投機的デコードとKV管理へ直接貢献するためacceptとした。",
   "semantic_scholar_id": "2325ce86f4c10c2242280a5cdf229fad8b25121c",
   "source_url": "https://arxiv.org/abs/2611.35587",
-  "status": "ready",
+  "status": "superseded",
   "title": "Tree Speculative Decoding with In-Call KV Repair on a Commercial Static-Graph NPU",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-01T03:59:31+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/05-speculative-decoding-moe/2026-2611.35587-tree-speculative-decoding-with-in-call-kv-repair-on-a-commercial-static-.md",
+  "represented_canonical_id": "arXiv:2611.35587",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }
