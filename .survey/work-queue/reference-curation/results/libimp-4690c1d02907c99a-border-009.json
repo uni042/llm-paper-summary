@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4690c1d02907c99a-border-009",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.26384",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.26384",
+    "identity_tokens": [
+      "arXiv:2610.26384"
+    ],
+    "reason": "共有トークン予算下でfirst-valid-box停止と課金付き最終化キューを組み合わせた方策を監査付きで評価するが、物理スロット節約は1%未満で先行技術の構成要素分析にとどまり、推論システムへの貢献は薄いため。",
+    "first_checked_at": "2026-12-01T06:46:33+00:00",
+    "last_checked_at": "2026-12-01T06:46:33+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Answer Delivery Under a Shared Token Budget: An Audited Study of Stopping and Finalization"
+  },
+  "processed_at": "2026-12-01T06:46:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4690c1d02907",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-903bf0e41e741248-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2507.15569",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2507.15569",
+    "identity_tokens": [
+      "arXiv:2507.15569"
+    ],
+    "reason": "非キーフレームを時間プロンプトとして高速移動物体の空間特徴を強調する動画理解表現DynImgであり、狙いは理解精度の約2%向上で推論コスト削減ではないため。",
+    "first_checked_at": "2026-12-01T06:46:34+00:00",
+    "last_checked_at": "2026-12-01T06:46:34+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "DynImg: Key Frames with Visual Prompts are Good Representation for Multi-Modal Video Understanding"
+  },
+  "processed_at": "2026-12-01T06:46:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-903bf0e41e74",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

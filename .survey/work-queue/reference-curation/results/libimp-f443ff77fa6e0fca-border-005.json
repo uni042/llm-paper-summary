@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f443ff77fa6e0fca-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2406.16989",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2406.16989",
+    "identity_tokens": [
+      "arXiv:2406.16989"
+    ],
+    "reason": "RAMoLEは入力に応じて複数のLoRAエキスパートを検索・合成する枠組みで、複数アダプタの推論時合成というサービング形態には関連するが、評価はタスク性能中心で遅延・スループット等の推論効率の検証はない。",
+    "first_checked_at": "2026-12-01T06:46:35+00:00",
+    "last_checked_at": "2026-12-01T06:46:35+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Retrieval-Augmented Mixture of LoRA Experts for Uploadable Machine Learning"
+  },
+  "processed_at": "2026-12-01T06:46:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f443ff77fa6e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

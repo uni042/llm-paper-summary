@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b37521ad6fab9f27-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.15081",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.15081",
+    "identity_tokens": [
+      "arXiv:2605.15081"
+    ],
+    "reason": "ML-Embedは3次元マトロシカ学習により推論時に深さを可変にできる多言語埋め込みモデル群とその学習・評価が主題で、推論時柔軟性はあるものの主たる貢献は埋め込みモデルの学習と性能であり、推論システム機構の提案ではない。",
+    "first_checked_at": "2026-12-01T06:46:34+00:00",
+    "last_checked_at": "2026-12-01T06:46:34+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "ML-Embed: Inclusive and Efficient Embeddings for a Multilingual World"
+  },
+  "processed_at": "2026-12-01T06:46:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b37521ad6fab",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

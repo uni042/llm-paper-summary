@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ca013d8b99112124-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2503.19574",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2503.19574",
+    "identity_tokens": [
+      "arXiv:2503.19574"
+    ],
+    "reason": "外部コーパスをatomic factsへ前処理して取得文量を抑えコンテキスト縮小と推論効率に触れるが、主貢献はQA性能向上であり推論システム機構の具体化は薄い。",
+    "first_checked_at": "2026-12-01T06:46:34+00:00",
+    "last_checked_at": "2026-12-01T06:46:34+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Context-Efficient Retrieval with Factual Decomposition"
+  },
+  "processed_at": "2026-12-01T06:46:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ca013d8b9911",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

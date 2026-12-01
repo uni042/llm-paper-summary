@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f443ff77fa6e0fca-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2506.09532",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2506.09532",
+    "identity_tokens": [
+      "arXiv:2506.09532"
+    ],
+    "reason": "Athena-PRMは弱・強補完器の予測一致で過程ラベルを生成しマルチモーダルプロセス報酬モデルをデータ効率よく学習する研究であり、貢献は報酬モデルの学習であって推論機構ではない。",
+    "first_checked_at": "2026-12-01T06:46:35+00:00",
+    "last_checked_at": "2026-12-01T06:46:35+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Athena: Enhancing Multimodal Reasoning with Data-efficient Process Reward Models"
+  },
+  "processed_at": "2026-12-01T06:46:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f443ff77fa6e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

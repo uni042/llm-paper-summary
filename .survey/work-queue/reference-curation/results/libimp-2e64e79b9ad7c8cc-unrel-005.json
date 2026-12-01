@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2e64e79b9ad7c8cc-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.02294",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.02294",
+    "identity_tokens": [
+      "arXiv:2510.02294"
+    ],
+    "reason": "基盤モデルを600万件のオープンな対照データで微調整した埋め込みモデル群F2LLMのMTEB性能報告であり、推論サービングの効率化機構ではないため。",
+    "first_checked_at": "2026-12-01T06:46:33+00:00",
+    "last_checked_at": "2026-12-01T06:46:33+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "F2LLM Technical Report: Matching SOTA Embedding Performance with 6 Million Open-Source Data"
+  },
+  "processed_at": "2026-12-01T06:46:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2e64e79b9ad7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

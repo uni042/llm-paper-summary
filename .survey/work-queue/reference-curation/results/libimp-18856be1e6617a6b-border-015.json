@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-18856be1e6617a6b-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2309.17061",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2309.17061",
+    "identity_tokens": [
+      "arXiv:2309.17061"
+    ],
+    "reason": "小型の専門翻訳モデルと汎用LLMを推論時に協調させる枠組みでモデル連携の機構は推論実行に関わるが、目的と評価は機械翻訳の品質であり推論効率への技術的貢献は確認できない。",
+    "first_checked_at": "2026-12-01T06:46:32+00:00",
+    "last_checked_at": "2026-12-01T06:46:32+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "SCALE: Synergized Collaboration of Asymmetric Language Translation Engines"
+  },
+  "processed_at": "2026-12-01T06:46:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-18856be1e661",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

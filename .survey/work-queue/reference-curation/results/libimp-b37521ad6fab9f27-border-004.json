@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b37521ad6fab9f27-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.28001",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.28001",
+    "identity_tokens": [
+      "arXiv:2603.28001"
+    ],
+    "reason": "RDMAリンク障害時に完了ログで実行済み要求を判別し再送を限定するVarunaはデータセンタ通信の信頼性機構であり、分散推論の通信基盤と関わり得るが、論文自体は推論ワークロードを対象とせず汎用RDMAフェイルオーバに留まる。",
+    "first_checked_at": "2026-12-01T06:46:34+00:00",
+    "last_checked_at": "2026-12-01T06:46:34+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Varuna: Enabling Failure-Type Aware RDMA Failover"
+  },
+  "processed_at": "2026-12-01T06:46:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b37521ad6fab",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c40ade5cd5a7a03b-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.23913",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.23913",
+    "identity_tokens": [
+      "arXiv:2605.23913"
+    ],
+    "reason": "枝刈りしたモデル上でエッジ側LoRA学習を行いクラウドで融合するprune-train-recoverと跨ドメインベンチマークMMLU-CDを提示するが、対象は適応学習のパイプラインであり、推論配置の文脈はあるものの推論実行への直接貢献は限定的である。",
+    "first_checked_at": "2026-12-01T06:46:34+00:00",
+    "last_checked_at": "2026-12-01T06:46:34+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Can LoRA Fusion Support Cross-Domain Tasks in Cloud-Edge Collaboration?"
+  },
+  "processed_at": "2026-12-01T06:46:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c40ade5cd5a7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

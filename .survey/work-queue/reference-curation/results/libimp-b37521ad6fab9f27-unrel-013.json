@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b37521ad6fab9f27-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2605.08401",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2605.08401",
+    "identity_tokens": [
+      "arXiv:2605.08401"
+    ],
+    "reason": "AIPOはロールアウト中に検証・知識・推論エージェントへ能動的に相談させることでRLVRの探索を広げる学習フレームワークであり、目的は推論能力の訓練であり推論実行の効率化ではない。",
+    "first_checked_at": "2026-12-01T06:46:34+00:00",
+    "last_checked_at": "2026-12-01T06:46:34+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "AIPO: Learning to Reason from Active Interaction"
+  },
+  "processed_at": "2026-12-01T06:46:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b37521ad6fab",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

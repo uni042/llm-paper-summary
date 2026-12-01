@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7d54dafd4be64f6d-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/ipdps64566.2025.00027",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/ipdps64566.2025.00027",
+    "identity_tokens": [
+      "DOI:10.1109/ipdps64566.2025.00027"
+    ],
+    "reason": "Frontier・Aurora・Polarisの3種GPU基盤で12種のHPC/MLアプリの単一GPUから512ノードまでの性能移植性とスケーリングを実測した研究で基盤計測としては関連するが、対象は汎用HPC/MLアプリでありLLM推論サービング固有の機構や最適化は示されていない。",
+    "first_checked_at": "2026-12-01T06:46:33+00:00",
+    "last_checked_at": "2026-12-01T06:46:33+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "AI and HPC Applications on Leadership Computing Platforms: Performance and Scalability Studies"
+  },
+  "processed_at": "2026-12-01T06:46:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7d54dafd4be6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
