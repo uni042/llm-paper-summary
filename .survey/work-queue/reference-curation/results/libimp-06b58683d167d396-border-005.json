@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-06b58683d167d396-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/hpsr68369.2026.11615204",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/hpsr68369.2026.11615204",
+    "identity_tokens": [
+      "DOI:10.1109/hpsr68369.2026.11615204"
+    ],
+    "reason": "GPU間に分散したエキスパートへのトークンのマルチキャストを最適化するネットワーク設計問題を定式化しており、分散MoE実行の通信基盤に関連するが、主眼は学習効率とデータセンタネットワーク設計で、推論サービングでの評価は示されていない。",
+    "first_checked_at": "2026-12-01T17:35:10+00:00",
+    "last_checked_at": "2026-12-01T17:35:10+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Optimizing Multicast for Mixture of Experts (MoE) Architectures"
+  },
+  "processed_at": "2026-12-01T17:35:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-06b58683d167",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

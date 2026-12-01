@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-01T06:50:28+00:00",
-  "record_count": 11059,
+  "updated_at": "2026-12-01T17:35:12+00:00",
+  "record_count": 11096,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -172446,6 +172446,562 @@
       ],
       "borderline_recheck_count": 0,
       "title": "TSGuard: Automated User-Centric Incident Diagnosis for AI Workloads in the Cloud"
+    },
+    "DOI:10.1109/hpsr68369.2026.11615204": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/hpsr68369.2026.11615204",
+      "identity_tokens": [
+        "DOI:10.1109/hpsr68369.2026.11615204"
+      ],
+      "reason": "GPU間に分散したエキスパートへのトークンのマルチキャストを最適化するネットワーク設計問題を定式化しており、分散MoE実行の通信基盤に関連するが、主眼は学習効率とデータセンタネットワーク設計で、推論サービングでの評価は示されていない。",
+      "first_checked_at": "2026-12-01T17:35:10+00:00",
+      "last_checked_at": "2026-12-01T17:35:10+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Optimizing Multicast for Mixture of Experts (MoE) Architectures"
+    },
+    "DOI:10.1145/3770855.3817958": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3770855.3817958",
+      "identity_tokens": [
+        "DOI:10.1145/3770855.3817958"
+      ],
+      "reason": "統合マルチモーダル検索を疎なMoEで大規模化するRetrv-MoEであり、密な検索器の推論コストが動機の一つだが、主たる貢献は勾配干渉の解消と検索モデルのアーキテクチャ設計で、推論システム技術としての具体性は薄い。",
+      "first_checked_at": "2026-12-01T17:35:10+00:00",
+      "last_checked_at": "2026-12-01T17:35:10+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Retrv-MoE: Scaling Unified Multimodal Retrieval with Sparse Mixture-of-Experts"
+    },
+    "DOI:10.63090/ejair/3139.7336.0004": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.63090/ejair/3139.7336.0004",
+      "identity_tokens": [
+        "DOI:10.63090/ejair/3139.7336.0004"
+      ],
+      "reason": "兆パラメータ級言語モデルの訓練・デプロイにおけるMoEの条件付き計算を包括的に分析し、トークンあたり活性パラメータ削減による高速化を論じているが、Switch Transformer等の既存設計の分析が中心で、推論システムへの新規の具体的貢献は限定的。",
+      "first_checked_at": "2026-12-01T17:35:10+00:00",
+      "last_checked_at": "2026-12-01T17:35:10+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Mixture-of-Experts: Efficient Scaling to Trillion-Parameter Models"
+    },
+    "SemanticScholar:6075696e626626aebc030a512a92042f19a91256": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:6075696e626626aebc030a512a92042f19a91256",
+      "identity_tokens": [
+        "SemanticScholar:6075696e626626aebc030a512a92042f19a91256"
+      ],
+      "reason": "線形RNNへの非構造化スパース化と固定小数点量子化で推論計算を2倍・メモリを36%削減しLoihi 2上で遅延42倍減を実測するが、対象はLLMではなくエッジ向け線形RNNであり、LLM推論システムとしての位置づけは限定的",
+      "first_checked_at": "2026-12-01T17:35:10+00:00",
+      "last_checked_at": "2026-12-01T17:35:10+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "S PARSE AND W IDE L INEAR RNN S A RE AT THE E FFICIENCY -P ERFORMANCE P ARETO F RONT"
+    },
+    "SemanticScholar:b883195e6fbdf174741124b321a676fadbb87d99": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:b883195e6fbdf174741124b321a676fadbb87d99",
+      "identity_tokens": [
+        "SemanticScholar:b883195e6fbdf174741124b321a676fadbb87d99"
+      ],
+      "reason": "CoTプロンプティングの推論コスト対性能トレードオフを26モデル・7ベンチマークで分析し学習計算と推論計算の配分指針を与えるが、推論システム自体の技術的提案はなく分析に留まる",
+      "first_checked_at": "2026-12-01T17:35:10+00:00",
+      "last_checked_at": "2026-12-01T17:35:10+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "When to Think Step by Step: Computing the Cost-Performance Trade-offs of Chain-of-Thought Prompting"
+    },
+    "SemanticScholar:d978cd9b79c3d18ab0f1f24db02746789bdda3db": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:d978cd9b79c3d18ab0f1f24db02746789bdda3db",
+      "identity_tokens": [
+        "SemanticScholar:d978cd9b79c3d18ab0f1f24db02746789bdda3db"
+      ],
+      "reason": "MoEルータの負荷分散をラグランジュ双対によるバイアス更新で解くDUALは分散エキスパート並列にも関係するが、評価は330M LMの学習時ルーティング均衡であり推論システムとしての実装・計測はない",
+      "first_checked_at": "2026-12-01T17:35:10+00:00",
+      "last_checked_at": "2026-12-01T17:35:10+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "O NE M UST I MAGINE E XPERTS H APPY : R EBALANCING N EURAL R OUTERS VIA C ONSTRAINED O PTIMIZATION"
+    },
+    "SemanticScholar:f48345fe67b3b5f440c8547473647f1c9ee1a15e": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:f48345fe67b3b5f440c8547473647f1c9ee1a15e",
+      "identity_tokens": [
+        "SemanticScholar:f48345fe67b3b5f440c8547473647f1c9ee1a15e"
+      ],
+      "reason": "前半のDiT-Serveはデノイジングレベル並列とバッチング、新しい注意アルゴリズムで動画拡散Transformerのサービングを高速化する具体的貢献だが、対象はLLMではなく拡散モデルであり、後半はコードLLMのRL学習である",
+      "first_checked_at": "2026-12-01T17:35:10+00:00",
+      "last_checked_at": "2026-12-01T17:35:10+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "DiT-Serve and DeepCoder: Enabling Video and Code Generation at Scale"
+    },
+    "arXiv:2505.15529": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.15529",
+      "identity_tokens": [
+        "arXiv:2505.15529"
+      ],
+      "reason": "VLMの動画視覚トークンを1フレーム平均61トークンまで圧縮して長尺動画理解の計算量を下げるが、主眼は動画理解の精度維持であり、推論システム機構としての新規性はトークン圧縮モジュールに留まる",
+      "first_checked_at": "2026-12-01T17:35:10+00:00",
+      "last_checked_at": "2026-12-01T17:35:10+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Clapper: Compact Learning and Video Representation in VLMs"
+    },
+    "arXiv:2507.13569": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2507.13569",
+      "identity_tokens": [
+        "arXiv:2507.13569"
+      ],
+      "reason": "エンコーダTransformerの注意重みを固定点まで反復更新してテスト時計算を入力難度に応じて増やす手法で、推論時計算の適応化には関わるが対象はエンコーダ型モデルの精度であり、LLM推論システムへの直接適用は示されていない",
+      "first_checked_at": "2026-12-01T17:35:10+00:00",
+      "last_checked_at": "2026-12-01T17:35:10+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Change of Thought: Adaptive Test-Time Computation"
+    },
+    "arXiv:2609.06853": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.06853",
+      "identity_tokens": [
+        "arXiv:2609.06853"
+      ],
+      "reason": "共有KVキャッシュ再利用が作るタイミングサイドチャネルの信頼性がマルチテナント競合下でどう崩れるかを実測した研究で、LLMサービング基盤の計測には関わるが貢献はセキュリティ分析であり推論効率化の機構ではない",
+      "first_checked_at": "2026-12-01T17:35:10+00:00",
+      "last_checked_at": "2026-12-01T17:35:10+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Characterizing Contention-Induced Reliability Collapse in KV-Cache Timing Side Channels for Multi-Tenant LLM Serving"
+    },
+    "DOI:10.1109/isoirs70157.2026.11545243": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/isoirs70157.2026.11545243",
+      "identity_tokens": [
+        "DOI:10.1109/isoirs70157.2026.11545243"
+      ],
+      "reason": "クラウド-エッジ-デバイスに階層配置したモデル群へのタスクスケジューリングとオフロードを提案するが、身体性エージェント応用が主目的で、MoEはモデル階層の構成を指しており推論システム機構の具体性が薄い",
+      "first_checked_at": "2026-12-01T17:35:10+00:00",
+      "last_checked_at": "2026-12-01T17:35:10+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CED-MoE: Task Scheduling and Offloading Strategy for Embodied Intelligent Agents Based on Cloud-Edge-Device Mixture of Experts Architecture"
+    },
+    "arXiv:2606.14243": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.14243",
+      "identity_tokens": [
+        "arXiv:2606.14243"
+      ],
+      "reason": "外部知識を独立更新可能な専門家モジュールへ変換するDMoEは、最終層FFNへの接続でKVキャッシュ再利用を保つなど推論への配慮を含むが、主目的は知識注入の品質であり推論効率の改善実測は示されていないため。",
+      "first_checked_at": "2026-12-01T17:35:10+00:00",
+      "last_checked_at": "2026-12-01T17:35:10+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Decoupled Mixture-of-Experts for Parametric Knowledge Injection"
+    },
+    "DOI:10.1109/lwc.2026.3651417": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/lwc.2026.3651417",
+      "identity_tokens": [
+        "DOI:10.1109/lwc.2026.3651417"
+      ],
+      "reason": "テキスト意味通信向けに異種専門家プールとチャネル適応ゲーティングで推論コストと意味精度を両立させるHMoE-SCだが、対象はQuora質問ペア分類の通信システム設計であり、LLM推論基盤への直接の適用は示されていないため。",
+      "first_checked_at": "2026-12-01T17:35:10+00:00",
+      "last_checked_at": "2026-12-01T17:35:10+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Scaling Text-Based Semantic Communication Systems With Heterogeneous Mixture of Experts"
+    },
+    "arXiv:2512.22226": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.22226",
+      "identity_tokens": [
+        "arXiv:2512.22226"
+      ],
+      "reason": "MLLMのストリーミング動画理解向けにElastic-Scale Event SegmentationとHierarchical Event Consolidationでフレーム冗長性を段階的に集約するが、abstractでは精度中心の評価で推論遅延・KVキャッシュ・スループットへの直接効果は示されず、推論効率化への貢献は間接的である。",
+      "first_checked_at": "2026-12-01T17:35:11+00:00",
+      "last_checked_at": "2026-12-01T17:35:11+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "VideoScaffold: Elastic-Scale Visual Hierarchies for Streaming Video Understanding in MLLMs"
+    },
+    "DOI:10.1109/asicon66040.2025.11326394": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/asicon66040.2025.11326394",
+      "identity_tokens": [
+        "DOI:10.1109/asicon66040.2025.11326394"
+      ],
+      "reason": "マルチチップレット向けIO Dieにcollective-awareルーティングとIn-Situ Data Processing Engineによるbroadcast/all-reduce等の同期処理を組み込むが、評価はLLAMA-70Bの学習タスクであり分散推論への適用や推論性能はabstractで具体化されていない。",
+      "first_checked_at": "2026-12-01T17:35:11+00:00",
+      "last_checked_at": "2026-12-01T17:35:11+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "An IO Die with Collective-Aware Routing and In-Situ Processing for Data Synchronization in Multi-Chiplet Systems"
+    },
+    "DOI:10.1109/besc59560.2023.10386647": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/besc59560.2023.10386647",
+      "identity_tokens": [
+        "DOI:10.1109/besc59560.2023.10386647"
+      ],
+      "reason": "事前学習言語モデルの配置困難を動機に、Teacher Teaching Moduleと勾配プルーニングで教示能力を分離するパラメータ効率的なメタ知識蒸留を提案するが、主眼はGLUEでの学生モデル学習であり推論実行系そのものの高速化ではない。",
+      "first_checked_at": "2026-12-01T17:35:11+00:00",
+      "last_checked_at": "2026-12-01T17:35:11+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Decoupling Teaching Ability in Meta Knowledge Distillation"
+    },
+    "DOI:10.1109/iccetm66557.2025.11557694": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iccetm66557.2025.11557694",
+      "identity_tokens": [
+        "DOI:10.1109/iccetm66557.2025.11557694"
+      ],
+      "reason": "LLMマルチエージェントシステムの大規模展開に必要な計算資源・適応メモリ・監視等の基盤要件を調査しオープンソース基盤を比較するが、具体的なサービング機構や推論性能の改善手法は提示されていない。",
+      "first_checked_at": "2026-12-01T17:35:11+00:00",
+      "last_checked_at": "2026-12-01T17:35:11+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Agentic AI Foundations and Infrastructure for Scalable Multi-Agent System"
+    },
+    "DOI:10.1109/iseae64934.2025.11041730": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iseae64934.2025.11041730",
+      "identity_tokens": [
+        "DOI:10.1109/iseae64934.2025.11041730"
+      ],
+      "reason": "継続的生成検索にMoEアダプタで記憶を拡張するMixture of Memoriesと、検索段階で無関係コレクションの影響を除くReference Contrastive Decodingを提案するが、主目的は新規文書追加時の破滅的忘却対策と検索精度でありLLM推論基盤への貢献は限定的である。",
+      "first_checked_at": "2026-12-01T17:35:11+00:00",
+      "last_checked_at": "2026-12-01T17:35:11+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MoM: Continual Generative Retrieval via Mixture of Memories"
+    },
+    "arXiv:2510.08629": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.08629",
+      "identity_tokens": [
+        "arXiv:2510.08629"
+      ],
+      "reason": "視覚自己回帰モデル（VAR）の画像生成において動的MoEルータで推論時FLOPsを20%削減し推論を11%高速化するが、対象は画像生成モデルでありLLM推論システムへの直接適用ではないため境界判定とする。",
+      "first_checked_at": "2026-12-01T17:35:11+00:00",
+      "last_checked_at": "2026-12-01T17:35:11+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Dynamic Mixture-of-Experts for Visual Autoregressive Model"
+    },
+    "DOI:10.1109/tla.2025.11119756": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tla.2025.11119756",
+      "identity_tokens": [
+        "DOI:10.1109/tla.2025.11119756"
+      ],
+      "reason": "RT-DETRのエンコーダへMoEと行列分解を導入し推論FLOPsを50%削減する物体検出モデルの効率化だが、対象は視覚検出モデルでありLLM推論システムへの直接貢献ではないため境界判定とする。",
+      "first_checked_at": "2026-12-01T17:35:11+00:00",
+      "last_checked_at": "2026-12-01T17:35:11+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Enhancing RT-DETR Efficiency with Mixture of Experts Approach and Matrix Decomposition"
+    },
+    "arXiv:2511.17400": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.17400",
+      "identity_tokens": [
+        "arXiv:2511.17400"
+      ],
+      "reason": "多チャネル画像ViTのチャネル間注意の二次的FLOPs増大に対しスパースMoEで関連チャネルのみ選択する効率化だが、対象はセルペインティング等の画像基盤モデルでLLM推論システムへの直接貢献は限定的なため境界判定とする。",
+      "first_checked_at": "2026-12-01T17:35:11+00:00",
+      "last_checked_at": "2026-12-01T17:35:11+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Sparse Mixture-of-Experts for Multi-Channel Imaging: Are All Channel Interactions Required?"
+    },
+    "arXiv:2507.02946": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2507.02946",
+      "identity_tokens": [
+        "arXiv:2507.02946"
+      ],
+      "reason": "長尺動画理解で一様サンプリングの代わりに生成信頼度に基づき時間区間を反復探索し固定数のフレームだけをMLLMへ渡すTemporal Searchは推論時の入力削減に関連するが、主目的は動画理解精度であり、テキストLLM推論システムへの直接の効果検証はない。",
+      "first_checked_at": "2026-12-01T17:35:11+00:00",
+      "last_checked_at": "2026-12-01T17:35:11+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Iterative Zoom-In: Temporal Interval Exploration for Long Video Understanding"
+    },
+    "arXiv:2603.05046": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.05046",
+      "identity_tokens": [
+        "arXiv:2603.05046"
+      ],
+      "reason": "言語特化ニューロンの分析に基づき層ごとにエキスパート数を割り当て、多言語拡張MoEのパラメータを約40%削減するNeuronMoE。MoE構成の効率化ではあるが主目的は低リソース言語へのモデル拡張（学習・構築）であり、推論サービングへの適用は示されていない。",
+      "first_checked_at": "2026-12-01T17:35:11+00:00",
+      "last_checked_at": "2026-12-01T17:35:11+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "NeuronMoE: Neuron-Guided Mixture-of-Experts for Efficient Multilingual LLM Extension"
+    },
+    "arXiv:2604.27818": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.27818",
+      "identity_tokens": [
+        "arXiv:2604.27818"
+      ],
+      "reason": "MoEのルーティングlogitから安全関連エキスパートを特定し、推論時にステアリングマスクでエキスパート選択を偏らせるMASCing。推論時のルーティング制御機構ではあるが目的は安全性挙動の設定であり、推論効率・スループットへの貢献ではない。",
+      "first_checked_at": "2026-12-01T17:35:11+00:00",
+      "last_checked_at": "2026-12-01T17:35:11+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MASCing: Configurable Mixture-of-Experts Behavior via Activation Steering Masks"
+    },
+    "DOI:10.21437/interspeech.2023-1465": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.21437/interspeech.2023-1465",
+      "identity_tokens": [
+        "DOI:10.21437/interspeech.2023-1465"
+      ],
+      "reason": "中英コードスイッチ音声認識向けの軽量Switch-Routing MoEで、推論時間（RTF）を31.39%削減。推論効率の実測改善はあるが対象はASRモデルであり、LLM推論システムへの直接貢献は限定的。",
+      "first_checked_at": "2026-12-01T17:35:11+00:00",
+      "last_checked_at": "2026-12-01T17:35:11+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Improving End-to-End Modeling For Mandarin-English Code-Switching Using Lightweight Switch-Routing Mixture-of-Experts"
+    },
+    "DOI:10.48550/arxiv.2406.02021": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arxiv.2406.02021",
+      "identity_tokens": [
+        "DOI:10.48550/arxiv.2406.02021",
+        "arXiv:2406.02021"
+      ],
+      "reason": "Transformerの自己注意を大きなカーネルの畳み込みによるFFN的トークンミキサへ置換するFFNificationでquery-key-value枠組みの効率化を検証するが、評価は視覚タスクのモデル構造でありLLM推論システムでの遅延・メモリ効果はabstractで示されていない。",
+      "first_checked_at": "2026-12-01T17:35:12+00:00",
+      "last_checked_at": "2026-12-01T17:35:12+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MetaMixer Is All You Need"
+    },
+    "arXiv:2603.03379": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.03379",
+      "identity_tokens": [
+        "arXiv:2603.03379"
+      ],
+      "reason": "MemSifterはLLMエージェントの長期メモリ検索を小規模プロキシモデルへオフロードし、結果駆動の強化学習で検索品質を保ちながら主LLMの推論時計算負担を削減するが、対象は意味的メモリ検索でありKVキャッシュ等の推論基盤機構そのものへの貢献は間接的。",
+      "first_checked_at": "2026-12-01T17:35:12+00:00",
+      "last_checked_at": "2026-12-01T17:35:12+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MemSifter: Offloading LLM Memory Retrieval via Outcome-Driven Proxy Reasoning"
+    },
+    "DOI:10.1109/jsac.2023.3280970": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/jsac.2023.3280970",
+      "identity_tokens": [
+        "DOI:10.1109/jsac.2023.3280970"
+      ],
+      "reason": "AP2はタスク・デバイス親和性予測と配置最適化による自動パイプライン並列推論フレームワークだが、対象は6Gモバイル環境における一般的な深層学習モデルの推論であり、LLM推論への直接の適用・評価は示されていない。",
+      "first_checked_at": "2026-12-01T17:35:12+00:00",
+      "last_checked_at": "2026-12-01T17:35:12+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Automatic Pipeline Parallelism: A Parallel Inference Framework for Deep Learning Applications in 6G Mobile Communication Systems"
+    },
+    "arXiv:2605.29075": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.29075",
+      "identity_tokens": [
+        "arXiv:2605.29075"
+      ],
+      "reason": "事前学習済みLLMを疎な共有バックボーンとLoRA・学習済みKVキャッシュからなる外部メモリモジュールへ分解するKOFFを提案するが、評価はperplexityとMMLUの維持が中心で、推論時のメモリ削減や高速化の実測は示されておらず、知識のモジュール化が主目的であるため。",
+      "first_checked_at": "2026-12-01T17:35:12+00:00",
+      "last_checked_at": "2026-12-01T17:35:12+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Knowledge Offloading: Decomposing LLMs into Sparse Backbones and Memory Modules"
+    },
+    "arXiv:2607.25936": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.25936",
+      "identity_tokens": [
+        "arXiv:2607.25936"
+      ],
+      "reason": "ペルソナ一貫性を悪用して過剰生成を誘発し推論コストを最大207倍に増幅させる攻撃RolePlayの提案であり、推論コストの攻撃面の分析としては関連するが、防御や推論効率化の機構そのものは提示していないため。",
+      "first_checked_at": "2026-12-01T17:35:12+00:00",
+      "last_checked_at": "2026-12-01T17:35:12+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "From Role Prompt to Infinite Thinking: Exploiting Persona Conditioning for Inference Cost Attacks in LLMs"
+    },
+    "DOI:10.21275/sr25409073105": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.21275/sr25409073105",
+      "identity_tokens": [
+        "DOI:10.21275/sr25409073105"
+      ],
+      "reason": "枝刈り・量子化・効率的注意・TensorRT等の低遅延Transformer推論最適化手法を概観するレビューであり、対象範囲に直接関わるが新規機構の提案や実測評価はないため。",
+      "first_checked_at": "2026-12-01T17:35:12+00:00",
+      "last_checked_at": "2026-12-01T17:35:12+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Optimizing Transformer Models for Low-Latency Inference: Techniques, Architectures, and Code Implementations"
+    },
+    "DOI:10.1109/iccc68654.2025.11438202": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iccc68654.2025.11438202",
+      "identity_tokens": [
+        "DOI:10.1109/iccc68654.2025.11438202"
+      ],
+      "reason": "主眼はMindSpore上の分散学習並列戦略の強化学習探索（学習効率1.1〜1.3倍）であり、推論加速はLookup Attentionによる推論時間約66%削減という副次的要素に留まるため。",
+      "first_checked_at": "2026-12-01T17:35:12+00:00",
+      "last_checked_at": "2026-12-01T17:35:12+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "DRLBPSS: Deep Reinforcement Learning-Based Parallel Strategy Search with Inference Acceleration for Large Language Models"
+    },
+    "DOI:10.1109/isqed65160.2025.11014475": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/isqed65160.2025.11014475",
+      "identity_tokens": [
+        "DOI:10.1109/isqed65160.2025.11014475"
+      ],
+      "reason": "自己注意の乗算とSoftmaxへの区分線形近似による面積効率の良い推論アクセラレータ回路だが、評価対象はCIFAR-10のVision Transformer画像分類であり、LLM推論への適用は示されていないため。",
+      "first_checked_at": "2026-12-01T17:35:12+00:00",
+      "last_checked_at": "2026-12-01T17:35:12+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Piecewise-Linear Approximation of Self-Attention and Its Accuracy-Aware Training for Area-Efficient Vision Transformer Inference Accelerator"
+    },
+    "DOI:10.1016/j.suscom.2026.101333": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1016/j.suscom.2026.101333",
+      "identity_tokens": [
+        "DOI:10.1016/j.suscom.2026.101333"
+      ],
+      "reason": "HPCクラスタ上のLLMサービング向けにGPU電力テレメトリの時系列予測層を構築しエネルギー配分への接続を示すが、実証はGRU等の予測精度（MAE 7.97W等）の比較が中心で、サービング機構そのものへの介入や遅延・スループット改善の実測はないため。",
+      "first_checked_at": "2026-12-01T17:35:12+00:00",
+      "last_checked_at": "2026-12-01T17:35:12+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A forecasting-based perception layer for energy-aware resource management in LLM serving deployed on high-performance computing clusters"
+    },
+    "arXiv:2511.11743": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.11743",
+      "identity_tokens": [
+        "arXiv:2511.11743"
+      ],
+      "reason": "不確実性駆動ルーティングと異種精度expert（BitNet三値〜16bit）による量子化MoEで、リソース制約デバイス上の推論遅延の予測可能性と省エネルギーを論じるが、評価は音声分類ベンチマークであり、提案の中心はモデルレベルのルーティング機構で推論システム基盤への貢献は限定的。",
+      "first_checked_at": "2026-12-01T17:35:12+00:00",
+      "last_checked_at": "2026-12-01T17:35:12+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Uncertainty Makes It Stable: Curiosity-Driven Quantized Mixture-of-Experts"
+    },
+    "arXiv:2605.16849": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.16849",
+      "identity_tokens": [
+        "arXiv:2605.16849"
+      ],
+      "reason": "SpaceMoEは衛星ネットワーク上での分散MoE推論について、expert配置・expert選択・隠れ状態伝送とルーティングという設計課題を整理するオーバービュー論文であり、分散推論そのものを主題とするものの具体的なシステム実装・評価を伴わない。",
+      "first_checked_at": "2026-12-01T17:35:12+00:00",
+      "last_checked_at": "2026-12-01T17:35:12+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SpaceMoE: Towards Orbital General Intelligence with Distributed Mixture-of-Experts Inference"
+    },
+    "arXiv:2506.08496": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.08496",
+      "identity_tokens": [
+        "arXiv:2506.08496"
+      ],
+      "reason": "CoQMoEは量子化MoE Vision TransformerをFPGAへ実装するため、二段階量子化とストリーミング注意カーネルを持つリソース対応アクセラレータを協調設計しスループット5.35倍を実測するが、対象は固定モデルのViTでありLLMサービングへの直接適用は示されていない。",
+      "first_checked_at": "2026-12-01T17:35:12+00:00",
+      "last_checked_at": "2026-12-01T17:35:12+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CoQMoE: Co-Designed Quantization and Computation Orchestration for Mixture-of-Experts Vision Transformer on FPGA"
     }
   }
 }

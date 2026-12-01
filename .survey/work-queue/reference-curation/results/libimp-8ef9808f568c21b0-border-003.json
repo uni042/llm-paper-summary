@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8ef9808f568c21b0-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.27818",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.27818",
+    "identity_tokens": [
+      "arXiv:2604.27818"
+    ],
+    "reason": "MoEのルーティングlogitから安全関連エキスパートを特定し、推論時にステアリングマスクでエキスパート選択を偏らせるMASCing。推論時のルーティング制御機構ではあるが目的は安全性挙動の設定であり、推論効率・スループットへの貢献ではない。",
+    "first_checked_at": "2026-12-01T17:35:11+00:00",
+    "last_checked_at": "2026-12-01T17:35:11+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "MASCing: Configurable Mixture-of-Experts Behavior via Activation Steering Masks"
+  },
+  "processed_at": "2026-12-01T17:35:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8ef9808f568c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

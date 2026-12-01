@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-111e63a11947319b-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2507.13569",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2507.13569",
+    "identity_tokens": [
+      "arXiv:2507.13569"
+    ],
+    "reason": "エンコーダTransformerの注意重みを固定点まで反復更新してテスト時計算を入力難度に応じて増やす手法で、推論時計算の適応化には関わるが対象はエンコーダ型モデルの精度であり、LLM推論システムへの直接適用は示されていない",
+    "first_checked_at": "2026-12-01T17:35:10+00:00",
+    "last_checked_at": "2026-12-01T17:35:10+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Change of Thought: Adaptive Test-Time Computation"
+  },
+  "processed_at": "2026-12-01T17:35:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-111e63a11947",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

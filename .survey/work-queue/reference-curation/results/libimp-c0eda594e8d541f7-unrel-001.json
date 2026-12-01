@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c0eda594e8d541f7-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:5c7c80f4d8430f77ffd3bb4e1297c27a7423b685",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:5c7c80f4d8430f77ffd3bb4e1297c27a7423b685",
+    "identity_tokens": [
+      "SemanticScholar:5c7c80f4d8430f77ffd3bb4e1297c27a7423b685"
+    ],
+    "reason": "タイトルにゲノム配列モデリングへの報酬ベース事前学習という異分野応用が明示されており、LLM推論システムの対象外であるためタイトルのみで除外",
+    "first_checked_at": "2026-12-01T17:35:12+00:00",
+    "last_checked_at": "2026-12-01T17:35:12+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "B IRDIE DNA: R EWARD -B ASED P RE -T RAINING FOR G ENOMIC S EQUENCE M ODELING"
+  },
+  "processed_at": "2026-12-01T17:35:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c0eda594e8d5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
