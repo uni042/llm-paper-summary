@@ -1,0 +1,375 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261202-d13::chunk-0001-of-0002",
+  "reference_main_sha": "2014f7fa1f54d3f0224d1252c659c79ae6c0e013",
+  "record_count": 20,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2606.12154",
+      "identity_tokens": [
+        "arXiv:2606.12154",
+        "https://arxiv.org/abs/2606.12154"
+      ],
+      "title": "The Brain That Goes Quiet: Serving a Large Model's Knowledge at 131 Tokens per Second on an 8 GB Laptop by Removing the Large Model from the Runtime Path",
+      "reason": "大規模モデルをオフラインで文書から検証済み知識ストアを構築する側へ回し、実行時は軽量ルータ・決定的レンダラ・1B級モデルだけを動かすサービング構成により、8GBラップトップで応答時間を約4,465msから518msへ短縮し実効131 tokens/sを実測しており、大規模モデルを実行経路から外す推論サービング設計として直接の貢献が一次要旨で確認できるためacceptとする。",
+      "source_url": "https://arxiv.org/abs/2606.12154",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T10:30:00+09:00",
+      "last_checked_at": "2026-12-02T10:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 361
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.00458",
+      "identity_tokens": [
+        "arXiv:2608.00458",
+        "https://arxiv.org/abs/2608.00458"
+      ],
+      "title": "BANDMAS: Causality-Inspired Semantic Packet Scheduling for Bandwidth-Efficient Multi-Agent Collaboration",
+      "reason": "BANDMASはLLMマルチエージェント間のメッセージを意味パケットへ分解し、因果性に基づく再生価値が資源コストを上回る場合だけ帯域・遅延・締切制約の下で送信するスケジューリングでアプリ層バイト数を53〜77%削減するが、対象はエージェント間通信トラフィックの最適化であり、LLM推論サービング内部の機構への貢献は間接的であるため境界とする。",
+      "source_url": "https://arxiv.org/abs/2608.00458",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T10:30:00+09:00",
+      "last_checked_at": "2026-12-02T10:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 362
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2609.27453",
+      "identity_tokens": [
+        "arXiv:2609.27453",
+        "https://arxiv.org/abs/2609.27453"
+      ],
+      "title": "Implementation and Evaluation of BitNet Inference on a CGLA by Signed-Int4 Instructions",
+      "reason": "BitNet b1.58の三値重みと整数活性化を、専用データパスではなくプログラマブルASICであるCGLAの再利用可能な符号付きint4乗算累積命令OP_SMA4へ写像し、int8活性化を2つのint4断片へ分割してシフト加算で再構成する実装とCGLAオフロードでの推論実行を評価しており、LLM推論のメモリ転送と演算への直接のハードウェア貢献が確認できるためacceptとする。",
+      "source_url": "https://arxiv.org/abs/2609.27453",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T10:30:00+09:00",
+      "last_checked_at": "2026-12-02T10:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 363
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.09788",
+      "identity_tokens": [
+        "arXiv:2610.09788",
+        "https://arxiv.org/abs/2610.09788"
+      ],
+      "title": "Judging in Latent Space: Efficient Generative Reward Modeling via Semantics-Preserving Compression",
+      "reason": "LatentGRMはルーブリック評価の軌跡を意味チャンク化と圧縮で潜在連続軌跡へ畳み込み、テキスト評価を生成せずに報酬モデルの判定推論時間を6.1〜7.0倍短縮するが、主たる貢献は生成型報酬モデリングというモデル側の潜在推論手法であり、推論システムの機構ではなく判定品質の維持が中心であるため境界とする。",
+      "source_url": "https://arxiv.org/abs/2610.09788",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T10:30:00+09:00",
+      "last_checked_at": "2026-12-02T10:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 364
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.31034",
+      "identity_tokens": [
+        "arXiv:2610.31034",
+        "https://arxiv.org/abs/2610.31034"
+      ],
+      "title": "CANNBot-CAKE: Collaborative Agentic Kernel Evolution for Ascend NPU",
+      "reason": "CAKEはAscend NPU向けAscendCカーネルをエージェントが生成・進化させるCANNネイティブなカーネル開発自動化システムで、CANN-Benchで平均1.334倍の高速化を示すが、対象は学習・推論を問わない汎用カーネル開発支援であり、LLM推論カーネルや推論実行系への具体的な適用は一次要旨で確認できないため境界とする。",
+      "source_url": "https://arxiv.org/abs/2610.31034",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T10:30:00+09:00",
+      "last_checked_at": "2026-12-02T10:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 365
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.04715",
+      "identity_tokens": [
+        "arXiv:2611.04715",
+        "https://arxiv.org/abs/2611.04715"
+      ],
+      "title": "ZeroGR: Filtering-First Constrained Decoding for Generative Recommendation",
+      "reason": "ZeroGRは生成型推薦の制約付きデコードで関連度スコアリングより先に有効性フィルタリングを行う順序へ組み替え、ステップスライス型フィルタ索引でGPUメモリを削減し共有スロット実行とハイブリッド射影でフィルタ・スコアリングのパイプラインを最大9.9倍高速化する制約付きデコード実行システムであり、デコード機構そのものへの直接の貢献が確認できるためacceptとする。",
+      "source_url": "https://arxiv.org/abs/2611.04715",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T10:30:00+09:00",
+      "last_checked_at": "2026-12-02T10:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 366
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2410.17243",
+      "identity_tokens": [
+        "arXiv:2410.17243",
+        "https://arxiv.org/abs/2410.17243"
+      ],
+      "title": "Breaking the Memory Barrier: Near Infinite Batch Size Scaling for Contrastive Loss",
+      "reason": "タイル化と多段リング通信でコントラスティブ損失の類似度行列を実体化せずCLIP等のコントラスティブ学習のバッチサイズを4M〜12Mへ拡大する学習専用のメモリ効率化であり、対象は表現学習の学習過程だけで、推論への具体的な適用は一次要旨に示されていないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2410.17243",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T10:30:00+09:00",
+      "last_checked_at": "2026-12-02T10:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 368
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2209.02478",
+      "identity_tokens": [
+        "arXiv:2209.02478",
+        "https://arxiv.org/abs/2209.02478"
+      ],
+      "title": "Mimose: An Input-Aware Checkpointing Planner for Efficient Training on GPU",
+      "reason": "Mimoseは入力テンソルサイズの動的変化に合わせてテンソルチェックポインティング計画をオンラインで生成しGPUメモリ予算内で学習スループットを上げる学習用メモリプランナであり、対象は明示的に学習過程のみで、推論実行への適用は確認できないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2209.02478",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T10:30:00+09:00",
+      "last_checked_at": "2026-12-02T10:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 369
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2507.09029",
+      "identity_tokens": [
+        "arXiv:2507.09029",
+        "https://arxiv.org/abs/2507.09029"
+      ],
+      "title": "Model Parallelism With Subnetwork Data Parallelism",
+      "reason": "Subnetwork Data Parallelismはモデルを構造化サブネットワークへ分割して活性化を交換せずに学習する分散学習フレームワークで、LLaMAの事前学習等でデバイス当たりメモリを28〜60%削減するが、対象は事前学習の並列化のみであり、分散推論やサービングへの具体的な適用は示されていないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2507.09029",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T10:30:00+09:00",
+      "last_checked_at": "2026-12-02T10:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 370
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/ICSICT62049.2024.10831003",
+      "identity_tokens": [
+        "DOI:10.1109/ICSICT62049.2024.10831003",
+        "https://doi.org/10.1109/ICSICT62049.2024.10831003"
+      ],
+      "title": "SALTS: An Efficient and Flexible Self-Attention Accelerator with Long Token Support on FPGA",
+      "reason": "SALTSは長トークン入力に対応するself-attention専用FPGAアクセラレータで、整数のみの推論と再構成可能なハードウェアテンプレートによりZCU102上で385.5 GOPSの推論スループットと39.08 GOPS/Wを達成し、CPU比81.42倍のエネルギー効率を示しており、Transformer推論の注意機構への直接のハードウェア貢献が確認できるためacceptとする。",
+      "source_url": "https://doi.org/10.1109/ICSICT62049.2024.10831003",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T10:30:00+09:00",
+      "last_checked_at": "2026-12-02T10:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 371
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/TPDS.2024.3466913",
+      "identity_tokens": [
+        "DOI:10.1109/TPDS.2024.3466913",
+        "https://doi.org/10.1109/TPDS.2024.3466913"
+      ],
+      "title": "Efficient Schedule Construction for Distributed Execution of Large DNN Models",
+      "reason": "Tesselは多様な演算子配置戦略に対して反復パターン（repetend）の洞察でスケジュール探索コストを下げ、分散DNN実行の学習性能を最大5.5倍、推論レイテンシを最大38%削減する自動スケジュール構築システムであり、分散推論のスケジューリングへの具体的な貢献が一次要旨で数値とともに確認できるためacceptとする。",
+      "source_url": "https://doi.org/10.1109/TPDS.2024.3466913",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T10:30:00+09:00",
+      "last_checked_at": "2026-12-02T10:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 372
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2104.00258",
+      "identity_tokens": [
+        "arXiv:2104.00258",
+        "https://arxiv.org/abs/2104.00258"
+      ],
+      "title": "Pinpointing the Memory Behaviors of DNN Training",
+      "reason": "ランタイムのメモリアロケータを計装してDNN学習中のデバイスメモリブロックごとのアクセスパターンを特性評価した計測研究であり、得られる知見は学習のメモリ最適化に向けた観測が主内容で、推論システムへの機構提案や推論での評価は含まれないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2104.00258",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T10:30:00+09:00",
+      "last_checked_at": "2026-12-02T10:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 373
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2512.11769",
+      "identity_tokens": [
+        "arXiv:2512.11769",
+        "https://arxiv.org/abs/2512.11769"
+      ],
+      "title": "BLURR: A Boosted Low-Resource Inference for Vision-Language-Action Model",
+      "reason": "BLURRは再学習なしで既存VLAコントローラへ差し込める推論ラッパーで、命令プリフィックスのKVキャッシュ、混合精度実行、1ステップロールアウトスケジュールを組み合わせてpi-zeroの制御推論のFLOPsと実時間レイテンシを下げつつタスク成功率を維持しており、推論スタックへの直接の最適化が一次要旨で確認できるためacceptとする。",
+      "source_url": "https://arxiv.org/abs/2512.11769",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T10:30:00+09:00",
+      "last_checked_at": "2026-12-02T10:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 374
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/IV55152.2023.10186809",
+      "identity_tokens": [
+        "DOI:10.1109/IV55152.2023.10186809",
+        "https://doi.org/10.1109/IV55152.2023.10186809"
+      ],
+      "title": "Augmenting Legacy Networks for Flexible Inference",
+      "reason": "LeAFは学習済みDNNに浅い代替実行経路を付加して車載デバイスの負荷変動に応じて推論レイテンシを制約内に調整できるようにする柔軟推論の仕組みだが、対象はインテリジェントビークル上の画像系DNNの適応的推論であり、LLM推論への適用や汎用サービング機構としての評価は確認できないため境界とする。",
+      "source_url": "https://doi.org/10.1109/IV55152.2023.10186809",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T10:30:00+09:00",
+      "last_checked_at": "2026-12-02T10:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 375
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/TMLCN.2025.3584009",
+      "identity_tokens": [
+        "DOI:10.1109/TMLCN.2025.3584009",
+        "https://doi.org/10.1109/TMLCN.2025.3584009"
+      ],
+      "title": "Attention-Driven AI Model Generalization for Workload Forecasting in the Compute Continuum",
+      "reason": "OmniFOREは注意機構ベース時系列モデルと時間クラスタリングでエッジ・クラウドのワークロード資源使用量を予測する予測モデルであり、貢献は予測精度と汎化性能による資源管理支援であって、推論サービングや推論実行系そのものの機構ではないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/TMLCN.2025.3584009",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T10:30:00+09:00",
+      "last_checked_at": "2026-12-02T10:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 376
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2410.15155",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2410.15155",
+        "https://doi.org/10.48550/arXiv.2410.15155"
+      ],
+      "title": "Pipeline Gradient-based Model Training on Analog In-memory Accelerators",
+      "reason": "アナログインメモリ計算アクセラレータ上の非同期パイプライン並列学習（Analog-SGD-AP）について、古い重みに起因する勾配無効化の下でのSGD収束を理論的に示した学習理論の研究であり、対象は学習の収束解析のみで推論への適用は扱われていないため対象外とする。",
+      "source_url": "https://doi.org/10.48550/arXiv.2410.15155",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T10:30:00+09:00",
+      "last_checked_at": "2026-12-02T10:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 377
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/AEECA65693.2025.00141",
+      "identity_tokens": [
+        "DOI:10.1109/AEECA65693.2025.00141",
+        "https://doi.org/10.1109/AEECA65693.2025.00141"
+      ],
+      "title": "Large-scale Machine Learning Efficiency Improvement: Adaptive Optimisation Strategies for Training on Sparse Data",
+      "reason": "推薦・医療・金融等の高次元スパースデータに対する学習を、スパース予測モデルやスパーシティ対応チップ、セキュアスパース計算等で高速化する学習最適化システムであり、対象はスパースデータ学習の効率改善のみで、推論サービングへの具体的な適用は一次要旨で確認できないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/AEECA65693.2025.00141",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T10:30:00+09:00",
+      "last_checked_at": "2026-12-02T10:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 379
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ICCMC65190.2025.11139928",
+      "identity_tokens": [
+        "DOI:10.1109/ICCMC65190.2025.11139928",
+        "https://doi.org/10.1109/ICCMC65190.2025.11139928"
+      ],
+      "title": "Swarm Intelligence for AI/ML Workload in Distributed Cloud Infrastructure",
+      "reason": "蟻コロニー最適化によるデジタルエージェントでAI/ML推論リクエストを異種GPUへ負荷分散し推論レイテンシ削減を狙う分散クラウド向けスケジューリングだが、機構は汎用メタヒューリスティクスの推論負荷分散への適用であり、LLM固有のバッチングやメモリ特性への踏み込みが要旨では不明瞭で、レイテンシ削減率もプレースホルダ表記のままであるため境界とする。",
+      "source_url": "https://doi.org/10.1109/ICCMC65190.2025.11139928",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T10:30:00+09:00",
+      "last_checked_at": "2026-12-02T10:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 380
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICPADS67057.2025.11323016",
+      "identity_tokens": [
+        "DOI:10.1109/ICPADS67057.2025.11323016",
+        "https://doi.org/10.1109/ICPADS67057.2025.11323016"
+      ],
+      "title": "QPO: Accelerating Memory-Efficient DNN Training with Quantization and Pipelining",
+      "reason": "QPOは学習時の活性化データを低ビット量子化してCPUへオフロードし通信と計算をパイプライン化することでGPT-2やLLaMA-2の学習を最大15%高速化する学習用メモリ効率化であり、オフロード対象は学習の活性化に限られ、推論時のKVキャッシュ等への適用は示されていないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/ICPADS67057.2025.11323016",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T10:30:00+09:00",
+      "last_checked_at": "2026-12-02T10:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 381
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2026.customnlp4u-1.19",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.customnlp4u-1.19",
+        "https://doi.org/10.18653/v1/2026.customnlp4u-1.19"
+      ],
+      "title": "Efficiency vs. Verifiability in Evidence-Aware RAG: Does Prompt Compression Preserve Citation Grounding?",
+      "reason": "Self-RAGとLLMLingua-2のプロンプト圧縮で回答正確度が2〜4%しか落ちない一方で引用グラウンディングが40〜50%低下することを示し証拠スパン優先の階層圧縮を提案する評価研究であり、プロンプト圧縮自体は推論コストと関わるが、主たる貢献は圧縮RAGの検証可能性の評価であって推論システム機構ではないため境界とする。",
+      "source_url": "https://doi.org/10.18653/v1/2026.customnlp4u-1.19",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T10:30:00+09:00",
+      "last_checked_at": "2026-12-02T10:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 383
+    }
+  ],
+  "parent_run_key": "muse-20261202-d13",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 25
+}

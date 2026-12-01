@@ -1,0 +1,105 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261202-d17::chunk-0002-of-0002",
+  "reference_main_sha": "2014f7fa1f54d3f0224d1252c659c79ae6c0e013",
+  "record_count": 5,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3801489.3806878",
+      "identity_tokens": [
+        "DOI:10.1145/3801489.3806878",
+        "https://doi.org/10.1145/3801489.3806878"
+      ],
+      "title": "Optimal Scheduling Algorithms for LLM Inference: Theory and Practice",
+      "reason": "prefill/decodeの二相構造を持つLLM推論システムについてルーティングとスケジューリングの理論枠組みを構築し、optimal tilingと動的資源配分を原理としてスループット最適性を証明したRADスケジューラと、TBT制約等のSLO向けに実測でデコード要求を優先するSLAIスケジューラを提案しており、LLM推論スケジューリングへの直接の貢献が一次要旨で確認できるためacceptとする。",
+      "source_url": "https://doi.org/10.1145/3801489.3806878",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T10:30:00+09:00",
+      "last_checked_at": "2026-12-02T10:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 3
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "SemanticScholar:f4f9ff1fb8fc987e0bbcbf1ae60546a09a74788d",
+      "identity_tokens": [
+        "SemanticScholar:f4f9ff1fb8fc987e0bbcbf1ae60546a09a74788d",
+        "https://www.semanticscholar.org/paper/f4f9ff1fb8fc987e0bbcbf1ae60546a09a74788d"
+      ],
+      "title": "AlpaServe: Statistical Multiplexing with Model Parallelism for Deep Learning Serving",
+      "reason": "AlpaServeはモデル並列を単一モデルの分割配置だけでなく複数モデルの統計的多重化にも使う発想で、バースト性のあるワークロード下で配置と並列化戦略を決めるサービングシステムを提案し、本番ワークロードでレイテンシ制約内に収まる要求処理レート最大10倍・バースト耐性6倍を示しており、深層学習サービング／分散推論への直接の貢献がUSENIX OSDI '23の一次要旨で確認できるためacceptとする。",
+      "source_url": "https://www.semanticscholar.org/paper/f4f9ff1fb8fc987e0bbcbf1ae60546a09a74788d",
+      "body_check": "abstract_screen_only; body_not_read (USENIX OSDI '23 proceedings page; Semantic Scholar API returned 429)",
+      "first_checked_at": "2026-12-02T10:30:00+09:00",
+      "last_checked_at": "2026-12-02T10:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 4
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:00563aed392da0d3203306a40d966347112d6cfa",
+      "identity_tokens": [
+        "SemanticScholar:00563aed392da0d3203306a40d966347112d6cfa",
+        "https://www.semanticscholar.org/paper/00563aed392da0d3203306a40d966347112d6cfa"
+      ],
+      "title": "Babies Learn to Look Ahead: Multi-Token Prediction in Small LMs",
+      "reason": "130Mパラメータ級の小規模LMでもマルチトークン予測（MTP）のカリキュラムを事前学習目的へ含めると下流性能とサンプル効率が上がることを示す学習目的関数の研究であり、MTPヘッドを投機的デコードへ使う等の推論時への具体的な適用は一次要旨で確認できない学習単独の高速化・効率化のため対象外とする。",
+      "source_url": "https://www.semanticscholar.org/paper/00563aed392da0d3203306a40d966347112d6cfa",
+      "body_check": "abstract_screen_only; body_not_read (BabyLM Challenge proceedings PDF; Semantic Scholar API returned 429)",
+      "first_checked_at": "2026-12-02T10:30:00+09:00",
+      "last_checked_at": "2026-12-02T10:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 5
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.18653/v1/2024.acl-long.270",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2024.acl-long.270",
+        "https://doi.org/10.18653/v1/2024.acl-long.270"
+      ],
+      "title": "RelayAttention for Efficient Large Language Model Serving with Long System Prompts",
+      "reason": "RelayAttentionは長いシステムプロンプトを再利用するLLMサービスで、バッチ内各要求ごとにシステムプロンプトのKVをDRAMから繰り返し読む冗長性を、因果注意の数学的再定式化によりバッチ全体で1回の読み取りへ削減する注意アルゴリズムであり、再学習なしで生成品質を保つLLMサービング効率化への直接の貢献が一次要旨で確認できるためacceptとする。",
+      "source_url": "https://doi.org/10.18653/v1/2024.acl-long.270",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T10:30:00+09:00",
+      "last_checked_at": "2026-12-02T10:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 6
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "SemanticScholar:1e09ef02e0b8ce7d60e0c1ca2592bdec03877761",
+      "identity_tokens": [
+        "SemanticScholar:1e09ef02e0b8ce7d60e0c1ca2592bdec03877761",
+        "https://www.semanticscholar.org/paper/1e09ef02e0b8ce7d60e0c1ca2592bdec03877761"
+      ],
+      "title": "Eﬀicient One-shot Compression via Low-Rank Local Feature Distillation",
+      "reason": "活性化が低ランクである観測に基づき、選択した層をSVDと局所特徴蒸留でワンショット圧縮するLillamaは、LLMを20%圧縮してVRAMを削減し1.12〜1.20倍の高速化と性能の最大97%保持を、単一A100で数分という高速・省メモリな圧縮処理とともに示しており、推論向けモデル圧縮への直接の貢献がNAACL 2025の一次資料（ポスター）で確認できるためacceptとする。",
+      "source_url": "https://www.semanticscholar.org/paper/1e09ef02e0b8ce7d60e0c1ca2592bdec03877761",
+      "body_check": "abstract_screen_only; body_not_read (NAACL 2025 conference poster; Semantic Scholar API returned 429)",
+      "first_checked_at": "2026-12-02T10:30:00+09:00",
+      "last_checked_at": "2026-12-02T10:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 7
+    }
+  ],
+  "parent_run_key": "muse-20261202-d17",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 25
+}

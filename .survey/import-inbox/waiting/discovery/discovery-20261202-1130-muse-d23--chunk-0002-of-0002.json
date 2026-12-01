@@ -1,0 +1,141 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261202-d23::chunk-0002-of-0002",
+  "reference_main_sha": "30e602601f5995f6360fa082b2bf5f6641459c28",
+  "record_count": 7,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/ISEDA70083.2026.11751399",
+      "identity_tokens": [
+        "DOI:10.1109/ISEDA70083.2026.11751399",
+        "https://doi.org/10.1109/ISEDA70083.2026.11751399"
+      ],
+      "title": "NICE: 3D-NAND-Based In-Memory-Computing with In-Situ ECC-Protection for Fault-Tolerant and Efficient LLM Inference",
+      "reason": "NICEはLLMの重みを格納する3D NAND型アナログ計算インメモリアーキテクチャに、ページ方向へパリティ列をインターリーブしてMAC出力と並行にシンドロームを計算するin-situ ECCを組み込み、CIMの並列性を落とさず誤り訂正してLLM推論の信頼性とスループットを両立させるもので、LLM推論向けメモリ階層ハードウェアの直接の貢献が確認できるためacceptとする。",
+      "source_url": "https://doi.org/10.1109/ISEDA70083.2026.11751399",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T11:30:00+09:00",
+      "last_checked_at": "2026-12-02T11:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 183
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3770743.3803904",
+      "identity_tokens": [
+        "DOI:10.1145/3770743.3803904",
+        "https://doi.org/10.1145/3770743.3803904"
+      ],
+      "title": "KL-MoE: A Hierarchical MoE Pruning Framework Exploiting KL Divergence",
+      "reason": "KL-MoEは専門家のクラスタリングとKLダイバージェンスに基づくスコアリングで代表的な専門家を保持し、Linear Restoreで出力を補正する階層的MoEプルーニングにより、精度を保ちながらMoEモデルのパラメータフットプリントを削減し1.31倍の推論高速化を達成するもので、MoE推論の圧縮への直接の技術的貢献が一次要旨で確認できるためacceptとする。",
+      "source_url": "https://doi.org/10.1145/3770743.3803904",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T11:30:00+09:00",
+      "last_checked_at": "2026-12-02T11:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 184
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1609/aaai.v40i48.42321",
+      "identity_tokens": [
+        "DOI:10.1609/aaai.v40i48.42321",
+        "https://doi.org/10.1609/aaai.v40i48.42321"
+      ],
+      "title": "Adapting Hybrid Parallel-Head Large Language Models for Southeast Asia",
+      "reason": "本論文はFalcon-H1系の並列ヘッド型ハイブリッドLLMを語彙拡張と継続事前学習で東南アジア9言語へ適応させる計画を述べる提案型の要旨であり、動的トークンルーティングも今後の目標に留まり、実現された推論システム機構への技術的貢献は確認できないため対象外とする。",
+      "source_url": "https://doi.org/10.1609/aaai.v40i48.42321",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T11:30:00+09:00",
+      "last_checked_at": "2026-12-02T11:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 185
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.23919/DATE69613.2026.11539126",
+      "identity_tokens": [
+        "DOI:10.23919/DATE69613.2026.11539126",
+        "https://doi.org/10.23919/DATE69613.2026.11539126"
+      ],
+      "title": "DyNAMoE: Dynamic Reconfigurable NoC-based Accelerator for Mixture-of-Expert Models",
+      "reason": "DyNAMoEはGPU上のMoE実行で専門家インデックス計算と入力ルーティングがボトルネックになることを踏まえ、トークンのルーティング・入力と重みの分配・結果の集約を実行時に行う動的再構成可能NoCを備えたMoE専用アクセラレータで、エッジGPU比40倍超のレイテンシ改善を示すもので、MoE推論高速化への直接の貢献が確認できるためacceptとする。",
+      "source_url": "https://doi.org/10.23919/DATE69613.2026.11539126",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T11:30:00+09:00",
+      "last_checked_at": "2026-12-02T11:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 186
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3390/s24041111",
+      "identity_tokens": [
+        "DOI:10.3390/s24041111",
+        "https://doi.org/10.3390/s24041111"
+      ],
+      "title": "Rethinking Attention Mechanisms in Vision Transformers with Graph Structures",
+      "reason": "GHA-ViTは純粋なViTの多頭注意をグラフヘッド注意へ置き換えて局所性と多様性を両立させ、画像分類精度を評価するVision Transformerのアーキテクチャ研究であり、対象は画像分類モデルの精度であってLLM推論システムの機構への貢献ではないため対象外とする。",
+      "source_url": "https://doi.org/10.3390/s24041111",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T11:30:00+09:00",
+      "last_checked_at": "2026-12-02T11:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 187
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2602.06252",
+      "identity_tokens": [
+        "arXiv:2602.06252",
+        "https://arxiv.org/abs/2602.06252"
+      ],
+      "title": "D-Legion: A Scalable Many-Core Architecture for Accelerating Matrix Multiplication in Quantized LLMs",
+      "reason": "D-Legionは適応精度シストリックアレイを持つ多数のLegionで構成されるスケーラブルなメニーコアアーキテクチャで、量子化LLMの疎・密行列積をブロック構造化スパーシティとタイルのマルチキャストで高速化し、BitNet系の注意ワークロードで最大8.2倍のレイテンシ削減を示すもので、量子化LLM推論のハードウェア高速化への直接の貢献が確認できるためacceptとする。",
+      "source_url": "https://arxiv.org/abs/2602.06252",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T11:30:00+09:00",
+      "last_checked_at": "2026-12-02T11:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 189
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.00364",
+      "identity_tokens": [
+        "arXiv:2603.00364",
+        "https://arxiv.org/abs/2603.00364"
+      ],
+      "title": "Distribution-Aware Companding Quantization of Large Language Models",
+      "reason": "arXiv一次ページではタイトルが分布適応コンパンディング量子化を示す一方、掲載された要旨は複数未来トークンを予測するmulti-token prediction学習法の内容でありタイトルと要旨が一致しない。要旨の範囲では推論高速化は4トークン予測による副次的効果に留まり、タイトルが示す量子化機構は一次要旨で確認できないためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2603.00364",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T11:30:00+09:00",
+      "last_checked_at": "2026-12-02T11:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 190
+    }
+  ],
+  "parent_run_key": "muse-20261202-d23",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 27
+}

@@ -1,0 +1,105 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261202-d15::chunk-0002-of-0002",
+  "reference_main_sha": "2014f7fa1f54d3f0224d1252c659c79ae6c0e013",
+  "record_count": 5,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.06384",
+      "identity_tokens": [
+        "arXiv:2602.06384",
+        "https://arxiv.org/abs/2602.06384"
+      ],
+      "title": "FMBench: Adaptive Large Language Model Output Formatting",
+      "reason": "FMBenchはMarkdown出力の書式遵守を測るベンチマークと、SFTと強化学習微調整を組み合わせた軽量アライメントパイプラインで書式遵守を改善する研究であり、デコード制約等の推論機構ではなく出力書式の能力・学習が対象のため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2602.06384",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T10:30:00+09:00",
+      "last_checked_at": "2026-12-02T10:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 445
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.11852",
+      "identity_tokens": [
+        "arXiv:2602.11852",
+        "https://arxiv.org/abs/2602.11852"
+      ],
+      "title": "Prototype Transformer: Towards Language Model Architectures Interpretable by Design",
+      "reason": "Prototype Transformerは二次コストの自己注意を、学習済みプロトタイプに基づく線形コストのモジュールへ置換して時間スケール別の文脈集約を行う自己回帰LMアーキテクチャだが、一次要旨での評価の中心はプロトタイプが名付け可能な概念を捉える解釈可能性と生成・下流タスク性能であり、推論レイテンシやスループットの実測による効率改善は示されていないため境界とする。",
+      "source_url": "https://arxiv.org/abs/2602.11852",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T10:30:00+09:00",
+      "last_checked_at": "2026-12-02T10:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 446
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.03084",
+      "identity_tokens": [
+        "arXiv:2603.03084",
+        "https://arxiv.org/abs/2603.03084"
+      ],
+      "title": "On the Expressive Power of Transformers for Maxout Networks and Continuous Piecewise Linear Functions",
+      "reason": "Transformerによるmaxoutネットワークの明示的近似と連続区分線形関数の近似を線形領域数で定量化する表現力の理論研究であり、自己注意がmax型演算を実装するという構造的洞察はあるものの、推論実行の効率化機構は提案されていないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2603.03084",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T10:30:00+09:00",
+      "last_checked_at": "2026-12-02T10:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 447
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.09408",
+      "identity_tokens": [
+        "arXiv:2603.09408",
+        "https://arxiv.org/abs/2603.09408"
+      ],
+      "title": "Reviving ConvNeXt for Efficient Convolutional Diffusion Models",
+      "reason": "FCDMはConvNeXt系の全畳み込みバックボーンで条件付き拡散モデルを構成し、DiT-XL/2の50%のFLOPsと大幅に少ない学習ステップで同等性能を示すが、対象は画像拡散モデルの学習効率でありLLM推論システムではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2603.09408",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T10:30:00+09:00",
+      "last_checked_at": "2026-12-02T10:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 448
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.18774",
+      "identity_tokens": [
+        "arXiv:2603.18774",
+        "https://arxiv.org/abs/2603.18774"
+      ],
+      "title": "SEAR: Simple and Efficient Adaptation of Visual Geometric Transformers for RGB+Thermal 3D Reconstruction",
+      "reason": "SEARはRGB事前学習済みの視覚幾何TransformerをRGB+熱画像の3D再構成とカメラ姿勢推定へ適応させる微調整戦略であり、推論時間の上乗せが無視できる程度という記述はあるものの、主対象はマルチモーダル3D再構成の精度でLLM推論とは無関係のため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2603.18774",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T10:30:00+09:00",
+      "last_checked_at": "2026-12-02T10:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 449
+    }
+  ],
+  "parent_run_key": "muse-20261202-d15",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 25
+}

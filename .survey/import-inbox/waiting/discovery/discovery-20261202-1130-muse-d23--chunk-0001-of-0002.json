@@ -1,0 +1,375 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261202-d23::chunk-0001-of-0002",
+  "reference_main_sha": "30e602601f5995f6360fa082b2bf5f6641459c28",
+  "record_count": 20,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2401.11243",
+      "identity_tokens": [
+        "arXiv:2401.11243",
+        "https://arxiv.org/abs/2401.11243"
+      ],
+      "title": "LRP-QViT: Mixed-Precision Vision Transformer Quantization via Layer-wise Relevance Propagation",
+      "reason": "LRP-QViTはLayer-wise Relevance Propagationで各層の分類への寄与度を測り層ごとに混合精度のビット幅を割り当て、post-LayerNorm活性化の外れ値を抑えるclipped channel-wise量子化を併用してViT／DeiT／Swinを4〜6bitへ量子化する手法であり、リソース制約下へのViT配備を目的とする推論向け量子化の直接の技術的貢献が一次要旨で確認できるためacceptとする。",
+      "source_url": "https://arxiv.org/abs/2401.11243",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T11:30:00+09:00",
+      "last_checked_at": "2026-12-02T11:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 161
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ICDCS.2019.00173",
+      "identity_tokens": [
+        "DOI:10.1109/ICDCS.2019.00173",
+        "https://doi.org/10.1109/ICDCS.2019.00173"
+      ],
+      "title": "HPDL: Towards a General Framework for High-performance Distributed Deep Learning",
+      "reason": "HPDLはTensorFlow／PyTorch等と互換で多様なハードウェアへ適応する分散深層学習の汎用フレームワークを提案するが、一次要旨は最適化アルゴリズム・ハイブリッド通信・モデル並列化等のキー技術の展望と議論が中心で、学習が主対象であり推論については高性能な学習・推論への言及に留まり具体的な推論システム機構が確認できないためborderlineとする。",
+      "source_url": "https://doi.org/10.1109/ICDCS.2019.00173",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T11:30:00+09:00",
+      "last_checked_at": "2026-12-02T11:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 162
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2308.07791",
+      "identity_tokens": [
+        "arXiv:2308.07791",
+        "https://arxiv.org/abs/2308.07791"
+      ],
+      "title": "Informed Named Entity Recognition Decoding for Generative Language Models",
+      "reason": "iNERDは生成言語モデルによる固有表現認識を、情報抽出の制約を組み込んだinformed decodingで実行し幻覚を排除してNER精度を上げるタスク手法であり、対象は情報抽出タスクの精度であってLLM推論・サービングの効率やシステム機構への貢献ではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2308.07791",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T11:30:00+09:00",
+      "last_checked_at": "2026-12-02T11:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 163
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.11154",
+      "identity_tokens": [
+        "arXiv:2503.11154",
+        "https://arxiv.org/abs/2503.11154"
+      ],
+      "title": "Don't Take Things Out of Context: Attention Intervention for Enhancing Chain-of-Thought Reasoning in Large Language Models",
+      "reason": "本論文のFew-shot Attention InterventionはCoTデモンストレーション中の注意パターンを動的に解析し、文脈外れを引き起こすトークンへの注意重みを推論時に調整して推論精度を上げる手法で、推論時の注意操作という機構はあるものの目的は推論品質の改善であり、レイテンシやメモリ等の推論システム効率への貢献は一次要旨で確認できないためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2503.11154",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T11:30:00+09:00",
+      "last_checked_at": "2026-12-02T11:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 164
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.18536",
+      "identity_tokens": [
+        "arXiv:2505.18536",
+        "https://arxiv.org/abs/2505.18536"
+      ],
+      "title": "Reinforcement Fine-Tuning Powers Reasoning Capability of Multimodal Large Language Models",
+      "reason": "本論文はマルチモーダルLLMの推論能力を強化ファインチューニング（RFT）で高める研究群を整理し今後の方向を論じるポジションペーパーであり、対象は学習手法による能力向上であってLLM推論システムの機構への技術的貢献はないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2505.18536",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T11:30:00+09:00",
+      "last_checked_at": "2026-12-02T11:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 165
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2305.14243",
+      "identity_tokens": [
+        "arXiv:2305.14243",
+        "https://arxiv.org/abs/2305.14243"
+      ],
+      "title": "Training Transitive and Commutative Multimodal Transformers with LoReTTa",
+      "reason": "LoReTTaは推移性・可換性の規則で因果モデリングとマスクモデリングを統一し、欠けたモダリティの組でも扱えるマルチモーダルTransformerを自己教師ありで事前学習する手法であり、対象はマルチモーダル事前学習であって推論システムへの貢献ではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2305.14243",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T11:30:00+09:00",
+      "last_checked_at": "2026-12-02T11:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 166
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2410.21262",
+      "identity_tokens": [
+        "arXiv:2410.21262",
+        "https://arxiv.org/abs/2410.21262"
+      ],
+      "title": "BLAST: Block-Level Adaptive Structured Matrices for Efficient Deep Neural Network Inference",
+      "reason": "BLASTは線形層の重みに内在する構造を学習・活用するBlock-Level Adaptive Structured行列で、Llama-7B等の大規模基盤モデルを2倍圧縮しつつ性能劣化を最小に抑え、推論時の密な行列ベクトル演算の計算量を削減するもので、推論向け圧縮の直接の技術的貢献が一次要旨で確認できるためacceptとする。",
+      "source_url": "https://arxiv.org/abs/2410.21262",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T11:30:00+09:00",
+      "last_checked_at": "2026-12-02T11:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 167
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.00096",
+      "identity_tokens": [
+        "arXiv:2509.00096",
+        "https://arxiv.org/abs/2509.00096"
+      ],
+      "title": "Pruning Weights but Not Truth: Safeguarding Truthfulness While Pruning LLMs",
+      "reason": "TPLOは層ごとの活性化外れ値と識別特徴に基づく重要度でLLMをプルーニングし、50%スパーシティでも嘘検出に必要な内部特徴とTruthfulQA性能を保持する手法であり、プルーニング自体は推論圧縮の技術だが一次要旨の主目的は真実性・幻覚検出能力の保持で、推論速度やメモリ削減の定量的な貢献は確認できないためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2509.00096",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T11:30:00+09:00",
+      "last_checked_at": "2026-12-02T11:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 168
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/TCOMM.2023.3247733",
+      "identity_tokens": [
+        "DOI:10.1109/TCOMM.2023.3247733",
+        "https://doi.org/10.1109/TCOMM.2023.3247733"
+      ],
+      "title": "Causal Language Model Aided Sequential Decoding With Natural Redundancy",
+      "reason": "CLM-MAは英語テキストの自然な冗長性をTransformer型因果言語モデルでモデル化し、AWGNチャネル上の通信受信機の逐次復号（M-algorithm）を補助する通信方式であり、言語モデルは通信信号復号の事前確率源として使われているに過ぎずLLM推論システムへの貢献ではないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/TCOMM.2023.3247733",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T11:30:00+09:00",
+      "last_checked_at": "2026-12-02T11:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 169
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2308.00890",
+      "identity_tokens": [
+        "arXiv:2308.00890",
+        "https://arxiv.org/abs/2308.00890"
+      ],
+      "title": "Tango: Rethinking Quantization for Graph Neural Network Training on GPUs",
+      "reason": "Tangoは量子化GNN学習の精度維持ルールと量子化対応プリミティブを設計しDGLへ統合してGPU上のGNN学習を高速化するシステムであり、対象は明示的に学習（training）の高速化であって推論への具体的適用は一次要旨で確認できないため、学習単独の高速化として対象外とする。",
+      "source_url": "https://arxiv.org/abs/2308.00890",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T11:30:00+09:00",
+      "last_checked_at": "2026-12-02T11:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 170
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.23919/DATE56975.2023.10137196",
+      "identity_tokens": [
+        "DOI:10.23919/DATE56975.2023.10137196",
+        "https://doi.org/10.23919/DATE56975.2023.10137196"
+      ],
+      "title": "RAWAtten: Reconfigurable Accelerator for Window Attention in Hierarchical Vision Transformers",
+      "reason": "RAWAttenは階層型Vision Transformerのウィンドウベース多頭自己注意に特化し、ニアメモリ演算エンジン・MACアレイ・再構成可能softmaxを持つw-coreを実行時に組み替えて処理するハードウェアアクセラレータで、Swin Transformerの注意ワークロードをGPU比平均2.4倍高速化しており、注意機構の推論アクセラレーションへの直接の貢献が確認できるためacceptとする。",
+      "source_url": "https://doi.org/10.23919/DATE56975.2023.10137196",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T11:30:00+09:00",
+      "last_checked_at": "2026-12-02T11:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 171
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2507.20999",
+      "identity_tokens": [
+        "arXiv:2507.20999",
+        "https://arxiv.org/abs/2507.20999"
+      ],
+      "title": "LoRA-PAR: A Flexible Dual-System LoRA Partitioning Approach to Efficient LLM Fine-Tuning",
+      "reason": "LoRA-PARはSystem 1／System 2の要求に応じてデータとLoRAパラメータを分割し、SFTとRLの二段階で効率的にファインチューニングする学習手法であり、タイトル・要旨とも対象はファインチューニングの効率化であってLLM推論システムへの貢献ではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2507.20999",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T11:30:00+09:00",
+      "last_checked_at": "2026-12-02T11:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 172
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1080/09540091.2021.2024510",
+      "identity_tokens": [
+        "DOI:10.1080/09540091.2021.2024510",
+        "https://doi.org/10.1080/09540091.2021.2024510"
+      ],
+      "title": "Multi-distribution noise quantisation: an extreme compression scheme for transformer according to parameter distribution",
+      "reason": "本論文はパラメータ分布の統計に基づき量子化ノイズを模擬するmulti-distribution noise quantisationでTransformerを極端に圧縮し、言語モデリング精度を保ちつつストレージコストを大幅に削減するが、量子化はQAT過程と結び付いた学習側の方式であり、推論時のレイテンシや実行時メモリ等のシステム評価は一次要旨で確認できないためborderlineとする。",
+      "source_url": "https://doi.org/10.1080/09540091.2021.2024510",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T11:30:00+09:00",
+      "last_checked_at": "2026-12-02T11:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 173
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2406.03092",
+      "identity_tokens": [
+        "arXiv:2406.03092",
+        "https://arxiv.org/abs/2406.03092"
+      ],
+      "title": "FragRel: Exploiting Fragment-level Relations in the External Memory of Large Language Models",
+      "reason": "FragRelはLLMの外部メモリ内のテキスト断片間の関係（fragment-level relations）を定式化し、関係を考慮した断片評価で必要な断片だけをコンテキストウィンドウへ取り込む階層メモリ型LLMを提案するもので、無制限長コンテキスト処理における外部メモリ管理という推論時メモリ階層の機構が一次要旨で具体的に確認できるためacceptとする。",
+      "source_url": "https://arxiv.org/abs/2406.03092",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T11:30:00+09:00",
+      "last_checked_at": "2026-12-02T11:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 175
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2504.04152",
+      "identity_tokens": [
+        "arXiv:2504.04152",
+        "https://arxiv.org/abs/2504.04152"
+      ],
+      "title": "Rethinking Multilingual Continual Pretraining: Data Mixing for Adapting LLMs Across Languages and Resources",
+      "reason": "本論文は多言語LLMの継続事前学習（CPT）における単言語・二言語・コード混在のデータ戦略36構成を系統的に評価する学習データ側の研究であり、対象は事前学習のデータ混合であって推論システムへの貢献ではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2504.04152",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T11:30:00+09:00",
+      "last_checked_at": "2026-12-02T11:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 176
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2026.acl-long.200",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.acl-long.200",
+        "https://doi.org/10.18653/v1/2026.acl-long.200"
+      ],
+      "title": "Thermometer of Thoughts: Enhancing LLM's Exploration via Attention Temperature Modulation",
+      "reason": "Thermometer of Thoughtsは推論時に注意温度を調整してLLMの探索と集中を切り替え、難易度に応じた集約で推論課題のPass@10を改善する二段階推論戦略であり、推論時の内部操作という機構はあるものの目的は推論探索の質の向上で、計算効率やサービングへのシステム的貢献は一次要旨で確認できないためborderlineとする。",
+      "source_url": "https://doi.org/10.18653/v1/2026.acl-long.200",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T11:30:00+09:00",
+      "last_checked_at": "2026-12-02T11:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 177
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2409.04940",
+      "identity_tokens": [
+        "arXiv:2409.04940",
+        "https://arxiv.org/abs/2409.04940"
+      ],
+      "title": "An Analog and Digital Hybrid Attention Accelerator for Transformers with Charge-based In-memory Computing",
+      "reason": "本論文はアナログ計算インメモリ（CIM）コアが低スコアトークンの約75%を枝刈りし、残りをデジタルプロセッサが精密に計算するアナログ・デジタルハイブリッドの注意アクセラレータを65nm CMOSで実装し、注意機構の計算量とメモリアクセスを削減して高いエネルギー効率を示すもので、Transformer推論の注意カーネル高速化への直接の貢献が確認できるためacceptとする。",
+      "source_url": "https://arxiv.org/abs/2409.04940",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T11:30:00+09:00",
+      "last_checked_at": "2026-12-02T11:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 178
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2508.04117",
+      "identity_tokens": [
+        "arXiv:2508.04117",
+        "https://arxiv.org/abs/2508.04117"
+      ],
+      "title": "Unveiling Over-Memorization in Finetuning LLMs for Reasoning Tasks",
+      "reason": "本論文は推論タスク向けLLMファインチューニングの学習ダイナミクスを分析し、過剰記憶（over-memorization）現象の発生条件とチェックポイント選択等による緩和策を示す学習過程の研究であり、対象はファインチューニングの挙動分析であって推論システムへの貢献ではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2508.04117",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T11:30:00+09:00",
+      "last_checked_at": "2026-12-02T11:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 179
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/AIoTC71250.2026.11688658",
+      "identity_tokens": [
+        "DOI:10.1109/AIoTC71250.2026.11688658",
+        "https://doi.org/10.1109/AIoTC71250.2026.11688658"
+      ],
+      "title": "IMAT-Print: Intention-Oriented Augmented Memory for Agentic Tiny-LLM in Electronic Additive Manufacturing",
+      "reason": "IMAT-Printは電子付加製造（EAM）の人手介在プロセスでユーザ意図を理解するために、メタ認知・静的事実・動的経験の3層メモリを持つエージェント型tiny LLMフレームワークを提案する製造業応用であり、評価もEAM意図ベンチマークのタスク完了率であって、汎用的なLLM推論システム機構への貢献は確認できないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/AIoTC71250.2026.11688658",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T11:30:00+09:00",
+      "last_checked_at": "2026-12-02T11:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 180
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/ICAIIC68212.2026.11454167",
+      "identity_tokens": [
+        "DOI:10.1109/ICAIIC68212.2026.11454167",
+        "https://doi.org/10.1109/ICAIIC68212.2026.11454167"
+      ],
+      "title": "Design and Verification of a Query-Aware External Memory Pipeline for Small Language Models",
+      "reason": "本論文のQuery-Aware External Memory Pipelineは約2,048トークンの限られたコンテキストを持つ小規模言語モデル向けに、重要度抽出と埋め込みフィルタリングでクエリ関連情報だけを外部メモリから動的に取得し、トークン数を79%・推論時間を43%削減しつつ事実回復率を截断方式の6倍に高めるもので、推論時の外部メモリ管理による効率化の直接の貢献が一次要旨で確認できるためacceptとする。",
+      "source_url": "https://doi.org/10.1109/ICAIIC68212.2026.11454167",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T11:30:00+09:00",
+      "last_checked_at": "2026-12-02T11:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 181
+    }
+  ],
+  "parent_run_key": "muse-20261202-d23",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 27
+}
