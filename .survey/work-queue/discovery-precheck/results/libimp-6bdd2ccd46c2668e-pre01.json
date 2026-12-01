@@ -1,0 +1,332 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-6bdd2ccd46c2668e-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-6bdd2ccd46c2",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/bigdata62323.2024.10825152",
+    "arXiv:2501.02342",
+    "arXiv:2511.03830"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 3,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "103e9bd9b10a36b2a384035cbc17c77ab3e164c4",
+  "raw_search_result_count": 3,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 3,
+  "provider_progress": {
+    "requested_count": 3,
+    "status_counts": {
+      "allowed": 3,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-01T04:44:12.996360+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/bigdata62323.2024.10825152",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2501.02342",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2511.03830",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Optimizing Small Language Models for In-Vehicle Function-Calling",
+      "source_url": "https://arxiv.org/abs/2501.02342",
+      "year": 2025,
+      "published": "2025-01-04",
+      "venue": "arXiv.org",
+      "citation_count": 8,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "We propose a holistic approach for deploying Small Language Models (SLMs) as function-calling agents within vehicles as edge devices, offering a more flexible and robust alternative to traditional rule-based systems. By leveraging SLMs, we simplify vehicle control mechanisms and enhance the user experience. Given the in-vehicle hardware constraints, we apply state-of-the-art model compression techniques, including structured pruning, healing, and quantization, ensuring that the model fits within the resource limitations while maintaining acceptable performance. Our work focuses on optimizing a representative SLM, Microsoft's Phi-3 mini, and outlines best practices for enabling embedded models, including compression, task-specific fine-tuning, and vehicle integration. We demonstrate that, despite significant reduction in model size which removes up to 2 billion parameters from the original model, our approach preserves the model's ability to handle complex in-vehicle tasks accurately and efficiently. Furthermore, by executing the model in a lightweight runtime environment, we achieve a generation speed of 11 tokens per second, making real-time, on-device inference feasible without hardware acceleration. Our results demonstrate the potential of SLMs to transform vehicle control systems, enabling more intuitive interactions between users and their vehicles for an enhanced driving experience.",
+      "identifiers": [
+        "SemanticScholar:3ff7b3094c6733d97f62891ef24efc69fe8b9963"
+      ],
+      "semantic_scholar_id": "3ff7b3094c6733d97f62891ef24efc69fe8b9963",
+      "canonical_id": "arXiv:2501.02342",
+      "arxiv_id": "2501.02342",
+      "doi": "10.48550/arXiv.2501.02342",
+      "authors": [
+        "Yahya Sowti Khiabani",
+        "Farris Atif",
+        "Chieh-Hsin Hsu",
+        "Sven Stahlmann",
+        "Tobias Michels",
+        "Sebastian Kramer",
+        "Benedikt Heidrich",
+        "M. Sarfraz",
+        "Julian Merten",
+        "Faezeh Tafazzoli"
+      ],
+      "priority": 8,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 8,
+        "citation_count": 8,
+        "total": 8,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 696,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Divide, Cache, Conquer: Dichotomic Prompting for Efficient Multi-Label LLM-Based Classification",
+      "source_url": "https://arxiv.org/abs/2511.03830",
+      "year": 2025,
+      "published": "2025-11-05",
+      "venue": "2025 IEEE International Conference on Data Mining Workshops (ICDMW)",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "We introduce a method for efficient multi-label text classification with large language models (LLMs), built on reformulating classification tasks as sequences of dichotomic (yes/no) decisions. Instead of generating all labels in a single structured response, each target dimension is queried independently, which combined with prefix caching mechanism, yields substantial efficiency gains for short-text inference without loss of accuracy. To demonstrate the approach, we focus on affective text analysis, covering 24 dimensions including emotions and sentiment. Using LLM-to-SLM distillation, a powerful annotator model (DeepSeek-V3) provides multiple annotations per text, which are aggregated to fine-tune smaller models (HerBERTLarge, CLARIN-1B, PLLuM-8B, Gemma3-1B). The fine-tuned models show significant improvements over zero-shot baselines, particularly on the dimensions seen during training. Our findings suggest that decomposing multi-label classification into dichotomic queries, combined with distillation and cache-aware inference, offers a scalable and effective framework for LLMbased classification. While we validate the method on affective states, the approach is general and applicable across domains.",
+      "identifiers": [
+        "SemanticScholar:a52629c01c0a87d66445efad7dd2fe2b117fe0c8"
+      ],
+      "semantic_scholar_id": "a52629c01c0a87d66445efad7dd2fe2b117fe0c8",
+      "canonical_id": "arXiv:2511.03830",
+      "arxiv_id": "2511.03830",
+      "doi": "10.1109/ICDMW69685.2025.00253",
+      "authors": [
+        "Mikolaj Langner",
+        "Jan Eliasz",
+        "Ewa Rudnicka",
+        "Jan Koco'n"
+      ],
+      "priority": 4,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 4,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 391,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Domain-Aware LLM Routing During Generation",
+      "source_url": "https://doi.org/10.1109/BigData62323.2024.10825152",
+      "year": 2024,
+      "published": "2024-12-15",
+      "venue": "BigData Congress [Services Society]",
+      "citation_count": 3,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large Language Model (LLM) routing architectures allow to manage and deploy multiple fine-tuned expert models through a single inference endpoint. However, a key challenge is that individually fine-tuned models may suffer from limited generation diversity and can produce hallucinations when responses extend beyond their specialization domains. To address this, we introduce the Dynamic Expert Router, an architecture that dynamically routes token generation across expert LLMs based on domain classification. The system monitors the generated output from expert LLMs and reroutes to a different model if the response begins to shift away from the relevant domain. We present preliminary experiments, in which we identify domain shifts during generation by analyzing the response sentences of a Llama 3 model. These findings guide our research questions on optimizing embedding techniques, clustering methods, and routing mechanisms.",
+      "identifiers": [
+        "SemanticScholar:c9c3f2c59a1cbd65df41af9fdb464aff1238ed3a"
+      ],
+      "semantic_scholar_id": "c9c3f2c59a1cbd65df41af9fdb464aff1238ed3a",
+      "doi": "10.1109/BigData62323.2024.10825152",
+      "canonical_id": "DOI:10.1109/BigData62323.2024.10825152",
+      "authors": [
+        "Josef Pichlmeier",
+        "Philipp Ross",
+        "André Luckow"
+      ],
+      "priority": 3,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 3,
+        "citation_count": 3,
+        "total": 3,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 716,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2501.02342",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2501.02342",
+        "id:SemanticScholar:3ff7b3094c6733d97f62891ef24efc69fe8b9963",
+        "id:arXiv:2501.02342",
+        "title:optimizing small language models for invehicle functioncalling",
+        "url:https://arxiv.org/abs/2501.02342"
+      ],
+      "record": {
+        "title": "Optimizing Small Language Models for In-Vehicle Function-Calling",
+        "source_url": "https://arxiv.org/abs/2501.02342",
+        "year": 2025,
+        "published": "2025-01-04",
+        "venue": "arXiv.org",
+        "citation_count": 8,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "We propose a holistic approach for deploying Small Language Models (SLMs) as function-calling agents within vehicles as edge devices, offering a more flexible and robust alternative to traditional rule-based systems. By leveraging SLMs, we simplify vehicle control mechanisms and enhance the user experience. Given the in-vehicle hardware constraints, we apply state-of-the-art model compression techniques, including structured pruning, healing, and quantization, ensuring that the model fits within the resource limitations while maintaining acceptable performance. Our work focuses on optimizing a representative SLM, Microsoft's Phi-3 mini, and outlines best practices for enabling embedded models, including compression, task-specific fine-tuning, and vehicle integration. We demonstrate that, despite significant reduction in model size which removes up to 2 billion parameters from the original model, our approach preserves the model's ability to handle complex in-vehicle tasks accurately and efficiently. Furthermore, by executing the model in a lightweight runtime environment, we achieve a generation speed of 11 tokens per second, making real-time, on-device inference feasible without hardware acceleration. Our results demonstrate the potential of SLMs to transform vehicle control systems, enabling more intuitive interactions between users and their vehicles for an enhanced driving experience.",
+        "identifiers": [
+          "SemanticScholar:3ff7b3094c6733d97f62891ef24efc69fe8b9963"
+        ],
+        "semantic_scholar_id": "3ff7b3094c6733d97f62891ef24efc69fe8b9963",
+        "canonical_id": "arXiv:2501.02342",
+        "arxiv_id": "2501.02342",
+        "doi": "10.48550/arXiv.2501.02342",
+        "authors": [
+          "Yahya Sowti Khiabani",
+          "Farris Atif",
+          "Chieh-Hsin Hsu",
+          "Sven Stahlmann",
+          "Tobias Michels",
+          "Sebastian Kramer",
+          "Benedikt Heidrich",
+          "M. Sarfraz",
+          "Julian Merten",
+          "Faezeh Tafazzoli"
+        ],
+        "priority": 8,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 8,
+          "citation_count": 8,
+          "total": 8,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 696,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2511.03830",
+      "identity_tokens": [
+        "id:DOI:10.1109/icdmw69685.2025.00253",
+        "id:SemanticScholar:a52629c01c0a87d66445efad7dd2fe2b117fe0c8",
+        "id:arXiv:2511.03830",
+        "title:divide cache conquer dichotomic prompting for efficient multilabel llmbased classification",
+        "url:https://arxiv.org/abs/2511.03830"
+      ],
+      "record": {
+        "title": "Divide, Cache, Conquer: Dichotomic Prompting for Efficient Multi-Label LLM-Based Classification",
+        "source_url": "https://arxiv.org/abs/2511.03830",
+        "year": 2025,
+        "published": "2025-11-05",
+        "venue": "2025 IEEE International Conference on Data Mining Workshops (ICDMW)",
+        "citation_count": 4,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "We introduce a method for efficient multi-label text classification with large language models (LLMs), built on reformulating classification tasks as sequences of dichotomic (yes/no) decisions. Instead of generating all labels in a single structured response, each target dimension is queried independently, which combined with prefix caching mechanism, yields substantial efficiency gains for short-text inference without loss of accuracy. To demonstrate the approach, we focus on affective text analysis, covering 24 dimensions including emotions and sentiment. Using LLM-to-SLM distillation, a powerful annotator model (DeepSeek-V3) provides multiple annotations per text, which are aggregated to fine-tune smaller models (HerBERTLarge, CLARIN-1B, PLLuM-8B, Gemma3-1B). The fine-tuned models show significant improvements over zero-shot baselines, particularly on the dimensions seen during training. Our findings suggest that decomposing multi-label classification into dichotomic queries, combined with distillation and cache-aware inference, offers a scalable and effective framework for LLMbased classification. While we validate the method on affective states, the approach is general and applicable across domains.",
+        "identifiers": [
+          "SemanticScholar:a52629c01c0a87d66445efad7dd2fe2b117fe0c8"
+        ],
+        "semantic_scholar_id": "a52629c01c0a87d66445efad7dd2fe2b117fe0c8",
+        "canonical_id": "arXiv:2511.03830",
+        "arxiv_id": "2511.03830",
+        "doi": "10.1109/ICDMW69685.2025.00253",
+        "authors": [
+          "Mikolaj Langner",
+          "Jan Eliasz",
+          "Ewa Rudnicka",
+          "Jan Koco'n"
+        ],
+        "priority": 4,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 4,
+          "citation_count": 4,
+          "total": 4,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 391,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/bigdata62323.2024.10825152",
+      "identity_tokens": [
+        "id:DOI:10.1109/bigdata62323.2024.10825152",
+        "id:SemanticScholar:c9c3f2c59a1cbd65df41af9fdb464aff1238ed3a",
+        "title:domainaware llm routing during generation",
+        "url:https://doi.org/10.1109/BigData62323.2024.10825152"
+      ],
+      "record": {
+        "title": "Domain-Aware LLM Routing During Generation",
+        "source_url": "https://doi.org/10.1109/BigData62323.2024.10825152",
+        "year": 2024,
+        "published": "2024-12-15",
+        "venue": "BigData Congress [Services Society]",
+        "citation_count": 3,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large Language Model (LLM) routing architectures allow to manage and deploy multiple fine-tuned expert models through a single inference endpoint. However, a key challenge is that individually fine-tuned models may suffer from limited generation diversity and can produce hallucinations when responses extend beyond their specialization domains. To address this, we introduce the Dynamic Expert Router, an architecture that dynamically routes token generation across expert LLMs based on domain classification. The system monitors the generated output from expert LLMs and reroutes to a different model if the response begins to shift away from the relevant domain. We present preliminary experiments, in which we identify domain shifts during generation by analyzing the response sentences of a Llama 3 model. These findings guide our research questions on optimizing embedding techniques, clustering methods, and routing mechanisms.",
+        "identifiers": [
+          "SemanticScholar:c9c3f2c59a1cbd65df41af9fdb464aff1238ed3a"
+        ],
+        "semantic_scholar_id": "c9c3f2c59a1cbd65df41af9fdb464aff1238ed3a",
+        "doi": "10.1109/BigData62323.2024.10825152",
+        "canonical_id": "DOI:10.1109/BigData62323.2024.10825152",
+        "authors": [
+          "Josef Pichlmeier",
+          "Philipp Ross",
+          "André Luckow"
+        ],
+        "priority": 3,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 3,
+          "citation_count": 3,
+          "total": 3,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 716,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:30833add7909df9ea4873b7040a75093d5c3dba33e838a650a1dc194ae67f672",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

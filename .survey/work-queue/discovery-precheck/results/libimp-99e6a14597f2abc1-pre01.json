@@ -1,0 +1,952 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-99e6a14597f2abc1-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-99e6a14597f2",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1016/j.patcog.2026.115089",
+    "DOI:10.1109/ecie65947.2025.11086814",
+    "DOI:10.1109/eitce70137.2026.11634410",
+    "SemanticScholar:b7d123d56f238a50d79fef1bee17abb7b6f5a3af",
+    "arXiv:2410.04519",
+    "arXiv:2506.18952",
+    "arXiv:2601.21494",
+    "arXiv:2605.17989",
+    "arXiv:2608.29988",
+    "arXiv:2609.34942"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 10,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "103e9bd9b10a36b2a384035cbc17c77ab3e164c4",
+  "raw_search_result_count": 10,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 10,
+  "provider_progress": {
+    "requested_count": 10,
+    "status_counts": {
+      "allowed": 10,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-01T04:44:29.106328+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1016/j.patcog.2026.115089",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1109/ecie65947.2025.11086814",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1109/eitce70137.2026.11634410",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "SemanticScholar:b7d123d56f238a50d79fef1bee17abb7b6f5a3af",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2410.04519",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2506.18952",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2601.21494",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2605.17989",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2608.29988",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2609.34942",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "The Path of Least Resistance: Guiding LLM Reasining Trajectories with Prefix Consensus",
+      "source_url": "https://arxiv.org/abs/2601.21494",
+      "year": 2026,
+      "published": "2026-01-29",
+      "venue": "International Conference on Learning Representations",
+      "citation_count": 7,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models achieve strong reasoning performance, but inference strategies such as Self-Consistency (SC) are computationally expensive, as they fully expand all reasoning traces. We introduce PoLR (Path of Least Resistance), the first inference-time method to leverage prefix consistency for compute-efficient reasoning. PoLR clusters short prefixes of reasoning traces, identifies the dominant cluster, and expands all paths in that cluster, preserving the accuracy benefits of SC while substantially reducing token usage and latency. Our theoretical analysis, framed via mutual information and entropy, explains why early reasoning steps encode strong signals predictive of final correctness. Empirically, PoLR consistently matches or exceeds SC across GSM8K, MATH500, AIME24/25, and GPQA-DIAMOND, reducing token usage by up to 60% and wall-clock latency by up to 50%. Moreover, PoLR is fully complementary to adaptive inference methods (e.g., Adaptive Consistency, Early-Stopping SC) and can serve as a drop-in pre-filter, making SC substantially more efficient and scalable without requiring model fine-tuning.",
+      "identifiers": [
+        "SemanticScholar:f1880fecf54ef3339e8b6bc8fd9439bd9fd0b8c0"
+      ],
+      "semantic_scholar_id": "f1880fecf54ef3339e8b6bc8fd9439bd9fd0b8c0",
+      "canonical_id": "arXiv:2601.21494",
+      "arxiv_id": "2601.21494",
+      "doi": "10.48550/arXiv.2601.21494",
+      "authors": [
+        "Ishan Jindal",
+        "Sai Prashanth Akuthota",
+        "J. Taneja",
+        "S. Sharma"
+      ],
+      "priority": 117,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 10,
+        "citations": 7,
+        "citation_count": 7,
+        "total": 117,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 306,
+        "matched_prestigious_venue": "International Conference on Learning Representations"
+      }
+    },
+    {
+      "title": "AutoCRAT: Within-trajectory Joint Control of Stochasticity and Compute for LLM Reasoning",
+      "source_url": "https://arxiv.org/abs/2608.29988",
+      "year": 2026,
+      "published": "2026-08-30",
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models (LLMs) achieve strong reasoning performance, which depends critically on inference-time decisions. Yet these decisions are commonly handled by static, one-size-fits-all policies, limiting adaptation to diverse tasks and reasoning stages. Recent adaptive methods partially address this limitation, but they primarily adapt either decoding stochasticity (how the model explores) or reasoning compute (how long the model reasons) in isolation, leaving their interaction within a single reasoning trajectory unmodeled. To address this challenge, we shift toward a within-trajectory joint control view, and instantiate it in AutoCRAT, a decoder-side controller for frozen backbones. Using only signals available during decoding, AutoCRAT jointly adjusts sampling stochasticity and reasoning budget during generation. AutoCRAT operates over a discrete action space and updates control decisions only at semantic boundaries, improving stability while remaining responsive to the evolving reasoning process. Comprehensive evaluation across 6 benchmarks demonstrates that AutoCRAT (I) uses 13.8-52.7% fewer inference tokens on average than recommended static configurations, (II) surpasses recommended static and adaptive baselines by 1.5-4.5% in relative accuracy, and (III) enjoys strong cross-backbone transferability.",
+      "identifiers": [
+        "SemanticScholar:c696c6d54a97f0692698824ba8a4083fd84f5dd3"
+      ],
+      "semantic_scholar_id": "c696c6d54a97f0692698824ba8a4083fd84f5dd3",
+      "canonical_id": "arXiv:2608.29988",
+      "arxiv_id": "2608.29988",
+      "doi": "10.48550/arXiv.2608.29988",
+      "authors": [
+        "Han-Jun Luo",
+        "Qiu-Shi Liu",
+        "Jing-Yang Zhang",
+        "Hai-Hong Pang",
+        "Jiaqi Wen",
+        "Yi-Fei Ma",
+        "Yu-Rong Yao",
+        "Cheng-Xi Zhang",
+        "Han-Rong Zhang",
+        "Yan-Kai Chen",
+        "Hanan Salam"
+      ],
+      "priority": 112,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 10,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 112,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 93,
+        "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+      }
+    },
+    {
+      "title": "Predictive Prefetching for Retrieval-Augmented Generation",
+      "source_url": "https://arxiv.org/abs/2605.17989",
+      "year": 2026,
+      "published": "2026-05-18",
+      "venue": "arXiv.org",
+      "citation_count": 5,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Retrieval-Augmented Generation (RAG) improves factual grounding in large language models but suffers from substantial latency due to synchronous retrieval. While recent work explores asynchronous retrieval, existing approaches rely on heuristic coordination between retrieval and generation and assume stable information demands during decoding that often break in complex, multi-domain settings. In this paper, we propose an advanced asynchronous retrieval framework that enables predictive prefetching aligned with evolving information needs. The framework explicitly predicts when retrieval should be triggered and what information should be retrieved using three components, a retrieval predictor, a context monitor, and a query generator, by exploiting semantic precursors in generation dynamics that emerge several tokens before uncertainty becomes critical. Experiments on multiple benchmarks demonstrate up to 43.5% end-to-end latency reduction and 62.4% improvement in time-to-first-token, while maintaining answer quality comparable to synchronous RAG baselines.",
+      "identifiers": [
+        "SemanticScholar:c4257ef7e84bcf219b10d770bf285e41dda818f2"
+      ],
+      "semantic_scholar_id": "c4257ef7e84bcf219b10d770bf285e41dda818f2",
+      "canonical_id": "arXiv:2605.17989",
+      "arxiv_id": "2605.17989",
+      "doi": "10.48550/arXiv.2605.17989",
+      "authors": [
+        "Wu-Yang Zhang",
+        "Shi-Chao Pei"
+      ],
+      "priority": 105,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 5,
+        "citation_count": 5,
+        "total": 105,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 197,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "LLMs on a Budget? Say HOLA",
+      "source_url": "https://arxiv.org/abs/2506.18952",
+      "year": 2025,
+      "published": "2025-06-23",
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "citation_count": 3,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Running Large Language Models (LLMs) on edge devices is constrained by high compute and memory demands posing a barrier for real-time applications in sectors like healthcare, education, and embedded systems. Current solutions such as quantization, pruning, and retrieval-augmented generation (RAG) offer only partial optimizations and often compromise on speed or accuracy. We introduce HOLA, an end-to-end optimization framework for efficient LLM deployment. Internally, it leverages Hierarchical Speculative Decoding (HSD) for faster inference without quality loss. Externally, AdaComp-RAG adjusts retrieval complexity based on context needs. Together with LoBi, which blends structured pruning (LoRA) and quantization, HOLA delivers significant gains: 17.6% EMA on GSM8K, 10.5% MCA on ARC, and reduced latency and memory on edge devices like Jetson Nano--proving both scalable and production-ready.",
+      "identifiers": [
+        "SemanticScholar:a680fc4d1a425f6a065a71eeca06c0a1e6ec1314"
+      ],
+      "semantic_scholar_id": "a680fc4d1a425f6a065a71eeca06c0a1e6ec1314",
+      "canonical_id": "arXiv:2506.18952",
+      "arxiv_id": "2506.18952",
+      "doi": "10.48550/arXiv.2506.18952",
+      "authors": [
+        "Z. H. Siddiqui",
+        "Jiechao Gao",
+        "Ebad Shabbir",
+        "M. Azeez",
+        "Rafiq Ali",
+        "Gautam Siddharth Kashyap",
+        "Usman Naseem"
+      ],
+      "priority": 13,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 3,
+        "citation_count": 3,
+        "total": 13,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 526,
+        "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+      }
+    },
+    {
+      "title": "RevMUX: Data Multiplexing with Reversible Adapters for Efficient LLM Batch Inference",
+      "source_url": "https://arxiv.org/abs/2410.04519",
+      "year": 2024,
+      "published": "2024-10-06",
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models (LLMs) have brought a great breakthrough to the natural language processing (NLP) community, while leading the challenge of handling concurrent customer queries due to their high throughput demands. Data multiplexing addresses this by merging multiple inputs into a single composite input, allowing more efficient inference through a shared forward pass. However, as distinguishing individuals from a composite input is challenging, conventional methods typically require training the entire backbone, yet still suffer from performance degradation. In this paper, we introduce RevMUX, a parameter-efficient data multiplexing framework that incorporates a reversible design in the multiplexer, which can be reused by the demultiplexer to perform reverse operations and restore individual samples for classification. Extensive experiments on four datasets and three types of LLM backbones demonstrate the effectiveness of RevMUX for enhancing LLM inference efficiency while retaining a satisfactory classification performance.",
+      "identifiers": [
+        "SemanticScholar:94f2713308576194bad749442657951aa725d5ad"
+      ],
+      "semantic_scholar_id": "94f2713308576194bad749442657951aa725d5ad",
+      "canonical_id": "arXiv:2410.04519",
+      "arxiv_id": "2410.04519",
+      "doi": "10.48550/arXiv.2410.04519",
+      "authors": [
+        "Yige Xu",
+        "Xu Guo",
+        "Zhiwei Zeng",
+        "Chun-Yan Miao"
+      ],
+      "priority": 11,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 11,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 786,
+        "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+      }
+    },
+    {
+      "title": "Adaptive Task Scheduling for Edge Large Language Models Based on Multi-Source Sensing Context",
+      "source_url": "https://doi.org/10.1109/EITCE70137.2026.11634410",
+      "year": 2026,
+      "published": "2026-06-01",
+      "venue": "2026 10th International Conference on Electronic Information Technology and Computer Engineering (EITCE)",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "With the deep integration of the Internet of Things and edge intelligence, edge large language models (LLMs) are increasingly used in multi-source sensing services. However, edge nodes have strict computing, memory, storage, and network constraints, while device load, link quality, and environmental conditions continuously fluctuate. Static task scheduling therefore causes queue accumulation, excessive inference delay, energy waste, and unbalanced node utilization. This paper proposes a multi-source sensing context based adaptive task scheduling method for edge LLM services. The method first fuses environmental, hardware, network, and task-level sensing data into a unified real-time context representation. It then builds a dynamic priority ranking and cooperative resource allocation mechanism, so that scheduling policies can be iteratively optimized according to context changes. A combined simulation and prototype test platform is established, and first-come-first-served (FCFS) and weighted round-robin (WRR) are used as baselines. Results over 100 to 800 concurrent tasks show that the proposed method reduces average inference latency by 18.7%-26.3%, decreases integrated energy consumption by 15.2%, improves resource utilization by 21.5%, and enhances node load balance by 19.1%. The scheme is suitable for industrial sensing and intelligent terminal interaction scenarios that require adaptive edge LLM services.",
+      "identifiers": [
+        "SemanticScholar:14143dc38719289d2f978844d97d4d7a05e0f3df"
+      ],
+      "semantic_scholar_id": "14143dc38719289d2f978844d97d4d7a05e0f3df",
+      "doi": "10.1109/EITCE70137.2026.11634410",
+      "canonical_id": "DOI:10.1109/EITCE70137.2026.11634410",
+      "authors": [
+        "Yi-Hui Feng",
+        "Ya-Hui Yang",
+        "Tian Liao"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 183,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Resolution as a First-Class Decision: Task-Conditioned Routing for Efficient Multimodal Large Language Models",
+      "source_url": "https://arxiv.org/abs/2609.34942",
+      "year": 2026,
+      "published": "2026-09-28",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The inference efficiency of Multimodal Large Language Models (MLLMs) is severely constrained by massive visual token sequences induced by high-resolution inputs, with computational cost scaling quadratically. Existing approaches primarily focus on downstream token compression, while overlooking a fundamental upstream inefficiency: input resolution is treated as a static, task-agnostic hyperparameter. We propose Task-Conditioned Resolution Routing (TCRR), which formulates visual compression as a task-conditioned decision and employs a lightweight cross-modal router that conditions backbone visual representations on textual semantics via feature-wise modulation and cross-attention to predict the minimal sufficient compression level per query. To support this, we curate a dataset of 500k samples across 12 task categories, labeled via a teacher-oracle pipeline to approximate Pareto-optimal compression scales. Extensive experiments across diverse architectures show that TCRR achieves a superior efficiency frontier, specifically reducing visual FLOPs by 40.9% and latency by 53.7% on Qwen3-VL-8B while preserving competitive performance. Further analysis of scaling behavior confirms that dynamically routing visual compression enables optimal resource allocation without modifying the MLLM backbone.",
+      "identifiers": [
+        "SemanticScholar:61621b1d754fc552ae2ee88991712bcb63a9e2a4"
+      ],
+      "semantic_scholar_id": "61621b1d754fc552ae2ee88991712bcb63a9e2a4",
+      "canonical_id": "arXiv:2609.34942",
+      "arxiv_id": "2609.34942",
+      "doi": "10.48550/arXiv.2609.34942",
+      "authors": [
+        "Zhi-Qiang Xia",
+        "Yang Li",
+        "Xin-Yuan Zhang",
+        "Yu-Chen Liu",
+        "Hao-Yu Lu",
+        "Jia-Ming Xu",
+        "Run-Yu Shi",
+        "Ying Huang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 64,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "MoCoP: Modality-Collaborative Layer-Wise Pruning for Large Vision-Language Models",
+      "source_url": "https://doi.org/10.1016/j.patcog.2026.115089",
+      "year": 2026,
+      "published": "2026-10-01",
+      "venue": "Pattern Recognition",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": null,
+      "identifiers": [
+        "SemanticScholar:38e30eae68c6ad42fb96bbcb6855600fa289ad9c"
+      ],
+      "semantic_scholar_id": "38e30eae68c6ad42fb96bbcb6855600fa289ad9c",
+      "doi": "10.1016/j.patcog.2026.115089",
+      "canonical_id": "DOI:10.1016/j.patcog.2026.115089",
+      "authors": [
+        "Chao Jiang",
+        "Jin-Zhi Liao",
+        "Hong-Bin Huang",
+        "Bin Ge",
+        "Xiang Zhao"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 61,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "ETDH: Efficient Transformer Inference with Dynamic Head Selection in Collaborative Edge Environments",
+      "source_url": "https://doi.org/10.1109/ECIE65947.2025.11086814",
+      "year": 2025,
+      "published": "2025-05-23",
+      "venue": "2025 5th International Conference on Electronics, Circuits and Information Engineering (ECIE)",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Transformer and its large variants are widely used in Natural Language Processing and Computer Vision, which bring the high computational cost and delay in reasoning phase, and become the key bottleneck of edge device deployment. Collaborative edge computing provides new opportunities for large model local reasoning, but the differences between heterogeneous devices and the redundancy of multi-head self-attention mechanism still need to be solved. This paper proposes an ETDH framework, which is oriented to the collaborative heterogeneous edge environment. Through head level parallelism and dynamic head selection, combined with the task allocation of device power perception and the head number adjustment driven by sample characteristics, it realizes load balancing and redundancy reduction. Experiments show that, on edge platforms such as NVIDIA Jetson Orin nano and Xavier NX, ETDH has significantly better reasoning delay than the mainstream methods with near lossless accuracy, which provides theoretical and engineering support for the efficient deployment of transformer in edge scenes.",
+      "identifiers": [
+        "SemanticScholar:f4cf1cb6530b65da03f23b5f47bf8924f11bb8cd"
+      ],
+      "semantic_scholar_id": "f4cf1cb6530b65da03f23b5f47bf8924f11bb8cd",
+      "doi": "10.1109/ECIE65947.2025.11086814",
+      "canonical_id": "DOI:10.1109/ECIE65947.2025.11086814",
+      "authors": [
+        "Haokun Chen",
+        "Xiao-Gang Wang",
+        "Jia-Yi Li",
+        "Yu-Ze Du"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 557,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Optimal Brain Projection: Neural Network Compression using Mixtures of Subspaces",
+      "source_url": "https://www.semanticscholar.org/paper/b7d123d56f238a50d79fef1bee17abb7b6f5a3af",
+      "year": null,
+      "published": null,
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": null,
+      "identifiers": [
+        "SemanticScholar:b7d123d56f238a50d79fef1bee17abb7b6f5a3af"
+      ],
+      "semantic_scholar_id": "b7d123d56f238a50d79fef1bee17abb7b6f5a3af",
+      "canonical_id": "SemanticScholar:b7d123d56f238a50d79fef1bee17abb7b6f5a3af",
+      "authors": [
+        "Daniel Garcia",
+        "Robert. Garcia",
+        "Andri Vidarsson",
+        "Aditya Agrawal",
+        "Project"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": null,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2601.21494",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2601.21494",
+        "id:SemanticScholar:f1880fecf54ef3339e8b6bc8fd9439bd9fd0b8c0",
+        "id:arXiv:2601.21494",
+        "title:the path of least resistance guiding llm reasining trajectories with prefix consensus",
+        "url:https://arxiv.org/abs/2601.21494"
+      ],
+      "record": {
+        "title": "The Path of Least Resistance: Guiding LLM Reasining Trajectories with Prefix Consensus",
+        "source_url": "https://arxiv.org/abs/2601.21494",
+        "year": 2026,
+        "published": "2026-01-29",
+        "venue": "International Conference on Learning Representations",
+        "citation_count": 7,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large language models achieve strong reasoning performance, but inference strategies such as Self-Consistency (SC) are computationally expensive, as they fully expand all reasoning traces. We introduce PoLR (Path of Least Resistance), the first inference-time method to leverage prefix consistency for compute-efficient reasoning. PoLR clusters short prefixes of reasoning traces, identifies the dominant cluster, and expands all paths in that cluster, preserving the accuracy benefits of SC while substantially reducing token usage and latency. Our theoretical analysis, framed via mutual information and entropy, explains why early reasoning steps encode strong signals predictive of final correctness. Empirically, PoLR consistently matches or exceeds SC across GSM8K, MATH500, AIME24/25, and GPQA-DIAMOND, reducing token usage by up to 60% and wall-clock latency by up to 50%. Moreover, PoLR is fully complementary to adaptive inference methods (e.g., Adaptive Consistency, Early-Stopping SC) and can serve as a drop-in pre-filter, making SC substantially more efficient and scalable without requiring model fine-tuning.",
+        "identifiers": [
+          "SemanticScholar:f1880fecf54ef3339e8b6bc8fd9439bd9fd0b8c0"
+        ],
+        "semantic_scholar_id": "f1880fecf54ef3339e8b6bc8fd9439bd9fd0b8c0",
+        "canonical_id": "arXiv:2601.21494",
+        "arxiv_id": "2601.21494",
+        "doi": "10.48550/arXiv.2601.21494",
+        "authors": [
+          "Ishan Jindal",
+          "Sai Prashanth Akuthota",
+          "J. Taneja",
+          "S. Sharma"
+        ],
+        "priority": 117,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 10,
+          "citations": 7,
+          "citation_count": 7,
+          "total": 117,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 306,
+          "matched_prestigious_venue": "International Conference on Learning Representations"
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2608.29988",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2608.29988",
+        "id:SemanticScholar:c696c6d54a97f0692698824ba8a4083fd84f5dd3",
+        "id:arXiv:2608.29988",
+        "title:autocrat withintrajectory joint control of stochasticity and compute for llm reasoning",
+        "url:https://arxiv.org/abs/2608.29988"
+      ],
+      "record": {
+        "title": "AutoCRAT: Within-trajectory Joint Control of Stochasticity and Compute for LLM Reasoning",
+        "source_url": "https://arxiv.org/abs/2608.29988",
+        "year": 2026,
+        "published": "2026-08-30",
+        "venue": "Conference on Empirical Methods in Natural Language Processing",
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large language models (LLMs) achieve strong reasoning performance, which depends critically on inference-time decisions. Yet these decisions are commonly handled by static, one-size-fits-all policies, limiting adaptation to diverse tasks and reasoning stages. Recent adaptive methods partially address this limitation, but they primarily adapt either decoding stochasticity (how the model explores) or reasoning compute (how long the model reasons) in isolation, leaving their interaction within a single reasoning trajectory unmodeled. To address this challenge, we shift toward a within-trajectory joint control view, and instantiate it in AutoCRAT, a decoder-side controller for frozen backbones. Using only signals available during decoding, AutoCRAT jointly adjusts sampling stochasticity and reasoning budget during generation. AutoCRAT operates over a discrete action space and updates control decisions only at semantic boundaries, improving stability while remaining responsive to the evolving reasoning process. Comprehensive evaluation across 6 benchmarks demonstrates that AutoCRAT (I) uses 13.8-52.7% fewer inference tokens on average than recommended static configurations, (II) surpasses recommended static and adaptive baselines by 1.5-4.5% in relative accuracy, and (III) enjoys strong cross-backbone transferability.",
+        "identifiers": [
+          "SemanticScholar:c696c6d54a97f0692698824ba8a4083fd84f5dd3"
+        ],
+        "semantic_scholar_id": "c696c6d54a97f0692698824ba8a4083fd84f5dd3",
+        "canonical_id": "arXiv:2608.29988",
+        "arxiv_id": "2608.29988",
+        "doi": "10.48550/arXiv.2608.29988",
+        "authors": [
+          "Han-Jun Luo",
+          "Qiu-Shi Liu",
+          "Jing-Yang Zhang",
+          "Hai-Hong Pang",
+          "Jiaqi Wen",
+          "Yi-Fei Ma",
+          "Yu-Rong Yao",
+          "Cheng-Xi Zhang",
+          "Han-Rong Zhang",
+          "Yan-Kai Chen",
+          "Hanan Salam"
+        ],
+        "priority": 112,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 10,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 112,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 93,
+          "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2605.17989",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2605.17989",
+        "id:SemanticScholar:c4257ef7e84bcf219b10d770bf285e41dda818f2",
+        "id:arXiv:2605.17989",
+        "title:predictive prefetching for retrievalaugmented generation",
+        "url:https://arxiv.org/abs/2605.17989"
+      ],
+      "record": {
+        "title": "Predictive Prefetching for Retrieval-Augmented Generation",
+        "source_url": "https://arxiv.org/abs/2605.17989",
+        "year": 2026,
+        "published": "2026-05-18",
+        "venue": "arXiv.org",
+        "citation_count": 5,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Retrieval-Augmented Generation (RAG) improves factual grounding in large language models but suffers from substantial latency due to synchronous retrieval. While recent work explores asynchronous retrieval, existing approaches rely on heuristic coordination between retrieval and generation and assume stable information demands during decoding that often break in complex, multi-domain settings. In this paper, we propose an advanced asynchronous retrieval framework that enables predictive prefetching aligned with evolving information needs. The framework explicitly predicts when retrieval should be triggered and what information should be retrieved using three components, a retrieval predictor, a context monitor, and a query generator, by exploiting semantic precursors in generation dynamics that emerge several tokens before uncertainty becomes critical. Experiments on multiple benchmarks demonstrate up to 43.5% end-to-end latency reduction and 62.4% improvement in time-to-first-token, while maintaining answer quality comparable to synchronous RAG baselines.",
+        "identifiers": [
+          "SemanticScholar:c4257ef7e84bcf219b10d770bf285e41dda818f2"
+        ],
+        "semantic_scholar_id": "c4257ef7e84bcf219b10d770bf285e41dda818f2",
+        "canonical_id": "arXiv:2605.17989",
+        "arxiv_id": "2605.17989",
+        "doi": "10.48550/arXiv.2605.17989",
+        "authors": [
+          "Wu-Yang Zhang",
+          "Shi-Chao Pei"
+        ],
+        "priority": 105,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 5,
+          "citation_count": 5,
+          "total": 105,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 197,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2506.18952",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2506.18952",
+        "id:SemanticScholar:a680fc4d1a425f6a065a71eeca06c0a1e6ec1314",
+        "id:arXiv:2506.18952",
+        "title:llms on a budget say hola",
+        "url:https://arxiv.org/abs/2506.18952"
+      ],
+      "record": {
+        "title": "LLMs on a Budget? Say HOLA",
+        "source_url": "https://arxiv.org/abs/2506.18952",
+        "year": 2025,
+        "published": "2025-06-23",
+        "venue": "Conference on Empirical Methods in Natural Language Processing",
+        "citation_count": 3,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Running Large Language Models (LLMs) on edge devices is constrained by high compute and memory demands posing a barrier for real-time applications in sectors like healthcare, education, and embedded systems. Current solutions such as quantization, pruning, and retrieval-augmented generation (RAG) offer only partial optimizations and often compromise on speed or accuracy. We introduce HOLA, an end-to-end optimization framework for efficient LLM deployment. Internally, it leverages Hierarchical Speculative Decoding (HSD) for faster inference without quality loss. Externally, AdaComp-RAG adjusts retrieval complexity based on context needs. Together with LoBi, which blends structured pruning (LoRA) and quantization, HOLA delivers significant gains: 17.6% EMA on GSM8K, 10.5% MCA on ARC, and reduced latency and memory on edge devices like Jetson Nano--proving both scalable and production-ready.",
+        "identifiers": [
+          "SemanticScholar:a680fc4d1a425f6a065a71eeca06c0a1e6ec1314"
+        ],
+        "semantic_scholar_id": "a680fc4d1a425f6a065a71eeca06c0a1e6ec1314",
+        "canonical_id": "arXiv:2506.18952",
+        "arxiv_id": "2506.18952",
+        "doi": "10.48550/arXiv.2506.18952",
+        "authors": [
+          "Z. H. Siddiqui",
+          "Jiechao Gao",
+          "Ebad Shabbir",
+          "M. Azeez",
+          "Rafiq Ali",
+          "Gautam Siddharth Kashyap",
+          "Usman Naseem"
+        ],
+        "priority": 13,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 10,
+          "citations": 3,
+          "citation_count": 3,
+          "total": 13,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 526,
+          "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2410.04519",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2410.04519",
+        "id:SemanticScholar:94f2713308576194bad749442657951aa725d5ad",
+        "id:arXiv:2410.04519",
+        "title:revmux data multiplexing with reversible adapters for efficient llm batch inference",
+        "url:https://arxiv.org/abs/2410.04519"
+      ],
+      "record": {
+        "title": "RevMUX: Data Multiplexing with Reversible Adapters for Efficient LLM Batch Inference",
+        "source_url": "https://arxiv.org/abs/2410.04519",
+        "year": 2024,
+        "published": "2024-10-06",
+        "venue": "Conference on Empirical Methods in Natural Language Processing",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large language models (LLMs) have brought a great breakthrough to the natural language processing (NLP) community, while leading the challenge of handling concurrent customer queries due to their high throughput demands. Data multiplexing addresses this by merging multiple inputs into a single composite input, allowing more efficient inference through a shared forward pass. However, as distinguishing individuals from a composite input is challenging, conventional methods typically require training the entire backbone, yet still suffer from performance degradation. In this paper, we introduce RevMUX, a parameter-efficient data multiplexing framework that incorporates a reversible design in the multiplexer, which can be reused by the demultiplexer to perform reverse operations and restore individual samples for classification. Extensive experiments on four datasets and three types of LLM backbones demonstrate the effectiveness of RevMUX for enhancing LLM inference efficiency while retaining a satisfactory classification performance.",
+        "identifiers": [
+          "SemanticScholar:94f2713308576194bad749442657951aa725d5ad"
+        ],
+        "semantic_scholar_id": "94f2713308576194bad749442657951aa725d5ad",
+        "canonical_id": "arXiv:2410.04519",
+        "arxiv_id": "2410.04519",
+        "doi": "10.48550/arXiv.2410.04519",
+        "authors": [
+          "Yige Xu",
+          "Xu Guo",
+          "Zhiwei Zeng",
+          "Chun-Yan Miao"
+        ],
+        "priority": 11,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 10,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 11,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 786,
+          "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/eitce70137.2026.11634410",
+      "identity_tokens": [
+        "id:DOI:10.1109/eitce70137.2026.11634410",
+        "id:SemanticScholar:14143dc38719289d2f978844d97d4d7a05e0f3df",
+        "title:adaptive task scheduling for edge large language models based on multisource sensing context",
+        "url:https://doi.org/10.1109/EITCE70137.2026.11634410"
+      ],
+      "record": {
+        "title": "Adaptive Task Scheduling for Edge Large Language Models Based on Multi-Source Sensing Context",
+        "source_url": "https://doi.org/10.1109/EITCE70137.2026.11634410",
+        "year": 2026,
+        "published": "2026-06-01",
+        "venue": "2026 10th International Conference on Electronic Information Technology and Computer Engineering (EITCE)",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "With the deep integration of the Internet of Things and edge intelligence, edge large language models (LLMs) are increasingly used in multi-source sensing services. However, edge nodes have strict computing, memory, storage, and network constraints, while device load, link quality, and environmental conditions continuously fluctuate. Static task scheduling therefore causes queue accumulation, excessive inference delay, energy waste, and unbalanced node utilization. This paper proposes a multi-source sensing context based adaptive task scheduling method for edge LLM services. The method first fuses environmental, hardware, network, and task-level sensing data into a unified real-time context representation. It then builds a dynamic priority ranking and cooperative resource allocation mechanism, so that scheduling policies can be iteratively optimized according to context changes. A combined simulation and prototype test platform is established, and first-come-first-served (FCFS) and weighted round-robin (WRR) are used as baselines. Results over 100 to 800 concurrent tasks show that the proposed method reduces average inference latency by 18.7%-26.3%, decreases integrated energy consumption by 15.2%, improves resource utilization by 21.5%, and enhances node load balance by 19.1%. The scheme is suitable for industrial sensing and intelligent terminal interaction scenarios that require adaptive edge LLM services.",
+        "identifiers": [
+          "SemanticScholar:14143dc38719289d2f978844d97d4d7a05e0f3df"
+        ],
+        "semantic_scholar_id": "14143dc38719289d2f978844d97d4d7a05e0f3df",
+        "doi": "10.1109/EITCE70137.2026.11634410",
+        "canonical_id": "DOI:10.1109/EITCE70137.2026.11634410",
+        "authors": [
+          "Yi-Hui Feng",
+          "Ya-Hui Yang",
+          "Tian Liao"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 183,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2609.34942",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2609.34942",
+        "id:SemanticScholar:61621b1d754fc552ae2ee88991712bcb63a9e2a4",
+        "id:arXiv:2609.34942",
+        "title:resolution as a firstclass decision taskconditioned routing for efficient multimodal large language models",
+        "url:https://arxiv.org/abs/2609.34942"
+      ],
+      "record": {
+        "title": "Resolution as a First-Class Decision: Task-Conditioned Routing for Efficient Multimodal Large Language Models",
+        "source_url": "https://arxiv.org/abs/2609.34942",
+        "year": 2026,
+        "published": "2026-09-28",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "The inference efficiency of Multimodal Large Language Models (MLLMs) is severely constrained by massive visual token sequences induced by high-resolution inputs, with computational cost scaling quadratically. Existing approaches primarily focus on downstream token compression, while overlooking a fundamental upstream inefficiency: input resolution is treated as a static, task-agnostic hyperparameter. We propose Task-Conditioned Resolution Routing (TCRR), which formulates visual compression as a task-conditioned decision and employs a lightweight cross-modal router that conditions backbone visual representations on textual semantics via feature-wise modulation and cross-attention to predict the minimal sufficient compression level per query. To support this, we curate a dataset of 500k samples across 12 task categories, labeled via a teacher-oracle pipeline to approximate Pareto-optimal compression scales. Extensive experiments across diverse architectures show that TCRR achieves a superior efficiency frontier, specifically reducing visual FLOPs by 40.9% and latency by 53.7% on Qwen3-VL-8B while preserving competitive performance. Further analysis of scaling behavior confirms that dynamically routing visual compression enables optimal resource allocation without modifying the MLLM backbone.",
+        "identifiers": [
+          "SemanticScholar:61621b1d754fc552ae2ee88991712bcb63a9e2a4"
+        ],
+        "semantic_scholar_id": "61621b1d754fc552ae2ee88991712bcb63a9e2a4",
+        "canonical_id": "arXiv:2609.34942",
+        "arxiv_id": "2609.34942",
+        "doi": "10.48550/arXiv.2609.34942",
+        "authors": [
+          "Zhi-Qiang Xia",
+          "Yang Li",
+          "Xin-Yuan Zhang",
+          "Yu-Chen Liu",
+          "Hao-Yu Lu",
+          "Jia-Ming Xu",
+          "Run-Yu Shi",
+          "Ying Huang"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 64,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1016/j.patcog.2026.115089",
+      "identity_tokens": [
+        "id:DOI:10.1016/j.patcog.2026.115089",
+        "id:SemanticScholar:38e30eae68c6ad42fb96bbcb6855600fa289ad9c",
+        "title:mocop modalitycollaborative layerwise pruning for large visionlanguage models",
+        "url:https://doi.org/10.1016/j.patcog.2026.115089"
+      ],
+      "record": {
+        "title": "MoCoP: Modality-Collaborative Layer-Wise Pruning for Large Vision-Language Models",
+        "source_url": "https://doi.org/10.1016/j.patcog.2026.115089",
+        "year": 2026,
+        "published": "2026-10-01",
+        "venue": "Pattern Recognition",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": null,
+        "identifiers": [
+          "SemanticScholar:38e30eae68c6ad42fb96bbcb6855600fa289ad9c"
+        ],
+        "semantic_scholar_id": "38e30eae68c6ad42fb96bbcb6855600fa289ad9c",
+        "doi": "10.1016/j.patcog.2026.115089",
+        "canonical_id": "DOI:10.1016/j.patcog.2026.115089",
+        "authors": [
+          "Chao Jiang",
+          "Jin-Zhi Liao",
+          "Hong-Bin Huang",
+          "Bin Ge",
+          "Xiang Zhao"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 61,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/ecie65947.2025.11086814",
+      "identity_tokens": [
+        "id:DOI:10.1109/ecie65947.2025.11086814",
+        "id:SemanticScholar:f4cf1cb6530b65da03f23b5f47bf8924f11bb8cd",
+        "title:etdh efficient transformer inference with dynamic head selection in collaborative edge environments",
+        "url:https://doi.org/10.1109/ECIE65947.2025.11086814"
+      ],
+      "record": {
+        "title": "ETDH: Efficient Transformer Inference with Dynamic Head Selection in Collaborative Edge Environments",
+        "source_url": "https://doi.org/10.1109/ECIE65947.2025.11086814",
+        "year": 2025,
+        "published": "2025-05-23",
+        "venue": "2025 5th International Conference on Electronics, Circuits and Information Engineering (ECIE)",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Transformer and its large variants are widely used in Natural Language Processing and Computer Vision, which bring the high computational cost and delay in reasoning phase, and become the key bottleneck of edge device deployment. Collaborative edge computing provides new opportunities for large model local reasoning, but the differences between heterogeneous devices and the redundancy of multi-head self-attention mechanism still need to be solved. This paper proposes an ETDH framework, which is oriented to the collaborative heterogeneous edge environment. Through head level parallelism and dynamic head selection, combined with the task allocation of device power perception and the head number adjustment driven by sample characteristics, it realizes load balancing and redundancy reduction. Experiments show that, on edge platforms such as NVIDIA Jetson Orin nano and Xavier NX, ETDH has significantly better reasoning delay than the mainstream methods with near lossless accuracy, which provides theoretical and engineering support for the efficient deployment of transformer in edge scenes.",
+        "identifiers": [
+          "SemanticScholar:f4cf1cb6530b65da03f23b5f47bf8924f11bb8cd"
+        ],
+        "semantic_scholar_id": "f4cf1cb6530b65da03f23b5f47bf8924f11bb8cd",
+        "doi": "10.1109/ECIE65947.2025.11086814",
+        "canonical_id": "DOI:10.1109/ECIE65947.2025.11086814",
+        "authors": [
+          "Haokun Chen",
+          "Xiao-Gang Wang",
+          "Jia-Yi Li",
+          "Yu-Ze Du"
+        ],
+        "priority": 1,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 1,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 557,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:SemanticScholar:b7d123d56f238a50d79fef1bee17abb7b6f5a3af",
+      "identity_tokens": [
+        "id:SemanticScholar:b7d123d56f238a50d79fef1bee17abb7b6f5a3af",
+        "title:optimal brain projection neural network compression using mixtures of subspaces",
+        "url:https://www.semanticscholar.org/paper/b7d123d56f238a50d79fef1bee17abb7b6f5a3af"
+      ],
+      "record": {
+        "title": "Optimal Brain Projection: Neural Network Compression using Mixtures of Subspaces",
+        "source_url": "https://www.semanticscholar.org/paper/b7d123d56f238a50d79fef1bee17abb7b6f5a3af",
+        "year": null,
+        "published": null,
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": null,
+        "identifiers": [
+          "SemanticScholar:b7d123d56f238a50d79fef1bee17abb7b6f5a3af"
+        ],
+        "semantic_scholar_id": "b7d123d56f238a50d79fef1bee17abb7b6f5a3af",
+        "canonical_id": "SemanticScholar:b7d123d56f238a50d79fef1bee17abb7b6f5a3af",
+        "authors": [
+          "Daniel Garcia",
+          "Robert. Garcia",
+          "Andri Vidarsson",
+          "Aditya Agrawal",
+          "Project"
+        ],
+        "priority": 0,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 0,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": null,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:b6a9620f4e7df00d2c202da2313aa075fd5ba58a5cfa5cabcd51b3ab0f1de798",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
