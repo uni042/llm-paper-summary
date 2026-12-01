@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6632e982c462ef4c-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2509.03990",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2509.03990",
+    "identity_tokens": [
+      "arXiv:2509.03990"
+    ],
+    "reason": "Meta-Policy ReflexionはLLMエージェントの反省を述語形式のMeta-Policy Memoryへ集約し、推論時にsoft memory-guided decodingとhard rule admissibility checkで再利用する枠組みだが、主目的はAlfWorld等でのタスク実行精度と頑健性の向上であり、推論システムの効率化はリソース効率を掲げるもののサービングやメモリ機構への具体的技術貢献が要旨では副次的で薄いためborderlineとする。",
+    "first_checked_at": "2026-12-01T22:42:40+00:00",
+    "last_checked_at": "2026-12-01T22:42:40+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Meta-Policy Reflexion: Reusable Reflective Memory and Rule Admissibility for Resource-Efficient LLM Agent"
+  },
+  "processed_at": "2026-12-01T22:42:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6632e982c462",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

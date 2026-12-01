@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4d6f40d44d36ff01-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2509.21163",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2509.21163",
+    "identity_tokens": [
+      "arXiv:2509.21163"
+    ],
+    "reason": "本論文はLLM最終層MLPニューロンにおけるレアトークン処理の分散的特化を解析する解釈可能性研究であり、計算効率最適化への示唆に触れるものの、推論時に使える具体的な機構・高速化手法の提案や評価はない。",
+    "first_checked_at": "2026-12-01T22:42:40+00:00",
+    "last_checked_at": "2026-12-01T22:42:40+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Distributed Specialization: Rare-Token Neurons in Large Language Models"
+  },
+  "processed_at": "2026-12-01T22:42:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4d6f40d44d36",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

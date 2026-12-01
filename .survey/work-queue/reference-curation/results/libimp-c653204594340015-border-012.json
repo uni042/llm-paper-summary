@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c653204594340015-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2406.06911",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2406.06911",
+    "identity_tokens": [
+      "arXiv:2406.06911"
+    ],
+    "reason": "AsyncDiffは拡散モデルのノイズ予測器を複数デバイスへ分割し、連続ステップ間の隠れ状態の類似性で依存鎖を断って非同期に並列実行し、Stable Diffusionで2.7〜4.0倍の推論高速化を得る分散推論手法だが、対象がLLMではなく画像・動画拡散モデルの推論であるため境界に置く。",
+    "first_checked_at": "2026-12-01T22:42:41+00:00",
+    "last_checked_at": "2026-12-01T22:42:41+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "AsyncDiff: Parallelizing Diffusion Models by Asynchronous Denoising"
+  },
+  "processed_at": "2026-12-01T22:42:41+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c65320459434",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

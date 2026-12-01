@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1e6f5fb2505cdef9-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2503.23848",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2503.23848",
+    "identity_tokens": [
+      "arXiv:2503.23848"
+    ],
+    "reason": "SpeechDialogueFactoryはメタデータ生成・対話脚本・パラ言語的発話シミュレーション・音声合成からなる音声対話データ生成フレームワークであり、対象はSpeech-LLM開発用データの生成であって推論時の実行機構・サービングへの貢献は要旨にないためunrelatedとする。",
+    "first_checked_at": "2026-12-01T22:42:39+00:00",
+    "last_checked_at": "2026-12-01T22:42:39+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "SpeechDialogueFactory: Generating High-Quality Speech Dialogue Data to Accelerate Your Speech-LLM Development"
+  },
+  "processed_at": "2026-12-01T22:42:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1e6f5fb2505c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

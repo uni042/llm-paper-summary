@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c5fe90cb7a7a33f8-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:445c97a448436ba435017808657ed85e704e31eb",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:445c97a448436ba435017808657ed85e704e31eb",
+    "identity_tokens": [
+      "445c97a448436ba435017808657ed85e704e31eb",
+      "SemanticScholar:445c97a448436ba435017808657ed85e704e31eb"
+    ],
+    "reason": "本論文はコード生成LLMのPPO強化学習のための学習フレームワークであり、Rayによるactor/critic/reference/rewardの4モデルのGPU配置抽象化と、生成コードを実行するFaaSサンドボックスでStarCoder2-3Bを学習する基盤を提案するもので、vLLMをrolloutに利用するものの目的はRL学習基盤であり推論サービングの高速化ではないため対象外である。",
+    "first_checked_at": "2026-12-01T22:42:41+00:00",
+    "last_checked_at": "2026-12-01T22:42:41+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "A Framework for Training Large Language Models for Code Generation via Proximal Policy Optimization"
+  },
+  "processed_at": "2026-12-01T22:42:41+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c5fe90cb7a7a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

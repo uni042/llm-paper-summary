@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6632e982c462ef4c-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2405.16552",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2405.16552",
+    "identity_tokens": [
+      "arXiv:2405.16552"
+    ],
+    "reason": "SEDは自己回帰デコードに推測と自己評価のステップを組み込み、不確実なトークン（chaotic points）での選択を改善するデコード手法だが、目的は生成品質の向上であり、追加の評価計算を伴うため推論効率・スループットへの技術的貢献は要旨に示されず、デコード過程への介入という関連に留まるためborderlineとする。",
+    "first_checked_at": "2026-12-01T22:42:40+00:00",
+    "last_checked_at": "2026-12-01T22:42:40+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "SED: Self-Evaluation Decoding Enhances Large Language Models for Better Generation"
+  },
+  "processed_at": "2026-12-01T22:42:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6632e982c462",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

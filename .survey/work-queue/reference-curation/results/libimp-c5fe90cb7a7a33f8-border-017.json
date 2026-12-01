@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c5fe90cb7a7a33f8-border-017",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/iccd65941.2025.00062",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/iccd65941.2025.00062",
+    "identity_tokens": [
+      "DOI:10.1109/iccd65941.2025.00062"
+    ],
+    "reason": "本論文はAscend NPUの仮想メモリ管理APIを用い、PyTorch拡張のcaching allocator内にGC・割当・分割・再割当・小ブロック融合を実装してメモリ断片化率を平均10%から6%へ下げる実行時メモリ管理を提案する。LLMの学習・推論実行のメモリ管理への直接の機構ではあるが、4ページの短報で指標は断片化率のみ、推論固有の効果（KVキャッシュ等）が分離して示されていないためborderlineとする。",
+    "first_checked_at": "2026-12-01T22:42:41+00:00",
+    "last_checked_at": "2026-12-01T22:42:41+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "A Dynamic Virtual Memory Management System for LLMs on AI Chips"
+  },
+  "processed_at": "2026-12-01T22:42:41+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c5fe90cb7a7a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6632e982c462ef4c-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2502.19747",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2502.19747",
+    "identity_tokens": [
+      "arXiv:2502.19747"
+    ],
+    "reason": "HaLoRAはRRAMへ事前学習重み、SRAMへLoRA枝を置くハイブリッドCompute-in-Memory構成での推論エネルギー削減を狙うが、提案の中核はRRAMノイズに頑健なLoRA枝を学習するハードウェア配慮型ファインチューニング手法であり、推論側の機構は既存CIM配置の利用に留まるため、推論システムへの貢献が間接的としてborderlineとする。",
+    "first_checked_at": "2026-12-01T22:42:40+00:00",
+    "last_checked_at": "2026-12-01T22:42:40+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Hardware-aware Low-Rank Adaptation for Large Language Models Based on Hybrid Compute-in-Memory Architecture"
+  },
+  "processed_at": "2026-12-01T22:42:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6632e982c462",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6632e982c462ef4c-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.18653/2026.aacl-long.169",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.18653/2026.aacl-long.169",
+    "identity_tokens": [
+      "DOI:10.18653/2026.aacl-long.169"
+    ],
+    "reason": "本サーベイはLLMエージェントの長期メモリを自然言語トークン・中間表現・パラメータの3パラダイムと構築・更新・検索の管理段階で統一的に分類し、KVキャッシュを含むメモリ機構を整理しているが、サーベイとしての分類体系の提示が主内容で新たな推論システム技術の提案ではないためborderlineとする。",
+    "first_checked_at": "2026-12-01T22:42:40+00:00",
+    "last_checked_at": "2026-12-01T22:42:40+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Llm agent memory: a survey from a unified representation–management perspective"
+  },
+  "processed_at": "2026-12-01T22:42:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6632e982c462",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

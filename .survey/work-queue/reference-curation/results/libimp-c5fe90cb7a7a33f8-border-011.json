@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c5fe90cb7a7a33f8-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.05636",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.05636",
+    "identity_tokens": [
+      "arXiv:2611.05636"
+    ],
+    "reason": "Route to RememberはLLMエージェントの長期メモリを対象に、文脈として保持するテキストメモリと、on-policy self-distillationで知識をパラメータへ内在化するweight memoryとをverify-then-regenerateルータで振り分け、クエリあたりの読込トークンを削減する研究であり、推論コスト削減への言及はあるが主眼はエージェントメモリの想起性能と学習レシピであり、推論システム機構としての貢献は薄いためborderlineとする。",
+    "first_checked_at": "2026-12-01T22:42:41+00:00",
+    "last_checked_at": "2026-12-01T22:42:41+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Route to Remember: Adaptive Memory Selection for LLM Agents"
+  },
+  "processed_at": "2026-12-01T22:42:41+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c5fe90cb7a7a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

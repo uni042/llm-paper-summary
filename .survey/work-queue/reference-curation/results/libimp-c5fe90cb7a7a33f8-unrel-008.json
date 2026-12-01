@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c5fe90cb7a7a33f8-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.52202/075280-2275",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.52202/075280-2275",
+    "identity_tokens": [
+      "DOI:10.52202/075280-2275"
+    ],
+    "reason": "AsyncFGDはオンデバイス学習を対象に、forward gradient descentの層間依存（forward locking）をモジュール単位の古いパラメータで非同期化し並列計算とメモリ削減を図る学習フレームワークであり、評価もAGX Orin上の学習であり、推論実行の高速化を目的としていないため対象外である。",
+    "first_checked_at": "2026-12-01T22:42:41+00:00",
+    "last_checked_at": "2026-12-01T22:42:41+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Accelerated On-Device Forward Neural Network Training with Module-Wise Descending Asynchronism"
+  },
+  "processed_at": "2026-12-01T22:42:41+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c5fe90cb7a7a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

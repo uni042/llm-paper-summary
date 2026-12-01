@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-db76c8c4c9faae26-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.09346",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.09346",
+    "identity_tokens": [
+      "arXiv:2605.09346"
+    ],
+    "reason": "RuPLaRは潜在CoT推論を単一モデル・単一学習段階で獲得させる学習フレームワークで、ルールベース事前分布へのKL整合（Soft Thinking制約）等により潜在推論トークンを圧縮し、GSM8k-Augで精度を11.03%改善しつつトークン使用量を最小化する。推論時トークン削減に触れるが、貢献の中心は潜在推論の学習方法と精度であり、推論システム機構ではないためborderlineとする。",
+    "first_checked_at": "2026-12-01T22:42:42+00:00",
+    "last_checked_at": "2026-12-01T22:42:42+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "RuPLaR : Efficient Latent Compression of LLM Reasoning Chains with Rule-Based Priors From Multi-Step to One-Step"
+  },
+  "processed_at": "2026-12-01T22:42:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-db76c8c4c9fa",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

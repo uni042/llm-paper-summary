@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-db76c8c4c9faae26-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2603.00105",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2603.00105",
+    "identity_tokens": [
+      "arXiv:2603.00105"
+    ],
+    "reason": "LIDSはBERT埋め込みとSVD方向指標でLLM生成要約と原文の類似度を測り、要約品質を統計的に評価する指標とSOFARIによるキーワード抽出の枠組みであり、ここでのinferenceは要約品質の統計的推定を指す。LLMの推論実行・高速化システムとは無関係である。",
+    "first_checked_at": "2026-12-01T22:42:42+00:00",
+    "last_checked_at": "2026-12-01T22:42:42+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "LIDS: LLM Summary Inference Under the Layered Lens"
+  },
+  "processed_at": "2026-12-01T22:42:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-db76c8c4c9fa",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b35f683a9892f065-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2508.00412",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2508.00412",
+    "identity_tokens": [
+      "arXiv:2508.00412"
+    ],
+    "reason": "Sortblockは隣接デノイジングステップ間の残差類似度でブロック単位の特徴キャッシュを動的に制御し、再計算比率の適応と線形予測による誤差補正でDiT推論を2倍超高速化する学習不要の推論加速だが、対象がLLMではなく拡散Transformerの推論であるため境界に置く。",
+    "first_checked_at": "2026-12-01T22:42:41+00:00",
+    "last_checked_at": "2026-12-01T22:42:41+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Sortblock: Similarity-Aware Feature Reuse for Diffusion Model"
+  },
+  "processed_at": "2026-12-01T22:42:41+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b35f683a9892",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

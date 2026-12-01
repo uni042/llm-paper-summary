@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c5fe90cb7a7a33f8-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1007/s11227-023-05183-6",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1007/s11227-023-05183-6",
+    "identity_tokens": [
+      "DOI:10.1007/s11227-023-05183-6"
+    ],
+    "reason": "CoFBは深層学習推論サービスを対象に、NICと協調する軽量フロー・スケジューリング、リクエスト並べ替えとバッチング、干渉を考慮した並行バッチ調整を組み合わせ、テールレイテンシ制約下でTriton比最大2.69倍の負荷を捌くサービングシステムであり、推論スケジューリングへの直接貢献はあるが、評価対象はLLMでない従来型DL推論サービスでありLLMサービングへの適用は示されていないためborderlineとする。",
+    "first_checked_at": "2026-12-01T22:42:41+00:00",
+    "last_checked_at": "2026-12-01T22:42:41+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "CoFB: latency-constrained co-scheduling of flows and batches for deep learning inference service on the CPU–GPU system"
+  },
+  "processed_at": "2026-12-01T22:42:41+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c5fe90cb7a7a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

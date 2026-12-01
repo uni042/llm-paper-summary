@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-db76c8c4c9faae26-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2608.14629",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2608.14629",
+    "identity_tokens": [
+      "arXiv:2608.14629"
+    ],
+    "reason": "本論文は立法動画要約タスクで、敵対的プロンプト注入による政治的バイアスをCoTプロンプティングとDPO、再帰的自己修正で緩和し政治的中立性スコアを改善する安全性・アライメントの研究であり、推論効率や実行システムへの技術的貢献はない。",
+    "first_checked_at": "2026-12-01T22:42:42+00:00",
+    "last_checked_at": "2026-12-01T22:42:42+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Inference-Time Mitigation of Adversarial Political Bias in Large Language Models"
+  },
+  "processed_at": "2026-12-01T22:42:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-db76c8c4c9fa",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

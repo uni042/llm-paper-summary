@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-db76c8c4c9faae26-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.06387",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.06387",
+    "identity_tokens": [
+      "arXiv:2610.06387"
+    ],
+    "reason": "本論文はスケーリング則から計算最適学習、データ剪定、量子化、低ランク適応、エッジ向け最適化までを資源制約下のLLM学習の観点で統合するレビューであり、推論システムへの新たな技術的貢献を提示するものではない。",
+    "first_checked_at": "2026-12-01T22:42:42+00:00",
+    "last_checked_at": "2026-12-01T22:42:42+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Scaling Down the Scaling Laws: Parameter Efficiency and Compute-Optimal Training in Resource-Constrained Large Language Models"
+  },
+  "processed_at": "2026-12-01T22:42:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-db76c8c4c9fa",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

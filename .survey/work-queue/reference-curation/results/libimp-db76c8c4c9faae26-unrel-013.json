@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-db76c8c4c9faae26-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2607.23771",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2607.23771",
+    "identity_tokens": [
+      "arXiv:2607.23771"
+    ],
+    "reason": "CALMはCoT・自己整合性・討論・検証等の推論時コントローラ（推論ワークフロー）を学習ループへ組み込むマルチタスクRLの事後学習フレームワークで、未見のコントローラ構成への汎化を改善する。ここでのコントローラは推論手順の編成を指し、サービングや実行効率のシステム機構ではなく、貢献は事後学習側にあるため対象外とする。",
+    "first_checked_at": "2026-12-01T22:42:42+00:00",
+    "last_checked_at": "2026-12-01T22:42:42+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Training Language Models to Cooperate with Inference-Time Controllers"
+  },
+  "processed_at": "2026-12-01T22:42:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-db76c8c4c9fa",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

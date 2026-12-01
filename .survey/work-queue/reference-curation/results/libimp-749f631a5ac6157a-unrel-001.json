@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-749f631a5ac6157a-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2611.05234",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2611.05234",
+    "identity_tokens": [
+      "arXiv:2611.05234"
+    ],
+    "reason": "ARLoopはループTransformerの残差接続を深さ方向の注意（attention residuals）へ置き換えたモデルアーキテクチャで、0.6B／1.2Bの事前学習で数学・コードタスクの精度を改善する。パラメータ効率はアーキテクチャ設計によるもので、評価は事前学習品質に限られ、推論実行の機構や効率への具体的貢献は要旨で示されていない。",
+    "first_checked_at": "2026-12-01T22:42:40+00:00",
+    "last_checked_at": "2026-12-01T22:42:40+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "ARLoop: Fully-Open Pre-trained Looped Transformers with Attention Residuals"
+  },
+  "processed_at": "2026-12-01T22:42:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-749f631a5ac6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

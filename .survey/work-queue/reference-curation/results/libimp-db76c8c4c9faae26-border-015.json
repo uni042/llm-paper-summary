@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-db76c8c4c9faae26-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.04915",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.04915",
+    "identity_tokens": [
+      "arXiv:2609.04915"
+    ],
+    "reason": "RSM-fullは長期間エージェントのプロンプト予算制約に対し、コサインゲート付きmax-memberマージによるオンラインクラスタ化メモリ書き込みと、原子単位を意識したグループ化コンテキストパッカーで、Full-Contextの83%の品質を32%のトークンコストで達成するメモリ設計である。トークンコスト削減は推論コストに直結するが、対象はプロンプト側のエージェントメモリ管理と品質‐トークンのトレードオフであり実行時システム機構ではないためborderlineとする。",
+    "first_checked_at": "2026-12-01T22:42:42+00:00",
+    "last_checked_at": "2026-12-01T22:42:42+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Compact-Memory LLM Agents via Online Max-Member Clustering and Atom-Aware Packing"
+  },
+  "processed_at": "2026-12-01T22:42:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-db76c8c4c9fa",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

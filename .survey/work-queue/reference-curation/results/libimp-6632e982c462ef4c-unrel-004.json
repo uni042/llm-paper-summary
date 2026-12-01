@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6632e982c462ef4c-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2402.00828",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2402.00828",
+    "identity_tokens": [
+      "arXiv:2402.00828"
+    ],
+    "reason": "Soft Mixture of AdaptersはAudio Spectrogram Transformerを音声・スピーチの下流タスクへパラメータ効率よくファインチューニングする手法であり、対象は音響応用の適応学習であってLLM推論の実行機構・サービング・メモリへの貢献は要旨にないためunrelatedとする。",
+    "first_checked_at": "2026-12-01T22:42:40+00:00",
+    "last_checked_at": "2026-12-01T22:42:40+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Efficient Fine-tuning of Audio Spectrogram Transformers via Soft Mixture of Adapters"
+  },
+  "processed_at": "2026-12-01T22:42:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6632e982c462",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

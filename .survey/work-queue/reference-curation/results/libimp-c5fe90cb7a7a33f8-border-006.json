@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c5fe90cb7a7a33f8-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:c5f5bbaae382b8271b4923f9c98a8984dd674200",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:c5f5bbaae382b8271b4923f9c98a8984dd674200",
+    "identity_tokens": [
+      "SemanticScholar:c5f5bbaae382b8271b4923f9c98a8984dd674200",
+      "c5f5bbaae382b8271b4923f9c98a8984dd674200"
+    ],
+    "reason": "DS-LLMはLLMの線形層や注意の重み付き和をHamiltonian構成の最適化問題へ写像し、アナログなdynamical systemマシン（DSマシン）のnatural annealingで推論を127倍高速化すると主張する枠組みで、推論高速化への直接の機構提案はあるものの、新興アナログハードウェア前提で評価は小規模モデルに限られ、実LLMサービングへの適用可能性が未検証なためborderlineとする。",
+    "first_checked_at": "2026-12-01T22:42:41+00:00",
+    "last_checked_at": "2026-12-01T22:42:41+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "DS-LLM: Leveraging Dynamical Systems to Enhance Both Training and Inference of Large Language Models"
+  },
+  "processed_at": "2026-12-01T22:42:41+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c5fe90cb7a7a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

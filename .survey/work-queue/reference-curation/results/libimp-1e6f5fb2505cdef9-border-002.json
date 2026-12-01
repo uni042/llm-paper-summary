@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1e6f5fb2505cdef9-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2509.22739",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2509.22739",
+    "identity_tokens": [
+      "arXiv:2509.22739"
+    ],
+    "reason": "Painless Activation Steeringはラベル付きデータから活性化ベクトルを自動構築し推論時に適用する軽量な事後調整手法だが、目的はバイアス・道徳性・アライメント等の振る舞い制御であり、活性化ベクトルの保存・適用が軽量でも推論効率やサービング機構への技術的貢献は要旨の主眼ではないためborderlineとする。",
+    "first_checked_at": "2026-12-01T22:42:39+00:00",
+    "last_checked_at": "2026-12-01T22:42:39+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Painless Activation Steering: An Automated, Lightweight Approach for Post-Training Large Language Models"
+  },
+  "processed_at": "2026-12-01T22:42:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1e6f5fb2505c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

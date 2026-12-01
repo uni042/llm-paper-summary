@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c5fe90cb7a7a33f8-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.04717",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.04717",
+    "identity_tokens": [
+      "arXiv:2602.04717"
+    ],
+    "reason": "本論文は空間アクセラレータへのNNマッピングをブラックボックス最適化として定式化し、進化的・hardware-in-the-loopなマッピングでIntel Loihi 2上のスパースMLP推論のレイテンシを最大35%削減する枠組みであり、推論配置の自動化という観点は推論システムに関連するが、対象はニューロモルフィック素子上の小規模MLPでありLLM推論への適用は示されていないためborderlineとする。",
+    "first_checked_at": "2026-12-01T22:42:41+00:00",
+    "last_checked_at": "2026-12-01T22:42:41+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Evolutionary Mapping of Neural Networks to Spatial Accelerators"
+  },
+  "processed_at": "2026-12-01T22:42:41+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c5fe90cb7a7a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

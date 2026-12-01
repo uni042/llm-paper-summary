@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c653204594340015-border-017",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.14062",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.14062",
+    "identity_tokens": [
+      "arXiv:2603.14062"
+    ],
+    "reason": "TMPDiffは拡散モデルのデノイジングステップごとに異なる数値精度を割り当てる時間方向混合精度量子化で、量子化誤差の加算性に基づく二分探索的割当てによりFLUX.1-devで16bit比2.5倍の高速化を得るが、対象がLLMではなくテキスト画像生成拡散モデルの推論であるため境界に置く。",
+    "first_checked_at": "2026-12-01T22:42:41+00:00",
+    "last_checked_at": "2026-12-01T22:42:41+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "TMPDiff: Temporal Mixed-Precision for Diffusion Models"
+  },
+  "processed_at": "2026-12-01T22:42:41+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c65320459434",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

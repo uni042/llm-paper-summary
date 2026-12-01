@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6632e982c462ef4c-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2511.10004",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2511.10004",
+    "identity_tokens": [
+      "arXiv:2511.10004"
+    ],
+    "reason": "LampQはtype-aware Fisher指標と整数線形計画法による層別ビット割り当てでVision Transformer向けの混合精度量子化を行う手法であり、量子化技術自体は推論圧縮と関連するが、対象と評価はViTの画像分類・物体検出に限られLLM推論への適用は要旨に示されていないためborderlineとする。",
+    "first_checked_at": "2026-12-01T22:42:40+00:00",
+    "last_checked_at": "2026-12-01T22:42:40+00:00",
+    "linked_from": [
+      "-",
+      ".",
+      "0",
+      "e",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "LampQ: Towards Accurate Layer-wise Mixed Precision Quantization for Vision Transformers"
+  },
+  "processed_at": "2026-12-01T22:42:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6632e982c462",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
