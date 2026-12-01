@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-b647673c870b9c98-border-009",
+  "operation": "mark_borderline",
+  "canonical_id": "DOI:10.1145/3534056.3534935",
+  "reason": "ONNXRuntime上に構築した異種混在ランタイムで、DFGのファンアウトが大きい新興DNNモデルの一部タスクをGPUからCPUへ溢れさせ並行実行し遅延・スループットを改善する推論スケジューリングだが、対象モデルはFasterRCNN等の汎用DNNでLLM推論への適用は示されないためborderlineとする。",
+  "title": "Overflowing emerging neural network inference tasks from the GPU to the CPU on heterogeneous servers",
+  "identity_tokens": [
+    "DOI:10.1145/3534056.3534935",
+    "https://doi.org/10.1145/3534056.3534935"
+  ],
+  "linked_from": [
+    "worker-worklist discovery_review"
+  ],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b647673c870b",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
