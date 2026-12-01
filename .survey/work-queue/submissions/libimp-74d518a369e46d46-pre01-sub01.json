@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Goodput Maximization for Large Language Model Edge Inference: A Two-Phase Maskable PPO Approach",
+      "source_url": "https://arxiv.org/abs/2608.25543",
+      "year": 2026,
+      "published": "2026-08-26",
+      "venue": "IEEE Wireless Communications Letters",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "This letter presents a novel two-phase maskable proximal policy optimization (TP-MPPO) algorithm, which maximizes the system goodput counting request throughput with strict service level objective (SLO) compliance for large language model (LLM) inference services in wireless edge networks. In the first phase of TP-MPPO, we optimize the task offloading decisions by MPPO with action masking mechanism, effectively avoiding exploring invalid actions and reducing the action space. In the second phase, closed-form solutions are derived for uplink bandwidth allocation; a greedy algorithm is designed for downlink bandwidth allocation to provide immediate rewards for the MPPO in the next round. The two stages alternate till convergence. Simulation results demonstrate that TP-MPPO can improve the system reward by 33.3%–87.5% compared to its benchmarks and achieve the highest goodput.",
+      "identifiers": [
+        "SemanticScholar:028eaa5ede30fb036c8cf14bb602baede41f13b6"
+      ],
+      "semantic_scholar_id": "028eaa5ede30fb036c8cf14bb602baede41f13b6",
+      "canonical_id": "arXiv:2608.25543",
+      "arxiv_id": "2608.25543",
+      "doi": "10.1109/LWC.2026.3718001",
+      "authors": [
+        "Xiao-Jing Chen",
+        "Qi Zhang",
+        "Wei Ni",
+        "Shun-Qing Zhang",
+        "Yan-Zan Sun"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 97,
+        "matched_prestigious_venue": null
+      },
+      "reason": "無線エッジのLLM推論サービスでSLOを満たすgoodput最大化のため、タスクオフロードをマスク付きPPOで決め上下帯域割当を閉形式・貪欲法で交互最適化する二相スケジューリングであり、エッジ推論の配置・資源配分を直接扱う貢献である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "ARTEMIS: A Mixed Analog-Stochastic In-DRAM Accelerator for Transformer Neural Networks",
+      "source_url": "https://arxiv.org/abs/2407.12638",
+      "year": 2024,
+      "published": "2024-07-17",
+      "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+      "citation_count": 14,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Transformers have emerged as a powerful tool for natural language processing (NLP) and computer vision. Through the attention mechanism, these models have exhibited remarkable performance gains when compared to conventional approaches like recurrent neural networks (RNNs) and convolutional neural networks (CNNs). Nevertheless, transformers typically demand substantial execution time due to their extensive computations and large memory footprint. Processing in-memory (PIM) and near-memory computing (NMC) are promising solutions to accelerating transformers as they offer high-compute parallelism and memory bandwidth. However, designing PIM/NMC architectures to support the complex operations and massive amounts of data that need to be moved between layers in transformer neural networks remains a challenge. We propose ARTEMIS, a mixed analog-stochastic in-DRAM accelerator for transformer models. Through employing minimal changes to the conventional DRAM arrays, ARTEMIS efficiently alleviates the costs associated with transformer model execution by supporting stochastic computing for multiplications and temporal analog accumulations using a novel in-DRAM metal-on-metal capacitor. Our analysis indicates that ARTEMIS exhibits at least $3.0\\times $ speedup, and $1.8\\times $ lower energy compared to GPU, TPU, CPU, and state-of-the-art PIM transformer hardware accelerators.",
+      "identifiers": [
+        "SemanticScholar:4ccd013027b4a7946aac2e3dd1dab27345574730"
+      ],
+      "semantic_scholar_id": "4ccd013027b4a7946aac2e3dd1dab27345574730",
+      "canonical_id": "arXiv:2407.12638",
+      "arxiv_id": "2407.12638",
+      "doi": "10.1109/TCAD.2024.3446719",
+      "authors": [
+        "Salma Afifi",
+        "Ishan G. Thakkar",
+        "Sudeep Pasricha"
+      ],
+      "priority": 14,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 14,
+        "citation_count": 14,
+        "total": 14,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 867,
+        "matched_prestigious_venue": null
+      },
+      "reason": "ARTEMISはTransformer実行のため確率的計算の乗算と時間アナログ累積を金属間キャパシタで実現するin-DRAMアクセラレータであり、注意を含むTransformer推論の計算とメモリ移動コストを直接削減するハードウェア貢献である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Dynamic Semantic Adaptation for Efficient Large Language Model Inference",
+      "source_url": "https://doi.org/10.1109/IJCNN69854.2026.11729008",
+      "year": 2026,
+      "published": "2026-06-01",
+      "venue": "IEEE International Joint Conference on Neural Network",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models (LLMs) have demonstrated remarkable capabilities across a wide range of reasoning and generation tasks, but their inference-stage inefficiencies remain a significant bottleneck for scalable deployment, particularly in latency-sensitive or resource-constrained environments. To solve this, this paper introduces a unified and adaptive inference optimization framework. It addresses three critical limitations in existing methods. These limitations include inter-layer semantic redundancy, static attention computation, and rigid precision scheduling. First, we propose a cross-layer context reuse mechanism with dynamic drift correction, enabling conditional bypass of redundant Transformer layers while preserving semantic fidelity. Second, we introduce a predictive attention path pruning strategy guided by token-level contextual complexity, allowing the model to selectively allocate attention computation based on entropy and dependency metrics. Third, we propose a self-evolving precision scheduler that adjusts bit-width based on token-level confidence. An online feedback mechanism further refines the precision policy during inference. Experiments on AlpacaEval, HotpotQA, and Vicuna QA demonstrate that our method achieves up to 2.43× decoding speedup and 41.7% memory savings, while maintaining comparable output quality to state-of-the-art baselines including Flash-Decoding, Radix Attention, and DEFT-Flatten. These results highlight the potential of fine-grained semantic adaptivity and runtime feedback as core principles for efficient and intelligent LLM inference.",
+      "identifiers": [
+        "SemanticScholar:800ebf0beff9ec1339d820e4f6e492ec1c306658"
+      ],
+      "semantic_scholar_id": "800ebf0beff9ec1339d820e4f6e492ec1c306658",
+      "doi": "10.1109/IJCNN69854.2026.11729008",
+      "canonical_id": "DOI:10.1109/IJCNN69854.2026.11729008",
+      "authors": [
+        "Guang-Hui Han",
+        "Yi-Dan Yan",
+        "Lei Wei",
+        "Da-Peng Gao",
+        "Shou-Gang Feng"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 183,
+        "matched_prestigious_venue": null
+      },
+      "reason": "層間意味冗長性へのドリフト補正付き跨層文脈再利用による層バイパス、トークン複雑度に基づく注意経路プルーニング、信頼度適応のビット幅スケジューリングを統合しデコード2.43倍高速化と41.7%メモリ削減を示すLLM推論最適化枠組みであり直接の貢献である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "UniNL: Unifying Fragmented Non-Linear Operators for Efficient Edge LLM Inference",
+      "source_url": "https://doi.org/10.1145/3770743.3806382",
+      "year": 2026,
+      "published": "2026-07-26",
+      "venue": "Design Automation Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Deploying large language models (LLMs) on edge devices is critical for user privacy and low-latency inference. However, existing matrix-centric LLM accelerators only provide limited throughput for fragmented non-linear operators under tight edge resource constraints. Moreover, lacking a general fusion mechanism causes severe PE array underutilization. To address these challenges, we propose UniNL, a unified execution framework to efficiently execute LLM non-linear operators. First, an abstraction model decomposes non-linear operators into primitives, leveraging polynomial approximation to enable point-wise execution on the PE array. Second, lightweight microarchitectural extensions efficiently support these primitives. Finally, a primitive-aware fusion mechanism hides nonlinear latency behind matrix operations. Experiments demonstrate that UniNL achieves an average 6.89× speedup and 7.26× higher energy efficiency over a Jetson AGX Orin baseline, and outperforms state-of-the-art designs by 1.46× and 1.35× on average.",
+      "identifiers": [
+        "SemanticScholar:654cda7d4ebd1a5bca8377e9505ea9027fbbbddb"
+      ],
+      "semantic_scholar_id": "654cda7d4ebd1a5bca8377e9505ea9027fbbbddb",
+      "doi": "10.1145/3770743.3806382",
+      "canonical_id": "DOI:10.1145/3770743.3806382",
+      "authors": [
+        "Zheng-Xuan Hu",
+        "Zhi-Hua Fan",
+        "Shantian Qin",
+        "Yu-Dong Mu",
+        "Wen-Ming Li",
+        "Xiao-Chun Ye"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 128,
+        "matched_prestigious_venue": null
+      },
+      "reason": "UniNLはエッジLLMアクセラレータで断片化した非線形演算子を多項式近似のプリミティブへ分解しPEアレイ上で実行、行列演算の背後に非線形遅延を隠す融合機構でJetson AGX Orin比平均6.89倍高速化する推論実行基盤であり直接の貢献である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "FlexKV: Resource-Efficient Remote KV Reuse for Low-Latency LLM Inference",
+      "source_url": "https://doi.org/10.1109/TPDS.2026.3746050",
+      "year": 2026,
+      "published": "2026-12-01",
+      "venue": "IEEE Transactions on Parallel and Distributed Systems",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models (LLMs) have demonstrated exceptional performance across a variety of online services, which require real-time responses with low time-to-first-token (TTFT). To reduce TTFT, existing works commonly reuse the KV cache for requests sharing identical prefixes and leverage remote KV caches to increase the reuse rate. Existing remote KV-cache reuse policies, which we call resource-insensitive reuse policies, assume the network is stable and ignore real-time resource fluctuations. However, such policies cannot maintain low TTFT, as they neither make dynamic selections among different reuse representations nor leverage hybrid reuse to increase resource utilization, leading to significant waste of compute and transfer resources. We propose that an efficient LLM inference system should adopt a resource-efficient KV-cache reuse policy to reduce TTFT. To do so, we design an LLM inference system, FlexKV, which decreases TTFT while achieving high resource utilization by integrating two novel components: an adaptive Hybrid Adapter that chooses which reuse approaches to utilize, and a layer-wise Pipeline Scheduler that coordinates multiple compute and transfer operations. Evaluation across 14 unique model–workload combinations spanning 6.7B to 65B models, including a multi-node LLaMA-65B-GPTQ deployment, shows that FlexKV achieves up to a 4.90× TTFT speedup over evaluated deployable baselines. Compared with the analytical Optimal reference, FlexKV has a median TTFT gap of 8.10%.",
+      "identifiers": [
+        "SemanticScholar:f982fa8e507d8fda6a539ed56f5602ae575b856b"
+      ],
+      "semantic_scholar_id": "f982fa8e507d8fda6a539ed56f5602ae575b856b",
+      "doi": "10.1109/TPDS.2026.3746050",
+      "canonical_id": "DOI:10.1109/TPDS.2026.3746050",
+      "authors": [
+        "Guo-Tao Yang",
+        "Xin-Pei Wang",
+        "Yi-Tao Hu",
+        "Long-Fei Yin",
+        "Zheng-Chao Wang",
+        "Rui Guo",
+        "Sheng Chen",
+        "Ke-Qiu Li"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 0,
+        "matched_prestigious_venue": null
+      },
+      "reason": "FlexKVはリモートKVキャッシュ再利用でTTFTを下げるため、再利用表現を動的に選ぶHybrid Adapterと計算・転送を層単位で協調するPipeline Schedulerを備え、資源変動に適応して最大4.90倍のTTFT高速化を示すLLM推論システムであり直接の貢献である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-74d518a369e4",
+    "round": "libimp-74d518a369e46d46-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 5,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-74d518a369e46d46-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-74d518a369e46d46-pre01.json",
+    "receipt": "sha256:d14ed4bb4eaeab842a1c1be73b7e9a53016fea6198c40bc5b1146f934c349b7a"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-74d518a369e4",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

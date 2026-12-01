@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Attention in Constant Time: Vashista Sparse Attention for Long-Context Decoding with Exponential Guarantees",
+      "source_url": "https://arxiv.org/abs/2602.13804",
+      "year": 2026,
+      "published": "2026-02-14",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models spend most of their inference cost on attention over long contexts, yet empirical behavior suggests that only a small subset of tokens meaningfully contributes to each query. We formalize this phenomenon by modeling attention as a projection onto the convex hull of key vectors and analyzing its entropic (softmax-like) relaxation. Our main theoretical contribution is a face-stability theorem showing that, under a strict complementarity margin (a support gap (\\Delta) certified by KKT multipliers), entropic attention concentrates on a constant-size active face: the total mass assigned to inactive tokens decays exponentially as (\\exp(-\\Omega(\\Delta/\\varepsilon))), while the error on the active face scales linearly in the temperature/regularization parameter (\\varepsilon). This yields a practical criterion for when sparse long-context decoding is safe and provides a principled knob to trade accuracy for compute. Building on these guarantees, we introduce Vashista Sparse Attention, a drop-in mechanism that maintains a small candidate set per query through a paging-style context selection strategy compatible with modern inference stacks. Across long-context evaluations, we observe stable constant-size effective support, strong wall-clock speedups, and minimal quality degradation in the regimes predicted by the support-gap diagnostics. Finally, we discuss deployment implications for privacy-sensitive and air-gapped settings, where interchangeable attention modules enable predictable latency and cost without external retrieval dependencies.",
+      "identifiers": [
+        "SemanticScholar:9114e1ef025bd57533d704b39fd04e75ea0aed0c"
+      ],
+      "semantic_scholar_id": "9114e1ef025bd57533d704b39fd04e75ea0aed0c",
+      "canonical_id": "arXiv:2602.13804",
+      "arxiv_id": "2602.13804",
+      "doi": "10.48550/arXiv.2602.13804",
+      "authors": [
+        "Vashista Nobaub"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 290,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Vashista Sparse Attentionは注意がキー凸包の低次元面へ集中することの顔安定性定理で疎化の安全性を保証し、ページング式の候補集合選択による定数時間の疎注意を現代的な推論スタックへ差し込み可能な形で実装して長文脈デコードの高速化を示しており、LLMデコードへの直接の技術的貢献が確認できるためacceptとする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Lightweight compression and inference performance optimization methods for large models aimed at engineering deployment",
+      "source_url": "https://doi.org/10.1117/12.3135043",
+      "year": 2026,
+      "published": "2026-10-19",
+      "venue": "The International Conference on Computer Vision, Algorithm and Image Processing",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The huge amount of parameters, high memory occupation, long reasoning delay and difficult adaptation of hardware environment have become important factors that restrict large models from entering the engineering site and edge equipment. In order to solve the above problems, this article proposes a large model lightweight compression and reasoning performance optimization method for engineering deployment. Based on the importance of parameters, this method integrates pruning, quantification and distillation compression models. Simultaneously optimize the reasoning strategies such as KV Cache management and operator fusion to improve the response speed and throughput under limited hardware. The experiment builds a test environment based on the 7B parameter-level universal language model, and compares it from the aspects of model size, memory occupation, first Token delay, generation throughput and task accuracy. The results show that the proposed method reduces the model file size to 32.4% of the original model, reduces the peak memory occupation by 51.7%, and increases the average generation throughput by about 1.91 times when the accuracy of engineering question answering task is only reduced by 1.6 percentage points. Joint compression and reasoning optimization can achieve a good balance between performance maintenance and resource saving, which can provide reference for the application of large-scale model in industrial field, privatization deployment and edge intelligent system.",
+      "identifiers": [
+        "SemanticScholar:33546ef4a7d9fe1948873e959f366bc818a50be2"
+      ],
+      "semantic_scholar_id": "33546ef4a7d9fe1948873e959f366bc818a50be2",
+      "doi": "10.1117/12.3135043",
+      "canonical_id": "DOI:10.1117/12.3135043",
+      "authors": [
+        "Rong Li",
+        "Bao-Lan Liang",
+        "Qiong-Mei Wen"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 43,
+        "matched_prestigious_venue": null
+      },
+      "reason": "パラメータ重要度に基づく枝刈り・量子化・蒸留の統合圧縮に、KVキャッシュ管理と演算子融合による推論戦略の最適化を組み合わせ、7Bモデルでファイルサイズを32.4%へ削減しピークメモリ51.7%減・生成スループット約1.91倍を精度低下1.6ポイントで達成しており、大規模モデルの推論性能最適化への直接貢献が確認できるためacceptとする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-b8cc770dab7c",
+    "round": "libimp-b8cc770dab7cf2c4-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-b8cc770dab7cf2c4-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-b8cc770dab7cf2c4-pre01.json",
+    "receipt": "sha256:d4e39a1d0a1ea5441e0b6fed9c9b5df12f3ed8e5b0b23944f979a8b48ab555e0"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-b8cc770dab7c",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

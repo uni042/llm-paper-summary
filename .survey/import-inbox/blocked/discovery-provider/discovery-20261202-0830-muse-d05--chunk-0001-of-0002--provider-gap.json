@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261202-d05::provider-gap",
+  "reference_main_sha": "7d2e90482ca98942162ccad9ae3a1bc5bcac7162",
+  "record_count": 1,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2604.27536",
+      "identity_tokens": [
+        "arXiv:2604.27536",
+        "https://arxiv.org/abs/2604.27536"
+      ],
+      "title": "Belief-Guided Inference Control for Large Language Model Services via Verifiable Observations",
+      "reason": "ブラックボックスLLMサービスにおいて、各リクエストで低コストな既定応答で十分か高コストな推論経路へ追加計算を配分するかを、検証可能な観測から構築した信念状態と予算考慮ポリシーで逐次決定するVeroicを提案しており、品質とコストのトレードオフを制御する推論時制御・サービング機構への直接の貢献が要旨で具体的に確認できる。",
+      "source_url": "https://arxiv.org/abs/2604.27536",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": [
+        "worker-worklist-00.json discovery_review"
+      ],
+      "worklist_rank": 127,
+      "worklist_source": "worker-worklist-00.json discovery_review"
+    }
+  ],
+  "parent_run_key": "muse-20261202-d05",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 27,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261202-0830-muse-d05--chunk-0001-of-0002.json",
+  "provider_gap_ids": [
+    "arXiv:2604.27536"
+  ]
+}

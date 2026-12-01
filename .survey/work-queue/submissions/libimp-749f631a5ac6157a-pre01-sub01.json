@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "CEMA-Router: Infrastructure-Aware Batch Routing for LLM Inference in Cloud-Edge Systems",
+      "source_url": "https://arxiv.org/abs/2610.26171",
+      "year": 2026,
+      "published": "2026-10-19",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models (LLM) are increasingly integrated into pervasive applications spanning heterogeneous cloud-edge resources. These heterogeneous resources differ in computational capacity, energy efficiency, network conditions, and deployed model quality, creating trade-offs among response quality, monetary cost, energy consumption, and batch completion time when routing inference requests. Existing LLM routers typically make per-query routing decisions based primarily on model quality and token cost, whereas cloud-edge schedulers often overlook quality differences among deployed models. Consequently, these objectives remain insufficiently coordinated. We present CEMA-Router, an infrastructure-aware batch router for LLM inference in pervasive cloud-edge systems. CEMA-Router formulates batch routing as a multi-objective search problem that jointly minimizes model-quality loss, monetary cost, energy consumption, and straggler-dominated batch completion time. To efficiently explore the search space, it employs a routing-specific memetic algorithm, combining largest-request-first, load-aware seeding with probabilistic, evaluator-guided Lamarckian repair. Routing decisions are informed by deployment-specific node profiles, dynamic backlog estimates, and model-quality signals. We further implement CEMA-Router as an end-to-end system comprising a request manager, routing service, and profiler, supporting both real cloud-edge deployment and trace-driven simulation. We evaluate the system using RouterBench traces and GSM8K and MMLU workloads on a heterogeneous cloud-edge testbed. Compared with state-of-the-art methods, CEMA-Router reduces the weighted objective by up to 86% for GSM8K and 80% for MMLU, while reducing energy consumption by up to 33% and 19% and batch completion time by up to 27% and 30%, respectively.",
+      "identifiers": [
+        "SemanticScholar:6711438d8deb8a8299426dc6cfb61091e4b027bc"
+      ],
+      "semantic_scholar_id": "6711438d8deb8a8299426dc6cfb61091e4b027bc",
+      "canonical_id": "arXiv:2610.26171",
+      "arxiv_id": "2610.26171",
+      "authors": [
+        "Xi-Jia Wang",
+        "Tian-Zhang He",
+        "Mohammad Goudarzi"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 43,
+        "matched_prestigious_venue": null
+      },
+      "reason": "CEMA-Routerはクラウド‐エッジ混在環境でのLLM推論バッチルーティングを、モデル品質損失・金銭コスト・エネルギー・ストラグラー支配のバッチ完了時間の多目的探索として定式化し、largest-request-firstの負荷配慮シーディングと評価器誘導の修復を持つmemeticアルゴリズムで解く実装済みシステムである。RouterBenchトレースと実テストベッドで重み付き目的を最大86%削減しエネルギーと完了時間も改善しており、推論リクエストのルーティング・スケジューリングそのものが主題である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_worklist"
+    },
+    {
+      "title": "Elastic Precision: Software-Hardware Co-Design of a Mixed-Precision Architecture for Long-Context LLM Inference",
+      "source_url": "https://arxiv.org/abs/2611.00915",
+      "year": 2026,
+      "published": "2026-10-31",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Low-bit quantization reduces the data movement and computation costs of large language model (LLM) inference, but uniform widths can waste precision and degrade model quality. Existing mixed-precision methods do not fully account for how the other input of the current GEMM tile affects output error when selecting one input's width. Using both inputs to guide precision introduces additional estimation and selection overheads on conventional hardware. We propose Coffee, a runtime precision allocation architecture for long-context LLM inference. Under a fixed average bit-width budget, Coffee combines statistics from both current input matrices to estimate output errors at candidate widths and select each subarray's two input widths, allocating more bits where they yield greater estimated error reductions. Its mixed-precision hardware supports the selected widths in data access and computation, while overlapping error estimation and width selection with transfers and computation to limit stalls. The same read path supports attention-guided KV reads during decoding, reducing memory traffic. Coffee achieves lower perplexity and higher average zero-shot accuracy than the evaluated quantization baselines, and higher long-context retrieval recall than PLENA. For long-context decoding, system modeling projects up to $2.55\\times$ the throughput and $2.61\\times$ the energy efficiency of the reconfigured PLENA baseline, and up to $4.96\\times$ and $12.56\\times$, respectively, compared with the B200 GPU baseline.",
+      "identifiers": [
+        "SemanticScholar:bc598ad60f1a8ef29e964030a547b3e5e8ea32a7"
+      ],
+      "semantic_scholar_id": "bc598ad60f1a8ef29e964030a547b3e5e8ea32a7",
+      "canonical_id": "arXiv:2611.00915",
+      "arxiv_id": "2611.00915",
+      "authors": [
+        "Bo-Yang Chen",
+        "Xiao-Long Wu",
+        "Hao-Ran Wu",
+        "Yi-Ren Zhao"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 31,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Elastic Precision（Coffee）は長文脈LLM推論向けの実行時精度割当てアーキテクチャで、固定した平均ビット幅予算の下、GEMMタイルの両入力の統計から出力誤差を推定してサブアレイごとに入力ビット幅を選択し、推定と転送・計算を重ねてストールを抑え、同じ読み出し経路で注意誘導のKV読み出しも行いメモリトラフィックを削減する。長文脈デコードでPLENA比最大2.55倍のスループットと2.61倍のエネルギー効率を投影しており、対象がLLM推論の量子化実行機構そのものである。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_worklist"
+    },
+    {
+      "title": "Reducing Batch Makespan for LLM Agent Workloads through Inference-Environment Coordination",
+      "source_url": "https://arxiv.org/abs/2611.16661",
+      "year": 2026,
+      "published": "2026-11-12",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Efficient batch execution of agent tasks is critical to LLM training and development workflows, including benchmark evaluation, synthetic-data generation, and RL rollouts. Since these tasks alternate between LLM inference and environment interaction, we present coordinated optimizations to reduce batch makespan, the time required to complete all tasks in a batch. For hybrid LLMs, a workload-based resource model guides GPU-memory allocation between key-value (KV) cache and recurrent state and provides a reference sample concurrency to exploit parallelism while limiting recomputation. Trajectory-aware routing and scheduling promote cache reuse while balancing worker load. Under constrained environment capacity, we decouple sample admission from environment execution and introduce Chain-Advancing Action Scheduling (CAAS), which prioritizes long chains using observed progress to shorten the batch tail. Controlled replay combines actual inference with recorded environment responses and durations for ablations of individual optimizations. Live evaluations with Ling-3.0-Flash and Ling-3.1-Flash on the BFCL, SWE-bench Multilingual, WideSearch, and MCP-Atlas benchmarks demonstrate makespan reductions of 10.4% to 65.0%, while evaluation scores remain aligned. Furthermore, these methods have been successfully applied to training and evaluation workflows for the Ling-3.x model series, accelerating the model-development cycle.",
+      "identifiers": [
+        "SemanticScholar:a6165e0d954b12d234e94ded3c50ce94af7cbcc4"
+      ],
+      "semantic_scholar_id": "a6165e0d954b12d234e94ded3c50ce94af7cbcc4",
+      "canonical_id": "arXiv:2611.16661",
+      "arxiv_id": "2611.16661",
+      "authors": [
+        "Wei Feng",
+        "Mei-Ling Chen",
+        "Bo-Xiao Chen",
+        "Lu Liu",
+        "Bing-Jie Zi",
+        "Li-Bin Ye",
+        "Xing-Yu Lu",
+        "Lei Xu",
+        "Jun Zhou"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 19,
+        "matched_prestigious_venue": null
+      },
+      "reason": "本論文はLLM推論と環境インタラクションを交互に行うエージェントタスクのバッチ実行に対し、ハイブリッドLLM向けにKVキャッシュと再帰状態へのGPUメモリ配分を決めるワークロードベース資源モデル、キャッシュ再利用を促す軌跡配慮ルーティング／スケジューリング、環境容量制約下でサンプル受け入れと実行を分離するChain-Advancing Action Schedulingを組み合わせ、Ling-3.0／3.1-Flashの実評価でバッチmakespanを10.4〜65.0%削減する。推論側のメモリ配分・ルーティング・スケジューリング機構が主題である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_worklist"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-749f631a5ac6",
+    "round": "libimp-749f631a5ac6157a-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 3,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-749f631a5ac6157a-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-749f631a5ac6157a-pre01.json",
+    "receipt": "sha256:69b7b75d1db77076f2a890ceaf6a187b35cf944037ee30ee23ec7b8d8259d192"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-749f631a5ac6",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
