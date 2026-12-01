@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0e21a0f46f6862db-border-009",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.38672",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.38672",
+    "identity_tokens": [
+      "arXiv:2609.38672"
+    ],
+    "reason": "CF-Beamはビーム探索の被覆係数依存を二乗からほぼ線形へ下げる理論保証を与えるテスト時探索の改良だが、提示は証明と数値確認が中心で実サービングでの速度・コスト実測がないため貢献の具体性が薄い。",
+    "first_checked_at": "2026-12-01T04:41:52+00:00",
+    "last_checked_at": "2026-12-01T04:41:52+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Provable Test-Time Scaling for Beam Search in LLM Reasoning"
+  },
+  "processed_at": "2026-12-01T04:41:52+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0e21a0f46f68",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

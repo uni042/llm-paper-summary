@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-337a3663ec3efb29-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2302.08917",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2302.08917",
+    "identity_tokens": [
+      "arXiv:2302.08917"
+    ],
+    "reason": "84言語対応のMoE言語モデルGLaMを音声認識のshallow fusionに用いデコード毎に2専門家だけ選んで推論計算量を概ね一定に保つが、主目的は多言語ASR精度でありLLM推論基盤の汎用貢献は限定的である。",
+    "first_checked_at": "2026-12-01T04:41:53+00:00",
+    "last_checked_at": "2026-12-01T04:41:53+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Massively Multilingual Shallow Fusion with Large Language Models"
+  },
+  "processed_at": "2026-12-01T04:41:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-337a3663ec3e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

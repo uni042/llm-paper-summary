@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-234885e32b889411-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2410.06886",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2410.06886",
+    "identity_tokens": [
+      "arXiv:2410.06886"
+    ],
+    "reason": "FltLMはソフトマスクで無関係な文脈を動的に除外し単一フォワードパスで長文脈QAを行う文脈フィルタ機構を持つが、主目的はlost-in-the-middle等の理解精度改善であり推論効率の定量貢献は示されていない。",
+    "first_checked_at": "2026-12-01T04:41:52+00:00",
+    "last_checked_at": "2026-12-01T04:41:52+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "FltLM: An Intergrated Long-Context Large Language Model for Effective Context Filtering and Understanding"
+  },
+  "processed_at": "2026-12-01T04:41:52+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-234885e32b88",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0e21a0f46f6862db-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2603.00675",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2603.00675",
+    "identity_tokens": [
+      "arXiv:2603.00675"
+    ],
+    "reason": "MoLREはLoRAに低ランク専門家と軟ルーティングを加えるが、目的は頭部CTの75所見検出という医療診断タスクへの適応であり、推論サービングの効率化ではない。",
+    "first_checked_at": "2026-12-01T04:41:52+00:00",
+    "last_checked_at": "2026-12-01T04:41:52+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Specializing Foundation Models via Mixture of Low-Rank Experts for Comprehensive Head CT Analysis"
+  },
+  "processed_at": "2026-12-01T04:41:52+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0e21a0f46f68",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

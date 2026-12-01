@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e3a10fc241b9d625-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2511.01014",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2511.01014",
+    "identity_tokens": [
+      "arXiv:2511.01014"
+    ],
+    "reason": "指示追従のチェックリスト生成と制約単位の批評でLLM評価器IF-CRITICを学習させる評価研究であり、能力評価と報酬信号の話に閉じ推論システムを高速化しない。",
+    "first_checked_at": "2026-12-01T04:41:54+00:00",
+    "last_checked_at": "2026-12-01T04:41:54+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "IF-CRITIC: Towards a Fine-Grained LLM Critic for Instruction-Following Evaluation"
+  },
+  "processed_at": "2026-12-01T04:41:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e3a10fc241b9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7f6c1bf7f53e72c5-border-009",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2507.19360",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2507.19360",
+    "identity_tokens": [
+      "arXiv:2507.19360"
+    ],
+    "reason": "EA-ViTは入れ子弾性構造と軽量ルータで計算予算に応じた大きさのViTサブモデルを1回の適応で得るが、対象は視覚Transformerの配備適応でありLLM推論への直接適用は示されていない。",
+    "first_checked_at": "2026-12-01T04:41:53+00:00",
+    "last_checked_at": "2026-12-01T04:41:53+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "EA-Vit: Efficient Adaptation for Elastic Vision Transformer"
+  },
+  "processed_at": "2026-12-01T04:41:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7f6c1bf7f53e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

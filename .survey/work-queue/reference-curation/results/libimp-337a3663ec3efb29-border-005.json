@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-337a3663ec3efb29-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.24998",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.24998",
+    "identity_tokens": [
+      "arXiv:2610.24998"
+    ],
+    "reason": "層を連続ブロックに分けて再帰再利用するBlock Recursive Transformersでパラメータ共有の粒度を変え精度を改善するが、推論メモリや速度の実測による効率貢献の確認はabstractからは読み取れない。",
+    "first_checked_at": "2026-12-01T04:41:53+00:00",
+    "last_checked_at": "2026-12-01T04:41:53+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Block Recursive Transformers for Structured Parameter Sharing"
+  },
+  "processed_at": "2026-12-01T04:41:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-337a3663ec3e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

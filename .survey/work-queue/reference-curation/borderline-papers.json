@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-01T03:45:22+00:00",
-  "record_count": 10814,
+  "updated_at": "2026-12-01T04:41:54+00:00",
+  "record_count": 10847,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -168766,6 +168766,502 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Human Interpretation and Exploitation of Self-attention Patterns in Transformers: A Case Study in Extractive Summarization"
+    },
+    "arXiv:2609.38672": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.38672",
+      "identity_tokens": [
+        "arXiv:2609.38672"
+      ],
+      "reason": "CF-Beamはビーム探索の被覆係数依存を二乗からほぼ線形へ下げる理論保証を与えるテスト時探索の改良だが、提示は証明と数値確認が中心で実サービングでの速度・コスト実測がないため貢献の具体性が薄い。",
+      "first_checked_at": "2026-12-01T04:41:52+00:00",
+      "last_checked_at": "2026-12-01T04:41:52+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Provable Test-Time Scaling for Beam Search in LLM Reasoning"
+    },
+    "arXiv:2610.19975": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.19975",
+      "identity_tokens": [
+        "arXiv:2610.19975"
+      ],
+      "reason": "LatentLoopはループ型MoEの初回訪問の系列を圧縮し節約分を隠れ次元へ再配分して予測計算量を削減するが、評価は学習予算下の検証NLLが中心で推論サービングでの実測がない。",
+      "first_checked_at": "2026-12-01T04:41:52+00:00",
+      "last_checked_at": "2026-12-01T04:41:52+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LatentLoop: Scaling Looped MoE Models with Asymmetric Compute Allocation"
+    },
+    "arXiv:2610.26676": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.26676",
+      "identity_tokens": [
+        "arXiv:2610.26676"
+      ],
+      "reason": "CC-Gittinsはエージェントワークフローの役割別モデル割当を品質・配備コストのパレート推奨として探索コスト約10%で得るが、対象は割当探索の最適化であり推論実行系自体の機構ではない。",
+      "first_checked_at": "2026-12-01T04:41:52+00:00",
+      "last_checked_at": "2026-12-01T04:41:52+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Which Model for Which Role? Cost-Efficient Pareto Recommendation for LLM Agentic Workflows"
+    },
+    "arXiv:2610.30824": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.30824",
+      "identity_tokens": [
+        "arXiv:2610.30824"
+      ],
+      "reason": "LoopLookは視覚エンコーダの中〜後段を質問条件付きに反復し学習済み停止で深度を適応化するが、狙いは視覚証拠の質向上で計算削減の実測はなく、LLM推論系への適用も間接的である。",
+      "first_checked_at": "2026-12-01T04:41:52+00:00",
+      "last_checked_at": "2026-12-01T04:41:52+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Loop to Look Better: Learning Adaptive Depth for Question-Guided Perception in Vision-Language Models"
+    },
+    "arXiv:2611.03526": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.03526",
+      "identity_tokens": [
+        "arXiv:2611.03526"
+      ],
+      "reason": "Library of Layersは推論時にTransformerブロックの実行順序を動的に並べ替え、パラメータ効率とFLOPs効率のトレードオフを一般化するが、事前学習での競合性能の提示が中心で実推論の速度改善実測がない。",
+      "first_checked_at": "2026-12-01T04:41:52+00:00",
+      "last_checked_at": "2026-12-01T04:41:52+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Library of Layers (LoL): Adaptively Ordering Transformer Layers at Runtime"
+    },
+    "arXiv:2410.06886": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.06886",
+      "identity_tokens": [
+        "arXiv:2410.06886"
+      ],
+      "reason": "FltLMはソフトマスクで無関係な文脈を動的に除外し単一フォワードパスで長文脈QAを行う文脈フィルタ機構を持つが、主目的はlost-in-the-middle等の理解精度改善であり推論効率の定量貢献は示されていない。",
+      "first_checked_at": "2026-12-01T04:41:52+00:00",
+      "last_checked_at": "2026-12-01T04:41:52+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "FltLM: An Intergrated Long-Context Large Language Model for Effective Context Filtering and Understanding"
+    },
+    "arXiv:2504.05491": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2504.05491",
+      "identity_tokens": [
+        "arXiv:2504.05491"
+      ],
+      "reason": "REEFはスコアラネットワークで視覚メモリバンクを選択圧縮し計算オーバーヘッドを最大34%削減するが、主目的は未編集動画理解の精度であり、推論効率はビデオ理解アダプタの副次的効果に留まる。",
+      "first_checked_at": "2026-12-01T04:41:52+00:00",
+      "last_checked_at": "2026-12-01T04:41:52+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "REEF: Relevance-Aware and Efficient LLM Adapter for Video Understanding"
+    },
+    "arXiv:2510.09544": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.09544",
+      "identity_tokens": [
+        "arXiv:2510.09544"
+      ],
+      "reason": "拡散LLMの並列デコードと逐次推論の矛盾（PSC）を分析し、並列志向プロンプト・拡散早期停止・並列スケーリング等の緩和策でデコードの無駄を減らすが、中心は推論能力の限界分析でありシステム機構の提案は限定的である。",
+      "first_checked_at": "2026-12-01T04:41:52+00:00",
+      "last_checked_at": "2026-12-01T04:41:52+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Beyond Surface Reasoning: Unveiling the True Long Chain-of-Thought Capacity of Diffusion Large Language Models"
+    },
+    "DOI:10.3389/fcomp.2025.1538277": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3389/fcomp.2025.1538277",
+      "identity_tokens": [
+        "DOI:10.3389/fcomp.2025.1538277"
+      ],
+      "reason": "エッジコンピューティングでLLMをデータ分析に使う際の資源制約や最適化課題を概観するサーベイであり、具体的な推論システム機構の提案・検証を欠く。",
+      "first_checked_at": "2026-12-01T04:41:52+00:00",
+      "last_checked_at": "2026-12-01T04:41:52+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Intelligent data analysis in edge computing with large language models: applications, challenges, and future directions"
+    },
+    "arXiv:2410.05357": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.05357",
+      "identity_tokens": [
+        "arXiv:2410.05357"
+      ],
+      "reason": "モデルマージやMoE・スタッキングによるLLMスケーリング手法をベンチマークしmodel zoo集約指針Model-GLUEを示すが、サービングやデコード効率の検証は行っていない。",
+      "first_checked_at": "2026-12-01T04:41:53+00:00",
+      "last_checked_at": "2026-12-01T04:41:53+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Model-GLUE: Democratized LLM Scaling for A Large Model Zoo in the Wild"
+    },
+    "arXiv:2505.17697": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.17697",
+      "identity_tokens": [
+        "arXiv:2505.17697"
+      ],
+      "reason": "最終層付近の高影響activationを増幅しwaitトークンを挿入する学習不要の推論時activation controlで長CoT能力を引き出すが、目的は推論能力の誘発であり出力長が増える方向で効率化ではない。",
+      "first_checked_at": "2026-12-01T04:41:53+00:00",
+      "last_checked_at": "2026-12-01T04:41:53+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Activation Control for Efficiently Eliciting Long Chain-of-thought Ability of Language Models"
+    },
+    "arXiv:2302.08917": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2302.08917",
+      "identity_tokens": [
+        "arXiv:2302.08917"
+      ],
+      "reason": "84言語対応のMoE言語モデルGLaMを音声認識のshallow fusionに用いデコード毎に2専門家だけ選んで推論計算量を概ね一定に保つが、主目的は多言語ASR精度でありLLM推論基盤の汎用貢献は限定的である。",
+      "first_checked_at": "2026-12-01T04:41:53+00:00",
+      "last_checked_at": "2026-12-01T04:41:53+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Massively Multilingual Shallow Fusion with Large Language Models"
+    },
+    "arXiv:2610.24998": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.24998",
+      "identity_tokens": [
+        "arXiv:2610.24998"
+      ],
+      "reason": "層を連続ブロックに分けて再帰再利用するBlock Recursive Transformersでパラメータ共有の粒度を変え精度を改善するが、推論メモリや速度の実測による効率貢献の確認はabstractからは読み取れない。",
+      "first_checked_at": "2026-12-01T04:41:53+00:00",
+      "last_checked_at": "2026-12-01T04:41:53+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Block Recursive Transformers for Structured Parameter Sharing"
+    },
+    "DOI:10.48550/arxiv.2509.09438": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arxiv.2509.09438",
+      "identity_tokens": [
+        "DOI:10.48550/arxiv.2509.09438",
+        "arXiv:2509.09438"
+      ],
+      "reason": "GrACEは最終隠れ状態と特殊トークン埋め込みの類似度で追加サンプリングなしに信頼度を出す機構を持ち、信頼度ベースのテスト時スケーリングで必要サンプル数を減らすが、主目的は信頼度校正であり推論効率の貢献は副次的である。",
+      "first_checked_at": "2026-12-01T04:41:53+00:00",
+      "last_checked_at": "2026-12-01T04:41:53+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "GrACE: A Generative Approach to Better Confidence Elicitation in Large Language Models"
+    },
+    "DOI:10.3390/app132212184": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/app132212184",
+      "identity_tokens": [
+        "DOI:10.3390/app132212184"
+      ],
+      "reason": "チワン語音声認識・翻訳のクラウド基盤で、FPGAによるエッジ加速でMHSA/FFN遅延と推論時間を削減する具体策はあるが、主目的は少数言語の音声翻訳プラットフォーム構築という応用である。",
+      "first_checked_at": "2026-12-01T04:41:53+00:00",
+      "last_checked_at": "2026-12-01T04:41:53+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Construction of an Online Cloud Platform for Zhuang Speech Recognition and Translation with Edge-Computing-Based Deep Learning Algorithm"
+    },
+    "arXiv:2412.07171": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2412.07171",
+      "identity_tokens": [
+        "arXiv:2412.07171"
+      ],
+      "reason": "HARPEは注意ヘッドごとに異なるRoPE基本周波数を与える単一段階の継続事前学習で長文脈対応を付与するもので、RoPEは推論時にも効く機構だが提案の主眼は学習過程の簡略化であり推論システムへの直接貢献は薄い。",
+      "first_checked_at": "2026-12-01T04:41:53+00:00",
+      "last_checked_at": "2026-12-01T04:41:53+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Breaking the Stage Barrier: A Novel Single-Stage Approach to Long Context Extension for Large Language Models"
+    },
+    "arXiv:2609.26704": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.26704",
+      "identity_tokens": [
+        "arXiv:2609.26704"
+      ],
+      "reason": "反復サンプリングの代わりに概念・ヒントを生成する探索方策を小型生成器の強化学習で学習し同一生成割当でpass@kを上げるが、主眼は推論探索の質であり推論システムの効率機構ではないため",
+      "first_checked_at": "2026-12-01T04:41:53+00:00",
+      "last_checked_at": "2026-12-01T04:41:53+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Beyond Repeated Sampling: Learning Search Policies for LLM Reasoning"
+    },
+    "arXiv:2502.07855": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2502.07855",
+      "identity_tokens": [
+        "arXiv:2502.07855"
+      ],
+      "reason": "エッジ向け視覚言語モデルの圧縮・プルーニング・量子化・蒸留やハードウェア解決策を整理した包括的サーベイで、推論展開に密接に関連するが新規の推論技術の提案ではないため",
+      "first_checked_at": "2026-12-01T04:41:53+00:00",
+      "last_checked_at": "2026-12-01T04:41:53+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Vision-Language Models for Edge Networks: A Comprehensive Survey"
+    },
+    "arXiv:2504.01005": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2504.01005",
+      "identity_tokens": [
+        "arXiv:2504.01005"
+      ],
+      "reason": "固定推論予算下でSelf-ConsistencyとGenerative Reward Model検証の計算配分を比較し推論スケーリング則を導くが、新たな推論機構ではなくtest-time計算配分の評価・指針に留まる。",
+      "first_checked_at": "2026-12-01T04:41:53+00:00",
+      "last_checked_at": "2026-12-01T04:41:53+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "When To Solve, When To Verify: Compute-Optimal Problem Solving and Generative Verification for LLM Reasoning"
+    },
+    "DOI:10.18653/v1/2025.findings-acl.316": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2025.findings-acl.316",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2025.findings-acl.316"
+      ],
+      "reason": "長文脈モデルのposition biasが特定のhidden statesチャネルに現れることを見出し単一チャネルをスケーリングしてlost-in-the-middleを最大15.2%改善するが、狙いは精度偏りの緩和で推論効率への効果は示されていない。",
+      "first_checked_at": "2026-12-01T04:41:53+00:00",
+      "last_checked_at": "2026-12-01T04:41:53+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Mitigate Position Bias in LLMs via Scaling a Single Hidden States Channel"
+    },
+    "DOI:10.1145/3698038.3698515": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3698038.3698515",
+      "identity_tokens": [
+        "DOI:10.1145/3698038.3698515"
+      ],
+      "reason": "Hopsは異種GPUクラスタの深層学習ジョブをサーバ単位の異種性認識とスループット推定で効率・公平にスケジューリングするが、対象は学習クラスタのジョブ配分でありLLM推論サービングへの適用は示されていない。",
+      "first_checked_at": "2026-12-01T04:41:53+00:00",
+      "last_checked_at": "2026-12-01T04:41:53+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Hops: Fine-grained heterogeneous sensing, efficient and fair Deep Learning cluster scheduling system"
+    },
+    "arXiv:2507.19360": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2507.19360",
+      "identity_tokens": [
+        "arXiv:2507.19360"
+      ],
+      "reason": "EA-ViTは入れ子弾性構造と軽量ルータで計算予算に応じた大きさのViTサブモデルを1回の適応で得るが、対象は視覚Transformerの配備適応でありLLM推論への直接適用は示されていない。",
+      "first_checked_at": "2026-12-01T04:41:53+00:00",
+      "last_checked_at": "2026-12-01T04:41:53+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "EA-Vit: Efficient Adaptation for Elastic Vision Transformer"
+    },
+    "SemanticScholar:a7897952c642ba622f89369f748d219f4e773b92": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:a7897952c642ba622f89369f748d219f4e773b92",
+      "identity_tokens": [
+        "SemanticScholar:a7897952c642ba622f89369f748d219f4e773b92"
+      ],
+      "reason": "GPUカーネル最適化を行うコーディングエージェントの失敗様式をCodexとClaudeの実行痕跡から分類した harness設計の分析であり、カーネルや推論実行系自体の提案ではないため",
+      "first_checked_at": "2026-12-01T04:41:53+00:00",
+      "last_checked_at": "2026-12-01T04:41:53+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Agent Harnesses for GPU Kernel Optimization: A Taxonomy of Failure Modes and Design Implications"
+    },
+    "SemanticScholar:86be6e69b2adb645d39b04d4f36cc65c60ca61aa": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:86be6e69b2adb645d39b04d4f36cc65c60ca61aa",
+      "identity_tokens": [
+        "SemanticScholar:86be6e69b2adb645d39b04d4f36cc65c60ca61aa"
+      ],
+      "reason": "VRAM 8GBのノートPC上でvLLMとllama.cppを用い量子化手法を実測比較した評価報告で、低VRAM推論には直接関連するが新規の量子化・実行手法の提案はないため",
+      "first_checked_at": "2026-12-01T04:41:53+00:00",
+      "last_checked_at": "2026-12-01T04:41:53+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Evaluating Quantization Methods for LLM Inference on Low-VRAM Consumer GPUs"
+    },
+    "SemanticScholar:eaaeeb368680497291d25fecaca4e45d3c83958a": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:eaaeeb368680497291d25fecaca4e45d3c83958a",
+      "identity_tokens": [
+        "SemanticScholar:eaaeeb368680497291d25fecaca4e45d3c83958a"
+      ],
+      "reason": "Bayesian Transformerの構造的スパース性を進化計算とCPU/GPU/FPGA最適化で活かし不確実性推定付き推論を高速化するが、対象はBayesian RoBERTa等の不確実性推定でありLLMサービング一般への貢献は限定的なため",
+      "first_checked_at": "2026-12-01T04:41:53+00:00",
+      "last_checked_at": "2026-12-01T04:41:53+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Enabling Fast Uncertainty Estimation: Exploiting Structured Sparsity in Bayesian Transformers"
+    },
+    "arXiv:2605.28919": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.28919",
+      "identity_tokens": [
+        "arXiv:2605.28919"
+      ],
+      "reason": "小型言語モデルに階層的反復推論と複雑度に応じた停止を組み込むCosmicFish-HRMで推論時の適応的深さを示すが、効率向上は仮説段階で非一様な推論ステップ配分の観察に留まるため",
+      "first_checked_at": "2026-12-01T04:41:53+00:00",
+      "last_checked_at": "2026-12-01T04:41:53+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CosmicFish-HRM: Adaptive Reasoning via Hierarchical Recurrent Mechanisms in Compact Language Models"
+    },
+    "DOI:10.24963/ijcai.2024/348": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.24963/ijcai.2024/348",
+      "identity_tokens": [
+        "DOI:10.24963/ijcai.2024/348"
+      ],
+      "reason": "1タイムステップ化と線形複雑度、TDCCとSpiking Linear Transformationで浮動小数点MACを減らす効率化はあるが、対象は画像向けスパイキングTransformerでありLLM推論への直接適用は示されていない。",
+      "first_checked_at": "2026-12-01T04:41:54+00:00",
+      "last_checked_at": "2026-12-01T04:41:54+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "One-step Spiking Transformer with a Linear Complexity"
+    },
+    "arXiv:2506.15006": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.15006",
+      "identity_tokens": [
+        "arXiv:2506.15006"
+      ],
+      "reason": "FLOPS・HBM・FullFlat光ネットワークと並列化戦略を共同設計しMFUとトークン毎秒を解析モデルで評価するデータセンター設計論で、LLM基盤に関連はするが具体的な推論サービング機構の実装・検証まではない。",
+      "first_checked_at": "2026-12-01T04:41:54+00:00",
+      "last_checked_at": "2026-12-01T04:41:54+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Scaling Intelligence: Designing Data Centers for Next-Gen Language Models"
+    },
+    "arXiv:2511.00812": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.00812",
+      "identity_tokens": [
+        "arXiv:2511.00812"
+      ],
+      "reason": "LUTニューロンでチャネルミキサを置換しFPGAアクセラレータで重み60%超・乗算50%削減と低レイテンシを示すが、対象はエッジ向けVision TransformerでありLLM推論への適用は示されていない。",
+      "first_checked_at": "2026-12-01T04:41:54+00:00",
+      "last_checked_at": "2026-12-01T04:41:54+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LL-ViT: Edge Deployable Vision Transformers with Look Up Table Neurons"
+    },
+    "DOI:10.1145/3796239": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3796239",
+      "identity_tokens": [
+        "DOI:10.1145/3796239"
+      ],
+      "reason": "小規模OSS LLMとテンプレートメモリでLLMクエリを減らしログ解析を1.7倍高速化するLibreLogで、推論コスト削減の工夫はあるが主目的はログ解析という応用であり汎用推論機構ではない。",
+      "first_checked_at": "2026-12-01T04:41:54+00:00",
+      "last_checked_at": "2026-12-01T04:41:54+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Unsupervised, Accurate, and Efficient Log Parsing Using Smaller Open Source Large Language Models"
+    },
+    "DOI:10.3389/fcomp.2026.1829089": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3389/fcomp.2026.1829089",
+      "identity_tokens": [
+        "DOI:10.3389/fcomp.2026.1829089"
+      ],
+      "reason": "約1Bの小規模言語モデルをLoRA調整し消費者CPUで1件0.52秒の答案採点が可能だと示すが、主目的は自動採点という教育応用でありCPU推論の実現可能性確認に留まる。",
+      "first_checked_at": "2026-12-01T04:41:54+00:00",
+      "last_checked_at": "2026-12-01T04:41:54+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Grading at scale: privacy-preserving automated short answer grading with small language models on CPUs"
+    },
+    "DOI:10.3390/app16189190": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/app16189190",
+      "identity_tokens": [
+        "DOI:10.3390/app16189190"
+      ],
+      "reason": "2〜4Bモデルでプロンプト escalate時のトークン数・レイテンシ・精度のトレードオフを64条件で実測する評価であり、推論コスト計測に関連はするが新たな推論システム機構は提案されていない。",
+      "first_checked_at": "2026-12-01T04:41:54+00:00",
+      "last_checked_at": "2026-12-01T04:41:54+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Prompt Escalation for Lightweight Large Language Models: An Empirical Evaluation of Cost–Performance Trade-Offs"
+    },
+    "DOI:10.5753/eradrs.2026.21497": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.5753/eradrs.2026.21497",
+      "identity_tokens": [
+        "DOI:10.5753/eradrs.2026.21497"
+      ],
+      "reason": "Tensor格納・トークナイザ・CPU/CUDAバックエンドと安定FFIを持つRust製Transformer実行エンジンとスループット等のベンチマークを提示するが、CPUのみのベースライン確立段階でLLMサービングへの効果検証は薄い。",
+      "first_checked_at": "2026-12-01T04:41:54+00:00",
+      "last_checked_at": "2026-12-01T04:41:54+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Rust como Engine para Transformers: FFI Estável, Benchmarks e Controle de Dispositivo"
     }
   }
 }

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6bdd2ccd46c2668e-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2405.16579",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2405.16579",
+    "identity_tokens": [
+      "arXiv:2405.16579"
+    ],
+    "reason": "AugConはContext-Split-TreeでSFT用クエリ・応答データを自動生成する学習データ構築法であり、推論時の処理効率やサービング機構への貢献はない。",
+    "first_checked_at": "2026-12-01T04:41:53+00:00",
+    "last_checked_at": "2026-12-01T04:41:53+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Automatically Generating Numerous Context-Driven SFT Data for LLMs across Diverse Granularity"
+  },
+  "processed_at": "2026-12-01T04:41:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6bdd2ccd46c2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

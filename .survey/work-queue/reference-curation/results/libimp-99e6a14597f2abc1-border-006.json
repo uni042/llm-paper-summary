@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-99e6a14597f2abc1-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:86be6e69b2adb645d39b04d4f36cc65c60ca61aa",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:86be6e69b2adb645d39b04d4f36cc65c60ca61aa",
+    "identity_tokens": [
+      "SemanticScholar:86be6e69b2adb645d39b04d4f36cc65c60ca61aa"
+    ],
+    "reason": "VRAM 8GBのノートPC上でvLLMとllama.cppを用い量子化手法を実測比較した評価報告で、低VRAM推論には直接関連するが新規の量子化・実行手法の提案はないため",
+    "first_checked_at": "2026-12-01T04:41:53+00:00",
+    "last_checked_at": "2026-12-01T04:41:53+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Evaluating Quantization Methods for LLM Inference on Low-VRAM Consumer GPUs"
+  },
+  "processed_at": "2026-12-01T04:41:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-99e6a14597f2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

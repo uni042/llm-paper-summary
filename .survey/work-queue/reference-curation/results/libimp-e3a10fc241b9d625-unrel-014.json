@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e3a10fc241b9d625-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2505.17260",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2505.17260",
+    "identity_tokens": [
+      "arXiv:2505.17260"
+    ],
+    "reason": "20モデルのMLPパラメータを分析し知識の専門化と知識利用効率の関係を示す観察研究で、推論時の計算・メモリを削減する機構は提案されていない。",
+    "first_checked_at": "2026-12-01T04:41:54+00:00",
+    "last_checked_at": "2026-12-01T04:41:54+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "The Rise of Parameter Specialization for Knowledge Storage in Large Language Models"
+  },
+  "processed_at": "2026-12-01T04:41:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e3a10fc241b9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
