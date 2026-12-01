@@ -2,9 +2,9 @@
   "schema_version": 2,
   "artifact_type": "discovery_run",
   "worker_id": "muse",
-  "run_key": "muse-20261202-d23::chunk-0002-of-0002",
+  "run_key": "muse-20261202-d23::provider-gap",
   "reference_main_sha": "30e602601f5995f6360fa082b2bf5f6641459c28",
-  "record_count": 7,
+  "record_count": 4,
   "origin": "discovery_worklist",
   "records": [
     {
@@ -44,24 +44,6 @@
       "worklist_rank": 184
     },
     {
-      "classification": "unrelated",
-      "canonical_id": "DOI:10.1609/aaai.v40i48.42321",
-      "identity_tokens": [
-        "DOI:10.1609/aaai.v40i48.42321",
-        "https://doi.org/10.1609/aaai.v40i48.42321"
-      ],
-      "title": "Adapting Hybrid Parallel-Head Large Language Models for Southeast Asia",
-      "reason": "本論文はFalcon-H1系の並列ヘッド型ハイブリッドLLMを語彙拡張と継続事前学習で東南アジア9言語へ適応させる計画を述べる提案型の要旨であり、動的トークンルーティングも今後の目標に留まり、実現された推論システム機構への技術的貢献は確認できないため対象外とする。",
-      "source_url": "https://doi.org/10.1609/aaai.v40i48.42321",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-02T11:30:00+09:00",
-      "last_checked_at": "2026-12-02T11:30:00+09:00",
-      "linked_from": [
-        "worker-worklist discovery_review"
-      ],
-      "worklist_rank": 185
-    },
-    {
       "classification": "accept",
       "canonical_id": "DOI:10.23919/DATE69613.2026.11539126",
       "identity_tokens": [
@@ -80,24 +62,6 @@
       "worklist_rank": 186
     },
     {
-      "classification": "unrelated",
-      "canonical_id": "DOI:10.3390/s24041111",
-      "identity_tokens": [
-        "DOI:10.3390/s24041111",
-        "https://doi.org/10.3390/s24041111"
-      ],
-      "title": "Rethinking Attention Mechanisms in Vision Transformers with Graph Structures",
-      "reason": "GHA-ViTは純粋なViTの多頭注意をグラフヘッド注意へ置き換えて局所性と多様性を両立させ、画像分類精度を評価するVision Transformerのアーキテクチャ研究であり、対象は画像分類モデルの精度であってLLM推論システムの機構への貢献ではないため対象外とする。",
-      "source_url": "https://doi.org/10.3390/s24041111",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-02T11:30:00+09:00",
-      "last_checked_at": "2026-12-02T11:30:00+09:00",
-      "linked_from": [
-        "worker-worklist discovery_review"
-      ],
-      "worklist_rank": 187
-    },
-    {
       "classification": "accept",
       "canonical_id": "arXiv:2602.06252",
       "identity_tokens": [
@@ -114,28 +78,17 @@
         "worker-worklist discovery_review"
       ],
       "worklist_rank": 189
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2603.00364",
-      "identity_tokens": [
-        "arXiv:2603.00364",
-        "https://arxiv.org/abs/2603.00364"
-      ],
-      "title": "Distribution-Aware Companding Quantization of Large Language Models",
-      "reason": "arXiv一次ページではタイトルが分布適応コンパンディング量子化を示す一方、掲載された要旨は複数未来トークンを予測するmulti-token prediction学習法の内容でありタイトルと要旨が一致しない。要旨の範囲では推論高速化は4トークン予測による副次的効果に留まり、タイトルが示す量子化機構は一次要旨で確認できないためborderlineとする。",
-      "source_url": "https://arxiv.org/abs/2603.00364",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-02T11:30:00+09:00",
-      "last_checked_at": "2026-12-02T11:30:00+09:00",
-      "linked_from": [
-        "worker-worklist discovery_review"
-      ],
-      "worklist_rank": 190
     }
   ],
   "parent_run_key": "muse-20261202-d23",
   "chunk_index": 2,
   "chunk_count": 2,
-  "source_record_count": 27
+  "source_record_count": 27,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261202-1130-muse-d23--chunk-0002-of-0002.json",
+  "provider_gap_ids": [
+    "DOI:10.1109/iseda70083.2026.11751399",
+    "DOI:10.1145/3770743.3803904",
+    "DOI:10.23919/date69613.2026.11539126",
+    "arXiv:2602.06252"
+  ]
 }
