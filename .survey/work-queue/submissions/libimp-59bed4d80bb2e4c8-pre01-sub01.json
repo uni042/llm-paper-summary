@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "RScale: Routing-Aware Token-Adaptive Output Correction for Dynamic Expert Skipping in Mixture-of-Experts LLMs",
+      "source_url": "https://arxiv.org/abs/2611.36514",
+      "year": 2026,
+      "published": "2026-11-26",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Dynamic expert skipping reduces the inference cost of Mixture-of-Experts (MoE) LLMs by executing only a token-dependent subset of the top-$k$ routed experts. Renormalizing the router weights over the surviving experts keeps the mixture convex, but it changes the statistics of the MoE output: the output energy changes by a factor that depends on how much routing mass each token loses. A recent remedy, layer-wise distribution alignment (LDA), matches the per-dimension mean and variance of the pruned output to those of the full top-$k$ output with a single affine map per layer. We show that this global map only corrects the average change, while the actual change varies from token to token. Building on this observation, we propose \\ours{}, which modulates the LDA scale with a per-token scalar computed from the router gates, namely the log-ratio of the second moments of the renormalized and original gates. \\ours{} is agnostic to the skipping rule and adds only $O(d)$ element-wise work per token. Across five MoE models, five skipping rules, and nine benchmarks covering math, knowledge, code and instruction following, \\ours{} improves the average performance over LDA on every model, by up to 3.73 points on Qwen3.6-35B-A3B.",
+      "identifiers": [
+        "SemanticScholar:97318f6b6da7e435f3792698e272bb804e39001b"
+      ],
+      "semantic_scholar_id": "97318f6b6da7e435f3792698e272bb804e39001b",
+      "canonical_id": "arXiv:2611.36514",
+      "arxiv_id": "2611.36514",
+      "authors": [
+        "Zhen-Hao Zhu",
+        "Yue Liu",
+        "Jia-Heng Zhang",
+        "Bryan Hooi"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 5,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はMoE LLMの動的専門家スキップで生じる出力統計のずれを、トークンごとのルータゲート比から計算する補正で直すRScaleを提案し、スキップ規則に依らない低負荷の推論時補正を示しており、MoE推論コスト削減機構へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "KEEP: Dynamic Expert Sparsification for Mixture-of-Experts Models",
+      "source_url": "https://arxiv.org/abs/2611.36547",
+      "year": 2026,
+      "published": "2026-11-26",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Expert pruning, the process of removing a subset of routed experts from a Mixture-of-Experts (MoE) model, is a popular way to reduce the size of MoE models. However, currently, state-of-the-art methods fail to push beyond the 50% sparsity mark without significant accuracy degradation. Specifically, past this mark, models usually become task-specific or collapse in accuracy. In this paper, we show that this accuracy degradation is linked to their pruning objective being static, that is, independent of the specific user prompt. We find that expert importance is concentrated within individual prompts but varies across prompts, domains, and between prefill and decoding. Motivated by this observation, we propose KEEP, which dynamically selects experts for each request. KEEP runs prefill on the full model and uses its routing information with a lightweight, offline-calibrated linear predictor to select the experts retained for decoding. Furthermore, we co-design a serving engine that places the kept set across GPU, host memory and disk, so that decoding never reads from disk. We show that KEEP can successfully push beyond the 50% sparsity barrier while remaining accurate and being deployable: across three MoEs from 35B to 749B parameters, KEEP retains $\\geq$99% of dense accuracy at 50% sparsity and 90-97% at 75%, outperforming static pruning methods. Across devices and models, KEEP enables decoding fully on GPU or GPU+host where this was previously not possible, and increases decoding throughput by up to 3$\\times$ compared to specialized MoE serving engines such as FreeToken, as well as the widely adopted llama.cpp. Code is available at https://github.com/IST-DASLab/keep-engine",
+      "identifiers": [
+        "SemanticScholar:1cbc2f627a92f8a3541b24ee2d3449edb324905f"
+      ],
+      "semantic_scholar_id": "1cbc2f627a92f8a3541b24ee2d3449edb324905f",
+      "canonical_id": "arXiv:2611.36547",
+      "arxiv_id": "2611.36547",
+      "authors": [
+        "Maximilian Kleinegger",
+        "Martin Jaggi"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 5,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文は専門家の重要度がプロンプトごとに変わることを利用し、プリフィルのルーティングからデコードで保持する専門家を動的に選ぶKEEPを、専門家配置を担うサービングエンジンと協調設計しており、MoE推論の専門家削減と実行へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "Temporal Expert Caching for Accelerating Inference in MoE Diffusion Language Models",
+      "source_url": "https://arxiv.org/abs/2611.36634",
+      "year": 2026,
+      "published": "2026-11-26",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Diffusion models have become the industry standard for image and video generation, with properties such as parallel decoding and bidirectional context distinguishing them from classical autoregressive alternatives. Diffusion language models (DLMs) bring the same principles to text, and recent models are competitive with autoregressive ones on code and mathematical reasoning. Sparse mixture-of-experts (MoE) variants such as the LLaDA series make these models more practical, offering large-model quality at a fraction of the per-token compute. On memory-constrained GPUs such as 12 GB consumer cards, however, the ~32 GB of expert weights do not fit, and each of the dozens of denoising steps reloads them from host memory. Weight transfer, not compute, then dominates generation time. We identify two properties of iterative denoising that make most of this cost avoidable: between consecutive steps, per-token hidden states barely change (cosine similarity 0.97), and each layer routes to nearly the same set of experts (Jaccard overlap 0.94-0.97). We exploit this temporal locality with three mechanisms: per-expert output caching that skips unchanged tokens, temporal weight prefetching driven by previous-step routing, and a CPU SwiGLU fallback for misses. Across two LLaDA-mini models, two GPU architectures (L40S and A6000), and seven benchmarks, the combined system is a median 9x faster end-to-end than HF Accelerate at a 12 GB budget, with task accuracy preserved within run-to-run variance.",
+      "identifiers": [
+        "SemanticScholar:931aad28ebbc40467f6ec292b1803c19b5bc71ed"
+      ],
+      "semantic_scholar_id": "931aad28ebbc40467f6ec292b1803c19b5bc71ed",
+      "canonical_id": "arXiv:2611.36634",
+      "arxiv_id": "2611.36634",
+      "authors": [
+        "Vikhyath Kothamasu",
+        "Sandeep Kumar",
+        "Deepika Palagani"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 5,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はMoE拡散言語モデルの専門家重みがコンシューマGPUに収まらず毎ステップ再読み込みされる問題に対し、隠れ状態の時間的類似性を利用した専門家キャッシュで転送を回避し生成を高速化しており、メモリ制約下のMoE推論実行へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "Presage: Server-Aware Configuration and Predictive Scheduling for LLM Agent Serving",
+      "source_url": "https://arxiv.org/abs/2611.36851",
+      "year": 2026,
+      "published": "2026-11-27",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "LLM agents execute queries as workflows of dependent inference and tool stages, with different agent and model choices yielding different answer quality and resource demands. The latency of a configuration changes with server load and model residency, while uncertain stage durations and stage dependencies obscure which agents will finish soon and when each model will be needed. We present Presage, an end-to-end serving system that addresses these challenges through server-aware adaptation and predictive scheduling. Its adapter combines a graph-based, query-specific quality predictor with a server-aware latency estimator and efficient Pareto sampling to select configurations predicted to meet quality targets at low latency. During execution, Presage exploits correlations among stages to predict each agent's remaining service time and prioritize execution, and forecasts when stage dependencies will release model demand to guide GPU allocation and model switching. Across diverse workloads, Presage reduces the average end-to-end latency by 10.4-97.1% while improving answer quality by 3.1-80.3% over existing methods.",
+      "identifiers": [
+        "SemanticScholar:ad0a18c8b16ba01935d15ce898e2ece8a13ce59c"
+      ],
+      "semantic_scholar_id": "ad0a18c8b16ba01935d15ce898e2ece8a13ce59c",
+      "canonical_id": "arXiv:2611.36851",
+      "arxiv_id": "2611.36851",
+      "authors": [
+        "Bo-Tao Zhu",
+        "Xiao-Yi Fan",
+        "Yi-Fei Zhu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 4,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はLLMエージェントのワークフローを対象に、サーバ負荷とモデル常駐を織り込んだ構成選択と、段相関から残り時間を予測するスケジューリング・GPU配分を行うサービングシステムPresageを提案しており、エージェントサービングへ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "RTAQ: Reasoning Termination Aware Quantization for Mixture of Experts Architectures",
+      "source_url": "https://arxiv.org/abs/2611.37751",
+      "year": 2026,
+      "published": "2026-11-27",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Extreme low-bit post-training quantization is key to serving large-scale mixture-of-experts (MoE) language models, yet reasoning models quantized to around two bits often collapse on long-horizon reasoning tasks. We show that a major source of this collapse is not a loss of knowledge but a failure to stop reasoning. When a near-2-bit reasoning model emits the end-of-thinking token (\\texttt{}), it almost always completes its answer, and for most methods the accuracy of such responses stays close to full precision; a large share of the remaining errors (up to 47\\% for GPTQ) come from reasoning traces that never close. We trace this termination decision to a small subset of routed experts (approximately 2\\% of all routed experts) that are consistently selected at the end-of-thinking position but are largely overlooked by standard sensitivity metrics. Building on this finding, we propose RTAQ (Reasoning-Termination-Aware Quantization), a weight-only quantization pipeline with three stages: (1) constructing a bank of activation-weighted, DP-optimal scalar codebooks for every expert and bit-width; (2) performing termination-aware bit allocation, which fixes termination experts at higher precision within the bit budget and assigns the remaining bits through knapsack optimization; and (3) applying grid-preserving recalibration, which reassigns codes using GPTQ-style error compensation and rescales expert outputs in under one second per expert. At an average bit-width of 2.0 for routed experts, RTAQ preserves over 94\\textasciitilde 98\\% of the full-precision performance on long-reasoning benchmarks such as AIME. On a single GPU, \\ouralg{} also shrinks routed-expert memory by 6.3$\\times$ and roughly doubles decoding throughput over BF16.",
+      "identifiers": [
+        "SemanticScholar:759b9919943b395363f6e7a36ab65250d22664b1"
+      ],
+      "semantic_scholar_id": "759b9919943b395363f6e7a36ab65250d22664b1",
+      "canonical_id": "arXiv:2611.37751",
+      "arxiv_id": "2611.37751",
+      "authors": [
+        "Minjae Choi",
+        "Seung-gyeom Kim",
+        "Sukmin Yun",
+        "Insu Han"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 4,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文は2ビット級MoE推論モデルの崩壊要因が思考終了トークンを担う専門家の量子化誤差にあることを特定し、その専門家を保護するRTAQを提案して長文推論の精度回復を示しており、大規模MoEのサービング向け量子化へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-59bed4d80bb2",
+    "round": "libimp-59bed4d80bb2e4c8-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 9,
+    "round_submission_count": 2,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-59bed4d80bb2e4c8-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-59bed4d80bb2e4c8-pre01.json",
+    "receipt": "sha256:22ec8e5e290daf8b9a471cf57f44798b71e9e09b31043ef7e0a28e611aa6c119"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-59bed4d80bb2",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

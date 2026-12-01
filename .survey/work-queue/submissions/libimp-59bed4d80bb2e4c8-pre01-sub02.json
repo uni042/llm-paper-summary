@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "AdaTree: Serving-Aware Adaptive Tree Construction for Speculative Decoding",
+      "source_url": "https://arxiv.org/abs/2611.38572",
+      "year": 2026,
+      "published": "2026-11-28",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Speculative decoding accelerates generative inference of large language models (LLMs) by using a small draft model to propose multiple candidate tokens, which are then verified in parallel with the target model in a single decoding iteration. While the state-of-the-art method of tree-based speculative decoding helps improve generation throughput over non-speculative inference, deploying it in LLM serving systems often yields suboptimal performance due to dynamically changing serving conditions. In particular, our analysis shows that the optimal tree configuration---the one that maximizes performance---varies with two key serving conditions: request rate and per-request characteristics. Based on the analysis, we present AdaTree, a plug-in component for LLM serving systems that dynamically adapts tree configurations to varying serving conditions. AdaTree predicts model execution time and acceptance length across different tree configurations and selects the one that maximizes speculative decoding efficiency. To capture the non-linear relationship between tree configuration and model execution time, AdaTree employs decision trees as its core modeling primitive. Our evaluation shows that AdaTree consistently outperforms both chain-based and static tree-based speculative decoding across diverse serving conditions.",
+      "identifiers": [
+        "SemanticScholar:2f766531a18658a7453f7c874cc5cf674285e163"
+      ],
+      "semantic_scholar_id": "2f766531a18658a7453f7c874cc5cf674285e163",
+      "canonical_id": "arXiv:2611.38572",
+      "arxiv_id": "2611.38572",
+      "authors": [
+        "S. Cha",
+        "Jungi Lee",
+        "Jaewoong Sim"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はツリー型投機的デコードの最適な木構成がリクエスト率とリクエスト特性で変わることを示し、実行時間と受理長を予測して構成を動的に選ぶAdaTreeをサービング向けプラグインとして提案しており、投機的デコードのサービング適応へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "JS$^2$: Joint Scheduling and Speculative Decoding for Efficient Agentic LLM Inference",
+      "source_url": "https://arxiv.org/abs/2611.38629",
+      "year": 2026,
+      "published": "2026-11-28",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "LLM-powered agents execute tasks through interdependent LLM calls interleaved with tool executions, making end-to-end Job Completion Time (JCT) a central serving objective. Our measurements reveal that the dominant LLM inference bottleneck shifts from decoding latency at low concurrency to queueing delay at high concurrency. Speculative Decoding (SD) accelerates decoding but may degrade performance under heavy load. Dynamic arrivals and intermittent tool executions cause batch-size fluctuations in online agent serving. Existing Adaptive Speculative Decoding (ASD) approaches rely on reactive feedback, incur overhead when speculation is disabled, and offer limited upper-layer control. Agent-level scheduling mitigates queueing delays but overlooks the load-dependent effectiveness of SD. Our key insight is that prioritizing tasks with fewer remaining LLM requests reduces queueing delays and shortens high-batch periods, creating additional SD opportunities. We present JS$^2$, a bottleneck-aware LLM serving system that jointly optimizes SD and agent-level scheduling. JS$^2$ enables externally controllable, iteration-level switching between native SD and non-SD paths using separate CUDA Graphs, minimizing disabled-SD overhead while preserving ASD compatibility. It estimates remaining steps using explicit plans, prompt-derived execution states, and hierarchical matching of historical trajectories. JS$^2$ coordinates remaining-step-aware scheduling with load-adaptive SD selection based on offline profiling and near-future load estimation. We implement JS$^2$ on vLLM and SGLang and evaluate it across three LLMs, four workloads, three workflows, two GPU platforms, and two real-world serving traces. JS$^2$ achieves up to a 2.10$\\times$ speedup in average JCT over the best baselines, while maintaining comparable tail latency and throughput. Our code is available at https://github.com/Wenz0101/JS2.",
+      "identifiers": [
+        "SemanticScholar:ba037fc4fbc816b399fecc56c2eb6862bb981bd6"
+      ],
+      "semantic_scholar_id": "ba037fc4fbc816b399fecc56c2eb6862bb981bd6",
+      "canonical_id": "arXiv:2611.38629",
+      "arxiv_id": "2611.38629",
+      "authors": [
+        "Zi-Jian Wen",
+        "Liang-Kun Chen",
+        "Jia-Min Cao",
+        "En-Nan Zhai",
+        "Song-Jun Huang",
+        "Xu Chen",
+        "Xiao-Xi Zhang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はエージェント型LLMサービングで残り呼び出し数の少ないジョブを優先して高バッチ期間を短くし投機的デコードの機会を増やす、スケジューリングと投機的デコードの共同設計JS^2を提案しており、サービングスケジューリングへ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "Tetris: Accelerating Composable Test-Time Scaling on GPU-PIM Systems via Adaptive Mapping, Control, and Memory Management",
+      "source_url": "https://arxiv.org/abs/2611.38943",
+      "year": 2026,
+      "published": "2026-11-28",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Test-time scaling (TTS) enhances large language model (LLM) reasoning by spending additional inference-time computation to explore reasoning paths. Specifically, verifier-free TTS leverages LLM-internal signals to guide path expansion, merge, and early termination, and is increasingly adopted in coding and agentic applications. However, composing these actions within a request reshapes its workload and KV-cache state. While hybrid GPU-PIM systems have been proposed to accommodate the heterogeneous compute and bandwidth requirements of verifier-free TTS, prior systems often leverage a static GPU/PIM mapping or coarse-grained remapping, suffering from suboptimal workload split, frequent KV-cache allocation/reclamation, and synchronization stalls at reasoning boundaries. In this paper, we propose Tetris, an adaptive GPU-PIM architecture with three TTS-aware mechanisms: action-boundary online mapping to rebalance evolving workloads, controller-local KV-state management, and speculative metadata preparation to overlap control coordination with inference. Across three MoE models and six TTS frameworks, Tetris reaches an 8.89x speedup over optimized GPU execution and averages 2.78x over AttAcc and 1.87x over tuned ORCHES at matched action boundaries.",
+      "identifiers": [
+        "SemanticScholar:ebbed92d4b49c5ab1282f9922701cf190d397b44"
+      ],
+      "semantic_scholar_id": "ebbed92d4b49c5ab1282f9922701cf190d397b44",
+      "canonical_id": "arXiv:2611.38943",
+      "arxiv_id": "2611.38943",
+      "authors": [
+        "Sheng-Xuan Qiu",
+        "Hao-Chen Huang",
+        "Teng-Hao Zhao",
+        "Meng Li"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文は検証なしテスト時スケーリングの推論負荷とKV状態の変化に適応するGPU-PIMアーキテクチャTetrisを提案し、動作境界での再マッピング・制御器局所のKV管理・投機的メタデータで同期停滞を抑えており、推論ハードウェアとKV管理へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "Joint KV-Cache and Recurrent-State Quantization in Hybrid Linear-Attention LLMs",
+      "source_url": "https://arxiv.org/abs/2611.38968",
+      "year": 2026,
+      "published": "2026-11-28",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Hybrid language models that interleave linear-attention layers with softmax attention keep two inference memories: a KV cache that grows with the context and a fixed-size recurrent state. Post-training quantization has studied each in isolation, but a serving engine must split one budget between them. We present the first joint study of post-training, calibration-free quantization of both memories in Gated DeltaNet hybrids (Qwen3.5, 0.8B to 9B), with a Mamba-2 hybrid (Falcon-H1) as control. The asymmetry is large: 4-bit KV costs at most 0.03 nats, whereas a 4-bit state costs about one nat; in the Mamba-2 hybrid the same 4-bit state costs nothing, pointing to the delta rule. The two errors are only weakly super-additive, so the memories can be allocated almost independently. A noise-matched control shows that round-to-nearest is idempotent, which keeps state error far below a worst-case bound, while per-layer sensitivity is concentrated in the first layer rather than following the decay half-life. The limiting memory is task dependent: retrieval is bounded by the KV cache and reasoning by the state, where an 8-bit state lowers GSM8K accuracy from 0.600 to 0.345 unless error feedback is used. On Qwen3.5-4B, 4-bit KV with a 6-bit state and error feedback uses 32% of the bf16 cache for 0.04 nats and GSM8K 0.555, and 4-bit KV with an 8-bit state and error feedback is lossless at 40%.",
+      "identifiers": [
+        "SemanticScholar:e88dc0e2cbaa4594bc1cf541d36048cf7b6d287c"
+      ],
+      "semantic_scholar_id": "e88dc0e2cbaa4594bc1cf541d36048cf7b6d287c",
+      "canonical_id": "arXiv:2611.38968",
+      "arxiv_id": "2611.38968",
+      "authors": [
+        "Minseok Shin"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はハイブリッド線形注意LLMが保持するKVキャッシュと再帰状態の双方を、1つのメモリ予算の下で学習後量子化する初の共同研究を提示し、誤差の非対称性と配分指針を示しており、推論メモリの量子化へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-59bed4d80bb2",
+    "round": "libimp-59bed4d80bb2e4c8-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 9,
+    "round_submission_count": 2,
+    "round_submission_index": 2,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-59bed4d80bb2e4c8-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-59bed4d80bb2e4c8-pre01.json",
+    "receipt": "sha256:22ec8e5e290daf8b9a471cf57f44798b71e9e09b31043ef7e0a28e611aa6c119"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-59bed4d80bb2",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

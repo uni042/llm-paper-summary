@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "ZenMargin: Margin-Refined Two-Limb FP4 Attention for Long-Context Language Models",
+      "source_url": "https://arxiv.org/abs/2611.39144",
+      "year": 2026,
+      "published": "2026-11-28",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Long-context LLM serving faces a frustrating trade-off on 4-bit tensor cores: uniform 4-bit attention degrades long-range retrieval, while selective FP16 fallback forces systems to keep a full-precision KV cache and leaves decoding unaccelerated. We show that no FP16 backup is needed. Analyzing why 4-bit retrieval fails reveals two root causes: quantization error concentrates along a few dominant key directions, creating strongly correlated score errors, and retrieval heads operate with narrow score margins where modest 4-bit noise flips the winning key. ZenMargin resolves both directly in 4-bit precision. It smooths keys with causal centering and a lightweight Hadamard transform, then splits every KV pair into a primary 4-bit tensor and a residual 4-bit tensor under a shared scale (two-limb NVFP4). During prefill, an online margin gate reads only the primary 4-bit limb for 95-99% of blocks and refines the remaining 1-5% of near-peak blocks natively on FP4 tensor cores; during decoding, ZenMargin-Cache reuses the exact same split layout with zero repacking. Across six open LLMs on a single RTX 5090 (up to 128K context), ZenMargin is simultaneously fast, compact, and faithful. It reaches 867-967 TFLOPS on real activations (4.0-4.4x FlashAttention-2, 1.5-1.6x SageAttention2++, and faster than FlashInfer NVFP4), holds flat throughput across diffuse and code workloads with zero degradation cliff, and speeds up 64K time-to-first-token by up to 1.9x. By cutting KV-cache memory 44% below BF16 while reading mostly the primary 4-bit limb, ZenMargin-Cache lifts 32-layer single-GPU serving throughput 2.1-2.9x over FlashInfer BF16, and outperforms FlashInfer FP8, across both long-input and incremental-flush Long-CoT workloads. Without retraining, it matches BF16 accuracy across full 13-task RULER (up to 67.6K) and LongBench.",
+      "identifiers": [
+        "SemanticScholar:ed50ba58f1b04e01654b63312d3384fb06125690"
+      ],
+      "semantic_scholar_id": "ed50ba58f1b04e01654b63312d3384fb06125690",
+      "canonical_id": "arXiv:2611.39144",
+      "arxiv_id": "2611.39144",
+      "authors": [
+        "Ying-Wei Song",
+        "T. Zhu",
+        "Kelly Peng",
+        "Yuan Gao",
+        "Huan-Rui Yang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文は4ビット注意で長距離検索が壊れる原因を支配的キー方向の誤差相関と狭いスコアマージンに特定し、2肢NVFP4表現とマージンゲート付き精緻化でFP16バックアップなしにFP4テンソルコア上で注意を回すZenMarginを提案しており、量子化注意カーネルとKV保持へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "CMPQ: Compensatory Quantization via Input-Aware Hessian Damping",
+      "source_url": "https://arxiv.org/abs/2611.39190",
+      "year": 2026,
+      "published": "2026-11-29",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "As large language models (LLMs) scale, post-training weight quantization (PTQ) has become a standard tool for deploying them on commodity hardware with little loss in quality. However, existing quantization solvers such as GPTQ calibrate each weight matrix against a corrupted signal: the calibration input observed at any deep layer is the output of the cumulative quantized chain, not a clean full-precision reference. We propose CMPQ (Compensatory Quantization), which reframes the corruption as evidence about which input directions have become unreliable and tells the solver to stop spending its compensation budget on them. CMPQ measures the divergence between the quantized and full-precision input and uses it to reshape the curvature that GPTQ already relies on, redirecting compensation onto weights attached to clean input subspaces and cutting the propagation path of upstream noise. On the Qwen3 family at three sizes (4B / 8B / 14B), CMPQ improves over GPTQ and is competitive with GPTAQ at 3-bit; at 2-bit, where GPTQ and AWQ collapse to near-random accuracy, it outperforms all baselines.",
+      "identifiers": [
+        "SemanticScholar:66c4661c1779e3b64b47c89323f6f672b8604d74"
+      ],
+      "semantic_scholar_id": "66c4661c1779e3b64b47c89323f6f672b8604d74",
+      "canonical_id": "arXiv:2611.39190",
+      "arxiv_id": "2611.39190",
+      "authors": [
+        "Deng Pan",
+        "Grigorii Khvatskii",
+        "Xiao-Bao Huang",
+        "Pei-Yu Li",
+        "Shang-Qian Gao",
+        "Ting Hua",
+        "Nitesh V. Chawla"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はGPTQ系の学習後量子化で較正入力自体が量子化連鎖の誤差を含む問題を、量子化前後の入力乖離でヘッセ行列を整形して補償予算を清浄な方向へ振り向けるCMPQとして提案し、Qwen3系で改善を実測しており、LLM量子化手法へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "NestMSQ: Nested Multi-State Quantization for Fast and Accurate LLM Prefill and Decoding",
+      "source_url": "https://arxiv.org/abs/2611.39201",
+      "year": 2026,
+      "published": "2026-11-29",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Nested quantization of large language models embeds lower-precision models in the bits of a higher-precision one, so one checkpoint serves requests with different latency and accuracy needs without deploying a separate model for each precision. We present NestMSQ (Nested Multi-State Quantization), a post-training quantization (PTQ) method whose INT8 checkpoint provides 4-bit weights for speed and 8-bit weights for accuracy, each with low-bit activations for arithmetic-heavy long prefill (W4A4, W8A8) or with 16-bit activations for bandwidth-heavy low-batch decoding (W4A16, W8A16). The shared checkpoint can switch precision per request and between prefill and decoding without loading another model. During calibration, different weight and activation precisions give the four modes different layer inputs and rounding errors. Compensation-based PTQ offsets rounding errors by adjusting weights still to be quantized. Nested weight precisions already favor different adjustments, while varying activation precision also makes the modes evaluate these errors on different inputs. NestMSQ therefore calibrates each mode on its own inputs and keeps its preferred adjustments separate while choosing each INT8 weight jointly for all modes. Compared with sharing inputs and adjustments, this closes 73% of the W4A4 perplexity gap to a separately quantized model. Across two 8B models, the nested checkpoint stays within 1.3 average-accuracy points of separately quantized models in every mode. For single requests, W4A16 decoding after a W4A4 prefill keeps W4A4 speed and matches W4A16 accuracy on MATH-500. When long-input W4A4 prefill costs accuracy, W8A8 prefill with W4A16 decoding stays within 2.6 points of BF16 on three tasks at 1.96 to 2.61 times its output throughput. This flexibility extends to continuous-batching serving, where precision adapts as the number of parallel requests changes.",
+      "identifiers": [
+        "SemanticScholar:2129cac5d0282a1dab8b050657a5d34f7def74a9"
+      ],
+      "semantic_scholar_id": "2129cac5d0282a1dab8b050657a5d34f7def74a9",
+      "canonical_id": "arXiv:2611.39201",
+      "arxiv_id": "2611.39201",
+      "authors": [
+        "Simon Kurz",
+        "S. Buschjäger",
+        "Basile Lewandowski",
+        "Lydia Y. Chen",
+        "Jian-Jia Chen"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文は1つのINT8チェックポイントに4ビットと8ビットの重みを入れ子に保持し、リクエストごと・プリフィルとデコード間で精度を切り替えるNestMSQを提案しており、複数精度を1配備で賄う量子化推論機構へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "FastDC: Efficient Execution of Hallucination Detection and Correction for Large Language Models",
+      "source_url": "https://arxiv.org/abs/2611.39311",
+      "year": 2026,
+      "published": "2026-11-29",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Detecting hallucinations and other errors in LLM-generated responses is essential for accuracy-critical applications, such as financial analysis and healthcare. Sampling-based hallucination detection and evidence-based correction turn a single answer into a pipeline of interdependent language-model calls. However, the evaluation and verification required by these workflows increase the cost and latency of producing a final answer, motivating more efficient execution. This pipeline contains two useful forms of redundancy: independently sampled responses can share identical token prefixes, while corrections often retain portions of the original answer. We present FastDC, an inference serving system for efficient execution of hallucination detection and correction. It shares model computation across identical prefixes during detection and query generation, and verifies existing text as speculative candidates during correction. FastDC overlaps correction checks while preserving revision order and separates attention execution to reduce interference with detection. Experiments with Qwen2.5-14B demonstrate $1.55\\times$ and $1.22\\times$ throughput speedups for short and long answers, respectively. Mean job completion time falls by 34.4% and 18.4%, and GPU execution time by 36.2% and 25.7%, respectively.",
+      "identifiers": [
+        "SemanticScholar:0d385466398fc9f39462bfe61a3036ef7ea57b55"
+      ],
+      "semantic_scholar_id": "0d385466398fc9f39462bfe61a3036ef7ea57b55",
+      "canonical_id": "arXiv:2611.39311",
+      "arxiv_id": "2611.39311",
+      "authors": [
+        "Jiang-Neng Li",
+        "Xian-Zhi Zeng",
+        "Peiqi Yin",
+        "Wen-Chao Zhou",
+        "Gao Cong",
+        "Cheng Long"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文は幻覚検出・訂正の多段LLM呼び出しパイプラインを対象に、同一プリフィックスの計算共有と既存文の投機的候補化による検証で実行を効率化するサービングシステムFastDCを提案しており、推論サービング機構へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "Distributed Inference of Mixers via Pipelined Lookup-table Encoding",
+      "source_url": "https://arxiv.org/abs/2611.39396",
+      "year": 2026,
+      "published": "2026-11-29",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Pipeline-parallel inference distributes the layers of a neural network over co-located edge devices, and every split point transmits the complete or compressed intermediate activation. In this paper, we introduce a framework for pipeline-distributed inference of Mixer models that transmits one short integer code per token. Motivated by table-lookup inference, the proposed \\method{} places every split point between the token-mixing and the channel-mixing sublayers of a Mixer layer. The sending device computes the token mixing and encodes every row of its output with a learned linear projection and fixed per-dimension thresholds. For short codes, the receiving device reads the channel-mixing output of every row from a table indexed by its code, which also absorbs the computations of a nonlinear decoder. For longer codes, for which the table would not fit in the memory of the receiving device, it decodes every row and computes the channel-mixing sublayer as an ordinary layer. In our experiments with MLP-Mixer-B/16 on image classification tasks and with Tiny Time Mixers on time-series forecasting tasks, we show that \\method{} provides a trade-off between compression and accuracy. With two devices, codes of $48$ bits per token, which transmit $512\\times$ fewer bits than FP32 activations for MLP-Mixer-B/16, reduce the accuracy by at most $1.55\\%$ and increase the forecasting error by at most $2.1\\%$, and stronger compression leads to gradually larger losses.",
+      "identifiers": [
+        "SemanticScholar:f465a894b95bb8f1492655a7d9de7abea1bda3b2"
+      ],
+      "semantic_scholar_id": "f465a894b95bb8f1492655a7d9de7abea1bda3b2",
+      "canonical_id": "arXiv:2611.39396",
+      "arxiv_id": "2611.39396",
+      "authors": [
+        "Alexandros Iosifidis"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はエッジデバイス群へのパイプライン並列推論で分割点ごとに短い整数コードだけを送り、受信側がルックアップテーブルでチャネル混合を代替する分散推論フレームワークを提案しており、分散推論の通信・実行機構へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-c50b078a05f8",
+    "round": "libimp-c50b078a05f8ab34-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 11,
+    "round_submission_count": 3,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-c50b078a05f8ab34-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-c50b078a05f8ab34-pre01.json",
+    "receipt": "sha256:c2216904f81c410da29db078997c4ee898d8aab013f9223fd282982e6daf2edd"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-c50b078a05f8",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

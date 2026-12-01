@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "SplitVerify: CPU-GPU Speculative Verification for Exact Long-Context Decoding",
+      "source_url": "https://arxiv.org/abs/2611.39543",
+      "year": 2026,
+      "published": "2026-11-29",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "When a long context's KV cache exceeds GPU memory capacity, it must be offloaded to host memory and transferred over PCIe, which often becomes the performance bottleneck. Speculative decoding amortizes this transfer cost across multiple drafted tokens. However, some existing systems either transfer the entire offloaded KV cache to the GPU for each verification step or perform approximate attention on the CPU. The former leaves the CPU underutilized, despite its ability to read KV cache 6-12 times faster than PCIe, while the latter compromises model accuracy. We observe that speculative decoding's verification phase creates an opportunity for efficient CPU attention by increasing memory reuse: verification processes $\\gamma+1$ tokens at a time, allowing the CPU to reuse each fetched KV block across multiple query tokens. In this paper, we present SplitVerify, which partitions each layer's verification attention between the host CPU and GPU, allowing the CPU to attend to a portion of the offloaded KV cache in place. We develop a simple cost model to determine when CPU-GPU partitioning is beneficial and how to optimally divide attention computation between the two processors. Since SplitVerify modifies only the verification phase, it is compatible with any drafter and preserves exactness by computing full attention over the entire KV cache. On A100 and H100 servers with 128K-token contexts, SplitVerify achieves up to 2.5 times higher decoding throughput than our reimplementation of SpecStream and up to 4.3 times higher throughput than TriForce, using TriForce's own evaluated model.",
+      "identifiers": [
+        "SemanticScholar:18ee99ff4bde4746f0034032f4d9c3d21681d8fc"
+      ],
+      "semantic_scholar_id": "18ee99ff4bde4746f0034032f4d9c3d21681d8fc",
+      "canonical_id": "arXiv:2611.39543",
+      "arxiv_id": "2611.39543",
+      "authors": [
+        "R. AswinRaj"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はオフロードしたKVキャッシュの検証をホストCPUとGPUに分割し、複数ドラフトトークンでのKVブロック再利用でCPU注意を効率化するSplitVerifyを提案し、近似なしの長文脈デコードを高速化しており、投機的デコードとKVオフロードへ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents",
+      "source_url": "https://arxiv.org/abs/2611.39694",
+      "year": 2026,
+      "published": "2026-11-29",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Looped Transformers scale computational depth at a fixed parameter count, yet their key--value (KV) cache grows linearly with recursion depth under standard attention. Because recursions process the same sequence, their KV representations may encode shared and recursion-specific information. By learning memory-sharing policies during pretraining, we find that under simulated storage pressure, early KV representations are broadly reused while intermediate representations remain useful. This motivates separating KV representations into a shared base and compact stage-specific latents. Extending base sharing across physical layers improves model quality while reducing KV storage. We propose Token-Anchored Latent Attention (TALA), which derives a single base latent from each token's initial representation, shares it across all layers and recursions, and complements it with compact stage latents. Each physical layer decodes the base and current stage into keys and values and adds them before attention. Compared with vanilla looped Transformers in equal-token pretraining, TALA achieves approximately $12\\times$ KV cache compression and uses 28.4% fewer training FLOPs, while attaining lower validation NLL and higher mean scores on commonsense and RULER-NIAH benchmarks. Our IsoFLOPs scaling experiments demonstrate consistent superiority over all three baselines across budgets, with no predicted crossover in fitted compute-optimal frontiers. Training trajectories show that TALA achieves $1.92\\times$ the training compute efficiency of vanilla looped Transformers at a matched training NLL. Its advantages grow under aggressive KV compression and extend to conventional Transformers. Our mechanistic analyses suggest that shared token latents absorb reusable token-specific matching functions, reducing representational redundancy and freeing stage latent capacity for contextual information.",
+      "identifiers": [
+        "SemanticScholar:78ebcc4de72d9b7c4fd26c728cf6eaeda3549ba8"
+      ],
+      "semantic_scholar_id": "78ebcc4de72d9b7c4fd26c728cf6eaeda3549ba8",
+      "canonical_id": "arXiv:2611.39694",
+      "arxiv_id": "2611.39694",
+      "authors": [
+        "De-Hong Zheng",
+        "Tong Zhu",
+        "Yun-Kai Chai",
+        "Xiao-Yang Chen",
+        "Ze-Feng He",
+        "Zhe Xu",
+        "Xu-Yang Hu",
+        "Xin-Yu Zhang",
+        "Zong-Liang Wu",
+        "Zhong-Zhi Zhang",
+        "Ya-Fu Li",
+        "Yu Cheng"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はループTransformerで再帰深さに比例して増えるKVキャッシュを、トークンごとの共有ベース潜在と段別潜在へ分離するTALAを提案し、全層・全再帰でベースを共有してKV保存量を削減しており、KVキャッシュ機構へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "HBFWeave: Coordinating DRAM and High Bandwidth Flash for Sparse LLM Inference",
+      "source_url": "https://arxiv.org/abs/2611.39751",
+      "year": 2026,
+      "published": "2026-11-29",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Long-context sparse attention reduces computation and read traffic, but the full KV cache must still be stored. High-bandwidth Flash (HBF) provides the needed capacity, but irregular sparse KV accesses can waste data in Flash page reads and cause plane imbalance. Continuous KV writes can stall reads during Flash program and stress endurance. To address these challenges, we present HBFWeave, a mixed DRAM-HBF system. It replaces a few Flash dies with DRAM to cache frequently reused KV pages while retaining most Flash capacity and read bandwidth. HBFWeave uses reuse-aware admission to reduce Flash reads within this cache budget and ready-plane scheduling to serve residual misses without waiting behind busy planes. Read-prioritized program waves and request-grouped blocks further limit write interference and garbage-collection (GC) copying. Across four sparse models and 16 workloads, HBFWeave achieves an average throughput speedup of 2.65$\\times$ and P50/P90 TPOT speedups of 2.55$\\times$/3.81$\\times$ over HBF-only.",
+      "identifiers": [
+        "SemanticScholar:07de2cae6f325591ea7715b554a726375f3b9e09"
+      ],
+      "semantic_scholar_id": "07de2cae6f325591ea7715b554a726375f3b9e09",
+      "canonical_id": "arXiv:2611.39751",
+      "arxiv_id": "2611.39751",
+      "authors": [
+        "Teng-Hao Zhao",
+        "Shu-Zhang Zhong",
+        "Hong-Kai Liao",
+        "Zi-Zhuo Fu",
+        "Tong-Bin Zhao",
+        "Yi-Fan Zhou",
+        "Wei-Kai Xu",
+        "Meng Li"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はスパース注意のKV保持先としてDRAMとHBFを混成し、再利用考慮アドミッション・準備完了プレーンのスケジューリング・読み優先のプログラム波で不規則アクセスと書き込み干渉を抑えるHBFWeaveを提案し、スループット改善を実測しており、推論向けメモリ階層へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "Glimpse: Exploiting Draft Attention for Bandwidth-Efficient Verification in Mobile Edge Speculative Decoding",
+      "source_url": "https://arxiv.org/abs/2611.39994",
+      "year": 2026,
+      "published": "2026-11-29",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models (LLMs) deployed on edge devices face a severe memory-bandwidth bottleneck during autoregressive decoding, which is further worsened by the ever-growing KV cache of emerging agentic workloads. Tree-based speculative decoding (SD) only shifts this bottleneck to verification, where the full prefix KV cache must be reloaded at every step. We observe that most prefix tokens contribute negligibly to verification yet cost the same to load, while the draft model's attention scores offer a free importance proxy for selective KV loading. Building on this insight, we present Glimpse, an algorithm-hardware co-design that turns draft attention into verification bandwidth savings for mobile edge speculative decoding. At the algorithm level, Glimpse introduces a two-pass verification scheme. A lossy pass loads only the top-ranked prefix chunks guided by accumulated draft scores, while a periodic lossless pass merges the lossy-accepted chain with a reduced draft tree into one full-attention re-verification, restoring the target model's greedy output and amortizing its bandwidth cost over many accepted tokens. At the hardware level, Glimpse extends a conventional edge NPU with a lightweight Importance Selection Unit that performs on-chip score accumulation and top-K chunk selection at negligible overhead. Evaluated on six target LLMs and three benchmarks against the state-of-the-art (SotA) EAGLE-3, Glimpse delivers 1.33-1.74x speedup and 1.40-1.76x energy efficiency across 2K-64K contexts, with only 2.7% area overhead over the baseline edge NPU.",
+      "identifiers": [
+        "SemanticScholar:2c50f0bf59df82c63a86acea38f1a6686c386cc8"
+      ],
+      "semantic_scholar_id": "2c50f0bf59df82c63a86acea38f1a6686c386cc8",
+      "canonical_id": "arXiv:2611.39994",
+      "arxiv_id": "2611.39994",
+      "authors": [
+        "Chao Fang",
+        "Xiao-Dong Liu",
+        "Robin Geens",
+        "Xiao-Ling Yi",
+        "Arne Symons",
+        "Yu-Qi Jiang",
+        "M. Verhelst"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はモバイルエッジの投機的デコードで検証時のプリフィックスKV再読み込みが帯域瓶頸になる問題に対し、ドラフト注意を重要度代理として使う2パス検証とハードウェア協調設計のGlimpseを提案しており、投機的デコードとKV読み込み削減へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "Meet the Future Halfway: Foresight-Guided Speculative Decoding for Looped Transformers",
+      "source_url": "https://arxiv.org/abs/2611.40037",
+      "year": 2026,
+      "published": "2026-11-29",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Looped transformers gain effective depth through repeated use of shared layers, but sequential recurrence makes autoregressive generation expensive. Existing self-speculative pipelines overlap shallow prediction with full-depth verification, while their lookahead remains token-wise. We propose \\textbf{LoopAhead}, a training-free decoding framework that uses early bonus logits to sustain longer drafts and advance them through the pipeline as blocks. An online draft automaton incorporates first-stage top-$k$ predictions before final verification completes, supplying fresh contextual candidates for compact draft trees. Shallow verification selects token sequences whose computed states advance together through the remaining loops in a block wavefront pipeline, overlapping drafting with verification. Across six models and five benchmarks, our method achieves average speedups of $3.75$--$7.97\\times$ over SGLang autoregressive decoding under greedy generation. Code: https://github.com/whucs21Mzy/loopahead.",
+      "identifiers": [
+        "SemanticScholar:c2dfc2703f2410976f93c444b532378da8797320"
+      ],
+      "semantic_scholar_id": "c2dfc2703f2410976f93c444b532378da8797320",
+      "canonical_id": "arXiv:2611.40037",
+      "arxiv_id": "2611.40037",
+      "authors": [
+        "Zi-Yang Ma",
+        "Zi-Hong Zhang",
+        "Ting-Hao Dong",
+        "Zu-Chao Li",
+        "Le-Fei Zhang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はループTransformer向けに浅い層のボーナスlogitsで長いドラフトを維持し、ドラフトと検証をブロック波面パイプラインで重ねるLoopAheadを提案し、SGLang比3.75〜7.97倍の高速化を実測しており、投機的デコード機構そのものへ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-c50b078a05f8",
+    "round": "libimp-c50b078a05f8ab34-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 11,
+    "round_submission_count": 3,
+    "round_submission_index": 2,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-c50b078a05f8ab34-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-c50b078a05f8ab34-pre01.json",
+    "receipt": "sha256:c2216904f81c410da29db078997c4ee898d8aab013f9223fd282982e6daf2edd"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-c50b078a05f8",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

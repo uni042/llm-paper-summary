@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Cost-Aware cHBM-Array Accelerator for LLM Decoding",
+      "source_url": "https://arxiv.org/abs/2611.40808",
+      "year": 2026,
+      "published": "2026-11-30",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Autoregressive decoding of mixture-of-experts (MoE) large language models is predominantly memory-bound due to low arithmetic intensity of attention and MoE layers. Conventional GPU$\\unicode{x2013}$HBM architectures face a GPU shoreline bottleneck limiting aggregate memory bandwidth scaling with more HBM stacks. While 3D-stacked near-memory architectures can overcome this bottleneck by vertically integrating compute logic with DRAM, existing designs often incur prohibitive area, power, and packaging overheads from overprovisioning compute and die-to-die (D2D) resources. Resolving these tradeoffs requires an architecture that jointly optimizes performance, physical feasibility, and manufacturing cost. We propose CASCADE, a cost-aware memory-centric accelerator that executes the entire decode phase on an array of low-power, compute-enabled custom HBM (cHBM) chiplets. Through workload-driven design space exploration (DSE), CASCADE co-optimizes compute throughput, D2D bandwidth, and HBM stack height against physical layout and cost constraints, enabling low-cost standard organic-substrate packaging. To efficiently utilize its distributed resources, CASCADE employs two-dimensional parallelism strategies. Because the optimal strategy for CASCADE varies with workload characteristics, we identify the optimal one for each workload through DSE. CASCADE achieves up to 4.65$\\times$ higher decode throughput and 8.26$\\times$ higher energy efficiency than state-of-the-art accelerators, with an estimated 38.4% lower per-package manufacturing cost than a prior chiplet-array architecture.",
+      "identifiers": [
+        "SemanticScholar:39eb4f634c89b106d9ea54a5a82b3f6f5588d975"
+      ],
+      "semantic_scholar_id": "39eb4f634c89b106d9ea54a5a82b3f6f5588d975",
+      "canonical_id": "arXiv:2611.40808",
+      "arxiv_id": "2611.40808",
+      "authors": [
+        "Daegun Yoon",
+        "Yunki Han",
+        "Jin-Lin Wu",
+        "Soohong Ahn",
+        "Jiwan Kim",
+        "Nameun Kang",
+        "M. Rhee",
+        "Donghyeon Yi",
+        "Mingoo Kang",
+        "Joohyung Kim",
+        "Ieryung Park",
+        "Min-Xuan Zhou",
+        "Youngpyo Joo",
+        "Hoshik Kim",
+        "Joonseop Sim"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はMoE LLMのデコードがメモリ律速である点に対し、計算可能なカスタムHBMチップレット配列上でデコード全体を実行するCASCADEを提案し、コスト制約を含む設計空間探索で帯域拡張を示しており、推論向けメモリアーキテクチャへ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "AdaptShift: Reducing GPU Energy in LLM Serving under Changing Loads and Variable Clock Transition Delays",
+      "source_url": "https://arxiv.org/abs/2611.41045",
+      "year": 2026,
+      "published": "2026-11-30",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Growing demand for LLM inference increases GPU energy consumption and serving costs. The most energy-efficient GPU frequency varies with the serving load, and a frequency change can take effect after the workload has shifted again. We present Adaptshift, an iteration-level GPU frequency controller that selects energy-efficient operating points under latency service-level objectives (SLOs) and accounts for the time needed to reach them. The Iteration Latency Predictor composes reusable kernel performance models to predict latency across frequencies. The Dual-objective Frequency Selector uses these predictions and GPU power models to choose the lowest-energy frequency within the iteration's latency budget. The Adjustment Decision Maker combines the expected workload duration with a measured distribution of downshift effective times to estimate whether a downshift will take effect early enough to save energy. We implement Adaptshift in SGLang and evaluate it on three GPU types using two production traces, covering dense models, mixture-of-experts models, colocated serving, and prefill--decode disaggregation. Adaptshift saves up to 40.2% GPU energy and achieves up to 1.67$\\times$ output tokens per joule (TPJ) relative to NVIDIA's default frequency management. Compared with throttLL'eM and GreenLLM, it achieves up to 1.41$\\times$ TPJ while reducing time-to-first-token (TTFT) and time-per-output-token (TPOT) SLO violation rates by up to 2.67$\\times$ and 22.5$\\times$, respectively.",
+      "identifiers": [
+        "SemanticScholar:efeab4458752cda2dacdd34dc9fa58cdf8924a14"
+      ],
+      "semantic_scholar_id": "efeab4458752cda2dacdd34dc9fa58cdf8924a14",
+      "canonical_id": "arXiv:2611.41045",
+      "arxiv_id": "2611.41045",
+      "authors": [
+        "Yun-Fan Cui",
+        "Kai-Xuan Zhang",
+        "Shu-Hao Zhang",
+        "Jia-Qi Shi",
+        "Shi-You Qian",
+        "Lu-Ping Wang",
+        "Jian Cao",
+        "Guang-Tao Xue",
+        "Cheng Huang",
+        "Guo-Dong Yang",
+        "Li-Ping Zhang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はSGLangへ実装したイテレーション単位のGPU周波数制御AdaptShiftを提案し、カーネル性能モデルによる遅延予測とSLO制約下の省電力周波数選択で本番トレースから最大40.2%のエネルギー削減を実測しており、LLMサービングの実行制御へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "IndexServe: Disaggregating the Indexer as a Service for Efficient Sparse-Attention LLM Serving",
+      "source_url": "https://arxiv.org/abs/2611.41127",
+      "year": 2026,
+      "published": "2026-11-30",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Sparse attention reduces attention computation by attending to only a small subset of historical tokens. However, the indexer introduced to score all historical tokens still requires HBM storage that grows linearly with sequence length. In long-context serving scenarios, we find that the index state's growing memory demand exhausts HBM at low request concurrency, limiting the batch sizes and leading to low serving throughput. We present IndexServe, an indexer-as-a-service system that disaggregates the indexer's HBM storage and selection computation from its original serving engine. Our key insight is that index selection requires no model weights, allowing a separate index service to pool index memory and computation across multiple inference instances. Disaggregating the indexer is challenging because remote selection lies on the critical path of every sparse-attention layer, while the shared service must handle dynamically growing indexes of varying lengths. To tackle these challenges, IndexServe leverages direct device-to-device communication and builds a graph-compatible runtime to minimize remote selection overhead, while introducing PagedIndex and length-aware dynamic scheduling to enable efficient index allocation and scheduling across the shared service. As a result, IndexServe removes the last context-growing state from the serving engine's HBM, enabling larger batches and higher throughput. Evaluated on Ascend A3 with DeepSeek-V3.2 and GLM-5.1, IndexServe's peak output throughput is 2.46-10.35 times that of vLLM, SGLang, and ECHO.",
+      "identifiers": [
+        "SemanticScholar:a826a562345bb35332264fd048afea3696f493ea"
+      ],
+      "semantic_scholar_id": "a826a562345bb35332264fd048afea3696f493ea",
+      "canonical_id": "arXiv:2611.41127",
+      "arxiv_id": "2611.41127",
+      "authors": [
+        "Yu-Zheng Wang",
+        "Yi-Long Luo",
+        "Jun-Hao Hu",
+        "Tian-Cheng Hu",
+        "Wen-Bo Wu",
+        "Wen-Pin Jiao",
+        "Zhong-Zhe Hu",
+        "Tao Xie"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はスパース注意のインデクサ状態がHBMを圧迫して同時実行数を制限する問題に対し、インデクサの保持と選択計算を独立サービスへ分離し複数推論インスタンスでプールするIndexServeを提案しており、長文脈サービング機構へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-0739650652b2",
+    "round": "libimp-0739650652b2fb4b-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 8,
+    "round_submission_count": 2,
+    "round_submission_index": 2,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-0739650652b2fb4b-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-0739650652b2fb4b-pre01.json",
+    "receipt": "sha256:c4c8cb07726b9775b72a83d78be4ae96df383eabb035763fbae42158f1191de0"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-0739650652b2",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
