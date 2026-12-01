@@ -1,0 +1,354 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261202-d06::chunk-0001-of-0002",
+  "reference_main_sha": "7d2e90482ca98942162ccad9ae3a1bc5bcac7162",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2410.12881",
+      "identity_tokens": [
+        "arXiv:2410.12881",
+        "2410.12881"
+      ],
+      "title": "MIND: Math Informed syNthetic Dialogues for Pretraining LLMs",
+      "reason": "MINDはOpenWebMathから数学対話型の合成事前学習コーパスMIND-OWMを生成し、事前学習データの構成方法でGSM8K等の数学推論精度を上げる研究であり、対象は事前学習データ生成のみで、推論時の実行機構・サービング・メモリへの貢献は要旨に一切ない。",
+      "source_url": "https://arxiv.org/abs/2410.12881",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 151,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2507.01513",
+      "identity_tokens": [
+        "arXiv:2507.01513",
+        "2507.01513"
+      ],
+      "title": "SafePTR: Token-Level Jailbreak Defense in Multimodal LLMs via Prune-then-Restore Mechanism",
+      "reason": "SafePTRはマルチモーダルLLMのジェイルブレイク防御として、有害トークンが初期〜中間層の1%未満に集中する分析に基づき、推論時に有害トークンを枝刈りし後続層で良性特徴を復元する学習不要の機構を提案する。推論過程への介入ではあるが主目的は安全性であり、推論効率・スループットへの技術的貢献は副次的で薄いためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2507.01513",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 152,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2205.03998",
+      "identity_tokens": [
+        "arXiv:2205.03998",
+        "2205.03998"
+      ],
+      "title": "Row-wise Accelerator for Vision Transformer",
+      "reason": "Vision Transformer専用ハードウェアアクセラレータとして、主要演算を行単位スケジューリングで単一ドット積プリミティブへ分解し、列方向の重み共有でデータ再利用とメモリ使用量を削減する設計を提案する。Transformer推論ハードウェアではあるが対象は画像ViTでありLLM推論への直接適用は示されていないためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2205.03998",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 153,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2207.08569",
+      "identity_tokens": [
+        "arXiv:2207.08569",
+        "2207.08569"
+      ],
+      "title": "Multi-Manifold Attention for Vision Transformers",
+      "reason": "Multi-Manifold AttentionはViTの自己注意をユークリッド・SPD・グラスマンの3多様体で計算して注意マップの表現力を高め、画像分類・セグメンテーション精度を改善するモデル精度側の機構であり、推論コスト削減や実行システムへの言及は要旨にない。",
+      "source_url": "https://arxiv.org/abs/2207.08569",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 154,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2312.07200",
+      "identity_tokens": [
+        "arXiv:2312.07200",
+        "2312.07200"
+      ],
+      "title": "Code Membership Inference for Detecting Unauthorized Data Use in Code Pre-trained Language Models",
+      "reason": "本論文のCode Membership Inferenceは、コード事前学習モデルに特定コードが無断使用されたかを検出する知的財産保護のためのメンバーシップ推定課題であり、ここでのinferenceは統計的推定を指す。LLMの推論実行・高速化システムとは無関係である。",
+      "source_url": "https://arxiv.org/abs/2312.07200",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 155,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.01323",
+      "identity_tokens": [
+        "arXiv:2503.01323",
+        "2503.01323"
+      ],
+      "title": "CacheQuant: Comprehensively Accelerated Diffusion Models",
+      "reason": "CacheQuantは画像拡散モデルの推論高速化として、モデルキャッシングと量子化を動的計画法の最適キャッシュスケジュールで統合し分離誤差補正を加えてStable Diffusionで5.18倍高速化・4倍圧縮を達成する。キャッシュと量子化の統合最適化は推論高速化技術だが、対象が画像拡散モデルでLLM推論への適用は確認できないためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2503.01323",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 156,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.01256",
+      "identity_tokens": [
+        "arXiv:2605.01256",
+        "2605.01256"
+      ],
+      "title": "GIFT: Guided Fine-Tuning and Transfer for Enhancing Instruction-Tuned Language Models",
+      "reason": "GIFTは指示チューニング済みモデルの信頼度信号でベースモデル上の低ランクアダプタ学習を誘導しマージするファインチューニング手法であり、貢献は学習・適応プロセスの精度向上に限られ、推論時の実行機構への変更はない。",
+      "source_url": "https://arxiv.org/abs/2605.01256",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 157,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.08833",
+      "identity_tokens": [
+        "arXiv:2610.08833",
+        "2610.08833"
+      ],
+      "title": "CoDR: Training-Free Confidence-Drift Remasking for Diffusion Language Models",
+      "reason": "CoDRはマスク拡散言語モデルのデコードにおいて、確定済みトークンの信頼度ドリフトをk分割プロービングで検出し再マスク・再生成する学習不要のデコード refinement を提案する。デコード手続きそのものへの介入だが主目的は生成精度の改善であり、フォワードパス削減も副次的効果に留まるためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2610.08833",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 158,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.20544",
+      "identity_tokens": [
+        "arXiv:2506.20544",
+        "2506.20544"
+      ],
+      "title": "When Life Gives You Samples: The Benefits of Scaling up Inference Compute for Multilingual LLMs",
+      "reason": "多言語・マルチタスク設定で推論時計算のスケーリングを実証研究し、温度変化によるサンプリング戦略と多言語適応した選択戦略で5サンプルでもwin-rateを大きく改善できることを示す。推論時計算の使い方に関する知見だが、サービング機構・コスト削減のシステム貢献ではなく能力評価と戦略分析が中心のためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2506.20544",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 159,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.21852",
+      "identity_tokens": [
+        "arXiv:2512.21852",
+        "2512.21852"
+      ],
+      "title": "A Comedy of Estimators: On KL Regularization in RL Training of LLMs",
+      "reason": "LLMのRL学習における逆KL正則化の推定量構成が勾配バイアスと学習安定性・性能へ与える影響を解析した学習理論・実証研究であり、推論システムへの適用や実行時機構の提案は要旨にない。",
+      "source_url": "https://arxiv.org/abs/2512.21852",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 160,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2401.10222",
+      "identity_tokens": [
+        "arXiv:2401.10222",
+        "2401.10222"
+      ],
+      "title": "Supervised Fine-tuning in turn Improves Visual Foundation Models",
+      "reason": "ViSFTはCLIP系視覚基盤モデルへ粒度の細かい教師ありファインチューニングを適用して領域レベル知識を引き出す学習手法であり、対象は視覚モデルの学習とベンチマーク精度で、LLM推論システムとの接点はない。",
+      "source_url": "https://arxiv.org/abs/2401.10222",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 161,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ICCAD57390.2023.10323702",
+      "identity_tokens": [
+        "DOI:10.1109/ICCAD57390.2023.10323702",
+        "10.1109/ICCAD57390.2023.10323702"
+      ],
+      "title": "RNA-ViT: Reduced-Dimension Approximate Normalized Attention Vision Transformers for Latency Efficient Private Inference",
+      "reason": "RNA-ViTはMPCベースのプライベート推論における暗号化注意のsoftmaxコストに対し、次元削減した正規化注意と高次多項式softmax近似でViTのプライベート推論レイテンシを平均3.53倍低減する。プライベート推論の高速化機構だが対象はViTでLLMへの適用は示されていないためborderlineとする。",
+      "source_url": "https://doi.org/10.1109/ICCAD57390.2023.10323702",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 162,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2210.05883",
+      "identity_tokens": [
+        "arXiv:2210.05883",
+        "2210.05883"
+      ],
+      "title": "AD-DROP: Attribution-Driven Dropout for Robust Language Model Fine-Tuning",
+      "reason": "AD-DROPは自己注意の帰属スコアに基づき高帰属位置をドロップアウトしてファインチューニング時の過学習を抑える正則化手法であり、対象は学習過程のみで、推論時の注意計算や実行効率への適用はない。",
+      "source_url": "https://arxiv.org/abs/2210.05883",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 163,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.11856",
+      "identity_tokens": [
+        "arXiv:2502.11856",
+        "2502.11856"
+      ],
+      "title": "LLMs as a synthesis between symbolic and distributed approaches to language",
+      "reason": "記号的アプローチと分散的アプローチの統合としてLLMを論じる解釈可能性レビューを含む立場論文であり、推論システムへの技術的提案や評価は一切含まれない。",
+      "source_url": "https://arxiv.org/abs/2502.11856",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 164,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3613424.3614287",
+      "identity_tokens": [
+        "DOI:10.1145/3613424.3614287",
+        "10.1145/3613424.3614287"
+      ],
+      "title": "Exploiting Inherent Properties of Complex Numbers for Accelerating Complex Valued Neural Networks",
+      "reason": "複素数値ニューラルネットワーク向けに、極形式を活かした量子化PAQと専用アクセラレータ、CVNN向けスケジューリングでMRI・レーダ等の複素数データを扱うネットワークを高速化する研究であり、LLMやTransformer推論とはモデル族・用途が異なり直接の接点がない。",
+      "source_url": "https://doi.org/10.1145/3613424.3614287",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 166,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2407.14506",
+      "identity_tokens": [
+        "arXiv:2407.14506",
+        "2407.14506"
+      ],
+      "title": "On Pre-training of Multimodal Language Models Customized for Chart Understanding",
+      "reason": "CHOPINLLMは図表理解に特化したマルチモーダルLLMの事前学習・ファインチューニング過程（生データ値を含む整列事前学習等）を研究したもので、貢献は図表QA精度と新ベンチマークであり、推論実行システムへの提案はない。",
+      "source_url": "https://arxiv.org/abs/2407.14506",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 167,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2507.06892",
+      "identity_tokens": [
+        "arXiv:2507.06892",
+        "2507.06892"
+      ],
+      "title": "Squeeze the Soaked Sponge: Efficient Off-policy Reinforcement Finetuning for Large Language Model",
+      "reason": "ReMixはオフポリシーデータを活用してPPO/GRPO系の強化学習ファインチューニングの学習コスト（ロールアウト量）を30〜450倍削減する学習アルゴリズムであり、効率化の対象は学習側であって推論サービングではない。",
+      "source_url": "https://arxiv.org/abs/2507.06892",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 168,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/TCAD.2024.3490173",
+      "identity_tokens": [
+        "DOI:10.1109/TCAD.2024.3490173",
+        "10.1109/TCAD.2024.3490173"
+      ],
+      "title": "HyCTor: A Hybrid CNN-Transformer Network Accelerator With Flexible Weight/Output Stationary Dataflow and Multicore Extension",
+      "reason": "HyCTorはCNNとTransformerのハイブリッドネットワーク向けアクセラレータで、重み静止／出力静止データフローの柔軟な切替とスパース性に応じた選択、マルチコア拡張でデータ移動を最小化する。推論ハードウェアのデータフロー最適化だが対象は主に視覚系ハイブリッドモデルでLLM推論への適用は示されていないためborderlineとする。",
+      "source_url": "https://doi.org/10.1109/TCAD.2024.3490173",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 169,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2103.08894",
+      "identity_tokens": [
+        "arXiv:2103.08894",
+        "2103.08894"
+      ],
+      "title": "Distributed Deep Learning Using Volunteer Computing-Like Paradigm",
+      "reason": "ボランティアコンピューティング的環境やプリエンプティブルなクラウドインスタンス上で深層学習の分散学習をデータ並列と非同期SGD（VC-ASGD）で安価に行う研究であり、対象は学習実行であって推論ではない。",
+      "source_url": "https://arxiv.org/abs/2103.08894",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 170,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2510.09332",
+      "identity_tokens": [
+        "arXiv:2510.09332",
+        "2510.09332"
+      ],
+      "title": "FLRC: Fine-grained Low-Rank Compressor for Efficient LLM Inference",
+      "reason": "FLRCはLLM推論向け低ランク圧縮として、層ごとに最適なランク配分を細粒度に決定し、デコード時の品質劣化を抑えるprogressive low-rank decodingを組み合わせ、メモリ使用量と計算量を削減する。圧縮対象・適用先がLLM推論そのもので、機構と効果が一次要旨で具体的に確認できる。",
+      "source_url": "https://arxiv.org/abs/2510.09332",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 171,
+      "origin": "discovery_worklist"
+    }
+  ],
+  "parent_run_key": "muse-20261202-d06",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 28
+}

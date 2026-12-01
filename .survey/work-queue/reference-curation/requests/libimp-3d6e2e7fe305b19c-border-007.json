@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-3d6e2e7fe305b19c-border-007",
+  "operation": "mark_borderline",
+  "canonical_id": "arXiv:2607.21179",
+  "reason": "音声・映像・テキストを扱うOmni-LLMの推論時入力トークンコストを下げるため、音声や他の視覚トークンで説明できる視覚トークンを除去し、物体レベルの視覚トークンを短いテキスト代理へ置換する学習不要の枠組みReMoで入力トークンを54%削減するが、対象はマルチモーダルモデルの入力側圧縮であり、サービングやKVキャッシュ等の実行時機構への貢献は薄いため境界とする。",
+  "title": "Out of Sight, Still in Mind: Token Compression for Omni-LLMs",
+  "identity_tokens": [
+    "arXiv:2607.21179",
+    "https://arxiv.org/abs/2607.21179"
+  ],
+  "linked_from": [
+    "worker-worklist discovery_review"
+  ],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3d6e2e7fe305",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}

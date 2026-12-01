@@ -1,0 +1,159 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261202-d04::chunk-0002-of-0002",
+  "reference_main_sha": "7d2e90482ca98942162ccad9ae3a1bc5bcac7162",
+  "record_count": 8,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.09913",
+      "identity_tokens": [
+        "arXiv:2601.09913",
+        "https://arxiv.org/abs/2601.09913"
+      ],
+      "title": "Continuum Memory Architectures for Long-Horizon LLM Agents",
+      "reason": "RAGを無状態の参照表と捉え、永続化・選択的保持・連想ルーティング・時間的連鎖・統合を備えたエージェント長期記憶アーキテクチャCMAの要件定義と行動面の検証であり、扱う記憶はエージェントの知識記憶であって推論ランタイムやKVキャッシュ等の実行時メモリ機構ではないため対象外である。",
+      "source_url": "https://arxiv.org/abs/2601.09913",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 113
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2602.17684",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2602.17684",
+        "https://doi.org/10.48550/arXiv.2602.17684"
+      ],
+      "title": "CodeScaler: Scaling Code LLM Training and Test-Time Inference via Execution-Free Reward Models",
+      "reason": "検証済みコード問題から構築した選好データで学習した報酬モデルCodeScalerにより、単体テストに依存しないRLVR学習とテスト時スケーリングを可能にする研究であり、貢献は報酬モデルの学習手法にあり推論システムの機構への貢献は確認できないため対象外である。",
+      "source_url": "https://doi.org/10.48550/arXiv.2602.17684",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 114
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.02942",
+      "identity_tokens": [
+        "arXiv:2608.02942",
+        "https://arxiv.org/abs/2608.02942"
+      ],
+      "title": "OPTD: On-Policy Transition Distillation with Consistency-Guided Adaptive Compression for Few-Step Diffusion Language Models",
+      "reason": "拡散言語モデルの少数ステップ蒸留において、生徒自身の軌跡からサンプルした状態と凍結した教師の整合性で各遷移の前進幅を適応的に決めるオンポリシー遷移蒸留OPTDによりデコードの品質・効率トレードオフを改善するが、貢献は推論高速化を目的とした学習手続きそのものであり、実行時システムの機構は提案されていないため境界とする。",
+      "source_url": "https://arxiv.org/abs/2608.02942",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 115
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.15305",
+      "identity_tokens": [
+        "arXiv:2601.15305",
+        "https://arxiv.org/abs/2601.15305"
+      ],
+      "title": "Gated Sparse Attention: Combining Computational Efficiency with Training Stability for Long-Context Language Models",
+      "reason": "ゲート付きlightning indexerと不確実性に応じた適応的スパース制御を組み合わせたスパース注意アーキテクチャGSAを提案し、128K文脈で12〜16倍の高速化をうたうが、評価は1.7Bモデルを400Bトークンで一から学習した際の学習安定性と品質が中心で、既存モデルの推論への適用やサービングでの実測は要旨で確認できないため境界とする。",
+      "source_url": "https://arxiv.org/abs/2601.15305",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 116
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.10160",
+      "identity_tokens": [
+        "arXiv:2603.10160",
+        "https://arxiv.org/abs/2603.10160"
+      ],
+      "title": "ReMix: Reinforcement routing for mixtures of LoRAs in LLM finetuning",
+      "reason": "Mixture-of-LoRAsのルータの学習重みが少数のLoRAへ極端に偏る問題に対し、非学習の均等なルーティング重みとRLOOによる勾配推定でルータを学習するReMixの提案であり、対象はファインチューニング手法のみで推論システムへの貢献は確認できないため対象外である。",
+      "source_url": "https://arxiv.org/abs/2603.10160",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 117
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.11722",
+      "identity_tokens": [
+        "arXiv:2606.11722",
+        "https://arxiv.org/abs/2606.11722"
+      ],
+      "title": "ICA Lens: Interpreting Language Models Without Training Another Dictionary",
+      "reason": "残差ストリーム活性化の非ガウス性が解釈可能な方向の署名になることを示し、追加の辞書学習なしにICAで解釈可能な方向を発見する解釈可能性の研究であり、推論システムの効率化とは無関係なため対象外である。",
+      "source_url": "https://arxiv.org/abs/2606.11722",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 118
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.21179",
+      "identity_tokens": [
+        "arXiv:2607.21179",
+        "https://arxiv.org/abs/2607.21179"
+      ],
+      "title": "Out of Sight, Still in Mind: Token Compression for Omni-LLMs",
+      "reason": "音声・映像・テキストを扱うOmni-LLMの推論時入力トークンコストを下げるため、音声や他の視覚トークンで説明できる視覚トークンを除去し、物体レベルの視覚トークンを短いテキスト代理へ置換する学習不要の枠組みReMoで入力トークンを54%削減するが、対象はマルチモーダルモデルの入力側圧縮であり、サービングやKVキャッシュ等の実行時機構への貢献は薄いため境界とする。",
+      "source_url": "https://arxiv.org/abs/2607.21179",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 119
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.22580",
+      "identity_tokens": [
+        "arXiv:2601.22580",
+        "https://arxiv.org/abs/2601.22580"
+      ],
+      "title": "SpanNorm: Reconciling Training Stability and Performance in Deep Transformers",
+      "reason": "PreNormの学習安定性とPostNormの性能を両立させるため、ブロック全体にまたがる残差接続と集約出力の正規化を組み合わせたSpanNormを提案する研究であり、対象は深いTransformerの学習安定性のみで推論への適用は示されていないため対象外である。",
+      "source_url": "https://arxiv.org/abs/2601.22580",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 120
+    }
+  ],
+  "parent_run_key": "muse-20261202-d04",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 28
+}

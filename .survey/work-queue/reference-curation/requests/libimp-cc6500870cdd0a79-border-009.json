@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-cc6500870cdd0a79-border-009",
+  "operation": "mark_borderline",
+  "canonical_id": "DOI:10.1007/s10664-025-10750-x",
+  "reason": "信頼できないGPU上へのLLM配備を守るため、セキュリティ上重要な重みをCPUメモリやTEEに保持し残りをGPUで計算するパラメータ分割と、短命シードで保護パラメータを更新する一時的ウォーターマークを組み合わせたTransLockの提案であり、分割実行の仕組みは推論実行に関わるが主目的は知的財産保護というセキュリティであり推論効率への貢献は薄いため境界とする。",
+  "title": "TransLock: Securing LLM deployment for software applications via self-locking watermarks",
+  "identity_tokens": [
+    "DOI:10.1007/s10664-025-10750-x",
+    "https://doi.org/10.1007/s10664-025-10750-x"
+  ],
+  "linked_from": [
+    "worker-worklist discovery_review"
+  ],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cc6500870cdd",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}

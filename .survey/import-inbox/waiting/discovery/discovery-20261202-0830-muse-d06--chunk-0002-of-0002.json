@@ -1,0 +1,150 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261202-d06::chunk-0002-of-0002",
+  "reference_main_sha": "7d2e90482ca98942162ccad9ae3a1bc5bcac7162",
+  "record_count": 8,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.03077",
+      "identity_tokens": [
+        "arXiv:2506.03077",
+        "2506.03077"
+      ],
+      "title": "StreamBP: Memory-Efficient Exact Backpropagation for Long Sequence Training of LLMs",
+      "reason": "StreamBPは長系列学習時の逆伝播で活性化メモリを削減する厳密BP手法であり、適用先はSFT・GRPO・DPO等の学習パイプラインである。メモリ効率化の対象が学習側の逆伝播に限られ、推論への具体的適用は要旨で確認できない。",
+      "source_url": "https://arxiv.org/abs/2506.03077",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 172,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2511.15248",
+      "identity_tokens": [
+        "arXiv:2511.15248",
+        "2511.15248"
+      ],
+      "title": "EntroPIC: Towards Stable Long-Term Training of LLMs via Entropy Stabilization with Proportional-Integral Control",
+      "reason": "EntroPICはLLMのRL長期学習でエントロピーをPI制御により安定化し探索崩壊を防ぐ学習手法であり、推論時のデコードやサービング機構への適用は要旨にない。",
+      "source_url": "https://arxiv.org/abs/2511.15248",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 173,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3617688",
+      "identity_tokens": [
+        "DOI:10.1145/3617688",
+        "10.1145/3617688"
+      ],
+      "title": "Smart-DNN+: A Memory-efficient Neural Networks Compression Framework for the Model Inference",
+      "reason": "Smart-DNN+は汎用DNN推論向け圧縮フレームワークで、層別二値量子化と残差のバケット符号化、推論時の層別部分解凍によりメモリコストを0.17〜0.92%へ削減し実行時オーバーヘッドも下げる。推論メモリ圧縮の機構はLLMにも通じるが、評価対象は汎用DNNでLLM特化の検証はないためborderlineとする。",
+      "source_url": "https://doi.org/10.1145/3617688",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 174,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2505.02686",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2505.02686",
+        "10.48550/arXiv.2505.02686"
+      ],
+      "title": "Sailing AI by the Stars: A Survey of Learning from Rewards in Post-Training and Test-Time Scaling of Large Language Models",
+      "reason": "報酬モデルと報酬からの学習戦略（RLHF・DPO・GRPO・報酬誘導デコード等）を学習・推論・推論後の各段階で概観するサーベイであり、推論システム自体への新たな技術的貢献を提示するものではない。",
+      "source_url": "https://doi.org/10.48550/arXiv.2505.02686",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 175,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2502.02659",
+      "identity_tokens": [
+        "arXiv:2502.02659",
+        "2502.02659"
+      ],
+      "title": "A Training-Free Length Extrapolation Approach for LLMs: Greedy Attention Logit Interpolation (GALI)",
+      "reason": "GALIは推論時に位置区間を貪欲に再利用し注意ロジットを補間して外れ値を除くことで、追加学習なしにLLMの文脈長外挿を安定化する手法である。推論時の注意機構への介入だが、主目的は長文脈処理の品質・汎化であり、スループットやメモリ効率の改善は示されていないためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2502.02659",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 176,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2404.15668",
+      "identity_tokens": [
+        "arXiv:2404.15668",
+        "2404.15668"
+      ],
+      "title": "MalleTrain: Deep Neural Networks Training on Unfillable Supercomputer Nodes",
+      "reason": "MalleTrainはスーパーコンピュータの空きノードへDNN学習ジョブを再スケーリングして割り当てるスケジューリングシステムで、学習スループットを最大22.3%改善するものであり、対象は学習ジョブの資源割当てであってLLM推論ではない。",
+      "source_url": "https://arxiv.org/abs/2404.15668",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 178,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.07329",
+      "identity_tokens": [
+        "arXiv:2505.07329",
+        "2505.07329"
+      ],
+      "title": "Private LoRA Fine-tuning of Open-Source LLMs with Homomorphic Encryption",
+      "reason": "準同型暗号で学習データと勾配の機密を保ちながらLoRAファインチューニングを行う対話型プロトコルの提案であり、プライバシー保護の対象は推論ではなくファインチューニング過程であるため、推論システムの範囲外とする。",
+      "source_url": "https://arxiv.org/abs/2505.07329",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 179,
+      "origin": "discovery_worklist"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.14118",
+      "identity_tokens": [
+        "arXiv:2512.14118",
+        "2512.14118"
+      ],
+      "title": "CogMem: A Cognitive Memory Architecture for Sustained Multi-Turn Reasoning in Large Language Models",
+      "reason": "CogMemは長期記憶・直接アクセス記憶・注意焦点の3層で文脈を再構成し、マルチターン推論で履歴の無制限な増大による計算コスト増と推論効率低下を抑える記憶アーキテクチャである。文脈増大の制御は推論コストに触れるが、主目的は推論の一貫性・品質でありシステムレベルの効率機構ではないためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2512.14118",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T08:30:00+09:00",
+      "last_checked_at": "2026-12-02T08:30:00+09:00",
+      "linked_from": "worker-worklist-00.json",
+      "worklist_rank": 180,
+      "origin": "discovery_worklist"
+    }
+  ],
+  "parent_run_key": "muse-20261202-d06",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 28
+}

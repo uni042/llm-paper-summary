@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-5faff9a0f607f345-border-002",
+  "operation": "mark_borderline",
+  "canonical_id": "arXiv:2505.12225",
+  "reason": "Best-of-N samplingで使う巨大なテキスト報酬モデルを、LLM自身の隠れ状態に単純な線形層を学習した軽量報酬SWIFTで置き換え、パラメータ0.005%未満で報酬モデルより高い精度を示す。推論時サンプリングの効率化には関わるが、機構の本体は報酬関数の学習であり、サービングやデコード機構への直接貢献は薄いためborderlineとした。",
+  "title": "Mining Intrinsic Rewards from LLM Hidden States for Efficient Best-of-N Sampling",
+  "identity_tokens": [
+    "arXiv:2505.12225",
+    "https://arxiv.org/abs/2505.12225"
+  ],
+  "linked_from": [
+    "worker-worklist-00.json discovery_review"
+  ],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5faff9a0f607",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
