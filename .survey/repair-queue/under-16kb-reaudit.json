@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-25T03:20:25.678146+00:00",
+  "generated_at": "2026-12-01T02:08:58.689066+00:00",
   "schema_version": 1,
   "queue_kind": "under_16kb_semantic_reaudit",
   "queue_version": "2026-10-07-v1",
   "threshold_bytes_exclusive": 16000,
   "minimum_japanese_ratio": 0.8,
-  "count": 3,
+  "count": 7,
   "worker_counts": {
-    "scheduled-chat-00": 1,
-    "scheduled-chat-30": 1,
-    "scheduled-chat-45": 1
+    "scheduled-chat-00": 3,
+    "scheduled-chat-30": 2,
+    "scheduled-chat-45": 2
   },
   "entries": [
     {
@@ -50,6 +50,86 @@
         "method_chars": 1101,
         "evaluation_chars": 762,
         "limitation_chars": 472
+      },
+      "mechanical_failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2026-71e90816e2bd-melhorando-a-efici-ncia-energ-tica-na-execu-o-de-llms-via-controle-de-po.md",
+      "canonical_id": "DOI:10.5753/sbrc.2026.19707",
+      "title": "Melhorando a Eficiência Energética na Execução de LLMs via Controle de Potência de GPUs Orientado por SLAs",
+      "file_bytes": 14473,
+      "source_sha256": "90523727ca92db085ec49ab7799a09f49cbb77147f971cbfa70dd87556db8bf2",
+      "source_git_blob_sha": "6418adaa214dfa5a38e16ec708a8be958dacde58",
+      "assigned_worker": "scheduled-chat-30",
+      "semantic_status": "pending",
+      "mechanical_status": "PASS",
+      "japanese_ratio": 0.984227,
+      "quality_metrics": {
+        "body_chars": 3232,
+        "method_chars": 1066,
+        "evaluation_chars": 533,
+        "limitation_chars": 195
+      },
+      "mechanical_failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2024-eb42e131b236-breaking-relu-barrier-generalized-moefication-for-dense-pretrained-model.md",
+      "canonical_id": "DOI:10.18653/v1/2024.emnlp-main.563",
+      "title": "Breaking ReLU Barrier: Generalized MoEfication for Dense Pretrained Models",
+      "file_bytes": 14524,
+      "source_sha256": "cae6ee1cf259c4a631e07d6865f105611b944d5274ab0e1fa7677975000ecbc9",
+      "source_git_blob_sha": "467ea36b2d751eb9c53b68df5bf604b73167ebd0",
+      "assigned_worker": "scheduled-chat-45",
+      "semantic_status": "pending",
+      "mechanical_status": "PASS",
+      "japanese_ratio": 0.980935,
+      "quality_metrics": {
+        "body_chars": 3326,
+        "method_chars": 1106,
+        "evaluation_chars": 593,
+        "limitation_chars": 178
+      },
+      "mechanical_failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2025-ceb720ad58f9-leveraging-approximate-caching-for-faster-retrieval-augmented-generation.md",
+      "canonical_id": "DOI:10.1145/3721146.3721941",
+      "title": "Leveraging Approximate Caching for Faster Retrieval-Augmented Generation",
+      "file_bytes": 15192,
+      "source_sha256": "3be83d8379ae30df93c95de1adc5202a4d0fcb0fce751b6e0b159a946a9d6a24",
+      "source_git_blob_sha": "cca59604cce949807e4ac703526d507d6a82e562",
+      "assigned_worker": "scheduled-chat-00",
+      "semantic_status": "pending",
+      "mechanical_status": "PASS",
+      "japanese_ratio": 0.970963,
+      "quality_metrics": {
+        "body_chars": 3495,
+        "method_chars": 1119,
+        "evaluation_chars": 812,
+        "limitation_chars": 202
+      },
+      "mechanical_failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2026-e6f6b46aa46d-conformal-llm-routing-with-distribution-free-safety-guarantees.md",
+      "canonical_id": "DOI:10.18653/v1/2026.acl-srw.70",
+      "title": "Conformal LLM Routing with Distribution-Free Safety Guarantees",
+      "file_bytes": 15366,
+      "source_sha256": "797bae4da129575654f18be058584d4ff39b58cbd566d44f2edc01ac668cc6ac",
+      "source_git_blob_sha": "3f445140dc57e1cdb92d155c3e05ff27b56c2e5b",
+      "assigned_worker": "scheduled-chat-00",
+      "semantic_status": "pending",
+      "mechanical_status": "PASS",
+      "japanese_ratio": 0.993941,
+      "quality_metrics": {
+        "body_chars": 3561,
+        "method_chars": 1401,
+        "evaluation_chars": 540,
+        "limitation_chars": 166
       },
       "mechanical_failures": [],
       "warnings": []
