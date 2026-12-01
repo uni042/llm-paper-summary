@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-37239b265acd55d2-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/aiotc71250.2026.11688658",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/aiotc71250.2026.11688658",
+    "identity_tokens": [
+      "DOI:10.1109/aiotc71250.2026.11688658"
+    ],
+    "reason": "IMAT-Printは電子付加製造（EAM）の人手介在プロセスでユーザ意図を理解するために、メタ認知・静的事実・動的経験の3層メモリを持つエージェント型tiny LLMフレームワークを提案する製造業応用であり、評価もEAM意図ベンチマークのタスク完了率であって、汎用的なLLM推論システム機構への貢献は確認できないため対象外とする。",
+    "first_checked_at": "2026-12-01T23:07:16+00:00",
+    "last_checked_at": "2026-12-01T23:07:16+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "IMAT-Print: Intention-Oriented Augmented Memory for Agentic Tiny-LLM in Electronic Additive Manufacturing"
+  },
+  "processed_at": "2026-12-01T23:07:16+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-37239b265acd",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

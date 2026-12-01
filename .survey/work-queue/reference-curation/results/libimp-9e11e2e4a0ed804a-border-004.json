@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9e11e2e4a0ed804a-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.01372",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.01372",
+    "identity_tokens": [
+      "arXiv:2605.01372"
+    ],
+    "reason": "EPICは離散的な文脈内デモンストレーションを連続埋め込みへ置換し、学習・推論双方のトークン負担を減らしてLLM埋め込み生成の効率とMTEB性能を上げる手法だが、対象は埋め込み生成という特定用途であり汎用LLMサービング機構ではないため境界とする。",
+    "first_checked_at": "2026-12-01T23:07:16+00:00",
+    "last_checked_at": "2026-12-01T23:07:16+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Embedding-based In-Context Prompt Training for Enhancing LLMs as Text Encoders"
+  },
+  "processed_at": "2026-12-01T23:07:16+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9e11e2e4a0ed",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

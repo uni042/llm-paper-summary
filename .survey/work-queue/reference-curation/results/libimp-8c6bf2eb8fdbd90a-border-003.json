@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8c6bf2eb8fdbd90a-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2111.15127",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2111.15127",
+    "identity_tokens": [
+      "arXiv:2111.15127"
+    ],
+    "reason": "UP-ViTsはVision Transformerの全構成要素を構造的に剪定し構造一貫性を保ちながら計算コスト当たり精度を改善する汎用Transformer圧縮枠組みだが、評価はImageNet分類や物体検出等の視覚タスクに限られ、LLM推論への適用は確認できないため境界とする。",
+    "first_checked_at": "2026-12-01T23:07:16+00:00",
+    "last_checked_at": "2026-12-01T23:07:16+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "A unified pruning framework for vision transformers"
+  },
+  "processed_at": "2026-12-01T23:07:16+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8c6bf2eb8fdb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

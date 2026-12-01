@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-13a0a4b91b6d9b88-border-009",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.19696",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.19696",
+    "identity_tokens": [
+      "arXiv:2610.19696"
+    ],
+    "reason": "SYNCは共有語彙のインデックスを送り受信側の隠れ状態へ単語方向で事実を書き込む異種モデル間通信インタフェースで、推論時の隠れ状態操作を含むが、主目的はマルチエージェントの協調タスク遂行であり推論効率やサービングへの貢献は示されないためborderlineとする。",
+    "first_checked_at": "2026-12-01T23:07:15+00:00",
+    "last_checked_at": "2026-12-01T23:07:15+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Share the Symbol, Not the Vector: Training-Free Fact Communication Across Language Models"
+  },
+  "processed_at": "2026-12-01T23:07:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-13a0a4b91b6d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

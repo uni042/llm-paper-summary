@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-37239b265acd55d2-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2305.14243",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2305.14243",
+    "identity_tokens": [
+      "arXiv:2305.14243"
+    ],
+    "reason": "LoReTTaは推移性・可換性の規則で因果モデリングとマスクモデリングを統一し、欠けたモダリティの組でも扱えるマルチモーダルTransformerを自己教師ありで事前学習する手法であり、対象はマルチモーダル事前学習であって推論システムへの貢献ではないため対象外とする。",
+    "first_checked_at": "2026-12-01T23:07:16+00:00",
+    "last_checked_at": "2026-12-01T23:07:16+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Training Transitive and Commutative Multimodal Transformers with LoReTTa"
+  },
+  "processed_at": "2026-12-01T23:07:16+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-37239b265acd",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

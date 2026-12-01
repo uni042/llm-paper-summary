@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-37239b265acd55d2-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2509.00096",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2509.00096",
+    "identity_tokens": [
+      "arXiv:2509.00096"
+    ],
+    "reason": "TPLOは層ごとの活性化外れ値と識別特徴に基づく重要度でLLMをプルーニングし、50%スパーシティでも嘘検出に必要な内部特徴とTruthfulQA性能を保持する手法であり、プルーニング自体は推論圧縮の技術だが一次要旨の主目的は真実性・幻覚検出能力の保持で、推論速度やメモリ削減の定量的な貢献は確認できないためborderlineとする。",
+    "first_checked_at": "2026-12-01T23:07:16+00:00",
+    "last_checked_at": "2026-12-01T23:07:16+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Pruning Weights but Not Truth: Safeguarding Truthfulness While Pruning LLMs"
+  },
+  "processed_at": "2026-12-01T23:07:16+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-37239b265acd",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

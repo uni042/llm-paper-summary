@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-13a0a4b91b6d9b88-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.07471",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.07471",
+    "identity_tokens": [
+      "arXiv:2609.07471"
+    ],
+    "reason": "MEMOは長期LLMエージェントの外部メモリから証拠を選択しテキスト／視覚キャリアへ編成して少ないメモリトークンで文脈予算内に収める手法で、文脈・メモリ管理として推論と関連するが、対象はエージェントの記憶提示でありKVキャッシュやサービング機構への直接貢献は薄いためborderlineとする。",
+    "first_checked_at": "2026-12-01T23:07:15+00:00",
+    "last_checked_at": "2026-12-01T23:07:15+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "MEMO: Multimodal Evidence Memory Organization for Long-Horizon LLM Agents"
+  },
+  "processed_at": "2026-12-01T23:07:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-13a0a4b91b6d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

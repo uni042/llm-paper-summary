@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8c6bf2eb8fdbd90a-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1145/3447548.3467206",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1145/3447548.3467206",
+    "identity_tokens": [
+      "DOI:10.1145/3447548.3467206"
+    ],
+    "reason": "M6は中国語の大規模マルチモーダル事前学習コーパスと10B〜100B規模の統一事前学習モデルを構築し下流タスク性能を示す研究であり、事前学習と能力が主題で、推論効率やサービングへの技術的貢献は確認できないため対象外とする。",
+    "first_checked_at": "2026-12-01T23:07:16+00:00",
+    "last_checked_at": "2026-12-01T23:07:16+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "M6: Multi-Modality-to-Multi-Modality Multitask Mega-transformer for Unified Pretraining"
+  },
+  "processed_at": "2026-12-01T23:07:16+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8c6bf2eb8fdb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

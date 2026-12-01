@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8c6bf2eb8fdbd90a-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.01572",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.01572",
+    "identity_tokens": [
+      "arXiv:2609.01572"
+    ],
+    "reason": "自己ホスト型LLMへ本番トラフィックを集約し提供コストを下げる動機はあるが、一次要旨の主貢献は指示追従・関数呼び出し等の軸別GRPO専門家学習とSLERPマージによる後学習レシピであり、サービング機構やデコード効率への技術的貢献は確認できないため境界とする。",
+    "first_checked_at": "2026-12-01T23:07:16+00:00",
+    "last_checked_at": "2026-12-01T23:07:16+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "From Production Traffic to Post-Training: Building a Self-Hosted LLM That Covers the Corporate Request Mix"
+  },
+  "processed_at": "2026-12-01T23:07:16+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8c6bf2eb8fdb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

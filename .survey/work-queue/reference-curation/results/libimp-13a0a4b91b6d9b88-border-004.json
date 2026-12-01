@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-13a0a4b91b6d9b88-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.08098",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.08098",
+    "identity_tokens": [
+      "arXiv:2606.08098"
+    ],
+    "reason": "PPVは複数サンプル推論の多数決に代わり、エントロピー信頼度と推論埋め込みの幾何で重みを委譲して合意答えを選ぶ訓練不要の集約法で、推論時の処理ではあるが128サンプル前提の精度改善が主目的で、推論コストやサービング機構への貢献は示されないためborderlineとする。",
+    "first_checked_at": "2026-12-01T23:07:15+00:00",
+    "last_checked_at": "2026-12-01T23:07:15+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "When Does Delegation Beat Majority? A Delegation-Based Aggregator for Multi-Sample LLM Inference"
+  },
+  "processed_at": "2026-12-01T23:07:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-13a0a4b91b6d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

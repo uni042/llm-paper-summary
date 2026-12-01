@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-01T23:03:02+00:00",
-  "record_count": 11266,
+  "updated_at": "2026-12-01T23:07:17+00:00",
+  "record_count": 11290,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -176220,6 +176220,367 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Persistent Object Narratives for Token-Efficient Video Language Models"
+    },
+    "arXiv:2606.08098": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.08098",
+      "identity_tokens": [
+        "arXiv:2606.08098"
+      ],
+      "reason": "PPVは複数サンプル推論の多数決に代わり、エントロピー信頼度と推論埋め込みの幾何で重みを委譲して合意答えを選ぶ訓練不要の集約法で、推論時の処理ではあるが128サンプル前提の精度改善が主目的で、推論コストやサービング機構への貢献は示されないためborderlineとする。",
+      "first_checked_at": "2026-12-01T23:07:15+00:00",
+      "last_checked_at": "2026-12-01T23:07:15+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "When Does Delegation Beat Majority? A Delegation-Based Aggregator for Multi-Sample LLM Inference"
+    },
+    "arXiv:2609.07471": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.07471",
+      "identity_tokens": [
+        "arXiv:2609.07471"
+      ],
+      "reason": "MEMOは長期LLMエージェントの外部メモリから証拠を選択しテキスト／視覚キャリアへ編成して少ないメモリトークンで文脈予算内に収める手法で、文脈・メモリ管理として推論と関連するが、対象はエージェントの記憶提示でありKVキャッシュやサービング機構への直接貢献は薄いためborderlineとする。",
+      "first_checked_at": "2026-12-01T23:07:15+00:00",
+      "last_checked_at": "2026-12-01T23:07:15+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MEMO: Multimodal Evidence Memory Organization for Long-Horizon LLM Agents"
+    },
+    "arXiv:2610.19696": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.19696",
+      "identity_tokens": [
+        "arXiv:2610.19696"
+      ],
+      "reason": "SYNCは共有語彙のインデックスを送り受信側の隠れ状態へ単語方向で事実を書き込む異種モデル間通信インタフェースで、推論時の隠れ状態操作を含むが、主目的はマルチエージェントの協調タスク遂行であり推論効率やサービングへの貢献は示されないためborderlineとする。",
+      "first_checked_at": "2026-12-01T23:07:15+00:00",
+      "last_checked_at": "2026-12-01T23:07:15+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Share the Symbol, Not the Vector: Training-Free Fact Communication Across Language Models"
+    },
+    "DOI:10.48550/arxiv.2310.12214": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arxiv.2310.12214",
+      "identity_tokens": [
+        "DOI:10.48550/arxiv.2310.12214",
+        "arXiv:2310.12214"
+      ],
+      "reason": "InferDPTは指数メカニズムでプロンプトを摂動しブラックボックスLLMへ差分プライベートな推論を行い、抽出モジュールで一貫した生成を取り戻すプライバシー保護推論フレームワークで、推論経路そのものを扱うが主貢献はプライバシー保証であり推論効率・システム機構への貢献は薄いためborderlineとする。",
+      "first_checked_at": "2026-12-01T23:07:15+00:00",
+      "last_checked_at": "2026-12-01T23:07:15+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PrivInfer: Privacy-Preserving Inference for Black-box Large Language Model"
+    },
+    "arXiv:2410.18613": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.18613",
+      "identity_tokens": [
+        "arXiv:2410.18613"
+      ],
+      "reason": "本論文はsoftmax注意の効きを注意行列のFrobeniusノルム正則化と捉え直し多項式活性化で代替する注意機構の理論・実験研究で、Transformerの中核機構として推論にも関わるが、動機と評価は学習安定性と汎用タスク性能であり推論時の速度・メモリへの効果は要旨で示されないためborderlineとする。",
+      "first_checked_at": "2026-12-01T23:07:15+00:00",
+      "last_checked_at": "2026-12-01T23:07:15+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Rethinking Attention: Polynomial Alternatives to Softmax in Transformers"
+    },
+    "DOI:10.1145/3771936": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3771936",
+      "identity_tokens": [
+        "DOI:10.1145/3771936"
+      ],
+      "reason": "QuaSCは合成サンプルの難易度順生成と活性化補正行列でデータなし量子化を行うViT向け手法で、資源制約デバイスへのデプロイを目的とする量子化技術ではあるが対象がビジョンTransformerでありLLM推論への適用は要旨で確認できないためborderlineとする。",
+      "first_checked_at": "2026-12-01T23:07:15+00:00",
+      "last_checked_at": "2026-12-01T23:07:15+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Data-Free Quantization of Vision Transformers via Easy-to-Hard Synthesis and Activation Correction"
+    },
+    "DOI:10.1109/icdcs.2019.00173": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icdcs.2019.00173",
+      "identity_tokens": [
+        "DOI:10.1109/icdcs.2019.00173"
+      ],
+      "reason": "HPDLはTensorFlow／PyTorch等と互換で多様なハードウェアへ適応する分散深層学習の汎用フレームワークを提案するが、一次要旨は最適化アルゴリズム・ハイブリッド通信・モデル並列化等のキー技術の展望と議論が中心で、学習が主対象であり推論については高性能な学習・推論への言及に留まり具体的な推論システム機構が確認できないためborderlineとする。",
+      "first_checked_at": "2026-12-01T23:07:16+00:00",
+      "last_checked_at": "2026-12-01T23:07:16+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "HPDL: Towards a General Framework for High-performance Distributed Deep Learning"
+    },
+    "arXiv:2503.11154": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.11154",
+      "identity_tokens": [
+        "arXiv:2503.11154"
+      ],
+      "reason": "本論文のFew-shot Attention InterventionはCoTデモンストレーション中の注意パターンを動的に解析し、文脈外れを引き起こすトークンへの注意重みを推論時に調整して推論精度を上げる手法で、推論時の注意操作という機構はあるものの目的は推論品質の改善であり、レイテンシやメモリ等の推論システム効率への貢献は一次要旨で確認できないためborderlineとする。",
+      "first_checked_at": "2026-12-01T23:07:16+00:00",
+      "last_checked_at": "2026-12-01T23:07:16+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Don't Take Things Out of Context: Attention Intervention for Enhancing Chain-of-Thought Reasoning in Large Language Models"
+    },
+    "arXiv:2509.00096": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.00096",
+      "identity_tokens": [
+        "arXiv:2509.00096"
+      ],
+      "reason": "TPLOは層ごとの活性化外れ値と識別特徴に基づく重要度でLLMをプルーニングし、50%スパーシティでも嘘検出に必要な内部特徴とTruthfulQA性能を保持する手法であり、プルーニング自体は推論圧縮の技術だが一次要旨の主目的は真実性・幻覚検出能力の保持で、推論速度やメモリ削減の定量的な貢献は確認できないためborderlineとする。",
+      "first_checked_at": "2026-12-01T23:07:16+00:00",
+      "last_checked_at": "2026-12-01T23:07:16+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Pruning Weights but Not Truth: Safeguarding Truthfulness While Pruning LLMs"
+    },
+    "DOI:10.1080/09540091.2021.2024510": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1080/09540091.2021.2024510",
+      "identity_tokens": [
+        "DOI:10.1080/09540091.2021.2024510"
+      ],
+      "reason": "本論文はパラメータ分布の統計に基づき量子化ノイズを模擬するmulti-distribution noise quantisationでTransformerを極端に圧縮し、言語モデリング精度を保ちつつストレージコストを大幅に削減するが、量子化はQAT過程と結び付いた学習側の方式であり、推論時のレイテンシや実行時メモリ等のシステム評価は一次要旨で確認できないためborderlineとする。",
+      "first_checked_at": "2026-12-01T23:07:16+00:00",
+      "last_checked_at": "2026-12-01T23:07:16+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Multi-distribution noise quantisation: an extreme compression scheme for transformer according to parameter distribution"
+    },
+    "DOI:10.18653/v1/2026.acl-long.200": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2026.acl-long.200",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.acl-long.200"
+      ],
+      "reason": "Thermometer of Thoughtsは推論時に注意温度を調整してLLMの探索と集中を切り替え、難易度に応じた集約で推論課題のPass@10を改善する二段階推論戦略であり、推論時の内部操作という機構はあるものの目的は推論探索の質の向上で、計算効率やサービングへのシステム的貢献は一次要旨で確認できないためborderlineとする。",
+      "first_checked_at": "2026-12-01T23:07:16+00:00",
+      "last_checked_at": "2026-12-01T23:07:16+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Thermometer of Thoughts: Enhancing LLM's Exploration via Attention Temperature Modulation"
+    },
+    "arXiv:2609.01572": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.01572",
+      "identity_tokens": [
+        "arXiv:2609.01572"
+      ],
+      "reason": "自己ホスト型LLMへ本番トラフィックを集約し提供コストを下げる動機はあるが、一次要旨の主貢献は指示追従・関数呼び出し等の軸別GRPO専門家学習とSLERPマージによる後学習レシピであり、サービング機構やデコード効率への技術的貢献は確認できないため境界とする。",
+      "first_checked_at": "2026-12-01T23:07:16+00:00",
+      "last_checked_at": "2026-12-01T23:07:16+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "From Production Traffic to Post-Training: Building a Self-Hosted LLM That Covers the Corporate Request Mix"
+    },
+    "arXiv:2111.15127": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2111.15127",
+      "identity_tokens": [
+        "arXiv:2111.15127"
+      ],
+      "reason": "UP-ViTsはVision Transformerの全構成要素を構造的に剪定し構造一貫性を保ちながら計算コスト当たり精度を改善する汎用Transformer圧縮枠組みだが、評価はImageNet分類や物体検出等の視覚タスクに限られ、LLM推論への適用は確認できないため境界とする。",
+      "first_checked_at": "2026-12-01T23:07:16+00:00",
+      "last_checked_at": "2026-12-01T23:07:16+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A unified pruning framework for vision transformers"
+    },
+    "arXiv:2412.09289": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2412.09289",
+      "identity_tokens": [
+        "arXiv:2412.09289"
+      ],
+      "reason": "屋内測位という応用タスクが主目的だが、TransformerとMambaモデルへ量子化と知識蒸留を適用し64KB・32KB RAMのマイコン上へ配置可能にするエッジ推論の圧縮実証を含むため、LLM推論ではなく応用寄りではあるが境界とする。",
+      "first_checked_at": "2026-12-01T23:07:16+00:00",
+      "last_checked_at": "2026-12-01T23:07:16+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Optimising TinyML with quantization and distillation of transformer and mamba models for indoor localisation on edge devices"
+    },
+    "arXiv:2411.14279": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2411.14279",
+      "identity_tokens": [
+        "arXiv:2411.14279"
+      ],
+      "reason": "LACINGは大規模視覚言語モデルの言語バイアスによる幻覚を、多モーダル二重注意とsoft-image guidanceおよび推論時のデコード戦略で抑える枠組みだが、主目的は視覚理解の能力改善であり、推論効率やサービング機構の改善は示されていないため境界とする。",
+      "first_checked_at": "2026-12-01T23:07:16+00:00",
+      "last_checked_at": "2026-12-01T23:07:16+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Looking Beyond Text: Reducing Language bias in Large Vision-Language Models via Multimodal Dual-Attention and Soft-Image Guidance"
+    },
+    "arXiv:2101.00542": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2101.00542",
+      "identity_tokens": [
+        "arXiv:2101.00542"
+      ],
+      "reason": "Compressed Attention NetworkはTransformerデコーダの副層を圧縮して並列性を高め、機械翻訳で1.42倍の高速化を同等性能で示すデコーダ効率化だが、対象はWMT機械翻訳タスクであり現代のLLMサービングへの適用は未確認のため境界とする。",
+      "first_checked_at": "2026-12-01T23:07:16+00:00",
+      "last_checked_at": "2026-12-01T23:07:16+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "An Efficient Transformer Decoder with Compressed Sub-layers"
+    },
+    "DOI:10.1109/tnnls.2022.3184730": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tnnls.2022.3184730",
+      "identity_tokens": [
+        "DOI:10.1109/tnnls.2022.3184730"
+      ],
+      "reason": "段階的大きさベース剪定でRNNの接続を最大96.84%まで削減しモバイル端末へのNLPモデル実装を狙う圧縮手法だが、対象はRNNでありLLMやTransformer推論への適用・評価は確認できないため境界とする。",
+      "first_checked_at": "2026-12-01T23:07:16+00:00",
+      "last_checked_at": "2026-12-01T23:07:16+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Stage-Wise Magnitude-Based Pruning for Recurrent Neural Networks"
+    },
+    "DOI:10.1007/s11063-024-11483-6": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1007/s11063-024-11483-6",
+      "identity_tokens": [
+        "DOI:10.1007/s11063-024-11483-6"
+      ],
+      "reason": "Conv-AttentionはSwin Transformerの自己注意の類似度計算を畳み込みとソフト分類確率で置き換えパラメータ15%・FLOPs16%削減と車両物体検出のmAP向上を示す注意計算の軽量化で、推論計算量の削減に関わるが対象はビジョンTransformerの検出タスクでありLLM推論への適用は確認できないためborderlineとする。",
+      "first_checked_at": "2026-12-01T23:07:16+00:00",
+      "last_checked_at": "2026-12-01T23:07:16+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Conv-Attention: A Low Computation Attention Calculation Method for Swin Transformer"
+    },
+    "arXiv:2406.06366": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2406.06366",
+      "identity_tokens": [
+        "arXiv:2406.06366"
+      ],
+      "reason": "対称内積注意はBERT型モデルの事前学習で学習可能パラメータを6%削減し収束ステップを半減させる注意互換関数の提案だが、評価は事前学習とGLUE性能に限られ、推論レイテンシやメモリの実測は示されていないため境界とする。",
+      "first_checked_at": "2026-12-01T23:07:16+00:00",
+      "last_checked_at": "2026-12-01T23:07:16+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Symmetric Dot-Product Attention for Efficient Training of BERT Language Models"
+    },
+    "arXiv:2605.01372": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.01372",
+      "identity_tokens": [
+        "arXiv:2605.01372"
+      ],
+      "reason": "EPICは離散的な文脈内デモンストレーションを連続埋め込みへ置換し、学習・推論双方のトークン負担を減らしてLLM埋め込み生成の効率とMTEB性能を上げる手法だが、対象は埋め込み生成という特定用途であり汎用LLMサービング機構ではないため境界とする。",
+      "first_checked_at": "2026-12-01T23:07:16+00:00",
+      "last_checked_at": "2026-12-01T23:07:16+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Embedding-based In-Context Prompt Training for Enhancing LLMs as Text Encoders"
+    },
+    "arXiv:2203.01587": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2203.01587",
+      "identity_tokens": [
+        "arXiv:2203.01587"
+      ],
+      "reason": "Multi-Tailed Vision Transformerは画像ごとに最適な尾部を選び視覚トークン数を変えることでImageNet推論のFLOPsを精度低下なく削減するViT推論効率化だが、対象は視覚モデルの画像分類推論に限られLLM推論への適用は確認できないため境界とする。",
+      "first_checked_at": "2026-12-01T23:07:16+00:00",
+      "last_checked_at": "2026-12-01T23:07:16+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Multi-Tailed Vision Transformer for Efficient Inference"
+    },
+    "arXiv:2510.11686": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.11686",
+      "identity_tokens": [
+        "arXiv:2510.11686"
+      ],
+      "reason": "表現ベース探索ボーナスは事後学習に加えて推論時スケーリングでも多様性を高め検証器効率を50%以上改善すると示すが、主軸は強化学習による新行動の発見とpass@k改善であり、推論システム機構というよりサンプリング戦略であるため境界とする。",
+      "first_checked_at": "2026-12-01T23:07:16+00:00",
+      "last_checked_at": "2026-12-01T23:07:16+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Representation-Based Exploration for Language Models: From Test-Time to Post-Training"
+    },
+    "DOI:10.1038/s41598-024-75021-z": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1038/s41598-024-75021-z",
+      "identity_tokens": [
+        "DOI:10.1038/s41598-024-75021-z"
+      ],
+      "reason": "メムリスタのインメモリ計算とクロスバー並列性で自己注意の行列積ボトルネックを狙いMAC演算を約10倍削減するハードウェア加速器だが、検証はMNISTとNeuroSimシミュレーションに限られLLM規模の推論評価はないため境界とする。",
+      "first_checked_at": "2026-12-01T23:07:16+00:00",
+      "last_checked_at": "2026-12-01T23:07:16+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Efficient memristor accelerator for transformer self-attention functionality"
+    },
+    "arXiv:2603.00364": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.00364",
+      "identity_tokens": [
+        "arXiv:2603.00364"
+      ],
+      "reason": "arXiv一次ページではタイトルが分布適応コンパンディング量子化を示す一方、掲載された要旨は複数未来トークンを予測するmulti-token prediction学習法の内容でありタイトルと要旨が一致しない。要旨の範囲では推論高速化は4トークン予測による副次的効果に留まり、タイトルが示す量子化機構は一次要旨で確認できないためborderlineとする。",
+      "first_checked_at": "2026-12-01T23:07:16+00:00",
+      "last_checked_at": "2026-12-01T23:07:16+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Distribution-Aware Companding Quantization of Large Language Models"
     }
   }
 }

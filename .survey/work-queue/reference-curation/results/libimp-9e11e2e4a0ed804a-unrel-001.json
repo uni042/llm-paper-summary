@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9e11e2e4a0ed804a-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.10974",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.10974",
+    "identity_tokens": [
+      "arXiv:2510.10974"
+    ],
+    "reason": "反事実摂動で特定した重要トークンだけを更新するCritical Token Fine-Tuningは数学推論向け教師あり微調整の効率と汎化を上げる学習手法であり、推論時の計算削減機構ではないため対象外とする。",
+    "first_checked_at": "2026-12-01T23:07:16+00:00",
+    "last_checked_at": "2026-12-01T23:07:16+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Enhancing Large Language Model Reasoning via Selective Critical Token Fine-Tuning"
+  },
+  "processed_at": "2026-12-01T23:07:16+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9e11e2e4a0ed",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-13a0a4b91b6d9b88-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.24397",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.24397",
+    "identity_tokens": [
+      "arXiv:2510.24397"
+    ],
+    "reason": "APTBenchは事前学習段階のベースモデルのエージェント能力を多肢選択・補完形式で測るベンチマークであり、能力評価のみで推論システムへの技術的貢献はないため対象外とする。",
+    "first_checked_at": "2026-12-01T23:07:15+00:00",
+    "last_checked_at": "2026-12-01T23:07:15+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "APTBench: Benchmarking Agentic Potential of Base LLMs During Pre-Training"
+  },
+  "processed_at": "2026-12-01T23:07:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-13a0a4b91b6d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

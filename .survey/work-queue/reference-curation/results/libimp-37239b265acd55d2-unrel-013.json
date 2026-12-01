@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-37239b265acd55d2-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2508.04117",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2508.04117",
+    "identity_tokens": [
+      "arXiv:2508.04117"
+    ],
+    "reason": "本論文は推論タスク向けLLMファインチューニングの学習ダイナミクスを分析し、過剰記憶（over-memorization）現象の発生条件とチェックポイント選択等による緩和策を示す学習過程の研究であり、対象はファインチューニングの挙動分析であって推論システムへの貢献ではないため対象外とする。",
+    "first_checked_at": "2026-12-01T23:07:16+00:00",
+    "last_checked_at": "2026-12-01T23:07:16+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Unveiling Over-Memorization in Finetuning LLMs for Reasoning Tasks"
+  },
+  "processed_at": "2026-12-01T23:07:16+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-37239b265acd",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
