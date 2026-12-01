@@ -1,0 +1,918 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "antigravity-local",
+  "run_key": "antigravity-20261202-0235-r01",
+  "reference_main_sha": "6f18d4df61f52c44bbe90b18b18a5caceaf12cdf",
+  "record_count": 53,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.41862",
+      "identity_tokens": [
+        "id:arXiv:2611.41862",
+        "url:https://arxiv.org/abs/2611.41862"
+      ],
+      "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
+      "reason": "RLVRにおいて量子化・重み摂動・staleness等による学習機と推論サンプラーの乖離を解消するため、サンプラー側の隠れ状態・ロジット・MoEルーティング決定を学習時フォワードへ再生するSampler Replayを提案しており、分散RL推論・学習システムに直結する。",
+      "source_url": "https://arxiv.org/abs/2611.41862",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.41820",
+      "identity_tokens": [
+        "id:arXiv:2611.41820",
+        "url:https://arxiv.org/abs/2611.41820"
+      ],
+      "title": "A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model",
+      "reason": "Qwen3.8-Flash-Next FP8をvLLMで4基のA100上に自己ホストし並行Lean証明エージェントを48時間運用する報告だが、主貢献は定理証明アリーナ向けエージェントハーネスであり汎用LLMサービング最適化ではない。",
+      "source_url": "https://arxiv.org/abs/2611.41820",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.41819",
+      "identity_tokens": [
+        "id:arXiv:2611.41819",
+        "url:https://arxiv.org/abs/2611.41819"
+      ],
+      "title": "Prefix-LM: Prefix-Invariant Transformers for Width-Adaptive Progressive Inference",
+      "reason": "block-triangular写像により小規模サブモデルの中間表現が大規模モデルの接頭辞となるprefix invarianceを実現し、KVキャッシュ共有と中間計算の完全再利用で幅方向適応型プログレッシブ推論を高速化するPrefix-LMを提案している。",
+      "source_url": "https://arxiv.org/abs/2611.41819",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.41777",
+      "identity_tokens": [
+        "id:arXiv:2611.41777",
+        "url:https://arxiv.org/abs/2611.41777"
+      ],
+      "title": "From Overhead to Memory: Consolidating Visual Evidence into Timestamps for Temporal-Aware Token Compression in Streaming Video LLMs",
+      "reason": "ストリーミング動画LLM向けに時間変化を保護しつつ類似視覚トークンを統合するCoverFoldと、既存タイムスタンプ注意経路へ破棄トークン情報を退避するTimestamp Evidence ConsolidationでKVキャッシュ増大を抑える。",
+      "source_url": "https://arxiv.org/abs/2611.41777",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.41722",
+      "identity_tokens": [
+        "id:arXiv:2611.41722",
+        "url:https://arxiv.org/abs/2611.41722"
+      ],
+      "title": "Stable3R: Streaming 3D Reconstruction with Stable Geometric References",
+      "reason": "因果注意とKVキャッシュをストリーミング3D幾何再構成へ適用し初期フレームの姿勢バイアスを抑えるコンピュータビジョン研究であり、LLM推論・学習システムではない。",
+      "source_url": "https://arxiv.org/abs/2611.41722",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.41720",
+      "identity_tokens": [
+        "id:arXiv:2611.41720",
+        "url:https://arxiv.org/abs/2611.41720"
+      ],
+      "title": "Fast to Start, Slow to Finish: Revisiting Position-Independent Caching for Reasoning Models",
+      "reason": "長鎖推論LLMにおいて8種のPosition-Independent Caching (PIC)を再検証し、独立コンパイルに伴う位置ずれを固定接頭辞コンパイルとオンライン再計算誤差伝播で補償して精度低下と推論遅延を防ぐシステム手法を示す。",
+      "source_url": "https://arxiv.org/abs/2611.41720",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.41446",
+      "identity_tokens": [
+        "id:arXiv:2611.41446",
+        "url:https://arxiv.org/abs/2611.41446"
+      ],
+      "title": "ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression",
+      "reason": "ストリーミング動画MLLMで将来の質問に備えた事前KV圧縮を行うため、キャリブレーション平均注意分布に整合するヘッド単位の再利用可能サロゲートクエリを学習し低オーバーヘッドでキーを評価するReSQueを提案する。",
+      "source_url": "https://arxiv.org/abs/2611.41446",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.41395",
+      "identity_tokens": [
+        "id:arXiv:2611.41395",
+        "url:https://arxiv.org/abs/2611.41395"
+      ],
+      "title": "HeadMem: Turning an LLM's Retrieval Heads into a Compact Memory for Later Question",
+      "reason": "外部埋め込み検索器を用いずLLM自身のretrieval headsの圧縮キーのみを保持（Llama-3.1-8BのKVキャッシュ比290分の1）し、質問ごとに再読込すべきトークンを特定する長期メモリ手法HeadMemを提案している。",
+      "source_url": "https://arxiv.org/abs/2611.41395",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.40679",
+      "identity_tokens": [
+        "id:arXiv:2611.40679",
+        "url:https://arxiv.org/abs/2611.40679"
+      ],
+      "title": "Bridging the Modality Gap in KV-Cache Communication via Visually Conditioned Planning",
+      "reason": "マルチエージェント協調推論におけるVLMからLLMへのKVキャッシュ直接通信で生じる視覚・言語分布ギャップを、短い視覚条件付き計画フェーズと軽量プロジェクタで解消するCivil-Relayを提案している。",
+      "source_url": "https://arxiv.org/abs/2611.40679",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.40597",
+      "identity_tokens": [
+        "id:arXiv:2611.40597",
+        "url:https://arxiv.org/abs/2611.40597"
+      ],
+      "title": "GeoRecall: Streaming Spatial Reasoning through Cross-Level Geometry and Historical Evidence Re-reading",
+      "reason": "RGB映像ストリームに対する空間質問応答向けに多層幾何特徴と視覚表現を統合する3D空間VLMアーキテクチャ研究であり、汎用LLM推論システム最適化ではない。",
+      "source_url": "https://arxiv.org/abs/2611.40597",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.40486",
+      "identity_tokens": [
+        "id:arXiv:2611.40486",
+        "url:https://arxiv.org/abs/2611.40486"
+      ],
+      "title": "A Shared Future-Attention Direction in Key Space for KV Cache Eviction",
+      "reason": "KVキャッシュ追出しにおいてRoPE補正後のキー空間に各モデル・層・KVヘッド共通の将来注意方向が存在することを見出し、単一キー射影でFlashAttention互換に低コスト評価するFAS-KVを提案している。",
+      "source_url": "https://arxiv.org/abs/2611.40486",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.40472",
+      "identity_tokens": [
+        "id:arXiv:2611.40472",
+        "url:https://arxiv.org/abs/2611.40472"
+      ],
+      "title": "EcoVid: Efficient Code to Video with a Token-Saving and Geometry-Aware Agent Harness",
+      "reason": "解説動画生成コードのタイミング制御や幾何重なり検査を決定論的ランタイムへ移してトークン消費を減らす動画生成エージェント応用であり、LLM推論基盤ではない。",
+      "source_url": "https://arxiv.org/abs/2611.40472",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.40469",
+      "identity_tokens": [
+        "id:arXiv:2611.40469",
+        "url:https://arxiv.org/abs/2611.40469"
+      ],
+      "title": "KVSeal: Serving Long-Context LLMs with Losslessly Compressed KV Caches",
+      "reason": "長文脈LLMサービングで精度劣化なくKVキャッシュ容量を削減するため、BF16指数部の集中を利用した固定長符号と有界エスケープ領域で常駐KVページをオンライン無損失圧縮するKVSealを提案している。",
+      "source_url": "https://arxiv.org/abs/2611.40469",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.40946",
+      "identity_tokens": [
+        "id:arXiv:2611.40946",
+        "url:https://arxiv.org/abs/2611.40946"
+      ],
+      "title": "RA-RT: Robot Agents in Real Time via Learned Asynchronous Skill Scheduling",
+      "reason": "非同期スキルスケジューリングと出力整合型投機的デコードで実時間性を高める手法を含むが、対象がロボット操作エージェントの行動計画・DAgger学習であり汎用LLM推論基盤とは境界領域。",
+      "source_url": "https://arxiv.org/abs/2611.40946",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.40301",
+      "identity_tokens": [
+        "id:arXiv:2611.40301",
+        "url:https://arxiv.org/abs/2611.40301"
+      ],
+      "title": "ReCue: Hidden-State Recycling for Vision-Language Speculative Decoding",
+      "reason": "VLM向け投機的デコードでテキスト一致再利用が視覚入力と不整合を起こす課題に対し、視覚条件付き隠れ状態を再利用してドラフト木を再順位付けしSGLang上で画像2.68〜3.05倍の高速化を得るReCueを提案する。",
+      "source_url": "https://arxiv.org/abs/2611.40301",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.41127",
+      "identity_tokens": [
+        "id:arXiv:2611.41127",
+        "url:https://arxiv.org/abs/2611.41127"
+      ],
+      "title": "IndexServe: Disaggregating the Indexer as a Service for Efficient Sparse-Attention LLM Serving",
+      "reason": "疎注意LLMサービングでボトルネックとなるインデクサのHBM容量と選択計算を別サービスへ分離プール化し、PagedIndexとD2Dグラフ互換ランタイムで低遅延遠隔選択を実現するIndexServeを提案している。",
+      "source_url": "https://arxiv.org/abs/2611.41127",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.41045",
+      "identity_tokens": [
+        "id:arXiv:2611.41045",
+        "url:https://arxiv.org/abs/2611.41045"
+      ],
+      "title": "AdaptShift: Reducing GPU Energy in LLM Serving under Changing Loads and Variable Clock Transition Delays",
+      "reason": "SGLang上で反復単位の遅延予測とクロックスケール遅延分布を考慮し、SLA制約下で密モデル・MoE・PD分離サービングのGPU消費電力を最大40.2%削減する動的周波数制御AdaptShiftを提案している。",
+      "source_url": "https://arxiv.org/abs/2611.41045",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.40538",
+      "identity_tokens": [
+        "id:arXiv:2611.40538",
+        "url:https://arxiv.org/abs/2611.40538"
+      ],
+      "title": "Let2Gain: Efficient LLM Inference on 2.5D Chiplet Architecture using 2T Gain-Cell Memory",
+      "reason": "2.5DチップレットLLMアクセラレータにおいてオンチップSRAMを2T Gain-Cellメモリへ置換し、データ寿命と熱リフレッシュを考慮したスケジューリングで領域・リーク電力を削減するLet2Gainを提案している。",
+      "source_url": "https://arxiv.org/abs/2611.40538",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.40457",
+      "identity_tokens": [
+        "id:arXiv:2611.40457",
+        "url:https://arxiv.org/abs/2611.40457"
+      ],
+      "title": "TAMER: Taming Write Amplification and Wear to Extend High-Bandwidth Flash Lifetime for LLM Serving",
+      "reason": "高帯域フラッシュ（HBF）を用いたLLM重み・KVサービングで、セッションパッキング・摩耗度考慮ブロック選択・重みとKVの周期的ローテーションによりハードウェアFTLなしで寿命を延ばすTAMERを提案している。",
+      "source_url": "https://arxiv.org/abs/2611.40457",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.40182",
+      "identity_tokens": [
+        "id:arXiv:2611.40182",
+        "url:https://arxiv.org/abs/2611.40182"
+      ],
+      "title": "Characterizing Energy Consumption in Large Language Models through Design Space Exploration on CPU--GPU Platforms for AI Infrastructure Co-Design",
+      "reason": "CPUノードとV100/A100/H100上でllama.cppによる4モデル・5種GGUF量子化の電力・スループット・GPUカーネルプロファイルを網羅測定し、エネルギー配慮型推論基盤協調設計の設計空間を分析している。",
+      "source_url": "https://arxiv.org/abs/2611.40182",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.40668",
+      "identity_tokens": [
+        "id:arXiv:2611.40668",
+        "url:https://arxiv.org/abs/2611.40668"
+      ],
+      "title": "Activation-Aware Balancing of Fused CPU and GPU Expert Execution for Offline MoE Inference",
+      "reason": "オフラインMoE推論で活性化エキスパート数と割り当てトークン数に応じCPU融合呼び出しとGPUへのPCIe転送境界をルーフラインモデルで動的決定するHeteroMoEを提案しており、MoEオフロード中核領域に合致する。",
+      "source_url": "https://arxiv.org/abs/2611.40668",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.40037",
+      "identity_tokens": [
+        "id:arXiv:2611.40037",
+        "url:https://arxiv.org/abs/2611.40037"
+      ],
+      "title": "Meet the Future Halfway: Foresight-Guided Speculative Decoding for Looped Transformers",
+      "reason": "重み共有で反復深さを持つLooped Transformer向けに、浅層予測の上位候補をブロック波面パイプラインで重複検証しSGLang自己回帰比3.75〜7.97倍を達成する学習不要の投機的デコードLoopAheadを提案している。",
+      "source_url": "https://arxiv.org/abs/2611.40037",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.39994",
+      "identity_tokens": [
+        "id:arXiv:2611.39994",
+        "url:https://arxiv.org/abs/2611.39994"
+      ],
+      "title": "Glimpse: Exploiting Draft Attention for Bandwidth-Efficient Verification in Mobile Edge Speculative Decoding",
+      "reason": "モバイルエッジ端末での木構造投機的デコードにおいてドラフトモデルの注意スコアを代理指標として検証時のKV読込を2段階選別し、エッジNPU拡張と組み合わせてメモリ帯域を節約するGlimpseを提案している。",
+      "source_url": "https://arxiv.org/abs/2611.39994",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.39543",
+      "identity_tokens": [
+        "id:arXiv:2611.39543",
+        "url:https://arxiv.org/abs/2611.39543"
+      ],
+      "title": "SplitVerify: CPU-GPU Speculative Verification for Exact Long-Context Decoding",
+      "reason": "ホストメモリへ退避した長文脈KVキャッシュを投機的デコードのγ+1トークン検証で再利用する際、コストモデルに基づき検証アテンション計算をCPUとGPUへ無損失分割するSplitVerifyを提案している。",
+      "source_url": "https://arxiv.org/abs/2611.39543",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.40049",
+      "identity_tokens": [
+        "id:arXiv:2611.40049",
+        "url:https://arxiv.org/abs/2611.40049"
+      ],
+      "title": "AstraLLM: Serving Multi-Turn LLM Sessions Across Orbital Data-Center Satellites",
+      "reason": "軌道データセンター衛星間をセッションKVキャッシュが漂流する環境で、後続混雑価格付けによりサービング衛星選択とKV転送を協調最適化するマルチターンLLMスケジューラAstraLLMを提案している。",
+      "source_url": "https://arxiv.org/abs/2611.40049",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.39925",
+      "identity_tokens": [
+        "id:arXiv:2611.39925",
+        "url:https://arxiv.org/abs/2611.39925"
+      ],
+      "title": "RAVEL-KV: Request-Level Analysis of Violation Events in KV-Cache Compression",
+      "reason": "4種のKVキャッシュ圧縮手法・5種の保持予算にわたる27,951生成を解析し、平均スコアでは隠れるリクエスト単位の品質劣化違反（16.26%）を実行前に予測するリスク分析RAVEL-KVを提示している。",
+      "source_url": "https://arxiv.org/abs/2611.39925",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.39751",
+      "identity_tokens": [
+        "id:arXiv:2611.39751",
+        "url:https://arxiv.org/abs/2611.39751"
+      ],
+      "title": "HBFWeave: Coordinating DRAM and High Bandwidth Flash for Sparse LLM Inference",
+      "reason": "疎注意LLM推論の容量制約に対しDRAMとHBFを協調させ、再利用率に基づくページ受入とレディプレーンスケジューリング・読込優先書込波でHBF単独比2.65倍スループットを得るHBFWeaveを提案している。",
+      "source_url": "https://arxiv.org/abs/2611.39751",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.38735",
+      "identity_tokens": [
+        "id:arXiv:2611.38735",
+        "url:https://arxiv.org/abs/2611.38735"
+      ],
+      "title": "Arbora: Candidate-Aware Mixture of Speculators for Block Diffusion Drafters",
+      "reason": "DFlash2等のブロック拡散ドラフタの候補群を凍結のままパススコアラーと候補間混合投機器で再順位付けし、無損失で平均受理長25.5%・スループット21.6%向上を達成するArboraを提案している。",
+      "source_url": "https://arxiv.org/abs/2611.38735",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.38629",
+      "identity_tokens": [
+        "id:arXiv:2611.38629",
+        "url:https://arxiv.org/abs/2611.38629"
+      ],
+      "title": "JS$^2$: Joint Scheduling and Speculative Decoding for Efficient Agentic LLM Inference",
+      "reason": "エージェント型LLM推論の並列度変動下で残存LLM呼出し数優先スケジューリングとCUDAグラフを用いた反復単位の投機的デコード切替を協調させ、ジョブ完了時間を短縮するJS^2を提案している。",
+      "source_url": "https://arxiv.org/abs/2611.38629",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.38572",
+      "identity_tokens": [
+        "id:arXiv:2611.38572",
+        "url:https://arxiv.org/abs/2611.38572"
+      ],
+      "title": "AdaTree: Serving-Aware Adaptive Tree Construction for Speculative Decoding",
+      "reason": "リクエスト到着率とリクエスト特性に応じて木構造投機的デコードの実行時間と受理長を決定木で予測し、サービング状況に合わせて最適木構成を動的選択するAdaTreeを提案している。",
+      "source_url": "https://arxiv.org/abs/2611.38572",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.39144",
+      "identity_tokens": [
+        "id:arXiv:2611.39144",
+        "url:https://arxiv.org/abs/2611.39144"
+      ],
+      "title": "ZenMargin: Margin-Refined Two-Limb FP4 Attention for Long-Context Language Models",
+      "reason": "FP16フォールバックなしで長文脈4bit注意の検索劣化を防ぐため、因果中心化・アダマール変換と2分割NVFP4（主・残差4bit）およびオンラインマージンゲートを用いるZenMarginを提案している。",
+      "source_url": "https://arxiv.org/abs/2611.39144",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.36930",
+      "identity_tokens": [
+        "id:arXiv:2611.36930",
+        "url:https://arxiv.org/abs/2611.36930"
+      ],
+      "title": "ESEA: Error-Aware Sparse Expert Allocation for Efficient Diffusion MoE Inference",
+      "reason": "エキスパート類似度による重み補正とDPで総エキスパート予算を動的配分する学習不要のMoE推論最適化だが、主な評価・定式化が拡散MoEモデルのデノイジング過程に特化している。",
+      "source_url": "https://arxiv.org/abs/2611.36930",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.37160",
+      "identity_tokens": [
+        "id:arXiv:2611.37160",
+        "url:https://arxiv.org/abs/2611.37160"
+      ],
+      "title": "PhasorPT: Continuous Geometry for Convolution-Free Point Transformers",
+      "reason": "連続座標フェーザ表現を用いて3D点群処理から疎畳み込みを排除するPoint Transformerのビジョンモデル提案であり、LLM推論・学習システムではない。",
+      "source_url": "https://arxiv.org/abs/2611.37160",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2104.00680",
+      "identity_tokens": [
+        "id:arXiv:2104.00680",
+        "url:https://arxiv.org/abs/2104.00680"
+      ],
+      "title": "LoFTR: Detector-Free Local Feature Matching with Transformers",
+      "reason": "自己・交差注意を用いて画像間の局所特徴対応を密に推定するコンピュータビジョン手法LoFTRであり、LLM推論・学習システムの対象外。",
+      "source_url": "https://arxiv.org/abs/2104.00680",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md",
+        "papers/inference/99-other-inference-systems/2020-2009.14794-rethinking-attention-with-performers.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2211.05778",
+      "identity_tokens": [
+        "id:arXiv:2211.05778",
+        "url:https://arxiv.org/abs/2211.05778"
+      ],
+      "title": "InternImage: Exploring Large-Scale Vision Foundation Models with Deformable Convolutions",
+      "reason": "Deformable Convolutionを中核演算子とする大規模CNN視覚基盤モデルInternImageの提案であり、LLM推論・学習システムではない。",
+      "source_url": "https://arxiv.org/abs/2211.05778",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [
+        "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md",
+        "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:1904.04971",
+      "identity_tokens": [
+        "id:arXiv:1904.04971",
+        "url:https://arxiv.org/abs/1904.04971"
+      ],
+      "title": "CondConv: Conditionally Parameterized Convolutions for Efficient Inference",
+      "reason": "入力サンプルごとに畳み込みカーネルを条件付き混合して推論効率を高める初期CondConv研究であり、動的ルーティングの源流だがCNN視覚分類向けでLLM対象ではない。",
+      "source_url": "https://arxiv.org/abs/1904.04971",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2019-1901.10430-pay-less-attention-with-lightweight-and-dynamic-convolutions.md",
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2104.11178",
+      "identity_tokens": [
+        "id:arXiv:2104.11178",
+        "url:https://arxiv.org/abs/2104.11178"
+      ],
+      "title": "VATT: Transformers for Multimodal Self-Supervised Learning from Raw Video, Audio and Text",
+      "reason": "動画・音声・テキスト生信号から対照学習するマルチモーダル事前学習モデルVATTであり、LLMの推論・学習システム基盤最適化を扱っていない。",
+      "source_url": "https://arxiv.org/abs/2104.11178",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [
+        "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md",
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2203.14263",
+      "identity_tokens": [
+        "id:arXiv:2203.14263",
+        "url:https://arxiv.org/abs/2203.14263"
+      ],
+      "title": "A General Survey on Attention Mechanisms in Deep Learning",
+      "reason": "深層学習全般の注意機構を分類・整理する一般サーベイであり、LLM推論最適化やKVキャッシュ等のシステム研究に特化したサーベイではない。",
+      "source_url": "https://arxiv.org/abs/2203.14263",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md",
+        "papers/inference/99-other-inference-systems/2020-2004.11886-lite-transformer-with-long-short-range-attention.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2104.03466",
+      "identity_tokens": [
+        "id:arXiv:2104.03466",
+        "url:https://arxiv.org/abs/2104.03466"
+      ],
+      "title": "Learning Graph Structures With Transformer for Multivariate Time-Series Anomaly Detection in IoT",
+      "reason": "IoT多変量時系列の異常検知向けにグラフ構造学習と多枝注意を組み合わせたGTAモデルの応用研究であり、LLMシステム範囲外。",
+      "source_url": "https://arxiv.org/abs/2104.03466",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2019-1901.10430-pay-less-attention-with-lightweight-and-dynamic-convolutions.md",
+        "papers/inference/99-other-inference-systems/2020-2004.11886-lite-transformer-with-long-short-range-attention.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2306.07303",
+      "identity_tokens": [
+        "id:arXiv:2306.07303",
+        "url:https://arxiv.org/abs/2306.07303"
+      ],
+      "title": "A Comprehensive Survey on Applications of Transformers for Deep Learning Tasks",
+      "reason": "NLP・CV・音声・IoTなど各分野におけるTransformerの応用事例を俯瞰するサーベイであり、LLM推論・学習システム研究ではない。",
+      "source_url": "https://arxiv.org/abs/2306.07303",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [
+        "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md",
+        "papers/inference/13-sparse-attention/2021-2103.14636-a-practical-survey-on-faster-and-lighter-transformers.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2305.17333",
+      "identity_tokens": [
+        "id:arXiv:2305.17333",
+        "url:https://arxiv.org/abs/2305.17333"
+      ],
+      "title": "Fine-Tuning Language Models with Just Forward Passes",
+      "reason": "インプレースのゼロ次最適化（MeZO）により2回のフォワードパスのみで勾配を推定し、推論と同等のメモリ消費で単一A100上で30B言語モデルの微調整を可能にするメモリ効率学習システム手法である。",
+      "source_url": "https://arxiv.org/abs/2305.17333",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2110.02861-8-bit-optimizers-via-block-wise-quantization.md",
+        "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2104.05707",
+      "identity_tokens": [
+        "id:arXiv:2104.05707",
+        "url:https://arxiv.org/abs/2104.05707"
+      ],
+      "title": "LocalViT: Analyzing Locality in Vision Transformers",
+      "reason": "Vision TransformerのFFNへ局所性機構を導入してImageNet分類精度を検証するビジョンモデル研究であり、LLMシステム対象外。",
+      "source_url": "https://arxiv.org/abs/2104.05707",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2004.11886-lite-transformer-with-long-short-range-attention.md",
+        "papers/inference/99-other-inference-systems/2020-2005.14187-hat-hardware-aware-transformers-for-efficient-natural-language-processin.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2504.20571",
+      "identity_tokens": [
+        "id:arXiv:2504.20571",
+        "url:https://arxiv.org/abs/2504.20571"
+      ],
+      "title": "Reinforcement Learning for Reasoning in Large Language Models with One Training Example",
+      "reason": "単一数学訓練例による1-shot RLVRで推論能力が伸びる現象を分析する学習アルゴリズム・データ効率研究であり、推論・分散学習のシステム最適化ではない。",
+      "source_url": "https://arxiv.org/abs/2504.20571",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md",
+        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2106.07476",
+      "identity_tokens": [
+        "id:arXiv:2106.07476",
+        "url:https://arxiv.org/abs/2106.07476"
+      ],
+      "title": "Training Graph Neural Networks with 1000 Layers",
+      "reason": "可逆接続により単一GPUで1000層級GNNを省メモリ学習するグラフニューラルネットワーク研究であり、LLM推論・学習システム範囲外。",
+      "source_url": "https://arxiv.org/abs/2106.07476",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md",
+        "papers/training/02-distributed-heterogeneous-moe-training/2020-2006.16668-gshard.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2403.11549",
+      "identity_tokens": [
+        "id:arXiv:2403.11549",
+        "url:https://arxiv.org/abs/2403.11549"
+      ],
+      "title": "Boosting Continual Learning of Vision-Language Models via Mixture-of-Experts Adapters",
+      "reason": "CLIPの継続学習向けにMoEアダプタと分布判別オートセレクタを導入する研究だが、視覚言語分類の破滅的忘却抑制が主題でLLM MoE推論基盤ではない。",
+      "source_url": "https://arxiv.org/abs/2403.11549",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [
+        "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md",
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2102.08473",
+      "identity_tokens": [
+        "id:arXiv:2102.08473",
+        "url:https://arxiv.org/abs/2102.08473"
+      ],
+      "title": "COCO-LM: Correcting and Contrasting Text Sequences for Language Model Pretraining",
+      "reason": "補助モデルによる置換トークン訂正と系列対照学習でエンコーダ言語モデルを事前学習するCOCO-LMの事前学習目的研究であり、システム研究ではない。",
+      "source_url": "https://arxiv.org/abs/2102.08473",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [
+        "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md",
+        "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2205.06266",
+      "identity_tokens": [
+        "id:arXiv:2205.06266",
+        "url:https://arxiv.org/abs/2205.06266"
+      ],
+      "title": "Lifting the Curse of Multilinguality by Pre-training Modular Transformers",
+      "reason": "言語固有モジュールを事前学習時から分離して多言語干渉を防ぐモジュラーTransformer研究X-Modであり、スパース構造に近いが言語タスク精度中心で推論基盤ではない。",
+      "source_url": "https://arxiv.org/abs/2205.06266",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [
+        "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md",
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2106.02584",
+      "identity_tokens": [
+        "id:arXiv:2106.02584",
+        "url:https://arxiv.org/abs/2106.02584"
+      ],
+      "title": "Self-Attention Between Datapoints: Going Beyond Individual Input-Output Pairs in Deep Learning",
+      "reason": "表形式やCIFAR-10向けにデータ点間全体へ自己注意を適用するノンパラメトリック型アーキテクチャ研究であり、LLM推論・学習システムではない。",
+      "source_url": "https://arxiv.org/abs/2106.02584",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1904.10509-generating-long-sequences-with-sparse-transformers.md",
+        "papers/inference/99-other-inference-systems/2020-2009.14794-rethinking-attention-with-performers.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2107.07467",
+      "identity_tokens": [
+        "id:arXiv:2107.07467",
+        "url:https://arxiv.org/abs/2107.07467"
+      ],
+      "title": "Only Train Once: A One-Shot Neural Network Training And Pruning Framework",
+      "reason": "ゼロ不変群分割とHSPG最適化で1回限りの構造化枝刈り学習を行うOTOフレームワークだが、主にResNet/VGG/BERT向けで現代LLM推論・サービングとの接点は限定的。",
+      "source_url": "https://arxiv.org/abs/2107.07467",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1909.11556-reducing-transformer-depth-on-demand-with-structured-dropout.md",
+        "papers/inference/99-other-inference-systems/2020-2002.08307-compressing-bert-studying-the-effects-of-weight-pruning-on-transfer-lear.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.22495",
+      "identity_tokens": [
+        "id:arXiv:2602.22495",
+        "url:https://arxiv.org/abs/2602.22495"
+      ],
+      "title": "Reinforcement-aware Knowledge Distillation for LLM Reasoning",
+      "reason": "長鎖思考LLMの推論コスト削減を目的にRL学習中の蒸留ミスマッチをTRRDで抑える知識蒸留手法RLADであり、推論コスト削減動機はあるが主にRL蒸留損失設計である。",
+      "source_url": "https://arxiv.org/abs/2602.22495",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md",
+        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2206.12562",
+      "identity_tokens": [
+        "id:arXiv:2206.12562",
+        "url:https://arxiv.org/abs/2206.12562"
+      ],
+      "title": "PLATON: Pruning Large Transformer Models with Upper Confidence Bound of Weight Importance",
+      "reason": "重要度推定の不確実性を上側信頼区間（UCB）で扱い構造化枝刈りを安定化するPLATON研究であり、圧縮手法だがBERT/ViT規模中心の学習時プルーニングである。",
+      "source_url": "https://arxiv.org/abs/2206.12562",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1909.11556-reducing-transformer-depth-on-demand-with-structured-dropout.md",
+        "papers/inference/99-other-inference-systems/2021-2109.04838-block-pruning-for-faster-transformers.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2402.00433",
+      "identity_tokens": [
+        "id:arXiv:2402.00433",
+        "url:https://arxiv.org/abs/2402.00433"
+      ],
+      "title": "Merging Multi-Task Models via Weight-Ensembling Mixture of Experts",
+      "reason": "複数タスクモデルのMLPを重みアンサンブルMoEへアップスケール統合し干渉を抑えるモデルマージ手法であり、MoE構造を用いるが推論・サービング最適化ではない。",
+      "source_url": "https://arxiv.org/abs/2402.00433",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [
+        "papers/inference/02-adaptive-expert-computation-compression/2022-2202.09368-expert-choice-routing.md",
+        "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.21585",
+      "identity_tokens": [
+        "id:arXiv:2510.21585",
+        "url:https://arxiv.org/abs/2510.21585"
+      ],
+      "title": "REVE: A Foundation Model for EEG - Adapting to Any Setup with Large-Scale Pretraining on 25,000 Subjects",
+      "reason": "25,000人・6万時間超の脳波データで4D位置符号化を用い事前学習する臨床EEG基盤モデルREVEであり、LLM推論・学習システム範囲外。",
+      "source_url": "https://arxiv.org/abs/2510.21585",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-01T17:33:52+00:00",
+      "last_checked_at": "2026-12-01T17:33:52+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md",
+        "papers/inference/99-other-inference-systems/2023-2307.08691-flashattention-2.md"
+      ],
+      "origin": "worklist_discovery_review"
+    }
+  ]
+}
