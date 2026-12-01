@@ -1,0 +1,65 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261202-d23-title-screen",
+ "reference_main_sha": "30e602601f5995f6360fa082b2bf5f6641459c28",
+ "record_count": 3,
+ "origin": "discovery_worklist_title_sweep",
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2204.06487",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2204.06487",
+    "https://doi.org/10.48550/arXiv.2204.06487"
+   ],
+   "title": "Multilingual Language Model Adaptive Fine-Tuning: A Study on African Languages",
+   "reason": "タイトル自体がアフリカ諸語への多言語言語モデルの適応的ファインチューニングの研究を明示しており、推論システムの技術要素はタイトルに含まれないためタイトル走査で対象外とする。",
+   "source_url": "https://doi.org/10.48550/arXiv.2204.06487",
+   "body_check": "title_screen_only; abstract_not_read; body_not_read",
+   "first_checked_at": "2026-12-02T11:30:00+09:00",
+   "last_checked_at": "2026-12-02T11:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 174
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ICPCSN68523.2026.11543542",
+   "identity_tokens": [
+    "DOI:10.1109/ICPCSN68523.2026.11543542",
+    "https://doi.org/10.1109/ICPCSN68523.2026.11543542"
+   ],
+   "title": "Flash-DiT: Instruction-Tuned Image Synthesis using Parallel Multi-Head Feed-Forward Diffusion Transformers",
+   "reason": "タイトル自体が拡散Transformerによる指示調整済み画像合成という画像生成応用を明示しており、LLM推論システムの技術要素はタイトルに含まれないためタイトル走査で対象外とする。",
+   "source_url": "https://doi.org/10.1109/ICPCSN68523.2026.11543542",
+   "body_check": "title_screen_only; abstract_not_read; body_not_read",
+   "first_checked_at": "2026-12-02T11:30:00+09:00",
+   "last_checked_at": "2026-12-02T11:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 182
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2601.07691",
+   "identity_tokens": [
+    "arXiv:2601.07691",
+    "https://arxiv.org/abs/2601.07691"
+   ],
+   "title": "A Framework for Feature Discovery in Intracranial Pressure Monitoring Data Using Neural Network Attention",
+   "reason": "タイトル自体が頭蓋内圧モニタリングデータという医療データ解析の応用を明示しており、提案はその特徴発見フレームワークであってLLM推論システムへの貢献はタイトルから確認できないためタイトル走査で対象外とする。",
+   "source_url": "https://arxiv.org/abs/2601.07691",
+   "body_check": "title_screen_only; abstract_not_read; body_not_read",
+   "first_checked_at": "2026-12-02T11:30:00+09:00",
+   "last_checked_at": "2026-12-02T11:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 188
+  }
+ ]
+}

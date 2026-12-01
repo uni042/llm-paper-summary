@@ -1,0 +1,515 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "reference_main_sha": "30e602601f5995f6360fa082b2bf5f6641459c28",
+ "run_key": "muse-20261202-d22",
+ "record_count": 28,
+ "origin": "discovery_worklist",
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2609.01572",
+   "identity_tokens": [
+    "arXiv:2609.01572",
+    "https://arxiv.org/abs/2609.01572"
+   ],
+   "title": "From Production Traffic to Post-Training: Building a Self-Hosted LLM That Covers the Corporate Request Mix",
+   "reason": "自己ホスト型LLMへ本番トラフィックを集約し提供コストを下げる動機はあるが、一次要旨の主貢献は指示追従・関数呼び出し等の軸別GRPO専門家学習とSLERPマージによる後学習レシピであり、サービング機構やデコード効率への技術的貢献は確認できないため境界とする。",
+   "source_url": "https://arxiv.org/abs/2609.01572",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T11:30:00+09:00",
+   "last_checked_at": "2026-12-02T11:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 131
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2610.25086",
+   "identity_tokens": [
+    "arXiv:2610.25086",
+    "https://arxiv.org/abs/2610.25086"
+   ],
+   "title": "Dual-Slot: From Serial Loops to Parallel Slots in Language Models",
+   "reason": "Dual-Slotはループ型言語モデルの逐次ループ依存を潜在スロットと予測スロットへ再編し、自己回帰デコードのレイテンシ要因である逐次モジュール呼び出しを並列化しつつ、密・MoEモデルで通常デコードの93〜99%のスループットを保持すると示しており、LLM推論実行への直接貢献が確認できるためacceptとする。",
+   "source_url": "https://arxiv.org/abs/2610.25086",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T11:30:00+09:00",
+   "last_checked_at": "2026-12-02T11:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 132
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2506.05316",
+   "identity_tokens": [
+    "arXiv:2506.05316",
+    "https://arxiv.org/abs/2506.05316"
+   ],
+   "title": "Improving Data Efficiency for LLM Reinforcement Fine-tuning Through Difficulty-targeted Online Data Selection and Rollout Replay",
+   "reason": "難易度目標型のオンライン数据選択とrollout replayでGRPO等のLLM強化学習微調整時間を23〜62%削減する学習データ効率の研究であり、対象はRL微調整の計算削減のみで、推論サービングやデコードへの具体的な適用は一次要旨で確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2506.05316",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T11:30:00+09:00",
+   "last_checked_at": "2026-12-02T11:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 133
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2111.15127",
+   "identity_tokens": [
+    "arXiv:2111.15127",
+    "https://arxiv.org/abs/2111.15127"
+   ],
+   "title": "A unified pruning framework for vision transformers",
+   "reason": "UP-ViTsはVision Transformerの全構成要素を構造的に剪定し構造一貫性を保ちながら計算コスト当たり精度を改善する汎用Transformer圧縮枠組みだが、評価はImageNet分類や物体検出等の視覚タスクに限られ、LLM推論への適用は確認できないため境界とする。",
+   "source_url": "https://arxiv.org/abs/2111.15127",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T11:30:00+09:00",
+   "last_checked_at": "2026-12-02T11:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 134
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2311.14904",
+   "identity_tokens": [
+    "arXiv:2311.14904",
+    "https://arxiv.org/abs/2311.14904"
+   ],
+   "title": "LLM-Assisted Code Cleaning For Training Accurate Code Generators",
+   "reason": "LLMでコードを改名・モジュール化・計画挿入により清浄化し、そのデータでCodeLLaMAを微調整してコード生成性能を上げる学習データ品質の研究であり、推論システムの機構や実行効率への貢献は一次要旨で確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2311.14904",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T11:30:00+09:00",
+   "last_checked_at": "2026-12-02T11:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 136
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2412.09289",
+   "identity_tokens": [
+    "arXiv:2412.09289",
+    "https://arxiv.org/abs/2412.09289"
+   ],
+   "title": "Optimising TinyML with quantization and distillation of transformer and mamba models for indoor localisation on edge devices",
+   "reason": "屋内測位という応用タスクが主目的だが、TransformerとMambaモデルへ量子化と知識蒸留を適用し64KB・32KB RAMのマイコン上へ配置可能にするエッジ推論の圧縮実証を含むため、LLM推論ではなく応用寄りではあるが境界とする。",
+   "source_url": "https://arxiv.org/abs/2412.09289",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T11:30:00+09:00",
+   "last_checked_at": "2026-12-02T11:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 137
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2411.14279",
+   "identity_tokens": [
+    "arXiv:2411.14279",
+    "https://arxiv.org/abs/2411.14279"
+   ],
+   "title": "Looking Beyond Text: Reducing Language bias in Large Vision-Language Models via Multimodal Dual-Attention and Soft-Image Guidance",
+   "reason": "LACINGは大規模視覚言語モデルの言語バイアスによる幻覚を、多モーダル二重注意とsoft-image guidanceおよび推論時のデコード戦略で抑える枠組みだが、主目的は視覚理解の能力改善であり、推論効率やサービング機構の改善は示されていないため境界とする。",
+   "source_url": "https://arxiv.org/abs/2411.14279",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T11:30:00+09:00",
+   "last_checked_at": "2026-12-02T11:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 138
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2010.12155",
+   "identity_tokens": [
+    "arXiv:2010.12155",
+    "https://arxiv.org/abs/2010.12155"
+   ],
+   "title": "Transformer-Based End-to-End Speech Recognition with Local Dense Synthesizer Attention",
+   "reason": "局所dense synthesizer attentionを音声認識Transformerへ適用し中国語音声コーパスで文字誤り率と計算量を改善する研究であり、対象は音声認識という特定応用タスクのモデル改良で、LLM推論システムへの直接貢献は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2010.12155",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T11:30:00+09:00",
+   "last_checked_at": "2026-12-02T11:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 139
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2503.09799",
+   "identity_tokens": [
+    "arXiv:2503.09799",
+    "https://arxiv.org/abs/2503.09799"
+   ],
+   "title": "Communication-Efficient Language Model Training Scales Reliably and Robustly: Scaling Laws for DiLoCo",
+   "reason": "DiLoCoの同期緩和型分散学習についてモデル規模に対するスケーリング則を解析しデータ並列学習との比較を示す研究であり、対象は大規模モデルの学習スループットと汎化のみで、推論への具体的な適用は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2503.09799",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T11:30:00+09:00",
+   "last_checked_at": "2026-12-02T11:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 140
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2402.14526",
+   "identity_tokens": [
+    "arXiv:2402.14526",
+    "https://arxiv.org/abs/2402.14526"
+   ],
+   "title": "Balanced Data Sampling for Language Model Training with Clustering",
+   "reason": "クラスタリングで学習データ分布を均衡化するClusterClip SamplingによりLLM学習の性能を上げるデータサンプリング研究であり、学習データの構成が主題で、推論システムへの技術的貢献は一次要旨で確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2402.14526",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T11:30:00+09:00",
+   "last_checked_at": "2026-12-02T11:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 141
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2402.11417",
+   "identity_tokens": [
+    "arXiv:2402.11417",
+    "https://arxiv.org/abs/2402.11417"
+   ],
+   "title": "LoRETTA: Low-Rank Economic Tensor-Train Adaptation for Ultra-Low-Parameter Fine-Tuning of Large Language Models",
+   "reason": "LoRETTAはテンソルトレイン分解で学習可能パラメータを最大100倍削減するパラメータ効率的微調整手法であり、対象はLLMの微調整効率のみで、推論時のメモリや速度への具体的な適用は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2402.11417",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T11:30:00+09:00",
+   "last_checked_at": "2026-12-02T11:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 142
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2101.00542",
+   "identity_tokens": [
+    "arXiv:2101.00542",
+    "https://arxiv.org/abs/2101.00542"
+   ],
+   "title": "An Efficient Transformer Decoder with Compressed Sub-layers",
+   "reason": "Compressed Attention NetworkはTransformerデコーダの副層を圧縮して並列性を高め、機械翻訳で1.42倍の高速化を同等性能で示すデコーダ効率化だが、対象はWMT機械翻訳タスクであり現代のLLMサービングへの適用は未確認のため境界とする。",
+   "source_url": "https://arxiv.org/abs/2101.00542",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T11:30:00+09:00",
+   "last_checked_at": "2026-12-02T11:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 143
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2412.00161",
+   "identity_tokens": [
+    "arXiv:2412.00161",
+    "https://arxiv.org/abs/2412.00161"
+   ],
+   "title": "STEP: Enhancing Video-LLMs’ Compositional Reasoning by Spatio-Temporal Graph-guided Self-Training",
+   "reason": "STEPは時空間シーングラフで推論豊かなQAデータを自動生成しVideo-LLMを自己学習させる動画理解の組成推論改善手法であり、学習データ生成と能力向上が主題で、推論システムへの貢献は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2412.00161",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T11:30:00+09:00",
+   "last_checked_at": "2026-12-02T11:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 144
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2207.02463",
+   "identity_tokens": [
+    "arXiv:2207.02463",
+    "https://arxiv.org/abs/2207.02463"
+   ],
+   "title": "Gender Biases and Where to Find Them: Exploring Gender Bias in Pre-Trained Transformer-based Language Models Using Movement Pruning",
+   "reason": "movement pruningを用いて事前学習Transformerの性別バイアスを検査・除去する枠組みであり、剪定はバイアス分析の道具として使われ、モデル圧縮や推論効率の実証を目的としていないため、LLM推論システムへの直接貢献はないものとして対象外とする。",
+   "source_url": "https://arxiv.org/abs/2207.02463",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T11:30:00+09:00",
+   "last_checked_at": "2026-12-02T11:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 145
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2408.04532",
+   "identity_tokens": [
+    "arXiv:2408.04532",
+    "https://arxiv.org/abs/2408.04532"
+   ],
+   "title": "How Transformers Utilize Multi-Head Attention in In-Context Learning? A Case Study on Sparse Linear Regression",
+   "reason": "訓練済み多頭Transformerが疎線形回帰の文脈内学習で注意ヘッドをどう使うかを実験と理論で解明する解釈可能性研究であり、新しい推論機構の提案や効率改善の実測はなく、能力・機構の分析のみであるため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2408.04532",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T11:30:00+09:00",
+   "last_checked_at": "2026-12-02T11:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 146
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2502.01586",
+   "identity_tokens": [
+    "arXiv:2502.01586",
+    "https://arxiv.org/abs/2502.01586"
+   ],
+   "title": "SubTrack++ : Gradient Subspace Tracking for Scalable LLM Training",
+   "reason": "SubTrack++はGrassmann勾配部分空間追跡でLLM事前学習と微調整の時間を削減する最適化手法であり、対象は学習時のメモリと収束効率のみで、推論への具体的な適用は一次要旨で確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2502.01586",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T11:30:00+09:00",
+   "last_checked_at": "2026-12-02T11:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 147
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3447548.3467206",
+   "identity_tokens": [
+    "DOI:10.1145/3447548.3467206",
+    "https://doi.org/10.1145/3447548.3467206"
+   ],
+   "title": "M6: Multi-Modality-to-Multi-Modality Multitask Mega-transformer for Unified Pretraining",
+   "reason": "M6は中国語の大規模マルチモーダル事前学習コーパスと10B〜100B規模の統一事前学習モデルを構築し下流タスク性能を示す研究であり、事前学習と能力が主題で、推論効率やサービングへの技術的貢献は確認できないため対象外とする。",
+   "source_url": "https://doi.org/10.1145/3447548.3467206",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T11:30:00+09:00",
+   "last_checked_at": "2026-12-02T11:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 148
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2410.17881",
+   "identity_tokens": [
+    "arXiv:2410.17881",
+    "https://arxiv.org/abs/2410.17881"
+   ],
+   "title": "AdaRankGrad: Adaptive Gradient-Rank and Moments for Memory-Efficient LLMs Training and Fine-Tuning",
+   "reason": "AdaRankGradは勾配ランクの減少を利用しAdamの低ランク射影で全パラメータ微調整のメモリを削減する学習・微調整手法であり、対象は訓練時の最適化メモリのみで、推論への適用は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2410.17881",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T11:30:00+09:00",
+   "last_checked_at": "2026-12-02T11:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 149
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/TNNLS.2022.3184730",
+   "identity_tokens": [
+    "DOI:10.1109/TNNLS.2022.3184730",
+    "https://doi.org/10.1109/TNNLS.2022.3184730"
+   ],
+   "title": "Stage-Wise Magnitude-Based Pruning for Recurrent Neural Networks",
+   "reason": "段階的大きさベース剪定でRNNの接続を最大96.84%まで削減しモバイル端末へのNLPモデル実装を狙う圧縮手法だが、対象はRNNでありLLMやTransformer推論への適用・評価は確認できないため境界とする。",
+   "source_url": "https://doi.org/10.1109/TNNLS.2022.3184730",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T11:30:00+09:00",
+   "last_checked_at": "2026-12-02T11:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 150
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2502.03358",
+   "identity_tokens": [
+    "arXiv:2502.03358",
+    "https://arxiv.org/abs/2502.03358"
+   ],
+   "title": "Minerva: A Programmable Memory Test Benchmark for Language Models",
+   "reason": "Minervaはpasskey等の従来型を超えて文脈メモリの検索・編集・状態保持等の原子タスクでLLMを自動評価するベンチマークであり、能力評価のみで新しい推論機構や効率改善の提案はないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2502.03358",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T11:30:00+09:00",
+   "last_checked_at": "2026-12-02T11:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 151
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.10974",
+   "identity_tokens": [
+    "arXiv:2510.10974",
+    "https://arxiv.org/abs/2510.10974"
+   ],
+   "title": "Enhancing Large Language Model Reasoning via Selective Critical Token Fine-Tuning",
+   "reason": "反事実摂動で特定した重要トークンだけを更新するCritical Token Fine-Tuningは数学推論向け教師あり微調整の効率と汎化を上げる学習手法であり、推論時の計算削減機構ではないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2510.10974",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T11:30:00+09:00",
+   "last_checked_at": "2026-12-02T11:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 152
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2406.06366",
+   "identity_tokens": [
+    "arXiv:2406.06366",
+    "https://arxiv.org/abs/2406.06366"
+   ],
+   "title": "Symmetric Dot-Product Attention for Efficient Training of BERT Language Models",
+   "reason": "対称内積注意はBERT型モデルの事前学習で学習可能パラメータを6%削減し収束ステップを半減させる注意互換関数の提案だが、評価は事前学習とGLUE性能に限られ、推論レイテンシやメモリの実測は示されていないため境界とする。",
+   "source_url": "https://arxiv.org/abs/2406.06366",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T11:30:00+09:00",
+   "last_checked_at": "2026-12-02T11:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 153
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2405.15926",
+   "identity_tokens": [
+    "arXiv:2405.15926",
+    "https://arxiv.org/abs/2405.15926"
+   ],
+   "title": "Dissecting the Interplay of Attention Paths in a Statistical Mechanics Theory of Transformers",
+   "reason": "多頭自己注意ネットワークのベイズ学習を統計力学で理論解析し注意経路のカーネル結合で汎化を説明する理論研究であり、注意ヘッド剪定への示唆はあるものの推論システムの機構提案や効率実測は主貢献ではないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2405.15926",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T11:30:00+09:00",
+   "last_checked_at": "2026-12-02T11:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 155
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.3390/electronics11213550",
+   "identity_tokens": [
+    "DOI:10.3390/electronics11213550",
+    "https://doi.org/10.3390/electronics11213550"
+   ],
+   "title": "EFA-Trans: An Efficient and Flexible Acceleration Architecture for Transformers",
+   "reason": "EFA-Transは構成可能な行列計算アレイ、オンチップメモリ最適化、非線形モジュールと細粒度スケジューリングによりTransformerの完全な推論過程を実行できる効率的で柔軟なハードウェア加速アーキテクチャであり、Transformer推論加速への直接貢献が一次要旨で確認できるためacceptとする。",
+   "source_url": "https://doi.org/10.3390/electronics11213550",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T11:30:00+09:00",
+   "last_checked_at": "2026-12-02T11:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 156
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2605.01372",
+   "identity_tokens": [
+    "arXiv:2605.01372",
+    "https://arxiv.org/abs/2605.01372"
+   ],
+   "title": "Embedding-based In-Context Prompt Training for Enhancing LLMs as Text Encoders",
+   "reason": "EPICは離散的な文脈内デモンストレーションを連続埋め込みへ置換し、学習・推論双方のトークン負担を減らしてLLM埋め込み生成の効率とMTEB性能を上げる手法だが、対象は埋め込み生成という特定用途であり汎用LLMサービング機構ではないため境界とする。",
+   "source_url": "https://arxiv.org/abs/2605.01372",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T11:30:00+09:00",
+   "last_checked_at": "2026-12-02T11:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 157
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2203.01587",
+   "identity_tokens": [
+    "arXiv:2203.01587",
+    "https://arxiv.org/abs/2203.01587"
+   ],
+   "title": "Multi-Tailed Vision Transformer for Efficient Inference",
+   "reason": "Multi-Tailed Vision Transformerは画像ごとに最適な尾部を選び視覚トークン数を変えることでImageNet推論のFLOPsを精度低下なく削減するViT推論効率化だが、対象は視覚モデルの画像分類推論に限られLLM推論への適用は確認できないため境界とする。",
+   "source_url": "https://arxiv.org/abs/2203.01587",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T11:30:00+09:00",
+   "last_checked_at": "2026-12-02T11:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 158
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2510.11686",
+   "identity_tokens": [
+    "arXiv:2510.11686",
+    "https://arxiv.org/abs/2510.11686"
+   ],
+   "title": "Representation-Based Exploration for Language Models: From Test-Time to Post-Training",
+   "reason": "表現ベース探索ボーナスは事後学習に加えて推論時スケーリングでも多様性を高め検証器効率を50%以上改善すると示すが、主軸は強化学習による新行動の発見とpass@k改善であり、推論システム機構というよりサンプリング戦略であるため境界とする。",
+   "source_url": "https://arxiv.org/abs/2510.11686",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T11:30:00+09:00",
+   "last_checked_at": "2026-12-02T11:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 159
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1038/s41598-024-75021-z",
+   "identity_tokens": [
+    "DOI:10.1038/s41598-024-75021-z",
+    "https://doi.org/10.1038/s41598-024-75021-z"
+   ],
+   "title": "Efficient memristor accelerator for transformer self-attention functionality",
+   "reason": "メムリスタのインメモリ計算とクロスバー並列性で自己注意の行列積ボトルネックを狙いMAC演算を約10倍削減するハードウェア加速器だが、検証はMNISTとNeuroSimシミュレーションに限られLLM規模の推論評価はないため境界とする。",
+   "source_url": "https://doi.org/10.1038/s41598-024-75021-z",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-02T11:30:00+09:00",
+   "last_checked_at": "2026-12-02T11:30:00+09:00",
+   "linked_from": [
+    "worker-worklist discovery_review"
+   ],
+   "worklist_rank": 160
+  }
+ ]
+}
