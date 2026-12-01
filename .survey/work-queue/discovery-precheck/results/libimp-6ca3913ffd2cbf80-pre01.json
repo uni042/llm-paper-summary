@@ -1,0 +1,321 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-6ca3913ffd2cbf80-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-6ca3913ffd2c",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/smartindustrycon68821.2026.11493004",
+    "DOI:10.1145/3774904.3793038",
+    "arXiv:2602.03485"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 3,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "cc8a3e4eb58058f4df89175ffa36270c906c1e9f",
+  "raw_search_result_count": 3,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 3,
+  "provider_progress": {
+    "requested_count": 3,
+    "status_counts": {
+      "allowed": 3,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-01T04:59:42.692024+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/smartindustrycon68821.2026.11493004",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1145/3774904.3793038",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2602.03485",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Self-Verification Dilemma: Experience-Driven Suppression of Overused Checking in LLM Reasoning",
+      "source_url": "https://arxiv.org/abs/2602.03485",
+      "year": 2026,
+      "published": "2026-02-03",
+      "venue": "arXiv.org",
+      "citation_count": 6,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large Reasoning Models (LRMs) achieve strong performance by generating long reasoning traces with reflection. Through a large-scale empirical analysis, we find that a substantial fraction of reflective steps consist of self-verification (recheck) that repeatedly confirm intermediate results. These rechecks occur frequently across models and benchmarks, yet the vast majority are confirmatory rather than corrective, rarely identifying errors and altering reasoning outcomes. This reveals a mismatch between how often self-verification is activated and how often it is actually useful. Motivated by this, we propose a novel, experience-driven test-time framework that reduces the overused verification. Our method detects the activation of recheck behavior, consults an offline experience pool of past verification outcomes, and estimates whether a recheck is likely unnecessary via efficient retrieval. When historical experience suggests unnecessary, a suppression signal redirects the model to proceed. Across multiple model and benchmarks, our approach reduces token usage up to 20.3% while maintaining the accuracy, and in some datasets even yields accuracy improvements.",
+      "identifiers": [
+        "SemanticScholar:8f5d45d275afe0ad4fae79a80972f4ac660b3285"
+      ],
+      "semantic_scholar_id": "8f5d45d275afe0ad4fae79a80972f4ac660b3285",
+      "canonical_id": "arXiv:2602.03485",
+      "arxiv_id": "2602.03485",
+      "doi": "10.48550/arXiv.2602.03485",
+      "authors": [
+        "Quan-Yu Long",
+        "K. Jiang",
+        "Jian-Da Chen",
+        "Xu Guo",
+        "Lei-Lei Gan",
+        "Wen-Ya Wang"
+      ],
+      "priority": 106,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 6,
+        "citation_count": 6,
+        "total": 106,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 301,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Route-and-Reason: Energy-Efficient Scaling of LLM Reasoning via Reinforced Model Routing",
+      "source_url": "https://doi.org/10.1145/3774904.3793038",
+      "year": 2026,
+      "published": "2026-04-13",
+      "venue": "The Web Conference",
+      "citation_count": 3,
+      "citation_count_source": "semantic_scholar",
+      "abstract": null,
+      "identifiers": [
+        "SemanticScholar:935131ea3822e34412368040623036d2061d28f4"
+      ],
+      "semantic_scholar_id": "935131ea3822e34412368040623036d2061d28f4",
+      "doi": "10.1145/3774904.3793038",
+      "canonical_id": "DOI:10.1145/3774904.3793038",
+      "authors": [
+        "Chen-Yang Shao",
+        "Xinyang Liu",
+        "Yutang Lin",
+        "Feng-Li Xu",
+        "Yong Li"
+      ],
+      "priority": 103,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 3,
+        "citation_count": 3,
+        "total": 103,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 232,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Token Cost Optimization in an LLM Agent for JSON-Based System Modeling from Dialogue History",
+      "source_url": "https://doi.org/10.1109/SmartIndustryCon68821.2026.11493004",
+      "year": 2026,
+      "published": "2026-03-23",
+      "venue": "2026 International Russian Smart Industry Conference (SmartIndustryCon)",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "This paper considers an interactive LLM-based agent designed to construct a formal JSON model of a target system from a multi-turn dialogue with a user. For such an agent, we formulate a context management problem with an explicit separation between the textual dialogue history and the structured system state. We propose a cost-aware algorithm that automatically decides when to compress a part of the dialogue into an updated JSON state and then rely on this state instead of repeatedly sending a growing history fragment. The key idea is to compare the accumulated cost of transmitting the uncompressed dialogue segment with the estimated cost of a single state-update step, including both input and output tokens; an update is performed only when this ratio becomes economically favorable. The algorithm is implemented in a prototype agent based on the GigaChat model and evaluated on three modeling scenarios: client flows in an online school, financial flows in machine manufacturing, and a predator–prey population model. Across dialogues of length 20, 32, and 50 turns, the experiments demonstrate a reduction in total token consumption from 19.63 % to 59.54 % compared to a non-optimized baseline, while preserving the dialogue trajectory and perceived answer quality.",
+      "identifiers": [
+        "SemanticScholar:03f6a27b335f0449ca9ec6c2bc572b46267640a0"
+      ],
+      "semantic_scholar_id": "03f6a27b335f0449ca9ec6c2bc572b46267640a0",
+      "doi": "10.1109/SmartIndustryCon68821.2026.11493004",
+      "canonical_id": "DOI:10.1109/SmartIndustryCon68821.2026.11493004",
+      "authors": [
+        "Saveliy Lavrentiev",
+        "A. Dukhanov"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 253,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2602.03485",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2602.03485",
+        "id:SemanticScholar:8f5d45d275afe0ad4fae79a80972f4ac660b3285",
+        "id:arXiv:2602.03485",
+        "title:selfverification dilemma experiencedriven suppression of overused checking in llm reasoning",
+        "url:https://arxiv.org/abs/2602.03485"
+      ],
+      "record": {
+        "title": "Self-Verification Dilemma: Experience-Driven Suppression of Overused Checking in LLM Reasoning",
+        "source_url": "https://arxiv.org/abs/2602.03485",
+        "year": 2026,
+        "published": "2026-02-03",
+        "venue": "arXiv.org",
+        "citation_count": 6,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large Reasoning Models (LRMs) achieve strong performance by generating long reasoning traces with reflection. Through a large-scale empirical analysis, we find that a substantial fraction of reflective steps consist of self-verification (recheck) that repeatedly confirm intermediate results. These rechecks occur frequently across models and benchmarks, yet the vast majority are confirmatory rather than corrective, rarely identifying errors and altering reasoning outcomes. This reveals a mismatch between how often self-verification is activated and how often it is actually useful. Motivated by this, we propose a novel, experience-driven test-time framework that reduces the overused verification. Our method detects the activation of recheck behavior, consults an offline experience pool of past verification outcomes, and estimates whether a recheck is likely unnecessary via efficient retrieval. When historical experience suggests unnecessary, a suppression signal redirects the model to proceed. Across multiple model and benchmarks, our approach reduces token usage up to 20.3% while maintaining the accuracy, and in some datasets even yields accuracy improvements.",
+        "identifiers": [
+          "SemanticScholar:8f5d45d275afe0ad4fae79a80972f4ac660b3285"
+        ],
+        "semantic_scholar_id": "8f5d45d275afe0ad4fae79a80972f4ac660b3285",
+        "canonical_id": "arXiv:2602.03485",
+        "arxiv_id": "2602.03485",
+        "doi": "10.48550/arXiv.2602.03485",
+        "authors": [
+          "Quan-Yu Long",
+          "K. Jiang",
+          "Jian-Da Chen",
+          "Xu Guo",
+          "Lei-Lei Gan",
+          "Wen-Ya Wang"
+        ],
+        "priority": 106,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 6,
+          "citation_count": 6,
+          "total": 106,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 301,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1145/3774904.3793038",
+      "identity_tokens": [
+        "id:DOI:10.1145/3774904.3793038",
+        "id:SemanticScholar:935131ea3822e34412368040623036d2061d28f4",
+        "title:routeandreason energyefficient scaling of llm reasoning via reinforced model routing",
+        "url:https://doi.org/10.1145/3774904.3793038"
+      ],
+      "record": {
+        "title": "Route-and-Reason: Energy-Efficient Scaling of LLM Reasoning via Reinforced Model Routing",
+        "source_url": "https://doi.org/10.1145/3774904.3793038",
+        "year": 2026,
+        "published": "2026-04-13",
+        "venue": "The Web Conference",
+        "citation_count": 3,
+        "citation_count_source": "semantic_scholar",
+        "abstract": null,
+        "identifiers": [
+          "SemanticScholar:935131ea3822e34412368040623036d2061d28f4"
+        ],
+        "semantic_scholar_id": "935131ea3822e34412368040623036d2061d28f4",
+        "doi": "10.1145/3774904.3793038",
+        "canonical_id": "DOI:10.1145/3774904.3793038",
+        "authors": [
+          "Chen-Yang Shao",
+          "Xinyang Liu",
+          "Yutang Lin",
+          "Feng-Li Xu",
+          "Yong Li"
+        ],
+        "priority": 103,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 3,
+          "citation_count": 3,
+          "total": 103,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 232,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/smartindustrycon68821.2026.11493004",
+      "identity_tokens": [
+        "id:DOI:10.1109/smartindustrycon68821.2026.11493004",
+        "id:SemanticScholar:03f6a27b335f0449ca9ec6c2bc572b46267640a0",
+        "title:token cost optimization in an llm agent for jsonbased system modeling from dialogue history",
+        "url:https://doi.org/10.1109/SmartIndustryCon68821.2026.11493004"
+      ],
+      "record": {
+        "title": "Token Cost Optimization in an LLM Agent for JSON-Based System Modeling from Dialogue History",
+        "source_url": "https://doi.org/10.1109/SmartIndustryCon68821.2026.11493004",
+        "year": 2026,
+        "published": "2026-03-23",
+        "venue": "2026 International Russian Smart Industry Conference (SmartIndustryCon)",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "This paper considers an interactive LLM-based agent designed to construct a formal JSON model of a target system from a multi-turn dialogue with a user. For such an agent, we formulate a context management problem with an explicit separation between the textual dialogue history and the structured system state. We propose a cost-aware algorithm that automatically decides when to compress a part of the dialogue into an updated JSON state and then rely on this state instead of repeatedly sending a growing history fragment. The key idea is to compare the accumulated cost of transmitting the uncompressed dialogue segment with the estimated cost of a single state-update step, including both input and output tokens; an update is performed only when this ratio becomes economically favorable. The algorithm is implemented in a prototype agent based on the GigaChat model and evaluated on three modeling scenarios: client flows in an online school, financial flows in machine manufacturing, and a predator–prey population model. Across dialogues of length 20, 32, and 50 turns, the experiments demonstrate a reduction in total token consumption from 19.63 % to 59.54 % compared to a non-optimized baseline, while preserving the dialogue trajectory and perceived answer quality.",
+        "identifiers": [
+          "SemanticScholar:03f6a27b335f0449ca9ec6c2bc572b46267640a0"
+        ],
+        "semantic_scholar_id": "03f6a27b335f0449ca9ec6c2bc572b46267640a0",
+        "doi": "10.1109/SmartIndustryCon68821.2026.11493004",
+        "canonical_id": "DOI:10.1109/SmartIndustryCon68821.2026.11493004",
+        "authors": [
+          "Saveliy Lavrentiev",
+          "A. Dukhanov"
+        ],
+        "priority": 101,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 101,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 253,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:d556fc20601daa3676f27f4d2405da9d2e85924164d69808b595af13fbdfc5e1",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

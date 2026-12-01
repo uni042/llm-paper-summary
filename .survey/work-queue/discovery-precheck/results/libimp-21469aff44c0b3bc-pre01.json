@@ -1,0 +1,415 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-21469aff44c0b3bc-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-21469aff44c0",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1145/3721427",
+    "DOI:10.18653/v1/2026.acl-long.1213",
+    "arXiv:2506.00329",
+    "arXiv:2508.03979"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 4,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "cc8a3e4eb58058f4df89175ffa36270c906c1e9f",
+  "raw_search_result_count": 4,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 4,
+  "provider_progress": {
+    "requested_count": 4,
+    "status_counts": {
+      "allowed": 4,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-01T04:59:11.581754+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1145/3721427",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.18653/v1/2026.acl-long.1213",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2506.00329",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2508.03979",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Foresight: Adaptive Layer Reuse for Accelerated and High-Quality Text-to-Video Generation",
+      "source_url": "https://arxiv.org/abs/2506.00329",
+      "year": 2025,
+      "published": "2025-05-31",
+      "venue": "Neural Information Processing Systems",
+      "citation_count": 6,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Diffusion Transformers (DiTs) achieve state-of-the-art results in text-to-image, text-to-video generation, and editing. However, their large model size and the quadratic cost of spatial-temporal attention over multiple denoising steps make video generation computationally expensive. Static caching mitigates this by reusing features across fixed steps but fails to adapt to generation dynamics, leading to suboptimal trade-offs between speed and quality. We propose Foresight, an adaptive layer-reuse technique that reduces computational redundancy across denoising steps while preserving baseline performance. Foresight dynamically identifies and reuses DiT block outputs for all layers across steps, adapting to generation parameters such as resolution and denoising schedules to optimize efficiency. Applied to OpenSora, Latte, and CogVideoX, Foresight achieves up to \\latencyimprv end-to-end speedup, while maintaining video quality. The source code of Foresight is available at \\href{https://github.com/STAR-Laboratory/foresight}{https://github.com/STAR-Laboratory/foresight}.",
+      "identifiers": [
+        "SemanticScholar:12f2bb01d59c1d0387e8f985c42e419455bdd551"
+      ],
+      "semantic_scholar_id": "12f2bb01d59c1d0387e8f985c42e419455bdd551",
+      "canonical_id": "arXiv:2506.00329",
+      "arxiv_id": "2506.00329",
+      "doi": "10.48550/arXiv.2506.00329",
+      "authors": [
+        "Muhammad Adnan",
+        "Nithesh Kurella",
+        "Akhil Arunkumar",
+        "Prashant J. Nair"
+      ],
+      "priority": 16,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 6,
+        "citation_count": 6,
+        "total": 16,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 549,
+        "matched_prestigious_venue": "Neural Information Processing Systems"
+      }
+    },
+    {
+      "title": "On Efficiency, Fairness and Security in AI Accelerator Resource Sharing: A Survey",
+      "source_url": "https://doi.org/10.1145/3721427",
+      "year": 2025,
+      "published": "2025-03-03",
+      "venue": "ACM Computing Surveys",
+      "citation_count": 15,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The effective and efficient utilization of AI accelerators represents a critical issue for the practitioners engaged in the field of deep learning. Practical evidence from companies such as Alibaba, SenseTime, and Microsoft reveals that the utilization of production GPU clusters in the industry is generally between 25% and 50%. This indicates a significant opportunity for improvement. To this end, AI accelerator resource sharing has emerged as a promising approach to the performance optimization of multi-tenant clusters. This survey covers this line of studies from 2016 to 2024, focusing primarily on system efficiency while also including discussion on fairness, interference, and security in AI accelerator sharing. We revisit the fundamentals and key concepts, followed by a comprehensive review of recent advances in the field. We find that over 70% of the studies focus on efficiency improvement. We also observe that approximately half of the reviewed studies have made their source code publicly available, while fewer than one-third of the studies did not utilize a physical machine for experimentation. Finally, based on the limitations of existing research, we outline several directions for future research concerning the integration of sharing with large language models (LLMs), coordination between schedulers and application-layer metrics, and collaboration among heterogeneous accelerators.",
+      "identifiers": [
+        "SemanticScholar:567742f270c00ed4b58ebac3d8541bc65fcaeeef"
+      ],
+      "semantic_scholar_id": "567742f270c00ed4b58ebac3d8541bc65fcaeeef",
+      "doi": "10.1145/3721427",
+      "canonical_id": "DOI:10.1145/3721427",
+      "authors": [
+        "Jia-Hua Huang",
+        "Wei-Wei Lin",
+        "Wen-Tai Wu",
+        "Yang Wang",
+        "Hao-Cheng Zhong",
+        "Xin-Hua Wang",
+        "Ke-Qin Li"
+      ],
+      "priority": 15,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 15,
+        "citation_count": 15,
+        "total": 15,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 638,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Confidence-Weighted Token Set Cover for Early Hypothesis Pruning in Self-Consistency",
+      "source_url": "https://arxiv.org/abs/2508.03979",
+      "year": 2025,
+      "published": "2025-08-06",
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Despite its simplicity and efficacy, the high token expenditure of self-consistency can limit its practical utility. Here we investigate if self-consistency can be made more token-efficient for long chain-of-thought reasoning tasks, while preserving its parallelism, through early hypothesis pruning. Concretely, we generate all solutions in parallel, but periodically prune intermediate hypotheses that are deemed unnecessary based on two lightweight indicators: (a) the model's own confidence in individual hypotheses, and (b) lexical coverage of all current hypotheses by candidate subsets that are under consideration for continued retention. We design a fast weighted set cover algorithm that utilizes the two indicators; our evaluation of five LLMs on three math benchmarks shows that this method can improve token efficiency for all models, by 10-35% in many cases.",
+      "identifiers": [
+        "SemanticScholar:5ed8a2287d91cd1a5bde2aff97dd98929f4facb8"
+      ],
+      "semantic_scholar_id": "5ed8a2287d91cd1a5bde2aff97dd98929f4facb8",
+      "canonical_id": "arXiv:2508.03979",
+      "arxiv_id": "2508.03979",
+      "doi": "10.48550/arXiv.2508.03979",
+      "authors": [
+        "M. Sultan",
+        "Ramón Fernandez Astudillo"
+      ],
+      "priority": 12,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 12,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 482,
+        "matched_prestigious_venue": "Association for Computational Linguistics"
+      }
+    },
+    {
+      "title": "Cat-MoD: Accelerating Multimodal Alignment via Caption Token Guided Asymmetric Mixture-of-Depths",
+      "source_url": "https://doi.org/10.18653/v1/2026.acl-long.1213",
+      "year": 2026,
+      "published": null,
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Efficiently aligning visual features with Large Language Models (LLMs) remains a critical bottleneck in Multimodal LLMs. Existing query-based alignment modules (e.g., Q-Former) rely on randomly initialized queries, resulting in an inefficient cold start exploration process. Furthermore, they enforce uniform cross-attention across all layers, leading to computational redundancy. Our empirical analysis reveals that query tokens initialized with language priors can rapidly capture global semantics, leading to early representation convergence after only a few layers. In this paper, we propose Cat-MoD , a Ca ption t oken Guided Asymmetric M ixture-o f-D epths framework. It incorporates a Hybrid Query Construction module where Guide Tokens initialized from coarse-grained linguistic priors rapidly anchor global semantic context, and randomly initialized Explorer Tokens remain active to capture fine-grained visual details. Leveraging this early convergence, we introduce an Asymmetric Mixture-of-Depths mechanism, where a similarity-aware router dynamically prunes redundant tokens from expensive cross-attention layers while preserving their context in self-attention. Experiments on multiple benchmarks demonstrate that Cat-MoD matches",
+      "identifiers": [
+        "SemanticScholar:c008802eedee8a430f08210ac3f21c23111b1b96"
+      ],
+      "semantic_scholar_id": "c008802eedee8a430f08210ac3f21c23111b1b96",
+      "doi": "10.18653/v1/2026.acl-long.1213",
+      "canonical_id": "DOI:10.18653/v1/2026.acl-long.1213",
+      "authors": [
+        "Yijie Huang",
+        "Xiaocui Yang",
+        "Shi Feng",
+        "Wen Zhang",
+        "Kaisong Song",
+        "Yi-Fei Zhang",
+        "Da-Ling Wang"
+      ],
+      "priority": 11,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 11,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 153,
+        "matched_prestigious_venue": "Association for Computational Linguistics"
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2506.00329",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2506.00329",
+        "id:SemanticScholar:12f2bb01d59c1d0387e8f985c42e419455bdd551",
+        "id:arXiv:2506.00329",
+        "title:foresight adaptive layer reuse for accelerated and highquality texttovideo generation",
+        "url:https://arxiv.org/abs/2506.00329"
+      ],
+      "record": {
+        "title": "Foresight: Adaptive Layer Reuse for Accelerated and High-Quality Text-to-Video Generation",
+        "source_url": "https://arxiv.org/abs/2506.00329",
+        "year": 2025,
+        "published": "2025-05-31",
+        "venue": "Neural Information Processing Systems",
+        "citation_count": 6,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Diffusion Transformers (DiTs) achieve state-of-the-art results in text-to-image, text-to-video generation, and editing. However, their large model size and the quadratic cost of spatial-temporal attention over multiple denoising steps make video generation computationally expensive. Static caching mitigates this by reusing features across fixed steps but fails to adapt to generation dynamics, leading to suboptimal trade-offs between speed and quality. We propose Foresight, an adaptive layer-reuse technique that reduces computational redundancy across denoising steps while preserving baseline performance. Foresight dynamically identifies and reuses DiT block outputs for all layers across steps, adapting to generation parameters such as resolution and denoising schedules to optimize efficiency. Applied to OpenSora, Latte, and CogVideoX, Foresight achieves up to \\latencyimprv end-to-end speedup, while maintaining video quality. The source code of Foresight is available at \\href{https://github.com/STAR-Laboratory/foresight}{https://github.com/STAR-Laboratory/foresight}.",
+        "identifiers": [
+          "SemanticScholar:12f2bb01d59c1d0387e8f985c42e419455bdd551"
+        ],
+        "semantic_scholar_id": "12f2bb01d59c1d0387e8f985c42e419455bdd551",
+        "canonical_id": "arXiv:2506.00329",
+        "arxiv_id": "2506.00329",
+        "doi": "10.48550/arXiv.2506.00329",
+        "authors": [
+          "Muhammad Adnan",
+          "Nithesh Kurella",
+          "Akhil Arunkumar",
+          "Prashant J. Nair"
+        ],
+        "priority": 16,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 10,
+          "citations": 6,
+          "citation_count": 6,
+          "total": 16,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 549,
+          "matched_prestigious_venue": "Neural Information Processing Systems"
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1145/3721427",
+      "identity_tokens": [
+        "id:DOI:10.1145/3721427",
+        "id:SemanticScholar:567742f270c00ed4b58ebac3d8541bc65fcaeeef",
+        "title:on efficiency fairness and security in ai accelerator resource sharing a survey",
+        "url:https://doi.org/10.1145/3721427"
+      ],
+      "record": {
+        "title": "On Efficiency, Fairness and Security in AI Accelerator Resource Sharing: A Survey",
+        "source_url": "https://doi.org/10.1145/3721427",
+        "year": 2025,
+        "published": "2025-03-03",
+        "venue": "ACM Computing Surveys",
+        "citation_count": 15,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "The effective and efficient utilization of AI accelerators represents a critical issue for the practitioners engaged in the field of deep learning. Practical evidence from companies such as Alibaba, SenseTime, and Microsoft reveals that the utilization of production GPU clusters in the industry is generally between 25% and 50%. This indicates a significant opportunity for improvement. To this end, AI accelerator resource sharing has emerged as a promising approach to the performance optimization of multi-tenant clusters. This survey covers this line of studies from 2016 to 2024, focusing primarily on system efficiency while also including discussion on fairness, interference, and security in AI accelerator sharing. We revisit the fundamentals and key concepts, followed by a comprehensive review of recent advances in the field. We find that over 70% of the studies focus on efficiency improvement. We also observe that approximately half of the reviewed studies have made their source code publicly available, while fewer than one-third of the studies did not utilize a physical machine for experimentation. Finally, based on the limitations of existing research, we outline several directions for future research concerning the integration of sharing with large language models (LLMs), coordination between schedulers and application-layer metrics, and collaboration among heterogeneous accelerators.",
+        "identifiers": [
+          "SemanticScholar:567742f270c00ed4b58ebac3d8541bc65fcaeeef"
+        ],
+        "semantic_scholar_id": "567742f270c00ed4b58ebac3d8541bc65fcaeeef",
+        "doi": "10.1145/3721427",
+        "canonical_id": "DOI:10.1145/3721427",
+        "authors": [
+          "Jia-Hua Huang",
+          "Wei-Wei Lin",
+          "Wen-Tai Wu",
+          "Yang Wang",
+          "Hao-Cheng Zhong",
+          "Xin-Hua Wang",
+          "Ke-Qin Li"
+        ],
+        "priority": 15,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 15,
+          "citation_count": 15,
+          "total": 15,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 638,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2508.03979",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2508.03979",
+        "id:SemanticScholar:5ed8a2287d91cd1a5bde2aff97dd98929f4facb8",
+        "id:arXiv:2508.03979",
+        "title:confidenceweighted token set cover for early hypothesis pruning in selfconsistency",
+        "url:https://arxiv.org/abs/2508.03979"
+      ],
+      "record": {
+        "title": "Confidence-Weighted Token Set Cover for Early Hypothesis Pruning in Self-Consistency",
+        "source_url": "https://arxiv.org/abs/2508.03979",
+        "year": 2025,
+        "published": "2025-08-06",
+        "venue": "Annual Meeting of the Association for Computational Linguistics",
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Despite its simplicity and efficacy, the high token expenditure of self-consistency can limit its practical utility. Here we investigate if self-consistency can be made more token-efficient for long chain-of-thought reasoning tasks, while preserving its parallelism, through early hypothesis pruning. Concretely, we generate all solutions in parallel, but periodically prune intermediate hypotheses that are deemed unnecessary based on two lightweight indicators: (a) the model's own confidence in individual hypotheses, and (b) lexical coverage of all current hypotheses by candidate subsets that are under consideration for continued retention. We design a fast weighted set cover algorithm that utilizes the two indicators; our evaluation of five LLMs on three math benchmarks shows that this method can improve token efficiency for all models, by 10-35% in many cases.",
+        "identifiers": [
+          "SemanticScholar:5ed8a2287d91cd1a5bde2aff97dd98929f4facb8"
+        ],
+        "semantic_scholar_id": "5ed8a2287d91cd1a5bde2aff97dd98929f4facb8",
+        "canonical_id": "arXiv:2508.03979",
+        "arxiv_id": "2508.03979",
+        "doi": "10.48550/arXiv.2508.03979",
+        "authors": [
+          "M. Sultan",
+          "Ramón Fernandez Astudillo"
+        ],
+        "priority": 12,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 10,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 12,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 482,
+          "matched_prestigious_venue": "Association for Computational Linguistics"
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.18653/v1/2026.acl-long.1213",
+      "identity_tokens": [
+        "id:DOI:10.18653/v1/2026.acl-long.1213",
+        "id:SemanticScholar:c008802eedee8a430f08210ac3f21c23111b1b96",
+        "title:catmod accelerating multimodal alignment via caption token guided asymmetric mixtureofdepths",
+        "url:https://doi.org/10.18653/v1/2026.acl-long.1213"
+      ],
+      "record": {
+        "title": "Cat-MoD: Accelerating Multimodal Alignment via Caption Token Guided Asymmetric Mixture-of-Depths",
+        "source_url": "https://doi.org/10.18653/v1/2026.acl-long.1213",
+        "year": 2026,
+        "published": null,
+        "venue": "Annual Meeting of the Association for Computational Linguistics",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Efficiently aligning visual features with Large Language Models (LLMs) remains a critical bottleneck in Multimodal LLMs. Existing query-based alignment modules (e.g., Q-Former) rely on randomly initialized queries, resulting in an inefficient cold start exploration process. Furthermore, they enforce uniform cross-attention across all layers, leading to computational redundancy. Our empirical analysis reveals that query tokens initialized with language priors can rapidly capture global semantics, leading to early representation convergence after only a few layers. In this paper, we propose Cat-MoD , a Ca ption t oken Guided Asymmetric M ixture-o f-D epths framework. It incorporates a Hybrid Query Construction module where Guide Tokens initialized from coarse-grained linguistic priors rapidly anchor global semantic context, and randomly initialized Explorer Tokens remain active to capture fine-grained visual details. Leveraging this early convergence, we introduce an Asymmetric Mixture-of-Depths mechanism, where a similarity-aware router dynamically prunes redundant tokens from expensive cross-attention layers while preserving their context in self-attention. Experiments on multiple benchmarks demonstrate that Cat-MoD matches",
+        "identifiers": [
+          "SemanticScholar:c008802eedee8a430f08210ac3f21c23111b1b96"
+        ],
+        "semantic_scholar_id": "c008802eedee8a430f08210ac3f21c23111b1b96",
+        "doi": "10.18653/v1/2026.acl-long.1213",
+        "canonical_id": "DOI:10.18653/v1/2026.acl-long.1213",
+        "authors": [
+          "Yijie Huang",
+          "Xiaocui Yang",
+          "Shi Feng",
+          "Wen Zhang",
+          "Kaisong Song",
+          "Yi-Fei Zhang",
+          "Da-Ling Wang"
+        ],
+        "priority": 11,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 10,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 11,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 153,
+          "matched_prestigious_venue": "Association for Computational Linguistics"
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:720b5c23d712fc644d119fb64eef4e3f48e3152bd343f1b37d26ca3c78aaf898",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

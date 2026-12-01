@@ -1,0 +1,338 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-1e8c5678ac01c1f5-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-1e8c5678ac01",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2610.25679",
+    "arXiv:2610.27588",
+    "arXiv:2610.32992"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 3,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "cc8a3e4eb58058f4df89175ffa36270c906c1e9f",
+  "raw_search_result_count": 3,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 3,
+  "provider_progress": {
+    "requested_count": 3,
+    "status_counts": {
+      "allowed": 3,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-01T04:59:13.655106+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2610.25679",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2610.27588",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2610.32992",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "LOOP: Recovery-Aligned Iterative Layer Pruning via On-Policy Distillation",
+      "source_url": "https://arxiv.org/abs/2610.25679",
+      "year": 2026,
+      "published": "2026-10-19",
+      "venue": null,
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Layer-level pruning is attractive for large language model (LLM) deployment as it reduces the model size while preserving a dense architecture that can be efficiently executed on standard hardware. Current methods typically follow a one-shot paradigm, which first removes selected layers to reach a target model size and then performs additional training to recover model capabilities. However, pruning directly to the target size can substantially degrade reasoning capabilities, making subsequent recovery more difficult under a limited training budget. Moreover, this paradigm separates layer selection from recovery, limiting the use of recovery information to guide selection and potentially hindering the recovery of reasoning capabilities. To address these limitations, we propose LOOP, a Layer-level Recovery-Oriented On-Policy Pruning framework that interleaves pruning and recovery across multiple shots. In each shot, LOOP removes a single layer and performs short on-policy distillation, mitigating the abrupt degradation in reasoning capabilities associated with one-shot pruning. To guide layer selection in subsequent shots, LOOP reuses on-policy trajectories and optimization signals from recovery to jointly assess each remaining layer's reasoning contribution and recovery sensitivity, thereby making layer selection recovery-aware. Evaluations on several benchmarks show that LOOP consistently outperforms one-shot baselines in average accuracy across different model scales and pruning ratios.",
+      "identifiers": [
+        "SemanticScholar:9906750e76b73f8524160adf3693981c66fa6a58"
+      ],
+      "semantic_scholar_id": "9906750e76b73f8524160adf3693981c66fa6a58",
+      "canonical_id": "arXiv:2610.25679",
+      "arxiv_id": "2610.25679",
+      "authors": [
+        "Liang-Sheng Xu",
+        "Shu-Fan Shen",
+        "Zhong-Ni Hou",
+        "Yu-Fei Zhang",
+        "Wei Lin",
+        "Guo-Jun Yin",
+        "Shu-Hui Wang"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 43,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "ContextTom: Training-Free Video VLM Acceleration with Early Spatial Context",
+      "source_url": "https://arxiv.org/abs/2610.32992",
+      "year": 2026,
+      "published": "2026-09-29",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Video vision-language models process thousands of visual tokens before producing an answer. Reducing these tokens early saves computation, but also determines which evidence reaches the language model. We introduce ContextTom, a training-free framework that separates the timing of temporal and spatial compression. Its central idea is to compress time before vision encoding while preserving spatial coverage through early multimodal processing. A fixed-budget temporal partition produces representative medoid anchors, supplemented with bounded local detail from neighboring observations. The anchors retain their complete spatial grids through a short decoder prefix, allowing question tokens to access the visual evidence and completing Qwen3-VL's multi-level visual injections. ContextTom then selects spatial representatives using query attention and agreement across visual feature levels, and continues directly from their computed states. This schedule reduces vision computation and later decoder workload while reusing the prefix. On Qwen3-VL-8B, ContextTom achieves 76.22% accuracy on Video-MME Short with a mean time-to-first-token (TTFT) of 123.5 ms, yielding a 2.77x speedup over full-input inference. It matches the full-input accuracy of 72.20% on EgoSchema with a 2.82x speedup and achieves a 5.54x speedup on LongVideoBench at 59.24% accuracy.",
+      "identifiers": [
+        "SemanticScholar:97c0a2889fe81e53fce9c71c6257462a78b11510"
+      ],
+      "semantic_scholar_id": "97c0a2889fe81e53fce9c71c6257462a78b11510",
+      "canonical_id": "arXiv:2610.32992",
+      "arxiv_id": "2610.32992",
+      "authors": [
+        "Yu-Qi Li",
+        "Neilier Rodrigues",
+        "Xiang-Long Wang",
+        "Jun-Ming Liu",
+        "YJ Xiao",
+        "Wei-Lun Feng",
+        "Chuan-Guang Yang",
+        "Ying-Li Tian",
+        "Zhong-Wei Cheng",
+        "Wei Li",
+        "Lin Chen"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 63,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Beyond Experience: Knowledge-Guided Evolution for NPU Kernel Generation",
+      "source_url": "https://arxiv.org/abs/2610.27588",
+      "year": 2026,
+      "published": "2026-10-20",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "LLM agents have become capable kernel engineers on mainstream GPU stacks, but they struggle on emerging accelerators such as Ascend NPUs, whose programming model is barely represented in pretraining data. Recent NPU agents address this gap largely through experience: they accumulate memory from their own generation and optimization trials and reuse it on later tasks. We argue that experience alone is not enough for kernel generation. An agent can only remember what it has tried, and it rarely tries a mechanism it does not know. As a result, such memory offers little help when a new operator calls for a different mechanism, and even familiar operators raise unseen situations as optimization proceeds. We present ASCENDEVOLVE, which grounds every step of an evolutionary kernel search in a large external knowledge base built from platform documentation, toolkit headers, and operator repositories. Because this corpus far exceeds any context window, ASCENDEVOLVE indexes it and routes each agent to a small, task-specific slice of evidence instead of the corpus itself. The retrieved knowledge seeds diverse implementation strategies, guides repair when a candidate fails, and constrains how strong candidates are recombined. On 53 Ascend C operators from CANN-Bench spanning four difficulty levels, ASCENDEVOLVE achieves an overall score of 71.39, improving over Reflexion and OpenEvolve by 11.6% and 17.2%.",
+      "identifiers": [
+        "SemanticScholar:823bb7adb84bdde5b0e1af911bfcba266b567783"
+      ],
+      "semantic_scholar_id": "823bb7adb84bdde5b0e1af911bfcba266b567783",
+      "canonical_id": "arXiv:2610.27588",
+      "arxiv_id": "2610.27588",
+      "authors": [
+        "Xi Chen",
+        "Ming Shen",
+        "Hao-Tian Yan",
+        "Ruo-Yu Sun",
+        "Tian-Jun Yao"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 42,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2610.25679",
+      "identity_tokens": [
+        "id:SemanticScholar:9906750e76b73f8524160adf3693981c66fa6a58",
+        "id:arXiv:2610.25679",
+        "title:loop recoveryaligned iterative layer pruning via onpolicy distillation",
+        "url:https://arxiv.org/abs/2610.25679"
+      ],
+      "record": {
+        "title": "LOOP: Recovery-Aligned Iterative Layer Pruning via On-Policy Distillation",
+        "source_url": "https://arxiv.org/abs/2610.25679",
+        "year": 2026,
+        "published": "2026-10-19",
+        "venue": null,
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Layer-level pruning is attractive for large language model (LLM) deployment as it reduces the model size while preserving a dense architecture that can be efficiently executed on standard hardware. Current methods typically follow a one-shot paradigm, which first removes selected layers to reach a target model size and then performs additional training to recover model capabilities. However, pruning directly to the target size can substantially degrade reasoning capabilities, making subsequent recovery more difficult under a limited training budget. Moreover, this paradigm separates layer selection from recovery, limiting the use of recovery information to guide selection and potentially hindering the recovery of reasoning capabilities. To address these limitations, we propose LOOP, a Layer-level Recovery-Oriented On-Policy Pruning framework that interleaves pruning and recovery across multiple shots. In each shot, LOOP removes a single layer and performs short on-policy distillation, mitigating the abrupt degradation in reasoning capabilities associated with one-shot pruning. To guide layer selection in subsequent shots, LOOP reuses on-policy trajectories and optimization signals from recovery to jointly assess each remaining layer's reasoning contribution and recovery sensitivity, thereby making layer selection recovery-aware. Evaluations on several benchmarks show that LOOP consistently outperforms one-shot baselines in average accuracy across different model scales and pruning ratios.",
+        "identifiers": [
+          "SemanticScholar:9906750e76b73f8524160adf3693981c66fa6a58"
+        ],
+        "semantic_scholar_id": "9906750e76b73f8524160adf3693981c66fa6a58",
+        "canonical_id": "arXiv:2610.25679",
+        "arxiv_id": "2610.25679",
+        "authors": [
+          "Liang-Sheng Xu",
+          "Shu-Fan Shen",
+          "Zhong-Ni Hou",
+          "Yu-Fei Zhang",
+          "Wei Lin",
+          "Guo-Jun Yin",
+          "Shu-Hui Wang"
+        ],
+        "priority": 101,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 101,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 43,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2610.32992",
+      "identity_tokens": [
+        "id:SemanticScholar:97c0a2889fe81e53fce9c71c6257462a78b11510",
+        "id:arXiv:2610.32992",
+        "title:contexttom trainingfree video vlm acceleration with early spatial context",
+        "url:https://arxiv.org/abs/2610.32992"
+      ],
+      "record": {
+        "title": "ContextTom: Training-Free Video VLM Acceleration with Early Spatial Context",
+        "source_url": "https://arxiv.org/abs/2610.32992",
+        "year": 2026,
+        "published": "2026-09-29",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Video vision-language models process thousands of visual tokens before producing an answer. Reducing these tokens early saves computation, but also determines which evidence reaches the language model. We introduce ContextTom, a training-free framework that separates the timing of temporal and spatial compression. Its central idea is to compress time before vision encoding while preserving spatial coverage through early multimodal processing. A fixed-budget temporal partition produces representative medoid anchors, supplemented with bounded local detail from neighboring observations. The anchors retain their complete spatial grids through a short decoder prefix, allowing question tokens to access the visual evidence and completing Qwen3-VL's multi-level visual injections. ContextTom then selects spatial representatives using query attention and agreement across visual feature levels, and continues directly from their computed states. This schedule reduces vision computation and later decoder workload while reusing the prefix. On Qwen3-VL-8B, ContextTom achieves 76.22% accuracy on Video-MME Short with a mean time-to-first-token (TTFT) of 123.5 ms, yielding a 2.77x speedup over full-input inference. It matches the full-input accuracy of 72.20% on EgoSchema with a 2.82x speedup and achieves a 5.54x speedup on LongVideoBench at 59.24% accuracy.",
+        "identifiers": [
+          "SemanticScholar:97c0a2889fe81e53fce9c71c6257462a78b11510"
+        ],
+        "semantic_scholar_id": "97c0a2889fe81e53fce9c71c6257462a78b11510",
+        "canonical_id": "arXiv:2610.32992",
+        "arxiv_id": "2610.32992",
+        "authors": [
+          "Yu-Qi Li",
+          "Neilier Rodrigues",
+          "Xiang-Long Wang",
+          "Jun-Ming Liu",
+          "YJ Xiao",
+          "Wei-Lun Feng",
+          "Chuan-Guang Yang",
+          "Ying-Li Tian",
+          "Zhong-Wei Cheng",
+          "Wei Li",
+          "Lin Chen"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 63,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2610.27588",
+      "identity_tokens": [
+        "id:SemanticScholar:823bb7adb84bdde5b0e1af911bfcba266b567783",
+        "id:arXiv:2610.27588",
+        "title:beyond experience knowledgeguided evolution for npu kernel generation",
+        "url:https://arxiv.org/abs/2610.27588"
+      ],
+      "record": {
+        "title": "Beyond Experience: Knowledge-Guided Evolution for NPU Kernel Generation",
+        "source_url": "https://arxiv.org/abs/2610.27588",
+        "year": 2026,
+        "published": "2026-10-20",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "LLM agents have become capable kernel engineers on mainstream GPU stacks, but they struggle on emerging accelerators such as Ascend NPUs, whose programming model is barely represented in pretraining data. Recent NPU agents address this gap largely through experience: they accumulate memory from their own generation and optimization trials and reuse it on later tasks. We argue that experience alone is not enough for kernel generation. An agent can only remember what it has tried, and it rarely tries a mechanism it does not know. As a result, such memory offers little help when a new operator calls for a different mechanism, and even familiar operators raise unseen situations as optimization proceeds. We present ASCENDEVOLVE, which grounds every step of an evolutionary kernel search in a large external knowledge base built from platform documentation, toolkit headers, and operator repositories. Because this corpus far exceeds any context window, ASCENDEVOLVE indexes it and routes each agent to a small, task-specific slice of evidence instead of the corpus itself. The retrieved knowledge seeds diverse implementation strategies, guides repair when a candidate fails, and constrains how strong candidates are recombined. On 53 Ascend C operators from CANN-Bench spanning four difficulty levels, ASCENDEVOLVE achieves an overall score of 71.39, improving over Reflexion and OpenEvolve by 11.6% and 17.2%.",
+        "identifiers": [
+          "SemanticScholar:823bb7adb84bdde5b0e1af911bfcba266b567783"
+        ],
+        "semantic_scholar_id": "823bb7adb84bdde5b0e1af911bfcba266b567783",
+        "canonical_id": "arXiv:2610.27588",
+        "arxiv_id": "2610.27588",
+        "authors": [
+          "Xi Chen",
+          "Ming Shen",
+          "Hao-Tian Yan",
+          "Ruo-Yu Sun",
+          "Tian-Jun Yao"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 42,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:91dc73a09817ccc0deae1e29fd1a009e411a71a0be0582675d6d704281d99a86",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
