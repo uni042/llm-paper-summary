@@ -1,0 +1,503 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-final-20261201-d39",
+ "reference_main_sha": "87bec507154874ec9d2d349d40db9f64df2b2e5f",
+ "record_count": 29,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.24169",
+   "identity_tokens": [
+    "arXiv:2509.24169"
+   ],
+   "title": "Task Vectors, Learned Not Extracted: Performance Gains and Mechanistic Insight",
+   "reason": "学習したタスクベクトル（LTV）が注意ヘッドのOV回路を通じてICL予測を操る機構を解析する解釈性研究であり、推論コスト削減やサービング機構への貢献は示されていない。",
+   "source_url": "https://arxiv.org/abs/2509.24169",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T18:00:00+09:00",
+   "last_checked_at": "2026-12-01T18:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 393
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.13166",
+   "identity_tokens": [
+    "arXiv:2510.13166"
+   ],
+   "title": "CoT-Evo: Evolutionary Distillation of Chain-of-Thought for Scientific Reasoning",
+   "reason": "複数LLMの推論軌跡を進化的に精錬して科学推論用のCoT蒸留データを作り小型モデルを微調整する学習データ合成手法であり、推論システムへの直接貢献はない。",
+   "source_url": "https://arxiv.org/abs/2510.13166",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T18:00:00+09:00",
+   "last_checked_at": "2026-12-01T18:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 393
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2510.16449",
+   "identity_tokens": [
+    "arXiv:2510.16449"
+   ],
+   "title": "TrajSelector: Harnessing Latent Representations for Efficient and Effective Best-of-N in Large Reasoning Model",
+   "reason": "Best-of-Nのtest-time scalingにおいて、サンプラLLMの隠れ状態を使う0.6Bの軽量検証器で段階的軌跡スコアリングを行い、プロセス報酬モデル展開の推論オーバーヘッドを下げつつ精度を上げる推論時選択機構を具体的に示している。",
+   "source_url": "https://arxiv.org/abs/2510.16449",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T18:00:00+09:00",
+   "last_checked_at": "2026-12-01T18:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 394
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1007/s10994-025-06832-y",
+   "identity_tokens": [
+    "DOI:10.1007/s10994-025-06832-y"
+   ],
+   "title": "TFAS: zero-shot NAS for general time-series analysis with time-frequency aware scoring",
+   "reason": "活動認識・故障検出・交通等の時系列解析タスク向けに時間周波数スコアでゼロショットNASを行う研究であり、LLM推論システムとは対象が異なる。",
+   "source_url": "https://doi.org/10.1007/s10994-025-06832-y",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T18:00:00+09:00",
+   "last_checked_at": "2026-12-01T18:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 394
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/JLT.2024.3521501",
+   "identity_tokens": [
+    "DOI:10.1109/JLT.2024.3521501"
+   ],
+   "title": "Design and Demonstration of an O-Band InP Monolithically Integrated SOA-Based Broadcast and Select Optical Space Switch",
+   "reason": "AI計算クラスタ向け光インターコネクト用のInP集積SOA型ブロードキャスト＆セレクト光空間スイッチの設計・作製・伝送実証であり、LLM推論機構への適用は示されていない。",
+   "source_url": "https://doi.org/10.1109/JLT.2024.3521501",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T18:00:00+09:00",
+   "last_checked_at": "2026-12-01T18:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 395
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/MLSP55844.2023.10285964",
+   "identity_tokens": [
+    "DOI:10.1109/MLSP55844.2023.10285964"
+   ],
+   "title": "Compressing Wav2vec2 for Embedded Applications",
+   "reason": "Wav2vec2エンコーダ密層を遺伝的アルゴリズムで枝刈りし40%削減する埋め込み向け圧縮だが、対象は音声認識モデル固有でLLM推論への汎用的な圧縮機構としての貢献は限定的である。",
+   "source_url": "https://doi.org/10.1109/MLSP55844.2023.10285964",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T18:00:00+09:00",
+   "last_checked_at": "2026-12-01T18:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 395
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.12677/csa.2020.105091",
+   "identity_tokens": [
+    "DOI:10.12677/csa.2020.105091"
+   ],
+   "title": "Chinese Named Entity Recognition Method Based on ALBERT",
+   "reason": "ALBERTとBiLSTM-CRFで中国語固有表現認識のF1を測るタスクモデル研究であり、パラメータ削減はALBERT採用の副次効果で推論システムへの貢献はない。",
+   "source_url": "https://doi.org/10.12677/csa.2020.105091",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T18:00:00+09:00",
+   "last_checked_at": "2026-12-01T18:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 395
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.21437/interspeech.2025-1359",
+   "identity_tokens": [
+    "DOI:10.21437/interspeech.2025-1359"
+   ],
+   "title": "Switch Conformer with Universal Phonetic Experts for Multilingual ASR",
+   "reason": "ConformerのFFNを疎な音響専門家MoEへ置換し専門家1つだけを活性化して多言語ASRの容量を増やすが、推論コストは従来とほぼ同等で、狙いはASR性能であり推論効率化の機構は薄い。",
+   "source_url": "https://doi.org/10.21437/interspeech.2025-1359",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T18:00:00+09:00",
+   "last_checked_at": "2026-12-01T18:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 396
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.24963/ijcai.2024/433",
+   "identity_tokens": [
+    "DOI:10.24963/ijcai.2024/433"
+   ],
+   "title": "SpecAR-Net: Spectrogram Analysis and Representation Network for Time Series",
+   "reason": "時系列を時間・周波数両領域の複素畳み込みで表現するSpecAR-Netの分類・予測等下流タスク性能研究であり、推論システムとは無関係である。",
+   "source_url": "https://doi.org/10.24963/ijcai.2024/433",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T18:00:00+09:00",
+   "last_checked_at": "2026-12-01T18:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 396
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2406.17442",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2406.17442"
+   ],
+   "title": "Mamba24/8D: Enhancing Global Interaction in Point Clouds via State Space Model",
+   "reason": "状態空間モデルMambaを3D点群意味セグメンテーションへ適用するPambaの提案であり、線形計算量は点群処理のためのものでLLM推論への貢献はない。",
+   "source_url": "https://doi.org/10.48550/arXiv.2406.17442",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T18:00:00+09:00",
+   "last_checked_at": "2026-12-01T18:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 396
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2508.05186",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2508.05186"
+   ],
+   "title": "Learning to See and Act: Task-Aware View Planning for Robotic Manipulation",
+   "reason": "ロボット操作VLA向けにタスク認識型の仮想視点探索とTaskMoE視覚エンコーダで操作成功率を上げる研究であり、推論効率ではなくロボット制御能力が目的である。",
+   "source_url": "https://doi.org/10.48550/arXiv.2508.05186",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T18:00:00+09:00",
+   "last_checked_at": "2026-12-01T18:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 397
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2510.27266",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2510.27266"
+   ],
+   "title": "HyperClick: Advancing Reliable GUI Grounding via Uncertainty Calibration",
+   "reason": "GUIグラウンディングの信頼度較正を自己批判強化学習で行うHyperClickは、エージェントのクリック予測の信頼性向上が目的で推論システムへの貢献はない。",
+   "source_url": "https://doi.org/10.48550/arXiv.2510.27266",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T18:00:00+09:00",
+   "last_checked_at": "2026-12-01T18:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 397
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "SemanticScholar:d4e1bb7c90607441103ef222806e9aa46610ad0c",
+   "identity_tokens": [
+    "SemanticScholar:d4e1bb7c90607441103ef222806e9aa46610ad0c"
+   ],
+   "title": "Processing Natural Language on Embedded Devices: How Well Do Modern Models Perform?",
+   "reason": "BERT系モデルをRaspberry PiやJetson等の組込み基盤8構成で実測し資源・精度トレードオフを示すオンデバイス推論の性能研究だが、新しい推論機構の提案はなく計測知見に留まる。",
+   "source_url": "https://www.semanticscholar.org/paper/d4e1bb7c90607441103ef222806e9aa46610ad0c",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T18:00:00+09:00",
+   "last_checked_at": "2026-12-01T18:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 397
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2306.17184",
+   "identity_tokens": [
+    "arXiv:2306.17184"
+   ],
+   "title": "State space models can express n-gram languages",
+   "reason": "状態空間モデルがnグラム言語を表現できることを構成的に示す表現力の理論研究であり、推論システムの効率や実装への直接貢献はない。",
+   "source_url": "https://arxiv.org/abs/2306.17184",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T18:00:00+09:00",
+   "last_checked_at": "2026-12-01T18:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 398
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2402.16689",
+   "identity_tokens": [
+    "arXiv:2402.16689"
+   ],
+   "title": "Adaptation of Biomedical and Clinical Pretrained Models to French Long Documents: A Comparative Study",
+   "reason": "フランス語生物医学・臨床文書向けにLongformer化等の適応戦略を16の下流タスクで比較するドメイン適応研究であり、推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2402.16689",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T18:00:00+09:00",
+   "last_checked_at": "2026-12-01T18:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 398
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2411.03260",
+   "identity_tokens": [
+    "arXiv:2411.03260"
+   ],
+   "title": "ShadowMamba: State-Space Model with Boundary-Region Selective Scan for Shadow Removal",
+   "reason": "境界領域選択的スキャンを持つMambaで画像の影除去を行う低レベルビジョン研究であり、線形複雑性は影除去モデルのためのものでLLM推論とは無関係である。",
+   "source_url": "https://arxiv.org/abs/2411.03260",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T18:00:00+09:00",
+   "last_checked_at": "2026-12-01T18:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 398
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2501.19099",
+   "identity_tokens": [
+    "arXiv:2501.19099"
+   ],
+   "title": "Elucidating Subspace Perturbation in Zeroth-Order Optimization: Theory and Practice at Scale",
+   "reason": "零次最適化の部分空間摂動を理論化しMeZO-BCDでOPT-13Bの微調整を高速化する研究であり、対象は学習・微調整の高速化であって推論ではない。",
+   "source_url": "https://arxiv.org/abs/2501.19099",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T18:00:00+09:00",
+   "last_checked_at": "2026-12-01T18:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 399
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2506.11472",
+   "identity_tokens": [
+    "arXiv:2506.11472"
+   ],
+   "title": "Toward Inherently Robust VLMs Against Visual Perception Attacks",
+   "reason": "自動運転知覚向けに微調整した視覚言語モデルV2LMの敵対的攻撃への頑健性を評価する研究であり、推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2506.11472",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T18:00:00+09:00",
+   "last_checked_at": "2026-12-01T18:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 399
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2507.04453",
+   "identity_tokens": [
+    "arXiv:2507.04453"
+   ],
+   "title": "ESSA: Evolutionary Strategies for Scalable Alignment",
+   "reason": "ESSAは推論のみの進化探索でLoRA特異値を最適化する勾配フリーのアライメント学習手法であり、推論は学習の内部手段で最終目的は学習の高速化である。",
+   "source_url": "https://arxiv.org/abs/2507.04453",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T18:00:00+09:00",
+   "last_checked_at": "2026-12-01T18:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 399
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2508.01695",
+   "identity_tokens": [
+    "arXiv:2508.01695"
+   ],
+   "title": "DexReMoE:In-hand Reorientation of General Object via Mixtures of Experts",
+   "reason": "DexReMoEは形状別専門家ポリシーのMoEで把持物の手内再配置を行うロボット制御研究であり、MoEは制御ポリシーの統合であって推論システムとは無関係である。",
+   "source_url": "https://arxiv.org/abs/2508.01695",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T18:00:00+09:00",
+   "last_checked_at": "2026-12-01T18:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 400
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2508.02247",
+   "identity_tokens": [
+    "arXiv:2508.02247"
+   ],
+   "title": "ByteGen: A Tokenizer-Free Generative Model for Orderbook Events in Byte Space",
+   "reason": "板情報イベントをバイト列として自己回帰生成するByteGenは高頻度金融市場のモデリング応用であり、トークナイザ排除も金融データ表現のためで推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2508.02247",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T18:00:00+09:00",
+   "last_checked_at": "2026-12-01T18:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 400
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2511.00267",
+   "identity_tokens": [
+    "arXiv:2511.00267"
+   ],
+   "title": "Advancing AI Challenges for the United States Department of the Air Force*",
+   "reason": "米国空軍とMITのAI Acceleratorが公開したAIチャレンジ課題の進捗紹介記事であり、推論システムの技術的貢献を含む論文ではない。",
+   "source_url": "https://arxiv.org/abs/2511.00267",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T18:00:00+09:00",
+   "last_checked_at": "2026-12-01T18:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 400
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2511.01893",
+   "identity_tokens": [
+    "arXiv:2511.01893"
+   ],
+   "title": "mLR: Scalable Laminography Reconstruction based on Memoization",
+   "reason": "mLRはラミノグラフィ再構成ADMM-FFTのFFT演算をメモ化とGPUオフロードで高速化する画像再構成研究であり、対象はCT再構成であってLLM推論ではない。",
+   "source_url": "https://arxiv.org/abs/2511.01893",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T18:00:00+09:00",
+   "last_checked_at": "2026-12-01T18:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 401
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2512.17636",
+   "identity_tokens": [
+    "arXiv:2512.17636"
+   ],
+   "title": "Trust-Region Adaptive Policy Optimization",
+   "reason": "TRAPOはSFTとRLを交互に行うLLM事後学習の枠組みであり、推論時ではなく学習パイプラインの効率と推論能力向上が目的である。",
+   "source_url": "https://arxiv.org/abs/2512.17636",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T18:00:00+09:00",
+   "last_checked_at": "2026-12-01T18:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 401
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1016/j.patcog.2025.112915",
+   "identity_tokens": [
+    "DOI:10.1016/j.patcog.2025.112915"
+   ],
+   "title": "SVA: Towards speech-Enabled vision-Language-Action model",
+   "reason": "SVAはCosyVoiceとSigLIPの表現を軽量アクション専門家で統合し音声指示でロボットを制御するVLAモデルであり、目的はロボット操作能力でLLM推論システムへの貢献はない。",
+   "source_url": "https://doi.org/10.1016/j.patcog.2025.112915",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T18:00:00+09:00",
+   "last_checked_at": "2026-12-01T18:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 401
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ACCESS.2026.3674626",
+   "identity_tokens": [
+    "DOI:10.1109/ACCESS.2026.3674626"
+   ],
+   "title": "Real-Time Atmospheric Turbulence Mitigation Using CPU-Based Multiframe Fusion on Embedded Electro-Optical Systems",
+   "reason": "組込み電気光学装置向けにCPUのみのマルチフレーム融合で大気乱流を軽減する画像処理研究であり、言語モデル推論とは対象が異なる。",
+   "source_url": "https://doi.org/10.1109/ACCESS.2026.3674626",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T18:00:00+09:00",
+   "last_checked_at": "2026-12-01T18:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 402
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/CVPRW67362.2025.00405",
+   "identity_tokens": [
+    "DOI:10.1109/CVPRW67362.2025.00405"
+   ],
+   "title": "Deciding the Path: Leveraging Multi-Agent Systems for Solving Complex Tasks",
+   "reason": "LLMマルチエージェントの動的ルーティングとツール選択で計算複雑度の低減を謳うが、評価は数学・コード・SQLの課題精度中心で、サービングや推論コストの機構・実測は示されていない。",
+   "source_url": "https://doi.org/10.1109/CVPRW67362.2025.00405",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T18:00:00+09:00",
+   "last_checked_at": "2026-12-01T18:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 402
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/EIECC67963.2025.11409632",
+   "identity_tokens": [
+    "DOI:10.1109/EIECC67963.2025.11409632"
+   ],
+   "title": "Scale-Up Interconnect Technology in AI Clusters: Architecture Evolution, Performance Analysis, and Development Trends",
+   "reason": "AIクラスタのスケールアップ相互接続技術の進化と動向を整理するレビューであり、分散基盤として推論にも関連しうるが主対象はテンソル並列の分散学習で新規機構の提案はない。",
+   "source_url": "https://doi.org/10.1109/EIECC67963.2025.11409632",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T18:00:00+09:00",
+   "last_checked_at": "2026-12-01T18:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 402
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ETFA61755.2024.10710750",
+   "identity_tokens": [
+    "DOI:10.1109/ETFA61755.2024.10710750"
+   ],
+   "title": "Prototype-aware Feature Selection for Multi-view Action Prediction in Human-Robot Collaboration",
+   "reason": "ProtoPruneはプロトタイプ認識型トークン枝刈りでViTのGFLOPsを37%削減し行動予測のスループットを上げるが、対象は人間ロボット協働の映像行動認識固有でLLM推論への直接適用ではない。",
+   "source_url": "https://doi.org/10.1109/ETFA61755.2024.10710750",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-01T18:00:00+09:00",
+   "last_checked_at": "2026-12-01T18:00:00+09:00",
+   "linked_from": [
+    "worklist"
+   ],
+   "worklist_rank": 403
+  }
+ ]
+}
