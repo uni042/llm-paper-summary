@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-02T22:45:56+00:00",
-  "record_count": 22609,
+  "updated_at": "2026-12-02T22:51:36+00:00",
+  "record_count": 22615,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -324795,6 +324795,90 @@
         "worklist"
       ],
       "title": "T-Control: An Efficient Dynamic Tensor Rematerialization System for DNN Training"
+    },
+    "arXiv:2602.05829": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.05829",
+      "identity_tokens": [
+        "arXiv:2602.05829"
+      ],
+      "reason": "Weaverは動画推論のためにポリシーモデルが多様なツールを動的に呼び出すエンドツーエンド学習可能なマルチモーダルエージェントシステムで、強化学習によるツール使用方略の学習と動画ベンチマーク性能が主題であり、LLM推論システムの実行効率への貢献は要旨に確認できない。",
+      "first_checked_at": "2026-12-02T22:51:34+00:00",
+      "last_checked_at": "2026-12-02T22:51:34+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "Weaver: End-to-End Agentic System Training for Video Interleaved Reasoning"
+    },
+    "arXiv:2603.19335": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.19335",
+      "identity_tokens": [
+        "arXiv:2603.19335"
+      ],
+      "reason": "OXRLはDPO・SimPO・KTO・GRPO等51種の事後学習アルゴリズムを同一基盤で実装し、モデル規模による順位逆転等を約240回の学習実行で比較した事後学習の実証研究であり、学習アルゴリズム選択の知見が主題で、推論システムへの技術的貢献は要旨にない。",
+      "first_checked_at": "2026-12-02T22:51:34+00:00",
+      "last_checked_at": "2026-12-02T22:51:34+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "Do Post-Training Algorithms Actually Differ? A Controlled Study Across Model Scales Uncovers Scale-Dependent Ranking Inversions"
+    },
+    "arXiv:2605.27825": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.27825",
+      "identity_tokens": [
+        "arXiv:2605.27825"
+      ],
+      "reason": "MRMMIAはチャットエージェントのメモリストアに候補メモリが含まれるかを複数回のリコールプローブで推測するメンバーシップ推論攻撃であり、エージェントメモリのプライバシー漏洩の評価が主題で、メモリ機構や推論実行を改善する技術的貢献は要旨に確認できない。",
+      "first_checked_at": "2026-12-02T22:51:34+00:00",
+      "last_checked_at": "2026-12-02T22:51:34+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "MRMMIA: Membership Inference Attacks on Memory in Chat Agents"
+    },
+    "arXiv:2606.00832": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.00832",
+      "identity_tokens": [
+        "arXiv:2606.00832"
+      ],
+      "reason": "Momentoは複数セッションにまたがる永続メモリと時間的依存を要するエージェントタスクのベンチマークであり、現行エージェントがユーザ状態の誤推定で失敗することを示す能力評価専用の研究で、推論システムやメモリ実行機構の提案は要旨にない。",
+      "first_checked_at": "2026-12-02T22:51:34+00:00",
+      "last_checked_at": "2026-12-02T22:51:34+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "Momento: Evaluating Persistent Memory and Reasoning with Multi-Session Agentic Conversations"
+    },
+    "DOI:10.1016/j.neucom.2026.133570": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1016/j.neucom.2026.133570",
+      "identity_tokens": [
+        "DOI:10.1016/j.neucom.2026.133570"
+      ],
+      "reason": "タイトル自体が、マルチモーダルなうつ病検出（depression detection）という疾病判定の異分野応用を明示しており、attentionやMambaはその応用内の技術要素にすぎず、LLM推論システムへの技術的貢献の主題ではないことがタイトルから明白なため、タイトル先行走査で対象外とする。",
+      "first_checked_at": "2026-12-02T22:51:35+00:00",
+      "last_checked_at": "2026-12-02T22:51:35+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "AttMamba: Mamba with attention mechanism for multimodal depression detection"
+    },
+    "DOI:10.1016/j.neucom.2026.132971": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1016/j.neucom.2026.132971",
+      "identity_tokens": [
+        "DOI:10.1016/j.neucom.2026.132971"
+      ],
+      "reason": "タイトル自体が、多参照動的エントロピーモデルによる深度対応の画像圧縮（image compression）という画像符号化の異分野主題を明示しており、LLM推論システムの対象（推論・サービング・KVキャッシュ・量子化等）とは明白に異なるため、タイトル先行走査で対象外とする。",
+      "first_checked_at": "2026-12-02T22:51:35+00:00",
+      "last_checked_at": "2026-12-02T22:51:35+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "Depth aware image compression with multi-reference dynamic entropy model"
     }
   }
 }
