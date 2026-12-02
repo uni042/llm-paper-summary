@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Implementation of transformer-based LLMs with large-scale optoelectronic neurons on a CMOS compatible platform",
+      "source_url": "https://arxiv.org/abs/2511.04136",
+      "year": 2025,
+      "published": "2025-11-06",
+      "venue": "APL Machine Learning",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The recent rapid deployment of data center infrastructures for performing large language models (LLMs) and related artificial intelligence applications in the cloud is predicted to incur exponentially growing energy consumption in the near-term future. In this paper, we propose and analyze the implementation of the transformer model, which is the cornerstone of the modern LLMs, with novel large-scale optoelectronic neurons constructed over a complementary metal–oxide–semiconductor (CMOS) compatible platform. With all of the required optoelectronic devices and electronic circuits integrated in a chiplet only about 2 × 3 cm2 in size, 175 × 109 parameters in the case of GPT-3 are shown to perform inference at an unprecedented speed of 12.6 POPS using only a 40 nm CMOS process node, orchestrated by an optoelectronic reinvention of systolic array with no data skew and negligible propagation delay, along with a high power efficiency of 74 TOPS/W and a high area efficiency of 19 TOPS/mm2. The influence of quantization formats and hardware-induced errors is numerically investigated and is shown to have a minimal impact. Our study presents a new yet practical path toward analog neural processing units (NPUs) to complement existing digital processing units.",
+      "identifiers": [
+        "SemanticScholar:7c7202f25257c5355e19662d669e2c6a615e28ce"
+      ],
+      "semantic_scholar_id": "7c7202f25257c5355e19662d669e2c6a615e28ce",
+      "canonical_id": "arXiv:2511.04136",
+      "arxiv_id": "2511.04136",
+      "doi": "10.1063/5.0313015",
+      "authors": [
+        "N. Na",
+        "Chih-Hao Cheng",
+        "Shou-Chen Hsu",
+        "Che-Fu Liang",
+        "Chung-Chih Lin",
+        "Nathaniel Y. Na",
+        "Andrew I. Shieh",
+        "Erik Chen",
+        "H. Rong",
+        "R. Soref"
+      ],
+      "priority": 2,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 2,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 391,
+        "matched_prestigious_venue": null
+      },
+      "reason": "CMOSイメージセンサ基盤上の光電子ニューロンと光電子シストリックアレイでGPT-3規模175BパラメータのTransformer推論を12.6POPS・74TOPS/Wで実行するLLM推論ハードウェア実装を具体的に示している。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Effective and Efficient Schema-aware Information Extraction Using On-Device Large Language Models",
+      "source_url": "https://arxiv.org/abs/2505.14992",
+      "year": 2025,
+      "published": "2025-05-21",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Information extraction (IE) plays a crucial role in natural language processing (NLP) by converting unstructured text into structured knowledge. Deploying computationally intensive large language models (LLMs) on resource-constrained devices for information extraction is challenging, particularly due to issues like hallucinations, limited context length, and high latency-especially when handling diverse extraction schemas. To address these challenges, we propose a two-stage information extraction approach adapted for on-device LLMs, called Dual-LoRA with Incremental Schema Caching (DLISC), which enhances both schema identification and schema-aware extraction in terms of effectiveness and efficiency. In particular, DLISC adopts an Identification LoRA module for retrieving the most relevant schemas to a given query, and an Extraction LoRA module for performing information extraction based on the previously selected schemas. To accelerate extraction inference, Incremental Schema Caching is incorporated to reduce redundant computation, substantially improving efficiency. Extensive experiments across multiple information extraction datasets demonstrate notable improvements in both effectiveness and efficiency.",
+      "identifiers": [
+        "SemanticScholar:5d0974d7950f49c9b39deaedc7af05fdab63952f"
+      ],
+      "semantic_scholar_id": "5d0974d7950f49c9b39deaedc7af05fdab63952f",
+      "canonical_id": "arXiv:2505.14992",
+      "arxiv_id": "2505.14992",
+      "doi": "10.48550/arXiv.2505.14992",
+      "authors": [
+        "Zhihao Wen",
+        "Sheng Liang",
+        "Ya-Xiong Wu",
+        "Yong-Yue Zhang",
+        "Yong Liu"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 560,
+        "matched_prestigious_venue": null
+      },
+      "reason": "オンデバイスLLMによるスキーマ対応情報抽出でDual-LoRAと増分スキーマキャッシングを導入し、冗長計算を削って抽出推論の効率とレイテンシを改善する機構が要旨で具体的に確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-4f9de3eab79b",
+    "round": "libimp-4f9de3eab79babde-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-4f9de3eab79babde-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-4f9de3eab79babde-pre01.json",
+    "receipt": "sha256:2ac7d520b5e2d19d71476eeed6844808a56f5b13a79214b6361eb8dcc6edadce"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-4f9de3eab79b",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "TRACER: Per-Tool Context Retention for LLM Agents via Consequence-Attributed Reinforcement Learning",
+      "source_url": "https://arxiv.org/abs/2608.29363",
+      "year": 2026,
+      "published": "2026-08-29",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Enterprise data agents answer business queries by chaining many tool calls over multiple reasoning steps, routinely accumulating hundreds of thousands of context tokens per session. Existing compression strategies typically allocate retention budgets without accounting for the downstream consequences of removing individual tool outputs. Aggressive compression may therefore trigger costly tool re-invocations that offset the initial savings. We call this the compression--consequence gap. To close it, we propose TRACER, which formulates compression as a sequential per-tool decision problem. A lightweight REINFORCE policy assigns query-conditioned retention ratios using only information available at each compression event. Its consequence-aware objective jointly accounts for task success, total token consumption, and post-compression tool re-invocations. To improve credit assignment, TRACER uses a learned outcome model to compare the predicted consequences of the selected retention ratio with those of fully retaining each tool output. On held-out production queries across three compressor backends, TRACER reduces total token consumption by 29--46% relative to keeping all context while maintaining comparable or higher task success. Compared with a tool-type-conditional static policy, TRACER provides an additional 15--18% of token savings. Interventional rollouts show that the learned per-tool credit scores correlate with measured single-tool consequences. The learned policy also yields positive savings when transferred across agent backbones and compressor architectures, and reduces token consumption by 18--25% on five held-out LOCA-bench environments. These results demonstrate the value of consequence-aware, per-tool context retention for improving the efficiency of long-horizon language agents.",
+      "identifiers": [
+        "SemanticScholar:8d6992fa9843af26f3c90d588ed97768c9fea93e"
+      ],
+      "semantic_scholar_id": "8d6992fa9843af26f3c90d588ed97768c9fea93e",
+      "canonical_id": "arXiv:2608.29363",
+      "arxiv_id": "2608.29363",
+      "doi": "10.48550/arXiv.2608.29363",
+      "authors": [
+        "Zihao Lin",
+        "Ye Wu",
+        "Mengning Yang",
+        "Xu Liu",
+        "Yi-Zhou Liu",
+        "Qian-He Ke",
+        "Qing Guo"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 95,
+        "matched_prestigious_venue": null
+      },
+      "reason": "TRACERはLLMエージェントのツール出力ごとに保持率を強化学習で決める文脈圧縮手法で、再呼び出しの副作用まで考慮し総トークン消費を29〜46%削減しており、推論時コンテキスト効率化への直接の技術的貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-2b75eb00da60",
+    "round": "libimp-2b75eb00da60fd44-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-2b75eb00da60fd44-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-2b75eb00da60fd44-pre01.json",
+    "receipt": "sha256:85d97936a8efba65cf18d6390694738be1b10cadcb1be2ba984e7069dad07aa7"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-2b75eb00da60",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "rtLoad: RDMA-Based Fast Scalable Loading for Large Language Models",
+      "source_url": "https://doi.org/10.1109/ICCTIT68197.2025.11406447",
+      "year": 2025,
+      "published": "2025-12-26",
+      "venue": "2025 5th International Conference on Communication Technology and Information Technology (ICCTIT)",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Serverless computing facilitates elastic scaling for large language model (LLM) inference, but cold start latency—caused by inefficient loading of massive model parameters—limits its real-world applicability. Traditional TCP/IP-based remote loading suffers from high latency and CPU overhead, while local SSD caching solutions incur severe storage redundancy and underutilize distributed caches. To address these challenges, this paper proposes rtLoad, an efficient and scalable LLM parameter loading system based on RDMA (Remote Direct Memory Access) mechanism, integrating a client-server (CS) architecture with client-to-client (C2C) data sharing. rtLoad partitions models into 32MB fine-grained blocks, leverages GPUDirect RDMA to bypass the OS kernel call, and overlaps SSD I/O with RDMA transmission asynchronously. Clients holding model caches can act as data providers to enable C2C transmission, and a dynamic scheduling algorithm optimizes block distribution based on node load and network proximity. Experimental results on DeepSeek-R1-Distill-Qwen-7B and 14B models show that rtLoad outperforms existing methods significantly: compared with ServerlessLLM, rtLoad reduces loading time by up to 67% in warm start scenarios and 46% in dual-server cold start scenarios. For 4 concurrent clients loading the 14B model, rtLoad achieves a loading time of 3.16s, which is 20× faster than NFS-based loading. rtLoad effectively addresses the scalability and efficiency bottlenecks of LLM loading in serverless environments.",
+      "identifiers": [
+        "SemanticScholar:31def83299527f80538a3cb713cf83b33098bd85"
+      ],
+      "semantic_scholar_id": "31def83299527f80538a3cb713cf83b33098bd85",
+      "doi": "10.1109/ICCTIT68197.2025.11406447",
+      "canonical_id": "DOI:10.1109/ICCTIT68197.2025.11406447",
+      "authors": [
+        "Xiaojian Pan",
+        "Chu-Xuan Zeng",
+        "Du Liang",
+        "Ma Cheng",
+        "Dan Huang"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 341,
+        "matched_prestigious_venue": null
+      },
+      "reason": "サーバレスLLM推論のコールドスタートを対象に、RDMAとGPUDirectによる32MBブロック単位のモデルパラメータ高速ロードとクライアント間共有・動的スケジューリングを提案しロード時間を大幅削減しており推論システムへ直接貢献する。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-2afcba44d0c9",
+    "round": "libimp-2afcba44d0c9074f-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-2afcba44d0c9074f-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-2afcba44d0c9074f-pre01.json",
+    "receipt": "sha256:6c7b4bf7931c878320e5e94bd1ad3d04b8d63f12f4c8a5f5842e8ec053dee52b"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-2afcba44d0c9",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "MoonPoly: Bridging Code Generation and Adaptive Execution via Micro-Kernel Polymerization for Optimizing Dynamic-Shape Tensor Operators",
+      "source_url": "https://doi.org/10.1145/3818618",
+      "year": 2026,
+      "published": "2026-06-03",
+      "venue": "ACM Transactions on Architecture and Code Optimization (TACO)",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The prevalence of dynamic tensor shapes, driven by applications like language model serving with varying sequence lengths, is a defining characteristic of modern deep neural networks. This dynamism poses a fundamental challenge: reconciling the need for intensive, offline code generation to achieve peak performance with the demand for low-latency, adaptive execution to handle unpredictable runtime tensor shapes. Consequently, mainstream strategies are ineffective. Vendor-provided libraries, while highly optimized for a subset of common shapes, suffer performance degradation on unconventional ones. Static tensor compilers are hamstrung by prohibitive just-in-time compilation overheads for each new shape. While recent dynamic-shape compilers offer an alternative, they rely on predefined shape ranges, making them brittle when inputs fall outside these bounds. To resolve this tension, we present MoonPoly, a dynamic-shape tensor compiler that introduces micro-kernel polymerization. Our approach decouples these conflicting requirements through a two-stage process. In the offline stage, it performs intensive auto-tuning to generate a set of micro-kernels and corresponding performance models. The online stage then performs adaptive execution, rapidly assembling a near-optimal tensor operator on-the-fly, guided by a lightweight cost model. Evaluated on an NVIDIA A100 GPU, MoonPoly achieves an average operator-level speedup of 1.27× over the cuBLAS library across a diverse set of operators and data types, which in turn yields end-to-end inference acceleration for a variety of models, including BERT, the Vision Transformer, and large language models.",
+      "identifiers": [
+        "SemanticScholar:7770f15bde197a1990213cb412fd6b338f6aaae7"
+      ],
+      "semantic_scholar_id": "7770f15bde197a1990213cb412fd6b338f6aaae7",
+      "doi": "10.1145/3818618",
+      "canonical_id": "DOI:10.1145/3818618",
+      "authors": [
+        "Yang-Yu Zhang",
+        "Guang-Li Li",
+        "Feng Yu",
+        "Fan Luo",
+        "Qian-Qi Sun",
+        "Xue-Ying Wang",
+        "Jia-Cheng Zhao",
+        "Hui-Min Cui",
+        "Xiao-Bing Feng",
+        "Jing-Ling Xue"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 182,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨は動的テンソル形状向けコンパイラMoonPolyがマイクロカーネル重合でオフライン自動チューニングとオンライン適応実行を分離し、A100でcuBLAS比平均1.27倍の演算子高速化とLLMを含むモデル推論の高速化を実証しており、推論カーネル・コンパイラへの直接貢献が確認できるため採用とする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "LLaVA-Zip: Adaptive Visual Token Compression with Intrinsic Image Information",
+      "source_url": "https://arxiv.org/abs/2412.08771",
+      "year": 2024,
+      "published": "2024-12-11",
+      "venue": "arXiv.org",
+      "citation_count": 3,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Multi-modal large language models (MLLMs) utilizing instruction-following data, such as LLaVA, have achieved great progress in the industry. A major limitation in these models is that visual tokens consume a substantial portion of the maximum token limit in large language models (LLMs), leading to increased computational demands and decreased performance when prompts include multiple images or videos. Industry solutions often mitigate this issue by increasing computational power, but this approach is less feasible in academic environments with limited resources. In this study, we propose Dynamic Feature Map Reduction (DFMR) based on LLaVA-1.5 to address the challenge of visual token overload. DFMR dynamically compresses the visual tokens, freeing up token capacity. Our experimental results demonstrate that integrating DFMR into LLaVA-1.5 significantly improves the performance of LLaVA in varied visual token lengths, offering a promising solution for extending LLaVA to handle multi-image and video scenarios in resource-constrained academic environments and it can also be applied in industry settings for data augmentation to help mitigate the scarcity of open-domain image-text pair datasets in the continued pretraining stage.",
+      "identifiers": [
+        "SemanticScholar:0463becaf1c27325b354f1563fd1c20e2040222f"
+      ],
+      "semantic_scholar_id": "0463becaf1c27325b354f1563fd1c20e2040222f",
+      "canonical_id": "arXiv:2412.08771",
+      "arxiv_id": "2412.08771",
+      "doi": "10.48550/arXiv.2412.08771",
+      "authors": [
+        "Ke Wang",
+        "Hong Xuan"
+      ],
+      "priority": 3,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 3,
+        "citation_count": 3,
+        "total": 3,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 721,
+        "matched_prestigious_venue": null
+      },
+      "reason": "LLaVA-1.5の視覚トークンがトークン上限を圧迫し計算量を増やす問題に対し、特徴マップを動的に圧縮するDFMRで視覚トークンを削減し、複数画像・動画入力時の処理を可能にする直接的な推論効率化である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-1589431439fe",
+    "round": "libimp-1589431439fe6d3c-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-1589431439fe6d3c-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-1589431439fe6d3c-pre01.json",
+    "receipt": "sha256:73d45ef2165bbbdcda6b16a2be63df20e354f7d4ef80d52c886cfdcd79c09b44"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-1589431439fe",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "DEAP: Design Space Exploration for DNN Accelerator Parallelism",
+      "source_url": "https://arxiv.org/abs/2312.15388",
+      "year": 2023,
+      "published": "2023-12-24",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The boom in Large Language Models (LLMs) like GPT-4 and ChatGPT has marked a significant advancement in artificial intelligence. These models are becoming increasingly complex and powerful to train and serve. This growth in capabilities comes with a substantial increase in computational requirements, both in terms of hardware resources and energy consumption. The goal of this paper is to showcase how hardware and software co-design can come together and allow us to create customized hardware systems for specific LLM workloads. We propose a simulation workflow that allows us to combine model parallelism techniques with a multi-accelerator simulation framework for efficiency metrics. We focus on inference workloads and report power, cycle, and latency metrics upon performing a design space exploration search over multiple software and hardware configurations.",
+      "identifiers": [
+        "SemanticScholar:2385b5263646954287a2a2baf04bae5b969a45e1"
+      ],
+      "semantic_scholar_id": "2385b5263646954287a2a2baf04bae5b969a45e1",
+      "canonical_id": "arXiv:2312.15388",
+      "arxiv_id": "2312.15388",
+      "doi": "10.48550/arXiv.2312.15388",
+      "authors": [
+        "Ekansh Agrawal",
+        "Xiang-Yu Xu"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1074,
+        "matched_prestigious_venue": null
+      },
+      "reason": "LLMの推論ワークロードを対象にモデル並列化手法とマルチアクセラレータシミュレーションを組み合わせ、電力・サイクル・レイテンシ指標でハードウェア／ソフトウェア構成の設計空間探索を行うDEAPを提案しており、推論基盤の計測・シミュレーションとアクセラレータ並列化への直接貢献である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "A Dynamic Allocation Scheme for Adaptive Shared-Memory Mapping on Kilo-Core RV Clusters for Attention-Based Model Deployment",
+      "source_url": "https://arxiv.org/abs/2508.01180",
+      "year": 2025,
+      "published": "2025-07-28",
+      "venue": "IEEE International Conference on Application-Specific Systems, Architectures, and Processors",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Attention-based models demand flexible hardware to manage diverse kernels with varying arithmetic intensities and memory access patterns. Large clusters with shared L1 memory, a common architectural pattern, struggle to fully utilize their processing elements (PEs) when scaled up due to reduced throughput in the hierarchical PE-to-L1 intra-cluster interconnect. This paper presents Dynamic Allocation Scheme (DAS), a runtime programmable address remapping hardware unit coupled with a unified memory allocator, designed to minimize data access contention of PEs onto the multi-banked L1. We evaluated DAS on an aggressively scaled-up 1024-PE RISC-V cluster with Non-Uniform Memory Access (NUMA) PE-to-L1 interconnect to demonstrate its potential for improving data locality in large parallel machine learning workloads. For a Vision Transformer (ViT)-L/16 model, each encoder layer executes in 5.67 ms, achieving a $1.94 \\times$ speedup over the fixed word-level interleaved baseline with 0.81 PE utilization. Implemented in 12nm FinFET technology, DAS incurs $<0.1 \\%$ area overhead.",
+      "identifiers": [
+        "SemanticScholar:2e58a311987da1ceb731efdc110038d1de3ea762"
+      ],
+      "semantic_scholar_id": "2e58a311987da1ceb731efdc110038d1de3ea762",
+      "canonical_id": "arXiv:2508.01180",
+      "arxiv_id": "2508.01180",
+      "doi": "10.1109/ASAP65064.2025.00012",
+      "authors": [
+        "Bo-Wen Wang",
+        "Marco Bertuletti",
+        "Yi-Chao Zhang",
+        "V. J. Jung",
+        "L. Benini"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 492,
+        "matched_prestigious_venue": null
+      },
+      "reason": "大規模共有L1メモリクラスタでPEからL1へのアクセス競合がスループットを落とす問題に対し、ランタイム再構成可能なアドレス再マッピング装置DASと統一メモリアロケータを提案し、1024 PEのRISC-Vクラスタ上でViT-L/16のエンコーダ層を1.94倍高速化した注意ベースモデル展開向けの直接のハードウェア貢献である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Poster: Optimizing Transmission for Privacy-Preserving Edge-Cloud Split LLM Inference",
+      "source_url": "https://doi.org/10.1109/ICNP65844.2025.11192440",
+      "year": 2025,
+      "published": "2025-09-22",
+      "venue": "IEEE International Conference on Network Protocols",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Today’s cloud-centric Large Language Model (LLM) inference can raise privacy concerns, as raw user data is sent over public networks. Split LLM inference offers a promising alternative by handling sensitive stages, such as prefill and input/output decoding, locally at the edge while offloading heavy intermediate decoding layers to the cloud. This approach could enhance privacy, yet it introduces a key challenge: how to transfer large intermediate vectors with ultra-low latency and high reliability over dynamic networks. We explore a potential transmission framework combining (i) dynamic congestion control to adapt flow and reduce queueing/loss, and (ii) adaptive FEC and quantization to balance redundancy with compression. Preliminary results indicate that this approach can achieve lower per-token latency and higher throughput than TCP/QUIC, enabling privacy-preserving LLM services that remain highly responsive and aligned with real-time user experience demands.",
+      "identifiers": [
+        "SemanticScholar:aac5094cbe1d8bb23a38741f288d4e45f7f77ea5"
+      ],
+      "semantic_scholar_id": "aac5094cbe1d8bb23a38741f288d4e45f7f77ea5",
+      "doi": "10.1109/ICNP65844.2025.11192440",
+      "canonical_id": "DOI:10.1109/ICNP65844.2025.11192440",
+      "authors": [
+        "Yun-Xiang Zhou",
+        "Jun-Zhe Wu",
+        "Dao-Lin Zou",
+        "Yanan Huang",
+        "Long Luo",
+        "Hong-Fang Yu"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 436,
+        "matched_prestigious_venue": null
+      },
+      "reason": "プライバシー保護のためprefillや入出力デコードをエッジに残し重い中間デコードをクラウドへ逃がす分割LLM推論について、動的輻輳制御と適応的FEC・量子化で中間ベクトル転送を最適化し、トークン当たりレイテンシ低下とスループット向上を示す直接的な推論伝送の貢献である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "BitMar: Low-Bit Multimodal Fusion with Episodic Memory for Edge Devices",
+      "source_url": "https://arxiv.org/abs/2510.10560",
+      "year": 2025,
+      "published": "2025-10-12",
+      "venue": "Proceedings of the First BabyLM Workshop",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Cross-attention transformers and other multimodal vision-language models excel at grounding and generation; however, their extensive, full-precision backbones make it challenging to deploy them on edge devices. Memory-augmented architectures enhance the utilization of past context; however, most works rarely pair them with aggressive edge-oriented quantization. We introduce BitMar, a quantized multimodal transformer that proposes an external human-like episodic memory for effective image-text generation on hardware with limited resources. BitMar utilizes 1.58-bit encoders, one for text (BitNet-style) and one for vision (DiNOv2-based), to create compact embeddings that are combined and used to query a fixed-size key-value episodic memory. During vector retrieval, the BitNet decoder applies per-layer conditioning, which increases the contextual relevance of generated content. The decoder also employs attention sinks with a sliding-window mechanism to process long or streaming inputs under tight memory budgets. The combination of per-layer conditioning and sliding-window attention achieves a strong quality-speed trade-off, delivering competitive captioning and multimodal understanding at low latency with a small model footprint. These characteristics make BitMar well-suited for edge deployment.",
+      "identifiers": [
+        "SemanticScholar:5abf5d868ec857c1661a94a456a93d1d64cb27e4"
+      ],
+      "semantic_scholar_id": "5abf5d868ec857c1661a94a456a93d1d64cb27e4",
+      "canonical_id": "arXiv:2510.10560",
+      "arxiv_id": "2510.10560",
+      "doi": "10.18653/v1/2025.babylm-main.11",
+      "authors": [
+        "Euhid Aman",
+        "Esteban Carlin",
+        "H. Pao",
+        "Giovanni Beltrame",
+        "Ghaluh Indah Permata Sari",
+        "Yie-Tarng Chen"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 416,
+        "matched_prestigious_venue": null
+      },
+      "reason": "フル精度のマルチモーダルTransformerをエッジへ載せるため1.58ビットのテキスト／視覚エンコーダ、固定サイズのキーバリュー型エピソードメモリ、スライディングウィンドウ注意と注意シンクを組み合わせたBitMarを提案し、厳しいメモリ予算下での画像テキスト生成を実現する低ビット量子化とオンデバイス推論の直接貢献である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Variant Generation and Diversity Strategies for Enhanced Variant Parallelism in Edge AI",
+      "source_url": "https://doi.org/10.1109/GCWkshps68340.2025.11590858",
+      "year": 2025,
+      "published": "2025-12-08",
+      "venue": "2025 IEEE Globecom Workshops (GC Wkshps)",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Serving deep learning models on IoT edge devices faces considerable challenges because of their restricted computational capabilities. Variant Parallelism (VP) mitigates this by distributing lightweight model variants, but has two main limitations: (i) variant generation typically lacks a systematic approach to ensure diversity, and (ii) ensembles composed of identical-sized variants underperform compared to heterogeneous ensembles. To address these issues, we propose Variant-Improved Parallelism (VIP), which advances VP through two main innovations. First, VIP introduces a structured variant generation pipeline that leverages knowledge distillation and targeted model slicing to efficiently produce diverse variants. Second, it employs diversity-inducing methods, such as data augmentation and class-imbalanced training, to enable effective homogeneous ensembles, expanding VP’s utility in environments with similar device capabilities. Experiments on ResNet50 with CIFAR10, CIFAR100, and ImageNet-1K demonstrate that VIP achieves consistent accuracy gains of up to 10%, while preserving VP’s advantages in fault tolerance and communication efficiency, supporting scalable and adaptive edge AI deployments.",
+      "identifiers": [
+        "SemanticScholar:38f13516d13ba17ad85e8767a21b91d338a5fe33"
+      ],
+      "semantic_scholar_id": "38f13516d13ba17ad85e8767a21b91d338a5fe33",
+      "doi": "10.1109/GCWkshps68340.2025.11590858",
+      "canonical_id": "DOI:10.1109/GCWkshps68340.2025.11590858",
+      "authors": [
+        "Navidreza Asadi",
+        "Sagnik Dutta",
+        "W. Kellerer"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 359,
+        "matched_prestigious_venue": null
+      },
+      "reason": "IoTエッジデバイス上で深層学習モデルをサービングするため、知識蒸留とモデルスライシングで多様な軽量バリアントを生成し、Variant Parallelismで分散実行するVIPを提案し、異種アンサンブルによる精度向上と耐障害性・通信効率の維持を示しており、オンデバイス推論の直接的貢献である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-30d6c9ae4ec2",
+    "round": "libimp-30d6c9ae4ec2f346-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 5,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-30d6c9ae4ec2f346-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-30d6c9ae4ec2f346-pre01.json",
+    "receipt": "sha256:c7918e2465fee7d9ef7471c12320b0769a377cb6ab689bdb8f60212187e8cf44"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-30d6c9ae4ec2",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
