@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "reference_main_sha": "973853c89fa40747b2ebc2b204dedb3380f4bbec",
+  "run_key": "muse-20261203-w01-c01::chunk-0001-of-0002",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2011.15091",
+      "identity_tokens": [
+        "arXiv:2011.15091",
+        "https://arxiv.org/abs/2011.15091"
+      ],
+      "title": "Inductive biases for deep learning of higher-level cognition",
+      "reason": "一次要旨は人間・動物の認知における帰納バイアスという仮説の整理であり、深層学習への示唆も分布外汎化など能力面の原理論にとどまる。推論実行・サービング・デコード等のLLM推論システム機構への具体的貢献は要旨に確認できないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2011.15091",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:30:00+09:00",
+      "last_checked_at": "2026-12-03T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 148
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2311.13165",
+      "identity_tokens": [
+        "arXiv:2311.13165",
+        "https://arxiv.org/abs/2311.13165"
+      ],
+      "title": "Multimodal Large Language Models: A Survey",
+      "reason": "一次要旨はマルチモーダル大規模言語モデルの概念・歴史・主要企業の製品・データセット・応用を概観するサーベイであり、推論サービングや実行時メモリ等の推論システム技術を扱う内容は要旨に確認できないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2311.13165",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:30:00+09:00",
+      "last_checked_at": "2026-12-03T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 148
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "SemanticScholar:f4f9ff1fb8fc987e0bbcbf1ae60546a09a74788d",
+      "identity_tokens": [
+        "SemanticScholar:f4f9ff1fb8fc987e0bbcbf1ae60546a09a74788d",
+        "https://www.semanticscholar.org/paper/f4f9ff1fb8fc987e0bbcbf1ae60546a09a74788d"
+      ],
+      "title": "AlpaServe: Statistical Multiplexing with Model Parallelism for Deep Learning Serving",
+      "reason": "一次要旨は、モデル並列を単一モデルの分割だけでなく複数モデルサービング時の統計的多重化に使うAlpaServeを提示し、バースト性ワークロード下で配置・並列化戦略を決めてレイテンシ制約内に処理率を最大10倍にするサービングシステムの具体的貢献が確認できるためacceptとする。",
+      "source_url": "https://www.semanticscholar.org/paper/f4f9ff1fb8fc987e0bbcbf1ae60546a09a74788d",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:30:00+09:00",
+      "last_checked_at": "2026-12-03T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 4
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:5366919840236059252c7f8f510dfb36df9e3206",
+      "identity_tokens": [
+        "SemanticScholar:5366919840236059252c7f8f510dfb36df9e3206",
+        "https://www.semanticscholar.org/paper/5366919840236059252c7f8f510dfb36df9e3206"
+      ],
+      "title": "TransGAN: Two Transformers Can Make One Strong GAN",
+      "reason": "一次要旨は畳み込みを使わない純Transformer構成のGANであるTransGANと、その画像生成学習の不安定さへの対処やgrid self-attentionによる生成側のメモリ緩和を扱う。対象は画像生成モデルの学習・生成であり、LLM推論システムへの適用は要旨に確認できないため対象外とする。",
+      "source_url": "https://www.semanticscholar.org/paper/5366919840236059252c7f8f510dfb36df9e3206",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:30:00+09:00",
+      "last_checked_at": "2026-12-03T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 149
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2102.05034",
+      "identity_tokens": [
+        "arXiv:2102.05034",
+        "https://arxiv.org/abs/2102.05034"
+      ],
+      "title": "SLAPS: Self-Supervision Improves Structure Learning for Graph Neural Networks",
+      "reason": "一次要旨はグラフ構造が与えられない場合に自己教師あり学習で潜在グラフ構造とGNNパラメータを同時学習するSLAPSの提案であり、学習時の構造推論が主題である。LLM推論システムへの技術的貢献は要旨に確認できないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2102.05034",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:30:00+09:00",
+      "last_checked_at": "2026-12-03T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 149
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "SemanticScholar:de036947d8cfc1b6164d55b2470fd8020f086c4c",
+      "identity_tokens": [
+        "SemanticScholar:de036947d8cfc1b6164d55b2470fd8020f086c4c",
+        "https://www.semanticscholar.org/paper/de036947d8cfc1b6164d55b2470fd8020f086c4c"
+      ],
+      "title": "Serving Heterogeneous Machine Learning Models on Multi-GPU Servers with Spatio-Temporal Sharing",
+      "reason": "一次要旨は、複数GPUサーバで異種MLモデルの推論サービングを行う際、GPUの空間分割による仮想GPU（gpulet）へ時空間共有でリクエストを割り当て、干渉予測とオートスケーリングを組み合わせてSLOを満たしつつスループットを平均61.7%高める推論スケジューリング枠組みの具体的貢献が確認できるためacceptとする。",
+      "source_url": "https://www.semanticscholar.org/paper/de036947d8cfc1b6164d55b2470fd8020f086c4c",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:30:00+09:00",
+      "last_checked_at": "2026-12-03T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 392
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2310.01714",
+      "identity_tokens": [
+        "arXiv:2310.01714",
+        "https://arxiv.org/abs/2310.01714"
+      ],
+      "title": "Large Language Models as Analogical Reasoners",
+      "reason": "一次要旨は、類推プロンプティングによりLLM自身に関連事例を生成させてから数学・コード生成等の推論タスクを解かせる手法の評価であり、能力向上のためのプロンプト設計が主題である。デコードやサービング等の推論システム機構への貢献は要旨に確認できないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2310.01714",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:30:00+09:00",
+      "last_checked_at": "2026-12-03T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 149
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.5441/002/edbt.2020.58",
+      "identity_tokens": [
+        "DOI:10.5441/002/edbt.2020.58",
+        "https://doi.org/10.5441/002/edbt.2020.58"
+      ],
+      "title": "Entity Matching with Transformer Architectures - A Step Forward in Data Integration",
+      "reason": "一次要旨（出版社 proceedings 本文の abstract）は、BERT・XLNet・RoBERTa・DistilBERTの4種のTransformerをデータ統合のエンティティマッチング課題へ適用し古典的深層学習手法と比較した応用評価であり、LLM推論システムへの技術的貢献は確認できないため対象外とする。",
+      "source_url": "https://doi.org/10.5441/002/edbt.2020.58",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:30:00+09:00",
+      "last_checked_at": "2026-12-03T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 150
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.06193",
+      "identity_tokens": [
+        "arXiv:2502.06193",
+        "https://arxiv.org/abs/2502.06193"
+      ],
+      "title": "Can LLMs Replace Human Evaluators? An Empirical Study of LLM-as-a-Judge in Software Engineering",
+      "reason": "一次要旨は、ソフトウェア工学タスクの評価にLLM-as-a-Judgeを用いる7手法と評価専用に調整した2モデルについて、人間の判断との一致度を実証的に調べた研究であり、評価手法の能力検証が主題である。推論システムへの貢献は要旨に確認できないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2502.06193",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:30:00+09:00",
+      "last_checked_at": "2026-12-03T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 150
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2406.10252",
+      "identity_tokens": [
+        "arXiv:2406.10252",
+        "https://arxiv.org/abs/2406.10252"
+      ],
+      "title": "AutoSurvey: Large Language Models Can Automatically Write Surveys",
+      "reason": "一次要旨は、検索・大綱生成・専門LLMによる小節執筆・統合と評価を組み合わせて学術サーベイ執筆を自動化するAutoSurveyの応用システムであり、コンテキスト窓の制約はその執筆パイプライン側の課題として扱われる。LLM推論サービングや実行機構への貢献は要旨に確認できないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2406.10252",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:30:00+09:00",
+      "last_checked_at": "2026-12-03T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 150
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2411.13543",
+      "identity_tokens": [
+        "arXiv:2411.13543",
+        "https://arxiv.org/abs/2411.13543"
+      ],
+      "title": "BALROG: Benchmarking Agentic LLM and VLM Reasoning On Games",
+      "reason": "一次要旨は、ゲーム環境群を用いてLLM・VLMのエージェント能力（空間推論・長期計画・探索）を測るベンチマークBALROGと人気モデルの評価結果の提示であり、能力評価のみの研究である。推論システムへの技術的貢献は要旨に確認できないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2411.13543",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:30:00+09:00",
+      "last_checked_at": "2026-12-03T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 151
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1016/j.patter.2024.101118",
+      "identity_tokens": [
+        "DOI:10.1016/j.patter.2024.101118",
+        "https://doi.org/10.1016/j.patter.2024.101118"
+      ],
+      "title": "A survey of multilingual large language models",
+      "reason": "一次要旨は多言語大規模言語モデルのアラインメント手法・分類体系・未開拓領域と公開資源を整理するサーベイであり、多言語対応というモデル能力側の主題に限られる。推論サービング・実行時機構等の推論システム技術は要旨に確認できないため対象外とする。",
+      "source_url": "https://doi.org/10.1016/j.patter.2024.101118",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:30:00+09:00",
+      "last_checked_at": "2026-12-03T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 151
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/s10489-022-04052-8",
+      "identity_tokens": [
+        "DOI:10.1007/s10489-022-04052-8",
+        "https://doi.org/10.1007/s10489-022-04052-8"
+      ],
+      "title": "Transformer models used for text-based question answering systems",
+      "reason": "一次要旨はテキストベース質問応答システムへのTransformerモデル利用に関する研究動向・QAデータセット・評価指標をレビューする論文であり、QA応用側の整理が主題である。LLM推論システムへの技術的貢献は要旨に確認できないため対象外とする。",
+      "source_url": "https://doi.org/10.1007/s10489-022-04052-8",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:30:00+09:00",
+      "last_checked_at": "2026-12-03T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 151
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2405.07813",
+      "identity_tokens": [
+        "arXiv:2405.07813",
+        "https://arxiv.org/abs/2405.07813"
+      ],
+      "title": "Localizing Task Information for Improved Model Merging and Compression",
+      "reason": "一次要旨は、モデルマージ後のタスク情報が重みの非重複な部分集合に残ることを示し、TALL-masksで単一タスクチェックポイントを実質圧縮しConsensus Mergingで干渉重みを除く手法を扱う。圧縮との接点はあるが、対象はチェックポイントの統合・保存側であり、推論時の実行効率への適用は要旨で具体化されていないためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2405.07813",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:30:00+09:00",
+      "last_checked_at": "2026-12-03T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 392
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2502.06233",
+      "identity_tokens": [
+        "arXiv:2502.06233",
+        "https://arxiv.org/abs/2502.06233"
+      ],
+      "title": "Confidence Improves Self-Consistency in LLMs",
+      "reason": "一次要旨は、自己整合性デコードのサンプリング費用に対し、モデル自身の信頼度で重み付け多数決を行うCISCにより必要な推論パス数を平均40%以上削減すると述べる。デコード時の計算削減に触れるが、貢献の中心は推論パスの投票方式という推論手法側の改良であり、推論システム機構としての具体化は薄いためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2502.06233",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:30:00+09:00",
+      "last_checked_at": "2026-12-03T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 152
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2302.04181",
+      "identity_tokens": [
+        "arXiv:2302.04181",
+        "https://arxiv.org/abs/2302.04181"
+      ],
+      "title": "Attending to Graph Transformers",
+      "reason": "一次要旨はグラフTransformerの分類体系・構造的／位置エンコーディングの整理と、分子予測データセット等での性質回復やover-squashing回避の検証であり、グラフ機械学習の学習モデル側の研究である。LLM推論システムへの貢献は要旨に確認できないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2302.04181",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:30:00+09:00",
+      "last_checked_at": "2026-12-03T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 152
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.06324",
+      "identity_tokens": [
+        "arXiv:2606.06324",
+        "https://arxiv.org/abs/2606.06324"
+      ],
+      "title": "From Failed Trajectories to Reliable LLM Agents: Diagnosing and Repairing Harness Flaws",
+      "reason": "一次要旨は、LLMエージェントの実行基盤であるハーネスについて、実行トレースをHTIRへ変換して失敗箇所とハーネス成果物へ帰属させ修復するHarnessFixを扱う。実行時基盤に隣接するが、貢献は信頼性のための診断・修復であり、推論効率・サービング性能への寄与は要旨に示されていないためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2606.06324",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:30:00+09:00",
+      "last_checked_at": "2026-12-03T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 153
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3820171.3806875",
+      "identity_tokens": [
+        "DOI:10.1145/3820171.3806875",
+        "https://doi.org/10.1145/3820171.3806875"
+      ],
+      "title": "SageServe: Optimizing LLM Serving on Cloud Data Centers with Forecast Aware Auto-Scaling",
+      "reason": "一次要旨は、Microsoft Office 365の1日1,000万件超のLLM推論ワークロードを特性化し、需要予測とILPでデータセンター間のリクエストルーティング・GPU VMのスケーリング・モデル配置を共最適化するLLMサービング基盤SageServeの具体的貢献が確認できるためacceptとする。",
+      "source_url": "https://doi.org/10.1145/3820171.3806875",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:30:00+09:00",
+      "last_checked_at": "2026-12-03T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 1
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3589335.3648307",
+      "identity_tokens": [
+        "DOI:10.1145/3589335.3648307",
+        "https://doi.org/10.1145/3589335.3648307"
+      ],
+      "title": "Enhancing Sequential Recommendation via LLM-based Semantic Embedding Learning",
+      "reason": "一次要旨は、LLMにアイテムの説明文を生成させて意味的に整合したアイテムID埋め込みを学習する逐次推薦フレームワークSAIDの提案であり、推薦精度の応用が主目的である。長文入力の効率低下への言及はあるが推論システムへの技術的貢献は要旨に確認できないため対象外とする。",
+      "source_url": "https://doi.org/10.1145/3589335.3648307",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:30:00+09:00",
+      "last_checked_at": "2026-12-03T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 153
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2109.07036",
+      "identity_tokens": [
+        "arXiv:2109.07036",
+        "https://arxiv.org/abs/2109.07036"
+      ],
+      "title": "PnP-DETR: Towards Efficient Visual Analysis with Transformers",
+      "reason": "一次要旨は、物体検出DETRの特徴マップの空間的冗長性をpoll-and-poolサンプリングで削減し計算量と精度のトレードオフを調整可能にするPnP-DETRを扱う。効率化の対象は視覚検出モデルの推論であり、LLM推論システムへの適用は要旨に確認できないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2109.07036",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:30:00+09:00",
+      "last_checked_at": "2026-12-03T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 154
+    }
+  ],
+  "parent_run_key": "muse-20261203-w01-c01",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 23
+}

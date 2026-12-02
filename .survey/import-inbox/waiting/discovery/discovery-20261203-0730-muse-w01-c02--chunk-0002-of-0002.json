@@ -1,0 +1,122 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "reference_main_sha": "973853c89fa40747b2ebc2b204dedb3380f4bbec",
+  "run_key": "muse-20261203-w01-c02::chunk-0002-of-0002",
+  "record_count": 6,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.20920",
+      "identity_tokens": [
+        "arXiv:2608.20920",
+        "https://arxiv.org/abs/2608.20920"
+      ],
+      "title": "ForeDreamer: A Self-Evolving Dual-Agent Memory Architecture for Future Event Prediction",
+      "reason": "要旨によれば、ForeDreamerはオープンウェブのノイズの多い証拠を構造化記憶へ変換してから将来事象を予測する自己進化型デュアルエージェント記憶アーキテクチャであり、対象は将来予測という応用タスクの精度向上であって、LLM推論システムへの貢献は確認できないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2608.20920",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:25:00+09:00",
+      "last_checked_at": "2026-12-03T07:25:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 397
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/978-3-032-10507-3_11",
+      "identity_tokens": [
+        "DOI:10.1007/978-3-032-10507-3_11",
+        "https://doi.org/10.1007/978-3-032-10507-3_11"
+      ],
+      "title": "Deep RC: A Scalable Data Engineering and Deep Learning Pipeline",
+      "reason": "出版社ページで取得した要旨によれば、Deep RC（Deep Radical-Cylon）は遺伝学・気候・天文等の科学データの前処理から深層学習モデルの訓練・後処理までを、MPI/GLOO/NCCLとRadical PilotでHPC・クラウド上に分散実行するデータ工学パイプラインであり、対象は科学計算向けの学習パイプラインであってLLM推論システムではないため対象外とする。",
+      "source_url": "https://doi.org/10.1007/978-3-032-10507-3_11",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:25:00+09:00",
+      "last_checked_at": "2026-12-03T07:25:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 159
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.05503",
+      "identity_tokens": [
+        "arXiv:2601.05503",
+        "https://arxiv.org/abs/2601.05503"
+      ],
+      "title": "Over-Searching in Search-Augmented Large Language Models",
+      "reason": "要旨によれば、本研究は検索拡張LLMが不要な検索を呼び出すover-searchingを、クエリ種別・モデル種別・検索条件・多ターン対話の観点で体系評価し、Tokens Per Correctness指標とクエリ／検索レベルの緩和策、OverSearchQAを提示する。計算非効率への言及はあるが主内容は振る舞いの評価と分析であり、推論システムの機構への技術的貢献は確認できないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2601.05503",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:25:00+09:00",
+      "last_checked_at": "2026-12-03T07:25:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 159
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.04802",
+      "identity_tokens": [
+        "arXiv:2602.04802",
+        "https://arxiv.org/abs/2602.04802"
+      ],
+      "title": "VISTA-Bench: Do Vision-Language Models Really Understand Visualized Text as Well as Pure Text?",
+      "reason": "要旨によれば、VISTA-Benchは画像中に描かれた視覚化テキストの理解を純テキスト質問と対比して測るVision-Languageモデル向けベンチマークであり、マルチモーダル知覚・推論の能力評価が主内容で、LLM推論システムへの技術的貢献はないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2602.04802",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:25:00+09:00",
+      "last_checked_at": "2026-12-03T07:25:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 160
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1016/j.neucom.2026.134049",
+      "identity_tokens": [
+        "DOI:10.1016/j.neucom.2026.134049",
+        "https://doi.org/10.1016/j.neucom.2026.134049"
+      ],
+      "title": "Agentic AI systems: A systematic survey of multi-agent architectures, cognitive foundations, interaction, explainability, security, and performance evaluation",
+      "reason": "SSRN版で取得した要旨によれば、本論文はAgentic AIのアーキテクチャ・認知基盤・相互作用・説明可能性・セキュリティ・評価を6次元の分類体系で統合する体系的サーベイであり、対象はエージェントシステム一般の整理であって、LLM推論・サービングの実行機構への技術的貢献は示されていないため対象外とする。",
+      "source_url": "https://doi.org/10.1016/j.neucom.2026.134049",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:25:00+09:00",
+      "last_checked_at": "2026-12-03T07:25:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 32
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2510.25889",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2510.25889",
+        "https://doi.org/10.48550/arXiv.2510.25889"
+      ],
+      "title": "πRL: Online RL Fine-tuning for Flow-based Vision-Language-Action Models",
+      "reason": "要旨によれば、πRLはフロー型Vision-Language-Actionモデルの行動対数尤度が扱えない問題に対し、デノイジング過程をMDPとして定式化するFlow-Noise等でオンライン強化学習微調整を可能にする手法であり、対象はロボット用VLAモデルの学習であってLLM推論システムへの貢献は確認できないため対象外とする。",
+      "source_url": "https://doi.org/10.48550/arXiv.2510.25889",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:25:00+09:00",
+      "last_checked_at": "2026-12-03T07:25:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 397
+    }
+  ],
+  "parent_run_key": "muse-20261203-w01-c02",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 26
+}

@@ -1,0 +1,74 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261203-w01-c03::chunk-0002-of-0002",
+  "reference_main_sha": "973853c89fa40747b2ebc2b204dedb3380f4bbec",
+  "record_count": 4,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.17209",
+      "identity_tokens": [
+        "arXiv:2606.17209"
+      ],
+      "title": "Beyond Parallel Sampling: Diverse Query Initialization for Agentic Search",
+      "reason": "DivInitは並列サンプリングの初回クエリ冗長性を抑えるため単一呼び出しから多様な初期クエリ種を選ぶテスト時スケーリング手法だが、対象はエージェント検索の精度でありサービング機構ではない。",
+      "source_url": "https://arxiv.org/abs/2606.17209",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:25:00+09:00",
+      "last_checked_at": "2026-12-03T07:25:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 400
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2609.08318",
+      "identity_tokens": [
+        "arXiv:2609.08318"
+      ],
+      "title": "AttnCompress: Dynamic Attention-Guided Trajectory Compression for Software Engineering Agents",
+      "reason": "AttnCompressはパープレキシティスパイクによる構造分割、プロキシ注意重みによる関連度推定、動的ローリングウィンドウでソフトウェア工学エージェントの軌跡を圧縮し、トークン消費21.6%・コスト33.6%削減を示す文脈圧縮の直接貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2609.08318",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:25:00+09:00",
+      "last_checked_at": "2026-12-03T07:25:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 401
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.55092/sc20260001",
+      "identity_tokens": [
+        "DOI:10.55092/sc20260001"
+      ],
+      "title": "Frontier AI in computational civil engineering: a review of graph, sequence, physics-informed deep learning, and beyond (2020–2025)",
+      "reason": "土木工学の構造計算に対するGNN・系列モデル・物理情報付き深層学習の応用レビューであり、LLM推論システムとは分野も機構も一次要旨上で無関係である。",
+      "source_url": "https://doi.org/10.55092/sc20260001",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:25:00+09:00",
+      "last_checked_at": "2026-12-03T07:25:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 164
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/TCSVT.2026.3657756",
+      "identity_tokens": [
+        "DOI:10.1109/TCSVT.2026.3657756"
+      ],
+      "title": "DHPT: Dual-Modality Heterogeneous Prompt Tuning for Online Test-Time Adaption in Vision-Language Models",
+      "reason": "DHPTは視覚言語モデルのオンライン・テスト時適応のための二モダリティ異種プロンプトチューニングであり、適応精度が目的でLLM推論システムの実行時機構への貢献は確認できない。",
+      "source_url": "https://doi.org/10.1109/TCSVT.2026.3657756",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:25:00+09:00",
+      "last_checked_at": "2026-12-03T07:25:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 166
+    }
+  ],
+  "parent_run_key": "muse-20261203-w01-c03",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 24
+}
