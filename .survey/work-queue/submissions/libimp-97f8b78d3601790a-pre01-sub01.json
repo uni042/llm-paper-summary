@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "A Satellite-Ground Synergistic Large Vision-Language Model System for Earth Observation",
+      "source_url": "https://arxiv.org/abs/2507.05731",
+      "year": 2025,
+      "published": "2025-07-08",
+      "venue": "ACM Multimedia",
+      "citation_count": 9,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Recently, large vision-language models (LVLMs) unleash powerful analysis capabilities for low Earth orbit (LEO) satellite Earth observation images in the data center. However, fast satellite motion, brief satellite-ground station (GS) contact windows, and large size of the images pose a data download challenge. To enable near real-time Earth observation applications (e.g., disaster and extreme weather monitoring), we should explore how to deploy LVLM in LEO satellite networks, and design SpaceVerse, an efficient satellite-ground synergistic LVLM inference system. To this end, firstly, we deploy compact LVLMs on satellites for lightweight tasks, whereas regular LVLMs operate on GSs to handle computationally intensive tasks. Then, we propose a computing and communication co-design framework comprised of a progressive confidence network, and an attention-based multi-scale preprocessing, used to identify on-satellite inferring data, and reduce data redundancy before satellite-GS transmission, separately. We implement, and evaluate SpaceVerse on real-world LEO satellite constellations and datasets, achieving a 31.2% average gain in accuracy and a 51.2% reduction in latency compared to state-of-the-art baselines.",
+      "identifiers": [
+        "SemanticScholar:25d45974d099b73ac2c57a7d0577dcd7ce58ec12"
+      ],
+      "semantic_scholar_id": "25d45974d099b73ac2c57a7d0577dcd7ce58ec12",
+      "canonical_id": "arXiv:2507.05731",
+      "arxiv_id": "2507.05731",
+      "doi": "10.1145/3746027.3755299",
+      "authors": [
+        "Yu-Xin Zhang",
+        "Jiahao Yang",
+        "Zhe Chen",
+        "Wen-Jun Zhu",
+        "Jin Zhao",
+        "Yue Gao"
+      ],
+      "priority": 9,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 9,
+        "citation_count": 9,
+        "total": 9,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 512,
+        "matched_prestigious_venue": null
+      },
+      "reason": "SpaceVerseは低軌道衛星と地上局にLVLMを分散配置する衛星-地上協調LVLM推論システムであり、小型LVLMを衛星側、通常LVLMを地上局側に置く分割配置、信頼度ネットワークによる衛星上推論データの選別、注意機構に基づく多尺度前処理による伝送冗長削減を計算・通信協調設計として実装し、実コンステレーションで精度31.2%向上とレイテンシ51.2%削減をabstractで具体的に示しているため、分散・エッジ推論システムへの直接貢献としてacceptとする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-97f8b78d3601",
+    "round": "libimp-97f8b78d3601790a-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-97f8b78d3601790a-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-97f8b78d3601790a-pre01.json",
+    "receipt": "sha256:3ddb788ed3e958adf2c0fe74998a756f954ed334cb876a3ac3fa8544e557a103"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-97f8b78d3601",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

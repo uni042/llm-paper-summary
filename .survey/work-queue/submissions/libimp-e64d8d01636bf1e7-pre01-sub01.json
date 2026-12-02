@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "A Hardware-Friendly Tiled Singular-Value Decomposition-Based Matrix Multiplication for Transformer-Based Models",
+      "source_url": "https://doi.org/10.1109/LCA.2023.3323482",
+      "year": 2023,
+      "published": "2023-07-01",
+      "venue": "IEEE computer architecture letters",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Transformer-based models have become the backbone of numerous state-of-the-art natural language processing (NLP) tasks, including large language models. Matrix multiplication, a fundamental operation in the Transformer-based models, accounts for most of the execution time. While singular value decomposition (SVD) can accelerate this operation by reducing the amount of computation and memory footprints through rank size reduction, it leads to degraded model quality due to challenges in preserving important information. Moreover, this method does not effectively utilize the resources of modern GPUs. In this paper, we propose a hardware-friendly approach: matrix multiplication based on tiled singular value decomposition (TSVD). TSVD divides a matrix into multiple tiles and performs matrix factorization on each tile using SVD. By breaking down the process into smaller regions, TSVD mitigates the loss of important data. We apply the matrices decomposed by TSVD for matrix multiplication, and our TSVD-based matrix multiplication (TSVD-matmul) leverages GPU resources more efficiently compared to the SVD approach. As a result, TSVD-matmul achieved a speedup of 1.03× to 3.24× compared to the SVD approach at compression ratios ranging from 2 to 8. When deployed to GPT-2, TSVD not only performs competitively with a full fine-tuning on the E2E NLG task but also achieves a speedup of 1.06× to 1.24× at 2 to 8 compression ratios while increasing accuracy by up to 1.5 BLEU score.",
+      "identifiers": [
+        "SemanticScholar:42c0c40da56de614de60aee6ec4da1ce0ac25131"
+      ],
+      "semantic_scholar_id": "42c0c40da56de614de60aee6ec4da1ce0ac25131",
+      "doi": "10.1109/LCA.2023.3323482",
+      "canonical_id": "DOI:10.1109/LCA.2023.3323482",
+      "authors": [
+        "Hailong Li",
+        "Jaewan Choi",
+        "Yongsuk Kwon",
+        "Jung Ho Ahn"
+      ],
+      "priority": 4,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 4,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1250,
+        "matched_prestigious_venue": null
+      },
+      "reason": "行列をタイル分割して各タイルにSVDを適用するTSVDにより情報損失を抑えつつ行列積を圧縮・高速化する手法を提案し、GPU上で従来SVD比1.03〜3.24倍の高速化を示しGPT-2へ適用して競合性能を確認しており、Transformer／LLM推論の中核である行列積の圧縮と高速化への直接の技術的貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Enabling Near-realtime Remote Sensing via Satellite–Ground Collaboration of Large Vision–Language Models",
+      "source_url": "https://arxiv.org/abs/2510.24242",
+      "year": 2025,
+      "published": "2025-10-28",
+      "venue": "ACM International Conference on Embedded Networked Sensor Systems",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large vision–language models (LVLMs) have recently demonstrated great potential in remote sensing (RS) tasks (e.g., disaster monitoring) conducted by low Earth orbit (LEO) satellites. However, their deployment in real-world LEO satellite systems remains largely unexplored, hindered by limited onboard computing resources and brief satellite–ground contacts. We propose Grace, a satellite–ground collaborative system designed for near-realtime LVLM inference in RS tasks. Accordingly, we deploy compact LVLMs on satellites for realtime inference, but larger ones on ground stations (GSs) to guarantee end-to-end performance. Grace is comprised of two main phases that are asynchronous satellite-GS Retrieval-Augmented Generation (RAG), and a task dispatch algorithm. Firstly, we distill the knowledge archive of GS RAG to satellite archive with tailored adaptive update algorithm during limited satellite-ground data exchange period. Secondly, propose a confidence-based test algorithm that either processes the task onboard the satellite or offloads it to the GS. Extensive experiments based on real-world satellite orbital data show that Grace reduces the average latency by 76–95% compared to state-of-the-art methods, without compromising inference accuracy.",
+      "identifiers": [
+        "SemanticScholar:de01c3f70a6c640f9b25831e8ed5538b6bd15a5c"
+      ],
+      "semantic_scholar_id": "de01c3f70a6c640f9b25831e8ed5538b6bd15a5c",
+      "canonical_id": "arXiv:2510.24242",
+      "arxiv_id": "2510.24242",
+      "doi": "10.1145/3774906.3800497",
+      "authors": [
+        "Zi-Hang Li",
+        "Jiahao Yang",
+        "Yu-Xin Zhang",
+        "Zhe Chen",
+        "Yue Gao"
+      ],
+      "priority": 4,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 4,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 400,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Graceは小型LVLMを低軌道衛星上に、大型LVLMを地上局に配置し、限られた衛星‐地上間接触でRAG知識アーカイブを適応更新しつつ、信頼度ベースの判定でタスクをオンボード処理か地上へオフロードするかを決める衛星‐地上協調推論システムで、実軌道データで平均レイテンシを76〜95%削減しており、分散・エッジでのLVLM推論への直接の技術的貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-e64d8d01636b",
+    "round": "libimp-e64d8d01636bf1e7-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-e64d8d01636bf1e7-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-e64d8d01636bf1e7-pre01.json",
+    "receipt": "sha256:b6333a5d12f4b4527e9ec8861d8330f4ad540b426148c5747a415d0fd2752272"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-e64d8d01636b",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

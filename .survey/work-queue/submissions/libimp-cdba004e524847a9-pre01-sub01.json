@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "SMART: Automatically Scaling Down Language Models with Accuracy Guarantees for Reduced Processing Fees",
+      "source_url": "https://arxiv.org/abs/2403.13835",
+      "year": 2024,
+      "published": "2024-03-11",
+      "venue": "arXiv.org",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The advancement of Large Language Models (LLMs) has significantly boosted performance in natural language processing (NLP) tasks. However, the deployment of high-performance LLMs incurs substantial costs, primarily due to the increased number of parameters aimed at enhancing model performance. This has made the use of state-of-the-art LLMs more expensive for end-users. AI service providers, such as OpenAI and Anthropic, often offer multiple versions of LLMs with varying prices and performance. However, end-users still face challenges in choosing the appropriate LLM for their tasks that balance result quality with cost. We introduce SMART, Scaling Models Adaptively for Reduced Token Fees, a novel LLM framework designed to minimize the inference costs of NLP tasks while ensuring sufficient result quality. It enables users to specify an accuracy constraint in terms of the equivalence of outputs to those of the most powerful LLM. SMART then generates results that deviate from the outputs of this LLM only with a probability below a user-defined threshold. SMART employs a profiling phase that evaluates the performance of multiple LLMs to identify those that meet the user-defined accuracy level. SMART optimizes the tradeoff between profiling overheads and the anticipated cost savings resulting from profiling. Moreover, our approach significantly reduces inference costs by strategically leveraging a mix of LLMs. Our experiments on three real-world datasets show that, based on OpenAI models, SMART achieves significant cost savings, up to 25.6x in comparison to GPT-4.",
+      "identifiers": [
+        "SemanticScholar:013e43a172f71a80646c11ae8e051a60afc20363"
+      ],
+      "semantic_scholar_id": "013e43a172f71a80646c11ae8e051a60afc20363",
+      "canonical_id": "arXiv:2403.13835",
+      "arxiv_id": "2403.13835",
+      "doi": "10.48550/arXiv.2403.13835",
+      "authors": [
+        "Saehan Jo",
+        "Immanuel Trummer"
+      ],
+      "priority": 4,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 4,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 996,
+        "matched_prestigious_venue": null
+      },
+      "reason": "精度制約（最強LLMの出力との等価性からの逸脱確率）を満たす範囲で複数のLLMをプロファイリングし組み合わせて使うことで推論コストを削減するSMARTを提案し、GPT-4比で最大25.6倍の費用削減を実データで示している。推論時のモデル選択によるサービングコスト最適化への直接の技術的貢献がabstractで具体的に確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "CarbonCall: Sustainability-Aware Function Calling for Large Language Models on Edge Devices",
+      "source_url": "https://arxiv.org/abs/2504.20348",
+      "year": 2025,
+      "published": "2025-04-29",
+      "venue": "arXiv.org",
+      "citation_count": 3,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large Language Models (LLMs) enable real-time function calling in edge AI systems but introduce significant computational overhead, leading to high power consumption and carbon emissions. Existing methods optimize for performance while neglecting sustainability, making them inefficient for energy-constrained environments. We introduce CarbonCall, a sustainability-aware function-calling framework that integrates dynamic tool selection, carbon-aware execution, and quantized LLM adaptation. CarbonCall adjusts power thresholds based on real-time carbon intensity forecasts and switches between model variants to sustain high tokens-per-second throughput under power constraints. Experiments on an NVIDIA Jetson AGX Orin show that CarbonCall reduces carbon emissions by up to 52%, power consumption by 30%, and execution time by 30%, while maintaining high efficiency.",
+      "identifiers": [
+        "SemanticScholar:cda6c90fb9f3aa665c5afb2a61f8e41574f105d1"
+      ],
+      "semantic_scholar_id": "cda6c90fb9f3aa665c5afb2a61f8e41574f105d1",
+      "canonical_id": "arXiv:2504.20348",
+      "arxiv_id": "2504.20348",
+      "doi": "10.48550/arXiv.2504.20348",
+      "authors": [
+        "Varatheepan Paramanayakam",
+        "Andreas Karatzas",
+        "Iraklis Anagnostopoulos",
+        "Dimitrios Stamoulis"
+      ],
+      "priority": 3,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 3,
+        "citation_count": 3,
+        "total": 3,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 582,
+        "matched_prestigious_venue": null
+      },
+      "reason": "エッジデバイス上のLLM関数呼び出しについて、炭素強度予測に基づく電力閾値の動的調整、モデル変種の切替、量子化LLM適応を組み合わせたCarbonCallを提案し、Jetson AGX Orin実機で排出量最大52%・消費電力30%・実行時間30%の削減とtokens-per-second維持を示している。オンデバイス推論の実行制御への直接の技術的貢献が具体的に確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "On the Design of Novel XOR-based Attention Mechanism for Enhanced Efficiency of Transformers",
+      "source_url": "https://doi.org/10.1145/3649329.3658253",
+      "year": 2024,
+      "published": "2024-06-23",
+      "venue": "Design Automation Conference",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "We present a new xor-based attention function for efficient hardware implementation of transformers. While the standard attention mechanism relies on matrix multiplication between the key and the transpose of the query, we propose replacing the computation of this attention function with bitwise xor operations. We mathematically analyze the information-theoretic properties of the standard multiplication-based attention, demonstrating that it preserves input entropy, and then computationally show that the xor-based attention approximately preserves the entropy of its input despite small variations in correlations between the inputs. Across various admittedly simple tasks, including arithmetic, sorting, and text generation, we show comparable performance to baseline methods using scaled GPT models. The xor-based computation of the attention function shows substantial improvement in power consumption, latency, and circuit area compared to the corresponding multiplication-based attention function. This hardware efficiency makes xor-based attention more compelling for the deployment of transformers under tight resource constraints, opening new application domains in sustainable energy-efficient computing. Additional optimizations to the xor-based attention function can further improve efficiency of transformers.",
+      "identifiers": [
+        "SemanticScholar:79e6ce3bdde616553569ddb143f116a975ef9f10"
+      ],
+      "semantic_scholar_id": "79e6ce3bdde616553569ddb143f116a975ef9f10",
+      "doi": "10.1145/3649329.3658253",
+      "canonical_id": "DOI:10.1145/3649329.3658253",
+      "authors": [
+        "S. Jha",
+        "Susmit Jha",
+        "Rickard Ewetz",
+        "Alvaro Velasquez"
+      ],
+      "priority": 2,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 2,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 892,
+        "matched_prestigious_venue": null
+      },
+      "reason": "標準注意の行列積をビット単位XOR演算で置き換える新しい注意関数を提案し、情報理論的性質の解析と、scaled GPTモデルでのテキスト生成等で同等性能を保ちながら消費電力・レイテンシ・回路面積を大幅に改善することを示している。資源制約下のTransformer推論向け注意機構への直接の技術的貢献がabstractで具体的に確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-cdba004e5248",
+    "round": "libimp-cdba004e524847a9-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 3,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-cdba004e524847a9-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-cdba004e524847a9-pre01.json",
+    "receipt": "sha256:d61a98206aed71a46cd31ba1ea9beb64e797f5b52cf352e611b71d737357ee02"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-cdba004e5248",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
