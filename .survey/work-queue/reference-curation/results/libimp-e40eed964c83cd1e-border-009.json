@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e40eed964c83cd1e-border-009",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2402.05125",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2402.05125",
+    "identity_tokens": [
+      "arXiv:2402.05125"
+    ],
+    "reason": "治験患者マッチングという医療応用が主目的だが、2段階検索パイプラインで処理トークン数を最大3分の1削減しマッチングを桁違いに高速・低コスト化する要素を含み、推論コストへの貢献は限定的である。",
+    "first_checked_at": "2026-12-02T03:36:55+00:00",
+    "last_checked_at": "2026-12-02T03:36:55+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Zero-Shot Clinical Trial Patient Matching with LLMs"
+  },
+  "processed_at": "2026-12-02T03:36:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e40eed964c83",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

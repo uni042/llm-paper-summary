@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e92d9af39e66178d-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.19100",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.19100",
+    "identity_tokens": [
+      "arXiv:2606.19100"
+    ],
+    "reason": "欧州ポルトガル語向け視覚言語モデルAMALIA-VLの構築と学習データ整備の報告で、言語資源・モデル公開が主眼であり推論効率ではない。",
+    "first_checked_at": "2026-12-02T03:36:56+00:00",
+    "last_checked_at": "2026-12-02T03:36:56+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "AMALIA-VL: A Native European Portuguese Open-Source Vision and Language Model"
+  },
+  "processed_at": "2026-12-02T03:36:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e92d9af39e66",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e19a4c4b3037136b-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.13243",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.13243",
+    "identity_tokens": [
+      "arXiv:2603.13243"
+    ],
+    "reason": "拡散LLMへ自己回帰モデルの計画文を前置する学習不要の条件付けで推論時手順ではあるが、内容は推論精度向上のプロンプト的手法でありシステム的効率化ではない。",
+    "first_checked_at": "2026-12-02T03:36:55+00:00",
+    "last_checked_at": "2026-12-02T03:36:55+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Think First, Diffuse Fast: Improving Diffusion Language Model Reasoning via Autoregressive Plan Conditioning"
+  },
+  "processed_at": "2026-12-02T03:36:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e19a4c4b3037",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

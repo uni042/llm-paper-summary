@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e92d9af39e66178d-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.12448",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.12448",
+    "identity_tokens": [
+      "arXiv:2610.12448"
+    ],
+    "reason": "reViTは単一ブロック再帰適用と深さプログラム型FFN専門家で画像用Vision Transformerのパラメータを約70%削減する視覚モデル設計であり、対象はLLMではなく画像エンコーダの推論である。",
+    "first_checked_at": "2026-12-02T03:36:56+00:00",
+    "last_checked_at": "2026-12-02T03:36:56+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "One Block, Multiple Depths: Recurrent Vision Transformers with Depth-Programmed Experts"
+  },
+  "processed_at": "2026-12-02T03:36:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e92d9af39e66",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

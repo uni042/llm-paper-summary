@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e40eed964c83cd1e-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2404.09967",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2404.09967",
+    "identity_tokens": [
+      "arXiv:2404.09967"
+    ],
+    "reason": "Ctrl-Adapterは事前学習ControlNetを任意の画像・動画拡散モデルへ適応させる制御生成フレームワークであり、LLM推論とは異分野である。",
+    "first_checked_at": "2026-12-02T03:36:55+00:00",
+    "last_checked_at": "2026-12-02T03:36:55+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Ctrl-Adapter: An Efficient and Versatile Framework for Adapting Diverse Controls to Any Diffusion Model"
+  },
+  "processed_at": "2026-12-02T03:36:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e40eed964c83",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

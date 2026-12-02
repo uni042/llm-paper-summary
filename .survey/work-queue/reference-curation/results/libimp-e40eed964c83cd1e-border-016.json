@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e40eed964c83cd1e-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2105.11108",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2105.11108",
+    "identity_tokens": [
+      "arXiv:2105.11108"
+    ],
+    "reason": "Baidu検索のオンラインランキングへ事前学習言語モデルを展開する際の低遅延要求と計算コストへの対処を論じるが、対象は検索ランキング用PLMの推論であり生成LLMのサービング機構への貢献は限定的である。",
+    "first_checked_at": "2026-12-02T03:36:55+00:00",
+    "last_checked_at": "2026-12-02T03:36:55+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Pre-trained Language Model based Ranking in Baidu Search"
+  },
+  "processed_at": "2026-12-02T03:36:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e40eed964c83",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

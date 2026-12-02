@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e19a4c4b3037136b-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2602.05215",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2602.05215",
+    "identity_tokens": [
+      "arXiv:2602.05215"
+    ],
+    "reason": "Video LLMの時間的グラウンディングで<evt>トークン集約とSavitzky-Golay平滑化によるイベント区間特定を扱い、LLM推論システムへの技術的貢献はない。",
+    "first_checked_at": "2026-12-02T03:36:55+00:00",
+    "last_checked_at": "2026-12-02T03:36:55+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "E.M.Ground: A Temporal Grounding Vid-LLM with Holistic Event Perception and Matching"
+  },
+  "processed_at": "2026-12-02T03:36:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e19a4c4b3037",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5340c3476c0bf53d-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2110.08861",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2110.08861",
+    "identity_tokens": [
+      "arXiv:2110.08861"
+    ],
+    "reason": "3D-RETRはTransformerで2D画像から3D再構成を行うコンピュータビジョン手法であり、LLM推論とは無関係である。",
+    "first_checked_at": "2026-12-02T03:36:54+00:00",
+    "last_checked_at": "2026-12-02T03:36:54+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "3D-RETR: End-to-End Single and Multi-View 3D Reconstruction with Transformers"
+  },
+  "processed_at": "2026-12-02T03:36:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5340c3476c0b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

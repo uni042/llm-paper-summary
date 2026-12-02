@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-02T03:33:38+00:00",
-  "record_count": 11341,
+  "updated_at": "2026-12-02T03:36:56+00:00",
+  "record_count": 11356,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -177347,6 +177347,231 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Tiny-Critic RAG: Empowering Agentic Fallback with Parameter-Efficient Small Language Models"
+    },
+    "arXiv:2407.12709": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.12709",
+      "identity_tokens": [
+        "arXiv:2407.12709"
+      ],
+      "reason": "視覚・言語の専門家混合（MoVE/MoLE）で汎用MLLMのタスク干渉を緩和するモデルアーキテクチャであり、MoLEは推論コストほぼ不変を謳うが主目的は性能向上で推論機構の貢献は薄い。",
+      "first_checked_at": "2026-12-02T03:36:53+00:00",
+      "last_checked_at": "2026-12-02T03:36:53+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MoME: Mixture of Multimodal Experts for Generalist Multimodal Large Language Models"
+    },
+    "arXiv:2403.13347": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2403.13347",
+      "identity_tokens": [
+        "arXiv:2403.13347"
+      ],
+      "reason": "学習不要のトークンマージでビデオTransformerの計算量を削減する効率化手法だが、対象はLLMではなくビデオTransformerであり背景トークン除去が中心のためLLM推論への直接貢献は限定的である。",
+      "first_checked_at": "2026-12-02T03:36:53+00:00",
+      "last_checked_at": "2026-12-02T03:36:53+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "vid-TLDR: Training Free Token merging for Light-Weight Video Transformer"
+    },
+    "arXiv:2407.16154": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.16154",
+      "identity_tokens": [
+        "arXiv:2407.16154"
+      ],
+      "reason": "教師・生徒間のドメイン性能差に応じて蒸留データ構成を調整するDDKは小型LLMの効率化を狙うが、本質は蒸留学習のデータ配分手法であり推論時機構の提案ではない。",
+      "first_checked_at": "2026-12-02T03:36:53+00:00",
+      "last_checked_at": "2026-12-02T03:36:53+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "DDK: Distilling Domain Knowledge for Efficient Large Language Models"
+    },
+    "SemanticScholar:edae8ef52171e6147eb8293ccb8cc1ee26625e17": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:edae8ef52171e6147eb8293ccb8cc1ee26625e17",
+      "identity_tokens": [
+        "SemanticScholar:edae8ef52171e6147eb8293ccb8cc1ee26625e17"
+      ],
+      "reason": "OpenELMは層ごとのパラメータ配分（layer-wise scaling）でパラメータ効率を高めたオープン言語モデル群と学習・推論フレームワークの公開であり、効率化は精度対パラメータ数の観点が中心で、サービングやレイテンシへの具体的貢献はabstractで示されていない。",
+      "first_checked_at": "2026-12-02T03:36:54+00:00",
+      "last_checked_at": "2026-12-02T03:36:54+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "OpenELM: An Efficient Language Model Family with Open-source Training and Inference Framework"
+    },
+    "arXiv:2505.15670": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.15670",
+      "identity_tokens": [
+        "arXiv:2505.15670"
+      ],
+      "reason": "同時双方向の音声対音声対話を可能にするduplex S2Sアーキテクチャで、リアルタイム性やコーデックのビットレート半減など推論時動作に関わる要素はあるが、主貢献は音声言語モデルのモデリング能力であり推論システム最適化ではない。",
+      "first_checked_at": "2026-12-02T03:36:54+00:00",
+      "last_checked_at": "2026-12-02T03:36:54+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Efficient and Direct Duplex Modeling for Speech-to-Speech Language Model"
+    },
+    "DOI:10.1109/tai.2023.3311776": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tai.2023.3311776",
+      "identity_tokens": [
+        "DOI:10.1109/tai.2023.3311776"
+      ],
+      "reason": "組み込み・RISC-V向け深層学習アクセラレータのサーベイで、資源制約デバイスでのDNN推論デプロイを扱う点は推論基盤に隣接するが、対象は汎用DNNでありLLM推論に特化した貢献は確認できない。",
+      "first_checked_at": "2026-12-02T03:36:54+00:00",
+      "last_checked_at": "2026-12-02T03:36:54+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Embedded Deep Learning Accelerators: A Survey on Recent Advances"
+    },
+    "arXiv:2505.04016": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.04016",
+      "identity_tokens": [
+        "arXiv:2505.04016"
+      ],
+      "reason": "SLOTは微調整した軽量モデルを後処理層として非構造出力をスキーマ準拠形式へ変換する手法で、制約付きデコードの利用などデコード周辺に触れるが、主目的は構造化出力の信頼性確保であり推論高速化の貢献は薄い。",
+      "first_checked_at": "2026-12-02T03:36:54+00:00",
+      "last_checked_at": "2026-12-02T03:36:54+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SLOT: Structuring the Output of Large Language Models"
+    },
+    "arXiv:2602.21257": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.21257",
+      "identity_tokens": [
+        "arXiv:2602.21257"
+      ],
+      "reason": "SQL風宣言言語SPLでトークン予算管理やモデルルーティング、チャンキングによる注意コスト削減を扱うが、主眼はプロンプト記述言語とオーケストレーションであり推論機構自体の貢献は薄い。",
+      "first_checked_at": "2026-12-02T03:36:55+00:00",
+      "last_checked_at": "2026-12-02T03:36:55+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Structured Prompt Language: Declarative Context Management for LLMs"
+    },
+    "arXiv:2603.13243": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.13243",
+      "identity_tokens": [
+        "arXiv:2603.13243"
+      ],
+      "reason": "拡散LLMへ自己回帰モデルの計画文を前置する学習不要の条件付けで推論時手順ではあるが、内容は推論精度向上のプロンプト的手法でありシステム的効率化ではない。",
+      "first_checked_at": "2026-12-02T03:36:55+00:00",
+      "last_checked_at": "2026-12-02T03:36:55+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Think First, Diffuse Fast: Improving Diffusion Language Model Reasoning via Autoregressive Plan Conditioning"
+    },
+    "arXiv:2604.01965": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.01965",
+      "identity_tokens": [
+        "arXiv:2604.01965"
+      ],
+      "reason": "小規模言語モデルとタスク適応検索パイプラインで学術QAを構築し大規模モデル代替可能性を検討するが、主眼は検索設計と応用評価で推論システム機構は不明瞭である。",
+      "first_checked_at": "2026-12-02T03:36:55+00:00",
+      "last_checked_at": "2026-12-02T03:36:55+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Do We Need Bigger Models for Science? Task-Aware Retrieval with Small Language Models"
+    },
+    "arXiv:2605.02263": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.02263",
+      "identity_tokens": [
+        "arXiv:2605.02263"
+      ],
+      "reason": "拡散LLMの固定ブロック生成に対しエントロピー逓減を報酬とする強化学習で動的ブロックサイズを学習するが、主目的は推論一貫性・精度でありデコード効率のシステム貢献は限定的である。",
+      "first_checked_at": "2026-12-02T03:36:55+00:00",
+      "last_checked_at": "2026-12-02T03:36:55+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Break the Block: Dynamic-size Reasoning Blocks for Diffusion Large Language Models via Monotonic Entropy Descent with Reinforcement Learning"
+    },
+    "arXiv:2402.05125": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2402.05125",
+      "identity_tokens": [
+        "arXiv:2402.05125"
+      ],
+      "reason": "治験患者マッチングという医療応用が主目的だが、2段階検索パイプラインで処理トークン数を最大3分の1削減しマッチングを桁違いに高速・低コスト化する要素を含み、推論コストへの貢献は限定的である。",
+      "first_checked_at": "2026-12-02T03:36:55+00:00",
+      "last_checked_at": "2026-12-02T03:36:55+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Zero-Shot Clinical Trial Patient Matching with LLMs"
+    },
+    "arXiv:2105.11108": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2105.11108",
+      "identity_tokens": [
+        "arXiv:2105.11108"
+      ],
+      "reason": "Baidu検索のオンラインランキングへ事前学習言語モデルを展開する際の低遅延要求と計算コストへの対処を論じるが、対象は検索ランキング用PLMの推論であり生成LLMのサービング機構への貢献は限定的である。",
+      "first_checked_at": "2026-12-02T03:36:55+00:00",
+      "last_checked_at": "2026-12-02T03:36:55+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Pre-trained Language Model based Ranking in Baidu Search"
+    },
+    "arXiv:2605.07783": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.07783",
+      "identity_tokens": [
+        "arXiv:2605.07783"
+      ],
+      "reason": "大規模モデルからの中間アンカー連鎖蒸留とパラメータ補間で可変サイズ小規模モデルを初期化し配置コスト低減を狙うが、主貢献は蒸留・学習効率であり推論時機構ではない。",
+      "first_checked_at": "2026-12-02T03:36:56+00:00",
+      "last_checked_at": "2026-12-02T03:36:56+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Chain-based Distillation for Effective Initialization of Variable-Sized Small Language Models"
+    },
+    "arXiv:2402.01763": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2402.01763",
+      "identity_tokens": [
+        "arXiv:2402.01763"
+      ],
+      "reason": "LLMとベクトルデータベースの統合を論じ記憶やコストの問題にも触れるが、サーベイの主題は検索・知識管理であり、KVキャッシュやデコード等の推論機構への直接の技術的貢献はabstractから確認できない。",
+      "first_checked_at": "2026-12-02T03:36:56+00:00",
+      "last_checked_at": "2026-12-02T03:36:56+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "When Large Language Models Meet Vector Databases: A Survey"
     }
   }
 }

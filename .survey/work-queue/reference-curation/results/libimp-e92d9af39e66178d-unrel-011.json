@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e92d9af39e66178d-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2607.22676",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2607.22676",
+    "identity_tokens": [
+      "arXiv:2607.22676"
+    ],
+    "reason": "SFT・KL正則化SFT・RLVRによるタスク適応が安全性・事実性など15側面のアラインメントへ与えるドリフトを評価した研究で、推論・サービング機構への技術的貢献はabstractに示されていない。",
+    "first_checked_at": "2026-12-02T03:36:56+00:00",
+    "last_checked_at": "2026-12-02T03:36:56+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "How LLM Task-Adaptation Reshapes Alignment: A Multi-dimensional Study of Behavioral and Representational Drift"
+  },
+  "processed_at": "2026-12-02T03:36:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e92d9af39e66",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
