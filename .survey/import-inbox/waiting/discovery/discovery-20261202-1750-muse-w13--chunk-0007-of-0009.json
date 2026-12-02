@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-r3-20261202-w13::chunk-0007-of-0009",
+  "reference_main_sha": "ef484114823ed6099f92dadb2d1320b9d2e52991",
+  "origin": "discovery_worklist",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2311.09775",
+      "identity_tokens": [
+        "arXiv:2311.09775"
+      ],
+      "title": "MEGA: A Memory-Efficient GNN Accelerator Exploiting Degree-Aware Mixed-Precision Quantization",
+      "reason": "GNN推論専用アクセラレータMEGAで次数を意識した混合精度量子化とDRAMアクセス削減を図るが、対象はグラフニューラルネットの推論でありLLMのサービングやデコードへの直接貢献はabstractで確認できない。",
+      "source_url": "https://arxiv.org/abs/2311.09775",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 401
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1093/nargab/lqad082",
+      "identity_tokens": [
+        "DOI:10.1093/nargab/lqad082"
+      ],
+      "title": "MetaTransformer: deep metagenomic sequencing read classification using self-attention models",
+      "reason": "自己注意モデルでメタゲノム配列リードを種・属レベルへ分類するMetaTransformerのバイオインフォマティクス応用であり、LLM推論・サービング・KVキャッシュ等の実行系技術は扱われていない。",
+      "source_url": "https://doi.org/10.1093/nargab/lqad082",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 402
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2408.07307",
+      "identity_tokens": [
+        "arXiv:2408.07307"
+      ],
+      "title": "Nonlocal Attention Operator: Materializing Hidden Knowledge Towards Interpretable Physics Discovery",
+      "reason": "注意機構を関数空間間の作用素学習へ応用しPDE逆問題など物理系の解釈可能な発見を目指すNonlocal Attention Operatorの提案で、LLM推論システムの効率化や実行基盤とは対象が異なる。",
+      "source_url": "https://arxiv.org/abs/2408.07307",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 402
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2312.17543",
+      "identity_tokens": [
+        "arXiv:2312.17543"
+      ],
+      "title": "Building Efficient Universal Classifiers with Natural Language Inference",
+      "reason": "生成LLMより効率的な小型BERT系モデルで自然言語推論を介したゼロショット・フューショット汎用分類を実現する内容だが、主眼は分類器の構築でありLLM推論の実行・サービング手法そのものではない。",
+      "source_url": "https://arxiv.org/abs/2312.17543",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 402
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/TIP.2025.3638153",
+      "identity_tokens": [
+        "DOI:10.1109/TIP.2025.3638153"
+      ],
+      "title": "PH-Mamba: Enhancing Mamba With Position Encoding and Harmonized Attention for Image Deraining and Beyond",
+      "reason": "位置符号化と調和注意を組み込んだPH-Mambaで画像の雨除去など視覚復元を行うモデル改良であり、対象は画像処理であってLLM推論・デコード・サービングへの技術的貢献は示されていない。",
+      "source_url": "https://doi.org/10.1109/TIP.2025.3638153",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 403
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2405.16229",
+      "identity_tokens": [
+        "arXiv:2405.16229"
+      ],
+      "title": "No Two Devils Alike: Unveiling Distinct Mechanisms of Fine-tuning Attacks",
+      "reason": "有害例でのファインチューニングや生成接頭辞操作によるLLM安全性アライメントへの攻撃機構を分解・比較する分析であり、推論実行系やサービング効率化の提案ではない。",
+      "source_url": "https://arxiv.org/abs/2405.16229",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 403
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.00306",
+      "identity_tokens": [
+        "arXiv:2503.00306"
+      ],
+      "title": "Unlocking Efficient, Scalable, and Continual Knowledge Editing with Basis-Level Representation Fine-Tuning",
+      "reason": "基底レベルの表現ファインチューニングでLLMの知識編集を持続的かつ大規模に行う手法であり、対象は知識更新の編集効率であって推論時の計算・メモリ・サービングの仕組みではない。",
+      "source_url": "https://arxiv.org/abs/2503.00306",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 403
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2202.01243",
+      "identity_tokens": [
+        "arXiv:2202.01243"
+      ],
+      "title": "Parameters or Privacy: A Provable Tradeoff Between Overparameterization and Membership Inference",
+      "reason": "過剰パラメータ化とメンバーシップ推論攻撃への脆弱性との証明可能なトレードオフを論じるプライバシー理論の研究で、ここでの推論は攻撃の名称でありLLMのモデル推論システムとは無関係である。",
+      "source_url": "https://arxiv.org/abs/2202.01243",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 404
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2410.13798",
+      "identity_tokens": [
+        "arXiv:2410.13798"
+      ],
+      "title": "Learning Graph Quantized Tokenizers",
+      "reason": "グラフTransformer向けにマルチタスク自己教師あり学習でグラフ量子化トークナイザGQTを分離学習する研究であり、グラフ表現学習が主題でLLM推論の効率化手法は含まれない。",
+      "source_url": "https://arxiv.org/abs/2410.13798",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 405
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2303.11934",
+      "identity_tokens": [
+        "arXiv:2303.11934"
+      ],
+      "title": "Sparse Distributed Memory is a Continual Learner",
+      "reason": "疎分散メモリとTransformerの知見を改変MLPへ移植してリプレイなし継続学習を実現する研究であり、学習能力の改善が主題でLLM推論・サービングへの貢献はabstractにない。",
+      "source_url": "https://arxiv.org/abs/2303.11934",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 404
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2412.09619",
+      "identity_tokens": [
+        "arXiv:2412.09619"
+      ],
+      "title": "SnapGen: Taming High-Resolution Text-To-Image Models for Mobile Devices with Efficient Architectures and Training",
+      "reason": "高解像度テキスト画像生成拡散モデルをモバイル向けに小型・高速化するSnapGenでアーキテクチャと学習の効率化を図るが、対象は拡散モデルのオンデバイス生成でありLLM推論への直接適用は確認できない。",
+      "source_url": "https://arxiv.org/abs/2412.09619",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 405
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2410.03782",
+      "identity_tokens": [
+        "arXiv:2410.03782"
+      ],
+      "title": "DaWin: Training-free Dynamic Weight Interpolation for Robust Adaptation",
+      "reason": "テストサンプルごとのエントロピーで事前学習モデルの重み補間係数を動的に決めるDaWinによる分布シフト適応の研究であり、推論高速化やサービングの仕組みではなく適応の頑健性が主題である。",
+      "source_url": "https://arxiv.org/abs/2410.03782",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 404
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2406.17815",
+      "identity_tokens": [
+        "arXiv:2406.17815"
+      ],
+      "title": "SUM: Saliency Unification Through Mamba for Visual Attention Modeling",
+      "reason": "Mambaで視覚的顕著性を統一的に予測するSUMの提案であり、マーケティングやロボティクス向けの視覚注意モデリングという画像応用で、LLM推論システムとは関係がない。",
+      "source_url": "https://arxiv.org/abs/2406.17815",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 406
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2204.04705",
+      "identity_tokens": [
+        "arXiv:2204.04705"
+      ],
+      "title": "SplitNets: Designing Neural Architectures for Efficient Distributed Computing on Head-Mounted Systems",
+      "reason": "ヘッドマウント機器でDNNの負荷をカメラセンサと集約器へ分割するSplitNetsにより推論精度・遅延と通信量の均衡を取る分散推論設計だが、対象は一般DNNのエッジ分割でありLLM分散推論への直接貢献は限定的である。",
+      "source_url": "https://arxiv.org/abs/2204.04705",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 405
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2024.emnlp-main.758",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2024.emnlp-main.758"
+      ],
+      "title": "Fewer is More: Boosting Math Reasoning with Reinforced Context Pruning",
+      "reason": "CoT-Influxが粗密二段階プルーナで思考連鎖例の重要トークンを残し文脈窓へ倍量の例を詰める文脈プルーニングを行うが、主目的は数学推論精度の向上でありサービング効率化のシステム提案ではない。",
+      "source_url": "https://doi.org/10.18653/v1/2024.emnlp-main.758",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 406
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2405.12715",
+      "identity_tokens": [
+        "arXiv:2405.12715"
+      ],
+      "title": "RecGPT: Generative Pre-training for Text-based Recommendation",
+      "reason": "テキストベース推薦向けにドメイン適応したRecGPT-7Bとその指示追従版を事前学習・微調整して公開する応用研究であり、推薦タスクが目的でLLM推論システムの技術は提案されていない。",
+      "source_url": "https://arxiv.org/abs/2405.12715",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 406
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2411.15488",
+      "identity_tokens": [
+        "arXiv:2411.15488"
+      ],
+      "title": "Automatic Evaluation for Text-to-image Generation: Task-decomposed Framework, Distilled Training, and Meta-evaluation Benchmark",
+      "reason": "テキスト画像生成の自動品質評価をタスク分解フレームワークと蒸留学習、メタ評価ベンチマークで扱う評価手法の研究であり、能力・品質評価のみでLLM推論実行系への貢献はない。",
+      "source_url": "https://arxiv.org/abs/2411.15488",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 407
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2411.18376",
+      "identity_tokens": [
+        "arXiv:2411.18376"
+      ],
+      "title": "Preserving Deep Representations In One-Shot Pruning: A Hessian-Free Second-Order Optimization Framework",
+      "reason": "再学習なしワンショット枝刈りSNOWSで深層表現を保ち視覚ネットワークの推論コスト削減を目指す二階最適化フレームワークだが、対象は視覚モデルの圧縮でありLLM向けプルーニングへの直接適用は示されていない。",
+      "source_url": "https://arxiv.org/abs/2411.18376",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 408
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ACCESS.2022.3180830",
+      "identity_tokens": [
+        "DOI:10.1109/ACCESS.2022.3180830"
+      ],
+      "title": "SciDeBERTa: Learning DeBERTa for Science and Technology Documents and Fine-tuning Information Extraction Tasks",
+      "reason": "科学技術文書コーパスでDeBERTaを追加事前学習したSciDeBERTaと情報抽出タスクでの微調整評価であり、ドメイン特化言語モデルの学習が主題で推論システムの効率化ではない。",
+      "source_url": "https://doi.org/10.1109/ACCESS.2022.3180830",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 407
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2010.16358",
+      "identity_tokens": [
+        "arXiv:2010.16358"
+      ],
+      "title": "AgEBO-Tabular: Joint Neural Architecture and Hyperparameter Search with Autotuned Data-Parallel Training for Tabular Data",
+      "reason": "表形式データ向けにニューラルアーキテクチャ探索とハイパーパラメータ探索をデータ並列学習の自動調整と組み合わせるAgEBO-TabularのAutoML研究であり、学習探索の高速化であって推論ではない。",
+      "source_url": "https://arxiv.org/abs/2010.16358",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 407
+    }
+  ],
+  "parent_run_key": "muse-r3-20261202-w13",
+  "chunk_index": 7,
+  "chunk_count": 9,
+  "source_record_count": 180
+}

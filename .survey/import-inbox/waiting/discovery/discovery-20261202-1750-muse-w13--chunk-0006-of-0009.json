@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-r3-20261202-w13::chunk-0006-of-0009",
+  "reference_main_sha": "ef484114823ed6099f92dadb2d1320b9d2e52991",
+  "origin": "discovery_worklist",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.11126",
+      "identity_tokens": [
+        "arXiv:2607.11126"
+      ],
+      "title": "ToolAtlas: Learning Once, Reusing Everywhere with Tool-Side Memory",
+      "reason": "ツール提供者側に能力や失敗境界のグラフ記憶を持たせ、推論時にエージェントが適応的グラフ走査で参照するToolAtlasだが、対象はツール利用の知識共有でありLLMサービングやデコード機構ではないため保留とする。",
+      "source_url": "https://arxiv.org/abs/2607.11126",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 392
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2608.28229",
+      "identity_tokens": [
+        "arXiv:2608.28229"
+      ],
+      "title": "Stay Within Your Bounds: Distance-Guided Decoding for Guaranteed Context-Free Grammar Compliance",
+      "reason": "文脈自由文法への準拠を保証するため、押し下げ要約と受理までの距離上限をオフライン計算し、オンラインで地平線を意識した剪定とビーム探索を導く距離誘導デコードを提案しており、LLMの制約付きデコードへ直接貢献する。",
+      "source_url": "https://arxiv.org/abs/2608.28229",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 393
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.19877",
+      "identity_tokens": [
+        "arXiv:2609.19877"
+      ],
+      "title": "JustMem: Just-Enough Memory Access for Long-Term Conversations",
+      "reason": "長期対話履歴を原子記憶として保持し、発見の広さと読み取り忠実度をクエリごとに変えるJustMemは生成トークン削減も示すが、主対象は対話記憶検索でありKVキャッシュやサービング機構ではないため保留とする。",
+      "source_url": "https://arxiv.org/abs/2609.19877",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 394
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.11570",
+      "identity_tokens": [
+        "arXiv:2610.11570"
+      ],
+      "title": "Scaling to Tens of Thousands of Test-Time Iterations with Loop-Native Attention Residuals",
+      "reason": "ループ型Transformerの反復で中間推論が上書きされる潜在的過思考に対し、内容重みと時間減衰を持つループ固有の注意残差で定数メモリのストリーミング集約を行うが、主眼はモデル構造と推論精度であり推論システム機構は間接的なため保留とする。",
+      "source_url": "https://arxiv.org/abs/2610.11570",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 395
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.19767",
+      "identity_tokens": [
+        "arXiv:2506.19767"
+      ],
+      "title": "SRFT: A Single-Stage Method with Supervised and Reinforcement Fine-Tuning for Reasoning",
+      "reason": "教師あり微調整と強化学習をエントロピー重みで単一ステージに統合するLLMの訓練手法であり、対象は推論能力の学習そのもので、推論実行やデコードを高速化する機構ではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2506.19767",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 396
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2310.09044",
+      "identity_tokens": [
+        "arXiv:2310.09044"
+      ],
+      "title": "KCTS: Knowledge-Constrained Tree Search Decoding with Token-Level Hallucination Detection",
+      "reason": "凍結した言語モデルに対し知識分類器スコアとモンテカルロ木探索で各デコード段階を誘導し、トークン単位の幻覚検出RIPAを組み合わせる知識制約付き木探索デコードKCTSは、LLMのデコード機構へ直接貢献する。",
+      "source_url": "https://arxiv.org/abs/2310.09044",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 397
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:1901.10787",
+      "identity_tokens": [
+        "arXiv:1901.10787"
+      ],
+      "title": "Tensorized Embedding Layers for Efficient Model Compression",
+      "reason": "語彙が大きい埋め込み行列をTensor Train分解でパラメータ化し、性能低下を抑えつつモデルを大幅に圧縮して資源制約下の配置を可能にする手法で、Transformerを含むモデルの推論向け圧縮へ直接関係する技術である。",
+      "source_url": "https://arxiv.org/abs/1901.10787",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 396
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2209.10780",
+      "identity_tokens": [
+        "arXiv:2209.10780"
+      ],
+      "title": "Learning Model Predictive Controllers with Real-Time Attention for Real-World Navigation",
+      "reason": "低ランク注意のPerformerで視覚文脈を埋め込み学習コスト関数を作るモデル予測制御の研究で、対象は実世界のロボットナビゲーションであり、注意の用途も制御器側でLLM推論とは無関係なため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2209.10780",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 397
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2111.11802",
+      "identity_tokens": [
+        "arXiv:2111.11802"
+      ],
+      "title": "Pruning Self-Attentions Into Convolutional Layers in Single Path",
+      "reason": "事前学習済みVision Transformerの自己注意を畳み込みへ単一経路で枝刈りしImageNet向けに圧縮する視覚モデル研究であり、対象が画像分類ViTでLLM推論システムの範囲外であるため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2111.11802",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 397
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2108.06084",
+      "identity_tokens": [
+        "arXiv:2108.06084"
+      ],
+      "title": "The Stability-Efficiency Dilemma: Investigating Sequence Length Warmup for Training GPT Models",
+      "reason": "GPT事前学習で長い系列が勾配分散を増やし不安定化する問題への系列長ウォームアップという訓練レシピであり、学習の安定化と高速化が目的で推論実行の機構ではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2108.06084",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 398
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2404.03827",
+      "identity_tokens": [
+        "arXiv:2404.03827"
+      ],
+      "title": "Uniform Memory Retrieval with Larger Capacity for Modern Hopfield Models",
+      "reason": "現代Hopfieldモデルのエネルギー関数を学習可能な特徴写像でカーネル化し連想記憶の容量と検索を改善する理論的研究であり、LLM推論やそのキャッシュ・サービング機構とは別分野のため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2404.03827",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 398
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2404.11565",
+      "identity_tokens": [
+        "arXiv:2404.11565"
+      ],
+      "title": "MoA: Mixture-of-Attention for Subject-Context Disentanglement in Personalized Image Generation",
+      "reason": "テキスト画像拡散モデルの個人化のため個人化枝と事前枝へ注意を振り分けるMixture-of-Attentionの画像生成アーキテクチャであり、LLM推論ではなく画像生成が主目的のため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2404.11565",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 398
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2504.16129",
+      "identity_tokens": [
+        "arXiv:2504.16129"
+      ],
+      "title": "MARFT: Multi-Agent Reinforcement Fine-Tuning",
+      "reason": "LLMベース多エージェント系を柔軟マルコフゲームとして定式化し方策最適化や信用割当を行う多エージェント強化学習微調整の枠組みで、学習手法が対象であり推論システムではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2504.16129",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 399
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2205.11634",
+      "identity_tokens": [
+        "arXiv:2205.11634"
+      ],
+      "title": "TransforMatcher: Match-to-Match Attention for Semantic Correspondence",
+      "reason": "画像間の意味対応付けのために相関マップ上でmatch-to-match注意を行うTransforMatcherの視覚マッチング研究であり、対象は画像対応付けタスクでLLM推論・デコードとは無関係なため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2205.11634",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 399
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2212.08151",
+      "identity_tokens": [
+        "arXiv:2212.08151"
+      ],
+      "title": "First De-Trend then Attend: Rethinking Attention for Time-Series Forecasting",
+      "reason": "時系列予測で季節トレンド分解後にフーリエ注意で季節成分を予測するTDformerの研究であり、注意の適用先が時系列予測という異分野でLLM推論システムへの貢献はないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2212.08151",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 399
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2206.09457",
+      "identity_tokens": [
+        "arXiv:2206.09457"
+      ],
+      "title": "All You Need Is Feedback: Communication With Block Attention Feedback Codes",
+      "reason": "フィードバック通信路向けにブロック注意を用いる学習型チャネル符号GBAFの通信符号設計研究であり、ここでの注意は符号器構造であってLLM推論やデコードとは無関係なため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2206.09457",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 400
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2312.07395",
+      "identity_tokens": [
+        "arXiv:2312.07395"
+      ],
+      "title": "A Simple Recipe for Contrastively Pre-Training Video-First Encoders Beyond 16 Frames",
+      "reason": "16フレームを超える動画優先エンコーダの対照事前学習レシピで、入力マスキング等によるメモリ削減も訓練時の話であり、LLM推論システムではなく動画理解モデルの学習が対象なため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2312.07395",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 400
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.14682",
+      "identity_tokens": [
+        "arXiv:2505.14682"
+      ],
+      "title": "UniGen: Enhanced Training & Test-Time Strategies for Unified Multimodal Understanding and Generation",
+      "reason": "画像理解と生成を統一するMLLMの事前学習から微調整までの訓練パイプライン研究で、テスト時のCoT検証も画像生成品質の向上策であり、LLM推論システムの機構への貢献ではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2505.14682",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 400
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2110.06399",
+      "identity_tokens": [
+        "arXiv:2110.06399"
+      ],
+      "title": "Dynamic Inference with Neural Interpreters",
+      "reason": "自己注意ネットワークの推論をモジュール関数系へ分解するNeural Interpretersは画像分類と視覚抽象推論での系統的汎化が対象で、タイトルの推論はモデル内部計算を指しLLMサービングとは別物なため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2110.06399",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 401
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2504.04022",
+      "identity_tokens": [
+        "arXiv:2504.04022"
+      ],
+      "title": "Rethinking Reflection in Pre-Training",
+      "reason": "言語モデルの自己反省能力が強化学習ではなく事前学習の段階から現れることを意図的誤り注入で追跡する研究であり、学習過程の分析が主眼で推論実行やデコード機構の提案ではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2504.04022",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T17:50:00+09:00",
+      "last_checked_at": "2026-12-02T17:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 401
+    }
+  ],
+  "parent_run_key": "muse-r3-20261202-w13",
+  "chunk_index": 6,
+  "chunk_count": 9,
+  "source_record_count": 180
+}
