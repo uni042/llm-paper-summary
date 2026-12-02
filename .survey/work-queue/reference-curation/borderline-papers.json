@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-02T16:06:24+00:00",
-  "record_count": 11608,
+  "updated_at": "2026-12-02T16:13:59+00:00",
+  "record_count": 11624,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -181355,6 +181355,246 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Towards Cold-Start Drafting and Continual Refining: A Value-Driven Memory Approach with Application to NPU Kernel Synthesis"
+    },
+    "arXiv:2206.10461": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2206.10461",
+      "identity_tokens": [
+        "arXiv:2206.10461"
+      ],
+      "reason": "資源制約デバイス向けにAE-BERTがBERTの枝刈り候補を効率評価で自動選択し低遅延なエッジAI実現を狙う圧縮手法だが、対象はBERTであり大規模LLM推論への直接の仕組みはabstractで確認できない。",
+      "first_checked_at": "2026-12-02T16:13:56+00:00",
+      "last_checked_at": "2026-12-02T16:13:56+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "An Automatic and Efficient BERT Pruning for Edge AI Systems"
+    },
+    "arXiv:2610.11314": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.11314",
+      "identity_tokens": [
+        "arXiv:2610.11314"
+      ],
+      "reason": "長期対話向けにPEC2Fグラフで出所付き記憶を保持し再構成するCogMemを提案するが、対象は対話記憶の検索・推論でありKVキャッシュやサービング最適化への直接貢献は限定的で境界的である。",
+      "first_checked_at": "2026-12-02T16:13:56+00:00",
+      "last_checked_at": "2026-12-02T16:13:56+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "From Retrieval to Reconstruction: Constructing Evolvable Cognitive Memory for Long-term Dialogue"
+    },
+    "arXiv:2609.07093": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.07093",
+      "identity_tokens": [
+        "arXiv:2609.07093"
+      ],
+      "reason": "長期会話記憶QA向けに多粒度記憶単位と証拠局所化でRAG文脈を絞るMemLocを提案するが、主目的は記憶QAの精度でありLLM推論コスト削減への貢献は間接的で境界的である。",
+      "first_checked_at": "2026-12-02T16:13:56+00:00",
+      "last_checked_at": "2026-12-02T16:13:56+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Where to Look and What to Use: Retrieve-Localize-Generate for Long-Term Conversational Memory Question Answering"
+    },
+    "arXiv:2509.14234": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.14234",
+      "identity_tokens": [
+        "arXiv:2509.14234"
+      ],
+      "reason": "並列ロールアウトという推論計算を疑似参照へ集約しRL監督信号へ変えるCompute as Teacherを提案し検証時計算の削減も示すが、主たる成果物は学習枠組みであり推論機構としては境界的である。",
+      "first_checked_at": "2026-12-02T16:13:56+00:00",
+      "last_checked_at": "2026-12-02T16:13:56+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Compute as Teacher: Turning Inference Compute Into Reference-Free Supervision"
+    },
+    "arXiv:2607.11126": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.11126",
+      "identity_tokens": [
+        "arXiv:2607.11126"
+      ],
+      "reason": "ツール提供者側に能力や失敗境界のグラフ記憶を持たせ、推論時にエージェントが適応的グラフ走査で参照するToolAtlasだが、対象はツール利用の知識共有でありLLMサービングやデコード機構ではないため保留とする。",
+      "first_checked_at": "2026-12-02T16:13:57+00:00",
+      "last_checked_at": "2026-12-02T16:13:57+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ToolAtlas: Learning Once, Reusing Everywhere with Tool-Side Memory"
+    },
+    "arXiv:2609.19877": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.19877",
+      "identity_tokens": [
+        "arXiv:2609.19877"
+      ],
+      "reason": "長期対話履歴を原子記憶として保持し、発見の広さと読み取り忠実度をクエリごとに変えるJustMemは生成トークン削減も示すが、主対象は対話記憶検索でありKVキャッシュやサービング機構ではないため保留とする。",
+      "first_checked_at": "2026-12-02T16:13:57+00:00",
+      "last_checked_at": "2026-12-02T16:13:57+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "JustMem: Just-Enough Memory Access for Long-Term Conversations"
+    },
+    "arXiv:2610.11570": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.11570",
+      "identity_tokens": [
+        "arXiv:2610.11570"
+      ],
+      "reason": "ループ型Transformerの反復で中間推論が上書きされる潜在的過思考に対し、内容重みと時間減衰を持つループ固有の注意残差で定数メモリのストリーミング集約を行うが、主眼はモデル構造と推論精度であり推論システム機構は間接的なため保留とする。",
+      "first_checked_at": "2026-12-02T16:13:57+00:00",
+      "last_checked_at": "2026-12-02T16:13:57+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Scaling to Tens of Thousands of Test-Time Iterations with Loop-Native Attention Residuals"
+    },
+    "arXiv:2510.03605": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.03605",
+      "identity_tokens": [
+        "arXiv:2510.03605"
+      ],
+      "reason": "線形回帰の文脈内重み予測で学習データとテスト時スケーリングの関係を理論解析し文脈長と検証時計算のトレードオフを示すが、実LLMサービングでの検証ではなく境界的である。",
+      "first_checked_at": "2026-12-02T16:13:58+00:00",
+      "last_checked_at": "2026-12-02T16:13:58+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Understanding the Role of Training Data in Test-Time Scaling"
+    },
+    "arXiv:2208.09708": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2208.09708",
+      "identity_tokens": [
+        "arXiv:2208.09708"
+      ],
+      "reason": "2の冪量子化Shift網の零重み除去と符号・尺度分解でエッジ推論を1.6倍高速化するDenseShiftを提案するが、評価は画像・音声DNN中心でLLM推論への直接適用は未確認のため境界的である。",
+      "first_checked_at": "2026-12-02T16:13:58+00:00",
+      "last_checked_at": "2026-12-02T16:13:58+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "DenseShift : Towards Accurate and Efficient Low-Bit Power-of-Two Quantization"
+    },
+    "arXiv:2503.09958": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.09958",
+      "identity_tokens": [
+        "arXiv:2503.09958"
+      ],
+      "reason": "数ショット段階でICLベクトルを抽出し以降はデモなし生成へ切り替えるPICAで整列と時間コスト削減を示すが、主目的は文脈内整列であり推論文脈削減としての貢献は限定的で境界的である。",
+      "first_checked_at": "2026-12-02T16:13:58+00:00",
+      "last_checked_at": "2026-12-02T16:13:58+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Take Off the Training Wheels! Progressive In-Context Learning for Effective Alignment"
+    },
+    "arXiv:2311.09775": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2311.09775",
+      "identity_tokens": [
+        "arXiv:2311.09775"
+      ],
+      "reason": "GNN推論専用アクセラレータMEGAで次数を意識した混合精度量子化とDRAMアクセス削減を図るが、対象はグラフニューラルネットの推論でありLLMのサービングやデコードへの直接貢献はabstractで確認できない。",
+      "first_checked_at": "2026-12-02T16:13:58+00:00",
+      "last_checked_at": "2026-12-02T16:13:58+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MEGA: A Memory-Efficient GNN Accelerator Exploiting Degree-Aware Mixed-Precision Quantization"
+    },
+    "arXiv:2312.17543": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2312.17543",
+      "identity_tokens": [
+        "arXiv:2312.17543"
+      ],
+      "reason": "生成LLMより効率的な小型BERT系モデルで自然言語推論を介したゼロショット・フューショット汎用分類を実現する内容だが、主眼は分類器の構築でありLLM推論の実行・サービング手法そのものではない。",
+      "first_checked_at": "2026-12-02T16:13:58+00:00",
+      "last_checked_at": "2026-12-02T16:13:58+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Building Efficient Universal Classifiers with Natural Language Inference"
+    },
+    "arXiv:2412.09619": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2412.09619",
+      "identity_tokens": [
+        "arXiv:2412.09619"
+      ],
+      "reason": "高解像度テキスト画像生成拡散モデルをモバイル向けに小型・高速化するSnapGenでアーキテクチャと学習の効率化を図るが、対象は拡散モデルのオンデバイス生成でありLLM推論への直接適用は確認できない。",
+      "first_checked_at": "2026-12-02T16:13:58+00:00",
+      "last_checked_at": "2026-12-02T16:13:58+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SnapGen: Taming High-Resolution Text-To-Image Models for Mobile Devices with Efficient Architectures and Training"
+    },
+    "arXiv:2204.04705": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2204.04705",
+      "identity_tokens": [
+        "arXiv:2204.04705"
+      ],
+      "reason": "ヘッドマウント機器でDNNの負荷をカメラセンサと集約器へ分割するSplitNetsにより推論精度・遅延と通信量の均衡を取る分散推論設計だが、対象は一般DNNのエッジ分割でありLLM分散推論への直接貢献は限定的である。",
+      "first_checked_at": "2026-12-02T16:13:58+00:00",
+      "last_checked_at": "2026-12-02T16:13:58+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SplitNets: Designing Neural Architectures for Efficient Distributed Computing on Head-Mounted Systems"
+    },
+    "DOI:10.18653/v1/2024.emnlp-main.758": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2024.emnlp-main.758",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2024.emnlp-main.758"
+      ],
+      "reason": "CoT-Influxが粗密二段階プルーナで思考連鎖例の重要トークンを残し文脈窓へ倍量の例を詰める文脈プルーニングを行うが、主目的は数学推論精度の向上でありサービング効率化のシステム提案ではない。",
+      "first_checked_at": "2026-12-02T16:13:58+00:00",
+      "last_checked_at": "2026-12-02T16:13:58+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Fewer is More: Boosting Math Reasoning with Reinforced Context Pruning"
+    },
+    "arXiv:2411.18376": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2411.18376",
+      "identity_tokens": [
+        "arXiv:2411.18376"
+      ],
+      "reason": "再学習なしワンショット枝刈りSNOWSで深層表現を保ち視覚ネットワークの推論コスト削減を目指す二階最適化フレームワークだが、対象は視覚モデルの圧縮でありLLM向けプルーニングへの直接適用は示されていない。",
+      "first_checked_at": "2026-12-02T16:13:58+00:00",
+      "last_checked_at": "2026-12-02T16:13:58+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Preserving Deep Representations In One-Shot Pruning: A Hessian-Free Second-Order Optimization Framework"
     }
   }
 }

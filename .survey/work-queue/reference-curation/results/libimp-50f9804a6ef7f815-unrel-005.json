@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-50f9804a6ef7f815-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2209.10780",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2209.10780",
+    "identity_tokens": [
+      "arXiv:2209.10780"
+    ],
+    "reason": "低ランク注意のPerformerで視覚文脈を埋め込み学習コスト関数を作るモデル予測制御の研究で、対象は実世界のロボットナビゲーションであり、注意の用途も制御器側でLLM推論とは無関係なため対象外とする。",
+    "first_checked_at": "2026-12-02T16:13:57+00:00",
+    "last_checked_at": "2026-12-02T16:13:57+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Learning Model Predictive Controllers with Real-Time Attention for Real-World Navigation"
+  },
+  "processed_at": "2026-12-02T16:13:57+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-50f9804a6ef7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

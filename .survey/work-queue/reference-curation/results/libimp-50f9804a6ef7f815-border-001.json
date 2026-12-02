@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-50f9804a6ef7f815-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2607.11126",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2607.11126",
+    "identity_tokens": [
+      "arXiv:2607.11126"
+    ],
+    "reason": "ツール提供者側に能力や失敗境界のグラフ記憶を持たせ、推論時にエージェントが適応的グラフ走査で参照するToolAtlasだが、対象はツール利用の知識共有でありLLMサービングやデコード機構ではないため保留とする。",
+    "first_checked_at": "2026-12-02T16:13:57+00:00",
+    "last_checked_at": "2026-12-02T16:13:57+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "ToolAtlas: Learning Once, Reusing Everywhere with Tool-Side Memory"
+  },
+  "processed_at": "2026-12-02T16:13:57+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-50f9804a6ef7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-af2717360bbef053-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2406.07054",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2406.07054",
+    "identity_tokens": [
+      "arXiv:2406.07054"
+    ],
+    "reason": "マルチエージェントの討論・助言・編集・判定で指示微調整データの応答品質を高めるCoEvolが主題であり、学習データ改善であって推論時の処理機構ではないため対象外である。",
+    "first_checked_at": "2026-12-02T16:13:58+00:00",
+    "last_checked_at": "2026-12-02T16:13:58+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "CoEvol: Constructing Better Responses for Instruction Finetuning through Multi-Agent Cooperation"
+  },
+  "processed_at": "2026-12-02T16:13:58+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-af2717360bbe",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

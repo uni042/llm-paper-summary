@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-316ac7fbb898d795-border-020",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2509.14234",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2509.14234",
+    "identity_tokens": [
+      "arXiv:2509.14234"
+    ],
+    "reason": "並列ロールアウトという推論計算を疑似参照へ集約しRL監督信号へ変えるCompute as Teacherを提案し検証時計算の削減も示すが、主たる成果物は学習枠組みであり推論機構としては境界的である。",
+    "first_checked_at": "2026-12-02T16:13:56+00:00",
+    "last_checked_at": "2026-12-02T16:13:56+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Compute as Teacher: Turning Inference Compute Into Reference-Free Supervision"
+  },
+  "processed_at": "2026-12-02T16:13:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-316ac7fbb898",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

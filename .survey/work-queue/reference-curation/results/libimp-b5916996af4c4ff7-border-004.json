@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b5916996af4c4ff7-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2312.17543",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2312.17543",
+    "identity_tokens": [
+      "arXiv:2312.17543"
+    ],
+    "reason": "生成LLMより効率的な小型BERT系モデルで自然言語推論を介したゼロショット・フューショット汎用分類を実現する内容だが、主眼は分類器の構築でありLLM推論の実行・サービング手法そのものではない。",
+    "first_checked_at": "2026-12-02T16:13:58+00:00",
+    "last_checked_at": "2026-12-02T16:13:58+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Building Efficient Universal Classifiers with Natural Language Inference"
+  },
+  "processed_at": "2026-12-02T16:13:58+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b5916996af4c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

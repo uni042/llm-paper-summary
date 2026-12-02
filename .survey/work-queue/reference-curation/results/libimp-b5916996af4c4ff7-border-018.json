@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b5916996af4c4ff7-border-018",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2411.18376",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2411.18376",
+    "identity_tokens": [
+      "arXiv:2411.18376"
+    ],
+    "reason": "再学習なしワンショット枝刈りSNOWSで深層表現を保ち視覚ネットワークの推論コスト削減を目指す二階最適化フレームワークだが、対象は視覚モデルの圧縮でありLLM向けプルーニングへの直接適用は示されていない。",
+    "first_checked_at": "2026-12-02T16:13:58+00:00",
+    "last_checked_at": "2026-12-02T16:13:58+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Preserving Deep Representations In One-Shot Pruning: A Hessian-Free Second-Order Optimization Framework"
+  },
+  "processed_at": "2026-12-02T16:13:58+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b5916996af4c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
