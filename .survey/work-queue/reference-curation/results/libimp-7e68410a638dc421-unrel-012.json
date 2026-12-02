@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7e68410a638dc421-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2605.07384",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2605.07384",
+    "identity_tokens": [
+      "arXiv:2605.07384"
+    ],
+    "reason": "不規則で疎な観測から高次元物理場の時間発展をリアルタイムに推定するため、観測エンコーダと構造化状態空間モデル、FT-FiLMデコーダを組み合わせたStreamPhyを提案する科学・工学向けモデリングの論文である。ここでのinferenceは物理ダイナミクスの推定を指し、LLM等のモデル推論実行基盤への貢献は確認できない。",
+    "first_checked_at": "2026-12-02T08:35:52+00:00",
+    "last_checked_at": "2026-12-02T08:35:52+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "StreamPhy: Streaming Inference of High-Dimensional Physical Dynamics via State Space Models"
+  },
+  "processed_at": "2026-12-02T08:35:52+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7e68410a638d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

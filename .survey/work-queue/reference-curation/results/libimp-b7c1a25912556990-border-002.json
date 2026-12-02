@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b7c1a25912556990-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2509.22463",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2509.22463",
+    "identity_tokens": [
+      "arXiv:2509.22463"
+    ],
+    "reason": "高次数値手法を用いるODEベースTransformerについて反復陰的オイラーで簡略化したIIETと、反復影響を考慮した蒸留IIADにより推論オーバーヘッドを55%削減する提案だが、対象はNLP・CV全般の汎用Transformerアーキテクチャであり、LLM推論システム（サービング・KVキャッシュ等）への直接の適用は要旨に示されていないためborderlineとした。",
+    "first_checked_at": "2026-12-02T08:35:53+00:00",
+    "last_checked_at": "2026-12-02T08:35:53+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "IIET: Efficient Numerical Transformer via Implicit Iterative Euler Method"
+  },
+  "processed_at": "2026-12-02T08:35:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b7c1a2591255",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

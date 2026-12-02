@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4b84d0b4867d8678-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2602.00770",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2602.00770",
+    "identity_tokens": [
+      "arXiv:2602.00770"
+    ],
+    "reason": "LLMの推論能力が学習を通じてどう進化するかを、生成結果ではなく内部表現の状態遷移という観点から分析し、事後学習が生成中の表現分布シフトを駆動すること等を示す表現分析の研究である。モデル内部の解釈分析であり、推論システムへの技術的貢献はない。",
+    "first_checked_at": "2026-12-02T08:35:52+00:00",
+    "last_checked_at": "2026-12-02T08:35:52+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Reasoning as State Transition: A Representational Analysis of Reasoning Evolution in Large Language Models"
+  },
+  "processed_at": "2026-12-02T08:35:52+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4b84d0b4867d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

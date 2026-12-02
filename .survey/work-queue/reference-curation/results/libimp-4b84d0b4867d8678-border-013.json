@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4b84d0b4867d8678-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.01288",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.01288",
+    "identity_tokens": [
+      "arXiv:2603.01288"
+    ],
+    "reason": "MambaとTransformerのハイブリッドで抽出型要約の二次計算量を線形化しニュース要約で24〜27%の推論高速化を示すが、主目的は低リソース要約という特定タスクのモデル設計であり、汎用LLM推論基盤への貢献は限定的である。",
+    "first_checked_at": "2026-12-02T08:35:52+00:00",
+    "last_checked_at": "2026-12-02T08:35:52+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Efficient Extractive Summarization with MAMBA-Transformer Hybrids for Low-Resource Scenarios"
+  },
+  "processed_at": "2026-12-02T08:35:52+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4b84d0b4867d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

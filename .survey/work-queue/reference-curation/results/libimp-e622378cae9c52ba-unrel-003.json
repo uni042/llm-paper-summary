@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e622378cae9c52ba-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.54097/q4brzy12",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.54097/q4brzy12",
+    "identity_tokens": [
+      "DOI:10.54097/q4brzy12"
+    ],
+    "reason": "タイトルが明示するとおり、RF集積回路のパッシブ素子の電磁界シミュレーションを物理情報ニューラルネットワークで高速化する研究であり、LLM推論システムとは全く異なる分野の応用のためタイトル段階で対象外と判定した。",
+    "first_checked_at": "2026-12-02T08:35:54+00:00",
+    "last_checked_at": "2026-12-02T08:35:54+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Multi-Fidelity Physics-Informed Neural Networks for Fast Electromagnetic Simulation of RF Integrated-Circuit Passives"
+  },
+  "processed_at": "2026-12-02T08:35:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e622378cae9c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

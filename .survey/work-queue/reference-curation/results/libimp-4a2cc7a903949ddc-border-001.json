@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4a2cc7a903949ddc-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.14398",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.14398",
+    "identity_tokens": [
+      "arXiv:2606.14398"
+    ],
+    "reason": "単層MoE Transformerが課題特化エキスパートへルーティングして知識を符号化できることを構文テンプレートと辞書の離散モデルで証明する理論研究であり、MoEルーティングに密接に関連するものの推論効率や実行システムの実装・計測は要旨にない。",
+    "first_checked_at": "2026-12-02T08:35:52+00:00",
+    "last_checked_at": "2026-12-02T08:35:52+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "A theoretical model for task routing in mixture-of-expert transformers"
+  },
+  "processed_at": "2026-12-02T08:35:52+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4a2cc7a90394",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b7c1a25912556990-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.16352",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.16352",
+    "identity_tokens": [
+      "arXiv:2610.16352"
+    ],
+    "reason": "エージェント型RLのための完全非同期フレームワークで、SGLangによる高スループット推論とMegatronによる学習を単一コントローラで統合し、軌跡の陳腐化を抑えるスライディングウィンドウや重み同期TransferMeshを備えるが、主対象はRL学習パイプラインであり推論はその構成要素に位置づけられるため、推論単独の貢献としてはborderlineとした。",
+    "first_checked_at": "2026-12-02T08:35:53+00:00",
+    "last_checked_at": "2026-12-02T08:35:53+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "LoongSage: A Production-Grade, High-Efficiency Agentic RL Framework for Frontier LLMs with Validated Recipes"
+  },
+  "processed_at": "2026-12-02T08:35:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b7c1a2591255",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

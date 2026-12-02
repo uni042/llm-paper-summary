@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0b89ccba1f34bbea-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.18027",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.18027",
+    "identity_tokens": [
+      "arXiv:2608.18027"
+    ],
+    "reason": "abstractはテスト時に自己フィードバックや環境信号を反復的に蓄積して改善するChain-of-Experienceを8モデルで評価し、精度向上とAPIコスト19%低下を報告する。推論時運用の枠組みではあるが、本体は対話的改善の能力評価であり、推論システムの実行機構への技術的貢献は薄い。",
+    "first_checked_at": "2026-12-02T08:35:51+00:00",
+    "last_checked_at": "2026-12-02T08:35:51+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Chain-of-Experience for Continual LLM Improvement"
+  },
+  "processed_at": "2026-12-02T08:35:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0b89ccba1f34",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0b89ccba1f34bbea-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.18959",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.18959",
+    "identity_tokens": [
+      "arXiv:2609.18959"
+    ],
+    "reason": "abstractは言語選択可能なコード生成タスクで生成トークン長が言語により大きく変わる点に着目し、生成前にターゲット言語を選ぶ検証認識型ルータLangSelectでコストと合格率のフロンティアを示す。推論コストを扱うルーティングではあるが、対象はモデルやリクエストの振り分けではなくプログラミング言語の選択であり、推論基盤への貢献は限定的である。",
+    "first_checked_at": "2026-12-02T08:35:51+00:00",
+    "last_checked_at": "2026-12-02T08:35:51+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "LangSelect: Cost-Aware Target-Language Routing for LLM Code Generation"
+  },
+  "processed_at": "2026-12-02T08:35:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0b89ccba1f34",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

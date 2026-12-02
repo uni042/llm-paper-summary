@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-849dbae86284f15b-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.15315",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.15315",
+    "identity_tokens": [
+      "arXiv:2611.15315"
+    ],
+    "reason": "モデル世代をまたいで利用者の観測・改訂・文脈を持続させる分離型長期記憶システムMIGROを提案し、意味索引と正確な記録の非対称な忠実度や可逆符号化でストレージ削減と回答品質向上を示しているが、これはモデル外部の記憶・検索基盤であり、KVキャッシュやデコードなど推論実行内部の機構への貢献ではない。",
+    "first_checked_at": "2026-12-02T08:35:52+00:00",
+    "last_checked_at": "2026-12-02T08:35:52+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "MIGRO: A Decoupled and Portable Long-Term Memory System for Language Models"
+  },
+  "processed_at": "2026-12-02T08:35:52+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-849dbae86284",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

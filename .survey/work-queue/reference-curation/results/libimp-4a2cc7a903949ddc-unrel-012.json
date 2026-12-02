@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4a2cc7a903949ddc-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2607.17710",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2607.17710",
+    "identity_tokens": [
+      "arXiv:2607.17710"
+    ],
+    "reason": "abstractはTransformerの計画能力の理論と実証のギャップを扱い、反復ループと構造化コンテキストウィンドウ（外部メモリ）でBlocksWorld等の計画問題を解くChain of Computationを提案するが、小型LMをスクラッチ学習させる計画能力の研究であり、LLM推論システムの効率・サービング機構への貢献ではない。",
+    "first_checked_at": "2026-12-02T08:35:52+00:00",
+    "last_checked_at": "2026-12-02T08:35:52+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Planning with Transformers: Chain of Computation and Structured Context Windows"
+  },
+  "processed_at": "2026-12-02T08:35:52+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4a2cc7a90394",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

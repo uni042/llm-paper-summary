@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-17389ac8e24aa80b-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.23085",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.23085",
+    "identity_tokens": [
+      "arXiv:2611.23085"
+    ],
+    "reason": "軽量デバイスでの音声映像質問応答向けに、サーバで符号化したマルチモーダル表現をMonte Carlo Shapley評価と埋め込み被覆目的で学習なしに剪定し、コンパクトな再利用可能メモリを一度だけ転送して以降の質問を端末側で処理する枠組みを提案する。トークン剪定とオンデバイス処理という推論効率の要素は含むが、対象はAVQAの分割配置という応用固有の構成であり、LLM推論基盤への汎用的な貢献は限定的である。",
+    "first_checked_at": "2026-12-02T08:35:51+00:00",
+    "last_checked_at": "2026-12-02T08:35:51+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Transfer Once, Ask Locally: Compact Audio-Visual Memory for On-Device Question Answering"
+  },
+  "processed_at": "2026-12-02T08:35:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-17389ac8e24a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

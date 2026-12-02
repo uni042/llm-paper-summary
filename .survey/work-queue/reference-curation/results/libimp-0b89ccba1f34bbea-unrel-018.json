@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0b89ccba1f34bbea-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2609.33609",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2609.33609",
+    "identity_tokens": [
+      "arXiv:2609.33609"
+    ],
+    "reason": "abstractはin-context学習のデモンストレーション集合選択を局所探索として定式化し、小型LLMによる単一編集で対象LLMへの反復クエリを避けるLDEを提案するが、評価の中心は分類ベンチマークでのICL性能向上であり、コスト削減は選択手続きの副次効果に留まるため推論システムへの直接貢献とは言えない。",
+    "first_checked_at": "2026-12-02T08:35:51+00:00",
+    "last_checked_at": "2026-12-02T08:35:51+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "You Only Edit Once: Incentivizing In-Context Capability of LLMs via Local Demonstration Refinement"
+  },
+  "processed_at": "2026-12-02T08:35:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0b89ccba1f34",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

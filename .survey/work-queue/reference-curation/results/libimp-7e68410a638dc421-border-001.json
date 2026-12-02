@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7e68410a638dc421-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/les.2025.3595586",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/les.2025.3595586",
+    "identity_tokens": [
+      "DOI:10.1109/les.2025.3595586"
+    ],
+    "reason": "BoT（Bottleneck Transformer）の多頭自己注意層専用に、行列転置・加算・乗算とハードウェア最適化Softmaxを担う可変シストリックアレイFPGAアクセラレータを提案し、CPU比7.18倍の推論時間短縮を示す。注意機構のハードウェア高速化としては推論基盤と関連するが、対象はCNNと組み合わせた画像向けBoTであり、LLMのデコードやKVキャッシュ、サービングへの適用はabstractで示されていないため、関連はあるもののLLM推論への直接貢献は限定的である。",
+    "first_checked_at": "2026-12-02T08:35:52+00:00",
+    "last_checked_at": "2026-12-02T08:35:52+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "An Agile Systolic Array-Based Hardware Accelerator for Scalable Multi-Head Self-Attention"
+  },
+  "processed_at": "2026-12-02T08:35:52+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7e68410a638d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

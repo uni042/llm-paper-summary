@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7e68410a638dc421-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.22180",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.22180",
+    "identity_tokens": [
+      "arXiv:2604.22180"
+    ],
+    "reason": "LLMによるリストワイズ再ランキングで全文投入が招くlost-in-the-middleと系列長に対して超線形に伸びる推論レイテンシに対し、各 passage を単一埋め込みへ圧縮してReranker-LLMへ渡し、自己回帰デコードを一段のcosine類似度へ置換するResRankを提案する。推論レイテンシ削減の工夫は含むものの、主目的は情報検索のランキング精度とその統合学習であり、LLM推論システム自体の汎用的な機構としての貢献は限定的である。",
+    "first_checked_at": "2026-12-02T08:35:52+00:00",
+    "last_checked_at": "2026-12-02T08:35:52+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "ResRank: Unifying Retrieval and Listwise Reranking via End-to-End Joint Training with Residual Passage Compression"
+  },
+  "processed_at": "2026-12-02T08:35:52+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7e68410a638d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

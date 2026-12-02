@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-17389ac8e24aa80b-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.06445",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.06445",
+    "identity_tokens": [
+      "arXiv:2611.06445"
+    ],
+    "reason": "長期エージェントの対話履歴圧縮向けに、マスク再構成を報酬とするGRPOで学習した独立要約器SumOneを提案し、推論時は軽量な要約器だけを残してプラグアンドプレイで文脈を圧縮し、DeepSearchQAやSWE-bench Verifiedで推論コストを約78%・75%削減したと見積もる。要約による文脈圧縮は推論コストと関連するが、コストは推定値であり主眼は履歴情報の保持品質とタスク非依存の要約学習にあるため、推論システム機構としての直接性はやや薄い。",
+    "first_checked_at": "2026-12-02T08:35:51+00:00",
+    "last_checked_at": "2026-12-02T08:35:51+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "SUMONE: A Simple and Efficient Summarizer for Plug-and-Play Agent Memory"
+  },
+  "processed_at": "2026-12-02T08:35:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-17389ac8e24a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

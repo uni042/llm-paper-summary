@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-17389ac8e24aa80b-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.37771",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.37771",
+    "identity_tokens": [
+      "arXiv:2609.37771"
+    ],
+    "reason": "ロボット展開向けにVLA推論を高速化する学習不要手法がシミュレーションベンチマーク上でベースラインを上回る成功率を示す現象を監査し、7ベンチマークで課題整合性・初期化・再現性のバグ22件と設計限界4件を特定した研究である。推論高速化手法の評価の歪みを扱う点で推論基盤の計測問題と関連するが、提案自体はベンチマーク監査であり、新しい推論高速化機構ではない。",
+    "first_checked_at": "2026-12-02T08:35:51+00:00",
+    "last_checked_at": "2026-12-02T08:35:51+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Faster and Better? Benchmark Bugs and Design Limitations Distort the Evaluation of Vision-Language-Action Acceleration"
+  },
+  "processed_at": "2026-12-02T08:35:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-17389ac8e24a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

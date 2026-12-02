@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b7c1a25912556990-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2605.03465",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2605.03465",
+    "identity_tokens": [
+      "arXiv:2605.03465"
+    ],
+    "reason": "小規模言語モデルのText-to-SQL性能を、実行フィードバックに基づく密な報酬（memory rewardとatomic reward）でGRPO学習するFINER-SQLの提案であり、成果はBIRD・Spiderでの実行精度向上という学習手法とタスク応用にあり、推論遅延5.57秒/件は副次的な報告で推論システムへの技術的貢献はないため対象外とした。",
+    "first_checked_at": "2026-12-02T08:35:53+00:00",
+    "last_checked_at": "2026-12-02T08:35:53+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "FINER-SQL: Boosting Small Language Models for Text-to-SQL"
+  },
+  "processed_at": "2026-12-02T08:35:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b7c1a2591255",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

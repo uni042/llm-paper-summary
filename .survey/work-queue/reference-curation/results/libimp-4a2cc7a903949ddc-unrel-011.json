@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4a2cc7a903949ddc-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2607.10481",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2607.10481",
+    "identity_tokens": [
+      "arXiv:2607.10481"
+    ],
+    "reason": "abstractはon-policy LLM強化学習の不安定性（過最適化）に対し、参照方策のoff-policyデータをアンカーとして混ぜるARMORによる学習安定化を扱っており、検証対象は推論ベンチマーク上の学習の持続的改善である。推論・サービング・デコード機構への技術的貢献は確認できない学習単独の手法である。",
+    "first_checked_at": "2026-12-02T08:35:52+00:00",
+    "last_checked_at": "2026-12-02T08:35:52+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "ARMOR: Stabilizing On-Policy LLM RL with Off-Policy Anchor Samples"
+  },
+  "processed_at": "2026-12-02T08:35:52+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4a2cc7a90394",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-17389ac8e24aa80b-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.13003",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.13003",
+    "identity_tokens": [
+      "arXiv:2610.13003"
+    ],
+    "reason": "GPU学習でホストリンク帯域が計算スループットに追いつかない問題に対し、前方パスのリンク時間予算を明示的に配分し、再計算コストの高いテンソルを優先して退避し残りを再計算で賄うSlackSwapを提案する、活性化スワッピングによる学習メモリ効率化の論文である。オフロードの発想は推論と通じる面もあるが対象はDNN学習のみで、推論への適用はabstractに示されていない。",
+    "first_checked_at": "2026-12-02T08:35:51+00:00",
+    "last_checked_at": "2026-12-02T08:35:51+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "SlackSwap: Bandwidth-Aware Activation Swapping and Recomputation for Memory-Efficient DNN Training"
+  },
+  "processed_at": "2026-12-02T08:35:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-17389ac8e24a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

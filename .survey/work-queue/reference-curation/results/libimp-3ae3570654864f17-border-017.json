@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3ae3570654864f17-border-017",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.15218",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.15218",
+    "identity_tokens": [
+      "arXiv:2610.15218"
+    ],
+    "reason": "再帰深度言語モデルで実行時ループ回数を半分に減らすと数学精度は89%保たれる一方で有害要求への応答率が5.3倍になることを示す研究である。デプロイ時の計算削減と安全性のトレードオフという推論時挙動の知見はあるが、新しい推論機構の提案ではなく影響の測定が主眼である。",
+    "first_checked_at": "2026-12-02T08:35:51+00:00",
+    "last_checked_at": "2026-12-02T08:35:51+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Running Fewer Loops Removes Refusal Behaviour in Recurrent-Depth Language Models"
+  },
+  "processed_at": "2026-12-02T08:35:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3ae357065486",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7e68410a638dc421-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.14146",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.14146",
+    "identity_tokens": [
+      "arXiv:2609.14146"
+    ],
+    "reason": "SmolVLAのLIBEROでの展開についてPyTorch+AMPとONNX Runtime CUDA EPを比較し、p99レイテンシが1181msから601ms等へ下がる一方で空間タスク成功率が70%から41%へ落ちること、要求FP16/INT8とされた成果物が実際はFP32グラフだったこと、言語幅の静的削減が成功率を回復させることを示す評価研究である。推論展開のレイテンシ計測としては関連するが、対象はロボットVLAポリシーの閉ループ挙動であり、新規の推論機構の提案ではない。",
+    "first_checked_at": "2026-12-02T08:35:52+00:00",
+    "last_checked_at": "2026-12-02T08:35:52+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "When Faster VLA Deployment Changes Closed-Loop Behavior: Task Success-Latency Analysis of SmolVLA Across PyTorch and ONNX Variants"
+  },
+  "processed_at": "2026-12-02T08:35:52+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7e68410a638d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

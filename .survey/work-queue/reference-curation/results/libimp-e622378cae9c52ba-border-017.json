@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e622378cae9c52ba-border-017",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2510.21850",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2510.21850",
+    "identity_tokens": [
+      "arXiv:2510.21850"
+    ],
+    "reason": "長大な視覚文書を関連セグメントだけ選択的・再帰的に辿るChain of Scroll機構によりメモリ使用量を大幅に削減するVLM文書ナビゲーション手法SCoPEを提案する。推論時のコンテキスト選択によるメモリ削減という点で効率的推論に隣接するが、主体はエージェント的読解能力の獲得とそのための強化学習（EGRPO）であり、推論システム機構への直接貢献は限定的なためborderlineとした。",
+    "first_checked_at": "2026-12-02T08:35:54+00:00",
+    "last_checked_at": "2026-12-02T08:35:54+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "SCoPE VLM: Selective Context Processing for Efficient Document Navigation in Vision-Language Models"
+  },
+  "processed_at": "2026-12-02T08:35:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e622378cae9c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

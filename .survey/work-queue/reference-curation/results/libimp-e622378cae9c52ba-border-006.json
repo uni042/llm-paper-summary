@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e622378cae9c52ba-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2209.12708",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2209.12708",
+    "identity_tokens": [
+      "arXiv:2209.12708"
+    ],
+    "reason": "Transformerの敵対的頑健性を形式検証する際の境界伝播計算を、意味認識計算グラフ変換によるカーネル融合、検証専用カーネルクラフタ、専門家ガイド付き自動チューニングでGPU上2.6倍平均高速化する。GPUカーネル最適化という点で推論実行と技術的に隣接するが、対象ワークロードは推論サービングではなく形式検証であり、推論システムへの直接貢献とは言えないためborderlineとした。",
+    "first_checked_at": "2026-12-02T08:35:54+00:00",
+    "last_checked_at": "2026-12-02T08:35:54+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Faith: An Efficient Framework for Transformer Verification on GPUs"
+  },
+  "processed_at": "2026-12-02T08:35:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e622378cae9c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

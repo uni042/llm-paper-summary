@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-17389ac8e24aa80b-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.05051",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.05051",
+    "identity_tokens": [
+      "arXiv:2610.05051"
+    ],
+    "reason": "不規則サンプリングされた多変量時系列の長期モデリング向けに、多スケールのlog-signatureで系列を短いトークン列へ圧縮してから選択的状態空間モデルで処理するLogSig-SSMを提案する時系列モデリングの論文である。系列圧縮やSSM backboneの利用はあるが、目的は時系列予測モデルの表現力と拡張性であり、LLM推論システムへの貢献は確認できない。",
+    "first_checked_at": "2026-12-02T08:35:51+00:00",
+    "last_checked_at": "2026-12-02T08:35:51+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "LogSig-SSM: Time-Series Modelling with Multi-Scale Log-Signature Compression for State-Space Models"
+  },
+  "processed_at": "2026-12-02T08:35:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-17389ac8e24a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

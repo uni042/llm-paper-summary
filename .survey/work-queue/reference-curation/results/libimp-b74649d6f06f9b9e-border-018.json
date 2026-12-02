@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b74649d6f06f9b9e-border-018",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.12479",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.12479",
+    "identity_tokens": [
+      "arXiv:2606.12479"
+    ],
+    "reason": "LLMルーティング自体はサービングのモデル選択に関わるが、ReCalの貢献はRLベース・ルーティングの報酬を階層分解と分散認識再重み付けで較正する学習側の最適化であり、ルータの実行機構やサービング性能の直接の改善は要旨で示されていない。",
+    "first_checked_at": "2026-12-02T08:35:53+00:00",
+    "last_checked_at": "2026-12-02T08:35:53+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "ReCal: Reward Calibration for RL-based LLM Routing"
+  },
+  "processed_at": "2026-12-02T08:35:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b74649d6f06f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3ae3570654864f17-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.10933",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.10933",
+    "identity_tokens": [
+      "arXiv:2610.10933"
+    ],
+    "reason": "スパイキング言語モデルSporaで二値時間重みによる符号化と累積・シフト型ドット積を用いる注意演算子を共同設計しGLUEで評価する研究である。注意計算の効率化には触れるが、対象はスパイキングモデルという別アーキテクチャの表現能力と計算トレードオフであり、既存LLM推論基盤への直接適用は示されていない。",
+    "first_checked_at": "2026-12-02T08:35:51+00:00",
+    "last_checked_at": "2026-12-02T08:35:51+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Rethinking the Tradeoff Between Temporal Encoding and Nonlinear Computation in Spiking Language Models"
+  },
+  "processed_at": "2026-12-02T08:35:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3ae357065486",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

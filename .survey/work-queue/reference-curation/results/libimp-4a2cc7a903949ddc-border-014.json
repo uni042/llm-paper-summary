@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4a2cc7a903949ddc-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2607.20372",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2607.20372",
+    "identity_tokens": [
+      "arXiv:2607.20372"
+    ],
+    "reason": "abstractは解法トレースから抽出した自然言語の経験的抽象を検索可能なライブラリに蓄え、推論時検索とRL学習時利用の2モードで数学・論理推論を改善すると述べる。推論時にコンテキストへ抽象を差し込む仕組みはあるが、主眼は推論能力の向上であり、推論システムとしての効率や機構の貢献は薄い。",
+    "first_checked_at": "2026-12-02T08:35:52+00:00",
+    "last_checked_at": "2026-12-02T08:35:52+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Notes to Self: Can LLMs Benefit from Experiential Abstractions?"
+  },
+  "processed_at": "2026-12-02T08:35:52+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4a2cc7a90394",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

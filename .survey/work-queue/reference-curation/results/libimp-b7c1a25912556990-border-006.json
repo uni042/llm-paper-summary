@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b7c1a25912556990-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.05597",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.05597",
+    "identity_tokens": [
+      "arXiv:2610.05597"
+    ],
+    "reason": "語彙ベーストークンに再利用可能な表層修飾子を埋め込み空間で合成する構成的トークナイゼーションCoBPEにより系列長を30%短縮し、各推論ステップが扱うテキスト量を増やす設計を示すが、検証は780M・1.3B規模のスクラッチ事前学習と下流性能が中心で、推論システムとしての実測評価は要旨に含まれないためborderlineとした。",
+    "first_checked_at": "2026-12-02T08:35:53+00:00",
+    "last_checked_at": "2026-12-02T08:35:53+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "More Than Words: Compositional Tokenization for Efficient Language Models"
+  },
+  "processed_at": "2026-12-02T08:35:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b7c1a2591255",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
