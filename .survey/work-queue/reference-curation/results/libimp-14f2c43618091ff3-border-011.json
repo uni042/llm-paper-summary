@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-14f2c43618091ff3-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/ijcnn60899.2024.10649961",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/ijcnn60899.2024.10649961",
+    "identity_tokens": [
+      "DOI:10.1109/ijcnn60899.2024.10649961"
+    ],
+    "reason": "要旨は、深層学習フレームワークと計算ライブラリの間に演算子適応抽象化OAAを置き、Ascend 910向けに50以上の演算子を適応させてスループットを高めたとする内容である。アクセラレータ対応の基盤技術として関連はあるが、実験の主眼は学習性能の最適化であり、LLM推論への直接の適用や効果が要旨で確認できないため、境界域とした。",
+    "first_checked_at": "2026-12-02T16:06:22+00:00",
+    "last_checked_at": "2026-12-02T16:06:22+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "OAA: An Abstraction for Efficient Accelerator Adaptation in Deep Learning Frameworks"
+  },
+  "processed_at": "2026-12-02T16:06:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-14f2c4361809",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

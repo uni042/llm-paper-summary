@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-897add0fa58cfb00-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2406.12569",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2406.12569",
+    "identity_tokens": [
+      "arXiv:2406.12569"
+    ],
+    "reason": "LLMのmassive over-activation（MOYU）性質を利用して推論を高速化するdynamic activation系手法を対象とするが、本論文自体の貢献はMOYUの発生原因の理論的解明と既存DA手法の2つの限界（履歴依存の活性化不確実性、意味と無関係な活性化の慣性）の分析であり、新しい推論高速化機構の提案・実装・速度評価はabstractに示されていない。推論スパース化の設計指針には触れるものの、LLM推論システムへの直接の技術的貢献としては薄いためborderlineとした。",
+    "first_checked_at": "2026-12-02T16:06:23+00:00",
+    "last_checked_at": "2026-12-02T16:06:23+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "MOYU: A Theoretical Study on Massive Over-activation Yielded Uplifts in LLMs"
+  },
+  "processed_at": "2026-12-02T16:06:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-897add0fa58c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

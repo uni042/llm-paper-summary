@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f35281af3ee94e81-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.14722",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.14722",
+    "identity_tokens": [
+      "arXiv:2604.14722"
+    ],
+    "reason": "本論文はGPT-2型モデルにおける注意シンクの発生回路を構造分析と因果介入で解明し緩和への示唆を与えるが、対象は注意機構の基礎的理解であり推論システムとして実装された高速化・メモリ削減機構は提示されていない。",
+    "first_checked_at": "2026-12-02T16:06:24+00:00",
+    "last_checked_at": "2026-12-02T16:06:24+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "A Mechanistic Account of Attention Sinks in GPT-2: One Circuit, Broader Implications for Mitigation"
+  },
+  "processed_at": "2026-12-02T16:06:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f35281af3ee9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

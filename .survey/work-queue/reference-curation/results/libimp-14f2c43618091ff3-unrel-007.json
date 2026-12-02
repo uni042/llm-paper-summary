@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-14f2c43618091ff3-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/ccet66260.2025.11199626",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/ccet66260.2025.11199626",
+    "identity_tokens": [
+      "DOI:10.1109/ccet66260.2025.11199626"
+    ],
+    "reason": "要旨は、階層型ハイブリッド並列と局所勾配同期、動的リソース借用・オートスケーリングによりLLMの分散学習の通信ボトルネックとストラグラー問題を解くADEPTフレームワークの提案である。学習単独の高速化・スケジューリングであり、推論への直接貢献はないため対象外である。",
+    "first_checked_at": "2026-12-02T16:06:22+00:00",
+    "last_checked_at": "2026-12-02T16:06:22+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Adept: A Framework for Adaptive Distributed Efficient Parallel Training of Large Language Models"
+  },
+  "processed_at": "2026-12-02T16:06:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-14f2c4361809",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

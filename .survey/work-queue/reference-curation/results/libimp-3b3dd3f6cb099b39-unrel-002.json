@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3b3dd3f6cb099b39-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.23919/eusipco63237.2025.11226287",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.23919/eusipco63237.2025.11226287",
+    "identity_tokens": [
+      "DOI:10.23919/eusipco63237.2025.11226287"
+    ],
+    "reason": "生音声分類向けの深層State Space Model（S-Edge）を対象に、balanced truncationによるモデル次数削減と反復プルーニングを再学習なしで適用し、Google Speech Commandsでの分類精度を保ちながらパラメータを削減する研究である。対象は音声コマンド分類という特定応用のエッジ向け小型モデルであり、LLM推論システムへの直接貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-02T16:06:22+00:00",
+    "last_checked_at": "2026-12-02T16:06:22+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Pruning State Space Models with Model Order Reduction for Efficient Raw Audio Classification"
+  },
+  "processed_at": "2026-12-02T16:06:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3b3dd3f6cb09",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

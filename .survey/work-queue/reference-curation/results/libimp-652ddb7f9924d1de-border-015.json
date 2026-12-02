@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-652ddb7f9924d1de-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.00344",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.00344",
+    "identity_tokens": [
+      "arXiv:2602.00344"
+    ],
+    "reason": "検索拡張LVLMで検索文脈が視覚注意を奪う注意散漫を診断し、二重質問と注意混合で緩和する訓練不要介入だが、主目的はVQA精度の回復で推論システムの効率やサービング機構ではないため保留とする。",
+    "first_checked_at": "2026-12-02T16:06:23+00:00",
+    "last_checked_at": "2026-12-02T16:06:23+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "When RAG Hurts: Diagnosing and Mitigating Attention Distraction in Retrieval-Augmented LVLMs"
+  },
+  "processed_at": "2026-12-02T16:06:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-652ddb7f9924",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

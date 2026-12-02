@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ccfeb3129207677e-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2602.01067",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2602.01067",
+    "identity_tokens": [
+      "arXiv:2602.01067"
+    ],
+    "reason": "本論文はロボット操作向け大規模行動モデルの共同学習におけるデータモダリティと戦略の系統的研究であり、LLM推論システムではなくロボット学習の知見が主題であるため対象外である。",
+    "first_checked_at": "2026-12-02T16:06:24+00:00",
+    "last_checked_at": "2026-12-02T16:06:24+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "A Systematic Study of Data Modalities and Strategies for Co-training Large Behavior Models for Robot Manipulation"
+  },
+  "processed_at": "2026-12-02T16:06:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ccfeb3129207",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bd8529e89aa37892-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.00199",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.00199",
+    "identity_tokens": [
+      "arXiv:2604.00199"
+    ],
+    "reason": "キーを超球面へ制約する注意定式化QUESTは訓練安定性と汚損頑健性を主に視覚応用で示すアーキテクチャ研究であり、LLM推論時の効率やサービングへの効果は要旨で具体的に示されていない。",
+    "first_checked_at": "2026-12-02T16:06:24+00:00",
+    "last_checked_at": "2026-12-02T16:06:24+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "QUEST: A robust attention formulation using query-modulated spherical attention"
+  },
+  "processed_at": "2026-12-02T16:06:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bd8529e89aa3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

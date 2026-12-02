@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c335733b933e3d79-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.20566",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.20566",
+    "identity_tokens": [
+      "arXiv:2602.20566"
+    ],
+    "reason": "多視点VLAモデル向けに階層的な視覚トークン剪定で推論を1.8倍高速化する手法だが、適用先がロボット操作用VLAに特化し汎用LLM推論への展開がabstractで不明なため保留とする。",
+    "first_checked_at": "2026-12-02T16:06:24+00:00",
+    "last_checked_at": "2026-12-02T16:06:24+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "BFA++: Hierarchical Best-Feature-Aware Token Prune for Multi-View Vision Language Action Model"
+  },
+  "processed_at": "2026-12-02T16:06:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c335733b933e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-14f2c43618091ff3-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:c52501a96211d82b127428cab3f8c3e46f42bf8e",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:c52501a96211d82b127428cab3f8c3e46f42bf8e",
+    "identity_tokens": [
+      "SemanticScholar:c52501a96211d82b127428cab3f8c3e46f42bf8e"
+    ],
+    "reason": "要旨によれば、合成データで学習したドメイン識別器により推論時にドメイン別エキスパート分類器へ振り分けるGenerate to Discriminate（G2D）というドメイン漸増継続学習手法であり、対象は画像・言語の分類器アンサンブルである。MoE型LLM推論のルーティングやサービング機構ではなく、継続学習の精度手法のため対象外である。",
+    "first_checked_at": "2026-12-02T16:06:22+00:00",
+    "last_checked_at": "2026-12-02T16:06:22+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Expert Routing with Synthetic Data for Domain Incremental Learning"
+  },
+  "processed_at": "2026-12-02T16:06:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-14f2c4361809",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-891c1d5de3464a94-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2310.10909",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2310.10909",
+    "identity_tokens": [
+      "arXiv:2310.10909"
+    ],
+    "reason": "要旨によれば、学習可能なメモリトークンと注意機構で外部メモリを組み込み、データ不足や分布外条件での性能を高める汎用ニューラルネットの拡張手法であり、画像・グラフタスクで評価されている。名称にメモリを含むが、LLM推論のオフロードや階層メモリ、KVキャッシュの機構ではなく、モデル表現力の手法のため対象外である。",
+    "first_checked_at": "2026-12-02T16:06:23+00:00",
+    "last_checked_at": "2026-12-02T16:06:23+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Heterogenous Memory Augmented Neural Networks"
+  },
+  "processed_at": "2026-12-02T16:06:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-891c1d5de346",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

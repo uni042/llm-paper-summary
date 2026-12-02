@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-891c1d5de3464a94-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2407.08334",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2407.08334",
+    "identity_tokens": [
+      "arXiv:2407.08334"
+    ],
+    "reason": "要旨によれば、ADMMで活性化マップの分布を再形成してパターン枝刈りを効かせ、GLUEの分類タスクでTransformerを50%圧縮しながらスコアを維持したとしている。配備向けのモデル圧縮として推論効率に関連するが、推論速度やメモリの実測による裏付けが要旨になく、分類モデルでの検証にとどまるため、境界域とした。",
+    "first_checked_at": "2026-12-02T16:06:23+00:00",
+    "last_checked_at": "2026-12-02T16:06:23+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "ADMM Based Semi-Structured Pattern Pruning Framework for Transformer"
+  },
+  "processed_at": "2026-12-02T16:06:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-891c1d5de346",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

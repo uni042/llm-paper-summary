@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-891c1d5de3464a94-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2502.11427",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2502.11427",
+    "identity_tokens": [
+      "arXiv:2502.11427"
+    ],
+    "reason": "要旨は、テキストのみの指示と画像キャプションでLVLMを学習し、推論時にテキストと画像の表現を結合する視覚指示なしファインチューニングViFTの提案である。推論時の表現結合に触れるが主たる貢献は学習データ要件の削減とマルチモーダル能力の獲得であり、推論システムの機構ではないため対象外である。",
+    "first_checked_at": "2026-12-02T16:06:23+00:00",
+    "last_checked_at": "2026-12-02T16:06:23+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Do we Really Need Visual Instructions? Towards Visual Instruction-Free Fine-tuning for Large Vision-Language Models"
+  },
+  "processed_at": "2026-12-02T16:06:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-891c1d5de346",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

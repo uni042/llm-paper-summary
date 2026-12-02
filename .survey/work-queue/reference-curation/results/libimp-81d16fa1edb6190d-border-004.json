@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-81d16fa1edb6190d-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2510.22963",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2510.22963",
+    "identity_tokens": [
+      "arXiv:2510.22963"
+    ],
+    "reason": "レイテンシとコスト削減のためにLLMエージェントへ導入されるプロンプト圧縮を攻撃対象とし、非信頼入力への摂動で圧縮器に重要証拠や安全ガードレールを捨てさせる敵対的情報損失とブラックボックス攻撃COMAを提示している。プロンプト圧縮という推論前処理が主題ではあるが、本論文の貢献はその圧縮機構の改善ではなくセキュリティ攻撃と脆弱性の形式化であり、推論システムへの技術的貢献は薄い。",
+    "first_checked_at": "2026-12-02T16:06:23+00:00",
+    "last_checked_at": "2026-12-02T16:06:23+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "When Compression Becomes an Attack Surface: Black-Box Attacks on Prompt-Compressed LLM Agents"
+  },
+  "processed_at": "2026-12-02T16:06:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-81d16fa1edb6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-891c1d5de3464a94-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2512.09530",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2512.09530",
+    "identity_tokens": [
+      "arXiv:2512.09530"
+    ],
+    "reason": "表形式分類における自己注意の学習過程を最適輸送の観点で解析しOTベースの代替学習法を提案する修士論文的検討であり、扱うのは学習軌跡と分類精度で、LLM推論の実行効率やサービングへの貢献はない。",
+    "first_checked_at": "2026-12-02T16:06:23+00:00",
+    "last_checked_at": "2026-12-02T16:06:23+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Transformers for Tabular Data: A Training Perspective of Self-Attention via Optimal Transport"
+  },
+  "processed_at": "2026-12-02T16:06:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-891c1d5de346",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

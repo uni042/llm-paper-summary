@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-81d16fa1edb6190d-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.18814",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.18814",
+    "identity_tokens": [
+      "arXiv:2510.18814"
+    ],
+    "reason": "報酬も教師解もなしにモデル自身の生成で次トークン尤度学習を繰り返す自己進化型事後学習SePTを数学ベンチマークで評価した研究であり、温度制御も学習信号の形成のためのものである。推論機構の改善ではなく推論能力を学習で高める訓練手法であるため対象外である。",
+    "first_checked_at": "2026-12-02T16:06:23+00:00",
+    "last_checked_at": "2026-12-02T16:06:23+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "A Model Can Help Itself: Reward-Free Self-Training for LLM Reasoning"
+  },
+  "processed_at": "2026-12-02T16:06:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-81d16fa1edb6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

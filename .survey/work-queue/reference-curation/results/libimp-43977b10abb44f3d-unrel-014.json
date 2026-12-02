@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-43977b10abb44f3d-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.36948/ijfmr.2024.v06i06.34214",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.36948/ijfmr.2024.v06i06.34214",
+    "identity_tokens": [
+      "DOI:10.36948/ijfmr.2024.v06i06.34214"
+    ],
+    "reason": "本論文はパラメータサーバからRing-AllReduceやパイプライン並列、ZeROへ至る分散学習アーキテクチャの変遷をLAMBやLARS、勾配圧縮とともに概観するレビュー。要旨の論点は大規模モデルの学習におけるメモリ効率とハードウェア利用率であり、推論システムの新機構や計測を提示するものではないため対象外である。",
+    "first_checked_at": "2026-12-02T16:06:22+00:00",
+    "last_checked_at": "2026-12-02T16:06:22+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Architectural Evolution in Distributed Training: From Parameter Servers to Zero Redundancy Systems"
+  },
+  "processed_at": "2026-12-02T16:06:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-43977b10abb4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

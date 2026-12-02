@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-891c1d5de3464a94-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2405.02353",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2405.02353",
+    "identity_tokens": [
+      "arXiv:2405.02353"
+    ],
+    "reason": "要旨は、ViTやGPT-2等のTransformer学習の初期エポックでEarly-Birdチケットを見つけて枝刈りと再学習を行うことで学習効率とメモリ使用を改善する研究である。学習単独の効率化が目的であり、推論への直接の貢献は示されていないため対象外である。",
+    "first_checked_at": "2026-12-02T16:06:23+00:00",
+    "last_checked_at": "2026-12-02T16:06:23+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Early Transformers: A study on Efficient Training of Transformer Models through Early-Bird Lottery Tickets"
+  },
+  "processed_at": "2026-12-02T16:06:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-891c1d5de346",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

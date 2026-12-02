@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-14f2c43618091ff3-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/ccgridw65158.2025.00034",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/ccgridw65158.2025.00034",
+    "identity_tokens": [
+      "DOI:10.1109/ccgridw65158.2025.00034"
+    ],
+    "reason": "要旨では、Chameleonテストベッド上で訓練後量子化が推論時間へ与える影響を、MLフレームワーク・計算ハードウェア・モデル自体の3変数で系統的に実験し、設定によっては量子化が推論を遅くすることもあると示している。推論レイテンシ計測として関連は強いが、対象は汎用深層学習モデルでLLM推論に特化した機構やシステム提案ではないため、境界域とした。",
+    "first_checked_at": "2026-12-02T16:06:21+00:00",
+    "last_checked_at": "2026-12-02T16:06:21+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Does Quantization Improve Inference Speed? It Depends"
+  },
+  "processed_at": "2026-12-02T16:06:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-14f2c4361809",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

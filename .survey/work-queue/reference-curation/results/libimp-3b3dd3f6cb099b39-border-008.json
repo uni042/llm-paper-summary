@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3b3dd3f6cb099b39-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2511.17577",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2511.17577",
+    "identity_tokens": [
+      "arXiv:2511.17577"
+    ],
+    "reason": "多頭注意の各ヘッド重要度を重みノルムとエントロピーで動的に評価して冗長ヘッドをリアルタイムに剪定し、知識蒸留で性能低下を抑えることで推論速度27.5%向上・FLOPs 19.3%削減をうたう手法である。ただし検証はMath23k・ASDiv-Aという算数文章題データセット上のモデルで行われており、大規模LLMの推論基盤やサービング環境での有効性・機構の具体性がabstractからは確認しにくいためborderlineとした。",
+    "first_checked_at": "2026-12-02T16:06:22+00:00",
+    "last_checked_at": "2026-12-02T16:06:22+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Efficient Mathematical Reasoning Models via Dynamic Pruning and Knowledge Distillation"
+  },
+  "processed_at": "2026-12-02T16:06:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3b3dd3f6cb09",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

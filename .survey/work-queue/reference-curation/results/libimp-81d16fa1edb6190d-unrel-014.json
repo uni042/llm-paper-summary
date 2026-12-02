@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-81d16fa1edb6190d-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/mwscas60917.2024.10658767",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/mwscas60917.2024.10658767",
+    "identity_tokens": [
+      "DOI:10.1109/mwscas60917.2024.10658767"
+    ],
+    "reason": "UNETRによる動画セグメンテーションをCityscapesで学習し、hyperattentionと混合精度を入れてFPGAへ実装した画像処理フレームワークであり、用途は動画の意味的セグメンテーションという特定応用である。Transformer実装の工夫はあるがLLM推論とは無関係な映像応用の高速化であるため対象外である。",
+    "first_checked_at": "2026-12-02T16:06:23+00:00",
+    "last_checked_at": "2026-12-02T16:06:23+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "SpikeMotion: A Transformer Framework for High - Throughput Video Segmentation on FPGA"
+  },
+  "processed_at": "2026-12-02T16:06:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-81d16fa1edb6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

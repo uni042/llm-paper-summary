@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f35281af3ee94e81-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.14027",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.14027",
+    "identity_tokens": [
+      "arXiv:2602.14027"
+    ],
+    "reason": "FLEXは自己回帰ビデオ拡散モデル向けに3D RoPE変調と推論専用注意シンクで学習不要のホライズン拡張を行う推論枠組みだが、適用先はビデオ生成でありLLM推論への直接の技術的貢献はabstractからは限定的である。",
+    "first_checked_at": "2026-12-02T16:06:24+00:00",
+    "last_checked_at": "2026-12-02T16:06:24+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Train Short, Inference Long: Training-free Horizon Extension for Autoregressive Video Generation"
+  },
+  "processed_at": "2026-12-02T16:06:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f35281af3ee9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

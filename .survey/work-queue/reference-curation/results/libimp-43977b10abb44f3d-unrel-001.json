@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-43977b10abb44f3d-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2512.20623",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2512.20623",
+    "identity_tokens": [
+      "arXiv:2512.20623"
+    ],
+    "reason": "1ビット量子化したLlama-3.2-1Bと深層強化学習を組み合わせてスマートホーム照明を制御する応用システムであり、評価軸も照明の省エネ・快適性・ユーザー満足度である。量子化モデルのエッジ実行は手段として使われているに過ぎず、主目的は住宅照明最適化という異分野応用であるため対象外である。",
+    "first_checked_at": "2026-12-02T16:06:22+00:00",
+    "last_checked_at": "2026-12-02T16:06:22+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "BitRL-Light: 1-Bit LLM Agents with Deep Reinforcement Learning for Energy-Efficient Smart Home Lighting Optimization"
+  },
+  "processed_at": "2026-12-02T16:06:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-43977b10abb4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

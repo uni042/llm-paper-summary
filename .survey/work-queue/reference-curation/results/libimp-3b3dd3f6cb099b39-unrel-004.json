@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3b3dd3f6cb099b39-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2402.02447",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2402.02447",
+    "identity_tokens": [
+      "arXiv:2402.02447"
+    ],
+    "reason": "MLPerfにおけるBERTの大規模分散学習を高速化するケーススタディであり、データセット層化に基づくローカル事前ソートによる負荷分散、allreduce前のバケット単位勾配クリッピングによる計算と同期のオーバーラップ、オプティマイザの再評価によって1,024基のA100で25.1秒の学習時間を達成した内容である。全て学習パイプラインの最適化であり、推論への貢献は含まれないためunrelatedとした。",
+    "first_checked_at": "2026-12-02T16:06:22+00:00",
+    "last_checked_at": "2026-12-02T16:06:22+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Breaking MLPerf Training: A Case Study on Optimizing BERT"
+  },
+  "processed_at": "2026-12-02T16:06:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3b3dd3f6cb09",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

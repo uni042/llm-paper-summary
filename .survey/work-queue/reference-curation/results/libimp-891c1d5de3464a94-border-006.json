@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-891c1d5de3464a94-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2502.17071",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2502.17071",
+    "identity_tokens": [
+      "arXiv:2502.17071"
+    ],
+    "reason": "要旨によれば、学習過程を通じたパラメータの変化を監視して重みの重要度を系統的に評価し、LLMを枝刈りしてモデルサイズと環境負荷を抑える手法を検証している。LLMのプルーニングとして推論時のサイズ削減に関連するが、焦点は学習中の評価と持続可能性にあり、推論速度やサービングでの効果が確認できないため、境界域とした。",
+    "first_checked_at": "2026-12-02T16:06:23+00:00",
+    "last_checked_at": "2026-12-02T16:06:23+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Systematic Weight Evaluation for Pruning Large Language Models: Enhancing Performance and Sustainability"
+  },
+  "processed_at": "2026-12-02T16:06:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-891c1d5de346",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

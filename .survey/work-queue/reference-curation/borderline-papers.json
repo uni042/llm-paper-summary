@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-02T11:35:41+00:00",
-  "record_count": 11552,
+  "updated_at": "2026-12-02T16:06:24+00:00",
+  "record_count": 11608,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -180514,6 +180514,847 @@
       ],
       "borderline_recheck_count": 0,
       "title": "DATA: A Memory-Efficient Deformable Transformer Accelerator via Neural Architecture Search"
+    },
+    "DOI:10.1109/ccgridw65158.2025.00034": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ccgridw65158.2025.00034",
+      "identity_tokens": [
+        "DOI:10.1109/ccgridw65158.2025.00034"
+      ],
+      "reason": "要旨では、Chameleonテストベッド上で訓練後量子化が推論時間へ与える影響を、MLフレームワーク・計算ハードウェア・モデル自体の3変数で系統的に実験し、設定によっては量子化が推論を遅くすることもあると示している。推論レイテンシ計測として関連は強いが、対象は汎用深層学習モデルでLLM推論に特化した機構やシステム提案ではないため、境界域とした。",
+      "first_checked_at": "2026-12-02T16:06:21+00:00",
+      "last_checked_at": "2026-12-02T16:06:21+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Does Quantization Improve Inference Speed? It Depends"
+    },
+    "DOI:10.1109/apccas62602.2024.10808505": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/apccas62602.2024.10808505",
+      "identity_tokens": [
+        "DOI:10.1109/apccas62602.2024.10808505"
+      ],
+      "reason": "要旨では、高速平方根による低コストLayerNormとハードウェア向けSoftmaxを備えたストリーミング型Transformer推論データフローを持つアクセラレータを提案し、エネルギー効率の改善を示している。推論ハードウェアとして関連するが、対象は汎用TransformerでありLLMのデコード特性やKVキャッシュ等への特化が要旨から確認できないため、境界域とした。",
+      "first_checked_at": "2026-12-02T16:06:22+00:00",
+      "last_checked_at": "2026-12-02T16:06:22+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Streaming Transformer Accelerator with Efficient On-Chip Normalization"
+    },
+    "DOI:10.1109/fllm67465.2025.11391195": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/fllm67465.2025.11391195",
+      "identity_tokens": [
+        "DOI:10.1109/fllm67465.2025.11391195"
+      ],
+      "reason": "要旨は、専門エキスパートLLMを複数ファインチューニングしてマージし、計算量を増やさず知識を保持するFinetune-Then-Mergeと、4GB RAMで動作する統合モデルOmniの構築を報告している。低資源での配備可能性には触れるものの、主たる貢献は学習とモデルマージの手法であり、推論機構やサービングの改善ではないため、境界域とした。",
+      "first_checked_at": "2026-12-02T16:06:22+00:00",
+      "last_checked_at": "2026-12-02T16:06:22+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Finetune-Then-Merge: Democratizing Large Language Model Accessibility Through Efficiency Optimization"
+    },
+    "DOI:10.1109/ijcnn60899.2024.10649961": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ijcnn60899.2024.10649961",
+      "identity_tokens": [
+        "DOI:10.1109/ijcnn60899.2024.10649961"
+      ],
+      "reason": "要旨は、深層学習フレームワークと計算ライブラリの間に演算子適応抽象化OAAを置き、Ascend 910向けに50以上の演算子を適応させてスループットを高めたとする内容である。アクセラレータ対応の基盤技術として関連はあるが、実験の主眼は学習性能の最適化であり、LLM推論への直接の適用や効果が要旨で確認できないため、境界域とした。",
+      "first_checked_at": "2026-12-02T16:06:22+00:00",
+      "last_checked_at": "2026-12-02T16:06:22+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "OAA: An Abstraction for Efficient Accelerator Adaptation in Deep Learning Frameworks"
+    },
+    "DOI:10.1109/islped65674.2025.11261758": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/islped65674.2025.11261758",
+      "identity_tokens": [
+        "DOI:10.1109/islped65674.2025.11261758"
+      ],
+      "reason": "要旨によれば、C2Cラダー構造でビット重みを実行時に調整できるアナログ乗算器と非一様な量子化対応学習を提案し、低ビットBERT・GPT-2でエネルギー効率100 TOPS/Wを示している。量子化推論ハードウェアの要素回路としては関連するが、LLM推論システム全体への貢献は部品レベルにとどまるため、境界域とした。",
+      "first_checked_at": "2026-12-02T16:06:22+00:00",
+      "last_checked_at": "2026-12-02T16:06:22+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "An Analog Multiplier Utilizing an Unconventional Bit-Weighting Scheme with Application to Neural Network Quantization"
+    },
+    "DOI:10.1109/newcas64648.2025.11107035": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/newcas64648.2025.11107035",
+      "identity_tokens": [
+        "DOI:10.1109/newcas64648.2025.11107035"
+      ],
+      "reason": "要旨は、DeiT-Tiny等のVision Transformerの線形層に特化し、タイルサイズ探索と柔軟なデータフローで利用率100%を達成するアクセラレータの設計である。Transformer推論ハードウェアの技術は関連するが、対象は画像用ViTのエッジ実装であり、LLM推論への直接の貢献は確認できないため、境界域とした。",
+      "first_checked_at": "2026-12-02T16:06:22+00:00",
+      "last_checked_at": "2026-12-02T16:06:22+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "High Utilization Vision Transformer Accelerator with Flexible Dataflow"
+    },
+    "DOI:10.1109/slt61566.2024.10832205": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/slt61566.2024.10832205",
+      "identity_tokens": [
+        "DOI:10.1109/slt61566.2024.10832205"
+      ],
+      "reason": "要旨によれば、4ビットseq2seq音声認識モデルを対象に、量子化グループ内の外れ値のLpノルムからスケールを構成し正則化するRandを提案し、量子化対応学習の精度を改善している。推論向け量子化の手法ではあるが、主たる対象は音声認識・機械翻訳モデルであり、LLM推論への適用が示されていないため、境界域とした。",
+      "first_checked_at": "2026-12-02T16:06:22+00:00",
+      "last_checked_at": "2026-12-02T16:06:22+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Rand: Robustness Aware Norm Decay for Quantized Neural Networks"
+    },
+    "arXiv:2509.06631": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.06631",
+      "identity_tokens": [
+        "arXiv:2509.06631"
+      ],
+      "reason": "RAGシステムにおけるguided decodingの役割を、Outlines・XGrammar・LM Format Enforcerの3手法を複数ターンのプロンプト設定で比較し、成功率・ハルシネーション率・出力品質を評価した研究である。構造化出力のためのデコード制御という推論時技術が主題ではあるが、本論文の貢献は既存ライブラリの比較評価と選択指針の提示に留まり、新しいデコード機構やサービング上の高速化・効率化の提案はabstractに示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-02T16:06:22+00:00",
+      "last_checked_at": "2026-12-02T16:06:22+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Guided Decoding and Its Critical Role in Retrieval-Augmented Generation"
+    },
+    "arXiv:2509.26235": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.26235",
+      "identity_tokens": [
+        "arXiv:2509.26235"
+      ],
+      "reason": "文書理解VLMであるDonutを対象に、機構的解釈可能性で内部回路を分析して残すべきサブコンポーネントを特定し、知識蒸留と枝刈りを組み合わせたDonut-MINTで推論時間とメモリ使用量を削減しつつDocVQA性能を維持する研究である。推論向け圧縮の要素はあるものの、対象は文書VQA専用の単一VLMとそのタスク性能に紐付いており、LLM推論システム一般への技術的貢献としての具体性は限られるためborderlineとした。",
+      "first_checked_at": "2026-12-02T16:06:22+00:00",
+      "last_checked_at": "2026-12-02T16:06:22+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Interpret, prune and distill Donut : towards lightweight VLMs for VQA on document"
+    },
+    "arXiv:2511.17577": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.17577",
+      "identity_tokens": [
+        "arXiv:2511.17577"
+      ],
+      "reason": "多頭注意の各ヘッド重要度を重みノルムとエントロピーで動的に評価して冗長ヘッドをリアルタイムに剪定し、知識蒸留で性能低下を抑えることで推論速度27.5%向上・FLOPs 19.3%削減をうたう手法である。ただし検証はMath23k・ASDiv-Aという算数文章題データセット上のモデルで行われており、大規模LLMの推論基盤やサービング環境での有効性・機構の具体性がabstractからは確認しにくいためborderlineとした。",
+      "first_checked_at": "2026-12-02T16:06:22+00:00",
+      "last_checked_at": "2026-12-02T16:06:22+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Efficient Mathematical Reasoning Models via Dynamic Pruning and Knowledge Distillation"
+    },
+    "arXiv:2510.02851": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.02851",
+      "identity_tokens": [
+        "arXiv:2510.02851"
+      ],
+      "reason": "ADAHIは6Gエッジ環境でオンデバイスの軽量モデルがドラフトを生成しサーバ側モデルが検証する投機的デコードを、行動クローニング方策では逐次依存性のため並列検証できない問題に対し、行動偏差に基づく選択的送信・検証で拡張し遅延を39.2%削減している。投機的推論の機構自体は推論システム技術だが、対象がLLMテキスト生成ではなく無線ロボットの行動方策であり、LLMサービングへの直接適用性が要旨からは限定的なためborderlineとする。",
+      "first_checked_at": "2026-12-02T16:06:22+00:00",
+      "last_checked_at": "2026-12-02T16:06:22+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Action Deviation-Aware Inference for Low-Latency Wireless Robots"
+    },
+    "arXiv:2607.13753": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.13753",
+      "identity_tokens": [
+        "arXiv:2607.13753"
+      ],
+      "reason": "SFT・RL・OPDという事後学習が推論中の信頼度較正をどう変えるかを分析し位置依存のPosConfで早期停止や集約に使う研究だが、中心は較正の分析であり推論システム機構としての新規性は限定的である。",
+      "first_checked_at": "2026-12-02T16:06:23+00:00",
+      "last_checked_at": "2026-12-02T16:06:23+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Post-Training Shifts Confidence: A Three-Stage Analysis of How SFT, RL, and OPD Shape CoT Calibration"
+    },
+    "DOI:10.1145/3802071": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3802071",
+      "identity_tokens": [
+        "DOI:10.1145/3802071"
+      ],
+      "reason": "RAGパイプラインの自動チューニングを階層メモリ付きMCTSで行うHAMMERはトークン消費とチューニング時間を削減するが、対象は検索拡張生成の構成探索でありLLM推論サービング機構そのものではないため周辺領域とする。",
+      "first_checked_at": "2026-12-02T16:06:23+00:00",
+      "last_checked_at": "2026-12-02T16:06:23+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "HAMMER: An Automatic RAG Tuning System via Hierarchical Memory-Guided Monte Carlo Tree Search"
+    },
+    "arXiv:2602.08369": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.08369",
+      "identity_tokens": [
+        "arXiv:2602.08369"
+      ],
+      "reason": "エージェントメモリの異なるパラダイム間で生成サブグラフ検索を高速に整合させるMemAdapterはメモリ検索の枠組みであり、LLM推論の計算やサービング機構ではなく長期文脈メモリの周辺技術にとどまる。",
+      "first_checked_at": "2026-12-02T16:06:23+00:00",
+      "last_checked_at": "2026-12-02T16:06:23+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MemAdapter: Fast Alignment across Agent Memory Paradigms via Generative Subgraph Retrieval"
+    },
+    "arXiv:2607.05978": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.05978",
+      "identity_tokens": [
+        "arXiv:2607.05978"
+      ],
+      "reason": "MLLMの grounding 予測トークンが主張領域へ向ける注意を集計し幻覚信頼度とする推論時スコアだが、対象は検出精度と再順位付けで、LLM推論・サービング機構への直接貢献は薄いため保留とする。",
+      "first_checked_at": "2026-12-02T16:06:23+00:00",
+      "last_checked_at": "2026-12-02T16:06:23+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Propose and Attend: Training-free MLLM Grounding Confidence via Multi-Token Localized Attention"
+    },
+    "DOI:10.1109/asp-dac66049.2026.11420567": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/asp-dac66049.2026.11420567",
+      "identity_tokens": [
+        "DOI:10.1109/asp-dac66049.2026.11420567"
+      ],
+      "reason": "Conformerブロックをエッジデバイス上のASR推論向けに加速するハードウェアで、Transformer演算やデータフロー最適化を含むが、対象モデルが音声認識でありLLM推論への直接性は薄いため保留とする。",
+      "first_checked_at": "2026-12-02T16:06:23+00:00",
+      "last_checked_at": "2026-12-02T16:06:23+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ConfASR: A Conformer Block Accelerator for Speech Recognition Optimized for Edge Devices"
+    },
+    "DOI:10.1145/3805626": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3805626",
+      "identity_tokens": [
+        "DOI:10.1145/3805626"
+      ],
+      "reason": "GPUやAIアクセラレータの設計空間探索向け並列アーキテクチャシミュレーション枠組みで、LLaMA層のシミュレーション例はあるが、推論を実行する機構ではなくシミュレータ基盤のため保留とする。",
+      "first_checked_at": "2026-12-02T16:06:23+00:00",
+      "last_checked_at": "2026-12-02T16:06:23+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ACALSim: A Scalable Parallel Simulation Framework for High-Performance System Design Space Exploration"
+    },
+    "arXiv:2602.00344": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.00344",
+      "identity_tokens": [
+        "arXiv:2602.00344"
+      ],
+      "reason": "検索拡張LVLMで検索文脈が視覚注意を奪う注意散漫を診断し、二重質問と注意混合で緩和する訓練不要介入だが、主目的はVQA精度の回復で推論システムの効率やサービング機構ではないため保留とする。",
+      "first_checked_at": "2026-12-02T16:06:23+00:00",
+      "last_checked_at": "2026-12-02T16:06:23+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "When RAG Hurts: Diagnosing and Mitigating Attention Distraction in Retrieval-Augmented LVLMs"
+    },
+    "arXiv:2602.13258": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.13258",
+      "identity_tokens": [
+        "arXiv:2602.13258"
+      ],
+      "reason": "LLMエージェントの記憶・学習・個人化を別々のサブエージェントへ分解し有限の文脈予算内で個人化するアーキテクチャだが、推論基盤ではなくエージェント応用側の設計であり直接性が薄いため保留とする。",
+      "first_checked_at": "2026-12-02T16:06:23+00:00",
+      "last_checked_at": "2026-12-02T16:06:23+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MAPLE: A Sub-Agent Architecture for Memory, Learning, and Personalization in Agentic AI Systems"
+    },
+    "DOI:10.48550/arxiv.2309.11531": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arxiv.2309.11531",
+      "identity_tokens": [
+        "DOI:10.48550/arxiv.2309.11531",
+        "arXiv:2309.11531"
+      ],
+      "reason": "EPTQはラベルなしHessian上限に基づくサンプル・層注意でネットワーク全体の学習後量子化を最適化する汎用DNN量子化手法であり、評価はImageNet分類・COCO検出・VOC分割で、LLM推論向け量子化への直接の検証がないため境界域とする。",
+      "first_checked_at": "2026-12-02T16:06:23+00:00",
+      "last_checked_at": "2026-12-02T16:06:23+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "EPTQ: Enhanced Post-Training Quantization via Label-Free Hessian"
+    },
+    "arXiv:2410.22110": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.22110",
+      "identity_tokens": [
+        "arXiv:2410.22110"
+      ],
+      "reason": "DGHは全層量子化というハードウェアフレンドリーな学習後量子化向けに合成データ生成を改良するが、実験対象は画像分類と物体検出のモデルであり、LLMの量子化推論に対する機構や評価は示されていない。",
+      "first_checked_at": "2026-12-02T16:06:23+00:00",
+      "last_checked_at": "2026-12-02T16:06:23+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Data Generation for Hardware-Friendly Post-Training Quantization"
+    },
+    "arXiv:2512.10271": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.10271",
+      "identity_tokens": [
+        "arXiv:2512.10271"
+      ],
+      "reason": "RLTuneは強化学習の優先付けとMILP配置で異種GPUクラスタ上の深層学習ジョブ全体の完了時間と利用率を最適化するスケジューラであり、LLM推論リクエストのスケジューリングではなく学習を含む汎用DLワークロードが対象である。",
+      "first_checked_at": "2026-12-02T16:06:23+00:00",
+      "last_checked_at": "2026-12-02T16:06:23+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Hybrid Learning and Optimization-Based Dynamic Scheduling for DL Workloads on Heterogeneous GPU Clusters"
+    },
+    "arXiv:2106.08235": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2106.08235",
+      "identity_tokens": [
+        "arXiv:2106.08235"
+      ],
+      "reason": "PairConnectは単語ペア埋め込みの参照で自己注意を置換するMLPアーキテクチャで推論計算量の削減を主張するが、言語モデリングの小規模実験にとどまり、現代LLMの推論システムや注意機構としての実装・評価は示されていない。",
+      "first_checked_at": "2026-12-02T16:06:23+00:00",
+      "last_checked_at": "2026-12-02T16:06:23+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PairConnect: A Compute-Efficient MLP Alternative to Attention"
+    },
+    "DOI:10.62306/7ds08r28": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.62306/7ds08r28",
+      "identity_tokens": [
+        "DOI:10.62306/7ds08r28"
+      ],
+      "reason": "複数GPUストリームプロセッサ上のLLM学習・推論統合アーキテクチャのサーベイであり、テンソル並列やハイパーキューブ並列、MLIRコンパイル基盤など推論にも関わる話題を整理するが、サーベイ自体は新たな推論機構の提案ではないため境界域とする。",
+      "first_checked_at": "2026-12-02T16:06:23+00:00",
+      "last_checked_at": "2026-12-02T16:06:23+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Survey on Integrated Training-Inference Architectures for Large Language Models on Multi-GPU Stream Processors"
+    },
+    "DOI:10.1109/ase63991.2025.00185": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ase63991.2025.00185",
+      "identity_tokens": [
+        "DOI:10.1109/ase63991.2025.00185"
+      ],
+      "reason": "最適化済みPTXを可読なCUDAへLLMで逆コンパイルするPtxDecは、テンソルプログラムの性能解析支援を目的とするLLM応用であり、400Kペアのデータ拡張など工夫はあるがLLM推論そのものを高速化する機構ではない。",
+      "first_checked_at": "2026-12-02T16:06:23+00:00",
+      "last_checked_at": "2026-12-02T16:06:23+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Enhancing LLM to Decompile Optimized PTX to Readable CUDA for Tensor Programs"
+    },
+    "DOI:10.1109/iscas58744.2024.10558603": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iscas58744.2024.10558603",
+      "identity_tokens": [
+        "DOI:10.1109/iscas58744.2024.10558603"
+      ],
+      "reason": "Fisher情報でトークン重要度を評価し、再学習なしでFLOPs制約ごとに最適な枝刈り閾値をViterbi探索で決めるViT向けトークン枝刈りを提案している。トークン削減による推論高速化の機構はLLM推論のトークン枝刈りと関連するが、対象は画像分類用Vision Transformerのエッジ配置に限られ、LLM推論への適用や検証は要旨に示されていないため貢献は間接的である。",
+      "first_checked_at": "2026-12-02T16:06:23+00:00",
+      "last_checked_at": "2026-12-02T16:06:23+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Retraining-free Constraint-aware Token Pruning for Vision Transformer on Edge Devices"
+    },
+    "arXiv:2505.18166": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.18166",
+      "identity_tokens": [
+        "arXiv:2505.18166"
+      ],
+      "reason": "エッジ配置向けにMLPブロックのみのL2ノルム枝刈りを固定のベースラインとし、再学習時の損失として交差エントロピーによる微調整とKL蒸留をOLMo2-7Bで比較した研究である。LLM圧縮とエッジ推論制約が主題ではあるが、枝刈り自体は既存の単純手法で、本論文の新規性は圧縮後の再学習損失の選択という学習側の比較に置かれており、推論機構への貢献は薄い。",
+      "first_checked_at": "2026-12-02T16:06:23+00:00",
+      "last_checked_at": "2026-12-02T16:06:23+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Constrained Edge AI Deployment: Fine-Tuning vs. Distillation for LLM Compression"
+    },
+    "arXiv:2506.18791": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.18791",
+      "identity_tokens": [
+        "arXiv:2506.18791"
+      ],
+      "reason": "スーパーピクセルに基づくパッチプーリングと潜在トークンを用いるLight Latent Attentionで自己注意の時間・空間計算量を削減する軽量Vision Transformerを提案している。注意の軽量化機構自体は推論効率と関連するが、対象は画像用ViTの学習効率と収束加速が中心で、LLM推論での効果は要旨に示されておらず、エッジ配置も可能性の言及に留まるため関連は間接的である。",
+      "first_checked_at": "2026-12-02T16:06:23+00:00",
+      "last_checked_at": "2026-12-02T16:06:23+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Focus Your Attention: Towards Data-Intuitive Lightweight Vision Transformers"
+    },
+    "arXiv:2510.22963": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.22963",
+      "identity_tokens": [
+        "arXiv:2510.22963"
+      ],
+      "reason": "レイテンシとコスト削減のためにLLMエージェントへ導入されるプロンプト圧縮を攻撃対象とし、非信頼入力への摂動で圧縮器に重要証拠や安全ガードレールを捨てさせる敵対的情報損失とブラックボックス攻撃COMAを提示している。プロンプト圧縮という推論前処理が主題ではあるが、本論文の貢献はその圧縮機構の改善ではなくセキュリティ攻撃と脆弱性の形式化であり、推論システムへの技術的貢献は薄い。",
+      "first_checked_at": "2026-12-02T16:06:23+00:00",
+      "last_checked_at": "2026-12-02T16:06:23+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "When Compression Becomes an Attack Surface: Black-Box Attacks on Prompt-Compressed LLM Agents"
+    },
+    "arXiv:2509.07238": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.07238",
+      "identity_tokens": [
+        "arXiv:2509.07238"
+      ],
+      "reason": "数学推論タスクで温度・推論ステップ数・核サンプリング等のパラメータ空間を体系的に探索し、5つの大規模モデルで計算コスト29.4%削減と推論速度23.9%改善を報告している。ただし手法の実体はデコードパラメータと推論深さの調整による運用最適化であり、新しい推論機構やシステム実装の提案ではなく、ベンチマーク上の設定探索が中心のため推論システムへの貢献は限定的である。",
+      "first_checked_at": "2026-12-02T16:06:23+00:00",
+      "last_checked_at": "2026-12-02T16:06:23+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Systematic Optimization of Open Source Large Language Models for Mathematical Reasoning"
+    },
+    "arXiv:2407.08334": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.08334",
+      "identity_tokens": [
+        "arXiv:2407.08334"
+      ],
+      "reason": "要旨によれば、ADMMで活性化マップの分布を再形成してパターン枝刈りを効かせ、GLUEの分類タスクでTransformerを50%圧縮しながらスコアを維持したとしている。配備向けのモデル圧縮として推論効率に関連するが、推論速度やメモリの実測による裏付けが要旨になく、分類モデルでの検証にとどまるため、境界域とした。",
+      "first_checked_at": "2026-12-02T16:06:23+00:00",
+      "last_checked_at": "2026-12-02T16:06:23+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ADMM Based Semi-Structured Pattern Pruning Framework for Transformer"
+    },
+    "arXiv:2502.17071": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2502.17071",
+      "identity_tokens": [
+        "arXiv:2502.17071"
+      ],
+      "reason": "要旨によれば、学習過程を通じたパラメータの変化を監視して重みの重要度を系統的に評価し、LLMを枝刈りしてモデルサイズと環境負荷を抑える手法を検証している。LLMのプルーニングとして推論時のサイズ削減に関連するが、焦点は学習中の評価と持続可能性にあり、推論速度やサービングでの効果が確認できないため、境界域とした。",
+      "first_checked_at": "2026-12-02T16:06:23+00:00",
+      "last_checked_at": "2026-12-02T16:06:23+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Systematic Weight Evaluation for Pruning Large Language Models: Enhancing Performance and Sustainability"
+    },
+    "arXiv:2505.11183": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.11183",
+      "identity_tokens": [
+        "arXiv:2505.11183"
+      ],
+      "reason": "要旨は、貪欲法・先読み・ランダムサンプリング等のデコードアルゴリズムが、目的とする損失に対して整合的かどうかを理論的に解析した研究である。デコードそのものを扱う点で関連はあるが、内容は統計的な整合性の理論解析であり、推論システムの高速化や実装への技術的貢献は示されていないため、境界域とした。",
+      "first_checked_at": "2026-12-02T16:06:23+00:00",
+      "last_checked_at": "2026-12-02T16:06:23+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "On Next-Token Prediction in LLMs: How End Goals Determine the Consistency of Decoding Algorithms"
+    },
+    "arXiv:2509.16246": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.16246",
+      "identity_tokens": [
+        "arXiv:2509.16246"
+      ],
+      "reason": "LLMの出力を多数並列にサンプリングするparallel scalingをVerilog生成で実証し、数百サンプルまでの時間・コスト面の有効性を示す点は推論時スケーリングと関連するが、提案は特定タスクの経験的評価が中心で、サービングやデコードを高速化する新しい推論システム機構自体は提示されていない。",
+      "first_checked_at": "2026-12-02T16:06:23+00:00",
+      "last_checked_at": "2026-12-02T16:06:23+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "VerilogMonkey: Exploring Parallel Scaling for Automated Verilog Code Generation with LLMs"
+    },
+    "arXiv:2511.14111": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.14111",
+      "identity_tokens": [
+        "arXiv:2511.14111"
+      ],
+      "reason": "Vision Transformerのフィードフォワードを分割するCascaded-Chunk構造でFLOPsとエネルギー消費を削減しモバイル等の資源制約デバイスへの展開を目指す点は効率的な推論アーキテクチャと関連するが、対象は画像分類用ViTのモデル構造効率化であり、LLM推論・サービング機構への直接の貢献ではない。",
+      "first_checked_at": "2026-12-02T16:06:23+00:00",
+      "last_checked_at": "2026-12-02T16:06:23+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CascadedViT: Cascaded Chunk-FeedForward and Cascaded Group Attention Vision Transformer"
+    },
+    "arXiv:2512.07350": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.07350",
+      "identity_tokens": [
+        "arXiv:2512.07350"
+      ],
+      "reason": "動画拡散モデルの複数GPUサービングにおいて潜在空間で分割次元を拡散ステップごとに回転させるLatent Parallelismにより活性転送の通信ボトルネックを削減する提案で、分散サービング並列化の技術としては密接に関連するが、対象は1次元系列を処理するLLMではなく3次元時空間注意を持つ動画拡散モデルに特化している。",
+      "first_checked_at": "2026-12-02T16:06:23+00:00",
+      "last_checked_at": "2026-12-02T16:06:23+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Communication-Efficient Serving for Video Diffusion Models with Latent Parallelism"
+    },
+    "DOI:10.1109/icatei67676.2025.11405233": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icatei67676.2025.11405233",
+      "identity_tokens": [
+        "DOI:10.1109/icatei67676.2025.11405233"
+      ],
+      "reason": "数式画像からLaTeXへの変換において凍結したSwinエンコーダと軽量DistilGPT-2デコーダの組合せでパラメータ数を23.6%削減し推論レイテンシ47.48msを報告するなど資源制約下の推論効率と関連するが、主目的は数式OCRタスクの実用化であり、汎用のLLM推論システム機構の提案ではない。",
+      "first_checked_at": "2026-12-02T16:06:23+00:00",
+      "last_checked_at": "2026-12-02T16:06:23+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Lightweight Swin-Transformer and DistilGPT-2 for Image-to-LaTeX in Constrained Environments"
+    },
+    "arXiv:2406.12569": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2406.12569",
+      "identity_tokens": [
+        "arXiv:2406.12569"
+      ],
+      "reason": "LLMのmassive over-activation（MOYU）性質を利用して推論を高速化するdynamic activation系手法を対象とするが、本論文自体の貢献はMOYUの発生原因の理論的解明と既存DA手法の2つの限界（履歴依存の活性化不確実性、意味と無関係な活性化の慣性）の分析であり、新しい推論高速化機構の提案・実装・速度評価はabstractに示されていない。推論スパース化の設計指針には触れるものの、LLM推論システムへの直接の技術的貢献としては薄いためborderlineとした。",
+      "first_checked_at": "2026-12-02T16:06:23+00:00",
+      "last_checked_at": "2026-12-02T16:06:23+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MOYU: A Theoretical Study on Massive Over-activation Yielded Uplifts in LLMs"
+    },
+    "arXiv:2603.13381": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.13381",
+      "identity_tokens": [
+        "arXiv:2603.13381"
+      ],
+      "reason": "注意のQuery射影を非線形残差へ置換するアーキテクチャ変更だが、評価は小規模GPTの検証損失とパープレキシティ改善が中心で、LLM推論時の速度・メモリ等への効果は要旨で具体的に示されていない。",
+      "first_checked_at": "2026-12-02T16:06:24+00:00",
+      "last_checked_at": "2026-12-02T16:06:24+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Beyond Linearity in Attention Projections: The Case for Nonlinear Queries"
+    },
+    "arXiv:2601.18197": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.18197",
+      "identity_tokens": [
+        "arXiv:2601.18197"
+      ],
+      "reason": "GUIエージェントの行動批評モデルをデータフライホイールで学習しテスト時スケーリングに使うGAIAだが、中心は批評モデルの反復学習とデータ生成であり、推論システムとしての機構は補助的で直接性が弱い。",
+      "first_checked_at": "2026-12-02T16:06:24+00:00",
+      "last_checked_at": "2026-12-02T16:06:24+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "GAIA: A Data Flywheel System for Training GUI Test-Time Scaling Critic Models"
+    },
+    "arXiv:2604.21816": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.21816",
+      "identity_tokens": [
+        "arXiv:2604.21816"
+      ],
+      "reason": "MCPツールスキーマの遅延読み込みとゲーティングでターン当たりトークンとKVキャッシュ膨張を95%削減するTool Attentionだが、評価はシミュレーションと投影値が中心で実LLMエージェントでの実測が要旨上確認できないため保留寄りとする。",
+      "first_checked_at": "2026-12-02T16:06:24+00:00",
+      "last_checked_at": "2026-12-02T16:06:24+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Tool Attention Is All You Need: Dynamic Tool Gating and Lazy Schema Loading for Eliminating the MCP/Tools Tax in Scalable Agentic Workflows"
+    },
+    "arXiv:2606.24437": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.24437",
+      "identity_tokens": [
+        "arXiv:2606.24437"
+      ],
+      "reason": "Mixture-of-Agentsの推論時スケーリングで推論トレースをランク付けして保持する推論メモリReM-MoAだが、主眼は多エージェント推論の精度向上であり、サービングや計算効率のシステム機構としての具体性は限定的である。",
+      "first_checked_at": "2026-12-02T16:06:24+00:00",
+      "last_checked_at": "2026-12-02T16:06:24+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ReM-MoA: Reasoning Memory Sustains Mixture-of-Agents Scaling"
+    },
+    "DOI:10.1109/tc.2025.3644935": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tc.2025.3644935",
+      "identity_tokens": [
+        "DOI:10.1109/tc.2025.3644935"
+      ],
+      "reason": "RAG向けHNSWベクトル検索を量子化対応で高速化するQ-VESAはプロンプト工学の検索加速だが、対象は近似最近傍探索のソフトウェアとハードウェア協調であり、LLM推論本体の機構とは周辺領域にとどまる。",
+      "first_checked_at": "2026-12-02T16:06:24+00:00",
+      "last_checked_at": "2026-12-02T16:06:24+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Q-VESA: Accelerating Quantization-Aware Vector Search for Fast Retrieval in Prompt Engineering"
+    },
+    "arXiv:2602.01893": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.01893",
+      "identity_tokens": [
+        "arXiv:2602.01893"
+      ],
+      "reason": "LLMの多ヘッド注意を値状態空間で幾何学的に解析しトークン選択の分離可能性やヘッドの役割を示す分析研究であり、疎化設計への示唆はあるが推論高速化手法そのものの提案と実測は要旨で確認できない。",
+      "first_checked_at": "2026-12-02T16:06:24+00:00",
+      "last_checked_at": "2026-12-02T16:06:24+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Geometric Analysis of Token Selection in Multi-Head Attention"
+    },
+    "arXiv:2604.00199": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.00199",
+      "identity_tokens": [
+        "arXiv:2604.00199"
+      ],
+      "reason": "キーを超球面へ制約する注意定式化QUESTは訓練安定性と汚損頑健性を主に視覚応用で示すアーキテクチャ研究であり、LLM推論時の効率やサービングへの効果は要旨で具体的に示されていない。",
+      "first_checked_at": "2026-12-02T16:06:24+00:00",
+      "last_checked_at": "2026-12-02T16:06:24+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "QUEST: A robust attention formulation using query-modulated spherical attention"
+    },
+    "arXiv:2602.20566": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.20566",
+      "identity_tokens": [
+        "arXiv:2602.20566"
+      ],
+      "reason": "多視点VLAモデル向けに階層的な視覚トークン剪定で推論を1.8倍高速化する手法だが、適用先がロボット操作用VLAに特化し汎用LLM推論への展開がabstractで不明なため保留とする。",
+      "first_checked_at": "2026-12-02T16:06:24+00:00",
+      "last_checked_at": "2026-12-02T16:06:24+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "BFA++: Hierarchical Best-Feature-Aware Token Prune for Multi-View Vision Language Action Model"
+    },
+    "arXiv:2602.22142": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.22142",
+      "identity_tokens": [
+        "arXiv:2602.22142"
+      ],
+      "reason": "ストリーミングVideoLLM向けに推論時のPast-Current Dynamic Focus Cacheで履歴検索と遅延削減を行うが、KVキャッシュ等の推論基盤機構ではなく履歴想起キャッシュのため保留とする。",
+      "first_checked_at": "2026-12-02T16:06:24+00:00",
+      "last_checked_at": "2026-12-02T16:06:24+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "WeaveTime: Stream from Earlier Frames into Emergent Memory in VideoLLMs"
+    },
+    "arXiv:2606.13450": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.13450",
+      "identity_tokens": [
+        "arXiv:2606.13450"
+      ],
+      "reason": "発話終了を先読みしてLLMとTTSパイプラインを投機的に実行し対話遅延を505ms削減するが、主貢献は終了予測モデルであり推論基盤側の機構は統合実証に留まるため保留とする。",
+      "first_checked_at": "2026-12-02T16:06:24+00:00",
+      "last_checked_at": "2026-12-02T16:06:24+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Endpoint Anticipation for Low-Latency Spoken Dialogue"
+    },
+    "arXiv:2603.08734": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.08734",
+      "identity_tokens": [
+        "arXiv:2603.08734"
+      ],
+      "reason": "GPU上の疎行列積をTensor Core向けハイブリッドカーネルで高速化するが、評価対象はグラフ解析や科学計算等の汎用疎ワークロードでLLM推論への適用はabstractで確認できないため保留とする。",
+      "first_checked_at": "2026-12-02T16:06:24+00:00",
+      "last_checked_at": "2026-12-02T16:06:24+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "RSH-SpMM: A Row-Structured Hybrid Kernel for Sparse Matrix-Matrix Multiplication on GPUs"
+    },
+    "arXiv:2607.01804": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.01804",
+      "identity_tokens": [
+        "arXiv:2607.01804"
+      ],
+      "reason": "VLA-Correctorはアクションチャンク型VLA方策向けの軽量な検出・訂正推論枠組みで適応的実行ホライズンを実現するが、対象はロボット操作のVLA推論でありLLM推論システムへの直接適用はabstractからは不明瞭である。",
+      "first_checked_at": "2026-12-02T16:06:24+00:00",
+      "last_checked_at": "2026-12-02T16:06:24+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "VLA-Corrector: Lightweight Detect-and-Correct Inference for Adaptive Action Horizon"
+    },
+    "arXiv:2602.04711": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.04711",
+      "identity_tokens": [
+        "arXiv:2602.04711"
+      ],
+      "reason": "SDAGはRAGの知識汚染攻撃を防ぐため検索文書間の交差注意を禁じるブロック疎注意を推論時の注意マスク変更で実現するが、主目的は推論効率ではなくRAGの安全性防御でありLLM推論システムとの関連は薄い。",
+      "first_checked_at": "2026-12-02T16:06:24+00:00",
+      "last_checked_at": "2026-12-02T16:06:24+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Addressing Corpus Knowledge Poisoning Attacks on RAG Using Sparse Attention"
+    },
+    "arXiv:2603.00155": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.00155",
+      "identity_tokens": [
+        "arXiv:2603.00155"
+      ],
+      "reason": "EfficientPosterGenはテキストを画像化してトークン消費を減らす視覚的文脈圧縮でMLLMのポスター生成を効率化するが、主目的は学術ポスター生成という応用であり汎用のLLM推論システム機構としての位置付けは不明瞭である。",
+      "first_checked_at": "2026-12-02T16:06:24+00:00",
+      "last_checked_at": "2026-12-02T16:06:24+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "EfficientPosterGen: Semantic-aware Efficient Poster Generation via Token Compression and Accurate Violation Detection"
+    },
+    "arXiv:2604.14722": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.14722",
+      "identity_tokens": [
+        "arXiv:2604.14722"
+      ],
+      "reason": "本論文はGPT-2型モデルにおける注意シンクの発生回路を構造分析と因果介入で解明し緩和への示唆を与えるが、対象は注意機構の基礎的理解であり推論システムとして実装された高速化・メモリ削減機構は提示されていない。",
+      "first_checked_at": "2026-12-02T16:06:24+00:00",
+      "last_checked_at": "2026-12-02T16:06:24+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Mechanistic Account of Attention Sinks in GPT-2: One Circuit, Broader Implications for Mitigation"
+    },
+    "arXiv:2602.14027": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.14027",
+      "identity_tokens": [
+        "arXiv:2602.14027"
+      ],
+      "reason": "FLEXは自己回帰ビデオ拡散モデル向けに3D RoPE変調と推論専用注意シンクで学習不要のホライズン拡張を行う推論枠組みだが、適用先はビデオ生成でありLLM推論への直接の技術的貢献はabstractからは限定的である。",
+      "first_checked_at": "2026-12-02T16:06:24+00:00",
+      "last_checked_at": "2026-12-02T16:06:24+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Train Short, Inference Long: Training-free Horizon Extension for Autoregressive Video Generation"
+    },
+    "arXiv:2601.22760": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.22760",
+      "identity_tokens": [
+        "arXiv:2601.22760"
+      ],
+      "reason": "Ascend NPU向けにDSL経由でAscendCカーネルをLLM生成する手法だが、対象は汎用演算子カーネル生成でありLLM推論カーネルへの直接適用や推論性能の検証はabstractで確認できないため保留とする。",
+      "first_checked_at": "2026-12-02T16:06:24+00:00",
+      "last_checked_at": "2026-12-02T16:06:24+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "AscendCraft: Automatic Ascend NPU Kernel Generation via DSL-Guided Transcompilation"
+    },
+    "arXiv:2603.10846": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.10846",
+      "identity_tokens": [
+        "arXiv:2603.10846"
+      ],
+      "reason": "NPU向けカーネル合成を価値駆動メモリで自己進化させるエージェント手法でカーネル遅延改善を含むが、LLM推論カーネル自体の最適化ではなくカーネル生成側の枠組みのため保留とする。",
+      "first_checked_at": "2026-12-02T16:06:24+00:00",
+      "last_checked_at": "2026-12-02T16:06:24+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Towards Cold-Start Drafting and Continual Refining: A Value-Driven Memory Approach with Application to NPU Kernel Synthesis"
     }
   }
 }

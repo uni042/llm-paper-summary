@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3b3dd3f6cb099b39-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2509.26235",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2509.26235",
+    "identity_tokens": [
+      "arXiv:2509.26235"
+    ],
+    "reason": "文書理解VLMであるDonutを対象に、機構的解釈可能性で内部回路を分析して残すべきサブコンポーネントを特定し、知識蒸留と枝刈りを組み合わせたDonut-MINTで推論時間とメモリ使用量を削減しつつDocVQA性能を維持する研究である。推論向け圧縮の要素はあるものの、対象は文書VQA専用の単一VLMとそのタスク性能に紐付いており、LLM推論システム一般への技術的貢献としての具体性は限られるためborderlineとした。",
+    "first_checked_at": "2026-12-02T16:06:22+00:00",
+    "last_checked_at": "2026-12-02T16:06:22+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Interpret, prune and distill Donut : towards lightweight VLMs for VQA on document"
+  },
+  "processed_at": "2026-12-02T16:06:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3b3dd3f6cb09",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

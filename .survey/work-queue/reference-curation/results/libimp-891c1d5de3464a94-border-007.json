@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-891c1d5de3464a94-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2505.11183",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2505.11183",
+    "identity_tokens": [
+      "arXiv:2505.11183"
+    ],
+    "reason": "要旨は、貪欲法・先読み・ランダムサンプリング等のデコードアルゴリズムが、目的とする損失に対して整合的かどうかを理論的に解析した研究である。デコードそのものを扱う点で関連はあるが、内容は統計的な整合性の理論解析であり、推論システムの高速化や実装への技術的貢献は示されていないため、境界域とした。",
+    "first_checked_at": "2026-12-02T16:06:23+00:00",
+    "last_checked_at": "2026-12-02T16:06:23+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "On Next-Token Prediction in LLMs: How End Goals Determine the Consistency of Decoding Algorithms"
+  },
+  "processed_at": "2026-12-02T16:06:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-891c1d5de346",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
