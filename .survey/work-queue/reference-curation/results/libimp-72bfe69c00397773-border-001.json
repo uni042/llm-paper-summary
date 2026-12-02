@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-72bfe69c00397773-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2303.11403",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2303.11403",
+    "identity_tokens": [
+      "arXiv:2303.11403"
+    ],
+    "reason": "事前学習済み言語モデルへ視覚知覚を付加する効率的な適応手法eP-ALMを提案し、既存手法の推論オーバーヘッド削減を動機に含むが、主目的はマルチモーダル能力の獲得であり、推論システム自体への技術的貢献は間接的で薄い。",
+    "first_checked_at": "2026-12-02T03:40:36+00:00",
+    "last_checked_at": "2026-12-02T03:40:36+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "eP-ALM: Efficient Perceptual Augmentation of Language Models"
+  },
+  "processed_at": "2026-12-02T03:40:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-72bfe69c0039",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

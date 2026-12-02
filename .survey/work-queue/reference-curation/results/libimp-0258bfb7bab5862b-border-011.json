@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0258bfb7bab5862b-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2510.16282",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2510.16282",
+    "identity_tokens": [
+      "arXiv:2510.16282"
+    ],
+    "reason": "ハイパーネットワークがユーザープロファイルからLoRA等のPEFTパラメータを即時生成し、デプロイ時のユーザー別訓練を不要にする点は推論時適応に触れるが、主貢献はパーソナライゼーション手法でありサービング効率化ではない。",
+    "first_checked_at": "2026-12-02T03:40:34+00:00",
+    "last_checked_at": "2026-12-02T03:40:34+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Instant Personalized Large Language Model Adaptation via Hypernetwork"
+  },
+  "processed_at": "2026-12-02T03:40:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0258bfb7bab5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-72bfe69c00397773-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2303.12132",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2303.12132",
+    "identity_tokens": [
+      "arXiv:2303.12132"
+    ],
+    "reason": "生成言語モデルの歴史・能力・限界をサイバー防衛の文脈で概観するレビューであり、推論・サービング等のシステム技術への具体的貢献は含まれない。",
+    "first_checked_at": "2026-12-02T03:40:36+00:00",
+    "last_checked_at": "2026-12-02T03:40:36+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Fundamentals of Generative Large Language Models and Perspectives in Cyber-Defense"
+  },
+  "processed_at": "2026-12-02T03:40:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-72bfe69c0039",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

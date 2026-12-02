@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-72bfe69c00397773-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2503.17349",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2503.17349",
+    "identity_tokens": [
+      "arXiv:2503.17349"
+    ],
+    "reason": "視覚言語モデルが空間的手がかりを活用できない理由を、視覚トークンのノルムや注意配分を解析する解釈可能性ツールで明らかにした研究であり、VLMの能力・内部機構の分析が目的で推論システムへの貢献はない。",
+    "first_checked_at": "2026-12-02T03:40:36+00:00",
+    "last_checked_at": "2026-12-02T03:40:36+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Beyond Semantics: Rediscovering Spatial Awareness in Vision-Language Models"
+  },
+  "processed_at": "2026-12-02T03:40:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-72bfe69c0039",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
