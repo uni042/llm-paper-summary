@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8c2b58f7a1cb1c15-border-019",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.17431",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.17431",
+    "identity_tokens": [
+      "arXiv:2610.17431"
+    ],
+    "reason": "LLMルータのモデル選択とリクエスト書き換えの完全性を、意味検索に対するZK証明とプロバイダ発行のサービング証明書で検証可能にするVeriRouterの提案で、ルーティング基盤に属するものの主眼は性能ではなく検証可能性と改ざん検出であり、証明に数秒の追加 overhead を伴う点から境界域とする。",
+    "first_checked_at": "2026-12-02T04:14:12+00:00",
+    "last_checked_at": "2026-12-02T04:14:12+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "VeriRouter: Towards Verifiable LLM Routing"
+  },
+  "processed_at": "2026-12-02T04:14:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8c2b58f7a1cb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

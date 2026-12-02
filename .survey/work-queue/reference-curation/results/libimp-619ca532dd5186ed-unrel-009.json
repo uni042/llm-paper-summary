@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-619ca532dd5186ed-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2404.19668",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2404.19668",
+    "identity_tokens": [
+      "arXiv:2404.19668"
+    ],
+    "reason": "リカレントなスパイキングニューラルネットワークの状態変数に対する量子化対応学習SQUATを提案し発火閾値周辺へ量子化レベルを集中させる手法を検証する研究であり、対象はSNNであってLLMの推論向け量子化ではないため対象外。",
+    "first_checked_at": "2026-12-02T04:14:12+00:00",
+    "last_checked_at": "2026-12-02T04:14:12+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "SQUAT: Stateful Quantization-Aware Training in Recurrent Spiking Neural Networks"
+  },
+  "processed_at": "2026-12-02T04:14:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-619ca532dd51",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

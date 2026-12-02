@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-73a9f7816383b6a0-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2508.16514",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2508.16514",
+    "identity_tokens": [
+      "arXiv:2508.16514"
+    ],
+    "reason": "数学推論向け合成データ生成パイプラインの要因（難易度・多様性・フィルタリング等）を体系的に分析しデータセットを構築する研究であり、学習データ合成が主題である。LLM推論システムへの技術的貢献は要旨に確認できない。",
+    "first_checked_at": "2026-12-02T04:14:12+00:00",
+    "last_checked_at": "2026-12-02T04:14:12+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "FLAMES: Improving LLM Math Reasoning via a Fine-Grained Analysis of the Data Synthesis Pipeline"
+  },
+  "processed_at": "2026-12-02T04:14:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-73a9f7816383",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

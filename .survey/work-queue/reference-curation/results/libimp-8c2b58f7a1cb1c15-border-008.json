@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8c2b58f7a1cb1c15-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2311.04879",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2311.04879",
+    "identity_tokens": [
+      "arXiv:2311.04879"
+    ],
+    "reason": "Position Interpolation・QLoRA・Shift Short Attentionを組み合わせ、単一GPUでのファインチューニングによりLLaMA2の文脈長を4096から8192〜12kへ拡張する手法である。長文脈推論を可能にする文脈拡張ではあるが、貢献の実体は効率的なファインチューニング手法であり、推論時のKVキャッシュやアテンション機構そのものへの技術的貢献は要旨からは限定的である。",
+    "first_checked_at": "2026-12-02T04:14:12+00:00",
+    "last_checked_at": "2026-12-02T04:14:12+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "LongQLoRA: Efficient and Effective Method to Extend Context Length of Large Language Models"
+  },
+  "processed_at": "2026-12-02T04:14:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8c2b58f7a1cb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

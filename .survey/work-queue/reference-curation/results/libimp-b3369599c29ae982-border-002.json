@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b3369599c29ae982-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/iscas48785.2022.9937531",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/iscas48785.2022.9937531",
+    "identity_tokens": [
+      "DOI:10.1109/iscas48785.2022.9937531"
+    ],
+    "reason": "BERT系エンコーダモデルの重み行列積をブロック循環行列のFFT乗算で高速化する再構成可能ハードウェアアクセラレータを提案し、CPU/GPU比の遅延・エネルギー改善を示しているが、対象はBERTの推論であり生成型LLMの推論・サービングとはモデル形態が異なり、本サーベイのLLM推論システムへの直接性は弱い。",
+    "first_checked_at": "2026-12-02T04:14:13+00:00",
+    "last_checked_at": "2026-12-02T04:14:13+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "A Resource-Saving Energy-Efficient Reconfigurable Hardware Accelerator for BERT-based Deep Neural Network Language Models using FFT Multiplication"
+  },
+  "processed_at": "2026-12-02T04:14:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b3369599c29a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

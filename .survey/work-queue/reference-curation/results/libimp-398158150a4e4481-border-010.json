@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-398158150a4e4481-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:d918d3193981bd2c2b21e68ef076b0d98c829dc7",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:d918d3193981bd2c2b21e68ef076b0d98c829dc7",
+    "identity_tokens": [
+      "SemanticScholar:d918d3193981bd2c2b21e68ef076b0d98c829dc7"
+    ],
+    "reason": "スケッチに基づく外部メモリを各層へ一様に組み込むニューラルアーキテクチャSketchMemの理論的枠組みを提案し、キー値ルックアップ問題を通じて大規模データ構造への容量拡張や言語モデル・グラフ走査等への適用可能性を論じた研究である。メモリ拡張アーキテクチャという点で推論時のメモリ機構と関連はあるが、対象は汎用ニューラルネットの理論であり、LLM推論システムとしての実装・効率検証は示されていないためborderlineとする。",
+    "first_checked_at": "2026-12-02T04:14:12+00:00",
+    "last_checked_at": "2026-12-02T04:14:12+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Sketch based Memory for Neural Networks"
+  },
+  "processed_at": "2026-12-02T04:14:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-398158150a4e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

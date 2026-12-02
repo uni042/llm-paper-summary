@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-398158150a4e4481-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2403.19802",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2403.19802",
+    "identity_tokens": [
+      "arXiv:2403.19802"
+    ],
+    "reason": "医療テキストに弱い小型LLMへ、マスク言語モデリング・DeCLUTR等の対照学習・メタデータ活用の事前学習でドメイン適応させ、文書分類性能と埋め込み空間の分離性を比較した研究であり、医療ドメインの事前学習と埋め込み表現の構築が主題である。推論システムへの貢献は確認できない。",
+    "first_checked_at": "2026-12-02T04:14:12+00:00",
+    "last_checked_at": "2026-12-02T04:14:12+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Developing Healthcare Language Model Embedding Spaces"
+  },
+  "processed_at": "2026-12-02T04:14:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-398158150a4e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

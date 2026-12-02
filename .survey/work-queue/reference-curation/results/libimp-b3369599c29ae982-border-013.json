@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b3369599c29ae982-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.24518",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.24518",
+    "identity_tokens": [
+      "arXiv:2605.24518"
+    ],
+    "reason": "品詞タグに基づく文法誘導型スパース注意で注意マスクを動的生成し計算グラフを削減する手法だが、評価はDistilBERT級モデルのSST-2感情分類のみで、オーバーヘッド削減も理論計算にとどまり、大規模LLMの推論での実測や適用可能性は確認できない。",
+    "first_checked_at": "2026-12-02T04:14:13+00:00",
+    "last_checked_at": "2026-12-02T04:14:13+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Grammatically-Guided Sparse Attention for Efficient and Interpretable Transformers"
+  },
+  "processed_at": "2026-12-02T04:14:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b3369599c29a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

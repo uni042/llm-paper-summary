@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b3369599c29ae982-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2608.10812",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2608.10812",
+    "identity_tokens": [
+      "arXiv:2608.10812"
+    ],
+    "reason": "多言語機械翻訳向けに、参照なし品質推定モデルを報酬とするGRPOとSFT/RLチェックポイントの線形補間による参照なし事後学習を研究し46言語で翻訳品質を改善したものであり、対象は翻訳モデルの学習であって推論システムへの貢献ではない。",
+    "first_checked_at": "2026-12-02T04:14:13+00:00",
+    "last_checked_at": "2026-12-02T04:14:13+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Reference-Free Post-Training of Open Large Language Models for Multilingual Machine Translation"
+  },
+  "processed_at": "2026-12-02T04:14:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b3369599c29a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

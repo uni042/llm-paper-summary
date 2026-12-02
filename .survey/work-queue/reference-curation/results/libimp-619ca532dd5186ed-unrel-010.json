@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-619ca532dd5186ed-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.09073",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.09073",
+    "identity_tokens": [
+      "arXiv:2604.09073"
+    ],
+    "reason": "拡散モデルの推論における消費電力と遅延を、その耐故障性を利用した微粒度DVFSと適応的ロールバック誤り訂正で削減するDRIFTの提案であり、対象は画像生成の拡散モデル推論であってLLM推論ではないため対象外。",
+    "first_checked_at": "2026-12-02T04:14:12+00:00",
+    "last_checked_at": "2026-12-02T04:14:12+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "DRIFT: Harnessing Inherent Fault Tolerance for Efficient and Reliable Diffusion Model Inference"
+  },
+  "processed_at": "2026-12-02T04:14:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-619ca532dd51",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

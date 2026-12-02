@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8c2b58f7a1cb1c15-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2503.18923",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2503.18923",
+    "identity_tokens": [
+      "arXiv:2503.18923"
+    ],
+    "reason": "大規模ビデオ言語モデルの事実性を測るVideo SimpleQAベンチマークの構築と33モデルの評価が中心で、RAGによる改善も推論時間増を伴う評価結果の報告にとどまり、LLM推論システム自体への新たな機構提案はないため対象外。",
+    "first_checked_at": "2026-12-02T04:14:12+00:00",
+    "last_checked_at": "2026-12-02T04:14:12+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Video SimpleQA: Towards Factuality Evaluation in Large Video Language Models"
+  },
+  "processed_at": "2026-12-02T04:14:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8c2b58f7a1cb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
