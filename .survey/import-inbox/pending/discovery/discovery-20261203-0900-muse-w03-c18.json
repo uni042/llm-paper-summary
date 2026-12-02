@@ -1,0 +1,314 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261203-w03-c18",
+ "reference_main_sha": "dc2c9b7b803880a89134d89a4d999c46657b9451",
+ "record_count": 19,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2405.06694",
+   "identity_tokens": [
+    "arXiv:2405.06694",
+    "https://arxiv.org/abs/2405.06694"
+   ],
+   "title": "SUTRA: Scalable Multilingual Language Model Architecture",
+   "reason": "一次要旨は50言語超対応の多言語LLMアーキテクチャSUTRAで、概念処理と言語処理を分離し双方にMixture of Expertsを用いて効率と応答性をうたうが、評価軸はMMLU等の多言語能力が中心で、サービングやデコード等の推論システム機構の具体的な貢献は確認できないため境界とする。",
+   "source_url": "https://arxiv.org/abs/2405.06694",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:00:00+09:00",
+   "last_checked_at": "2026-12-03T09:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 252
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2502.15886",
+   "identity_tokens": [
+    "arXiv:2502.15886",
+    "https://arxiv.org/abs/2502.15886"
+   ],
+   "title": "A Close Look at Decomposition-based XAI-Methods for Transformer Language Models",
+   "reason": "一次要旨はTransformer言語モデル向け分解型XAI帰属手法ALTI-LogitとLRP／AttnLRPを主語-動詞一致タスクの真値注釈で比較評価する説明可能性研究であり、推論の実行効率やサービング機構への技術的貢献は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2502.15886",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:00:00+09:00",
+   "last_checked_at": "2026-12-03T09:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 253
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2504.15867",
+   "identity_tokens": [
+    "arXiv:2504.15867",
+    "https://arxiv.org/abs/2504.15867"
+   ],
+   "title": "Inducing Vulnerable Code Generation in LLM Coding Assistants",
+   "reason": "一次要旨は外部参照情報を悪用してLLMコーディング支援にバッファオーバーフロー等の脆弱なコードを生成させる攻撃HACKODEの提案と成功率評価であり、セキュリティ攻撃の研究であってLLM推論システムの効率化機構ではないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2504.15867",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:00:00+09:00",
+   "last_checked_at": "2026-12-03T09:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 253
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2505.14071",
+   "identity_tokens": [
+    "arXiv:2505.14071",
+    "https://arxiv.org/abs/2505.14071"
+   ],
+   "title": "Textual Steering Vectors Can Improve Visual Understanding in Multimodal Large Language Models",
+   "reason": "一次要旨はテキスト専用LLMバックボーンから得たステアリングベクトル（sparse autoencoder、mean shift、線形プローブ）をMLLMへ適用し視覚理解精度を上げる推論時介入であり、介入自体は推論時に働くが目的は精度向上で推論コストや実行機構への貢献は示されていないため境界とする。",
+   "source_url": "https://arxiv.org/abs/2505.14071",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:00:00+09:00",
+   "last_checked_at": "2026-12-03T09:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 253
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2507.16656",
+   "identity_tokens": [
+    "arXiv:2507.16656",
+    "https://arxiv.org/abs/2507.16656"
+   ],
+   "title": "P-CoT: A Pedagogically-motivated Participatory Chain-of-Thought Prompting for Phonological Reasoning in LLMs",
+   "reason": "一次要旨はPhonologyBenchで韻生成・grapheme-to-phoneme変換・音節数え等の音韻推論を12モデルで評価し、教育理論に基づくP-CoTプロンプトで最大52％改善するプロンプティング研究であり、推論システムへの技術的貢献は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2507.16656",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:00:00+09:00",
+   "last_checked_at": "2026-12-03T09:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 254
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.16088",
+   "identity_tokens": [
+    "arXiv:2509.16088",
+    "https://arxiv.org/abs/2509.16088"
+   ],
+   "title": "Randomized Smoothing Meets Vision-Language Models",
+   "reason": "一次要旨はランダム化平滑化による頑健性証明を分類から生成モデル／VLMへ拡張し、オラクル分類への接続とサンプル数に対する証明半径のスケーリング則を導く理論研究であり、推論実行の高速化やサービング機構とは無関係なため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2509.16088",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:00:00+09:00",
+   "last_checked_at": "2026-12-03T09:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 254
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.22114",
+   "identity_tokens": [
+    "arXiv:2509.22114",
+    "https://arxiv.org/abs/2509.22114"
+   ],
+   "title": "SK2Decompile: LLM-based Two-Phase Binary Decompilation from Skeleton to Skin",
+   "reason": "一次要旨はLLMによるバイナリ逆コンパイルを構造復元モデルと識別子命名モデルの2段階に分け強化学習で訓練するSK2Decompileの提案であり、LLMの応用タスク遂行が主目的で推論システムへの技術的貢献は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2509.22114",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:00:00+09:00",
+   "last_checked_at": "2026-12-03T09:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 254
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1109/SC41406.2024.00044",
+   "identity_tokens": [
+    "DOI:10.1109/SC41406.2024.00044",
+    "https://doi.org/10.1109/SC41406.2024.00044"
+   ],
+   "title": "SMIless: Serving DAG-based Inference with Dynamic Invocations under Serverless Computing",
+   "reason": "一次要旨はサーバーレス基盤でDAG型ML推論を供するSMIlessが、動的呼び出しに対して資源構成とコールドスタート管理を適応的プリウォーミング窓で共同最適化し、SLAを満たしつつ全体コストを最大5.73倍削減すると具体的に示す推論サービングシステムであり、直接の技術的貢献が確認できるためacceptとする。",
+   "source_url": "https://doi.org/10.1109/SC41406.2024.00044",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:00:00+09:00",
+   "last_checked_at": "2026-12-03T09:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 444
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.18653/v1/2026.acl-long.1282",
+   "identity_tokens": [
+    "DOI:10.18653/v1/2026.acl-long.1282",
+    "https://doi.org/10.18653/v1/2026.acl-long.1282"
+   ],
+   "title": "Semantically Comprehensive Token Pruning in LVLMs via Maximizing Concept Coverage",
+   "reason": "一次要旨は高解像度視覚トークンの冗長性によるLVLMの計算負担に対し、Sparse Autoencoderで視覚特徴を概念空間へ分離しトークン剪定をMaximum Concept Coverage問題として定式化するSCTSを提案するもので、視覚トークン剪定による推論計算削減の具体機構が確認できるためacceptとする。",
+   "source_url": "https://doi.org/10.18653/v1/2026.acl-long.1282",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:00:00+09:00",
+   "last_checked_at": "2026-12-03T09:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 445
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.18653/v1/2026.findings-eacl.68",
+   "identity_tokens": [
+    "DOI:10.18653/v1/2026.findings-eacl.68",
+    "https://doi.org/10.18653/v1/2026.findings-eacl.68"
+   ],
+   "title": "Comprehensive Study of Bilingual and Multi-category Instruction Pre-training",
+   "reason": "一次要旨は英日バイリンガルかつ多カテゴリのinstruction-responseデータでInstruction Pre-trainingの配合を4基盤モデルで系統的に調べる学習コーパス研究であり、対象は事前学習段階の設計であって推論システムへの具体的適用は確認できないため対象外とする。",
+   "source_url": "https://doi.org/10.18653/v1/2026.findings-eacl.68",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:00:00+09:00",
+   "last_checked_at": "2026-12-03T09:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 445
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2007.13552",
+   "identity_tokens": [
+    "arXiv:2007.13552",
+    "https://arxiv.org/abs/2007.13552"
+   ],
+   "title": "HeAT – a Distributed and GPU-accelerated Tensor Framework for Data Analytics",
+   "reason": "一次要旨はNumPy風APIを持つ分散テンソル計算フレームワークHeATがPyTorchをノード内実行エンジンとしMPIでHPCへ分散してデータ分析を最大2桁高速化する内容で、分散実行基盤として関連はあるが対象は汎用データ分析でありLLM推論への具体的適用は確認できないため境界とする。",
+   "source_url": "https://arxiv.org/abs/2007.13552",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:00:00+09:00",
+   "last_checked_at": "2026-12-03T09:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 446
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2404.15653",
+   "identity_tokens": [
+    "arXiv:2404.15653",
+    "https://arxiv.org/abs/2404.15653"
+   ],
+   "title": "CatLIP: CLIP-level Visual Recognition Accuracy with 2.7x Faster Pre-training on Web-scale Image-Text Data",
+   "reason": "一次要旨は画像-テキスト事前学習を分類課題へ reframing して対照損失のペアワイズ類似度計算を省き事前学習を2.7倍高速化するCatLIPの提案であり、高速化の対象は視覚モデルの学習であって推論への具体的適用は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2404.15653",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:00:00+09:00",
+   "last_checked_at": "2026-12-03T09:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 446
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2507.04487",
+   "identity_tokens": [
+    "arXiv:2507.04487",
+    "https://arxiv.org/abs/2507.04487"
+   ],
+   "title": "LoSiA: Efficient High-Rank Fine-Tuning via Subnet Localization and Optimization",
+   "reason": "一次要旨は勾配スパース性でサブネットを特定して高ランク適応を行うPEFT手法LoSiAと訓練遅延をLoRA比約27％減らすLoSiA-Proの提案であり、効率化の対象はファインチューニングの訓練過程のみで推論への具体的適用は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2507.04487",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:00:00+09:00",
+   "last_checked_at": "2026-12-03T09:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 446
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2507.18725",
+   "identity_tokens": [
+    "arXiv:2507.18725",
+    "https://arxiv.org/abs/2507.18725"
+   ],
+   "title": "The Right to be Forgotten in Pruning: Unveil Machine Unlearning on Sparse Models",
+   "reason": "一次要旨はスパースモデルにおける機械アンラーニングとして削除データが剪定トポロジーへ与えた影響を消すun-pruningを定義・提案する研究であり、目的は忘れられる権利への対応であって推論効率や実行機構への貢献は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2507.18725",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:00:00+09:00",
+   "last_checked_at": "2026-12-03T09:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 447
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2510.11400",
+   "identity_tokens": [
+    "arXiv:2510.11400",
+    "https://arxiv.org/abs/2510.11400"
+   ],
+   "title": "FedHybrid: Breaking the Memory Wall of Federated Learning via Hybrid Tensor Management",
+   "reason": "一次要旨は連合学習の訓練メモリ壁に対し、参加端末選定と計算グラフ解析に基づく実行計画、再計算と圧縮のハイブリッドなテンソル管理と活性化圧縮でメモリを削減するFedHybridの提案であり、テンソル管理機構は関連するが主目的は訓練過程で推論への適用は不明瞭なため境界とする。",
+   "source_url": "https://arxiv.org/abs/2510.11400",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:00:00+09:00",
+   "last_checked_at": "2026-12-03T09:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 447
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1145/3801489.3806878",
+   "identity_tokens": [
+    "DOI:10.1145/3801489.3806878",
+    "https://doi.org/10.1145/3801489.3806878"
+   ],
+   "title": "Optimal Scheduling Algorithms for LLM Inference: Theory and Practice",
+   "reason": "一次要旨はprefillとdecodeの2相構造を持つLLM推論のルーティング／スケジューリングを理論化し、optimal tilingと動的資源配分を原理としてスループット最適性を証明したRADスケジューラとTBT等のSLO対応のSLAIスケジューラを提案するもので、LLM推論スケジューリングへの直接の技術的貢献が確認できるためacceptとする。",
+   "source_url": "https://doi.org/10.1145/3801489.3806878",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:00:00+09:00",
+   "last_checked_at": "2026-12-03T09:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 3
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1109/MM.2025.3575361",
+   "identity_tokens": [
+    "DOI:10.1109/MM.2025.3575361",
+    "https://doi.org/10.1109/MM.2025.3575361"
+   ],
+   "title": "Splitwise: Efficient Generative LLM Inference Using Phase Splitting",
+   "reason": "一次要旨は生成LLM推論の計算集約的なprefill相とメモリ集約的なdecode相を別マシンへ分割し状態転送と相別ハードウェア最適化で同一電力・コスト予算で最大2.35倍のスループットを得るSplitwiseの機構を具体的に示しており、LLM推論サービングへの直接貢献が確認できるためacceptとする。",
+   "source_url": "https://doi.org/10.1109/MM.2025.3575361",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:00:00+09:00",
+   "last_checked_at": "2026-12-03T09:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 4
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1109/LCA.2026.3679449",
+   "identity_tokens": [
+    "DOI:10.1109/LCA.2026.3679449",
+    "https://doi.org/10.1109/LCA.2026.3679449"
+   ],
+   "title": "Xami: Expert-Aware Adaptive Compression for Mixture-of-Experts on Sparse Tensor Cores",
+   "reason": "一次要旨はMoEの全エキスパート保持によるメモリ overhead に対し、層別活性化分布をプロファイルして頻出エキスパートは高忠実・低頻度は強圧縮とするXamiが2:4 Sparse Tensor Core実行と両立し一様圧縮の1.8倍を超える2.4倍圧縮と競合的推論スループットを示すもので、MoE推論圧縮への直接貢献が確認できるためacceptとする。",
+   "source_url": "https://doi.org/10.1109/LCA.2026.3679449",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:00:00+09:00",
+   "last_checked_at": "2026-12-03T09:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 25
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "SemanticScholar:4924762a91304a4f6689f1d4c6ebcd903c38dde1",
+   "identity_tokens": [
+    "SemanticScholar:4924762a91304a4f6689f1d4c6ebcd903c38dde1",
+    "https://www.semanticscholar.org/paper/4924762a91304a4f6689f1d4c6ebcd903c38dde1"
+   ],
+   "title": "NanoFlow: Towards Optimal Large Language Model Serving Throughput",
+   "reason": "一次要旨（arXiv版で確認）はLLMサービングの異種演算が単一デバイス内で逐次実行され計算利用率が最適に届かない問題に対し、入力をnano-batchへ分割して演算を重ねるintra-device parallelismと実行ユニットスケジューリングで1.91倍のスループットを得るNanoFlowを示しており、サービングへの直接貢献が確認できるためacceptとする。",
+   "source_url": "https://www.semanticscholar.org/paper/4924762a91304a4f6689f1d4c6ebcd903c38dde1",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:00:00+09:00",
+   "last_checked_at": "2026-12-03T09:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 25
+  }
+ ]
+}
