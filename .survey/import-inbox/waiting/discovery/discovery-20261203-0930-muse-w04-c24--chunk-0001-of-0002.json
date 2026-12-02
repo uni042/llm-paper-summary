@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261203-w04-c24::chunk-0001-of-0002",
+  "reference_main_sha": "5be50c5bfbd28569bad400446234e76d623edc81",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1016/j.ipm.2025.104129",
+      "identity_tokens": [
+        "DOI:10.1016/j.ipm.2025.104129",
+        "https://doi.org/10.1016/j.ipm.2025.104129"
+      ],
+      "title": "A multi-granularity in-context learning method for few-shot Named Entity Recognition via Knowledgeable Parameters Fine-tuning",
+      "reason": "出版社ページの要旨では、few-shot固有名詞抽出（NER）の精度向上のために多粒度in-context learningと混合LoRAによるknowledgeable parameters fine-tuning（MKIC）を提案するタスク手法であり、LLM推論の実行効率やサービング機構への貢献は確認できない。",
+      "source_url": "https://doi.org/10.1016/j.ipm.2025.104129",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T09:30:00+09:00",
+      "last_checked_at": "2026-12-03T09:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 449
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1016/j.knosys.2026.117193",
+      "identity_tokens": [
+        "DOI:10.1016/j.knosys.2026.117193",
+        "https://doi.org/10.1016/j.knosys.2026.117193"
+      ],
+      "title": "Giving stateless agents a sense of time: A reconsolidating episodic–semantic memory architecture",
+      "reason": "要旨では、ステートレスなエージェントに時間感覚を与えるepisodic–semanticメモリ架构Pragma（重要度・経過時間によるsalience/decay、再固定化）を提案するが、対象はエージェントの長期記憶のライフサイクル管理であり、LLM推論システムの実行時メモリやKVキャッシュ等への具体的適用は示されていない。",
+      "source_url": "https://doi.org/10.1016/j.knosys.2026.117193",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T09:30:00+09:00",
+      "last_checked_at": "2026-12-03T09:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 449
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1016/j.neucom.2026.133785",
+      "identity_tokens": [
+        "DOI:10.1016/j.neucom.2026.133785",
+        "https://doi.org/10.1016/j.neucom.2026.133785"
+      ],
+      "title": "RoundGrad: Round and round we go, optimizing quantization as we flow",
+      "reason": "要旨では、重み丸めを一次最適化問題として学習する量子化手法RoundGradによりImageNetのCNNで4bit重み量子化をほぼ無損失に達成するが、評価対象はCNNの画像分類・セグメンテーションであり、LLM推論への適用や推論時コストの検証は確認できない。",
+      "source_url": "https://doi.org/10.1016/j.neucom.2026.133785",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T09:30:00+09:00",
+      "last_checked_at": "2026-12-03T09:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 450
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/CICC65509.2026.11509588",
+      "identity_tokens": [
+        "DOI:10.1109/CICC65509.2026.11509588",
+        "https://doi.org/10.1109/CICC65509.2026.11509588"
+      ],
+      "title": "A 92.5 TOPS/W Fully-Analog Multi-Layer Computing-in-Memory for State-Space Models in 28nm CMOS",
+      "reason": "要旨では、状態空間モデル（SSM）向けに全アナログSRAM compute-in-memory（FAST-CIM）を28nmで試作し92.5 TOPS/Wを示すが、対象はSSM一般のハードウェア実装であり、LLM推論ワークロードでの評価やサービングへの適用は示されていない。",
+      "source_url": "https://doi.org/10.1109/CICC65509.2026.11509588",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T09:30:00+09:00",
+      "last_checked_at": "2026-12-03T09:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 451
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ECTC51846.2026.00146",
+      "identity_tokens": [
+        "DOI:10.1109/ECTC51846.2026.00146",
+        "https://doi.org/10.1109/ECTC51846.2026.00146"
+      ],
+      "title": "Photonic Fabric™ Interconnect for a Scale-up Network Solution in Accelerated Computing",
+      "reason": "要旨では、大規模AIモデル向けscale-upネットワーク用シリコンフォトニクス相互接続Photonic Fabric（14.4Tbpsリンク、全対全スイッチ、32TB超の共有メモリ装置のシミュレーション）を提示するが、製品プラットフォームの紹介が中心で、LLM推論システムでの実測評価は確認できない。",
+      "source_url": "https://doi.org/10.1109/ECTC51846.2026.00146",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T09:30:00+09:00",
+      "last_checked_at": "2026-12-03T09:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 451
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICC59461.2026.11586875",
+      "identity_tokens": [
+        "DOI:10.1109/ICC59461.2026.11586875",
+        "https://doi.org/10.1109/ICC59461.2026.11586875"
+      ],
+      "title": "Cross-Data Center Training with Heterogeneous Accelerators: Protocols and Evaluation",
+      "reason": "要旨では、複数データセンターにまたがる学習を単一評価プロトコルで検証し、浅いcross-site pipelineと非同期集約という学習戦略を比較するもので、対象は分散学習の通信効率のみであり、推論への具体的適用は確認できない。",
+      "source_url": "https://doi.org/10.1109/ICC59461.2026.11586875",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T09:30:00+09:00",
+      "last_checked_at": "2026-12-03T09:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 451
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ICESC70182.2026.11687280",
+      "identity_tokens": [
+        "DOI:10.1109/ICESC70182.2026.11687280",
+        "https://doi.org/10.1109/ICESC70182.2026.11687280"
+      ],
+      "title": "Duration-Aware GPU Cluster Scheduling: Quantile Regression and Risk-Aware Backfilling on Real Production Traces",
+      "reason": "要旨では、ジョブ実行時間の分位点予測に基づくGPUクラスタスケジューラを実運用トレース（Philly等）で評価し待ち時間を削減するが、対象ワークロードは学習ジョブであり、LLM推論リクエストのスケジューリングへの適用は示されていない。",
+      "source_url": "https://doi.org/10.1109/ICESC70182.2026.11687280",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T09:30:00+09:00",
+      "last_checked_at": "2026-12-03T09:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 452
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ISCAS66217.2026.11562714",
+      "identity_tokens": [
+        "DOI:10.1109/ISCAS66217.2026.11562714",
+        "https://doi.org/10.1109/ISCAS66217.2026.11562714"
+      ],
+      "title": "Horizontal-Parallel ADC-less Sparsity-Clock-Aware RRAM CIM Macro for edge AI devices",
+      "reason": "要旨では、エッジAI向けにADCレスでスパース性を扱うRRAM compute-in-memoryマクロ（7.37 TOPS/W）を提案するが、対象はDNN一般のMAC演算であり、LLM推論での評価は確認できない。",
+      "source_url": "https://doi.org/10.1109/ISCAS66217.2026.11562714",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T09:30:00+09:00",
+      "last_checked_at": "2026-12-03T09:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 453
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/JCC72984.2026.00018",
+      "identity_tokens": [
+        "DOI:10.1109/JCC72984.2026.00018",
+        "https://doi.org/10.1109/JCC72984.2026.00018"
+      ],
+      "title": "Computing-And-Power Cooperative Scheduling for Distributed AI Training at Scale",
+      "reason": "要旨では、地理分散したAI学習基盤向けに計算・電力協調スケジューリングECU-Awareを提案しコストとJCTを改善するが、対象は分散学習ジョブの配置・配分であり、推論サービングへの適用は示されていない。",
+      "source_url": "https://doi.org/10.1109/JCC72984.2026.00018",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T09:30:00+09:00",
+      "last_checked_at": "2026-12-03T09:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 453
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/MM.2025.3589955",
+      "identity_tokens": [
+        "DOI:10.1109/MM.2025.3589955",
+        "https://doi.org/10.1109/MM.2025.3589955"
+      ],
+      "title": "From TeAAL to FuseMax: Separation of Concerns for Attention Accelerator Design",
+      "reason": "要旨では、attentionアクセラレータ設計手法TeAALの解析を拡張して設計したFuseMaxが、attentionで平均6.7倍、Transformer推論エンドツーエンドで5.3倍の高速化を従来最良FLAT比で達成しエネルギーも削減しており、Transformer推論のカーネル／アクセラレータへの直接の技術的貢献が確認できる。",
+      "source_url": "https://doi.org/10.1109/MM.2025.3589955",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T09:30:00+09:00",
+      "last_checked_at": "2026-12-03T09:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 453
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/icassp55912.2026.11460991",
+      "identity_tokens": [
+        "DOI:10.1109/icassp55912.2026.11460991",
+        "https://doi.org/10.1109/icassp55912.2026.11460991"
+      ],
+      "title": "Efficient Audio-Visual Inference Via Token Clustering And Modality Fusion",
+      "reason": "要旨では、MLLMの音声・映像QA推論向けに時間ブロック内トークンクラスタリングで冗長な音声トークンを削減するEAVIが、FLOPsを54%、KVキャッシュ使用量を65%削減しつつ精度を改善しており、マルチモーダルLLM推論の効率化への直接の技術的貢献が確認できる。",
+      "source_url": "https://doi.org/10.1109/icassp55912.2026.11460991",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T09:30:00+09:00",
+      "last_checked_at": "2026-12-03T09:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 454
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/icassp55912.2026.11462109",
+      "identity_tokens": [
+        "DOI:10.1109/icassp55912.2026.11462109",
+        "https://doi.org/10.1109/icassp55912.2026.11462109"
+      ],
+      "title": "Dynamic Language Adaptation and Collaborative Memory Modeling for Vision-Language Tracking",
+      "reason": "要旨では、視覚言語トラッキング（VLT）の精度向上のために動的言語アダプタVDLAと協調メモリCMIMを提案するタスク手法であり、評価はトラッキングベンチマークの性能のみで、推論効率やLLM推論システムへの貢献は確認できない。",
+      "source_url": "https://doi.org/10.1109/icassp55912.2026.11462109",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T09:30:00+09:00",
+      "last_checked_at": "2026-12-03T09:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 454
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icassp55912.2026.11462351",
+      "identity_tokens": [
+        "DOI:10.1109/icassp55912.2026.11462351",
+        "https://doi.org/10.1109/icassp55912.2026.11462351"
+      ],
+      "title": "Adapting Whisper for Padding-Free Inference Using an Encoder Attention Mask and Knowledge Distillation",
+      "reason": "要旨では、Whisperの固定30秒入力によるパディング浪費を、encoder attention maskによる微調整と知識蒸留で解消しpadding-free推論で最大22倍高速化するが、対象は音声認識モデル単体のモデル側改変であり、LLM推論システムへの適用は示されていない。",
+      "source_url": "https://doi.org/10.1109/icassp55912.2026.11462351",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T09:30:00+09:00",
+      "last_checked_at": "2026-12-03T09:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 454
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/icip61757.2026.11629936",
+      "identity_tokens": [
+        "DOI:10.1109/icip61757.2026.11629936",
+        "https://doi.org/10.1109/icip61757.2026.11629936"
+      ],
+      "title": "HSSP: Training-Free Visual Token Pruning with Head Selection and Spatial Constraints",
+      "reason": "要旨では、VLM向けに学習不要の視覚トークン剪定HSSP（head選択型attentionスコア、空間制約、剪定トークンの再利用）を提案し、性能を維持・改善しながら視覚トークン起因の計算オーバーヘッドを削減しており、マルチモーダルLLM推論の効率化への直接の技術的貢献が確認できる。",
+      "source_url": "https://doi.org/10.1109/icip61757.2026.11629936",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T09:30:00+09:00",
+      "last_checked_at": "2026-12-03T09:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 455
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/mc.2025.3624444",
+      "identity_tokens": [
+        "DOI:10.1109/mc.2025.3624444",
+        "https://doi.org/10.1109/mc.2025.3624444"
+      ],
+      "title": "Beyond Attention: New Possibilities for AI Architectures",
+      "reason": "要旨では、LLMの限界とスケーリング課題に対する代替アーキテクチャ（フラクタルモデルCantor等）を紹介する展望記事であり、推論システムの具体的な機構や評価による技術的貢献は確認できない。",
+      "source_url": "https://doi.org/10.1109/mc.2025.3624444",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T09:30:00+09:00",
+      "last_checked_at": "2026-12-03T09:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 455
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1117/12.3124542",
+      "identity_tokens": [
+        "DOI:10.1117/12.3124542",
+        "https://doi.org/10.1117/12.3124542"
+      ],
+      "title": "A provenance-aware selective memory sharing method for multiagent decision-making",
+      "reason": "要旨では、マルチエージェント意思決定向けに出所情報を伴う選択的メモリ共有PA-MemShaで通信コストと文脈冗長性を抑えるが、対象はエージェント間のメモリ共有方針であり、LLM推論システムの実行機構への具体的適用は示されていない。",
+      "source_url": "https://doi.org/10.1117/12.3124542",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T09:30:00+09:00",
+      "last_checked_at": "2026-12-03T09:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 456
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3502181.3531462",
+      "identity_tokens": [
+        "DOI:10.1145/3502181.3531462",
+        "https://doi.org/10.1145/3502181.3531462"
+      ],
+      "title": "Hare: Exploiting Inter-job and Intra-job Parallelism of Distributed Machine Learning on Heterogeneous GPUs",
+      "reason": "要旨では、異種GPUクラスタ上の分散機械学習ジョブスケジューラHareがジョブ間・ジョブ内並列性を活用して利用率を上げるが、対象は学習ジョブのスケジューリングであり、LLM推論サービングへの適用は示されていない。",
+      "source_url": "https://doi.org/10.1145/3502181.3531462",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T09:30:00+09:00",
+      "last_checked_at": "2026-12-03T09:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 456
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3774934.3786441",
+      "identity_tokens": [
+        "DOI:10.1145/3774934.3786441",
+        "https://doi.org/10.1145/3774934.3786441"
+      ],
+      "title": "Exploiting Efficient Mapping and Pipelined Execution for Accelerating SpMV on Tensor Cores",
+      "reason": "要旨では、Tensor Core上でのSpMVを効率的なマッピングとパイプライン実行（Drawloom）でcuSPARSE比最大約2.9倍に高速化するが、評価はSuiteSparseの汎用疎行列であり、LLM推論ワークロードへの適用は確認できない。",
+      "source_url": "https://doi.org/10.1145/3774934.3786441",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T09:30:00+09:00",
+      "last_checked_at": "2026-12-03T09:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 457
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3786697",
+      "identity_tokens": [
+        "DOI:10.1145/3786697",
+        "https://doi.org/10.1145/3786697"
+      ],
+      "title": "SG-Serve: Efficient Model Serving for Subgraph-based Graph Representation Learning",
+      "reason": "要旨では、サブグラフ型GNNのオンラインサービングSG-Serveが不規則なリクエスト負荷に対し部分グラフ抽出とモデル推論を調整して尾遅延を抑えるが、対象はグラフ表現学習モデルのサービングであり、LLM推論への適用は示されていない。",
+      "source_url": "https://doi.org/10.1145/3786697",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T09:30:00+09:00",
+      "last_checked_at": "2026-12-03T09:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 457
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3797248.3816065",
+      "identity_tokens": [
+        "DOI:10.1145/3797248.3816065",
+        "https://doi.org/10.1145/3797248.3816065"
+      ],
+      "title": "Sustainable AI Accelerators with Silicon Photonics for Sequence Learning Applications",
+      "reason": "要旨では、状態空間モデル向けに光シストリックアレイを用いるアクセラレータSTORMでデータ移動と炭素排出を削減するが、対象はSSM一般のsequence learningであり、LLM推論ワークロードでの評価は確認できない。",
+      "source_url": "https://doi.org/10.1145/3797248.3816065",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T09:30:00+09:00",
+      "last_checked_at": "2026-12-03T09:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 457
+    }
+  ],
+  "parent_run_key": "muse-20261203-w04-c24",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 22
+}

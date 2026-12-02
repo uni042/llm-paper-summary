@@ -1,0 +1,78 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261203-w04-c21::chunk-0002-of-0002",
+  "reference_main_sha": "5be50c5bfbd28569bad400446234e76d623edc81",
+  "record_count": 4,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.09986",
+      "identity_tokens": [
+        "arXiv:2603.09986",
+        "https://arxiv.org/abs/2603.09986"
+      ],
+      "title": "Quantifying Hallucinations in Language Language Models on Medical Textbooks",
+      "reason": "一次要旨によれば本研究は医学教科書に基づくQAでLLaMA-70B-Instruct等のハルシネーション発生率（19.7%等）と臨床家の選好を、根拠 passages を固定した実験で定量化したものである。医療QAにおける事実性評価のみで、LLM推論システムの機構への貢献は確認できないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2603.09986",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T09:30:00+09:00",
+      "last_checked_at": "2026-12-03T09:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 272
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.16410",
+      "identity_tokens": [
+        "arXiv:2603.16410",
+        "https://arxiv.org/abs/2603.16410"
+      ],
+      "title": "PlotTwist: A Creative Plot Generation Framework with Small Language Models",
+      "reason": "一次要旨によればPlotTwistは3B以下の小規模言語モデルで高品質な物語プロットを生成するため、報酬モデルとMoE生成器の選好アライメントを組み合わせた創作支援フレームワークである。創作文生成という応用とその学習手法が主目的で、MoEも生成器の構成要素にとどまり推論システムへの貢献は確認できないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2603.16410",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T09:30:00+09:00",
+      "last_checked_at": "2026-12-03T09:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 273
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.27942",
+      "identity_tokens": [
+        "arXiv:2603.27942",
+        "https://arxiv.org/abs/2603.27942"
+      ],
+      "title": "JaWildText: A Benchmark for Vision-Language Models on Japanese Scene Text Understanding",
+      "reason": "一次要旨によればJaWildTextは日本の実景テキスト3,241件・112万文字の注釈からなる視覚言語モデル向け診断ベンチマークであり、STVQAやレシート情報抽出等の課題でモデル能力を測るものである。ベンチマークによる能力評価のみで、推論システム技術への直接貢献はないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2603.27942",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T09:30:00+09:00",
+      "last_checked_at": "2026-12-03T09:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 273
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.00130",
+      "identity_tokens": [
+        "arXiv:2604.00130",
+        "https://arxiv.org/abs/2604.00130"
+      ],
+      "title": "Hierarchical Chain-of-Thought: Enhancing LLM Reasoning Performance and Efficiency",
+      "reason": "一次要旨によればHi-CoTは計画と実行を交互に繰り返す階層的思考連鎖により、数学推論ベンチマークで平均精度を6.2%高めつつ推論トレース長を13.9%短縮するプロンプティング範式である。生成トークン削減は推論コストと関連するが、システム機構ではなくプロンプト手法でありサービングへの具体化は要旨にないためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2604.00130",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T09:30:00+09:00",
+      "last_checked_at": "2026-12-03T09:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 273
+    }
+  ],
+  "parent_run_key": "muse-20261203-w04-c21",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 24
+}

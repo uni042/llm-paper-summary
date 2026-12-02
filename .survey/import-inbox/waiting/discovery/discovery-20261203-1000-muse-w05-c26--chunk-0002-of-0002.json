@@ -1,0 +1,142 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "reference_main_sha": "8402d99ffdeb97c6c2c8f59307ed0dac0f88a2f9",
+  "run_key": "muse-20261203-w05-c26::chunk-0002-of-0002",
+  "record_count": 8,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.11218",
+      "identity_tokens": [
+        "arXiv:2610.11218",
+        "https://arxiv.org/abs/2610.11218"
+      ],
+      "title": "BRACE: Differential Privacy for Dense Associative Memory with LSR Energy",
+      "reason": "一次要旨はLSRエネルギーを持つ稠密連想メモリの検索ダイナミクスに対する差分プライバシー機構BRACEの理論解析であり、最小最大最適性や中心極限定理が成果である。プライバシー理論の研究であり、LLM推論システムへの具体的貢献は確認できないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2610.11218",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:40:00+09:00",
+      "last_checked_at": "2026-12-03T07:40:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 476
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.13073",
+      "identity_tokens": [
+        "arXiv:2610.13073",
+        "https://arxiv.org/abs/2610.13073"
+      ],
+      "title": "Double-Take: Improving Capacity, Binding, and Selectivity In Long-Context Within Bidirectional Memory",
+      "reason": "一次要旨は大チャンクのテスト時学習（TTT）における固定サイズメモリの容量・結合・選択性の失敗を分析し、多段階書き込みと双方向の変化感応書き込みを持つDouble-Takeを提案している。長文脈推論時のメモリ機構に関連するが、提案はモデルアーキテクチャ／学習方式の改変であり推論システムの実行効率への直接貢献は薄いためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2610.13073",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:40:00+09:00",
+      "last_checked_at": "2026-12-03T07:40:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 476
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.16020",
+      "identity_tokens": [
+        "arXiv:2610.16020",
+        "https://arxiv.org/abs/2610.16020"
+      ],
+      "title": "When Does Compensating Inherited Quantization Error Help? Mean-Square Guarantees for Layer-Wise Quantization and Their Limits",
+      "reason": "一次要旨は層別学習後量子化で前層から継承した量子化誤差を補償する手法について、線形ネットワークでの平均二乗誤差の保証とReLU等での反例を与える理論研究である。推論向け量子化に直接関わる理論だが、対象は一般のネットワークでLLM推論での適用・評価は要旨に確認できないためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2610.16020",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:40:00+09:00",
+      "last_checked_at": "2026-12-03T07:40:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 477
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.16998",
+      "identity_tokens": [
+        "arXiv:2610.16998",
+        "https://arxiv.org/abs/2610.16998"
+      ],
+      "title": "Glasseek: A Transparent Recipe for Training and Trustworthy Evaluation of DeepSearch Agents",
+      "reason": "一次要旨はDeepSearchエージェントの学習データ構築・学習レシピ（CM-GSPO）・評価の透明性をまとめたGlasseekの報告であり、主眼はエージェントの学習と評価の信頼性である。文脈圧縮の学習時／推論時ミスマッチへの言及はあるが、推論システム機構への具体的貢献は確認できないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2610.16998",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:40:00+09:00",
+      "last_checked_at": "2026-12-03T07:40:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 477
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.20959",
+      "identity_tokens": [
+        "arXiv:2610.20959",
+        "https://arxiv.org/abs/2610.20959"
+      ],
+      "title": "Same Context, Different Agents: A Behavioral Study of Semantic Layers, Multi-Agent Orchestration and Memory Compaction in Data Agents",
+      "reason": "一次要旨はデータエージェントにおける意味層・マルチエージェント編成・メモリ圧縮（compaction）の3つの文脈工学手法を、精度とコストの両面から行動特性別に分析した実証研究である。推論時のコンテキスト圧縮のコストに触れるが、新たな推論システム機構の提案ではなく行動分析が主眼のためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2610.20959",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:40:00+09:00",
+      "last_checked_at": "2026-12-03T07:40:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 477
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2610.21126",
+      "identity_tokens": [
+        "arXiv:2610.21126",
+        "https://arxiv.org/abs/2610.21126"
+      ],
+      "title": "Compression Does Not End at Selection: Post-Selection Positional Geometry for Sparse KV Caches",
+      "reason": "一次要旨はスパースKVキャッシュで保持された状態が元の位置座標を保つことで生じるRoPEの不整合に対し、コンパクトな位置再割当てとキー位相の再回転を行うRoPERelayを提案し、追加のキャッシュ予算なしに36比較中32件で回答品質を改善している。KVキャッシュ圧縮後の位置幾何というLLM推論機構への直接の技術的貢献が具体的に確認できるためacceptとする。",
+      "source_url": "https://arxiv.org/abs/2610.21126",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:40:00+09:00",
+      "last_checked_at": "2026-12-03T07:40:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 478
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.23904",
+      "identity_tokens": [
+        "arXiv:2610.23904",
+        "https://arxiv.org/abs/2610.23904"
+      ],
+      "title": "LVMH: A Meta-Optimization Harness for Long-Video Agent Memory",
+      "reason": "一次要旨は長尺動画エージェントのメモリ設計を、トークン・レイテンシ予算の下で多目的コード探索として自動最適化するLVMHと、発見された証拠メモリ方策SEEMの提案である。推論時のコンテキスト管理と予算の観点は関連するが、対象は動画エージェントの応用方策でありLLMサービング機構への貢献は薄いためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2610.23904",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:40:00+09:00",
+      "last_checked_at": "2026-12-03T07:40:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 478
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.24380",
+      "identity_tokens": [
+        "arXiv:2610.24380",
+        "https://arxiv.org/abs/2610.24380"
+      ],
+      "title": "Train Locally, Learn Together: Distributed Multi-Agent Training via ADMM",
+      "reason": "一次要旨はマルチエージェントシステムの協調学習をADMMによる分散最適化で分散訓練する枠組みであり、対象は学習の分散化である。推論の分散実行やサービングへの適用は要旨に確認できず、学習単独の高速化は対象範囲外のため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2610.24380",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T07:40:00+09:00",
+      "last_checked_at": "2026-12-03T07:40:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 478
+    }
+  ],
+  "parent_run_key": "muse-20261203-w05-c26",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 28
+}
