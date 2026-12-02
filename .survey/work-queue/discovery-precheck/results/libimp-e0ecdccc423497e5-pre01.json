@@ -1,0 +1,146 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-e0ecdccc423497e5-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-e0ecdccc4234",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1145/3770743.3804211"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 1,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "1516769a7e3b4a68cadfe1a4cc0ef5f17b6287f2",
+  "raw_search_result_count": 1,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 1,
+  "provider_progress": {
+    "requested_count": 1,
+    "status_counts": {
+      "allowed": 1,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-02T17:57:24.693191+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1145/3770743.3804211",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "CORE: Compact, Optimized, and Resource-Efficient Compute Engine for FP-INT GEMM Acceleration with Binary Coding Quantization",
+      "source_url": "https://doi.org/10.1145/3770743.3804211",
+      "year": 2026,
+      "published": "2026-07-26",
+      "venue": "Design Automation Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Recent advances in large language models (LLMs) have led to rapid growth in parameter sizes, exacerbating memory and computational bottlenecks. Weight-only quantization mitigates storage overhead but retains floating-point (FP) activations, resulting in costly FP execution. Binary coding quantization (BCQ) alleviates this by replacing many FP multiplications with additions, yet still relies on FP scaling operations and suffers from limited representational capacity, causing non-trivial accuracy loss. To overcome these limitations, we propose a sum-of-power-of-two scaling factor-based BCQ (SS-BCQ), which approximates FP scaling factors using a small set of power-of-two terms, eliminating FP multiplications via shift-add operations while preserving accuracy. To efficiently support SS-BCQ, we introduce CORE, a fully pipelined FP-INT GEMM engine featuring (i) adaptive block-wise activation scaling to reduce scaling overhead, and (ii) a lightweight processing unit for selectively preserving high-importance weights. On OPT-6.7B, SS-BCQ reduces perplexity by 3.14 over prior BCQ methods. Integrated with CORE, our approach achieves up to 1.41 × higher area efficiency (TOPS/mm2) and 2.18× higher energy efficiency (TOPS/W) than state-of-the-art FP-INT accelerators, enabling an efficient low-precision execution path for on-device LLMs.",
+      "identifiers": [
+        "SemanticScholar:f19aba2d0d8fb7567017d77ae2877b2a706f4405"
+      ],
+      "semantic_scholar_id": "f19aba2d0d8fb7567017d77ae2877b2a706f4405",
+      "doi": "10.1145/3770743.3804211",
+      "canonical_id": "DOI:10.1145/3770743.3804211",
+      "authors": [
+        "C. Park",
+        "Inseong Hwang",
+        "B. Kang",
+        "H. Kim"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 129,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.1145/3770743.3804211",
+      "identity_tokens": [
+        "id:DOI:10.1145/3770743.3804211",
+        "id:SemanticScholar:f19aba2d0d8fb7567017d77ae2877b2a706f4405",
+        "title:core compact optimized and resourceefficient compute engine for fpint gemm acceleration with binary coding quantization",
+        "url:https://doi.org/10.1145/3770743.3804211"
+      ],
+      "record": {
+        "title": "CORE: Compact, Optimized, and Resource-Efficient Compute Engine for FP-INT GEMM Acceleration with Binary Coding Quantization",
+        "source_url": "https://doi.org/10.1145/3770743.3804211",
+        "year": 2026,
+        "published": "2026-07-26",
+        "venue": "Design Automation Conference",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Recent advances in large language models (LLMs) have led to rapid growth in parameter sizes, exacerbating memory and computational bottlenecks. Weight-only quantization mitigates storage overhead but retains floating-point (FP) activations, resulting in costly FP execution. Binary coding quantization (BCQ) alleviates this by replacing many FP multiplications with additions, yet still relies on FP scaling operations and suffers from limited representational capacity, causing non-trivial accuracy loss. To overcome these limitations, we propose a sum-of-power-of-two scaling factor-based BCQ (SS-BCQ), which approximates FP scaling factors using a small set of power-of-two terms, eliminating FP multiplications via shift-add operations while preserving accuracy. To efficiently support SS-BCQ, we introduce CORE, a fully pipelined FP-INT GEMM engine featuring (i) adaptive block-wise activation scaling to reduce scaling overhead, and (ii) a lightweight processing unit for selectively preserving high-importance weights. On OPT-6.7B, SS-BCQ reduces perplexity by 3.14 over prior BCQ methods. Integrated with CORE, our approach achieves up to 1.41 × higher area efficiency (TOPS/mm2) and 2.18× higher energy efficiency (TOPS/W) than state-of-the-art FP-INT accelerators, enabling an efficient low-precision execution path for on-device LLMs.",
+        "identifiers": [
+          "SemanticScholar:f19aba2d0d8fb7567017d77ae2877b2a706f4405"
+        ],
+        "semantic_scholar_id": "f19aba2d0d8fb7567017d77ae2877b2a706f4405",
+        "doi": "10.1145/3770743.3804211",
+        "canonical_id": "DOI:10.1145/3770743.3804211",
+        "authors": [
+          "C. Park",
+          "Inseong Hwang",
+          "B. Kang",
+          "H. Kim"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 129,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:bce30df2420ab0a2d2026137f200983b1e8ab4a3721754b858d087b9c5c5b6e2",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
