@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261203-w02-c10::chunk-0001-of-0002",
+  "reference_main_sha": "922c776c0d52c9c2d3a1fbeaddd42d28b3265d4e",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2402.11463",
+      "identity_tokens": [
+        "arXiv:2402.11463",
+        "https://arxiv.org/abs/2402.11463"
+      ],
+      "title": "Attractor Memory for Long-Term Time Series Forecasting: A Chaos Perspective",
+      "reason": "一次要旨は長期時系列予測モデルAttraosの提案であり、カオス理論に基づく位相空間再構成と多スケール動的メモリでPatchTSTの1/12のパラメータで予測精度を競う内容で、対象は時系列予測そのものであってLLM推論の実行機構ではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2402.11463",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 423
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.10550",
+      "identity_tokens": [
+        "arXiv:2502.10550",
+        "https://arxiv.org/abs/2502.10550"
+      ],
+      "title": "Memory, Benchmark & Robots: A Benchmark for Solving Complex Tasks with Reinforcement Learning",
+      "reason": "一次要旨は記憶を要する強化学習エージェントを評価するベンチマークMIKASA（分類枠組み・MIKASA-Base・卓上ロボット操作32タスクのMIKASA-Robo）の構築であり、能力評価専用でLLM推論システムへの技術的貢献は確認できないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2502.10550",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 423
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2507.17745",
+      "identity_tokens": [
+        "arXiv:2507.17745",
+        "https://arxiv.org/abs/2507.17745"
+      ],
+      "title": "Ultra3D: Efficient and High-Fidelity 3D Generation with Part Attention",
+      "reason": "一次要旨は疎ボクセル拡散による3D生成Ultra3Dで、VecSetによる粗レイアウト生成と部位内局所注意Part Attentionで潜在生成を最大6.7倍高速化するが、対象は3Dコンテンツ生成モデルでありLLM推論への直接適用は示されていないため境界とする。",
+      "source_url": "https://arxiv.org/abs/2507.17745",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 424
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2210.16724",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2210.16724",
+        "https://doi.org/10.48550/arXiv.2210.16724"
+      ],
+      "title": "QuEst: Graph Transformer for Quantum Circuit Reliability Estimation",
+      "reason": "一次要旨は量子回路のノイズ影響による忠実度をグラフTransformerで予測するQuEstの事例研究（TorchQuantum上、RMSE 0.04、シミュレータ比200倍超の推定高速化）であり、対象は量子回路信頼性推定であってLLM推論システムではないため対象外とする。",
+      "source_url": "https://doi.org/10.48550/arXiv.2210.16724",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 198
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2405.19425",
+      "identity_tokens": [
+        "arXiv:2405.19425",
+        "https://arxiv.org/abs/2405.19425"
+      ],
+      "title": "Adaptive In-conversation Team Building for Language Model Agents",
+      "reason": "一次要旨は課題ごとにLLMエージェントチームを動的に編成するCaptain Agent（入れ子グループ会話と内省）で6シナリオ平均精度21.94%改善を狙うエージェント設計の研究であり、サービングやデコード等の推論実行機構への貢献は確認できないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2405.19425",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 199
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2411.17722",
+      "identity_tokens": [
+        "arXiv:2411.17722",
+        "https://arxiv.org/abs/2411.17722"
+      ],
+      "title": "When IoT Meet LLMs: Applications and Challenges",
+      "reason": "一次要旨はLLMとIoTの統合を概観しエッジ／フォグ／クラウド併用による資源利用最適化や産業IoT向け予測保全モデルにも触れるが、サーベイと概念提案が中心で具体的なLLM推論機構やその評価は示されていないため境界とする。",
+      "source_url": "https://arxiv.org/abs/2411.17722",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 199
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "SemanticScholar:44af7adad3f9cb2efdf7aef98ca400f69e415ded",
+      "identity_tokens": [
+        "SemanticScholar:44af7adad3f9cb2efdf7aef98ca400f69e415ded",
+        "https://www.semanticscholar.org/paper/44af7adad3f9cb2efdf7aef98ca400f69e415ded"
+      ],
+      "title": "Parameter and Memory Efficient Pretraining via Low-rank Riemannian Optimization",
+      "reason": "一次要旨（ICLR 2025 proceedingsで確認）は低ランクRiemann最適化器LOROにより重みを低ランク因子積のまま事前学習し、LLaMA 1Bでモデルメモリ54%削減と推論2.2倍高速化を実測しており、低ランクパラメータ化が推論時のメモリと速度へ直接効く圧縮手法として確認できるため採用とする。",
+      "source_url": "https://www.semanticscholar.org/paper/44af7adad3f9cb2efdf7aef98ca400f69e415ded",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 424
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2403.02619",
+      "identity_tokens": [
+        "arXiv:2403.02619",
+        "https://arxiv.org/abs/2403.02619"
+      ],
+      "title": "Training Machine Learning Models at the Edge: A Survey",
+      "reason": "一次要旨はエッジでの機械学習モデル学習（edge learning、連合学習等の分散学習手法・フレームワーク・シミュレーションツール）のサーベイであり、主題は学習の最適化で、推論配置は背景に触れるのみでLLM推論システムへの具体的貢献は確認できないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2403.02619",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 424
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.04519",
+      "identity_tokens": [
+        "arXiv:2512.04519",
+        "https://arxiv.org/abs/2512.04519"
+      ],
+      "title": "VideoSSM: Autoregressive Long Video Generation with Hybrid State-Space Memory",
+      "reason": "一次要旨は自己回帰拡散による長尺動画生成VideoSSMで、状態空間モデルを全系列の全域メモリとし文脈窓を局所メモリとするハイブリッド記憶により線形時間で分単位の一貫性を保つが、対象は動画生成モデルでありLLM推論への直接適用は示されていないため境界とする。",
+      "source_url": "https://arxiv.org/abs/2512.04519",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 425
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3580595",
+      "identity_tokens": [
+        "DOI:10.1145/3580595",
+        "https://doi.org/10.1145/3580595"
+      ],
+      "title": "Fine-Grained Interaction Modeling with Multi-Relational Transformer for Knowledge Tracing",
+      "reason": "一次要旨（Crossrefで確認）は学習者の知識状態を追跡し将来の解答成績を予測するknowledge tracing向け多関係Transformer MRT-KTの提案で、対象はコンピュータ支援教育・知的チュータリングの応用でありLLM推論システムではないため対象外とする。",
+      "source_url": "https://doi.org/10.1145/3580595",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 199
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1007/s11227-024-06637-1",
+      "identity_tokens": [
+        "DOI:10.1007/s11227-024-06637-1",
+        "https://doi.org/10.1007/s11227-024-06637-1"
+      ],
+      "title": "chatHPC: Empowering HPC users with large language models",
+      "reason": "一次要旨（OSTI／Springerで確認）はHPC上でLLMの継続事前学習・微調整・Web/APIサービス配置・評価を束ねるend-to-endパイプラインとHPC質問応答チャットボットchatHPC（Frontierで1時間未満のアラインメント）の構築であり、配置工程は含むものの主目的はHPC利用者向け応用開発で推論システム機構の新規性は薄いため境界とする。",
+      "source_url": "https://doi.org/10.1007/s11227-024-06637-1",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 200
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:cde0857f0f37937671c9d6dc282b8b0b8af61f7e",
+      "identity_tokens": [
+        "SemanticScholar:cde0857f0f37937671c9d6dc282b8b0b8af61f7e",
+        "https://www.semanticscholar.org/paper/cde0857f0f37937671c9d6dc282b8b0b8af61f7e"
+      ],
+      "title": "Provable Memorization Capacity of Transformers",
+      "reason": "一次要旨（ICLR 2023論文PDFで確認）はTransformerがN本の系列写像を記憶するのに必要なパラメータ数の証明（記憶容量の表現力・汎化理論）であり、推論の速度・メモリ・サービングを改善する機構は扱われていないため対象外とする。",
+      "source_url": "https://www.semanticscholar.org/paper/cde0857f0f37937671c9d6dc282b8b0b8af61f7e",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 200
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:ea8aaec0b6e70e4764f775cf4da30da7aac8c3ab",
+      "identity_tokens": [
+        "SemanticScholar:ea8aaec0b6e70e4764f775cf4da30da7aac8c3ab",
+        "https://www.semanticscholar.org/paper/ea8aaec0b6e70e4764f775cf4da30da7aac8c3ab"
+      ],
+      "title": "Ownership: A Distributed Futures System for Fine-Grained Tasks",
+      "reason": "一次要旨（NSDI '21論文で確認）はミリ秒級の細粒度タスク向け分散futuresシステムOwnershipで、オブジェクト所有者による分散制御により水平スケーリング・タスク当たり1ms遅延・高速障害処理を実現するが、汎用分散実行基盤でありLLM推論（モデルサービングは応用例の一つ）への直接貢献は間接的であるため境界とする。",
+      "source_url": "https://www.semanticscholar.org/paper/ea8aaec0b6e70e4764f775cf4da30da7aac8c3ab",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 425
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2002.03184",
+      "identity_tokens": [
+        "arXiv:2002.03184",
+        "https://arxiv.org/abs/2002.03184"
+      ],
+      "title": "Time-aware Large Kernel Convolutions",
+      "reason": "一次要旨は注意の代替として和カーネルサイズを適応予測するTime-aware Large Kernel畳み込みで系列符号化をO(n)化し機械翻訳・要約・言語モデリングで評価するが、2020年時点のNLPモデル向け符号化手法であり現代のLLM推論システムへの適用や推論時評価は示されていないため境界とする。",
+      "source_url": "https://arxiv.org/abs/2002.03184",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 425
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2212.00253",
+      "identity_tokens": [
+        "arXiv:2212.00253",
+        "https://arxiv.org/abs/2212.00253"
+      ],
+      "title": "Distributed Deep Reinforcement Learning: A Survey and a Multi-player Multi-agent Learning Toolbox",
+      "reason": "一次要旨は分散深層強化学習のサーベイと多人数マルチエージェント学習ツールボックス（Wargame環境で検証）の開発であり、対象は強化学習の分散学習であってLLM推論ではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2212.00253",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 426
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2304.13539",
+      "identity_tokens": [
+        "arXiv:2304.13539",
+        "https://arxiv.org/abs/2304.13539"
+      ],
+      "title": "Tensor Decomposition for Model Reduction in Neural Networks: A Review [Feature]",
+      "reason": "一次要旨はCNN・RNN・Transformerの層を低ランクテンソル近似で置換する6種のテンソル分解によるモデル削減のレビューで、モデルサイズ・実行時間・エネルギー削減とエッジ実装適性が整理されるが、総説であり新たな推論機構の提案やLLM推論での実測は示されていないため境界とする。",
+      "source_url": "https://arxiv.org/abs/2304.13539",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 200
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2408.04223",
+      "identity_tokens": [
+        "arXiv:2408.04223",
+        "https://arxiv.org/abs/2408.04223"
+      ],
+      "title": "VideoQA in the Era of LLMs: An Empirical Study",
+      "reason": "一次要旨はVideo-LLMのVideoQA振る舞い（時間的推論の弱さ、敵対的摂動への無反応、候補表現への過敏さ等）を分析する実証研究であり、能力・頑健性の評価専用で推論システムへの技術的貢献は確認できないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2408.04223",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 201
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2409.17508",
+      "identity_tokens": [
+        "arXiv:2409.17508",
+        "https://arxiv.org/abs/2409.17508"
+      ],
+      "title": "Uni-Med: A Unified Medical Generalist Foundation Model For Multi-Task Learning Via Connector-MoE",
+      "reason": "一次要旨は医療マルチモーダルLLM Uni-Med（視覚抽出・Connector-MoE・LLMで医療QA、VQA、レポート生成、画像分類等の6タスクを処理）の提案であり、MoEは医療タスク干渉の緩和が目的で対象は医療応用そのものであるため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2409.17508",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 201
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2401.04997",
+      "identity_tokens": [
+        "arXiv:2401.04997",
+        "https://arxiv.org/abs/2401.04997"
+      ],
+      "title": "Tapping the Potential of Large Language Models as Recommender Systems: A Comprehensive Framework and Empirical Analysis",
+      "reason": "一次要旨はLLMを推薦システムとして使うためのプロンプト設計枠組みと2データセットでの実証分析（公開可否・調整戦略・モデル規模・文脈長の影響）であり、対象は推薦応用での能力活用であって推論システム機構ではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2401.04997",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 201
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1016/j.cosrev.2021.100433",
+      "identity_tokens": [
+        "DOI:10.1016/j.cosrev.2021.100433",
+        "https://doi.org/10.1016/j.cosrev.2021.100433"
+      ],
+      "title": "Comprehensive analysis of embeddings and pre-training in NLP",
+      "reason": "一次要旨（出版社系の掲載抄録で確認）は埋め込みと事前学習モデル（BERT系等）の基礎・設計戦略・長短・データセット比較を整理するNLPのレビュー論文であり、推論の実行効率やサービング機構への貢献は扱われていないため対象外とする。",
+      "source_url": "https://doi.org/10.1016/j.cosrev.2021.100433",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 426
+    }
+  ],
+  "parent_run_key": "muse-20261203-w02-c10",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 30
+}

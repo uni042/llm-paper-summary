@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261203-w02-c11::chunk-0001-of-0002",
+  "reference_main_sha": "922c776c0d52c9c2d3a1fbeaddd42d28b3265d4e",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2202.13481",
+      "identity_tokens": [
+        "arXiv:2202.13481",
+        "https://arxiv.org/abs/2202.13481"
+      ],
+      "title": "PARIS and ELSA: An Elastic Scheduling Algorithm for Reconfigurable Multi-GPU Inference Servers",
+      "reason": "一次要旨は、Ampereの再構成可能GPU分割を前提に、低バッチ推論でも利用率と低レイテンシを両立させる弾性スケジューリングPARIS/ELSAをクラウドML推論サーバ向けに提案しており、推論サービングのスケジューリング機構への直接の技術的貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2202.13481",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 428
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2410.03960",
+      "identity_tokens": [
+        "arXiv:2410.03960",
+        "https://arxiv.org/abs/2410.03960"
+      ],
+      "title": "SwiftKV: Fast Prefill-Optimized Inference with Knowledge-Preserving Model Transformation",
+      "reason": "一次要旨は、長プロンプトで支配的になるprefillコストを、下位層出力で上位層のKVキャッシュを先行生成して層をスキップするモデル変換と知識保存蒸留により25〜50%削減するSwiftKVを提案しており、LLM推論高速化への直接貢献が具体的である。",
+      "source_url": "https://arxiv.org/abs/2410.03960",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 2
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/TPDS.2024.3430063",
+      "identity_tokens": [
+        "DOI:10.1109/TPDS.2024.3430063",
+        "https://doi.org/10.1109/TPDS.2024.3430063"
+      ],
+      "title": "InSS: An Intelligent Scheduling Orchestrator for Multi-GPU Inference With Spatio-Temporal Sharing",
+      "reason": "一次要旨は、MPSによる空間共有下の干渉をモデル化したレイテンシ解析と二段階スケジューリングで、SLOを満たしつつマルチGPU推論サーバのスループットを最大化するInSSを提案しており、推論サービング基盤への直接の技術的貢献が確認できる。",
+      "source_url": "https://doi.org/10.1109/TPDS.2024.3430063",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 428
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "SemanticScholar:8ed00582f7a027dd5af73f01ae82ac867702673b",
+      "identity_tokens": [
+        "SemanticScholar:8ed00582f7a027dd5af73f01ae82ac867702673b",
+        "https://www.semanticscholar.org/paper/8ed00582f7a027dd5af73f01ae82ac867702673b"
+      ],
+      "title": "Top-nσ: Eliminating Noise in Logit Space for Robust Token Sampling of LLM",
+      "reason": "一次要旨は、pre-softmax logitsの統計的閾値でノイズトークンを除去し温度に不変なサンプリング空間を保つtop-nσを提案し、推論時のデコード／サンプリング機構そのものを改良して推論タスク精度をgreedy以上に高めたと示しており、LLM推論の生成機構への直接貢献が確認できる。",
+      "source_url": "https://www.semanticscholar.org/paper/8ed00582f7a027dd5af73f01ae82ac867702673b",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 212
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.07850",
+      "identity_tokens": [
+        "arXiv:2512.07850",
+        "https://arxiv.org/abs/2512.07850"
+      ],
+      "title": "SABER: Small Actions, Big Errors - Safeguarding Mutating Steps in LLM Agents",
+      "reason": "一次要旨は、LLMエージェントの失敗が環境を変更するmutatingステップの決定的逸脱に集中することを軌跡分析で示し、その保護策を動機づける内容で、エージェント実行の信頼性には関わるが、推論サービングやデコード等の推論システム機構自体の改良ではないため境界とする。",
+      "source_url": "https://arxiv.org/abs/2512.07850",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 205
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:11b03b30df9aa3421c8176862da532d2f734dc5b",
+      "identity_tokens": [
+        "SemanticScholar:11b03b30df9aa3421c8176862da532d2f734dc5b",
+        "https://www.semanticscholar.org/paper/11b03b30df9aa3421c8176862da532d2f734dc5b"
+      ],
+      "title": "Renee: End-To-End Training of Extreme Classification Models",
+      "reason": "一次要旨（MLSys proceedings）は、数億規模ラベルの極端多ラベル分類でloss shortcutやハイブリッドなデータ／モデル並列によりend-to-end学習を1桁高速化するReneeを示すが、対象は分類モデルの学習システムでありLLM推論ではないため、MLシステム最適化として境界とする。",
+      "source_url": "https://www.semanticscholar.org/paper/11b03b30df9aa3421c8176862da532d2f734dc5b",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 427
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:1599c498f8c933fdb56c9a063f490030cda6cdd9",
+      "identity_tokens": [
+        "SemanticScholar:1599c498f8c933fdb56c9a063f490030cda6cdd9",
+        "https://www.semanticscholar.org/paper/1599c498f8c933fdb56c9a063f490030cda6cdd9"
+      ],
+      "title": "On the Rollout-Training Mismatch in Modern RL Systems",
+      "reason": "一次要旨（NeurIPS 2025）は、vLLM等のrollout生成とFSDP学習で同一重みでもトークン確率がずれるrollout-training mismatchをtruncated importance samplingで補正し量子化rollout下でも学習を安定化する内容で、推論エンジンの挙動に直結するが主たる貢献はRL学習側の補正アルゴリズムであるため境界とする。",
+      "source_url": "https://www.semanticscholar.org/paper/1599c498f8c933fdb56c9a063f490030cda6cdd9",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 427
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.10697",
+      "identity_tokens": [
+        "arXiv:2509.10697",
+        "https://arxiv.org/abs/2509.10697"
+      ],
+      "title": "Retrieval And Structuring Augmented Generation with Large Language Models",
+      "reason": "一次要旨は、検索（sparse/dense/hybrid）とテキスト構造化をLLM生成へ統合するRASのサーベイであり、RAGの構成要素を整理するものの、推論レイテンシやKVキャッシュ等の推論システム機構への新たな技術的貢献は要旨に示されないため境界とする。",
+      "source_url": "https://arxiv.org/abs/2509.10697",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 206
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/TCSII.2023.3265710",
+      "identity_tokens": [
+        "DOI:10.1109/TCSII.2023.3265710",
+        "https://doi.org/10.1109/TCSII.2023.3265710"
+      ],
+      "title": "TEA-S: A Tiny and Efficient Architecture for PLAC-Based Softmax in Transformers",
+      "reason": "一次要旨は、TransformerのsoftmaxをPLACによる区分線形近似で実装する極小面積・高効率ハードウェアTEA-Sを回路レベルで示すが、対象は汎用Transformer向けsoftmax回路であり、LLM推論システムとしての評価やサービング機構は要旨に確認できないため境界とする。",
+      "source_url": "https://doi.org/10.1109/TCSII.2023.3265710",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 58
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1016/j.compeleceng.2024.109710",
+      "identity_tokens": [
+        "DOI:10.1016/j.compeleceng.2024.109710",
+        "https://doi.org/10.1016/j.compeleceng.2024.109710"
+      ],
+      "title": "Neural network developments: A detailed survey from static to dynamic models",
+      "reason": "一次要旨（出版社ページ）は、静的ニューラルネットと動的ニューラルネットの分類・長短をMLPやVGG16、SkipNet等の一般モデルで総覧するサーベイであり、LLMやその推論システム機構への言及・貢献は確認できないため対象外とする。",
+      "source_url": "https://doi.org/10.1016/j.compeleceng.2024.109710",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 204
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2309.05452",
+      "identity_tokens": [
+        "arXiv:2309.05452",
+        "https://arxiv.org/abs/2309.05452"
+      ],
+      "title": "Evaluating the Deductive Competence of Large Language Models",
+      "reason": "一次要旨は、認知科学の古典的演繹推論課題をLLMに解かせ、提示形式や内容による性能差と人間と異なる推論バイアスを報告する能力評価研究であり、推論システム技術への貢献は要旨にないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2309.05452",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 205
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.12710",
+      "identity_tokens": [
+        "arXiv:2506.12710",
+        "https://arxiv.org/abs/2506.12710"
+      ],
+      "title": "Multimodal Large Language Models-Enabled UAV Swarm: Towards Efficient and Intelligent Autonomous Aerial Systems",
+      "reason": "一次要旨は、マルチモーダルLLMをUAV群の目標検出・自律航行・マルチエージェント協調へ統合する応用展望と森林火災事例の検討であり、LLM推論システムの機構への技術的貢献は確認できないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2506.12710",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 206
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2411.04554",
+      "identity_tokens": [
+        "arXiv:2411.04554",
+        "https://arxiv.org/abs/2411.04554"
+      ],
+      "title": "Peri-midFormer: Periodic Pyramid Transformer for Time Series Analysis",
+      "reason": "一次要旨は、多重周期性を包含・重なり関係へ分解してピラミッド構造で表すPeri-midFormerによる時系列解析手法であり、気象・交通等の時系列データが対象で、LLM推論システムとは無関係であるため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2411.04554",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 207
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2410.23299",
+      "identity_tokens": [
+        "arXiv:2410.23299",
+        "https://arxiv.org/abs/2410.23299"
+      ],
+      "title": "FVEval: Understanding Language Model Capabilities in Formal Verification of Digital Hardware",
+      "reason": "一次要旨は、デジタルハードウェアの形式検証タスク（SystemVerilogアサーション生成等）におけるLLM能力を測るベンチマークFVEvalの構築であり、評価対象はチップ設計応用であって推論システム技術ではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2410.23299",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 208
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2401.03630",
+      "identity_tokens": [
+        "arXiv:2401.03630",
+        "https://arxiv.org/abs/2401.03630"
+      ],
+      "title": "Why Solving Multi-agent Path Finding with Large Language Model has not Succeeded Yet",
+      "reason": "一次要旨は、マルチエージェント経路探索（MAPF）をLLMで解く試みの失敗とその理由を論じるposition paperであり、LLMの計画能力に関する考察にとどまり推論システム機構への貢献はないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2401.03630",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 208
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2406.14192",
+      "identity_tokens": [
+        "arXiv:2406.14192",
+        "https://arxiv.org/abs/2406.14192"
+      ],
+      "title": "Timo: Towards Better Temporal Reasoning for Language Models",
+      "reason": "一次要旨は、38種の時間推論タスクを体系化し数学データとself-criticで汎用的な時間推論能力を高めるTimoの提案であり、モデルの推論能力向上が主題でLLM推論システムの実行機構とは無関係なため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2406.14192",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 209
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2402.11894",
+      "identity_tokens": [
+        "arXiv:2402.11894",
+        "https://arxiv.org/abs/2402.11894"
+      ],
+      "title": "Automating Dataset Updates Towards Reliable and Timely Evaluation of Large Language Models",
+      "reason": "一次要旨は、ベンチマーク漏洩や難易度制御に対応するためmimicking/extending戦略で評価データセット更新を自動化する手法であり、LLM評価の運用に関する研究であって推論システム技術への貢献はないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2402.11894",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 209
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2409.02638",
+      "identity_tokens": [
+        "arXiv:2409.02638",
+        "https://arxiv.org/abs/2409.02638"
+      ],
+      "title": "MADiff: Motion-Aware Mamba Diffusion Models for Hand Trajectory Prediction on Egocentric Videos",
+      "reason": "一次要旨は、一人称視点動画から手の将来軌跡をmotion-aware Mamba拡散モデルで予測するMADiffの提案であり、対象は身体性ビジョンの軌跡予測であってLLM推論システムとは無関係なため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2409.02638",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 210
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:66a8358bee061ed45ff49d08694f3a7c3abb4b38",
+      "identity_tokens": [
+        "SemanticScholar:66a8358bee061ed45ff49d08694f3a7c3abb4b38",
+        "https://www.semanticscholar.org/paper/66a8358bee061ed45ff49d08694f3a7c3abb4b38"
+      ],
+      "title": "Compositional Task Representations for Large Language Models",
+      "reason": "一次要旨は、LLMの常識知識で計画問題の状態空間から無関係な要素を剪定し家庭シミュレーションや7自由度マニピュレータで検証する内容であり、LLMをロボット計画へ応用する研究であって推論システム機構への貢献はないため対象外とする。",
+      "source_url": "https://www.semanticscholar.org/paper/66a8358bee061ed45ff49d08694f3a7c3abb4b38",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 210
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2311.05812",
+      "identity_tokens": [
+        "arXiv:2311.05812",
+        "https://arxiv.org/abs/2311.05812"
+      ],
+      "title": "CFBenchmark: Chinese Financial Assistant Benchmark for Large Language Model",
+      "reason": "一次要旨は、中国語金融テキスト処理の認識・分類・生成8タスクでLLMを評価するCFBenchmarkの構築と測定結果であり、金融ドメインのベンチマークであって推論システム技術への貢献はないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2311.05812",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T08:30:00+09:00",
+      "last_checked_at": "2026-12-03T08:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 211
+    }
+  ],
+  "parent_run_key": "muse-20261203-w02-c11",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 23
+}
