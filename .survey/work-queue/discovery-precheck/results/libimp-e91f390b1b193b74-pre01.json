@@ -1,0 +1,1189 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-e91f390b1b193b74-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-e91f390b1b19",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2612.00644",
+    "arXiv:2612.01233",
+    "arXiv:2612.01267",
+    "arXiv:2612.01288",
+    "arXiv:2612.01389",
+    "arXiv:2612.01605",
+    "arXiv:2612.01720",
+    "arXiv:2612.01782",
+    "arXiv:2612.01823",
+    "arXiv:2612.01990",
+    "arXiv:2612.02036",
+    "arXiv:2612.02283",
+    "arXiv:2612.02368"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 13,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "9cc021fb80fa265e6402e02363d04ebc6111eb4f",
+  "raw_search_result_count": 13,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 13,
+  "provider_progress": {
+    "requested_count": 13,
+    "status_counts": {
+      "allowed": 13,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-02T22:49:54.366008+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2612.00644",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.01233",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.01267",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.01288",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.01389",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.01605",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.01720",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.01782",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.01823",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.01990",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.02036",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.02283",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.02368",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "SpecRouter: Reusable Payoff Prediction for Cost-Aware Speculative Decoding",
+      "source_url": "https://arxiv.org/abs/2612.00644",
+      "year": 2026,
+      "published": "2026-12-01",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Speculative decoding obtains draft tokens in diverse ways - copying from the context, n-gram lookup, a small draft model, or a learned tree drafter - and which drafter is fastest depends on both the generated text and the hardware and batch size. We introduce ReFit to separate these two factors. A 0.58M-parameter predictor reads the target model's hidden state and estimates each drafter's committed tokens; a separately calibrated cost model prices each drafter on the current hardware; only the drafter with the lowest predicted cost per committed token runs. Training needs no exploration: with deterministic drafters and greedy verification, the output is the same whichever drafter runs, so every drafter's committed length at every prefix can be computed exactly offline; under speculative sampling, its expectation follows in closed form from one target pass. We evaluate on 16 workloads with 100 held-out requests each. Averaged over workloads, ReFit speeds up decoding by $2.75\\times$ on Llama-3.1-8B and $2.95\\times$ on Qwen3-8B, beating EAGLE-3, the strongest fixed drafter, by 30% and 27%; with every drafter tuned on validation data, its margin over tuned EAGLE-3 is 27.5% and 24.2%. It also exceeds the best fixed drafter chosen per workload in hindsight, and its gains hold under sampling, with thinking mode enabled, and on Qwen3-32B and Llama-3.3-70B targets. Comparing costs explicitly is the largest single source of this gain. ReFit also outperforms online methods that learn drafter choice during generation, reaching $4.16\\times$ versus $3.79\\times$ on a pool of domain-specialized drafters. A single predictor, never retrained, is the fastest policy in a deployment campaign on A40 and H200 GPUs at batch sizes 1, 4, and 16; only its cost model is recalibrated, and in batched serving it meets every latency target that any fixed policy meets, which no single fixed policy does.",
+      "identifiers": [
+        "SemanticScholar:112ee866f02e65d3ff6490f1499c5f154c48662d"
+      ],
+      "semantic_scholar_id": "112ee866f02e65d3ff6490f1499c5f154c48662d",
+      "canonical_id": "arXiv:2612.00644",
+      "arxiv_id": "2612.00644",
+      "authors": [
+        "Shrenik Bhansali",
+        "Gaurav Kumar",
+        "Amol Ambardekar",
+        "Saptarshi Mitra",
+        "Karthik Vijayan",
+        "Larry Heck"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "AttnEx: Sparse-Attention Indexing with Per-Layer Head Allocation and Streaming Top-k",
+      "source_url": "https://arxiv.org/abs/2612.01233",
+      "year": 2026,
+      "published": "2026-12-01",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Trainable sparse attention reduces long-context inference cost by using a multi-head indexer to select a fixed number of keys k per query in each layer. The indexer still scores every preceding key with a uniform head count, making long prefill compute-intensive, and its score matrix competes with the key-value (KV) cache for GPU memory. Existing methods reduce scoring through cross-layer reuse or coarse block filtering, but either can miss relevant keys. Attention Express (AttnEx) sizes each layer's indexer by its attention coverage, the share of attention probability mass captured by the selected keys. AttnEx also fuses key scoring with exact top-k selection and writes only surviving candidates. With about 15 heads per layer instead of 64 in DeepSeek-V3.2 and 32 in GLM-5.1, AttnEx keeps quality comparable to the original indexers on eight 128K-token benchmarks. In vLLM on eight H200 GPUs, AttnEx speeds up time to first token (TTFT) by up to 1.52x within the native context windows and 1.76x at 1M tokens under the default 512 MB score-matrix budget.",
+      "identifiers": [
+        "SemanticScholar:0a71b0581926b33b3102bfd37e00b9aaf2224e61"
+      ],
+      "semantic_scholar_id": "0a71b0581926b33b3102bfd37e00b9aaf2224e61",
+      "canonical_id": "arXiv:2612.01233",
+      "arxiv_id": "2612.01233",
+      "authors": [
+        "Dongfang Zhao"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "How Do RNNs and Transformers Divide Labor in Hybrid Language Models?",
+      "source_url": "https://arxiv.org/abs/2612.01267",
+      "year": 2026,
+      "published": "2026-12-01",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Hybrid language models interleave linear RNNs with global attention to reduce KV-cache memory. Across controlled pretraining and Qwen3.5 retrieval probes, upstream RNNs compose disambiguated keys by chaining local shifts (lag-1) with cross-chunk state transport (lag-0), and global attention reads the corresponding values. A reduced optimization model shows that a fast recurrent shortcut weakens the training signal to the cross-layer circuit and raises the local shift strength needed to destabilize the unformed circuit. Scalar-gated ShortConv-2 with query splitting achieves the lowest distant code perplexity in our five-seed comparison, and state probes associate lower-energy recurrent modes with multi-hop retrieval. HybridGDN-FLA pairs bilateral Ruiz equilibration with single-pass updates, reducing recurrent state storage from 48.0 to 12.4 MiB while retaining 98.78% and 98.80% macro top-1 next-token agreement with uncompressed Qwen3.5-4B and 9B, respectively, on fixed inputs from five domains. Code is available at https://github.com/ckpassenger/hybrid-gdn-fla",
+      "identifiers": [
+        "SemanticScholar:acf97596d7a6705dd2deb570c98ca8d361430d72"
+      ],
+      "semantic_scholar_id": "acf97596d7a6705dd2deb570c98ca8d361430d72",
+      "canonical_id": "arXiv:2612.01267",
+      "arxiv_id": "2612.01267",
+      "authors": [
+        "Ke Cheng",
+        "Xin Xu",
+        "Yi-Xiao Chen",
+        "Yuan Wang",
+        "Yue Liu",
+        "Jun Zhang",
+        "Jie Jiang",
+        "Zhou-Chen Lin"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "CARVE: Efficient Cache-Fused RAG with Task-Aware Recomputation and KV-Scaling",
+      "source_url": "https://arxiv.org/abs/2612.01288",
+      "year": 2026,
+      "published": "2026-12-01",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Retrieval-augmented generation (RAG) improves LLM generation quality by incorporating retrieved context into prompts. However, full-prompt prefill, which processes the complete RAG prompt, becomes increasingly expensive as the retrieved context grows, increasing time-to-first-token (TTFT). Existing systems reduce this cost by prefilling retrieved chunks independently and stitching their cached KV states at request time, but this omits cross-chunk interactions. Recent systems partially repair these interactions through token-level selective recomputation, recomputing a subset of token positions while reusing the remaining cached KV states. However, such position-wise selection may miss task-relevant cross-chunk interactions. It can also fragment coherent context, while reused content can distract generation. To address these limitations, we present CARVE, a KV-cache reuse system that performs task-aware cross-chunk repair at chunk-pair granularity. CARVE uses Entity-Linked Planner, which consists of an offline entity--chunk graph and an online query-conditioned planner, to identify and recompute task-relevant repair pairs, while Position-Aware KV Scaling is leveraged to scale reused VALUE vectors to reduce the distracting influence of reused content on generation. Chunk reordering and pipelined execution further reduce serving overhead. Across three datasets and five models, CARVE improves F1 over CacheBlend by 4.1 points on average at a comparable recomputation ratio and achieves an 8.71--62.31$\\times$ TTFT speedup over full-prompt prefill.",
+      "identifiers": [
+        "SemanticScholar:8e9c9e9a0fb74cbf14a477423ba029c6e3fcfa91"
+      ],
+      "semantic_scholar_id": "8e9c9e9a0fb74cbf14a477423ba029c6e3fcfa91",
+      "canonical_id": "arXiv:2612.01288",
+      "arxiv_id": "2612.01288",
+      "authors": [
+        "Yan-Ting Chen",
+        "Shi-Jie Yu",
+        "Le-Yi Yang",
+        "Hon-Yi Li",
+        "Sen Liu",
+        "Jie Wu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Less Random, More Incoherent: Greedy Hadamard Alignment for LLM Quantization",
+      "source_url": "https://arxiv.org/abs/2612.01389",
+      "year": 2026,
+      "published": "2026-12-01",
+      "venue": "Volume 1",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Hadamard preprocessing is widely used in large language model (LLM) quantization to reduce activation coherence and suppress peaks. Existing methods typically rely on random sign flips before the Hadamard transform, which do not use information from the target data distribution. We propose Greedy Hadamard Alignment (GHA), a simple training-free method to build a signed-permutation preconditioner from calibration data. GHA uses a pooled representative activation, a greedy search over flat targets, and an efficient alignment step that is analytically optimal once the target is fixed. We also study when one shared GHA preconditioner can transfer across LLM activations. GHA works best when activations are directionally aligned and stable across calibration sources. Overall, GHA improves post-quantization model quality over randomized Hadamard baselines, with the strongest gains in KV-cache quantization, more moderate gains for hidden states, and little compute overhead during inference.",
+      "identifiers": [
+        "SemanticScholar:9608d455ceb73e9a6d0de04a8fc4f09c41a3903c"
+      ],
+      "semantic_scholar_id": "9608d455ceb73e9a6d0de04a8fc4f09c41a3903c",
+      "canonical_id": "arXiv:2612.01389",
+      "arxiv_id": "2612.01389",
+      "doi": "10.18653/2026.aacl-long.70",
+      "authors": [
+        "Yun Ye",
+        "Zhao-Qi Wu",
+        "Xue-Shu Wang",
+        "Cong Zhang",
+        "Zhong-Hua Sun",
+        "Yong Zhu",
+        "Beryl Xu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Prompt-Based Speculative Decoding for Grammatical Error Correction",
+      "source_url": "https://arxiv.org/abs/2612.01605",
+      "year": 2026,
+      "published": "2026-12-01",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Speculative decoding accelerates LLM inference by drafting tokens that the target model verifies in parallel, making the output exactly the same as with standard decoding. Grammatical error correction (GEC) is a natural fit -- the output largely reuses spans of the input, so drafts can be taken from the prompt itself. Prior work on prompt-based speculation for GEC, most notably aggressive decoding (AD), targets seq2seq models evaluated only at batch size 1. We present the first systematic study of prompt-based speculative decoding for GEC with decoder-only LLMs under batched serving, covering aggressive decoding and n-gram drafting across English, German and Ukrainian document-level datasets and batch sizes up to 128. Prompt-based drafting reaches a 12.24x speedup at batch size 1, whereas a draft-model baseline is slower than autoregressive decoding in 53 of 60 configurations. We further introduce PAN-SD, a position-aware variant of n-gram drafting that breaks ties among equally long matches by alignment with the source rather than earliest occurrence. It improves the acceptance rate in all configurations and throughput in most, at no additional cost. We release our code, data and models.",
+      "identifiers": [
+        "SemanticScholar:4e456375cc87d05e358ea3a49e6c3644a9bc21ca"
+      ],
+      "semantic_scholar_id": "4e456375cc87d05e358ea3a49e6c3644a9bc21ca",
+      "canonical_id": "arXiv:2612.01605",
+      "arxiv_id": "2612.01605",
+      "authors": [
+        "Ryszard Staruch",
+        "F. Graliński"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "P\\'ePITE: Position-Preserving Image Token Exclusion for Efficient GUI Grounding",
+      "source_url": "https://arxiv.org/abs/2612.01720",
+      "year": 2026,
+      "published": "2026-12-01",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "GUI-grounding models, which map a natural-language instruction and a screenshot to a click position, are core to computer-use agents, and image tokens account for most of their serving cost: prefill compute, KV-cache memory, and image-embedding-cache capacity. We introduce Position-Preserving Image Token Exclusion (P\\'ePITE), a training-free method that scores each image token's redundancy by mean pairwise cosine similarity of the vision-encoder embeddings and drops the most redundant fraction $\\rho$. Most token-reduction methods merge tokens or renumber the remaining tokens, which discards the spatial identity that localization depends on; concurrent GUI-specific methods keep positions but select tokens from pixel statistics or with a trained scorer conditioned on the instruction, which prevents caching. P\\'ePITE leaves each remaining token at its original 2D position and scores the image alone, so a pruned image is encoded once and reused across requests. We evaluate seven open-source grounding models on ScreenSpot-v2 and ScreenSpot-Pro against random pruning at the same token budget and downscaling. At $\\rho=0.5$, five of the models lose a median of 1.2 points on ScreenSpot-v2 and 3.0 on ScreenSpot-Pro, while the other two degrade severely; we analyze their errors and propose an explanation for each. In a simulated agent workload, serving throughput rises by a mean of 29% without vLLM's embedding cache and 44% with it. The savings in KV-cache and embedding-cache memory matter most on the consumer and edge hardware where 3B-9B grounding models run locally. Mechanistic analyses of the hybrid-attention Qwen3.5 architecture offer a possible explanation for why the score selects well: the model's recurrent update gates already down-weight high-redundancy tokens, and pruning does not reduce the attention mass on the grounding target. We release a vLLM implementation and the experiment code.",
+      "identifiers": [
+        "SemanticScholar:67d71d87d10400537073a5909b8b81338ecc617e"
+      ],
+      "semantic_scholar_id": "67d71d87d10400537073a5909b8b81338ecc617e",
+      "canonical_id": "arXiv:2612.01720",
+      "arxiv_id": "2612.01720",
+      "authors": [
+        "Avshalom Manevich",
+        "Emrick Sinitambirivoutin"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "AlignKV: Exact Evidence Recovery via Future-Use Distillation and Block-Aligned KV Selection",
+      "source_url": "https://arxiv.org/abs/2612.01782",
+      "year": 2026,
+      "published": "2026-12-01",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "KV cache compression reduces the memory footprint and memory-access overhead of long-context LLM inference while often preserving aggregate inference quality. Most existing methods rely on hand-crafted heuristics, such as accumulated attention scores or fixed positional rules, to estimate token importance and evict low-value tokens. However, our empirical analysis shows that token-level retention decisions can disrupt the continuity of critical evidence, leaving low-redundancy spans incomplete and often fragmented, coinciding with poor exact-recall performance. We refer to this structured failure mode as retention fragmentation and construct Flag-in-Haystack, a diagnostic benchmark over contiguous low-redundancy spans, including UUIDs and Base64 strings, to measure exact recovery after cache eviction. We propose AlignKV, which selects contiguous blocks as the primary retention unit and distills FullKV future-use attention into a lightweight 75,778-parameter block-aligned scorer coupled with fixed-budget structured selection. On Llama-3.1-8B-Instruct at $B = 512$, AlignKV attains 90.6% (116/128) exact span recovery, approaching FullKV's 95.3% (122/128) and far exceeding our matched heuristic control's 14.8% (19/128; SnapKV: 9.4%, 12/128). It also reaches 84.89 on the confirmatory RULER-Test split (vs. 72.22--76.03) and 47.70 on LongBench (vs. 47.67--47.82) against the three prespecified compressed comparators, with no detectable aggregate LongBench difference among the four methods. Ablations show that prompt negative log-likelihood is especially useful to the learned scorer for high-entropy strings such as UUIDs. Distilling future attention instead of using span labels gives its clearest benefit on the broader RULER task mix, not on Flag exact recovery.",
+      "identifiers": [
+        "SemanticScholar:61b6beb28ccb9c0b5681a008b345ae1213ae8181"
+      ],
+      "semantic_scholar_id": "61b6beb28ccb9c0b5681a008b345ae1213ae8181",
+      "canonical_id": "arXiv:2612.01782",
+      "arxiv_id": "2612.01782",
+      "authors": [
+        "Shan-Chen Pang",
+        "Jun-Yi Li",
+        "Chen-Hao Zhang",
+        "Xiao-Jian Liao",
+        "Meng Han"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Dual-Band Attention: Efficient LLM Inference With Lightweight Block Sparsity Estimation",
+      "source_url": "https://arxiv.org/abs/2612.01823",
+      "year": 2026,
+      "published": "2026-12-01",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "As large language models (LLMs) scale to longer context windows, the quadratic complexity of self-attention creates a severe latency bottleneck during the inference prefill phase. Existing sparse attention methods often struggle to balance computational efficiency with inference accuracy. To address this, we propose Dual-Band Attention (DBA), a training-free, dynamic sparse attention mechanism. DBA employs a lightweight estimator utilizing dual-band sampling and tensor folding to efficiently identify high-importance attention blocks. Furthermore, it introduces a Compact Block Mask (CBM) that reduces block mask storage and guides a hardware-aligned block sparse kernel to skip computation and memory accesses for unselected blocks. Evaluations using Llama-3.1-8B-Instruct demonstrate that DBA achieves a 2.07x whole-model prefill speedup over FlashAttention 2 on an NVIDIA A100 GPU and a 1.82x speedup over FlashAttention 3 on an NVIDIA H20 GPU, both at a context length of 128K tokens. Compared with dense attention, DBA scores 0.5 points lower on RULER on average across six input lengths and 0.23 points higher on LongBench. Additionally, in HunyuanVideo experiments, DBA achieves frame-level similarity scores comparable to those of XAttention, using dense attention outputs as the reference. Overall, DBA provides a practical solution for accelerating long-context LLM prefill.",
+      "identifiers": [
+        "SemanticScholar:652b4567fcbe455d9de9d7fb6b21ff6bd5ac583a"
+      ],
+      "semantic_scholar_id": "652b4567fcbe455d9de9d7fb6b21ff6bd5ac583a",
+      "canonical_id": "arXiv:2612.01823",
+      "arxiv_id": "2612.01823",
+      "authors": [
+        "Zheng Liu",
+        "Kai-Xin Huang",
+        "Jia-Xi Li",
+        "Meng Hao",
+        "Wei-Zhe Zhang",
+        "Hui He"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "RIVET: Router-Informed, Verifier-Guided Expert Tailoring for MoE Self-Speculative Decoding",
+      "source_url": "https://arxiv.org/abs/2612.01990",
+      "year": 2026,
+      "published": "2026-12-01",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Self-speculative decoding accelerates large language model inference with a low-cost drafter derived from the target model, avoiding separate training, storage, and deployment. Existing methods mainly target dense models and skip whole layers or modules, underusing the expert-level sparsity of mixture-of-experts models. Moreover, their speedup potential often diminishes as batch size grows. The key challenge is therefore to construct training-free sparse draft paths for MoE LLMs that adapt to both input context and speculative-round dynamics. We present RIVET, a training-free and lossless self-speculative decoding framework for MoE LLMs. RIVET constructs sparse draft paths through a three-level decision hierarchy: historical verifier feedback identifies low-impact FFN layers for later-round skipping, router statistics assign per-layer expert budgets, and router scores select the active experts. The full target model verifies these drafts with the standard speculative acceptance rule, preserving its output distribution. We evaluate RIVET across diverse generation tasks using end-to-end wall-clock measurements. RIVET achieves up to $1.55\\times$ speedup over vanilla MoE autoregressive decoding and retains a larger fraction of its batch-one speedup as batch size increases.",
+      "identifiers": [
+        "SemanticScholar:542ff64b578ffbfbee37d606ad8325813c4d17c1"
+      ],
+      "semantic_scholar_id": "542ff64b578ffbfbee37d606ad8325813c4d17c1",
+      "canonical_id": "arXiv:2612.01990",
+      "arxiv_id": "2612.01990",
+      "authors": [
+        "Yun-Hao Wang",
+        "Hong-Yu Zhao",
+        "Zhen-Jia Mo",
+        "Zi-Hao Qiu",
+        "Yong Zhao"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference",
+      "source_url": "https://arxiv.org/abs/2612.02036",
+      "year": 2026,
+      "published": "2026-12-01",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Long-context reasoning and agentic workloads have made the key-value (KV) cache the dominant cost of LLM serving: it is re-read at every decoding step and grows with every generated token, bounding both decoding speed and concurrency. Compressing it pays off only if it combines high quality, low memory use, and fast serving, yet existing quantization methods sacrifice at least one: they require offline calibration, lose accuracy at low bit widths, or save memory without a measured speedup. We introduce SealKV, the first KV-cache compression method that achieves all three, by bringing trellis-coded quantization to a cache that grows continuously. Our key insight is that quantization can take place in sealed blocks, each coded only once all its tokens have arrived; sealing decouples trellis encoding from the newest token and exposes a subtractable per-channel offset, shared by neighboring tokens, that rotation alone cannot remove; subtracting it also lifts three existing quantizers by up to 32 points on GPT-OSS-120B retrieval. We also observe that a shorter trellis is affordable online at little loss: the code's quality depends far less on its window size than its encoding cost does. Co-designed fused dequantization-attention kernels read the codes directly and reconstruct values in registers without writing them back to memory. Without calibration, SealKV is effectively lossless at three bits and above and state-of-the-art at two, where it shrinks KV cache memory by 6.6x while losing as little as 0.37 points on Qwen3-14B and outscoring all evaluated baselines. Integrated end to end into vLLM, SealKV raises peak decode throughput at 64K context to 2.81x that of BF16 at 4 bits and 3.44x at 2 bits, ahead of all evaluated baselines.",
+      "identifiers": [
+        "SemanticScholar:68dfbed49d1f6cb54572ffd6721cb7e12dfbdb84"
+      ],
+      "semantic_scholar_id": "68dfbed49d1f6cb54572ffd6721cb7e12dfbdb84",
+      "canonical_id": "arXiv:2612.02036",
+      "arxiv_id": "2612.02036",
+      "authors": [
+        "Li-Jie Yang",
+        "Tri Dao",
+        "Ravi Netravali",
+        "R. Saha",
+        "Muhammed Fatih Balin"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Anchor: Amortized KV-Cache Compaction for Procedural Skills",
+      "source_url": "https://arxiv.org/abs/2612.02283",
+      "year": 2026,
+      "published": "2026-12-01",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "LLM agents increasingly rely on long procedural skills: prompts packaging tool schemas and invocation instructions that consume extensive context on every request. KV-cache compaction promises to reclaim this budget by emitting a compacted KV prefix for unseen skills in a single forward pass, yet existing methods perform poorly on procedural skills, producing missing or inaccurate tool calls. We identify a key training mechanism behind this, the anchoring effect: when knowledge-preservation (reconstruction) and instruction-following (tool-calling) objectives are trained sequentially, the second stage erases most of what the first stage stored, leading to suboptimal final tool-call accuracy. We therefore present ANCHOR (Amortized Neural KV Compaction with Held-On Reconstruction), an emitter network trained with on-policy distillation anchored by a low-weight reconstruction objective that keeps stored knowledge intact while improving tool-call fidelity. We also find that evaluating skill compaction remains an open problem: on some existing agentic benchmarks, strong base models score nearly as well without the skill in context, leaving no headroom to measure what a compacted prefix preserves. We therefore propose DomainBench: 716 tasks from 100 procedural skills, answerable only with the skill in context and graded on tool calls at three nested granularities: tool name, argument keys, and argument values. At 4x compaction, ANCHOR recovers 65.1% and 58.9% of full-context tool-use fidelity on two LLM backbones against 5.5--45.0% for four baseline methods.",
+      "identifiers": [
+        "SemanticScholar:e82aef593b82e79a1283c728f576ea02989be5b1"
+      ],
+      "semantic_scholar_id": "e82aef593b82e79a1283c728f576ea02989be5b1",
+      "canonical_id": "arXiv:2612.02283",
+      "arxiv_id": "2612.02283",
+      "authors": [
+        "Wei-Xing Wang",
+        "Ke-Xin Wang",
+        "Benjamin Bergner",
+        "Shayan Jawed",
+        "Ying-Han Zhao",
+        "Bei Chen",
+        "Jens Lehmann",
+        "Cheng Wang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Shorter Sequences, Faster Models: Sequence Length Compression as a Stackable Primitive for LLM Training and Inference",
+      "source_url": "https://arxiv.org/abs/2612.02368",
+      "year": 2026,
+      "published": "2026-12-01",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The efficiency of decoder-only LLMs is routinely improved by making attention cheaper per token: reducing KV-cache size, restricting the receptive field, or replacing the attention operator. All of these leave the number of tokens flowing through the network unchanged, so the FFNs and the token-wise projections continue to scale with full sequence length, and in most cases the attention cost does as well. Existing approaches that do shorten the sequence pay for it elsewhere, through restructured generation, separate decoders, or compression applied post hoc to a frozen model. We show that neither is necessary: a single normalization-projection module between the embedding layer and an otherwise unchanged transformer trunk suffices to pretrain a decoder-only LLM that operates natively on a compressed sequence, including the tokens it generates. A training construction that covers every autoregressive decoding state exactly once eliminates train-inference mismatch and requires no hyperparameters beyond the compression factor $X$. In controlled experiments at 79M--537M scale, with throughput measured up to 7B parameters, quality approaches parity with the uncompressed baseline as models grow (near parity at $2\\times$ compression and 537M parameters), while sequence length compression accelerates prefill, decode, and training simultaneously, and stacks multiplicatively with GQA, with prefill speedups approaching $X^2$ at 1M context, all without requiring new inference kernels. Sequence length is therefore a trainable property of the model: compressing it shortens every part of the network and composes with existing efficiency methods.",
+      "identifiers": [
+        "SemanticScholar:5f800dd2a2476961a2e5e10dfcbf3f8e1f162514"
+      ],
+      "semantic_scholar_id": "5f800dd2a2476961a2e5e10dfcbf3f8e1f162514",
+      "canonical_id": "arXiv:2612.02368",
+      "arxiv_id": "2612.02368",
+      "authors": [
+        "Marc Neumann"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2612.00644",
+      "identity_tokens": [
+        "id:SemanticScholar:112ee866f02e65d3ff6490f1499c5f154c48662d",
+        "id:arXiv:2612.00644",
+        "title:specrouter reusable payoff prediction for costaware speculative decoding",
+        "url:https://arxiv.org/abs/2612.00644"
+      ],
+      "record": {
+        "title": "SpecRouter: Reusable Payoff Prediction for Cost-Aware Speculative Decoding",
+        "source_url": "https://arxiv.org/abs/2612.00644",
+        "year": 2026,
+        "published": "2026-12-01",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Speculative decoding obtains draft tokens in diverse ways - copying from the context, n-gram lookup, a small draft model, or a learned tree drafter - and which drafter is fastest depends on both the generated text and the hardware and batch size. We introduce ReFit to separate these two factors. A 0.58M-parameter predictor reads the target model's hidden state and estimates each drafter's committed tokens; a separately calibrated cost model prices each drafter on the current hardware; only the drafter with the lowest predicted cost per committed token runs. Training needs no exploration: with deterministic drafters and greedy verification, the output is the same whichever drafter runs, so every drafter's committed length at every prefix can be computed exactly offline; under speculative sampling, its expectation follows in closed form from one target pass. We evaluate on 16 workloads with 100 held-out requests each. Averaged over workloads, ReFit speeds up decoding by $2.75\\times$ on Llama-3.1-8B and $2.95\\times$ on Qwen3-8B, beating EAGLE-3, the strongest fixed drafter, by 30% and 27%; with every drafter tuned on validation data, its margin over tuned EAGLE-3 is 27.5% and 24.2%. It also exceeds the best fixed drafter chosen per workload in hindsight, and its gains hold under sampling, with thinking mode enabled, and on Qwen3-32B and Llama-3.3-70B targets. Comparing costs explicitly is the largest single source of this gain. ReFit also outperforms online methods that learn drafter choice during generation, reaching $4.16\\times$ versus $3.79\\times$ on a pool of domain-specialized drafters. A single predictor, never retrained, is the fastest policy in a deployment campaign on A40 and H200 GPUs at batch sizes 1, 4, and 16; only its cost model is recalibrated, and in batched serving it meets every latency target that any fixed policy meets, which no single fixed policy does.",
+        "identifiers": [
+          "SemanticScholar:112ee866f02e65d3ff6490f1499c5f154c48662d"
+        ],
+        "semantic_scholar_id": "112ee866f02e65d3ff6490f1499c5f154c48662d",
+        "canonical_id": "arXiv:2612.00644",
+        "arxiv_id": "2612.00644",
+        "authors": [
+          "Shrenik Bhansali",
+          "Gaurav Kumar",
+          "Amol Ambardekar",
+          "Saptarshi Mitra",
+          "Karthik Vijayan",
+          "Larry Heck"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.01233",
+      "identity_tokens": [
+        "id:SemanticScholar:0a71b0581926b33b3102bfd37e00b9aaf2224e61",
+        "id:arXiv:2612.01233",
+        "title:attnex sparseattention indexing with perlayer head allocation and streaming topk",
+        "url:https://arxiv.org/abs/2612.01233"
+      ],
+      "record": {
+        "title": "AttnEx: Sparse-Attention Indexing with Per-Layer Head Allocation and Streaming Top-k",
+        "source_url": "https://arxiv.org/abs/2612.01233",
+        "year": 2026,
+        "published": "2026-12-01",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Trainable sparse attention reduces long-context inference cost by using a multi-head indexer to select a fixed number of keys k per query in each layer. The indexer still scores every preceding key with a uniform head count, making long prefill compute-intensive, and its score matrix competes with the key-value (KV) cache for GPU memory. Existing methods reduce scoring through cross-layer reuse or coarse block filtering, but either can miss relevant keys. Attention Express (AttnEx) sizes each layer's indexer by its attention coverage, the share of attention probability mass captured by the selected keys. AttnEx also fuses key scoring with exact top-k selection and writes only surviving candidates. With about 15 heads per layer instead of 64 in DeepSeek-V3.2 and 32 in GLM-5.1, AttnEx keeps quality comparable to the original indexers on eight 128K-token benchmarks. In vLLM on eight H200 GPUs, AttnEx speeds up time to first token (TTFT) by up to 1.52x within the native context windows and 1.76x at 1M tokens under the default 512 MB score-matrix budget.",
+        "identifiers": [
+          "SemanticScholar:0a71b0581926b33b3102bfd37e00b9aaf2224e61"
+        ],
+        "semantic_scholar_id": "0a71b0581926b33b3102bfd37e00b9aaf2224e61",
+        "canonical_id": "arXiv:2612.01233",
+        "arxiv_id": "2612.01233",
+        "authors": [
+          "Dongfang Zhao"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.01267",
+      "identity_tokens": [
+        "id:SemanticScholar:acf97596d7a6705dd2deb570c98ca8d361430d72",
+        "id:arXiv:2612.01267",
+        "title:how do rnns and transformers divide labor in hybrid language models",
+        "url:https://arxiv.org/abs/2612.01267"
+      ],
+      "record": {
+        "title": "How Do RNNs and Transformers Divide Labor in Hybrid Language Models?",
+        "source_url": "https://arxiv.org/abs/2612.01267",
+        "year": 2026,
+        "published": "2026-12-01",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Hybrid language models interleave linear RNNs with global attention to reduce KV-cache memory. Across controlled pretraining and Qwen3.5 retrieval probes, upstream RNNs compose disambiguated keys by chaining local shifts (lag-1) with cross-chunk state transport (lag-0), and global attention reads the corresponding values. A reduced optimization model shows that a fast recurrent shortcut weakens the training signal to the cross-layer circuit and raises the local shift strength needed to destabilize the unformed circuit. Scalar-gated ShortConv-2 with query splitting achieves the lowest distant code perplexity in our five-seed comparison, and state probes associate lower-energy recurrent modes with multi-hop retrieval. HybridGDN-FLA pairs bilateral Ruiz equilibration with single-pass updates, reducing recurrent state storage from 48.0 to 12.4 MiB while retaining 98.78% and 98.80% macro top-1 next-token agreement with uncompressed Qwen3.5-4B and 9B, respectively, on fixed inputs from five domains. Code is available at https://github.com/ckpassenger/hybrid-gdn-fla",
+        "identifiers": [
+          "SemanticScholar:acf97596d7a6705dd2deb570c98ca8d361430d72"
+        ],
+        "semantic_scholar_id": "acf97596d7a6705dd2deb570c98ca8d361430d72",
+        "canonical_id": "arXiv:2612.01267",
+        "arxiv_id": "2612.01267",
+        "authors": [
+          "Ke Cheng",
+          "Xin Xu",
+          "Yi-Xiao Chen",
+          "Yuan Wang",
+          "Yue Liu",
+          "Jun Zhang",
+          "Jie Jiang",
+          "Zhou-Chen Lin"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.01288",
+      "identity_tokens": [
+        "id:SemanticScholar:8e9c9e9a0fb74cbf14a477423ba029c6e3fcfa91",
+        "id:arXiv:2612.01288",
+        "title:carve efficient cachefused rag with taskaware recomputation and kvscaling",
+        "url:https://arxiv.org/abs/2612.01288"
+      ],
+      "record": {
+        "title": "CARVE: Efficient Cache-Fused RAG with Task-Aware Recomputation and KV-Scaling",
+        "source_url": "https://arxiv.org/abs/2612.01288",
+        "year": 2026,
+        "published": "2026-12-01",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Retrieval-augmented generation (RAG) improves LLM generation quality by incorporating retrieved context into prompts. However, full-prompt prefill, which processes the complete RAG prompt, becomes increasingly expensive as the retrieved context grows, increasing time-to-first-token (TTFT). Existing systems reduce this cost by prefilling retrieved chunks independently and stitching their cached KV states at request time, but this omits cross-chunk interactions. Recent systems partially repair these interactions through token-level selective recomputation, recomputing a subset of token positions while reusing the remaining cached KV states. However, such position-wise selection may miss task-relevant cross-chunk interactions. It can also fragment coherent context, while reused content can distract generation. To address these limitations, we present CARVE, a KV-cache reuse system that performs task-aware cross-chunk repair at chunk-pair granularity. CARVE uses Entity-Linked Planner, which consists of an offline entity--chunk graph and an online query-conditioned planner, to identify and recompute task-relevant repair pairs, while Position-Aware KV Scaling is leveraged to scale reused VALUE vectors to reduce the distracting influence of reused content on generation. Chunk reordering and pipelined execution further reduce serving overhead. Across three datasets and five models, CARVE improves F1 over CacheBlend by 4.1 points on average at a comparable recomputation ratio and achieves an 8.71--62.31$\\times$ TTFT speedup over full-prompt prefill.",
+        "identifiers": [
+          "SemanticScholar:8e9c9e9a0fb74cbf14a477423ba029c6e3fcfa91"
+        ],
+        "semantic_scholar_id": "8e9c9e9a0fb74cbf14a477423ba029c6e3fcfa91",
+        "canonical_id": "arXiv:2612.01288",
+        "arxiv_id": "2612.01288",
+        "authors": [
+          "Yan-Ting Chen",
+          "Shi-Jie Yu",
+          "Le-Yi Yang",
+          "Hon-Yi Li",
+          "Sen Liu",
+          "Jie Wu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.01389",
+      "identity_tokens": [
+        "id:DOI:10.18653/2026.aacl-long.70",
+        "id:SemanticScholar:9608d455ceb73e9a6d0de04a8fc4f09c41a3903c",
+        "id:arXiv:2612.01389",
+        "title:less random more incoherent greedy hadamard alignment for llm quantization",
+        "url:https://arxiv.org/abs/2612.01389"
+      ],
+      "record": {
+        "title": "Less Random, More Incoherent: Greedy Hadamard Alignment for LLM Quantization",
+        "source_url": "https://arxiv.org/abs/2612.01389",
+        "year": 2026,
+        "published": "2026-12-01",
+        "venue": "Volume 1",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Hadamard preprocessing is widely used in large language model (LLM) quantization to reduce activation coherence and suppress peaks. Existing methods typically rely on random sign flips before the Hadamard transform, which do not use information from the target data distribution. We propose Greedy Hadamard Alignment (GHA), a simple training-free method to build a signed-permutation preconditioner from calibration data. GHA uses a pooled representative activation, a greedy search over flat targets, and an efficient alignment step that is analytically optimal once the target is fixed. We also study when one shared GHA preconditioner can transfer across LLM activations. GHA works best when activations are directionally aligned and stable across calibration sources. Overall, GHA improves post-quantization model quality over randomized Hadamard baselines, with the strongest gains in KV-cache quantization, more moderate gains for hidden states, and little compute overhead during inference.",
+        "identifiers": [
+          "SemanticScholar:9608d455ceb73e9a6d0de04a8fc4f09c41a3903c"
+        ],
+        "semantic_scholar_id": "9608d455ceb73e9a6d0de04a8fc4f09c41a3903c",
+        "canonical_id": "arXiv:2612.01389",
+        "arxiv_id": "2612.01389",
+        "doi": "10.18653/2026.aacl-long.70",
+        "authors": [
+          "Yun Ye",
+          "Zhao-Qi Wu",
+          "Xue-Shu Wang",
+          "Cong Zhang",
+          "Zhong-Hua Sun",
+          "Yong Zhu",
+          "Beryl Xu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.01605",
+      "identity_tokens": [
+        "id:SemanticScholar:4e456375cc87d05e358ea3a49e6c3644a9bc21ca",
+        "id:arXiv:2612.01605",
+        "title:promptbased speculative decoding for grammatical error correction",
+        "url:https://arxiv.org/abs/2612.01605"
+      ],
+      "record": {
+        "title": "Prompt-Based Speculative Decoding for Grammatical Error Correction",
+        "source_url": "https://arxiv.org/abs/2612.01605",
+        "year": 2026,
+        "published": "2026-12-01",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Speculative decoding accelerates LLM inference by drafting tokens that the target model verifies in parallel, making the output exactly the same as with standard decoding. Grammatical error correction (GEC) is a natural fit -- the output largely reuses spans of the input, so drafts can be taken from the prompt itself. Prior work on prompt-based speculation for GEC, most notably aggressive decoding (AD), targets seq2seq models evaluated only at batch size 1. We present the first systematic study of prompt-based speculative decoding for GEC with decoder-only LLMs under batched serving, covering aggressive decoding and n-gram drafting across English, German and Ukrainian document-level datasets and batch sizes up to 128. Prompt-based drafting reaches a 12.24x speedup at batch size 1, whereas a draft-model baseline is slower than autoregressive decoding in 53 of 60 configurations. We further introduce PAN-SD, a position-aware variant of n-gram drafting that breaks ties among equally long matches by alignment with the source rather than earliest occurrence. It improves the acceptance rate in all configurations and throughput in most, at no additional cost. We release our code, data and models.",
+        "identifiers": [
+          "SemanticScholar:4e456375cc87d05e358ea3a49e6c3644a9bc21ca"
+        ],
+        "semantic_scholar_id": "4e456375cc87d05e358ea3a49e6c3644a9bc21ca",
+        "canonical_id": "arXiv:2612.01605",
+        "arxiv_id": "2612.01605",
+        "authors": [
+          "Ryszard Staruch",
+          "F. Graliński"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.01720",
+      "identity_tokens": [
+        "id:SemanticScholar:67d71d87d10400537073a5909b8b81338ecc617e",
+        "id:arXiv:2612.01720",
+        "title:pepite positionpreserving image token exclusion for efficient gui grounding",
+        "url:https://arxiv.org/abs/2612.01720"
+      ],
+      "record": {
+        "title": "P\\'ePITE: Position-Preserving Image Token Exclusion for Efficient GUI Grounding",
+        "source_url": "https://arxiv.org/abs/2612.01720",
+        "year": 2026,
+        "published": "2026-12-01",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "GUI-grounding models, which map a natural-language instruction and a screenshot to a click position, are core to computer-use agents, and image tokens account for most of their serving cost: prefill compute, KV-cache memory, and image-embedding-cache capacity. We introduce Position-Preserving Image Token Exclusion (P\\'ePITE), a training-free method that scores each image token's redundancy by mean pairwise cosine similarity of the vision-encoder embeddings and drops the most redundant fraction $\\rho$. Most token-reduction methods merge tokens or renumber the remaining tokens, which discards the spatial identity that localization depends on; concurrent GUI-specific methods keep positions but select tokens from pixel statistics or with a trained scorer conditioned on the instruction, which prevents caching. P\\'ePITE leaves each remaining token at its original 2D position and scores the image alone, so a pruned image is encoded once and reused across requests. We evaluate seven open-source grounding models on ScreenSpot-v2 and ScreenSpot-Pro against random pruning at the same token budget and downscaling. At $\\rho=0.5$, five of the models lose a median of 1.2 points on ScreenSpot-v2 and 3.0 on ScreenSpot-Pro, while the other two degrade severely; we analyze their errors and propose an explanation for each. In a simulated agent workload, serving throughput rises by a mean of 29% without vLLM's embedding cache and 44% with it. The savings in KV-cache and embedding-cache memory matter most on the consumer and edge hardware where 3B-9B grounding models run locally. Mechanistic analyses of the hybrid-attention Qwen3.5 architecture offer a possible explanation for why the score selects well: the model's recurrent update gates already down-weight high-redundancy tokens, and pruning does not reduce the attention mass on the grounding target. We release a vLLM implementation and the experiment code.",
+        "identifiers": [
+          "SemanticScholar:67d71d87d10400537073a5909b8b81338ecc617e"
+        ],
+        "semantic_scholar_id": "67d71d87d10400537073a5909b8b81338ecc617e",
+        "canonical_id": "arXiv:2612.01720",
+        "arxiv_id": "2612.01720",
+        "authors": [
+          "Avshalom Manevich",
+          "Emrick Sinitambirivoutin"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.01782",
+      "identity_tokens": [
+        "id:SemanticScholar:61b6beb28ccb9c0b5681a008b345ae1213ae8181",
+        "id:arXiv:2612.01782",
+        "title:alignkv exact evidence recovery via futureuse distillation and blockaligned kv selection",
+        "url:https://arxiv.org/abs/2612.01782"
+      ],
+      "record": {
+        "title": "AlignKV: Exact Evidence Recovery via Future-Use Distillation and Block-Aligned KV Selection",
+        "source_url": "https://arxiv.org/abs/2612.01782",
+        "year": 2026,
+        "published": "2026-12-01",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "KV cache compression reduces the memory footprint and memory-access overhead of long-context LLM inference while often preserving aggregate inference quality. Most existing methods rely on hand-crafted heuristics, such as accumulated attention scores or fixed positional rules, to estimate token importance and evict low-value tokens. However, our empirical analysis shows that token-level retention decisions can disrupt the continuity of critical evidence, leaving low-redundancy spans incomplete and often fragmented, coinciding with poor exact-recall performance. We refer to this structured failure mode as retention fragmentation and construct Flag-in-Haystack, a diagnostic benchmark over contiguous low-redundancy spans, including UUIDs and Base64 strings, to measure exact recovery after cache eviction. We propose AlignKV, which selects contiguous blocks as the primary retention unit and distills FullKV future-use attention into a lightweight 75,778-parameter block-aligned scorer coupled with fixed-budget structured selection. On Llama-3.1-8B-Instruct at $B = 512$, AlignKV attains 90.6% (116/128) exact span recovery, approaching FullKV's 95.3% (122/128) and far exceeding our matched heuristic control's 14.8% (19/128; SnapKV: 9.4%, 12/128). It also reaches 84.89 on the confirmatory RULER-Test split (vs. 72.22--76.03) and 47.70 on LongBench (vs. 47.67--47.82) against the three prespecified compressed comparators, with no detectable aggregate LongBench difference among the four methods. Ablations show that prompt negative log-likelihood is especially useful to the learned scorer for high-entropy strings such as UUIDs. Distilling future attention instead of using span labels gives its clearest benefit on the broader RULER task mix, not on Flag exact recovery.",
+        "identifiers": [
+          "SemanticScholar:61b6beb28ccb9c0b5681a008b345ae1213ae8181"
+        ],
+        "semantic_scholar_id": "61b6beb28ccb9c0b5681a008b345ae1213ae8181",
+        "canonical_id": "arXiv:2612.01782",
+        "arxiv_id": "2612.01782",
+        "authors": [
+          "Shan-Chen Pang",
+          "Jun-Yi Li",
+          "Chen-Hao Zhang",
+          "Xiao-Jian Liao",
+          "Meng Han"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.01823",
+      "identity_tokens": [
+        "id:SemanticScholar:652b4567fcbe455d9de9d7fb6b21ff6bd5ac583a",
+        "id:arXiv:2612.01823",
+        "title:dualband attention efficient llm inference with lightweight block sparsity estimation",
+        "url:https://arxiv.org/abs/2612.01823"
+      ],
+      "record": {
+        "title": "Dual-Band Attention: Efficient LLM Inference With Lightweight Block Sparsity Estimation",
+        "source_url": "https://arxiv.org/abs/2612.01823",
+        "year": 2026,
+        "published": "2026-12-01",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "As large language models (LLMs) scale to longer context windows, the quadratic complexity of self-attention creates a severe latency bottleneck during the inference prefill phase. Existing sparse attention methods often struggle to balance computational efficiency with inference accuracy. To address this, we propose Dual-Band Attention (DBA), a training-free, dynamic sparse attention mechanism. DBA employs a lightweight estimator utilizing dual-band sampling and tensor folding to efficiently identify high-importance attention blocks. Furthermore, it introduces a Compact Block Mask (CBM) that reduces block mask storage and guides a hardware-aligned block sparse kernel to skip computation and memory accesses for unselected blocks. Evaluations using Llama-3.1-8B-Instruct demonstrate that DBA achieves a 2.07x whole-model prefill speedup over FlashAttention 2 on an NVIDIA A100 GPU and a 1.82x speedup over FlashAttention 3 on an NVIDIA H20 GPU, both at a context length of 128K tokens. Compared with dense attention, DBA scores 0.5 points lower on RULER on average across six input lengths and 0.23 points higher on LongBench. Additionally, in HunyuanVideo experiments, DBA achieves frame-level similarity scores comparable to those of XAttention, using dense attention outputs as the reference. Overall, DBA provides a practical solution for accelerating long-context LLM prefill.",
+        "identifiers": [
+          "SemanticScholar:652b4567fcbe455d9de9d7fb6b21ff6bd5ac583a"
+        ],
+        "semantic_scholar_id": "652b4567fcbe455d9de9d7fb6b21ff6bd5ac583a",
+        "canonical_id": "arXiv:2612.01823",
+        "arxiv_id": "2612.01823",
+        "authors": [
+          "Zheng Liu",
+          "Kai-Xin Huang",
+          "Jia-Xi Li",
+          "Meng Hao",
+          "Wei-Zhe Zhang",
+          "Hui He"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.01990",
+      "identity_tokens": [
+        "id:SemanticScholar:542ff64b578ffbfbee37d606ad8325813c4d17c1",
+        "id:arXiv:2612.01990",
+        "title:rivet routerinformed verifierguided expert tailoring for moe selfspeculative decoding",
+        "url:https://arxiv.org/abs/2612.01990"
+      ],
+      "record": {
+        "title": "RIVET: Router-Informed, Verifier-Guided Expert Tailoring for MoE Self-Speculative Decoding",
+        "source_url": "https://arxiv.org/abs/2612.01990",
+        "year": 2026,
+        "published": "2026-12-01",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Self-speculative decoding accelerates large language model inference with a low-cost drafter derived from the target model, avoiding separate training, storage, and deployment. Existing methods mainly target dense models and skip whole layers or modules, underusing the expert-level sparsity of mixture-of-experts models. Moreover, their speedup potential often diminishes as batch size grows. The key challenge is therefore to construct training-free sparse draft paths for MoE LLMs that adapt to both input context and speculative-round dynamics. We present RIVET, a training-free and lossless self-speculative decoding framework for MoE LLMs. RIVET constructs sparse draft paths through a three-level decision hierarchy: historical verifier feedback identifies low-impact FFN layers for later-round skipping, router statistics assign per-layer expert budgets, and router scores select the active experts. The full target model verifies these drafts with the standard speculative acceptance rule, preserving its output distribution. We evaluate RIVET across diverse generation tasks using end-to-end wall-clock measurements. RIVET achieves up to $1.55\\times$ speedup over vanilla MoE autoregressive decoding and retains a larger fraction of its batch-one speedup as batch size increases.",
+        "identifiers": [
+          "SemanticScholar:542ff64b578ffbfbee37d606ad8325813c4d17c1"
+        ],
+        "semantic_scholar_id": "542ff64b578ffbfbee37d606ad8325813c4d17c1",
+        "canonical_id": "arXiv:2612.01990",
+        "arxiv_id": "2612.01990",
+        "authors": [
+          "Yun-Hao Wang",
+          "Hong-Yu Zhao",
+          "Zhen-Jia Mo",
+          "Zi-Hao Qiu",
+          "Yong Zhao"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.02036",
+      "identity_tokens": [
+        "id:SemanticScholar:68dfbed49d1f6cb54572ffd6721cb7e12dfbdb84",
+        "id:arXiv:2612.02036",
+        "title:sealkv accurate lowbit kv compression for faster llm inference",
+        "url:https://arxiv.org/abs/2612.02036"
+      ],
+      "record": {
+        "title": "SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference",
+        "source_url": "https://arxiv.org/abs/2612.02036",
+        "year": 2026,
+        "published": "2026-12-01",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Long-context reasoning and agentic workloads have made the key-value (KV) cache the dominant cost of LLM serving: it is re-read at every decoding step and grows with every generated token, bounding both decoding speed and concurrency. Compressing it pays off only if it combines high quality, low memory use, and fast serving, yet existing quantization methods sacrifice at least one: they require offline calibration, lose accuracy at low bit widths, or save memory without a measured speedup. We introduce SealKV, the first KV-cache compression method that achieves all three, by bringing trellis-coded quantization to a cache that grows continuously. Our key insight is that quantization can take place in sealed blocks, each coded only once all its tokens have arrived; sealing decouples trellis encoding from the newest token and exposes a subtractable per-channel offset, shared by neighboring tokens, that rotation alone cannot remove; subtracting it also lifts three existing quantizers by up to 32 points on GPT-OSS-120B retrieval. We also observe that a shorter trellis is affordable online at little loss: the code's quality depends far less on its window size than its encoding cost does. Co-designed fused dequantization-attention kernels read the codes directly and reconstruct values in registers without writing them back to memory. Without calibration, SealKV is effectively lossless at three bits and above and state-of-the-art at two, where it shrinks KV cache memory by 6.6x while losing as little as 0.37 points on Qwen3-14B and outscoring all evaluated baselines. Integrated end to end into vLLM, SealKV raises peak decode throughput at 64K context to 2.81x that of BF16 at 4 bits and 3.44x at 2 bits, ahead of all evaluated baselines.",
+        "identifiers": [
+          "SemanticScholar:68dfbed49d1f6cb54572ffd6721cb7e12dfbdb84"
+        ],
+        "semantic_scholar_id": "68dfbed49d1f6cb54572ffd6721cb7e12dfbdb84",
+        "canonical_id": "arXiv:2612.02036",
+        "arxiv_id": "2612.02036",
+        "authors": [
+          "Li-Jie Yang",
+          "Tri Dao",
+          "Ravi Netravali",
+          "R. Saha",
+          "Muhammed Fatih Balin"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.02283",
+      "identity_tokens": [
+        "id:SemanticScholar:e82aef593b82e79a1283c728f576ea02989be5b1",
+        "id:arXiv:2612.02283",
+        "title:anchor amortized kvcache compaction for procedural skills",
+        "url:https://arxiv.org/abs/2612.02283"
+      ],
+      "record": {
+        "title": "Anchor: Amortized KV-Cache Compaction for Procedural Skills",
+        "source_url": "https://arxiv.org/abs/2612.02283",
+        "year": 2026,
+        "published": "2026-12-01",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "LLM agents increasingly rely on long procedural skills: prompts packaging tool schemas and invocation instructions that consume extensive context on every request. KV-cache compaction promises to reclaim this budget by emitting a compacted KV prefix for unseen skills in a single forward pass, yet existing methods perform poorly on procedural skills, producing missing or inaccurate tool calls. We identify a key training mechanism behind this, the anchoring effect: when knowledge-preservation (reconstruction) and instruction-following (tool-calling) objectives are trained sequentially, the second stage erases most of what the first stage stored, leading to suboptimal final tool-call accuracy. We therefore present ANCHOR (Amortized Neural KV Compaction with Held-On Reconstruction), an emitter network trained with on-policy distillation anchored by a low-weight reconstruction objective that keeps stored knowledge intact while improving tool-call fidelity. We also find that evaluating skill compaction remains an open problem: on some existing agentic benchmarks, strong base models score nearly as well without the skill in context, leaving no headroom to measure what a compacted prefix preserves. We therefore propose DomainBench: 716 tasks from 100 procedural skills, answerable only with the skill in context and graded on tool calls at three nested granularities: tool name, argument keys, and argument values. At 4x compaction, ANCHOR recovers 65.1% and 58.9% of full-context tool-use fidelity on two LLM backbones against 5.5--45.0% for four baseline methods.",
+        "identifiers": [
+          "SemanticScholar:e82aef593b82e79a1283c728f576ea02989be5b1"
+        ],
+        "semantic_scholar_id": "e82aef593b82e79a1283c728f576ea02989be5b1",
+        "canonical_id": "arXiv:2612.02283",
+        "arxiv_id": "2612.02283",
+        "authors": [
+          "Wei-Xing Wang",
+          "Ke-Xin Wang",
+          "Benjamin Bergner",
+          "Shayan Jawed",
+          "Ying-Han Zhao",
+          "Bei Chen",
+          "Jens Lehmann",
+          "Cheng Wang"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.02368",
+      "identity_tokens": [
+        "id:SemanticScholar:5f800dd2a2476961a2e5e10dfcbf3f8e1f162514",
+        "id:arXiv:2612.02368",
+        "title:shorter sequences faster models sequence length compression as a stackable primitive for llm training and inference",
+        "url:https://arxiv.org/abs/2612.02368"
+      ],
+      "record": {
+        "title": "Shorter Sequences, Faster Models: Sequence Length Compression as a Stackable Primitive for LLM Training and Inference",
+        "source_url": "https://arxiv.org/abs/2612.02368",
+        "year": 2026,
+        "published": "2026-12-01",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "The efficiency of decoder-only LLMs is routinely improved by making attention cheaper per token: reducing KV-cache size, restricting the receptive field, or replacing the attention operator. All of these leave the number of tokens flowing through the network unchanged, so the FFNs and the token-wise projections continue to scale with full sequence length, and in most cases the attention cost does as well. Existing approaches that do shorten the sequence pay for it elsewhere, through restructured generation, separate decoders, or compression applied post hoc to a frozen model. We show that neither is necessary: a single normalization-projection module between the embedding layer and an otherwise unchanged transformer trunk suffices to pretrain a decoder-only LLM that operates natively on a compressed sequence, including the tokens it generates. A training construction that covers every autoregressive decoding state exactly once eliminates train-inference mismatch and requires no hyperparameters beyond the compression factor $X$. In controlled experiments at 79M--537M scale, with throughput measured up to 7B parameters, quality approaches parity with the uncompressed baseline as models grow (near parity at $2\\times$ compression and 537M parameters), while sequence length compression accelerates prefill, decode, and training simultaneously, and stacks multiplicatively with GQA, with prefill speedups approaching $X^2$ at 1M context, all without requiring new inference kernels. Sequence length is therefore a trainable property of the model: compressing it shortens every part of the network and composes with existing efficiency methods.",
+        "identifiers": [
+          "SemanticScholar:5f800dd2a2476961a2e5e10dfcbf3f8e1f162514"
+        ],
+        "semantic_scholar_id": "5f800dd2a2476961a2e5e10dfcbf3f8e1f162514",
+        "canonical_id": "arXiv:2612.02368",
+        "arxiv_id": "2612.02368",
+        "authors": [
+          "Marc Neumann"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:65825193df16ada18c6e9713736420baed9196e8b4e737c994830eee56eabe0d",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

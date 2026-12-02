@@ -1,0 +1,339 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-82be0d20b4eb3d59-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-82be0d20b4eb",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2502.06233",
+    "arXiv:2601.04442",
+    "arXiv:2603.09180"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 3,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "9cc021fb80fa265e6402e02363d04ebc6111eb4f",
+  "raw_search_result_count": 3,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 3,
+  "provider_progress": {
+    "requested_count": 3,
+    "status_counts": {
+      "allowed": 3,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-02T22:49:46.724572+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2502.06233",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2601.04442",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2603.09180",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Confidence Improves Self-Consistency in LLMs",
+      "source_url": "https://arxiv.org/abs/2502.06233",
+      "year": 2025,
+      "published": "2025-02-10",
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "citation_count": 173,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Self-consistency decoding enhances LLMs'performance on reasoning tasks by sampling diverse reasoning paths and selecting the most frequent answer. However, it is computationally expensive, as sampling many of these (lengthy) paths is required to increase the chances that the correct answer emerges as the most frequent one. To address this, we introduce Confidence-Informed Self-Consistency (CISC). CISC performs a weighted majority vote based on confidence scores obtained directly from the model. By prioritizing high-confidence paths, it can identify the correct answer with a significantly smaller sample size. When tested on nine models and four datasets, CISC outperforms self-consistency in nearly all configurations, reducing the required number of reasoning paths by over 40% on average. In addition, we introduce the notion of within-question confidence evaluation, after showing that standard evaluation methods are poor predictors of success in distinguishing correct and incorrect answers to the same question. In fact, the most calibrated confidence method proved to be the least effective for CISC. Lastly, beyond these practical implications, our results and analyses show that LLMs can effectively judge the correctness of their own outputs, contributing to the ongoing debate on this topic.",
+      "identifiers": [
+        "SemanticScholar:36b203d5fee14d34853021cb4bdcfa0d8e988986"
+      ],
+      "semantic_scholar_id": "36b203d5fee14d34853021cb4bdcfa0d8e988986",
+      "canonical_id": "arXiv:2502.06233",
+      "arxiv_id": "2502.06233",
+      "doi": "10.18653/v1/2025.findings-acl.1030",
+      "authors": [
+        "Amir Taubenfeld",
+        "Tom Sheffer",
+        "E. Ofek",
+        "Amir Feder",
+        "Ariel Goldstein",
+        "Zorik Gekhman",
+        "G. Yona"
+      ],
+      "priority": 183,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 173,
+        "citation_count": 173,
+        "total": 183,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 660,
+        "matched_prestigious_venue": "Association for Computational Linguistics"
+      }
+    },
+    {
+      "title": "Addressing Overthinking in Large Vision-Language Models via Gated Perception-Reasoning Optimization",
+      "source_url": "https://arxiv.org/abs/2601.04442",
+      "year": 2026,
+      "published": "2026-01-07",
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "citation_count": 19,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large Vision-Language Models (LVLMs) have exhibited strong reasoning capabilities through chain-of-thought mechanisms that generate step-by-step rationales. However, such slow-thinking approaches often lead to overthinking, where models produce excessively verbose responses even for simple queries, resulting in test-time inefficiency and even degraded accuracy. Prior work has attempted to mitigate this issue via adaptive reasoning strategies, but these methods largely overlook a fundamental bottleneck: visual perception failures. We argue that stable reasoning critically depends on low-level visual grounding, and that reasoning errors often originate from imperfect perception rather than insufficient deliberation. To address this limitation, we propose Gated Perception-Reasoning Optimization (GPRO), a meta-reasoning controller that dynamically routes computation among three decision paths at each generation step: a lightweight fast path, a slow perception path for re-examining visual inputs, and a slow reasoning path for internal self-reflection. To learn this distinction, we derive large-scale failure attribution supervision from approximately 790k samples, using teacher models to distinguish perceptual hallucinations from reasoning errors. We then train the controller with multi-objective reinforcement learning to optimize the trade-off between task accuracy and computational cost under uncertainty. Experiments on five benchmarks demonstrate that GPRO substantially improves both accuracy and efficiency, outperforming recent slow-thinking methods while generating significantly shorter responses.",
+      "identifiers": [
+        "SemanticScholar:f4ef050535671997d30ee6a2617a3043cc8a7377"
+      ],
+      "semantic_scholar_id": "f4ef050535671997d30ee6a2617a3043cc8a7377",
+      "canonical_id": "arXiv:2601.04442",
+      "arxiv_id": "2601.04442",
+      "doi": "10.48550/arXiv.2601.04442",
+      "authors": [
+        "Xingjian Diao",
+        "Zhe-Yuan Liu",
+        "Chun-Hui Zhang",
+        "Wei-Yi Wu",
+        "Ke-Yi Kong",
+        "Lin Shi",
+        "Kai-Ze Ding",
+        "S. Vosoughi",
+        "Jiang Gui"
+      ],
+      "priority": 129,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 10,
+        "citations": 19,
+        "citation_count": 19,
+        "total": 129,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 329,
+        "matched_prestigious_venue": "Association for Computational Linguistics"
+      }
+    },
+    {
+      "title": "DuplexCascade: Full-Duplex Speech-to-Speech Dialogue with VAD-Free Cascaded ASR-LLM-TTS Pipeline and Micro-Turn Optimization",
+      "source_url": "https://arxiv.org/abs/2603.09180",
+      "year": 2026,
+      "published": "2026-03-10",
+      "venue": "arXiv.org",
+      "citation_count": 17,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Spoken dialog systems with cascaded ASR-LLM-TTS modules retain strong LLM intelligence, but VAD segmentation often forces half-duplex turns and brittle control. On the other hand, VAD-free end-to-end model support full-duplex interaction but is hard to maintain conversational intelligence. In this paper, we present DuplexCascade, a VAD-free cascaded streaming pipeline for full-duplex speech-to-speech dialogue. Our key idea is to convert conventional utterance-wise long turns into chunk-wise micro-turn interactions, enabling rapid bidirectional exchange while preserving the strengths of a capable text LLM. To reliably coordinate turn-taking and response timing, we introduce a set of conversational special control tokens that steer the LLM's behavior under streaming constraints. On Full-DuplexBench and VoiceBench, DuplexCascade delivers state-of-the-art full-duplex turn-taking and strong conversational intelligence among open-source speech-to-speech dialogue systems.",
+      "identifiers": [
+        "SemanticScholar:d83701a04b38cd90672bf3935253041860b591bb"
+      ],
+      "semantic_scholar_id": "d83701a04b38cd90672bf3935253041860b591bb",
+      "canonical_id": "arXiv:2603.09180",
+      "arxiv_id": "2603.09180",
+      "doi": "10.48550/arXiv.2603.09180",
+      "authors": [
+        "Jia-Ning Yang",
+        "Yusuke Fujita",
+        "Yui Sudo"
+      ],
+      "priority": 117,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 17,
+        "citation_count": 17,
+        "total": 117,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 267,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2502.06233",
+      "identity_tokens": [
+        "id:DOI:10.18653/v1/2025.findings-acl.1030",
+        "id:SemanticScholar:36b203d5fee14d34853021cb4bdcfa0d8e988986",
+        "id:arXiv:2502.06233",
+        "title:confidence improves selfconsistency in llms",
+        "url:https://arxiv.org/abs/2502.06233"
+      ],
+      "record": {
+        "title": "Confidence Improves Self-Consistency in LLMs",
+        "source_url": "https://arxiv.org/abs/2502.06233",
+        "year": 2025,
+        "published": "2025-02-10",
+        "venue": "Annual Meeting of the Association for Computational Linguistics",
+        "citation_count": 173,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Self-consistency decoding enhances LLMs'performance on reasoning tasks by sampling diverse reasoning paths and selecting the most frequent answer. However, it is computationally expensive, as sampling many of these (lengthy) paths is required to increase the chances that the correct answer emerges as the most frequent one. To address this, we introduce Confidence-Informed Self-Consistency (CISC). CISC performs a weighted majority vote based on confidence scores obtained directly from the model. By prioritizing high-confidence paths, it can identify the correct answer with a significantly smaller sample size. When tested on nine models and four datasets, CISC outperforms self-consistency in nearly all configurations, reducing the required number of reasoning paths by over 40% on average. In addition, we introduce the notion of within-question confidence evaluation, after showing that standard evaluation methods are poor predictors of success in distinguishing correct and incorrect answers to the same question. In fact, the most calibrated confidence method proved to be the least effective for CISC. Lastly, beyond these practical implications, our results and analyses show that LLMs can effectively judge the correctness of their own outputs, contributing to the ongoing debate on this topic.",
+        "identifiers": [
+          "SemanticScholar:36b203d5fee14d34853021cb4bdcfa0d8e988986"
+        ],
+        "semantic_scholar_id": "36b203d5fee14d34853021cb4bdcfa0d8e988986",
+        "canonical_id": "arXiv:2502.06233",
+        "arxiv_id": "2502.06233",
+        "doi": "10.18653/v1/2025.findings-acl.1030",
+        "authors": [
+          "Amir Taubenfeld",
+          "Tom Sheffer",
+          "E. Ofek",
+          "Amir Feder",
+          "Ariel Goldstein",
+          "Zorik Gekhman",
+          "G. Yona"
+        ],
+        "priority": 183,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 10,
+          "citations": 173,
+          "citation_count": 173,
+          "total": 183,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 660,
+          "matched_prestigious_venue": "Association for Computational Linguistics"
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2601.04442",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2601.04442",
+        "id:SemanticScholar:f4ef050535671997d30ee6a2617a3043cc8a7377",
+        "id:arXiv:2601.04442",
+        "title:addressing overthinking in large visionlanguage models via gated perceptionreasoning optimization",
+        "url:https://arxiv.org/abs/2601.04442"
+      ],
+      "record": {
+        "title": "Addressing Overthinking in Large Vision-Language Models via Gated Perception-Reasoning Optimization",
+        "source_url": "https://arxiv.org/abs/2601.04442",
+        "year": 2026,
+        "published": "2026-01-07",
+        "venue": "Annual Meeting of the Association for Computational Linguistics",
+        "citation_count": 19,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large Vision-Language Models (LVLMs) have exhibited strong reasoning capabilities through chain-of-thought mechanisms that generate step-by-step rationales. However, such slow-thinking approaches often lead to overthinking, where models produce excessively verbose responses even for simple queries, resulting in test-time inefficiency and even degraded accuracy. Prior work has attempted to mitigate this issue via adaptive reasoning strategies, but these methods largely overlook a fundamental bottleneck: visual perception failures. We argue that stable reasoning critically depends on low-level visual grounding, and that reasoning errors often originate from imperfect perception rather than insufficient deliberation. To address this limitation, we propose Gated Perception-Reasoning Optimization (GPRO), a meta-reasoning controller that dynamically routes computation among three decision paths at each generation step: a lightweight fast path, a slow perception path for re-examining visual inputs, and a slow reasoning path for internal self-reflection. To learn this distinction, we derive large-scale failure attribution supervision from approximately 790k samples, using teacher models to distinguish perceptual hallucinations from reasoning errors. We then train the controller with multi-objective reinforcement learning to optimize the trade-off between task accuracy and computational cost under uncertainty. Experiments on five benchmarks demonstrate that GPRO substantially improves both accuracy and efficiency, outperforming recent slow-thinking methods while generating significantly shorter responses.",
+        "identifiers": [
+          "SemanticScholar:f4ef050535671997d30ee6a2617a3043cc8a7377"
+        ],
+        "semantic_scholar_id": "f4ef050535671997d30ee6a2617a3043cc8a7377",
+        "canonical_id": "arXiv:2601.04442",
+        "arxiv_id": "2601.04442",
+        "doi": "10.48550/arXiv.2601.04442",
+        "authors": [
+          "Xingjian Diao",
+          "Zhe-Yuan Liu",
+          "Chun-Hui Zhang",
+          "Wei-Yi Wu",
+          "Ke-Yi Kong",
+          "Lin Shi",
+          "Kai-Ze Ding",
+          "S. Vosoughi",
+          "Jiang Gui"
+        ],
+        "priority": 129,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 10,
+          "citations": 19,
+          "citation_count": 19,
+          "total": 129,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 329,
+          "matched_prestigious_venue": "Association for Computational Linguistics"
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2603.09180",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2603.09180",
+        "id:SemanticScholar:d83701a04b38cd90672bf3935253041860b591bb",
+        "id:arXiv:2603.09180",
+        "title:duplexcascade fullduplex speechtospeech dialogue with vadfree cascaded asrllmtts pipeline and microturn optimization",
+        "url:https://arxiv.org/abs/2603.09180"
+      ],
+      "record": {
+        "title": "DuplexCascade: Full-Duplex Speech-to-Speech Dialogue with VAD-Free Cascaded ASR-LLM-TTS Pipeline and Micro-Turn Optimization",
+        "source_url": "https://arxiv.org/abs/2603.09180",
+        "year": 2026,
+        "published": "2026-03-10",
+        "venue": "arXiv.org",
+        "citation_count": 17,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Spoken dialog systems with cascaded ASR-LLM-TTS modules retain strong LLM intelligence, but VAD segmentation often forces half-duplex turns and brittle control. On the other hand, VAD-free end-to-end model support full-duplex interaction but is hard to maintain conversational intelligence. In this paper, we present DuplexCascade, a VAD-free cascaded streaming pipeline for full-duplex speech-to-speech dialogue. Our key idea is to convert conventional utterance-wise long turns into chunk-wise micro-turn interactions, enabling rapid bidirectional exchange while preserving the strengths of a capable text LLM. To reliably coordinate turn-taking and response timing, we introduce a set of conversational special control tokens that steer the LLM's behavior under streaming constraints. On Full-DuplexBench and VoiceBench, DuplexCascade delivers state-of-the-art full-duplex turn-taking and strong conversational intelligence among open-source speech-to-speech dialogue systems.",
+        "identifiers": [
+          "SemanticScholar:d83701a04b38cd90672bf3935253041860b591bb"
+        ],
+        "semantic_scholar_id": "d83701a04b38cd90672bf3935253041860b591bb",
+        "canonical_id": "arXiv:2603.09180",
+        "arxiv_id": "2603.09180",
+        "doi": "10.48550/arXiv.2603.09180",
+        "authors": [
+          "Jia-Ning Yang",
+          "Yusuke Fujita",
+          "Yui Sudo"
+        ],
+        "priority": 117,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 17,
+          "citation_count": 17,
+          "total": 117,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 267,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:a112be157a1eaf3a9137020b3efc8aa3106d42e20e4c108cbd3205f34767a5f1",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

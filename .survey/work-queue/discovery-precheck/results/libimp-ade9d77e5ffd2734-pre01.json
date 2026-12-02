@@ -1,0 +1,659 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-ade9d77e5ffd2734-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-ade9d77e5ffd",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2611.38629",
+    "arXiv:2611.38735",
+    "arXiv:2611.39543",
+    "arXiv:2611.39994",
+    "arXiv:2611.40037",
+    "arXiv:2611.40182",
+    "arXiv:2611.40301",
+    "arXiv:2611.40457",
+    "arXiv:2611.40469",
+    "arXiv:2611.40538",
+    "arXiv:2611.40668",
+    "arXiv:2611.41045",
+    "arXiv:2611.41127",
+    "arXiv:2612.00081",
+    "arXiv:2612.00779",
+    "arXiv:2612.00844"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 16,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": false,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "9cc021fb80fa265e6402e02363d04ebc6111eb4f",
+  "raw_search_result_count": 16,
+  "retrieval_duplicate_filtered_count": 10,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 6,
+  "provider_progress": {
+    "requested_count": 16,
+    "status_counts": {
+      "allowed": 6,
+      "filtered_by_snapshot": 10,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-02T22:50:01.597901+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2611.38629",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:ba037fc4fbc816b399fecc56c2eb6862bb981bd6"
+    },
+    {
+      "requested_id": "arXiv:2611.38735",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.39543",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:18ee99ff4bde4746f0034032f4d9c3d21681d8fc"
+    },
+    {
+      "requested_id": "arXiv:2611.39994",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:2c50f0bf59df82c63a86acea38f1a6686c386cc8"
+    },
+    {
+      "requested_id": "arXiv:2611.40037",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:c2dfc2703f2410976f93c444b532378da8797320"
+    },
+    {
+      "requested_id": "arXiv:2611.40182",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.40301",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.40457",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:6ead50465b4b131a1ffc987f15d492446cbfa02a"
+    },
+    {
+      "requested_id": "arXiv:2611.40469",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:4f99520ac6b3f0f9917bf3a1c1c871d7f1ef8fb4"
+    },
+    {
+      "requested_id": "arXiv:2611.40538",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:2748bc7ca080ae47ebbfea62dcdf3362db3835c4"
+    },
+    {
+      "requested_id": "arXiv:2611.40668",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:b139d1452ed4ac85e0c68262deece4abaf36e97c"
+    },
+    {
+      "requested_id": "arXiv:2611.41045",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:efeab4458752cda2dacdd34dc9fa58cdf8924a14"
+    },
+    {
+      "requested_id": "arXiv:2611.41127",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:a826a562345bb35332264fd048afea3696f493ea"
+    },
+    {
+      "requested_id": "arXiv:2612.00081",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.00779",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.00844",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Dynamic Processing During Generation: Quality Checking and Rewind in the LLM Inference Server",
+      "source_url": "https://arxiv.org/abs/2612.00779",
+      "year": 2026,
+      "published": "2026-12-01",
+      "venue": null,
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Serving-side components of LLM inference have so far targeted speed, leaving output quality to the model. We propose the Quality Checker (QC), a form of intelligent inference serving: while the large model generates, the server hands each paragraph to a checker and, depending on the verdict, continues, rewinds and rewrites, or ends the thinking phase. Rewind stores no snapshot: the server cancels the request and continues from the kept output, so the prefix cache leaves only tens to about a hundred tokens to recompute, with no scheduler change. We implement QC in SGLang and evaluate it on a character-level 27B model, with four conclusions. (1) Asking whether a response contains a hallucination does not work: all four checkers are near chance. (2) The server holds the complete session and should make the question narrow: rules do verbatim checks, and the checker only judges whether session facts are consistent. Asked this way, a 27B dense model without decision training gets every item right regardless of material length and placement, a decision-trained 35B-A3B is sensitive to placement, and neither 9B nor 122B-A10B is good enough. (3) Rewind needs a clue: in production cases where the model denies a tool that is in its tool list, rewriting with only a new random seed lowers the share of outputs still denying from 69% to 47%, while writing the checker's clue into the context brings it to 11%. (4) Repetition must also be asked narrowly: comparing the new paragraph pairwise with earlier ones raises AUC from 0.94-0.95 to 0.99, and rules plus ending the thinking phase when the budget runs out cut severe loops from 5.2% to 0.3%.",
+      "identifiers": [
+        "SemanticScholar:61a8c7d3f620ad4e95d98c3da365d4b1f2169cee"
+      ],
+      "semantic_scholar_id": "61a8c7d3f620ad4e95d98c3da365d4b1f2169cee",
+      "canonical_id": "arXiv:2612.00779",
+      "arxiv_id": "2612.00779",
+      "authors": [
+        "Li-Wei Zhang",
+        "Xin-Guang Xiao",
+        "Mo-Chen Guan",
+        "Zhi-Ming Tong",
+        "Lin-Zhe Li"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Arbora: Candidate-Aware Mixture of Speculators for Block Diffusion Drafters",
+      "source_url": "https://arxiv.org/abs/2611.38735",
+      "year": 2026,
+      "published": "2026-11-28",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "In speculative decoding, a lightweight drafter proposes several future tokens, and the target model verifies them in one pass. Block diffusion drafters such as DFlash2 draft a whole block at once, with several candidates per position, but the target verifies only one path through them. We find that when the target rejects a drafted token, the token it wanted is usually among the candidates but not on this path. We present Arbora, a method that makes better use of these candidates while the trained drafter stays frozen. Where DFlash2 follows only the best next token, Arbora's path scorer ranks whole paths, and the target verifies a tree of the highest-scoring paths in one pass. Arbora experts, small networks on the frozen drafter, form a mixture of speculators and learn different preferences where the drafter gives several candidates close scores. Aggregating their scores re-ranks these candidates, making the correct token more likely to be verified. Adding an expert also lets Arbora learn a new domain online with almost no forgetting. Arbora losslessly raises accept length by 25.5% and throughput by 21.6% over DFlash2 on average, across target sizes and architectures, including GLM-5.3-Flash and MiniMax-M3.1-Flash. Code is available at https://github.com/FutureMLS-Lab/Arbora.",
+      "identifiers": [
+        "SemanticScholar:880965682d13e2fff8243516daf9eb87d34b2992"
+      ],
+      "semantic_scholar_id": "880965682d13e2fff8243516daf9eb87d34b2992",
+      "canonical_id": "arXiv:2611.38735",
+      "arxiv_id": "2611.38735",
+      "authors": [
+        "Yong-Zhe Wang",
+        "Fengxiang Bie",
+        "Yi-Yang Guo",
+        "Zi-Yan Chen",
+        "Cheng Luo",
+        "Zun-Hai Su",
+        "Xiao-Xia Wu",
+        "Tian-Yi Zhang",
+        "S. Song",
+        "Zhong-Zhu Zhou"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 4,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Characterizing Energy Consumption in Large Language Models through Design Space Exploration on CPU--GPU Platforms for AI Infrastructure Co-Design",
+      "source_url": "https://arxiv.org/abs/2611.40182",
+      "year": 2026,
+      "published": "2026-11-30",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large Language Models (LLMs) increase the computational and energy requirements of artificial-intelligence infrastructure. This work presents a Design Space Exploration (DSE) methodology to characterize energy consumption, generation throughput, and microarchitectural behavior of LLM inference on CPU and GPU platforms. Four models and five GGUF quantizations are evaluated using \\texttt{llama.cpp} on a CPU-only node and NVIDIA V100, A100, and H100 nodes. The dataset combines whole-node power monitoring, CPU cache counters, and GPU kernel profiling. Reduced precision improves generation throughput to different extents across GPU generations, while the measured GPU kernel mix remains dominated by matrix operations. Importantly, short accelerator runs and differences in node power envelopes constrain cross-platform energy comparisons. These findings provide a measured baseline for energy-aware AI infrastructure co-design, while distinguishing observed system responses from architectural explanations requiring further validation.",
+      "identifiers": [
+        "SemanticScholar:071c03e30a182e772a46967adacdcee9ec19a257"
+      ],
+      "semantic_scholar_id": "071c03e30a182e772a46967adacdcee9ec19a257",
+      "canonical_id": "arXiv:2611.40182",
+      "arxiv_id": "2611.40182",
+      "authors": [
+        "Angel Phillips-Ortega",
+        "L. G. León-Vega",
+        "Niccolò Tosato"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "ReCue: Hidden-State Recycling for Vision-Language Speculative Decoding",
+      "source_url": "https://arxiv.org/abs/2611.40301",
+      "year": 2026,
+      "published": "2026-11-30",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Autoregressive decoding remains a bottleneck for vision-language models. Speculative decoding reduces this cost through parallel verification, but text-matched reuse can preserve successor rankings that are incompatible with the current visual input. We introduce ReCue, which brings the target model's visual awareness into cache-based draft-tree construction by recycling visually conditioned hidden states. A residual predictor or a same-root historical transition estimates the state after the draft root. The frozen target language head reranks a compact pool of current and retrieved candidates in this state, guiding continuation retrieval and tree expansion under a fixed node budget. Across three vision-language models, ReCue achieves pooled decode speedups of 2.68-3.05x on images and 2.37-2.57x on video over autoregressive decoding, with gains also demonstrated in SGLang. Code: https://github.com/whucs21Mzy/ReCue.",
+      "identifiers": [
+        "SemanticScholar:e9f2ea313ab65208d366bc501e37c8966789836d"
+      ],
+      "semantic_scholar_id": "e9f2ea313ab65208d366bc501e37c8966789836d",
+      "canonical_id": "arXiv:2611.40301",
+      "arxiv_id": "2611.40301",
+      "authors": [
+        "Zi-Yang Ma",
+        "Zi-Hong Zhang",
+        "Le-Fei Zhang",
+        "Bao-Yuan Qi",
+        "Zu-Chao Li"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "When to Speculate, When to Learn: Workload-Aware Control for Online Self-Evolving Speculative Decoding",
+      "source_url": "https://arxiv.org/abs/2612.00081",
+      "year": 2026,
+      "published": "2026-11-30",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Online training can help a speculative decoding drafter adapt to serving traffic, but each update on a shared GPU consumes capacity that could serve current requests. Whether an update repays its cost depends on load, attainable draft acceptance, and how long the workload persists. We present a controller that jointly decides when to speculate, how much GPU time to allocate to training, and when to stop training under a latency target. It combines a load-dependent performance frontier with calibrated learning curves to map attainable acceptance to serving throughput and express both future gains and immediate training costs in output tokens. At light load, the controller uses spare capacity to train. Under contention, it forecasts net token gains over the estimated remaining workload duration, accounting for training-data availability and the time needed to complete an update. We implement the controller in vLLM and port it to SGLang. Across 81 runs with EAGLE-3 drafters, three workloads, and nine policies, the controller improves saturated throughput over static speculation by 18.0% on Qwen3-8B code, 87.7% on Qwen3-8B Chinese generation, and 8.0% on Qwen3-30B-A3B code. Its throughput lies within 4.7% of the best evaluated policy on each workload. On Chinese traffic, disabling the speculation switch reduces saturated throughput by 43.8% relative to the full controller. On dense code, payback-based allocation reduces the mean training duty cycle from 16.0% to 6.7% while maintaining competitive throughput. In simulation across 35 unseen trace windows, a short-horizon variant achieves latency-constrained goodput within 0.6% of the best evaluated simple policy in every window. Mixed-traffic experiments expose the limits of training near the speculation break-even point, while simulated domain bursts show that longer workloads give drafter improvements more time to repay the cost of training.",
+      "identifiers": [
+        "SemanticScholar:4ac0f4ccca35de929106945c5891184a17911387"
+      ],
+      "semantic_scholar_id": "4ac0f4ccca35de929106945c5891184a17911387",
+      "canonical_id": "arXiv:2612.00081",
+      "arxiv_id": "2612.00081",
+      "authors": [
+        "He Liang",
+        "Jing Wen",
+        "Yue Yang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "StandIn: Restoring Position and Attention Mass in Training-Free Visual Token Pruning",
+      "source_url": "https://arxiv.org/abs/2612.00844",
+      "year": 2026,
+      "published": "2026-12-01",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Multimodal large language models (MLLMs) spend most of their inference cost on visual tokens, and training-free visual token pruning has become a standard remedy. Existing methods focus on which tokens to keep, then pass them to the language model as if nothing had been removed. We show that this discards more than content: the removed tokens take their share of the softmax with them, so the attention that the LLM pays to vision drops sharply, from 62% to 26% in the first layer of LLaVA-1.5-7B with 64 tokens. Two natural corrections, restoring the original position ids of the kept tokens and up-weighting each kept token by the number of tokens it represents, each fail on their own, but together they bring the layer-wise attention close to that of the full model. We propose StandIn, in which each kept token, chosen by coverage-based selection, stands in for the tokens it replaces: it stays at its original position and inherits their attention mass through a log-mass logit bias, calibrated without labels on 100 unlabeled images. StandIn is training-free and runs with fused attention kernels. On LLaVA-1.5-7B and 13B, it achieves the best average retention at every token budget, retaining 98.1% of the full 7B model's performance with 64 tokens, against 96.4% for the strongest baseline, at a 1.94x speed-up. Its position and bias changes also transfer to AnchorPrune on Qwen2.5-VL-7B, raising average retention by up to 1.7 points.",
+      "identifiers": [
+        "SemanticScholar:933f52fddce464135cebb31a78605deb87105266"
+      ],
+      "semantic_scholar_id": "933f52fddce464135cebb31a78605deb87105266",
+      "canonical_id": "arXiv:2612.00844",
+      "arxiv_id": "2612.00844",
+      "authors": [
+        "Xia Guo",
+        "Hui-Long Pi"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2612.00779",
+      "identity_tokens": [
+        "id:SemanticScholar:61a8c7d3f620ad4e95d98c3da365d4b1f2169cee",
+        "id:arXiv:2612.00779",
+        "title:dynamic processing during generation quality checking and rewind in the llm inference server",
+        "url:https://arxiv.org/abs/2612.00779"
+      ],
+      "record": {
+        "title": "Dynamic Processing During Generation: Quality Checking and Rewind in the LLM Inference Server",
+        "source_url": "https://arxiv.org/abs/2612.00779",
+        "year": 2026,
+        "published": "2026-12-01",
+        "venue": null,
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Serving-side components of LLM inference have so far targeted speed, leaving output quality to the model. We propose the Quality Checker (QC), a form of intelligent inference serving: while the large model generates, the server hands each paragraph to a checker and, depending on the verdict, continues, rewinds and rewrites, or ends the thinking phase. Rewind stores no snapshot: the server cancels the request and continues from the kept output, so the prefix cache leaves only tens to about a hundred tokens to recompute, with no scheduler change. We implement QC in SGLang and evaluate it on a character-level 27B model, with four conclusions. (1) Asking whether a response contains a hallucination does not work: all four checkers are near chance. (2) The server holds the complete session and should make the question narrow: rules do verbatim checks, and the checker only judges whether session facts are consistent. Asked this way, a 27B dense model without decision training gets every item right regardless of material length and placement, a decision-trained 35B-A3B is sensitive to placement, and neither 9B nor 122B-A10B is good enough. (3) Rewind needs a clue: in production cases where the model denies a tool that is in its tool list, rewriting with only a new random seed lowers the share of outputs still denying from 69% to 47%, while writing the checker's clue into the context brings it to 11%. (4) Repetition must also be asked narrowly: comparing the new paragraph pairwise with earlier ones raises AUC from 0.94-0.95 to 0.99, and rules plus ending the thinking phase when the budget runs out cut severe loops from 5.2% to 0.3%.",
+        "identifiers": [
+          "SemanticScholar:61a8c7d3f620ad4e95d98c3da365d4b1f2169cee"
+        ],
+        "semantic_scholar_id": "61a8c7d3f620ad4e95d98c3da365d4b1f2169cee",
+        "canonical_id": "arXiv:2612.00779",
+        "arxiv_id": "2612.00779",
+        "authors": [
+          "Li-Wei Zhang",
+          "Xin-Guang Xiao",
+          "Mo-Chen Guan",
+          "Zhi-Ming Tong",
+          "Lin-Zhe Li"
+        ],
+        "priority": 101,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 101,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.38735",
+      "identity_tokens": [
+        "id:SemanticScholar:880965682d13e2fff8243516daf9eb87d34b2992",
+        "id:arXiv:2611.38735",
+        "title:arbora candidateaware mixture of speculators for block diffusion drafters",
+        "url:https://arxiv.org/abs/2611.38735"
+      ],
+      "record": {
+        "title": "Arbora: Candidate-Aware Mixture of Speculators for Block Diffusion Drafters",
+        "source_url": "https://arxiv.org/abs/2611.38735",
+        "year": 2026,
+        "published": "2026-11-28",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "In speculative decoding, a lightweight drafter proposes several future tokens, and the target model verifies them in one pass. Block diffusion drafters such as DFlash2 draft a whole block at once, with several candidates per position, but the target verifies only one path through them. We find that when the target rejects a drafted token, the token it wanted is usually among the candidates but not on this path. We present Arbora, a method that makes better use of these candidates while the trained drafter stays frozen. Where DFlash2 follows only the best next token, Arbora's path scorer ranks whole paths, and the target verifies a tree of the highest-scoring paths in one pass. Arbora experts, small networks on the frozen drafter, form a mixture of speculators and learn different preferences where the drafter gives several candidates close scores. Aggregating their scores re-ranks these candidates, making the correct token more likely to be verified. Adding an expert also lets Arbora learn a new domain online with almost no forgetting. Arbora losslessly raises accept length by 25.5% and throughput by 21.6% over DFlash2 on average, across target sizes and architectures, including GLM-5.3-Flash and MiniMax-M3.1-Flash. Code is available at https://github.com/FutureMLS-Lab/Arbora.",
+        "identifiers": [
+          "SemanticScholar:880965682d13e2fff8243516daf9eb87d34b2992"
+        ],
+        "semantic_scholar_id": "880965682d13e2fff8243516daf9eb87d34b2992",
+        "canonical_id": "arXiv:2611.38735",
+        "arxiv_id": "2611.38735",
+        "authors": [
+          "Yong-Zhe Wang",
+          "Fengxiang Bie",
+          "Yi-Yang Guo",
+          "Zi-Yan Chen",
+          "Cheng Luo",
+          "Zun-Hai Su",
+          "Xiao-Xia Wu",
+          "Tian-Yi Zhang",
+          "S. Song",
+          "Zhong-Zhu Zhou"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 4,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.40182",
+      "identity_tokens": [
+        "id:SemanticScholar:071c03e30a182e772a46967adacdcee9ec19a257",
+        "id:arXiv:2611.40182",
+        "title:characterizing energy consumption in large language models through design space exploration on cpugpu platforms for ai infrastructure codesign",
+        "url:https://arxiv.org/abs/2611.40182"
+      ],
+      "record": {
+        "title": "Characterizing Energy Consumption in Large Language Models through Design Space Exploration on CPU--GPU Platforms for AI Infrastructure Co-Design",
+        "source_url": "https://arxiv.org/abs/2611.40182",
+        "year": 2026,
+        "published": "2026-11-30",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large Language Models (LLMs) increase the computational and energy requirements of artificial-intelligence infrastructure. This work presents a Design Space Exploration (DSE) methodology to characterize energy consumption, generation throughput, and microarchitectural behavior of LLM inference on CPU and GPU platforms. Four models and five GGUF quantizations are evaluated using \\texttt{llama.cpp} on a CPU-only node and NVIDIA V100, A100, and H100 nodes. The dataset combines whole-node power monitoring, CPU cache counters, and GPU kernel profiling. Reduced precision improves generation throughput to different extents across GPU generations, while the measured GPU kernel mix remains dominated by matrix operations. Importantly, short accelerator runs and differences in node power envelopes constrain cross-platform energy comparisons. These findings provide a measured baseline for energy-aware AI infrastructure co-design, while distinguishing observed system responses from architectural explanations requiring further validation.",
+        "identifiers": [
+          "SemanticScholar:071c03e30a182e772a46967adacdcee9ec19a257"
+        ],
+        "semantic_scholar_id": "071c03e30a182e772a46967adacdcee9ec19a257",
+        "canonical_id": "arXiv:2611.40182",
+        "arxiv_id": "2611.40182",
+        "authors": [
+          "Angel Phillips-Ortega",
+          "L. G. León-Vega",
+          "Niccolò Tosato"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 2,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.40301",
+      "identity_tokens": [
+        "id:SemanticScholar:e9f2ea313ab65208d366bc501e37c8966789836d",
+        "id:arXiv:2611.40301",
+        "title:recue hiddenstate recycling for visionlanguage speculative decoding",
+        "url:https://arxiv.org/abs/2611.40301"
+      ],
+      "record": {
+        "title": "ReCue: Hidden-State Recycling for Vision-Language Speculative Decoding",
+        "source_url": "https://arxiv.org/abs/2611.40301",
+        "year": 2026,
+        "published": "2026-11-30",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Autoregressive decoding remains a bottleneck for vision-language models. Speculative decoding reduces this cost through parallel verification, but text-matched reuse can preserve successor rankings that are incompatible with the current visual input. We introduce ReCue, which brings the target model's visual awareness into cache-based draft-tree construction by recycling visually conditioned hidden states. A residual predictor or a same-root historical transition estimates the state after the draft root. The frozen target language head reranks a compact pool of current and retrieved candidates in this state, guiding continuation retrieval and tree expansion under a fixed node budget. Across three vision-language models, ReCue achieves pooled decode speedups of 2.68-3.05x on images and 2.37-2.57x on video over autoregressive decoding, with gains also demonstrated in SGLang. Code: https://github.com/whucs21Mzy/ReCue.",
+        "identifiers": [
+          "SemanticScholar:e9f2ea313ab65208d366bc501e37c8966789836d"
+        ],
+        "semantic_scholar_id": "e9f2ea313ab65208d366bc501e37c8966789836d",
+        "canonical_id": "arXiv:2611.40301",
+        "arxiv_id": "2611.40301",
+        "authors": [
+          "Zi-Yang Ma",
+          "Zi-Hong Zhang",
+          "Le-Fei Zhang",
+          "Bao-Yuan Qi",
+          "Zu-Chao Li"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 2,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.00081",
+      "identity_tokens": [
+        "id:SemanticScholar:4ac0f4ccca35de929106945c5891184a17911387",
+        "id:arXiv:2612.00081",
+        "title:when to speculate when to learn workloadaware control for online selfevolving speculative decoding",
+        "url:https://arxiv.org/abs/2612.00081"
+      ],
+      "record": {
+        "title": "When to Speculate, When to Learn: Workload-Aware Control for Online Self-Evolving Speculative Decoding",
+        "source_url": "https://arxiv.org/abs/2612.00081",
+        "year": 2026,
+        "published": "2026-11-30",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Online training can help a speculative decoding drafter adapt to serving traffic, but each update on a shared GPU consumes capacity that could serve current requests. Whether an update repays its cost depends on load, attainable draft acceptance, and how long the workload persists. We present a controller that jointly decides when to speculate, how much GPU time to allocate to training, and when to stop training under a latency target. It combines a load-dependent performance frontier with calibrated learning curves to map attainable acceptance to serving throughput and express both future gains and immediate training costs in output tokens. At light load, the controller uses spare capacity to train. Under contention, it forecasts net token gains over the estimated remaining workload duration, accounting for training-data availability and the time needed to complete an update. We implement the controller in vLLM and port it to SGLang. Across 81 runs with EAGLE-3 drafters, three workloads, and nine policies, the controller improves saturated throughput over static speculation by 18.0% on Qwen3-8B code, 87.7% on Qwen3-8B Chinese generation, and 8.0% on Qwen3-30B-A3B code. Its throughput lies within 4.7% of the best evaluated policy on each workload. On Chinese traffic, disabling the speculation switch reduces saturated throughput by 43.8% relative to the full controller. On dense code, payback-based allocation reduces the mean training duty cycle from 16.0% to 6.7% while maintaining competitive throughput. In simulation across 35 unseen trace windows, a short-horizon variant achieves latency-constrained goodput within 0.6% of the best evaluated simple policy in every window. Mixed-traffic experiments expose the limits of training near the speculation break-even point, while simulated domain bursts show that longer workloads give drafter improvements more time to repay the cost of training.",
+        "identifiers": [
+          "SemanticScholar:4ac0f4ccca35de929106945c5891184a17911387"
+        ],
+        "semantic_scholar_id": "4ac0f4ccca35de929106945c5891184a17911387",
+        "canonical_id": "arXiv:2612.00081",
+        "arxiv_id": "2612.00081",
+        "authors": [
+          "He Liang",
+          "Jing Wen",
+          "Yue Yang"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 2,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.00844",
+      "identity_tokens": [
+        "id:SemanticScholar:933f52fddce464135cebb31a78605deb87105266",
+        "id:arXiv:2612.00844",
+        "title:standin restoring position and attention mass in trainingfree visual token pruning",
+        "url:https://arxiv.org/abs/2612.00844"
+      ],
+      "record": {
+        "title": "StandIn: Restoring Position and Attention Mass in Training-Free Visual Token Pruning",
+        "source_url": "https://arxiv.org/abs/2612.00844",
+        "year": 2026,
+        "published": "2026-12-01",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Multimodal large language models (MLLMs) spend most of their inference cost on visual tokens, and training-free visual token pruning has become a standard remedy. Existing methods focus on which tokens to keep, then pass them to the language model as if nothing had been removed. We show that this discards more than content: the removed tokens take their share of the softmax with them, so the attention that the LLM pays to vision drops sharply, from 62% to 26% in the first layer of LLaVA-1.5-7B with 64 tokens. Two natural corrections, restoring the original position ids of the kept tokens and up-weighting each kept token by the number of tokens it represents, each fail on their own, but together they bring the layer-wise attention close to that of the full model. We propose StandIn, in which each kept token, chosen by coverage-based selection, stands in for the tokens it replaces: it stays at its original position and inherits their attention mass through a log-mass logit bias, calibrated without labels on 100 unlabeled images. StandIn is training-free and runs with fused attention kernels. On LLaVA-1.5-7B and 13B, it achieves the best average retention at every token budget, retaining 98.1% of the full 7B model's performance with 64 tokens, against 96.4% for the strongest baseline, at a 1.94x speed-up. Its position and bias changes also transfer to AnchorPrune on Qwen2.5-VL-7B, raising average retention by up to 1.7 points.",
+        "identifiers": [
+          "SemanticScholar:933f52fddce464135cebb31a78605deb87105266"
+        ],
+        "semantic_scholar_id": "933f52fddce464135cebb31a78605deb87105266",
+        "canonical_id": "arXiv:2612.00844",
+        "arxiv_id": "2612.00844",
+        "authors": [
+          "Xia Guo",
+          "Hui-Long Pi"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:4cbbb4325d654efb2d91980edc5f72583f9f1f579be81d190e0f550e3b86c252",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
