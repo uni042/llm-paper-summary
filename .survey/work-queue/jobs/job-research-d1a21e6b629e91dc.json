@@ -35,10 +35,15 @@
   "selection_reason": "CAPCは本番LLM APIの接頭辞キャッシュが二層構造でヒット率が飽和することを実測し、クエリ非依存圧縮とcache_control・階層保持型の圧縮率上限を組み合わせるコストモデルにより、キャッシュのみ比49％等のコスト削減を品質維持で示すもので、プレフィックスキャッシュとプロンプト圧縮という推論コスト機構への直接の技術的貢献が一次要旨で確認できるためacceptとする。",
   "semantic_scholar_id": "aa8146c31d171edfe37f7d41fbc9655d2c554231",
   "source_url": "https://arxiv.org/abs/2607.15516",
-  "status": "ready",
+  "status": "superseded",
   "title": "Cache-Aware Prompt Compression:A Two-Tier Cost Model for LLM API Caching",
   "type": "research",
   "venue": "arXiv.org",
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-02T17:48:19+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/07-kv-cache-optimization-compression/2026-2607.15516-cache-aware-prompt-compression-a-two-tier-cost-model-for-llm-api-caching.md",
+  "represented_canonical_id": "arXiv:2607.15516",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

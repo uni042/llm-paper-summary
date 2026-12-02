@@ -35,10 +35,15 @@
   "selection_reason": "Attn-GSは個人化LLMで長い対話履歴・プロファイルが入力トークン制約と推論レイテンシ・APIコストを押し上げる問題に対し、マーキングモデルの注意パターンで重要文を特定し圧縮モデルでタスク関連文脈へ圧縮することで、フル文脈に近い性能のままトークン使用量を50倍削減する文脈圧縮フレームワークであり、推論入力の削減という直接の推論効率化が一次要旨で確認できるためacceptとする。",
   "semantic_scholar_id": "795bc4beb1cf9c4429afcfbc07cab16a98f2b567",
   "source_url": "https://arxiv.org/abs/2602.07778",
-  "status": "ready",
+  "status": "superseded",
   "title": "Attn-GS: Attention-Guided Context Compression for Efficient Personalized LLMs",
   "type": "research",
   "venue": "Annual Meeting of the Association for Computational Linguistics",
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-02T17:48:19+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/07-kv-cache-optimization-compression/2026-2602.07778-attn-gs-attention-guided-context-compression-for-efficient-personalized-.md",
+  "represented_canonical_id": "arXiv:2602.07778",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

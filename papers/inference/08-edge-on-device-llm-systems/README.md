@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（163本）
+## 自動生成の論文一覧（164本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -161,6 +161,10 @@
 - **2026-10 · [Compressing Onboard Language Models for Space Robots under a Behavioral-Fidelity Requirement](2026-2610.29302-compressing-onboard-language-models-for-space-robots-under-a-behavioral-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   宇宙ロボット搭載モデル向けに、AWQ・GPTQ・AutoRoundの量子化済みモジュールを線形層ごとに組み合わせ、置換の採否を最終出力分布と参照モデルとのKLが下がるかどうかだけで決める、ラベル不要の量子化器合成方式。
+
+- **2026-10 · [BitLLM: Efficient Low-Bit, Conversion-Hiding LLM Decoding on Mobile GPUs](2026-2611.00547-bitllm-efficient-low-bit-conversion-hiding-llm-decoding-on-mobile-gpus.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  モバイルGPU特有の2次元テクスチャメモリと低ビットALU制約に対し、レイアウト効率代理指標に基づくKVキャッシュの追記型セグメント切替、RGBAレーン整合パッキング、および逆量子化を後段へ隠蔽する整数パイプラインを統合し、既存エンジン比最大1.78倍の高速化と長文脈時の階段状遅延スパイク解消を実証した。
 
 - **2026-09 · [TierKV: Long-Context On-Device LLMs via Predictive Multi-Tier KV Caching](2026-2609.21172-tierkv-long-context-on-device-llms-via-predictive-multi-tier-kv-caching.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -579,7 +583,7 @@
 ### 3年前（2024-01〜2024-12）
 
 - **2024-06 · [PowerInfer-2: Fast Large Language Model Inference on a Smartphone](2024-2406.06282-powerinfer-2-fast-large-language-model-inference-on-a-smartphone.md)**  
-  実装：[✓](https://github.com/Tiiny-AI/PowerInfer) ・ リポジトリ内被引用：86  
+  実装：[✓](https://github.com/Tiiny-AI/PowerInfer) ・ リポジトリ内被引用：87  
   PowerInfer-2は、利用頻度を測った重みだけをスマホの高速メモリへ置き、残りをUFSから読みつつCPU・NPU計算と重ねて、容量不足と読出し待ちを減らす方式。
 
 - **2024-08 · [SwapMoE: Serving Off-the-shelf MoE-based Large Language Models with Tunable Memory Budget](2023-2308.15030-swapmoe-serving-off-the-shelf-moe-based-large-language-models-with-tunable-memor.md)**  

@@ -24,7 +24,7 @@
 - [10-kv-cache-offload-recomputation](../10-kv-cache-offload-recomputation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（120本）
+## 自動生成の論文一覧（122本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/14-agentic-inference-serving-runtime/)
 
@@ -50,11 +50,11 @@
   MORIはエージェントの直近の推論・ツール待機時間から相対アイドル度を求め、KVキャッシュをGPUとCPU DRAMへ容量適応的に配置して、高負荷時のスループットと応答性を改善する。
 
 - **2026-03 · [Efficient LLM Serving for Agentic Workflows: A Data Systems Perspective](2026-2603.16104-efficient-llm-serving-agentic-workflows-helium.md)**  
-  実装：[✓](https://github.com/mlsys-io/helium_demo) ・ リポジトリ内被引用：15  
+  実装：[✓](https://github.com/mlsys-io/helium_demo) ・ リポジトリ内被引用：16  
   エージェントワークフローを問い合わせ計画として解析し、共通部分削除、結果・KVの先行キャッシュ、接頭辞構造を見た費用認識スケジューリングを統合して、KVFlow比最大1.56倍、複合Tradingで最大1.34倍高速化する。
 
 - **2026-05 · [Agentic AI Workload Characteristics](2026-2605.26297-agentic-ai-workload-characteristics.md)**  
-  実装：✓ ・ リポジトリ内被引用：9  
+  実装：✓ ・ リポジトリ内被引用：10  
   ReAct型エージェントを追跡し、高い文脈再利用により実行がデコード支配となる一方、長寿命KV状態・再入場・ツール失敗が主要なシステム負荷になることを実測した研究。
 
 - **2026-02 · [RelayCaching：協調LLMの生成KVキャッシュ再利用](2026-2603.13289-relaycaching-accelerating-llm-collaboration-via-decoding-kv-cache-reuse.md)**  
@@ -218,6 +218,10 @@
 - **2026-11 · [Octopus: One Brain, Many Branches for Latent-KV Multi-Agent Reinforcement Learning](2026-2611.06956-octopus-one-brain-many-branches-for-latent-kv-multi-agent-reinforcement-.md)**  
   実装：[✓](https://github.com/shatianming5/octopus) ・ リポジトリ内被引用：0  
   エピソードを不変カーソル上の分岐DAGとしてGPU上で実行し、枝ごとの文脈分離、全注意層だけへの兄弟KVマウント、接頭辞重複排除付きのDAG-GRPO学習を組み合わせて、4Bモデルで深い検索の正解率を26.0パーセントから49.6パーセントへ上げる統合基盤。
+
+- **2026-11 · [MORTIS: Compiler-Guided KV-Cache Management for LLM Agent Programs](2026-2611.08638-mortis-compiler-guided-kv-cache-management-for-llm-agent-programs.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  型付きLLMエージェントプログラムのコンパイラ解析で変数ごとの共有類型・生存期間・呼出グラフを抽出し、実行時遷移統計と結合してプロンプト要素を共有順へ再配置するとともに4帯域のKVキャッシュ保持・退避制御を行うことで、SGLang比最大1.99倍のJCT短縮を達成した。
 
 - **2026-11 · [Contexture: Runtime Context Eviction for High-Throughput Agent Serving](2026-2611.26980-contexture-runtime-context-eviction-for-high-throughput-agent-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -411,6 +415,10 @@
   実装：[✓](https://github.com/ClawMobile/ClawMobile) ・ リポジトリ内被引用：0  
   一般的な画面操作型エージェントは、画面を解釈してタップや入力を決めるが、アプリ起動の遅延、画面遷移の非同期性、同じ場所に現れる別の操作対象などにより、言語モデルの計画が正しくても操作が失敗し得る。ClawMobileは、上位の計画と端末制御を分離し、構造化された端末命令を優先して使い、必要な場合だけ画面解釈型のエージェントへ処理を渡す。
 
+- **2026-02 · [AMV-L: Lifecycle-Managed Agent Memory for Tail-Latency Control in Long-Running LLM Systems](2026-2603.04443-amv-l-lifecycle-managed-agent-memory-for-tail-latency-control-in-long-ru.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  エージェント永続メモリの「総保持量」と「検索適格ワーキングセット」を分離し、オンライン効用値とヒステリシス付き3層（Hot/Warm/Cold）で類似度走査対象を有界化することで、TTL比スループット3.1倍・p99遅延4.4倍削減（2秒超過0.007%）とLRU比極端テール98%削減を実証した。
+
 - **2026-02 · [AgenticOCR: Parsing Only What You Need for Efficient Retrieval-Augmented Generation](2026-2602.24134-agenticocr-parsing-only-what-you-need-for-efficient-retrieval-augmented-.md)**  
   実装：[✓](https://github.com/OpenDataLab/AgenticOCR) ・ リポジトリ内被引用：0  
   AgenticOCRは、画像を含む長いPDF文書から回答を生成する検索拡張生成（Retrieval-Augmented Generation、RAG）において、検索されたページを丸ごと大規模な生成モデルへ渡す代わりに、質問に必要な領域を選んで拡大・回転・文字認識する方式である。
@@ -418,16 +426,16 @@
 ### 2年前（2025-01〜2025-12）
 
 - **2025-07 · [KVFlow: Efficient Prefix Caching for Accelerating LLM-Based Multi-Agent Workflows](2025-2507.07400-kvflow.md)**  
-  実装：✓ ・ リポジトリ内被引用：75  
+  実装：✓ ・ リポジトリ内被引用：76  
   エージェント実行グラフから将来再利用を予測してKV追出しとCPU→GPU先読みを制御し、SGLang HiCache比最大2.19倍高速化。
+
+- **2025-02 · [A-Mem: Agentic Memory for LLM Agents](2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md)**  
+  実装：[✓](https://github.com/WujiangXu/A-mem-sys) ・ リポジトリ内被引用：43  
+  従来の記憶システムでは、いつ保存し、どの形式で整理し、どの条件で取り出すかを開発者が固定する場合が多い。NeurIPS 2025正式掲載論文では、長期会話の質問応答データで六つの基盤モデルを評価し、特に時間推論や複数会話をまたぐ質問で改善を示した。
 
 - **2025-04 · [Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory](2025-2504.19413-mem0-building-production-ready-ai-agents-with-scalable-long-term-memory.md)**  
   実装：[✓](https://mem0.ai/research) ・ リポジトリ内被引用：42  
   Mem0は、長期にわたり対話を続ける大規模言語モデル（LLM）エージェントに対し、毎回の質問で過去の全会話を読み直す代わりに、今後も必要になる事実だけを抽出・統合・検索する外部記憶基盤を提案する。
-
-- **2025-02 · [A-Mem: Agentic Memory for LLM Agents](2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md)**  
-  実装：[✓](https://github.com/WujiangXu/A-mem-sys) ・ リポジトリ内被引用：42  
-  従来の記憶システムでは、いつ保存し、どの形式で整理し、どの条件で取り出すかを開発者が固定する場合が多い。NeurIPS 2025正式掲載論文では、長期会話の質問応答データで六つの基盤モデルを評価し、特に時間推論や複数会話をまたぐ質問で改善を示した。
 
 - **2025-01 · [Zep: A Temporal Knowledge Graph Architecture for Agent Memory](2025-2501.13956-zep-a-temporal-knowledge-graph-architecture-for-agent-memory.md)**  
   実装：✓ ・ リポジトリ内被引用：18  
@@ -478,7 +486,7 @@
   動的 投機的 Planning（DSP）は、大規模言語モデル（LLM）を用いたエージェントが一連の計画・操作を逐次生成する際、弱い近似エージェントが未来の複数ステップを先読みし、強い対象エージェントが並列に検証することで全体の完了時間を短縮する方式である。
 
 - **2025-11 · [AccelOpt: A Self-Improving LLM Agentic System for AI Accelerator Kernel Optimization](2025-2511.15915-accelopt-a-self-improving-llm-agentic-system-for-ai-accelerator-kernel-o.md)**  
-  実装：[✓](https://github.com/zhang677/AccelOpt) ・ リポジトリ内被引用：3  
+  実装：[✓](https://github.com/zhang677/AccelOpt) ・ リポジトリ内被引用：4  
   機械学習演算カーネルの実行速度は、同じ演算を表すコードでも、タイル形状、メモリ配置、命令選択、演算融合、パイプラインの設計によって大きく変わる。理論ピークに対する平均達成率は、Trainium 1で49%から61%、Trainium 2で45%から59%へ改善した。
 
 - **2025-09 · [Nova: Real-Time Agentic Vision-Language Model Serving with Adaptive Cross-Stage Parallelization](2025-2509.21301-nova-real-time-agentic-vision-language-model-serving-with-adaptive-cross.md)**  

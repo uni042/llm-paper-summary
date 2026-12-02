@@ -35,10 +35,15 @@
   "selection_reason": "GPUスレッドがRDMAを直接発行するGPU開始通信をNVSHMEM・NCCL GIN・DeepEP等で実測分解し、MoEモデルの細粒度で遅延敏感な分散推論通信の発行遅延やキュー共有の影響を定量化しており、分散推論と推論計測に直接貢献する。",
   "semantic_scholar_id": "3d2dd7f144e7557461da36a0a99ae19e211dc719",
   "source_url": "https://arxiv.org/abs/2610.01380",
-  "status": "ready",
+  "status": "superseded",
   "title": "GPU-Initiated Communication: Dissecting Down to the Bone",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-02T17:48:19+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/12-moe-parallelism-communication/2026-2610.01380-gpu-initiated-communication-dissecting-down-to-the-bone.md",
+  "represented_canonical_id": "arXiv:2610.01380",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

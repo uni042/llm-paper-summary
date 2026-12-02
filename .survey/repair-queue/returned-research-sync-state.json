@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "01bc06bc02380df5b0ab45c3845eafe7d3f1f925",
+  "base_commit": "f106f57c32bf2bbbf29f6123b2d26c1aa7a3bbec",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -812,6 +812,7 @@
     "2026-2602.07375-efficient-post-training-pruning-of-large-language-models-with-statistical-correction.json",
     "2026-2602.07465-on-the-importance-of-a-multi-scale-calibration-for-quantization.json",
     "2026-2602.07546-improving-variable-length-generation-in-diffusion-language-models-via-le.json",
+    "2026-2602.07778-attn-gs-attention-guided-context-compression-for-efficient-personalized.json",
     "2026-2602.07849-lqa-a-lightweight-quantized-adaptive-framework-for-vision-language-models-on-the-edge.json",
     "2026-2602.07958-accuracy-delay-trade-off-in-llm-offloading-via-token-level-uncertainty.json",
     "2026-2602.08005-residualkv-residual-based-kv-cache-compression-for-efficient-long-context-inference.json",
@@ -870,6 +871,7 @@
     "2026-2603.02737-ouroboros-wafer-scale-sram-cim-with-token-grained-pipelining-for-llm-inference.json",
     "2026-2603.02872-think-as-you-see-streaming-chain-of-thought-reasoning-for-large-vision-language-models.json",
     "2026-2603.04162-bielik-q2-sharp-a-comparative-study-of-extreme-2-bit-quantization-methods-for-a-polish-11b-language-model.json",
+    "2026-2603.04443-amv-l-lifecycle-managed-agent-memory-for-tail-latency-control-in-long-ru.json",
     "2026-2603.04460-vsprefill-vertical-slash-sparse-attention-with-lightweight-indexing-for-long-context-prefilling.json",
     "2026-2603.04514-progressive-refinement-regulation-for-accelerating-diffusion-language-model-decoding.json",
     "2026-2603.05454-beyond-scattered-acceptance-fast-and-coherent-inference-for-dlms-via-longest-stable-prefixes.json",
@@ -1271,6 +1273,7 @@
     "2026-2607.14618-polyq-codesigning-end-to-end-quantization-framework-for-scalable-edge-cpu-llm-inference.json",
     "2026-2607.14630-cross-layer-error-compensation-and-finite-sample-feature-statistics-matching-for-extreme-low-bit-quantization-of-large-l.json",
     "2026-2607.14695-reflex-real-time-vla-control-through-streaming-inference.json",
+    "2026-2607.15516-cache-aware-prompt-compression-a-two-tier-cost-model-for-llm-api-caching.json",
     "2026-2607.15689-efficient-frame-selection-for-long-videos-at-test-time-with-attention-based-mllm-selectors.json",
     "2026-2607.17143-edgecoinfer-hierarchical-collaborative-inference-for-on-device-multimodal-large-models.json",
     "2026-2607.17175-lmedge-qos-aware-llm-inference-orchestration-on-edge-clusters.json",
@@ -1337,6 +1340,7 @@
     "2026-2608.01665-allocation-before-ranking-decoupled-token-compression-for-omnillms.json",
     "2026-2608.01718-lacache-robust-semantic-caching-for-llm-serving.json",
     "2026-2608.01847-focus-fp4-optimization-via-coupled-relaxation-and-dual-granularity-scaling.json",
+    "2026-2608.01975-teller-non-intrusive-cross-layer-root-cause-analysis-for-llm-inference.json",
     "2026-2608.02031-learning-based-collaborative-mec-for-llm-inference-with-soft-deadline-awareness-via-transformer-enhanced-ppo.json",
     "2026-2608.02341-broadcast-rate-limits-in-wi-fi-a-forgotten-bottleneck-for-collaborative-edge-llm-inference.json",
     "2026-2608.02560-structured-memory-for-edge-language-models-persistent-context-and-corpus-retrieval-via-o-1-ssm-state-injection.json",
@@ -1390,6 +1394,7 @@
     "2026-2608.15762-global-simulation-guided-dynamic-operator-scheduling-for-efficient-multi-tenant-model-serving.json",
     "2026-2608.15817-rlcascaderouter-quality-estimator-free-cascade-routing-via-reinforcement-learning.json",
     "2026-2608.16425-paratempo-efficient-parallel-reasoning-via-temporal-confidence.json",
+    "2026-2608.17071-kernelarc-a-multi-agent-framework-for-gpu-kernel-optimization.json",
     "2026-2608.17336-tilemix-tile-centric-mixed-precision-attention-for-llm-inference-acceleration.json",
     "2026-2608.17616-mone-modular-neural-memory-for-efficient-long-context-inference.json",
     "2026-2608.18149-tokenpowersandbox-evidence-gated-cpu-first-screening-for-energy-aware-llm-serving.json",
@@ -1577,6 +1582,7 @@
     "2026-2610.00671-megaflux-skew-resilient-moe-megakernels-via-pipelined-expert-replication.json",
     "2026-2610.00894-clock-diffusion-efficient-semi-autoregressive-continuous-diffusion-language-models.json",
     "2026-2610.01160-serving-a-revisable-world-versioned-execution-for-interruptible-agents.json",
+    "2026-2610.01380-gpu-initiated-communication-dissecting-down-to-the-bone.json",
     "2026-2610.01785-veto-video-efficient-token-optimization-for-vision-language-models.json",
     "2026-2610.02229-efficient-flashattention-on-blackwell-via-fixed-shift-softmax-and-persistent-scheduling.json",
     "2026-2610.02233-budgeted-cache-repair-for-cross-context-kv-cache-reuse.json",
@@ -2006,6 +2012,7 @@
     "2026-2611.00486-integer-exact-microscaling-running-mxfp4-language-models-on-int8-matrix-units.json",
     "2026-2611.00495-understanding-gpu-megakernels-why-residency-can-mislead.json",
     "2026-2611.00506-weights-that-stay-on-chip-megakernels-for-serial-heads-in-speculative-decoding.json",
+    "2026-2611.00547-bitllm-efficient-low-bit-conversion-hiding-llm-decoding-on-mobile-gpus.json",
     "2026-2611.00646-when-shards-fly-cross-tensor-in-flight-conversion-for-low-latency-low-memory-weight-updates-in-disaggregated-rl.json",
     "2026-2611.00652-inference-first-training-underneath-layer-granular-lora-co-serving-with-layerloom.json",
     "2026-2611.00881-lads-lease-aware-delivery-scheduling-of-tool-results-for-language-model-agents.json",
@@ -2074,6 +2081,7 @@
     "2026-2611.08307-measured-coupling-for-parallel-decoding-in-diffusion-language-models.json",
     "2026-2611.08362-specctmc-exact-speculative-simulation-of-diffusion-language-model-continuous-time-markov-chains.json",
     "2026-2611.08363-strataflux-memory-hierarchy-native-low-bit-llm-inference.json",
+    "2026-2611.08638-mortis-compiler-guided-kv-cache-management-for-llm-agent-programs.json",
     "2026-2611.08669-chainflow-few-step-latent-flow-matching-for-speculative-decoding.json",
     "2026-2611.08770-rekv-overlapping-quantized-kv-transfer-and-suffix-recomputation.json",
     "2026-2611.09028-scout-before-you-route-predicting-task-success-and-token-count-from-a-small-llm-prefill.json",
@@ -60276,6 +60284,78 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2602.07778": {
+      "order": [
+        "2026-12-02T17:45:03+00:00",
+        "2026-2602.07778-attn-gs-attention-guided-context-compression-for-efficient-personalized.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2603.04443": {
+      "order": [
+        "2026-12-02T17:45:06+00:00",
+        "2026-2603.04443-amv-l-lifecycle-managed-agent-memory-for-tail-latency-control-in-long-ru.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2607.15516": {
+      "order": [
+        "2026-12-02T17:45:09+00:00",
+        "2026-2607.15516-cache-aware-prompt-compression-a-two-tier-cost-model-for-llm-api-caching.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2608.01975": {
+      "order": [
+        "2026-12-02T17:45:12+00:00",
+        "2026-2608.01975-teller-non-intrusive-cross-layer-root-cause-analysis-for-llm-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2608.17071": {
+      "order": [
+        "2026-12-02T17:45:16+00:00",
+        "2026-2608.17071-kernelarc-a-multi-agent-framework-for-gpu-kernel-optimization.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.01380": {
+      "order": [
+        "2026-12-02T17:45:19+00:00",
+        "2026-2610.01380-gpu-initiated-communication-dissecting-down-to-the-bone.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.00547": {
+      "order": [
+        "2026-12-02T17:45:22+00:00",
+        "2026-2611.00547-bitllm-efficient-low-bit-conversion-hiding-llm-decoding-on-mobile-gpus.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.08638": {
+      "order": [
+        "2026-12-02T17:45:25+00:00",
+        "2026-2611.08638-mortis-compiler-guided-kv-cache-management-for-llm-agent-programs.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -75887,6 +75967,30 @@
     "arxiv:2607.01916": [
       "papers/inference/14-agentic-inference-serving-runtime/2026-2607.01916-contextsniper-anttrail-s-token-efficient-code-memory-for-repository-leve.md",
       "papers/inference/14-agentic-inference-serving-runtime/2026-2607.01916-contextsniper-anttrail-s-token-efficient-code-memory-for-repository-leve.md"
+    ],
+    "arxiv:2602.07778": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2602.07778-attn-gs-attention-guided-context-compression-for-efficient-personalized-.md"
+    ],
+    "arxiv:2603.04443": [
+      "papers/inference/14-agentic-inference-serving-runtime/2026-2603.04443-amv-l-lifecycle-managed-agent-memory-for-tail-latency-control-in-long-ru.md"
+    ],
+    "arxiv:2607.15516": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2607.15516-cache-aware-prompt-compression-a-two-tier-cost-model-for-llm-api-caching.md"
+    ],
+    "arxiv:2608.01975": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2608.01975-teller-non-intrusive-cross-layer-root-cause-analysis-for-llm-inference.md"
+    ],
+    "arxiv:2608.17071": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2608.17071-kernelarc-a-multi-agent-framework-for-gpu-kernel-optimization.md"
+    ],
+    "arxiv:2610.01380": [
+      "papers/inference/12-moe-parallelism-communication/2026-2610.01380-gpu-initiated-communication-dissecting-down-to-the-bone.md"
+    ],
+    "arxiv:2611.00547": [
+      "papers/inference/08-edge-on-device-llm-systems/2026-2611.00547-bitllm-efficient-low-bit-conversion-hiding-llm-decoding-on-mobile-gpus.md"
+    ],
+    "arxiv:2611.08638": [
+      "papers/inference/14-agentic-inference-serving-runtime/2026-2611.08638-mortis-compiler-guided-kv-cache-management-for-llm-agent-programs.md"
     ]
   }
 }

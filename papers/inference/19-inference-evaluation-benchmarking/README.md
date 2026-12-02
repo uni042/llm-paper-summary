@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（340本）
+## 自動生成の論文一覧（341本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -513,6 +513,10 @@
 - **2026-08 · [Thinking Hard, Not Smart: Reasoning Models Fail to Ration Test-Time Compute Across Questions](2026-2608.07968-thinking-hard-not-smart-reasoning-models-fail-to-ration-test-time-comput.md)**  
   実装：[✓](https://github.com/Fcr09/thinking-hard-not-smart) ・ リポジトリ内被引用：0  
   長い思考を許す推論言語モデルは、一問ごとの数学・コード問題で精度を高められる。しかし現実の計算資源は有限であり、複数の依頼を同時に処理する場合には「どの問題へ何トークン使うか」「いつ諦めて別の問題へ進むか」という別の判断が必要になる。この論文は新しい高速化カーネルや推論サービング基盤を提案するものではない。
+
+- **2026-08 · [TELLER: Non-intrusive Cross-Layer Root-Cause Analysis for LLM Inference](2026-2608.01975-teller-non-intrusive-cross-layer-root-cause-analysis-for-llm-inference.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  NVTX/CUPTIとサービスログを非侵入で同期してリクエスト単位の呼出木を再構築し、因果文脈スライスと構造保持型トレース Pair Encoding（83.88%長削減）およびマルチモーダル診断モデルで異常ステップ検知F1 0.916と疑わしい演算子の自動特定を実現した。
 
 - **2026-08 · [Task-Aware Spectral Pruning: A Mixture-of-Masks Framework for Efficient LLM Inference](2026-2609.29499-task-aware-spectral-pruning-a-mixture-of-masks-framework-for-efficient-l.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

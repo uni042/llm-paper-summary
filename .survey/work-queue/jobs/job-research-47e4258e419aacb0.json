@@ -35,10 +35,15 @@
   "selection_reason": "BitLLMはモバイルGPU上の低ビット量子化LLMデコードで律速となる量子化・浮動小数点間の型変換とKVキャッシュ増大による非効率なメモリアクセスに対し、KVキャッシュの適応レイアウト・パッキングと型変換を計算ホットパス外へ遅延・重畳する整数ネイティブ実行パイプラインを備えたモバイル推論エンジンで、既存エンジン比平均1.47〜1.78倍の高速化とトークンあたり最大88.9%のエネルギー削減を示す直接の推論システム貢献が確認できるためacceptとする。",
   "semantic_scholar_id": "9308a312cc60d2ad79d109b814b639692ffab6af",
   "source_url": "https://arxiv.org/abs/2611.00547",
-  "status": "ready",
+  "status": "superseded",
   "title": "BitLLM: Efficient Low-Bit, Conversion-Hiding LLM Decoding on Mobile GPUs",
   "type": "research",
   "venue": "Proceedings of the 32nd ACM International Conference on Architectural Support for Programming Languages and Operating Systems, Volume 1",
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-02T17:48:19+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/08-edge-on-device-llm-systems/2026-2611.00547-bitllm-efficient-low-bit-conversion-hiding-llm-decoding-on-mobile-gpus.md",
+  "represented_canonical_id": "arXiv:2611.00547",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }
