@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "a7d4a9f6ee9b37ef597d34cd6f4aef8348df964d",
+  "base_commit": "ba3b4aad23f3d7ffb583ee113ad858c07b5e088d",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -25610,39 +25610,11 @@
     },
     "arXiv:2210.17114": {
       "order": [
-        "2026-11-15T22:46:33+00:00",
-        "retry-research-7d205a284202--file_0000000071ec81f59b7fa3659622581e--2022-2210.17114-quala-minilm-research-20261113-0445-scheduled-chat-45-r01.json"
+        "2026-12-02T08:36:26+00:00",
+        "2022-2210.17114-quala-minilm-a-quantized-length-adaptive-minilm.json"
       ],
-      "status": "blocked_quality",
-      "result": {
-        "schema_version": 1,
-        "artifact_type": "research",
-        "status": "blocked_quality",
-        "source_sha256": "24498ce6bc8379ea606c29a0fd0446b943f5d207258ecd259665f7f7144d5638",
-        "normalized_source_sha256": null,
-        "japanese_normalized": false,
-        "blocked_path": ".survey/import-inbox/blocked/research/retry-research-7d205a284202--file_0000000071ec81f59b7fa3659622581e--2022-2210.17114-quala-minilm-research-20261113-0445-scheduled-chat-45-r01.md",
-        "canonical_id": "arXiv:2210.17114",
-        "worker_completed_at": "2026-11-13T04:44:00+09:00",
-        "worker_run_key": "20261113-0445-scheduled-chat-45/r01",
-        "quality_metrics": {
-          "quality_gate_version": "2026-10-07-v1",
-          "body_chars": 3156,
-          "body_paragraphs": 15,
-          "method_chars": 1101,
-          "method_paragraphs": 5,
-          "evaluation_chars": 114,
-          "limitation_chars": 472,
-          "insufficiency_flags": [
-            "評価説明量 114 < 500"
-          ]
-        },
-        "failures": [
-          "説明不足トリガー: 評価説明量 114 < 500",
-          "長文定型文の再利用を検出: papers/inference/99-other-inference-systems/2022-2210.17114-quala-minilm-a-quantized-length-adaptive-minilm.md と 12 段落 / 2771文字 (100.0%) が完全一致"
-        ],
-        "processed_at": "2026-11-15T22:46:33+00:00"
-      },
+      "status": "imported",
+      "result": null,
       "return_count": 4
     },
     "arXiv:2405.17233": {
@@ -50500,7 +50472,7 @@
         ],
         "processed_at": "2026-12-02T08:36:21+00:00"
       },
-      "return_count": 1
+      "return_count": 2
     },
     "arXiv:2509.11177": {
       "order": [
@@ -59305,7 +59277,7 @@
     },
     "DOI:10.1145/3721146.3721941": {
       "order": [
-        "2026-11-30T06:56:56+00:00",
+        "2026-12-02T08:36:40+00:00",
         "2025-ceb720ad58f9-leveraging-approximate-caching-for-faster-retrieval-augmented-generation.json"
       ],
       "status": "imported",
@@ -65505,6 +65477,7 @@
       "papers/inference/08-edge-on-device-llm-systems/2025-2509.25155-context-driven-performance-modeling-for-causal-inference-operators-on-ne.md"
     ],
     "arxiv:2210.17114": [
+      "papers/inference/99-other-inference-systems/2022-2210.17114-quala-minilm-a-quantized-length-adaptive-minilm.md",
       "papers/inference/99-other-inference-systems/2022-2210.17114-quala-minilm-a-quantized-length-adaptive-minilm.md"
     ],
     "arxiv:2405.17233": [
@@ -75340,6 +75313,7 @@
     "doi:10.18653/v1/2026.acl-srw.70": [
       "papers/inference/99-other-inference-systems/2026-e6f6b46aa46d-conformal-llm-routing-with-distribution-free-safety-guarantees.md",
       "papers/inference/99-other-inference-systems/2026-e6f6b46aa46d-conformal-llm-routing-with-distribution-free-safety-guarantees.md",
+      "papers/inference/99-other-inference-systems/2026-e6f6b46aa46d-conformal-llm-routing-with-distribution-free-safety-guarantees.md",
       "papers/inference/99-other-inference-systems/2026-e6f6b46aa46d-conformal-llm-routing-with-distribution-free-safety-guarantees.md"
     ],
     "doi:10.18653/v1/2024.emnlp-demo.30": [
@@ -75351,6 +75325,7 @@
       "papers/inference/17-pim-near-data-acceleration/2024-d6194162ff96-pim-gpt-a-hybrid-process-in-memory-accelerator-for-autoregressive-transf.md"
     ],
     "doi:10.18653/v1/2024.emnlp-main.563": [
+      "papers/inference/99-other-inference-systems/2024-eb42e131b236-breaking-relu-barrier-generalized-moefication-for-dense-pretrained-model.md",
       "papers/inference/99-other-inference-systems/2024-eb42e131b236-breaking-relu-barrier-generalized-moefication-for-dense-pretrained-model.md",
       "papers/inference/99-other-inference-systems/2024-eb42e131b236-breaking-relu-barrier-generalized-moefication-for-dense-pretrained-model.md",
       "papers/inference/99-other-inference-systems/2024-eb42e131b236-breaking-relu-barrier-generalized-moefication-for-dense-pretrained-model.md"
@@ -75412,6 +75387,7 @@
       "papers/inference/11-llm-serving-scheduling-disaggregation/2025-ab6ea28d1fd1-ppqformer-privacy-preserving-quantized-transformer-for-efficient-and-sec.md"
     ],
     "doi:10.1145/3721146.3721941": [
+      "papers/inference/99-other-inference-systems/2025-ceb720ad58f9-leveraging-approximate-caching-for-faster-retrieval-augmented-generation.md",
       "papers/inference/99-other-inference-systems/2025-ceb720ad58f9-leveraging-approximate-caching-for-faster-retrieval-augmented-generation.md",
       "papers/inference/99-other-inference-systems/2025-ceb720ad58f9-leveraging-approximate-caching-for-faster-retrieval-augmented-generation.md"
     ],
@@ -75604,6 +75580,7 @@
       "papers/inference/99-other-inference-systems/2026-2502.11444-retrolm-retrieval-augmented-kvs-for-long-context-processing.md"
     ],
     "doi:10.5753/sbrc.2026.19707": [
+      "papers/inference/99-other-inference-systems/2026-71e90816e2bd-melhorando-a-efici-ncia-energ-tica-na-execu-o-de-llms-via-controle-de-po.md",
       "papers/inference/99-other-inference-systems/2026-71e90816e2bd-melhorando-a-efici-ncia-energ-tica-na-execu-o-de-llms-via-controle-de-po.md",
       "papers/inference/99-other-inference-systems/2026-71e90816e2bd-melhorando-a-efici-ncia-energ-tica-na-execu-o-de-llms-via-controle-de-po.md",
       "papers/inference/99-other-inference-systems/2026-71e90816e2bd-melhorando-a-efici-ncia-energ-tica-na-execu-o-de-llms-via-controle-de-po.md"
