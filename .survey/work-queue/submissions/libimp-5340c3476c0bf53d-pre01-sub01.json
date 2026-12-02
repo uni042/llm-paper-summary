@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "The LLM Already Knows: Estimating LLM-Perceived Question Difficulty via Hidden Representations",
+      "source_url": "https://arxiv.org/abs/2509.12886",
+      "year": 2025,
+      "published": "2025-09-16",
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "citation_count": 37,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Estimating the difficulty of input questions as perceived by large language models (LLMs) is essential for accurate performance evaluation and adaptive inference. Existing methods typically rely on repeated response sampling, auxiliary models, or fine-tuning the target model itself, which may incur substantial computational costs or compromise generality. In this paper, we propose a novel approach for difficulty estimation that leverages only the hidden representations produced by the target LLM. We model the token-level generation process as a Markov chain and define a value function to estimate the expected output quality given any hidden state. This allows for efficient and accurate difficulty estimation based solely on the initial hidden state, without generating any output tokens. Extensive experiments across both textual and multimodal tasks demonstrate that our method consistently outperforms existing baselines in difficulty estimation. Moreover, we apply our difficulty estimates to guide adaptive reasoning strategies, including Self-Consistency, Best-of-N, and Self-Refine, achieving higher inference efficiency with fewer generated tokens.",
+      "identifiers": [
+        "SemanticScholar:965f51b965fc310daa29eaa4cbdea679591a8eb8"
+      ],
+      "semantic_scholar_id": "965f51b965fc310daa29eaa4cbdea679591a8eb8",
+      "canonical_id": "arXiv:2509.12886",
+      "arxiv_id": "2509.12886",
+      "doi": "10.48550/arXiv.2509.12886",
+      "authors": [
+        "Yu-Bo Zhu",
+        "Dong-Rui Liu",
+        "Ze-Cheng Lin",
+        "Wei Tong",
+        "S. Zhong",
+        "Jing Shao"
+      ],
+      "priority": 47,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 37,
+        "citation_count": 37,
+        "total": 47,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 442,
+        "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+      },
+      "reason": "目標LLMの初期隠れ状態だけから質問難易度を推定し、Self-ConsistencyやBest-of-N等の適応的推論戦略を誘導して生成トークン数を削減し推論効率を上げる手法であり、推論時計算配分への直接の技術的貢献がabstractで具体的に示されている。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-5340c3476c0b",
+    "round": "libimp-5340c3476c0bf53d-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-5340c3476c0bf53d-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-5340c3476c0bf53d-pre01.json",
+    "receipt": "sha256:ce7ee9adde4508eaa3c3b164eb37fea15ab6e113a6adb30856e14a8d0bf78d75"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-5340c3476c0b",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

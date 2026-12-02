@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Syntactic and Semantic Control of Large Language Models via Sequential Monte Carlo",
+      "source_url": "https://arxiv.org/abs/2504.13139",
+      "year": 2025,
+      "published": "2025-04-17",
+      "venue": "International Conference on Learning Representations",
+      "citation_count": 64,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "A wide range of LM applications require generating text that conforms to syntactic or semantic constraints. Imposing such constraints can be naturally framed as probabilistic conditioning, but exact generation from the resulting distribution -- which can differ substantially from the LM's base distribution -- is generally intractable. In this work, we develop an architecture for controlled LM generation based on sequential Monte Carlo (SMC). Our SMC framework allows us to flexibly incorporate domain- and problem-specific constraints at inference time, and efficiently reallocate computational resources in light of new information during the course of generation. By comparing to a number of alternatives and ablations on four challenging domains -- Python code generation for data science, text-to-SQL, goal inference, and molecule synthesis -- we demonstrate that, with little overhead, our approach allows small open-source language models to outperform models over 8x larger, as well as closed-source, fine-tuned ones. In support of the probabilistic perspective, we show that these performance improvements are driven by better approximation to the posterior distribution. Our system builds on the framework of Lew et al. (2023) and integrates with its language model probabilistic programming language, giving users a simple, programmable way to apply SMC to a broad variety of controlled generation problems.",
+      "identifiers": [
+        "SemanticScholar:7874c6e5d7313a98b832918d5cb7f1b10ffea4fb"
+      ],
+      "semantic_scholar_id": "7874c6e5d7313a98b832918d5cb7f1b10ffea4fb",
+      "canonical_id": "arXiv:2504.13139",
+      "arxiv_id": "2504.13139",
+      "doi": "10.48550/arXiv.2504.13139",
+      "authors": [
+        "João Loula",
+        "Benjamin LeBrun",
+        "Li Du",
+        "Ben Lipkin",
+        "Clemente Pasti",
+        "Gabriel Grand",
+        "Tianyu Liu",
+        "Yahya Emara",
+        "Marjorie Freedman",
+        "Jason Eisner",
+        "Ryan Cotterell",
+        "Vikash K. Mansinghka",
+        "Alexander K. Lew",
+        "Tim Vieira",
+        "Timothy J. O'Donnell"
+      ],
+      "priority": 74,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 64,
+        "citation_count": 64,
+        "total": 74,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 594,
+        "matched_prestigious_venue": "International Conference on Learning Representations"
+      },
+      "reason": "Sequential Monte Carloで制約付き生成を確率的 conditioning として推論時に実行し、生成途中で計算資源を再配分するデコード枠組みを提案しており、LLM推論・デコーディングへの直接貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-3f8924aaa7b8",
+    "round": "libimp-3f8924aaa7b8a4c8-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-3f8924aaa7b8a4c8-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-3f8924aaa7b8a4c8-pre01.json",
+    "receipt": "sha256:bbd37af5b8ed223e699ba1a1b2f99f6032fcf6439543b176046dfc956bcdfb73"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-3f8924aaa7b8",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

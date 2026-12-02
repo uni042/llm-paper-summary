@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-cont-20261202-w7::chunk-0006-of-0009",
+  "reference_main_sha": "7f8ba385ce4b2ddf1d29dd480fb4bd122495078c",
+  "origin": "discovery_worklist",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/app14073076",
+      "identity_tokens": [
+        "DOI:10.3390/app14073076"
+      ],
+      "title": "Extending Context Window in Large Language Models with Segmented Base Adjustment for Rotary Position Embeddings",
+      "reason": "RoPEの基底を次元ごとに区間調整して文脈窓を効率的に拡張するSBA-RoPEを提案し、Pythia-2.8Bのファインチューニングとpasskey検索・パープレキシティで検証している。長文脈処理は推論にも関わるが、手法の中核は位置埋め込みのモデル側改変と追加学習であり、推論システムとしての機構ではないため境界とした。",
+      "source_url": "https://doi.org/10.3390/app14073076",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 335
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2309.16976",
+      "identity_tokens": [
+        "arXiv:2309.16976"
+      ],
+      "title": "Benchmarking and In-depth Performance Study of Large Language Models on Habana Gaudi Processors",
+      "reason": "Habana Gaudiプロセッサ上でTransformerと2つのLLMの性能をMME/TPCの比較、利用率最適化、長系列でのボトルネック分析、エンドツーエンド評価により体系的に計測した性能研究である。推論基盤の計測に近接するが、要旨の主眼はGaudi上での学習の最適化指針に置かれており、推論専用の貢献としては限定的である。",
+      "source_url": "https://arxiv.org/abs/2309.16976",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 335
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2407.11007",
+      "identity_tokens": [
+        "arXiv:2407.11007"
+      ],
+      "title": "Panacea: A foundation model for clinical trial search, summarization, design, and recruitment",
+      "reason": "臨床試験の検索・要約・設計・被験者募集を支援する基盤モデルPanaceaの構築という医療応用が目的であり、ドメイン特化モデルの能力開発の研究である。推論システムへの貢献は要旨にない。",
+      "source_url": "https://arxiv.org/abs/2407.11007",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 336
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.18904",
+      "identity_tokens": [
+        "arXiv:2502.18904"
+      ],
+      "title": "An Empirical Study on Commit Message Generation Using LLMs via In-Context Learning",
+      "reason": "インコンテキスト学習によるコミットメッセージ生成を実証的に評価するソフトウェア工学応用の研究であり、LLMの利用方法の検証が中心である。推論の仕組みそのものへの技術的貢献はない。",
+      "source_url": "https://arxiv.org/abs/2502.18904",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 336
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.10620",
+      "identity_tokens": [
+        "arXiv:2503.10620"
+      ],
+      "title": "From Tower to Spire: Adding the Speech Modality to a Translation-Specialist LLM",
+      "reason": "既存の多言語LMへ音声モダリティを統合し音声翻訳・文字起こしを可能にするSpireというモデル自体の開発であり、モダリティ拡張と翻訳能力が主題である。推論システムへの貢献は示されていない。",
+      "source_url": "https://arxiv.org/abs/2503.10620",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 336
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.11462",
+      "identity_tokens": [
+        "arXiv:2505.11462"
+      ],
+      "title": "Disentangling Reasoning and Knowledge in Medical Large Language Models",
+      "reason": "医療LLMのベンチマーク11件を推論重視と知識重視に分離し、診断的思考と事実想起の混在を切り分ける評価研究である。能力評価の精緻化が目的であり、推論実行システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2505.11462",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 337
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.18917",
+      "identity_tokens": [
+        "arXiv:2505.18917"
+      ],
+      "title": "Behavior Injection: Preparing Language Models for Reinforcement Learning",
+      "reason": "強化学習ファインチューニングへの応答のばらつきを説明するため、学習前に振る舞いを注入するBehavior Injectionという事後学習手法の研究である。対象は学習段階の改善であり、推論システムとは無関係である。",
+      "source_url": "https://arxiv.org/abs/2505.18917",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 337
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.21908",
+      "identity_tokens": [
+        "arXiv:2505.21908"
+      ],
+      "title": "Reinforcement Learning for Out-of-Distribution Reasoning in LLMs: An Empirical Study on Diagnosis-Related Group Coding",
+      "reason": "DRG（診断群分類）コーディングという病院業務の分布外タスクに強化学習を適用する実証研究であり、医療事務応用と学習手法の検証が中心である。推論基盤への技術的貢献はない。",
+      "source_url": "https://arxiv.org/abs/2505.21908",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 337
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.22942",
+      "identity_tokens": [
+        "arXiv:2505.22942"
+      ],
+      "title": "WorkForceAgent-R1: Incentivizing Reasoning Capability in LLM-based Web Agents via Reinforcement Learning",
+      "reason": "企業向けWebナビゲーションを行うLLMエージェントの推論能力を強化学習で高めるWorkForceAgent-R1の研究であり、エージェントの能力学習が主題である。推論システムの高速化や基盤技術は扱っていない。",
+      "source_url": "https://arxiv.org/abs/2505.22942",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 338
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.01380",
+      "identity_tokens": [
+        "arXiv:2506.01380"
+      ],
+      "title": "Playing with Transformer at 30+ FPS via Next-Frame Diffusion",
+      "reason": "次フレーム拡散による自己回帰ビデオ生成モデルNFDの提案であり、インタラクティブ動画生成とストリーミング再生の品質・速度を扱う映像生成の研究である。LLM推論システムの対象範囲には含まれない。",
+      "source_url": "https://arxiv.org/abs/2506.01380",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 338
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.17788",
+      "identity_tokens": [
+        "arXiv:2506.17788"
+      ],
+      "title": "Bayesian Social Deduction with Graph-Informed Language Models",
+      "reason": "人狼系のソーシャルディダクションゲームAvalonで推論言語モデルの社会的推論の限界を評価する研究であり、他者の信念推論という能力評価が目的である。推論実行の技術への貢献はない。",
+      "source_url": "https://arxiv.org/abs/2506.17788",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 338
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2210.11017",
+      "identity_tokens": [
+        "arXiv:2210.11017"
+      ],
+      "title": "Multi-Granularity Optimization for Non-Autoregressive Translation",
+      "reason": "非自己回帰翻訳の独立性仮定による性能劣化を、多粒度の最適化と損失設計で緩和する機械翻訳モデルの学習研究である。低遅延はNATの性質として言及されるが、本論文の貢献は翻訳品質のための学習手法でありLLM推論システムではない。",
+      "source_url": "https://arxiv.org/abs/2210.11017",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 22
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2025.acl-long.28",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2025.acl-long.28"
+      ],
+      "title": "Extending LLM Context Window with Adaptive Grouped Positional Encoding: A Training-Free Method",
+      "reason": "相対位置の再利用回数を距離に応じて増やす訓練不要の位置符号化AdaGroPEを提案し、既存LLMへ差し込むだけで長文脈理解を改善するとしている。推論時に追加学習なしで長文脈へ対応できる点は推論運用に近接するが、貢献の中核は位置埋め込みというモデル表現の改変であり、推論システム機構ではないため境界とした。",
+      "source_url": "https://doi.org/10.18653/v1/2025.acl-long.28",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 87
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2504.02789",
+      "identity_tokens": [
+        "arXiv:2504.02789"
+      ],
+      "title": "Strong Memory, Weak Control: An Empirical Study of Executive Functioning in LLMs",
+      "reason": "ワーキングメモリと実行機能という認知科学の観点からLLMの能力を実証評価する研究であり、人間の認知との対比による能力測定が目的である。推論システムへの技術的貢献はない。",
+      "source_url": "https://arxiv.org/abs/2504.02789",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 88
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1002/smr.2571",
+      "identity_tokens": [
+        "DOI:10.1002/smr.2571"
+      ],
+      "title": "CodeBERT‐Attack: Adversarial attack against source code deep learning models via pre‐trained model",
+      "reason": "事前学習モデルを用いたソースコード深層学習モデルへの敵対的攻撃CodeBERT-Attackの研究であり、コードモデルのセキュリティ・堅牢性が主題である。LLM推論システムとは無関係である。",
+      "source_url": "https://doi.org/10.1002/smr.2571",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 339
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ACCESS.2024.3480953",
+      "identity_tokens": [
+        "DOI:10.1109/ACCESS.2024.3480953"
+      ],
+      "title": "TFEformer: Temporal Feature Enhanced Transformer for Multivariate Time Series Forecasting",
+      "reason": "タイトルが多変量時系列予測のためのTransformer改良TFEformerを明示しており、時系列予測という異分野応用が主題である。LLM推論とは関係がないためタイトル段階で対象外とした。",
+      "source_url": "https://doi.org/10.1109/ACCESS.2024.3480953",
+      "body_check": "title_screen_only; abstract_not_read; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 339
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2406.13555",
+      "identity_tokens": [
+        "arXiv:2406.13555"
+      ],
+      "title": "BiLD: Bi-directional Logits Difference Loss for Large Language Model Distillation",
+      "reason": "教師LLMのロジットのロングテールノイズを除き順位情報を活かす双方向ロジット差分損失BiLDによる知識蒸留の研究であり、小型学生モデルの学習手法が貢献である。デプロイ課題を動機とするが、推論時の機構ではなく学習単独の改善である。",
+      "source_url": "https://arxiv.org/abs/2406.13555",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 339
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2407.11422",
+      "identity_tokens": [
+        "arXiv:2407.11422"
+      ],
+      "title": "Reflective Instruction Tuning: Mitigating Hallucinations in Large Vision-Language Models",
+      "reason": "大規模視覚言語モデルのハルシネーションを内省的なインストラクションチューニングで抑える学習手法の研究であり、出力品質の改善が目的である。推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2407.11422",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 340
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.13499",
+      "identity_tokens": [
+        "arXiv:2505.13499"
+      ],
+      "title": "Optimal Control for Transformer Architectures: Enhancing Generalization, Robustness and Efficiency",
+      "reason": "最適制御理論の観点からTransformerの学習とアーキテクチャ設計に指針を与える理論的枠組みの研究であり、汎化・堅牢性・パラメータ効率を学習面で論じている。推論実行のシステム技術ではない。",
+      "source_url": "https://arxiv.org/abs/2505.13499",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 340
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.24181",
+      "identity_tokens": [
+        "arXiv:2505.24181"
+      ],
+      "title": "SCOUT: Teaching Pre-trained Language Models to Enhance Reasoning via Flow Chain-of-Thought",
+      "reason": "フロー型Chain-of-Thoughtによる再帰的推論で事前学習言語モデルの推論能力を高めるSCOUTという学習・プロンプト手法の研究であり、推論能力の向上自体が目的である。サービングやデコード機構への貢献は要旨にない。",
+      "source_url": "https://arxiv.org/abs/2505.24181",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 340
+    }
+  ],
+  "parent_run_key": "muse-cont-20261202-w7",
+  "chunk_index": 6,
+  "chunk_count": 9,
+  "source_record_count": 180
+}

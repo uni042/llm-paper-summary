@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-cont-20261202-w7::chunk-0004-of-0009",
+  "reference_main_sha": "7f8ba385ce4b2ddf1d29dd480fb4bd122495078c",
+  "origin": "discovery_worklist",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2501.14755",
+      "identity_tokens": [
+        "arXiv:2501.14755"
+      ],
+      "title": "Data-Juicer 2.0: Cloud-Scale Adaptive Data Processing for and with Foundation Models",
+      "reason": "基盤モデル向けのデータ処理システムであり、100以上のデータ処理オペレータによる分析・合成・注釈と事後学習用データの前処理をクラウド規模で実行することが主題である。要旨で扱われるのは学習データのパイプラインとそのスケーラビリティであり、LLMの推論・サービング・デコード過程そのものへの技術的貢献は確認できない。",
+      "source_url": "https://arxiv.org/abs/2501.14755",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 326
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.12392",
+      "identity_tokens": [
+        "arXiv:2505.12392"
+      ],
+      "title": "SLOT: Sample-specific Language Model Optimization at Test-time",
+      "reason": "テスト時に最終隠れ層へ加える軽量なサンプル固有パラメータベクトルを数ステップ最適化し、最終層特徴のキャッシュで適応を効率化する推論時手法である。推論過程自体を改変する点で推論には関わるが、目的はGSM8KやGPQAでの精度向上であり、スループットやレイテンシといったサービング効率へのシステム的貢献は要旨に示されていない。",
+      "source_url": "https://arxiv.org/abs/2505.12392",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 326
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2508.19609",
+      "identity_tokens": [
+        "arXiv:2508.19609"
+      ],
+      "title": "FinCast: A Foundation Model for Financial Time-Series Forecasting",
+      "reason": "金融時系列予測専用の基盤モデルを大規模金融データで学習し、ゼロショット予測性能を評価したドメインモデルの研究である。対象は株式・商品・先物等の予測タスクであり、LLM推論システムへの技術的貢献は要旨のどこにも現れない。",
+      "source_url": "https://arxiv.org/abs/2508.19609",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 326
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.24284",
+      "identity_tokens": [
+        "arXiv:2510.24284"
+      ],
+      "title": "MCP-Flow: Facilitating LLM Agents to Master Real-World, Diverse and Scaling MCP Tools",
+      "reason": "MCPサーバの自動発見、命令・関数呼び出しデータの合成、軌跡収集とモデル学習を行うデータ構築パイプラインの提案であり、1166サーバ・11536ツールからのデータ生成とエージェントのツール利用能力の向上が成果である。学習データと能力向上が主題で、推論基盤やサービング効率への貢献ではない。",
+      "source_url": "https://arxiv.org/abs/2510.24284",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 327
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3566097.3567867",
+      "identity_tokens": [
+        "DOI:10.1145/3566097.3567867"
+      ],
+      "title": "TiC-SAT: Tightly-coupled Systolic Accelerator for Transformers",
+      "reason": "Transformer実行を高速化する密結合型シストリックアレイアクセラレータを専用ISA拡張とともに提案し、密結合構造を活かしたソフトウェア最適化でデータ再利用を最大化してキャッシュ階層のミス率を下げる。BERT-largeで最大89.5倍の高速化をフルシステムシミュレーションで示しており、リソース制約プラットフォーム上でのTransformer推論実行への直接のハードウェア貢献である。",
+      "source_url": "https://doi.org/10.1145/3566097.3567867",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 85
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2210.06210",
+      "identity_tokens": [
+        "arXiv:2210.06210"
+      ],
+      "title": "Pruning Pre-trained Language Models Without Fine-Tuning",
+      "reason": "一次情報を用いる枝刈りをファインチューニングなしで下流タスク適応と目標スパース化に使うStatic Model Pruningの提案であり、評価軸は各スパース率でのタスク性能と、ファインチューニングを省くことによるパラメータ効率である。モデル圧縮の一手法ではあるが、主眼は学習・適応手順の簡略化にあり、推論時の速度やメモリ削減といった推論効率の検証は要旨に含まれない。",
+      "source_url": "https://arxiv.org/abs/2210.06210",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 86
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2402.07625",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2402.07625"
+      ],
+      "title": "AutoMathText: Autonomous Data Selection with Language Models for Mathematical Texts",
+      "reason": "ベース言語モデル自身をゼロショットの生成分類器として数学テキストの品質を選別するAutoDSと、継続事前学習用データセットAutoMathTextの構築が主題である。事前学習のトークン効率改善を目的とするデータキュレーション研究であり、LLM推論システムへの貢献はない。",
+      "source_url": "https://doi.org/10.48550/arXiv.2402.07625",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 327
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2006.10270",
+      "identity_tokens": [
+        "arXiv:2006.10270"
+      ],
+      "title": "Multi-branch Attentive Transformer",
+      "reason": "注意層を複数ブランチの平均で構成するTransformer変種MATと、drop-branchやproximal initializationといった学習時正則化手法の提案であり、機械翻訳・コード生成・自然言語理解での精度改善を示す。モデルアーキテクチャの表現力に関する研究で、推論効率やサービングへの貢献は扱われていない。",
+      "source_url": "https://arxiv.org/abs/2006.10270",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 327
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2102.06336",
+      "identity_tokens": [
+        "arXiv:2102.06336"
+      ],
+      "title": "Dancing along Battery: Enabling Transformer with Run-time Reconfigurability on Mobile Devices",
+      "reason": "ブロック構造化枝刈りとパターン枝刈りを組み合わせたAutoMLフレームワークRT3により、Transformer系NLPモデルをモバイルデバイス上で実行時再構成可能にし、DVFSの周波数レベルに応じて軽量なパターン集合を45ms以内で切り替えて電池寿命を4倍超に延ばす。リソース制約デバイスでの推論実行とエネルギー効率に直接取り組むオンデバイス推論の貢献である。",
+      "source_url": "https://arxiv.org/abs/2102.06336",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 328
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2405.16727",
+      "identity_tokens": [
+        "arXiv:2405.16727"
+      ],
+      "title": "Disentangling and Integrating Relational and Sensory Information in Transformer Architectures",
+      "reason": "感覚情報と関係情報を分離し、関係的注意という新しい機構を加えたDual Attention Transformerを提案して関係推論タスクでのデータ効率・パラメータ効率を示すアーキテクチャ研究である。狙いは汎用知能に向けた推論能力の改善であり、LLMの推論実行・サービングの効率化とは無関係である。",
+      "source_url": "https://arxiv.org/abs/2405.16727",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 328
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2409.17677",
+      "identity_tokens": [
+        "arXiv:2409.17677"
+      ],
+      "title": "On the Optimal Memorization Capacity of Transformers",
+      "reason": "次トークン予測設定でTransformerがN系列を記憶するのに必要なパラメータ数が√Nオーダーで最適であることなどを証明する理論研究である。記憶容量というモデルの表現能力に関する解析であり、推論システムの設計や効率化への技術的貢献は含まれない。",
+      "source_url": "https://arxiv.org/abs/2409.17677",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 328
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2501.18858",
+      "identity_tokens": [
+        "arXiv:2501.18858"
+      ],
+      "title": "BRiTE: Bootstrapping Reinforced Thinking Process to Enhance Language Model Reasoning",
+      "reason": "潜在的思考過程を含む確率的グラフィカルモデルを定式化し、強化学習で高品質な根拠を生成してベースLLMを強化するBRiTEアルゴリズムにより数学・コーディングの推論精度を上げる学習手法である。推論過程の生成は学習対象であって、LLM推論システムの実行効率への貢献ではない。",
+      "source_url": "https://arxiv.org/abs/2501.18858",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 329
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.00569",
+      "identity_tokens": [
+        "arXiv:2506.00569"
+      ],
+      "title": "AutoMixAlign: Adaptive Data Mixing for Multi-Task Preference Optimization in LLMs",
+      "reason": "DPOによる選好最適化において、タスク別スペシャリストモデルの損失を基準にデータ混合比を適応的に調整するAutoMixAlignの提案であり、多タスクアラインメントの学習性能と収束理論が主題である。学習データ配分の研究であり、推論・サービングへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2506.00569",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 329
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.05657",
+      "identity_tokens": [
+        "arXiv:2509.05657"
+      ],
+      "title": "LM-Searcher: Cross-domain Neural Architecture Search with LLMs via Unified Numerical Encoding",
+      "reason": "ニューラルアーキテクチャを統一的な数値文字列NCodeで符号化し、LLMに候補アーキテクチャのランキングを学習させて画像分類CNNやLoRA構成などを探索するNASフレームワークである。LLMは探索器として使われているに過ぎず、LLM自体の推論システムへの貢献ではない。",
+      "source_url": "https://arxiv.org/abs/2509.05657",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 329
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2609.01798",
+      "identity_tokens": [
+        "arXiv:2609.01798"
+      ],
+      "title": "How Do Prompt Variations Affect Energy Consumption in On-Device LLMs?",
+      "reason": "オンデバイスLLM推論のエネルギー消費に対するプロンプトの認知的負荷と表現パターンの影響を、複数モデル・デバイスでプリフィルとデコードのフェーズ別プロファイリングにより実測した研究である。認知的負荷はトークンあたりエネルギーに、表現パターンはトークン使用量を通じてエネルギーに効くことを示しており、オンデバイス推論基盤の計測に基づく知見として直接関連する。",
+      "source_url": "https://arxiv.org/abs/2609.01798",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 34
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.20873",
+      "identity_tokens": [
+        "arXiv:2505.20873"
+      ],
+      "title": "Fork-Merge Decoding: Enhancing Multimodal Understanding in Audio-Visual Large Language Models",
+      "reason": "音声・映像のモダリティ偏りを抑えるため、デコーダ前半でモダリティ別に処理し後半で隠れ状態を統合する学習不要の推論時デコーディング戦略Fork-Merge Decodingの提案である。デコード過程への介入ではあるが、目的は音響映像理解の精度とバランスの改善であり、推論効率やサービング性能の改善は示されていない。",
+      "source_url": "https://arxiv.org/abs/2505.20873",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 86
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.09893",
+      "identity_tokens": [
+        "arXiv:2608.09893"
+      ],
+      "title": "Fusion Training for Mathematical Generalization in Large Language Models",
+      "reason": "思考モードと非思考モードを単一モデルに統合するThinking Mode Fusionについて、数学問題解決を対象にデータ比率と学習スケジュールの相互作用を系統的に分析した学習ダイナミクスの研究である。両モード間の負の相関といった学習上の知見が主題で、推論システムへの技術的貢献はない。",
+      "source_url": "https://arxiv.org/abs/2608.09893",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 86
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/MM.2026.3687478",
+      "identity_tokens": [
+        "DOI:10.1109/MM.2026.3687478"
+      ],
+      "title": "Stealthy Hardware Trojans in AI Accelerators: Attacks on Transformer, Convolutional Neural Network, and Systolic Architectures",
+      "reason": "タイトルが明示するとおり、Transformer・CNN・シストリックアレイといったAIアクセラレータへのステルスなハードウェアトロイの木馬攻撃を扱うハードウェアセキュリティの論文である。アクセラレータの脆弱性・攻撃が主題であり、LLM推論の高速化やサービングへの貢献を示すものではないため、タイトル段階で対象外と判定した。",
+      "source_url": "https://doi.org/10.1109/MM.2026.3687478",
+      "body_check": "title_screen_only; abstract_not_read; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 147
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2305.17423",
+      "identity_tokens": [
+        "arXiv:2305.17423"
+      ],
+      "title": "FISEdit: Accelerating Text-to-image Editing via Cache-enabled Sparse Diffusion Inference",
+      "reason": "テキスト編集で影響を受ける画像領域だけを再計算し、未変更領域の特徴マップをキャッシュ再利用する疎な拡散推論エンジンFISEditにより、テキスト画像編集を3.4〜4.4倍高速化する。キャッシュ駆動の推論高速化という機構自体は推論システムと関連するが、対象は拡散モデルによる画像生成であり、LLM推論への直接の適用や貢献は要旨で示されていない。",
+      "source_url": "https://arxiv.org/abs/2305.17423",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 197
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2411.07837",
+      "identity_tokens": [
+        "arXiv:2411.07837"
+      ],
+      "title": "FRUGAL: Memory-Efficient Optimization by Reducing State Overhead for Scalable Training",
+      "reason": "勾配分割により低次元部分はAdam系、残りは状態を持たない手法で更新するメモリ効率的オプティマイザFRUGALの提案であり、対象は事前学習とファインチューニングの学習時メモリ削減である。学習側の最適化手法であり、推論時のメモリや速度への貢献は扱われていない。",
+      "source_url": "https://arxiv.org/abs/2411.07837",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 197
+    }
+  ],
+  "parent_run_key": "muse-cont-20261202-w7",
+  "chunk_index": 4,
+  "chunk_count": 9,
+  "source_record_count": 180
+}

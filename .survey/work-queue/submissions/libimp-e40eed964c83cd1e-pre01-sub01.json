@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Beyond the Cloud: Edge Inference for Generative Large Language Models in Wireless Networks",
+      "source_url": "https://doi.org/10.1109/TWC.2024.3497923",
+      "year": 2025,
+      "published": "2025-01-01",
+      "venue": "IEEE Transactions on Wireless Communications",
+      "citation_count": 106,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Generative Artificial Intelligenge (GAI) is revolutionizing the world with its unprecedented content creation ability. Large Language Model (LLM) is one of its most embraced branches. However, due to LLM’s substantial size and resource-intensive nature, it is cloud-hosted, raising concerns about privacy, usage limitations, and latency. In this paper, we propose to utilize ubiquitous distributed wireless edge computing resources for real-time LLM inference. Specifically, we introduce a novel LLM edge inference framework, incorporating batching and model quantization to ensure high throughput inference on resource-limited edge devices. Then, based on the architecture of transformer decoder-based LLMs, we formulate an edge inference optimization problem which is NP-hard, considering batch scheduling and joint allocation of communication and computation resources. The solution is the optimal throughput under edge resource constraints and heterogeneous user requirements on latency and accuracy. To solve this NP-hard problem, we develop an OT-GAH (Optimal Tree-search with Generalized Assignment Heuristics) algorithm with reasonable complexity and $\\frac {1}{2}$ -approximation ratio. We first design the OT algorithm with online tree-pruning for single-edge-node multi-user case, which navigates the inference request selection within the tree structure to miximize throughput. We then consider the multi-edge-node case and propose the GAH algorithm, which recrusively invokes the OT in each node’s inference scheduling iteration. Simulation results demonstrate the superiority of OT-GAH batching over other benchmarks, revealing an over 45% time complexity reduction compared to brute-force searching.",
+      "identifiers": [
+        "SemanticScholar:c9eebab6e90df58f77471cc48e4966f16ea05b0f"
+      ],
+      "semantic_scholar_id": "c9eebab6e90df58f77471cc48e4966f16ea05b0f",
+      "doi": "10.1109/TWC.2024.3497923",
+      "canonical_id": "DOI:10.1109/TWC.2024.3497923",
+      "authors": [
+        "Xinyuan Zhang",
+        "Jiang-Tian Nie",
+        "Yudong Huang",
+        "Gao-Chang Xie",
+        "Ze-Hui Xiong",
+        "Jiang Liu",
+        "D. Niyato",
+        "X. Shen"
+      ],
+      "priority": 106,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 106,
+        "citation_count": 106,
+        "total": 106,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 700,
+        "matched_prestigious_venue": null
+      },
+      "reason": "無線エッジ計算資源上で生成LLMのリアルタイム推論を行うフレームワークを提案し、バッチングとモデル量子化、バッチスケジューリングと通信・計算資源の共同割当てによるスループット最適化（OT-GAH）をabstractで具体的に示している。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-e40eed964c83",
+    "round": "libimp-e40eed964c83cd1e-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-e40eed964c83cd1e-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-e40eed964c83cd1e-pre01.json",
+    "receipt": "sha256:527a4b34e734cf8a3c1e728c844e6ae3588c0e50867ab327002624800a6de253"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-e40eed964c83",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

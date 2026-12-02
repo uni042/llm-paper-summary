@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-cont-20261202-w7::chunk-0001-of-0009",
+  "reference_main_sha": "7f8ba385ce4b2ddf1d29dd480fb4bd122495078c",
+  "origin": "discovery_worklist",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2311.07941",
+      "identity_tokens": [
+        "arXiv:2311.07941"
+      ],
+      "title": "Non-autoregressive Machine Translation with Probabilistic Context-free Grammar",
+      "reason": "非自己回帰Transformerによる機械翻訳の推論高速化を狙い、確率的文脈自由文法PCFGでトークン間の条件付き独立の仮定を緩めATモデルとの品質差を縮める手法である。並列デコードという推論方式への言及はあるが、対象は翻訳専用NATモデルでありLLMサービングやデコード基盤への直接の技術的貢献はabstractからは確認できないため保留寄りにした。",
+      "source_url": "https://arxiv.org/abs/2311.07941",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 22
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/JSTARS.2024.3457814",
+      "identity_tokens": [
+        "DOI:10.1109/JSTARS.2024.3457814"
+      ],
+      "title": "Spectral-Enhanced Sparse Transformer Network for Hyperspectral Super-Resolution Reconstruction",
+      "reason": "ハイパースペクトル画像とマルチスペクトル画像の融合による超解像再構成のためのスペクトル強化スパースTransformer SESTの提案であり、リモートセンシング画像処理が主目的である。LLM推論・サービングとは無関係な画像復元応用である。",
+      "source_url": "https://doi.org/10.1109/JSTARS.2024.3457814",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 310
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2003.07845",
+      "identity_tokens": [
+        "arXiv:2003.07845"
+      ],
+      "title": "Rethinking Batch Normalization in Transformers",
+      "reason": "NLP Transformerでバッチ正規化が劣化する原因をバッチ次元統計の変動として分析し、Power Normalizationを提案して学習時の安定化とBLEU・パープレックス改善を示す研究である。対象は学習時の正規化手法であり、推論システムへの直接貢献はない。",
+      "source_url": "https://arxiv.org/abs/2003.07845",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 310
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.25666",
+      "identity_tokens": [
+        "arXiv:2509.25666"
+      ],
+      "title": "Nudging the Boundaries of LLM Reasoning",
+      "reason": "GRPO等のオンライン強化学習が解けない問題から学習できない限界に対し、自己生成ヒントを注入するNuRLでLLM推論能力の上限を上げる学習手法である。pass@1024等の能力向上が目的で、推論実行の高速化やサービング機構ではないため対象外である。",
+      "source_url": "https://arxiv.org/abs/2509.25666",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 311
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.12116",
+      "identity_tokens": [
+        "arXiv:2510.12116"
+      ],
+      "title": "Understanding the Modality Gap: An Empirical Study on the Speech-Text Alignment Mechanism of Large Speech Language Models",
+      "reason": "大規模音声言語モデルLSLMにおける音声入力とテキスト入力の性能差であるモダリティギャップを、深層の表現の方向・大きさやトークンレベル整列の観点から実証分析し介入を試みる研究である。表現解析と理解性能が主題で、推論システムへの技術的貢献は確認できない。",
+      "source_url": "https://arxiv.org/abs/2510.12116",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 311
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2404.10306",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2404.10306"
+      ],
+      "title": "Balancing Speciality and Versatility: a Coarse to Fine Framework for Supervised Fine-tuning Large Language Model",
+      "reason": "専門性獲得のための追加微調整で汎用性が壊れる壊滅的忘却に対し、木探索で更新モジュールを選びソフトマスクで調整するCoFiTuneという教師あり微調整フレームワークである。SFTという学習工程の改善であり、推論・デコード・サービングの貢献ではない。",
+      "source_url": "https://doi.org/10.48550/arXiv.2404.10306",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 83
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ACCESS.2025.3545032",
+      "identity_tokens": [
+        "DOI:10.1109/ACCESS.2025.3545032"
+      ],
+      "title": "Transformer-Based Sensor Fusion for Autonomous Vehicles: A Comprehensive Review",
+      "reason": "自動運転向けカメラ-LiDAR／カメラ-レーダーのTransformerベースセンサ融合手法を網羅的にレビューし悪天候下の信頼性や遅延を論じる総説である。車載知覚という応用分野の調査であり、LLM推論基盤の提案ではない。",
+      "source_url": "https://doi.org/10.1109/ACCESS.2025.3545032",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 311
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/TCSII.2023.3265710",
+      "identity_tokens": [
+        "DOI:10.1109/TCSII.2023.3265710"
+      ],
+      "title": "TEA-S: A Tiny and Efficient Architecture for PLAC-Based Softmax in Transformers",
+      "reason": "Transformerのsoftmax演算を区分線形近似PLACで実装する小型・高効率ハードウェアアーキテクチャTEA-Sを提案し、計算とメモリの協調最適化により8ビット量子化データで487.51 Gps/(mm2・mW)、面積3052.43μm2、精度損失が無視できる水準を90nm CMOSで示している。注意機構の中核演算であるsoftmaxカーネルの推論ハードウェアへの直接の効率化貢献がabstractで具体的に確認できる。",
+      "source_url": "https://doi.org/10.1109/TCSII.2023.3265710",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 312
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2310.12956",
+      "identity_tokens": [
+        "arXiv:2310.12956"
+      ],
+      "title": "Eureka-Moments in Transformers: Multi-Step Tasks Reveal Softmax Induced Optimization Problems",
+      "reason": "多段階意思決定課題でTransformerの学習損失が急改善するEureka-momentsを合成課題で分析し、原因を自己注意のsoftmaxに帰属させて学習ステップ削減等の緩和策を示す研究である。主題は学習ダイナミクスと最適化問題であり、推論実行系への貢献ではない。",
+      "source_url": "https://arxiv.org/abs/2310.12956",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 312
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2402.10073",
+      "identity_tokens": [
+        "arXiv:2402.10073"
+      ],
+      "title": "Both Matter: Enhancing the Emotional Intelligence of Large Language Models without Compromising the General Intelligence",
+      "reason": "LLM対話助手の感情知能を、EiBench構築とモジュール型パラメータ拡張MoEIによる微調整で汎用知能を保ちながら高める研究である。感情理解・表現という能力面の学習手法であり、推論システムの効率や機構とは無関係である。",
+      "source_url": "https://arxiv.org/abs/2402.10073",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 312
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2408.04568",
+      "identity_tokens": [
+        "arXiv:2408.04568"
+      ],
+      "title": "Learning Fine-Grained Grounded Citations for Attributed Large Language Models",
+      "reason": "引用付きLLMの粗い文書ID引用の検証困難さに対し、細粒度の裏付け引用文を生成するよう学習させるFRONTフレームワークでALCEでの引用品質を改善する研究である。帰属・検証可能性という生成品質の学習が目的で、推論基盤への貢献はない。",
+      "source_url": "https://arxiv.org/abs/2408.04568",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 313
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2410.23933",
+      "identity_tokens": [
+        "arXiv:2410.23933"
+      ],
+      "title": "Language Models can Self-Lengthen to Generate Long Texts",
+      "reason": "長文生成の学習データ不足に対し、GeneratorとExtenderが反復的に応答を拡張して自己訓練するSelf-Lengthenという反復学習フレームワークである。長文を生成できるようモデルを訓練する手法であり、長文推論の実行効率やKVキャッシュ等の機構ではない。",
+      "source_url": "https://arxiv.org/abs/2410.23933",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 313
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.20129",
+      "identity_tokens": [
+        "arXiv:2502.20129"
+      ],
+      "title": "Finite State Automata Inside Transformers with Chain-of-Thought: A Mechanistic Study on State Tracking",
+      "reason": "Chain-of-Thought付きTransformerが状態追跡をどう学習するかを機構論的に調べ、後層MLPニューロンに有限状態オートマトン相当の回路を見出した分析研究である。解釈可能性・表現能力の研究であり、推論システムへの直接の技術的貢献はない。",
+      "source_url": "https://arxiv.org/abs/2502.20129",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 313
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.05977",
+      "identity_tokens": [
+        "arXiv:2503.05977"
+      ],
+      "title": "Is Your Video Language Model a Reliable Judge?",
+      "reason": "動画言語モデルを評価者として使う信頼性を、複数モデルの集合的判断やVideo-LLaVAの微調整を通して検証した評価方法論の研究である。能力評価のみが主題であり、推論・サービングへの貢献は確認できない。",
+      "source_url": "https://arxiv.org/abs/2503.05977",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 314
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.16548",
+      "identity_tokens": [
+        "arXiv:2510.16548"
+      ],
+      "title": "NeurIPT: Foundation Model for Neural Interfaces",
+      "reason": "EEG脳波向け基盤モデルNeurIPTを、振幅配慮マスク事前学習やProgressive MoE、電極3D座標利用で構築し8つのBCIデータセットで評価する研究である。神経インターフェースという異分野応用であり、LLM推論とは無関係である。",
+      "source_url": "https://arxiv.org/abs/2510.16548",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 314
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2206.02976",
+      "identity_tokens": [
+        "arXiv:2206.02976"
+      ],
+      "title": "Recall Distortion in Neural Network Pruning and the Undecayed Pruning Algorithm",
+      "reason": "一般のニューラルネットワーク剪定がクラス別再現率を歪めるintensification効果を統計的に検証し緩和アルゴリズムを提案する研究である。対象は汎用分類モデルの剪定の公平性分析であり、LLMの量子化・圧縮や推論高速化を具体的に扱っていない。",
+      "source_url": "https://arxiv.org/abs/2206.02976",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 84
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/s00354-022-00198-8",
+      "identity_tokens": [
+        "DOI:10.1007/s00354-022-00198-8"
+      ],
+      "title": "Length-Based Curriculum Learning for Efficient Pre-training of Language Models",
+      "reason": "タイトルが明示するとおり、言語モデルの効率的な事前学習のための長さベースカリキュラム学習を扱う論文である。学習単独の効率化であり推論への直接貢献はタイトルから読み取れず、abstractにもCrossref・OpenAlex経由で到達できなかったためタイトル判定とした。",
+      "source_url": "https://doi.org/10.1007/s00354-022-00198-8",
+      "body_check": "title_screen_only; abstract_not_read; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 146
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1016/j.knosys.2025.113630",
+      "identity_tokens": [
+        "DOI:10.1016/j.knosys.2025.113630"
+      ],
+      "title": "Large language model based system with causal inference and Chain-of-Thoughts reasoning for traffic scene risk assessment",
+      "reason": "タイトルが明示するとおり、因果推論とChain-of-Thought推論を組み合わせたLLMベースシステムを交通場面のリスク評価へ応用する論文である。交通安全という応用が主目的であり推論基盤の貢献はタイトルから確認できず、abstractにもCrossref・OpenAlex経由で到達できなかったためタイトル判定とした。",
+      "source_url": "https://doi.org/10.1016/j.knosys.2025.113630",
+      "body_check": "title_screen_only; abstract_not_read; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 147
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3390/math11112451",
+      "identity_tokens": [
+        "DOI:10.3390/math11112451"
+      ],
+      "title": "A Mathematical Interpretation of Autoregressive Generative Pre-Trained Transformer and Self-Supervised Learning",
+      "reason": "GPTの自己回帰的自己教師あり学習を自然言語空間・知識空間や射影関数の観点から厳密に数学的に解釈し近似特性や限界を論じる理論研究である。数理的解釈のみであり、推論システムの実装・効率化への貢献はない。",
+      "source_url": "https://doi.org/10.3390/math11112451",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 314
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2206.09507",
+      "identity_tokens": [
+        "arXiv:2206.09507"
+      ],
+      "title": "Resource-Efficient Separation Transformer",
+      "reason": "音声分離Transformerの計算量削減のため、潜在空間の非重複ブロックとチャンク要約でメモリと推論時間を改善するRE-SepFormerを提案しWSJ0-2Mix等で競合性能を示している。推論効率化の機構は具体的だが、対象は音声分離専用モデルでありLLM推論への直接の転用可能性はabstractだけでは限定的なため保留とした。",
+      "source_url": "https://arxiv.org/abs/2206.09507",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 315
+    }
+  ],
+  "parent_run_key": "muse-cont-20261202-w7",
+  "chunk_index": 1,
+  "chunk_count": 9,
+  "source_record_count": 180
+}
