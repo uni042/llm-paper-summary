@@ -2,7 +2,7 @@
 
 主要LLMフレームワークで起きた、**推論速度・学習速度・memory使用量・GPU間通信・offload方式を実質的に変える更新**を、このページから追えるように継続管理する。
 
-- フレームワーク差分の最終確認: **2026-12-01**
+- フレームワーク差分の最終確認: **2026-12-02**
 - 用語・可読性の最終監査: **2026-09-07**
 
 この2つは分けて扱う。2026-10-02の差分確認で、TensorRT Edge-LLMとvLLM-Omniを独立した継続監視対象へ追加した。TensorRT-LLM / vLLM本体とは別ページで、edge / physical-AI推論とomni-modality multi-stage serving固有の主要更新を追跡する。
@@ -68,6 +68,12 @@
 ---
 
 ## 最新更新
+
+### 2026-12-03 — llama.cpp開発ビルド b12931まで／ExLlamaV3 v1.6.9
+
+- **llama.cpp開発ビルド b12910〜b12931（2026-12-02 UTC）**: RPCのSUPPORTS_OP（遠隔backendの演算対応を実graphで問い合わせ）、RDNAでのMMA Flash Attention（maskなしattention）、CUDAのNVFP4向けfew-row MMQ、serverのcheckpoint replayでの再検証回避等。正式版はv1.1.0のまま、速度倍率は未公表。[llama.cpp](inference-engines/llama-cpp/)
+- **ExLlamaV3 v1.6.9（2026-12-02 UTC、正式版）**: batch size 8超でのbatching改善、Inkling2のdisk caching修正、その他bugfix。速度倍率は未公表。[ExLlama](inference-engines/exllama/)
+- **モデル新規公開は0件**。HF上の既存repo修正（nvidia Nemotron-3.5-Transcribe / Nemotron-4-340B系、LiquidAI LFM3系）は新規LLM公開として記録しない。Transformers v5.25.1（2026-12-02）はkernels互換調整と修正中心のpatch releaseのため掲載方針により記録対象外とし、TensorRT-LLM v1.4.0rc5は公開候補版のみで正式版はv1.3.0のまま。vLLM v0.34.0 / SGLang v0.5.23 / Ollama v0.40.19 / LMDeploy v0.18.0 / vLLM-Omni v0.34.0 / MLX v0.32.5 / MLX-LM v0.32.2 / DeepSpeed v0.20.2 / OpenVINO GenAI 2026.5.0.0 / ROCm 7.14.0 が引き続き最新正式版。
 
 ### 2026-12-02 — llama.cpp開発ビルド b12909まで／ExLlamaV3 v1.6.8／Transformers v5.25.0
 

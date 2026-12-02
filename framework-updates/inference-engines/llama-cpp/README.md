@@ -100,6 +100,18 @@ b11888からb11912までの差分を追加。すべてpre-release開発ビルド
 
 一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b11901 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11905 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11909 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11910 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11912
 
+## 2026-12-02 — llama.cpp b12910〜b12931（開発ビルド）
+
+b12909の続き。開発ビルドは b12931（2026-12-02 21:19 UTC）まで進んだ。いずれもpre-releaseの開発ビルドであり正式版ではない。番号の範囲であって全番号にreleaseがある意味ではない。重要変更だけを拾う（b12909→b12931の差分は22 commit）。
+
+- **RPC: SUPPORTS_OP commandを追加**（PR #32532、b12931のrelease本体）。RPC deviceが全演算を対応済みと報告していたため、遠隔backendが実行できない演算（例: Vulkan上のK/V row経由Flash Attention）をschedulerやfused-op probeが選んでしまう問題があった。実graphを直列化して送りnodeごとの対応可否を返す方式にし、結果はclient側でcacheされる。分散実行時のbackend能力判定の正確性に関わる変更で、速度倍率は公表されていない。
+- **CUDA / HIP: maskなしattentionでMMA Flash Attention kernelをRDNAでも使う**よう変更（PR #32930）。あわせて **CUDAのNVFP4向けfew-row MMQ**（PR #32610）とPascal向けDP4A MMVQのnwarps最適化（PR #25479）。backend・形式別のkernel経路の拡張であり、一般モデルの速度向上を示すものではない。
+- **Vulkan: 短い行向けsoft_max / sum_rowsの1 thread / row化**（PR #33197、前日のCUDA側変更と同種）と、topk_moeがbiasをclampではなく処理するよう変更（PR #32957、MoE routingの正確性寄りの変更）。
+- **server: temperature 0のcheckpoint replayでtokenの再検証を避ける**（PR #33373）。checkpoint復元時の再計算を減らす運用経路の変更で、一般の生成速度倍率は公表されていない。
+- その他、MetalのNeural Accelerator検出の非ハードコード化（PR #33272）、SYCLのFlash Attention向け検証をK型からV型へ拡張（PR #32703）、HexagonのIQ2_XSS grid gather最適化とF8_E4M3のINF scale処理修正等を含む。新モデル対応としてclef-omni（PR #33354）が入ったが、対応追加自体は主要能力の変更として扱わない。正式版はv1.1.0のまま。
+
+一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b12931 ; https://github.com/ggml-org/llama.cpp/compare/b12909...b12931
+
 ## 2026-12-01 — llama.cpp b12871〜b12909（開発ビルド）
 
 b12870の続き。開発ビルドは b12909（2026-12-01 22:12 UTC）まで進んだ。いずれもpre-releaseの開発ビルドであり正式版ではない。番号の範囲であって全番号にreleaseがある意味ではない。重要変更だけを拾う（b12870→b12909の差分は39 commit）。
