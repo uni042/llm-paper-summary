@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-81d16fa1edb6190d-border-002",
+  "operation": "mark_borderline",
+  "canonical_id": "arXiv:2505.18166",
+  "reason": "エッジ配置向けにMLPブロックのみのL2ノルム枝刈りを固定のベースラインとし、再学習時の損失として交差エントロピーによる微調整とKL蒸留をOLMo2-7Bで比較した研究である。LLM圧縮とエッジ推論制約が主題ではあるが、枝刈り自体は既存の単純手法で、本論文の新規性は圧縮後の再学習損失の選択という学習側の比較に置かれており、推論機構への貢献は薄い。",
+  "title": "Constrained Edge AI Deployment: Fine-Tuning vs. Distillation for LLM Compression",
+  "identity_tokens": [
+    "arXiv:2505.18166"
+  ],
+  "linked_from": [
+    "worklist"
+  ],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-81d16fa1edb6",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}

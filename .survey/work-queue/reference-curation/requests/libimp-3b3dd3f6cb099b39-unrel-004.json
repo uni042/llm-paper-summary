@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-3b3dd3f6cb099b39-unrel-004",
+  "operation": "mark_unrelated",
+  "canonical_id": "arXiv:2402.02447",
+  "reason": "MLPerfにおけるBERTの大規模分散学習を高速化するケーススタディであり、データセット層化に基づくローカル事前ソートによる負荷分散、allreduce前のバケット単位勾配クリッピングによる計算と同期のオーバーラップ、オプティマイザの再評価によって1,024基のA100で25.1秒の学習時間を達成した内容である。全て学習パイプラインの最適化であり、推論への貢献は含まれないためunrelatedとした。",
+  "title": "Breaking MLPerf Training: A Case Study on Optimizing BERT",
+  "identity_tokens": [
+    "arXiv:2402.02447"
+  ],
+  "linked_from": [
+    "worklist"
+  ],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3b3dd3f6cb09",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
