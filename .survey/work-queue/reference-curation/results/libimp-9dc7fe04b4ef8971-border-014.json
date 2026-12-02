@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9dc7fe04b4ef8971-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2511.11678",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2511.11678",
+    "identity_tokens": [
+      "arXiv:2511.11678"
+    ],
+    "reason": "クラウドLLMと端末SLMの協調を蒸留プロキシモデルで橋渡しするCo-PLMsはクラウドエッジ配置に触れるが、abstractの貢献は異種モデル間の相互学習という協調訓練であり推論実行や配置最適化の機構は具体化しないため保留寄り。",
+    "first_checked_at": "2026-12-02T17:44:40+00:00",
+    "last_checked_at": "2026-12-02T17:44:40+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "A Structure-Agnostic Co-Tuning Framework for LLMs and SLMs in Cloud-Edge Systems"
+  },
+  "processed_at": "2026-12-02T17:44:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9dc7fe04b4ef",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-02T17:40:24+00:00",
-  "record_count": 11718,
+  "updated_at": "2026-12-02T17:44:41+00:00",
+  "record_count": 11723,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -183006,6 +183006,81 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Towards Efficient LLM-aware Heterogeneous Graph Learning"
+    },
+    "DOI:10.1109/smartagrisusy68475.2025.11466843": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/smartagrisusy68475.2025.11466843",
+      "identity_tokens": [
+        "DOI:10.1109/smartagrisusy68475.2025.11466843"
+      ],
+      "reason": "IoTエッジで小型言語モデルによるIoC抽出の実現可能性をOllamaとGPT-OSS 20Bで評価する研究で、資源制約下配置には関係するが推論最適化の具体的機構は文脈メモリ利用程度で、主眼はセキュリティ抽出精度の検証なため保留寄り。",
+      "first_checked_at": "2026-12-02T17:44:39+00:00",
+      "last_checked_at": "2026-12-02T17:44:39+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Toward Lightweight IoC Extraction in IoT: The Role of Small Language Models"
+    },
+    "DOI:10.1109/bigdata66926.2025.11401602": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/bigdata66926.2025.11401602",
+      "identity_tokens": [
+        "DOI:10.1109/bigdata66926.2025.11401602"
+      ],
+      "reason": "法律契約分析という応用が主目的だが、契約の複雑さに応じた多段LLMへのルーティングで推論コストを下げる方式を扱っており、汎用的な推論スケジューリングとの境界に位置するため保留寄りに分類する。",
+      "first_checked_at": "2026-12-02T17:44:39+00:00",
+      "last_checked_at": "2026-12-02T17:44:39+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Cost-Efficient and Accurate Legal Contract Analysis Using Multi-Tier Large Language Models Under Cloud Computing"
+    },
+    "arXiv:2405.02659": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2405.02659",
+      "identity_tokens": [
+        "arXiv:2405.02659"
+      ],
+      "reason": "R4は検索文書の提示順序を強化学習とグラフ注意で並べ替えRAGの回答品質を上げる手法で、LLM生成に隣接するものの推論処理量やサービング効率への技術的貢献はabstractでは確認できないため保留寄り。",
+      "first_checked_at": "2026-12-02T17:44:40+00:00",
+      "last_checked_at": "2026-12-02T17:44:40+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "R4: Reinforced Retriever-Reorder-Responder for Retrieval-Augmented Large Language Models"
+    },
+    "arXiv:2508.11386": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2508.11386",
+      "identity_tokens": [
+        "arXiv:2508.11386"
+      ],
+      "reason": "小規模Qwenモデルと密検索を組み合わせローカル配置可能なRAG対話エージェントをNHS文書で構築する報告で、要約圧縮など推論周辺要素はあるが主眼は領域適応と回答精度で推論機構の貢献が不明瞭なため保留寄り。",
+      "first_checked_at": "2026-12-02T17:44:40+00:00",
+      "last_checked_at": "2026-12-02T17:44:40+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Retrieval-augmented reasoning with lean language models"
+    },
+    "arXiv:2511.11678": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.11678",
+      "identity_tokens": [
+        "arXiv:2511.11678"
+      ],
+      "reason": "クラウドLLMと端末SLMの協調を蒸留プロキシモデルで橋渡しするCo-PLMsはクラウドエッジ配置に触れるが、abstractの貢献は異種モデル間の相互学習という協調訓練であり推論実行や配置最適化の機構は具体化しないため保留寄り。",
+      "first_checked_at": "2026-12-02T17:44:40+00:00",
+      "last_checked_at": "2026-12-02T17:44:40+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Structure-Agnostic Co-Tuning Framework for LLMs and SLMs in Cloud-Edge Systems"
     }
   }
 }

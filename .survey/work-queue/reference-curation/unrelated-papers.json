@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-02T17:40:24+00:00",
-  "record_count": 22268,
+  "updated_at": "2026-12-02T17:44:41+00:00",
+  "record_count": 22300,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -319486,6 +319486,457 @@
         "worklist"
       ],
       "title": "dl²: Detecting Communication Deadlocks in Deep Learning Jobs"
+    },
+    "DOI:10.1145/3664647.3680831": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3664647.3680831",
+      "identity_tokens": [
+        "DOI:10.1145/3664647.3680831"
+      ],
+      "reason": "Stable Diffusionを基にMoEとメタラウタで少数ショット密予測へ適応するUniDenseの研究であり、対象は拡散モデルによる画像密予測でLLM推論とは無関係なため対象外。",
+      "first_checked_at": "2026-12-02T17:44:39+00:00",
+      "last_checked_at": "2026-12-02T17:44:39+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "UniDense: Unleashing Diffusion Models with Meta-Routers for Universal Few-Shot Dense Prediction"
+    },
+    "DOI:10.23919/eusipco55093.2022.9909875": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.23919/eusipco55093.2022.9909875",
+      "identity_tokens": [
+        "DOI:10.23919/eusipco55093.2022.9909875"
+      ],
+      "reason": "多バンド多チャネルMoEとCNN-Transformerを組み合わせたend-to-end ASRの神経表現をSVCCAで分析する研究であり、音声認識モデルの表現分析であってLLM推論システムではないため対象外。",
+      "first_checked_at": "2026-12-02T17:44:39+00:00",
+      "last_checked_at": "2026-12-02T17:44:39+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "Insights of Neural Representations in Multi-Banded and Multi-Channel Convolutional Transformers for End-to-End ASR"
+    },
+    "DOI:10.37965/jait.2025.0752": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.37965/jait.2025.0752",
+      "identity_tokens": [
+        "DOI:10.37965/jait.2025.0752"
+      ],
+      "reason": "マレーシア人事サービス向けにGPT-2を拡張しHRデータで訓練するドメイン特化LLM構築の研究であり、RoPEやグループ化KV注意への言及はモデル訓練の設計要素に留まり推論貢献ではなく応用構築が主目的のため対象外。",
+      "first_checked_at": "2026-12-02T17:44:39+00:00",
+      "last_checked_at": "2026-12-02T17:44:39+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "Building a Large Language Model for the Human Resource Services in Malaysia"
+    },
+    "DOI:10.48550/arxiv.2507.22411": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arxiv.2507.22411",
+      "identity_tokens": [
+        "DOI:10.48550/arxiv.2507.22411",
+        "arXiv:2507.22411"
+      ],
+      "reason": "NeedleChainは全証拠統合を要する長文脈推論能力のベンチマークとRoPE contractionによる訓練不要戦略の評価であり、能力評価が主目的で推論システムの効率や運用への貢献ではないため対象外。",
+      "first_checked_at": "2026-12-02T17:44:39+00:00",
+      "last_checked_at": "2026-12-02T17:44:39+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "NeedleChain: Measuring Intact Long-Context Reasoning Capability of Large Language Models"
+    },
+    "arXiv:2107.00653": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2107.00653",
+      "identity_tokens": [
+        "arXiv:2107.00653"
+      ],
+      "reason": "品詞重みで注意スコアを調整し層特徴を融合して文表現とテキスト分類精度を上げるTransformer-Fの研究であり、対象は文表現学習でLLM推論・サービングとは無関係なため対象外。",
+      "first_checked_at": "2026-12-02T17:44:39+00:00",
+      "last_checked_at": "2026-12-02T17:44:39+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "Transformer-F: A Transformer network with effective methods for learning universal sentence representation"
+    },
+    "arXiv:2302.14346": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2302.14346",
+      "identity_tokens": [
+        "arXiv:2302.14346"
+      ],
+      "reason": "点集合をランダム分割しハミルトニアン自己注意でO(n)化するSampled Transformerは点群処理向けの注意機構であり、LLM推論への適用や検証はabstractに示されない異分野モデルのため対象外。",
+      "first_checked_at": "2026-12-02T17:44:39+00:00",
+      "last_checked_at": "2026-12-02T17:44:39+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "Sampled Transformer for Point Sets"
+    },
+    "arXiv:2406.09831": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2406.09831",
+      "identity_tokens": [
+        "arXiv:2406.09831"
+      ],
+      "reason": "連合学習でLLMを分散訓練する際のアーキテクチャ・性能・セキュリティと機械的忘却を扱うサーベイであり、対象は学習パラダイムであって推論システムのサーベイではないため対象外。",
+      "first_checked_at": "2026-12-02T17:44:39+00:00",
+      "last_checked_at": "2026-12-02T17:44:39+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "Recent Advances in Federated Learning Driven Large Language Models: A Survey on Architecture, Performance, and Security"
+    },
+    "arXiv:2412.14501": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2412.14501",
+      "identity_tokens": [
+        "arXiv:2412.14501"
+      ],
+      "reason": "LLMの意味論をBrandomの推論主義で解釈する言語哲学の論文であり、技術的な推論システムではなく『推論』は哲学的概念を指すためサーベイ対象とは無関係で対象外。",
+      "first_checked_at": "2026-12-02T17:44:39+00:00",
+      "last_checked_at": "2026-12-02T17:44:39+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "Do Large Language Models Advocate for Inferentialism?"
+    },
+    "arXiv:2505.05916": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.05916",
+      "identity_tokens": [
+        "arXiv:2505.05916"
+      ],
+      "reason": "カルマンフィルタのイノベーションをRNN入力へ取り込むIRNNとその学習法で時系列予測精度を上げる研究であり、LLMではなく時系列モデリング分野の手法のため対象外。",
+      "first_checked_at": "2026-12-02T17:44:39+00:00",
+      "last_checked_at": "2026-12-02T17:44:39+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "IRNN: Innovation-driven Recurrent Neural Network for Time-Series Data Modeling and Prediction"
+    },
+    "arXiv:2505.17218": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.17218",
+      "identity_tokens": [
+        "arXiv:2505.17218"
+      ],
+      "reason": "推論モデルの強化学習アルゴリズムDASHの学習時間短縮が主眼で、推論サービングやデコード効率への直接の技術的貢献はabstractで確認できないため対象外である。",
+      "first_checked_at": "2026-12-02T17:44:39+00:00",
+      "last_checked_at": "2026-12-02T17:44:39+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "Effective Reinforcement Learning for Reasoning in Language Models"
+    },
+    "arXiv:2507.23588": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2507.23588",
+      "identity_tokens": [
+        "arXiv:2507.23588"
+      ],
+      "reason": "差分注意をLoRAで適応させるDiffLoRAはパラメータ効率的な微調整手法であり、LLM推論システムの高速化やメモリ削減の機構は示されていないため対象外である。",
+      "first_checked_at": "2026-12-02T17:44:39+00:00",
+      "last_checked_at": "2026-12-02T17:44:39+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "DiffLoRA: Differential Low-Rank Adapters for Large Language Models"
+    },
+    "arXiv:2509.10334": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.10334",
+      "identity_tokens": [
+        "arXiv:2509.10334"
+      ],
+      "reason": "整数のみ演算のVision Transformerによる意味的セグメンテーション量子化であり、対象は画像モデルであってLLM推論システムへの貢献ではないため対象外である。",
+      "first_checked_at": "2026-12-02T17:44:39+00:00",
+      "last_checked_at": "2026-12-02T17:44:39+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "I-Segmenter: Integer-Only Vision Transformer for Efficient Semantic Segmentation"
+    },
+    "arXiv:2510.08620": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.08620",
+      "identity_tokens": [
+        "arXiv:2510.08620"
+      ],
+      "reason": "タイ語特化75B言語モデルJAI-1の事前学習と整列調整の技術報告であり、モデル能力の構築が目的で推論システムの機構への貢献は確認できないため対象外である。",
+      "first_checked_at": "2026-12-02T17:44:39+00:00",
+      "last_checked_at": "2026-12-02T17:44:39+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "JAI-1: A Thai-Centric Large Language Model"
+    },
+    "arXiv:2512.00283": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.00283",
+      "identity_tokens": [
+        "arXiv:2512.00283"
+      ],
+      "reason": "生物学基盤モデル向けにニューラルアーキテクチャ探索を行うBioArcは生物データ専用の設計探索であり、LLM推論システムとは分野が異なるため対象外である。",
+      "first_checked_at": "2026-12-02T17:44:39+00:00",
+      "last_checked_at": "2026-12-02T17:44:39+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "BioArc: Discovering Optimal Neural Architectures for Biological Foundation Models"
+    },
+    "arXiv:2512.12063": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.12063",
+      "identity_tokens": [
+        "arXiv:2512.12063"
+      ],
+      "reason": "自然言語からBPMNプロセスモデルを生成するためのオープンウェイト言語モデルの指示チューニングが主題で、ソフトウェアモデリング応用であり推論機構の貢献はないため対象外である。",
+      "first_checked_at": "2026-12-02T17:44:39+00:00",
+      "last_checked_at": "2026-12-02T17:44:39+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "Instruction-Tuning Open-Weight Language Models for BPMN Model Generation"
+    },
+    "arXiv:2512.21595": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.21595",
+      "identity_tokens": [
+        "arXiv:2512.21595"
+      ],
+      "reason": "LLMで推薦のItem2Itemモデルの学習データを合成・濾過するLLM-I2Iはレコメンデーション応用であり、LLM推論サービングの技術的貢献ではないため対象外である。",
+      "first_checked_at": "2026-12-02T17:44:39+00:00",
+      "last_checked_at": "2026-12-02T17:44:39+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "LLM-I2I: Boost Your Small Item2Item Recommendation Model with Large Language Model"
+    },
+    "DOI:10.1109/access.2025.3601069": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/access.2025.3601069",
+      "identity_tokens": [
+        "DOI:10.1109/access.2025.3601069"
+      ],
+      "reason": "Kolmogorov-Arnold NetworksをTransformerへ組み込む低資源ニューラル機械翻訳の研究であり、翻訳精度のモデル改変が主題でLLM推論システムへの貢献は確認できないため対象外である。",
+      "first_checked_at": "2026-12-02T17:44:39+00:00",
+      "last_checked_at": "2026-12-02T17:44:39+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "Using Kolmogorov–Arnold Networks in Transformer Model: A Study on Low-Resource Neural Machine Translation"
+    },
+    "DOI:10.48550/arxiv.2502.15483": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arxiv.2502.15483",
+      "identity_tokens": [
+        "DOI:10.48550/arxiv.2502.15483",
+        "arXiv:2502.15483"
+      ],
+      "reason": "材料物性予測向けに課題別モジュールを訓練し下流課題へ適応的に合成するMoMaの提案で、LLM推論・サービングとは無関係な材料発見分野の手法であるため対象外。",
+      "first_checked_at": "2026-12-02T17:44:40+00:00",
+      "last_checked_at": "2026-12-02T17:44:40+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "MoMa: A Modular Deep Learning Framework for Material Property Prediction"
+    },
+    "DOI:10.48550/arxiv.2505.21657": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arxiv.2505.21657",
+      "identity_tokens": [
+        "DOI:10.48550/arxiv.2505.21657",
+        "arXiv:2505.21657"
+      ],
+      "reason": "gSMILEはプロンプト摂動とWasserstein距離でLLM出力への入力トークンの影響を可視化する説明可能性手法であり、推論の高速化やサービング機構への貢献はabstractに示されないため対象外。",
+      "first_checked_at": "2026-12-02T17:44:40+00:00",
+      "last_checked_at": "2026-12-02T17:44:40+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "Explainability of Large Language Models using SMILE: Statistical Model-agnostic Interpretability with Local Explanations"
+    },
+    "arXiv:2305.03407": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2305.03407",
+      "identity_tokens": [
+        "arXiv:2305.03407"
+      ],
+      "reason": "オンライン手書きジェスチャをTransformerのエンコーダ・デコーダで文へ変換する手書き認識の研究であり、対象は筆跡データの分割と認識精度でLLM推論システムとは無関係なため対象外。",
+      "first_checked_at": "2026-12-02T17:44:40+00:00",
+      "last_checked_at": "2026-12-02T17:44:40+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "Online Gesture Recognition using Transformer and Natural Language Processing"
+    },
+    "arXiv:2410.03364": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2410.03364",
+      "identity_tokens": [
+        "arXiv:2410.03364"
+      ],
+      "reason": "6G通信の線形ブロック符号向けに低ランク統一注意と疎マスクで誤り訂正Transformer復号器の複雑度を下げる研究であり、LLMのデコードや推論基盤ではなく通信符号化分野のため対象外。",
+      "first_checked_at": "2026-12-02T17:44:40+00:00",
+      "last_checked_at": "2026-12-02T17:44:40+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "Unified Error Correction Code Transformer With Low Complexity"
+    },
+    "arXiv:2502.20295": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.20295",
+      "identity_tokens": [
+        "arXiv:2502.20295"
+      ],
+      "reason": "複数ページ手書き文書の文字起こしでOCRとマルチモーダルLLMのプロンプト戦略を評価する研究であり、能力・応用評価が主目的で推論システムへの直接貢献は示されないため対象外。",
+      "first_checked_at": "2026-12-02T17:44:40+00:00",
+      "last_checked_at": "2026-12-02T17:44:40+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "Judge a Book by its Cover: Investigating Multi-Modal LLMs for Multi-Page Handwritten Document Transcription"
+    },
+    "arXiv:2504.19811": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2504.19811",
+      "identity_tokens": [
+        "arXiv:2504.19811"
+      ],
+      "reason": "系譜正則化行列分解でファインチューニング前のLLMベンチマーク性能を予測するLRMFの研究であり、予測対象はモデル性能であって推論計測やサービングの運用指標ではないため対象外。",
+      "first_checked_at": "2026-12-02T17:44:40+00:00",
+      "last_checked_at": "2026-12-02T17:44:40+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "Can a Crow Hatch a Falcon? Lineage Matters in Predicting Large Language Model Performance"
+    },
+    "arXiv:2505.17967": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.17967",
+      "identity_tokens": [
+        "arXiv:2505.17967"
+      ],
+      "reason": "DCT基底の動的選択でSVD射影を近似し低ランク適応最適化の学習時間とメモリを削減する研究であり、貢献は学習側の最適化に限られ推論高速化ではないため対象外。",
+      "first_checked_at": "2026-12-02T17:44:40+00:00",
+      "last_checked_at": "2026-12-02T17:44:40+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "FFT-based Dynamic Subspace Selection for Low-Rank Adaptive Optimization of Large Language Models"
+    },
+    "arXiv:2507.21199": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2507.21199",
+      "identity_tokens": [
+        "arXiv:2507.21199"
+      ],
+      "reason": "ContextLoRAとContextGearは単一LLMを複数モバイル応用へ適応させるためのファインチューニング手順とその学習スケジューリング最適化であり、推論実行ではなく学習過程が対象のため対象外。",
+      "first_checked_at": "2026-12-02T17:44:40+00:00",
+      "last_checked_at": "2026-12-02T17:44:40+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "Advancing Compositional LLM Reasoning With Structured Task Relations in Interactive Multimodal Communications"
+    },
+    "arXiv:2509.01341": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.01341",
+      "identity_tokens": [
+        "arXiv:2509.01341"
+      ],
+      "reason": "SigLIPで構築したベクトルDBとRAGをマルチモーダルLLMへ組み合わせ街頭画像の地理位置推定を行う応用研究であり、推論システムではなくGeoAI応用の精度向上が目的のため対象外。",
+      "first_checked_at": "2026-12-02T17:44:40+00:00",
+      "last_checked_at": "2026-12-02T17:44:40+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "Street-Level Geolocalization Using Multimodal Large Language Models and Retrieval-Augmented Generation"
+    },
+    "arXiv:2509.25203": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.25203",
+      "identity_tokens": [
+        "arXiv:2509.25203"
+      ],
+      "reason": "複数LLMでコード編集の三つ組データを合成し学習データを構築するOpenCodeEditの研究であり、対象はデータ生成とファインチューニング効果でコード補完の推論基盤ではないため対象外。",
+      "first_checked_at": "2026-12-02T17:44:40+00:00",
+      "last_checked_at": "2026-12-02T17:44:40+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "Generating High-Quality Datasets for Code Editing via Open-Source Language Models"
+    },
+    "arXiv:2510.20952": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.20952",
+      "identity_tokens": [
+        "arXiv:2510.20952"
+      ],
+      "reason": "LLMとベイズ状態空間モデルを統合し数値とテキストのマルチモーダル時系列予測を行うLBSの提案であり、予測応用のモデル設計であってLLM推論システムへの貢献はないため対象外。",
+      "first_checked_at": "2026-12-02T17:44:40+00:00",
+      "last_checked_at": "2026-12-02T17:44:40+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "LLM-Integrated Bayesian State Space Models for Multimodal Time-Series Forecasting"
+    },
+    "arXiv:2512.21576": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.21576",
+      "identity_tokens": [
+        "arXiv:2512.21576"
+      ],
+      "reason": "LAidは距離重み付き注意マッチングとRoPE応答ゲインで大規模VLMの長文脈注意を小モデルへ蒸留する学習手法であり、長窓化は訓練側の知識転移で推論機構の改善ではないため対象外。",
+      "first_checked_at": "2026-12-02T17:44:40+00:00",
+      "last_checked_at": "2026-12-02T17:44:40+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "Towards Long-window Anchoring in Vision-Language Model Distillation"
+    },
+    "DOI:10.1038/s41598-025-21867-w": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1038/s41598-025-21867-w",
+      "identity_tokens": [
+        "DOI:10.1038/s41598-025-21867-w"
+      ],
+      "reason": "Qwen-1.8BをLoRAで薬事翻訳データへ適応させRAGで翻訳品質を上げるPhT-LMの構築であり、軽量さは小モデルの選定に由来し製薬翻訳応用が主目的で推論最適化の機構はないため対象外。",
+      "first_checked_at": "2026-12-02T17:44:40+00:00",
+      "last_checked_at": "2026-12-02T17:44:40+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "A lightweight large language model for regulatory affairs translation in pharmaceutical industry"
+    },
+    "DOI:10.1109/cog60054.2024.10645646": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/cog60054.2024.10645646",
+      "identity_tokens": [
+        "DOI:10.1109/cog60054.2024.10645646"
+      ],
+      "reason": "ChatGPT4PCG基盤で13種のオープンウェイトLLMのレベル生成能力を評価した予備研究であり、能力評価のみで推論・サービング機構への技術的貢献はないため対象外。",
+      "first_checked_at": "2026-12-02T17:44:40+00:00",
+      "last_checked_at": "2026-12-02T17:44:40+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "Towards LLM4PCG: A Preliminary Evaluation of Open-Weight Large Language Models Beyond ChatGPT4PCG"
+    },
+    "DOI:10.1109/ictech58362.2023.00103": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ictech58362.2023.00103",
+      "identity_tokens": [
+        "DOI:10.1109/ictech58362.2023.00103"
+      ],
+      "reason": "電力ディスパッチ音声データ向けに注意機構を軽量化したTransformer音声認識を改良する研究であり、対象は特定業務のASRモデルでLLM推論システムとは無関係なため対象外。",
+      "first_checked_at": "2026-12-02T17:44:40+00:00",
+      "last_checked_at": "2026-12-02T17:44:40+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "Research on Power Dispatching Speech Recognition Based on Improved Transformer"
     }
   }
 }

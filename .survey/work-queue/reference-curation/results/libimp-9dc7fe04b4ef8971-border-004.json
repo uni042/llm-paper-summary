@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9dc7fe04b4ef8971-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2405.02659",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2405.02659",
+    "identity_tokens": [
+      "arXiv:2405.02659"
+    ],
+    "reason": "R4は検索文書の提示順序を強化学習とグラフ注意で並べ替えRAGの回答品質を上げる手法で、LLM生成に隣接するものの推論処理量やサービング効率への技術的貢献はabstractでは確認できないため保留寄り。",
+    "first_checked_at": "2026-12-02T17:44:40+00:00",
+    "last_checked_at": "2026-12-02T17:44:40+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "R4: Reinforced Retriever-Reorder-Responder for Retrieval-Augmented Large Language Models"
+  },
+  "processed_at": "2026-12-02T17:44:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9dc7fe04b4ef",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
