@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d589460288c43ae6-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.06868",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.06868",
+    "identity_tokens": [
+      "arXiv:2611.06868"
+    ],
+    "reason": "LLMエージェントの各ターンで生成モデルがN個の候補行動を作り選択モデルが1つを選ぶturn-level best-of-Nサンプリングを、長期間の端末タスクで評価し精度5〜10%と一貫性の改善を示す論文である。推論時スケーリングの一形態ではあるが計算効率やサービング機構の改善ではなく候補生成と選択による行動品質の向上が目的のためborderlineとした。",
+    "first_checked_at": "2026-12-02T08:37:07+00:00",
+    "last_checked_at": "2026-12-02T08:37:07+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "On Turn-Level Best-of-N Sampling for Scaling LLM Agents"
+  },
+  "processed_at": "2026-12-02T08:37:07+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d589460288c4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

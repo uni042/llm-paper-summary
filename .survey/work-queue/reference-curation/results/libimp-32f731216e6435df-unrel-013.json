@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-32f731216e6435df-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.33134",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.33134",
+    "identity_tokens": [
+      "arXiv:2610.33134"
+    ],
+    "reason": "場の量子論の大学院から研究レベルの75問からなるQFT-Benchを構築し、39モデルの計算精度や推論の忠実性を評価したベンチマーク論文である。LLMの能力評価のみで、推論・サービング・デコード等の推論システムへの技術的貢献はabstractに確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-02T08:37:06+00:00",
+    "last_checked_at": "2026-12-02T08:37:06+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "LLMs Can Tackle High Energy Theoretical Physics, yet Gaps Remain: Part I, Quantum Field Theory"
+  },
+  "processed_at": "2026-12-02T08:37:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-32f731216e64",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

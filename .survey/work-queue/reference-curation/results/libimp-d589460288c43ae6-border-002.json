@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d589460288c43ae6-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.06858",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.06858",
+    "identity_tokens": [
+      "arXiv:2611.06858"
+    ],
+    "reason": "コーディングエージェントがストレージ上限の下でLLMを圧縮し推論コードまで構築する課題を端末タスクとして定式化し、6エージェント・6設定で検証通過率やperplexityを測るCompressionBenchの研究である。圧縮自体は推論向け量子化・圧縮と関連するが、本論文の対象は圧縮手法そのものではなくエージェントが圧縮作業を自律遂行できるかの評価であるためborderlineとした。",
+    "first_checked_at": "2026-12-02T08:37:07+00:00",
+    "last_checked_at": "2026-12-02T08:37:07+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "CompressionBench: How can your coding agents compress LLMs?"
+  },
+  "processed_at": "2026-12-02T08:37:07+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d589460288c4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

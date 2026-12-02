@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-32f731216e6435df-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.31943",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.31943",
+    "identity_tokens": [
+      "arXiv:2610.31943"
+    ],
+    "reason": "ループ型言語モデルで訓練予算を超えたループ深さが推論時に再利用できる要因を、ループ境界の正規化ではなく訓練時と実行時のループの一致に求める解析論文である。Ouroの重みでの正規化除去実験や小規模モデルの再訓練で読み出し層と最終層の役割を示すが、サービングやデコード高速化の具体的手法ではなくモデルアーキテクチャの理解に留まるためborderlineとした。",
+    "first_checked_at": "2026-12-02T08:37:06+00:00",
+    "last_checked_at": "2026-12-02T08:37:06+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Agreement rather than normalisation keeps depth reusable in looped language models"
+  },
+  "processed_at": "2026-12-02T08:37:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-32f731216e64",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

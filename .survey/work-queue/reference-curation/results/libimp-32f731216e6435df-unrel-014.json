@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-32f731216e6435df-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.35199",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.35199",
+    "identity_tokens": [
+      "arXiv:2610.35199"
+    ],
+    "reason": "重み・データ・学習パイプラインを全面公開する透明なLLMがセキュリティと信頼性に与える影響を文献レビューで論じる論考である。再現性の限界や公開が攻撃を助ける可能性を扱うが、推論実行の仕組みに関する具体的な技術提案はなくunrelatedとした。",
+    "first_checked_at": "2026-12-02T08:37:06+00:00",
+    "last_checked_at": "2026-12-02T08:37:06+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Can Open Be Too Open? On the Security and Trustworthiness of Fully Transparent LLMs"
+  },
+  "processed_at": "2026-12-02T08:37:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-32f731216e64",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

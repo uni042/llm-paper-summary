@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-02T08:35:54+00:00",
-  "record_count": 21650,
+  "updated_at": "2026-12-02T08:37:08+00:00",
+  "record_count": 21672,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -310821,6 +310821,314 @@
         "worklist"
       ],
       "title": "Horseshoe Mixtures-of-Experts (HS-MoE)"
+    },
+    "arXiv:2610.23053": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.23053",
+      "identity_tokens": [
+        "arXiv:2610.23053"
+      ],
+      "reason": "VLAモデルと世界行動モデルを確率的カーネルによるモデル・方策定式化で統一しOpenVLA等へ適用する身体性基盤モデルの理論研究であり、対象はロボット学習と制御である。LLM推論システムへの貢献はない。",
+      "first_checked_at": "2026-12-02T08:37:06+00:00",
+      "last_checked_at": "2026-12-02T08:37:06+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "Unifying Embodied Foundation Models via a Model-to-Policy Formulation"
+    },
+    "arXiv:2610.24135": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.24135",
+      "identity_tokens": [
+        "arXiv:2610.24135"
+      ],
+      "reason": "ループTransformerが順列辿り等のアルゴリズム課題で各反復に何を計算しているかを機構的に調べ、必要有効深さと重み共有の役割を明らかにする研究であり、対象はモデルの計算過程の理解である。推論基盤への技術的貢献は示されていない。",
+      "first_checked_at": "2026-12-02T08:37:06+00:00",
+      "last_checked_at": "2026-12-02T08:37:06+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "Inside the Loop: A Mechanistic Study of Weight-Tied Transformers on Depth-Bound Algorithmic Tasks"
+    },
+    "arXiv:2610.24335": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.24335",
+      "identity_tokens": [
+        "arXiv:2610.24335"
+      ],
+      "reason": "歯科衛生コーチの評価において専門家採点なしでLLM審査者を段階的にスクリーニングするパイプラインを合成データで実演する研究であり、対象はLLMジャッジの評価方法と医療コーチング応用である。推論システムへの貢献はない。",
+      "first_checked_at": "2026-12-02T08:37:06+00:00",
+      "last_checked_at": "2026-12-02T08:37:06+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "Screening LLM Judges Without Ground Truth: A Preliminary Evaluation of an AI Dental Hygiene Coach"
+    },
+    "arXiv:2610.28871": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.28871",
+      "identity_tokens": [
+        "arXiv:2610.28871"
+      ],
+      "reason": "ループTransformerの訓練で最後のkループのみ逆伝播する切断バックプロパゲーションが重み勾配をどれだけ失うかを厳密に測る研究であり、対象は訓練時の勾配近似の分析である。推論システムへの貢献はない。",
+      "first_checked_at": "2026-12-02T08:37:06+00:00",
+      "last_checked_at": "2026-12-02T08:37:06+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "How Much Gradient Does Truncated Backprop Lose in Looped Transformers?"
+    },
+    "arXiv:2610.29999": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.29999",
+      "identity_tokens": [
+        "arXiv:2610.29999"
+      ],
+      "reason": "自己回帰LLM方策のPPO型クリッピングに対し接頭辞の累積尤度比を正確な重要度重みとする信頼領域手法EPICを導出する研究であり、対象はオフポリシー強化学習という訓練アルゴリズムである。推論システムへの貢献はない。",
+      "first_checked_at": "2026-12-02T08:37:06+00:00",
+      "last_checked_at": "2026-12-02T08:37:06+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "EPIC: Rethinking Trust Regions for Autoregressive LLM Policies via Exact-KL Prefix Importance-Ratio Clipping"
+    },
+    "arXiv:2610.30116": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.30116",
+      "identity_tokens": [
+        "arXiv:2610.30116"
+      ],
+      "reason": "フロンティアLLM同士が対話環境を作成し解き合う動的エージェントベンチマークEnvironment Duelsによる能力評価研究であり、作成と解決が別技能である等の生態系的知見が主成果である。推論システムへの技術的貢献はない。",
+      "first_checked_at": "2026-12-02T08:37:06+00:00",
+      "last_checked_at": "2026-12-02T08:37:06+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "Environment Duels: A Microcosm of LLM Co-Evolution"
+    },
+    "arXiv:2610.33134": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.33134",
+      "identity_tokens": [
+        "arXiv:2610.33134"
+      ],
+      "reason": "場の量子論の大学院から研究レベルの75問からなるQFT-Benchを構築し、39モデルの計算精度や推論の忠実性を評価したベンチマーク論文である。LLMの能力評価のみで、推論・サービング・デコード等の推論システムへの技術的貢献はabstractに確認できないためunrelatedとした。",
+      "first_checked_at": "2026-12-02T08:37:06+00:00",
+      "last_checked_at": "2026-12-02T08:37:06+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "LLMs Can Tackle High Energy Theoretical Physics, yet Gaps Remain: Part I, Quantum Field Theory"
+    },
+    "arXiv:2610.35199": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.35199",
+      "identity_tokens": [
+        "arXiv:2610.35199"
+      ],
+      "reason": "重み・データ・学習パイプラインを全面公開する透明なLLMがセキュリティと信頼性に与える影響を文献レビューで論じる論考である。再現性の限界や公開が攻撃を助ける可能性を扱うが、推論実行の仕組みに関する具体的な技術提案はなくunrelatedとした。",
+      "first_checked_at": "2026-12-02T08:37:06+00:00",
+      "last_checked_at": "2026-12-02T08:37:06+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "Can Open Be Too Open? On the Security and Trustworthiness of Fully Transparent LLMs"
+    },
+    "arXiv:2610.35201": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.35201",
+      "identity_tokens": [
+        "arXiv:2610.35201"
+      ],
+      "reason": "拡散言語モデルの強化学習におけるトークン単位のクレジット割り当てとして、トークン確定後のマスク位置の予測信頼度改善と品詞やエントロピー変化で学習信号を較正するDTCAを提案しMATH500やGSM8Kで評価する論文である。対象はRL学習の改善であり推論時の生成機構やサービング効率への貢献ではないためunrelatedとした。",
+      "first_checked_at": "2026-12-02T08:37:06+00:00",
+      "last_checked_at": "2026-12-02T08:37:06+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "DTCA: Denoising Token Credit Assignment for Reinforcement Learning in Diffusion Language Models"
+    },
+    "arXiv:2611.02857": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.02857",
+      "identity_tokens": [
+        "arXiv:2611.02857"
+      ],
+      "reason": "多視点幾何の再構成を現在の推定状態から反復的に解き続けるループ型Transformer Solv3Rを提案し、オフライン・逐次再構成や再局在化を扱う3次元ビジョンの論文である。解いた視点の表現をKVキャッシュとして再利用する記述はあるが対象はStructure-from-MotionでありLLM推論システムへの貢献ではないためunrelatedとした。",
+      "first_checked_at": "2026-12-02T08:37:06+00:00",
+      "last_checked_at": "2026-12-02T08:37:06+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "Solv3R: 3D Looped Transformer as a Multi-view Solver"
+    },
+    "arXiv:2611.04320": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.04320",
+      "identity_tokens": [
+        "arXiv:2611.04320"
+      ],
+      "reason": "計画用LLMとコーディング用LLMを分離する計画・コーディング分離を多様なplanner-coder組合せで初めて包括的に実証した研究で、強いplannerと小さいcoderの組合せが競合する場合があること等を示す。コード生成能力の経験的分析が目的で、推論スケジューリングやデコード等の具体的な推論システム機構は提案されていないためunrelatedとした。",
+      "first_checked_at": "2026-12-02T08:37:06+00:00",
+      "last_checked_at": "2026-12-02T08:37:06+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "Planning-Coding Separation in LLM-Based Code Generation: An Empirical Study"
+    },
+    "SemanticScholar:053c168f94acd75880acdacb846bc3f416e5c07c": {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:053c168f94acd75880acdacb846bc3f416e5c07c",
+      "identity_tokens": [
+        "SemanticScholar:053c168f94acd75880acdacb846bc3f416e5c07c"
+      ],
+      "reason": "タイトルが事前学習モデルの並列学習とチャンク単位メモリ管理を明示しており、対象は学習時の並列化とメモリ管理であって推論・サービングではないことがタイトルから明白であるため、タイトルスクリーニングによりunrelatedとした。",
+      "first_checked_at": "2026-12-02T08:37:07+00:00",
+      "last_checked_at": "2026-12-02T08:37:07+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "PatrickStar: Parallel Training of Pre-trained Models via a Chunk-based Memory Management"
+    },
+    "DOI:10.1007/s41060-024-00684-w": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/s41060-024-00684-w",
+      "identity_tokens": [
+        "DOI:10.1007/s41060-024-00684-w"
+      ],
+      "reason": "タイトルが人間・データ・生成AIの連携の在り方を扱う概念的な主題を明示しており、LLM推論システムの技術を扱う論文ではないことがタイトルから明白であるため、タイトルスクリーニングによりunrelatedとした。Crossrefにもabstractは収録されていなかった。",
+      "first_checked_at": "2026-12-02T08:37:07+00:00",
+      "last_checked_at": "2026-12-02T08:37:07+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "The data dance: choreographing seamless partnerships between humans, data, and GenAI"
+    },
+    "DOI:10.1109/tnet.2024.3441039": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/tnet.2024.3441039",
+      "identity_tokens": [
+        "DOI:10.1109/tnet.2024.3441039"
+      ],
+      "reason": "P4プログラマブルスイッチでのin-network勾配集約が同期伝送のために抱えるstraggler問題に対し、先行ワーカーが遅延ワーカーの資源を肩代わりするSA-ATPを提案し学習イテレーション時間を最大57%短縮する論文である。分散深層学習の学習通信の高速化でありLLM推論への直接貢献ではないためunrelatedとした。",
+      "first_checked_at": "2026-12-02T08:37:07+00:00",
+      "last_checked_at": "2026-12-02T08:37:07+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "Straggler-Aware Gradient Aggregation for Large-Scale Distributed Deep Learning System"
+    },
+    "arXiv:2205.15322": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2205.15322",
+      "identity_tokens": [
+        "arXiv:2205.15322"
+      ],
+      "reason": "疎なニューラルネットワーク学習で、単一の良い部分ネットワークを探す代わりに低損失なcheap ticketsを複数作って重ね合わせるSup-ticketsを提案しCIFARやImageNetで検証する論文である。対象は疎学習の効率と性能であり推論時の疎性活用やLLMサービングの機構ではないためunrelatedとした。",
+      "first_checked_at": "2026-12-02T08:37:07+00:00",
+      "last_checked_at": "2026-12-02T08:37:07+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "Superposing Many Tickets into One: A Performance Booster for Sparse Neural Network Training"
+    },
+    "arXiv:2502.16792": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.16792",
+      "identity_tokens": [
+        "arXiv:2502.16792"
+      ],
+      "reason": "各トークンが少数の先行トークンにのみ依存するk-sparse planted correlationという枠組みでTransformerの長さ汎化を理論的に解析し、位置結合を正当化するとともにPredictive Position Couplingを提案する論文である。学習時の長さ汎化の理論と位置埋め込みの学習法が主題で、推論システムの効率や実行機構への貢献ではないためunrelatedとした。",
+      "first_checked_at": "2026-12-02T08:37:07+00:00",
+      "last_checked_at": "2026-12-02T08:37:07+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "The Role of Sparsity for Length Generalization in Transformers"
+    },
+    "arXiv:2508.18663": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2508.18663",
+      "identity_tokens": [
+        "arXiv:2508.18663"
+      ],
+      "reason": "異種エッジデバイス上の連合ファインチューニングでLoRAの構造不整合を解くため、疎なMoEアダプタとゲーティング、専門家負荷の不均衡を正則化する異種性対応補助損失を用いるFFT-MoEを提案する論文である。MoEを用いるが目的はプライバシ下でのファインチューニング学習であり推論実行の改善ではないためunrelatedとした。",
+      "first_checked_at": "2026-12-02T08:37:07+00:00",
+      "last_checked_at": "2026-12-02T08:37:07+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "FFT-MoE: Efficient Federated Fine-Tuning for Foundation Models via Large-scale Sparse MoE under Heterogeneous Edge"
+    },
+    "DOI:10.1007/s10653-025-02642-2": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/s10653-025-02642-2",
+      "identity_tokens": [
+        "DOI:10.1007/s10653-025-02642-2"
+      ],
+      "reason": "タイトルが水質指標の長期予測に並列注意機構と適応スペクトル強調を持つTransformerを用いる環境分野の応用を明示しており、LLM推論とは無関係なことがタイトルから明白であるため、タイトルスクリーニングによりunrelatedとした。",
+      "first_checked_at": "2026-12-02T08:37:07+00:00",
+      "last_checked_at": "2026-12-02T08:37:07+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "A long-term prediction model for key water quality based on transformer with parallel attention mechanism and adaptive spectral enhancement"
+    },
+    "DOI:10.1093/bioadv/vbaf054": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1093/bioadv/vbaf054",
+      "identity_tokens": [
+        "DOI:10.1093/bioadv/vbaf054"
+      ],
+      "reason": "LLMにクエリ遺伝子と生物学的文脈から遺伝子セットデータベースを動的に生成させ過剰表現解析と組み合わせるllm2genesetを提案し、iPSC由来ミクログリアのRNA-seq解析等で検証するバイオインフォマティクス応用論文である。LLMを生物学解析に使う応用であり推論システムへの技術的貢献はないためunrelatedとした。",
+      "first_checked_at": "2026-12-02T08:37:07+00:00",
+      "last_checked_at": "2026-12-02T08:37:07+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "Enhancing gene set overrepresentation analysis with large language models"
+    },
+    "DOI:10.1109/access.2025.3592030": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/access.2025.3592030",
+      "identity_tokens": [
+        "DOI:10.1109/access.2025.3592030"
+      ],
+      "reason": "集積回路サプライチェーンで混入するハードウェアトロジャンの検出と説明に、GPT-3.5 TurboやGemini 1.5 Pro、Llama-3.1等のLLMとin-context learningを適用しTrust-Hub等のベンチマークで検証するPEARLの論文である。ハードウェアセキュリティへのLLM応用であり推論基盤そのものへの貢献ではないためunrelatedとした。",
+      "first_checked_at": "2026-12-02T08:37:07+00:00",
+      "last_checked_at": "2026-12-02T08:37:07+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "PEARL: An Adaptive and Explainable Hardware Trojan Detection Using Open Source and Enterprise Large Language Models"
+    },
+    "DOI:10.1109/asiancon55314.2022.9909423": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/asiancon55314.2022.9909423",
+      "identity_tokens": [
+        "DOI:10.1109/asiancon55314.2022.9909423"
+      ],
+      "reason": "Hugging Face TransformersライブラリのBERT・GPT・BART等を用いて品詞タグ付けや要約・言い換え・感情分析のパイプラインを実装・概説する論文である。既存ライブラリによるNLPタスクの実装紹介であり、LLM推論の高速化やサービングに関する新たな機構は示されていないためunrelatedとした。",
+      "first_checked_at": "2026-12-02T08:37:07+00:00",
+      "last_checked_at": "2026-12-02T08:37:07+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "The Transformers’ Ability to Implement for Solving Intricacies of Language Processing"
+    },
+    "DOI:10.1109/jbhi.2025.3574254": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/jbhi.2025.3574254",
+      "identity_tokens": [
+        "DOI:10.1109/jbhi.2025.3574254"
+      ],
+      "reason": "集中治療における院内死亡予測を対象に、診療ノートの種類ごとのモジュールを持つ階層ネットワークを提案し、34の指示追従LLMをzero-shot等のプロンプティングで比較してLLMが一貫して劣ることを示す臨床予測の論文である。医療分野での能力比較・応用評価でありLLM推論システムへの貢献はないためunrelatedとした。",
+      "first_checked_at": "2026-12-02T08:37:07+00:00",
+      "last_checked_at": "2026-12-02T08:37:07+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "title": "Comparing Text-Based Clinical Risk Prediction in Critical Care: A Note-Specific Hierarchical Network and Large Language Models"
     }
   }
 }

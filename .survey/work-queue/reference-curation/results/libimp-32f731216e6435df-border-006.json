@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-32f731216e6435df-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.27119",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.27119",
+    "identity_tokens": [
+      "arXiv:2610.27119"
+    ],
+    "reason": "LLMエージェントが各行動前に短い推論と長い推論のどちらを選ぶかを、同一状態から両方を完走させた結果比較で学習するPORAを提案し、限られた推論予算の配分を扱う。推論時計算配分には直接関わるが、対象はエージェントのタスク成果に対する予算配分であり、サービング基盤としての遅延やスループットの機構・実測は示されていない。",
+    "first_checked_at": "2026-12-02T08:37:06+00:00",
+    "last_checked_at": "2026-12-02T08:37:06+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "PORA: Learning When More Reasoning Pays Off for LLM Agents"
+  },
+  "processed_at": "2026-12-02T08:37:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-32f731216e64",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

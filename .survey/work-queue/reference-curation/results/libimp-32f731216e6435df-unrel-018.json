@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-32f731216e6435df-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2611.04320",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2611.04320",
+    "identity_tokens": [
+      "arXiv:2611.04320"
+    ],
+    "reason": "計画用LLMとコーディング用LLMを分離する計画・コーディング分離を多様なplanner-coder組合せで初めて包括的に実証した研究で、強いplannerと小さいcoderの組合せが競合する場合があること等を示す。コード生成能力の経験的分析が目的で、推論スケジューリングやデコード等の具体的な推論システム機構は提案されていないためunrelatedとした。",
+    "first_checked_at": "2026-12-02T08:37:06+00:00",
+    "last_checked_at": "2026-12-02T08:37:06+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Planning-Coding Separation in LLM-Based Code Generation: An Empirical Study"
+  },
+  "processed_at": "2026-12-02T08:37:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-32f731216e64",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
