@@ -1,0 +1,153 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-5340c3476c0bf53d-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-5340c3476c0b",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2509.12886"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 1,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "d3ee7d3aba00217301f7a888e85014df60cd4be4",
+  "raw_search_result_count": 1,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 1,
+  "provider_progress": {
+    "requested_count": 1,
+    "status_counts": {
+      "allowed": 1,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-02T03:39:10.527904+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2509.12886",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "The LLM Already Knows: Estimating LLM-Perceived Question Difficulty via Hidden Representations",
+      "source_url": "https://arxiv.org/abs/2509.12886",
+      "year": 2025,
+      "published": "2025-09-16",
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "citation_count": 37,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Estimating the difficulty of input questions as perceived by large language models (LLMs) is essential for accurate performance evaluation and adaptive inference. Existing methods typically rely on repeated response sampling, auxiliary models, or fine-tuning the target model itself, which may incur substantial computational costs or compromise generality. In this paper, we propose a novel approach for difficulty estimation that leverages only the hidden representations produced by the target LLM. We model the token-level generation process as a Markov chain and define a value function to estimate the expected output quality given any hidden state. This allows for efficient and accurate difficulty estimation based solely on the initial hidden state, without generating any output tokens. Extensive experiments across both textual and multimodal tasks demonstrate that our method consistently outperforms existing baselines in difficulty estimation. Moreover, we apply our difficulty estimates to guide adaptive reasoning strategies, including Self-Consistency, Best-of-N, and Self-Refine, achieving higher inference efficiency with fewer generated tokens.",
+      "identifiers": [
+        "SemanticScholar:965f51b965fc310daa29eaa4cbdea679591a8eb8"
+      ],
+      "semantic_scholar_id": "965f51b965fc310daa29eaa4cbdea679591a8eb8",
+      "canonical_id": "arXiv:2509.12886",
+      "arxiv_id": "2509.12886",
+      "doi": "10.48550/arXiv.2509.12886",
+      "authors": [
+        "Yu-Bo Zhu",
+        "Dong-Rui Liu",
+        "Ze-Cheng Lin",
+        "Wei Tong",
+        "S. Zhong",
+        "Jing Shao"
+      ],
+      "priority": 47,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 37,
+        "citation_count": 37,
+        "total": 47,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 442,
+        "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2509.12886",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2509.12886",
+        "id:SemanticScholar:965f51b965fc310daa29eaa4cbdea679591a8eb8",
+        "id:arXiv:2509.12886",
+        "title:the llm already knows estimating llmperceived question difficulty via hidden representations",
+        "url:https://arxiv.org/abs/2509.12886"
+      ],
+      "record": {
+        "title": "The LLM Already Knows: Estimating LLM-Perceived Question Difficulty via Hidden Representations",
+        "source_url": "https://arxiv.org/abs/2509.12886",
+        "year": 2025,
+        "published": "2025-09-16",
+        "venue": "Conference on Empirical Methods in Natural Language Processing",
+        "citation_count": 37,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Estimating the difficulty of input questions as perceived by large language models (LLMs) is essential for accurate performance evaluation and adaptive inference. Existing methods typically rely on repeated response sampling, auxiliary models, or fine-tuning the target model itself, which may incur substantial computational costs or compromise generality. In this paper, we propose a novel approach for difficulty estimation that leverages only the hidden representations produced by the target LLM. We model the token-level generation process as a Markov chain and define a value function to estimate the expected output quality given any hidden state. This allows for efficient and accurate difficulty estimation based solely on the initial hidden state, without generating any output tokens. Extensive experiments across both textual and multimodal tasks demonstrate that our method consistently outperforms existing baselines in difficulty estimation. Moreover, we apply our difficulty estimates to guide adaptive reasoning strategies, including Self-Consistency, Best-of-N, and Self-Refine, achieving higher inference efficiency with fewer generated tokens.",
+        "identifiers": [
+          "SemanticScholar:965f51b965fc310daa29eaa4cbdea679591a8eb8"
+        ],
+        "semantic_scholar_id": "965f51b965fc310daa29eaa4cbdea679591a8eb8",
+        "canonical_id": "arXiv:2509.12886",
+        "arxiv_id": "2509.12886",
+        "doi": "10.48550/arXiv.2509.12886",
+        "authors": [
+          "Yu-Bo Zhu",
+          "Dong-Rui Liu",
+          "Ze-Cheng Lin",
+          "Wei Tong",
+          "S. Zhong",
+          "Jing Shao"
+        ],
+        "priority": 47,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 10,
+          "citations": 37,
+          "citation_count": 37,
+          "total": 47,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 442,
+          "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:ce7ee9adde4508eaa3c3b164eb37fea15ab6e113a6adb30856e14a8d0bf78d75",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
