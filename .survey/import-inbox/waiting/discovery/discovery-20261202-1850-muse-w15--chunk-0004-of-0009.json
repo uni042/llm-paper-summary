@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-r3-20261202-w15::chunk-0004-of-0009",
+  "reference_main_sha": "ef484114823ed6099f92dadb2d1320b9d2e52991",
+  "origin": "discovery_worklist",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2507.19523",
+      "identity_tokens": [
+        "arXiv:2507.19523"
+      ],
+      "title": "Language Models for Controllable DNA Sequence Design",
+      "reason": "DNA配列の制御可能設計にGPT/BERT系言語モデルを適用するATGC-Genの提案であり、対象はプロモーター・エンハンサー設計等のゲノム応用で、LLM推論システムへの技術的貢献はabstractに確認できない。",
+      "source_url": "https://arxiv.org/abs/2507.19523",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 283
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.08158",
+      "identity_tokens": [
+        "arXiv:2510.08158"
+      ],
+      "title": "Beyond Over-Refusal: Scenario-Based Diagnostics and Post-Hoc Mitigation for Exaggerated Refusals in LLMs",
+      "reason": "LLMの過剰拒否を診断するXSB/MS-XSBベンチマークと推論時の緩和策の研究で、主目的は安全性・拒否較正の能力評価であり、推論性能やサービング機構の改善を扱っていないため対象範囲外である。",
+      "source_url": "https://arxiv.org/abs/2510.08158",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 284
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.17147",
+      "identity_tokens": [
+        "arXiv:2510.17147"
+      ],
+      "title": "Mamba4Net: Distilled Hybrid Mamba Large Language Models For Networking",
+      "reason": "Transformer LLMからMamba学生モデルへの跨アーキテクチャ蒸留でスループット向上をうたうが、適用先は映像予測や適応ビットレート等のネットワーキング課題に特化し、LLM推論基盤そのものへの貢献かはabstractだけでは判別しにくい。",
+      "source_url": "https://arxiv.org/abs/2510.17147",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 285
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2511.19422",
+      "identity_tokens": [
+        "arXiv:2511.19422"
+      ],
+      "title": "SLMFix: Leveraging Small Language Models for Domain Specific Language Error Fixing with Reinforcement Learning",
+      "reason": "SLMFixは強化学習で微調整した小規模言語モデルによりDSLコードの構文エラーを修正するパイプラインで、主目的はコード生成品質の応用改善であり、LLM推論システムの機構とは無関係である。",
+      "source_url": "https://arxiv.org/abs/2511.19422",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 286
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.25065",
+      "identity_tokens": [
+        "arXiv:2512.25065"
+      ],
+      "title": "Vulcan: Instance-specialized, Verifiable Systems Heuristics Through LLM-driven Search",
+      "reason": "VulcanはLLM駆動探索でスポットVMスケジューリングやキャッシュ退避、階層メモリのシステムヒューリスティクスを合成する枠組みで、システム資源管理には関わるがLLM推論サービング自体を対象としておらず関連性は間接的である。",
+      "source_url": "https://arxiv.org/abs/2512.25065",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 287
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.21191",
+      "identity_tokens": [
+        "arXiv:2505.21191"
+      ],
+      "title": "Unveiling Instruction-Specific Neurons & Experts: An Analytical Framework for LLM's Instruction-Following Capabilities",
+      "reason": "微調整がLLMの指示追従に関わるニューロンやMoEエキスパートをどう再構成するかを解析する解釈可能性研究であり、推論高速化やサービングへの具体的機構の提案はabstractに確認できない。",
+      "source_url": "https://arxiv.org/abs/2505.21191",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 282
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2507.19973",
+      "identity_tokens": [
+        "arXiv:2507.19973"
+      ],
+      "title": "Leveraging Fine-Tuned Large Language Models for Interpretable Pancreatic Cystic Lesion Feature Extraction and Risk Categorization",
+      "reason": "膵嚢胞性病変の特徴抽出とリスク分類を放射線レポートからLLM微調整で行う医療応用研究であり、LLM推論システムの対象範囲とは無関係な臨床情報抽出タスクである。",
+      "source_url": "https://arxiv.org/abs/2507.19973",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 283
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.09655",
+      "identity_tokens": [
+        "arXiv:2510.09655"
+      ],
+      "title": "Data Provenance Auditing of Fine-Tuned Large Language Models with a Text-Preserving Technique",
+      "reason": "不可視Unicode文字の目印で微調整データ利用を監査するデータ来歴検出手法であり、対象は著作権・機密テキストの利用検出であって、LLM推論やサービングの機構ではない。",
+      "source_url": "https://arxiv.org/abs/2510.09655",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 284
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2511.11683",
+      "identity_tokens": [
+        "arXiv:2511.11683"
+      ],
+      "title": "Stratified Knowledge-Density Super-Network for Scalable Vision Transformers",
+      "reason": "事前学習済みVision Transformerを知識密度の階層化スーパーネットワークへ変換しサブネット抽出を可能にする圧縮研究で、対象は画像モデルでありLLM推論への適用はabstractに示されていない。",
+      "source_url": "https://arxiv.org/abs/2511.11683",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 285
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.03620",
+      "identity_tokens": [
+        "arXiv:2512.03620"
+      ],
+      "title": "SELF: A Robust Singular Value and Eigenvalue Approach for LLM Fingerprinting",
+      "reason": "SELFはLLMの注意重みの特異値・固有値分解による固有フィンガープリントでモデル盗用を検出するIP保護手法であり、推論性能やサービング機構とは無関係である。",
+      "source_url": "https://arxiv.org/abs/2512.03620",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 286
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.14805",
+      "identity_tokens": [
+        "arXiv:2506.14805"
+      ],
+      "title": "Argus Inspection: Do Multimodal Large Language Models Possess the Eye of Panoptes?",
+      "reason": "Argus InspectionはMLLMの視覚的細粒度知覚と常識的因果推論を測るマルチモーダルベンチマークと評価指標の提案で、能力評価のみに留まり推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2506.14805",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 282
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.02296",
+      "identity_tokens": [
+        "arXiv:2510.02296"
+      ],
+      "title": "Continual Personalization for Diffusion Models",
+      "reason": "拡散モデルの継続的個人化のために概念ニューロンを選択して微調整する学習戦略の研究であり、対象は画像生成モデルの学習であってLLM推論システムとは無関係である。",
+      "source_url": "https://arxiv.org/abs/2510.02296",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 283
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.11813",
+      "identity_tokens": [
+        "arXiv:2510.11813"
+      ],
+      "title": "Task-Aware Reduction for Scalable LLM-Database Systems",
+      "reason": "LLM向けデータシステムで入力テキストをタスク認識的に削減しトークン予算を注意予算とみなすビジョン論文であり、推論コスト削減に触れるものの具体的機構や実装評価がabstractに示されず位置づけ論文の域を出ない。",
+      "source_url": "https://arxiv.org/abs/2510.11813",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 284
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2511.17833",
+      "identity_tokens": [
+        "arXiv:2511.17833"
+      ],
+      "title": "Learning to Debug: LLM-Organized Knowledge Trees for Solving RTL Assertion Failures",
+      "reason": "GROVEはRTLアサーション失敗のデバッグ知識をLLMが木構造に整理して再利用するハードウェア検証支援の枠組みで、主目的は検証応用でありLLM推論システムの機構ではない。",
+      "source_url": "https://arxiv.org/abs/2511.17833",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 285
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.19424",
+      "identity_tokens": [
+        "arXiv:2512.19424"
+      ],
+      "title": "CodeSimpleQA: Scaling Factuality in Code Large Language Models",
+      "reason": "CodeSimpleQAはコードLLMの事実正確性を測る二言語ベンチマークと事後学習コーパスの研究で、能力評価と学習が中心であり推論サービングへの技術的貢献は確認できない。",
+      "source_url": "https://arxiv.org/abs/2512.19424",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 286
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ACCESS.2025.3638411",
+      "identity_tokens": [
+        "DOI:10.1109/ACCESS.2025.3638411"
+      ],
+      "title": "Glocal-HAD: Hybrid Attention Decoder for Reconstruction-Based Vision Anomaly Detection Framework",
+      "reason": "Glocal-HADはDINOv2と全域・局所注意デコーダによる再構成型の視覚異常検知フレームワークで、対象は産業用画像検査でありLLM推論システムとは無関係である。",
+      "source_url": "https://doi.org/10.1109/ACCESS.2025.3638411",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 500
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ACCESS.2024.3416461",
+      "identity_tokens": [
+        "DOI:10.1109/ACCESS.2024.3416461"
+      ],
+      "title": "AbGraftBERT: Enhancing Antibody Design Through Self-Grafting and Amino Acid-Based Perturbation of Pre- Trained Language Models",
+      "reason": "AbGraftBERTは事前学習言語モデルの自己移植と埋め込み摂動で抗原特異的抗体設計を行うタンパク質応用研究であり、LLM推論システムの対象範囲とは無関係である。",
+      "source_url": "https://doi.org/10.1109/ACCESS.2024.3416461",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 288
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/CDC56724.2024.10886550",
+      "identity_tokens": [
+        "DOI:10.1109/CDC56724.2024.10886550"
+      ],
+      "title": "Learning state observers for recurrent neural network models",
+      "reason": "RNNブラックボックスモデルに対する状態オブザーバ学習と非線形モデル予測制御への応用を論じる制御理論の研究であり、LLM推論やサービングとは無関係である。",
+      "source_url": "https://doi.org/10.1109/CDC56724.2024.10886550",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 289
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ICECS66544.2025.11270517",
+      "identity_tokens": [
+        "DOI:10.1109/ICECS66544.2025.11270517"
+      ],
+      "title": "Hardware-Oriented and Precisely Approximated Online Softmax for Deep Learning Models",
+      "reason": "Shiftexpとオンラインソフトマックスを組み合わせたハードウェア向けソフトマックス近似回路はTransformer推論の要素技術になり得るが、評価はVision Transformerの画像分類に限られ、LLM推論への直接の効果はabstractで確認できない。",
+      "source_url": "https://doi.org/10.1109/ICECS66544.2025.11270517",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 290
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3676536.3676740",
+      "identity_tokens": [
+        "DOI:10.1145/3676536.3676740"
+      ],
+      "title": "Hierarchical Power Co-Optimization and Management for LLM Chiplet Designs",
+      "reason": "ScalePoMはLLM向けチップレット設計の階層的電力供給をワークロード写像と共同最適化し、LLM推論で平均45%・最大62%のエネルギー削減を示しており、LLM推論ハードウェアへの直接の技術的貢献がabstractで確認できる。",
+      "source_url": "https://doi.org/10.1145/3676536.3676740",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 291
+    }
+  ],
+  "parent_run_key": "muse-r3-20261202-w15",
+  "chunk_index": 4,
+  "chunk_count": 9,
+  "source_record_count": 180
+}

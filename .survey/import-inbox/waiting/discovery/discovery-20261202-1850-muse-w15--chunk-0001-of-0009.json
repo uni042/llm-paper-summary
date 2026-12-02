@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-r3-20261202-w15::chunk-0001-of-0009",
+  "reference_main_sha": "ef484114823ed6099f92dadb2d1320b9d2e52991",
+  "origin": "discovery_worklist",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2010.08655",
+      "identity_tokens": [
+        "arXiv:2010.08655"
+      ],
+      "title": "Adaptive Dense-to-Sparse Paradigm for Pruning Online Recommendation System with Non-Stationary Data",
+      "reason": "非定常データ下のオンライン推薦システム向けにdense-to-sparseプルーニングで推論のメモリ・計算削減を狙うが、対象は推薦モデルでありLLM推論への適用や機構の転用可能性がabstractでは確認できないため保留とする。",
+      "source_url": "https://arxiv.org/abs/2010.08655",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 480
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2504.07740",
+      "identity_tokens": [
+        "arXiv:2504.07740"
+      ],
+      "title": "Zero-Shot Cross-Domain Code Search without Fine-Tuning",
+      "reason": "自然言語クエリによるコード検索をquery-commentとcode-codeマッチングへ分解するCodeBridgeの提案であり、LLM推論・サービング機構への技術的貢献はabstractに示されていない。",
+      "source_url": "https://arxiv.org/abs/2504.07740",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 481
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2405.12018",
+      "identity_tokens": [
+        "arXiv:2405.12018"
+      ],
+      "title": "Continuous Sign Language Recognition with Adapted Conformer via Unsupervised Pretraining",
+      "reason": "連続手話認識へConformerとCross-Modal Relative Attentionを適応し教師なし事前学習を行う応用研究であり、LLM推論システムの対象範囲とは無関係である。",
+      "source_url": "https://arxiv.org/abs/2405.12018",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 480
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.22072",
+      "identity_tokens": [
+        "arXiv:2509.22072"
+      ],
+      "title": "Fine-tuning Done Right in Model Editing",
+      "reason": "モデル編集におけるファインチューニングのbreadth-first化と局所化（LocFT-BF）を論じる学習・編集手法であり、推論高速化やサービングへの貢献はabstractにない。",
+      "source_url": "https://arxiv.org/abs/2509.22072",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 481
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2501.05339",
+      "identity_tokens": [
+        "arXiv:2501.05339"
+      ],
+      "title": "JAQ: Joint Efficient Architecture Design and Low-Bit Quantization with Hardware-Software Co-Exploration",
+      "reason": "低ビット量子化とアーキテクチャ・アクセラレータの協調探索JAQは推論向け量子化に触れるが、評価はImageNetの汎用NNが中心でLLM推論への直接適用がabstractで確認できないため保留とする。",
+      "source_url": "https://arxiv.org/abs/2501.05339",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 483
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/s10791-025-09663-6",
+      "identity_tokens": [
+        "DOI:10.1007/s10791-025-09663-6"
+      ],
+      "title": "LoRA fine-tuning of Llama3 large model for intelligent fishery field",
+      "reason": "Llama3をLoRAで漁業分野データへ適応し水質・養殖・政策解釈へ応用するドメイン適応研究であり、推論システムへの貢献ではなく異分野応用に当たる。",
+      "source_url": "https://doi.org/10.1007/s10791-025-09663-6",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 482
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2504.05478",
+      "identity_tokens": [
+        "arXiv:2504.05478"
+      ],
+      "title": "GraphRAFT: Retrieval Augmented Fine-Tuning for Knowledge Graphs on Graph Databases",
+      "reason": "知識グラフDB上で正しいCypherクエリ生成をファインチューニングするGraphRAFTというRAGの検索・推論精度手法であり、LLMサービングや推論機構の改善ではない。",
+      "source_url": "https://arxiv.org/abs/2504.05478",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 483
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2206.04557",
+      "identity_tokens": [
+        "arXiv:2206.04557"
+      ],
+      "title": "SparseFormer: Attention-based Depth Completion Network",
+      "reason": "AR/VR向けに疎な3DランドマークとRGB画像から深度補完を行うSparseFormerの視覚タスク研究であり、LLM推論の注意機構やサービングとは無関係である。",
+      "source_url": "https://arxiv.org/abs/2206.04557",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 482
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ISPASS64960.2025.00020",
+      "identity_tokens": [
+        "DOI:10.1109/ISPASS64960.2025.00020"
+      ],
+      "title": "Dissecting Performance Overheads of Confidential Computing on GPU-based Systems",
+      "reason": "GPUシステム上の機密コンピューティングのオーバーヘッドをカーネル起動・UVM等の水準で計測しLLM推論も対象に含むが、主眼はCC一般の性能評価でLLM推論固有の改善機構は示されないため保留とする。",
+      "source_url": "https://doi.org/10.1109/ISPASS64960.2025.00020",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 484
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2306.14182",
+      "identity_tokens": [
+        "arXiv:2306.14182"
+      ],
+      "title": "Switch-BERT: Learning to Model Multimodal Interactions by Switching Attention and Input",
+      "reason": "視覚言語のマルチモーダル表現学習のために注意モード切替を導入したSwitch-BERTのモデル精度研究であり、推論効率やサービングへの貢献はabstractにない。",
+      "source_url": "https://arxiv.org/abs/2306.14182",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 485
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2511.17979",
+      "identity_tokens": [
+        "arXiv:2511.17979"
+      ],
+      "title": "FeRA: Frequency-Energy Constrained Routing for Effective Diffusion Adaptation Fine-Tuning",
+      "reason": "拡散モデルの周波数エネルギーに基づきアダプタ専門家ルーティングでファインチューニングするFeRAであり、対象は拡散モデルの学習適応でLLM推論とは無関係である。",
+      "source_url": "https://arxiv.org/abs/2511.17979",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 486
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1101/2024.10.08.24315035",
+      "identity_tokens": [
+        "DOI:10.1101/2024.10.08.24315035"
+      ],
+      "title": "Automated Transformation of Unstructured Cardiovascular Diagnostic Reports into Structured Datasets Using Sequentially Deployed Large Language Models",
+      "reason": "心エコー自由文レポートをLlama2系列で構造化データへ抽出する医療文書処理の応用研究であり、LLMの能力活用が主目的で推論システムへの貢献はない。",
+      "source_url": "https://doi.org/10.1101/2024.10.08.24315035",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 235
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3390/aerospace9080395",
+      "identity_tokens": [
+        "DOI:10.3390/aerospace9080395"
+      ],
+      "title": "Speech GAU: A Single Head Attention for Mandarin Speech Recognition for Air Traffic Control",
+      "reason": "航空管制向けマンダリン音声認識にResNet-GAU-CTCを適用する音響モデル研究であり、LLM推論・デコード・サービングの対象範囲外である。",
+      "source_url": "https://doi.org/10.3390/aerospace9080395",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 484
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.00307",
+      "identity_tokens": [
+        "arXiv:2505.00307"
+      ],
+      "title": "Gateformer: Advancing Multivariate Time Series Forecasting through Temporal and Variate-Wise Attention with Gated Representations",
+      "reason": "多変量時系列予測のために時間・変量方向の注意とゲーティングを組み合わせたGateformerの予測精度研究であり、LLM推論システムとは無関係である。",
+      "source_url": "https://arxiv.org/abs/2505.00307",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 485
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.21691",
+      "identity_tokens": [
+        "arXiv:2512.21691"
+      ],
+      "title": "Analyzing the Mechanism of Attention Collapse in VGGT from a Dynamics Perspective",
+      "reason": "3D再構成モデルVGGTの全域自己注意における注意崩壊を力学系として理論解析する視覚モデルの研究であり、LLM推論への技術的貢献はabstractに示されていない。",
+      "source_url": "https://arxiv.org/abs/2512.21691",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 486
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/CVPRW67362.2025.00178",
+      "identity_tokens": [
+        "DOI:10.1109/CVPRW67362.2025.00178"
+      ],
+      "title": "Flar-SVD: Fast and Latency-Aware Singular Value Decomposition for Model Compression",
+      "reason": "レイテンシを考慮したSVDランク探索Flar-SVDでモデル圧縮と遅延30%削減を示すが、対象はCNN・ViT・Mamba等の視覚系モデルでLLMへの適用がabstractで確認できないため保留とする。",
+      "source_url": "https://doi.org/10.1109/CVPRW67362.2025.00178",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 483
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:1912.00835",
+      "identity_tokens": [
+        "arXiv:1912.00835"
+      ],
+      "title": "Low Rank Factorization for Compact Multi-Head Self-Attention",
+      "reason": "多頭自己注意の affinity 行列を低ランク分解し注意計算のパラメータと計算量を削減する機構は推論効率に関連するが、対象はテキスト分類用小型モデルでLLMサービングへの適用は不明なため保留とする。",
+      "source_url": "https://arxiv.org/abs/1912.00835",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 484
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2508.01550",
+      "identity_tokens": [
+        "arXiv:2508.01550"
+      ],
+      "title": "RepoForge: Training a SOTA Fast-thinking SWE Agent with an End-to-End Data Curation Pipeline Synergizing SFT and RL at Scale",
+      "reason": "SWEエージェント学習のためのデータ生成・評価基盤RepoForgeと8Bモデルの学習成果であり、学習パイプライン高速化が主眼でLLM推論システムの範囲外である。",
+      "source_url": "https://arxiv.org/abs/2508.01550",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 485
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3605573.3605583",
+      "identity_tokens": [
+        "DOI:10.1145/3605573.3605583"
+      ],
+      "title": "Embracing Uncertainty for Equity in Resource Allocation in ML Training",
+      "reason": "深層学習の学習ジョブにおけるストラグラー回避とリソース配分の公平性を扱うスケジューリング研究であり、対象は学習実行であって推論サービングではない。",
+      "source_url": "https://doi.org/10.1145/3605573.3605583",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 487
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2202.12166",
+      "identity_tokens": [
+        "arXiv:2202.12166"
+      ],
+      "title": "Attention Enables Zero Approximation Error",
+      "reason": "単一ヘッド自己注意Transformerが多項式を誤差なく表現できるという表現力の理論結果であり、推論効率・サービング等への実務的貢献はabstractにない。",
+      "source_url": "https://arxiv.org/abs/2202.12166",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 488
+    }
+  ],
+  "parent_run_key": "muse-r3-20261202-w15",
+  "chunk_index": 1,
+  "chunk_count": 9,
+  "source_record_count": 180
+}
