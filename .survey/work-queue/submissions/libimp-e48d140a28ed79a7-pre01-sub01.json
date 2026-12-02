@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "ConMax: Confidence-Maximizing Compression for Efficient Chain-of-Thought Reasoning",
+      "source_url": "https://arxiv.org/abs/2601.04973",
+      "year": 2026,
+      "published": "2026-01-08",
+      "venue": "arXiv.org",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Recent breakthroughs in Large Reasoning Models (LRMs) have demonstrated that extensive Chain-of-Thought (CoT) generation is critical for enabling intricate cognitive behaviors, such as self-verification and backtracking, to solve complex tasks. However, this capability often leads to ``overthinking'', where models generate redundant reasoning paths that inflate computational costs without improving accuracy. While Supervised Fine-Tuning (SFT) on reasoning traces is a standard paradigm for the'cold start'phase, applying existing compression techniques to these traces often compromises logical coherence or incurs prohibitive sampling costs. In this paper, we introduce ConMax (Confidence-Maximizing Compression), a novel reinforcement learning framework designed to automatically compress reasoning traces while preserving essential reasoning patterns. ConMax formulates compression as a reward-driven optimization problem, training a policy to prune redundancy by maximizing a weighted combination of answer confidence for predictive fidelity and thinking confidence for reasoning validity through a frozen auxiliary LRM. Extensive experiments across five reasoning datasets demonstrate that ConMax achieves a superior efficiency-performance trade-off. Specifically, it reduces inference length by 43% over strong baselines at the cost of a mere 0.7% dip in accuracy, proving its effectiveness in generating high-quality, efficient training data for LRMs.",
+      "identifiers": [
+        "SemanticScholar:d921530feeae3adeea6713913a24ff669ee7481c"
+      ],
+      "semantic_scholar_id": "d921530feeae3adeea6713913a24ff669ee7481c",
+      "canonical_id": "arXiv:2601.04973",
+      "arxiv_id": "2601.04973",
+      "doi": "10.48550/arXiv.2601.04973",
+      "authors": [
+        "Min-Da Hu",
+        "Ze-Xuan Qiu",
+        "Ze-Nan Xu",
+        "Kun Li",
+        "Bo Zhou",
+        "Irwin King"
+      ],
+      "priority": 102,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 102,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 328,
+        "matched_prestigious_venue": null
+      },
+      "reason": "ConMaxは強化学習で推論トレースの圧縮方針を学習し、回答確信度と思考確信度を報酬として冗長なChain-of-Thoughtを剪定することで、精度低下0.7%で推論長を強力なベースライン比43%削減すると一次要旨で具体的に示されており、生成トークン量という推論コストそのものを削減する直接の技術的貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-e48d140a28ed",
+    "round": "libimp-e48d140a28ed79a7-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-e48d140a28ed79a7-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-e48d140a28ed79a7-pre01.json",
+    "receipt": "sha256:c4efb405313bdaf7e2653590320b47028253c2fea0c00c39b6f336abf787e5e3"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-e48d140a28ed",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

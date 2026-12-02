@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Less Random, More Incoherent: Greedy Hadamard Alignment for LLM Quantization",
+      "source_url": "https://arxiv.org/abs/2612.01389",
+      "year": 2026,
+      "published": "2026-12-01",
+      "venue": "Volume 1",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Hadamard preprocessing is widely used in large language model (LLM) quantization to reduce activation coherence and suppress peaks. Existing methods typically rely on random sign flips before the Hadamard transform, which do not use information from the target data distribution. We propose Greedy Hadamard Alignment (GHA), a simple training-free method to build a signed-permutation preconditioner from calibration data. GHA uses a pooled representative activation, a greedy search over flat targets, and an efficient alignment step that is analytically optimal once the target is fixed. We also study when one shared GHA preconditioner can transfer across LLM activations. GHA works best when activations are directionally aligned and stable across calibration sources. Overall, GHA improves post-quantization model quality over randomized Hadamard baselines, with the strongest gains in KV-cache quantization, more moderate gains for hidden states, and little compute overhead during inference.",
+      "identifiers": [
+        "SemanticScholar:9608d455ceb73e9a6d0de04a8fc4f09c41a3903c"
+      ],
+      "semantic_scholar_id": "9608d455ceb73e9a6d0de04a8fc4f09c41a3903c",
+      "canonical_id": "arXiv:2612.01389",
+      "arxiv_id": "2612.01389",
+      "doi": "10.18653/2026.aacl-long.70",
+      "authors": [
+        "Yun Ye",
+        "Zhao-Qi Wu",
+        "Xue-Shu Wang",
+        "Cong Zhang",
+        "Zhong-Hua Sun",
+        "Yong Zhu",
+        "Beryl Xu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はLLM量子化のHadamard前処理について、ランダム符号反転の代わりに較正データから貪欲に整列させるGHAを提案し、特にKVキャッシュ量子化で量子化後の品質改善と推論時の小さな追加計算を示しており、LLM量子化手法へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-0e82a68df7b3",
+    "round": "libimp-0e82a68df7b30946-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 11,
+    "round_submission_count": 3,
+    "round_submission_index": 3,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-0e82a68df7b30946-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-0e82a68df7b30946-pre01.json",
+    "receipt": "sha256:adc37b2fdb5d2fe50024aecc718ac80ed4c53b5ca23be9c56d7f8a71eb92d6df"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-0e82a68df7b3",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

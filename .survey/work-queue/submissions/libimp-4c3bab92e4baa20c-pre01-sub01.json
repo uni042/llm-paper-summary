@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Spatio-Temporal Parallelism for Diffusion Model Inference on Heterogeneous Multi-GPU Systems",
+      "source_url": "https://arxiv.org/abs/2509.04719",
+      "year": 2025,
+      "published": "2025-09-05",
+      "venue": "IEEE International Conference on Distributed Computing Systems",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The widespread adoption of diffusion models for image generation necessitates efficient parallel inference to manage their substantial computational overhead. However, current parallel inference paradigms primarily target homogeneous clusters, often failing to maintain high efficiency in realistic, heterogeneous multi-GPU environments where hardware disparities and fluctuating background workloads cause severe straggler effects. This paper introduces Orchestra, a robust framework that orchestrates fine-grained parallelism across both temporal and spatial dimensions to harmonize computational loads in such settings. Temporally, Orchestra employs a novel computation-aware step allocator using a tiered step reduction strategy, intelligently pruning denoising steps on slower devices after warmup phases and execution synchronization. Spatially, Orchestra performs an elastic patch parallelism mechanism which adaptively adjusts the spatial workload intensity by assigning non-uniform image patches tailored to GPUs according to their computational capability. Extensive experiments on load-imbalanced and heterogeneous clusters validate Orchestra's efficacy in mitigating performance bottlenecks. Compared to patch parallelism, a state-of-the-art diffusion inference framework, our method reduces end-to-end latency by up to 45% and significantly boosts resource utilization on heterogeneous GPUs. The source code is available at https://github.com/liangh68/Orchestra.",
+      "identifiers": [
+        "SemanticScholar:0dbd202b88c2aab39b248dd72637504563234a07"
+      ],
+      "semantic_scholar_id": "0dbd202b88c2aab39b248dd72637504563234a07",
+      "canonical_id": "arXiv:2509.04719",
+      "arxiv_id": "2509.04719",
+      "doi": "10.1109/2575-8411.2026.00073",
+      "authors": [
+        "Han Liang",
+        "Jia-Hui Zhou",
+        "Zi-Cheng Zhou",
+        "Xiao-Xi Zhang",
+        "Xu Chen"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 453,
+        "matched_prestigious_venue": null
+      },
+      "reason": "拡散モデルの並列推論を異種マルチGPU環境で効率化するOrchestraを提案し、遅いデバイスのデノイジングステップを削減する計算量awareなステップ割当てと、GPU性能に応じた非均一パッチ並列化でストラグラー効果を緩和する分散推論機構を具体的に示している。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "SIP: Autotuning GPU Native Schedules via Stochastic Instruction Perturbation",
+      "source_url": "https://arxiv.org/abs/2403.16863",
+      "year": 2024,
+      "published": "2024-03-25",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models (LLMs) have become a significant workload since their appearance. However, they are also computationally expensive as they have billions of parameters and are trained with massive amounts of data. Thus, recent works have developed dedicated CUDA kernels for LLM training and inference instead of relying on compilergenerated ones, so that hardware resources are as fully utilized as possible. In this work, we explore the possibility of GPU native instruction optimization to further push the CUDA kernels to extreme performance. Contrary to prior works, we adopt an automatic optimization approach by defining a search space of possible GPU native instruction schedules, and then we apply stochastic search to perform optimization. Experiments show that SIP can further improve CUDA kernel throughput by automatically discovering better GPU native instruction schedules and the optimized schedules are tested by 10 million test samples.",
+      "identifiers": [
+        "SemanticScholar:cfccfdfc5ecd849c20ed97f79a472c71e69c2f92"
+      ],
+      "semantic_scholar_id": "cfccfdfc5ecd849c20ed97f79a472c71e69c2f92",
+      "canonical_id": "arXiv:2403.16863",
+      "arxiv_id": "2403.16863",
+      "doi": "10.48550/arXiv.2403.16863",
+      "authors": [
+        "Guo-Liang He",
+        "Eiko Yoneki"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 982,
+        "matched_prestigious_venue": null
+      },
+      "reason": "LLMの学習・推論向け専用CUDAカーネルを対象に、GPUネイティブ命令スケジュールの探索空間を定義し確率的探索で自動最適化するSIPを提案しており、既存カーネルのスループットをさらに改善するカーネル最適化手法として推論実行への直接貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Inducing Semi-Structured Sparsity by Masking for Efficient Model Inference in Convolutional Networks",
+      "source_url": "https://arxiv.org/abs/2411.00288",
+      "year": 2024,
+      "published": "2024-11-01",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The crucial role of convolutional models, both as standalone vision models and backbones in foundation models, necessitates effective acceleration techniques. This paper proposes a novel method to learn semi-structured sparsity patterns for convolution kernels in the form of maskings enabling the utilization of readily available hardware accelerations. The approach accelerates convolutional models more than two-fold during inference without decreasing model performance. At the same time, the original model weights and structure remain unchanged keeping the model thus easily updatable. Beyond the immediate practical use, the effect of maskings on prediction is easily quantifiable. Therefore, guarantees on model predictions under maskings are derived showing stability bounds for learned maskings even after updating the original underlying model.",
+      "identifiers": [
+        "SemanticScholar:faea46a47f6a1d92ef8ee7efcb7f092112ae06fe"
+      ],
+      "semantic_scholar_id": "faea46a47f6a1d92ef8ee7efcb7f092112ae06fe",
+      "canonical_id": "arXiv:2411.00288",
+      "arxiv_id": "2411.00288",
+      "doi": "10.48550/arXiv.2411.00288",
+      "authors": [
+        "David A. Danhofer"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 761,
+        "matched_prestigious_venue": null
+      },
+      "reason": "畳み込みカーネルへのマスキングで半構造化スパースパターンを学習し、既存のハードウェア加速を利用してモデル性能を落とさず推論を2倍超高速化する手法を提案しており、重みや構造を変えず更新可能性を保つ点まで含め推論圧縮・加速への直接貢献が具体的である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Adapt-S: Effective DNN Pruning via Unified Accuracy and Performance Tuning",
+      "source_url": "https://doi.org/10.1109/IPDPS64566.2025.00018",
+      "year": 2025,
+      "published": "2025-06-03",
+      "venue": "IEEE International Parallel and Distributed Processing Symposium",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Model sparsification has emerged as a promising approach to reducing model size with minimum impact on accuracy. This is achieved through the removal of some model parameters, a process also known as Deep Neural Network (DNN) pruning. The irregular nature of the generated sparse tensors poses a great challenge in the development of efficient GPU kernels optimized for these workloads. This challenge has been recently addressed through the use of hardware-aware semistructured sparsification methods designed to conform to specialized sparse formats and codesigned with template-based kernel implementations. These methods are commonly based on grouping the non-pruned values in blocks of a given size to generate regularity or on generating patterns that fit specialized hardware units. This pruning pattern-format-kernel triplet presents a high degree of tunability, both at the pruning and kernel sides, which can be used to fit certain accuracy-to-performance tradeoffs. On the pruning side, using larger blocks of consecutive non-pruned values favors performance over accuracy, as the weight selection for removal policy becomes less flexible. On the kernel side, recent studies have proven that the tuning of the configuration parameters of template-based multi-level tiling kernel implementations can yield an extra performance boost. This paper presents AdAPT-S, an autotuning system that generates DNN pruning recipes and optimized kernel configurations to fit an accuracy-to-performance specification. This is done through a cost model that integrates both aspects. AdAPT-S gets extra benefits from the exploitation of layer sensitivity by providing per-layer pruning recipes and kernel configurations. The results show that our approach can achieve superior accuracy-to-performance trade-offs and that this can be used to produce models that fit the user requirements.",
+      "identifiers": [
+        "SemanticScholar:fd2eb430fb937d50f3e1ca44bead73ee0b7b6d07"
+      ],
+      "semantic_scholar_id": "fd2eb430fb937d50f3e1ca44bead73ee0b7b6d07",
+      "doi": "10.1109/IPDPS64566.2025.00018",
+      "canonical_id": "DOI:10.1109/IPDPS64566.2025.00018",
+      "authors": [
+        "Roberto L. Castro",
+        "Diego Andrade",
+        "Basilio B. Fraguela"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 547,
+        "matched_prestigious_venue": null
+      },
+      "reason": "半構造化プルーニングのパターン・フォーマット・カーネル三つ組を対象に、精度と性能のトレードオフへ合わせてプルーニングレシピとテンプレートカーネルのタイル設定を自動調整するAdapt-Sを提案し、GPU疎カーネルの推論性能最適化へ直接寄与する内容である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-4c3bab92e4ba",
+    "round": "libimp-4c3bab92e4baa20c-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 4,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-4c3bab92e4baa20c-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-4c3bab92e4baa20c-pre01.json",
+    "receipt": "sha256:4a4c276ea39b6f589c6879afec5924aeff8eb44d593a6f204010a6ed4f7836b1"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-4c3bab92e4ba",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

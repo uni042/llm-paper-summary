@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Structured Pattern Pruning Using Regularization",
+      "source_url": "https://arxiv.org/abs/2109.08814",
+      "year": 2021,
+      "published": "2021-09-18",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Iterative Magnitude Pruning (IMP) is a network pruning method that repeats the process of removing weights with the least magnitudes and retraining the model. When visualizing the weight matrices of language models pruned by IMP, previous research has shown that a structured pattern emerges, wherein the resulting surviving weights tend to prominently cluster in a select few rows and columns of the matrix. Though the need for further research in utilizing these structured patterns for potential performance gains has previously been indicated, it has yet to be thoroughly studied. We propose SPUR (Structured Pattern pruning Using Regularization), a novel pruning mechanism that preemptively induces structured patterns in compression by adding a regularization term to the objective function in the IMP. Our results show that SPUR can significantly preserve model performance under high sparsity settings regardless of the language or the task. Our contributions are as follows: (i) We propose SPUR, a network pruning mechanism that improves upon IMP regardless of the language or the task. (ii) We are the first to empirically verify the efficacy of\"structured patterns\"observed previously in pruning research. (iii) SPUR is a resource-efficient mechanism in that it does not require significant additional computations.",
+      "identifiers": [
+        "SemanticScholar:bc2b242be05209dc6e8e43cbce32d135e6c60a99"
+      ],
+      "semantic_scholar_id": "bc2b242be05209dc6e8e43cbce32d135e6c60a99",
+      "canonical_id": "arXiv:2109.08814",
+      "arxiv_id": "2109.08814",
+      "doi": "10.48550/arXiv.2109.08814",
+      "authors": [
+        "Dongju Park",
+        "Geunghee Lee"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1901,
+        "matched_prestigious_venue": null
+      },
+      "reason": "言語モデルに対するIMPで生じる行列の構造化パターンを、正則化項で事前に誘導する構造化パターンプルーニングSPURを提案し、高スパース率でも性能を保持するモデル圧縮手法であり、推論向け圧縮への直接の技術的貢献が要旨で確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "EmbBERT: Attention under 2 MB memory",
+      "source_url": "https://arxiv.org/abs/2502.10001",
+      "year": 2025,
+      "published": "2025-02-14",
+      "venue": "Neural Networks",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Transformer architectures based on the attention mechanism have revolutionized natural language processing (NLP), driving major breakthroughs across virtually every NLP task. However, their substantial memory and computational requirements still hinder deployment on ultra-constrained devices such as wearables and Internet-of-Things (IoT) units, where available memory is limited to just a few megabytes. To address this challenge, we introduce EmbBERT, a tiny language model (TLM) architecturally designed for extreme efficiency. The model integrates a compact embedding layer, streamlined feed-forward blocks, and an efficient attention mechanism that together enable optimal performance under strict memory budgets. Through this redesign for the extreme edge, we demonstrate that highly simplified transformer architectures remain remarkably effective under tight resource constraints. EmbBERT requires only 2 MB of total memory, and achieves accuracy performance comparable to the ones of state-of-the-art (SotA) models that require a 10 ×  memory budget. Extensive experiments on the curated TinyNLP benchmark and the GLUE suite confirm that EmbBERT achieves competitive accuracy, comparable to that of larger SotA models, and consistently outperforms downsized versions of BERT and MAMBA of similar size. Furthermore, we demonstrate the model's resilience to 8-bit quantization, which further reduces memory usage to just 781 kB, and the scalability of the EmbBERT architecture across the sub-megabyte to tens-of-megabytes range. Finally, we perform an ablation study demonstrating the positive contributions of all components and the pre-training procedure. All code, scripts, and checkpoints are publicly released to ensure reproducibility: https://github.com/RiccardoBravin/tiny-LLM.",
+      "identifiers": [
+        "SemanticScholar:c242d574db4ed012436f6939cb627e33942b3309"
+      ],
+      "semantic_scholar_id": "c242d574db4ed012436f6939cb627e33942b3309",
+      "canonical_id": "arXiv:2502.10001",
+      "arxiv_id": "2502.10001",
+      "doi": "10.1016/j.neunet.2026.108800",
+      "authors": [
+        "Riccardo Bravin",
+        "M. Pavan",
+        "Hazem Hesham Yousef Shalby",
+        "Fabrizio Pittorino",
+        "Manuel Roveri"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 656,
+        "matched_prestigious_venue": null
+      },
+      "reason": "総メモリ2MBという極端な制約下で動作する小型言語モデルEmbBERTを提案し、コンパクトな埋め込み層と効率的な注意機構の再設計、8ビット量子化で781kBまで削減できることを示しており、オンデバイス推論への直接の技術的貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Towards Informative Text Compression: A Linguistically guided Self-Information Method",
+      "source_url": "https://doi.org/10.1109/ISCAIT64916.2025.11010697",
+      "year": 2025,
+      "published": "2025-03-21",
+      "venue": "2025 4th International Symposium on Computer Applications and Information Technology (ISCAIT)",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Though Large Language Models (LLMs) have proven effective in the realm of Natural Language Processing (NLP), their application on long text has been hindered by huge computation cost. To meet this challenge, text compression reduce the input length by selectively removing text units, serving as a promising solution. However, current text compression methods suffer from ignoring linguistic information, resulting in missing linguistically important text units and degraded downstream task performance. To solve this problem, we introduce a novel text compression method based on linguistically guided self-information, where the self-information of text units are rescaled as importance score by linguistic features. Then, the text units with low importance score are removed, allowing LLMs to process the most linguistically and semantically important sequence. Experimental results on Natural Questions and Trivia QA datasets show our method outperforms competitive Selective Context and LLMLingua methods in terms of EM scores, balancing compression and retention well with strong performance and adaptability.",
+      "identifiers": [
+        "SemanticScholar:fc70302b3b8ac8ee68b071d66fd8b3b4f090ae33"
+      ],
+      "semantic_scholar_id": "fc70302b3b8ac8ee68b071d66fd8b3b4f090ae33",
+      "doi": "10.1109/ISCAIT64916.2025.11010697",
+      "canonical_id": "DOI:10.1109/ISCAIT64916.2025.11010697",
+      "authors": [
+        "Yi Dong",
+        "Zhuo-Fan Chen",
+        "Jun Bai"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 621,
+        "matched_prestigious_venue": null
+      },
+      "reason": "言語的特徴で再スケールした自己情報を重要度として低重要度のテキスト単位を除去し、LLMが処理する入力長を短縮するテキスト圧縮法で、LLMLingua等の選択的文脈圧縮と比較しQA性能を保ちながら計算コスト削減に直結する、プロンプト圧縮としての直接的貢献である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-e085a25b20c0",
+    "round": "libimp-e085a25b20c010ff-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 3,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-e085a25b20c010ff-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-e085a25b20c010ff-pre01.json",
+    "receipt": "sha256:a1718e30dad73d977145a58579e3b6afe5bdd3c6a3d3c26f3ca1c29219422ba8"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-e085a25b20c0",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

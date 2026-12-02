@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "SpecRouter: Reusable Payoff Prediction for Cost-Aware Speculative Decoding",
+      "source_url": "https://arxiv.org/abs/2612.00644",
+      "year": 2026,
+      "published": "2026-12-01",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Speculative decoding obtains draft tokens in diverse ways - copying from the context, n-gram lookup, a small draft model, or a learned tree drafter - and which drafter is fastest depends on both the generated text and the hardware and batch size. We introduce ReFit to separate these two factors. A 0.58M-parameter predictor reads the target model's hidden state and estimates each drafter's committed tokens; a separately calibrated cost model prices each drafter on the current hardware; only the drafter with the lowest predicted cost per committed token runs. Training needs no exploration: with deterministic drafters and greedy verification, the output is the same whichever drafter runs, so every drafter's committed length at every prefix can be computed exactly offline; under speculative sampling, its expectation follows in closed form from one target pass. We evaluate on 16 workloads with 100 held-out requests each. Averaged over workloads, ReFit speeds up decoding by $2.75\\times$ on Llama-3.1-8B and $2.95\\times$ on Qwen3-8B, beating EAGLE-3, the strongest fixed drafter, by 30% and 27%; with every drafter tuned on validation data, its margin over tuned EAGLE-3 is 27.5% and 24.2%. It also exceeds the best fixed drafter chosen per workload in hindsight, and its gains hold under sampling, with thinking mode enabled, and on Qwen3-32B and Llama-3.3-70B targets. Comparing costs explicitly is the largest single source of this gain. ReFit also outperforms online methods that learn drafter choice during generation, reaching $4.16\\times$ versus $3.79\\times$ on a pool of domain-specialized drafters. A single predictor, never retrained, is the fastest policy in a deployment campaign on A40 and H200 GPUs at batch sizes 1, 4, and 16; only its cost model is recalibrated, and in batched serving it meets every latency target that any fixed policy meets, which no single fixed policy does.",
+      "identifiers": [
+        "SemanticScholar:112ee866f02e65d3ff6490f1499c5f154c48662d"
+      ],
+      "semantic_scholar_id": "112ee866f02e65d3ff6490f1499c5f154c48662d",
+      "canonical_id": "arXiv:2612.00644",
+      "arxiv_id": "2612.00644",
+      "authors": [
+        "Shrenik Bhansali",
+        "Gaurav Kumar",
+        "Amol Ambardekar",
+        "Saptarshi Mitra",
+        "Karthik Vijayan",
+        "Larry Heck"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "ターゲット隠れ状態から各ドラフターの確定トークン数を予測する軽量モデルとハードウェア別コストモデルを組み合わせて最適ドラフターを選ぶSpecRouter/ReFitは投機的復号ルーティング研究のためaccept。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "AttnEx: Sparse-Attention Indexing with Per-Layer Head Allocation and Streaming Top-k",
+      "source_url": "https://arxiv.org/abs/2612.01233",
+      "year": 2026,
+      "published": "2026-12-01",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Trainable sparse attention reduces long-context inference cost by using a multi-head indexer to select a fixed number of keys k per query in each layer. The indexer still scores every preceding key with a uniform head count, making long prefill compute-intensive, and its score matrix competes with the key-value (KV) cache for GPU memory. Existing methods reduce scoring through cross-layer reuse or coarse block filtering, but either can miss relevant keys. Attention Express (AttnEx) sizes each layer's indexer by its attention coverage, the share of attention probability mass captured by the selected keys. AttnEx also fuses key scoring with exact top-k selection and writes only surviving candidates. With about 15 heads per layer instead of 64 in DeepSeek-V3.2 and 32 in GLM-5.1, AttnEx keeps quality comparable to the original indexers on eight 128K-token benchmarks. In vLLM on eight H200 GPUs, AttnEx speeds up time to first token (TTFT) by up to 1.52x within the native context windows and 1.76x at 1M tokens under the default 512 MB score-matrix budget.",
+      "identifiers": [
+        "SemanticScholar:0a71b0581926b33b3102bfd37e00b9aaf2224e61"
+      ],
+      "semantic_scholar_id": "0a71b0581926b33b3102bfd37e00b9aaf2224e61",
+      "canonical_id": "arXiv:2612.01233",
+      "arxiv_id": "2612.01233",
+      "authors": [
+        "Dongfang Zhao"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "学習可能疎注意のインデクサヘッド数を層別注意被覆率で削減し、キースコア計算と厳密top-k選択を融合してvLLM上のH200で1M文脈TTFTを最大1.76倍高速化するAttnExのためaccept。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "How Do RNNs and Transformers Divide Labor in Hybrid Language Models?",
+      "source_url": "https://arxiv.org/abs/2612.01267",
+      "year": 2026,
+      "published": "2026-12-01",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Hybrid language models interleave linear RNNs with global attention to reduce KV-cache memory. Across controlled pretraining and Qwen3.5 retrieval probes, upstream RNNs compose disambiguated keys by chaining local shifts (lag-1) with cross-chunk state transport (lag-0), and global attention reads the corresponding values. A reduced optimization model shows that a fast recurrent shortcut weakens the training signal to the cross-layer circuit and raises the local shift strength needed to destabilize the unformed circuit. Scalar-gated ShortConv-2 with query splitting achieves the lowest distant code perplexity in our five-seed comparison, and state probes associate lower-energy recurrent modes with multi-hop retrieval. HybridGDN-FLA pairs bilateral Ruiz equilibration with single-pass updates, reducing recurrent state storage from 48.0 to 12.4 MiB while retaining 98.78% and 98.80% macro top-1 next-token agreement with uncompressed Qwen3.5-4B and 9B, respectively, on fixed inputs from five domains. Code is available at https://github.com/ckpassenger/hybrid-gdn-fla",
+      "identifiers": [
+        "SemanticScholar:acf97596d7a6705dd2deb570c98ca8d361430d72"
+      ],
+      "semantic_scholar_id": "acf97596d7a6705dd2deb570c98ca8d361430d72",
+      "canonical_id": "arXiv:2612.01267",
+      "arxiv_id": "2612.01267",
+      "authors": [
+        "Ke Cheng",
+        "Xin Xu",
+        "Yi-Xiao Chen",
+        "Yuan Wang",
+        "Yue Liu",
+        "Jun Zhang",
+        "Jie Jiang",
+        "Zhou-Chen Lin"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "線形RNNと大域注意を交互配置するハイブリッド言語モデルの状態保存量と役割分担を解析し、HybridGDN-FLAによりQwen3.5-4B/9Bの反復状態メモリを48.0 MiBから12.4 MiBへ削減するためaccept。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "CARVE: Efficient Cache-Fused RAG with Task-Aware Recomputation and KV-Scaling",
+      "source_url": "https://arxiv.org/abs/2612.01288",
+      "year": 2026,
+      "published": "2026-12-01",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Retrieval-augmented generation (RAG) improves LLM generation quality by incorporating retrieved context into prompts. However, full-prompt prefill, which processes the complete RAG prompt, becomes increasingly expensive as the retrieved context grows, increasing time-to-first-token (TTFT). Existing systems reduce this cost by prefilling retrieved chunks independently and stitching their cached KV states at request time, but this omits cross-chunk interactions. Recent systems partially repair these interactions through token-level selective recomputation, recomputing a subset of token positions while reusing the remaining cached KV states. However, such position-wise selection may miss task-relevant cross-chunk interactions. It can also fragment coherent context, while reused content can distract generation. To address these limitations, we present CARVE, a KV-cache reuse system that performs task-aware cross-chunk repair at chunk-pair granularity. CARVE uses Entity-Linked Planner, which consists of an offline entity--chunk graph and an online query-conditioned planner, to identify and recompute task-relevant repair pairs, while Position-Aware KV Scaling is leveraged to scale reused VALUE vectors to reduce the distracting influence of reused content on generation. Chunk reordering and pipelined execution further reduce serving overhead. Across three datasets and five models, CARVE improves F1 over CacheBlend by 4.1 points on average at a comparable recomputation ratio and achieves an 8.71--62.31$\\times$ TTFT speedup over full-prompt prefill.",
+      "identifiers": [
+        "SemanticScholar:8e9c9e9a0fb74cbf14a477423ba029c6e3fcfa91"
+      ],
+      "semantic_scholar_id": "8e9c9e9a0fb74cbf14a477423ba029c6e3fcfa91",
+      "canonical_id": "arXiv:2612.01288",
+      "arxiv_id": "2612.01288",
+      "authors": [
+        "Yan-Ting Chen",
+        "Shi-Jie Yu",
+        "Le-Yi Yang",
+        "Hon-Yi Li",
+        "Sen Liu",
+        "Jie Wu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "分割プリフィル済みRAGチャンクのKVキャッシュ再利用において、エンティティ連結グラフと位置認識KVスケーリングでチャンク対単位の選択的再計算を行いTTFTを削減するCARVEのためaccept。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "Less Random, More Incoherent: Greedy Hadamard Alignment for LLM Quantization",
+      "source_url": "https://arxiv.org/abs/2612.01389",
+      "year": 2026,
+      "published": "2026-12-01",
+      "venue": "Volume 1",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Hadamard preprocessing is widely used in large language model (LLM) quantization to reduce activation coherence and suppress peaks. Existing methods typically rely on random sign flips before the Hadamard transform, which do not use information from the target data distribution. We propose Greedy Hadamard Alignment (GHA), a simple training-free method to build a signed-permutation preconditioner from calibration data. GHA uses a pooled representative activation, a greedy search over flat targets, and an efficient alignment step that is analytically optimal once the target is fixed. We also study when one shared GHA preconditioner can transfer across LLM activations. GHA works best when activations are directionally aligned and stable across calibration sources. Overall, GHA improves post-quantization model quality over randomized Hadamard baselines, with the strongest gains in KV-cache quantization, more moderate gains for hidden states, and little compute overhead during inference.",
+      "identifiers": [
+        "SemanticScholar:9608d455ceb73e9a6d0de04a8fc4f09c41a3903c"
+      ],
+      "semantic_scholar_id": "9608d455ceb73e9a6d0de04a8fc4f09c41a3903c",
+      "canonical_id": "arXiv:2612.01389",
+      "arxiv_id": "2612.01389",
+      "doi": "10.18653/2026.aacl-long.70",
+      "authors": [
+        "Yun Ye",
+        "Zhao-Qi Wu",
+        "Xue-Shu Wang",
+        "Cong Zhang",
+        "Zhong-Hua Sun",
+        "Yong Zhu",
+        "Beryl Xu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "ランダム符号反転ではなくキャリブレーション活性値から貪欲に署名置換前処理器を構成するGreedy Hadamard Alignmentにより、特にKVキャッシュ量子化と隠れ状態量子化の精度を改善する手法のためaccept。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-e91f390b1b19",
+    "round": "libimp-e91f390b1b193b74-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 13,
+    "round_submission_count": 3,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-e91f390b1b193b74-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-e91f390b1b193b74-pre01.json",
+    "receipt": "sha256:65825193df16ada18c6e9713736420baed9196e8b4e737c994830eee56eabe0d"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-e91f390b1b19",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

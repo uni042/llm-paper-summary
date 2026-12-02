@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference",
+      "source_url": "https://arxiv.org/abs/2612.02036",
+      "year": 2026,
+      "published": "2026-12-01",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Long-context reasoning and agentic workloads have made the key-value (KV) cache the dominant cost of LLM serving: it is re-read at every decoding step and grows with every generated token, bounding both decoding speed and concurrency. Compressing it pays off only if it combines high quality, low memory use, and fast serving, yet existing quantization methods sacrifice at least one: they require offline calibration, lose accuracy at low bit widths, or save memory without a measured speedup. We introduce SealKV, the first KV-cache compression method that achieves all three, by bringing trellis-coded quantization to a cache that grows continuously. Our key insight is that quantization can take place in sealed blocks, each coded only once all its tokens have arrived; sealing decouples trellis encoding from the newest token and exposes a subtractable per-channel offset, shared by neighboring tokens, that rotation alone cannot remove; subtracting it also lifts three existing quantizers by up to 32 points on GPT-OSS-120B retrieval. We also observe that a shorter trellis is affordable online at little loss: the code's quality depends far less on its window size than its encoding cost does. Co-designed fused dequantization-attention kernels read the codes directly and reconstruct values in registers without writing them back to memory. Without calibration, SealKV is effectively lossless at three bits and above and state-of-the-art at two, where it shrinks KV cache memory by 6.6x while losing as little as 0.37 points on Qwen3-14B and outscoring all evaluated baselines. Integrated end to end into vLLM, SealKV raises peak decode throughput at 64K context to 2.81x that of BF16 at 4 bits and 3.44x at 2 bits, ahead of all evaluated baselines.",
+      "identifiers": [
+        "SemanticScholar:68dfbed49d1f6cb54572ffd6721cb7e12dfbdb84"
+      ],
+      "semantic_scholar_id": "68dfbed49d1f6cb54572ffd6721cb7e12dfbdb84",
+      "canonical_id": "arXiv:2612.02036",
+      "arxiv_id": "2612.02036",
+      "authors": [
+        "Li-Jie Yang",
+        "Tri Dao",
+        "Ravi Netravali",
+        "R. Saha",
+        "Muhammed Fatih Balin"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文は増え続けるKVキャッシュへトレリス符号化量子化を封止ブロック単位で適用し、融合逆量子化・注意カーネルと共設計したSealKVを提案し、vLLM統合で64K文脈のデコードスループットをBF16比最大3.44倍にしており、KVキャッシュ圧縮機構へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "Anchor: Amortized KV-Cache Compaction for Procedural Skills",
+      "source_url": "https://arxiv.org/abs/2612.02283",
+      "year": 2026,
+      "published": "2026-12-01",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "LLM agents increasingly rely on long procedural skills: prompts packaging tool schemas and invocation instructions that consume extensive context on every request. KV-cache compaction promises to reclaim this budget by emitting a compacted KV prefix for unseen skills in a single forward pass, yet existing methods perform poorly on procedural skills, producing missing or inaccurate tool calls. We identify a key training mechanism behind this, the anchoring effect: when knowledge-preservation (reconstruction) and instruction-following (tool-calling) objectives are trained sequentially, the second stage erases most of what the first stage stored, leading to suboptimal final tool-call accuracy. We therefore present ANCHOR (Amortized Neural KV Compaction with Held-On Reconstruction), an emitter network trained with on-policy distillation anchored by a low-weight reconstruction objective that keeps stored knowledge intact while improving tool-call fidelity. We also find that evaluating skill compaction remains an open problem: on some existing agentic benchmarks, strong base models score nearly as well without the skill in context, leaving no headroom to measure what a compacted prefix preserves. We therefore propose DomainBench: 716 tasks from 100 procedural skills, answerable only with the skill in context and graded on tool calls at three nested granularities: tool name, argument keys, and argument values. At 4x compaction, ANCHOR recovers 65.1% and 58.9% of full-context tool-use fidelity on two LLM backbones against 5.5--45.0% for four baseline methods.",
+      "identifiers": [
+        "SemanticScholar:e82aef593b82e79a1283c728f576ea02989be5b1"
+      ],
+      "semantic_scholar_id": "e82aef593b82e79a1283c728f576ea02989be5b1",
+      "canonical_id": "arXiv:2612.02283",
+      "arxiv_id": "2612.02283",
+      "authors": [
+        "Wei-Xing Wang",
+        "Ke-Xin Wang",
+        "Benjamin Bergner",
+        "Shayan Jawed",
+        "Ying-Han Zhao",
+        "Bei Chen",
+        "Jens Lehmann",
+        "Cheng Wang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はエージェントの手続きスキルを圧縮したKVプリフィックスとして再利用する際に、再構成目的を保持したままオンポリシー蒸留で排出ネットワークを学習するANCHORを提案し、4倍圧縮でツール呼び出し忠実度を大幅に回復しており、KVキャッシュ圧縮・再利用機構へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-0e53203ee41a",
+    "round": "libimp-0e53203ee41a89fd-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 7,
+    "round_submission_count": 2,
+    "round_submission_index": 2,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-0e53203ee41a89fd-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-0e53203ee41a89fd-pre01.json",
+    "receipt": "sha256:1b4bc0bb0ce62aab88893d7a0b2e05b91dba00fccc3de0dd85cd923ca460f80c"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-0e53203ee41a",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

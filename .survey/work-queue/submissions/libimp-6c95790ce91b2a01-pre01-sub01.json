@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "AttnCompress: Dynamic Attention-Guided Trajectory Compression for Software Engineering Agents",
+      "source_url": "https://arxiv.org/abs/2609.08318",
+      "year": 2026,
+      "published": "2026-09-08",
+      "venue": "Proceedings of the ACM on Software Engineering",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The transition from human-centric assistance to Autonomous Software Engineering (ASE) agents has enabled the resolution of complex real-world SE tasks. However, the trial-and-error nature of these agents generates lengthy interaction trajectories, creating severe bottlenecks in terms of context window limits and cost. While context compression offers a potential remedy, prior approaches suffer from static pruning strategies and granularity mismatches, often failing to preserve the semantic dependencies and syntactic details crucial for SE tasks. To strictly preserve critical task evidence while reducing context length, we introduce AttnCompress, a dynamic attention-guided trajectory compression framework. Unlike existing approaches, AttnCompress bridges the gap between semantic integrity and dynamic adaptability through three key mechanisms: (1) structure-aware segmentation via perplexity (PPL) spikes to preserve the syntactic structure of code and logs; (2) relevance estimation using proxy attention weights to quantify the precise relevance of historical blocks to the agent’s current reasoning; and (3) a dynamic rolling window to re-evaluate and recall historical context as the task evolves. Extensive evaluation on SWE-Bench-Verified and Multi-SWE-Bench demonstrates that AttnCompress achieves a pass rate of 53.17%, outperforming prior state-of-the-art baselines while reducing token consumption by 21.6% and total costs by 33.6%. The framework proves to be model-agnostic and generalizes effectively across diverse programming languages.",
+      "identifiers": [
+        "SemanticScholar:e9a7dbe9a61fb05162e3094829f531e405fe85a1"
+      ],
+      "semantic_scholar_id": "e9a7dbe9a61fb05162e3094829f531e405fe85a1",
+      "canonical_id": "arXiv:2609.08318",
+      "arxiv_id": "2609.08318",
+      "doi": "10.1145/3832149",
+      "authors": [
+        "Zheng-Ran Zeng",
+        "Yi-Xin Li",
+        "Rui Xie",
+        "Wei Ye",
+        "Shi-Kun Zhang"
+      ],
+      "priority": 104,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 104,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 85,
+        "matched_prestigious_venue": null
+      },
+      "reason": "AttnCompressはパープレキシティスパイクによる構造分割、プロキシ注意重みによる関連度推定、動的ローリングウィンドウでソフトウェア工学エージェントの軌跡を圧縮し、トークン消費21.6%・コスト33.6%削減を示す文脈圧縮の直接貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-6c95790ce91b",
+    "round": "libimp-6c95790ce91b2a01-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-6c95790ce91b2a01-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-6c95790ce91b2a01-pre01.json",
+    "receipt": "sha256:ebb80939132516bcb1c87ce178fde31163b6e6b5e9b78ada9611624bb9d0af44"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-6c95790ce91b",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
