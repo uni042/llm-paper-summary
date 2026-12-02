@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-cont-20261202-w8::chunk-0007-of-0009",
+  "reference_main_sha": "0c43f9a23f21b172ff4aafd8e62b2bdfd1b80dd9",
+  "origin": "discovery_worklist",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/ICCWorkshops63917.2026.11586737",
+      "identity_tokens": [
+        "DOI:10.1109/ICCWorkshops63917.2026.11586737"
+      ],
+      "title": "Buffer-Constrained Expert Gating for Large-Scale MoE Inference in Distributed Edge Systems",
+      "reason": "分散エッジ環境での大規模MoE推論を対象に、バッファ制約・チャネル変動・異種リソースの下でゲーティング問題を制約付きMDPとして定式化し、バッファ占有・待ち時間・チャネル状態とサンプル‐エキスパート親和性を用いるDouble DQNルーティングでドロップ率削減とエキスパート負荷均衡を実現しており、MoE推論の分散スケジューリングへの直接貢献が確認できる。",
+      "source_url": "https://doi.org/10.1109/ICCWorkshops63917.2026.11586737",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 94
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/IMW68301.2026.11532624",
+      "identity_tokens": [
+        "DOI:10.1109/IMW68301.2026.11532624"
+      ],
+      "title": "Analog In-Memory Computing for Large Language Model Inference: Opportunities and Challenges",
+      "reason": "アナログインメモリコンピューティング（AIMC）がLLM推論のメモリ容量・データ移動ボトルネックにどう応えるかをシステム視点で論じ、適した演算やメモリ技術・システム構成上の課題と機会を整理した展望論文であり、具体的な加速手法や実装・評価を伴う技術的貢献は示されていない。",
+      "source_url": "https://doi.org/10.1109/IMW68301.2026.11532624",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 95
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ISCAS48785.2022.9937531",
+      "identity_tokens": [
+        "DOI:10.1109/ISCAS48785.2022.9937531"
+      ],
+      "title": "A Resource-Saving Energy-Efficient Reconfigurable Hardware Accelerator for BERT-based Deep Neural Network Language Models using FFT Multiplication",
+      "reason": "BERT系エンコーダモデルの重み行列積をブロック循環行列のFFT乗算で高速化する再構成可能ハードウェアアクセラレータを提案し、CPU/GPU比の遅延・エネルギー改善を示しているが、対象はBERTの推論であり生成型LLMの推論・サービングとはモデル形態が異なり、本サーベイのLLM推論システムへの直接性は弱い。",
+      "source_url": "https://doi.org/10.1109/ISCAS48785.2022.9937531",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 95
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/PerComWorkshops68308.2026.11585310",
+      "identity_tokens": [
+        "DOI:10.1109/PerComWorkshops68308.2026.11585310"
+      ],
+      "title": "Efficient and Privacy-Preserving Large Language Model Inference at the Edge",
+      "reason": "エッジでのLLM推論を掲げつつ、実際の貢献はオンデバイスエージェンシーのエネルギー計測フレームワークPocket Agent、プライバシー配慮の協調ファインチューニングBridgeLoRA、オンデバイス経験からの学習用Collaborative GRPOという計測と学習寄りの枠組みの提示であり、推論実行そのものの高速化機構は具体的に示されていない。",
+      "source_url": "https://doi.org/10.1109/PerComWorkshops68308.2026.11585310",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 96
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3770855.3817953",
+      "identity_tokens": [
+        "DOI:10.1145/3770855.3817953"
+      ],
+      "title": "Accelerating Influence Function Estimation for Large Language Models: A Practical Design",
+      "reason": "影響関数推定を構造認識型の曲率近似とストリーミングアルゴリズムで高速化し、学習中のリアルタイムなデータ選択を可能にする研究であり、対象は訓練データ帰属と学習時のデータキュレーションであって、LLMの推論・サービング・デコードへの貢献ではない。",
+      "source_url": "https://doi.org/10.1145/3770855.3817953",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 97
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.18653/v1/2026.acl-long.378",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.acl-long.378"
+      ],
+      "title": "Dual Activation-Weight Sparsity: A Training-Free Framework for Efficient Large Language Model Compression",
+      "reason": "活性化と重みの疎性を同時に使う訓練不要のLLM圧縮フレームワークDAWSを提案し、注意層とFFN層で疎性パターンが相補的である観察に基づく3段階ルーティングにより、Llama・Mistralで50%疎性でも稠密モデルの98%超の性能を維持しWANDA等を上回っており、推論向け圧縮への直接の技術的貢献が確認できる。",
+      "source_url": "https://doi.org/10.18653/v1/2026.acl-long.378",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 97
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.23919/INDIACom70271.2026.11525699",
+      "identity_tokens": [
+        "DOI:10.23919/INDIACom70271.2026.11525699"
+      ],
+      "title": "A Hybrid Local-Cloud Large Language Model Architecture for Privacy Preservation and Costefficient Inference",
+      "reason": "信頼度スコアとコスト‐遅延の最適化に基づいてクエリをローカルLLMとクラウドLLMへ振り分けるハイブリッドアーキテクチャを提案し、クラウド比78%のコスト削減と86%のローカル実行率を示しているが、提示は高水準な振り分け方針の記述にとどまり、推論システムとしての具体的な機構や実装の詳細は薄い。",
+      "source_url": "https://doi.org/10.23919/INDIACom70271.2026.11525699",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 98
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.63090/eijdsml/3139.7344.0002",
+      "identity_tokens": [
+        "DOI:10.63090/eijdsml/3139.7344.0002"
+      ],
+      "title": "Attention-Free Transformers: State Space Models as Scalable Alternatives",
+      "reason": "自己注意の二次計算量に対する代替として状態空間モデル（S4からMambaまでの選択的SSM）を理論基盤・ハードウェア配慮アルゴリズム・Transformerとの比較の観点で包括的に概説したレビューであり、推論効率と関連は深いものの、新しい推論手法やシステムの提案・評価は含まれていない。",
+      "source_url": "https://doi.org/10.63090/eijdsml/3139.7344.0002",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 98
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.12917",
+      "identity_tokens": [
+        "arXiv:2601.12917"
+      ],
+      "title": "CooperLLM: Cloud-Edge-End Cooperative Federated Fine-tuning for LLMs via ZOO-based Gradient Correction",
+      "reason": "モバイル端末上の連合ファインチューニングを対象に、端末側のゼロ次最適化とクラウド側の勾配補正を組み合わせてメモリ86.4%削減と収束高速化を図る研究であり、扱っているのは学習・個人化の過程であって推論実行への貢献ではない。",
+      "source_url": "https://arxiv.org/abs/2601.12917",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 98
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.13659",
+      "identity_tokens": [
+        "arXiv:2602.13659"
+      ],
+      "title": "Zero-Order Optimization for LLM Fine-Tuning via Learnable Direction Sampling",
+      "reason": "LLMファインチューニング向けに、摂動方向のサンプリング分布自体を学習可能なポリシーとして更新するゼロ次最適化フレームワークを提案し分散低減と収束理論を示した研究であり、学習手法そのものが対象で推論システムへの直接貢献はない。",
+      "source_url": "https://arxiv.org/abs/2602.13659",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 99
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.12671",
+      "identity_tokens": [
+        "arXiv:2603.12671"
+      ],
+      "title": "HyGra: Accelerating Network-State Simulation for LLM Training in DCNs via Adaptive Packet-Flow Granularity",
+      "reason": "LLM学習時のデータセンターネットワーク状態シミュレータHyGraを提案し、定常期はフローレベル・非定常期はパケットレベルと粒度を適応的に切り替えて学習通信の評価を最大15.4倍高速化しているが、対象は学習用ネットワークのシミュレーションであり推論基盤の計測・シミュレーションではない。",
+      "source_url": "https://arxiv.org/abs/2603.12671",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 99
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.03589",
+      "identity_tokens": [
+        "arXiv:2604.03589"
+      ],
+      "title": "Entropy and Attention Dynamics in Small Language Models: A Trace-Level Structural Analysis on the TruthfulQA Benchmark",
+      "reason": "TruthfulQA上で1B〜1.7Bの小型言語モデルについて、デコード中の出力エントロピー・注意エントロピー・隠れ状態の軌跡を追跡しモデルを3類型に分類した分析研究であり、能力・信頼性の内部挙動評価が目的で、推論高速化やサービングへの技術的貢献は含まれていない。",
+      "source_url": "https://arxiv.org/abs/2604.03589",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 100
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.22786",
+      "identity_tokens": [
+        "arXiv:2604.22786"
+      ],
+      "title": "AutoCompress: Critical Layer Isolation for Efficient Transformer Compression",
+      "reason": "小型Transformerで第0層が突出して重要であるというNTK指標の知見に基づき、第0層を保護し中間層を学習ボトルネックで圧縮するAutoCompressをGPT-2 Mediumで検証しているが、評価はWikiText-103のパープレキシティのみで推論速度やメモリの実測はなく、対象も小型モデルに限られるためLLM推論への貢献は限定的である。",
+      "source_url": "https://arxiv.org/abs/2604.22786",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 100
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.06755",
+      "identity_tokens": [
+        "arXiv:2605.06755"
+      ],
+      "title": "Skip What You Can Predict: Predictive Repositioning for Policy Optimization for Efficient LLM Training",
+      "reason": "検証可能報酬による強化学習（RLVR）において、同一ロールアウトバッチへの反復更新を2つの最適化遷移から予測して近似するPrePOを提案し最適化ステップと学習時間を削減した研究であり、対象は方策最適化という学習過程の高速化であって推論ではない。",
+      "source_url": "https://arxiv.org/abs/2605.06755",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 100
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.24518",
+      "identity_tokens": [
+        "arXiv:2605.24518"
+      ],
+      "title": "Grammatically-Guided Sparse Attention for Efficient and Interpretable Transformers",
+      "reason": "品詞タグに基づく文法誘導型スパース注意で注意マスクを動的生成し計算グラフを削減する手法だが、評価はDistilBERT級モデルのSST-2感情分類のみで、オーバーヘッド削減も理論計算にとどまり、大規模LLMの推論での実測や適用可能性は確認できない。",
+      "source_url": "https://arxiv.org/abs/2605.24518",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 101
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2606.13968",
+      "identity_tokens": [
+        "arXiv:2606.13968"
+      ],
+      "title": "STREAM: Multi-Tier LLM Inference Middleware with Dual-Channel HPC Token Streaming",
+      "reason": "ローカル・HPC・クラウドの3階層を統合するLLM推論ミドルウェアSTREAMを提案し、Globus Computeの制御面とWebSocket中継のデータ面を分離した二重チャネル型トークンストリーミングで中央値TTFT 0.54秒（バッチ方式の21.1倍改善）、階層対応の文脈要約、OpenAI互換のHPC-as-APIプロキシを実現しており、推論基盤への直接の技術的貢献が具体的に確認できる。",
+      "source_url": "https://arxiv.org/abs/2606.13968",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 101
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.10812",
+      "identity_tokens": [
+        "arXiv:2608.10812"
+      ],
+      "title": "Reference-Free Post-Training of Open Large Language Models for Multilingual Machine Translation",
+      "reason": "多言語機械翻訳向けに、参照なし品質推定モデルを報酬とするGRPOとSFT/RLチェックポイントの線形補間による参照なし事後学習を研究し46言語で翻訳品質を改善したものであり、対象は翻訳モデルの学習であって推論システムへの貢献ではない。",
+      "source_url": "https://arxiv.org/abs/2608.10812",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 101
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.03844",
+      "identity_tokens": [
+        "arXiv:2609.03844"
+      ],
+      "title": "Flip, Don't Shuffle: Watermarking LLMs at the Speed of Inference",
+      "reason": "トークンごとのベルヌーイ試行でグリーンリスト所属を決めるステートレスなLLM透かしSBWを提案し、単一カーネル実行で生成時のオーバーヘッド1%未満と分散推論との互換性を示しているが、主目的は透かしの埋め込み・検出であり、推論高速化自体を目的とする技術ではないため関連は周辺的である。",
+      "source_url": "https://arxiv.org/abs/2609.03844",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 102
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.09054",
+      "identity_tokens": [
+        "arXiv:2609.09054"
+      ],
+      "title": "Training-Free Task Vectors for LLM Behavioral Control",
+      "reason": "ファインチューニングなしに活性化ステアリングベクトルをランク1の重み編集へ写像するTraining-Free Task VectorsによるLLMの行動制御手法であり、モデルの振る舞いの増幅・抑制・合成が目的で、推論の速度・メモリ・サービングへの貢献は扱われていない。",
+      "source_url": "https://arxiv.org/abs/2609.09054",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 102
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2609.38364",
+      "identity_tokens": [
+        "arXiv:2609.38364"
+      ],
+      "title": "Acceleration of Diffusion Language Model through Discrete Average Generator",
+      "reason": "離散拡散言語モデルの少数ステップ生成を高速化するため、MeanFlowの平均速度場の考え方を連続時間マルコフ連鎖の平均生成子へ拡張し自己整合性に基づく学習目的を導出しており、OpenWebTextで8〜64サンプリングステップにおける生成パープレキシティ最良と16倍の加速を達成しているため、拡散LLMの推論・サンプリング高速化への直接貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2609.38364",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 102
+    }
+  ],
+  "parent_run_key": "muse-cont-20261202-w8",
+  "chunk_index": 7,
+  "chunk_count": 9,
+  "source_record_count": 176
+}

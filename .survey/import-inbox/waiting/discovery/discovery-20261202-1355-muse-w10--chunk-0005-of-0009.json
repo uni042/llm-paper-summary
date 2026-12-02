@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-cont-20261202-w10::chunk-0005-of-0009",
+  "reference_main_sha": "54eb63bf806346f65d417d287ffddc2e509ab7ff",
+  "origin": "discovery_worklist",
+  "record_count": 20,
+  "records": [
+    {
+      "body_check": "abstract_screen_only; body_not_read",
+      "canonical_id": "arXiv:2412.12865",
+      "classification": "unrelated",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "identity_tokens": [
+        "arXiv:2412.12865"
+      ],
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "reason": "SFTデータの品質が保証できない問題に対し、アライン済みLLMよりターゲットモデルの尤度を高くするよう嗜好を課すことでデータ品質の評価情報を学習へ取り込むPreference-Oriented SFT（PoFT）の提案である。教師ありファインチューニングという学習手法の改良であり、推論システムへの技術的貢献はないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2412.12865",
+      "title": "Preference-Oriented Supervised Fine-Tuning: Favoring Target Model Over Aligned Large Language Models",
+      "worklist_rank": 107
+    },
+    {
+      "body_check": "title_screen_only; abstract_not_read; body_not_read",
+      "canonical_id": "DOI:10.1016/j.enbuild.2025.116361",
+      "classification": "unrelated",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "identity_tokens": [
+        "DOI:10.1016/j.enbuild.2025.116361"
+      ],
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "reason": "タイトルが明示するとおり、建物の電力消費を機器別に分解するEnergy Disaggregation（NILM）向けに畳み込みとTransformerを並列化したモデルConvTransNILMの研究であり、対象主題はエネルギー管理という明白な対象外分野である。なおCrossref・Semantic Scholar・OpenAlexのいずれでもabstractを取得できなかったため、タイトルに明示された対象外主題に基づきタイトル判定とした。",
+      "source_url": "https://doi.org/10.1016/j.enbuild.2025.116361",
+      "title": "ConvTransNILM: A Parallel Transformer Model with Convolution for Energy Disaggregation",
+      "worklist_rank": 156
+    },
+    {
+      "body_check": "abstract_screen_only; body_not_read",
+      "canonical_id": "arXiv:2404.00880",
+      "classification": "unrelated",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "identity_tokens": [
+        "arXiv:2404.00880"
+      ],
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "reason": "RNN・MLP・多層Transformerを含む多くのニューラルネットが反復写像として統一的に表現できることを論じ、再帰型と非再帰型の連続性を示すポジションペーパーであり、スパース性の観点からの検討も含む。アーキテクチャ間の理論的関係を論じる内容であり、推論の高速化手法やサービング機構といったLLM推論システムへの具体的な技術的貢献はabstractに確認できないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2404.00880",
+      "title": "Rethinking the Relationship between Recurrent and Non-Recurrent Neural Networks: A Study in Sparsity",
+      "worklist_rank": 156
+    },
+    {
+      "body_check": "abstract_screen_only; body_not_read",
+      "canonical_id": "arXiv:2307.07950",
+      "classification": "unrelated",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "identity_tokens": [
+        "arXiv:2307.07950"
+      ],
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "reason": "分散深層学習の学習において、更新の重要度に応じて集約（同期）通信を行うかどうかをステップごとに動的に選ぶSelSyncを提案し、BSPと同等以上の精度を保ちながら学習時間を最大14倍短縮する研究である。同期選択の最適化は学習時の通信削減が目的であり、推論の分散実行やスケジューリングとは別問題であるため、学習単独の高速化として対象外とした。",
+      "source_url": "https://arxiv.org/abs/2307.07950",
+      "title": "Accelerating Distributed ML Training via Selective Synchronization",
+      "worklist_rank": 211
+    },
+    {
+      "body_check": "abstract_screen_only; body_not_read",
+      "canonical_id": "arXiv:2309.16743",
+      "classification": "unrelated",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "identity_tokens": [
+        "arXiv:2309.16743"
+      ],
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "reason": "数値ソルバーの深層学習サロゲートを大規模アンサンブルシミュレーションの実行中データをストリーミングしてオンライン学習させるフレームワークであり、I/Oボトルネック回避と学習リザーバによるGPUスループット最大化が中核で、熱方程式サロゲートで検証している。科学計算向けモデルの学習基盤の研究であり、LLM推論システムとは無関係のため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2309.16743",
+      "title": "High Throughput Training of Deep Surrogates from Large Ensemble Runs",
+      "worklist_rank": 211
+    },
+    {
+      "body_check": "abstract_screen_only; body_not_read",
+      "canonical_id": "DOI:10.1038/s41598-025-01226-5",
+      "classification": "unrelated",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "identity_tokens": [
+        "DOI:10.1038/s41598-025-01226-5"
+      ],
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "reason": "可視光・赤外線カメラ間での人物再同定（Re-ID）のためのクロスモダリティTransformer NiCTRAMの提案であり、Nyströmformerによる注意近似を用いて可視・赤外モダリティ間の特徴アラインメントと融合の課題に対処する監視・セキュリティ応用の研究である。注意近似自体は効率化要素だが対象は画像マッチング課題であり、LLM推論システムへの貢献はないため対象外とした。",
+      "source_url": "https://doi.org/10.1038/s41598-025-01226-5",
+      "title": "Nystromformer based cross-modality transformer for visible-infrared person re-identification",
+      "worklist_rank": 450
+    },
+    {
+      "body_check": "abstract_screen_only; body_not_read",
+      "canonical_id": "DOI:10.1371/journal.pone.0310409",
+      "classification": "unrelated",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "identity_tokens": [
+        "DOI:10.1371/journal.pone.0310409"
+      ],
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "reason": "LLMが複雑な数学問題は解けるのに基本的な算術ができない問題に対し、生徒の学習過程を模して乗除算のような具体的スキルを先に習得させてから文章題のような汎用タスクへ適用させるScaffolding Learningというカリキュラム学習手法の提案である。学習方法論の研究であり、推論システムへの技術的貢献はないため対象外とした。",
+      "source_url": "https://doi.org/10.1371/journal.pone.0310409",
+      "title": "Scaffolding learning: From specific to generic with large language models",
+      "worklist_rank": 451
+    },
+    {
+      "body_check": "abstract_screen_only; body_not_read",
+      "canonical_id": "arXiv:2308.13207",
+      "classification": "unrelated",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "identity_tokens": [
+        "arXiv:2308.13207"
+      ],
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "reason": "Llama 2等の指示チューニング済みLLMとLoRAで学習した小規模インジェクションモデル、およびDense Passage Retrievalで取得したWikipedia文脈を用いて知識ベースを構築するシステムLLM2KBの提案であり、LM-KBCチャレンジでのF1評価が中心である。知識ベース構築という応用システムであり、LLM推論基盤への技術的貢献はないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2308.13207",
+      "title": "LLM2KB: Constructing Knowledge Bases using instruction tuned context aware Large Language Models",
+      "worklist_rank": 451
+    },
+    {
+      "body_check": "abstract_screen_only; body_not_read",
+      "canonical_id": "arXiv:2312.14862",
+      "classification": "unrelated",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "identity_tokens": [
+        "arXiv:2312.14862"
+      ],
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "reason": "30Bパラメータの多言語オープンソースLLM YAYI 2の技術報告であり、2.65兆トークンの多言語コーパスでのゼロからの事前学習、数百万件の指示データによるSFTとRLHFによるアラインメント、MMLU・CMMLU等のベンチマーク結果を報告する内容である。モデル開発・学習の報告であり、推論システムへの技術的貢献は含まれないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2312.14862",
+      "title": "YAYI 2: Multilingual Open-Source Large Language Models",
+      "worklist_rank": 451
+    },
+    {
+      "body_check": "abstract_screen_only; body_not_read",
+      "canonical_id": "arXiv:2406.08024",
+      "classification": "borderline",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "identity_tokens": [
+        "arXiv:2406.08024"
+      ],
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "reason": "画像LVLMを動画LVLMへ低コストに発展させる研究であり、各フレームの視覚トークン数を大幅に圧縮する重み付きトークンサンプラーを導入して計算コストを削減し、動画データの10%使用でも高い性能を達成する学習戦略を提示している。視覚トークン圧縮は推論時の計算量削減にも関わる要素だが、論文の主目的は動画理解能力の拡張と学習データ効率であり、推論システムへの直接の技術的貢献としては限定的なため境界とした。",
+      "source_url": "https://arxiv.org/abs/2406.08024",
+      "title": "Fewer Tokens and Fewer Videos: Extending Video Understanding Abilities in Large Vision-Language Models",
+      "worklist_rank": 452
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2407.05257",
+      "identity_tokens": [
+        "arXiv:2407.05257"
+      ],
+      "title": "OvSW: Overcoming Silent Weights for Accurate Binary Neural Networks",
+      "reason": "二値ニューラルネットワークの学習で符号が変わらないsilent weightsに適応的勾配スケーリングと減衰ペナルティを与える学習手法であり、評価はCIFAR10とImageNet上のResNet系BNNの精度と収束である。対象は汎用DNNの学習時量子化誤差であり、LLMの推論・サービング・デコードやKVキャッシュへの技術的貢献は要旨に示されていない。",
+      "source_url": "https://arxiv.org/abs/2407.05257",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 452
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.12845",
+      "identity_tokens": [
+        "arXiv:2502.12845"
+      ],
+      "title": "ExLLM: Experience-Enhanced LLM Optimization for Molecular Design and Beyond",
+      "reason": "LLMを最適化器として分子設計の探索に使うExLLMの提案で、経験スニペット、k-offspring、フィードバックアダプタによりPMOや円充填等の探索性能を上げる応用研究である。LLM自体の推論処理を高速化・省メモリ化する機構ではなく、異分野探索へのLLM利用が主目的のためLLM推論システムには該当しない。",
+      "source_url": "https://arxiv.org/abs/2502.12845",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 452
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.24869",
+      "identity_tokens": [
+        "arXiv:2509.24869"
+      ],
+      "title": "Retro*: Optimizing LLMs for Reasoning-Intensive Document Retrieval",
+      "reason": "RAG向けにタスクと文書の関連をルーブリックで採点し複数推論軌跡を統合する推論集約型文書検索Retro*と、その強化学習による最適化を扱い、評価軸はBRIGHTベンチマークの検索性能である。検索精度の改善が目的で、LLMのサービング、デコード、メモリ階層といった推論基盤への直接の技術的貢献は要旨に確認できない。",
+      "source_url": "https://arxiv.org/abs/2509.24869",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 453
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.01925",
+      "identity_tokens": [
+        "arXiv:2510.01925"
+      ],
+      "title": "Enhancing large language model reasoning with reward models: an analytical survey",
+      "reason": "報酬モデルのアーキテクチャ、学習、評価と、推論時に複数候補から最良回答を選ぶ用途を含むLLM推論への応用を体系化したサーベイである。推論時の候補選択という接点はあるものの、新しい推論システムやデコード機構の提案ではなく、主内容は報酬モデル自体の学習信号と評価論であるため、推論システムへの貢献は間接的で薄い。",
+      "source_url": "https://arxiv.org/abs/2510.01925",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 453
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.06214",
+      "identity_tokens": [
+        "arXiv:2510.06214"
+      ],
+      "title": "Stratified GRPO: Handling Structural Heterogeneity in Reinforcement Learning of LLM Search Agents",
+      "reason": "検索エージェントの強化学習で軌跡の構造的異質性によるcross-stratum biasを層別アドバンテージ正規化で除くStratified GRPOの提案であり、成果はQAベンチマークでの学習報酬と方策性能である。これはLLMエージェントの学習アルゴリズムの改善であって、推論時の処理系、スケジューリング、メモリ管理への貢献ではない。",
+      "source_url": "https://arxiv.org/abs/2510.06214",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 453
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.15274",
+      "identity_tokens": [
+        "arXiv:2512.15274"
+      ],
+      "title": "Well Begun, Half Done: Reinforcement Learning with Prefix Optimization for LLM Reasoning",
+      "reason": "検証可能報酬による強化学習で生成冒頭のprefixトークンに最適化を集中させるPPPOを提案し、学習トークンを減らしつつ推論タスク精度を上げる学習手法である。prefixは生成系列の冒頭を指す学習対象の区分であり、プリフィックスキャッシュや推論時デコードの高速化機構ではないため、LLM推論システムへの直接貢献はない。",
+      "source_url": "https://arxiv.org/abs/2512.15274",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 454
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1016/j.eswa.2024.125100",
+      "identity_tokens": [
+        "DOI:10.1016/j.eswa.2024.125100"
+      ],
+      "title": "MRSAPose: Multi-level routing sparse attention for multi-person pose estimation",
+      "reason": "タイトルが明示するとおり複数人の姿勢推定のための多段ルーティング疎注意の研究であり、対象タスクはコンピュータビジョンのpose estimationである。LLMの推論やサービングとは分野もタスクも異なり、タイトル段階で対象外と判断できる。",
+      "source_url": "https://doi.org/10.1016/j.eswa.2024.125100",
+      "body_check": "title_screen_only; abstract_not_read; body_not_read",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 19
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2210.05313",
+      "identity_tokens": [
+        "arXiv:2210.05313"
+      ],
+      "title": "Memory transformers for full context and high-resolution 3D Medical Segmentation",
+      "reason": "高解像度3D医用画像セグメンテーションで全範囲注意をメモリトークンにより実現するFINE transformerの提案で、評価はBCVセグメンテーションデータセットである。メモリトークンは画像ボクセル間の注意のための表現であり、LLM推論のKVキャッシュや階層メモリの機構ではなく、医用画像応用が主目的である。",
+      "source_url": "https://arxiv.org/abs/2210.05313",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 107
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2411.18010",
+      "identity_tokens": [
+        "arXiv:2411.18010"
+      ],
+      "title": "JPPO: Joint Power and Prompt Optimization for Accelerated Large Language Model Services",
+      "reason": "無線ネットワーク上のLLMサービスに対し、端末側の小規模言語モデルでプロンプトを圧縮し、圧縮率と送信電力を深層強化学習で共同最適化するJPPOを提案し、応答時間を約17%短縮しつつサービス忠実度を保つことを実験で示している。プロンプト圧縮によるLLM処理・通信負荷の削減とサービング応答時間の改善という、LLM推論サービスへの直接の技術的貢献が要旨で具体的に確認できる。",
+      "source_url": "https://arxiv.org/abs/2411.18010",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 108
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2011.07164",
+      "identity_tokens": [
+        "arXiv:2011.07164"
+      ],
+      "title": "Language Models not just for Pre-training: Fast Online Neural Noisy Channel Modeling",
+      "reason": "機械翻訳のノイズチャネルモデルによる推論を効率的な近似でアンサンブル並みに高速化しWMTルーマニア語-英語翻訳で精度を上げる研究である。系列変換モデルのデコード推論高速化という接点はあるが、対象は現代的なLLMサービングではなく翻訳専用の再スコアリングであり、LLM推論基盤への貢献の範囲は限定的である。",
+      "source_url": "https://arxiv.org/abs/2011.07164",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 156
+    }
+  ],
+  "parent_run_key": "muse-cont-20261202-w10",
+  "chunk_index": 5,
+  "chunk_count": 9,
+  "source_record_count": 179
+}

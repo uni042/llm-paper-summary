@@ -1,0 +1,287 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-cont-20261202-w8::chunk-0009-of-0009",
+  "reference_main_sha": "0c43f9a23f21b172ff4aafd8e62b2bdfd1b80dd9",
+  "origin": "discovery_worklist",
+  "record_count": 16,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/SoutheastCon63549.2026.11476177",
+      "identity_tokens": [
+        "DOI:10.1109/SoutheastCon63549.2026.11476177"
+      ],
+      "title": "Hybrid LLM Architectures for On-Device and Cloud-Based Intelligence in Regulated Industries",
+      "reason": "規制産業向けにOllama等のオンデバイス実行系を「sovereign gatekeeper」としてクラウドLLMと組み合わせるハイブリッド構成と、Fisher情報損失によるプライバシー定式化や動的ワークロードオフロードの数学的枠組みを提示するが、要旨はアーキテクチャ分析と概念的枠組みが中心で、実装された推論システム機構や実測による裏付けが弱いためborderlineとした。",
+      "source_url": "https://doi.org/10.1109/SoutheastCon63549.2026.11476177",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 176
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.22463",
+      "identity_tokens": [
+        "arXiv:2509.22463"
+      ],
+      "title": "IIET: Efficient Numerical Transformer via Implicit Iterative Euler Method",
+      "reason": "高次数値手法を用いるODEベースTransformerについて反復陰的オイラーで簡略化したIIETと、反復影響を考慮した蒸留IIADにより推論オーバーヘッドを55%削減する提案だが、対象はNLP・CV全般の汎用Transformerアーキテクチャであり、LLM推論システム（サービング・KVキャッシュ等）への直接の適用は要旨に示されていないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2509.22463",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 177
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.05959",
+      "identity_tokens": [
+        "arXiv:2603.05959"
+      ],
+      "title": "OVGGT: O(1) Constant-Cost Streaming Visual Geometry Transformer",
+      "reason": "ストリーミング3D形状再構成モデルについて、FFN残差の大きさでKVキャッシュを圧縮するSelf-Selective Cachingと座標重要トークンの追い出し保護により、メモリと計算量を系列長に依らない定数予算へ抑える枠組みだが、対象モデルは視覚幾何Transformerであり、KVキャッシュ圧縮技術自体はLLM推論と共通するもののLLMでの評価・適用は示されていないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2603.05959",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 177
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2603.30035",
+      "identity_tokens": [
+        "arXiv:2603.30035"
+      ],
+      "title": "Reward-Based Online LLM Routing via NeuralUCB",
+      "reason": "コストを意識したLLMルーティングにNeuralUCBによるオンライン方策を適用し、RouterBenchの模擬オンライン設定でランダムや最小コストのベースラインを上回る効用を示し、最大品質リファレンスに比べ推論コストを大幅に下げつつ競争力のある報酬を維持したことを示しており、推論サービスにおけるモデルルーティングという直接の貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2603.30035",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 177
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.03465",
+      "identity_tokens": [
+        "arXiv:2605.03465"
+      ],
+      "title": "FINER-SQL: Boosting Small Language Models for Text-to-SQL",
+      "reason": "小規模言語モデルのText-to-SQL性能を、実行フィードバックに基づく密な報酬（memory rewardとatomic reward）でGRPO学習するFINER-SQLの提案であり、成果はBIRD・Spiderでの実行精度向上という学習手法とタスク応用にあり、推論遅延5.57秒/件は副次的な報告で推論システムへの技術的貢献はないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2605.03465",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 178
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2607.23913",
+      "identity_tokens": [
+        "arXiv:2607.23913"
+      ],
+      "title": "GOTS: Greedy Orthogonal Token Selection for High-Resolution Vision-Language Models",
+      "reason": "高解像度VLMで数千に膨らむ視覚トークンが下流の言語モデル推論コストを押し上げる問題に対し、保持済み部分集合の張る空間への直交残差エネルギーでトークンを貪欲に選ぶ学習不要のGOTSを提案し、5つのVLMバックボーンで性能保持と選択オーバーヘッドを差し引いたTTFT削減を示しており、VLM推論のトークン削減という直接の貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2607.23913",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 178
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.00685",
+      "identity_tokens": [
+        "arXiv:2608.00685"
+      ],
+      "title": "When Does LLM Orchestration Pay Off? A Controlled Evaluation of Accuracy, Cost, and Task Difficulty",
+      "reason": "Self-Refine・Best-of-N・Debateといった推論時オーケストレーション手法について、最適化努力を揃えた統制評価で精度向上が最大4.6ポイントに留まりトークン量は2〜4倍になることを示すなど、推論時計算のコスト対効果の定量化という推論運用上有用な知見はあるが、新たな推論機構やシステムの提案ではなく評価研究であるためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2608.00685",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 178
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.05597",
+      "identity_tokens": [
+        "arXiv:2610.05597"
+      ],
+      "title": "More Than Words: Compositional Tokenization for Efficient Language Models",
+      "reason": "語彙ベーストークンに再利用可能な表層修飾子を埋め込み空間で合成する構成的トークナイゼーションCoBPEにより系列長を30%短縮し、各推論ステップが扱うテキスト量を増やす設計を示すが、検証は780M・1.3B規模のスクラッチ事前学習と下流性能が中心で、推論システムとしての実測評価は要旨に含まれないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2610.05597",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 179
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.16352",
+      "identity_tokens": [
+        "arXiv:2610.16352"
+      ],
+      "title": "LoongSage: A Production-Grade, High-Efficiency Agentic RL Framework for Frontier LLMs with Validated Recipes",
+      "reason": "エージェント型RLのための完全非同期フレームワークで、SGLangによる高スループット推論とMegatronによる学習を単一コントローラで統合し、軌跡の陳腐化を抑えるスライディングウィンドウや重み同期TransferMeshを備えるが、主対象はRL学習パイプラインであり推論はその構成要素に位置づけられるため、推論単独の貢献としてはborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2610.16352",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 179
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2610.22695",
+      "identity_tokens": [
+        "arXiv:2610.22695"
+      ],
+      "title": "Chance-Constrained Personalized LLM Routing with Online Preference Learning",
+      "reason": "異種モデル間でコストと能力が異なる状況での個人化LLMルーティングを、満足度に関する機会制約付き文脈バンディットとして定式化し、未知のユーザー嗜好をオンライン学習しながら累積推論コストを最小化するアルゴリズムと、コスト後悔の劣線形性および満足度の高確率保証を示しており、推論サービスのルーティングという直接の貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2610.22695",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 179
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.10418",
+      "identity_tokens": [
+        "arXiv:2611.10418"
+      ],
+      "title": "Beyond Query Similarity: Safety-Conditioned Cache Routing for LLM Response Reuse",
+      "reason": "意味的応答キャッシュについて、クエリ類似度だけでは安全性条件の変化を見逃す問題に対し、キャッシュ応答の安全条件を明示して照合しリスクスコア化するSafeCacheを提案し、直接再利用・選択的検証・再生成の3分岐ルーティングを検証呼び出し予算の下で較正することで、安全性とキャッシュ効用のトレードオフを改善したことを示しており、LLM推論キャッシュへの直接の貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2611.10418",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 180
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.16072",
+      "identity_tokens": [
+        "arXiv:2611.16072"
+      ],
+      "title": "KVPath: Connecting Key-Value Representations Across Transformer Layers",
+      "reason": "層ごとに独立なKV表現をキャッシュする従来方式に対し、第1層に全次元のベースKVを持ち後続層は低次元のデルタKVで更新するKVPathを提案し、GQAでKVキャッシュ容量を最大68%、MLAで55%削減しつつ性能を維持・改善したことを示しており、KVキャッシュ圧縮というLLM推論の中核的課題への直接の貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2611.16072",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 180
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1002/advs.202521815",
+      "identity_tokens": [
+        "DOI:10.1002/advs.202521815"
+      ],
+      "title": "In Situ Quantization with Memory‐Transistor Transfer Unit Based on Electrochemical Random‐Access Memory for Edge Applications",
+      "reason": "ECRAM等の不揮発メモリトランジスタ結合素子で、追加の二値プログラミングなしにその場で近似的な重量子化を実現するインメモリ計算ユニットの提案であり、二値・三値LLMへの言及はあるものの、成果の中心は素子・回路レベルの量子化機能とエッジ学習効率で、LLM推論システムへの直接適用は限定的なためborderlineとした。",
+      "source_url": "https://doi.org/10.1002/advs.202521815",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 199
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/AINIT70033.2026.11557905",
+      "identity_tokens": [
+        "DOI:10.1109/AINIT70033.2026.11557905"
+      ],
+      "title": "A Bidirectional State Space Model with Trend-Season Decomposition for Efficient Network Latency Prediction",
+      "reason": "5G URLLCのネットワーク遅延予測に、トレンド・季節分解と双方向選択的状態空間モデルBiMambaMixerを組み合わせた軽量予測モデルであり、対象は通信ネットワークの時系列予測応用であって、エッジ推論効率の言及はその応用のためでありLLM推論への貢献はないため対象外とした。",
+      "source_url": "https://doi.org/10.1109/AINIT70033.2026.11557905",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 200
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/CGO68049.2026.11395210",
+      "identity_tokens": [
+        "DOI:10.1109/CGO68049.2026.11395210"
+      ],
+      "title": "FRUGAL: Pushing GPU Applications beyond Memory Limits",
+      "reason": "GPUメモリ容量を超える実行を可能にするため、実行グラフ上の最適化としてプリフェッチ・カーネル実行・オフロードを二段階スケジューリングする汎用フレームワークFRUGALで、最大GPUメモリ使用量を60〜80%削減したことを示すが、評価対象はタイル行列分解やQuEST等の汎用GPUアプリケーションでLLM推論の評価はなく、メモリ階層管理技術としての関連に留まるためborderlineとした。",
+      "source_url": "https://doi.org/10.1109/CGO68049.2026.11395210",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 200
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/GAIIS69281.2026.11519282",
+      "identity_tokens": [
+        "DOI:10.1109/GAIIS69281.2026.11519282"
+      ],
+      "title": "MemGaussian: Text-to-3D Gaussian Generation via Alternating Attention and Regularization",
+      "reason": "Text-to-3D生成（3D Gaussian Splatting）の学習メモリを、交互注意機構と不透明度正則化による能動的剪定でピーク13.0GBから9.3GBへ削減するMemGaussianの提案であり、対象は3D生成モデルの学習効率化であってLLM推論とは無関係であるため対象外とした。",
+      "source_url": "https://doi.org/10.1109/GAIIS69281.2026.11519282",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:20:00+09:00",
+      "last_checked_at": "2026-12-02T13:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 200
+    }
+  ],
+  "parent_run_key": "muse-cont-20261202-w8",
+  "chunk_index": 9,
+  "chunk_count": 9,
+  "source_record_count": 176
+}

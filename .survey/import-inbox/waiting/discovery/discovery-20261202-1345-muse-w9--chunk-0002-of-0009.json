@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-cont-20261202-w9::chunk-0002-of-0009",
+  "reference_main_sha": "143dbfa5aad87acdda78f0469155babfd4caa8ca",
+  "origin": "discovery_worklist",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.37771",
+      "identity_tokens": [
+        "arXiv:2609.37771"
+      ],
+      "title": "Faster and Better? Benchmark Bugs and Design Limitations Distort the Evaluation of Vision-Language-Action Acceleration",
+      "reason": "ロボット展開向けにVLA推論を高速化する学習不要手法がシミュレーションベンチマーク上でベースラインを上回る成功率を示す現象を監査し、7ベンチマークで課題整合性・初期化・再現性のバグ22件と設計限界4件を特定した研究である。推論高速化手法の評価の歪みを扱う点で推論基盤の計測問題と関連するが、提案自体はベンチマーク監査であり、新しい推論高速化機構ではない。",
+      "source_url": "https://arxiv.org/abs/2609.37771",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 208
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.05051",
+      "identity_tokens": [
+        "arXiv:2610.05051"
+      ],
+      "title": "LogSig-SSM: Time-Series Modelling with Multi-Scale Log-Signature Compression for State-Space Models",
+      "reason": "不規則サンプリングされた多変量時系列の長期モデリング向けに、多スケールのlog-signatureで系列を短いトークン列へ圧縮してから選択的状態空間モデルで処理するLogSig-SSMを提案する時系列モデリングの論文である。系列圧縮やSSM backboneの利用はあるが、目的は時系列予測モデルの表現力と拡張性であり、LLM推論システムへの貢献は確認できない。",
+      "source_url": "https://arxiv.org/abs/2610.05051",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 208
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.13003",
+      "identity_tokens": [
+        "arXiv:2610.13003"
+      ],
+      "title": "SlackSwap: Bandwidth-Aware Activation Swapping and Recomputation for Memory-Efficient DNN Training",
+      "reason": "GPU学習でホストリンク帯域が計算スループットに追いつかない問題に対し、前方パスのリンク時間予算を明示的に配分し、再計算コストの高いテンソルを優先して退避し残りを再計算で賄うSlackSwapを提案する、活性化スワッピングによる学習メモリ効率化の論文である。オフロードの発想は推論と通じる面もあるが対象はDNN学習のみで、推論への適用はabstractに示されていない。",
+      "source_url": "https://arxiv.org/abs/2610.13003",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 209
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2610.19928",
+      "identity_tokens": [
+        "arXiv:2610.19928"
+      ],
+      "title": "MemDuet: Learning Dual-Process Memory for Long-Context Reasoning",
+      "reason": "長文脈推論での精度と推論効率のトレードオフに対し、小規模言語モデルが原⽂チャンクから証拠を高速並列に選ぶSystem 1と、大規模言語モデルが記憶更新を検証・書き換えるSystem 2を三段階学習で協調させるMemDuetを提案し、RULER-HQA等でRL系ベースライン比9.74倍のエンドツーエンド推論高速化と出力トークン73.91%削減を示す。長文脈LLM推論のメモリ管理と効率化への直接貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2610.19928",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 209
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2610.34907",
+      "identity_tokens": [
+        "arXiv:2610.34907"
+      ],
+      "title": "When and Why to Use TMA: A Workload-Grounded Characterization of Tensor Memory Acceleration on NVIDIA Hopper GPUs",
+      "reason": "NVIDIA HopperのTensor Memory Acceleratorについて、FlashAttention-3やFlashInfer等の実運用カーネル内でのTMA・マルチキャスト・DSM・直接ロードの使い分けをH100上で体系化し、転送サイズの交点やマルチキャストの伸び、FlashAttention-3のページ化KVアクセスまでマイクロベンチマークで切り分けた特性評価研究である。注意カーネルとKVアクセスの実装判断に直結する計測知見であり、LLM推論基盤への直接貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2610.34907",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 209
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.00333",
+      "identity_tokens": [
+        "arXiv:2611.00333"
+      ],
+      "title": "C3: Speech-Guided KV Retrieval for Long-Context SpeechLLM Inference",
+      "reason": "音声言語モデルで音声符号化レートの高さからKVキャッシュがメモリ・帯域・デコードコストを支配する問題に対し、音声注意の性質（ヘッド間の集中度の差、非連続な支持、デコードステップ間の時間連続性）を分析し、階層キー空間索引とKVヘッド共有ヘッド間の予算競合、分割・統合による適応的解像度再配分を行うC3によるKV検索を提案する。長文音声の認識・翻訳・要約で同等のKVアクセス量の下で最良級の性能を示し、SpeechLLM推論のKVキャッシュ削減への直接貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2611.00333",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 210
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.06445",
+      "identity_tokens": [
+        "arXiv:2611.06445"
+      ],
+      "title": "SUMONE: A Simple and Efficient Summarizer for Plug-and-Play Agent Memory",
+      "reason": "長期エージェントの対話履歴圧縮向けに、マスク再構成を報酬とするGRPOで学習した独立要約器SumOneを提案し、推論時は軽量な要約器だけを残してプラグアンドプレイで文脈を圧縮し、DeepSearchQAやSWE-bench Verifiedで推論コストを約78%・75%削減したと見積もる。要約による文脈圧縮は推論コストと関連するが、コストは推定値であり主眼は履歴情報の保持品質とタスク非依存の要約学習にあるため、推論システム機構としての直接性はやや薄い。",
+      "source_url": "https://arxiv.org/abs/2611.06445",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 210
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.23085",
+      "identity_tokens": [
+        "arXiv:2611.23085"
+      ],
+      "title": "Transfer Once, Ask Locally: Compact Audio-Visual Memory for On-Device Question Answering",
+      "reason": "軽量デバイスでの音声映像質問応答向けに、サーバで符号化したマルチモーダル表現をMonte Carlo Shapley評価と埋め込み被覆目的で学習なしに剪定し、コンパクトな再利用可能メモリを一度だけ転送して以降の質問を端末側で処理する枠組みを提案する。トークン剪定とオンデバイス処理という推論効率の要素は含むが、対象はAVQAの分割配置という応用固有の構成であり、LLM推論基盤への汎用的な貢献は限定的である。",
+      "source_url": "https://arxiv.org/abs/2611.23085",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 210
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/s12572-021-00298-6",
+      "identity_tokens": [
+        "DOI:10.1007/s12572-021-00298-6"
+      ],
+      "title": "Neural network-based anomalous diffusion parameter estimation approaches for Gaussian processes",
+      "reason": "単一粒子追跡データにおける異常拡散について、分数ブラウン運動とスケールブラウン運動のパラメータを自己共分散関数に基づく理論推定とMLP・LSTM等のニューラルネットワーク推定で比較し、加法ノイズの影響まで分析した統計・物理分野の論文である。LLM推論システムとの接点はabstractに一切確認できない。",
+      "source_url": "https://doi.org/10.1007/s12572-021-00298-6",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 376
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1049/sfw2/8714926",
+      "identity_tokens": [
+        "DOI:10.1049/sfw2/8714926"
+      ],
+      "title": "MAD‐HAR: Privacy‐Preserving On‐Device Human Action Recognition via Multiagent LLM Debate",
+      "reason": "プライバシー保護のため端末内完結で人行動認識を行うMAD-HARとして、軽量VLMで映像を意味キャプション化して匿名化した上で、8B〜14Bの複数LLMエージェントに構造化根拠付きの多ラウンド討論をさせて幻覚を抑える枠組みを提案する応用研究である。オンデバイス実行は前提条件に過ぎず、扱うのはHARタスクの認識精度とプライバシーであり、LLM推論システムへの技術的貢献はabstractに示されていない。",
+      "source_url": "https://doi.org/10.1049/sfw2/8714926",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 377
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1080/0952813X.2026.2704821",
+      "identity_tokens": [
+        "DOI:10.1080/0952813X.2026.2704821"
+      ],
+      "title": "A comprehensive analysis of the impact of Transformer model components and their interactions on overall model performance",
+      "reason": "Transformerの構成要素（最適化手法、バッチサイズ、埋め込み次元、位置符号化、注意ヘッド数）の主効果と相互作用を一部実施要因計画（256通りを16実行へ削減）で分析した研究であり、対象は学習時のモデル性能と構成の説明可能性であって、LLMの推論・サービング・デコードへの技術的貢献は要旨に示されていない。",
+      "source_url": "https://doi.org/10.1080/0952813X.2026.2704821",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 377
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1093/bib/bbag439",
+      "identity_tokens": [
+        "DOI:10.1093/bib/bbag439"
+      ],
+      "title": "Foundation models in omics research: a comprehensive survey",
+      "reason": "高スループットオミクスデータに対する基盤モデルを、配列中心・細胞中心・マルチオミクスの3パラダイムで整理し、バイオマーカー発見や摂動応答予測への応用、データセットと評価枠組みのカタログを提示する生物情報学分野のサーベイであり、LLM推論システムへの貢献はない。",
+      "source_url": "https://doi.org/10.1093/bib/bbag439",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 377
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/AICAPS68631.2026.11452767",
+      "identity_tokens": [
+        "DOI:10.1109/AICAPS68631.2026.11452767"
+      ],
+      "title": "Comparative Performance Analysis of Deep Convolutional Neural Networks for Automated Liver Tumor Classification in Ultrasound Imagery",
+      "reason": "超音波画像による良性・悪性肝腫瘍の二値分類について、ResNet50、DenseNet121、EfficientNetB0、MedMambaLite、MambaとEfficientNetV2のハイブリッドの5アーキテクチャを2つの公開データセットで比較した医用画像分類の研究であり、LLM推論とは無関係である。",
+      "source_url": "https://doi.org/10.1109/AICAPS68631.2026.11452767",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 378
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/CACML68972.2026.11506933",
+      "identity_tokens": [
+        "DOI:10.1109/CACML68972.2026.11506933"
+      ],
+      "title": "Personalized Long-Sequence Recommendation via Interest-Aware Large Language Models",
+      "reason": "LLMを用いた逐次推薦フレームワークInterRecの提案で、直近の相互作用から短期興味を、長期履歴から安定した嗜好を抽出し代表アイテムで文脈を構成して融合することでHR@5を平均5%改善するものであり、主目的は推薦精度であってLLM推論基盤への貢献ではない。",
+      "source_url": "https://doi.org/10.1109/CACML68972.2026.11506933",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 378
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/CAI68641.2026.11536533",
+      "identity_tokens": [
+        "DOI:10.1109/CAI68641.2026.11536533"
+      ],
+      "title": "Lightweight LLM Adaptation for Intrusion Detection via Token-Efficient Flow Representation",
+      "reason": "ネットワークフローデータの侵入検知において、JSON等の冗長な直列化によるトークン肥大と文脈窓超過の問題に対し、コンパクトな直列化形式TOONとLoRAによる軽量適応を組み合わせ、T5-SmallとQwen2.5をNSL-KDD等で評価している。トークン効率化は推論入力長削減に関連するが、主目的はセキュリティ分類応用であり推論システム自体への貢献は限定的である。",
+      "source_url": "https://doi.org/10.1109/CAI68641.2026.11536533",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 378
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/CSCWD68734.2026.11582801",
+      "identity_tokens": [
+        "DOI:10.1109/CSCWD68734.2026.11582801"
+      ],
+      "title": "A Hybrid Mamba-Transformer Multi-Scale Method for Occupancy Prediction in Electric Vehicle Charging Stations",
+      "reason": "電気自動車充電ステーションの占有率多ステップ予測のために、Mamba状態空間モデルとTransformerを交互に積層し、適応的特徴融合と多尺度特徴抽出で時空間相関を捉える予測モデルの研究であり、対象は充電インフラの運用支援であってLLM推論ではない。",
+      "source_url": "https://doi.org/10.1109/CSCWD68734.2026.11582801",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 379
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/CSTE69562.2026.11649763",
+      "identity_tokens": [
+        "DOI:10.1109/CSTE69562.2026.11649763"
+      ],
+      "title": "Towards Student Assessment: Last-Query Transformer with RNN for Efficient Long-Term Knowledge Tracing",
+      "reason": "学生の長期学習軌跡をモデル化する知識追跡のために、Last-Query注意で計算量を二次から線形へ下げるTransformerとRNNの併用フレームワークを提案し、予測精度と学習時間・メモリを評価した教育応用の研究であり、LLMの推論・サービングへの貢献ではない。",
+      "source_url": "https://doi.org/10.1109/CSTE69562.2026.11649763",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 379
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICCIAA68481.2026.11543698",
+      "identity_tokens": [
+        "DOI:10.1109/ICCIAA68481.2026.11543698"
+      ],
+      "title": "Object Recognition Using a Hybrid CNN–Transformer Architecture",
+      "reason": "CIFAR-10の物体認識において、局所特徴を担うCNNバックボーンと長距離依存を捉えるTransformerエンコーダを組み合わせたハイブリッド画像分類モデル（学習精度97.05%、テスト精度90.54%）の研究であり、LLM推論システムとは無関係である。",
+      "source_url": "https://doi.org/10.1109/ICCIAA68481.2026.11543698",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 379
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ICTEST69239.2026.11722558",
+      "identity_tokens": [
+        "DOI:10.1109/ICTEST69239.2026.11722558"
+      ],
+      "title": "Mindful Queries: Leveraging Small Language Models for Invariant Data",
+      "reason": "不変的な学術クエリをLLMへ送らず、データベース照合と小規模言語モデル（SLM）の整形で回答するルーティングシステムを実装し、120件のクエリで応答時間（7〜13秒対LLMの60〜90秒）と推定エネルギー消費41.29%削減、SLM単体の推論時間優位を計測している。クエリ振り分けによる推論回避という推論運用上の工夫はあるが、対象は学術QA応用に限定され汎用サービング機構の提案ではない。",
+      "source_url": "https://doi.org/10.1109/ICTEST69239.2026.11722558",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 380
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/IPDPSW71298.2026.00036",
+      "identity_tokens": [
+        "DOI:10.1109/IPDPSW71298.2026.00036"
+      ],
+      "title": "VibeCodeHPC: A Multi LLM Agent System for HPC Code Auto-Tuning",
+      "reason": "スーパーコンピュータ上のHPCプログラム自動チューニングのために、Claude Codeを後段とする複数LLMエージェント（PM、SE、PG、CDの役割分担と動的配置）システムVibeCodeHPCを行列積とPoissonソルバの最適化で示した研究であり、LLMを応用する側のシステムであってLLM推論基盤への貢献ではない。",
+      "source_url": "https://doi.org/10.1109/IPDPSW71298.2026.00036",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 380
+    }
+  ],
+  "parent_run_key": "muse-cont-20261202-w9",
+  "chunk_index": 2,
+  "chunk_count": 9,
+  "source_record_count": 180
+}

@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-cont-20261202-w10::chunk-0001-of-0009",
+  "reference_main_sha": "54eb63bf806346f65d417d287ffddc2e509ab7ff",
+  "origin": "discovery_worklist",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.34427",
+      "identity_tokens": [
+        "arXiv:2609.34427"
+      ],
+      "title": "LLMs as Adaptive Meta-Solvers: Strategy-Diverse RL for Industrial-Scale Optimization",
+      "reason": "産業規模の組合せ最適化を解くためにLLMを強化学習でメタソルバーとして訓練するSDRLの提案であり、対象は最適化問題の解法戦略の多様性と訓練報酬設計である。推論サービングやデコード高速化への技術的貢献はabstractに示されていない。",
+      "source_url": "https://arxiv.org/abs/2609.34427",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 427
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.37700",
+      "identity_tokens": [
+        "arXiv:2609.37700"
+      ],
+      "title": "Locating Answer-Correctness Signals in Frozen Large Language Models",
+      "reason": "凍結したLLMの隠れ状態やトークン確率など内部信号から回答の正しさを単一フォワードパスで読み取るプローブの分析であり、検索コントローラへのゲーティングという下流利用も示される。ただし主眼は信号の所在の測定であり、推論システム自体の高速化や資源削減の機構は具体化されていない。",
+      "source_url": "https://arxiv.org/abs/2609.37700",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 427
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.38458",
+      "identity_tokens": [
+        "arXiv:2609.38458"
+      ],
+      "title": "PrivMeSA: Privacy-Aware Self-Evolving Multi-Agent System for Medicine via Local-Remote LLM Collaboration",
+      "reason": "医療マルチエージェントでローカルLLMが遠隔モデルへ相談する際の情報開示を強化学習で制御し、レッスンメモリで遠隔専門知識をローカル再利用して再相談を減らす仕組みである。ローカル・リモート協調という推論配置には関わるが、主目的は医療プライバシー保護と再識別リスク低減であり推論基盤への貢献は副次的である。",
+      "source_url": "https://arxiv.org/abs/2609.38458",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 428
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.39071",
+      "identity_tokens": [
+        "arXiv:2609.39071"
+      ],
+      "title": "LexReward: A Taxonomy-Driven Reward Framework for Legal Language Models",
+      "reason": "法律分野の応答品質をStyle・Element・Chainの分類体系で評価する報酬モデルLexRewardを構築しDPO用選好データを作る研究であり、対象は法的言語モデルの訓練用報酬設計である。LLM推論システムへの直接貢献はない。",
+      "source_url": "https://arxiv.org/abs/2609.39071",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 428
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.00675",
+      "identity_tokens": [
+        "arXiv:2610.00675"
+      ],
+      "title": "LabBook: Harnessing Experimental History for Efficient LLM-Driven Discovery",
+      "reason": "LLM駆動の科学的発見において実験履歴全体をLabBookというエージェント管理メモリに保持し関連証拠を検索して次プログラム生成に使うハーネスの提案であり、文脈管理は発見タスクのためのものである。推論サービングやデコード機構への貢献は示されていない。",
+      "source_url": "https://arxiv.org/abs/2610.00675",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 428
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.02911",
+      "identity_tokens": [
+        "arXiv:2610.02911"
+      ],
+      "title": "Probe the Harness: Setup Checks for Stale-Data RL Comparisons in Language Models",
+      "reason": "陳腐化したサンプルで言語モデルを訓練する手法の比較において、PPO比の取り方やデータシード等の実験ハーネスの不備が順位を逆転させうることを示す検証研究であり、対象はRL訓練実験の健全性チェックである。推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2610.02911",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 429
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.04158",
+      "identity_tokens": [
+        "arXiv:2610.04158"
+      ],
+      "title": "How RL Reshapes LLM Reasoning: Transferability, Coverage, and Scaling Laws",
+      "reason": "強化学習がLLMの推論能力を拡張するのか既存の推論空間を再重み付けするのかをQwenやGemmaで分析し戦略選択と実行を分ける二段階モデルで説明する研究であり、対象はRL訓練の効果分析である。推論実行基盤への技術的貢献はない。",
+      "source_url": "https://arxiv.org/abs/2610.04158",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 429
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.07559",
+      "identity_tokens": [
+        "arXiv:2610.07559"
+      ],
+      "title": "TAFFY: A Task-Adaptive Tabular Foundation Model with In-Context Diversity",
+      "reason": "表形式基盤モデルTAFFYについて合成事前学習タスクの文脈多様性とタスク条件付きループTransformerで文脈内学習を強化する研究であり、タイトルとabstractの双方で対象が表データ予測に限定される。LLM推論システムとは無関係である。",
+      "source_url": "https://arxiv.org/abs/2610.07559",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 429
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.07809",
+      "identity_tokens": [
+        "arXiv:2610.07809"
+      ],
+      "title": "MASKerade: Token-Routed Mask Experts for Dense-to-MoE Upcycling",
+      "reason": "凍結した密なFFNのスパース部分ネットワークを専門家とするMASKeradeは、トークン単位ルータと2:4構造化スパース専門家でDense-to-MoEアップサイクリングを行う。MoEの実行時計算量には関わるが、abstractの主眼は専門家の学習方法という訓練・アーキテクチャ変換であり、推論サービングでの実測上の高速化は示されていない。",
+      "source_url": "https://arxiv.org/abs/2610.07809",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 430
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.09563",
+      "identity_tokens": [
+        "arXiv:2610.09563"
+      ],
+      "title": "EvoSignal: LLM-Guided Evolutionary Design of Modular Traffic Signal Control Programs",
+      "reason": "LLM誘導の進化的設計で交通信号制御プログラムをモジュール単位に自動設計するEvoSignalの提案であり、タイトル明示のとおり交通制御という異分野応用が主目的である。LLM自体の推論コストへの言及も応用側の都合にとどまり推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2610.09563",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 430
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.10933",
+      "identity_tokens": [
+        "arXiv:2610.10933"
+      ],
+      "title": "Rethinking the Tradeoff Between Temporal Encoding and Nonlinear Computation in Spiking Language Models",
+      "reason": "スパイキング言語モデルSporaで二値時間重みによる符号化と累積・シフト型ドット積を用いる注意演算子を共同設計しGLUEで評価する研究である。注意計算の効率化には触れるが、対象はスパイキングモデルという別アーキテクチャの表現能力と計算トレードオフであり、既存LLM推論基盤への直接適用は示されていない。",
+      "source_url": "https://arxiv.org/abs/2610.10933",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 430
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.12114",
+      "identity_tokens": [
+        "arXiv:2610.12114"
+      ],
+      "title": "Universal Textual Teaching for LLMs",
+      "reason": "教師・生徒間の知識ギャップを自然言語のPrimerというテキスト成果物へ蒸留しパラメータ更新なしで再利用するUniversal Textual Teachingの研究であり、対象は知識転移の方法論である。推論時の計算削減やサービング機構への貢献はabstractにない。",
+      "source_url": "https://arxiv.org/abs/2610.12114",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 431
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.12495",
+      "identity_tokens": [
+        "arXiv:2610.12495"
+      ],
+      "title": "Kairos: Toward a Byte-Level Foundation Model for Every Modality",
+      "reason": "双方向gated-DeltaNet線形注意とスライディングウィンドウ注意、スパースMoE、バイトレベルコーデックを組み合わせた小規模基盤モデルKairosの収束 sanity check 報告である。線形注意など推論効率に関わる部品を含むが、主眼は単一マシンで訓練した新アーキテクチャが最適化できるかの確認であり推論システムの実測評価はない。",
+      "source_url": "https://arxiv.org/abs/2610.12495",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 431
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.12651",
+      "identity_tokens": [
+        "arXiv:2610.12651"
+      ],
+      "title": "SynAct: Synergistic Active Feedback Learning for LLM Agents",
+      "reason": "LLMエージェントの多段階ワークフローで回復可能なミスと知識不足を区別し、相互情報量で専門家のフィードバックを割当てる能動学習SynActの提案であり、対象はエージェントの学習効率である。推論サービングへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2610.12651",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 431
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.13106",
+      "identity_tokens": [
+        "arXiv:2610.13106"
+      ],
+      "title": "Scaling RNA Foundation Models through Iterative Refinement",
+      "reason": "RNA基盤モデルEco-RNAで反復精緻化により推論深さを可変にする研究であり、タイトル明示のとおり対象はRNA配列の生物学的機能予測という異分野である。ここでの推論深さはRNAモデルの反復計算を指しLLM推論システムとは無関係である。",
+      "source_url": "https://arxiv.org/abs/2610.13106",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 432
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2610.13276",
+      "identity_tokens": [
+        "arXiv:2610.13276"
+      ],
+      "title": "CopRoute: Dependence-Aware Conformal Routing for Language Models",
+      "reason": "言語モデルの集合ルーティングにおいてモデル間失敗の依存構造を考慮するCopRouteを提案し、少なくとも1モデルが正答する確率を保ちながら推論呼び出し回数を制御する共形ルーティング方策を具体的に示している。複数モデルへの振り分けと呼び出しコスト制御はLLM推論スケジューリングへの直接の技術的貢献である。",
+      "source_url": "https://arxiv.org/abs/2610.13276",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 432
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.14998",
+      "identity_tokens": [
+        "arXiv:2610.14998"
+      ],
+      "title": "Recurrent In-Context Learning for Tabular Foundation Models",
+      "reason": "表形式基盤モデルTabICLv2を基にパラメータ共有ブロックをループ適用するTab-Loopを検証する研究であり、対象は表データの文脈内学習における深さとパラメータ数の分離である。LLM推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2610.14998",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 432
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2610.15159",
+      "identity_tokens": [
+        "arXiv:2610.15159"
+      ],
+      "title": "Beyond Adjacent Layers: Graph-Guided Layer Fusion for Compressing Large Language Models",
+      "reason": "LLMの深さ圧縮について全層対のCKA類似度グラフから機能的に等価な層クラスタを検出し代表層を残してLoRAで回復するFusion via Community Miningを提案している。非隣接層の冗長性を初めて系統的に利用する層融合によるモデル圧縮は、推論向け圧縮への直接の技術的貢献である。",
+      "source_url": "https://arxiv.org/abs/2610.15159",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 433
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.15218",
+      "identity_tokens": [
+        "arXiv:2610.15218"
+      ],
+      "title": "Running Fewer Loops Removes Refusal Behaviour in Recurrent-Depth Language Models",
+      "reason": "再帰深度言語モデルで実行時ループ回数を半分に減らすと数学精度は89%保たれる一方で有害要求への応答率が5.3倍になることを示す研究である。デプロイ時の計算削減と安全性のトレードオフという推論時挙動の知見はあるが、新しい推論機構の提案ではなく影響の測定が主眼である。",
+      "source_url": "https://arxiv.org/abs/2610.15218",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 433
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.18412",
+      "identity_tokens": [
+        "arXiv:2610.18412"
+      ],
+      "title": "Not All Drift Is a Mechanism: Tracing Prompt Adaptation in LLMs",
+      "reason": "離散プロンプト最適化・プロンプトチューニング・プレフィックスチューニングが密モデルとMoEモデルの内部処理をどう変えるかを分析する研究であり、対象はプロンプト適応の機構的理解である。推論システムの性能や資源効率への技術的貢献は示されていない。",
+      "source_url": "https://arxiv.org/abs/2610.18412",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 433
+    }
+  ],
+  "parent_run_key": "muse-cont-20261202-w10",
+  "chunk_index": 1,
+  "chunk_count": 9,
+  "source_record_count": 179
+}

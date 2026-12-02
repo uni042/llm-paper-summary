@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-cont-20261202-w11::chunk-0003-of-0009",
+  "reference_main_sha": "c43e8b04e479a9e155bb9a2a40066516d3d64559",
+  "origin": "discovery_worklist",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3722212.3724454",
+      "identity_tokens": [
+        "DOI:10.1145/3722212.3724454"
+      ],
+      "title": "Scheduling Data Processing Pipelines for Incremental Training on MLP-based Recommendation Models",
+      "reason": "MLPベース推薦モデルの増分学習において特徴処理と学習をパイプライン内で重ねるスケジューリング最適化であり、対象は推薦モデルの学習ワークロードでLLM推論ではない。",
+      "source_url": "https://doi.org/10.1145/3722212.3724454",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T14:05:00+09:00",
+      "last_checked_at": "2026-12-02T14:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 212
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/CAC63892.2024.10864532",
+      "identity_tokens": [
+        "DOI:10.1109/CAC63892.2024.10864532"
+      ],
+      "title": "A Transformer-Based Surrogate Model Predictive Control for Complex Chemical Processes",
+      "reason": "化学プロセスのモデル予測制御のサロゲートモデルというプロセス制御応用をタイトルが明示しており、LLM推論システムの対象外である。",
+      "source_url": "https://doi.org/10.1109/CAC63892.2024.10864532",
+      "body_check": "title_screen_only; abstract_not_read; body_not_read",
+      "first_checked_at": "2026-12-02T14:05:00+09:00",
+      "last_checked_at": "2026-12-02T14:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 480
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/CAIN66642.2025.00012",
+      "identity_tokens": [
+        "DOI:10.1109/CAIN66642.2025.00012"
+      ],
+      "title": "InsightAI: Root Cause Analysis in Large Log Files with Private Data Using Large Language Model",
+      "reason": "大規模ログの根本原因分析をLLMのin-context learningパイプラインで自動化する応用研究であり、トークン使用量削減もログ表現手法の範囲にとどまり推論エンジンやサービング基盤への貢献ではない。",
+      "source_url": "https://doi.org/10.1109/CAIN66642.2025.00012",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T14:05:00+09:00",
+      "last_checked_at": "2026-12-02T14:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 480
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/CCDC52312.2021.9601457",
+      "identity_tokens": [
+        "DOI:10.1109/CCDC52312.2021.9601457"
+      ],
+      "title": "A Lane-Changing Detection Model Using Span-based Transformer",
+      "reason": "車線変更検出という自動運転向け検出応用をタイトルが明示しており、LLM推論システムの対象外である。",
+      "source_url": "https://doi.org/10.1109/CCDC52312.2021.9601457",
+      "body_check": "title_screen_only; abstract_not_read; body_not_read",
+      "first_checked_at": "2026-12-02T14:05:00+09:00",
+      "last_checked_at": "2026-12-02T14:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 481
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/LGRS.2025.3603915",
+      "identity_tokens": [
+        "DOI:10.1109/LGRS.2025.3603915"
+      ],
+      "title": "PhaseMamba: A Mamba-Based Deep Learning Model for Seismic Phase Picking and Detection",
+      "reason": "地震波形のフェーズピッキング・検出という地球物理応用をタイトルが明示しており、Mambaを検出モデルに使うだけでLLM推論システムの対象外である。",
+      "source_url": "https://doi.org/10.1109/LGRS.2025.3603915",
+      "body_check": "title_screen_only; abstract_not_read; body_not_read",
+      "first_checked_at": "2026-12-02T14:05:00+09:00",
+      "last_checked_at": "2026-12-02T14:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 481
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3673038.3673107",
+      "identity_tokens": [
+        "DOI:10.1145/3673038.3673107"
+      ],
+      "title": "Dissecting Convolutional Neural Networks for Runtime and Scalability Prediction",
+      "reason": "ConvMeterとしてCNNの学習・推論時間とスケーラビリティをアーキテクチャやハードウェアから予測する性能モデリングを提案しており推論基盤の計測・予測と関連はあるが、対象が画像向けConvNetでありLLM推論への直接の適用や検証は要旨に確認できないため貢献は間接的である。",
+      "source_url": "https://doi.org/10.1145/3673038.3673107",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T14:05:00+09:00",
+      "last_checked_at": "2026-12-02T14:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 481
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.32604/cmc.2024.051860",
+      "identity_tokens": [
+        "DOI:10.32604/cmc.2024.051860"
+      ],
+      "title": "The Lightweight Edge-Side Fault Diagnosis Approach Based on Spiking Neural Network",
+      "reason": "スパイキングニューラルネットワークによるエッジ側故障診断という産業診断応用をタイトルが明示しており、LLMのオンデバイス推論とは無関係である。",
+      "source_url": "https://doi.org/10.32604/cmc.2024.051860",
+      "body_check": "title_screen_only; abstract_not_read; body_not_read",
+      "first_checked_at": "2026-12-02T14:05:00+09:00",
+      "last_checked_at": "2026-12-02T14:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 482
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3390/math13193073",
+      "identity_tokens": [
+        "DOI:10.3390/math13193073"
+      ],
+      "title": "PathGen-LLM: A Large Language Model for Dynamic Path Generation in Complex Transportation Networks",
+      "reason": "交通ネットワークの動的経路生成に階層Transformerと制約付きデコーディングを適用した知的交通システム応用であり、デコーディングも経路の物理的妥当性確保のためのものでLLM推論システムへの貢献ではない。",
+      "source_url": "https://doi.org/10.3390/math13193073",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T14:05:00+09:00",
+      "last_checked_at": "2026-12-02T14:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 482
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2310.19531",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2310.19531"
+      ],
+      "title": "InfoEntropy Loss to Mitigate Bias of Learning Difficulties for Generative Language Models",
+      "reason": "生成言語モデルの事前学習で頻出トークンへの偏りを情報エントロピーで適応調整するMiLe Lossの提案であり、学習損失の設計が主題で推論時の処理への貢献はない。",
+      "source_url": "https://doi.org/10.48550/arXiv.2310.19531",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T14:05:00+09:00",
+      "last_checked_at": "2026-12-02T14:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 482
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.56553/popets-2025-0126",
+      "identity_tokens": [
+        "DOI:10.56553/popets-2025-0126"
+      ],
+      "title": "Robust and Efficient Watermarking of Large Language Models Using Error Correction Codes",
+      "reason": "誤り訂正符号と重み置換を組み合わせたLLMの電子透かしによる知的財産保護の研究であり、効率性も透かし抽出アルゴリズムのものであって推論・サービングの効率化ではない。",
+      "source_url": "https://doi.org/10.56553/popets-2025-0126",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T14:05:00+09:00",
+      "last_checked_at": "2026-12-02T14:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 483
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.63317/3ig5unijkpxq",
+      "identity_tokens": [
+        "DOI:10.63317/3ig5unijkpxq"
+      ],
+      "title": "KIMERA: Injecting Domain Knowledge into Vacant Transformer Heads",
+      "reason": "臨床ドメインのオントロジー知識を空き注意ヘッドの再学習で注入するKIMERAはTransformerの学習・適応手法であり、モデル圧縮への言及も表現容量の観察にとどまり推論高速化の仕組みではない。",
+      "source_url": "https://doi.org/10.63317/3ig5unijkpxq",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T14:05:00+09:00",
+      "last_checked_at": "2026-12-02T14:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 483
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2301.11316",
+      "identity_tokens": [
+        "arXiv:2301.11316"
+      ],
+      "title": "Open Problems in Applied Deep Learning",
+      "reason": "深層学習のイテレーション過程を二段階最適化として定式化しAutoMLや各種学習パラダイムの未解決問題を列挙する展望論文であり、LLM推論システムに関する具体的な技術提案は含まれない。",
+      "source_url": "https://arxiv.org/abs/2301.11316",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T14:05:00+09:00",
+      "last_checked_at": "2026-12-02T14:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 483
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2402.06357",
+      "identity_tokens": [
+        "arXiv:2402.06357"
+      ],
+      "title": "The SkipSponge attack: Sponge weight poisoning of deep neural networks",
+      "reason": "画像分類モデルやGAN等の消費エネルギーと計算時間を増大させるスポンジ攻撃SkipSpongeを提案するセキュリティ研究であり、推論効率を改善するのではなく悪化させる攻撃手法でLLM推論とも無関係である。",
+      "source_url": "https://arxiv.org/abs/2402.06357",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T14:05:00+09:00",
+      "last_checked_at": "2026-12-02T14:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 484
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2405.20917",
+      "identity_tokens": [
+        "arXiv:2405.20917"
+      ],
+      "title": "Learning to Estimate System Specifications in Linear Temporal Logic using Transformers and Mamba",
+      "reason": "システムトレースから線形時間論理式を自己回帰生成する仕様マイニングへのTransformer／Mamba適用であり、形式仕様推定という応用タスクが目的でLLM推論基盤への貢献はない。",
+      "source_url": "https://arxiv.org/abs/2405.20917",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T14:05:00+09:00",
+      "last_checked_at": "2026-12-02T14:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 484
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2406.10267",
+      "identity_tokens": [
+        "arXiv:2406.10267"
+      ],
+      "title": "Unused information in token probability distribution of generative LLM: improving LLM reading comprehension through calculation of expected values",
+      "reason": "貪欲デコードの代わりに次トークン分布の期待値を用いる方法と確率ベースの木サンプリングでデコード結果を改善する検討でありデコード手法自体に触れているが、主目的はSummEvalでの読解スコアリングの精度向上であり推論効率やサービングへの効果は示されていないため周辺的な関連にとどまる。",
+      "source_url": "https://arxiv.org/abs/2406.10267",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T14:05:00+09:00",
+      "last_checked_at": "2026-12-02T14:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 484
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2408.16650",
+      "identity_tokens": [
+        "arXiv:2408.16650"
+      ],
+      "title": "Towards Efficient Modelling of String Dynamics: A Comparison of State Space and Koopman based Deep Learning Methods",
+      "reason": "弦の非線形ダイナミクスという音楽音響の物理モデリングに状態空間モデルとKoopman手法を比較適用した研究であり、効率性も力学シミュレーションの文脈でLLM推論とは無関係である。",
+      "source_url": "https://arxiv.org/abs/2408.16650",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T14:05:00+09:00",
+      "last_checked_at": "2026-12-02T14:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 485
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2409.03223",
+      "identity_tokens": [
+        "arXiv:2409.03223"
+      ],
+      "title": "Why mamba is effective? Exploit Linear Transformer-Mamba Network for Multi-Modality Image Fusion",
+      "reason": "赤外・可視光や医用画像のマルチモダリティ画像融合に線形TransformerとMambaの二分岐ネットワークを適用した画像処理応用であり、線形計算量も融合モデル自体の性質でLLM推論システムへの貢献ではない。",
+      "source_url": "https://arxiv.org/abs/2409.03223",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T14:05:00+09:00",
+      "last_checked_at": "2026-12-02T14:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 485
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2409.12011",
+      "identity_tokens": [
+        "arXiv:2409.12011"
+      ],
+      "title": "Mixture of Prompt Learning for Vision Language Models",
+      "reason": "CLIP等の視覚言語モデルへの適応としてルーティング付き混合ソフトプロンプト学習を提案するファインチューニング手法であり、学習時の過適合対策が主題で推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2409.12011",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T14:05:00+09:00",
+      "last_checked_at": "2026-12-02T14:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 485
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.03608",
+      "identity_tokens": [
+        "arXiv:2502.03608"
+      ],
+      "title": "(GG) MoE vs. MLP on Tabular Data",
+      "reason": "表形式データ向けにGumbel-Softmaxゲーティングを持つGG MoEを提案しMLPとの精度・パラメータ効率を38データセットで比較した研究であり、対象は表形式分類であってLLMのMoE推論・サービングへの技術的貢献はabstractに示されていない。",
+      "source_url": "https://arxiv.org/abs/2502.03608",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T14:05:00+09:00",
+      "last_checked_at": "2026-12-02T14:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 486
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.23714",
+      "identity_tokens": [
+        "arXiv:2503.23714"
+      ],
+      "title": "Building Instruction-Tuning Datasets from Human-Written Instructions with Open-Weight Large Language Models",
+      "reason": "人間が書いた指示からオープンウェイトLLMでインストラクションチューニング用データセットを構築する学習データ生成の研究であり、推論時の実行効率やサービング機構に関する貢献は含まれない。",
+      "source_url": "https://arxiv.org/abs/2503.23714",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T14:05:00+09:00",
+      "last_checked_at": "2026-12-02T14:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 486
+    }
+  ],
+  "parent_run_key": "muse-cont-20261202-w11",
+  "chunk_index": 3,
+  "chunk_count": 9,
+  "source_record_count": 174
+}

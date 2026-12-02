@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-cont-20261202-w9::chunk-0008-of-0009",
+  "reference_main_sha": "143dbfa5aad87acdda78f0469155babfd4caa8ca",
+  "origin": "discovery_worklist",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.14398",
+      "identity_tokens": [
+        "arXiv:2606.14398"
+      ],
+      "title": "A theoretical model for task routing in mixture-of-expert transformers",
+      "reason": "単層MoE Transformerが課題特化エキスパートへルーティングして知識を符号化できることを構文テンプレートと辞書の離散モデルで証明する理論研究であり、MoEルーティングに密接に関連するものの推論効率や実行システムの実装・計測は要旨にない。",
+      "source_url": "https://arxiv.org/abs/2606.14398",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 414
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.15615",
+      "identity_tokens": [
+        "arXiv:2606.15615"
+      ],
+      "title": "MoECa: Aligning Feature Reuse with Expert Decomposition in Diffusion Transformers",
+      "reason": "DiT-MoEの拡散推論でタイムステップ間の冗長性をエキスパート・ブランチ単位で再利用するMoECaは最大2.93倍の高速化を示すキャッシュ機構だが、対象は画像拡散TransformerでありLLM推論への適用は要旨で確認できないため関連に留まる。",
+      "source_url": "https://arxiv.org/abs/2606.15615",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 414
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.16586",
+      "identity_tokens": [
+        "arXiv:2606.16586"
+      ],
+      "title": "LOCUS: Local Visual Cue Search for Enhancing Fine-Grained Perception in Multimodal Large Language Models",
+      "reason": "マルチモーダルLLMの細粒度視覚知覚を、局所クロップの空間支持をIoU報酬で学習させるLOCUSという訓練枠組みで改善する研究であり、推論インターフェースは標準のまま変えないと明記され推論システムの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2606.16586",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 414
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.17688",
+      "identity_tokens": [
+        "arXiv:2606.17688"
+      ],
+      "title": "LLMs Infer Cultural Context but Fail to Apply It When Responding",
+      "reason": "LLMが文化的背景を推測できても測定単位等の慣習へ応答を適応できないことをCAPRIデータセットで評価した能力評価研究であり、推論・サービング機構への貢献は要旨にない。",
+      "source_url": "https://arxiv.org/abs/2606.17688",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 415
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.17735",
+      "identity_tokens": [
+        "arXiv:2606.17735"
+      ],
+      "title": "Shattering the Autoregressive Curse: Dynamic Epistemic Entropy Orchestrated Erasable Reinforcement Learning for LLMs",
+      "reason": "E3RLは内生的エントロピーを指標に欠陥区間を切り取る強化学習手法で、過去のKVキャッシュ列を再利用して自己修復すると述べ線形メモリを主張するが、主体は長文推論のRL学習でありKV再利用のシステム機構や効率計測の詳細は要旨では不明瞭である。",
+      "source_url": "https://arxiv.org/abs/2606.17735",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 415
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.20574",
+      "identity_tokens": [
+        "arXiv:2606.20574"
+      ],
+      "title": "LLM-assisted gNB Parameter Configuration for Radio Access Network",
+      "reason": "無線アクセス網のgNBパラメータ誤設定を、合成データでファインチューニングしたLLMで診断・修正する通信ネットワーク運用への応用研究であり、LLM推論システム自体への貢献はない。",
+      "source_url": "https://arxiv.org/abs/2606.20574",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 415
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.22606",
+      "identity_tokens": [
+        "arXiv:2606.22606"
+      ],
+      "title": "Sub-Billion, Super-Frontier: Small Language Models Rival Zero-Shot Frontier LLMs on General and Literary Relation Extraction",
+      "reason": "関係抽出で微調整した小型言語モデルがゼロショット frontier LLMを上回ることを9ベンチマークで示し消費者GPUへの配置可能性に触れるが、主題は課題適応と能力評価であり推論高速化の機構は提案されていない。",
+      "source_url": "https://arxiv.org/abs/2606.22606",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 416
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.26917",
+      "identity_tokens": [
+        "arXiv:2606.26917"
+      ],
+      "title": "GEOALIGN: Geometric Rollout Curation for Robust LLM Reinforcement Learning",
+      "reason": "オンラインRLのロールアウトを表現空間の方向不整合で選別するGEOALIGNはフォワードパスのみの軽量プラグインだが、用途はLLMのRL学習の安定化でありサービング時の推論機構ではない。",
+      "source_url": "https://arxiv.org/abs/2606.26917",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 416
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.02968",
+      "identity_tokens": [
+        "arXiv:2607.02968"
+      ],
+      "title": "Awakening Diffusion Transformers: Eliciting Stronger Generation and Understanding via Massive Activation Modulation",
+      "reason": "拡散TransformerのMassive Activationを解析し学習不要のEMAで生成と理解を高め、部分フォワード推論の効率化にも対応するとするが、対象は画像拡散モデルでありLLM推論ではなく、効率面も生成品質向上の付随要素にとどまる。",
+      "source_url": "https://arxiv.org/abs/2607.02968",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 416
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.04412",
+      "identity_tokens": [
+        "arXiv:2607.04412"
+      ],
+      "title": "LLM-as-a-Tutor: Policy-Aware Prompt Adaptation for Non-Verifiable RL",
+      "reason": "検証不能な指示追従のRLでLLMが審査者兼チューターとして訓練プロンプトへ制約を付け加え難易度を適応させるLLM-as-a-Tutorは学習信号の設計であり、推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2607.04412",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 417
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.10481",
+      "identity_tokens": [
+        "arXiv:2607.10481"
+      ],
+      "title": "ARMOR: Stabilizing On-Policy LLM RL with Off-Policy Anchor Samples",
+      "reason": "abstractはon-policy LLM強化学習の不安定性（過最適化）に対し、参照方策のoff-policyデータをアンカーとして混ぜるARMORによる学習安定化を扱っており、検証対象は推論ベンチマーク上の学習の持続的改善である。推論・サービング・デコード機構への技術的貢献は確認できない学習単独の手法である。",
+      "source_url": "https://arxiv.org/abs/2607.10481",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 417
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.17710",
+      "identity_tokens": [
+        "arXiv:2607.17710"
+      ],
+      "title": "Planning with Transformers: Chain of Computation and Structured Context Windows",
+      "reason": "abstractはTransformerの計画能力の理論と実証のギャップを扱い、反復ループと構造化コンテキストウィンドウ（外部メモリ）でBlocksWorld等の計画問題を解くChain of Computationを提案するが、小型LMをスクラッチ学習させる計画能力の研究であり、LLM推論システムの効率・サービング機構への貢献ではない。",
+      "source_url": "https://arxiv.org/abs/2607.17710",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 417
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.18909",
+      "identity_tokens": [
+        "arXiv:2607.18909"
+      ],
+      "title": "Enhancing Transformer-based Routing by Encoding Distance via Relative Positional Encoding",
+      "reason": "abstractはTeam Orienteering Problemという組合せ最適化のルーティング問題に対し、相対位置符号化を注意の加算バイアスとして組み込むTransformerエンコーダを提案するもので、対象はグラフ上の経路計画でありLLM推論とは無関係な異分野応用である。",
+      "source_url": "https://arxiv.org/abs/2607.18909",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 418
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.20372",
+      "identity_tokens": [
+        "arXiv:2607.20372"
+      ],
+      "title": "Notes to Self: Can LLMs Benefit from Experiential Abstractions?",
+      "reason": "abstractは解法トレースから抽出した自然言語の経験的抽象を検索可能なライブラリに蓄え、推論時検索とRL学習時利用の2モードで数学・論理推論を改善すると述べる。推論時にコンテキストへ抽象を差し込む仕組みはあるが、主眼は推論能力の向上であり、推論システムとしての効率や機構の貢献は薄い。",
+      "source_url": "https://arxiv.org/abs/2607.20372",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 418
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.20528",
+      "identity_tokens": [
+        "arXiv:2607.20528"
+      ],
+      "title": "PromptPack: Scaling LLM Annotation Agents for Online Recommendation",
+      "reason": "abstractは広告クリエイティブのLLM注釈で入力トークンの94%を占める共通システム指示の重複を問題視し、共有プロンプトとXML包絡によるin-contextバッチングでコスト89%削減・スループット2.5倍を報告する。推論コスト削減の実測はあるものの、貢献の中心はレコメンデーション注釈という応用パイプラインのバッチ化であり、汎用推論基盤の機構ではない。",
+      "source_url": "https://arxiv.org/abs/2607.20528",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 418
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.22639",
+      "identity_tokens": [
+        "arXiv:2607.22639"
+      ],
+      "title": "TRACE: Business Rule-Grounded Reasoning Curriculum for Knowledge-Preserving Parametric Tool Retrieval in Enterprise LLMs",
+      "reason": "abstractは仮想トークンによるパラメトリックなツール検索で、制約付きビームサーチの遅さを単一ビーム貪欲デコードへ置き換えて本番レイテンシを満たすTRACEを提案する。デコード方式の変更はあるが、評価の中心は8,300超の企業ツールカタログにおける検索再現率と知識保持であり、推論システムへの貢献はツール検索用途に限定される。",
+      "source_url": "https://arxiv.org/abs/2607.22639",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 419
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.26618",
+      "identity_tokens": [
+        "arXiv:2607.26618"
+      ],
+      "title": "FedWeave: Rethinking the Unit of Specialization in Heterogeneous Federated MoE-LoRA",
+      "reason": "abstractは異種連合学習におけるMoE-LoRAの専門家集約とルータ学習を非対称に分離するFedWeaveを提案し、主たる成果は分散プライベートデータ上での適応精度である。推論時は専門家1つのスパース推論に触れるが副次的であり、本体は連合学習の訓練手法である。",
+      "source_url": "https://arxiv.org/abs/2607.26618",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 419
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.26928",
+      "identity_tokens": [
+        "arXiv:2607.26928"
+      ],
+      "title": "Latent-IM: Latent Interaction Management for Speech LLMs",
+      "reason": "abstractは音声対話LLM内部に古典的対話管理に相当する潜在的な発話行為の選択と実現を回復するLatent-IMを提案し、対話行為の再現精度を評価するもので、音声対話の制御・能力に関する研究であり推論システムの効率化機構ではない。",
+      "source_url": "https://arxiv.org/abs/2607.26928",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 419
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.28858",
+      "identity_tokens": [
+        "arXiv:2607.28858"
+      ],
+      "title": "A Unified Benchmark of Deep Learning Models for Multi-task 3D Brain Tumor Segmentation from Magnetic Resonance Imaging",
+      "reason": "タイトルがMRIからの多タスク3次元脳腫瘍セグメンテーションの深層学習モデルベンチマークであることを明示しており、abstractも医用画像処理タスクの自動セグメンテーションを扱うため、LLM推論システムとは無関係な異分野応用である。",
+      "source_url": "https://arxiv.org/abs/2607.28858",
+      "body_check": "title_screen_only; abstract_not_read; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 420
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.00558",
+      "identity_tokens": [
+        "arXiv:2608.00558"
+      ],
+      "title": "AiFlow: Token-Native Reactive Orchestration with Bounded Backpressure for Streaming LLM Applications",
+      "reason": "abstractはLLMワークフローのライブ更新において旧版呼び出しのドレイン、版の退役証明、厳密／遅延パブリケーションを扱うAiFlowの実行契約を述べており、ストリーミングLLMアプリの運用基盤には関連するが、評価は障害封じ込めと締切達成率が中心で、トークン生成や推論実行そのものの効率機構への貢献は間接的である。",
+      "source_url": "https://arxiv.org/abs/2608.00558",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 420
+    }
+  ],
+  "parent_run_key": "muse-cont-20261202-w9",
+  "chunk_index": 8,
+  "chunk_count": 9,
+  "source_record_count": 180
+}

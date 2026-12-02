@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-cont-20261202-w10::chunk-0004-of-0009",
+  "reference_main_sha": "54eb63bf806346f65d417d287ffddc2e509ab7ff",
+  "origin": "discovery_worklist",
+  "record_count": 20,
+  "records": [
+    {
+      "body_check": "abstract_screen_only; body_not_read",
+      "canonical_id": "DOI:10.21437/interspeech.2024-588",
+      "classification": "unrelated",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "identity_tokens": [
+        "DOI:10.21437/interspeech.2024-588"
+      ],
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "reason": "自動音声認識（ASR）用エンコーダのアーキテクチャ研究であり、学習データを大規模化した条件で畳み込みモジュールを排したTransformer++がConformerのWERに追いつくことを示す内容である。対象は音響モデルの認識精度とアーキテクチャ設計であり、LLMの推論・サービング・デコード機構への技術的貢献はabstractに確認できないため対象外とした。",
+      "source_url": "https://doi.org/10.21437/interspeech.2024-588",
+      "title": "Revisiting Convolution-free Transformer for Speech Recognition",
+      "worklist_rank": 445
+    },
+    {
+      "body_check": "abstract_screen_only; body_not_read",
+      "canonical_id": "DOI:10.24963/ijcai.2025/1019",
+      "classification": "borderline",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "identity_tokens": [
+        "DOI:10.24963/ijcai.2025/1019"
+      ],
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "reason": "動画言語モデル（VLM）のハルシネーションを階層的マルチモーダル整合性で抑える研究で、問題の主因を動画・言語データセットの多様性不足とサンプル分布の偏りによる意味判別能力の限界に求めている。推論時の整合性チェック機構がどの程度デコード過程へ介入するのかabstractからは判然とせず、主眼はモデル挙動の品質改善であってLLM推論システムへの直接の技術的貢献は薄いため境界とした。",
+      "source_url": "https://doi.org/10.24963/ijcai.2025/1019",
+      "title": "Hallucination Reduction in Video-Language Models via Hierarchical Multimodal Consistency",
+      "worklist_rank": 445
+    },
+    {
+      "body_check": "abstract_screen_only; body_not_read",
+      "canonical_id": "DOI:10.3233/IDA-227205",
+      "classification": "unrelated",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "identity_tokens": [
+        "DOI:10.3233/IDA-227205"
+      ],
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "reason": "画像認識タスク向けの軽量Vision Transformer（Symmetric Former）の提案であり、対称ブロックと対称FFNで特徴抽出能力の弱さ・特徴冗長性・畳み込み帰納バイアスの欠如に対処し、エッジ（モバイル）デバイスへの画像モデル適用を狙う内容である。対象はビジョンモデルのアーキテクチャ設計であり、LLM推論システムとは無関係のため対象外とした。",
+      "source_url": "https://doi.org/10.3233/IDA-227205",
+      "title": "A lightweight vision transformer with symmetric modules for vision tasks",
+      "worklist_rank": 445
+    },
+    {
+      "body_check": "abstract_screen_only; body_not_read",
+      "canonical_id": "arXiv:2004.13313",
+      "classification": "borderline",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "identity_tokens": [
+        "arXiv:2004.13313"
+      ],
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "reason": "Transformerベースのランキングモデルをテキスト表現モジュールと相互作用モジュールに分離し、オフラインで事前計算した表現と軽量なオンライン相互作用によってランキング推論を大幅に高速化する手法である。推論時計算の削減という点では推論最適化に触れるが、対象は情報検索のランキングモデル（BERT系ランカー）であり、LLMのサービングやデコード基盤への貢献ではないため境界とした。",
+      "source_url": "https://arxiv.org/abs/2004.13313",
+      "title": "EARL: Speedup Transformer-based Rankers with Pre-computed Representation",
+      "worklist_rank": 446
+    },
+    {
+      "body_check": "abstract_screen_only; body_not_read",
+      "canonical_id": "arXiv:2308.02925",
+      "classification": "unrelated",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "identity_tokens": [
+        "arXiv:2308.02925"
+      ],
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "reason": "パーソナライズド推薦システムにおける逐次ユーザーモデリング（次アイテム予測）のためのTransformer系アーキテクチャ再検討であり、item-to-item機構の分析から効率的な逐次ユーザーモデルの設計基準を導きConvFormerを提案する内容である。極端に長いシーケンス向けの加速手法も含むが、それは推薦シーケンス処理に特化したもので、主目的は推薦精度の向上でありLLM推論システムへの貢献はないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2308.02925",
+      "title": "ConvFormer: Revisiting Transformer for Sequential User Modeling",
+      "worklist_rank": 446
+    },
+    {
+      "body_check": "abstract_screen_only; body_not_read",
+      "canonical_id": "arXiv:2403.01851",
+      "classification": "unrelated",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "identity_tokens": [
+        "arXiv:2403.01851"
+      ],
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "reason": "Mixtral-8x7Bを基に継続事前学習と指示ファインチューニングで中国語能力を高めたChinese-Mixtralの言語適応ケーススタディであり、語彙拡張の要否や初期化モデルの選択といった適応時の論点を実証的に論じる内容である。MoEモデルを題材にしているものの扱うのは学習・適応プロセスであり、MoE推論や推論基盤への技術的貢献はないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2403.01851",
+      "title": "Rethinking LLM Language Adaptation: A Case Study on Chinese Mixtral",
+      "worklist_rank": 446
+    },
+    {
+      "body_check": "abstract_screen_only; body_not_read",
+      "canonical_id": "arXiv:2405.16783",
+      "classification": "unrelated",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "identity_tokens": [
+        "arXiv:2405.16783"
+      ],
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "reason": "Llama-3-70B級の巨大基盤モデルに対する資源効率の良いバックドア攻撃TrojFMの提案であり、汚染入力に対して意味によらず類似の隠れ表現を生成させるようごく一部のパラメータをファインチューニングする注入手法と、カスタマイズしたQLoRAによる攻撃の効率化が中核である。セキュリティ攻撃の研究であり、QLoRAも攻撃実行のための手段に過ぎず、LLM推論システムへの貢献はないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2405.16783",
+      "title": "TrojFM: Resource-efficient Backdoor Attacks against Very Large Foundation Models",
+      "worklist_rank": 447
+    },
+    {
+      "body_check": "abstract_screen_only; body_not_read",
+      "canonical_id": "arXiv:2408.04414",
+      "classification": "unrelated",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "identity_tokens": [
+        "arXiv:2408.04414"
+      ],
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "reason": "検索拡張言語モデル（RALM）が回答不能クエリや検索コンテキスト間の矛盾に弱い問題に対し、機械読解のデモンストレーション（cases）をin-context learningで与えて回答不能性と矛盾の識別能力を高める手法の研究である。追加のファインチューニングなしにオープン領域QAの頑健性を上げることが目的であり、検索・推論基盤のシステム的貢献ではなくモデル挙動の改善にとどまるため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2408.04414",
+      "title": "Enhancing Robustness of Retrieval-Augmented Language Models with In-Context Learning",
+      "worklist_rank": 447
+    },
+    {
+      "body_check": "abstract_screen_only; body_not_read",
+      "canonical_id": "arXiv:2412.13922",
+      "classification": "unrelated",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "identity_tokens": [
+        "arXiv:2412.13922"
+      ],
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "reason": "低資源言語であるバスク語で指示に従えるLLMを開発するための、事前学習・指示チューニング・人間嗜好アラインメントの3段階パイプラインの分析であり、約6億語の高品質バスク語コーパスによる継続事前学習と自動翻訳データセットによるチューニングの効果を報告する内容である。学習パイプラインの構築と評価が主題であり、推論システムへの技術的貢献はないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2412.13922",
+      "title": "Pipeline Analysis for Developing Instruct LLMs in Low-Resource Languages: A Case Study on Basque",
+      "worklist_rank": 447
+    },
+    {
+      "body_check": "abstract_screen_only; body_not_read",
+      "canonical_id": "arXiv:2504.15624",
+      "classification": "unrelated",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "identity_tokens": [
+        "arXiv:2504.15624"
+      ],
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "reason": "汎用MLLMが苦手とする顔知覚タスク向けに、顔知識の視覚・テキストアラインメントと顔セグメンテーションマップを補助モダリティとして導入した専用MLLM FaceInsightの提案である。顔属性理解という応用能力の拡張が目的であり、推論の高速化やサービング機構に関する貢献はabstractに確認できないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2504.15624",
+      "title": "FaceInsight: A Multimodal Large Language Model for Face Perception",
+      "worklist_rank": 448
+    },
+    {
+      "body_check": "abstract_screen_only; body_not_read",
+      "canonical_id": "arXiv:2504.19274",
+      "classification": "borderline",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "identity_tokens": [
+        "arXiv:2504.19274"
+      ],
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "reason": "モデル重みや学習データにアクセスせずに深層学習の推論の正しさを検証するZK-SNARKs適用の実用化研究であり、モデルの疎化によって証明回路の制約数を削減し、非線形関数用ルックアップテーブルの最適化で証明生成コストを下げるTeleSparseを提案する。推論そのものの実行効率やサービングではなく、推論結果の暗号学的検証の効率化が主題であり、LLM推論システムへの貢献は間接的で薄いため境界とした。",
+      "source_url": "https://arxiv.org/abs/2504.19274",
+      "title": "TeleSparse: Practical Privacy-Preserving Verification of Deep Neural Networks",
+      "worklist_rank": 448
+    },
+    {
+      "body_check": "abstract_screen_only; body_not_read",
+      "canonical_id": "arXiv:2505.17440",
+      "classification": "unrelated",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "identity_tokens": [
+        "arXiv:2505.17440"
+      ],
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "reason": "大規模視覚言語モデル（LVLM）の視覚エンコーダのみを標的とし、クリーン画像と摂動画像の視覚特徴間のコサイン類似度を最小化して敵対的サンプルを生成するVEAttackの提案であり、下流タスクやラベルに依存せず全モデル勾配計算も不要な点が売りである。敵対的攻撃というセキュリティ研究であり、推論システムへの技術的貢献はないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2505.17440",
+      "title": "VEAttack: Downstream-agnostic Vision Encoder Attack against Large Vision Language Models",
+      "worklist_rank": 448
+    },
+    {
+      "body_check": "abstract_screen_only; body_not_read",
+      "canonical_id": "arXiv:2506.12217",
+      "classification": "unrelated",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "identity_tokens": [
+        "arXiv:2506.12217"
+      ],
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "reason": "LLMの自己反省（self-reflection）行動がRLVRでファインチューニングされたモデルだけでなく事前学習モデルにも潜在することをReflection-Inducing Probingで示し、活性化空間における自己反省ベクトルを構成してその操作で挙動を制御する解釈可能性の研究である。内部表現の分析と挙動制御が主題であり、推論実行の効率やサービング機構への貢献はないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2506.12217",
+      "title": "From Emergence to Control: Probing and Modulating Self-Reflection in Language Models",
+      "worklist_rank": 449
+    },
+    {
+      "body_check": "abstract_screen_only; body_not_read",
+      "canonical_id": "arXiv:2506.14276",
+      "classification": "unrelated",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "identity_tokens": [
+        "arXiv:2506.14276"
+      ],
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "reason": "抽象推論コーパスARC-AGIへの深層学習アプローチの擁護と実践であり、テスト時にその場でニューラルネットを学習させるTest-Time Fine-Tuningや逆拡張＋投票（AIRV）によってSOTA性能を達成する内容である。テスト時学習は推論過程の一部として組み込まれているが、その目的はARCの推論能力の獲得であり、推論システムの効率・基盤技術への貢献ではないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2506.14276",
+      "title": "Don't throw the baby out with the bathwater: How and why deep learning for ARC",
+      "worklist_rank": 449
+    },
+    {
+      "body_check": "abstract_screen_only; body_not_read",
+      "canonical_id": "arXiv:2507.08425",
+      "classification": "unrelated",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "identity_tokens": [
+        "arXiv:2507.08425"
+      ],
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "reason": "数学・物理・化学・生物学・人文社会科学といった各学問分野の研究におけるLLM活用を、SFT・RAG・エージェント・ツール利用といった技術手法と分野別応用の両面から概観するサーベイ論文である。LLMの学際応用の整理が目的であり、推論システム技術そのものを扱うサーベイではないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2507.08425",
+      "title": "A Survey of Large Language Models in Discipline-specific Research: Challenges, Methods and Opportunities",
+      "worklist_rank": 449
+    },
+    {
+      "body_check": "abstract_screen_only; body_not_read",
+      "canonical_id": "arXiv:2509.24981",
+      "classification": "unrelated",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "identity_tokens": [
+        "arXiv:2509.24981"
+      ],
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "reason": "検証可能報酬による強化学習（RLVR）を有限ホライズンMDPとして定式化し、一様ランダム方策のQ関数から最適行動が回復できることを証明して、PPO/GRPO的な一般化方策反復ループを回避できることを示す理論研究である。LLMの推論能力を高める学習アルゴリズムの理論であり、推論（inference）システムの実行基盤への貢献はないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2509.24981",
+      "title": "Random Policy Valuation is Enough for LLM Reasoning with Verifiable Rewards",
+      "worklist_rank": 450
+    },
+    {
+      "body_check": "abstract_screen_only; body_not_read",
+      "canonical_id": "arXiv:2510.10138",
+      "classification": "borderline",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "identity_tokens": [
+        "arXiv:2510.10138"
+      ],
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "reason": "コピー比率の高い企業文書からの情報抽出において、OCRエンジンとLLMを組み合わせ、文書形式に応じた抽出戦略（直接・置換・表ベース）の選択で精度と効率のトレードオフを最適化する応用フレームワークであり、サブ秒レイテンシ等の効率指標も報告している。LLM利用パイプラインの効率化には触れるものの、主目的は企業文書抽出という応用課題であり、推論システム基盤への技術的貢献は限定的なため境界とした。",
+      "source_url": "https://arxiv.org/abs/2510.10138",
+      "title": "Hybrid OCR-LLM Framework for Enterprise-Scale Document Information Extraction Under Copy-heavy Task",
+      "worklist_rank": 450
+    },
+    {
+      "body_check": "abstract_screen_only; body_not_read",
+      "canonical_id": "arXiv:2508.20375",
+      "classification": "accept",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "identity_tokens": [
+        "arXiv:2508.20375"
+      ],
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "reason": "異種エッジデバイス群でTransformer推論を協調実行するシステムCoFormerの提案であり、大規模Transformerを複数の小モデルへ分解して分散推論し中間結果を集約する方式と、異種ハードウェア制約の下で推論レイテンシと精度低下を同時に最小化する最適化問題およびDeBoアルゴリズムを提示している。オンデバイス／分散推論の実行基盤への直接の技術的貢献がabstractで具体的に確認できるため採用とした。",
+      "source_url": "https://arxiv.org/abs/2508.20375",
+      "title": "CoFormer: Collaborating With Heterogeneous Edge Devices for Scalable Transformer Inference",
+      "worklist_rank": 58
+    },
+    {
+      "body_check": "abstract_screen_only; body_not_read",
+      "canonical_id": "DOI:10.1038/s41598-025-30806-8",
+      "classification": "unrelated",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "identity_tokens": [
+        "DOI:10.1038/s41598-025-30806-8"
+      ],
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "reason": "脳波（EEG）による運動イメージのデコーディング、すなわちBCI向け信号分類のためのTransformerであり、2次元深さ分離畳み込みで時空間特徴を抽出しTop-Kスパース注意で長系列依存を捉えるSATrans-Netを提案する内容である。スパース注意を用いてはいるが対象は生体信号分類という異分野応用であり、LLM推論システムへの貢献はないため対象外とした。",
+      "source_url": "https://doi.org/10.1038/s41598-025-30806-8",
+      "title": "SATrans-Net: Sparse Attention Transformer for EEG-based motor imagery decoding",
+      "worklist_rank": 106
+    },
+    {
+      "body_check": "abstract_screen_only; body_not_read",
+      "canonical_id": "DOI:10.48550/arXiv.2510.04996",
+      "classification": "unrelated",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2510.04996"
+      ],
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "reason": "REINFORCE系のLLM強化学習において、難しいプロンプトで学習信号が失われる問題を非線形RL目的関数の理論枠組みで捉え、プロンプトの難易度に応じてサンプリング（推論）予算を適応的に配分するReinforce-Adaを提案する研究である。ここでの推論予算は学習時のロールアウト生成への配分であり、主題は学習アルゴリズムの効率化であって、推論サービング基盤への貢献ではないため対象外とした。",
+      "source_url": "https://doi.org/10.48550/arXiv.2510.04996",
+      "title": "Reinforce-Ada: An Adaptive Sampling Framework for Reinforce-Style LLM Training",
+      "worklist_rank": 107
+    }
+  ],
+  "parent_run_key": "muse-cont-20261202-w10",
+  "chunk_index": 4,
+  "chunk_count": 9,
+  "source_record_count": 179
+}

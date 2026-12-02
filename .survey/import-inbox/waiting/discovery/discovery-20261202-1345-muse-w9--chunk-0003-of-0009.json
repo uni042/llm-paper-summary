@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-cont-20261202-w9::chunk-0003-of-0009",
+  "reference_main_sha": "143dbfa5aad87acdda78f0469155babfd4caa8ca",
+  "origin": "discovery_worklist",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ISNCC70543.2026.11693918",
+      "identity_tokens": [
+        "DOI:10.1109/ISNCC70543.2026.11693918"
+      ],
+      "title": "EAGER: Edge-Aligned LLM Defense for Robust Cybersecurity Question Answering",
+      "reason": "サイバーセキュリティ質問応答をエッジデバイスで動かすための防御フレームワークEAGERで、QLoRAによるパラメータ効率的量子化と自己構築の嗜好データによるDPOを組み合わせ、Jetson Orin上で最も低い応答遅延と敵対的攻撃成功率の最大7.3倍削減、QA精度の最大55%改善を示している。量子化とエッジ配置は推論に関連するが、既存手法の利用が中心で主眼はセキュリティQAの頑健性にある。",
+      "source_url": "https://doi.org/10.1109/ISNCC70543.2026.11693918",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 380
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/NeuroNT71829.2026.11651389",
+      "identity_tokens": [
+        "DOI:10.1109/NeuroNT71829.2026.11651389"
+      ],
+      "title": "Analysis and Classification of Approaches to the Evolution of LLM-Agents",
+      "reason": "LLMエージェントの進化手法を、モデルパラメータや構成要素を変更する静的手法と、知識更新・メモリ管理・環境相互作用による実行時適応の動的手法に分けた統一的分類体系を提示するサーベイであり、推論・サービング機構への技術的貢献は含まれない。",
+      "source_url": "https://doi.org/10.1109/NeuroNT71829.2026.11651389",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 381
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/SP63933.2026.00184",
+      "identity_tokens": [
+        "DOI:10.1109/SP63933.2026.00184"
+      ],
+      "title": "Specializing Language Models for Textual Fuzzing via Reinforcement Learning",
+      "reason": "テキスト入力ファジングのために強化学習で言語モデルを特化させるR1-Fuzzの提案で、被覆スライスに基づく質問構築と距離ベース報酬でQwen2.5-7Bを事後学習し、未知の脆弱性37件を発見したものであり、主眼は学習手法とセキュリティ応用であって推論システムへの貢献ではない。",
+      "source_url": "https://doi.org/10.1109/SP63933.2026.00184",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 381
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/TPAMI.2026.3717905",
+      "identity_tokens": [
+        "DOI:10.1109/TPAMI.2026.3717905"
+      ],
+      "title": "BitNet v2: Low-Bit and Sparsified Activations for 1-Bit Large Language Models",
+      "reason": "1ビットLLMの効率的配置を妨げる活性化外れ値に対し、低ビット量子化とスパース化を組み合わせたBitNet v2を提案している。注意・FFN入力への4ビット量子化と中間活性化のスパース化＋8ビット量子化（a4.8構成）、さらにオンラインHadamard変換で活性化分布を整えて全4ビット活性化を可能にするH-BitLinearを導入し、バッチ推論時の計算オーバーヘッド削減を実証しており、推論向け量子化・圧縮への直接の技術的貢献が確認できる。",
+      "source_url": "https://doi.org/10.1109/TPAMI.2026.3717905",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 381
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3770855.3817747",
+      "identity_tokens": [
+        "DOI:10.1145/3770855.3817747"
+      ],
+      "title": "HURST: Heterogeneity-Adaptive Urban Foundation Models for Spatiotemporal Prediction via Self-Partitional Mixture-of-Spatial-Experts",
+      "reason": "タイトルが都市基盤モデルによる時空間予測（Mixture-of-Spatial-Expertsによる異質性適応）を明示しており、対象は都市データの予測応用であってLLMの推論・サービング・デコードとは無関係な主題であるため、タイトルで対象外と判断した。",
+      "source_url": "https://doi.org/10.1145/3770855.3817747",
+      "body_check": "title_screen_only; abstract_not_read; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 382
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3770855.3818036",
+      "identity_tokens": [
+        "DOI:10.1145/3770855.3818036"
+      ],
+      "title": "One For All: Achieving Adaptive Graph Neural Networks via Mixture of Message Passing",
+      "reason": "グラフニューラルネットワークのメッセージパッシングにMixture of Expertsの考え方を取り入れ、辺ごとにゲーティングで適切な伝播機構を選ぶMoMPを同種グラフベンチマークで評価した研究であり、ここでのMoEはGNNの構造適応であってLLMのMoE推論や推論基盤への貢献ではない。",
+      "source_url": "https://doi.org/10.1145/3770855.3818036",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 382
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3786148.3788630",
+      "identity_tokens": [
+        "DOI:10.1145/3786148.3788630"
+      ],
+      "title": "Not All Local LLMs Are Equal: A Benchmark of Energy and Performance",
+      "reason": "GPUのないCPUのみ推論という現実的なオンデバイス配置条件で、5つのローカルLLMをHumanEval-XとMBPP+上で評価し、精度・実行時間・エネルギー消費のトレードオフと、3-shotプロンプティングがコード品質を落とさず実行時間とエネルギーを改善することを計測した研究であり、ローカル／オンデバイスLLM推論の計測基盤への直接の貢献が確認できる。",
+      "source_url": "https://doi.org/10.1145/3786148.3788630",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 382
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3797248.3815410",
+      "identity_tokens": [
+        "DOI:10.1145/3797248.3815410"
+      ],
+      "title": "Energy Profiling of Pruned LLMs During Python Code Generation",
+      "reason": "構造化幅プルーニングしたLlama-3.2（1B、3B）とLlama-3.1（8B）について、推論時のエネルギー消費（GPU・CPU・DRAMをZeusで計測）とHumanEvalでの機能精度をプルーニング率ごとに実測し、ある閾値を超えると未圧縮モデルより消費エネルギーが増える逆転現象を明らかにした研究であり、推論向けモデル圧縮と推論時エネルギー計測への直接の貢献が確認できる。",
+      "source_url": "https://doi.org/10.1145/3797248.3815410",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 383
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3803686.3803705",
+      "identity_tokens": [
+        "DOI:10.1145/3803686.3803705"
+      ],
+      "title": "HySemHash: A Hybrid Hash-Deep Learning Framework for Efficient and Robust Semantic Text Classification",
+      "reason": "意味的テキスト分類とデータガバナンスのために、軽量な意味フィンガープリント（ハッシュ）と深層学習・LLMの意味能力を組み合わせたHySemHashの枠組みを提案する研究であり、主目的は分類精度と訓練データ品質の改善であって、LLMのサービングやデコード機構への具体的な貢献は要旨に示されていない。",
+      "source_url": "https://doi.org/10.1145/3803686.3803705",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 383
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3820002.3828584",
+      "identity_tokens": [
+        "DOI:10.1145/3820002.3828584"
+      ],
+      "title": "Measuring Reproducibility in LLM Research: A Rubric and Cross-Topic Corpus Study",
+      "reason": "LLM研究論文の再現可能性を、基盤モデル・整合・RAG／エージェント・コード生成・セキュリティ・評価の6分野のコーパスについて、モデル入手可能性やソフトウェア梱包、ハードウェア到達可能性など5軸のルーブリックで採点したメタ研究であり、推論システムへの技術的貢献ではない。",
+      "source_url": "https://doi.org/10.1145/3820002.3828584",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 383
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3832783.3837511",
+      "identity_tokens": [
+        "DOI:10.1145/3832783.3837511"
+      ],
+      "title": "Revisiting LLMs on New Feature Implementation in Real-World Software Development Practices",
+      "reason": "実在リポジトリへの新機能実装タスクでLLMの能力を再評価するベンチマーク研究で、現実的な入力条件と要件明確化・実装計画といった中間工程の段階別評価により平均テスト合格率29.84%などを報告する能力評価であり、推論・サービングへの貢献ではない。",
+      "source_url": "https://doi.org/10.1145/3832783.3837511",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 384
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1155/2022/7852958",
+      "identity_tokens": [
+        "DOI:10.1155/2022/7852958"
+      ],
+      "title": "Multisemantic Level Patch Merger Vision Transformer for Diagnosis of Pneumonia",
+      "reason": "胸部X線画像による小児肺炎の自動診断のために、Patch MergerでViTの計算コストを下げつつ中間結果を最終分類へ活用するMP-ViTを提案し、3,883枚の肺炎画像等で精度0.91等を示した医用画像診断の研究であり、LLM推論とは無関係である。",
+      "source_url": "https://doi.org/10.1155/2022/7852958",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 384
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1162/tacl.a.773",
+      "identity_tokens": [
+        "DOI:10.1162/tacl.a.773"
+      ],
+      "title": "S HARING B EYOND D ECISION : Deep Collaboration between Large Language Models via Representation Ensemble",
+      "reason": "複数のLLMの内部表現を共有して協調させるRepresentation Ensemble（RISE）を提案し、層の不整合と潜在空間の非互換性に対して関係類似度に基づく表現整列と直交変換を導入し、決定レベルアンサンブルと組み合わせて協調利得を14〜41%高めている。複数モデルの推論時協調という推論機構には触れるが、目的は精度向上であり、サービング効率やデコードへのシステム的貢献は示されていない。",
+      "source_url": "https://doi.org/10.1162/tacl.a.773",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 384
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1371/journal.pdig.0001506",
+      "identity_tokens": [
+        "DOI:10.1371/journal.pdig.0001506"
+      ],
+      "title": "Vision-language models for human motion understanding: Lessons from stroke rehabilitation",
+      "reason": "脳卒中リハビリテーションの動画からリハビリ量と障害度を定量化する課題に視覚言語モデルを適用し、健常者20名と脳卒中生存者51名で評価した結果、視覚情報を除いたベースラインと同程度にとどまるなど現行VLMの限界を示した臨床応用の評価研究であり、LLM推論システムへの貢献はない。",
+      "source_url": "https://doi.org/10.1371/journal.pdig.0001506",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 385
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.15439/2026F4180",
+      "identity_tokens": [
+        "DOI:10.15439/2026F4180"
+      ],
+      "title": "Plot-and-Ask: Multimodal Local LLMs in Smart Environments for Visual IoT Analytics",
+      "reason": "スマート環境のセンサーデータをローカルハードウェア上で処理するマルチモーダル分析アーキテクチャPlot-and-Askを提案し、知識グラフによる方針層と組み合わせて自然言語からSQL生成やプロット解釈を行い、Gemma 3 4B等の4つのローカルモデルで精度とエンドツーエンド遅延（5.34秒等）を2週間の室内空気質配置で評価している。ローカル／エッジ推論の配置と遅延計測は推論運用に関連するが、主目的はIoT分析応用であり汎用推論機構の提案ではない。",
+      "source_url": "https://doi.org/10.15439/2026F4180",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 385
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.18653/v1/2026.findings-acl.1124",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.findings-acl.1124"
+      ],
+      "title": "Format-Adapter: Improving Reasoning Capability of LLMs by Adapting Suitable Format",
+      "reason": "複数の推論形式で回答を生成・投票する際の推論誤差の測り方を定義し、LLM自身に課題に適した形式を生成・選択させるFormat-Adapterで数学と常識推論の平均性能を4.3%改善した研究であり、対象は推論能力（reasoning）の向上であって推論システムのデコードやサービングへの貢献ではない。",
+      "source_url": "https://doi.org/10.18653/v1/2026.findings-acl.1124",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 385
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.18653/v1/2026.findings-acl.1841",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.findings-acl.1841"
+      ],
+      "title": "What Tokens Truly Matter? The Logit Conflation Problem in LLM Sampling",
+      "reason": "LLMサンプリングにおいてトークンのロジットが流暢さやパラメトリックな連想といったプロンプト非依存要因とプロンプト関連性を混在させるLogit Conflation問題を特定し、注意重み付き帰属でプロンプト関連性だけを分離する学習不要のSEAL-Samplingを提案している。LLaMA-3でAlpacaEval 2.0とIFEvalの改善を示し、追加遅延はトークンあたり12ms未満と計測されており、デコード／サンプリングへの直接の技術的貢献が確認できる。",
+      "source_url": "https://doi.org/10.18653/v1/2026.findings-acl.1841",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 386
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.24963/kr.2026/95",
+      "identity_tokens": [
+        "DOI:10.24963/kr.2026/95"
+      ],
+      "title": "Do Transformers Learn What Theory Predicts? Knowledge Representation-Guided Mechanistic Verification via Causal Abstraction",
+      "reason": "知識表現形式主義が規定する論理回路を訓練済みTransformerが実際に実装しているかを、B-RASP仕様を構造的因果モデルへコンパイルし分散整列探索で検証した機構的解釈可能性の研究であり、二進インクリメント課題での検証が対象で、LLM推論システムへの貢献ではない。",
+      "source_url": "https://doi.org/10.24963/kr.2026/95",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 386
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3389/frai.2026.1666674",
+      "identity_tokens": [
+        "DOI:10.3389/frai.2026.1666674"
+      ],
+      "title": "TEGAA: transformer-enhanced graph aspect analyzer with semantic contrastive learning for implicit aspect detection",
+      "reason": "ユーザーレビュー文中の暗黙的アスペクト検出のために、動的エキスパートルーティングを持つTransformer、意味対照学習、グラフ注意による階層的検出を統合したTEGAAを提案し、SemEval14等でF1 0.88超を示した自然言語処理の分類応用の研究であり、LLM推論とは無関係である。",
+      "source_url": "https://doi.org/10.3389/frai.2026.1666674",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 386
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3390/rs18091430",
+      "identity_tokens": [
+        "DOI:10.3390/rs18091430"
+      ],
+      "title": "TVLightFormer: A Lightweight Cross-Modal Transformer for Language-Guided Target Localization in SAR Imagery",
+      "reason": "合成開口レーダ（SAR）画像における言語誘導型ターゲット定位のために、MobileNetV3とTinyBERTの軽量デュアルモーダルエンコーダ、グループ化クエリ注意、軽量特徴ピラミッドを統合したTVLightFormerをリモートセンシングデータセットで評価した研究であり、エッジ向け軽量化は画像定位モデルの設計であってLLM推論システムへの貢献ではない。",
+      "source_url": "https://doi.org/10.3390/rs18091430",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 387
+    }
+  ],
+  "parent_run_key": "muse-cont-20261202-w9",
+  "chunk_index": 3,
+  "chunk_count": 9,
+  "source_record_count": 180
+}

@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-cont-20261202-w12::chunk-0003-of-0006",
+  "reference_main_sha": "3a1cfe48296819a6967a16826a8ac358fda6568e",
+  "origin": "discovery_worklist",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.09318",
+      "identity_tokens": [
+        "arXiv:2509.09318"
+      ],
+      "title": "Efficient Transformer-Based Piano Transcription with Sparse Attention Mechanisms",
+      "reason": "タイトル自体がピアノ自動採譜（音楽音響の認識タスク）を主題として明示しており、スパース注意はその採譜モデルの内部機構に過ぎない。LLM推論・サービングへの技術的貢献とは無関係な異分野応用であるため、タイトル段階で対象外と判定した。",
+      "source_url": "https://arxiv.org/abs/2509.09318",
+      "body_check": "title_screen_only; abstract_not_read; body_not_read",
+      "first_checked_at": "2026-12-02T14:15:00+09:00",
+      "last_checked_at": "2026-12-02T14:15:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 66
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:c52501a96211d82b127428cab3f8c3e46f42bf8e",
+      "identity_tokens": [
+        "SemanticScholar:c52501a96211d82b127428cab3f8c3e46f42bf8e"
+      ],
+      "title": "Expert Routing with Synthetic Data for Domain Incremental Learning",
+      "reason": "要旨によれば、合成データで学習したドメイン識別器により推論時にドメイン別エキスパート分類器へ振り分けるGenerate to Discriminate（G2D）というドメイン漸増継続学習手法であり、対象は画像・言語の分類器アンサンブルである。MoE型LLM推論のルーティングやサービング機構ではなく、継続学習の精度手法のため対象外である。",
+      "source_url": "https://www.semanticscholar.org/paper/c52501a96211d82b127428cab3f8c3e46f42bf8e",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T14:15:00+09:00",
+      "last_checked_at": "2026-12-02T14:15:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 67
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/CCGridW65158.2025.00034",
+      "identity_tokens": [
+        "DOI:10.1109/CCGridW65158.2025.00034"
+      ],
+      "title": "Does Quantization Improve Inference Speed? It Depends",
+      "reason": "要旨では、Chameleonテストベッド上で訓練後量子化が推論時間へ与える影響を、MLフレームワーク・計算ハードウェア・モデル自体の3変数で系統的に実験し、設定によっては量子化が推論を遅くすることもあると示している。推論レイテンシ計測として関連は強いが、対象は汎用深層学習モデルでLLM推論に特化した機構やシステム提案ではないため、境界域とした。",
+      "source_url": "https://doi.org/10.1109/CCGridW65158.2025.00034",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T14:15:00+09:00",
+      "last_checked_at": "2026-12-02T14:15:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 68
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ACCESS.2026.3702481",
+      "identity_tokens": [
+        "DOI:10.1109/ACCESS.2026.3702481"
+      ],
+      "title": "Can Quantized On-Premise LLMs Flag Semantic Inflation in Employee Work Logs? A Privacy-Preserving Decision-Support Workflow",
+      "reason": "要旨は、従業員の月次作業ログの意味的膨張を検出する監査支援ワークフローに、量子化したQwen2.5-7Bをオンプレミス推論で使う応用研究であり、8,603件のログに対する相関評価が中心である。量子化モデルを使う側の業務応用・能力評価であって、推論システム自体への技術的貢献はないため対象外である。",
+      "source_url": "https://doi.org/10.1109/ACCESS.2026.3702481",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T14:15:00+09:00",
+      "last_checked_at": "2026-12-02T14:15:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 130
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ACCESS.2026.3732477",
+      "identity_tokens": [
+        "DOI:10.1109/ACCESS.2026.3732477"
+      ],
+      "title": "Small Language Models Fine-Tuning to Enable Intent-Driven Management of Kubernetes Resources",
+      "reason": "要旨によれば、Kubernetesコマンド生成のために小規模言語モデルをLoRAやQLoRA等でファインチューニングし、kubectl構文の内在化やタスク完了率を評価した研究である。インフラ運用自動化への応用と微調整手法の比較が主目的で、LLM推論システムへの直接の技術的貢献はないため対象外である。",
+      "source_url": "https://doi.org/10.1109/ACCESS.2026.3732477",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T14:15:00+09:00",
+      "last_checked_at": "2026-12-02T14:15:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 131
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/APCCAS62602.2024.10808505",
+      "identity_tokens": [
+        "DOI:10.1109/APCCAS62602.2024.10808505"
+      ],
+      "title": "A Streaming Transformer Accelerator with Efficient On-Chip Normalization",
+      "reason": "要旨では、高速平方根による低コストLayerNormとハードウェア向けSoftmaxを備えたストリーミング型Transformer推論データフローを持つアクセラレータを提案し、エネルギー効率の改善を示している。推論ハードウェアとして関連するが、対象は汎用TransformerでありLLMのデコード特性やKVキャッシュ等への特化が要旨から確認できないため、境界域とした。",
+      "source_url": "https://doi.org/10.1109/APCCAS62602.2024.10808505",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T14:15:00+09:00",
+      "last_checked_at": "2026-12-02T14:15:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 131
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/CCET66260.2025.11199626",
+      "identity_tokens": [
+        "DOI:10.1109/CCET66260.2025.11199626"
+      ],
+      "title": "Adept: A Framework for Adaptive Distributed Efficient Parallel Training of Large Language Models",
+      "reason": "要旨は、階層型ハイブリッド並列と局所勾配同期、動的リソース借用・オートスケーリングによりLLMの分散学習の通信ボトルネックとストラグラー問題を解くADEPTフレームワークの提案である。学習単独の高速化・スケジューリングであり、推論への直接貢献はないため対象外である。",
+      "source_url": "https://doi.org/10.1109/CCET66260.2025.11199626",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T14:15:00+09:00",
+      "last_checked_at": "2026-12-02T14:15:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 131
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/CONIITI68560.2025.11366136",
+      "identity_tokens": [
+        "DOI:10.1109/CONIITI68560.2025.11366136"
+      ],
+      "title": "Inference Analysis of LLMs with Limited Computational Resources: A Study on the Impact of Node Count on TTFT and TPS for LLaMa 3.2 1B",
+      "reason": "要旨によれば、ExoによるP2P型レイヤ分割でLLaMA 3.2 1Bを20台の汎用PCに分散配置し、ノード数に対するTTFTとTPSの変化を実測して、通信オーバーヘッドでTPSが低下する様子まで定量化している。限られた計算資源での分散LLM推論基盤の計測として、推論システムへの直接的な知見を提供するため採用とした。",
+      "source_url": "https://doi.org/10.1109/CONIITI68560.2025.11366136",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T14:15:00+09:00",
+      "last_checked_at": "2026-12-02T14:15:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 132
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/FLLM67465.2025.11391195",
+      "identity_tokens": [
+        "DOI:10.1109/FLLM67465.2025.11391195"
+      ],
+      "title": "Finetune-Then-Merge: Democratizing Large Language Model Accessibility Through Efficiency Optimization",
+      "reason": "要旨は、専門エキスパートLLMを複数ファインチューニングしてマージし、計算量を増やさず知識を保持するFinetune-Then-Mergeと、4GB RAMで動作する統合モデルOmniの構築を報告している。低資源での配備可能性には触れるものの、主たる貢献は学習とモデルマージの手法であり、推論機構やサービングの改善ではないため、境界域とした。",
+      "source_url": "https://doi.org/10.1109/FLLM67465.2025.11391195",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T14:15:00+09:00",
+      "last_checked_at": "2026-12-02T14:15:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 132
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/ICCD65941.2025.00086",
+      "identity_tokens": [
+        "DOI:10.1109/ICCD65941.2025.00086"
+      ],
+      "title": "ASMA: An Anisotropy Scaling Memristor-Based Accelerator for LLM Inference",
+      "reason": "要旨によれば、LLMのFFN層の異方的なスケーリング特性を活かし、サブタイル階層、放送用と局所用を分けた階層型NoC、対応コンパイラを備えたメムリスタ型CIMアクセラレータASMAをLLM推論専用に共同設計し、遅延とエネルギーの大幅改善をシミュレーションで示している。LLM推論ハードウェアへの直接の技術的貢献が具体的であるため採用とした。",
+      "source_url": "https://doi.org/10.1109/ICCD65941.2025.00086",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T14:15:00+09:00",
+      "last_checked_at": "2026-12-02T14:15:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 132
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICPCSN65854.2025.11034926",
+      "identity_tokens": [
+        "DOI:10.1109/ICPCSN65854.2025.11034926"
+      ],
+      "title": "Training in a Large Language Model for Distributed Systems",
+      "reason": "要旨は、データ収集・トークン化・AdamW等の最適化・勾配クリッピング・GLUE等での評価といったLLM学習過程全般を概説する内容で、分散システム向けの具体的な推論機構や計測は示されていない。学習手順の総説的記述にとどまり、推論システムへの直接貢献はないため対象外である。",
+      "source_url": "https://doi.org/10.1109/ICPCSN65854.2025.11034926",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T14:15:00+09:00",
+      "last_checked_at": "2026-12-02T14:15:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 133
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICSESS67729.2025.11380753",
+      "identity_tokens": [
+        "DOI:10.1109/ICSESS67729.2025.11380753"
+      ],
+      "title": "Beyond Attention: The Critical Role of FFN Tuning in GQA-Based Large Language Models",
+      "reason": "要旨によれば、Qwen2-7Bを対象にLoRAの適用先を注意機構・FFN・全線形層で比較し、FFN適応が精度上重要であることを示したパラメータ効率ファインチューニングの研究である。推論タスクでの評価を含むが貢献は微調整の配分指針であり、推論システムの機構ではないため対象外である。",
+      "source_url": "https://doi.org/10.1109/ICSESS67729.2025.11380753",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T14:15:00+09:00",
+      "last_checked_at": "2026-12-02T14:15:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 133
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/IJCNN60899.2024.10649961",
+      "identity_tokens": [
+        "DOI:10.1109/IJCNN60899.2024.10649961"
+      ],
+      "title": "OAA: An Abstraction for Efficient Accelerator Adaptation in Deep Learning Frameworks",
+      "reason": "要旨は、深層学習フレームワークと計算ライブラリの間に演算子適応抽象化OAAを置き、Ascend 910向けに50以上の演算子を適応させてスループットを高めたとする内容である。アクセラレータ対応の基盤技術として関連はあるが、実験の主眼は学習性能の最適化であり、LLM推論への直接の適用や効果が要旨で確認できないため、境界域とした。",
+      "source_url": "https://doi.org/10.1109/IJCNN60899.2024.10649961",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T14:15:00+09:00",
+      "last_checked_at": "2026-12-02T14:15:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 134
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ISLPED65674.2025.11261758",
+      "identity_tokens": [
+        "DOI:10.1109/ISLPED65674.2025.11261758"
+      ],
+      "title": "An Analog Multiplier Utilizing an Unconventional Bit-Weighting Scheme with Application to Neural Network Quantization",
+      "reason": "要旨によれば、C2Cラダー構造でビット重みを実行時に調整できるアナログ乗算器と非一様な量子化対応学習を提案し、低ビットBERT・GPT-2でエネルギー効率100 TOPS/Wを示している。量子化推論ハードウェアの要素回路としては関連するが、LLM推論システム全体への貢献は部品レベルにとどまるため、境界域とした。",
+      "source_url": "https://doi.org/10.1109/ISLPED65674.2025.11261758",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T14:15:00+09:00",
+      "last_checked_at": "2026-12-02T14:15:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 134
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/NewCAS64648.2025.11107035",
+      "identity_tokens": [
+        "DOI:10.1109/NewCAS64648.2025.11107035"
+      ],
+      "title": "High Utilization Vision Transformer Accelerator with Flexible Dataflow",
+      "reason": "要旨は、DeiT-Tiny等のVision Transformerの線形層に特化し、タイルサイズ探索と柔軟なデータフローで利用率100%を達成するアクセラレータの設計である。Transformer推論ハードウェアの技術は関連するが、対象は画像用ViTのエッジ実装であり、LLM推論への直接の貢献は確認できないため、境界域とした。",
+      "source_url": "https://doi.org/10.1109/NewCAS64648.2025.11107035",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T14:15:00+09:00",
+      "last_checked_at": "2026-12-02T14:15:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 134
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/SLT61566.2024.10832205",
+      "identity_tokens": [
+        "DOI:10.1109/SLT61566.2024.10832205"
+      ],
+      "title": "Rand: Robustness Aware Norm Decay for Quantized Neural Networks",
+      "reason": "要旨によれば、4ビットseq2seq音声認識モデルを対象に、量子化グループ内の外れ値のLpノルムからスケールを構成し正則化するRandを提案し、量子化対応学習の精度を改善している。推論向け量子化の手法ではあるが、主たる対象は音声認識・機械翻訳モデルであり、LLM推論への適用が示されていないため、境界域とした。",
+      "source_url": "https://doi.org/10.1109/SLT61566.2024.10832205",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T14:15:00+09:00",
+      "last_checked_at": "2026-12-02T14:15:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 135
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3725899.3725911",
+      "identity_tokens": [
+        "DOI:10.1145/3725899.3725911"
+      ],
+      "title": "A MoE-based Safety Fine-tuning Method for Multimodal Large Language Models",
+      "reason": "要旨は、視覚エンコーダの注意層に安全用とタスク用を分けたLoRAエキスパートを配置し、動的ルーティングでマルチモーダルLLMの安全性と下流性能を両立させるファインチューニング手法である。MoEという語を含むが推論時の専門家並列実行やサービングの話ではなく、安全性微調整が主目的のため対象外である。",
+      "source_url": "https://doi.org/10.1145/3725899.3725911",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T14:15:00+09:00",
+      "last_checked_at": "2026-12-02T14:15:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 135
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3762660",
+      "identity_tokens": [
+        "DOI:10.1145/3762660"
+      ],
+      "title": "Swift: High Parallelism Program Generation of Tensor Operators for Accelerating Deep Learning Inference",
+      "reason": "要旨によれば、小バッチ推論、特にLLMデコード時の平坦化GEMMで生じるリダクションの逐次性を、並列マッピングを統一表現へ組み込む探索型プログラム生成Swiftで解消し、コンパイラ手法やベンダライブラリに対して速度向上を示している。推論カーネル生成への直接の技術的貢献が具体的に確認できるため採用とした。",
+      "source_url": "https://doi.org/10.1145/3762660",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T14:15:00+09:00",
+      "last_checked_at": "2026-12-02T14:15:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 135
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.19139/soic-2310-5070-2535",
+      "identity_tokens": [
+        "DOI:10.19139/soic-2310-5070-2535"
+      ],
+      "title": "DDROP: Encouraging Filter Sparsity in Convolutional Neural Networks via Dynamic Dropout for Prunable Models",
+      "reason": "要旨は、CIFARやILSVRC2012等の画像分類用CNNに対し、学習中の動的ドロップアウトとL1正則化でフィルタ疎性を誘導するDDROPの提案である。対象はCNNの学習時プルーニングであり、LLMやTransformer推論の圧縮・高速化とは無関係のため対象外である。",
+      "source_url": "https://doi.org/10.19139/soic-2310-5070-2535",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T14:15:00+09:00",
+      "last_checked_at": "2026-12-02T14:15:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 136
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3390/math10193679",
+      "identity_tokens": [
+        "DOI:10.3390/math10193679"
+      ],
+      "title": "Structured Compression of Convolutional Neural Networks for Specialized Tasks",
+      "reason": "要旨によれば、値の局所性を利用して特化タスク向けCNNのフィルタを切り取る構造化圧縮S-VELCROを、ResNet-18やMobileNet-V2等で評価した研究である。エッジ向け圧縮ではあるが対象は画像分類CNNに限られ、LLM推論システムへの貢献はないため対象外である。",
+      "source_url": "https://doi.org/10.3390/math10193679",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T14:15:00+09:00",
+      "last_checked_at": "2026-12-02T14:15:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 136
+    }
+  ],
+  "parent_run_key": "muse-cont-20261202-w12",
+  "chunk_index": 3,
+  "chunk_count": 6,
+  "source_record_count": 109
+}
