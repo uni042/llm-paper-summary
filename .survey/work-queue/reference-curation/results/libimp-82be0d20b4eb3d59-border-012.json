@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-82be0d20b4eb3d59-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.05808",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.05808",
+    "identity_tokens": [
+      "arXiv:2604.05808",
+      "id:arXiv:2604.05808",
+      "url:https://arxiv.org/abs/2604.05808"
+    ],
+    "reason": "LLMエージェントの長大履歴による計算コストを抑えるためサブタスク進捗を要約した単一ステップ遷移で階層RLを行うSTEP-HRLであり、エージェント履歴圧縮とRL学習手法の境界としてborderline。",
+    "first_checked_at": "2026-12-02T22:44:31+00:00",
+    "last_checked_at": "2026-12-02T22:44:31+00:00",
+    "linked_from": [
+      "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md",
+      "papers/inference/99-other-inference-systems/2025-2506.15841-mem1-learning-to-synergize-memory-and-reasoning-for-efficient-long-horiz.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Hierarchical Reinforcement Learning with Augmented Step-Level Transitions for LLM Agents"
+  },
+  "processed_at": "2026-12-02T22:44:31+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-82be0d20b4eb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

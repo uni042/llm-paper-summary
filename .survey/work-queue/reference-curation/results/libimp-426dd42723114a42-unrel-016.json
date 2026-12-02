@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-426dd42723114a42-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:7ea3696de41dd069f41453cbbcef07c73c7ac7f6",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:7ea3696de41dd069f41453cbbcef07c73c7ac7f6",
+    "identity_tokens": [
+      "SemanticScholar:7ea3696de41dd069f41453cbbcef07c73c7ac7f6"
+    ],
+    "reason": "タイトルが一時的な計算資源上での大規模分散学習の弾力性・精度を主題と明示しており、学習単独の高速化・分散学習基盤であって推論システムへの具体的適用は示されていないため対象外とする。",
+    "first_checked_at": "2026-12-02T22:44:30+00:00",
+    "last_checked_at": "2026-12-02T22:44:30+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Accurate, elastic large-scale distributed training over transient resources"
+  },
+  "processed_at": "2026-12-02T22:44:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-426dd4272311",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

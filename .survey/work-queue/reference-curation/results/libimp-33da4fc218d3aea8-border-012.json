@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-33da4fc218d3aea8-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2405.07813",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2405.07813",
+    "identity_tokens": [
+      "arXiv:2405.07813"
+    ],
+    "reason": "一次要旨は、モデルマージ後のタスク情報が重みの非重複な部分集合に残ることを示し、TALL-masksで単一タスクチェックポイントを実質圧縮しConsensus Mergingで干渉重みを除く手法を扱う。圧縮との接点はあるが、対象はチェックポイントの統合・保存側であり、推論時の実行効率への適用は要旨で具体化されていないためborderlineとする。",
+    "first_checked_at": "2026-12-02T22:44:30+00:00",
+    "last_checked_at": "2026-12-02T22:44:30+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Localizing Task Information for Improved Model Merging and Compression"
+  },
+  "processed_at": "2026-12-02T22:44:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-33da4fc218d3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

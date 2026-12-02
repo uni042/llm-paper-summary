@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-33da4fc218d3aea8-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.06324",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.06324",
+    "identity_tokens": [
+      "arXiv:2606.06324"
+    ],
+    "reason": "一次要旨は、LLMエージェントの実行基盤であるハーネスについて、実行トレースをHTIRへ変換して失敗箇所とハーネス成果物へ帰属させ修復するHarnessFixを扱う。実行時基盤に隣接するが、貢献は信頼性のための診断・修復であり、推論効率・サービング性能への寄与は要旨に示されていないためborderlineとする。",
+    "first_checked_at": "2026-12-02T22:44:30+00:00",
+    "last_checked_at": "2026-12-02T22:44:30+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "From Failed Trajectories to Reliable LLM Agents: Diagnosing and Repairing Harness Flaws"
+  },
+  "processed_at": "2026-12-02T22:44:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-33da4fc218d3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

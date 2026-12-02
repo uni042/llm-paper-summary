@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-eb68736fb00434e0-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.09180",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.09180",
+    "identity_tokens": [
+      "arXiv:2603.09180"
+    ],
+    "reason": "要旨によれば、DuplexCascadeはVADなしのカスケード型ASR-LLM-TTSストリーミングパイプラインを、発話単位の長いターンをチャンク単位のマイクロターンへ変換し会話制御トークンで調整することで全二重音声対話を実現する。LLMを含む推論パイプラインの構成ではあるが、主眼はターンテイキング等の対話品質でありサービングのスループットや遅延のシステム評価は要旨で確認できないためborderlineとする。",
+    "first_checked_at": "2026-12-02T22:22:35+00:00",
+    "last_checked_at": "2026-12-02T22:44:32+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review",
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "DuplexCascade: Full-Duplex Speech-to-Speech Dialogue with VAD-Free Cascaded ASR-LLM-TTS Pipeline and Micro-Turn Optimization"
+  },
+  "processed_at": "2026-12-02T22:44:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-eb68736fb004",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-eb68736fb00434e0-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.09827",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.09827",
+    "identity_tokens": [
+      "arXiv:2606.09827"
+    ],
+    "reason": "要旨によれば、MemoryVLA++は作業記憶・エピソード記憶・未来状態の想像を模した時間モデリングをVision-Language-Actionモデルへ導入し、ロボットの長期操作タスクを改善する研究であり、対象はロボット制御モデルのアーキテクチャであってLLM推論システムへの貢献は確認できないため対象外とする。",
+    "first_checked_at": "2026-12-02T22:44:32+00:00",
+    "last_checked_at": "2026-12-02T22:44:32+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "MemoryVLA++: Temporal Modeling via Memory and Imagination in Vision-Language-Action Models"
+  },
+  "processed_at": "2026-12-02T22:44:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-eb68736fb004",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

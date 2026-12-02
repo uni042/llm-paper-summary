@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-33da4fc218d3aea8-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2502.06233",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2502.06233",
+    "identity_tokens": [
+      "arXiv:2502.06233"
+    ],
+    "reason": "一次要旨は、自己整合性デコードのサンプリング費用に対し、モデル自身の信頼度で重み付け多数決を行うCISCにより必要な推論パス数を平均40%以上削減すると述べる。デコード時の計算削減に触れるが、貢献の中心は推論パスの投票方式という推論手法側の改良であり、推論システム機構としての具体化は薄いためborderlineとする。",
+    "first_checked_at": "2026-12-02T22:22:33+00:00",
+    "last_checked_at": "2026-12-02T22:44:30+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w",
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Confidence Improves Self-Consistency in LLMs"
+  },
+  "processed_at": "2026-12-02T22:44:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-33da4fc218d3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

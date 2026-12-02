@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-eb68736fb00434e0-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2608.06769",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2608.06769",
+    "identity_tokens": [
+      "arXiv:2608.06769",
+      "id:arXiv:2608.06769",
+      "url:https://arxiv.org/abs/2608.06769"
+    ],
+    "reason": "要旨によれば、GraphVerseはグラフ構造の視覚入力に対する知覚・構造理解・多段階推論を測るMultimodal LLM向け視覚グラフ推論ベンチマークであり、能力評価のための課題設計が主内容で、LLM推論システムへの技術的貢献は確認できないため対象外とする。",
+    "first_checked_at": "2026-12-02T22:22:35+00:00",
+    "last_checked_at": "2026-12-02T22:44:32+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2508.18265-internvl3-5-advancing-open-source-multimodal-models-in-versatility-reaso.md",
+      "papers/inference/13-sparse-attention/2026-2606.19348-deepseek-v4-towards-highly-efficient-million-token-context-intelligence.md",
+      "worker-worklist discovery_review",
+      "worklist"
+    ],
+    "title": "GraphVerse: A Comprehensive Visual Graph Reasoning Benchmark for Multimodal Large Language Models"
+  },
+  "processed_at": "2026-12-02T22:44:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-eb68736fb004",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

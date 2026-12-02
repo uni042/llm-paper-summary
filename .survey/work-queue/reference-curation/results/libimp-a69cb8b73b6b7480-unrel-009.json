@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a69cb8b73b6b7480-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2612.01682",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2612.01682",
+    "identity_tokens": [
+      "arXiv:2612.01682"
+    ],
+    "reason": "タイトル自体がデコーダ専用Transformerの実践的入門であることを明示しており、対象は教育・解説資料であって推論システムへの研究上の技術的貢献を示すものではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+    "first_checked_at": "2026-12-02T22:44:31+00:00",
+    "last_checked_at": "2026-12-02T22:44:31+00:00",
+    "linked_from": [
+      "latest_search arxiv_api"
+    ],
+    "title": "A Hands-On Introduction to Modern Decoder-Only Transformers"
+  },
+  "processed_at": "2026-12-02T22:44:31+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a69cb8b73b6b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

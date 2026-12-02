@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-426dd42723114a42-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1145/3733566.3734432",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1145/3733566.3734432",
+    "identity_tokens": [
+      "DOI:10.1145/3733566.3734432"
+    ],
+    "reason": "タイトルに切り捨て因子分解による軽量なファインチューニング手法であることが明示されており、主題はモデルの追加学習の軽量化であって、推論やサービング、デコードの効率化への直接の貢献を示すものではないためタイトルで判定した。",
+    "first_checked_at": "2026-12-02T22:44:30+00:00",
+    "last_checked_at": "2026-12-02T22:44:30+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "TOU: A Truncated-factorized reduction for a lightweight fine-tuning method"
+  },
+  "processed_at": "2026-12-02T22:44:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-426dd4272311",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

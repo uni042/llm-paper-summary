@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-eb68736fb00434e0-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2607.14252",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2607.14252",
+    "identity_tokens": [
+      "arXiv:2607.14252"
+    ],
+    "reason": "要旨によれば、MEMORAは一人称映像から身体化エージェントの経験を形成・統合・検索する多ストア型の世界記憶（Environment/Entity/Activity/Inferred Knowledge）を構築し推論と計画に使う枠組みであり、対象は身体化エージェントの経験記憶であってLLM推論の実行・メモリ階層のシステム機構ではないため対象外とする。",
+    "first_checked_at": "2026-12-02T22:44:32+00:00",
+    "last_checked_at": "2026-12-02T22:44:32+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "MEMORA: Embodied Action Memory from Egocentric Videos for Reasoning and Planning"
+  },
+  "processed_at": "2026-12-02T22:44:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-eb68736fb004",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

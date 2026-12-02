@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-eb68736fb00434e0-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.25329",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.25329",
+    "identity_tokens": [
+      "arXiv:2608.25329"
+    ],
+    "reason": "要旨によれば、HiPSは対話履歴全体を処理せずに済むコンパクトなユーザプロファイルを維持するため、何を保持・圧縮・破棄するかの記憶管理戦略を共通基盤とユーザ別適応層へ分離し共進化させる。文脈量の削減という推論コストとの接点はあるが、主対象はパーソナライズされたエージェント記憶の管理方策であり推論システム機構ではないためborderlineとする。",
+    "first_checked_at": "2026-12-02T22:44:32+00:00",
+    "last_checked_at": "2026-12-02T22:44:32+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Learning What to Share and What to Personalize: Hierarchical Strategy Co-Evolution for Agent Memory"
+  },
+  "processed_at": "2026-12-02T22:44:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-eb68736fb004",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

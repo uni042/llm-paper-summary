@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-eb68736fb00434e0-border-017",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.16490",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.16490",
+    "identity_tokens": [
+      "arXiv:2602.16490"
+    ],
+    "reason": "要旨によれば、本研究は層ブロックを繰り返すloopingと浅いモデルを深くするdepth growingが反復計算という共通機構を持つことを示し、depth-grownモデルへの推論時looping適用で推論プリミティブの精度が最大2倍になることを報告する。推論時の計算の使い方に触れるものの、主内容は機構の解釈と学習側手法であり、推論効率やサービングへのシステム貢献は確認できないためborderlineとする。",
+    "first_checked_at": "2026-12-02T22:22:35+00:00",
+    "last_checked_at": "2026-12-02T22:44:32+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review",
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "From Growing to Looping: A Unified View of Iterative Computation in LLMs"
+  },
+  "processed_at": "2026-12-02T22:44:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-eb68736fb004",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

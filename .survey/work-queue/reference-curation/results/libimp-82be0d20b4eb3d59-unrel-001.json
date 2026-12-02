@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-82be0d20b4eb3d59-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2311.13165",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2311.13165",
+    "identity_tokens": [
+      "arXiv:2311.13165",
+      "id:arXiv:2311.13165",
+      "url:https://arxiv.org/abs/2311.13165"
+    ],
+    "reason": "マルチモーダルLLMの一般的サーベイ（概念定義・企業製品・データセット・応用課題の整理）であり、推論・学習システム効率化の技術サーベイではないためunrelated。",
+    "first_checked_at": "2026-12-02T22:22:33+00:00",
+    "last_checked_at": "2026-12-02T22:44:31+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "papers/inference/01-offload-hierarchical-memory/2026-2605.05899-vismmoe-exploiting-visual-expert-affinity-for-efficient-visual-language-.md",
+      "papers/inference/05-speculative-decoding-moe/2026-2601.20357-tabed-test-time-adaptive-ensemble-drafting-for-robust-speculative-decodi.md",
+      "papers/inference/99-other-inference-systems/2025-2512.08240-hybrid-token-compression-for-vision-language-models.md",
+      "r",
+      "s",
+      "t",
+      "w",
+      "worklist"
+    ],
+    "title": "Multimodal Large Language Models: A Survey"
+  },
+  "processed_at": "2026-12-02T22:44:31+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-82be0d20b4eb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

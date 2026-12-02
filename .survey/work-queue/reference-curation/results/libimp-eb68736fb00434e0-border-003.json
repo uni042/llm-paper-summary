@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-eb68736fb00434e0-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.20572",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.20572",
+    "identity_tokens": [
+      "arXiv:2604.20572"
+    ],
+    "reason": "要旨によれば、ProactAgentは構造化されたExperience Baseへの能動的検索をProactRLで方策行動として学習し、検索が成果や効率を改善する場合にだけ呼び出すことで相互作用ラウンドを33%以上削減する。しかし対象は生涯学習エージェントの経験検索タイミングの学習であり、LLMサービングや推論実行系の機構ではないため、効率化との関連はあるが貢献が間接的としてborderlineとする。",
+    "first_checked_at": "2026-12-02T22:44:32+00:00",
+    "last_checked_at": "2026-12-02T22:44:32+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Ask Only When Needed: Proactive Retrieval from Memory and Skills for Experience-Driven Lifelong Agents"
+  },
+  "processed_at": "2026-12-02T22:44:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-eb68736fb004",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

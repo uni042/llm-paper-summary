@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0e82a68df7b30946-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2612.01392",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2612.01392",
+    "identity_tokens": [
+      "arXiv:2612.01392"
+    ],
+    "reason": "要旨を確認した結果、本論文は量子化Transformerの推論がプロンプトから応答をビット単位で再現したことを、バッチ内の他クライアント情報を隠すゼロ知識証明で示すzk-Sableの提案であり、主題は推論結果の暗号学的検証可能性であって、推論の効率・実行・サービング機構への貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-02T22:44:30+00:00",
+    "last_checked_at": "2026-12-02T22:44:30+00:00",
+    "linked_from": [
+      "latest_search arxiv_api"
+    ],
+    "title": "zk-Sable: Per-Client Zero-Knowledge Proofs of Batched, Bit-Exact LLM Inference with Open Weights"
+  },
+  "processed_at": "2026-12-02T22:44:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0e82a68df7b3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

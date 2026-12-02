@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-82be0d20b4eb3d59-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2406.10252",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2406.10252",
+    "identity_tokens": [
+      "arXiv:2406.10252",
+      "id:arXiv:2406.10252",
+      "url:https://arxiv.org/abs/2406.10252"
+    ],
+    "reason": "LLMを用いて学術サーベイ論文を自動執筆・統合・評価する応用システムAutoSurveyであり、LLM推論・学習基盤の効率化研究ではないためunrelated。",
+    "first_checked_at": "2026-12-02T22:22:33+00:00",
+    "last_checked_at": "2026-12-02T22:44:31+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "papers/inference/99-other-inference-systems/2023-2306.07174-augmenting-language-models-with-long-term-memory.md",
+      "papers/inference/99-other-inference-systems/2024-2401.11504-with-greater-text-comes-greater-necessity-inference-time-training-helps-.md",
+      "r",
+      "s",
+      "t",
+      "w",
+      "worklist"
+    ],
+    "title": "AutoSurvey: Large Language Models Can Automatically Write Surveys"
+  },
+  "processed_at": "2026-12-02T22:44:31+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-82be0d20b4eb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

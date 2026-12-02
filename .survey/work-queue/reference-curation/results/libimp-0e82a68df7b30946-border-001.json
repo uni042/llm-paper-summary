@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0e82a68df7b30946-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.40234",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.40234",
+    "identity_tokens": [
+      "arXiv:2611.40234"
+    ],
+    "reason": "要旨を確認した結果、本論文は高解像度ViTの自己注意を局所タイルの厳密計算と遠方フィールドの層化サンプリングで置き換えるMEROSを提案し、FlashAttention-2より高速な演算子レベルの実測を示す。注意カーネルの機構としては関連するが対象は視覚基盤モデルであり、LLM推論システムへの直接貢献は限定的なためborderlineとした。",
+    "first_checked_at": "2026-12-02T22:44:30+00:00",
+    "last_checked_at": "2026-12-02T22:44:30+00:00",
+    "linked_from": [
+      "latest_search arxiv_api"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "MEROS: The More a ViT Sees, the Less Precise It Needs to Attend"
+  },
+  "processed_at": "2026-12-02T22:44:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0e82a68df7b3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

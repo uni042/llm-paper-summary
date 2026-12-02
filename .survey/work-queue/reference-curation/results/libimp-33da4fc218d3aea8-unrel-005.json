@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-33da4fc218d3aea8-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2310.01714",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2310.01714",
+    "identity_tokens": [
+      "arXiv:2310.01714"
+    ],
+    "reason": "一次要旨は、類推プロンプティングによりLLM自身に関連事例を生成させてから数学・コード生成等の推論タスクを解かせる手法の評価であり、能力向上のためのプロンプト設計が主題である。デコードやサービング等の推論システム機構への貢献は要旨に確認できないため対象外とする。",
+    "first_checked_at": "2026-12-02T22:22:33+00:00",
+    "last_checked_at": "2026-12-02T22:44:30+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w",
+      "worklist"
+    ],
+    "title": "Large Language Models as Analogical Reasoners"
+  },
+  "processed_at": "2026-12-02T22:44:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-33da4fc218d3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

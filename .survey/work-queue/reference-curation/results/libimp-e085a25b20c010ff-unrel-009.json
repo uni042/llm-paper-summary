@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e085a25b20c010ff-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2406.07775",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2406.07775",
+    "identity_tokens": [
+      "arXiv:2406.07775"
+    ],
+    "reason": "自己注意はマルチモード光ファイバ伝送行列を医療用内視鏡向けにコンパクトな潜在基底へ変換するための道具として使われており、対象は光ファイバの画像スクランブル補正であって、LLM推論やサービングの効率化とは無関係な異分野応用である。",
+    "first_checked_at": "2026-12-02T22:44:32+00:00",
+    "last_checked_at": "2026-12-02T22:44:32+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Self-attention-based non-linear basis transformations for compact latent space modelling of dynamic optical fibre transmission matrices"
+  },
+  "processed_at": "2026-12-02T22:44:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e085a25b20c0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
