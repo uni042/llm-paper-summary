@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-27b483b6c11a8779-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.12903",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.12903",
+    "identity_tokens": [
+      "arXiv:2611.12903"
+    ],
+    "reason": "文脈圧縮で答えが不変でも根拠が silent に失われる現象を、圧縮前後の未発話選好比較で検出するSELDを提案するが、これは圧縮の評価・検出手法であり推論時の圧縮機構そのものへの直接貢献ではない。",
+    "first_checked_at": "2026-12-02T17:35:25+00:00",
+    "last_checked_at": "2026-12-02T17:35:25+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "SELD: Detecting Silent Evidence Loss in Context Compression beyond the Answer"
+  },
+  "processed_at": "2026-12-02T17:35:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-27b483b6c11a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

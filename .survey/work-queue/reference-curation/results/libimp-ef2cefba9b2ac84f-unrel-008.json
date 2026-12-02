@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ef2cefba9b2ac84f-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2611.07084",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2611.07084",
+    "identity_tokens": [
+      "arXiv:2611.07084"
+    ],
+    "reason": "行列最適化器MuonをFSDP等のデータ並列学習で所有権割当と集合通信スケジューリングにより高速化する学習ランタイムの研究であり、学習単独の高速化であって推論への貢献は示されないため",
+    "first_checked_at": "2026-12-02T17:35:28+00:00",
+    "last_checked_at": "2026-12-02T17:35:28+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "DMuon-2: Scaling Matrix Optimizers in Data Parallelism with Topology-Aware Matrix Ownership and Communication"
+  },
+  "processed_at": "2026-12-02T17:35:28+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ef2cefba9b2a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

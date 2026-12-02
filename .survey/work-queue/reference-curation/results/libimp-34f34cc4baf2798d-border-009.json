@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-34f34cc4baf2798d-border-009",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1117/12.3013437",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1117/12.3013437",
+    "identity_tokens": [
+      "DOI:10.1117/12.3013437"
+    ],
+    "reason": "GenAIサービスをエッジのcloudletへレイテンシ考慮で配置する蟻コロニー最適化手法は生成AIのエッジ配置に関連するが、DAG一般の配置問題として扱われLLM推論固有の機構はabstractで確認できないため保留とする。",
+    "first_checked_at": "2026-12-02T17:35:26+00:00",
+    "last_checked_at": "2026-12-02T17:35:26+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Latency-aware service placement for GenAI at the edge"
+  },
+  "processed_at": "2026-12-02T17:35:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-34f34cc4baf2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b946e3b4a906703c-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.11287",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.11287",
+    "identity_tokens": [
+      "arXiv:2610.11287"
+    ],
+    "reason": "長期間エージェントの履歴圧縮を補う残差メモリトークンを学習し入力位置の5.2%で全履歴近似を目指す手法だが、適用先はエージェント文脈圧縮でありKVキャッシュやサービングへの直接適用はabstractからは読み取れないため",
+    "first_checked_at": "2026-12-02T17:35:27+00:00",
+    "last_checked_at": "2026-12-02T17:35:27+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "REMORY: Learning Residual Memory for Context Compaction"
+  },
+  "processed_at": "2026-12-02T17:35:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b946e3b4a906",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

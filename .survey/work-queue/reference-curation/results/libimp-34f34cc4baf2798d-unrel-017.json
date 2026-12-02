@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-34f34cc4baf2798d-unrel-017",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2507.16955",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2507.16955",
+    "identity_tokens": [
+      "arXiv:2507.16955"
+    ],
+    "reason": "多視点マンモグラフィの診断ラベルとBI-RADSをCNN-VSSMと注意融合で予測する医用画像解析であり、注意は診断融合用途でLLM推論システムとは無関係であるため対象外である。",
+    "first_checked_at": "2026-12-02T17:35:26+00:00",
+    "last_checked_at": "2026-12-02T17:35:26+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "A Hybrid CNN-VSSM model for Multi-View, Multi-Task Mammography Analysis: Robust Diagnosis with Attention-Based Fusion"
+  },
+  "processed_at": "2026-12-02T17:35:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-34f34cc4baf2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-fb03982ad24c8d51-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2509.23686",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2509.23686",
+    "identity_tokens": [
+      "arXiv:2509.23686"
+    ],
+    "reason": "System Fの型推論でLLMのプログラム意味推論を測るTF-Benchという評価ベンチマークと能力限界の分析であり、推論システムの実行機構や効率への技術的貢献はない能力評価のみの研究である。",
+    "first_checked_at": "2026-12-02T17:35:29+00:00",
+    "last_checked_at": "2026-12-02T17:35:29+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "TF-Bench: Evaluating Program Semantics Reasoning with Type Inference in System F"
+  },
+  "processed_at": "2026-12-02T17:35:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-fb03982ad24c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

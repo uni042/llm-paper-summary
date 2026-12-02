@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-dbf4986ee28d3399-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.04493",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.04493",
+    "identity_tokens": [
+      "arXiv:2606.04493"
+    ],
+    "reason": "二視点画像の対応点プルーニングにMambaのクラスタ順スキャンと周波数ゲートを適用するコンピュータビジョンの研究であり、LLM推論システムとは無関係。",
+    "first_checked_at": "2026-12-02T17:35:28+00:00",
+    "last_checked_at": "2026-12-02T17:35:28+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "SFMambaNet: Spectral-Frequency Enhanced Selective State Space Model for Correspondence Pruning"
+  },
+  "processed_at": "2026-12-02T17:35:28+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-dbf4986ee28d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

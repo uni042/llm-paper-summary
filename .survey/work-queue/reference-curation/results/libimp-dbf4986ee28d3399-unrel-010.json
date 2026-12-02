@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-dbf4986ee28d3399-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2605.01480",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2605.01480",
+    "identity_tokens": [
+      "arXiv:2605.01480"
+    ],
+    "reason": "MMDiTによる画像編集でK/V注入や編集種別ごとの注意操作ルーティングを提案するが、目的は編集品質の保持でありLLM推論・サービングの効率化機構ではないため対象外。",
+    "first_checked_at": "2026-12-02T17:35:28+00:00",
+    "last_checked_at": "2026-12-02T17:35:28+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "AttnRouter: Per-Category Attention Routing for Training-Free Image Editing on MMDiT"
+  },
+  "processed_at": "2026-12-02T17:35:28+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-dbf4986ee28d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

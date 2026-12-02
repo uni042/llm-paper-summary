@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-dbf4986ee28d3399-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.12941",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.12941",
+    "identity_tokens": [
+      "arXiv:2606.12941"
+    ],
+    "reason": "断片的に届く文脈での多ターン推論精度低下に対し、ローリングメモリを保持するようモデルを強化学習等で訓練する学習手法とデータ分割パイプラインであり、推論システムの機構ではない。",
+    "first_checked_at": "2026-12-02T17:35:28+00:00",
+    "last_checked_at": "2026-12-02T17:35:28+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Multi-Turn Reasoning When Context Arrives in Pieces: Scalable Sharding and Memory-Augmented RL"
+  },
+  "processed_at": "2026-12-02T17:35:28+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-dbf4986ee28d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5a664f699f1631a7-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.02981",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.02981",
+    "identity_tokens": [
+      "arXiv:2606.02981"
+    ],
+    "reason": "best-of-N推論時スケーリングの利得をラベル付き検証集合の出力統計4特徴からリッジ回帰で予測し報酬モデル採点コストの回避を狙うが、提案自体は利得予測器であり推論実行やスケジューリングの機構ではないため境界に置く。",
+    "first_checked_at": "2026-12-02T17:35:26+00:00",
+    "last_checked_at": "2026-12-02T17:35:26+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Predicting Inference-Time Scaling Gains from Labeled Validation-Set Output Statistics"
+  },
+  "processed_at": "2026-12-02T17:35:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5a664f699f16",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

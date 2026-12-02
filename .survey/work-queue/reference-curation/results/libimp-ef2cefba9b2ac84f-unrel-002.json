@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ef2cefba9b2ac84f-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2608.07947",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2608.07947",
+    "identity_tokens": [
+      "arXiv:2608.07947"
+    ],
+    "reason": "分散並列AIプログラムの並行性バグ検出にLLM誘導スケジュール予測と記号実行を組み合わせるソフトウェアテスト枠組みであり、対象はプログラム検証であって推論実行システムではないため",
+    "first_checked_at": "2026-12-02T17:35:28+00:00",
+    "last_checked_at": "2026-12-02T17:35:28+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Directed Neuro-Symbolic Stochastic Execution for Verification of Distributed Parallel AI Programs"
+  },
+  "processed_at": "2026-12-02T17:35:28+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ef2cefba9b2a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

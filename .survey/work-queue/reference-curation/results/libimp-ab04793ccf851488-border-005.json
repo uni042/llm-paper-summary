@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ab04793ccf851488-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2509.06461",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2509.06461",
+    "identity_tokens": [
+      "arXiv:2509.06461"
+    ],
+    "reason": "VLMの注意マップを汎用クエリとタスク固有クエリで対比し視覚ノイズを分離する学習不要のCARVEは推論時の注意操作に触れるが、目的は視覚推論精度の向上であり推論効率やサービング機構ではないため境界とする。",
+    "first_checked_at": "2026-12-02T17:35:27+00:00",
+    "last_checked_at": "2026-12-02T17:35:27+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Focusing by Contrastive Attention: Enhancing VLMs' Visual Reasoning"
+  },
+  "processed_at": "2026-12-02T17:35:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ab04793ccf85",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

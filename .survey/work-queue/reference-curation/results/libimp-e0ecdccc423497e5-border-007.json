@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e0ecdccc423497e5-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.26487",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.26487",
+    "identity_tokens": [
+      "arXiv:2610.26487"
+    ],
+    "reason": "VLAモデルのLLM骨格を構造化プルーニングで大幅圧縮し全政策推論を1.98倍高速化するが、主眼はロボット操作性能を強化学習で回復することにあり、汎用LLMサービングへの直接適用は要旨だけでは不明確である",
+    "first_checked_at": "2026-12-02T17:35:28+00:00",
+    "last_checked_at": "2026-12-02T17:35:28+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "SPAR: Structural Pruning and Action Recovery for Vision-Language-Action Models"
+  },
+  "processed_at": "2026-12-02T17:35:28+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e0ecdccc4234",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

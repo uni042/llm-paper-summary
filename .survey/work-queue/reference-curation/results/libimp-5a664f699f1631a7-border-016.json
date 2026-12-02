@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5a664f699f1631a7-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.01207",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.01207",
+    "identity_tokens": [
+      "arXiv:2608.01207"
+    ],
+    "reason": "VLMのテスト時スケーリングで摂動一貫性選択Pgsの利得がデコード形式を揃えた対照で消失することを示した監査研究であり、デコード選択の検証ではあるが新たな推論機構の提案ではなく負の結果の報告にとどまる。",
+    "first_checked_at": "2026-12-02T17:35:26+00:00",
+    "last_checked_at": "2026-12-02T17:35:26+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "It's the Decoding Format, Not the Perturbation: Auditing Consistency-Based Selection for Vision-Language Test-Time Scaling"
+  },
+  "processed_at": "2026-12-02T17:35:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5a664f699f16",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

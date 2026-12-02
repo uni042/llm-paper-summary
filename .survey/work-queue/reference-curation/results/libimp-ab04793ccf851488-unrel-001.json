@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ab04793ccf851488-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2506.02964",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2506.02964",
+    "identity_tokens": [
+      "arXiv:2506.02964"
+    ],
+    "reason": "連合学習で基盤モデル特徴を適応させる共有アダプタとスロット注意により物体中心表現を教師なし学習するFORLAの研究であり、視覚表現学習の応用であってLLM推論とは無関係である。",
+    "first_checked_at": "2026-12-02T17:35:27+00:00",
+    "last_checked_at": "2026-12-02T17:35:27+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "FORLA:Federated Object-centric Representation Learning with Slot Attention"
+  },
+  "processed_at": "2026-12-02T17:35:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ab04793ccf85",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

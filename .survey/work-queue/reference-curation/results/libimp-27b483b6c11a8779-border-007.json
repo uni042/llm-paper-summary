@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-27b483b6c11a8779-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.13348",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.13348",
+    "identity_tokens": [
+      "arXiv:2610.13348"
+    ],
+    "reason": "長履歴QA向けにメモリ構築を推論時へ遅延させ推論過程でクエリ特化メモリを漸進構築するT2Memで構築オーバーヘッド削減を示すが、アプリ層の記憶検索機構でありサービングやKVキャッシュ等の中核推論機構ではない。",
+    "first_checked_at": "2026-12-02T17:35:25+00:00",
+    "last_checked_at": "2026-12-02T17:35:25+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Test-Time Memory Construction"
+  },
+  "processed_at": "2026-12-02T17:35:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-27b483b6c11a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

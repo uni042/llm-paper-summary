@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-dbf4986ee28d3399-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.20724",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.20724",
+    "identity_tokens": [
+      "arXiv:2605.20724"
+    ],
+    "reason": "会話型LLM向けにエピソード記憶と意味記憶の二層メモリとトークン予算適応型の文脈注入MOIMをアプリ層で実装するが、KVキャッシュやサービング等推論機構への直接貢献はabstractからは不明瞭で関連は薄い。",
+    "first_checked_at": "2026-12-02T17:35:28+00:00",
+    "last_checked_at": "2026-12-02T17:35:28+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "CALMem : Application-Layer Dual Memory for Conversational AI"
+  },
+  "processed_at": "2026-12-02T17:35:28+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-dbf4986ee28d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

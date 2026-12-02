@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ab04793ccf851488-border-017",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2505.13044",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2505.13044",
+    "identity_tokens": [
+      "arXiv:2505.13044"
+    ],
+    "reason": "長期対話向けにLLMの記憶取得・保持を担う認知AIメモリ枠組みCAIMの提案だが、要旨は対話の文脈一貫性評価が中心で、推論システムとしての効率やKV等の機構は不明瞭である。",
+    "first_checked_at": "2026-12-02T17:35:27+00:00",
+    "last_checked_at": "2026-12-02T17:35:27+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "CAIM: Development and Evaluation of a Cognitive AI Memory Framework for Long-Term Interaction with Intelligent Agents"
+  },
+  "processed_at": "2026-12-02T17:35:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ab04793ccf85",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

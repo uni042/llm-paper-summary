@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ab04793ccf851488-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2305.13525",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2305.13525",
+    "identity_tokens": [
+      "arXiv:2305.13525"
+    ],
+    "reason": "数十億パラメータモデルの並列学習を4次元並列と集合通信の重ね合わせで高速化するAxoNNの研究であり、対象は学習スループットであって推論ではない。",
+    "first_checked_at": "2026-12-02T17:35:27+00:00",
+    "last_checked_at": "2026-12-02T17:35:27+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "A 4D Hybrid Algorithm to Scale Parallel Training to Thousands of GPUs"
+  },
+  "processed_at": "2026-12-02T17:35:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ab04793ccf85",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

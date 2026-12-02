@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1c9767c7189bb17f-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2411.02019",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2411.02019",
+    "identity_tokens": [
+      "arXiv:2411.02019"
+    ],
+    "reason": "状態空間モデルのSlowFast構成で超低遅延の音声強調を行う応用研究で、対象は音声強調の計算削減でありLLM推論やデコードへの適用は示されていない。",
+    "first_checked_at": "2026-12-02T17:35:25+00:00",
+    "last_checked_at": "2026-12-02T17:35:25+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Modulating State Space Model with SlowFast Framework for Compute-Efficient Ultra Low-Latency Speech Enhancement"
+  },
+  "processed_at": "2026-12-02T17:35:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1c9767c7189b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-fb03982ad24c8d51-unrel-020",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2502.06617",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2502.06617",
+    "identity_tokens": [
+      "arXiv:2502.06617"
+    ],
+    "reason": "約100文書規模の複数文書要約で圧縮型パイプラインと長文脈フルテキスト方式を比較評価した応用研究であり、要約品質の比較が主目的でLLM推論システムの実行機構への貢献は確認できない。",
+    "first_checked_at": "2026-12-02T17:35:29+00:00",
+    "last_checked_at": "2026-12-02T17:35:29+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Scaling Multi-Document Event Summarization: Evaluating Compression vs. Full-Text Approaches"
+  },
+  "processed_at": "2026-12-02T17:35:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-fb03982ad24c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

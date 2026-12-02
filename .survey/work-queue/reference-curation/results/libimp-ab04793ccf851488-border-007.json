@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ab04793ccf851488-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2308.03475",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2308.03475",
+    "identity_tokens": [
+      "arXiv:2308.03475"
+    ],
+    "reason": "パッチ・テキスト整合の事前学習でテキスト関連パッチ検出器を学びViTのパッチ列を減らして計算を速めるCOPAだが、視覚言語事前学習の効率化が主題でありLLM推論システムへの直接の貢献とは言えないため境界とする。",
+    "first_checked_at": "2026-12-02T17:35:27+00:00",
+    "last_checked_at": "2026-12-02T17:35:27+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "COPA : Efficient Vision-Language Pre-training through Collaborative Object- and Patch-Text Alignment"
+  },
+  "processed_at": "2026-12-02T17:35:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ab04793ccf85",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

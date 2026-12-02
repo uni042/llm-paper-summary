@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-27b483b6c11a8779-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.19425",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.19425",
+    "identity_tokens": [
+      "arXiv:2610.19425"
+    ],
+    "reason": "事前学習中ベースモデルのエージェント能力をエージェント足場の軌跡継続で引き出して評価するASAPであり、能力評価のみが対象でLLM推論システムの機構ではない。",
+    "first_checked_at": "2026-12-02T17:35:25+00:00",
+    "last_checked_at": "2026-12-02T17:35:25+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Evaluating Agentic Capabilities Before Post-Training: An End-to-End Approach"
+  },
+  "processed_at": "2026-12-02T17:35:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-27b483b6c11a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
