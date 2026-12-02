@@ -1,0 +1,236 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-r4-20261202-w18::chunk-0005-of-0005",
+  "reference_main_sha": "3e5be87176fe0ce6f670c9b2d4ae7fcb1efbf839",
+  "origin": "discovery_worklist",
+  "record_count": 13,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/HPCC-SmartCity-DSS50907.2020.00031",
+      "identity_tokens": [
+        "DOI:10.1109/HPCC-SmartCity-DSS50907.2020.00031"
+      ],
+      "title": "ParallelNAS: A Parallel and Distributed System for Neural Architecture Search",
+      "reason": "タイトルがニューラルアーキテクチャ探索（NAS）のための並列・分散システムParallelNASを明示しており、モデル探索の計算基盤であってLLM推論・サービングシステムではないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/HPCC-SmartCity-DSS50907.2020.00031",
+      "body_check": "title_screen_only; abstract_not_read; body_not_read",
+      "first_checked_at": "2026-12-02T21:05:00+09:00",
+      "last_checked_at": "2026-12-02T21:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 447
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/IPDPS64566.2025.00018",
+      "identity_tokens": [
+        "DOI:10.1109/IPDPS64566.2025.00018"
+      ],
+      "title": "Adapt-S: Effective DNN Pruning via Unified Accuracy and Performance Tuning",
+      "reason": "半構造化プルーニングのパターン・フォーマット・カーネル三つ組を対象に、精度と性能のトレードオフへ合わせてプルーニングレシピとテンプレートカーネルのタイル設定を自動調整するAdapt-Sを提案し、GPU疎カーネルの推論性能最適化へ直接寄与する内容である。",
+      "source_url": "https://doi.org/10.1109/IPDPS64566.2025.00018",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T21:05:00+09:00",
+      "last_checked_at": "2026-12-02T21:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 450
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/RICAI68060.2025.11385291",
+      "identity_tokens": [
+        "DOI:10.1109/RICAI68060.2025.11385291"
+      ],
+      "title": "A Multimodal Sentiment Analysis Model Integrating Polarized Attention and ChebyKAN",
+      "reason": "タイトルが多峰性感情分析モデルそのものを主題として明示しており、推論・サービング効率化やLLM推論システムへの技術的貢献を示す主題ではないため、対象範囲外の応用モデル研究として除外する。",
+      "source_url": "https://doi.org/10.1109/RICAI68060.2025.11385291",
+      "body_check": "title_screen_only; abstract_not_read; body_not_read",
+      "first_checked_at": "2026-12-02T21:05:00+09:00",
+      "last_checked_at": "2026-12-02T21:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 451
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1117/12.3073774",
+      "identity_tokens": [
+        "DOI:10.1117/12.3073774"
+      ],
+      "title": "GRAM: a graph reasoning and attention-enhanced Mamba model for detecting infrared small targets",
+      "reason": "タイトルが赤外線小目標検出向けのグラフ推論・注意強化Mambaモデルを主題として明示しており、画像検出という異分野応用が主目的で、LLM推論システムの効率化への直接貢献は主題に含まれないため除外する。",
+      "source_url": "https://doi.org/10.1117/12.3073774",
+      "body_check": "title_screen_only; abstract_not_read; body_not_read",
+      "first_checked_at": "2026-12-02T21:05:00+09:00",
+      "last_checked_at": "2026-12-02T21:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 452
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3742872.3758334",
+      "identity_tokens": [
+        "DOI:10.1145/3742872.3758334"
+      ],
+      "title": "Design and Optimization for AI/ML Acceleration on Resource-constrained and Edge Systems",
+      "reason": "資源制約エッジ向けAI/ML加速の特別セッション概要で、異種システム上の推論向けハードウェア-awareなDNNアーキテクチャ・マッピング共最適化やRAGのメモリ拡張など関連話題を含むが、単一の具体的な推論機構の提案ではなく概要紹介が中心で貢献が薄い。",
+      "source_url": "https://doi.org/10.1145/3742872.3758334",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T21:05:00+09:00",
+      "last_checked_at": "2026-12-02T21:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 453
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.48550/arXiv.2509.04719",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2509.04719"
+      ],
+      "title": "STADI: Fine-Grained Step-Patch Diffusion Parallelism for Heterogeneous GPUs",
+      "reason": "拡散モデルの並列推論を異種マルチGPU環境で効率化するOrchestraを提案し、遅いデバイスのデノイジングステップを削減する計算量awareなステップ割当てと、GPU性能に応じた非均一パッチ並列化でストラグラー効果を緩和する分散推論機構を具体的に示している。",
+      "source_url": "https://doi.org/10.48550/arXiv.2509.04719",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T21:05:00+09:00",
+      "last_checked_at": "2026-12-02T21:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 454
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2104.05914",
+      "identity_tokens": [
+        "arXiv:2104.05914"
+      ],
+      "title": "Forecasting Graph-Based Time-Dependent Data with Graph Sequence Attention",
+      "reason": "タイトルがグラフ系列注意によるグラフ型時系列データ予測を主題として明示しており、時系列予測という異分野タスクが主目的で、LLM推論・サービングの効率化への直接的な技術貢献は主題に含まれないため除外する。",
+      "source_url": "https://arxiv.org/abs/2104.05914",
+      "body_check": "title_screen_only; abstract_not_read; body_not_read",
+      "first_checked_at": "2026-12-02T21:05:00+09:00",
+      "last_checked_at": "2026-12-02T21:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 455
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2403.16863",
+      "identity_tokens": [
+        "arXiv:2403.16863"
+      ],
+      "title": "SIP: Autotuning GPU Native Schedules via Stochastic Instruction Perturbation",
+      "reason": "LLMの学習・推論向け専用CUDAカーネルを対象に、GPUネイティブ命令スケジュールの探索空間を定義し確率的探索で自動最適化するSIPを提案しており、既存カーネルのスループットをさらに改善するカーネル最適化手法として推論実行への直接貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2403.16863",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T21:05:00+09:00",
+      "last_checked_at": "2026-12-02T21:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 456
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2411.00288",
+      "identity_tokens": [
+        "arXiv:2411.00288"
+      ],
+      "title": "Inducing Semi-Structured Sparsity by Masking for Efficient Model Inference in Convolutional Networks",
+      "reason": "畳み込みカーネルへのマスキングで半構造化スパースパターンを学習し、既存のハードウェア加速を利用してモデル性能を落とさず推論を2倍超高速化する手法を提案しており、重みや構造を変えず更新可能性を保つ点まで含め推論圧縮・加速への直接貢献が具体的である。",
+      "source_url": "https://arxiv.org/abs/2411.00288",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T21:05:00+09:00",
+      "last_checked_at": "2026-12-02T21:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 457
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2507.17033",
+      "identity_tokens": [
+        "arXiv:2507.17033"
+      ],
+      "title": "GATEBLEED: Exploiting On-Core Accelerator Power Gating for High Performance&Stealthy Attacks on AI",
+      "reason": "Intel AMXの電力ゲーティングに起因するタイミングサイドチャネルGATEBLEEDを発見しMLモデルの機密情報漏えいを示すセキュリティ研究であり、推論性能やメモリ効率を改善する機構の提案ではないため、推論システム効率化の対象範囲には入らない。",
+      "source_url": "https://arxiv.org/abs/2507.17033",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T21:05:00+09:00",
+      "last_checked_at": "2026-12-02T21:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 458
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2508.16863",
+      "identity_tokens": [
+        "arXiv:2508.16863"
+      ],
+      "title": "Delta-SVD: Efficient Compression for Personalized Text-to-Image Models",
+      "reason": "個人化テキスト画像モデルの重み差分を切り捨てSVDで圧縮しチェックポイント保存量を削減するDelta-SVDだが、ロード時に密な重みへ戻すためサービング遅延は無圧縮モデルと同一であり、ストレージ削減が主成果で推論実行そのものへの効率化貢献は限定的である。",
+      "source_url": "https://arxiv.org/abs/2508.16863",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T21:05:00+09:00",
+      "last_checked_at": "2026-12-02T21:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 459
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2511.01950",
+      "identity_tokens": [
+        "arXiv:2511.01950"
+      ],
+      "title": "EchoLSTM: A Self-Reflective Recurrent Network for Stabilizing Long-Range Memory",
+      "reason": "自己の過去推論でメモリゲートを変調するOutput-Conditioned GatingによるEchoLSTMという新規RNNアーキテクチャの提案で、評価は長距離依存タスクでの精度比較が中心であり、推論サービングや実行効率化の機構は扱っていないため対象外である。",
+      "source_url": "https://arxiv.org/abs/2511.01950",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T21:05:00+09:00",
+      "last_checked_at": "2026-12-02T21:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 460
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.10544",
+      "identity_tokens": [
+        "arXiv:2602.10544"
+      ],
+      "title": "Bridging the Compression-Precision Paradox: A Hybrid Architecture for Clinical EEG Report Generation with Guaranteed Measurement Accuracy",
+      "reason": "タイトルが臨床EEGレポート生成における圧縮と測定精度の両立を主題として明示しており、医療文書生成という異分野応用が主目的で、LLM推論システムの効率化への直接貢献は主題に含まれないため除外する。",
+      "source_url": "https://arxiv.org/abs/2602.10544",
+      "body_check": "title_screen_only; abstract_not_read; body_not_read",
+      "first_checked_at": "2026-12-02T21:05:00+09:00",
+      "last_checked_at": "2026-12-02T21:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 461
+    }
+  ],
+  "parent_run_key": "muse-r4-20261202-w18",
+  "chunk_index": 5,
+  "chunk_count": 5,
+  "source_record_count": 93
+}

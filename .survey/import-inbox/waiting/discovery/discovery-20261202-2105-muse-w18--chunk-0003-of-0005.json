@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-r4-20261202-w18::chunk-0003-of-0005",
+  "reference_main_sha": "3e5be87176fe0ce6f670c9b2d4ae7fcb1efbf839",
+  "origin": "discovery_worklist",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/CCET66260.2025.11199505",
+      "identity_tokens": [
+        "DOI:10.1109/CCET66260.2025.11199505"
+      ],
+      "title": "ECFMem: A Cognitive-Inspired Dual-Memory Framework for Long-Term Health Dialogue Management in Elderly Care",
+      "reason": "高齢者ケア対話向けに、短期記憶として注意KV対をバッファに保持し長期記憶を外部ベクトルDBの意味三つ組で管理するECFMemを提案するが、主目的は健康対話の記憶保持と応答関連性であり、推論基盤としてのKVキャッシュ最適化ではない。",
+      "source_url": "https://doi.org/10.1109/CCET66260.2025.11199505",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T21:05:00+09:00",
+      "last_checked_at": "2026-12-02T21:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 447
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/HPCC67675.2025.00075",
+      "identity_tokens": [
+        "DOI:10.1109/HPCC67675.2025.00075"
+      ],
+      "title": "DualFlowKT: Enhancing Knowledge Tracing Through Parallel Processing of Graph Structures and State Space Models",
+      "reason": "GNNとMamba状態空間モデルを並列処理するDualFlowKTで学生の知識状態を追跡する知識トレーシングの教育応用研究であり、計算効率の言及も同タスク内のモデル改善に留まりLLM推論システムへの貢献はない。",
+      "source_url": "https://doi.org/10.1109/HPCC67675.2025.00075",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T21:05:00+09:00",
+      "last_checked_at": "2026-12-02T21:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 448
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ICEACE67491.2025.11439887",
+      "identity_tokens": [
+        "DOI:10.1109/ICEACE67491.2025.11439887"
+      ],
+      "title": "Efficient Compression of BERT via Knowledge Distillation and Interpolative Decomposition",
+      "reason": "補間分解による低ランク化と知識蒸留でBERTの線形変換を圧縮しパラメータ数と計算量を減らす手法だが、要旨で強調される効果は訓練時間やメモリの削減であり、推論時デプロイの高速化の実測は具体的に示されていない。",
+      "source_url": "https://doi.org/10.1109/ICEACE67491.2025.11439887",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T21:05:00+09:00",
+      "last_checked_at": "2026-12-02T21:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 449
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/IJCNN60899.2024.10650133",
+      "identity_tokens": [
+        "DOI:10.1109/IJCNN60899.2024.10650133"
+      ],
+      "title": "SQMG: An Optimized Stochastic Quantization Method Using Multivariate Gaussians for Distributed Learning",
+      "reason": "多変量ガウスで勾配更新をモデル化する確率的量子化SQMGにより、分散学習の通信ボトルネックと量子化誤差を改善する研究であり、対象は学習時の勾配量子化であって推論向け量子化ではない。",
+      "source_url": "https://doi.org/10.1109/IJCNN60899.2024.10650133",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T21:05:00+09:00",
+      "last_checked_at": "2026-12-02T21:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 450
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/ISCAIT64916.2025.11010697",
+      "identity_tokens": [
+        "DOI:10.1109/ISCAIT64916.2025.11010697"
+      ],
+      "title": "Towards Informative Text Compression: A Linguistically guided Self-Information Method",
+      "reason": "言語的特徴で再スケールした自己情報を重要度として低重要度のテキスト単位を除去し、LLMが処理する入力長を短縮するテキスト圧縮法で、LLMLingua等の選択的文脈圧縮と比較しQA性能を保ちながら計算コスト削減に直結する、プロンプト圧縮としての直接的貢献である。",
+      "source_url": "https://doi.org/10.1109/ISCAIT64916.2025.11010697",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T21:05:00+09:00",
+      "last_checked_at": "2026-12-02T21:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 451
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/RICAI68060.2025.11385306",
+      "identity_tokens": [
+        "DOI:10.1109/RICAI68060.2025.11385306"
+      ],
+      "title": "MHD-Planner: High-Efficiency Motion Planning for Autonomous Driving with Hybrid Mamba-Attention",
+      "reason": "双方向Mambaと交差注意を組み合わせたPrismNetで拡散型動作計画をTransformer比2倍に高速化するが、主目的は自動運転の運動計画性能であり、推論高速化は同応用内のアーキテクチャ改善として位置付けられる。",
+      "source_url": "https://doi.org/10.1109/RICAI68060.2025.11385306",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T21:05:00+09:00",
+      "last_checked_at": "2026-12-02T21:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 452
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3552469.3555714",
+      "identity_tokens": [
+        "DOI:10.1145/3552469.3555714"
+      ],
+      "title": "Simulating Visual Mechanisms by Sequential Spatial-Channel Attention for Image Quality Assessment",
+      "reason": "空間・チャネルの逐次自己注意で人間の視覚機構を模擬し画像品質評価を行うTransformerモデルの研究であり、対象はIQAという画像応用タスクで、LLM推論や注意カーネルのシステム的最適化ではない。",
+      "source_url": "https://doi.org/10.1145/3552469.3555714",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T21:05:00+09:00",
+      "last_checked_at": "2026-12-02T21:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 453
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3772900.3772968",
+      "identity_tokens": [
+        "DOI:10.1145/3772900.3772968"
+      ],
+      "title": "A Stock Trend Prediction Method Based on the Fusion of State-Space Models and Self-Attention Mechanisms",
+      "reason": "Mamba状態空間モデルと自己注意を融合してCSI指数の株価トレンド予測精度を高める金融予測の応用研究であり、効率性の言及も予測モデル内部の系列処理に留まり推論システムへの貢献は確認できない。",
+      "source_url": "https://doi.org/10.1145/3772900.3772968",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T21:05:00+09:00",
+      "last_checked_at": "2026-12-02T21:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 454
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.52783/jisem.v10i61s.13518",
+      "identity_tokens": [
+        "DOI:10.52783/jisem.v10i61s.13518"
+      ],
+      "title": "Generative AI-based Agentic Applications: A Bifurcated Lifecycle Analysis of Training and Inference Paradigms",
+      "reason": "生成AIエージェント応用の訓練と推論の二分ライフサイクルを分析し、自己回帰デコードやレイテンシ最適化、スループット最大化、メモリ制約やハードウェア・ソフトウェア協調設計を論じるが、具体的な推論システムの新規機構や実装の提示ではなく分析・概説が中心のため貢献が薄い。",
+      "source_url": "https://doi.org/10.52783/jisem.v10i61s.13518",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T21:05:00+09:00",
+      "last_checked_at": "2026-12-02T21:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 455
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2109.08814",
+      "identity_tokens": [
+        "arXiv:2109.08814"
+      ],
+      "title": "Structured Pattern Pruning Using Regularization",
+      "reason": "言語モデルに対するIMPで生じる行列の構造化パターンを、正則化項で事前に誘導する構造化パターンプルーニングSPURを提案し、高スパース率でも性能を保持するモデル圧縮手法であり、推論向け圧縮への直接の技術的貢献が要旨で確認できる。",
+      "source_url": "https://arxiv.org/abs/2109.08814",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T21:05:00+09:00",
+      "last_checked_at": "2026-12-02T21:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 456
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2406.07775",
+      "identity_tokens": [
+        "arXiv:2406.07775"
+      ],
+      "title": "Self-attention-based non-linear basis transformations for compact latent space modelling of dynamic optical fibre transmission matrices",
+      "reason": "自己注意はマルチモード光ファイバ伝送行列を医療用内視鏡向けにコンパクトな潜在基底へ変換するための道具として使われており、対象は光ファイバの画像スクランブル補正であって、LLM推論やサービングの効率化とは無関係な異分野応用である。",
+      "source_url": "https://arxiv.org/abs/2406.07775",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T21:05:00+09:00",
+      "last_checked_at": "2026-12-02T21:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 457
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2502.10001",
+      "identity_tokens": [
+        "arXiv:2502.10001"
+      ],
+      "title": "EmbBERT: Attention under 2 MB memory",
+      "reason": "総メモリ2MBという極端な制約下で動作する小型言語モデルEmbBERTを提案し、コンパクトな埋め込み層と効率的な注意機構の再設計、8ビット量子化で781kBまで削減できることを示しており、オンデバイス推論への直接の技術的貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2502.10001",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T21:05:00+09:00",
+      "last_checked_at": "2026-12-02T21:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 458
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2507.22250",
+      "identity_tokens": [
+        "arXiv:2507.22250"
+      ],
+      "title": "Using Scaling Laws for Data Source Utility Estimation in Domain-Specific Pre-Training",
+      "reason": "対象は基盤モデルのドメイン特化事前学習におけるデータソースの有用性を、複数回のannealing実行からスケーリング則で推定する枠組みであり、扱うのは学習用データ調達の資源配分だけで、推論やサービングの効率化への直接の貢献はない。",
+      "source_url": "https://arxiv.org/abs/2507.22250",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T21:05:00+09:00",
+      "last_checked_at": "2026-12-02T21:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 459
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.16508",
+      "identity_tokens": [
+        "arXiv:2509.16508"
+      ],
+      "title": "Federated Learning with Ad-hoc Adapter Insertions: The Case of Soft-Embeddings for Training Classifier-as-Retriever",
+      "reason": "凍結した小型言語モデルの前にアダプタを挿入し、連合学習と差分プライバシーでRAG用エンコーダとclassifier-as-retrieverをオンライン学習する手法であり、最終目的は検索器の学習であって推論システムの効率化ではない。",
+      "source_url": "https://arxiv.org/abs/2509.16508",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T21:05:00+09:00",
+      "last_checked_at": "2026-12-02T21:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 460
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.17109",
+      "identity_tokens": [
+        "arXiv:2512.17109"
+      ],
+      "title": "Bridging Training and Merging Through Momentum-Aware Optimization",
+      "reason": "訓練中に蓄積した因子化モメンタムと曲率統計をモデルマージへ再利用する訓練・マージ統合の最適化枠組みであり、対象は学習とタスク別モデルの統合であって、推論時の計算・メモリ効率化への直接の貢献は要旨に示されていない。",
+      "source_url": "https://arxiv.org/abs/2512.17109",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T21:05:00+09:00",
+      "last_checked_at": "2026-12-02T21:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 461
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.19169",
+      "identity_tokens": [
+        "arXiv:2602.19169"
+      ],
+      "title": "Virtual Parameter Sharpening: Dynamic Low-Rank Perturbations for Inference-Time Reasoning Enhancement",
+      "reason": "凍結したTransformerの線形層へ活性化統計から動的低ランク摂動を推論時に付加するVPSを提案するが、目的は推論時適応による推論能力の向上であり、レイテンシやメモリ等の推論効率の改善が要旨で示されておらず、効率化への貢献は不明瞭である。",
+      "source_url": "https://arxiv.org/abs/2602.19169",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T21:05:00+09:00",
+      "last_checked_at": "2026-12-02T21:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 462
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1016/j.specom.2025.103300",
+      "identity_tokens": [
+        "DOI:10.1016/j.specom.2025.103300"
+      ],
+      "title": "DVSA: A focused and efficient sparse attention via explicit selection for speech recognition",
+      "reason": "タイトルに音声認識向けのスパース注意であることが明示されており、対象は音声認識という応用分野のモデルであって、LLM推論システムへの直接の技術的貢献を示す主題ではないため、タイトル段階で異分野と判定した。",
+      "source_url": "https://doi.org/10.1016/j.specom.2025.103300",
+      "body_check": "title_screen_only; abstract_not_read; body_not_read",
+      "first_checked_at": "2026-12-02T21:05:00+09:00",
+      "last_checked_at": "2026-12-02T21:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 19
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:9840bf60c55912ac03054a8034b7e2fa6631e5ea",
+      "identity_tokens": [
+        "SemanticScholar:9840bf60c55912ac03054a8034b7e2fa6631e5ea"
+      ],
+      "title": "RPATH: Explaining Time Series Mixture of Experts Routing via Ensemble Consensus and Structural Robustness",
+      "reason": "タイトルに時系列データのMixture of Expertsルーティングの説明可能性を扱うことが明示されており、対象は時系列モデルの解釈手法であって、LLMのMoE推論やサービングの効率化を主題とする論文ではないためタイトルで判定した。",
+      "source_url": "https://www.semanticscholar.org/paper/9840bf60c55912ac03054a8034b7e2fa6631e5ea",
+      "body_check": "title_screen_only; abstract_not_read; body_not_read",
+      "first_checked_at": "2026-12-02T21:05:00+09:00",
+      "last_checked_at": "2026-12-02T21:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 29
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1016/j.jnca.2025.104178",
+      "identity_tokens": [
+        "DOI:10.1016/j.jnca.2025.104178"
+      ],
+      "title": "FDGAT-WTA: A dynamic detection model for web tracking and advertising based on improved graph attention networks",
+      "reason": "タイトルにグラフ注意ネットワークによるWebトラッキング・広告検出モデルであることが明示されており、対象はWeb追跡検出という応用分野であって、LLM推論・サービング・デコード等の推論システムとは無関係な主題である。",
+      "source_url": "https://doi.org/10.1016/j.jnca.2025.104178",
+      "body_check": "title_screen_only; abstract_not_read; body_not_read",
+      "first_checked_at": "2026-12-02T21:05:00+09:00",
+      "last_checked_at": "2026-12-02T21:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 34
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ITSC60802.2025.11423770",
+      "identity_tokens": [
+        "DOI:10.1109/ITSC60802.2025.11423770"
+      ],
+      "title": "Map-Free Trajectory Prediction via Dual-Path Spatial-Temporal Network with Mamba",
+      "reason": "タイトルにMambaを用いた地図なし軌跡予測であることが明示されており、対象は交通分野の軌跡予測という応用タスクであって、LLM推論システムの効率化やサービング機構を主題とする論文ではないためタイトルで判定した。",
+      "source_url": "https://doi.org/10.1109/ITSC60802.2025.11423770",
+      "body_check": "title_screen_only; abstract_not_read; body_not_read",
+      "first_checked_at": "2026-12-02T21:05:00+09:00",
+      "last_checked_at": "2026-12-02T21:05:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 37
+    }
+  ],
+  "parent_run_key": "muse-r4-20261202-w18",
+  "chunk_index": 3,
+  "chunk_count": 5,
+  "source_record_count": 93
+}
