@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-84efc1cd8b294bc4-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.20421",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.20421",
+    "identity_tokens": [
+      "arXiv:2603.20421"
+    ],
+    "reason": "一次要旨のHawkeyeはTensor Coreの行列積の丸めや蓄積順序を解析しCPUで完全再現する枠組みで、GPU演算という推論基盤の低レイヤには触れるが、目的は学習・推論の監査と再現性であり、推論性能や配備への直接貢献はないため。",
+    "first_checked_at": "2026-12-02T22:45:55+00:00",
+    "last_checked_at": "2026-12-02T22:45:55+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Hawkeye: Reproducing GPU-Level Non-Determinism"
+  },
+  "processed_at": "2026-12-02T22:45:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-84efc1cd8b29",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

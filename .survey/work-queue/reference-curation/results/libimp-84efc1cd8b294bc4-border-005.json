@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-84efc1cd8b294bc4-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.16370",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.16370",
+    "identity_tokens": [
+      "arXiv:2608.16370"
+    ],
+    "reason": "一次要旨はコンテキスト圧縮がタスク完了率を変えずに状態の再取得という対話コストを増やすことを測定プロトコルで示す評価研究であり、圧縮による推論効率化と関係はするが、圧縮機構や推論システムの改善を提案していないため。",
+    "first_checked_at": "2026-12-02T22:45:54+00:00",
+    "last_checked_at": "2026-12-02T22:45:54+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "What Does Context Compression Cost an Agent? Interaction Costs Unrevealed by Task-Completion Metrics"
+  },
+  "processed_at": "2026-12-02T22:45:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-84efc1cd8b29",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-02T22:44:32+00:00",
-  "record_count": 11820,
+  "updated_at": "2026-12-02T22:45:56+00:00",
+  "record_count": 11828,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -183111,10 +183111,18 @@
       "identity_tokens": [
         "arXiv:2606.20629"
       ],
-      "reason": "プランナー等の役割ごとにモデル割当とAPI・自己ホスト等の配置方式を変えたエージェントチームのコスト・精度パレート frontier を測るベンチマークAgentCARDの提案であり、配置最適化の計測枠組みに留まりサービング機構自体の新規貢献は薄い。",
+      "reason": "一次要旨のAgentCARDは役割分担とAPI／自己ホスト等の配置モードを変えてLLMエージェントチームのコスト―精度フロンティアを測るベンチマークであり、配置判断には関係するが、新しい推論・配備システム機構を提案するものではないため。",
       "first_checked_at": "2026-12-02T22:22:32+00:00",
-      "last_checked_at": "2026-12-02T22:22:32+00:00",
+      "last_checked_at": "2026-12-02T22:45:54+00:00",
       "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w",
         "worklist"
       ],
       "borderline_recheck_count": 0,
@@ -183291,29 +183299,14 @@
       "identity_tokens": [
         "arXiv:2605.08505"
       ],
-      "reason": "固定クエリとランダムなキー集合に対するsoftmax自己注意の長文脈極限を理論解析し、選択性が現れる臨界スケールと注意重みの極限法則を示すが、推論高速化の手法や実装を提案するものではなく理論的関連に留まる。",
+      "reason": "固定クエリとランダムなキー集合に対するsoftmax自己注意の長文脈極限を解析し、選択性が現れる臨界スケールβ_n*や注意重みの極限法則を理論的に導く研究で、長文脈注意の挙動理解には関係するが、カーネル・KVキャッシュ・実行方式など推論システムとして実装される機構の提案は要旨にない。",
       "first_checked_at": "2026-12-02T22:22:33+00:00",
-      "last_checked_at": "2026-12-02T22:22:33+00:00",
+      "last_checked_at": "2026-12-02T22:45:55+00:00",
       "linked_from": [
         "worklist"
       ],
       "borderline_recheck_count": 0,
       "title": "Scaling Limits of Long-Context Transformers"
-    },
-    "arXiv:2608.12719": {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2608.12719",
-      "identity_tokens": [
-        "arXiv:2608.12719"
-      ],
-      "reason": "クエリを費用対効果の高いLLMへ割り当てる問題を逆オークションとして定式化するEA-RAMで、提供者の自己予測誤差をモデル化し誘因両立性を示すが、市場メカニズム設計が中心でサービング実行機構の貢献は薄い。",
-      "first_checked_at": "2026-12-02T22:22:33+00:00",
-      "last_checked_at": "2026-12-02T22:22:33+00:00",
-      "linked_from": [
-        "worklist"
-      ],
-      "borderline_recheck_count": 0,
-      "title": "Error-Aware Reverse Auction Mechanism for Large Language Model Routing"
     },
     "arXiv:2608.17124": {
       "classification": "borderline",
@@ -183321,9 +183314,9 @@
       "identity_tokens": [
         "arXiv:2608.17124"
       ],
-      "reason": "隠れ状態から正解信号を読むCASEは推論時の候補選択・デコード段階に介入する手法だが、目的はサンプリング回答の統合精度向上であり推論効率化への貢献は限定的なため境界とする。",
+      "reason": "CASEはサンプルされた複数回答から正解を選ぶため、回答トークンの隠れ状態に線形ゲートを学習し、選択が多数決を上回るかを事前に予測するdecodability指標を提案するテスト時情報融合の研究であり、推論時の選択機構には触れるものの、目的は精度向上で、サンプリングや検証にかかる推論コストの削減は要旨で示されていない。",
       "first_checked_at": "2026-12-02T22:22:33+00:00",
-      "last_checked_at": "2026-12-02T22:22:33+00:00",
+      "last_checked_at": "2026-12-02T22:45:55+00:00",
       "linked_from": [
         "worklist"
       ],
@@ -183472,10 +183465,18 @@
       "identity_tokens": [
         "arXiv:2602.02386"
       ],
-      "reason": "スキルプロファイルに基づき予算制約下で適切なLLMを選ぶBELLAというモデル選択・ルーティング枠組みで、解釈可能な能力行列と多目的最適化を用いるが、推論実行系の高速化機構ではなく選択支援の色合いが強い。",
+      "reason": "一次要旨のBELLAはスキルプロファイリングと多目的最適化でタスクに合うLLMを選ぶ枠組みで、コストを意識したモデル選択・ルーティングに隣接するが、提示されるのは選択の解釈可能性と推奨であり、推論基盤やルーティング機構そのものの実装・性能改善ではないため。",
       "first_checked_at": "2026-12-02T22:22:35+00:00",
-      "last_checked_at": "2026-12-02T22:22:35+00:00",
+      "last_checked_at": "2026-12-02T22:45:54+00:00",
       "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w",
         "worklist"
       ],
       "borderline_recheck_count": 0,
@@ -183487,10 +183488,18 @@
       "identity_tokens": [
         "arXiv:2604.02334"
       ],
-      "reason": "大規模マルチエージェントのAgentic Web向け五層アーキテクチャHolosで、効率的なエージェント生成・ホスティングエンジンや市場駆動オーケストレータを含むものの、主眼は協調と価値循環の生態系設計で推論システムへの技術的貢献は間接的である。",
+      "reason": "一次要旨のHolosはエージェント生成・ホスティングエンジンや市場駆動オーケストレータを含む5層のマルチエージェント基盤を掲げるが、推論の実行方式・コスト・性能に関する具体的な機構や測定が要旨では不明瞭で、エコシステム構想の色合いが強いため。",
       "first_checked_at": "2026-12-02T22:22:35+00:00",
-      "last_checked_at": "2026-12-02T22:22:35+00:00",
+      "last_checked_at": "2026-12-02T22:45:55+00:00",
       "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w",
         "worklist"
       ],
       "borderline_recheck_count": 0,
@@ -183502,9 +183511,9 @@
       "identity_tokens": [
         "arXiv:2606.02359"
       ],
-      "reason": "マルチエージェント間の多階通信MOCで多ホップ依存を捉える証拠ストリームと意味・トポロジー統合によりトークン制約下で通信コストを下げるとするが、対象はエージェント間通信の最適化であり単体LLM推論基盤への貢献は周辺的である。",
+      "reason": "MOCはマルチエージェント間のメッセージ伝達を多階層の証拠ストリームとして再構成し、Semantic-Topological Mergingでトークン制約内に意味忠実度を保ちながら通信コストを下げるとするが、主目的はエージェント協調のタスク性能向上であり、単体LLMの推論実行やサービング機構への適用は要旨で示されていない。",
       "first_checked_at": "2026-12-02T22:22:35+00:00",
-      "last_checked_at": "2026-12-02T22:22:35+00:00",
+      "last_checked_at": "2026-12-02T22:45:55+00:00",
       "linked_from": [
         "worklist"
       ],
@@ -183517,29 +183526,14 @@
       "identity_tokens": [
         "arXiv:2608.07583"
       ],
-      "reason": "マルチエージェントのルーティングが実際に得かどうかをデプロイ前に認証するRouteGuardで、ルーティング利得の分解と有限標本認証区間を与えるが、ルータ自体の高速化ではなく利得認証の枠組みである。",
+      "reason": "RouteGuardはLLMルーティングの利得をG=πΔ_Eへ分解し、補完性やAUCではなく条件付き後悔汎関数で配備可能な利得を有限標本で認証する枠組みであり、ルーティングというサービング周辺の判断には関係するが、ルータ自体や推論実行を改善する機構ではなく、認証・評価方法論に留まる。",
       "first_checked_at": "2026-12-02T22:22:35+00:00",
-      "last_checked_at": "2026-12-02T22:22:35+00:00",
+      "last_checked_at": "2026-12-02T22:45:55+00:00",
       "linked_from": [
         "worklist"
       ],
       "borderline_recheck_count": 0,
       "title": "RouteGuard: Certifying Routing Gain in LLM Multi-Agent Systems When Complementarity Is Not Enough"
-    },
-    "arXiv:2608.21027": {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2608.21027",
-      "identity_tokens": [
-        "arXiv:2608.21027"
-      ],
-      "reason": "0.5Bの軽量比較器がエージェントの行動候補を比較して助言するCOTAにより再学習なしで信頼性と性能・コストのトレードオフを改善するが、対象はエージェント実行時介入でありデコードやサービング基盤そのものではない。",
-      "first_checked_at": "2026-12-02T22:22:35+00:00",
-      "last_checked_at": "2026-12-02T22:22:35+00:00",
-      "linked_from": [
-        "worklist"
-      ],
-      "borderline_recheck_count": 0,
-      "title": "Don't Solve, Just Compare: Tiny Advisors for Runtime Intervention in LLM Agents"
     },
     "arXiv:2603.09180": {
       "classification": "borderline",
@@ -184637,6 +184631,198 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Learning What to Share and What to Personalize: Hierarchical Strategy Co-Evolution for Agent Memory"
+    },
+    "SemanticScholar:b9d4d87ea78099da5ba3c4351b0889dc203a9ba2": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:b9d4d87ea78099da5ba3c4351b0889dc203a9ba2",
+      "identity_tokens": [
+        "SemanticScholar:b9d4d87ea78099da5ba3c4351b0889dc203a9ba2"
+      ],
+      "reason": "一次要旨（arXiv:2003.07845）はTransformer向けにバッチ正規化の不安定さの原因を分析しPowerNormを提案するが、対象は学習時の正規化手法であり、推論のスループット・レイテンシ・メモリへの効果は要旨で示されず、推論システムへの直接貢献は薄いため。",
+      "first_checked_at": "2026-12-02T22:45:54+00:00",
+      "last_checked_at": "2026-12-02T22:45:54+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PowerNorm: Rethinking Batch Normalization in Transformers"
+    },
+    "arXiv:2608.01056": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.01056",
+      "identity_tokens": [
+        "arXiv:2608.01056"
+      ],
+      "reason": "一次要旨のCompressAgentはエージェント制御コンテキストの圧縮が保持率予算ごとに実行信頼性をどう変えるかを測る環境検証ベンチマークで、コンテキスト圧縮という推論コスト技術の評価にはなるが、圧縮手法や推論システム自体の新規貢献ではないため。",
+      "first_checked_at": "2026-12-02T22:45:54+00:00",
+      "last_checked_at": "2026-12-02T22:45:54+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Control Under Compression: Reliability Frontiers for Tool-Using Agents"
+    },
+    "arXiv:2608.16370": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.16370",
+      "identity_tokens": [
+        "arXiv:2608.16370"
+      ],
+      "reason": "一次要旨はコンテキスト圧縮がタスク完了率を変えずに状態の再取得という対話コストを増やすことを測定プロトコルで示す評価研究であり、圧縮による推論効率化と関係はするが、圧縮機構や推論システムの改善を提案していないため。",
+      "first_checked_at": "2026-12-02T22:45:54+00:00",
+      "last_checked_at": "2026-12-02T22:45:54+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "What Does Context Compression Cost an Agent? Interaction Costs Unrevealed by Task-Completion Metrics"
+    },
+    "arXiv:2607.12267": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.12267",
+      "identity_tokens": [
+        "arXiv:2607.12267"
+      ],
+      "reason": "一次要旨のSLEUTHは確認済み事実・仮説・未解決質問からなる構造化された認識的ワーキングメモリで言語エージェントの多段推論を改善するが、主目的は推論精度であり、コンテキスト管理の推論コストやスループットへの効果は要旨で示されないため。",
+      "first_checked_at": "2026-12-02T22:45:54+00:00",
+      "last_checked_at": "2026-12-02T22:45:54+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Track, Rank, Crack: Epistemic Working Memory Scales Multi-Hop Reasoning in Language Agents"
+    },
+    "arXiv:2609.23570": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.23570",
+      "identity_tokens": [
+        "arXiv:2609.23570"
+      ],
+      "reason": "一次要旨のVibeMemBenchはコーディングエージェント向け永続メモリシステムを実リポジトリ課題で評価するベンチマークであり、メモリシステムの評価設計には関係するが、メモリ機構や推論システム自体の新規技術ではないため。",
+      "first_checked_at": "2026-12-02T22:45:55+00:00",
+      "last_checked_at": "2026-12-02T22:45:55+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "VibeMemBench: Evaluating Memory Systems for Coding Agents on Real Repository Coding Tasks"
+    },
+    "arXiv:2603.20421": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.20421",
+      "identity_tokens": [
+        "arXiv:2603.20421"
+      ],
+      "reason": "一次要旨のHawkeyeはTensor Coreの行列積の丸めや蓄積順序を解析しCPUで完全再現する枠組みで、GPU演算という推論基盤の低レイヤには触れるが、目的は学習・推論の監査と再現性であり、推論性能や配備への直接貢献はないため。",
+      "first_checked_at": "2026-12-02T22:45:55+00:00",
+      "last_checked_at": "2026-12-02T22:45:55+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Hawkeye: Reproducing GPU-Level Non-Determinism"
+    },
+    "DOI:10.7759/s44389-026-00047-5": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.7759/s44389-026-00047-5",
+      "identity_tokens": [
+        "DOI:10.7759/s44389-026-00047-5"
+      ],
+      "reason": "ASEAN諸言語へのLLM適応を語彙拡張・地域フルスタック事前学習・トークンフリー方式の3経路で分析し、Embedding Sparsity Riskという概念指標とトークナイゼーションの効率-可塑性トレードオフを提示するが、著者自身が概念的枠組みと分析的レビューと位置づけ、新しい推論機構やサービング方式の実装・実測は要旨にないため、推論システムへの貢献は概念整理の域に留まる。",
+      "first_checked_at": "2026-12-02T22:45:55+00:00",
+      "last_checked_at": "2026-12-02T22:45:55+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Beyond the Tokenization Bottleneck: A Conceptual Framework for Efficiency-Plasticity Trade-Offs in ASEAN Large Language Model Adaptation"
+    },
+    "arXiv:2601.03100": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.03100",
+      "identity_tokens": [
+        "arXiv:2601.03100"
+      ],
+      "reason": "凍結した視覚エンコーダの複数層特徴をテキスト条件で重み付け融合する軽量モジュールTGIFにより、LLaVA-1.5-7Bの幻覚を抑えVQA等を改善する内容で、追加オーバーヘッドは小さいとされるものの、目的は視覚グラウンディングの精度向上であり、推論時のメモリ・スループット・スケジューリングへの効果は要旨で示されていない。",
+      "first_checked_at": "2026-12-02T22:45:55+00:00",
+      "last_checked_at": "2026-12-02T22:45:55+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Text-Guided Layer Fusion Mitigates Hallucination in Multimodal LLMs"
+    },
+    "arXiv:2604.27221": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.27221",
+      "identity_tokens": [
+        "arXiv:2604.27221"
+      ],
+      "reason": "Web2BigTableは上位オーケストレータと並列ワーカエージェント、共有ワークスペースと外部メモリでWeb検索結果を表へ集約する二層マルチエージェント応用システムであり、並列実行や冗長探索の削減はあるものの、評価軸はWideSearchの成功率とRow F1で、LLM推論基盤としての処理性能やコストへの貢献は要旨で具体化されていない。",
+      "first_checked_at": "2026-12-02T22:45:55+00:00",
+      "last_checked_at": "2026-12-02T22:45:55+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Web2BigTable: A Bi-Level Multi-Agent LLM System for Internet-Scale Information Search and Extraction"
+    },
+    "arXiv:2601.19568": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.19568",
+      "identity_tokens": [
+        "arXiv:2601.19568"
+      ],
+      "reason": "FuseSearchはコードローカリゼーションエージェントの並列ツール実行を品質-効率の共同最適化として再定式化し、SFTとRLで探索幅を適応的に変えて93.6%の高速化とトークン削減をSWE-bench Verifiedで示すが、対象は特定のソフトウェア開発エージェント応用であり、汎用のLLM推論実行系やサービングへの機構の一般性は要旨で確認できない。",
+      "first_checked_at": "2026-12-02T22:45:55+00:00",
+      "last_checked_at": "2026-12-02T22:45:55+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Learning Adaptive Parallel Execution for Efficient Code Localization"
     }
   }
 }

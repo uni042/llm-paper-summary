@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-84efc1cd8b294bc4-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.16162",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.16162",
+    "identity_tokens": [
+      "arXiv:2606.16162"
+    ],
+    "reason": "一次要旨のAutoDecompilerはコンパイル・実行・入出力テストのフィードバックでバイナリ逆コンパイル結果を反復修正するよう強化学習で訓練する手法であり、主目的はセキュリティ解析向けのコード生成応用で、推論システムへの貢献は要旨にないため。",
+    "first_checked_at": "2026-12-02T22:22:35+00:00",
+    "last_checked_at": "2026-12-02T22:45:55+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w",
+      "worklist"
+    ],
+    "title": "Binary Decompilation LLM with Feedback-Driven Multi-Turn Refinement"
+  },
+  "processed_at": "2026-12-02T22:45:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-84efc1cd8b29",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

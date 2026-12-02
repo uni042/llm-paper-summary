@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d323b1b370a0188b-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.48550/arxiv.2604.21916",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.48550/arxiv.2604.21916",
+    "identity_tokens": [
+      "DOI:10.48550/arxiv.2604.21916",
+      "arXiv:2604.21916"
+    ],
+    "reason": "一次要旨のMathDuelsはモデル同士が数学問題を作り合い解き合う自己対戦ベンチマークで、Raschモデルで解題能力と出題能力を推定する評価研究であり、LLM推論システムの実行技術とは無関係であるため。",
+    "first_checked_at": "2026-12-02T22:22:33+00:00",
+    "last_checked_at": "2026-12-02T22:45:55+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w",
+      "worklist"
+    ],
+    "title": "MathDuels: Evaluating LLMs as Problem Posers and Solvers"
+  },
+  "processed_at": "2026-12-02T22:45:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d323b1b370a0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

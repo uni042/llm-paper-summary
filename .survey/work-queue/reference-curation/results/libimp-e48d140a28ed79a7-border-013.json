@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e48d140a28ed79a7-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.07583",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.07583",
+    "identity_tokens": [
+      "arXiv:2608.07583"
+    ],
+    "reason": "RouteGuardはLLMルーティングの利得をG=πΔ_Eへ分解し、補完性やAUCではなく条件付き後悔汎関数で配備可能な利得を有限標本で認証する枠組みであり、ルーティングというサービング周辺の判断には関係するが、ルータ自体や推論実行を改善する機構ではなく、認証・評価方法論に留まる。",
+    "first_checked_at": "2026-12-02T22:22:35+00:00",
+    "last_checked_at": "2026-12-02T22:45:55+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "RouteGuard: Certifying Routing Gain in LLM Multi-Agent Systems When Complementarity Is Not Enough"
+  },
+  "processed_at": "2026-12-02T22:45:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e48d140a28ed",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-84efc1cd8b294bc4-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.02386",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.02386",
+    "identity_tokens": [
+      "arXiv:2602.02386"
+    ],
+    "reason": "一次要旨のBELLAはスキルプロファイリングと多目的最適化でタスクに合うLLMを選ぶ枠組みで、コストを意識したモデル選択・ルーティングに隣接するが、提示されるのは選択の解釈可能性と推奨であり、推論基盤やルーティング機構そのものの実装・性能改善ではないため。",
+    "first_checked_at": "2026-12-02T22:22:35+00:00",
+    "last_checked_at": "2026-12-02T22:45:54+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w",
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Trust by Design: Skill Profiles for Transparent, Cost-Aware LLM Routing"
+  },
+  "processed_at": "2026-12-02T22:45:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-84efc1cd8b29",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

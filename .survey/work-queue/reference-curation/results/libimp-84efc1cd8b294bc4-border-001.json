@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-84efc1cd8b294bc4-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:b9d4d87ea78099da5ba3c4351b0889dc203a9ba2",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:b9d4d87ea78099da5ba3c4351b0889dc203a9ba2",
+    "identity_tokens": [
+      "SemanticScholar:b9d4d87ea78099da5ba3c4351b0889dc203a9ba2"
+    ],
+    "reason": "一次要旨（arXiv:2003.07845）はTransformer向けにバッチ正規化の不安定さの原因を分析しPowerNormを提案するが、対象は学習時の正規化手法であり、推論のスループット・レイテンシ・メモリへの効果は要旨で示されず、推論システムへの直接貢献は薄いため。",
+    "first_checked_at": "2026-12-02T22:45:54+00:00",
+    "last_checked_at": "2026-12-02T22:45:54+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "PowerNorm: Rethinking Batch Normalization in Transformers"
+  },
+  "processed_at": "2026-12-02T22:45:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-84efc1cd8b29",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
