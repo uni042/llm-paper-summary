@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e77c876779fe7aaa-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1016/j.iotcps.2025.01.001",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1016/j.iotcps.2025.01.001",
+    "identity_tokens": [
+      "DOI:10.1016/j.iotcps.2025.01.001"
+    ],
+    "reason": "要旨はサイバーセキュリティにおける生成AI・LLMの応用と脆弱性を侵入検知やマルウェア検出等の観点で総覧するレビューであり、セキュリティ応用が主題で推論システム技術は扱われていない。",
+    "first_checked_at": "2026-12-02T22:22:35+00:00",
+    "last_checked_at": "2026-12-02T22:22:35+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Generative AI in cybersecurity: A comprehensive review of LLM applications and vulnerabilities"
+  },
+  "processed_at": "2026-12-02T22:22:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e77c876779fe",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

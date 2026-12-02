@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-458b78919677cafe-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.17124",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.17124",
+    "identity_tokens": [
+      "arXiv:2608.17124"
+    ],
+    "reason": "隠れ状態から正解信号を読むCASEは推論時の候補選択・デコード段階に介入する手法だが、目的はサンプリング回答の統合精度向上であり推論効率化への貢献は限定的なため境界とする。",
+    "first_checked_at": "2026-12-02T22:22:33+00:00",
+    "last_checked_at": "2026-12-02T22:22:33+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "A decodability criterion predicts when hidden-state selection beats majority voting in large language models"
+  },
+  "processed_at": "2026-12-02T22:22:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-458b78919677",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4f9de3eab79babde-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2410.18287",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2410.18287",
+    "identity_tokens": [
+      "arXiv:2410.18287"
+    ],
+    "reason": "LLMプルーニングでタスク別小規模言語モデルを抽出・再結合し微調整と推論を効率化すると述べるが、主眼は連合学習による再構成とプライバシーで推論システムとしての機構や実測が不明瞭なため境界的である。",
+    "first_checked_at": "2026-12-02T22:22:34+00:00",
+    "last_checked_at": "2026-12-02T22:22:34+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "LEGO: Language Model Building Blocks"
+  },
+  "processed_at": "2026-12-02T22:22:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4f9de3eab79b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

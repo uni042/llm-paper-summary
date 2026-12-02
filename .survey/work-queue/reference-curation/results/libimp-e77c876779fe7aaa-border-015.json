@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e77c876779fe7aaa-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.16490",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.16490",
+    "identity_tokens": [
+      "arXiv:2602.16490"
+    ],
+    "reason": "層ブロックのループ再利用と深さ成長を反復計算の観点で統一し、推論時ループで推論精度が上がることを示すが、目的は精度と機構解明であり、遅延やコスト削減など推論効率への直接貢献は薄い。",
+    "first_checked_at": "2026-12-02T22:22:35+00:00",
+    "last_checked_at": "2026-12-02T22:22:35+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "From Growing to Looping: A Unified View of Iterative Computation in LLMs"
+  },
+  "processed_at": "2026-12-02T22:22:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e77c876779fe",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

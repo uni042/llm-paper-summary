@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1552a5107c692f0a-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2311.03235",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2311.03235",
+    "identity_tokens": [
+      "arXiv:2311.03235"
+    ],
+    "reason": "自己注意をp-Laplacian正則化の観点で再解釈し注意重み付けを変えるTransformer変種を提案するが、評価はベンチマーク精度であり推論速度やメモリ等の推論システム効果は確認できない。",
+    "first_checked_at": "2026-12-02T22:22:33+00:00",
+    "last_checked_at": "2026-12-02T22:22:33+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "p-Laplacian Transformer"
+  },
+  "processed_at": "2026-12-02T22:22:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1552a5107c69",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2e85259dc1f01bb3-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.36227/techrxiv.176620829.92520878/v1",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.36227/techrxiv.176620829.92520878/v1",
+    "identity_tokens": [
+      "DOI:10.36227/techrxiv.176620829.92520878/v1"
+    ],
+    "reason": "大規模視覚言語モデルのアーキテクチャ設計空間をRepresentation・Modeling・Generationの三段階で整理する調査であり、対象はモデル設計の分類であって推論システムの実行機構ではない。",
+    "first_checked_at": "2026-12-02T22:22:33+00:00",
+    "last_checked_at": "2026-12-02T22:22:33+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "A Survey of Architectural Design in Large Vision-Language Models"
+  },
+  "processed_at": "2026-12-02T22:22:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2e85259dc1f0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

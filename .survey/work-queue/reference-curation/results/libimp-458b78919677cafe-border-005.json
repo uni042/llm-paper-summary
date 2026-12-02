@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-458b78919677cafe-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.12719",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.12719",
+    "identity_tokens": [
+      "arXiv:2608.12719"
+    ],
+    "reason": "クエリを費用対効果の高いLLMへ割り当てる問題を逆オークションとして定式化するEA-RAMで、提供者の自己予測誤差をモデル化し誘因両立性を示すが、市場メカニズム設計が中心でサービング実行機構の貢献は薄い。",
+    "first_checked_at": "2026-12-02T22:22:33+00:00",
+    "last_checked_at": "2026-12-02T22:22:33+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Error-Aware Reverse Auction Mechanism for Large Language Model Routing"
+  },
+  "processed_at": "2026-12-02T22:22:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-458b78919677",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
