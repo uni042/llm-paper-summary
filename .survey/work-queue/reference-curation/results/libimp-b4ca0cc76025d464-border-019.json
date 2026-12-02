@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b4ca0cc76025d464-border-019",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2011.07164",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2011.07164",
+    "identity_tokens": [
+      "arXiv:2011.07164"
+    ],
+    "reason": "機械翻訳のノイズチャネルモデルによる推論を効率的な近似でアンサンブル並みに高速化しWMTルーマニア語-英語翻訳で精度を上げる研究である。系列変換モデルのデコード推論高速化という接点はあるが、対象は現代的なLLMサービングではなく翻訳専用の再スコアリングであり、LLM推論基盤への貢献の範囲は限定的である。",
+    "first_checked_at": "2026-12-02T11:32:53+00:00",
+    "last_checked_at": "2026-12-02T11:32:53+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Language Models not just for Pre-training: Fast Online Neural Noisy Channel Modeling"
+  },
+  "processed_at": "2026-12-02T11:32:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b4ca0cc76025",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

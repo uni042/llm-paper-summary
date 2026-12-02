@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5b60f63951a4955a-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1002/qub2.70016",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1002/qub2.70016",
+    "identity_tokens": [
+      "DOI:10.1002/qub2.70016"
+    ],
+    "reason": "薬剤テキスト情報を条件とする拡散Transformer（PertDiT）で薬剤摂動後の転写応答を生成・予測し、創薬や個別化医療への応用を評価している。対象はトランスクリプトーム予測というバイオ分野の応用であり、LLM推論システムへの直接貢献はないためunrelatedとする。",
+    "first_checked_at": "2026-12-02T11:32:52+00:00",
+    "last_checked_at": "2026-12-02T11:32:52+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Predicting drug‐perturbed transcriptional responses using multi‐conditional diffusion transformer"
+  },
+  "processed_at": "2026-12-02T11:32:52+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5b60f63951a4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

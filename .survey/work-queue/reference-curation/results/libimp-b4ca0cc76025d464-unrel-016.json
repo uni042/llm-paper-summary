@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b4ca0cc76025d464-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2512.15274",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2512.15274",
+    "identity_tokens": [
+      "arXiv:2512.15274"
+    ],
+    "reason": "検証可能報酬による強化学習で生成冒頭のprefixトークンに最適化を集中させるPPPOを提案し、学習トークンを減らしつつ推論タスク精度を上げる学習手法である。prefixは生成系列の冒頭を指す学習対象の区分であり、プリフィックスキャッシュや推論時デコードの高速化機構ではないため、LLM推論システムへの直接貢献はない。",
+    "first_checked_at": "2026-12-02T11:32:53+00:00",
+    "last_checked_at": "2026-12-02T11:32:53+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Well Begun, Half Done: Reinforcement Learning with Prefix Optimization for LLM Reasoning"
+  },
+  "processed_at": "2026-12-02T11:32:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b4ca0cc76025",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

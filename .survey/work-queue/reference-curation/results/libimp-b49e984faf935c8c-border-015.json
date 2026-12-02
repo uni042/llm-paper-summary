@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b49e984faf935c8c-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2406.10267",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2406.10267",
+    "identity_tokens": [
+      "arXiv:2406.10267"
+    ],
+    "reason": "貪欲デコードの代わりに次トークン分布の期待値を用いる方法と確率ベースの木サンプリングでデコード結果を改善する検討でありデコード手法自体に触れているが、主目的はSummEvalでの読解スコアリングの精度向上であり推論効率やサービングへの効果は示されていないため周辺的な関連にとどまる。",
+    "first_checked_at": "2026-12-02T11:32:53+00:00",
+    "last_checked_at": "2026-12-02T11:32:53+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Unused information in token probability distribution of generative LLM: improving LLM reading comprehension through calculation of expected values"
+  },
+  "processed_at": "2026-12-02T11:32:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b49e984faf93",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

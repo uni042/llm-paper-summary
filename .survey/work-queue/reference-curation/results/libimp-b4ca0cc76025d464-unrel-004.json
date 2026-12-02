@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b4ca0cc76025d464-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2307.07950",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2307.07950",
+    "identity_tokens": [
+      "arXiv:2307.07950"
+    ],
+    "reason": "分散深層学習の学習において、更新の重要度に応じて集約（同期）通信を行うかどうかをステップごとに動的に選ぶSelSyncを提案し、BSPと同等以上の精度を保ちながら学習時間を最大14倍短縮する研究である。同期選択の最適化は学習時の通信削減が目的であり、推論の分散実行やスケジューリングとは別問題であるため、学習単独の高速化として対象外とした。",
+    "first_checked_at": "2026-12-02T11:32:53+00:00",
+    "last_checked_at": "2026-12-02T11:32:53+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Accelerating Distributed ML Training via Selective Synchronization"
+  },
+  "processed_at": "2026-12-02T11:32:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b4ca0cc76025",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

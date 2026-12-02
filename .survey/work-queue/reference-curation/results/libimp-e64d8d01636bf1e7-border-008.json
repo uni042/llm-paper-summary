@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e64d8d01636bf1e7-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1007/s10032-025-00542-w",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1007/s10032-025-00542-w",
+    "identity_tokens": [
+      "DOI:10.1007/s10032-025-00542-w"
+    ],
+    "reason": "マルチモーダル文書Transformerエンコーダを、学習段階ごとの内部信号と外部信号で小さな生徒モデルへ蒸留するSlimDocを提案し、ラベルなしでも教師性能の96%程度を保つ軽量モデルを作るが、主目的は文書理解という応用タスクのモデル小型化であり、LLM推論システムとしてのサービング機構は扱われていない。",
+    "first_checked_at": "2026-12-02T11:32:54+00:00",
+    "last_checked_at": "2026-12-02T11:32:54+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "SlimDoc: lightweight distillation of document transformer models"
+  },
+  "processed_at": "2026-12-02T11:32:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e64d8d01636b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

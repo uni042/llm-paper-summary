@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8edde16a658287e3-border-017",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2502.02908",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2502.02908",
+    "identity_tokens": [
+      "arXiv:2502.02908"
+    ],
+    "reason": "COSMosFLは小規模言語モデルのタスクレベルアンサンブル（投票）で欠陥局所化を行う手法で、推論時間・トークン数・エネルギーとの費用対効果やPareto最適性を評価しているものの、主目的はソフトウェア工学応用であり推論システム自体への技術的貢献は薄いためborderlineとする。",
+    "first_checked_at": "2026-12-02T11:32:52+00:00",
+    "last_checked_at": "2026-12-02T11:32:52+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "COSMosFL: Ensemble of Small Language Models for Fault Localisation"
+  },
+  "processed_at": "2026-12-02T11:32:52+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8edde16a6582",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

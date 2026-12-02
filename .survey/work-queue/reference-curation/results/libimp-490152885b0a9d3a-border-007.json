@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-490152885b0a9d3a-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2306.08960",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2306.08960",
+    "identity_tokens": [
+      "arXiv:2306.08960"
+    ],
+    "reason": "APBは二値化と枝刈りを組み合わせ少数の全精度重みで表現力を補う汎用ニューラルネット圧縮とCPU向け高速量子化行列積アルゴリズムを提案するが、評価はCIFAR10・ImageNetの画像モデルでありLLM推論向け量子化としての有効性はabstractでは確認できないため境界とする。",
+    "first_checked_at": "2026-12-02T11:32:51+00:00",
+    "last_checked_at": "2026-12-02T11:32:51+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Neural Network Compression using Binarization and Few Full-Precision Weights"
+  },
+  "processed_at": "2026-12-02T11:32:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-490152885b0a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

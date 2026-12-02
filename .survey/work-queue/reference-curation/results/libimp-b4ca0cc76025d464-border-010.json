@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b4ca0cc76025d464-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2406.08024",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2406.08024",
+    "identity_tokens": [
+      "arXiv:2406.08024"
+    ],
+    "reason": "画像LVLMを動画LVLMへ低コストに発展させる研究であり、各フレームの視覚トークン数を大幅に圧縮する重み付きトークンサンプラーを導入して計算コストを削減し、動画データの10%使用でも高い性能を達成する学習戦略を提示している。視覚トークン圧縮は推論時の計算量削減にも関わる要素だが、論文の主目的は動画理解能力の拡張と学習データ効率であり、推論システムへの直接の技術的貢献としては限定的なため境界とした。",
+    "first_checked_at": "2026-12-02T11:32:53+00:00",
+    "last_checked_at": "2026-12-02T11:32:53+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Fewer Tokens and Fewer Videos: Extending Video Understanding Abilities in Large Vision-Language Models"
+  },
+  "processed_at": "2026-12-02T11:32:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b4ca0cc76025",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

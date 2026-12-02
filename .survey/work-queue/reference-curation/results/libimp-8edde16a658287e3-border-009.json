@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8edde16a658287e3-border-009",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2408.08869",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2408.08869",
+    "identity_tokens": [
+      "arXiv:2408.08869"
+    ],
+    "reason": "PEDALは多様な模範例プロンプトとLLMによる集約を組み合わせた自己アンサンブル生成手法で、Self-Consistencyより低い推論コストをabstractで主張するものの、中核はプロンプト設計と出力集約でありデコード機構や推論実行系自体への技術的変更は薄いためborderlineとする。",
+    "first_checked_at": "2026-12-02T11:32:52+00:00",
+    "last_checked_at": "2026-12-02T11:32:52+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "PEDAL: Enhancing Greedy Decoding with Large Language Models using Diverse Exemplars"
+  },
+  "processed_at": "2026-12-02T11:32:52+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8edde16a6582",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

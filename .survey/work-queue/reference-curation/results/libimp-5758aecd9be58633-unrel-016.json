@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5758aecd9be58633-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2512.02861",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2512.02861",
+    "identity_tokens": [
+      "arXiv:2512.02861"
+    ],
+    "reason": "自然言語の意図からネットワーク設定を生成するために微調整した小規模言語モデルとエージェント構成を用いるSLM_netconfigの提案で、評価は設定の構文・目標精度と変換遅延である。ネットワーク運用自動化という応用が主目的であり、遅延低下も設定生成タスク内の指標にとどまるため、汎用のLLM推論システムへの技術的貢献とは言えない。",
+    "first_checked_at": "2026-12-02T11:32:51+00:00",
+    "last_checked_at": "2026-12-02T11:32:51+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Network Self-Configuration Based on Fine-Tuned Small Language Models"
+  },
+  "processed_at": "2026-12-02T11:32:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5758aecd9be5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

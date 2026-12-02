@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5758aecd9be58633-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2506.10972",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2506.10972",
+    "identity_tokens": [
+      "arXiv:2506.10972"
+    ],
+    "reason": "LLM学習の損失面L(N,D)を精緻化したスケーリング則Farseerを約1000モデルの学習実験で検証し、計算配分の指針を与える研究である。扱うのは学習規模と学習損失の予測であり、推論時のスループット、遅延、メモリ使用といった推論システムの課題への貢献ではない。",
+    "first_checked_at": "2026-12-02T11:32:51+00:00",
+    "last_checked_at": "2026-12-02T11:32:51+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Predictable Scale: Part II, Farseer: A Refined Scaling Law in Large Language Models"
+  },
+  "processed_at": "2026-12-02T11:32:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5758aecd9be5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

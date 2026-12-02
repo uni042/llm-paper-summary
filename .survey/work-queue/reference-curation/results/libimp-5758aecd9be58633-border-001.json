@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5758aecd9be58633-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2507.05829",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2507.05829",
+    "identity_tokens": [
+      "arXiv:2507.05829"
+    ],
+    "reason": "モバイルエッジで局所演算子をサブ演算へ分解し計算と転送を重ねることでDNN協調推論の遅延を最大50%、エネルギーを最大75%削減するIntra-DPの提案である。推論システムとしての技術内容は具体的だが、対象は畳み込み等の汎用DNNでありLLMの自己回帰デコードやKVキャッシュを扱っていないため、LLM推論への適用は示唆に留まる。",
+    "first_checked_at": "2026-12-02T11:32:51+00:00",
+    "last_checked_at": "2026-12-02T11:32:51+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Intra-DP: A High Performance Collaborative Inference System for Mobile Edge Computing"
+  },
+  "processed_at": "2026-12-02T11:32:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5758aecd9be5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

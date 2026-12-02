@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-490152885b0a9d3a-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2505.23878",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2505.23878",
+    "identity_tokens": [
+      "arXiv:2505.23878"
+    ],
+    "reason": "強化学習のActor-Critic方策で事前学習データの混合比を動的に決めるAC-ODMを提案し、Pythia-1Bで学習ステップ削減とMMLU等の精度向上を示す事前学習手法であり、学習単独の効率化に属し推論への直接貢献はない。",
+    "first_checked_at": "2026-12-02T11:32:51+00:00",
+    "last_checked_at": "2026-12-02T11:32:51+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "AC-ODM: Actor--Critic Online Data Mixing for Sample-Efficient LLM Pretraining"
+  },
+  "processed_at": "2026-12-02T11:32:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-490152885b0a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-08702cdd5d24e408-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2505.12789",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2505.12789",
+    "identity_tokens": [
+      "arXiv:2505.12789"
+    ],
+    "reason": "注意ブロックの悪条件性を埋め込みトークンの条件付けで改善し学習の安定化・効率化を図る手法であり、検証も画像分類や物体検出等の学習性能が中心で、LLM推論実行への貢献ではない。",
+    "first_checked_at": "2026-12-02T11:32:50+00:00",
+    "last_checked_at": "2026-12-02T11:32:50+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Enhancing Transformers Through Conditioned Embedded Tokens"
+  },
+  "processed_at": "2026-12-02T11:32:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-08702cdd5d24",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

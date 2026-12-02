@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-490152885b0a9d3a-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1016/j.comnet.2025.111883",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1016/j.comnet.2025.111883",
+    "identity_tokens": [
+      "DOI:10.1016/j.comnet.2025.111883"
+    ],
+    "reason": "GPUクラスタで学習と推論の混合ワークロードを、ジョブ分類・プリエンプション推定、締切配慮スケジューリング、公平性配慮の資源断片利用の3方式で捌くDeepPlusを提案するが、対象はLLMではなく汎用深層学習ジョブであり、推論は学習と混在する一方の扱いでLLMサービング固有の機構は扱われていない。",
+    "first_checked_at": "2026-12-02T11:32:51+00:00",
+    "last_checked_at": "2026-12-02T11:32:51+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "DeepPlus: An adaptive deadline and fairness aware scheduler for accelerating mixed deep learning training and inference workloads in GPU cluster"
+  },
+  "processed_at": "2026-12-02T11:32:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-490152885b0a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

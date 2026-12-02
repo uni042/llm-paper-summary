@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b4ca0cc76025d464-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2510.01925",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2510.01925",
+    "identity_tokens": [
+      "arXiv:2510.01925"
+    ],
+    "reason": "報酬モデルのアーキテクチャ、学習、評価と、推論時に複数候補から最良回答を選ぶ用途を含むLLM推論への応用を体系化したサーベイである。推論時の候補選択という接点はあるものの、新しい推論システムやデコード機構の提案ではなく、主内容は報酬モデル自体の学習信号と評価論であるため、推論システムへの貢献は間接的で薄い。",
+    "first_checked_at": "2026-12-02T11:32:53+00:00",
+    "last_checked_at": "2026-12-02T11:32:53+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Enhancing large language model reasoning with reward models: an analytical survey"
+  },
+  "processed_at": "2026-12-02T11:32:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b4ca0cc76025",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

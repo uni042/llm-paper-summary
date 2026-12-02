@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5b60f63951a4955a-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2506.08352",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2506.08352",
+    "identity_tokens": [
+      "arXiv:2506.08352"
+    ],
+    "reason": "単一LLMで多段・多情報源検索を統一するR-Searchと、その構造化出力を学ばせるGRPOベースのReinforcement Fine-Tuningを提案し、金融・検索QAベンチマークでの精度とトークン削減を報告している。主たる貢献は検索拡張応用のための強化学習微調整と応用フレームワークであり、推論サービングやデコード機構そのものの技術ではないためunrelatedとする。",
+    "first_checked_at": "2026-12-02T11:32:51+00:00",
+    "last_checked_at": "2026-12-02T11:32:51+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Reinforcement Fine-Tuning for Reasoning towards Multi-Step Multi-Source Search in Large Language Models"
+  },
+  "processed_at": "2026-12-02T11:32:52+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5b60f63951a4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-025ad005dd95b3df-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2512.14391",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2512.14391",
+    "identity_tokens": [
+      "arXiv:2512.14391"
+    ],
+    "reason": "線形・固定の位置インデックスを微分可能なモジュールによる文脈依存の再配置へ置き換えるRePoを提案し、OLMo-2の継続事前学習で長文脈・ノイズ文脈・構造化データの性能と注意配分の改善を示している。注意機構と文脈処理に触れるものの、得られる効果はモデル能力面であり、推論時の効率・KVキャッシュ・サービングに関する検証がないためborderlineとする。",
+    "first_checked_at": "2026-12-02T11:32:49+00:00",
+    "last_checked_at": "2026-12-02T11:32:49+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "RePo: Language Models with Context Re-Positioning"
+  },
+  "processed_at": "2026-12-02T11:32:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-025ad005dd95",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

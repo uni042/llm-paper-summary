@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5758aecd9be58633-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2504.01792",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2504.01792",
+    "identity_tokens": [
+      "arXiv:2504.01792"
+    ],
+    "reason": "ネイティブ解像度入力に対応する視覚基盤モデルUniViTARの提案で、解像度カリキュラム学習や画像・動画切替学習により視覚表現を獲得する研究である。対象は画像・動画理解のVision Transformerであり、LLM推論システムとは分野が異なる。",
+    "first_checked_at": "2026-12-02T11:32:51+00:00",
+    "last_checked_at": "2026-12-02T11:32:51+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "UniViTAR: Unified Vision Transformer with Native Resolution"
+  },
+  "processed_at": "2026-12-02T11:32:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5758aecd9be5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

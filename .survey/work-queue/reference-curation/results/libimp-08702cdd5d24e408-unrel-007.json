@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-08702cdd5d24e408-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2508.15360",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2508.15360",
+    "identity_tokens": [
+      "arXiv:2508.15360"
+    ],
+    "reason": "Video-LLMが動画質問にどう答えるかを内部機構の観点から調べた実証研究であり、性能評価・分析が中心で推論実行系への技術的貢献は示されていない。",
+    "first_checked_at": "2026-12-02T11:32:50+00:00",
+    "last_checked_at": "2026-12-02T11:32:50+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "An Empirical Study on How Video-LLMs Answer Video Questions"
+  },
+  "processed_at": "2026-12-02T11:32:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-08702cdd5d24",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

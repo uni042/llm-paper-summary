@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-025ad005dd95b3df-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2509.09174",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2509.09174",
+    "identity_tokens": [
+      "arXiv:2509.09174"
+    ],
+    "reason": "音声対音声LLMの知識・推論能力低下に対し、意味表現から音響学習目標を動的生成するEcho Trainingという学習手法を提案するもので、推論時のデコードやサービング効率を改善する仕組みではない。",
+    "first_checked_at": "2026-12-02T11:32:50+00:00",
+    "last_checked_at": "2026-12-02T11:32:50+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "EchoX: Towards Mitigating Acoustic-Semantic Gap via Echo Training for Speech-to-Speech LLMs"
+  },
+  "processed_at": "2026-12-02T11:32:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-025ad005dd95",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

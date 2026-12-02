@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5758aecd9be58633-border-019",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2411.16003",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2411.16003",
+    "identity_tokens": [
+      "arXiv:2411.16003"
+    ],
+    "reason": "連合学習とモデル並列の分散処理でLLMの計算・メモリ負荷を参加者へ分散し、メモリ階層戦略と重み行列の特異値分解で効率化を図るeFedLLMを提案するが、要旨の記述は協調学習の訓練過程とインセンティブ機構に重心があり、推論効率の根拠も数式解析と数値計算にとどまる。推論効率化を掲げるものの機構と評価が推論に具体化されておらず、貢献の実体は不明確である。",
+    "first_checked_at": "2026-12-02T11:32:51+00:00",
+    "last_checked_at": "2026-12-02T11:32:51+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "eFedLLM: Efficient LLM Inference Based on Federated Learning"
+  },
+  "processed_at": "2026-12-02T11:32:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5758aecd9be5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-eb85834bf0a346c4-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2506.14276",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2506.14276",
+    "identity_tokens": [
+      "arXiv:2506.14276"
+    ],
+    "reason": "抽象推論コーパスARC-AGIへの深層学習アプローチの擁護と実践であり、テスト時にその場でニューラルネットを学習させるTest-Time Fine-Tuningや逆拡張＋投票（AIRV）によってSOTA性能を達成する内容である。テスト時学習は推論過程の一部として組み込まれているが、その目的はARCの推論能力の獲得であり、推論システムの効率・基盤技術への貢献ではないため対象外とした。",
+    "first_checked_at": "2026-12-02T11:32:54+00:00",
+    "last_checked_at": "2026-12-02T11:32:54+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Don't throw the baby out with the bathwater: How and why deep learning for ARC"
+  },
+  "processed_at": "2026-12-02T11:32:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-eb85834bf0a3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

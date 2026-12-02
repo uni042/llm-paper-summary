@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-490152885b0a9d3a-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2508.16499",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2508.16499",
+    "identity_tokens": [
+      "arXiv:2508.16499"
+    ],
+    "reason": "QuixBugsで小規模言語モデルの自動プログラム修復精度をLLMと比較し、int8量子化が精度をほぼ保ちつつメモリを減らすことを示す実証研究で、量子化は評価変数の一つに過ぎず主目的はプログラム修復という応用タスクの性能検証であるため、推論向け量子化手法自体の提案とは言えない。",
+    "first_checked_at": "2026-12-02T11:32:51+00:00",
+    "last_checked_at": "2026-12-02T11:32:51+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "How Small is Enough? Empirical Evidence of Quantized Small Language Models for Automated Program Repair"
+  },
+  "processed_at": "2026-12-02T11:32:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-490152885b0a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

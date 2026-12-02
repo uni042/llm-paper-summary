@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-490152885b0a9d3a-border-017",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:1c0a733f3b9664ec44282d18f9891490d58499fa",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:1c0a733f3b9664ec44282d18f9891490d58499fa",
+    "identity_tokens": [
+      "SemanticScholar:1c0a733f3b9664ec44282d18f9891490d58499fa"
+    ],
+    "reason": "事前学習済みTransformerの全結合層にSVDとテンソルトレイン行列分解を適用し、Fisher情報を取り込んだFWTTMを加えて圧縮率ごとの品質を比較する研究で、モデル圧縮という推論関連主題ではあるものの、主眼はBERT・BART級エンコーダモデルでの手法比較検討であり、LLM推論システムとしての実装・高速化の実証は薄い。",
+    "first_checked_at": "2026-12-02T11:32:51+00:00",
+    "last_checked_at": "2026-12-02T11:32:51+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "A Computational Study of Matrix Decomposition Methods for Compression of Pre-trained Transformers"
+  },
+  "processed_at": "2026-12-02T11:32:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-490152885b0a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
