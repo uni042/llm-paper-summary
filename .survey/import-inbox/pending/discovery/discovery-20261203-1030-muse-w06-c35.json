@@ -1,0 +1,394 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261203-w06-c35",
+ "reference_main_sha": "397b08c9e2b7bbe640b3c884e8795cb8f585fe9d",
+ "record_count": 24,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2506.21594",
+   "identity_tokens": [
+    "arXiv:2506.21594",
+    "https://arxiv.org/abs/2506.21594"
+   ],
+   "title": "Gazal-R1: Achieving State-of-the-Art Medical Reasoning with Parameter-Efficient Two-Stage Training",
+   "reason": "一次要旨はQwen3 32Bを基にDoRA・rsLoRAによる教師あり微調整とGRPO強化学習で医療推論ベンチマークMedQA等で高精度化した32B医療特化モデルGazal-R1の学習報告であり、推論の実行機構やサービング効率への技術的貢献は示されていないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2506.21594",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:30:00+09:00",
+   "last_checked_at": "2026-12-03T10:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 118
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.22650",
+   "identity_tokens": [
+    "arXiv:2509.22650",
+    "https://arxiv.org/abs/2509.22650"
+   ],
+   "title": "RefAM: Attention Magnets for Zero-Shot Referral Segmentation",
+   "reason": "一次要旨は拡散Transformerの注意スコアを特徴として利用し、ストップワードが注意を集めるattention magnetやglobal attention sinkを抑制・再配分して学習なしで参照セグメンテーションを行うRefAMの提案であり、対象は画像・動画の視覚グラウンディングであってLLM推論システムではないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2509.22650",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:30:00+09:00",
+   "last_checked_at": "2026-12-03T10:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 119
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2510.19861",
+   "identity_tokens": [
+    "arXiv:2510.19861",
+    "https://arxiv.org/abs/2510.19861"
+   ],
+   "title": "Some Attention is All You Need for Retrieval",
+   "reason": "一次要旨はハイブリッドSSM-Transformer（RecurrentGemma・Jamba）で検索が自己注意層にのみ依存し、注意ヘッドを15％まで疎化しても検索精度をほぼ維持できるという機能分離の分析であり、注意削減による推論最適化への含意はあるものの高速化やメモリ削減の実測を伴う推論機構の提案ではないため境界とする。",
+   "source_url": "https://arxiv.org/abs/2510.19861",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:30:00+09:00",
+   "last_checked_at": "2026-12-03T10:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 119
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2510.27630",
+   "identity_tokens": [
+    "arXiv:2510.27630",
+    "https://arxiv.org/abs/2510.27630"
+   ],
+   "title": "Interaction as Intelligence Part II: Asynchronous Human-Agent Rollout for Long-Horizon Task Training",
+   "reason": "一次要旨は長時間タスクのエージェント学習向けに、人間が逸脱時のみ介入する非同期ロールアウトと行動レベルフィルタリングで軌跡データを収集するApolloの枠組みであり、ロールアウト実行基盤は推論サービングと技術的に接するものの最終目的は学習データ収集で推論効率化の機構・評価は確認できないため境界とする。",
+   "source_url": "https://arxiv.org/abs/2510.27630",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:30:00+09:00",
+   "last_checked_at": "2026-12-03T10:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 119
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2511.03939",
+   "identity_tokens": [
+    "arXiv:2511.03939",
+    "https://arxiv.org/abs/2511.03939"
+   ],
+   "title": "RLHF: A comprehensive Survey for Cultural, Multimodal and Low Latency Alignment Methods",
+   "reason": "一次要旨はPPO・DPO・GRPO等のRLHF基礎手法からマルチモーダル整合・文化的公平性・低遅延整合までのアライメント研究を整理したサーベイであり、低遅延という語は整合手法の文脈で扱われるに留まり、LLM推論システムの実行機構への直接の技術的貢献は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2511.03939",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:30:00+09:00",
+   "last_checked_at": "2026-12-03T10:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 120
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1002/cpe.70372",
+   "identity_tokens": [
+    "DOI:10.1002/cpe.70372",
+    "https://doi.org/10.1002/cpe.70372"
+   ],
+   "title": "Generating Robotic Control Strategies With LLMs: Via Human–Robot Voice Interaction",
+   "reason": "一次要旨は音声による人間―ロボット対話でLLMが自然言語命令を解釈し車輪ロボットMcNameeの制御プログラムをプロンプトのみで生成する戦略の検討であり、対象はロボット制御への応用そのもので、LLM推論の実行効率や基盤機構への貢献は示されていないため対象外とする。",
+   "source_url": "https://doi.org/10.1002/cpe.70372",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:30:00+09:00",
+   "last_checked_at": "2026-12-03T10:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 336
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1007/978-981-99-6207-5_21",
+   "identity_tokens": [
+    "DOI:10.1007/978-981-99-6207-5_21",
+    "https://doi.org/10.1007/978-981-99-6207-5_21"
+   ],
+   "title": "Adder Encoder for Pre-trained Language Model",
+   "reason": "出版社ページの要旨説明によれば、Transformerエンコーダへ加算演算を導入したAdderBERTと写像ベース蒸留により事前学習言語モデルのエネルギー負担を下げる提案であり、乗算削減は推論計算量の削減に直結する技術要素を含むものの、対象はBERT規模の自然言語理解モデルでLLM推論システムとしての規模・サービング評価は確認できないため境界とする。",
+   "source_url": "https://doi.org/10.1007/978-981-99-6207-5_21",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:30:00+09:00",
+   "last_checked_at": "2026-12-03T10:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 337
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ACCESS.2026.3730474",
+   "identity_tokens": [
+    "DOI:10.1109/ACCESS.2026.3730474",
+    "https://doi.org/10.1109/ACCESS.2026.3730474"
+   ],
+   "title": "When to Invoke an LLM in Industrial Natural-Language-to-DSL Conversion: A Taxonomy-Driven, Confidence-Gated Selective Hybrid for Safety-Critical Avionics Test-Script Authoring",
+   "reason": "一次要旨は航空電子工学テスト手順の自然言語→DSL変換で、決定論層が処理できない残余スロットにだけ信頼度ゲート付きでオンプレミスRAG-LLMを呼び出し、LLM呼び出しを37％（BM25版では14％）まで抑えて純LLMと同等の完全一致率を保つ選択的ハイブリッドであり、呼び出し削減の機構は推論コスト削減と関連するが主目的は安全性重視の文書変換応用のため境界とする。",
+   "source_url": "https://doi.org/10.1109/ACCESS.2026.3730474",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:30:00+09:00",
+   "last_checked_at": "2026-12-03T10:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 338
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1145/3691620.3695002",
+   "identity_tokens": [
+    "DOI:10.1145/3691620.3695002",
+    "https://doi.org/10.1145/3691620.3695002"
+   ],
+   "title": "UFront: Toward A Unified MLIR Frontend for Deep Learning",
+   "reason": "一次要旨はIREE-TF・Torch-MLIR等の断片化を解くため、モデル追跡による統一高水準IR変換と定数畳み込み・演算子融合等のグラフ最適化、TOSA IRへの直接loweringを行うMLIRフロントエンドUFrontの提案であり、MLコンパイラ基盤として推論実行と関連するものの対象は深層学習モデル全般でLLM推論に特化した機構や評価は確認できないため境界とする。",
+   "source_url": "https://doi.org/10.1145/3691620.3695002",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:30:00+09:00",
+   "last_checked_at": "2026-12-03T10:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 338
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2311.16267",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2311.16267",
+    "https://doi.org/10.48550/arXiv.2311.16267"
+   ],
+   "title": "Applications of Large Language Models in Data Processing: Innovative Approaches to Segmenting and Renewing Information",
+   "reason": "一次要旨はLLMによるデータ分割・刷新で埋め込み空間の意味表現を整え、既存スクリプトのリファクタリングやIKECプロンプト技法でドメイン特化コード生成とRAGの検索精度を上げる応用手法群であり、対象はデータ処理・コード生成の応用であって推論システムの実行機構ではないため対象外とする。",
+   "source_url": "https://doi.org/10.48550/arXiv.2311.16267",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:30:00+09:00",
+   "last_checked_at": "2026-12-03T10:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 339
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2506.10016",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2506.10016",
+    "https://doi.org/10.48550/arXiv.2506.10016"
+   ],
+   "title": "A Survey of Generative Categories and Techniques in Multimodal Large Language Models",
+   "reason": "一次要旨はマルチモーダル生成モデルについて画像・音楽・動画等の6つの生成モダリティと自己教師あり学習・MoE・RLHF・思考連鎖の4技法の適用を分類し、忠実性や信頼性リスクを整理したサーベイであり、MoE等の要素語は生成手法の整理対象に留まり推論システムへの技術的貢献は確認できないため対象外とする。",
+   "source_url": "https://doi.org/10.48550/arXiv.2506.10016",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:30:00+09:00",
+   "last_checked_at": "2026-12-03T10:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 339
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:360f557d158ad964a83e12c3fb7a59af00b37a96",
+   "identity_tokens": [
+    "SemanticScholar:360f557d158ad964a83e12c3fb7a59af00b37a96",
+    "https://www.semanticscholar.org/paper/360f557d158ad964a83e12c3fb7a59af00b37a96"
+   ],
+   "title": "A Survey for LLM Tuning Methods:Classifying Approaches Based on Model Internal Accessibility",
+   "reason": "著者公開版の要旨によれば、LLMのチューニング手法36件をパラメータへのアクセス度合いに基づくwhite-box／grey-box／black-boxの階層へ分類したサーベイであり、扱うのはタスク適応のための学習・調整手法の体系化であって、推論の実行機構やサービング効率への貢献は示されていないため対象外とする。",
+   "source_url": "https://www.semanticscholar.org/paper/360f557d158ad964a83e12c3fb7a59af00b37a96",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:30:00+09:00",
+   "last_checked_at": "2026-12-03T10:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 339
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:5a2b41e3d3117aa4682b302d486cfc5140321ae1",
+   "identity_tokens": [
+    "SemanticScholar:5a2b41e3d3117aa4682b302d486cfc5140321ae1",
+    "https://www.semanticscholar.org/paper/5a2b41e3d3117aa4682b302d486cfc5140321ae1"
+   ],
+   "title": "The Exact Expressive Power of Fixed-Precision Looped Padded Transformers",
+   "reason": "著者公開版の要旨によれば、固定精度のループ付きパディングTransformerが幅O(log N)・深さlog^d N・多項式パディングでL一様AC^d回路と等価であることを示し、固定精度では閾値関数が計算できず表現力がTC^dから落ちるという回路複雑性の理論結果であり、推論システムの実装機構への貢献ではないため対象外とする。",
+   "source_url": "https://www.semanticscholar.org/paper/5a2b41e3d3117aa4682b302d486cfc5140321ae1",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:30:00+09:00",
+   "last_checked_at": "2026-12-03T10:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 340
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "SemanticScholar:d9ba26a7fb71d5b268e53fad2a5beba7c114481d",
+   "identity_tokens": [
+    "SemanticScholar:d9ba26a7fb71d5b268e53fad2a5beba7c114481d",
+    "https://www.semanticscholar.org/paper/d9ba26a7fb71d5b268e53fad2a5beba7c114481d"
+   ],
+   "title": "LLMS ELECTOR : Learning to Select Models in Compound AI Systems",
+   "reason": "一次要旨（Crossref経由）はエージェント・検索器・オーケストレータ等を組み合わせるCompound AI Systemsの分類・評価の断片化を論じ、その中で複合システムの構成要素選択（モデル選択）の学習を扱う内容であり、モデルルーティングはLLMサービングの振り分けと関連するものの、要旨の主眼は複合AIシステムの体系化と最適化課題の整理で具体的な推論機構は不明瞭なため境界とする。",
+   "source_url": "https://www.semanticscholar.org/paper/d9ba26a7fb71d5b268e53fad2a5beba7c114481d",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:30:00+09:00",
+   "last_checked_at": "2026-12-03T10:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 340
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2206.15444",
+   "identity_tokens": [
+    "arXiv:2206.15444",
+    "https://arxiv.org/abs/2206.15444"
+   ],
+   "title": "Learning Functions on Multiple Sets using Multi-Set Transformers",
+   "reason": "一次要旨は複数の置換不変集合に対する関数を学習する汎用深層アーキテクチャMulti-Set Transformerとその普遍近似性の証明、数え上げ・整列・KLダイバージェンス推定等での評価であり、対象は集合関数学習という一般的な機械学習課題であってLLM推論システムへの適用は示されていないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2206.15444",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:30:00+09:00",
+   "last_checked_at": "2026-12-03T10:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 340
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2402.17008",
+   "identity_tokens": [
+    "arXiv:2402.17008",
+    "https://arxiv.org/abs/2402.17008"
+   ],
+   "title": "Benchmarking LLMs on the Semantic Overlap Summarization Task",
+   "reason": "一次要旨は意味的重なりに限定した複数文書要約タスクSOSで人気LLMをベンチマークし、プライバシーポリシー由来の新データセット3Pとプロンプト分類TELeRで90万件超の生成要約を評価した能力評価研究であり、推論システムへの技術的貢献は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2402.17008",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:30:00+09:00",
+   "last_checked_at": "2026-12-03T10:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 341
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2406.05564",
+   "identity_tokens": [
+    "arXiv:2406.05564",
+    "https://arxiv.org/abs/2406.05564"
+   ],
+   "title": "Automata Extraction from Transformers",
+   "reason": "一次要旨はTransformerをブラックボックスとして内部潜在表現の遷移を追跡しL*アルゴリズムで決定性有限オートマトンを抽出して形式言語処理の仕組みを解釈する手法であり、対象はモデルの解釈可能性・理論分析であって推論の高速化や実行基盤への貢献ではないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2406.05564",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:30:00+09:00",
+   "last_checked_at": "2026-12-03T10:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 341
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2407.11780",
+   "identity_tokens": [
+    "arXiv:2407.11780",
+    "https://arxiv.org/abs/2407.11780"
+   ],
+   "title": "SwitchCIT: Switching for Continual Instruction Tuning of Large Language Models",
+   "reason": "一次要旨は継続指示チューニングの破滅的忘却に対し、パラメータ効率チューニング済みモデル群へ計算を振り分けるスイッチング機構SwitchCITで効率性・拡張性・携帯性を示す内容であり、モデル切替によるルーティング要素は推論時のモデル選択と接するものの主目的は継続学習への適応であり推論サービング機構としての評価は確認できないため境界とする。",
+   "source_url": "https://arxiv.org/abs/2407.11780",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:30:00+09:00",
+   "last_checked_at": "2026-12-03T10:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 341
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2408.09434",
+   "identity_tokens": [
+    "arXiv:2408.09434",
+    "https://arxiv.org/abs/2408.09434"
+   ],
+   "title": "HySem: A context length optimized LLM pipeline for unstructured tabular extraction",
+   "reason": "一次要旨は製薬規制報告のHTML表を意味的JSONへ変換するHySemで、文脈長最適化技法により大きな表を扱い商品ハードウェア上の微調整済み小規模モデルでGPT-4oに競合する精度を出すパイプラインであり、文脈長の制約処理はLLM推論の運用と関連するが主目的は表抽出という文書処理応用で推論機構自体の提案ではないため境界とする。",
+   "source_url": "https://arxiv.org/abs/2408.09434",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:30:00+09:00",
+   "last_checked_at": "2026-12-03T10:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 342
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2503.19090",
+   "identity_tokens": [
+    "arXiv:2503.19090",
+    "https://arxiv.org/abs/2503.19090"
+   ],
+   "title": "LLM-Based Insight Extraction for Contact Center Analytics and Cost-Efficient Deployment",
+   "reason": "一次要旨はコンタクトセンターの通話ドライバ生成システムについて、専有・オープンウェイト・微調整モデルの包括評価とコスト効率戦略、実運用環境でのコスト分析を示す内容であり、実運用のデプロイとコスト最適化はLLMサービング運用と関連するものの、主眼は業務応用の事例とモデル選定であり再利用可能な推論システム機構の提案は確認できないため境界とする。",
+   "source_url": "https://arxiv.org/abs/2503.19090",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:30:00+09:00",
+   "last_checked_at": "2026-12-03T10:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 342
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.08352",
+   "identity_tokens": [
+    "arXiv:2510.08352",
+    "https://arxiv.org/abs/2510.08352"
+   ],
+   "title": "Evaluating Small Vision-Language Models on Distance-Dependent Traffic Perception",
+   "reason": "一次要旨は距離注釈付き交通知覚質問応答ベンチマークDTPQAを構築し、小規模視覚言語モデル群の近距離・遠距離知覚能力を人間と比較評価した研究であり、対象は自動運転向けの能力ベンチマーク評価のみで、オンデバイス推論等の実行機構への技術的貢献は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2510.08352",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:30:00+09:00",
+   "last_checked_at": "2026-12-03T10:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 343
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.17576",
+   "identity_tokens": [
+    "arXiv:2510.17576",
+    "https://arxiv.org/abs/2510.17576"
+   ],
+   "title": "Intent-Driven LLM Ensemble Planning for Flexible Multi-Robot Disassembly: Demonstration on EV Batteries",
+   "reason": "一次要旨は知覚のテキスト化・LLMアンサンブルによる除去手順生成・LLM検証器・決定論的整合フィルタを組み合わせ、EVバッテリー解体を複数ロボットで実行する意図駆動プランニングの実証であり、対象はロボット解体作業への応用システムであってLLM推論基盤の機構ではないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2510.17576",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:30:00+09:00",
+   "last_checked_at": "2026-12-03T10:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 344
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.25517",
+   "identity_tokens": [
+    "arXiv:2510.25517",
+    "https://arxiv.org/abs/2510.25517"
+   ],
+   "title": "Predicate Renaming via Large Language Models",
+   "reason": "一次要旨は帰納論理プログラミングで発明された無名述語にLLMで意味のある名前を付ける課題を手作り論理規則で予備評価した研究であり、対象は論理プログラムの可読性向上という応用で、LLM推論システムへの技術的貢献は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2510.25517",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:30:00+09:00",
+   "last_checked_at": "2026-12-03T10:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 344
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2511.09062",
+   "identity_tokens": [
+    "arXiv:2511.09062",
+    "https://arxiv.org/abs/2511.09062"
+   ],
+   "title": "Pricing Online LLM Services with Data-Calibrated Stackelberg Routing Game",
+   "reason": "一次要旨はLLMルーティング基盤の動的価格付けをStackelbergゲームとしてモデル化し、提供者の深層集約ネットワークで実時間に最適利益の95％超を最適解の5％未満の計算時間で達成するPriLLMの提案であり、対象はオンラインLLMサービスのルーティング市場の運用最適化でサービング基盤と関連するものの、主眼は価格付けの経済機構であり推論実行機構そのものではないため境界とする。",
+   "source_url": "https://arxiv.org/abs/2511.09062",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:30:00+09:00",
+   "last_checked_at": "2026-12-03T10:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 344
+  }
+ ]
+}
