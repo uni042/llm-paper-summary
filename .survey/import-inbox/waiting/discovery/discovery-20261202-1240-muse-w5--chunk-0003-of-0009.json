@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-cont-20261202-w5::chunk-0003-of-0009",
+  "reference_main_sha": "bdd5d7f1d4f44205734f072b2f6e5dedafa59648",
+  "origin": "discovery_worklist",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.17467",
+      "identity_tokens": [
+        "arXiv:2605.17467"
+      ],
+      "title": "VerifyMAS: Hypothesis Verification for Failure Attribution in LLM Multi-Agent Systems",
+      "reason": "VerifyMASはマルチエージェントシステムの失敗帰属を仮説検証で行う信頼性手法であり、LLM推論基盤やサービングの最適化ではない。",
+      "source_url": "https://arxiv.org/abs/2605.17467",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 170
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.22330",
+      "identity_tokens": [
+        "arXiv:2606.22330"
+      ],
+      "title": "Hypothesis-Driven Skill Optimization for LLM Agents",
+      "reason": "HDSOは凍結した推論エンドポイントに対しスキルパッケージを仮説検証して蓄積する枠組みで、推論実行は前提として使うものの対象はエージェントのスキル管理であり推論機構ではない。",
+      "source_url": "https://arxiv.org/abs/2606.22330",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 235
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.29377",
+      "identity_tokens": [
+        "arXiv:2607.29377"
+      ],
+      "title": "Zero-Mem: Zero-Token Memory Operations for LLM Agents",
+      "reason": "Zero-Memはメモリ操作からLLM呼び出しとトークン消費を排除し時間コストを57.6%削減するが、対象はエージェント長期記憶の検索構造でありモデル推論・サービング機構そのものではない。",
+      "source_url": "https://arxiv.org/abs/2607.29377",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 70
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.18733",
+      "identity_tokens": [
+        "arXiv:2605.18733"
+      ],
+      "title": "Advancing Narrative Long Video Generation via Training-Free Identity-Aware Memory",
+      "reason": "IAMFlowは物語動画生成の一貫性のための同一性認識メモリであり、量子化等を含む高速化も動画生成向けでLLM推論システムへの直接貢献ではない。",
+      "source_url": "https://arxiv.org/abs/2605.18733",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 190
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2301.11956",
+      "identity_tokens": [
+        "arXiv:2301.11956"
+      ],
+      "title": "On the Connection Between MPNN and Graph Transformer",
+      "reason": "MPNN＋仮想ノードがGraph Transformerの自己注意を近似できるというグラフ学習の理論研究で、LLM推論とは無関係。",
+      "source_url": "https://arxiv.org/abs/2301.11956",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 235
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.12662",
+      "identity_tokens": [
+        "arXiv:2602.12662"
+      ],
+      "title": "Think Fast and Slow: Step-Level Cognitive Depth Adaptation for LLM Agents",
+      "reason": "CogRouterはステップごとに認知深度を変えトークンを62%削減するが、その実現はCoSFTとCoPOによるエージェント学習が主体で、推論時スケジューリング機構としての提案は限定的。",
+      "source_url": "https://arxiv.org/abs/2602.12662",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 236
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2603.20105",
+      "identity_tokens": [
+        "arXiv:2603.20105"
+      ],
+      "title": "The Y-Combinator for LLMs: Solving Long-Context Rot with λ-Calculus",
+      "reason": "λ-RLMは長文脈推論を型付きλ計算ランタイムと検証済みコンビネータで構造化し、有界な葉部分問題のみ神経推論する枠組みで、遅延を最大4.1倍削減しコスト bound を与える推論方式の提案。",
+      "source_url": "https://arxiv.org/abs/2603.20105",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 236
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.12429",
+      "identity_tokens": [
+        "arXiv:2602.12429"
+      ],
+      "title": "Stabilizing Native Low-Rank LLM Pretraining",
+      "reason": "Spectronは低ランク重みのみでLLMをゼロから安定に事前学習する手法で、主眼は学習の安定化であり推論単独の高速化ではない。",
+      "source_url": "https://arxiv.org/abs/2602.12429",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 50
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.27283",
+      "identity_tokens": [
+        "arXiv:2604.27283"
+      ],
+      "title": "Learning When to Remember: Risk-Sensitive Contextual Bandits for Abstention-Aware Memory Retrieval in LLM-Based Coding Agents",
+      "reason": "RSCB-MCはコーディングエージェントの記憶注入をリスク感受性バンディットで制御し遅延・トークンコストも特徴量にするが、対象は記憶利用の可否判断であり推論基盤機構ではない。",
+      "source_url": "https://arxiv.org/abs/2604.27283",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 71
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3793217.3793229",
+      "identity_tokens": [
+        "DOI:10.1145/3793217.3793229"
+      ],
+      "title": "Retrieval-augmented Generation (RAG): What is There for Data Management Researchers? A discussion on research from a panel at LLM+Vector Data Workshop @ IEEE ICDE 2025",
+      "reason": "RAGとデータ管理に関するワークショップパネルの議論論文で、関連主題を扱うものの具体的な推論システムや検索機構の技術提案は要旨から確認できない。",
+      "source_url": "https://doi.org/10.1145/3793217.3793229",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 236
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2311.12570",
+      "identity_tokens": [
+        "arXiv:2311.12570"
+      ],
+      "title": "BEND: Benchmarking DNA Language Models on biologically meaningful tasks",
+      "reason": "BENDはヒトゲノム課題でDNA言語モデルを評価するベンチマークで、生物学応用でありLLM推論システムとは無関係。",
+      "source_url": "https://arxiv.org/abs/2311.12570",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 237
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.10097",
+      "identity_tokens": [
+        "arXiv:2602.10097"
+      ],
+      "title": "Step-resolved data attribution for looped transformers",
+      "reason": "SDIはループ型Transformerの学習データ影響をステップ分解する帰属・解釈可能性手法で、学習データ分析が目的であり推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2602.10097",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 237
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.22124",
+      "identity_tokens": [
+        "arXiv:2602.22124"
+      ],
+      "title": "SWE-Protégé: Learning to Selectively Collaborate With an Expert Unlocks Small Language Models as Software Engineering Agents",
+      "reason": "SWE-Protégéは小規模言語モデルが専門家へ選択的に相談するよう事後学習するソフトウェア修復枠組みで、学習とエージェント能力が主眼であり推論基盤ではない。",
+      "source_url": "https://arxiv.org/abs/2602.22124",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 237
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.23139",
+      "identity_tokens": [
+        "arXiv:2606.23139"
+      ],
+      "title": "Audio Editing in the Era of Foundation Models: A Survey",
+      "reason": "基盤モデル時代の音声編集に関するサーベイで、音声生成・編集分野の整理でありLLM推論システムとは無関係。",
+      "source_url": "https://arxiv.org/abs/2606.23139",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 238
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.26849",
+      "identity_tokens": [
+        "arXiv:2605.26849"
+      ],
+      "title": "Uncertainty-Aware Budget Allocation for Adaptive Test-Time Reasoning",
+      "reason": "UABは初期サンプルの投票エントロピーで難易度を推定し固定サンプリング予算を再配分するテスト時推論の計算配分法だが、サービング基盤ではなく推論サンプリング戦略の範囲に留まる。",
+      "source_url": "https://arxiv.org/abs/2605.26849",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 41
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.03463",
+      "identity_tokens": [
+        "arXiv:2608.03463"
+      ],
+      "title": "LeanMem: Simple and Efficient Long-Term Memory for LLM Agents",
+      "reason": "LeanMemは圧縮可能性に応じて長期記憶を分け推論時に検索予算を動的配分してトークンと遅延を抑えるが、対象はエージェント記憶管理でありモデル推論機構そのものではない。",
+      "source_url": "https://arxiv.org/abs/2608.03463",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 71
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.22642",
+      "identity_tokens": [
+        "arXiv:2602.22642"
+      ],
+      "title": "Compress the Easy, Explore the Hard: Difficulty-Aware Entropy Regularization for Efficient LLM Reasoning",
+      "reason": "CEEHは難易度別エントロピー正則化によるRLでCoTを圧縮する学習手法であり、推論遅延の動機はあるものの提案の主体は学習アルゴリズムである。",
+      "source_url": "https://arxiv.org/abs/2602.22642",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 170
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/ICIPAI70034.2026.11605673",
+      "identity_tokens": [
+        "DOI:10.1109/ICIPAI70034.2026.11605673"
+      ],
+      "title": "Cold-Start Budgeting for Serverless ML Inference via Workload Forecasting and Model State Tiering",
+      "reason": "ColdBudgetはサーバーレスML推論のコールドスタートを、到着予測とKVキャッシュ常駐を含むモデル状態階層へのGPUメモリ予算配分として最適化しP95遅延を38-54%削減する推論基盤手法。",
+      "source_url": "https://doi.org/10.1109/ICIPAI70034.2026.11605673",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 191
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/TIP.2026.3671665",
+      "identity_tokens": [
+        "DOI:10.1109/TIP.2026.3671665"
+      ],
+      "title": "Adapting Domain-Aware Knowledge to Vision-Language Model for Zero-Shot Anomaly Detection",
+      "reason": "DACLIPはドメイン認識知識でCLIPを適応させるゼロショット画像異常検知手法で、視覚応用でありLLM推論システムとは無関係。",
+      "source_url": "https://doi.org/10.1109/TIP.2026.3671665",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 238
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.00846",
+      "identity_tokens": [
+        "arXiv:2603.00846"
+      ],
+      "title": "Tiny-Critic RAG: Empowering Agentic Fallback with Parameter-Efficient Small Language Models",
+      "reason": "Tiny-Critic RAGはLoRA適応した小規模モデルを二値ルーティングのゲートキーパーとして使いTTFTと遅延を下げるが、主眼はRAGの検索評価・経路選択であり汎用推論サービング機構ではない。",
+      "source_url": "https://arxiv.org/abs/2603.00846",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 238
+    }
+  ],
+  "parent_run_key": "muse-cont-20261202-w5",
+  "chunk_index": 3,
+  "chunk_count": 9,
+  "source_record_count": 176
+}

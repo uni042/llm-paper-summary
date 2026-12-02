@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-cont-20261202-w5::chunk-0005-of-0009",
+  "reference_main_sha": "bdd5d7f1d4f44205734f072b2f6e5dedafa59648",
+  "origin": "discovery_worklist",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.11676",
+      "identity_tokens": [
+        "arXiv:2608.11676"
+      ],
+      "title": "XBridge: Entity-Grounded Latent Bridge for Heterogeneous LLM Communication",
+      "reason": "XBridgeは語彙アンカーと潜在表現ブリッジで異種LLM間のdecode-free通信を実現しテキスト通信比11倍低遅延をうたうが、対象はマルチエージェント間の通信プロトコルであり単体モデルの推論・サービング機構ではない。",
+      "source_url": "https://arxiv.org/abs/2608.11676",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 244
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.15982",
+      "identity_tokens": [
+        "arXiv:2609.15982"
+      ],
+      "title": "The Router Within: Eliciting Native Skill Routing from a Frozen LLM",
+      "reason": "Gavelは凍結LLMの前方パスの中間層状態からスキルルーティング信号を2つの線形写像で読み出すが、対象はエージェントのスキル選択でありモデル推論機構そのものではない。",
+      "source_url": "https://arxiv.org/abs/2609.15982",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 245
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1016/j.eswa.2026.132634",
+      "identity_tokens": [
+        "DOI:10.1016/j.eswa.2026.132634"
+      ],
+      "title": "Expert Transformer: Fine-Grained Mixture-of-Experts for Time-Series forecasting",
+      "reason": "タイトルが時系列予測のための細粒度MoE Transformerと明示する異分野応用であり、LLM推論システムへの貢献はタイトル上確認できない。Crossref・OpenAlex・Semantic Scholar・出版社経由でも要旨を取得できなかったためタイトル走査で除外した。",
+      "source_url": "https://doi.org/10.1016/j.eswa.2026.132634",
+      "body_check": "title_screen_only; abstract_not_read; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 47
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/TCC.2025.3624752",
+      "identity_tokens": [
+        "DOI:10.1109/TCC.2025.3624752"
+      ],
+      "title": "Castor: Optimizing Deep Learning Job Scheduling in Multi-Tenant GPU Clusters via Intelligent Colocation",
+      "reason": "CastorはマルチテナントGPUクラスタで深層学習の学習ジョブを勾配蓄積でコロケーションするスケジューリングであり、対象は学習ワークロードでLLM推論サービングではない。",
+      "source_url": "https://doi.org/10.1109/TCC.2025.3624752",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 71
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.23968",
+      "identity_tokens": [
+        "arXiv:2602.23968"
+      ],
+      "title": "Learning Generation Orders for Masked Discrete Diffusion Models via Variational Inference",
+      "reason": "生成順序の学習は変分推論でマスク離散拡散モデルの並列生成順序を学び4ステップ生成を可能にするデコード寄りの手法だが、予備的実験段階で学習枠組みが主体でありLLM推論基盤への直接適用は限定的である。",
+      "source_url": "https://arxiv.org/abs/2602.23968",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 72
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.23857",
+      "identity_tokens": [
+        "arXiv:2605.23857"
+      ],
+      "title": "Strong Teacher Not Needed? On Distillation in LLM Pretraining",
+      "reason": "弱い教師でも事前学習の知識蒸留が効くという分析はLLM事前学習の蒸留条件の研究であり、推論向け蒸留や推論高速化ではない。",
+      "source_url": "https://arxiv.org/abs/2605.23857",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 72
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.20002",
+      "identity_tokens": [
+        "arXiv:2607.20002"
+      ],
+      "title": "Post-Training in Time Series Foundation Models: A Unifying Framework",
+      "reason": "時系列基盤モデルの事後学習を介入位置で5分類する統一枠組みは時系列分野の整理であり、LLM推論システムとは対象が異なる。",
+      "source_url": "https://arxiv.org/abs/2607.20002",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 72
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.00673",
+      "identity_tokens": [
+        "arXiv:2610.00673"
+      ],
+      "title": "Closing the Loop: Practical Training Recipes for Looped Language Models",
+      "reason": "Looped Language Modelsの実践レシピは学習予算削減や既存モデルのループ化変換など学習手順の研究であり、推論時計算の比較は学習効果の検証に留まる。",
+      "source_url": "https://arxiv.org/abs/2610.00673",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 73
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.03070",
+      "identity_tokens": [
+        "arXiv:2606.03070"
+      ],
+      "title": "ASymPO: Asymmetric-Scale Policy Optimization for Asynchronous LLM Post-Training Without Behavior Information",
+      "reason": "ASymPOは非同期RL事後学習で生成と最適化を分離した際の陳腐化を現在方策確率のみで安定化する学習アルゴリズムであり、推論サービングではなく学習スループットの改善である。",
+      "source_url": "https://arxiv.org/abs/2606.03070",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 143
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICDE65706.2026.00183",
+      "identity_tokens": [
+        "DOI:10.1109/ICDE65706.2026.00183"
+      ],
+      "title": "Boosting Small Language Models for Text-to-SQL with Fine-Grained Execution Feedback and Cost-Efficient Rewards",
+      "reason": "FINER-SQLは細粒度実行フィードバック報酬で小規模言語モデルをText-to-SQLに強化学習させる応用手法であり、遅延5.57秒/件の報告もSQL生成精度の文脈で推論システム機構の提案ではない。",
+      "source_url": "https://doi.org/10.1109/ICDE65706.2026.00183",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 171
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.05170",
+      "identity_tokens": [
+        "arXiv:2605.05170"
+      ],
+      "title": "Design Conductor 2.0: An agent builds a TurboQuant inference accelerator in 80 hours",
+      "reason": "エージェントが自律設計した事例の一つとしてTurboQuantをハードワイヤしたLLM推論アクセラレータVerTQ（240サイクルパイプライン、FPGA実装）が含まれるが、論文の主貢献はチップ設計エージェントハーネス自体であり、推論アクセラレータは適用例に留まるため。",
+      "source_url": "https://arxiv.org/abs/2605.05170",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 191
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1038/s41586-026-10528-1",
+      "identity_tokens": [
+        "DOI:10.1038/s41586-026-10528-1"
+      ],
+      "title": "A critical initialization for biological neural networks",
+      "reason": "マウス脳の大規模神経記録の固有値スペクトルと臨界正規化されたランダム行列による線形ダイナミクスの類似を論じる生物学的神経ネットワークの神経科学研究であり、LLM推論システムへの技術的貢献はないため。",
+      "source_url": "https://doi.org/10.1038/s41586-026-10528-1",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 245
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1038/s41598-025-33794-x",
+      "identity_tokens": [
+        "DOI:10.1038/s41598-025-33794-x"
+      ],
+      "title": "Cross-lingual sparse-MoE distillation for efficient low-resource assamese–english and bodo–english translation",
+      "reason": "スパースMoEと知識蒸留で1.3B教師から400M生徒を作りトークン当たり計算を約4分の1にし推論を高速化するが、対象はアッサム語・ボド語翻訳という特定タスクのモデル圧縮であり、汎用LLM推論基盤への直接貢献は薄いため。",
+      "source_url": "https://doi.org/10.1038/s41598-025-33794-x",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 245
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.17921",
+      "identity_tokens": [
+        "arXiv:2601.17921"
+      ],
+      "title": "ShapLoRA: Allocation of Low-rank Adaption on Large Language Models via Shapley Value Inspired Importance Estimation",
+      "reason": "Shapley値に着想した重要度でLoRAのランク配分を決めるパラメータ効率ファインチューニング手法であり、学習時の適応が主題で推論・サービングへの貢献はないため。",
+      "source_url": "https://arxiv.org/abs/2601.17921",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 246
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.16201",
+      "identity_tokens": [
+        "arXiv:2602.16201"
+      ],
+      "title": "Long-Tail Knowledge in Large Language Models: Taxonomy, Mechanisms, Interventions and Implications",
+      "reason": "ウェブコーパスの冪分布に由来するロングテール知識の分類・喪失機構・公平性への含意を整理したサーベイであり、推論システムの具体的な技術提案ではないため。",
+      "source_url": "https://arxiv.org/abs/2602.16201",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 246
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.00010",
+      "identity_tokens": [
+        "arXiv:2604.00010"
+      ],
+      "title": "Can LLMs Perceive Time? An Empirical Investigation",
+      "reason": "68タスクでLLM自身の所要時間見積もりが実時間から4〜10倍乖離することを示す能力評価研究であり、推論基盤やデコードへの技術的貢献はないため。",
+      "source_url": "https://arxiv.org/abs/2604.00010",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 246
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.05497",
+      "identity_tokens": [
+        "arXiv:2604.05497"
+      ],
+      "title": "Thinking Diffusion: Penalize and Guide Visual-Grounded Reasoning in Diffusion Multimodal Language Models",
+      "reason": "拡散マルチモーダルLLMの早期回答生成を罰則で遅らせ視覚グラウンディングを強めるPSP/VRGを提案し拡散ステップ削減で3倍超の高速化も示すが、主目的は視覚推論精度の改善でありサービング機構の提案ではないため。",
+      "source_url": "https://arxiv.org/abs/2604.05497",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 247
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.14877",
+      "identity_tokens": [
+        "arXiv:2604.14877"
+      ],
+      "title": "Does RL Expand the Capability Boundary of LLM Agents? A PASS@(k,T) Analysis",
+      "reason": "PASS@(k,T)指標でツール使用RLが能力境界を広げるかを分析する評価・学習研究であり、推論システムへの直接貢献はないため。",
+      "source_url": "https://arxiv.org/abs/2604.14877",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 247
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.16279",
+      "identity_tokens": [
+        "arXiv:2604.16279"
+      ],
+      "title": "Evaluating the Progression of Large Language Model Capabilities for Small-Molecule Drug Design",
+      "reason": "低分子創薬タスク群をRL環境として整備しフロンティアモデルの化学能力を評価・事後学習する研究であり、創薬応用が主題でLLM推論システムとは無関係なため。",
+      "source_url": "https://arxiv.org/abs/2604.16279",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 247
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.27143",
+      "identity_tokens": [
+        "arXiv:2604.27143"
+      ],
+      "title": "Enhancing Linux Privilege Escalation Attack Capabilities of Local LLM Agents",
+      "reason": "ローカル小規模モデルによるLinux権限昇格タスクの失敗様式とプロンプティング等の改善を測るセキュリティ応用の実証研究であり、ローカル推論の実行基盤自体への貢献はないため。",
+      "source_url": "https://arxiv.org/abs/2604.27143",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T12:40:00+09:00",
+      "last_checked_at": "2026-12-02T12:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 248
+    }
+  ],
+  "parent_run_key": "muse-cont-20261202-w5",
+  "chunk_index": 5,
+  "chunk_count": 9,
+  "source_record_count": 176
+}
