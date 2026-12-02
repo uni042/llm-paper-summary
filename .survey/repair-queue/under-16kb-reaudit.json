@@ -1,135 +1,33 @@
 {
-  "generated_at": "2026-12-01T02:08:58.689066+00:00",
+  "generated_at": "2026-12-02T18:34:03.399889+00:00",
   "schema_version": 1,
   "queue_kind": "under_16kb_semantic_reaudit",
   "queue_version": "2026-10-07-v1",
   "threshold_bytes_exclusive": 16000,
   "minimum_japanese_ratio": 0.8,
-  "count": 7,
+  "count": 8,
   "worker_counts": {
     "scheduled-chat-00": 3,
-    "scheduled-chat-30": 2,
+    "scheduled-chat-30": 3,
     "scheduled-chat-45": 2
   },
   "entries": [
     {
-      "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2020-fa2b92104549-cannikin-no-lagger-of-slo-in-concurrent-multiple-lora-llm-serving.md",
-      "canonical_id": "DOI:10.1109/TPDS.2025.3590014",
-      "title": "Cannikin: No Lagger of SLO in Concurrent Multiple LoRA LLM Serving",
-      "file_bytes": 9952,
-      "source_sha256": "8b78672dfd3367b0494e3c7598b7da2601580cb6b08f4395783b6fda1b12e681",
-      "source_git_blob_sha": "c799f4294b018595eed9c724fc6829cf8353f2d3",
-      "assigned_worker": "scheduled-chat-00",
-      "semantic_status": "pending",
-      "mechanical_status": "FAIL",
-      "japanese_ratio": 0.8674,
-      "quality_metrics": {
-        "body_chars": 2663,
-        "method_chars": 553,
-        "evaluation_chars": 712,
-        "limitation_chars": 186
-      },
-      "mechanical_failures": [
-        "16KB未満再監査: 手法説明量 553 < 700"
-      ],
-      "warnings": []
-    },
-    {
-      "path": "papers/inference/99-other-inference-systems/2022-2210.17114-quala-minilm-a-quantized-length-adaptive-minilm.md",
-      "canonical_id": "arXiv:2210.17114",
-      "title": "QuaLA-MiniLM: a Quantized Length Adaptive MiniLM",
-      "file_bytes": 12320,
-      "source_sha256": "c4d7519b45848910e7c1c69c3dac0604d9c30c450ba11c0094c466b539808ea6",
-      "source_git_blob_sha": "6bcb21df0caebb67354b5df7b6b8eca98441f202",
+      "path": "papers/inference/16-weight-quantization-compression/2026-2602.08376-ojbkq-objective-joint-babai-klein-quantization.md",
+      "canonical_id": "arXiv:2602.08376",
+      "title": "OJBKQ: Objective-Joint Babai-Klein Quantization",
+      "file_bytes": 15446,
+      "source_sha256": "6c59ed79a0d171a1f9386439f4e574b3f7edc4985e10c1c31f3295142fc67cc7",
+      "source_git_blob_sha": "687c263f4d8ec1f7ae371f440a81adb6e7d78566",
       "assigned_worker": "scheduled-chat-30",
       "semantic_status": "pending",
       "mechanical_status": "PASS",
-      "japanese_ratio": 0.941933,
+      "japanese_ratio": 1.0,
       "quality_metrics": {
-        "body_chars": 3156,
-        "method_chars": 1101,
-        "evaluation_chars": 762,
-        "limitation_chars": 472
-      },
-      "mechanical_failures": [],
-      "warnings": []
-    },
-    {
-      "path": "papers/inference/99-other-inference-systems/2026-71e90816e2bd-melhorando-a-efici-ncia-energ-tica-na-execu-o-de-llms-via-controle-de-po.md",
-      "canonical_id": "DOI:10.5753/sbrc.2026.19707",
-      "title": "Melhorando a Eficiência Energética na Execução de LLMs via Controle de Potência de GPUs Orientado por SLAs",
-      "file_bytes": 14473,
-      "source_sha256": "90523727ca92db085ec49ab7799a09f49cbb77147f971cbfa70dd87556db8bf2",
-      "source_git_blob_sha": "6418adaa214dfa5a38e16ec708a8be958dacde58",
-      "assigned_worker": "scheduled-chat-30",
-      "semantic_status": "pending",
-      "mechanical_status": "PASS",
-      "japanese_ratio": 0.984227,
-      "quality_metrics": {
-        "body_chars": 3232,
-        "method_chars": 1066,
-        "evaluation_chars": 533,
-        "limitation_chars": 195
-      },
-      "mechanical_failures": [],
-      "warnings": []
-    },
-    {
-      "path": "papers/inference/99-other-inference-systems/2024-eb42e131b236-breaking-relu-barrier-generalized-moefication-for-dense-pretrained-model.md",
-      "canonical_id": "DOI:10.18653/v1/2024.emnlp-main.563",
-      "title": "Breaking ReLU Barrier: Generalized MoEfication for Dense Pretrained Models",
-      "file_bytes": 14524,
-      "source_sha256": "cae6ee1cf259c4a631e07d6865f105611b944d5274ab0e1fa7677975000ecbc9",
-      "source_git_blob_sha": "467ea36b2d751eb9c53b68df5bf604b73167ebd0",
-      "assigned_worker": "scheduled-chat-45",
-      "semantic_status": "pending",
-      "mechanical_status": "PASS",
-      "japanese_ratio": 0.980935,
-      "quality_metrics": {
-        "body_chars": 3326,
-        "method_chars": 1106,
-        "evaluation_chars": 593,
-        "limitation_chars": 178
-      },
-      "mechanical_failures": [],
-      "warnings": []
-    },
-    {
-      "path": "papers/inference/99-other-inference-systems/2025-ceb720ad58f9-leveraging-approximate-caching-for-faster-retrieval-augmented-generation.md",
-      "canonical_id": "DOI:10.1145/3721146.3721941",
-      "title": "Leveraging Approximate Caching for Faster Retrieval-Augmented Generation",
-      "file_bytes": 15192,
-      "source_sha256": "3be83d8379ae30df93c95de1adc5202a4d0fcb0fce751b6e0b159a946a9d6a24",
-      "source_git_blob_sha": "cca59604cce949807e4ac703526d507d6a82e562",
-      "assigned_worker": "scheduled-chat-00",
-      "semantic_status": "pending",
-      "mechanical_status": "PASS",
-      "japanese_ratio": 0.970963,
-      "quality_metrics": {
-        "body_chars": 3495,
-        "method_chars": 1119,
-        "evaluation_chars": 812,
-        "limitation_chars": 202
-      },
-      "mechanical_failures": [],
-      "warnings": []
-    },
-    {
-      "path": "papers/inference/99-other-inference-systems/2026-e6f6b46aa46d-conformal-llm-routing-with-distribution-free-safety-guarantees.md",
-      "canonical_id": "DOI:10.18653/v1/2026.acl-srw.70",
-      "title": "Conformal LLM Routing with Distribution-Free Safety Guarantees",
-      "file_bytes": 15366,
-      "source_sha256": "797bae4da129575654f18be058584d4ff39b58cbd566d44f2edc01ac668cc6ac",
-      "source_git_blob_sha": "3f445140dc57e1cdb92d155c3e05ff27b56c2e5b",
-      "assigned_worker": "scheduled-chat-00",
-      "semantic_status": "pending",
-      "mechanical_status": "PASS",
-      "japanese_ratio": 0.993941,
-      "quality_metrics": {
-        "body_chars": 3561,
-        "method_chars": 1401,
-        "evaluation_chars": 540,
-        "limitation_chars": 166
+        "body_chars": 3752,
+        "method_chars": 1135,
+        "evaluation_chars": 1133,
+        "limitation_chars": 277
       },
       "mechanical_failures": [],
       "warnings": []
@@ -150,6 +48,126 @@
         "method_chars": 1168,
         "evaluation_chars": 834,
         "limitation_chars": 212
+      },
+      "mechanical_failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2020-fa2b92104549-cannikin-no-lagger-of-slo-in-concurrent-multiple-lora-llm-serving.md",
+      "canonical_id": "DOI:10.1109/TPDS.2025.3590014",
+      "title": "Cannikin: No Lagger of SLO in Concurrent Multiple LoRA LLM Serving",
+      "file_bytes": 16307,
+      "source_sha256": "3315145b38a5b3c6661d1aff4dd2dd7dd4abe1db4869eda9a210c6bd72ff67f0",
+      "source_git_blob_sha": "bd951951e6d5c15b8434019017eab33ae8003f1e",
+      "assigned_worker": "scheduled-chat-00",
+      "semantic_status": "pending",
+      "mechanical_status": "PASS",
+      "japanese_ratio": 1.0,
+      "quality_metrics": {
+        "body_chars": 4144,
+        "method_chars": 1297,
+        "evaluation_chars": 732,
+        "limitation_chars": 302
+      },
+      "mechanical_failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2022-2210.17114-quala-minilm-a-quantized-length-adaptive-minilm.md",
+      "canonical_id": "arXiv:2210.17114",
+      "title": "QuaLA-MiniLM: a Quantized Length Adaptive MiniLM",
+      "file_bytes": 19217,
+      "source_sha256": "605b95aabd86c67f0a7a8a4bfec0c5071e3c5d35f80b4880af90f8d1654879b7",
+      "source_git_blob_sha": "4d2f3db898bbaaf32c3299e7db9e32382ba0b0d2",
+      "assigned_worker": "scheduled-chat-30",
+      "semantic_status": "pending",
+      "mechanical_status": "PASS",
+      "japanese_ratio": 1.0,
+      "quality_metrics": {
+        "body_chars": 5319,
+        "method_chars": 1859,
+        "evaluation_chars": 852,
+        "limitation_chars": 599
+      },
+      "mechanical_failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2025-ceb720ad58f9-leveraging-approximate-caching-for-faster-retrieval-augmented-generation.md",
+      "canonical_id": "DOI:10.1145/3721146.3721941",
+      "title": "Leveraging Approximate Caching for Faster Retrieval-Augmented Generation",
+      "file_bytes": 20770,
+      "source_sha256": "1b50fd616e53eca52f86d39f3fe3c0be7ca483613eb037cf16d6089181d29aea",
+      "source_git_blob_sha": "4fbf60b20e67607fdc4dd590d036c1a202fbd33a",
+      "assigned_worker": "scheduled-chat-00",
+      "semantic_status": "pending",
+      "mechanical_status": "PASS",
+      "japanese_ratio": 0.975988,
+      "quality_metrics": {
+        "body_chars": 5167,
+        "method_chars": 2096,
+        "evaluation_chars": 1308,
+        "limitation_chars": 416
+      },
+      "mechanical_failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2024-eb42e131b236-breaking-relu-barrier-generalized-moefication-for-dense-pretrained-model.md",
+      "canonical_id": "DOI:10.18653/v1/2024.emnlp-main.563",
+      "title": "Breaking ReLU Barrier: Generalized MoEfication for Dense Pretrained Models",
+      "file_bytes": 21073,
+      "source_sha256": "7b02c5f421a7cc37b9d1868c1ea30ad10317249fe553dd91b1e9ae3d0d36d8e2",
+      "source_git_blob_sha": "eb128429de88be1c00b9c8d330ffd9e88ceb1146",
+      "assigned_worker": "scheduled-chat-45",
+      "semantic_status": "pending",
+      "mechanical_status": "PASS",
+      "japanese_ratio": 0.98367,
+      "quality_metrics": {
+        "body_chars": 4919,
+        "method_chars": 1813,
+        "evaluation_chars": 932,
+        "limitation_chars": 260
+      },
+      "mechanical_failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2026-71e90816e2bd-melhorando-a-efici-ncia-energ-tica-na-execu-o-de-llms-via-controle-de-po.md",
+      "canonical_id": "DOI:10.5753/sbrc.2026.19707",
+      "title": "Melhorando a Eficiência Energética na Execução de LLMs via Controle de Potência de GPUs Orientado por SLAs",
+      "file_bytes": 23101,
+      "source_sha256": "8baacf442a8f160a0d83138fca60d7c7acf6c3dadaf5da3516e8b4a6d04fee1c",
+      "source_git_blob_sha": "dc40c649268e5f51ecc9014b4f163f3ebfd79eef",
+      "assigned_worker": "scheduled-chat-30",
+      "semantic_status": "pending",
+      "mechanical_status": "PASS",
+      "japanese_ratio": 0.969746,
+      "quality_metrics": {
+        "body_chars": 5876,
+        "method_chars": 1886,
+        "evaluation_chars": 1211,
+        "limitation_chars": 294
+      },
+      "mechanical_failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2026-e6f6b46aa46d-conformal-llm-routing-with-distribution-free-safety-guarantees.md",
+      "canonical_id": "DOI:10.18653/v1/2026.acl-srw.70",
+      "title": "Conformal LLM Routing with Distribution-Free Safety Guarantees",
+      "file_bytes": 23959,
+      "source_sha256": "3c7be2c3e93361a06f0c3701f984211aad23b6dd00b22de6072450e8219d5f86",
+      "source_git_blob_sha": "dc8c11ec48ccc4b62324b16f6d885768dac8aa06",
+      "assigned_worker": "scheduled-chat-00",
+      "semantic_status": "pending",
+      "mechanical_status": "PASS",
+      "japanese_ratio": 0.981122,
+      "quality_metrics": {
+        "body_chars": 6381,
+        "method_chars": 2359,
+        "evaluation_chars": 1234,
+        "limitation_chars": 381
       },
       "mechanical_failures": [],
       "warnings": []
