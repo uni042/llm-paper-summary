@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "OrcaRouter: A Production-Oriented LLM Router with Hybrid Offline-Online Learning",
+      "source_url": "https://arxiv.org/abs/2605.30736",
+      "year": 2026,
+      "published": "2026-05-29",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The rapid development of large language models, each with distinct capabilities and inference costs, raises a practical deployment question: given an incoming request, which model should handle it? We present OrcaRouter, a production-oriented LLM router that combines a LinUCB-based contextual bandit over lexical and sentence-embedding features with a hybrid offline-online learning protocol. Offline, OrcaRouter obtains full-information feedback by evaluating each candidate model on a curated set of routing prompts, yielding a reward matrix used to fit one ridge regressor per arm. At deployment time, it initializes from these parameters and can optionally continue learning from bandit feedback, updating only the selected model's arm after observing its reward. At the time of our RouterArena submission (May 20, 2026), OrcaRouter-Adaptive ranked second on the public RouterArena leaderboard with an arena score of 72.08, achieving 75.54% accuracy at a cost of USD 1.00 per 1,000 queries.",
+      "identifiers": [
+        "SemanticScholar:aa5d9151df30b61d65ddb4b67d6d6169efa5b5c3"
+      ],
+      "semantic_scholar_id": "aa5d9151df30b61d65ddb4b67d6d6169efa5b5c3",
+      "canonical_id": "arXiv:2605.30736",
+      "arxiv_id": "2605.30736",
+      "doi": "10.48550/arXiv.2605.30736",
+      "authors": [
+        "Zhenghua Bao",
+        "Feng Tian",
+        "Chris Zhang",
+        "Zhenjun Chen",
+        "Xi-Le Ma",
+        "Yi-Liang Shi"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 187,
+        "matched_prestigious_venue": null
+      },
+      "reason": "本番向けLLMルータOrcaRouterが文脈バンディットとオフライン・オンライン hybrid 学習でリクエストごとに処理モデルを選び、RouterArenaで精度と1,000クエリ当たりコストの実績を示しており、LLMサービングにおけるモデル選択・スケジューリングへの直接の貢献が要旨で確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "SemBlock: Semantic Boundary Dynamic Blocks for Diffusion LLMs",
+      "source_url": "https://arxiv.org/abs/2606.04964",
+      "year": 2026,
+      "published": "2026-06-03",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Diffusion language models (DLMs) generate text through iterative denoising, and blockwise decoding improves their practicality by committing tokens in local blocks. However, existing blockwise methods typically rely on fixed block sizes or delimiter-based runtime signals, which do not necessarily align with semantic boundaries. In this paper, we propose SemBlock, a semantic-boundary-driven dynamic block decoding framework for diffusion LLMs. SemBlock formulates dynamic block construction as semantic boundary prediction and trains lightweight predictors on frozen LLaDA hidden states. To provide supervision, we construct SemBound, a semantic-boundary dataset that derives boundary labels from discourse units, reasoning steps, and implementation spans across natural language, math, and code tasks. During inference, SemBlock uses predicted boundary probabilities to select the ending position of each dynamic block. Experiments on GSM8K, IFEval, MATH, and HumanEval show that SemBlock consistently improves over fixed-block decoding and AdaBlock. Our code is publicly available: https://github.com/TH-AI-Lab-PKU/SemBlock.",
+      "identifiers": [
+        "SemanticScholar:440ab1fca7d912881c315380a5238b5fc9f64b2f"
+      ],
+      "semantic_scholar_id": "440ab1fca7d912881c315380a5238b5fc9f64b2f",
+      "canonical_id": "arXiv:2606.04964",
+      "arxiv_id": "2606.04964",
+      "doi": "10.48550/arXiv.2606.04964",
+      "authors": [
+        "Xin-Rui Song",
+        "Zhuoran Wang",
+        "Ming-Ju Gao",
+        "Hao Tang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 182,
+        "matched_prestigious_venue": null
+      },
+      "reason": "拡散LLM向けSemBlockが意味境界を軽量予測器で推定し推論時に各ブロックの終了位置を動的に決めるブロック単位デコード枠組みを提案し、固定ブロックやAdaBlockより改善を示しており、デコード方式への直接の技術的貢献が要旨で具体的に確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-b74649d6f06f",
+    "round": "libimp-b74649d6f06f9b9e-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-b74649d6f06f9b9e-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-b74649d6f06f9b9e-pre01.json",
+    "receipt": "sha256:dee529dd32b17b4b8b8ae7e275f81ebf43dec797239ab869756c330dbf04c905"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-b74649d6f06f",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

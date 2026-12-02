@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "DoPR: Reusable Compressed Document Prefixes for Efficient LLM Reranking",
+      "source_url": "https://arxiv.org/abs/2609.03311",
+      "year": 2026,
+      "published": "2026-09-03",
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models (LLMs) are effective rerankers, but pointwise reranking repeatedly processes the same document across different queries, causing substantial redundant document-side computation. We propose \\textbf{DoPR}, a compressed document prefix framework that decouples offline document processing from online reranking. DoPR first selects query-independent document representations and converts them into compressed document prefix states, which are precomputed offline and reused whenever the document is retrieved. During online reranking, the model scores each query-document pair by processing only the query and scoring token, with document information supplied by the stored prefix states. This design reduces online cost through both document-side compression and cross-query prefix-state reuse. Experiments on TREC DL, BEIR, and BRIGHT with Qwen3 models from $0.6$B to $8$B show that DoPR achieves up to 8.0$\\times$ online document-side memory reduction and up to 8.04$\\times$ latency speedup, while retaining \\textbf{97.1\\%-99.5\\%} of the average NDCG@10 of matched full-document rerankers.",
+      "identifiers": [
+        "SemanticScholar:fd3ab35346e5064d0e7031079d0218a69e23bb19"
+      ],
+      "semantic_scholar_id": "fd3ab35346e5064d0e7031079d0218a69e23bb19",
+      "canonical_id": "arXiv:2609.03311",
+      "arxiv_id": "2609.03311",
+      "doi": "10.18653/2026.findings-emnlp.316",
+      "authors": [
+        "Bei-Ya Dai",
+        "Yi-Fan Wei",
+        "Guang Yang",
+        "Xing Shi",
+        "Xin-Bing Wang",
+        "Zhou-Han Lin"
+      ],
+      "priority": 20,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 10,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 20,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 90,
+        "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+      },
+      "reason": "abstractはLLMリランカーがクエリごとに同一文書を繰り返し処理する冗長性を問題視し、文書表現をオフラインで圧縮したprefix状態として事前計算・保存し、オンラインではクエリとスコアトークンのみを処理して再利用するDoPRを提案する。文書側メモリ最大8.0倍削減とレイテンシ最大8.04倍高速化をNDCG@10の97.1〜99.5%保持で実測しており、プレフィックス／KV再利用による推論効率化への直接の技術的貢献が具体的に確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Symbiotic Architecture for Post-Hoc Audio Extension of Frozen Language Models",
+      "source_url": "https://arxiv.org/abs/2609.30784",
+      "year": 2026,
+      "published": "2026-09-25",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "This paper proposes an architecture for equipping large language models (LLMs) with audio-understanding capabilities without fine-tuning their weights. The proposed symbiotic architecture employs an injector module that writes audio-conditioned vectors directly into the target LLM's short-term memory, i.e., the key-value (KV) cache, enabling the LLM to behave as an audio language model (ALM). The architectural advantages are twofold. First, it improves the scalability of ALMs: because the proposed method bypasses the LLM during audio injection, the injection cost is governed by the injector width rather than the backbone width, and can therefore scale more slowly than the cost of full-backbone prefilling. Second, since the training scheme does not update the LLM weights, the original capabilities of the LLM are preserved without the risk of degradation from fine-tuning. The effectiveness of the proposed method is evaluated on both audio-understanding tasks (automatic speech recognition, audio question answering, and acoustic scene classification) and text-only tasks. We confirm that, while activating fewer parameters during audio prefilling, our architecture outperforms the conventional method with a frozen LLM and approaches the performance of a fine-tuned ALM, all while preserving the backbone LLM's original text-only task performance by construction.",
+      "identifiers": [
+        "SemanticScholar:8469d5a084779b5daffa20c18b94a89f5480ab0b"
+      ],
+      "semantic_scholar_id": "8469d5a084779b5daffa20c18b94a89f5480ab0b",
+      "canonical_id": "arXiv:2609.30784",
+      "arxiv_id": "2609.30784",
+      "doi": "10.48550/arXiv.2609.30784",
+      "authors": [
+        "Yotaro Kubo",
+        "Qi Sun",
+        "Yu-Jin Tang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 68,
+        "matched_prestigious_venue": null
+      },
+      "reason": "abstractは音声条件ベクトルをLLMの短期記憶すなわちKVキャッシュへ直接書き込むインジェクタを備えた共生アーキテクチャを提案し、音声注入時にバックボーンを迂回することで注入コストがバックボーン幅ではなくインジェクタ幅で決まり、フルバックボーンのプリフィルより緩やかにスケールすると述べる。KVキャッシュ操作とプリフィルコスト削減の仕組みが具体的に示されており、マルチモーダルLLM推論への直接の技術的貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-0b89ccba1f34",
+    "round": "libimp-0b89ccba1f34bbea-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-0b89ccba1f34bbea-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-0b89ccba1f34bbea-pre01.json",
+    "receipt": "sha256:222a0ed5d22b9938fa094b12212a21dd328cc7da46655a475a8cfed323ab5f25"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-0b89ccba1f34",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

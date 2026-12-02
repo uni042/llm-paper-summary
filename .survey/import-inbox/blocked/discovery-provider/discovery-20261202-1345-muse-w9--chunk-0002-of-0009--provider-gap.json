@@ -1,0 +1,72 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-cont-20261202-w9::provider-gap",
+  "reference_main_sha": "143dbfa5aad87acdda78f0469155babfd4caa8ca",
+  "origin": "discovery_worklist",
+  "record_count": 3,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2610.19928",
+      "identity_tokens": [
+        "arXiv:2610.19928"
+      ],
+      "title": "MemDuet: Learning Dual-Process Memory for Long-Context Reasoning",
+      "reason": "長文脈推論での精度と推論効率のトレードオフに対し、小規模言語モデルが原⽂チャンクから証拠を高速並列に選ぶSystem 1と、大規模言語モデルが記憶更新を検証・書き換えるSystem 2を三段階学習で協調させるMemDuetを提案し、RULER-HQA等でRL系ベースライン比9.74倍のエンドツーエンド推論高速化と出力トークン73.91%削減を示す。長文脈LLM推論のメモリ管理と効率化への直接貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2610.19928",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 209
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2610.34907",
+      "identity_tokens": [
+        "arXiv:2610.34907"
+      ],
+      "title": "When and Why to Use TMA: A Workload-Grounded Characterization of Tensor Memory Acceleration on NVIDIA Hopper GPUs",
+      "reason": "NVIDIA HopperのTensor Memory Acceleratorについて、FlashAttention-3やFlashInfer等の実運用カーネル内でのTMA・マルチキャスト・DSM・直接ロードの使い分けをH100上で体系化し、転送サイズの交点やマルチキャストの伸び、FlashAttention-3のページ化KVアクセスまでマイクロベンチマークで切り分けた特性評価研究である。注意カーネルとKVアクセスの実装判断に直結する計測知見であり、LLM推論基盤への直接貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2610.34907",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 209
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.00333",
+      "identity_tokens": [
+        "arXiv:2611.00333"
+      ],
+      "title": "C3: Speech-Guided KV Retrieval for Long-Context SpeechLLM Inference",
+      "reason": "音声言語モデルで音声符号化レートの高さからKVキャッシュがメモリ・帯域・デコードコストを支配する問題に対し、音声注意の性質（ヘッド間の集中度の差、非連続な支持、デコードステップ間の時間連続性）を分析し、階層キー空間索引とKVヘッド共有ヘッド間の予算競合、分割・統合による適応的解像度再配分を行うC3によるKV検索を提案する。長文音声の認識・翻訳・要約で同等のKVアクセス量の下で最良級の性能を示し、SpeechLLM推論のKVキャッシュ削減への直接貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2611.00333",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:40:00+09:00",
+      "last_checked_at": "2026-12-02T13:40:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 210
+    }
+  ],
+  "parent_run_key": "muse-cont-20261202-w9",
+  "chunk_index": 2,
+  "chunk_count": 9,
+  "source_record_count": 180,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261202-1345-muse-w9--chunk-0002-of-0009.json",
+  "provider_gap_ids": [
+    "arXiv:2610.19928",
+    "arXiv:2610.34907",
+    "arXiv:2611.00333"
+  ]
+}

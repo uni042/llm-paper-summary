@@ -1,0 +1,54 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-cont-20261202-w10::provider-gap",
+  "reference_main_sha": "54eb63bf806346f65d417d287ffddc2e509ab7ff",
+  "origin": "discovery_worklist",
+  "record_count": 2,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2610.13276",
+      "identity_tokens": [
+        "arXiv:2610.13276"
+      ],
+      "title": "CopRoute: Dependence-Aware Conformal Routing for Language Models",
+      "reason": "言語モデルの集合ルーティングにおいてモデル間失敗の依存構造を考慮するCopRouteを提案し、少なくとも1モデルが正答する確率を保ちながら推論呼び出し回数を制御する共形ルーティング方策を具体的に示している。複数モデルへの振り分けと呼び出しコスト制御はLLM推論スケジューリングへの直接の技術的貢献である。",
+      "source_url": "https://arxiv.org/abs/2610.13276",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 432
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2610.15159",
+      "identity_tokens": [
+        "arXiv:2610.15159"
+      ],
+      "title": "Beyond Adjacent Layers: Graph-Guided Layer Fusion for Compressing Large Language Models",
+      "reason": "LLMの深さ圧縮について全層対のCKA類似度グラフから機能的に等価な層クラスタを検出し代表層を残してLoRAで回復するFusion via Community Miningを提案している。非隣接層の冗長性を初めて系統的に利用する層融合によるモデル圧縮は、推論向け圧縮への直接の技術的貢献である。",
+      "source_url": "https://arxiv.org/abs/2610.15159",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:55:00+09:00",
+      "last_checked_at": "2026-12-02T13:55:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 433
+    }
+  ],
+  "parent_run_key": "muse-cont-20261202-w10",
+  "chunk_index": 1,
+  "chunk_count": 9,
+  "source_record_count": 179,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261202-1355-muse-w10--chunk-0001-of-0009.json",
+  "provider_gap_ids": [
+    "arXiv:2610.13276",
+    "arXiv:2610.15159"
+  ]
+}

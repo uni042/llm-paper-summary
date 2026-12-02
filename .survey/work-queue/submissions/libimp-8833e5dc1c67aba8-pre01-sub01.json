@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Not All Local LLMs Are Equal: A Benchmark of Energy and Performance",
+      "source_url": "https://doi.org/10.1145/3786148.3788630",
+      "year": 2026,
+      "published": "2026-04-12",
+      "venue": "GREENS@ICSE",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The rapid adoption of Large Language Models (LLMs) is transforming research, education, software development and everyday life. As their use grows, so does the diversity of available models, from general-purpose to code-oriented LLMs that can run both in data centers and on edge devices. Several benchmarks have emerged to evaluate their performance in code generation and completion tasks, yet their energy and time efficiency remain underexplored. This paper evaluates five local LLMs on HumanEval-X and MBPP+ to analyze their accuracy, runtime and energy consumption under CPU-only inference, reflecting realistic on-device deployment scenarios where GPUs are unavailable. The results reveal clear trade-offs between effectiveness and efficiency: while some models achieve higher accuracy, others deliver comparable results with substantially lower energy use. In particular, 3-shot prompting consistently improves runtime and energy efficiency compared to 0-shot, without sacrificing code quality. These findings emphasize that prompt design and model selection must be considered together when deploying LLMs for coding tasks and call for the creation of practical prompt-efficiency guidelines to support more sustainable and efficient use of local LLMs.",
+      "identifiers": [
+        "SemanticScholar:ed37e917ba2613776d54893957cfc7da0e10d7fe"
+      ],
+      "semantic_scholar_id": "ed37e917ba2613776d54893957cfc7da0e10d7fe",
+      "doi": "10.1145/3786148.3788630",
+      "canonical_id": "DOI:10.1145/3786148.3788630",
+      "authors": [
+        "Simão Cunha",
+        "Francisco Ribeiro",
+        "Luís Cruz",
+        "J. Saraiva"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 234,
+        "matched_prestigious_venue": null
+      },
+      "reason": "GPUのないCPUのみ推論という現実的なオンデバイス配置条件で、5つのローカルLLMをHumanEval-XとMBPP+上で評価し、精度・実行時間・エネルギー消費のトレードオフと、3-shotプロンプティングがコード品質を落とさず実行時間とエネルギーを改善することを計測した研究であり、ローカル／オンデバイスLLM推論の計測基盤への直接の貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "What Tokens Truly Matter? The Logit Conflation Problem in LLM Sampling",
+      "source_url": "https://doi.org/10.18653/v1/2026.findings-acl.1841",
+      "year": 2026,
+      "published": null,
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Sampling methods for large language models select candidate tokens based on logit statistics, implicitly assuming that high log-its indicate desirable outputs. We identify the Logit Conflation Problem , where a to-ken’s logit aggregates prompt-independent factors, including linguistic fluency and parametric associations, with prompt-relevance. However, only prompt-relevance determines instruction-following quality. We propose SEAL-Sampling ( S ignal E xtraction for A ctive Re L evance) to isolate this component through attention-weighted attribution. Our framework defines prompt-relevance as the causal effect of prompt content on token logits and establishes attention patterns as an efficient proxy. Experiments on LLaMA-3 demonstrate significant improvements over top-nσ , with gains of 1.8% on AlpacaEval 2.0 and 2.2% on IFEval. Furthermore, attribution scores correlate weakly with raw logits, confirming the extraction of an orthogonal signal. The method is training-free and introduces minimal latency, adding less than 12ms overhead per token.",
+      "identifiers": [
+        "SemanticScholar:0ffddeb1fabddd89cad3bc03d913c3b65112550a"
+      ],
+      "semantic_scholar_id": "0ffddeb1fabddd89cad3bc03d913c3b65112550a",
+      "doi": "10.18653/v1/2026.findings-acl.1841",
+      "canonical_id": "DOI:10.18653/v1/2026.findings-acl.1841",
+      "authors": [
+        "Pin-Long Zhao",
+        "Hui-Jun Tang",
+        "Peng-Fei Jiao",
+        "Meng-Yang Li"
+      ],
+      "priority": 11,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 11,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 154,
+        "matched_prestigious_venue": "Association for Computational Linguistics"
+      },
+      "reason": "LLMサンプリングにおいてトークンのロジットが流暢さやパラメトリックな連想といったプロンプト非依存要因とプロンプト関連性を混在させるLogit Conflation問題を特定し、注意重み付き帰属でプロンプト関連性だけを分離する学習不要のSEAL-Samplingを提案している。LLaMA-3でAlpacaEval 2.0とIFEvalの改善を示し、追加遅延はトークンあたり12ms未満と計測されており、デコード／サンプリングへの直接の技術的貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Energy Profiling of Pruned LLMs During Python Code Generation",
+      "source_url": "https://doi.org/10.1145/3797248.3815410",
+      "year": 2026,
+      "published": "2026-06-22",
+      "venue": "International Green and Sustainable Computing Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large Language Models (LLMs) demand substantial computational energy during inference, raising growing concerns about their environmental footprint. Structured width pruning has emerged as a widely adopted compression technique that reduces model size by permanently removing less critical weight channels, offering energy savings at the cost of predictive accuracy. However, the relationship between pruning intensity and actual energy consumption remains underexplored. In this paper, we empirically investigate this trade-off across the Llama-3.2 (1B, 3B) and Llama-3.1 (8B) model families, measuring both energy consumption and functional accuracy at inference time under varying levels of structured width pruning. Code generation is used as the evaluation domain, with the accuracy assessed via the HumanEval benchmark. Energy consumption across GPU, CPU, and DRAM is measured using the Zeus library. Our results reveal that pruning only makes the model more energy efficient until a threshold and heavily pruned models can consume more energy than their unpruned baselines. We analyze this phenomenon across model scales and pruning percentages, offering insight into how over-pruning disrupts computational efficiency.",
+      "identifiers": [
+        "SemanticScholar:bebcac4643dc7dd54d484b544908eb0c444e0802"
+      ],
+      "semantic_scholar_id": "bebcac4643dc7dd54d484b544908eb0c444e0802",
+      "doi": "10.1145/3797248.3815410",
+      "canonical_id": "DOI:10.1145/3797248.3815410",
+      "authors": [
+        "P. Danda",
+        "Xue Li"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 163,
+        "matched_prestigious_venue": null
+      },
+      "reason": "構造化幅プルーニングしたLlama-3.2（1B、3B）とLlama-3.1（8B）について、推論時のエネルギー消費（GPU・CPU・DRAMをZeusで計測）とHumanEvalでの機能精度をプルーニング率ごとに実測し、ある閾値を超えると未圧縮モデルより消費エネルギーが増える逆転現象を明らかにした研究であり、推論向けモデル圧縮と推論時エネルギー計測への直接の貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "BitNet v2: Low-Bit and Sparsified Activations for 1-Bit Large Language Models",
+      "source_url": "https://doi.org/10.1109/TPAMI.2026.3717905",
+      "year": 2026,
+      "published": "2026-07-29",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Efficient deployment of 1-bit Large Language Models (LLMs) is hindered by activation outliers, which pose significant challenges to low-bit quantization. In this work, we investigate sparse and low-bit activation strategies tailored for 1-bit LLMs. We first introduce BitNet v2 a4.8, a hybrid quantization–sparsification architecture designed to mitigate quantization errors arising from outlier activation channels. BitNet v2 a4.8 utilizes 4-bit quantization for inputs to attention and feed-forward layers, while sparsifying intermediate activations and subsequently quantizing them to 8 bits. To further leverage the 4-bit computation capabilities of next-generation GPUs, we present BitNet v2, a novel framework that enables fully 4-bit activations for 1-bit LLMs. To address the outlier activation channels, we propose <inline-formula><tex-math notation=\"LaTeX\">$\\mathcal {H}$</tex-math><alternatives><mml:math><mml:mi mathvariant=\"script\">H</mml:mi></mml:math><inline-graphic xlink:href=\"wang-ieq1-3717905.gif\"/></alternatives></inline-formula>-BitLinear, a lightweight module that applies an online Hadamard transformation prior to quantization, effectively regularizing activation distributions into more Gaussian-like forms conducive to low-bit representation. Extensive experiments demonstrate that BitNet v2 a4.8 achieves performance comparable to BitNet b1.58 with similar training costs. Furthermore, BitNet v2, when trained from scratch with 8-bit activations, matches the performance of BitNet b1.58. Remarkably, training BitNet v2 directly with native 4-bit activations leads to only marginal performance degradation, while significantly reducing computational overhead during batched inference.",
+      "identifiers": [
+        "SemanticScholar:f3a07c339977404fe295e89d85d9b37d0638923a"
+      ],
+      "semantic_scholar_id": "f3a07c339977404fe295e89d85d9b37d0638923a",
+      "doi": "10.1109/TPAMI.2026.3717905",
+      "canonical_id": "DOI:10.1109/TPAMI.2026.3717905",
+      "authors": [
+        "Hongyu Wang",
+        "Shu-Ming Ma",
+        "F. Wei"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 126,
+        "matched_prestigious_venue": null
+      },
+      "reason": "1ビットLLMの効率的配置を妨げる活性化外れ値に対し、低ビット量子化とスパース化を組み合わせたBitNet v2を提案している。注意・FFN入力への4ビット量子化と中間活性化のスパース化＋8ビット量子化（a4.8構成）、さらにオンラインHadamard変換で活性化分布を整えて全4ビット活性化を可能にするH-BitLinearを導入し、バッチ推論時の計算オーバーヘッド削減を実証しており、推論向け量子化・圧縮への直接の技術的貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-8833e5dc1c67",
+    "round": "libimp-8833e5dc1c67aba8-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 4,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-8833e5dc1c67aba8-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-8833e5dc1c67aba8-pre01.json",
+    "receipt": "sha256:8fd7bf72a74986ee6f0138a3ebd76dc2888c7c85d497d9168bd26b223247a577"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-8833e5dc1c67",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Reducing the Energy Dissipation of Large Language Models (LLMs) with Approximate Memories",
+      "source_url": "https://doi.org/10.1109/ISCAS58744.2024.10558275",
+      "year": 2024,
+      "published": "2024-05-19",
+      "venue": "International Symposium on Circuits and Systems",
+      "citation_count": 10,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models (LLMs) have shown impressive performance in a wide range of tasks such as answering questions or summarizing text. However, running LLMs on edge devices is challenging as they require large amounts of energy due to their memory and computation needs. In LLMs most of the memory is needed to store the model parameters which number keeps increasing from one LLM generation to the next. In the last several years, significant efforts have been made to compress and prune parameters, but this is not enough to reduce their memory needs as the number of parameters grows exponentially. In this work, to reduce energy dissipation, rather than trying to reduce the amount of memory used by LLMs, we study the use of approximate memories to store the LLM parameters. Approximate memories can significantly reduce the energy dissipation at the cost of introducing errors in some of the memory bits. Therefore, the impact of errors on LLMs must be understood. To that end, we have performed error injection on different compressed versions of a classic LLM: Bidirectional Encoder Representations from Transformers (BERT). The results show that in some cases compressed BERTs operate reliably at high bit error rates. This makes possible the use of approximate memories with a negligible impact on the LLM performance and a significant reduction in energy dissipation.",
+      "identifiers": [
+        "SemanticScholar:7b967c4037013080425b1841ab7fb99ef0a28cfe"
+      ],
+      "semantic_scholar_id": "7b967c4037013080425b1841ab7fb99ef0a28cfe",
+      "doi": "10.1109/ISCAS58744.2024.10558275",
+      "canonical_id": "DOI:10.1109/ISCAS58744.2024.10558275",
+      "authors": [
+        "Zhen Gao",
+        "Jie Deng",
+        "P. Reviriego",
+        "Shan-Shan Liu",
+        "F. Lombardi"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 10,
+        "citation_count": 10,
+        "total": 10,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 927,
+        "matched_prestigious_venue": null
+      },
+      "reason": "エッジデバイス上でLLMを実行する際のメモリ起因のエネルギー消費に対し、パラメータ削減ではなく近似メモリにLLMパラメータを格納する方式を検討し、圧縮版BERTへのエラー注入で高いビットエラー率でも動作が保たれる場合があることを示した論文である。近似メモリによる推論時のエネルギー散逸削減というオンデバイス推論のハードウェア・メモリ面への直接貢献としてacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "ToolSched: Resource-Efficient Tool Scheduling for Shared-Host LLM Agents",
+      "source_url": "https://arxiv.org/abs/2611.05269",
+      "year": 2026,
+      "published": "2026-11-03",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Local LLM agents often work on shared hosts. Unlike multi-tenant cloud clusters, these hosts often have tightly bounded memory, CPU, and I/O resources. Concurrent agents frequently suffer from resource contention, leading to failures such as OOM and reduced resource efficiency. Considering that agents'resource demands are bursty and shell command delay is imperceptible to agents, there is a huge scheduling opportunity to arrange when and in what order commands are actually executed. Thus, we present ToolSched, a Shell MCP Server for shared local hosts that serves multiple agents and schedules their operations. ToolSched embeds a resource model into the MCP interface: agents estimate resource demands along with command requests. These hints, together with real-time host resource conditions, determine when commands are actually executed. Internally, ToolSched applies a scheduling algorithm to stagger commands, reducing contention and improving resource utilization. Prediction correction and checkpoint-based recovery mitigate estimation bias and resource errors. Our evaluation on Terminal Bench shows that, compared with unscheduled execution, ToolSched improves resource utilization by 148.4% and end-to-end command throughput by 29.4%, demonstrating its effectiveness and practicality.",
+      "identifiers": [
+        "SemanticScholar:4f600b727bcbcef2fa1a3716b6355283cbb46b29"
+      ],
+      "semantic_scholar_id": "4f600b727bcbcef2fa1a3716b6355283cbb46b29",
+      "canonical_id": "arXiv:2611.05269",
+      "arxiv_id": "2611.05269",
+      "authors": [
+        "Shu-Cheng Zou",
+        "Yu-Hao Gu",
+        "Long Chen",
+        "Zhong-Chun Zheng",
+        "Bin-Ze Xie",
+        "Xian-Wei Zhang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 29,
+        "matched_prestigious_venue": null
+      },
+      "reason": "共有ホスト上で複数LLMエージェントがシェルコマンドを競合しOOM等を起こす問題に対し、エージェントが資源需要ヒントを添えて要求しホストの実時間資源状況とスケジューリングアルゴリズムで実行タイミングをずらすMCPサーバToolSchedを提案する論文である。資源利用率148.4%改善とコマンドスループット29.4%改善を示しており、LLMエージェント実行基盤の資源スケジューリングへの直接貢献としてacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Routes of Reasoning: Reading and Reshaping Test-Time Compute in MoE Models",
+      "source_url": "https://arxiv.org/abs/2611.05919",
+      "year": 2026,
+      "published": "2026-11-04",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Reasoning models allocate test-time compute across distinct behaviors such as planning, deriving, and verifying. However, models frequently\"overthink,\"continuing to verify and re-derive long after finding a correct answer. This wastes expensive compute and can even degrade performance. Existing interventions, such as token budgets or steering, primarily regulate reasoning duration rather than targeting specific behaviors. In this work, we demonstrate that Mixture-of-Experts (MoE) routers provide a natural, training-free interface for behavioral control. We first split reasoning traces into sentence-level segments and label each with one of six reasoning behaviors (planning, execution, restatement, fact, reflection, and conclusion), so that every token carries the behavior of its segment. Linear probes on router logits predict this label nearly as well as probes on the residual stream, the model's full hidden state and the standard target for probing, while using about half as many features. These signals generalize: experts associated with a reasoning behavior on one dataset predict the same behavior on the others, across six datasets spanning five domains (math, code, science, knowledge, and commonsense). Building on this, we selectively edit expert router scores during inference to curb overthinking. Across four models and four benchmarks, this intervention reduces the number of generated tokens by a median of 30.4% (and up to 63.3%). Crucially, it encourages the model to stop once the problem is solved, rather than skipping essential reasoning steps. Accuracy never drops by more than 0.5 percentage points, and frequently improves. Ultimately, MoE routing offers both an interpretable lens into reasoning states and a lightweight mechanism for optimizing test-time compute.",
+      "identifiers": [
+        "SemanticScholar:a641afdfc776edb8a58b9e9c0d1c4c7b6504284f"
+      ],
+      "semantic_scholar_id": "a641afdfc776edb8a58b9e9c0d1c4c7b6504284f",
+      "canonical_id": "arXiv:2611.05919",
+      "arxiv_id": "2611.05919",
+      "authors": [
+        "Sheng-Jie Wang",
+        "Mohsen Fayyaz",
+        "Nan-Yun Peng"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 28,
+        "matched_prestigious_venue": null
+      },
+      "reason": "MoEルータのlogitsが推論トレースの文単位の推論行動を予測できることを示し、推論時に専門家ルータスコアを選択的に編集して過剰な検証・再導出を抑え、生成トークン数を中央値30.4%削減しつつ精度低下を0.5ポイント以内に抑える手法を提案する論文である。MoE推論時のルーティング制御によるテスト時計算の最適化という直接的な推論貢献がabstractで具体的に確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "ASCENT: Scale-complementary external state for frozen long-context language models",
+      "source_url": "https://arxiv.org/abs/2611.10175",
+      "year": 2026,
+      "published": "2026-11-06",
+      "venue": "Array",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "External state should become more valuable as a reader becomes more capable, yet long-context evaluations measure memory utility at a single model scale. This paper formulates scale complementarity: the absolute gain from external state increases when reader capacity and a compact state budget are jointly scaled. ASCENT realizes this principle with a target-blind causal writer, nested typed state, and a bounded query-conditioned readout; every language model remains frozen. Under log loss, the value of a nested refinement equals its target-relevant conditional information; a full factorial makes the reader-by-state interaction identifiable. Official 16K BABILong experiments show Qwen2.5 accuracy gains of 10.50, 78.88, and 82.63 percentage points at 0.5B, 1.5B, and 3B parameters, with both adjacent directional contrasts significant after family-wise correction. At 7B, Foundation accuracy rises to 33.25% while four-slot ASCENT answers every question, which caps the gain at 66.75 points; the 3B-to-7B accuracy increment is -15.88 points [-20.55, -11.20]. The accuracy-side claim is therefore established from 0.5B to 3B; the 7B conclusion rests on the non-saturated negative-log-likelihood factorial. A three-model by three-state factorial yields co-scaled negative log-likelihood gains of 0.388, 2.099, and 7.406 nats at 1.5B, 3B, and 7B; all interaction and gain contrasts retain positive simultaneous lower bounds. Five public 7B-8B readers obtain 66.75-85.63 point gains, and ASCENT exceeds task-trained retrieval checkpoints at the two larger shared scales. Controls, baselines, systems accounting, matched-hardware reproduction, and a cross-architecture sensitivity analysis accompany the experiments. The results establish scale-complementary external state under the evaluated benchmarks, metrics, and state schema.",
+      "identifiers": [
+        "SemanticScholar:9a53fc555e682ebcd9e95d7bb0986a7660792e08"
+      ],
+      "semantic_scholar_id": "9a53fc555e682ebcd9e95d7bb0986a7660792e08",
+      "canonical_id": "arXiv:2611.10175",
+      "arxiv_id": "2611.10175",
+      "doi": "10.1016/j.array.2026.101399",
+      "authors": [
+        "Xing-Jian Zhang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 26,
+        "matched_prestigious_venue": null
+      },
+      "reason": "凍結した長文脈言語モデル向けに、target-blindな因果ライタ・入れ子型の型付き状態・有界なクエリ条件付き読み出しからなる外部状態ASCENTを提案し、BABILong 16Kでモデル規模と状態予算を共に拡大すると外部状態の利得が増えるscale complementarityを示す論文である。コンパクトな外部状態による長文脈推論のメモリ機構とシステム accounting まで含む直接的な推論貢献としてacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Test-Time Scaling for Diffusion Language Models with Frequency-Aware Remasking",
+      "source_url": "https://arxiv.org/abs/2611.10486",
+      "year": 2026,
+      "published": "2026-11-07",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Diffusion language models (DLMs) generate text through iterative denoising, where decisions about which tokens to commit or remask strongly affect output quality. Existing certainty-aware strategies rely on instantaneous confidence or entropy, but these local signals can be misleading on difficult reasoning problems. We formulate DLM test-time scaling as adaptive allocation of both inference compute and decoding strategies. Our two-stage approach uses a fast base sampler to solve easy questions, then applies frequency-aware remasking to the remaining hard questions. This strategy tracks how often each token's prediction changes across denoising steps and preferentially commits frequently changing tokens, encouraging samples to explore alternative reasoning paths rather than collapse onto the model's preferred trajectory. Experiments with LLaDA-8B-Instruct and Dream-7B-Instruct show consistent improvements over a strong adaptive allocation baseline, with absolute accuracy gains of up to 3.73 percentage points (LLaDA) and 7.33 percentage points (Dream) on MATH-500, and absolute coverage gains of up to 11.39 percentage points (LLaDA) and 10.98 percentage points (Dream) on HumanEval. On questions unsolved by the base certainty-aware strategy after 100 samples, frequency-aware remasking recovers solutions for 3.75% to 18.75% of examples.",
+      "identifiers": [
+        "SemanticScholar:d139ba536cc78d13ec8015bc93151b197c93e38e"
+      ],
+      "semantic_scholar_id": "d139ba536cc78d13ec8015bc93151b197c93e38e",
+      "canonical_id": "arXiv:2611.10486",
+      "arxiv_id": "2611.10486",
+      "authors": [
+        "Bo-Wen Zuo",
+        "Yue Yu",
+        "Dong-Ruo Zhou",
+        "Ying-Lun Zhu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 25,
+        "matched_prestigious_venue": null
+      },
+      "reason": "拡散言語モデルのテスト時スケーリングを推論計算とデコード戦略の適応的配分として定式化し、易しい問題は高速サンプラで解き難しい問題にはデノイジング過程で予測が頻繁に変わるトークンを優先的に確定するfrequency-aware remaskingを適用する二段階手法を提案する論文である。MATH-500やHumanEvalでの精度・カバレッジ改善が示され、拡散モデルのデコード制御への直接貢献としてacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-d589460288c4",
+    "round": "libimp-d589460288c43ae6-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 5,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-d589460288c43ae6-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-d589460288c43ae6-pre01.json",
+    "receipt": "sha256:58fbc42654315ae0eeae828acac6ff4c01b536875cbffee2987345190dd2b4dd"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-d589460288c4",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

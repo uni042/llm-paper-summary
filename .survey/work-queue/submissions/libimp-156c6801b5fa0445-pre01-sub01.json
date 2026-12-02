@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Large Language Models Explore by Latent Distilling",
+      "source_url": "https://arxiv.org/abs/2604.24927",
+      "year": 2026,
+      "published": "2026-04-27",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Generating diverse responses is crucial for test-time scaling of large language models (LLMs), yet standard stochastic sampling mostly yields surface-level lexical variation, limiting semantic exploration. In this paper, we propose Exploratory Sampling (ESamp), a decoding approach that explicitly encourages semantic diversity during generation. ESamp is motivated by the well-known observation that neural networks tend to make lower-error predictions on inputs similar to those encountered before, and incur higher prediction error on novel ones. Building on this property, we train a lightweight Distiller at test time to predict deep-layer hidden representations of the LLM from its shallow-layer representations to model the LLM's depth-wise representation transitions. During decoding, the Distiller continuously adapts to the mappings induced by the current generation context. ESamp uses the prediction error as a novelty signal to reweight candidate token extensions conditioned on the current prefix, thereby biasing decoding toward less-explored semantic patterns. ESamp is implemented with an asynchronous training--inference pipeline, with less than 5% worst case overhead (1.2% in the optimized release). Empirical results show that ESamp significantly boosts the Pass@k efficiency of reasoning models, showing superior or comparable performance to strong stochastic and heuristic baselines. Notably, ESamp achieves robust generalization across mathematics, science, and code generation benchmarks and breaks the trade-off between diversity and coherence in creative writing. Our code has released at: https://github.com/LinesHogan/tLLM.",
+      "identifiers": [
+        "SemanticScholar:0b4d534e9e92c4fbb1723b21a2ceabfd6a9712f0"
+      ],
+      "semantic_scholar_id": "0b4d534e9e92c4fbb1723b21a2ceabfd6a9712f0",
+      "canonical_id": "arXiv:2604.24927",
+      "arxiv_id": "2604.24927",
+      "doi": "10.48550/arXiv.2604.24927",
+      "authors": [
+        "Yuan-Hao Zeng",
+        "Ao Lu",
+        "Lu Li",
+        "Zheng Zhang",
+        "Ye-Xin Li",
+        "Kan Ren"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 219,
+        "matched_prestigious_venue": null
+      },
+      "reason": "テスト時スケーリング向けに、浅い層から深い層の隠れ表現を予測する軽量Distillerの予測誤差を新規性信号として候補トークンを再重み付けするデコード手法Exploratory Samplingを提案し、非同期の学習・推論パイプラインでオーバーヘッド5%未満を実現しており、LLMデコードへの直接的貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "LLMSYS-HPOBench: Hyperparameter Optimization Benchmark Suite for Real-World LLM Systems",
+      "source_url": "https://arxiv.org/abs/2605.08305",
+      "year": 2026,
+      "published": "2026-05-08",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large Language Model (LLM) systems have been the frontier of AI in many application domains, leading to new challenges and opportunities for hyperparameter optimization (HPO) for the AutoML community. However, this type of system exhibits an unprecedented compound space of hyperparameter configuration from both the AI and non-AI components; rich and nonlinear implications from the fidelity factors; and diverse costs of measuring hyperparameter configurations, none of which have been fully captured in existing benchmarks. This paper presents the first (live) benchmark suite and datasets for HPO of real-world LLM systems, dubbed LLMSYS-HPOBench, covering data related to the inference objective values of hyperparameter configurations profiled from running the LLM systems. Currently, LLMSYS-HPOBench contains 364,450 hyperparameter configurations with a dimensionality of 12-23, 3-5 dimensions of fidelity factor leading to 932 settings, 3-9 inference objective metrics, and 2-10 cost metrics, together with generated logs from measuring the LLM systems. What we seek to advocate is not only a revalidation of the existing HPO algorithms over the frontier LLM systems, but also to provide an evolving platform for the AutoML community to explore new directions of research in this regard. The benchmark suite has been made available at: https://github.com/ideas-labo/llmsys-hpobench",
+      "identifiers": [
+        "SemanticScholar:633139e7c02f8930d560070a358b22bc27a0d23b"
+      ],
+      "semantic_scholar_id": "633139e7c02f8930d560070a358b22bc27a0d23b",
+      "canonical_id": "arXiv:2605.08305",
+      "arxiv_id": "2605.08305",
+      "doi": "10.48550/arXiv.2605.08305",
+      "authors": [
+        "Siyu Wu",
+        "Yu-Long Ye",
+        "Ze-Zhen Xiang",
+        "Peng Chen",
+        "Gang Xiong",
+        "Taolue Chen"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 208,
+        "matched_prestigious_venue": null
+      },
+      "reason": "実世界のLLMシステムを実際に動かしてプロファイルした364,450件のハイパーパラメータ構成と推論目的値・コスト指標を含むベンチマークスイートLLMSYS-HPOBenchを構築しており、LLM推論システムの計測・評価基盤への直接的な貢献がabstractで具体的に確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Know When To Fold 'Em: Token-Efficient LLM Synthetic Data Generation via Multi-Stage In-Flight Rejection",
+      "source_url": "https://arxiv.org/abs/2605.14062",
+      "year": 2026,
+      "published": "2026-05-13",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "While synthetic data generation with large language models (LLMs) is widely used in post-training pipelines, existing approaches typically generate full outputs before applying quality filters, leading to substantial token waste on samples that are ultimately discarded. To address this, we propose Multi-Stage In-Flight Rejection (MSIFR), a lightweight, training-free framework that detects and terminates low-quality generation trajectories at intermediate checkpoints before they reach full completion. MSIFR decomposes the generation process into sequential stages and applies fast rule-based validators to identify arithmetic inconsistencies, hallucination patterns, and formatting violations, enabling early rejection of faulty samples. We formalize in-flight rejection as a sequential decision process and show that any non-trivial discard policy reduces expected token consumption, with stage-wise savings increasing when rejection occurs earlier in the generation pipeline. We further demonstrate that conditional utility estimates form a martingale, ensuring that early, in-flight rejection does not bias the expected utility of retained samples. Across five instruction-tuned models and seven reasoning benchmarks, MSIFR reduces token consumption by 11%-77% as a standalone method, and up to 78.2% when combined with early-exit methods, while preserving or improving evaluation accuracy. These results confirm that MSIFR provides a practical mechanism for improving the efficiency of LLM-based synthetic data generation without additional training or architectural changes.",
+      "identifiers": [
+        "SemanticScholar:3c81e6c28d9603cec4f1a00a74241819cc5ec877"
+      ],
+      "semantic_scholar_id": "3c81e6c28d9603cec4f1a00a74241819cc5ec877",
+      "canonical_id": "arXiv:2605.14062",
+      "arxiv_id": "2605.14062",
+      "doi": "10.48550/arXiv.2605.14062",
+      "authors": [
+        "Anjir Ahmed Chowdhury",
+        "Syed Zawad",
+        "Feng Yan"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 203,
+        "matched_prestigious_venue": null
+      },
+      "reason": "LLM生成の途中段階で規則ベース検証により低品質な生成軌跡を早期に打ち切るMulti-Stage In-Flight Rejectionを提案し、トークン消費を11〜77%削減しながら評価精度を維持することを示しており、生成推論のトークン効率への直接的で具体的な貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-156c6801b5fa",
+    "round": "libimp-156c6801b5fa0445-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 3,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-156c6801b5fa0445-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-156c6801b5fa0445-pre01.json",
+    "receipt": "sha256:9f27b265754adbadc9d26a71314a84e6d6da3103728c32ca9109377567e7b02d"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-156c6801b5fa",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
