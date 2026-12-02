@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c0668b0a87eb5d3e-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2507.00453",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2507.00453",
+    "identity_tokens": [
+      "arXiv:2507.00453"
+    ],
+    "reason": "大域注意にチャンク化した局所注意とゲート付きFIFOメモリを組み合わせ、注意コストの二次増加を避けて長文脈を扱うTransformer構造をPyTorchで一から実装している。長文脈推論のメモリ・注意効率に関連する構造提案だが、abstractには定量的な効率・精度評価が示されておらず提案段階に留まるためborderlineとする。",
+    "first_checked_at": "2026-12-02T11:35:40+00:00",
+    "last_checked_at": "2026-12-02T11:35:40+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Recurrent Memory-Augmented Transformers with Chunked Attention for Long-Context Language Modeling"
+  },
+  "processed_at": "2026-12-02T11:35:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c0668b0a87eb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

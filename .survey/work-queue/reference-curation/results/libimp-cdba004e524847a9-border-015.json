@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cdba004e524847a9-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2511.07457",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2511.07457",
+    "identity_tokens": [
+      "arXiv:2511.07457"
+    ],
+    "reason": "グラフの関係知識をLoRAモジュールへ内在化し、推論時に元のグラフをコンテキストとして与えずに済ませることで小規模グラフでは推論コストを大幅に下げると述べている。推論コスト削減の主張はあるが、本体はグラフ推論能力をファインチューニングで獲得させる学習手法であり、推論システムとしての機構・測定の具体性がabstractでは薄いためborderlineとする。",
+    "first_checked_at": "2026-12-02T11:35:41+00:00",
+    "last_checked_at": "2026-12-02T11:35:41+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "GRIP: In-Parameter Graph Reasoning through Fine-Tuning Large Language Models"
+  },
+  "processed_at": "2026-12-02T11:35:41+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cdba004e5248",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

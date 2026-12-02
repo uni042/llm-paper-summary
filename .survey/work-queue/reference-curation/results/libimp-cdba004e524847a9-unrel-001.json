@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cdba004e524847a9-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2211.12709",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2211.12709",
+    "identity_tokens": [
+      "arXiv:2211.12709"
+    ],
+    "reason": "PDE解法用ニューラルネットの学習データ生成用JuliaクラウドAPIと領域分解によるモデル並列学習の論文であり、産業規模シミュレーションの高速化が目的で、LLM推論とは分野も対象モデルも異なる。",
+    "first_checked_at": "2026-12-02T11:35:41+00:00",
+    "last_checked_at": "2026-12-02T11:35:41+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "SciAI4Industry - Solving PDEs for industry-scale problems with deep learning"
+  },
+  "processed_at": "2026-12-02T11:35:41+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cdba004e5248",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
