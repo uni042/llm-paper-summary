@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-30d6c9ae4ec2f346-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2508.12604",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2508.12604",
+    "identity_tokens": [
+      "arXiv:2508.12604"
+    ],
+    "reason": "自己生成したステップ別選好信号によるRLプロセス監督SSPOで推論過程を圧縮し、過剰思考を抑えて短く正確な推論系列を得るとするが、手法の実体は後訓練の最適化であり、デコードやサービング機構への直接的変更は確認できない。",
+    "first_checked_at": "2026-12-02T22:24:15+00:00",
+    "last_checked_at": "2026-12-02T22:24:15+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "SSPO: Self-traced Step-wise Preference Optimization for Process Supervision and Reasoning Compression"
+  },
+  "processed_at": "2026-12-02T22:24:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-30d6c9ae4ec2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

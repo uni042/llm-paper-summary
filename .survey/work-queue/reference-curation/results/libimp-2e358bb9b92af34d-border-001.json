@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2e358bb9b92af34d-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2505.24054",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2505.24054",
+    "identity_tokens": [
+      "arXiv:2505.24054"
+    ],
+    "reason": "側方抑制に着想を得てヘッドごとに入力依存ゲートで注意ノイズを抑える差分ゲート付き自己注意を提案するが、主目的は汚損入力への頑健性であり、推論計算量やメモリ削減の効果は最小限の追加コストという記述に留まる。",
+    "first_checked_at": "2026-12-02T22:24:15+00:00",
+    "last_checked_at": "2026-12-02T22:24:15+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Differential Gated Self-Attention"
+  },
+  "processed_at": "2026-12-02T22:24:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2e358bb9b92a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2e358bb9b92af34d-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2512.15653",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2512.15653",
+    "identity_tokens": [
+      "arXiv:2512.15653"
+    ],
+    "reason": "Mambaの隠れ状態から自動符号化器で系列を再構成し、数式トークンや組織名など忘れやすい情報の種類を分析する特性評価研究であり、推論効率を改善する手法の提案はない。",
+    "first_checked_at": "2026-12-02T22:24:15+00:00",
+    "last_checked_at": "2026-12-02T22:24:15+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Characterizing Mamba's Selective Memory using Auto-Encoders"
+  },
+  "processed_at": "2026-12-02T22:24:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2e358bb9b92a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
