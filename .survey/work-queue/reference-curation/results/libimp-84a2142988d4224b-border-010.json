@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-84a2142988d4224b-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2303.11247",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2303.11247",
+    "identity_tokens": [
+      "arXiv:2303.11247"
+    ],
+    "reason": "条件付きReLUネットワークが記憶タスクを入力あたりO(log n)演算で実行できることを示す理論研究であり、条件付き計算と推論演算量には関係するものの、対象は記憶容量の根本限界の証明であってLLM推論・サービングの具体的な機構やシステム実装ではないためborderlineとした。",
+    "first_checked_at": "2026-12-02T04:06:55+00:00",
+    "last_checked_at": "2026-12-02T04:06:55+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Memorization Capacity of Neural Networks with Conditional Computation"
+  },
+  "processed_at": "2026-12-02T04:06:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-84a2142988d4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

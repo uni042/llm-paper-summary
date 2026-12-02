@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-84a2142988d4224b-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2506.09669",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2506.09669",
+    "identity_tokens": [
+      "arXiv:2506.09669"
+    ],
+    "reason": "トークン生成前に層・トークン横断の自己評価からInternal Confidenceで知識境界を検出する学習不要手法であり、生成コスト回避やRAG・熟考への適応的推論の振り分けに触れるものの、主貢献は不確実性推定であって推論システムの高速化機構ではないためborderlineとした。",
+    "first_checked_at": "2026-12-02T04:06:55+00:00",
+    "last_checked_at": "2026-12-02T04:06:55+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Query-Level Uncertainty in Large Language Models"
+  },
+  "processed_at": "2026-12-02T04:06:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-84a2142988d4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

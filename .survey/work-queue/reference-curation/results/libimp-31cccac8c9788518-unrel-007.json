@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-31cccac8c9788518-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2006.10270",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2006.10270",
+    "identity_tokens": [
+      "arXiv:2006.10270"
+    ],
+    "reason": "注意層を複数ブランチの平均で構成するTransformer変種MATと、drop-branchやproximal initializationといった学習時正則化手法の提案であり、機械翻訳・コード生成・自然言語理解での精度改善を示す。モデルアーキテクチャの表現力に関する研究で、推論効率やサービングへの貢献は扱われていない。",
+    "first_checked_at": "2026-12-02T04:06:54+00:00",
+    "last_checked_at": "2026-12-02T04:06:54+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Multi-branch Attentive Transformer"
+  },
+  "processed_at": "2026-12-02T04:06:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-31cccac8c978",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a7f8bdac94347ce7-border-019",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2503.16334",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2503.16334",
+    "identity_tokens": [
+      "arXiv:2503.16334"
+    ],
+    "reason": "TransformerのFFN層が値ベクトルの重み付き和（sub-update）で解釈できる点に着目し、入力との関連度スコアで各sub-updateの寄与を推論時に動的に調整して予測を補正・感情等の生成特性を制御するLLMBRACESを提案する。推論時の内部計算への介入という点で推論機構に関連するが、主眼は予測精度と生成制御であり、レイテンシやスループット等のサービング効率の検証はabstractで具体化されていないためborderlineとする。",
+    "first_checked_at": "2026-12-02T04:06:55+00:00",
+    "last_checked_at": "2026-12-02T04:06:55+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "LLM Braces: Straightening Out LLM Predictions with Relevant Sub-Updates"
+  },
+  "processed_at": "2026-12-02T04:06:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a7f8bdac9434",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

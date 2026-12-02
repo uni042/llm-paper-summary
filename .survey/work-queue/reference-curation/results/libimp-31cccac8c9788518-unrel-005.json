@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-31cccac8c9788518-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2210.06210",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2210.06210",
+    "identity_tokens": [
+      "arXiv:2210.06210"
+    ],
+    "reason": "一次情報を用いる枝刈りをファインチューニングなしで下流タスク適応と目標スパース化に使うStatic Model Pruningの提案であり、評価軸は各スパース率でのタスク性能と、ファインチューニングを省くことによるパラメータ効率である。モデル圧縮の一手法ではあるが、主眼は学習・適応手順の簡略化にあり、推論時の速度やメモリ削減といった推論効率の検証は要旨に含まれない。",
+    "first_checked_at": "2026-12-02T04:06:54+00:00",
+    "last_checked_at": "2026-12-02T04:06:54+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Pruning Pre-trained Language Models Without Fine-Tuning"
+  },
+  "processed_at": "2026-12-02T04:06:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-31cccac8c978",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

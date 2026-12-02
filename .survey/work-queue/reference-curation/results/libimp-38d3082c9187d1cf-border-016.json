@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-38d3082c9187d1cf-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2501.08248",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2501.08248",
+    "identity_tokens": [
+      "arXiv:2501.08248"
+    ],
+    "reason": "長文脈LLMが知識ベース全体を文脈内で検索・推論するICR^2能力を測る現実的ベンチマークを導入し、デコード中に注意ヘッドで長文脈をフィルタするretrieval-attention-probing等を提案する。デコード時の注意利用という推論過程に触れる要素はあるが、主目的はRAG能力の評価と引き出しでありサービングや推論効率の仕組みへの貢献は薄いためborderlineとする。",
+    "first_checked_at": "2026-12-02T04:06:54+00:00",
+    "last_checked_at": "2026-12-02T04:06:54+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Eliciting In-context Retrieval and Reasoning for Long-context Large Language Models"
+  },
+  "processed_at": "2026-12-02T04:06:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-38d3082c9187",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

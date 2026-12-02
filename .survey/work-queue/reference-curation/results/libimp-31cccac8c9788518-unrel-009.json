@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-31cccac8c9788518-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2409.17677",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2409.17677",
+    "identity_tokens": [
+      "arXiv:2409.17677"
+    ],
+    "reason": "次トークン予測設定でTransformerがN系列を記憶するのに必要なパラメータ数が√Nオーダーで最適であることなどを証明する理論研究である。記憶容量というモデルの表現能力に関する解析であり、推論システムの設計や効率化への技術的貢献は含まれない。",
+    "first_checked_at": "2026-12-02T04:06:54+00:00",
+    "last_checked_at": "2026-12-02T04:06:54+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "On the Optimal Memorization Capacity of Transformers"
+  },
+  "processed_at": "2026-12-02T04:06:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-31cccac8c978",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

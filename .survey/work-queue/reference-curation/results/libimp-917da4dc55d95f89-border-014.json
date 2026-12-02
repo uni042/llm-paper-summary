@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-917da4dc55d95f89-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2507.15512",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2507.15512",
+    "identity_tokens": [
+      "arXiv:2507.15512"
+    ],
+    "reason": "学習不要のテスト時スケーリングとして、過程検証に導かれたステップ単位の自己洗練（逐次スケーリング）と古典的な並列スケーリングをステップレベルで組み合わせるHybrid Test-Time Scalingという推論パラダイムを提案する。推論時の計算配分を扱う点でデコード戦略と関連するが、目的は推論能力の上限拡張でありサービング効率やスループットの改善ではないためborderlineとする。",
+    "first_checked_at": "2026-12-02T04:06:55+00:00",
+    "last_checked_at": "2026-12-02T04:06:55+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Step-level Verifier-guided Hybrid Test-Time Scaling for Large Language Models"
+  },
+  "processed_at": "2026-12-02T04:06:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-917da4dc55d9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

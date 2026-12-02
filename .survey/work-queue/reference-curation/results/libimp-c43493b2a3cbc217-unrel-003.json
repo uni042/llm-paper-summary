@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c43493b2a3cbc217-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2505.17508",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2505.17508",
+    "identity_tokens": [
+      "arXiv:2505.17508"
+    ],
+    "reason": "KL正則化付き方策勾配の勾配等価性を統一的に導出しGRPOのKL項の不整合を正すLLM強化学習アルゴリズムの研究であり、推論ではなく学習の最適化が対象である。",
+    "first_checked_at": "2026-12-02T04:06:56+00:00",
+    "last_checked_at": "2026-12-02T04:06:56+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "On the Design of KL-Regularized Policy Gradient Algorithms for LLM Reasoning"
+  },
+  "processed_at": "2026-12-02T04:06:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c43493b2a3cb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

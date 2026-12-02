@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1aaf7f8e71f07eaf-unrel-017",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.00268",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.00268",
+    "identity_tokens": [
+      "arXiv:2510.00268"
+    ],
+    "reason": "テキスト改訂意図分類のために勾配ノルム分布で重要層を動的選択して一部層だけをPEFTするIR-Tuningの提案であり、効率化の対象は分類タスク向けファインチューニングという訓練過程であって推論ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-02T04:06:54+00:00",
+    "last_checked_at": "2026-12-02T04:06:54+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Efficient Layer-wise LLM Fine-tuning for Revision Intention Prediction"
+  },
+  "processed_at": "2026-12-02T04:06:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1aaf7f8e71f0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

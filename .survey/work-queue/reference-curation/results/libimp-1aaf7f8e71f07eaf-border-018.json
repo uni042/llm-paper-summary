@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1aaf7f8e71f07eaf-border-018",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.52202/085713-1245",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.52202/085713-1245",
+    "identity_tokens": [
+      "DOI:10.52202/085713-1245"
+    ],
+    "reason": "マルチモーダルRAGで視覚トークンから文脈トークンへ注意を適応的に移し、パラメトリック知識と文脈知識をロジットで分離・重み付けする学習不要のALFARであり、推論時の注意再配分という機構は具体的だが主目的は検索知識の活用精度向上であって推論効率や基盤ではないためborderlineとした。",
+    "first_checked_at": "2026-12-02T04:06:54+00:00",
+    "last_checked_at": "2026-12-02T04:06:54+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Boosting Knowledge Utilization in Multimodal Large Language Models via Adaptive Logits Fusion and Attention Reallocation"
+  },
+  "processed_at": "2026-12-02T04:06:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1aaf7f8e71f0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

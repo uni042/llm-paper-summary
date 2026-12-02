@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-31cccac8c9788518-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2509.05657",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2509.05657",
+    "identity_tokens": [
+      "arXiv:2509.05657"
+    ],
+    "reason": "ニューラルアーキテクチャを統一的な数値文字列NCodeで符号化し、LLMに候補アーキテクチャのランキングを学習させて画像分類CNNやLoRA構成などを探索するNASフレームワークである。LLMは探索器として使われているに過ぎず、LLM自体の推論システムへの貢献ではない。",
+    "first_checked_at": "2026-12-02T04:06:54+00:00",
+    "last_checked_at": "2026-12-02T04:06:54+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "LM-Searcher: Cross-domain Neural Architecture Search with LLMs via Unified Numerical Encoding"
+  },
+  "processed_at": "2026-12-02T04:06:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-31cccac8c978",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

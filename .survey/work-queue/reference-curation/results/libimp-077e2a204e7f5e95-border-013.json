@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-077e2a204e7f5e95-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.18653/v1/2025.acl-long.28",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.18653/v1/2025.acl-long.28",
+    "identity_tokens": [
+      "DOI:10.18653/v1/2025.acl-long.28"
+    ],
+    "reason": "相対位置の再利用回数を距離に応じて増やす訓練不要の位置符号化AdaGroPEを提案し、既存LLMへ差し込むだけで長文脈理解を改善するとしている。推論時に追加学習なしで長文脈へ対応できる点は推論運用に近接するが、貢献の中核は位置埋め込みというモデル表現の改変であり、推論システム機構ではないため境界とした。",
+    "first_checked_at": "2026-12-02T04:06:53+00:00",
+    "last_checked_at": "2026-12-02T04:06:53+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Extending LLM Context Window with Adaptive Grouped Positional Encoding: A Training-Free Method"
+  },
+  "processed_at": "2026-12-02T04:06:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-077e2a204e7f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

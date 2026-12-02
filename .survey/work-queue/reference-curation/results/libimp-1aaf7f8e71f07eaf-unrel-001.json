@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1aaf7f8e71f07eaf-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2411.02462",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2411.02462",
+    "identity_tokens": [
+      "arXiv:2411.02462"
+    ],
+    "reason": "13モデルでLoRA・(IA)^3・プロンプトチューニング等のPEFTをユニットテスト生成に適用し構文正確性やカバレッジを比較する実証研究であり、学習コスト削減の検討はあっても推論システムへの貢献はなく応用タスク評価が中心であるためunrelatedとした。",
+    "first_checked_at": "2026-12-02T04:06:54+00:00",
+    "last_checked_at": "2026-12-02T04:06:54+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Parameter-Efficient Fine-Tuning of Large Language Models for Unit Test Generation: An Empirical Study"
+  },
+  "processed_at": "2026-12-02T04:06:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1aaf7f8e71f0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

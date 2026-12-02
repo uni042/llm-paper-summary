@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-da5005c0998bc1f6-border-020",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2504.02349",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2504.02349",
+    "identity_tokens": [
+      "arXiv:2504.02349"
+    ],
+    "reason": "ラベルなしで全入力へ同時予測するjoint inferenceとその効率的近似による教師なし適応（教師なし微調整・教師なしICL）の枠組みであり、推論手続き自体を扱う点で関連はあるが主目的は下流タスクへの適応性能であり、サービングやデコード効率への技術的貢献は限定的である。",
+    "first_checked_at": "2026-12-02T04:06:56+00:00",
+    "last_checked_at": "2026-12-02T04:06:56+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Large (Vision) Language Models are Unsupervised In-Context Learners"
+  },
+  "processed_at": "2026-12-02T04:06:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-da5005c0998b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

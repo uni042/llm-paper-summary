@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-74015c911fd2c87e-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2410.23933",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2410.23933",
+    "identity_tokens": [
+      "arXiv:2410.23933"
+    ],
+    "reason": "長文生成の学習データ不足に対し、GeneratorとExtenderが反復的に応答を拡張して自己訓練するSelf-Lengthenという反復学習フレームワークである。長文を生成できるようモデルを訓練する手法であり、長文推論の実行効率やKVキャッシュ等の機構ではない。",
+    "first_checked_at": "2026-12-02T04:06:55+00:00",
+    "last_checked_at": "2026-12-02T04:06:55+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Language Models can Self-Lengthen to Generate Long Texts"
+  },
+  "processed_at": "2026-12-02T04:06:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-74015c911fd2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-155185e7aa891bcf-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2503.06183",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2503.06183",
+    "identity_tokens": [
+      "arXiv:2503.06183"
+    ],
+    "reason": "N:Mプルーニング済みDNN向けに最適化ソフトウェアカーネルと軽量ISA拡張を設計し、マルチコアRISC-Vマイコン上でResNet18やViTを最大3.21倍高速化する内容で、カーネルとオンデバイス実行には直接関わるが、対象モデルがLLMではなく汎用DNNでありコンパイラ拡張も学習ではなく推論実行向けとはいえLLM固有性が薄いため境界域とした。",
+    "first_checked_at": "2026-12-02T04:06:53+00:00",
+    "last_checked_at": "2026-12-02T04:06:53+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Lightweight Software Kernels and Hardware Extensions for Efficient Sparse Deep Neural Networks on Microcontrollers"
+  },
+  "processed_at": "2026-12-02T04:06:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-155185e7aa89",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

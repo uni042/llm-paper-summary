@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-155185e7aa891bcf-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2504.04718",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2504.04718",
+    "identity_tokens": [
+      "arXiv:2504.04718"
+    ],
+    "reason": "小規模言語モデルのテスト時計算スケーリングにおける検証を、コードインタプリタ等の外部ツールへ記憶負荷の高い処理をオフロードする二段階検証T1で改善する内容で、推論時計算の使い方には関わるものの、主目的はMATHでの検証精度向上であり、サービングやデコード機構そのものの効率化ではないため境界域とした。",
+    "first_checked_at": "2026-12-02T04:06:53+00:00",
+    "last_checked_at": "2026-12-02T04:06:53+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "T1: Tool-integrated Verification for Test-time Compute Scaling in Small Language Models"
+  },
+  "processed_at": "2026-12-02T04:06:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-155185e7aa89",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

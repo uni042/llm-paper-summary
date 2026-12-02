@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c43493b2a3cbc217-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2506.04625",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2506.04625",
+    "identity_tokens": [
+      "arXiv:2506.04625"
+    ],
+    "reason": "Tool-MVRはメタ検証で構築した指示データと反省学習データでLLMを微調整しツール利用能力を高める学習手法であり、API呼び出し削減も学習成果の副次効果に過ぎない。",
+    "first_checked_at": "2026-12-02T04:06:56+00:00",
+    "last_checked_at": "2026-12-02T04:06:56+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Advancing Tool-Augmented Large Language Models via Meta-Verification and Reflection Learning"
+  },
+  "processed_at": "2026-12-02T04:06:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c43493b2a3cb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

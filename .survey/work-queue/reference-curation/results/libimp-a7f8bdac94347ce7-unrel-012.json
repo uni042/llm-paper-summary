@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a7f8bdac94347ce7-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2406.03376",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2406.03376",
+    "identity_tokens": [
+      "arXiv:2406.03376"
+    ],
+    "reason": "LLMに自己生成のin-context学習と自己修正（テンプレートコレクタ）を組み合わせてログメッセージを構造化テンプレートへ変換するAdaParserの提案で、主目的はログ解析という応用タスクの精度向上である。LLM推論基盤の高速化やサービング機構そのものへの貢献ではなく、異分野応用に該当する。",
+    "first_checked_at": "2026-12-02T04:06:55+00:00",
+    "last_checked_at": "2026-12-02T04:06:55+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Log Parsing Using LLMs with Self-Generated In-Context Learning and Self-Correction"
+  },
+  "processed_at": "2026-12-02T04:06:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a7f8bdac9434",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-31cccac8c9788518-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2505.12392",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2505.12392",
+    "identity_tokens": [
+      "arXiv:2505.12392"
+    ],
+    "reason": "テスト時に最終隠れ層へ加える軽量なサンプル固有パラメータベクトルを数ステップ最適化し、最終層特徴のキャッシュで適応を効率化する推論時手法である。推論過程自体を改変する点で推論には関わるが、目的はGSM8KやGPQAでの精度向上であり、スループットやレイテンシといったサービング効率へのシステム的貢献は要旨に示されていない。",
+    "first_checked_at": "2026-12-02T04:06:54+00:00",
+    "last_checked_at": "2026-12-02T04:06:54+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "SLOT: Sample-specific Language Model Optimization at Test-time"
+  },
+  "processed_at": "2026-12-02T04:06:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-31cccac8c978",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-31cccac8c9788518-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2505.20873",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2505.20873",
+    "identity_tokens": [
+      "arXiv:2505.20873"
+    ],
+    "reason": "音声・映像のモダリティ偏りを抑えるため、デコーダ前半でモダリティ別に処理し後半で隠れ状態を統合する学習不要の推論時デコーディング戦略Fork-Merge Decodingの提案である。デコード過程への介入ではあるが、目的は音響映像理解の精度とバランスの改善であり、推論効率やサービング性能の改善は示されていない。",
+    "first_checked_at": "2026-12-02T04:06:54+00:00",
+    "last_checked_at": "2026-12-02T04:06:54+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Fork-Merge Decoding: Enhancing Multimodal Understanding in Audio-Visual Large Language Models"
+  },
+  "processed_at": "2026-12-02T04:06:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-31cccac8c978",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

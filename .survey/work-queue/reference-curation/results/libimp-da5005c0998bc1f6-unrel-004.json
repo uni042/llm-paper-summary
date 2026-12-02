@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-da5005c0998bc1f6-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.18467",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.18467",
+    "identity_tokens": [
+      "arXiv:2510.18467"
+    ],
+    "reason": "異種時間グラフの表現学習のために時間モデリングを空間学習へ統合する動的注意機構を持つGNNの提案で、LLM推論とは無関係なグラフ学習手法であり、LLMは節点タイプの事前知識プロンプトに使われるに留まる。",
+    "first_checked_at": "2026-12-02T04:06:56+00:00",
+    "last_checked_at": "2026-12-02T04:06:56+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Simple and Efficient Heterogeneous Temporal Graph Neural Network"
+  },
+  "processed_at": "2026-12-02T04:06:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-da5005c0998b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

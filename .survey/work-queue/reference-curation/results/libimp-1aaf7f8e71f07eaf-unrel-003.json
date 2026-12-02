@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1aaf7f8e71f07eaf-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:808b6db92f5ad1068f83ed47ca6882f8c186b771",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:808b6db92f5ad1068f83ed47ca6882f8c186b771",
+    "identity_tokens": [
+      "SemanticScholar:808b6db92f5ad1068f83ed47ca6882f8c186b771"
+    ],
+    "reason": "並列学習のためにコンパイル時にテンソルのメモリ再利用安全性を証明可能に判定しオフセットを割り当てるMindSpore向け静的メモリ割当てソルバであり、メモリ最適化ではあるがabstractが明示する対象は並列訓練の実行であって推論ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-02T04:06:54+00:00",
+    "last_checked_at": "2026-12-02T04:06:54+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Safe Optimized Static Memory Allocation for Parallel Deep Learning"
+  },
+  "processed_at": "2026-12-02T04:06:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1aaf7f8e71f0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

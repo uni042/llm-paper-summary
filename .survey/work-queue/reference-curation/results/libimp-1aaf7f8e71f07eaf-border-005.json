@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1aaf7f8e71f07eaf-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2508.04204",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2508.04204",
+    "identity_tokens": [
+      "arXiv:2508.04204"
+    ],
+    "reason": "推論過程の要所を注意機構で特定して安全なaha momentを注入し、デコード時のスケーリングサンプリングで安全な推論経路を選ぶ推論時防御であり、推論時介入の機構は具体的だが主目的は脱獄防御という安全性応用であって推論効率や基盤の改善ではないためborderlineとした。",
+    "first_checked_at": "2026-12-02T04:06:54+00:00",
+    "last_checked_at": "2026-12-02T04:06:54+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "ReasoningGuard: Safeguarding Large Reasoning Models with Inference-time Safety Aha Moments"
+  },
+  "processed_at": "2026-12-02T04:06:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1aaf7f8e71f0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

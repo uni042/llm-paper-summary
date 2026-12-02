@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a7f8bdac94347ce7-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2508.05128",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2508.05128",
+    "identity_tokens": [
+      "arXiv:2508.05128"
+    ],
+    "reason": "構造化アイテム列の冒頭と末尾へ注意が偏るattention basin現象を分析し、較正集合で推定した位置的注意選好に合わせて検索文書やfew-shot例を並べ替えるAttnRankを提案する内容で、注意の振る舞いには関わるが対象はRAGや文脈内学習の入力順序最適化であり、注意カーネルや推論機構そのものの改善ではないため境界域とした。",
+    "first_checked_at": "2026-12-02T04:06:55+00:00",
+    "last_checked_at": "2026-12-02T04:06:55+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Attention Basin: Why Contextual Position Matters in Large Language Models"
+  },
+  "processed_at": "2026-12-02T04:06:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a7f8bdac9434",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

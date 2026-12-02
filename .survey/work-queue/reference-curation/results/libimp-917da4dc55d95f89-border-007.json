@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-917da4dc55d95f89-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2408.15488",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2408.15488",
+    "identity_tokens": [
+      "arXiv:2408.15488"
+    ],
+    "reason": "LLMサービス向けコンテンツモデレーションについて、対話用LLM内部の概念特徴を抽出することで効果と効率のジレンマを解消するLegilimensを提案し、コスト効果の理論分析や脱獄攻撃への頑健性評価を行う。LLMサービスの提供基盤に組み込まれるモデレーションの効率化という点でサービング周辺の関連はあるが、中核推論機構への貢献ではないためborderlineとする。",
+    "first_checked_at": "2026-12-02T04:06:55+00:00",
+    "last_checked_at": "2026-12-02T04:06:55+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Legilimens: Practical and Unified Content Moderation for Large Language Model Services"
+  },
+  "processed_at": "2026-12-02T04:06:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-917da4dc55d9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

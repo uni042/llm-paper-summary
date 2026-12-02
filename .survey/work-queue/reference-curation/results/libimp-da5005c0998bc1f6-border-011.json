@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-da5005c0998bc1f6-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2306.09340",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2306.09340",
+    "identity_tokens": [
+      "arXiv:2306.09340"
+    ],
+    "reason": "線形時間注意で計算コストを抑えつつスキーマ誘導型対話状態追跡の汎化を高めるSPLATアーキテクチャの提案で、注意の効率化という要素はあるものの主目的は対話状態追跡という特定タスクの精度・頑健性であり、LLM推論基盤への汎用的な貢献は薄い。",
+    "first_checked_at": "2026-12-02T04:06:56+00:00",
+    "last_checked_at": "2026-12-02T04:06:56+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Span-Selective Linear Attention Transformers for Effective and Robust Schema-Guided Dialogue State Tracking"
+  },
+  "processed_at": "2026-12-02T04:06:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-da5005c0998b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1aaf7f8e71f07eaf-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2506.08054",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2506.08054",
+    "identity_tokens": [
+      "arXiv:2506.08054"
+    ],
+    "reason": "ブロック欠損した交通データを補完するために時空間注意MoEと低ランク誘導サンプリンググラフ注意で動的グラフを作るSTAMImputerの提案であり、交通という応用分野のデータ補完モデルであってLLM推論とは無関係であるためunrelatedとした。",
+    "first_checked_at": "2026-12-02T04:06:54+00:00",
+    "last_checked_at": "2026-12-02T04:06:54+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "STAMImputer: Spatio-Temporal Attention MoE for Traffic Data Imputation"
+  },
+  "processed_at": "2026-12-02T04:06:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1aaf7f8e71f0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

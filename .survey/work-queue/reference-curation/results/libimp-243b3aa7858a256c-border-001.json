@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-243b3aa7858a256c-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.00413",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.00413",
+    "identity_tokens": [
+      "arXiv:2609.00413"
+    ],
+    "reason": "長い推論チェーンがもたらす推論コストを下げるため、意味分割と依存グラフに基づく重要度スコアでCoTを68.4%圧縮するHSDNを金融推論ベンチマークAFAC2025で評価している。推論コスト削減を目的には含むものの、実体は凍結したQwen3 4Bの前段で動く金融ドメイン特化の圧縮ネットワークであり、LLMサービングや推論基盤そのものへの貢献は間接的である。",
+    "first_checked_at": "2026-12-02T04:06:54+00:00",
+    "last_checked_at": "2026-12-02T04:06:54+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Dependency-Aware Chain-of-Thought Compression for Financial Reasoning"
+  },
+  "processed_at": "2026-12-02T04:06:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-243b3aa7858a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
