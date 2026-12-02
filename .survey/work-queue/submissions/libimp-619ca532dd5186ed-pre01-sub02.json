@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "CAMP: Context-Aware Mapping and Placement for LLMs on 3D-IMC Arrays",
+      "source_url": "https://arxiv.org/abs/2611.07707",
+      "year": 2026,
+      "published": "2026-11-05",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large Language Models (LLMs) incur severe memory-access overheads due to the cost of loading large weight matrices and key-value (KV) caches. Analog In-Memory Computing (AIMC) is an emerging solution that enables computation directly on static weights stored in memory, substantially reducing energy and latency. 3D-IMC further stacks memory arrays into vertical tiers, increasing capacity but revealing a new challenge: how weights are placed in memory determines which matrix-vector multiplications (MVMs) can execute concurrently, affecting latency and throughput. The concurrency aspect of 3D-IMC weight-mapping remains underexplored in the literature, leading to sub-optimal utilization of compute resources on 3D-IMC chips. In this context we propose CAMP (Context-Aware Mapping and Placement), an inference-context-aware weight mapping algorithm for 3D-IMC-based LLM accelerators. CAMP captures the potential resource contention resulting from the architecture, targeted network, and runtime context in a conflict matrix, enabling throughput-optimized weight mapping. This mapping is refined through a profiling-driven feedback loop that efficiently prunes the search space and returns optimized mappings within practical runtimes. CAMP is an offline, software-based solution requiring no hardware changes and improving 3D-IMC compute utilization from 42.4% to 60.3%, delivering up to 2.0x higher 3D-IMC throughput and 1.74x higher end-to-end throughput over state-of-the-art mapping algorithms.",
+      "identifiers": [
+        "SemanticScholar:13e517f6962a49716a1aa15ee524e84c7fcc79af"
+      ],
+      "semantic_scholar_id": "13e517f6962a49716a1aa15ee524e84c7fcc79af",
+      "canonical_id": "arXiv:2611.07707",
+      "arxiv_id": "2611.07707",
+      "authors": [
+        "Orhun Gorkem",
+        "A. Vasilopoulos",
+        "George Pagonis",
+        "V. Clerico",
+        "H. Benmeziane",
+        "I. Boybat",
+        "H. Tsai",
+        "Abu Sebastian",
+        "W. Simon"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 27,
+        "matched_prestigious_venue": null
+      },
+      "reason": "重み行列とKVキャッシュの読み出しが律速となるLLM推論を3D積層インメモリ計算アレイへ載せる際、推論コンテキストを衝突行列として捉えてスループット最適な重み配置をプロファイル駆動で探索するCAMPにより利用率を42.4%から60.3%へ上げ最大2.0倍のスループットを得る配置手法であり、推論アクセラレータへの直接貢献が明確なため採用。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "ARoute: Task-Aligned Batch and Streaming Model Routing",
+      "source_url": "https://arxiv.org/abs/2611.13209",
+      "year": 2026,
+      "published": "2026-11-09",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Language models increasingly power data-intensive applications, from semantic data processing to question answering and agentic workflows. Using frontier models for every request is prohibitively expensive, while relying only on smaller models reduces accuracy. We study model routing under a user-specified cost budget, aiming to maximize accuracy under task-specific correctness criteria. Existing routers fall short in two ways: pretrained routers rely on generic preference signals that may not reflect a task's own correctness criteria or a new model pair, and model cascades run the weaker model first on every request, adding sequential latency. We present ARoute, a task-aligned router that learns cost and accuracy signals to select a model for each request before inference. ARoute has two variants: ARoute-Batch operates on a batch of requests known in advance, routing requests with the greatest expected benefit to the stronger model subject to the budget, whereas ARoute-Stream processes requests online, using a threshold calibrated on a small validation set to satisfy the cost quota and dynamically adjusting it as the budget is consumed. For ARoute-Stream, we provide a finite-sample guarantee on expected normalized spending. We evaluate ARoute on MMLU-Pro, LiveCodeBench, SuperGPQA, and two value-filling tasks built from SWAN semantic query benchmark against other state-of-the-art approaches. At matched cost, ARoute-Batch achieves the highest mean accuracy in all 15 task-cost settings, improving over the strongest baseline by 4.1 percentage points on average and by up to 11.9 points. ARoute also completes a batch up to 2.8x faster than cascades.",
+      "identifiers": [
+        "SemanticScholar:c11c1e9be454c3585a1a037390e8ef91cc18650c"
+      ],
+      "semantic_scholar_id": "c11c1e9be454c3585a1a037390e8ef91cc18650c",
+      "canonical_id": "arXiv:2611.13209",
+      "arxiv_id": "2611.13209",
+      "authors": [
+        "Dao-Fu Zhang",
+        "Qing-Cheng Zeng",
+        "Chun-Wei Liu",
+        "Fuheng Zhao"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 23,
+        "matched_prestigious_venue": null
+      },
+      "reason": "全リクエストを高性能モデルで処理するコストを避けるため、タスク固有の正しさ基準に合わせてコストと精度の信号を学習し推論前にモデルを選択するARouteを提案し、バッチ型とストリーミング型の両方式で予算内精度を最大11.9ポイント改善しカスケード比で最大2.8倍高速に処理するモデルルーティングであり、LLMサービングの振り分けへの直接貢献が確認できるため採用。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-619ca532dd51",
+    "round": "libimp-619ca532dd5186ed-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 7,
+    "round_submission_count": 2,
+    "round_submission_index": 2,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-619ca532dd5186ed-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-619ca532dd5186ed-pre01.json",
+    "receipt": "sha256:dc8b6bfed710bc3b765557da9b5c0281ffd377ae072f5be2b2313d91ce775f1d"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-619ca532dd51",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

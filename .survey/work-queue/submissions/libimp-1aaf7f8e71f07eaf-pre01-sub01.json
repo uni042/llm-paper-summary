@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Two-Scale Latent Dynamics for Recurrent-Depth Transformers",
+      "source_url": "https://arxiv.org/abs/2509.23314",
+      "year": 2025,
+      "published": "2025-09-27",
+      "venue": "arXiv.org",
+      "citation_count": 19,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Recurrent-depth transformers scale test-time compute by iterating latent computations before emitting tokens. We study the geometry of these iterates and argue for a simple, two-scale operational picture: (i) within a looped block, updates act as small-scale refinements; (ii) across consecutive blocks, states undergo a larger-scale drift. Across training, our measurements show that loop steps become smaller and increasingly orthogonal to one another, indicating better local modeling of fine structure rather than merely pushing in a single direction. These dynamics motivate an early-exit mechanism based on the model's second-order difference in step-size, which we show is superior in terms of performance, stability and time-efficiency, when compared to the KL-divergence exit strategy of Geiping et al. and its naive first-order counterpart.",
+      "identifiers": [
+        "SemanticScholar:2d6d6d51eb96c918de563cf19cbeb54c63828486"
+      ],
+      "semantic_scholar_id": "2d6d6d51eb96c918de563cf19cbeb54c63828486",
+      "canonical_id": "arXiv:2509.23314",
+      "arxiv_id": "2509.23314",
+      "doi": "10.48550/arXiv.2509.23314",
+      "authors": [
+        "Francesco Pappone",
+        "Donato Crisostomi",
+        "E. Rodolá"
+      ],
+      "priority": 19,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 19,
+        "citation_count": 19,
+        "total": 19,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 431,
+        "matched_prestigious_venue": null
+      },
+      "reason": "再帰深度Transformerがトークンを出す前に潜在計算を反復するテスト時計算の幾何を分析し、ステップサイズの2階差分に基づく早期終了機構を提案してKL発散基準より性能・安定性・時間効率で優れることを示しており、推論時の計算量制御に直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-1aaf7f8e71f0",
+    "round": "libimp-1aaf7f8e71f07eaf-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-1aaf7f8e71f07eaf-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-1aaf7f8e71f07eaf-pre01.json",
+    "receipt": "sha256:71cf079c97d8f579c396b53ac78a345bd629dfb0fb52b6ac5ce3d3140544de9c"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-1aaf7f8e71f0",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

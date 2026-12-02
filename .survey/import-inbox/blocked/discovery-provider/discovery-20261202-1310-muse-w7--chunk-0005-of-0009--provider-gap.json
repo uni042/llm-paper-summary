@@ -1,0 +1,54 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-cont-20261202-w7::provider-gap",
+  "reference_main_sha": "7f8ba385ce4b2ddf1d29dd480fb4bd122495078c",
+  "origin": "discovery_worklist",
+  "record_count": 2,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2605.25558",
+      "identity_tokens": [
+        "arXiv:2605.25558"
+      ],
+      "title": "Beyond Query Memorization: Large Language Model Routing with Query Decomposition and Historical Matching",
+      "reason": "クエリを能力次元へ分解し履歴ログとのマッチングで振り分けるルーティング枠組みDecoRを提案し、分布内・分布外の双方で精度を維持しながら推論コストを大幅に下げたと要旨で具体的に述べている。LLMのデプロイにおけるモデルルーティングという推論システムへの直接の貢献である。",
+      "source_url": "https://arxiv.org/abs/2605.25558",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 333
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2511.22788",
+      "identity_tokens": [
+        "arXiv:2511.22788"
+      ],
+      "title": "PRISM: Privacy-Aware Routing for Adaptive Cloud-Edge LLM Inference via Semantic Sketch Collaboration",
+      "reason": "クラウド・エッジLLM推論において入力の機微度に応じてクラウド／エッジ／協調の実行モードを動的に選ぶルーティング枠組みPRISMを提案し、レイテンシとエネルギー消費をベースラインの40〜50%へ削減したと実測で示している。分散推論・ルーティングへの直接の技術的貢献である。",
+      "source_url": "https://arxiv.org/abs/2511.22788",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T13:00:00+09:00",
+      "last_checked_at": "2026-12-02T13:00:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 87
+    }
+  ],
+  "parent_run_key": "muse-cont-20261202-w7",
+  "chunk_index": 5,
+  "chunk_count": 9,
+  "source_record_count": 180,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261202-1310-muse-w7--chunk-0005-of-0009.json",
+  "provider_gap_ids": [
+    "arXiv:2511.22788",
+    "arXiv:2605.25558"
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "DRAMA: Dissecting Attention Redundancy for Accelerating Multimodal Diffusion Large Language Models",
+      "source_url": "https://arxiv.org/abs/2611.16345",
+      "year": 2026,
+      "published": "2026-11-12",
+      "venue": null,
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Multimodal diffusion large language models (dLLMs) generate text through iterative masked denoising with bidirectional attention, offering a compelling alternative to autoregressive vision-language modeling. However, each denoising step requires a full forward pass over long multimodal sequences in which visual tokens dominate the sequence length, and a fixed step budget further compounds this quadratic per-step cost. Existing inference acceleration approaches for multimodal dLLMs characterize attention redundancy implicitly, motivating designs from isolated attention visualizations rather than from measurement. We close this gap with DRAMA, a training-free acceleration framework grounded in a systematic dissection of attention redundancy in multimodal dLLMs. By probing attention tensors along spatial and temporal axes, we reveal two persistent redundancy structures: (i) attention mass consistently concentrates on a sparse subset of visual tokens, and (ii) attention distributions rapidly stabilize across denoising steps after an initial formation phase. These findings motivate two complementary mechanisms: Spatial-Redundancy-Aware Visual Token Pruning (SVTP) and Sufficiency-Guided Adaptive Stopping (SGAS). Together, DRAMA achieves an average 18.67 times inference speedup across six vision-language benchmarks without training, architectural modification, or attention caching, while maintaining competitive accuracy. Our results establish a strong, measurement-grounded acceleration baseline for multimodal dLLM inference.",
+      "identifiers": [
+        "SemanticScholar:f0069cd65d66bca62c3f0c6aa2ffecc7f8ae39b8"
+      ],
+      "semantic_scholar_id": "f0069cd65d66bca62c3f0c6aa2ffecc7f8ae39b8",
+      "canonical_id": "arXiv:2611.16345",
+      "arxiv_id": "2611.16345",
+      "authors": [
+        "Yi-Hsin Hung",
+        "Fang-Fu Liu",
+        "Shao-Yuan Lo",
+        "Chu-Song Chen"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 20,
+        "matched_prestigious_venue": null
+      },
+      "reason": "マルチモーダル拡散LLMの推論高速化に直接取り組み、注意テンソルの空間・時間軸の測定から視覚トークンの冗長性とデノイジングステップ間の注意分布の安定化を明らかにし、それに基づく視覚トークン枝刈り（SVTP）と十分性ガイド適応停止（SGAS）で平均18.67倍の推論高速化を訓練なしで達成しており、拡散LLM推論への具体的な技術貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "SliceMoE: Routing Embedding Slices Instead of Tokens for Fine-Grained and Balanced Transformer Scaling",
+      "source_url": "https://arxiv.org/abs/2510.04286",
+      "year": 2025,
+      "published": "2025-10-05",
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Mixture-of-Experts (MoE) layers scale transformers by routing tokens to a sparse subset of feed-forward experts. Token-level routing, however, assigns an entire semantic spectrum to each expert, creating capacity bottlenecks, load-balancing pathologies, and limited specialization. We introduce SliceMoE, an architecture that routes contiguous slices of a token's hidden vector. A d-dimensional embedding is partitioned into S slices, and for each slice, a lightweight shared router predicts the top-k experts. Experts operate on their assigned slices independently, and outputs are reassembled, maintaining per-token FLOP efficiency. Because slices from different tokens interleave within an expert, utilization is naturally smoother. We propose a slice-level capacity loss, cross-slice dropout, and efficient fused batched GEMM kernels. Experiments on WikiText-103 language modeling, WMT En-De translation, and three text-classification datasets show SliceMoE attains up to 1.7x faster inference than dense baselines, 12 to 18 percent lower perplexity than parameter-matched token-MoE, and improved expert balance, with interpretable expertise over syntactic versus semantic subspaces.",
+      "identifiers": [
+        "SemanticScholar:0209fa1ae694ed1ec49a179c4e851cb7cf067183"
+      ],
+      "semantic_scholar_id": "0209fa1ae694ed1ec49a179c4e851cb7cf067183",
+      "canonical_id": "arXiv:2510.04286",
+      "arxiv_id": "2510.04286",
+      "doi": "10.48550/arXiv.2510.04286",
+      "authors": [
+        "Harshil Vejendla"
+      ],
+      "priority": 11,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 11,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 423,
+        "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+      },
+      "reason": "トークン単位ではなく隠れベクトルのスライス単位でエキスパートへルーティングするSliceMoEを提案し、スライス単位の容量損失や融合バッチGEMMカーネルにより負荷偏りを抑え、密モデル比で最大1.7倍の推論高速化とトークンMoE比でのperplexity改善を示すMoE推論アーキテクチャであり直接貢献が確認できるため採用。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "FlashGEMM: Mesh-Aware Efficient GEMM for 3D-Stacked LLM Accelerators",
+      "source_url": "https://doi.org/10.23919/DATE69613.2026.11539481",
+      "year": 2026,
+      "published": "2026-04-20",
+      "venue": "Design, Automation and Test in Europe",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models (LLMs) are foundational to artificial general intelligence (AGI), while imposing stringent hardware demands in computational power and memory bandwidth. To meet these demands, recent advances in hybrid bonding offer new opportunities through high-bandwidth, low-latency logic-memory 3D integration. Due to the spatial distribution of bandwidth in 3D-stacked DRAM, accesses to remote DRAM banks need to traverse the network-on-chip (NoC). Since GEMM is the dominant operator in LLM workloads, we analyze existing distributed GEMM algorithms and show that they suffer from communication inefficiency on mesh topologies. To address these challenges, we present FlashGEMM, a mesh-aware distributed GEMM algorithm that achieves efficient communication-computation overlap and optimized execution flow for 3D-stacked LLM accelerators. Evaluations show that FlashGEMM delivers up to 1.50× improvement in time-to-first-token (TTFT) and 7.11× improvement in throughput over prior methods.",
+      "identifiers": [
+        "SemanticScholar:279cbb1c3cc03041a8144d270ecc497212a36e7e"
+      ],
+      "semantic_scholar_id": "279cbb1c3cc03041a8144d270ecc497212a36e7e",
+      "doi": "10.23919/DATE69613.2026.11539481",
+      "canonical_id": "DOI:10.23919/DATE69613.2026.11539481",
+      "authors": [
+        "Xin Fan",
+        "Chen Bai",
+        "Xin Yang",
+        "Zhen-Hua Zhu",
+        "Yanhong Wang",
+        "Zhao-De Zhang",
+        "Yuan Xie"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 226,
+        "matched_prestigious_venue": null
+      },
+      "reason": "3D積層DRAM上のメッシュトポロジで既存の分散GEMMが通信非効率になる問題に対し、通信と計算の重なりを最適化したメッシュ認識型分散GEMMであるFlashGEMMを提案し、TTFT最大1.50倍とスループット最大7.11倍の改善を示すLLMアクセラレータ向けカーネルであり直接貢献が確認できるため採用。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "A High-Concurrency Inference Service Framework for Large Language Models Based on Service Mesh and Model Pooling",
+      "source_url": "https://doi.org/10.1109/ICETCI68937.2026.11610760",
+      "year": 2026,
+      "published": "2026-05-01",
+      "venue": "2026 IEEE 6th International Conference on Electronic Technology, Communication and Information (ICETCI)",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "For applications such as enterprise knowledge question answering, intelligent customer service, code generation, educational question answering, and industryassisted decision-making, large language model inference services are shifting from single-point interface calls to cloudnative, high-concurrency, and multi-tenant deployment models. Compared with traditional deep learning inference services, large language models are characterized by large differences in input length, long autoregressive generation time, high KV cache usage, strong GPU memory pressure, and significant request queue fluctuations. Therefore, under high concurrency conditions, they are prone to problems such as increased average response time, worsened P95/P99 tail latency, uneven GPU resource utilization, and inefficient model replica scheduling. To address these issues, this paper proposes a highconcurrency inference service framework for large language models based on service mesh and model pooling. This framework utilizes a service mesh for service discovery, distributed tracing, rate limiting and circuit breaking, and canary routing governance capabilities. A model pool centrally manages model instances, GPU resources, queue status, and model versions. A model pooling resource-aware scheduling algorithm, MP-RAS, is designed to achieve request feature identification, instance status scoring, long and short request splitting, and dynamic scaling. Simulation experiments construct scenarios with different concurrency levels, burst traffic, and instance failures, and are compared with roundrobin scheduling, least-connections scheduling, and Kubernetes HPA scheduling. Results show that in a scenario with 1000 concurrent requests, the proposed method reduces the average response time to 1.82 s, the P95 latency to 2.94 s, increases the average GPU utilization to 82.4%, and achieves a system throughput of 428 req/s. These results demonstrate that the integration of service mesh and model pooling can provide a more stable, scalable, and manageable high-concurrency service solution for online inference of large language models.",
+      "identifiers": [
+        "SemanticScholar:a470e73d9cae25a6375e34d5da637d1f08c02d28"
+      ],
+      "semantic_scholar_id": "a470e73d9cae25a6375e34d5da637d1f08c02d28",
+      "doi": "10.1109/ICETCI68937.2026.11610760",
+      "canonical_id": "DOI:10.1109/ICETCI68937.2026.11610760",
+      "authors": [
+        "Chang-Yuan Qian"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 215,
+        "matched_prestigious_venue": null
+      },
+      "reason": "KVキャッシュ圧力や入力長ばらつきで尾遅延が悪化する高並行LLM推論サービスに対し、サービスメッシュによる治理とモデルプールでGPU資源・キュー状態を集中管理し、長短リクエスト分離や動的スケーリングを行うMP-RASスケジューリングで1000並行時に平均応答1.82秒まで改善するサービングフレームワークであり直接貢献が具体的なため採用。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "HiBand: A Hierarchical Bandwidth-Aware HB-DRAM Accelerator with Array-Level Co-Execution and Reconfigurable NoC for LLM Inference",
+      "source_url": "https://doi.org/10.1145/3770743.3803944",
+      "year": 2026,
+      "published": "2026-07-26",
+      "venue": "Design Automation Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Hybrid-bonding 3D DRAM (HB-DRAM) delivers massive in-situ bandwidth but shifts LLM accelerator bottlenecks from off-chip memory to the Network-on-Chip (NoC), where decentralized bank-local bandwidth must be coordinated across arrays. We present HiBand, a bandwidth-aware HB-DRAM accelerator that co-designs array-level execution with a four-mode reconfigurable NoC. HiBand combines grouped tensor parallelism and cross-head array-level co-execution to confine most traffic to short-range links while overlapping bandwidth-bound attention with compute-bound feedforward layers. On LLM models mapped to a 32-array HB-DRAM accelerator, HiBand achieves up to 4.28× speedup over an HBM3 GPU-style accelerator and 1.67× speedup over a state-of-the-art HB-DRAM-based NMP design.",
+      "identifiers": [
+        "SemanticScholar:7d16f9d9c3caa90b3d75db34b7154b768f5e30de"
+      ],
+      "semantic_scholar_id": "7d16f9d9c3caa90b3d75db34b7154b768f5e30de",
+      "doi": "10.1145/3770743.3803944",
+      "canonical_id": "DOI:10.1145/3770743.3803944",
+      "authors": [
+        "Huan-Yu Wang",
+        "Yang Wang",
+        "Yu-Tong Su",
+        "Jia-Xin Yang",
+        "Yang Hu",
+        "Shou-Yi Yin"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 129,
+        "matched_prestigious_venue": null
+      },
+      "reason": "ハイブリッドボンディング3D DRAMのボトルネックがNoCへ移る問題に対し、帯域認識型の階層設計と4モード再構成可能NoC、アレイ単位の協調実行を組み合わせたHiBandにより、帯域律速な注意計算と計算律速なFFNを重ねてHBM3型比で最大4.28倍高速化するLLM推論アクセラレータであり直接貢献が明確なため採用。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-619ca532dd51",
+    "round": "libimp-619ca532dd5186ed-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 7,
+    "round_submission_count": 2,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-619ca532dd5186ed-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-619ca532dd5186ed-pre01.json",
+    "receipt": "sha256:dc8b6bfed710bc3b765557da9b5c0281ffd377ae072f5be2b2313d91ce775f1d"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-619ca532dd51",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
