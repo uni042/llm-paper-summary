@@ -1,0 +1,401 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-81d16fa1edb6190d-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-81d16fa1edb6",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/iscas56072.2025.11044257",
+    "arXiv:2502.01906",
+    "arXiv:2510.03561",
+    "arXiv:2512.13979"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 4,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "4078e14e99c834be33f2ce3563d03e51b94d5290",
+  "raw_search_result_count": 4,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 4,
+  "provider_progress": {
+    "requested_count": 4,
+    "status_counts": {
+      "allowed": 4,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-02T16:12:01.038222+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/iscas56072.2025.11044257",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2502.01906",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2510.03561",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2512.13979",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Reactive Transformer (RxT) - Stateful Real-Time Processing for Event-Driven Reactive Language Models",
+      "source_url": "https://arxiv.org/abs/2510.03561",
+      "year": 2025,
+      "published": "2025-10-03",
+      "venue": "arXiv.org",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The Transformer architecture has become the de facto standard for Large Language Models (LLMs), demonstrating remarkable capabilities in language understanding and generation. However, its application in conversational AI is fundamentally constrained by its stateless nature and the quadratic computational complexity ($O(L^2)$) with respect to sequence length $L$. Current models emulate memory by reprocessing an ever-expanding conversation history with each turn, leading to prohibitive costs and latency in long dialogues. This paper introduces the Reactive Transformer (RxT), a novel architecture designed to overcome these limitations by shifting from a data-driven to an event-driven paradigm. RxT processes each conversational turn as a discrete event in real-time, maintaining context in an integrated, fixed-size Short-Term Memory (STM) system. The architecture features a distinct operational cycle where a generator-decoder produces a response based on the current query and the previous memory state, after which a memory-encoder and a dedicated Memory Attention network asynchronously update the STM with a representation of the complete interaction. This design fundamentally alters the scaling dynamics, reducing the total user-facing cost of a conversation from quadratic ($O(N^2 \\cdot T)$) to linear ($O(N \\cdot T)$) with respect to the number of interactions $N$. By decoupling response generation from memory updates, RxT achieves low latency, enabling truly real-time, stateful, and economically viable long-form conversations. We validated our architecture with a series of proof-of-concept experiments on synthetic data, demonstrating superior performance and constant-time inference latency compared to a baseline stateless model of comparable size.",
+      "identifiers": [
+        "SemanticScholar:956469644b8f3353b8c0a05ef9f29d4077d6c2ef"
+      ],
+      "semantic_scholar_id": "956469644b8f3353b8c0a05ef9f29d4077d6c2ef",
+      "canonical_id": "arXiv:2510.03561",
+      "arxiv_id": "2510.03561",
+      "doi": "10.48550/arXiv.2510.03561",
+      "authors": [
+        "Adam Filipek"
+      ],
+      "priority": 2,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 2,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 425,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "$\\mathcal{D}$-Attn: Decomposed Attention for Large Vision-and-Language Models",
+      "source_url": "https://arxiv.org/abs/2502.01906",
+      "year": 2025,
+      "published": "2025-02-04",
+      "venue": "IEEE International Conference on Computer Vision",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large vision-and-language models (LVLMs) have traditionally integrated visual and textual tokens by concatenating them into a single homogeneous input for large language models (LLMs), thereby maximally preserving the pre-trained language capabilities. However, this constrained architecture for visual and textual tokens restricts the design space for processing visual tokens, potentially leading to suboptimal performance and efficiency. In this paper, we propose Decomposed Attention (D-Attn), a more flexible attention architecture for LVLMs, which enables modification of visual token operations without affecting textual-to-textual attention. D-Attn decomposes the 1-D causal self-attention of LVLMs into visual-to-visual, textual-to-visual, and textual-to-textual attentions, and the visual and textual output tokens from the decomposed attentions are merged with a carefully derived weighting strategy, namely $\\alpha$-weighting. Taking advantage of the flexibility, we are able to introduce two critical improvements in visual token processing while maintaining the capacity of pre-trained LLMs: 1) We rectify the biased positional encoding in textual-to-visual attention to boost visual understanding performance. 2) We diagonalize visual-to-visual attention to reduce computation complexity from $\\mathcal{O}\\left(\\vert V\\vert^{2}\\right)$ to $\\mathcal{O}(\\vert V\\vert)$ for $\\vert V\\vert$ visual tokens without compromising performance. Extensive experiments and analysis validate the effectiveness of D-Attn, demonstrating significant improvements on multiple image benchmarks while significantly reducing computational costs (e.g., $5 \\times$ faster). Code will be available at https://github.com/bytedance/DecomposedAttention.",
+      "identifiers": [
+        "SemanticScholar:b9a7e5e889f062a3c57873fa06b4503e9249ef06"
+      ],
+      "semantic_scholar_id": "b9a7e5e889f062a3c57873fa06b4503e9249ef06",
+      "canonical_id": "arXiv:2502.01906",
+      "arxiv_id": "2502.01906",
+      "doi": "10.1109/ICCV51701.2025.02219",
+      "authors": [
+        "Chia-Wen Kuo",
+        "Sijie Zhu",
+        "Fan Chen",
+        "Xiaohui Shen",
+        "Long-Yin Wen"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 666,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Accuracy-preserving Layer Normalization Approximations for Efficient Transformer Hardware Accelerators",
+      "source_url": "https://doi.org/10.1109/ISCAS56072.2025.11044257",
+      "year": 2025,
+      "published": "2025-05-25",
+      "venue": "International Symposium on Circuits and Systems",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Transformers have emerged as leading models for solving natural language processing (NLP) problems. Layer normalization (LN) has been found to be a throughput and latency bottleneck for Transformer networks. The LN datapath involves sequential processing that is dependent on the input data, and GPU and CPU unfriendly nonlinear square root and reciprocal operations. These make pipelining and hardware simplification challenging without compromising the accuracy of pretrained models. In this paper, we propose a hardware-efficient and accuracy-preserving design for LN approximation. The LN core can be directly plugged into pretrained Transformer networks to accelerate NLP tasks without fine tuning. The FPGA implementation of our design outperforms the state-of-the-art FPGA implementation of LN, with 3.5 × higher throughput per LUT and 1.3 × higher throughput per DSP. Our approximation introduces negligible average and worst-case accuracy drops of only 0.28% and 1.09%, respectively on the main language benchmark tasks. Additionally, a better pipelined design with pairwise variance calculation is proposed to reduce the number of iterations for LN, resulting in a further 27% reduction in latency with a slight increase in hardware resource requirement.",
+      "identifiers": [
+        "SemanticScholar:cfce8996c85a9a6da27a7fb9aba8eacfe6954550"
+      ],
+      "semantic_scholar_id": "cfce8996c85a9a6da27a7fb9aba8eacfe6954550",
+      "doi": "10.1109/ISCAS56072.2025.11044257",
+      "canonical_id": "DOI:10.1109/ISCAS56072.2025.11044257",
+      "authors": [
+        "Nazim Altar Koca",
+        "A. Do",
+        "Chip-Hong Chang"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 556,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "ReflCtrl: Controlling LLM Reflection Efficiently via Representation Engineering",
+      "source_url": "https://arxiv.org/abs/2512.13979",
+      "year": 2025,
+      "published": "2025-12-16",
+      "venue": null,
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large reasoning models achieve strong performance on diverse tasks by producing extended chains of thought. Self-reflection, the ability to review and revise prior reasoning steps, is widely regarded as a key contributor to this performance. However, self-reflection also incurs substantial inference cost, and its governing mechanism remains underexplored. In this work, we study self-reflection through the lens of representation engineering. First, we identify a reflection direction in the model's latent space that separates reflection steps from non-reflection steps, and show that activation along this direction is strongly predictive of answer correctness, suggesting that self-reflection is regulated by the model's internal uncertainty. Next, building on this insight, we propose ReflCtrl, a framework that controls self-reflection via a stepwise steering method: interventions are applied only at the start of each new reasoning step, enabling fine-grained control over reflection frequency without degrading generation quality. Experiments across math and general reasoning benchmarks show that reflection is often redundant, especially in stronger models: ReflCtrl reduces total reasoning tokens by up to 43.2% while preserving accuracy, and substantially outperforms the conventional approach that steers at every token, at matched token budgets.",
+      "identifiers": [
+        "SemanticScholar:bff3b38c8f08b7b0c4a0e3bf572e1c92e6082cba"
+      ],
+      "semantic_scholar_id": "bff3b38c8f08b7b0c4a0e3bf572e1c92e6082cba",
+      "canonical_id": "arXiv:2512.13979",
+      "arxiv_id": "2512.13979",
+      "authors": [
+        "Ge Yan",
+        "Chung-En Sun",
+        "Lin-Bo Liu",
+        "T. Weng"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 351,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2510.03561",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2510.03561",
+        "id:SemanticScholar:956469644b8f3353b8c0a05ef9f29d4077d6c2ef",
+        "id:arXiv:2510.03561",
+        "title:reactive transformer rxt stateful realtime processing for eventdriven reactive language models",
+        "url:https://arxiv.org/abs/2510.03561"
+      ],
+      "record": {
+        "title": "Reactive Transformer (RxT) - Stateful Real-Time Processing for Event-Driven Reactive Language Models",
+        "source_url": "https://arxiv.org/abs/2510.03561",
+        "year": 2025,
+        "published": "2025-10-03",
+        "venue": "arXiv.org",
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "The Transformer architecture has become the de facto standard for Large Language Models (LLMs), demonstrating remarkable capabilities in language understanding and generation. However, its application in conversational AI is fundamentally constrained by its stateless nature and the quadratic computational complexity ($O(L^2)$) with respect to sequence length $L$. Current models emulate memory by reprocessing an ever-expanding conversation history with each turn, leading to prohibitive costs and latency in long dialogues. This paper introduces the Reactive Transformer (RxT), a novel architecture designed to overcome these limitations by shifting from a data-driven to an event-driven paradigm. RxT processes each conversational turn as a discrete event in real-time, maintaining context in an integrated, fixed-size Short-Term Memory (STM) system. The architecture features a distinct operational cycle where a generator-decoder produces a response based on the current query and the previous memory state, after which a memory-encoder and a dedicated Memory Attention network asynchronously update the STM with a representation of the complete interaction. This design fundamentally alters the scaling dynamics, reducing the total user-facing cost of a conversation from quadratic ($O(N^2 \\cdot T)$) to linear ($O(N \\cdot T)$) with respect to the number of interactions $N$. By decoupling response generation from memory updates, RxT achieves low latency, enabling truly real-time, stateful, and economically viable long-form conversations. We validated our architecture with a series of proof-of-concept experiments on synthetic data, demonstrating superior performance and constant-time inference latency compared to a baseline stateless model of comparable size.",
+        "identifiers": [
+          "SemanticScholar:956469644b8f3353b8c0a05ef9f29d4077d6c2ef"
+        ],
+        "semantic_scholar_id": "956469644b8f3353b8c0a05ef9f29d4077d6c2ef",
+        "canonical_id": "arXiv:2510.03561",
+        "arxiv_id": "2510.03561",
+        "doi": "10.48550/arXiv.2510.03561",
+        "authors": [
+          "Adam Filipek"
+        ],
+        "priority": 2,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 2,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 425,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2502.01906",
+      "identity_tokens": [
+        "id:DOI:10.1109/iccv51701.2025.02219",
+        "id:SemanticScholar:b9a7e5e889f062a3c57873fa06b4503e9249ef06",
+        "id:arXiv:2502.01906",
+        "title:mathcaldattn decomposed attention for large visionandlanguage models",
+        "url:https://arxiv.org/abs/2502.01906"
+      ],
+      "record": {
+        "title": "$\\mathcal{D}$-Attn: Decomposed Attention for Large Vision-and-Language Models",
+        "source_url": "https://arxiv.org/abs/2502.01906",
+        "year": 2025,
+        "published": "2025-02-04",
+        "venue": "IEEE International Conference on Computer Vision",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large vision-and-language models (LVLMs) have traditionally integrated visual and textual tokens by concatenating them into a single homogeneous input for large language models (LLMs), thereby maximally preserving the pre-trained language capabilities. However, this constrained architecture for visual and textual tokens restricts the design space for processing visual tokens, potentially leading to suboptimal performance and efficiency. In this paper, we propose Decomposed Attention (D-Attn), a more flexible attention architecture for LVLMs, which enables modification of visual token operations without affecting textual-to-textual attention. D-Attn decomposes the 1-D causal self-attention of LVLMs into visual-to-visual, textual-to-visual, and textual-to-textual attentions, and the visual and textual output tokens from the decomposed attentions are merged with a carefully derived weighting strategy, namely $\\alpha$-weighting. Taking advantage of the flexibility, we are able to introduce two critical improvements in visual token processing while maintaining the capacity of pre-trained LLMs: 1) We rectify the biased positional encoding in textual-to-visual attention to boost visual understanding performance. 2) We diagonalize visual-to-visual attention to reduce computation complexity from $\\mathcal{O}\\left(\\vert V\\vert^{2}\\right)$ to $\\mathcal{O}(\\vert V\\vert)$ for $\\vert V\\vert$ visual tokens without compromising performance. Extensive experiments and analysis validate the effectiveness of D-Attn, demonstrating significant improvements on multiple image benchmarks while significantly reducing computational costs (e.g., $5 \\times$ faster). Code will be available at https://github.com/bytedance/DecomposedAttention.",
+        "identifiers": [
+          "SemanticScholar:b9a7e5e889f062a3c57873fa06b4503e9249ef06"
+        ],
+        "semantic_scholar_id": "b9a7e5e889f062a3c57873fa06b4503e9249ef06",
+        "canonical_id": "arXiv:2502.01906",
+        "arxiv_id": "2502.01906",
+        "doi": "10.1109/ICCV51701.2025.02219",
+        "authors": [
+          "Chia-Wen Kuo",
+          "Sijie Zhu",
+          "Fan Chen",
+          "Xiaohui Shen",
+          "Long-Yin Wen"
+        ],
+        "priority": 1,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 1,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 666,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/iscas56072.2025.11044257",
+      "identity_tokens": [
+        "id:DOI:10.1109/iscas56072.2025.11044257",
+        "id:SemanticScholar:cfce8996c85a9a6da27a7fb9aba8eacfe6954550",
+        "title:accuracypreserving layer normalization approximations for efficient transformer hardware accelerators",
+        "url:https://doi.org/10.1109/ISCAS56072.2025.11044257"
+      ],
+      "record": {
+        "title": "Accuracy-preserving Layer Normalization Approximations for Efficient Transformer Hardware Accelerators",
+        "source_url": "https://doi.org/10.1109/ISCAS56072.2025.11044257",
+        "year": 2025,
+        "published": "2025-05-25",
+        "venue": "International Symposium on Circuits and Systems",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Transformers have emerged as leading models for solving natural language processing (NLP) problems. Layer normalization (LN) has been found to be a throughput and latency bottleneck for Transformer networks. The LN datapath involves sequential processing that is dependent on the input data, and GPU and CPU unfriendly nonlinear square root and reciprocal operations. These make pipelining and hardware simplification challenging without compromising the accuracy of pretrained models. In this paper, we propose a hardware-efficient and accuracy-preserving design for LN approximation. The LN core can be directly plugged into pretrained Transformer networks to accelerate NLP tasks without fine tuning. The FPGA implementation of our design outperforms the state-of-the-art FPGA implementation of LN, with 3.5 × higher throughput per LUT and 1.3 × higher throughput per DSP. Our approximation introduces negligible average and worst-case accuracy drops of only 0.28% and 1.09%, respectively on the main language benchmark tasks. Additionally, a better pipelined design with pairwise variance calculation is proposed to reduce the number of iterations for LN, resulting in a further 27% reduction in latency with a slight increase in hardware resource requirement.",
+        "identifiers": [
+          "SemanticScholar:cfce8996c85a9a6da27a7fb9aba8eacfe6954550"
+        ],
+        "semantic_scholar_id": "cfce8996c85a9a6da27a7fb9aba8eacfe6954550",
+        "doi": "10.1109/ISCAS56072.2025.11044257",
+        "canonical_id": "DOI:10.1109/ISCAS56072.2025.11044257",
+        "authors": [
+          "Nazim Altar Koca",
+          "A. Do",
+          "Chip-Hong Chang"
+        ],
+        "priority": 1,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 1,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 556,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2512.13979",
+      "identity_tokens": [
+        "id:SemanticScholar:bff3b38c8f08b7b0c4a0e3bf572e1c92e6082cba",
+        "id:arXiv:2512.13979",
+        "title:reflctrl controlling llm reflection efficiently via representation engineering",
+        "url:https://arxiv.org/abs/2512.13979"
+      ],
+      "record": {
+        "title": "ReflCtrl: Controlling LLM Reflection Efficiently via Representation Engineering",
+        "source_url": "https://arxiv.org/abs/2512.13979",
+        "year": 2025,
+        "published": "2025-12-16",
+        "venue": null,
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large reasoning models achieve strong performance on diverse tasks by producing extended chains of thought. Self-reflection, the ability to review and revise prior reasoning steps, is widely regarded as a key contributor to this performance. However, self-reflection also incurs substantial inference cost, and its governing mechanism remains underexplored. In this work, we study self-reflection through the lens of representation engineering. First, we identify a reflection direction in the model's latent space that separates reflection steps from non-reflection steps, and show that activation along this direction is strongly predictive of answer correctness, suggesting that self-reflection is regulated by the model's internal uncertainty. Next, building on this insight, we propose ReflCtrl, a framework that controls self-reflection via a stepwise steering method: interventions are applied only at the start of each new reasoning step, enabling fine-grained control over reflection frequency without degrading generation quality. Experiments across math and general reasoning benchmarks show that reflection is often redundant, especially in stronger models: ReflCtrl reduces total reasoning tokens by up to 43.2% while preserving accuracy, and substantially outperforms the conventional approach that steers at every token, at matched token budgets.",
+        "identifiers": [
+          "SemanticScholar:bff3b38c8f08b7b0c4a0e3bf572e1c92e6082cba"
+        ],
+        "semantic_scholar_id": "bff3b38c8f08b7b0c4a0e3bf572e1c92e6082cba",
+        "canonical_id": "arXiv:2512.13979",
+        "arxiv_id": "2512.13979",
+        "authors": [
+          "Ge Yan",
+          "Chung-En Sun",
+          "Lin-Bo Liu",
+          "T. Weng"
+        ],
+        "priority": 1,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 1,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 351,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:3837cf2eeff8de08c2933ab698a63f7c34add0138eae3b5c4d9a1ca6e276f83c",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

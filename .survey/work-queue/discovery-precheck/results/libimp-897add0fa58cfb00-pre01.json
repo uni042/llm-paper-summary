@@ -1,0 +1,417 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-897add0fa58cfb00-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-897add0fa58c",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1049/ell2.70137",
+    "DOI:10.1109/cloudcom67567.2025.11331339",
+    "DOI:10.1109/eiecs67708.2025.11283440",
+    "DOI:10.4230/oasics.parma-ditam.2026.8"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 4,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "4078e14e99c834be33f2ce3563d03e51b94d5290",
+  "raw_search_result_count": 4,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 4,
+  "provider_progress": {
+    "requested_count": 4,
+    "status_counts": {
+      "allowed": 4,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-02T16:12:03.081174+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1049/ell2.70137",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1109/cloudcom67567.2025.11331339",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1109/eiecs67708.2025.11283440",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.4230/oasics.parma-ditam.2026.8",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Performance Modeling & Mapping of LLM Inference on Heterogeneous Vectorized CGRAs",
+      "source_url": "https://doi.org/10.4230/OASIcs.PARMA-DITAM.2026.8",
+      "year": 2026,
+      "published": null,
+      "venue": "PARMA-DITAM",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": null,
+      "identifiers": [
+        "SemanticScholar:9a1c1b0ed6ee46c7cba75cc972956c080c206953"
+      ],
+      "semantic_scholar_id": "9a1c1b0ed6ee46c7cba75cc972956c080c206953",
+      "doi": "10.4230/OASIcs.PARMA-DITAM.2026.8",
+      "canonical_id": "DOI:10.4230/OASIcs.PARMA-DITAM.2026.8",
+      "authors": [
+        "Dionysios Kefallinos",
+        "Georgios Alexandris",
+        "Alexis Maras",
+        "Panagiotis Chaidos",
+        "M. Gomony",
+        "H. Corporaal",
+        "D. Soudris",
+        "Sotirios Xydis"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 154,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "BLADE: Energy‐efficient attention accelerator with fused kernel and bit‐level redundancy elimination",
+      "source_url": "https://doi.org/10.1049/ell2.70137",
+      "year": 2025,
+      "published": "2025-01-01",
+      "venue": "Electronics Letters",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Attention‐based transformer model has achieved remarkable performance in various artificial intelligence fields, while the attention computation, being a combination of matrix multiplication and softmax function, is still sub‐optimized in terms of hardware implementation. Normally, it needs 3 pass of input memory access to compute attention, and the on‐chip storage requirement is coupled with the input length, both of which pose significant memory issues. Further, the computation burden is heavy for long inputs. This paper proposes an algorithm‐hardware co‐design for attention. On algorithm side, it uses a linear‐softmax fused kernel to fuse the matrix multiplication and non‐linear functions, which enables high on‐chip memory source utilization. On hardware side, it shows an accelerator named BLADE with identical partial product removing, which eliminates unnecessary computation by exploiting math feature of softmax. Experiment on ViT, Swin transformer, GPT‐2, and LLaMA2 show that the proposed design achieves – of energy efficiency improvement compared to state‐of‐the‐art FlashAttention implementations.",
+      "identifiers": [
+        "SemanticScholar:e6efa2082766d4471bdfcccec4b742cb7d8c5a18"
+      ],
+      "semantic_scholar_id": "e6efa2082766d4471bdfcccec4b742cb7d8c5a18",
+      "doi": "10.1049/ell2.70137",
+      "canonical_id": "DOI:10.1049/ell2.70137",
+      "authors": [
+        "Zhi-Wei Lin",
+        "Yu-Bin Qin",
+        "Jiachen Wang",
+        "Yang Wang",
+        "Huan-Yu Wang",
+        "Zhe Zheng",
+        "Wen-Peng Cui",
+        "Shaojun Wei",
+        "Yang Hu",
+        "Shou-Yi Yin"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 700,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "An Efficient Quantized GEMV Framework with Matrix Core",
+      "source_url": "https://doi.org/10.1109/EIECS67708.2025.11283440",
+      "year": 2025,
+      "published": "2025-09-26",
+      "venue": "2025 5th International Conference on Electronic Information Engineering and Computer Science (EIECS)",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Quantized GEneral Matrix-Vector multiplication (GEMV) is a critical computational kernel in the inference process of Large Language Models (LLM). It has a significant impact on the efficiency of deployment on hardware with limited resources. Although weight quantization reduces the memory footprint, the requirement for dequantization and the low computational intensity of matrix-vector operations pose significant challenges to performance. Existing approaches, such as the rocBLAS library, suffer from kernel launch overhead and inefficient use of specialized hardware. To address these issues, we propose an efficient quantized GEMV framework that incorporates a vectorized merge loading and double buffering mechanism, an efficient kernel design with Matrix Core, and a two-stage accumulation strategy. Experimental results on the MI210 demonstrate that our method achieves a speedup of $3.01 \\sim 3.97$ times and 1.28~1.34 times over rocBLAS and exllama, respectively.",
+      "identifiers": [
+        "SemanticScholar:426f1b2305920fb8e3f1abe1372f4e49fb22302a"
+      ],
+      "semantic_scholar_id": "426f1b2305920fb8e3f1abe1372f4e49fb22302a",
+      "doi": "10.1109/EIECS67708.2025.11283440",
+      "canonical_id": "DOI:10.1109/EIECS67708.2025.11283440",
+      "authors": [
+        "Si-Liang Suo",
+        "Zhi-Hong Liang",
+        "Huan Xu",
+        "Liming Chen"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 432,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "ModelMap: Kernel-Level Zero-Copy On-Demand Model Loading for Edge AI",
+      "source_url": "https://doi.org/10.1109/CloudCom67567.2025.11331339",
+      "year": 2025,
+      "published": "2025-11-14",
+      "venue": "International Conference on Cloud Computing",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "With the growing deployment of AI at the edge, running inference on resource-constrained devices increasingly requires efficient access to large models. However, modern models contain billions of parameters, far exceeding local memory, while TCP/IP-based edge networks make bulk transfers inefficient. Existing approaches, such as full downloads or network file systems, incur high latency, memory overhead, and lack fine-grained control. We present ModelMap, a zero-copy remote memory-mapped storage system that enables transparent, on-demand access to large AI models over TCP/IP. Instead of preloading entire models, ModelMap intercepts page faults in the Linux kernel and fetches only the needed parameter pages from a remote server, allowing applications to treat remote models as local. By operating entirely in kernel space, ModelMap reduces latency compared to user-space methods and avoids redundant copies. It further leverages kernel caching, prefetching, and sequential access optimizations to mitigate network bottlenecks. Crucially, ModelMap requires no changes to inference code, offering an efficient, scalable foundation for remote model access in edge environments.",
+      "identifiers": [
+        "SemanticScholar:b901cec3e2743d390a91baa13ec1e544968273a8"
+      ],
+      "semantic_scholar_id": "b901cec3e2743d390a91baa13ec1e544968273a8",
+      "doi": "10.1109/CloudCom67567.2025.11331339",
+      "canonical_id": "DOI:10.1109/CloudCom67567.2025.11331339",
+      "authors": [
+        "Fei Yi",
+        "Yang Wang"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 383,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.4230/oasics.parma-ditam.2026.8",
+      "identity_tokens": [
+        "id:DOI:10.4230/oasics.parma-ditam.2026.8",
+        "id:SemanticScholar:9a1c1b0ed6ee46c7cba75cc972956c080c206953",
+        "title:performance modeling mapping of llm inference on heterogeneous vectorized cgras",
+        "url:https://doi.org/10.4230/OASIcs.PARMA-DITAM.2026.8"
+      ],
+      "record": {
+        "title": "Performance Modeling & Mapping of LLM Inference on Heterogeneous Vectorized CGRAs",
+        "source_url": "https://doi.org/10.4230/OASIcs.PARMA-DITAM.2026.8",
+        "year": 2026,
+        "published": null,
+        "venue": "PARMA-DITAM",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": null,
+        "identifiers": [
+          "SemanticScholar:9a1c1b0ed6ee46c7cba75cc972956c080c206953"
+        ],
+        "semantic_scholar_id": "9a1c1b0ed6ee46c7cba75cc972956c080c206953",
+        "doi": "10.4230/OASIcs.PARMA-DITAM.2026.8",
+        "canonical_id": "DOI:10.4230/OASIcs.PARMA-DITAM.2026.8",
+        "authors": [
+          "Dionysios Kefallinos",
+          "Georgios Alexandris",
+          "Alexis Maras",
+          "Panagiotis Chaidos",
+          "M. Gomony",
+          "H. Corporaal",
+          "D. Soudris",
+          "Sotirios Xydis"
+        ],
+        "priority": 0,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 0,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 154,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1049/ell2.70137",
+      "identity_tokens": [
+        "id:DOI:10.1049/ell2.70137",
+        "id:SemanticScholar:e6efa2082766d4471bdfcccec4b742cb7d8c5a18",
+        "title:blade energyefficient attention accelerator with fused kernel and bitlevel redundancy elimination",
+        "url:https://doi.org/10.1049/ell2.70137"
+      ],
+      "record": {
+        "title": "BLADE: Energy‐efficient attention accelerator with fused kernel and bit‐level redundancy elimination",
+        "source_url": "https://doi.org/10.1049/ell2.70137",
+        "year": 2025,
+        "published": "2025-01-01",
+        "venue": "Electronics Letters",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Attention‐based transformer model has achieved remarkable performance in various artificial intelligence fields, while the attention computation, being a combination of matrix multiplication and softmax function, is still sub‐optimized in terms of hardware implementation. Normally, it needs 3 pass of input memory access to compute attention, and the on‐chip storage requirement is coupled with the input length, both of which pose significant memory issues. Further, the computation burden is heavy for long inputs. This paper proposes an algorithm‐hardware co‐design for attention. On algorithm side, it uses a linear‐softmax fused kernel to fuse the matrix multiplication and non‐linear functions, which enables high on‐chip memory source utilization. On hardware side, it shows an accelerator named BLADE with identical partial product removing, which eliminates unnecessary computation by exploiting math feature of softmax. Experiment on ViT, Swin transformer, GPT‐2, and LLaMA2 show that the proposed design achieves – of energy efficiency improvement compared to state‐of‐the‐art FlashAttention implementations.",
+        "identifiers": [
+          "SemanticScholar:e6efa2082766d4471bdfcccec4b742cb7d8c5a18"
+        ],
+        "semantic_scholar_id": "e6efa2082766d4471bdfcccec4b742cb7d8c5a18",
+        "doi": "10.1049/ell2.70137",
+        "canonical_id": "DOI:10.1049/ell2.70137",
+        "authors": [
+          "Zhi-Wei Lin",
+          "Yu-Bin Qin",
+          "Jiachen Wang",
+          "Yang Wang",
+          "Huan-Yu Wang",
+          "Zhe Zheng",
+          "Wen-Peng Cui",
+          "Shaojun Wei",
+          "Yang Hu",
+          "Shou-Yi Yin"
+        ],
+        "priority": 0,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 0,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 700,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/eiecs67708.2025.11283440",
+      "identity_tokens": [
+        "id:DOI:10.1109/eiecs67708.2025.11283440",
+        "id:SemanticScholar:426f1b2305920fb8e3f1abe1372f4e49fb22302a",
+        "title:an efficient quantized gemv framework with matrix core",
+        "url:https://doi.org/10.1109/EIECS67708.2025.11283440"
+      ],
+      "record": {
+        "title": "An Efficient Quantized GEMV Framework with Matrix Core",
+        "source_url": "https://doi.org/10.1109/EIECS67708.2025.11283440",
+        "year": 2025,
+        "published": "2025-09-26",
+        "venue": "2025 5th International Conference on Electronic Information Engineering and Computer Science (EIECS)",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Quantized GEneral Matrix-Vector multiplication (GEMV) is a critical computational kernel in the inference process of Large Language Models (LLM). It has a significant impact on the efficiency of deployment on hardware with limited resources. Although weight quantization reduces the memory footprint, the requirement for dequantization and the low computational intensity of matrix-vector operations pose significant challenges to performance. Existing approaches, such as the rocBLAS library, suffer from kernel launch overhead and inefficient use of specialized hardware. To address these issues, we propose an efficient quantized GEMV framework that incorporates a vectorized merge loading and double buffering mechanism, an efficient kernel design with Matrix Core, and a two-stage accumulation strategy. Experimental results on the MI210 demonstrate that our method achieves a speedup of $3.01 \\sim 3.97$ times and 1.28~1.34 times over rocBLAS and exllama, respectively.",
+        "identifiers": [
+          "SemanticScholar:426f1b2305920fb8e3f1abe1372f4e49fb22302a"
+        ],
+        "semantic_scholar_id": "426f1b2305920fb8e3f1abe1372f4e49fb22302a",
+        "doi": "10.1109/EIECS67708.2025.11283440",
+        "canonical_id": "DOI:10.1109/EIECS67708.2025.11283440",
+        "authors": [
+          "Si-Liang Suo",
+          "Zhi-Hong Liang",
+          "Huan Xu",
+          "Liming Chen"
+        ],
+        "priority": 0,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 0,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 432,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/cloudcom67567.2025.11331339",
+      "identity_tokens": [
+        "id:DOI:10.1109/cloudcom67567.2025.11331339",
+        "id:SemanticScholar:b901cec3e2743d390a91baa13ec1e544968273a8",
+        "title:modelmap kernellevel zerocopy ondemand model loading for edge ai",
+        "url:https://doi.org/10.1109/CloudCom67567.2025.11331339"
+      ],
+      "record": {
+        "title": "ModelMap: Kernel-Level Zero-Copy On-Demand Model Loading for Edge AI",
+        "source_url": "https://doi.org/10.1109/CloudCom67567.2025.11331339",
+        "year": 2025,
+        "published": "2025-11-14",
+        "venue": "International Conference on Cloud Computing",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "With the growing deployment of AI at the edge, running inference on resource-constrained devices increasingly requires efficient access to large models. However, modern models contain billions of parameters, far exceeding local memory, while TCP/IP-based edge networks make bulk transfers inefficient. Existing approaches, such as full downloads or network file systems, incur high latency, memory overhead, and lack fine-grained control. We present ModelMap, a zero-copy remote memory-mapped storage system that enables transparent, on-demand access to large AI models over TCP/IP. Instead of preloading entire models, ModelMap intercepts page faults in the Linux kernel and fetches only the needed parameter pages from a remote server, allowing applications to treat remote models as local. By operating entirely in kernel space, ModelMap reduces latency compared to user-space methods and avoids redundant copies. It further leverages kernel caching, prefetching, and sequential access optimizations to mitigate network bottlenecks. Crucially, ModelMap requires no changes to inference code, offering an efficient, scalable foundation for remote model access in edge environments.",
+        "identifiers": [
+          "SemanticScholar:b901cec3e2743d390a91baa13ec1e544968273a8"
+        ],
+        "semantic_scholar_id": "b901cec3e2743d390a91baa13ec1e544968273a8",
+        "doi": "10.1109/CloudCom67567.2025.11331339",
+        "canonical_id": "DOI:10.1109/CloudCom67567.2025.11331339",
+        "authors": [
+          "Fei Yi",
+          "Yang Wang"
+        ],
+        "priority": 0,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 0,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 383,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:efc0050b74fd1bb828a840fe59c256d97242d816b7162d254270e9105dd75096",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
