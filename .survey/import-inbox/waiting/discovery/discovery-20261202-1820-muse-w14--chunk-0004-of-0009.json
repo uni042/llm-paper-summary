@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-r3-20261202-w14::chunk-0004-of-0009",
+  "reference_main_sha": "ef484114823ed6099f92dadb2d1320b9d2e52991",
+  "origin": "discovery_worklist",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2605.24391",
+      "identity_tokens": [
+        "arXiv:2605.24391"
+      ],
+      "title": "MX-SAFE: Versatile Inference-and Training-Proof Microscaling Format with On-the-Fly Exponent and Mantissa Bit Allocation",
+      "reason": "MXフォーマットの適応的ビット配分により直接キャスト推論と学習の両方を支える量子化形式と再量子化負荷を減らすタイル設計を提案し推論精度とエネルギー効率を実測しており、推論向け量子化への直接貢献が確認できるため",
+      "source_url": "https://arxiv.org/abs/2605.24391",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:20:00+09:00",
+      "last_checked_at": "2026-12-02T18:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 457
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.00403",
+      "identity_tokens": [
+        "arXiv:2611.00403"
+      ],
+      "title": "MXCode: Vector Quantization for MX-Native Inference at Scale",
+      "reason": "LLM推論のメモリ容量と帯域ボトルネックに対しベクトル量子化コードブックをMXネイティブFP4演算へ橋渡しし、約2ビット重みでサービングスループット維持とTTFT改善を示しており推論圧縮への直接貢献が明確であるため",
+      "source_url": "https://arxiv.org/abs/2611.00403",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:20:00+09:00",
+      "last_checked_at": "2026-12-02T18:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 477
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.04488",
+      "identity_tokens": [
+        "arXiv:2611.04488"
+      ],
+      "title": "Perseus: A Full-Stack System for Homomorphic Model Inference",
+      "reason": "完全準同型暗号下での暗号化モデル推論を暗号バックエンドからデータパッキングと非線形演算までフルスタックで実装し、Llama-3-8Bの単一トークンデコードで従来比高速化を示す推論システムそのものの提案であるため",
+      "source_url": "https://arxiv.org/abs/2611.04488",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:20:00+09:00",
+      "last_checked_at": "2026-12-02T18:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 478
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.30136",
+      "identity_tokens": [
+        "arXiv:2605.30136"
+      ],
+      "title": "Enhancing Multi-Agent Communication through Attention Steering with Context Relevance",
+      "reason": "マルチエージェント対話履歴の肥大化に対し時間・空間減衰で関連文脈へ注意を誘導する学習不要の文脈管理手法だが、対象はエージェント通信の性能改善でありLLMサービングやKVキャッシュ機構への直接貢献はabstractからは限定的なため",
+      "source_url": "https://arxiv.org/abs/2605.30136",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:20:00+09:00",
+      "last_checked_at": "2026-12-02T18:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 458
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.04628",
+      "identity_tokens": [
+        "arXiv:2606.04628"
+      ],
+      "title": "RAMPART: Registry-based Agentic Memory with Priority-Aware Runtime Transformation",
+      "reason": "LLMエージェントの文脈組み立てをコンパイル時メモリモデルとブロックレジストリで制御しプロンプトコスト削減を示すが、推論基盤ではなくエージェント文脈運用の枠組みであり推論システムへの技術的接続が間接的なため",
+      "source_url": "https://arxiv.org/abs/2606.04628",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:20:00+09:00",
+      "last_checked_at": "2026-12-02T18:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 460
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.28147",
+      "identity_tokens": [
+        "arXiv:2607.28147"
+      ],
+      "title": "Agent Harness Distillation: Inference-Time Harness Extraction and Exploitation in Autonomous Multi-Agent Systems",
+      "reason": "推論時ハーネスの抽出というセキュリティ問題を定式化し自律マルチエージェントでのIP漏洩リスクを評価する研究で、推論時という語はあるものの主目的は安全性評価であり推論実行機構への貢献は確認できないため",
+      "source_url": "https://arxiv.org/abs/2607.28147",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:20:00+09:00",
+      "last_checked_at": "2026-12-02T18:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 464
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.05539",
+      "identity_tokens": [
+        "arXiv:2609.05539"
+      ],
+      "title": "Dual-Latent Memory Routing for Vision-Language Reasoning",
+      "reason": "視覚記憶と推論記憶を分けた潜在メモリとルータでMLLMの長文生成時の視覚証拠喪失を抑えデコードトークン削減も報告するが、主眼は視覚言語推論の精度であり推論システム機構としての位置づけが弱いため",
+      "source_url": "https://arxiv.org/abs/2609.05539",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:20:00+09:00",
+      "last_checked_at": "2026-12-02T18:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 467
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.22114",
+      "identity_tokens": [
+        "arXiv:2609.22114"
+      ],
+      "title": "An Empirical Cost Attribution of Context-Compression Gateways in Multi-Turn Coding Agents",
+      "reason": "コーディングエージェント向け文脈圧縮ゲートウェイのトークン請求を実運用計測で要因分解する実証研究で、推論コスト計測に近いものの対象はエージェント運用コストでありサービング機構の提案ではないため",
+      "source_url": "https://arxiv.org/abs/2609.22114",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:20:00+09:00",
+      "last_checked_at": "2026-12-02T18:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 468
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.04424",
+      "identity_tokens": [
+        "arXiv:2610.04424"
+      ],
+      "title": "On the Trade-off Between Information Loss and Generalization in Sparse Attention",
+      "reason": "スパース注意の情報忠実度と汎化のトレードオフをJSダイバージェンスとRademacher複雑度で理論解析する研究で、注意機構には関係するが実装や推論高速化の具体的機構がabstractに示されない理論のみの貢献であるため",
+      "source_url": "https://arxiv.org/abs/2610.04424",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:20:00+09:00",
+      "last_checked_at": "2026-12-02T18:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 471
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.11287",
+      "identity_tokens": [
+        "arXiv:2610.11287"
+      ],
+      "title": "REMORY: Learning Residual Memory for Context Compaction",
+      "reason": "長期間エージェントの履歴圧縮を補う残差メモリトークンを学習し入力位置の5.2%で全履歴近似を目指す手法だが、適用先はエージェント文脈圧縮でありKVキャッシュやサービングへの直接適用はabstractからは読み取れないため",
+      "source_url": "https://arxiv.org/abs/2610.11287",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:20:00+09:00",
+      "last_checked_at": "2026-12-02T18:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 472
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.14774",
+      "identity_tokens": [
+        "arXiv:2610.14774"
+      ],
+      "title": "ProgAgent: Learning Tool Orchestration through Programmatic Training",
+      "reason": "プログラム的ツール呼び出しは推論時最適化として先行研究があるが本研究の主眼は検証可能な長期間タスク生成とPTC学習レシピであり、推論実行系ではなくエージェント学習スタックの提案であるため",
+      "source_url": "https://arxiv.org/abs/2610.14774",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:20:00+09:00",
+      "last_checked_at": "2026-12-02T18:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 473
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.20927",
+      "identity_tokens": [
+        "arXiv:2610.20927"
+      ],
+      "title": "Prune the Summary, Not the History: Source-Judged Compaction for Long-Horizon Agents",
+      "reason": "長期間LLMエージェントの文脈圧縮要約から出典のない項目を判定モデルで除去する後処理手法で、文脈管理には関係するが対象は要約の信頼性であり推論システムの実行機構への貢献は間接的なため",
+      "source_url": "https://arxiv.org/abs/2610.20927",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:20:00+09:00",
+      "last_checked_at": "2026-12-02T18:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 475
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/CSCWD68734.2026.11581517",
+      "identity_tokens": [
+        "DOI:10.1109/CSCWD68734.2026.11581517"
+      ],
+      "title": "RM-LLaVA: Training-Free Video Understanding via Redundancy-Minimized Frame Selection",
+      "reason": "視覚トークン量を減らすため冗長性最小化フレーム選択を学習不要で適用する動画理解手法で、VLM推論の入力削減には関係するが主目的はVideoQA精度でありLLM推論システムへの直接貢献は限定的なため",
+      "source_url": "https://doi.org/10.1109/CSCWD68734.2026.11581517",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:20:00+09:00",
+      "last_checked_at": "2026-12-02T18:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 437
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ICCAD57390.2023.10323775",
+      "identity_tokens": [
+        "DOI:10.1109/ICCAD57390.2023.10323775"
+      ],
+      "title": "TSTC: Two-Level Sparsity Tensor Core Enabling both Algorithm Flexibility and Hardware Efficiency",
+      "reason": "非構造スパース行列向けに二階層スパース性テンソルコアを提案し深層学習の行列積を高速化するハードウェア研究だが、abstractは汎用深層学習対象でLLM推論や注意計算への特化・評価が示されないため",
+      "source_url": "https://doi.org/10.1109/ICCAD57390.2023.10323775",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:20:00+09:00",
+      "last_checked_at": "2026-12-02T18:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 438
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.00886",
+      "identity_tokens": [
+        "arXiv:2605.00886"
+      ],
+      "title": "Selective Attention-Based Network for Robust Infrared Small Target Detection",
+      "reason": "赤外線小目標検出向けにU-Netへ二経路意味モジュールと選択的注意融合を組み込む画像検出ネットワークの研究であり、対象は赤外監視・捜索等の画像タスクでLLM推論システムとは無関係なため",
+      "source_url": "https://arxiv.org/abs/2605.00886",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:20:00+09:00",
+      "last_checked_at": "2026-12-02T18:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 454
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.04560",
+      "identity_tokens": [
+        "arXiv:2605.04560"
+      ],
+      "title": "SAMIC: A Lightweight Semantic-Aware Mamba for Efficient Perceptual Image Compression",
+      "reason": "Mambaの意味認識スキャンとSVD着想の冗長削減で知覚的画像圧縮のレート歪み特性を改善する研究であり、対象は画像コーデックであってLLMの推論・サービング・圧縮対象とは異なるため",
+      "source_url": "https://arxiv.org/abs/2605.04560",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:20:00+09:00",
+      "last_checked_at": "2026-12-02T18:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 455
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.12128",
+      "identity_tokens": [
+        "arXiv:2605.12128"
+      ],
+      "title": "Metaphor Is Not All Attention Needs",
+      "reason": "詩的変換による脱獄が成功する理由を注意パターンの解釈可能性分析で調べる安全性研究であり、能力・安全性評価と機構解釈が主目的で推論システムへの技術的貢献はabstractにないため",
+      "source_url": "https://arxiv.org/abs/2605.12128",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:20:00+09:00",
+      "last_checked_at": "2026-12-02T18:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 456
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.00732",
+      "identity_tokens": [
+        "arXiv:2606.00732"
+      ],
+      "title": "SHARP: Sleep-based Hierarchical Accelerated Replay for Long Range Non-Stationary Temporal Pattern Recognition",
+      "reason": "ストリーミング系列学習向けに睡眠様リプレイで長期非定常パターンを学習する汎用系列モデル枠組みであり、学習アルゴリズムの研究であってLLM推論の実行・サービング機構ではないため",
+      "source_url": "https://arxiv.org/abs/2606.00732",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:20:00+09:00",
+      "last_checked_at": "2026-12-02T18:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 459
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.14970",
+      "identity_tokens": [
+        "arXiv:2606.14970"
+      ],
+      "title": "Zero-order Parameter-free Optimization for LMO-based Methods: Novel Approach for Efficient Fine-tuning",
+      "reason": "LLMファインチューニングのメモリ overhead をゼロ次最適化とパラメータフリー適応で下げる最適化手法と収束保証の研究であり、学習単独の効率化であって推論システムの対象範囲外であるため",
+      "source_url": "https://arxiv.org/abs/2606.14970",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:20:00+09:00",
+      "last_checked_at": "2026-12-02T18:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 461
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.00890",
+      "identity_tokens": [
+        "arXiv:2607.00890"
+      ],
+      "title": "MultiSynt/MT: Trillion-Token Multi-Parallel Pre-Training Data Translated Across 36 Languages",
+      "reason": "36言語へ翻訳した兆トークン規模の多言語事前学習コーパスを構築・公開し学習データとしての有効性を示す研究であり、データ資源の提供が主眼で推論システムへの貢献はないため",
+      "source_url": "https://arxiv.org/abs/2607.00890",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:20:00+09:00",
+      "last_checked_at": "2026-12-02T18:20:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 462
+    }
+  ],
+  "parent_run_key": "muse-r3-20261202-w14",
+  "chunk_index": 4,
+  "chunk_count": 9,
+  "source_record_count": 180
+}
