@@ -1156,7 +1156,7 @@
 
 - **2026-07 · [Conformal LLM Routing with Distribution-Free Safety Guarantees](2026-e6f6b46aa46d-conformal-llm-routing-with-distribution-free-safety-guarantees.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
-  安いモデルへの振り分け失敗率に分布自由な保証を与える共形ルーティング。ゲートの予測とClopper-Pearson型キャリブレーションでしきい値を選び、MMLUで90%を安いモデルへ送り費用87%削減でも違反率を目標内に保つ。
+  質問文だけを見て振り分け先を決めるルータに、失敗率の分布自由な保証を付けた研究。埋め込み上の軽量ゲートが安全性を採点し、正確な二項信頼上限でしきい値を逆算することで、安いモデルへ送った質問の違反率が許容度を超える確率をδ以下に抑える。成立可否を事前に判定する診断付き。
 
 - **2026-07 · [CLARO: Controlled Attribute-Driven Reasoning Optimization for Efficient Chain-of-Thought](2026-682e6def443e-claro-controlled-attribute-driven-reasoning-optimization-for-efficient-c.md)**  
   実装：[✓](https://github.com/odedsc/CLARO) ・ リポジトリ内被引用：0  
@@ -1396,7 +1396,7 @@
 
 - **2026-05 · [Melhorando a Eficiência Energética na Execução de LLMs via Controle de Potência de GPUs Orientado por SLAs](2026-71e90816e2bd-melhorando-a-efici-ncia-energ-tica-na-execu-o-de-llms-via-controle-de-po.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
-  SLA違反とGPUテレメトリに応じて電力上限を乗算増加・加算減少とスナップで動かすGPU電力制御。8×H200実機で、固定上限が高負荷でSLAを割る条件でも動的制御はエネルギーを基準未満に抑えつつSLAを維持した。
+  SLA指標とGPUテレメトリだけを見て、電力上限を乗算増加・加算減少・スナップでGPUごとに動かす反応型制御。8台のH200実機で、固定上限がSLAを割り始める負荷でもエネルギーを標準未満に抑えてSLAを維持し、極端な負荷では崩壊を和らげた。
 
 - **2026-05 · [LocateAnything: Fast and High-Quality Vision-Language Grounding with Parallel Box Decoding](2026-2605.27365-locateanything-fast-and-high-quality-vision-language-grounding-with-para.md)**  
   実装：[✓](https://github.com/NVlabs/Eagle/tree/main/Embodied) ・ リポジトリ内被引用：0  
@@ -3014,7 +3014,7 @@
 
 - **2025-03 · [Leveraging Approximate Caching for Faster Retrieval-Augmented Generation](2025-ceb720ad58f9-leveraging-approximate-caching-for-faster-retrieval-augmented-generation.md)**  
   実装：[✓](https://github.com/sacs-epfl/proximity) ・ リポジトリ内被引用：0  
-  似た質問への過去の検索結果を近似キャッシュで再利用し、局所性鋭敏ハッシュで高速に引けるようにしたRAG検索高速化Proximity。偏りのある医療質問ワークロードでデータベース呼出しを77.2%削減しつつ再現率と精度を維持した。
+  質問の埋め込み同士の近さで過去の検索結果を使い回すRAG向け近似キャッシュProximity。ランダム超平面ハッシュで照会を一定時間に抑え、偏りのある医療質問ではデータベース呼出しを約8割削減した。
 
 - **2025-03 · [IteRABRe: Iterative Recovery-Aided Block Reduction](2025-2503.06291-iterabre-iterative-recovery-aided-block-reduction.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -3364,7 +3364,7 @@
 
 - **2024-11 · [Breaking ReLU Barrier: Generalized MoEfication for Dense Pretrained Models](2024-eb42e131b236-breaking-relu-barrier-generalized-moefication-for-dense-pretrained-model.md)**  
   実装：[✓](https://github.com/thnkinbtfly/G-MoEfication) ・ リポジトリ内被引用：0  
-  ReLU前提だったMoEficationを、一般化した疎性と代表値による非活性エキスパートの置換で任意の活性化関数へ広げたG-MoEfication。密な学習済みモデルを追加事前学習なしにMoE化し、計算量58%で性能96%程度を保つ。
+  ReLUの自然な疎性を前提にしていたMoEficationを、ソフトな疎性の定義と、非選択エキスパートの出力を活性平均の代表値で置き換える仕組みによって、GeLUやSiLUを使う任意の密モデルへ広げた変換手法。代表値を静的ベクトル化して事前計算するため追加計算はほぼなく、計算量58%で元の性能の96%前後を保つ。
 
 - **2024-11 · [Anchor Attention, Small Cache: Code Generation with Large Language Models](2024-2411.06680-anchor-attention-small-cache-code-generation-with-large-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -3748,7 +3748,7 @@
 
 - **2022-10 · [QuaLA-MiniLM: a Quantized Length Adaptive MiniLM](2022-2210.17114-quala-minilm-a-quantized-length-adaptive-minilm.md)**  
   実装：[✓](https://github.com/intel/intel-extension-for-transformers/tree/main/examples/huggingface/pytorch/question-answering/dynamic) ・ リポジトリ内被引用：0  
-  MiniLMv2の自己注意関係蒸留、層別トークン削減と復元、INT8事後量子化を統合し、SQuAD1.1の質問応答でBERT-base比8.8倍のCPU推論高速化をF1低下約0.90ポイントで達成した研究。
+  本論文は、抽出型質問応答を担う小型の言語モデルについて、蒸留、長さ適応、量子化という三つの異なる圧縮手法を一つのモデルへ重ね合わせることで、精度を大きく損なわずに中央処理装置上の推論を大幅に速くできることを示した研究である。
 
 - **2022-09 · [SAMP: A Model Inference Toolkit of Post-Training Quantization for Text Processing via Self-Adaptive Mixed-Precision](2022-2209.09130-samp-a-model-inference-toolkit-of-post-training-quantization-for-text-pr.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

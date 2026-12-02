@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "344e86bd1580adcf28ad8c47d3ee204cf00c8a39",
+  "base_commit": "a7d4a9f6ee9b37ef597d34cd6f4aef8348df964d",
   "last_full_scan_at": "2026-11-26T19:36:02+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -130,6 +130,7 @@
     "0000-fd553e82dd3b-densessm-state-space-models-with-dense-hidden-connection-for-efficient-large-language-models.json",
     "1802.05799-horovod.json",
     "2020-7a4de3412575-optimizing-transformers-with-approximate-computing-for-faster-smaller-and-more-accurate-nlp-models.json",
+    "2020-fa2b92104549-cannikin-no-lagger-of-slo-in-concurrent-multiple-lora-llm-serving.json",
     "2021-2103.02800-hardware-acceleration-of-fully-quantized-bert-for-efficient-natural-language-processing.json",
     "2021-2105.04779-el-attention-memory-efficient-lossless-attention-for-generation.json",
     "2021-2108.02347-fmmformer-efficient-and-flexible-transformer-via-decomposed-near-field-and-far-field-attention.json",
@@ -337,6 +338,7 @@
     "2024-ce454f0d0a1b-on-the-way-to-lossless-compression-of-language-transformers-exploring-cross-domain-properties-of-quantization.json",
     "2024-d6194162ff96-pim-gpt-a-hybrid-process-in-memory-accelerator-for-autoregressive-transformers.json",
     "2024-e4d953294da1-car-an-efficient-kv-cache-reuse-system-for-large-language-model-inference.json",
+    "2024-eb42e131b236-breaking-relu-barrier-generalized-moefication-for-dense-pretrained-model.json",
     "2024-eb42e131b236-breaking-relu-barrier-generalized-moefication-for-dense-pretrained-models.json",
     "2024-f00175abf388-large-language-model-inference-acceleration-based-on-hybrid-model-branch-prediction.json",
     "2024-f2a8773c290e-glitches-gpu-fpga-llm-inference-through-a-collaborative-heterogeneous-system.json",
@@ -2244,6 +2246,7 @@
     "2026-6dab97b83788-formal-schedulability-analysis-for-llm-inference-ttft-and-tbt-deadline-guarantees-via-response-time-theory.json",
     "2026-6e8bb6985b9f-sprint-scalable-secure-differentially-private-inference-for-transformers.json",
     "2026-7076e1d844a5-a-comparative-study-of-kv-cache-quantisation-methods-for-large-language-model-inference.json",
+    "2026-71e90816e2bd-melhorando-a-efici-ncia-energ-tica-na-execu-o-de-llms-via-controle-de-po.json",
     "2026-71e90816e2bd-melhorando-a-eficiencia-energetica-na-execucao-de-llms-via-controle-de-potencia-de-gpus-orientado-por-slas.json",
     "2026-740889701e27-a-survey-of-quantization-in-llm-unlocking-potential-hardware-efficiency.json",
     "2026-74b48e33dfa6-greenscheduler-coordinated-two-tier-energy-optimization-for-disaggregated-llm-serving.json",
@@ -2272,6 +2275,7 @@
     "2026-component-aware-self-speculative-decoding-hybrid-language-models.json",
     "2026-dda87ed1e7bb-hardwired-neuron-language-processing-units-as-general-purpose-cognitive-substrates.json",
     "2026-de7f1d0908f4-o-p-s-erve-opportunistic-llm-inference-over-fragmented-gpu-capacity-in-hpc-systems.json",
+    "2026-e6f6b46aa46d-conformal-llm-routing-with-distribution-free-safety-guarantees.json",
     "2026-ed5f0e8fb57d-xami-expert-aware-adaptive-compression-for-mixture-of-experts-on-sparse-tensor-cores.json",
     "2026-f2a77ecc52ae-towards-a-solution-to-the-management-scaling-paradox-in-distributed-llm-inference.json",
     "2026-f76fb0259420-vocalnet-m2-advancing-low-latency-spoken-language-modeling-via-integrated-multi-codebook-tokenization-and-multi-token-pr.json",
@@ -50466,12 +50470,37 @@
     },
     "DOI:10.1109/TPDS.2025.3590014": {
       "order": [
-        "2026-10-03T02:38:34+00:00",
-        "libfile_c30af4e8ff408191ba35a6a0867ce49c--2025-cannikin.json"
+        "2026-12-02T08:36:21+00:00",
+        "2020-fa2b92104549-cannikin-no-lagger-of-slo-in-concurrent-multiple-lora-llm-serving.json"
       ],
-      "status": "imported",
-      "result": null,
-      "return_count": 0
+      "status": "blocked_quality",
+      "result": {
+        "schema_version": 1,
+        "artifact_type": "research",
+        "status": "blocked_quality",
+        "source_sha256": "af8d10da4dd4a23607b7908425c7280091601f1caf4a18c4bd8159aa728e7567",
+        "normalized_source_sha256": null,
+        "japanese_normalized": false,
+        "blocked_path": ".survey/import-inbox/blocked/research/2020-fa2b92104549-cannikin-no-lagger-of-slo-in-concurrent-multiple-lora-llm-serving.md",
+        "canonical_id": "DOI:10.1109/TPDS.2025.3590014",
+        "worker_completed_at": "2026-12-02T17:45:00+09:00",
+        "worker_run_key": "20261202-1730-muse-reaudit-r3",
+        "quality_metrics": {
+          "quality_gate_version": "2026-10-07-v1",
+          "body_chars": 4144,
+          "body_paragraphs": 16,
+          "method_chars": 1297,
+          "method_paragraphs": 4,
+          "evaluation_chars": 732,
+          "limitation_chars": 302,
+          "insufficiency_flags": []
+        },
+        "failures": [
+          "quality_self_review_version が空"
+        ],
+        "processed_at": "2026-12-02T08:36:21+00:00"
+      },
+      "return_count": 1
     },
     "arXiv:2509.11177": {
       "order": [
@@ -59069,8 +59098,8 @@
     },
     "DOI:10.18653/v1/2026.acl-srw.70": {
       "order": [
-        "2026-11-30T06:23:10+00:00",
-        "0000-e6f6b46aa46d-conformal-llm-routing-with-distribution-free-safety-guarantees.json"
+        "2026-12-02T08:36:54+00:00",
+        "2026-e6f6b46aa46d-conformal-llm-routing-with-distribution-free-safety-guarantees.json"
       ],
       "status": "imported",
       "result": null,
@@ -59096,8 +59125,8 @@
     },
     "DOI:10.18653/v1/2024.emnlp-main.563": {
       "order": [
-        "2026-11-30T06:30:28+00:00",
-        "2024-eb42e131b236-breaking-relu-barrier-generalized-moefication-for-dense-pretrained-models.json"
+        "2026-12-02T08:36:32+00:00",
+        "2024-eb42e131b236-breaking-relu-barrier-generalized-moefication-for-dense-pretrained-model.json"
       ],
       "status": "imported",
       "result": null,
@@ -59762,8 +59791,8 @@
     },
     "DOI:10.5753/sbrc.2026.19707": {
       "order": [
-        "2026-11-30T08:25:52+00:00",
-        "2026-71e90816e2bd-melhorando-a-eficiencia-energetica-na-execucao-de-llms-via-controle-de-potencia-de-gpus-orientado-por-slas.json"
+        "2026-12-02T08:36:48+00:00",
+        "2026-71e90816e2bd-melhorando-a-efici-ncia-energ-tica-na-execu-o-de-llms-via-controle-de-po.json"
       ],
       "status": "imported",
       "result": null,
@@ -75310,6 +75339,7 @@
     ],
     "doi:10.18653/v1/2026.acl-srw.70": [
       "papers/inference/99-other-inference-systems/2026-e6f6b46aa46d-conformal-llm-routing-with-distribution-free-safety-guarantees.md",
+      "papers/inference/99-other-inference-systems/2026-e6f6b46aa46d-conformal-llm-routing-with-distribution-free-safety-guarantees.md",
       "papers/inference/99-other-inference-systems/2026-e6f6b46aa46d-conformal-llm-routing-with-distribution-free-safety-guarantees.md"
     ],
     "doi:10.18653/v1/2024.emnlp-demo.30": [
@@ -75321,6 +75351,7 @@
       "papers/inference/17-pim-near-data-acceleration/2024-d6194162ff96-pim-gpt-a-hybrid-process-in-memory-accelerator-for-autoregressive-transf.md"
     ],
     "doi:10.18653/v1/2024.emnlp-main.563": [
+      "papers/inference/99-other-inference-systems/2024-eb42e131b236-breaking-relu-barrier-generalized-moefication-for-dense-pretrained-model.md",
       "papers/inference/99-other-inference-systems/2024-eb42e131b236-breaking-relu-barrier-generalized-moefication-for-dense-pretrained-model.md",
       "papers/inference/99-other-inference-systems/2024-eb42e131b236-breaking-relu-barrier-generalized-moefication-for-dense-pretrained-model.md"
     ],
@@ -75573,6 +75604,7 @@
       "papers/inference/99-other-inference-systems/2026-2502.11444-retrolm-retrieval-augmented-kvs-for-long-context-processing.md"
     ],
     "doi:10.5753/sbrc.2026.19707": [
+      "papers/inference/99-other-inference-systems/2026-71e90816e2bd-melhorando-a-efici-ncia-energ-tica-na-execu-o-de-llms-via-controle-de-po.md",
       "papers/inference/99-other-inference-systems/2026-71e90816e2bd-melhorando-a-efici-ncia-energ-tica-na-execu-o-de-llms-via-controle-de-po.md",
       "papers/inference/99-other-inference-systems/2026-71e90816e2bd-melhorando-a-efici-ncia-energ-tica-na-execu-o-de-llms-via-controle-de-po.md"
     ],
