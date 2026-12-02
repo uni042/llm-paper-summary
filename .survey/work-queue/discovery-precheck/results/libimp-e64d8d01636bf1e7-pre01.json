@@ -1,0 +1,236 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-e64d8d01636bf1e7-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-e64d8d01636b",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/lca.2023.3323482",
+    "arXiv:2510.24242"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 2,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "22fe03db9823ae1dbd41051481e2859c3af51938",
+  "raw_search_result_count": 2,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 2,
+  "provider_progress": {
+    "requested_count": 2,
+    "status_counts": {
+      "allowed": 2,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-02T11:39:28.083726+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/lca.2023.3323482",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2510.24242",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "A Hardware-Friendly Tiled Singular-Value Decomposition-Based Matrix Multiplication for Transformer-Based Models",
+      "source_url": "https://doi.org/10.1109/LCA.2023.3323482",
+      "year": 2023,
+      "published": "2023-07-01",
+      "venue": "IEEE computer architecture letters",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Transformer-based models have become the backbone of numerous state-of-the-art natural language processing (NLP) tasks, including large language models. Matrix multiplication, a fundamental operation in the Transformer-based models, accounts for most of the execution time. While singular value decomposition (SVD) can accelerate this operation by reducing the amount of computation and memory footprints through rank size reduction, it leads to degraded model quality due to challenges in preserving important information. Moreover, this method does not effectively utilize the resources of modern GPUs. In this paper, we propose a hardware-friendly approach: matrix multiplication based on tiled singular value decomposition (TSVD). TSVD divides a matrix into multiple tiles and performs matrix factorization on each tile using SVD. By breaking down the process into smaller regions, TSVD mitigates the loss of important data. We apply the matrices decomposed by TSVD for matrix multiplication, and our TSVD-based matrix multiplication (TSVD-matmul) leverages GPU resources more efficiently compared to the SVD approach. As a result, TSVD-matmul achieved a speedup of 1.03× to 3.24× compared to the SVD approach at compression ratios ranging from 2 to 8. When deployed to GPT-2, TSVD not only performs competitively with a full fine-tuning on the E2E NLG task but also achieves a speedup of 1.06× to 1.24× at 2 to 8 compression ratios while increasing accuracy by up to 1.5 BLEU score.",
+      "identifiers": [
+        "SemanticScholar:42c0c40da56de614de60aee6ec4da1ce0ac25131"
+      ],
+      "semantic_scholar_id": "42c0c40da56de614de60aee6ec4da1ce0ac25131",
+      "doi": "10.1109/LCA.2023.3323482",
+      "canonical_id": "DOI:10.1109/LCA.2023.3323482",
+      "authors": [
+        "Hailong Li",
+        "Jaewan Choi",
+        "Yongsuk Kwon",
+        "Jung Ho Ahn"
+      ],
+      "priority": 4,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 4,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1250,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Enabling Near-realtime Remote Sensing via Satellite–Ground Collaboration of Large Vision–Language Models",
+      "source_url": "https://arxiv.org/abs/2510.24242",
+      "year": 2025,
+      "published": "2025-10-28",
+      "venue": "ACM International Conference on Embedded Networked Sensor Systems",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large vision–language models (LVLMs) have recently demonstrated great potential in remote sensing (RS) tasks (e.g., disaster monitoring) conducted by low Earth orbit (LEO) satellites. However, their deployment in real-world LEO satellite systems remains largely unexplored, hindered by limited onboard computing resources and brief satellite–ground contacts. We propose Grace, a satellite–ground collaborative system designed for near-realtime LVLM inference in RS tasks. Accordingly, we deploy compact LVLMs on satellites for realtime inference, but larger ones on ground stations (GSs) to guarantee end-to-end performance. Grace is comprised of two main phases that are asynchronous satellite-GS Retrieval-Augmented Generation (RAG), and a task dispatch algorithm. Firstly, we distill the knowledge archive of GS RAG to satellite archive with tailored adaptive update algorithm during limited satellite-ground data exchange period. Secondly, propose a confidence-based test algorithm that either processes the task onboard the satellite or offloads it to the GS. Extensive experiments based on real-world satellite orbital data show that Grace reduces the average latency by 76–95% compared to state-of-the-art methods, without compromising inference accuracy.",
+      "identifiers": [
+        "SemanticScholar:de01c3f70a6c640f9b25831e8ed5538b6bd15a5c"
+      ],
+      "semantic_scholar_id": "de01c3f70a6c640f9b25831e8ed5538b6bd15a5c",
+      "canonical_id": "arXiv:2510.24242",
+      "arxiv_id": "2510.24242",
+      "doi": "10.1145/3774906.3800497",
+      "authors": [
+        "Zi-Hang Li",
+        "Jiahao Yang",
+        "Yu-Xin Zhang",
+        "Zhe Chen",
+        "Yue Gao"
+      ],
+      "priority": 4,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 4,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 400,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.1109/lca.2023.3323482",
+      "identity_tokens": [
+        "id:DOI:10.1109/lca.2023.3323482",
+        "id:SemanticScholar:42c0c40da56de614de60aee6ec4da1ce0ac25131",
+        "title:a hardwarefriendly tiled singularvalue decompositionbased matrix multiplication for transformerbased models",
+        "url:https://doi.org/10.1109/LCA.2023.3323482"
+      ],
+      "record": {
+        "title": "A Hardware-Friendly Tiled Singular-Value Decomposition-Based Matrix Multiplication for Transformer-Based Models",
+        "source_url": "https://doi.org/10.1109/LCA.2023.3323482",
+        "year": 2023,
+        "published": "2023-07-01",
+        "venue": "IEEE computer architecture letters",
+        "citation_count": 4,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Transformer-based models have become the backbone of numerous state-of-the-art natural language processing (NLP) tasks, including large language models. Matrix multiplication, a fundamental operation in the Transformer-based models, accounts for most of the execution time. While singular value decomposition (SVD) can accelerate this operation by reducing the amount of computation and memory footprints through rank size reduction, it leads to degraded model quality due to challenges in preserving important information. Moreover, this method does not effectively utilize the resources of modern GPUs. In this paper, we propose a hardware-friendly approach: matrix multiplication based on tiled singular value decomposition (TSVD). TSVD divides a matrix into multiple tiles and performs matrix factorization on each tile using SVD. By breaking down the process into smaller regions, TSVD mitigates the loss of important data. We apply the matrices decomposed by TSVD for matrix multiplication, and our TSVD-based matrix multiplication (TSVD-matmul) leverages GPU resources more efficiently compared to the SVD approach. As a result, TSVD-matmul achieved a speedup of 1.03× to 3.24× compared to the SVD approach at compression ratios ranging from 2 to 8. When deployed to GPT-2, TSVD not only performs competitively with a full fine-tuning on the E2E NLG task but also achieves a speedup of 1.06× to 1.24× at 2 to 8 compression ratios while increasing accuracy by up to 1.5 BLEU score.",
+        "identifiers": [
+          "SemanticScholar:42c0c40da56de614de60aee6ec4da1ce0ac25131"
+        ],
+        "semantic_scholar_id": "42c0c40da56de614de60aee6ec4da1ce0ac25131",
+        "doi": "10.1109/LCA.2023.3323482",
+        "canonical_id": "DOI:10.1109/LCA.2023.3323482",
+        "authors": [
+          "Hailong Li",
+          "Jaewan Choi",
+          "Yongsuk Kwon",
+          "Jung Ho Ahn"
+        ],
+        "priority": 4,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 4,
+          "citation_count": 4,
+          "total": 4,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 1250,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2510.24242",
+      "identity_tokens": [
+        "id:DOI:10.1145/3774906.3800497",
+        "id:SemanticScholar:de01c3f70a6c640f9b25831e8ed5538b6bd15a5c",
+        "id:arXiv:2510.24242",
+        "title:enabling nearrealtime remote sensing via satelliteground collaboration of large visionlanguage models",
+        "url:https://arxiv.org/abs/2510.24242"
+      ],
+      "record": {
+        "title": "Enabling Near-realtime Remote Sensing via Satellite–Ground Collaboration of Large Vision–Language Models",
+        "source_url": "https://arxiv.org/abs/2510.24242",
+        "year": 2025,
+        "published": "2025-10-28",
+        "venue": "ACM International Conference on Embedded Networked Sensor Systems",
+        "citation_count": 4,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large vision–language models (LVLMs) have recently demonstrated great potential in remote sensing (RS) tasks (e.g., disaster monitoring) conducted by low Earth orbit (LEO) satellites. However, their deployment in real-world LEO satellite systems remains largely unexplored, hindered by limited onboard computing resources and brief satellite–ground contacts. We propose Grace, a satellite–ground collaborative system designed for near-realtime LVLM inference in RS tasks. Accordingly, we deploy compact LVLMs on satellites for realtime inference, but larger ones on ground stations (GSs) to guarantee end-to-end performance. Grace is comprised of two main phases that are asynchronous satellite-GS Retrieval-Augmented Generation (RAG), and a task dispatch algorithm. Firstly, we distill the knowledge archive of GS RAG to satellite archive with tailored adaptive update algorithm during limited satellite-ground data exchange period. Secondly, propose a confidence-based test algorithm that either processes the task onboard the satellite or offloads it to the GS. Extensive experiments based on real-world satellite orbital data show that Grace reduces the average latency by 76–95% compared to state-of-the-art methods, without compromising inference accuracy.",
+        "identifiers": [
+          "SemanticScholar:de01c3f70a6c640f9b25831e8ed5538b6bd15a5c"
+        ],
+        "semantic_scholar_id": "de01c3f70a6c640f9b25831e8ed5538b6bd15a5c",
+        "canonical_id": "arXiv:2510.24242",
+        "arxiv_id": "2510.24242",
+        "doi": "10.1145/3774906.3800497",
+        "authors": [
+          "Zi-Hang Li",
+          "Jiahao Yang",
+          "Yu-Xin Zhang",
+          "Zhe Chen",
+          "Yue Gao"
+        ],
+        "priority": 4,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 4,
+          "citation_count": 4,
+          "total": 4,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 400,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:b6333a5d12f4b4527e9ec8861d8330f4ad540b426148c5747a415d0fd2752272",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

@@ -1,0 +1,318 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-cdba004e524847a9-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-cdba004e5248",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1145/3649329.3658253",
+    "arXiv:2403.13835",
+    "arXiv:2504.20348"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 3,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "22fe03db9823ae1dbd41051481e2859c3af51938",
+  "raw_search_result_count": 3,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 3,
+  "provider_progress": {
+    "requested_count": 3,
+    "status_counts": {
+      "allowed": 3,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-02T11:39:30.238806+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1145/3649329.3658253",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2403.13835",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2504.20348",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "SMART: Automatically Scaling Down Language Models with Accuracy Guarantees for Reduced Processing Fees",
+      "source_url": "https://arxiv.org/abs/2403.13835",
+      "year": 2024,
+      "published": "2024-03-11",
+      "venue": "arXiv.org",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The advancement of Large Language Models (LLMs) has significantly boosted performance in natural language processing (NLP) tasks. However, the deployment of high-performance LLMs incurs substantial costs, primarily due to the increased number of parameters aimed at enhancing model performance. This has made the use of state-of-the-art LLMs more expensive for end-users. AI service providers, such as OpenAI and Anthropic, often offer multiple versions of LLMs with varying prices and performance. However, end-users still face challenges in choosing the appropriate LLM for their tasks that balance result quality with cost. We introduce SMART, Scaling Models Adaptively for Reduced Token Fees, a novel LLM framework designed to minimize the inference costs of NLP tasks while ensuring sufficient result quality. It enables users to specify an accuracy constraint in terms of the equivalence of outputs to those of the most powerful LLM. SMART then generates results that deviate from the outputs of this LLM only with a probability below a user-defined threshold. SMART employs a profiling phase that evaluates the performance of multiple LLMs to identify those that meet the user-defined accuracy level. SMART optimizes the tradeoff between profiling overheads and the anticipated cost savings resulting from profiling. Moreover, our approach significantly reduces inference costs by strategically leveraging a mix of LLMs. Our experiments on three real-world datasets show that, based on OpenAI models, SMART achieves significant cost savings, up to 25.6x in comparison to GPT-4.",
+      "identifiers": [
+        "SemanticScholar:013e43a172f71a80646c11ae8e051a60afc20363"
+      ],
+      "semantic_scholar_id": "013e43a172f71a80646c11ae8e051a60afc20363",
+      "canonical_id": "arXiv:2403.13835",
+      "arxiv_id": "2403.13835",
+      "doi": "10.48550/arXiv.2403.13835",
+      "authors": [
+        "Saehan Jo",
+        "Immanuel Trummer"
+      ],
+      "priority": 4,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 4,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 996,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "CarbonCall: Sustainability-Aware Function Calling for Large Language Models on Edge Devices",
+      "source_url": "https://arxiv.org/abs/2504.20348",
+      "year": 2025,
+      "published": "2025-04-29",
+      "venue": "arXiv.org",
+      "citation_count": 3,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large Language Models (LLMs) enable real-time function calling in edge AI systems but introduce significant computational overhead, leading to high power consumption and carbon emissions. Existing methods optimize for performance while neglecting sustainability, making them inefficient for energy-constrained environments. We introduce CarbonCall, a sustainability-aware function-calling framework that integrates dynamic tool selection, carbon-aware execution, and quantized LLM adaptation. CarbonCall adjusts power thresholds based on real-time carbon intensity forecasts and switches between model variants to sustain high tokens-per-second throughput under power constraints. Experiments on an NVIDIA Jetson AGX Orin show that CarbonCall reduces carbon emissions by up to 52%, power consumption by 30%, and execution time by 30%, while maintaining high efficiency.",
+      "identifiers": [
+        "SemanticScholar:cda6c90fb9f3aa665c5afb2a61f8e41574f105d1"
+      ],
+      "semantic_scholar_id": "cda6c90fb9f3aa665c5afb2a61f8e41574f105d1",
+      "canonical_id": "arXiv:2504.20348",
+      "arxiv_id": "2504.20348",
+      "doi": "10.48550/arXiv.2504.20348",
+      "authors": [
+        "Varatheepan Paramanayakam",
+        "Andreas Karatzas",
+        "Iraklis Anagnostopoulos",
+        "Dimitrios Stamoulis"
+      ],
+      "priority": 3,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 3,
+        "citation_count": 3,
+        "total": 3,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 582,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "On the Design of Novel XOR-based Attention Mechanism for Enhanced Efficiency of Transformers",
+      "source_url": "https://doi.org/10.1145/3649329.3658253",
+      "year": 2024,
+      "published": "2024-06-23",
+      "venue": "Design Automation Conference",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "We present a new xor-based attention function for efficient hardware implementation of transformers. While the standard attention mechanism relies on matrix multiplication between the key and the transpose of the query, we propose replacing the computation of this attention function with bitwise xor operations. We mathematically analyze the information-theoretic properties of the standard multiplication-based attention, demonstrating that it preserves input entropy, and then computationally show that the xor-based attention approximately preserves the entropy of its input despite small variations in correlations between the inputs. Across various admittedly simple tasks, including arithmetic, sorting, and text generation, we show comparable performance to baseline methods using scaled GPT models. The xor-based computation of the attention function shows substantial improvement in power consumption, latency, and circuit area compared to the corresponding multiplication-based attention function. This hardware efficiency makes xor-based attention more compelling for the deployment of transformers under tight resource constraints, opening new application domains in sustainable energy-efficient computing. Additional optimizations to the xor-based attention function can further improve efficiency of transformers.",
+      "identifiers": [
+        "SemanticScholar:79e6ce3bdde616553569ddb143f116a975ef9f10"
+      ],
+      "semantic_scholar_id": "79e6ce3bdde616553569ddb143f116a975ef9f10",
+      "doi": "10.1145/3649329.3658253",
+      "canonical_id": "DOI:10.1145/3649329.3658253",
+      "authors": [
+        "S. Jha",
+        "Susmit Jha",
+        "Rickard Ewetz",
+        "Alvaro Velasquez"
+      ],
+      "priority": 2,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 2,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 892,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2403.13835",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2403.13835",
+        "id:SemanticScholar:013e43a172f71a80646c11ae8e051a60afc20363",
+        "id:arXiv:2403.13835",
+        "title:smart automatically scaling down language models with accuracy guarantees for reduced processing fees",
+        "url:https://arxiv.org/abs/2403.13835"
+      ],
+      "record": {
+        "title": "SMART: Automatically Scaling Down Language Models with Accuracy Guarantees for Reduced Processing Fees",
+        "source_url": "https://arxiv.org/abs/2403.13835",
+        "year": 2024,
+        "published": "2024-03-11",
+        "venue": "arXiv.org",
+        "citation_count": 4,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "The advancement of Large Language Models (LLMs) has significantly boosted performance in natural language processing (NLP) tasks. However, the deployment of high-performance LLMs incurs substantial costs, primarily due to the increased number of parameters aimed at enhancing model performance. This has made the use of state-of-the-art LLMs more expensive for end-users. AI service providers, such as OpenAI and Anthropic, often offer multiple versions of LLMs with varying prices and performance. However, end-users still face challenges in choosing the appropriate LLM for their tasks that balance result quality with cost. We introduce SMART, Scaling Models Adaptively for Reduced Token Fees, a novel LLM framework designed to minimize the inference costs of NLP tasks while ensuring sufficient result quality. It enables users to specify an accuracy constraint in terms of the equivalence of outputs to those of the most powerful LLM. SMART then generates results that deviate from the outputs of this LLM only with a probability below a user-defined threshold. SMART employs a profiling phase that evaluates the performance of multiple LLMs to identify those that meet the user-defined accuracy level. SMART optimizes the tradeoff between profiling overheads and the anticipated cost savings resulting from profiling. Moreover, our approach significantly reduces inference costs by strategically leveraging a mix of LLMs. Our experiments on three real-world datasets show that, based on OpenAI models, SMART achieves significant cost savings, up to 25.6x in comparison to GPT-4.",
+        "identifiers": [
+          "SemanticScholar:013e43a172f71a80646c11ae8e051a60afc20363"
+        ],
+        "semantic_scholar_id": "013e43a172f71a80646c11ae8e051a60afc20363",
+        "canonical_id": "arXiv:2403.13835",
+        "arxiv_id": "2403.13835",
+        "doi": "10.48550/arXiv.2403.13835",
+        "authors": [
+          "Saehan Jo",
+          "Immanuel Trummer"
+        ],
+        "priority": 4,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 4,
+          "citation_count": 4,
+          "total": 4,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 996,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2504.20348",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2504.20348",
+        "id:SemanticScholar:cda6c90fb9f3aa665c5afb2a61f8e41574f105d1",
+        "id:arXiv:2504.20348",
+        "title:carboncall sustainabilityaware function calling for large language models on edge devices",
+        "url:https://arxiv.org/abs/2504.20348"
+      ],
+      "record": {
+        "title": "CarbonCall: Sustainability-Aware Function Calling for Large Language Models on Edge Devices",
+        "source_url": "https://arxiv.org/abs/2504.20348",
+        "year": 2025,
+        "published": "2025-04-29",
+        "venue": "arXiv.org",
+        "citation_count": 3,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large Language Models (LLMs) enable real-time function calling in edge AI systems but introduce significant computational overhead, leading to high power consumption and carbon emissions. Existing methods optimize for performance while neglecting sustainability, making them inefficient for energy-constrained environments. We introduce CarbonCall, a sustainability-aware function-calling framework that integrates dynamic tool selection, carbon-aware execution, and quantized LLM adaptation. CarbonCall adjusts power thresholds based on real-time carbon intensity forecasts and switches between model variants to sustain high tokens-per-second throughput under power constraints. Experiments on an NVIDIA Jetson AGX Orin show that CarbonCall reduces carbon emissions by up to 52%, power consumption by 30%, and execution time by 30%, while maintaining high efficiency.",
+        "identifiers": [
+          "SemanticScholar:cda6c90fb9f3aa665c5afb2a61f8e41574f105d1"
+        ],
+        "semantic_scholar_id": "cda6c90fb9f3aa665c5afb2a61f8e41574f105d1",
+        "canonical_id": "arXiv:2504.20348",
+        "arxiv_id": "2504.20348",
+        "doi": "10.48550/arXiv.2504.20348",
+        "authors": [
+          "Varatheepan Paramanayakam",
+          "Andreas Karatzas",
+          "Iraklis Anagnostopoulos",
+          "Dimitrios Stamoulis"
+        ],
+        "priority": 3,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 3,
+          "citation_count": 3,
+          "total": 3,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 582,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1145/3649329.3658253",
+      "identity_tokens": [
+        "id:DOI:10.1145/3649329.3658253",
+        "id:SemanticScholar:79e6ce3bdde616553569ddb143f116a975ef9f10",
+        "title:on the design of novel xorbased attention mechanism for enhanced efficiency of transformers",
+        "url:https://doi.org/10.1145/3649329.3658253"
+      ],
+      "record": {
+        "title": "On the Design of Novel XOR-based Attention Mechanism for Enhanced Efficiency of Transformers",
+        "source_url": "https://doi.org/10.1145/3649329.3658253",
+        "year": 2024,
+        "published": "2024-06-23",
+        "venue": "Design Automation Conference",
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "We present a new xor-based attention function for efficient hardware implementation of transformers. While the standard attention mechanism relies on matrix multiplication between the key and the transpose of the query, we propose replacing the computation of this attention function with bitwise xor operations. We mathematically analyze the information-theoretic properties of the standard multiplication-based attention, demonstrating that it preserves input entropy, and then computationally show that the xor-based attention approximately preserves the entropy of its input despite small variations in correlations between the inputs. Across various admittedly simple tasks, including arithmetic, sorting, and text generation, we show comparable performance to baseline methods using scaled GPT models. The xor-based computation of the attention function shows substantial improvement in power consumption, latency, and circuit area compared to the corresponding multiplication-based attention function. This hardware efficiency makes xor-based attention more compelling for the deployment of transformers under tight resource constraints, opening new application domains in sustainable energy-efficient computing. Additional optimizations to the xor-based attention function can further improve efficiency of transformers.",
+        "identifiers": [
+          "SemanticScholar:79e6ce3bdde616553569ddb143f116a975ef9f10"
+        ],
+        "semantic_scholar_id": "79e6ce3bdde616553569ddb143f116a975ef9f10",
+        "doi": "10.1145/3649329.3658253",
+        "canonical_id": "DOI:10.1145/3649329.3658253",
+        "authors": [
+          "S. Jha",
+          "Susmit Jha",
+          "Rickard Ewetz",
+          "Alvaro Velasquez"
+        ],
+        "priority": 2,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 2,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 892,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:d61a98206aed71a46cd31ba1ea9beb64e797f5b52cf352e611b71d737357ee02",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

@@ -1,0 +1,239 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-025ad005dd95b3df-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-025ad005dd95",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/aicas64808.2025.11173155",
+    "DOI:10.1145/3676536.3676837"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 2,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "22fe03db9823ae1dbd41051481e2859c3af51938",
+  "raw_search_result_count": 2,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 2,
+  "provider_progress": {
+    "requested_count": 2,
+    "status_counts": {
+      "allowed": 2,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-02T11:39:27.759848+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/aicas64808.2025.11173155",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1145/3676536.3676837",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "TP-DCIM: Transposable Digital SRAM CIM Architecture for Energy Efficient and High Throughput Transformer Acceleration",
+      "source_url": "https://doi.org/10.1145/3676536.3676837",
+      "year": 2024,
+      "published": "2024-10-27",
+      "venue": "International Conference on Computer Aided Design",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "To accelerate the execution of transformer models, com-pute-in-memory (CIM) has been widely adopted. However, the CIM architecture has the drawback of fixed one-way computing structure supporting only horizontal input sharing vertical accumulation (HIVA). So, it faces two major obstacles: 1) Matrix transposition processing needs large hardware overheads, 2) A fixed dataflow incurs CIM underutilization problem, degrading throughput. In this paper, we present a digital SRAM CIM (DCIM)-based transformer accelerator that supports two-way computing: HIVA and vertical input sharing horizontal accumulation (VIHA). The proposed two-way computing DCIM macro features a novel 9T SRAM bitcell and transposable adder tree, which efficiently reduces matrix transposition costs. We also present a novel dataflow to improve overall self-attention latency by resolving CIM underutilization and hiding dynamic input generation latency. In addition, CIM-friendly computation skipping scheme is exploited to enhance energy efficiency with negligible accuracy loss. The simulation results show that the proposed DCIM-based accelerator achieves up to 2.5 x latency improvement and 24 % energy savings compared to previous CIM-based accelerators.",
+      "identifiers": [
+        "SemanticScholar:7a59808d24114e28cc346a7ae739d91c50b65d92"
+      ],
+      "semantic_scholar_id": "7a59808d24114e28cc346a7ae739d91c50b65d92",
+      "doi": "10.1145/3676536.3676837",
+      "canonical_id": "DOI:10.1145/3676536.3676837",
+      "authors": [
+        "Junwoo Park",
+        "Kyeongho Lee",
+        "Jongsun Park"
+      ],
+      "priority": 4,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 4,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 766,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Optimizing Inference Performance for Large Language Models on ARMv9 Architecture",
+      "source_url": "https://doi.org/10.1109/AICAS64808.2025.11173155",
+      "year": 2025,
+      "published": "2025-04-28",
+      "venue": "International Conference on Artificial Intelligence Circuits and Systems",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large Language Models (LLMs) have attracted extensive attetion for their remarkable performance across a variety of tasks. However, the considerable computational and memory demands associated with LLMs present challenges for ensuring inference speed performance when deployed in resource-constrained scenarios. Current researches widely adopt model compression techniques and have greatly reduced the computational and memory overhead. Meanwhile, some frameworks that serve as deployment tools for large models can provide optimized deployment strategies based on the characteristics of hardware architectures. In this work, we explored LLM optimization performance on the ARMv9 computing platform, which is mainstream for intelligent edge usage. The inference efficiency was enhanced and memory usage was reduced by lowering dequantization cost, rewriting specific functions in LLaMA.cpp framework and using advanced compilation optimization techniques. Through optimizating and evaluating of the Qwen-1.8B model on ARMv9, inference performance improvement of 23.36× was achieved in decoding stage and 1.68 × in prefilling stage over the baseline with only a 1.04% loss in accuracy. All the developed code in this work is open source at https://github.com/CEATRG/LLaMA.cpp-arm.",
+      "identifiers": [
+        "SemanticScholar:961e118e3e19463ad84369032563a72c455987ea"
+      ],
+      "semantic_scholar_id": "961e118e3e19463ad84369032563a72c455987ea",
+      "doi": "10.1109/AICAS64808.2025.11173155",
+      "canonical_id": "DOI:10.1109/AICAS64808.2025.11173155",
+      "authors": [
+        "Long-Hao Chen",
+        "Cheng Zhang",
+        "Huiyuan Zhang",
+        "Chi Wang",
+        "Yina Zhao",
+        "Xiao-Xi Li",
+        "Xi-Guang Wu",
+        "Wei Mao",
+        "Gen-Quan Han"
+      ],
+      "priority": 2,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 2,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 583,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.1145/3676536.3676837",
+      "identity_tokens": [
+        "id:DOI:10.1145/3676536.3676837",
+        "id:SemanticScholar:7a59808d24114e28cc346a7ae739d91c50b65d92",
+        "title:tpdcim transposable digital sram cim architecture for energy efficient and high throughput transformer acceleration",
+        "url:https://doi.org/10.1145/3676536.3676837"
+      ],
+      "record": {
+        "title": "TP-DCIM: Transposable Digital SRAM CIM Architecture for Energy Efficient and High Throughput Transformer Acceleration",
+        "source_url": "https://doi.org/10.1145/3676536.3676837",
+        "year": 2024,
+        "published": "2024-10-27",
+        "venue": "International Conference on Computer Aided Design",
+        "citation_count": 4,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "To accelerate the execution of transformer models, com-pute-in-memory (CIM) has been widely adopted. However, the CIM architecture has the drawback of fixed one-way computing structure supporting only horizontal input sharing vertical accumulation (HIVA). So, it faces two major obstacles: 1) Matrix transposition processing needs large hardware overheads, 2) A fixed dataflow incurs CIM underutilization problem, degrading throughput. In this paper, we present a digital SRAM CIM (DCIM)-based transformer accelerator that supports two-way computing: HIVA and vertical input sharing horizontal accumulation (VIHA). The proposed two-way computing DCIM macro features a novel 9T SRAM bitcell and transposable adder tree, which efficiently reduces matrix transposition costs. We also present a novel dataflow to improve overall self-attention latency by resolving CIM underutilization and hiding dynamic input generation latency. In addition, CIM-friendly computation skipping scheme is exploited to enhance energy efficiency with negligible accuracy loss. The simulation results show that the proposed DCIM-based accelerator achieves up to 2.5 x latency improvement and 24 % energy savings compared to previous CIM-based accelerators.",
+        "identifiers": [
+          "SemanticScholar:7a59808d24114e28cc346a7ae739d91c50b65d92"
+        ],
+        "semantic_scholar_id": "7a59808d24114e28cc346a7ae739d91c50b65d92",
+        "doi": "10.1145/3676536.3676837",
+        "canonical_id": "DOI:10.1145/3676536.3676837",
+        "authors": [
+          "Junwoo Park",
+          "Kyeongho Lee",
+          "Jongsun Park"
+        ],
+        "priority": 4,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 4,
+          "citation_count": 4,
+          "total": 4,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 766,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/aicas64808.2025.11173155",
+      "identity_tokens": [
+        "id:DOI:10.1109/aicas64808.2025.11173155",
+        "id:SemanticScholar:961e118e3e19463ad84369032563a72c455987ea",
+        "title:optimizing inference performance for large language models on armv9 architecture",
+        "url:https://doi.org/10.1109/AICAS64808.2025.11173155"
+      ],
+      "record": {
+        "title": "Optimizing Inference Performance for Large Language Models on ARMv9 Architecture",
+        "source_url": "https://doi.org/10.1109/AICAS64808.2025.11173155",
+        "year": 2025,
+        "published": "2025-04-28",
+        "venue": "International Conference on Artificial Intelligence Circuits and Systems",
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large Language Models (LLMs) have attracted extensive attetion for their remarkable performance across a variety of tasks. However, the considerable computational and memory demands associated with LLMs present challenges for ensuring inference speed performance when deployed in resource-constrained scenarios. Current researches widely adopt model compression techniques and have greatly reduced the computational and memory overhead. Meanwhile, some frameworks that serve as deployment tools for large models can provide optimized deployment strategies based on the characteristics of hardware architectures. In this work, we explored LLM optimization performance on the ARMv9 computing platform, which is mainstream for intelligent edge usage. The inference efficiency was enhanced and memory usage was reduced by lowering dequantization cost, rewriting specific functions in LLaMA.cpp framework and using advanced compilation optimization techniques. Through optimizating and evaluating of the Qwen-1.8B model on ARMv9, inference performance improvement of 23.36× was achieved in decoding stage and 1.68 × in prefilling stage over the baseline with only a 1.04% loss in accuracy. All the developed code in this work is open source at https://github.com/CEATRG/LLaMA.cpp-arm.",
+        "identifiers": [
+          "SemanticScholar:961e118e3e19463ad84369032563a72c455987ea"
+        ],
+        "semantic_scholar_id": "961e118e3e19463ad84369032563a72c455987ea",
+        "doi": "10.1109/AICAS64808.2025.11173155",
+        "canonical_id": "DOI:10.1109/AICAS64808.2025.11173155",
+        "authors": [
+          "Long-Hao Chen",
+          "Cheng Zhang",
+          "Huiyuan Zhang",
+          "Chi Wang",
+          "Yina Zhao",
+          "Xiao-Xi Li",
+          "Xi-Guang Wu",
+          "Wei Mao",
+          "Gen-Quan Han"
+        ],
+        "priority": 2,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 2,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 583,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:6a64d5d86f4652126806488f393bc3b674a466e99def3a016a3ec20a844c0c65",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
