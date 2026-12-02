@@ -1,0 +1,251 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-4f9de3eab79babde-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-4f9de3eab79b",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2505.14992",
+    "arXiv:2511.04136"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 2,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "c3567431b4fe17e4a9288a11942469a5bd8ef7b1",
+  "raw_search_result_count": 2,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 2,
+  "provider_progress": {
+    "requested_count": 2,
+    "status_counts": {
+      "allowed": 2,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-02T22:29:43.190270+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2505.14992",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2511.04136",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Implementation of transformer-based LLMs with large-scale optoelectronic neurons on a CMOS compatible platform",
+      "source_url": "https://arxiv.org/abs/2511.04136",
+      "year": 2025,
+      "published": "2025-11-06",
+      "venue": "APL Machine Learning",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The recent rapid deployment of data center infrastructures for performing large language models (LLMs) and related artificial intelligence applications in the cloud is predicted to incur exponentially growing energy consumption in the near-term future. In this paper, we propose and analyze the implementation of the transformer model, which is the cornerstone of the modern LLMs, with novel large-scale optoelectronic neurons constructed over a complementary metal–oxide–semiconductor (CMOS) compatible platform. With all of the required optoelectronic devices and electronic circuits integrated in a chiplet only about 2 × 3 cm2 in size, 175 × 109 parameters in the case of GPT-3 are shown to perform inference at an unprecedented speed of 12.6 POPS using only a 40 nm CMOS process node, orchestrated by an optoelectronic reinvention of systolic array with no data skew and negligible propagation delay, along with a high power efficiency of 74 TOPS/W and a high area efficiency of 19 TOPS/mm2. The influence of quantization formats and hardware-induced errors is numerically investigated and is shown to have a minimal impact. Our study presents a new yet practical path toward analog neural processing units (NPUs) to complement existing digital processing units.",
+      "identifiers": [
+        "SemanticScholar:7c7202f25257c5355e19662d669e2c6a615e28ce"
+      ],
+      "semantic_scholar_id": "7c7202f25257c5355e19662d669e2c6a615e28ce",
+      "canonical_id": "arXiv:2511.04136",
+      "arxiv_id": "2511.04136",
+      "doi": "10.1063/5.0313015",
+      "authors": [
+        "N. Na",
+        "Chih-Hao Cheng",
+        "Shou-Chen Hsu",
+        "Che-Fu Liang",
+        "Chung-Chih Lin",
+        "Nathaniel Y. Na",
+        "Andrew I. Shieh",
+        "Erik Chen",
+        "H. Rong",
+        "R. Soref"
+      ],
+      "priority": 2,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 2,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 391,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Effective and Efficient Schema-aware Information Extraction Using On-Device Large Language Models",
+      "source_url": "https://arxiv.org/abs/2505.14992",
+      "year": 2025,
+      "published": "2025-05-21",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Information extraction (IE) plays a crucial role in natural language processing (NLP) by converting unstructured text into structured knowledge. Deploying computationally intensive large language models (LLMs) on resource-constrained devices for information extraction is challenging, particularly due to issues like hallucinations, limited context length, and high latency-especially when handling diverse extraction schemas. To address these challenges, we propose a two-stage information extraction approach adapted for on-device LLMs, called Dual-LoRA with Incremental Schema Caching (DLISC), which enhances both schema identification and schema-aware extraction in terms of effectiveness and efficiency. In particular, DLISC adopts an Identification LoRA module for retrieving the most relevant schemas to a given query, and an Extraction LoRA module for performing information extraction based on the previously selected schemas. To accelerate extraction inference, Incremental Schema Caching is incorporated to reduce redundant computation, substantially improving efficiency. Extensive experiments across multiple information extraction datasets demonstrate notable improvements in both effectiveness and efficiency.",
+      "identifiers": [
+        "SemanticScholar:5d0974d7950f49c9b39deaedc7af05fdab63952f"
+      ],
+      "semantic_scholar_id": "5d0974d7950f49c9b39deaedc7af05fdab63952f",
+      "canonical_id": "arXiv:2505.14992",
+      "arxiv_id": "2505.14992",
+      "doi": "10.48550/arXiv.2505.14992",
+      "authors": [
+        "Zhihao Wen",
+        "Sheng Liang",
+        "Ya-Xiong Wu",
+        "Yong-Yue Zhang",
+        "Yong Liu"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 560,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2511.04136",
+      "identity_tokens": [
+        "id:DOI:10.1063/5.0313015",
+        "id:SemanticScholar:7c7202f25257c5355e19662d669e2c6a615e28ce",
+        "id:arXiv:2511.04136",
+        "title:implementation of transformerbased llms with largescale optoelectronic neurons on a cmos compatible platform",
+        "url:https://arxiv.org/abs/2511.04136"
+      ],
+      "record": {
+        "title": "Implementation of transformer-based LLMs with large-scale optoelectronic neurons on a CMOS compatible platform",
+        "source_url": "https://arxiv.org/abs/2511.04136",
+        "year": 2025,
+        "published": "2025-11-06",
+        "venue": "APL Machine Learning",
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "The recent rapid deployment of data center infrastructures for performing large language models (LLMs) and related artificial intelligence applications in the cloud is predicted to incur exponentially growing energy consumption in the near-term future. In this paper, we propose and analyze the implementation of the transformer model, which is the cornerstone of the modern LLMs, with novel large-scale optoelectronic neurons constructed over a complementary metal–oxide–semiconductor (CMOS) compatible platform. With all of the required optoelectronic devices and electronic circuits integrated in a chiplet only about 2 × 3 cm2 in size, 175 × 109 parameters in the case of GPT-3 are shown to perform inference at an unprecedented speed of 12.6 POPS using only a 40 nm CMOS process node, orchestrated by an optoelectronic reinvention of systolic array with no data skew and negligible propagation delay, along with a high power efficiency of 74 TOPS/W and a high area efficiency of 19 TOPS/mm2. The influence of quantization formats and hardware-induced errors is numerically investigated and is shown to have a minimal impact. Our study presents a new yet practical path toward analog neural processing units (NPUs) to complement existing digital processing units.",
+        "identifiers": [
+          "SemanticScholar:7c7202f25257c5355e19662d669e2c6a615e28ce"
+        ],
+        "semantic_scholar_id": "7c7202f25257c5355e19662d669e2c6a615e28ce",
+        "canonical_id": "arXiv:2511.04136",
+        "arxiv_id": "2511.04136",
+        "doi": "10.1063/5.0313015",
+        "authors": [
+          "N. Na",
+          "Chih-Hao Cheng",
+          "Shou-Chen Hsu",
+          "Che-Fu Liang",
+          "Chung-Chih Lin",
+          "Nathaniel Y. Na",
+          "Andrew I. Shieh",
+          "Erik Chen",
+          "H. Rong",
+          "R. Soref"
+        ],
+        "priority": 2,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 2,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 391,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2505.14992",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2505.14992",
+        "id:SemanticScholar:5d0974d7950f49c9b39deaedc7af05fdab63952f",
+        "id:arXiv:2505.14992",
+        "title:effective and efficient schemaaware information extraction using ondevice large language models",
+        "url:https://arxiv.org/abs/2505.14992"
+      ],
+      "record": {
+        "title": "Effective and Efficient Schema-aware Information Extraction Using On-Device Large Language Models",
+        "source_url": "https://arxiv.org/abs/2505.14992",
+        "year": 2025,
+        "published": "2025-05-21",
+        "venue": "arXiv.org",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Information extraction (IE) plays a crucial role in natural language processing (NLP) by converting unstructured text into structured knowledge. Deploying computationally intensive large language models (LLMs) on resource-constrained devices for information extraction is challenging, particularly due to issues like hallucinations, limited context length, and high latency-especially when handling diverse extraction schemas. To address these challenges, we propose a two-stage information extraction approach adapted for on-device LLMs, called Dual-LoRA with Incremental Schema Caching (DLISC), which enhances both schema identification and schema-aware extraction in terms of effectiveness and efficiency. In particular, DLISC adopts an Identification LoRA module for retrieving the most relevant schemas to a given query, and an Extraction LoRA module for performing information extraction based on the previously selected schemas. To accelerate extraction inference, Incremental Schema Caching is incorporated to reduce redundant computation, substantially improving efficiency. Extensive experiments across multiple information extraction datasets demonstrate notable improvements in both effectiveness and efficiency.",
+        "identifiers": [
+          "SemanticScholar:5d0974d7950f49c9b39deaedc7af05fdab63952f"
+        ],
+        "semantic_scholar_id": "5d0974d7950f49c9b39deaedc7af05fdab63952f",
+        "canonical_id": "arXiv:2505.14992",
+        "arxiv_id": "2505.14992",
+        "doi": "10.48550/arXiv.2505.14992",
+        "authors": [
+          "Zhihao Wen",
+          "Sheng Liang",
+          "Ya-Xiong Wu",
+          "Yong-Yue Zhang",
+          "Yong Liu"
+        ],
+        "priority": 1,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 1,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 560,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:2ac7d520b5e2d19d71476eeed6844808a56f5b13a79214b6361eb8dcc6edadce",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

@@ -1,0 +1,317 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-56a20421918cf690-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-56a20421918c",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/eeae65901.2025.11273449",
+    "DOI:10.1109/icmcis64378.2025.11048102",
+    "arXiv:2512.19004"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 3,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "c3567431b4fe17e4a9288a11942469a5bd8ef7b1",
+  "raw_search_result_count": 3,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 3,
+  "provider_progress": {
+    "requested_count": 3,
+    "status_counts": {
+      "allowed": 3,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-02T22:29:49.347814+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/eeae65901.2025.11273449",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1109/icmcis64378.2025.11048102",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2512.19004",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Exploring Shared Large Language Models: Early Insights into Scalability and Efficiency in AI Assistant and Agent Deployment",
+      "source_url": "https://doi.org/10.1109/ICMCIS64378.2025.11048102",
+      "year": 2025,
+      "published": "2025-05-13",
+      "venue": "2025 International Conference on Military Communication and Information Systems (ICMCIS)",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The deployment of Large Language Models (LLMs) is rapidly expanding across diverse applications, necessitating cost-effective and resource-efficient strategies to optimize their usage. This paper investigates the scalability, efficiency, and performance trade-offs of sharing LLMs across multiple applications, addressing critical challenges such as GPU limitations, concurrency management, and latency optimization. Using three experimental setups ranging from consumer-grade GPUs to high-performance cloud infrastructure, we examine the interplay between prompt size, model size, and concurrency on metrics like latency, throughput, and GPU utilization. Our findings reveal that shared LLM architectures significantly enhance resource efficiency, with concurrency improving throughput by 2x to 4x for longer prompts and over 20x for shorter batched prompts. However, memory constraints impose limitations on scalability, particularly for large models and extended prompts, where latency increases linearly with context length. Practical recommendations include tailoring GPU configurations to balance memory and compute demands, leveraging batching for optimal utilization, and mitigating latency through caching and load balancing. This study underscores the strategic value of shared LLMs in reducing costs and enhancing scalability for multi-application scenarios, particularly in domains with constrained resources, such as defense. The results provide actionable insights into deploying shared generative AI systems efficiently while paving the way for future exploration of advanced optimization techniques. This paper was originally presented at the NATO Science and Technology Organization Symposium (ICMCIS) organized by the Information Systems Technology (IST) Panel, IST-209-RSY-the ICMCIS, held in Oeiras, Portugal, 13–14 May 2025.",
+      "identifiers": [
+        "SemanticScholar:fee447524d2a147b47122bd85d70bf16bd9c1194"
+      ],
+      "semantic_scholar_id": "fee447524d2a147b47122bd85d70bf16bd9c1194",
+      "doi": "10.1109/ICMCIS64378.2025.11048102",
+      "canonical_id": "DOI:10.1109/ICMCIS64378.2025.11048102",
+      "authors": [
+        "Arvid Kok",
+        "Antonio Carvalho",
+        "Michael Street"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 568,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Energy Consumption Evaluation for Large Language Models",
+      "source_url": "https://doi.org/10.1109/EEAE65901.2025.11273449",
+      "year": 2025,
+      "published": "2025-11-05",
+      "venue": "2025 10th International Conference on Energy Efficiency and Agricultural Engineering (EE&AE)",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "This study presents a scalable and reproducible method for estimating per-query at inference energy consumption of popular LLMs using publicly available performance data and hardware specifications, validated against real-time measurements for accuracy across various tasks. Beyond energy use, it highlights the broader environmental footprint of LLMs—including water usage, emissions, and e–waste-and calls for future tools to measure these impacts at the data center level, addressing a critical gap in sustainability research.",
+      "identifiers": [
+        "SemanticScholar:5f808f3e2fe2d9955ff9b5738423142b1bccc172"
+      ],
+      "semantic_scholar_id": "5f808f3e2fe2d9955ff9b5738423142b1bccc172",
+      "doi": "10.1109/EEAE65901.2025.11273449",
+      "canonical_id": "DOI:10.1109/EEAE65901.2025.11273449",
+      "authors": [
+        "Stela Stoykova",
+        "N. Shakev",
+        "Vasil Popov",
+        "Sevil Ahmed-Shieva"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 392,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Context-Aware Initialization for Reducing Generative Path Length in Diffusion Language Models",
+      "source_url": "https://arxiv.org/abs/2512.19004",
+      "year": 2025,
+      "published": "2025-12-22",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Diffusion Large Language Models (DLLMs) enable fully parallel token decoding but often remain impractical at inference time due to the many denoising iterations required to refine an information-free, fully masked initialization into coherent text. Most existing acceleration methods focus on traversing this generative trajectory more efficiently via improved solvers or sampling strategies. We advance a complementary perspective: shorten the trajectory itself by starting closer to the target distribution through context-aware initialization. We propose a training-free interface that injects prompt-conditioned priors from a lightweight auxiliary model into the diffusion initialization, and instantiate it with two mechanisms: discrete token injection and representation-level embedding interpolation. Because injected priors can be imperfect and unmask-only decoding can over-commit early, we also introduce a simple confidence-based remasking mechanism as a form of prior skepticism. Preliminary evidence on GSM8K suggests that context-aware initialization can substantially reduce denoising iterations (about 35\\% fewer function evaluations in our setting), while also exposing a key open challenge: naive warm-starting can degrade final accuracy relative to strong diffusion baselines. We use these findings to motivate a research agenda around calibration, revision mechanisms, and representation alignment for reliable warm-started diffusion decoding.",
+      "identifiers": [
+        "SemanticScholar:f24be8b9f974a1ed027057550acbbff22c254165"
+      ],
+      "semantic_scholar_id": "f24be8b9f974a1ed027057550acbbff22c254165",
+      "canonical_id": "arXiv:2512.19004",
+      "arxiv_id": "2512.19004",
+      "doi": "10.48550/arXiv.2512.19004",
+      "authors": [
+        "Tong-Yuan Miao",
+        "Gary B. Huang",
+        "Kai-Jun Han",
+        "An-Nie Jiang"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 345,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.1109/icmcis64378.2025.11048102",
+      "identity_tokens": [
+        "id:DOI:10.1109/icmcis64378.2025.11048102",
+        "id:SemanticScholar:fee447524d2a147b47122bd85d70bf16bd9c1194",
+        "title:exploring shared large language models early insights into scalability and efficiency in ai assistant and agent deployment",
+        "url:https://doi.org/10.1109/ICMCIS64378.2025.11048102"
+      ],
+      "record": {
+        "title": "Exploring Shared Large Language Models: Early Insights into Scalability and Efficiency in AI Assistant and Agent Deployment",
+        "source_url": "https://doi.org/10.1109/ICMCIS64378.2025.11048102",
+        "year": 2025,
+        "published": "2025-05-13",
+        "venue": "2025 International Conference on Military Communication and Information Systems (ICMCIS)",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "The deployment of Large Language Models (LLMs) is rapidly expanding across diverse applications, necessitating cost-effective and resource-efficient strategies to optimize their usage. This paper investigates the scalability, efficiency, and performance trade-offs of sharing LLMs across multiple applications, addressing critical challenges such as GPU limitations, concurrency management, and latency optimization. Using three experimental setups ranging from consumer-grade GPUs to high-performance cloud infrastructure, we examine the interplay between prompt size, model size, and concurrency on metrics like latency, throughput, and GPU utilization. Our findings reveal that shared LLM architectures significantly enhance resource efficiency, with concurrency improving throughput by 2x to 4x for longer prompts and over 20x for shorter batched prompts. However, memory constraints impose limitations on scalability, particularly for large models and extended prompts, where latency increases linearly with context length. Practical recommendations include tailoring GPU configurations to balance memory and compute demands, leveraging batching for optimal utilization, and mitigating latency through caching and load balancing. This study underscores the strategic value of shared LLMs in reducing costs and enhancing scalability for multi-application scenarios, particularly in domains with constrained resources, such as defense. The results provide actionable insights into deploying shared generative AI systems efficiently while paving the way for future exploration of advanced optimization techniques. This paper was originally presented at the NATO Science and Technology Organization Symposium (ICMCIS) organized by the Information Systems Technology (IST) Panel, IST-209-RSY-the ICMCIS, held in Oeiras, Portugal, 13–14 May 2025.",
+        "identifiers": [
+          "SemanticScholar:fee447524d2a147b47122bd85d70bf16bd9c1194"
+        ],
+        "semantic_scholar_id": "fee447524d2a147b47122bd85d70bf16bd9c1194",
+        "doi": "10.1109/ICMCIS64378.2025.11048102",
+        "canonical_id": "DOI:10.1109/ICMCIS64378.2025.11048102",
+        "authors": [
+          "Arvid Kok",
+          "Antonio Carvalho",
+          "Michael Street"
+        ],
+        "priority": 1,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 1,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 568,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/eeae65901.2025.11273449",
+      "identity_tokens": [
+        "id:DOI:10.1109/eeae65901.2025.11273449",
+        "id:SemanticScholar:5f808f3e2fe2d9955ff9b5738423142b1bccc172",
+        "title:energy consumption evaluation for large language models",
+        "url:https://doi.org/10.1109/EEAE65901.2025.11273449"
+      ],
+      "record": {
+        "title": "Energy Consumption Evaluation for Large Language Models",
+        "source_url": "https://doi.org/10.1109/EEAE65901.2025.11273449",
+        "year": 2025,
+        "published": "2025-11-05",
+        "venue": "2025 10th International Conference on Energy Efficiency and Agricultural Engineering (EE&AE)",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "This study presents a scalable and reproducible method for estimating per-query at inference energy consumption of popular LLMs using publicly available performance data and hardware specifications, validated against real-time measurements for accuracy across various tasks. Beyond energy use, it highlights the broader environmental footprint of LLMs—including water usage, emissions, and e–waste-and calls for future tools to measure these impacts at the data center level, addressing a critical gap in sustainability research.",
+        "identifiers": [
+          "SemanticScholar:5f808f3e2fe2d9955ff9b5738423142b1bccc172"
+        ],
+        "semantic_scholar_id": "5f808f3e2fe2d9955ff9b5738423142b1bccc172",
+        "doi": "10.1109/EEAE65901.2025.11273449",
+        "canonical_id": "DOI:10.1109/EEAE65901.2025.11273449",
+        "authors": [
+          "Stela Stoykova",
+          "N. Shakev",
+          "Vasil Popov",
+          "Sevil Ahmed-Shieva"
+        ],
+        "priority": 0,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 0,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 392,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2512.19004",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2512.19004",
+        "id:SemanticScholar:f24be8b9f974a1ed027057550acbbff22c254165",
+        "id:arXiv:2512.19004",
+        "title:contextaware initialization for reducing generative path length in diffusion language models",
+        "url:https://arxiv.org/abs/2512.19004"
+      ],
+      "record": {
+        "title": "Context-Aware Initialization for Reducing Generative Path Length in Diffusion Language Models",
+        "source_url": "https://arxiv.org/abs/2512.19004",
+        "year": 2025,
+        "published": "2025-12-22",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Diffusion Large Language Models (DLLMs) enable fully parallel token decoding but often remain impractical at inference time due to the many denoising iterations required to refine an information-free, fully masked initialization into coherent text. Most existing acceleration methods focus on traversing this generative trajectory more efficiently via improved solvers or sampling strategies. We advance a complementary perspective: shorten the trajectory itself by starting closer to the target distribution through context-aware initialization. We propose a training-free interface that injects prompt-conditioned priors from a lightweight auxiliary model into the diffusion initialization, and instantiate it with two mechanisms: discrete token injection and representation-level embedding interpolation. Because injected priors can be imperfect and unmask-only decoding can over-commit early, we also introduce a simple confidence-based remasking mechanism as a form of prior skepticism. Preliminary evidence on GSM8K suggests that context-aware initialization can substantially reduce denoising iterations (about 35\\% fewer function evaluations in our setting), while also exposing a key open challenge: naive warm-starting can degrade final accuracy relative to strong diffusion baselines. We use these findings to motivate a research agenda around calibration, revision mechanisms, and representation alignment for reliable warm-started diffusion decoding.",
+        "identifiers": [
+          "SemanticScholar:f24be8b9f974a1ed027057550acbbff22c254165"
+        ],
+        "semantic_scholar_id": "f24be8b9f974a1ed027057550acbbff22c254165",
+        "canonical_id": "arXiv:2512.19004",
+        "arxiv_id": "2512.19004",
+        "doi": "10.48550/arXiv.2512.19004",
+        "authors": [
+          "Tong-Yuan Miao",
+          "Gary B. Huang",
+          "Kai-Jun Han",
+          "An-Nie Jiang"
+        ],
+        "priority": 0,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 0,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 345,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:e648c311b2252140e5146e55ee85afdc69e368b2f68f8bd0328d8b349dc68bd1",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

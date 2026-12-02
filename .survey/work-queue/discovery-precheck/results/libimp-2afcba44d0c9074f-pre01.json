@@ -1,0 +1,148 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-2afcba44d0c9074f-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-2afcba44d0c9",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/icctit68197.2025.11406447"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 1,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "c3567431b4fe17e4a9288a11942469a5bd8ef7b1",
+  "raw_search_result_count": 1,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 1,
+  "provider_progress": {
+    "requested_count": 1,
+    "status_counts": {
+      "allowed": 1,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-02T22:29:42.893091+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/icctit68197.2025.11406447",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "rtLoad: RDMA-Based Fast Scalable Loading for Large Language Models",
+      "source_url": "https://doi.org/10.1109/ICCTIT68197.2025.11406447",
+      "year": 2025,
+      "published": "2025-12-26",
+      "venue": "2025 5th International Conference on Communication Technology and Information Technology (ICCTIT)",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Serverless computing facilitates elastic scaling for large language model (LLM) inference, but cold start latency—caused by inefficient loading of massive model parameters—limits its real-world applicability. Traditional TCP/IP-based remote loading suffers from high latency and CPU overhead, while local SSD caching solutions incur severe storage redundancy and underutilize distributed caches. To address these challenges, this paper proposes rtLoad, an efficient and scalable LLM parameter loading system based on RDMA (Remote Direct Memory Access) mechanism, integrating a client-server (CS) architecture with client-to-client (C2C) data sharing. rtLoad partitions models into 32MB fine-grained blocks, leverages GPUDirect RDMA to bypass the OS kernel call, and overlaps SSD I/O with RDMA transmission asynchronously. Clients holding model caches can act as data providers to enable C2C transmission, and a dynamic scheduling algorithm optimizes block distribution based on node load and network proximity. Experimental results on DeepSeek-R1-Distill-Qwen-7B and 14B models show that rtLoad outperforms existing methods significantly: compared with ServerlessLLM, rtLoad reduces loading time by up to 67% in warm start scenarios and 46% in dual-server cold start scenarios. For 4 concurrent clients loading the 14B model, rtLoad achieves a loading time of 3.16s, which is 20× faster than NFS-based loading. rtLoad effectively addresses the scalability and efficiency bottlenecks of LLM loading in serverless environments.",
+      "identifiers": [
+        "SemanticScholar:31def83299527f80538a3cb713cf83b33098bd85"
+      ],
+      "semantic_scholar_id": "31def83299527f80538a3cb713cf83b33098bd85",
+      "doi": "10.1109/ICCTIT68197.2025.11406447",
+      "canonical_id": "DOI:10.1109/ICCTIT68197.2025.11406447",
+      "authors": [
+        "Xiaojian Pan",
+        "Chu-Xuan Zeng",
+        "Du Liang",
+        "Ma Cheng",
+        "Dan Huang"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 341,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.1109/icctit68197.2025.11406447",
+      "identity_tokens": [
+        "id:DOI:10.1109/icctit68197.2025.11406447",
+        "id:SemanticScholar:31def83299527f80538a3cb713cf83b33098bd85",
+        "title:rtload rdmabased fast scalable loading for large language models",
+        "url:https://doi.org/10.1109/ICCTIT68197.2025.11406447"
+      ],
+      "record": {
+        "title": "rtLoad: RDMA-Based Fast Scalable Loading for Large Language Models",
+        "source_url": "https://doi.org/10.1109/ICCTIT68197.2025.11406447",
+        "year": 2025,
+        "published": "2025-12-26",
+        "venue": "2025 5th International Conference on Communication Technology and Information Technology (ICCTIT)",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Serverless computing facilitates elastic scaling for large language model (LLM) inference, but cold start latency—caused by inefficient loading of massive model parameters—limits its real-world applicability. Traditional TCP/IP-based remote loading suffers from high latency and CPU overhead, while local SSD caching solutions incur severe storage redundancy and underutilize distributed caches. To address these challenges, this paper proposes rtLoad, an efficient and scalable LLM parameter loading system based on RDMA (Remote Direct Memory Access) mechanism, integrating a client-server (CS) architecture with client-to-client (C2C) data sharing. rtLoad partitions models into 32MB fine-grained blocks, leverages GPUDirect RDMA to bypass the OS kernel call, and overlaps SSD I/O with RDMA transmission asynchronously. Clients holding model caches can act as data providers to enable C2C transmission, and a dynamic scheduling algorithm optimizes block distribution based on node load and network proximity. Experimental results on DeepSeek-R1-Distill-Qwen-7B and 14B models show that rtLoad outperforms existing methods significantly: compared with ServerlessLLM, rtLoad reduces loading time by up to 67% in warm start scenarios and 46% in dual-server cold start scenarios. For 4 concurrent clients loading the 14B model, rtLoad achieves a loading time of 3.16s, which is 20× faster than NFS-based loading. rtLoad effectively addresses the scalability and efficiency bottlenecks of LLM loading in serverless environments.",
+        "identifiers": [
+          "SemanticScholar:31def83299527f80538a3cb713cf83b33098bd85"
+        ],
+        "semantic_scholar_id": "31def83299527f80538a3cb713cf83b33098bd85",
+        "doi": "10.1109/ICCTIT68197.2025.11406447",
+        "canonical_id": "DOI:10.1109/ICCTIT68197.2025.11406447",
+        "authors": [
+          "Xiaojian Pan",
+          "Chu-Xuan Zeng",
+          "Du Liang",
+          "Ma Cheng",
+          "Dan Huang"
+        ],
+        "priority": 0,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 0,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 341,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:6c7b4bf7931c878320e5e94bd1ad3d04b8d63f12f4c8a5f5842e8ec053dee52b",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
