@@ -1,0 +1,458 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "reference_main_sha": "8402d99ffdeb97c6c2c8f59307ed0dac0f88a2f9",
+ "run_key": "muse-20261203-w05-c26",
+ "record_count": 28,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.09929",
+   "identity_tokens": [
+    "arXiv:2606.09929",
+    "https://arxiv.org/abs/2606.09929"
+   ],
+   "title": "Between Amnesia and Chaos: A Memory Stability Expressivity Trilemma for Trainable Dissipative Oscillator Networks",
+   "reason": "一次要旨は非線形発振器ネットワーク（物理リザバー計算）における記憶・勾配安定性・表現力のトリレンマという理論解析であり、対象は学習可能な散逸発振器の力学系である。LLM推論の実行・メモリ・デコード機構への具体的適用は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2606.09929",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T07:40:00+09:00",
+   "last_checked_at": "2026-12-03T07:40:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 469
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.13443",
+   "identity_tokens": [
+    "arXiv:2606.13443",
+    "https://arxiv.org/abs/2606.13443"
+   ],
+   "title": "How Much Memory Do We Need? Adaptive Memory Gate for Neural Operators",
+   "reason": "一次要旨は時間依存PDEを解くニューラルオペレータ（FNO系）向けに過去状態のメモリ重みをゲートで適応させるAMGFNOの提案であり、評価もKuramoto-Sivashinsky方程式等の数値解法精度である。LLM推論システムへの貢献は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2606.13443",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T07:40:00+09:00",
+   "last_checked_at": "2026-12-03T07:40:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 469
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.14821",
+   "identity_tokens": [
+    "arXiv:2606.14821",
+    "https://arxiv.org/abs/2606.14821"
+   ],
+   "title": "Co-Scraper: query-aware DOM Pruning and Reusable Scraper Synthesis for Lightweight Web Data Extraction",
+   "reason": "一次要旨はQwen3-8BのファインチューニングでHTMLから再利用可能なスクレイパを合成するWebデータ抽出フレームワークであり、成果指標はSWDEのF1と再利用成功率である。LLMを道具として使う応用であり、推論システム技術への貢献はないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2606.14821",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T07:40:00+09:00",
+   "last_checked_at": "2026-12-03T07:40:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 469
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2606.28349",
+   "identity_tokens": [
+    "arXiv:2606.28349",
+    "https://arxiv.org/abs/2606.28349"
+   ],
+   "title": "HMARS: A Hierarchical Multi-Agent Memory System for Long-Context Reasoning",
+   "reason": "一次要旨は長文脈を階層型マルチエージェントの管理メモリとして扱い、証拠ページ単位で検索・統合するHMARSを提案し証拠被覆率で評価している。長文脈推論時のコンテキスト管理に関連するが、主眼はエージェントの検索精度であり、サービング・KVキャッシュ等の推論実行機構への具体的貢献は薄いためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2606.28349",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T07:40:00+09:00",
+   "last_checked_at": "2026-12-03T07:40:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 470
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2607.16254",
+   "identity_tokens": [
+    "arXiv:2607.16254",
+    "https://arxiv.org/abs/2607.16254"
+   ],
+   "title": "More Than Memory: Task-Conditioned Signed FFN Writes in Long-Context Retrieval",
+   "reason": "一次要旨は長文脈検索におけるFFNの残差書き込みを層ごとにスケーリングして符号付きの抑制／増幅役割を診断し、抑制層の減衰ポリシーを示す解釈性分析である。推論時の内部機構に触れるが、提示されるのは診断と限定的なポリシーであり推論システムの効率化機構としての貢献は薄いためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2607.16254",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T07:40:00+09:00",
+   "last_checked_at": "2026-12-03T07:40:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 470
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2607.22022",
+   "identity_tokens": [
+    "arXiv:2607.22022",
+    "https://arxiv.org/abs/2607.22022"
+   ],
+   "title": "HEMERA: A Heterogeneous Memory-Centric Accelerator with Recursive Dataflow for Edge-Constrained State-Space-Duality Models Inference",
+   "reason": "一次要旨はMamba-2（SSD）の推論で生じる二次の中間結果の具体化と不規則なデータ移動を、代数的に等価なストリーミング再帰データフローへ再定式化する異種メモリ中心アクセラレータHEMERAを提案し、メモリトラフィックと帯域需要の削減を狙うことを具体的に示している。SSM推論の実行・メモリ階層への直接のハードウェア貢献が確認できるためacceptとする。",
+   "source_url": "https://arxiv.org/abs/2607.22022",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T07:40:00+09:00",
+   "last_checked_at": "2026-12-03T07:40:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 471
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.26410",
+   "identity_tokens": [
+    "arXiv:2607.26410",
+    "https://arxiv.org/abs/2607.26410"
+   ],
+   "title": "Voice Memory for Agentic Speech Recognition",
+   "reason": "一次要旨はagentic音声認識向けに、凍結した補正器がドメイン別memory.mdを読んで発話ごとに補正可否を決めるinference-onlyスキームであり、成果はHyPoradiseでのWER改善である。対象はASRの誤り補正という応用であり、LLM推論システム機構への貢献は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2607.26410",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T07:40:00+09:00",
+   "last_checked_at": "2026-12-03T07:40:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 471
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2608.07213",
+   "identity_tokens": [
+    "arXiv:2608.07213",
+    "https://arxiv.org/abs/2608.07213"
+   ],
+   "title": "From Test-Time Scaling to Reusable Memory: Measuring Crystallization in Text-to-SQL",
+   "reason": "一次要旨はtext-to-SQLで検証済みの修復エピソードをメモリとして保持・再利用する効果を、再生・保持・転移に分けて測定する評価研究である。テスト時計算の再利用という推論時メモリの論点には触れるが、主目的は特定応用の精度向上と測定であり、推論システム機構の提案ではないためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2608.07213",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T07:40:00+09:00",
+   "last_checked_at": "2026-12-03T07:40:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 471
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2608.16303",
+   "identity_tokens": [
+    "arXiv:2608.16303",
+    "https://arxiv.org/abs/2608.16303"
+   ],
+   "title": "FTA-Mem: Fact-Time-Affect Anchored Memory for Low-Density Long-Term Dialogue",
+   "reason": "一次要旨は低密度な長期感情支援対話向けに、事実・時間・感情を束ねたFTA Unitで長期メモリを構築・検索するFTA-Memを提案しLoCoMo等でQA精度を評価している。LLMエージェントの長期メモリ機構ではあるが、主目的は対話応用のパーソナライゼーションであり推論実行効率への貢献は確認できないためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2608.16303",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T07:40:00+09:00",
+   "last_checked_at": "2026-12-03T07:40:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 472
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2608.22141",
+   "identity_tokens": [
+    "arXiv:2608.22141",
+    "https://arxiv.org/abs/2608.22141"
+   ],
+   "title": "MEMONDEMAND: A Memory Management System for Large-Scale Enterprise Data",
+   "reason": "一次要旨は企業データ向けに多段階層・二重メモリ・オンデマンド昇格を備えたメモリ管理システムMEMONDEMANDを提案し、618Mトークン規模のEnterpriseRAG-Benchで検索性能を示している。大規模コンテキスト外メモリの管理という点で関連するが、対象はRAG検索基盤でありLLM推論の実行機構そのものへの貢献は薄いためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2608.22141",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T07:40:00+09:00",
+   "last_checked_at": "2026-12-03T07:40:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 472
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2609.10712",
+   "identity_tokens": [
+    "arXiv:2609.10712",
+    "https://arxiv.org/abs/2609.10712"
+   ],
+   "title": "An Open Recipe for IMO Gold: Training Nemotron for Olympiad Mathematics",
+   "reason": "一次要旨はNemotronの事後学習レシピと、生成・検証・洗練を繰り返す自然言語のテスト時計算パイプラインでIMO金メダル水準に達した報告である。テスト時推論の設計要素は含むが、論文の主眼は数学能力の達成と学習レシピであり、推論システムの効率・実行機構への具体的貢献は薄いためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2609.10712",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T07:40:00+09:00",
+   "last_checked_at": "2026-12-03T07:40:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 473
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2609.11951",
+   "identity_tokens": [
+    "arXiv:2609.11951",
+    "https://arxiv.org/abs/2609.11951"
+   ],
+   "title": "MemRetriever: Learning to Search, Reflect, and Retrieve from Long-Term Memory",
+   "reason": "一次要旨は長期メモリ検索を多段階の探索・反省プロセスとして学習するMemRetrieverを提案し、証拠被覆とコンテキスト浪費の削減を狙っている。推論時のコンテキスト取得の効率に関連するが、主眼はエージェントの検索精度向上であり、サービングやKV管理等の実行機構への貢献は薄いためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2609.11951",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T07:40:00+09:00",
+   "last_checked_at": "2026-12-03T07:40:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 473
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2609.22684",
+   "identity_tokens": [
+    "arXiv:2609.22684",
+    "https://arxiv.org/abs/2609.22684"
+   ],
+   "title": "StateMem: Single-State Residual Memory with Adaptive Inference for Vision-Language-Action Policies",
+   "reason": "一次要旨はVLAポリシー向けに単一状態の残差メモリと予測誤差による適応的ルーティングでキャッシュ済みプレフィックスを再利用し、VLMプレフィックスの再計算率を20.25%削減するStateMemの提案である。プレフィックス再利用という推論効率機構を含むが、対象はロボット操作ポリシーでありLLM推論への直接適用は示されていないためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2609.22684",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T07:40:00+09:00",
+   "last_checked_at": "2026-12-03T07:40:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 473
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2609.32574",
+   "identity_tokens": [
+    "arXiv:2609.32574",
+    "https://arxiv.org/abs/2609.32574"
+   ],
+   "title": "CUE-Mem: Benchmarking Long-Term User Memory via Implicit Cues in Multimodal Conversations",
+   "reason": "一次要旨は暗黙的なマルチモーダル手がかりから長期ユーザメモリを問うベンチマークCUE-Memの構築と、既存メモリシステムの能力評価である。評価専用の研究であり、推論システム技術への具体的貢献は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2609.32574",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T07:40:00+09:00",
+   "last_checked_at": "2026-12-03T07:40:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 474
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2609.32592",
+   "identity_tokens": [
+    "arXiv:2609.32592",
+    "https://arxiv.org/abs/2609.32592"
+   ],
+   "title": "SPACE: Sparse Predictive Attractor via Counterfactual Eviction for Streaming Video Memory",
+   "reason": "一次要旨はストリーミング動画メモリの容量制約下でのエビクションを、凍結JEPAによる将来表現の反実仮想予測で制御するSPACEの提案であり、対象は動画理解の表現メモリである。エビクションという語は共有するがLLM推論のKVキャッシュ等への適用は示されておらず対象外とする。",
+   "source_url": "https://arxiv.org/abs/2609.32592",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T07:40:00+09:00",
+   "last_checked_at": "2026-12-03T07:40:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 474
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2609.34818",
+   "identity_tokens": [
+    "arXiv:2609.34818",
+    "https://arxiv.org/abs/2609.34818"
+   ],
+   "title": "Accelerator Choice Is Not Enough: AlphaFold2 Inference on Cloud TPUs",
+   "reason": "一次要旨はTPU v5eの8チップスライス上でAlphaFold2推論がチップを使い切れていないことを実測し、JAXのvmap／pmapによる作業配置とスループットを測定した研究である。推論基盤の計測・並列配置という観点は関連するが、対象モデルはAlphaFold2でありLLM推論への知見の一般化は要旨で示されていないためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2609.34818",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T07:40:00+09:00",
+   "last_checked_at": "2026-12-03T07:40:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 474
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2609.34911",
+   "identity_tokens": [
+    "arXiv:2609.34911",
+    "https://arxiv.org/abs/2609.34911"
+   ],
+   "title": "Don't Throw Away the Tail: Action Upcycling for Policy Acceleration",
+   "reason": "一次要旨はロボットポリシーが破棄する将来行動チャンクの尾部を再利用して再計画回数を1.2〜1.7倍削減するAction Upcyclingの提案であり、対象は操作タスクのポリシー実行である。LLM推論のデコードやサービングへの適用は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2609.34911",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T07:40:00+09:00",
+   "last_checked_at": "2026-12-03T07:40:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 475
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2609.35290",
+   "identity_tokens": [
+    "arXiv:2609.35290",
+    "https://arxiv.org/abs/2609.35290"
+   ],
+   "title": "EvoIn: Bridging Evolution and Internalization for Agent Fine-Tuning",
+   "reason": "一次要旨はエージェントの意思決定手順を進化させ、その痕跡でモデルをファインチューニングして内在化するEvoInというエージェント学習フレームワークである。最終目的は推論時ではなく学習による能力向上であり、推論システムへの具体的貢献は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2609.35290",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T07:40:00+09:00",
+   "last_checked_at": "2026-12-03T07:40:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 475
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.02666",
+   "identity_tokens": [
+    "arXiv:2610.02666",
+    "https://arxiv.org/abs/2610.02666"
+   ],
+   "title": "CHASE-VLA: Post-Training Quantization Framework for Vision-Language-Action Models with Chunk-Aware Scale Estimation",
+   "reason": "一次要旨はVLAモデルの拡散アクション専門家向けに、生成済み行動チャンクと拡散ステップ情報を用いて活性化スケールを適応させるW4A4の学習後量子化CHASE-VLAを提案している。推論向け量子化の技術ではあるが、対象はロボット用VLAモデルでありLLM推論への直接の適用・評価は示されていないためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2610.02666",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T07:40:00+09:00",
+   "last_checked_at": "2026-12-03T07:40:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 475
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.08917",
+   "identity_tokens": [
+    "arXiv:2610.08917",
+    "https://arxiv.org/abs/2610.08917"
+   ],
+   "title": "CARE: Certifying Acceleration for Vision-Language-Action Inference",
+   "reason": "一次要旨はVLA推論の高速化手法（行動チャンキング、視覚トークン剪定等）について、加速起因の失敗リスクを有限標本で保証し最速の認定候補を選ぶCAREを提案している。推論加速の選択・認証という観点は関連するが、対象はVLA制御であり機構自体は既存加速手法の評価枠組みにとどまるためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2610.08917",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T07:40:00+09:00",
+   "last_checked_at": "2026-12-03T07:40:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 476
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.11218",
+   "identity_tokens": [
+    "arXiv:2610.11218",
+    "https://arxiv.org/abs/2610.11218"
+   ],
+   "title": "BRACE: Differential Privacy for Dense Associative Memory with LSR Energy",
+   "reason": "一次要旨はLSRエネルギーを持つ稠密連想メモリの検索ダイナミクスに対する差分プライバシー機構BRACEの理論解析であり、最小最大最適性や中心極限定理が成果である。プライバシー理論の研究であり、LLM推論システムへの具体的貢献は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2610.11218",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T07:40:00+09:00",
+   "last_checked_at": "2026-12-03T07:40:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 476
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.13073",
+   "identity_tokens": [
+    "arXiv:2610.13073",
+    "https://arxiv.org/abs/2610.13073"
+   ],
+   "title": "Double-Take: Improving Capacity, Binding, and Selectivity In Long-Context Within Bidirectional Memory",
+   "reason": "一次要旨は大チャンクのテスト時学習（TTT）における固定サイズメモリの容量・結合・選択性の失敗を分析し、多段階書き込みと双方向の変化感応書き込みを持つDouble-Takeを提案している。長文脈推論時のメモリ機構に関連するが、提案はモデルアーキテクチャ／学習方式の改変であり推論システムの実行効率への直接貢献は薄いためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2610.13073",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T07:40:00+09:00",
+   "last_checked_at": "2026-12-03T07:40:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 476
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.16020",
+   "identity_tokens": [
+    "arXiv:2610.16020",
+    "https://arxiv.org/abs/2610.16020"
+   ],
+   "title": "When Does Compensating Inherited Quantization Error Help? Mean-Square Guarantees for Layer-Wise Quantization and Their Limits",
+   "reason": "一次要旨は層別学習後量子化で前層から継承した量子化誤差を補償する手法について、線形ネットワークでの平均二乗誤差の保証とReLU等での反例を与える理論研究である。推論向け量子化に直接関わる理論だが、対象は一般のネットワークでLLM推論での適用・評価は要旨に確認できないためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2610.16020",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T07:40:00+09:00",
+   "last_checked_at": "2026-12-03T07:40:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 477
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.16998",
+   "identity_tokens": [
+    "arXiv:2610.16998",
+    "https://arxiv.org/abs/2610.16998"
+   ],
+   "title": "Glasseek: A Transparent Recipe for Training and Trustworthy Evaluation of DeepSearch Agents",
+   "reason": "一次要旨はDeepSearchエージェントの学習データ構築・学習レシピ（CM-GSPO）・評価の透明性をまとめたGlasseekの報告であり、主眼はエージェントの学習と評価の信頼性である。文脈圧縮の学習時／推論時ミスマッチへの言及はあるが、推論システム機構への具体的貢献は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2610.16998",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T07:40:00+09:00",
+   "last_checked_at": "2026-12-03T07:40:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 477
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.20959",
+   "identity_tokens": [
+    "arXiv:2610.20959",
+    "https://arxiv.org/abs/2610.20959"
+   ],
+   "title": "Same Context, Different Agents: A Behavioral Study of Semantic Layers, Multi-Agent Orchestration and Memory Compaction in Data Agents",
+   "reason": "一次要旨はデータエージェントにおける意味層・マルチエージェント編成・メモリ圧縮（compaction）の3つの文脈工学手法を、精度とコストの両面から行動特性別に分析した実証研究である。推論時のコンテキスト圧縮のコストに触れるが、新たな推論システム機構の提案ではなく行動分析が主眼のためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2610.20959",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T07:40:00+09:00",
+   "last_checked_at": "2026-12-03T07:40:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 477
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2610.21126",
+   "identity_tokens": [
+    "arXiv:2610.21126",
+    "https://arxiv.org/abs/2610.21126"
+   ],
+   "title": "Compression Does Not End at Selection: Post-Selection Positional Geometry for Sparse KV Caches",
+   "reason": "一次要旨はスパースKVキャッシュで保持された状態が元の位置座標を保つことで生じるRoPEの不整合に対し、コンパクトな位置再割当てとキー位相の再回転を行うRoPERelayを提案し、追加のキャッシュ予算なしに36比較中32件で回答品質を改善している。KVキャッシュ圧縮後の位置幾何というLLM推論機構への直接の技術的貢献が具体的に確認できるためacceptとする。",
+   "source_url": "https://arxiv.org/abs/2610.21126",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T07:40:00+09:00",
+   "last_checked_at": "2026-12-03T07:40:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 478
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.23904",
+   "identity_tokens": [
+    "arXiv:2610.23904",
+    "https://arxiv.org/abs/2610.23904"
+   ],
+   "title": "LVMH: A Meta-Optimization Harness for Long-Video Agent Memory",
+   "reason": "一次要旨は長尺動画エージェントのメモリ設計を、トークン・レイテンシ予算の下で多目的コード探索として自動最適化するLVMHと、発見された証拠メモリ方策SEEMの提案である。推論時のコンテキスト管理と予算の観点は関連するが、対象は動画エージェントの応用方策でありLLMサービング機構への貢献は薄いためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2610.23904",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T07:40:00+09:00",
+   "last_checked_at": "2026-12-03T07:40:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 478
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.24380",
+   "identity_tokens": [
+    "arXiv:2610.24380",
+    "https://arxiv.org/abs/2610.24380"
+   ],
+   "title": "Train Locally, Learn Together: Distributed Multi-Agent Training via ADMM",
+   "reason": "一次要旨はマルチエージェントシステムの協調学習をADMMによる分散最適化で分散訓練する枠組みであり、対象は学習の分散化である。推論の分散実行やサービングへの適用は要旨に確認できず、学習単独の高速化は対象範囲外のため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2610.24380",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T07:40:00+09:00",
+   "last_checked_at": "2026-12-03T07:40:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 478
+  }
+ ]
+}

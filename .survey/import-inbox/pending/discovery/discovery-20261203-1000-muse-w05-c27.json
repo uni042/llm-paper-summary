@@ -1,0 +1,394 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261203-w05-c27",
+ "reference_main_sha": "8402d99ffdeb97c6c2c8f59307ed0dac0f88a2f9",
+ "record_count": 24,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.24671",
+   "identity_tokens": [
+    "arXiv:2610.24671",
+    "https://arxiv.org/abs/2610.24671"
+   ],
+   "title": "Do Conversational Agents Need Explicit Memory? A Controlled Comparison with Raw-History Retrieval",
+   "reason": "要旨では、6種の明示的メモリシステムと生履歴RAGをLongMemEval-SとBEAM-100Kで統制比較し、明示的メモリの利得は限局的で構築コストが時間単位に達するとする評価研究であり、会話エージェントのメモリ構築・検索の知見はあるものの、LLM推論の実行効率を改善する機構の提案は確認できない。",
+   "source_url": "https://arxiv.org/abs/2610.24671",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:00:00+09:00",
+   "last_checked_at": "2026-12-03T10:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 479
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.28887",
+   "identity_tokens": [
+    "arXiv:2610.28887",
+    "https://arxiv.org/abs/2610.28887"
+   ],
+   "title": "Building AI Research Teams for Autonomous Discovery of Linear Attention Architectures",
+   "reason": "要旨では、異なる専門性を持つAI研究者エージェントのチームが適応的な実験配分でlinear attentionアーキテクチャを自律探索しGDN2を上回る構成を得たとされるが、主たる貢献は研究チームの組織設計と探索過程であり、発見されたアーキテクチャ自体の推論機構や推論時評価の詳細は要旨で具体化されていない。",
+   "source_url": "https://arxiv.org/abs/2610.28887",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:00:00+09:00",
+   "last_checked_at": "2026-12-03T10:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 479
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.29352",
+   "identity_tokens": [
+    "arXiv:2610.29352",
+    "https://arxiv.org/abs/2610.29352"
+   ],
+   "title": "Don't Stop Long-Context Continual Pre-Training Too Early: An Empirical Scaling Law",
+   "reason": "要旨では、長文脈継続事前学習（LCCP）のトークン予算と長文脈性能の関係を冪乗則でモデル化しConstant-Last4プロトコルで検証する学習スケーリングの研究であり、対象は事前学習の効率と性能予測であって、推論時の実行・サービングへの具体的適用は示されていない。",
+   "source_url": "https://arxiv.org/abs/2610.29352",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:00:00+09:00",
+   "last_checked_at": "2026-12-03T10:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 479
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.31446",
+   "identity_tokens": [
+    "arXiv:2610.31446",
+    "https://arxiv.org/abs/2610.31446"
+   ],
+   "title": "When Is a Memory Safe Enough to Act On? Action-Conditioned Verification for Long-Lived Agents",
+   "reason": "要旨では、長期稼働エージェントが記憶に基づいて行動する前に、行動の結果の重大さに応じて再検証すべき記憶前提を選ぶAMV-Guard（情報価値に基づく逐次停止ゲート）を提案し検証コスト33.9%削減を示すが、対象はエージェントの記憶の正しさの検証であり、LLM推論システムの実行時メモリや推論パイプラインへの適用機構は示されていない。",
+   "source_url": "https://arxiv.org/abs/2610.31446",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:00:00+09:00",
+   "last_checked_at": "2026-12-03T10:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 480
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.31859",
+   "identity_tokens": [
+    "arXiv:2610.31859",
+    "https://arxiv.org/abs/2610.31859"
+   ],
+   "title": "Full-Weight VLA Fine-Tuning Without an fp32 Master Copy Silently Erases Most Updates",
+   "reason": "要旨では、bf16のままfp32マスターコピーなしでVLAモデルをフルウェイト微調整するとAdamW更新の79%以上が丸めで消失する問題をLIBEROで実証しfp32コピー保持を修正とする学習数値精度の研究であり、推論効率化への具体的適用は確認できない。",
+   "source_url": "https://arxiv.org/abs/2610.31859",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:00:00+09:00",
+   "last_checked_at": "2026-12-03T10:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 480
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2610.32991",
+   "identity_tokens": [
+    "arXiv:2610.32991",
+    "https://arxiv.org/abs/2610.32991"
+   ],
+   "title": "TeQCo: Temporal Quota Consistency for Training-Free Video Token Compression",
+   "reason": "要旨では、学習不要の動画トークン圧縮TeQCoが時間クォータ一貫性によりフレーム別候補容量とタスク関連スコアリングの競合を解消し、Qwen3-VL-8BのVideo-MMEで正確なトークン予算とカバレッジ下限を保証しつつTTFTを32.9%削減（510ms）したとされ、VLM推論のプリフィル遅延を直接削減する機構が具体的に確認できる。",
+   "source_url": "https://arxiv.org/abs/2610.32991",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:00:00+09:00",
+   "last_checked_at": "2026-12-03T10:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 480
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.34422",
+   "identity_tokens": [
+    "arXiv:2610.34422",
+    "https://arxiv.org/abs/2610.34422"
+   ],
+   "title": "From GPU to TPU with Coding Agents: What Works, What Fails, and What It Costs?",
+   "reason": "要旨では、コーディングエージェントClaude CodeによるPyTorchプロジェクトのGPUからTPUへの移行を148件のデータセットと10件の実移行で評価し、失敗率や人的介入・コストを報告する移行可能性の実証研究であり、推論システム技術への直接の貢献は確認できない。",
+   "source_url": "https://arxiv.org/abs/2610.34422",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:00:00+09:00",
+   "last_checked_at": "2026-12-03T10:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 481
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.38661",
+   "identity_tokens": [
+    "arXiv:2610.38661",
+    "https://arxiv.org/abs/2610.38661"
+   ],
+   "title": "Quantize by Doing: Task-Guided Mixed-Precision Quantization of Vision-Language-Action Models",
+   "reason": "要旨では、タスク成功率を直接ガイドに重み・活性化のビット幅を割り当てるVLAモデル向け混合精度量子化QbD-VLAが平均約4bit重み・6bit未満活性化でタスク性能を維持したとされるが、対象はロボット制御用VLAであり、推論遅延やスループットの実測による推論システムへの効果は要旨で確認できない。",
+   "source_url": "https://arxiv.org/abs/2610.38661",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:00:00+09:00",
+   "last_checked_at": "2026-12-03T10:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 481
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.39446",
+   "identity_tokens": [
+    "arXiv:2610.39446",
+    "https://arxiv.org/abs/2610.39446"
+   ],
+   "title": "Ask to Evolve: A Unified Harness for Lifelong Embodied Navigation with Hybrid Action Space and Persistent Memory",
+   "reason": "要旨では、ハイブリッド行動空間と永続的空間メモリを持つ具身ナビゲーション用ハーネスEvoLifeを8ベンチマークで評価するロボティクス応用の研究であり、LLM推論システムの実行効率への貢献は確認できない。",
+   "source_url": "https://arxiv.org/abs/2610.39446",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:00:00+09:00",
+   "last_checked_at": "2026-12-03T10:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 482
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2611.05093",
+   "identity_tokens": [
+    "arXiv:2611.05093",
+    "https://arxiv.org/abs/2611.05093"
+   ],
+   "title": "LoopQ: Fair, Closed-Loop Evaluation of Quantized Vision-Language-Action Models",
+   "reason": "要旨では、量子化済みVLAの閉ループ評価ベンチマークLoopQが同一チェックポイント・同一エンジンでRTN・AWQ・GPTQ等を比較し、H100では量子化が16bitより速くならない等の実測を示すが、主たる成果はVLA量子化の評価基盤と知見であり、LLM推論へ直接適用できる新しい推論機構の提案ではない。",
+   "source_url": "https://arxiv.org/abs/2611.05093",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:00:00+09:00",
+   "last_checked_at": "2026-12-03T10:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 482
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2611.06049",
+   "identity_tokens": [
+    "arXiv:2611.06049",
+    "https://arxiv.org/abs/2611.06049"
+   ],
+   "title": "Reglos: A Self-Evolving Personal Memory Agent with Recursive Self-Improvement",
+   "reason": "要旨では、個人エージェントのメモリとコンテキスト構築ハーネスを再帰的自己改善で進化させるReglosがMem0等を上回るとされるが、対象はパーソナルエージェントの長期記憶の内容管理とハーネス改修であり、LLM推論の実行時メモリ管理やサービング効率への具体的機構は示されていない。",
+   "source_url": "https://arxiv.org/abs/2611.06049",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:00:00+09:00",
+   "last_checked_at": "2026-12-03T10:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 482
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2611.08697",
+   "identity_tokens": [
+    "arXiv:2611.08697",
+    "https://arxiv.org/abs/2611.08697"
+   ],
+   "title": "CPU Micro-Architectural Characteristic Sensitivity Study on CPU-Side Agentic Task Latency",
+   "reason": "要旨では、エッジCPU上で単一・複数エージェントタスクの遅延に対するPコア周波数・アンコア周波数・コア数・SMTの影響をTerminalBenchで測定しPコア周波数が最大の改善要因とする計測研究であり、エージェント実行のハードウェア特性付けとして関連するものの、推論システム側の機構提案は確認できない。",
+   "source_url": "https://arxiv.org/abs/2611.08697",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:00:00+09:00",
+   "last_checked_at": "2026-12-03T10:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 483
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2611.12944",
+   "identity_tokens": [
+    "arXiv:2611.12944",
+    "https://arxiv.org/abs/2611.12944"
+   ],
+   "title": "SPMW: A Grid-Based Programming Model for Scalable Accelerator Design",
+   "reason": "要旨では、アクセラレータ設計向けグリッド型プログラミングモデルSPMWとMLIRコンパイラがシストリックアレイやmini-TPUの生成でGEMM遅延4.36倍改善等を示すが、対象は汎用のハードウェア設計・コンパイル基盤であり、LLM推論の実行時システムへの具体的適用は要旨で示されていない。",
+   "source_url": "https://arxiv.org/abs/2611.12944",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:00:00+09:00",
+   "last_checked_at": "2026-12-03T10:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 483
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2611.16523",
+   "identity_tokens": [
+    "arXiv:2611.16523",
+    "https://arxiv.org/abs/2611.16523"
+   ],
+   "title": "RESYNC: Residual Latent-State Synchronization for Deadline-Bound Streaming Inference",
+   "reason": "要旨では、締切付きストリーミング推論向けRESYNCが大規模モデルを非同期実行し、その最新だが古い潜在状態を到着済み観測で高速パスが更新して予測ヘッドを再利用することで、1ms到着間隔のライブ再生で99.4%以上を締切内に配信し中央値0.35–0.62msを達成したとされ、推論の非同期実行と状態同期による遅延削減機構が具体的に確認できる。",
+   "source_url": "https://arxiv.org/abs/2611.16523",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:00:00+09:00",
+   "last_checked_at": "2026-12-03T10:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 483
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/CVPR52733.2024.02341",
+   "identity_tokens": [
+    "DOI:10.1109/CVPR52733.2024.02341",
+    "https://doi.org/10.1109/CVPR52733.2024.02341"
+   ],
+   "title": "SlowFormer: Adversarial Attack on Compute and Energy Consumption of Efficient Vision Transformers",
+   "reason": "出版社・OpenAlex経由の要旨では、適応的計算量削減を行う効率的Vision Transformerに対し、画像の8%の敵対的パッチで計算量と消費電力を最大まで引き上げるSlowFormer攻撃を示す視覚モデルのセキュリティ研究であり、LLM推論システムへの直接貢献は確認できない。",
+   "source_url": "https://doi.org/10.1109/CVPR52733.2024.02341",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:00:00+09:00",
+   "last_checked_at": "2026-12-03T10:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 292
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3430937",
+   "identity_tokens": [
+    "DOI:10.1145/3430937",
+    "https://doi.org/10.1145/3430937"
+   ],
+   "title": "Transformers aftermath",
+   "reason": "OpenAlex経由で得られた要旨は、自己注意は現在のNLPで標準だが意味のあるモデルには注意だけでは不十分だと述べるにとどまる論考であり、LLM推論システムの機構や評価に関する具体的な技術的貢献は確認できない。",
+   "source_url": "https://doi.org/10.1145/3430937",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:00:00+09:00",
+   "last_checked_at": "2026-12-03T10:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 293
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:1802.03308",
+   "identity_tokens": [
+    "arXiv:1802.03308",
+    "https://arxiv.org/abs/1802.03308"
+   ],
+   "title": "Efficient time-series approximation with linear recurrent neural networks: architecture learning and predictive power",
+   "reason": "要旨では、線形活性化の再帰ニューラルネットワークで時系列関数を近似し遷移行列の固有値スペクトルで構造を削減するLRNNを、重ね合わせ振動子や株価予測等の時系列タスクで評価する研究であり、LLM推論システムへの貢献は確認できない。",
+   "source_url": "https://arxiv.org/abs/1802.03308",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:00:00+09:00",
+   "last_checked_at": "2026-12-03T10:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 293
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2007.05891",
+   "identity_tokens": [
+    "arXiv:2007.05891",
+    "https://arxiv.org/abs/2007.05891"
+   ],
+   "title": "HyperGrid: Efficient Multi-Task Transformers with Grid-wise Decomposable Hyper Projections",
+   "reason": "要旨では、分解可能なハイパーネットワークでタスク別に重み行列領域を特化させるマルチタスク学習HyperGridをT5に適用しGLUE等で性能を示し、複数モデルを個別にサービングする負担の軽減を動機とするものの、主たる貢献はマルチタスク学習の精度であり推論時の実行効率の機構や実測は示されていない。",
+   "source_url": "https://arxiv.org/abs/2007.05891",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:00:00+09:00",
+   "last_checked_at": "2026-12-03T10:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 293
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2409.03274",
+   "identity_tokens": [
+    "arXiv:2409.03274",
+    "https://arxiv.org/abs/2409.03274"
+   ],
+   "title": "Recent Advances in Attack and Defense Approaches of Large Language Models",
+   "reason": "要旨では、LLMに対する攻撃ベクトルと防御機構の現状をレビューするセキュリティ分野のサーベイであり、推論システムの実行効率やサービング機構に関する技術的貢献は扱われていない。",
+   "source_url": "https://arxiv.org/abs/2409.03274",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:00:00+09:00",
+   "last_checked_at": "2026-12-03T10:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 294
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2506.00069",
+   "identity_tokens": [
+    "arXiv:2506.00069",
+    "https://arxiv.org/abs/2506.00069"
+   ],
+   "title": "Evaluating the Sensitivity of LLMs to Prior Context",
+   "reason": "要旨では、多ターン対話で事前文脈の量と性質を変えたベンチマークによりLLMの性能が最大73%低下すること等を測る文脈感度の能力評価研究であり、推論システム技術への直接貢献は確認できない。",
+   "source_url": "https://arxiv.org/abs/2506.00069",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:00:00+09:00",
+   "last_checked_at": "2026-12-03T10:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 294
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.05946",
+   "identity_tokens": [
+    "arXiv:2509.05946",
+    "https://arxiv.org/abs/2509.05946"
+   ],
+   "title": "Large Language Models for Next-Generation Wireless Network Management: A Survey and Tutorial",
+   "reason": "要旨では、6G無線ネットワークの資源配分や軌道設計等の最適化にLLMを活用する枠組みを体系化する応用分野のサーベイ・チュートリアルであり、LLM推論システム自体への技術的貢献は確認できない。",
+   "source_url": "https://arxiv.org/abs/2509.05946",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:00:00+09:00",
+   "last_checked_at": "2026-12-03T10:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 295
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.26599/bdma.2025.9020031",
+   "identity_tokens": [
+    "DOI:10.26599/bdma.2025.9020031",
+    "https://doi.org/10.26599/bdma.2025.9020031"
+   ],
+   "title": "Training Large Models on Heterogeneous and Geo-Distributed Resource with Constricted Networks",
+   "reason": "OpenAlex経由の要旨では、地理的に分散した異種GPUクラスタで大規模モデルの並列学習戦略を計画するHGTrainerが学習スループットを平均1.49倍改善したとされるが、対象は学習の並列化であり推論への具体的適用は示されていない。",
+   "source_url": "https://doi.org/10.26599/bdma.2025.9020031",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:00:00+09:00",
+   "last_checked_at": "2026-12-03T10:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 484
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2508.04546",
+   "identity_tokens": [
+    "arXiv:2508.04546",
+    "https://arxiv.org/abs/2508.04546"
+   ],
+   "title": "Hierarchical Event Memory for Accurate and Low-Latency Online Video Temporal Grounding",
+   "reason": "要旨では、オンライン動画テンポラルグラウンディング向けに階層イベントメモリで過去イベントを保持し将来予測ブランチで開始時刻を回帰する手法をTACoS等で評価する動画理解タスクの研究であり、LLM推論システムへの貢献は確認できない。",
+   "source_url": "https://arxiv.org/abs/2508.04546",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:00:00+09:00",
+   "last_checked_at": "2026-12-03T10:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 484
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2305.14766",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2305.14766",
+    "https://doi.org/10.48550/arXiv.2305.14766"
+   ],
+   "title": "BeamSearchQA: Large Language Models are Strong Zero-Shot QA Solver",
+   "reason": "要旨では、LLMに反復的に関連クエリを生成させてゼロショット開放型質問応答の精度を上げるALLIES（BeamSearchQA）をNQ・WebQ・TriviaQAで評価するQAタスク手法であり、推論の実行効率やサービング機構への貢献は確認できない。",
+   "source_url": "https://doi.org/10.48550/arXiv.2305.14766",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T10:00:00+09:00",
+   "last_checked_at": "2026-12-03T10:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 296
+  }
+ ]
+}
