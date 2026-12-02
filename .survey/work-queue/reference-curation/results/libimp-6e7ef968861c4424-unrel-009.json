@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6e7ef968861c4424-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.12913",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.12913",
+    "identity_tokens": [
+      "arXiv:2604.12913"
+    ],
+    "reason": "LLMでバイナリ逆コンパイル出力を精錬するCoDe-Rはコード逆工学応用であり、推論時の動的フォールバックも当該タスクの再実行可能性確保のためのもので汎用推論基盤への貢献はないため。",
+    "first_checked_at": "2026-12-02T03:33:36+00:00",
+    "last_checked_at": "2026-12-02T03:33:36+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "CoDe-R: Refining Decompiler Output with LLMs via Rationale Guidance and Adaptive Inference"
+  },
+  "processed_at": "2026-12-02T03:33:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6e7ef968861c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

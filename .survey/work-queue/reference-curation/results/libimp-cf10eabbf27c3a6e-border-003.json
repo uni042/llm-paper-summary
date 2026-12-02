@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cf10eabbf27c3a6e-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2607.29377",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2607.29377",
+    "identity_tokens": [
+      "arXiv:2607.29377"
+    ],
+    "reason": "Zero-Memはメモリ操作からLLM呼び出しとトークン消費を排除し時間コストを57.6%削減するが、対象はエージェント長期記憶の検索構造でありモデル推論・サービング機構そのものではない。",
+    "first_checked_at": "2026-12-02T03:33:38+00:00",
+    "last_checked_at": "2026-12-02T03:33:38+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Zero-Mem: Zero-Token Memory Operations for LLM Agents"
+  },
+  "processed_at": "2026-12-02T03:33:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cf10eabbf27c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6a64adcb4980059d-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2010.11967",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2010.11967",
+    "identity_tokens": [
+      "arXiv:2010.11967"
+    ],
+    "reason": "BERTやGPT-2/3の順伝播だけで教師なしに知識グラフを構築する手法であり、LLMの推論実行やサービングを改善するものではない。",
+    "first_checked_at": "2026-12-02T03:33:36+00:00",
+    "last_checked_at": "2026-12-02T03:33:36+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Language Models are Open Knowledge Graphs"
+  },
+  "processed_at": "2026-12-02T03:33:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6a64adcb4980",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

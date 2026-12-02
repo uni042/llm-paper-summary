@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a0967b890af1f223-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2605.07076",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2605.07076",
+    "identity_tokens": [
+      "arXiv:2605.07076"
+    ],
+    "reason": "文脈情報をモデル重みへ書き込む自己統合言語モデルSCoLはメタ強化学習による継続的知識取り込みという学習・事後訓練の枠組みであり、推論時の計算やメモリ管理を改善するものではない。",
+    "first_checked_at": "2026-12-02T03:33:37+00:00",
+    "last_checked_at": "2026-12-02T03:33:37+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Self-Consolidating Language Models: Continual Knowledge Incorporation from Context"
+  },
+  "processed_at": "2026-12-02T03:33:37+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a0967b890af1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cf10eabbf27c3a6e-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.26849",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.26849",
+    "identity_tokens": [
+      "arXiv:2605.26849"
+    ],
+    "reason": "UABは初期サンプルの投票エントロピーで難易度を推定し固定サンプリング予算を再配分するテスト時推論の計算配分法だが、サービング基盤ではなく推論サンプリング戦略の範囲に留まる。",
+    "first_checked_at": "2026-12-02T03:33:38+00:00",
+    "last_checked_at": "2026-12-02T03:33:38+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Uncertainty-Aware Budget Allocation for Adaptive Test-Time Reasoning"
+  },
+  "processed_at": "2026-12-02T03:33:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cf10eabbf27c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

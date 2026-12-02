@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6e7ef968861c4424-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.04843",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.04843",
+    "identity_tokens": [
+      "arXiv:2608.04843"
+    ],
+    "reason": "長期エージェントのメモリ構築を蒸留し検索と要約で下流モデルへ渡す文脈量と推論コストを抑えるMemoryCPTはコスト性能比を扱うが、主対象はエージェントメモリの品質でありサービングやデコード機構への貢献は間接的なため。",
+    "first_checked_at": "2026-12-02T03:33:36+00:00",
+    "last_checked_at": "2026-12-02T03:33:36+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "MemoryCPT: An End-to-End Agent Memory Framework for Cost-Performance Trade-off"
+  },
+  "processed_at": "2026-12-02T03:33:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6e7ef968861c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

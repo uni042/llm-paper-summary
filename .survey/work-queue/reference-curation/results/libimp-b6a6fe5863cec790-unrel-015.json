@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b6a6fe5863cec790-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2602.16201",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2602.16201",
+    "identity_tokens": [
+      "arXiv:2602.16201"
+    ],
+    "reason": "ウェブコーパスの冪分布に由来するロングテール知識の分類・喪失機構・公平性への含意を整理したサーベイであり、推論システムの具体的な技術提案ではないため。",
+    "first_checked_at": "2026-12-02T03:33:38+00:00",
+    "last_checked_at": "2026-12-02T03:33:38+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Long-Tail Knowledge in Large Language Models: Taxonomy, Mechanisms, Interventions and Implications"
+  },
+  "processed_at": "2026-12-02T03:33:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b6a6fe5863ce",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

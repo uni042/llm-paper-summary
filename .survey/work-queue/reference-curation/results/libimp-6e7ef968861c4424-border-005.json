@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6e7ef968861c4424-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.18271",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.18271",
+    "identity_tokens": [
+      "arXiv:2606.18271"
+    ],
+    "reason": "低軌道衛星上でGemma 3によるVLM推論をオンボード実行し意味的圧縮でダウンリンク量を減らす実証でありオンデバイス推論には関連するが、新規な推論機構ではなく地球観測応用システムの実証が主目的のため。",
+    "first_checked_at": "2026-12-02T03:33:36+00:00",
+    "last_checked_at": "2026-12-02T03:33:36+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "NAVI-Orbital: First In-Orbit Demonstration of a Zero-Shot Vision-Language Model for Autonomous Earth Observation"
+  },
+  "processed_at": "2026-12-02T03:33:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6e7ef968861c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

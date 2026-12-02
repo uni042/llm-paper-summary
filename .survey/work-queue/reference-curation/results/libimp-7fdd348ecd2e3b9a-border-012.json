@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7fdd348ecd2e3b9a-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.03688",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.03688",
+    "identity_tokens": [
+      "arXiv:2602.03688"
+    ],
+    "reason": "TodyCommはラウンドごとに通信トポロジを方策勾配で適応させトークン効率を保つマルチエージェント通信手法だが、対象はエージェント間協調の通信構造でありモデル推論・サービング機構そのものではない。",
+    "first_checked_at": "2026-12-02T03:33:37+00:00",
+    "last_checked_at": "2026-12-02T03:33:37+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "TodyComm: Task-Oriented Dynamic Communication for Multi-Round LLM-based Multi-Agent System"
+  },
+  "processed_at": "2026-12-02T03:33:37+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7fdd348ecd2e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b6a6fe5863cec790-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.23968",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.23968",
+    "identity_tokens": [
+      "arXiv:2602.23968"
+    ],
+    "reason": "生成順序の学習は変分推論でマスク離散拡散モデルの並列生成順序を学び4ステップ生成を可能にするデコード寄りの手法だが、予備的実験段階で学習枠組みが主体でありLLM推論基盤への直接適用は限定的である。",
+    "first_checked_at": "2026-12-02T03:33:38+00:00",
+    "last_checked_at": "2026-12-02T03:33:38+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Learning Generation Orders for Masked Discrete Diffusion Models via Variational Inference"
+  },
+  "processed_at": "2026-12-02T03:33:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b6a6fe5863ce",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

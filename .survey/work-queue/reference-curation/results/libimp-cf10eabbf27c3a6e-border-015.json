@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cf10eabbf27c3a6e-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.03463",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.03463",
+    "identity_tokens": [
+      "arXiv:2608.03463"
+    ],
+    "reason": "LeanMemは圧縮可能性に応じて長期記憶を分け推論時に検索予算を動的配分してトークンと遅延を抑えるが、対象はエージェント記憶管理でありモデル推論機構そのものではない。",
+    "first_checked_at": "2026-12-02T03:33:38+00:00",
+    "last_checked_at": "2026-12-02T03:33:38+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "LeanMem: Simple and Efficient Long-Term Memory for LLM Agents"
+  },
+  "processed_at": "2026-12-02T03:33:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cf10eabbf27c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

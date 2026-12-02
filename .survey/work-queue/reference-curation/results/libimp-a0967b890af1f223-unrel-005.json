@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a0967b890af1f223-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2602.02104",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2602.02104",
+    "identity_tokens": [
+      "arXiv:2602.02104"
+    ],
+    "reason": "ヘブライ語と英語の大規模コーパスで訓練したDicta-LM 3.0という主権LLM群（24B・12B・1.7B）の構築と公開が内容であり、学習済みモデルの提供であって推論機構の提案ではない。",
+    "first_checked_at": "2026-12-02T03:33:37+00:00",
+    "last_checked_at": "2026-12-02T03:33:37+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Dicta-LM 3.0: Advancing The Frontier of Hebrew Sovereign LLMs"
+  },
+  "processed_at": "2026-12-02T03:33:37+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a0967b890af1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

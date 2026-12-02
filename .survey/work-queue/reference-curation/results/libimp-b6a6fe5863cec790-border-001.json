@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b6a6fe5863cec790-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.11676",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.11676",
+    "identity_tokens": [
+      "arXiv:2608.11676"
+    ],
+    "reason": "XBridgeは語彙アンカーと潜在表現ブリッジで異種LLM間のdecode-free通信を実現しテキスト通信比11倍低遅延をうたうが、対象はマルチエージェント間の通信プロトコルであり単体モデルの推論・サービング機構ではない。",
+    "first_checked_at": "2026-12-02T03:33:38+00:00",
+    "last_checked_at": "2026-12-02T03:33:38+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "XBridge: Entity-Grounded Latent Bridge for Heterogeneous LLM Communication"
+  },
+  "processed_at": "2026-12-02T03:33:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b6a6fe5863ce",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
