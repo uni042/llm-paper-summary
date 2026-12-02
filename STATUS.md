@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-02 20:45:39 JST**
+> 自動生成: **2026-12-02 21:04:32 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -11,11 +11,11 @@
 
 | 指標 | 現在値 |
 |---|---:|
-| 収録候補論文数 | **1980** |
-| 未claim Research job | **1980** |
+| 収録候補論文数 | **1998** |
+| 未claim Research job | **1998** |
 | 直近24hのResearch処理完了 | **22** |
 | 最終Research処理完了 | **12-02 19:35:00 JST** |
-| 最終Discovery探索完了 | **12-02 20:40:00 JST** |
+| 最終Discovery探索完了 | **12-02 21:01:09 JST** |
 | 整合性異常 | **0** |
 
 ## 16KB未満論文サマリーの再監査
@@ -41,9 +41,9 @@
 
 | 指標 | 件数 |
 |---|---:|
-| canonical_id確認済みの一意な候補論文 | **1980** |
+| canonical_id確認済みの一意な候補論文 | **1998** |
 | canonical_idなしの候補Research job | **0** |
-| 非終端Research job合計 | **1980** |
+| 非終端Research job合計 | **1998** |
 
 `canonical_id` がないjobは同一論文か別論文かを直接証明できないため、候補論文数へ推定加算しません。
 
@@ -52,10 +52,10 @@
 | 指標 | 件数 |
 |---|---:|
 | 探索候補総数 | **156849** |
-| 処理済み | **39279** |
-| 未処理Discovery候補 | **117570** |
+| 処理済み | **39297** |
+| 未処理Discovery候補 | **117552** |
 | 収録済み | **6015** |
-| Research / Audit候補へ昇格済み | **315** |
+| Research / Audit候補へ昇格済み | **333** |
 | 無関係として除外 | **21704** |
 | 微妙として除外 | **11245** |
 
@@ -63,18 +63,18 @@
 
 | 判定段階 | 件数 |
 |---|---:|
-| 未処理候補（フィルタ前） | **117570** |
+| 未処理候補（フィルタ前） | **117552** |
 | 機械規則による暫定隔離 | **2221** |
 | 拡張機械規則による追加隔離 | **1434** |
-| 機械規則通過後 | **113915** |
-| 系統内前方引用スコアによる選抜保留 | **28478** |
-| 暫定隔離合計 | **32133** |
-| **読解可能候補（隔離後）** | **85437** |
+| 機械規則通過後 | **113897** |
+| 系統内前方引用スコアによる選抜保留 | **28474** |
+| 暫定隔離合計 | **32129** |
+| **読解可能候補（隔離後）** | **85423** |
 | 前方引用が同一系統で2本以上の候補 | **424** |
 | 前方引用が同一系統で3本以上の候補 | **78** |
 
 - 選抜順: **同一系統の前方引用本数（最多系統）→系統内引用合計→技術的関連語→従来の優先度**。
-- 可逆選抜: **quarantine** / 機械規則通過候補から **75.0%** / 目標 **85437件**（監査復活枠なし）。
+- 可逆選抜: **quarantine** / 機械規則通過候補から **75.0%** / 目標 **85423件**（監査復活枠なし）。
 
 ### 拡張規則の判定と適用状況
 
@@ -87,7 +87,7 @@
 - モード: 規則 **quarantine** / 教師あり分類器は撤去済み。
 - 全数との差は暫定隔離数。元候補・引用プール・relevance判定台帳は削除せず、現在の候補identityから再計算する。
 
-- 消化率: **25.0%**
+- 消化率: **25.1%**
 - 現在の生在庫: 後方references **64916件** / 前方引用 **55909件**。後方候補を優先し、前方プールは後方プールに存在する同一identityを保持しません。
 - 前方・後方を統合してidentity重複を除いた未処理面は **118396件**。そこから既にResearch / Audit候補へ昇格したidentityを除いた値が上表の未処理Discovery候補です。
 - 処理済み = 収録済み + Research / Audit候補へ昇格済み + 無関係 + 微妙。前方引用・後方referencesの出自は区別せず、DOI/arXiv/title aliasを統合して数えます。
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-02 12:43:52 JST（8時間1分前）** |
+| 最終maintenance完了 | **12-02 12:43:52 JST（8時間20分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
@@ -137,18 +137,18 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 | 指標 | 現在値 |
 |---|---:|
 | 直近6hのResearch完了 | **6** |
-| 直近6hのDiscovery run | **53** |
-| 直近6hのDiscovery本文確認・分類 | **1054** |
+| 直近6hのDiscovery run | **64** |
+| 直近6hのDiscovery本文確認・分類 | **1273** |
 | 最終Research完了 | **12-02 19:35:00 JST** |
-| 最終Discovery完了 | **12-02 20:40:00 JST** |
+| 最終Discovery完了 | **12-02 21:01:09 JST** |
 
 ### 最新Library-first run
 
 - Research: **12-02 19:35:00 JST** / worker — / run 20261202-1730-muse-reaudit-r3 / 成果 **6件**
   - evidence: .survey/import-inbox/results/research/2020-fa2b92104549-cannikin-no-lagger-of-slo-in-concurrent-multiple-lora-llm-serving.json
-- Discovery: **12-02 20:40:00 JST** / worker muse / run muse-r4-20261202-w17::chunk-0001-of-0008
-  - 本文確認・分類 **20件** / accept **0件** / unrelated+borderline **20件**
-  - evidence: .survey/import-inbox/waiting/discovery/discovery-20261202-2040-muse-w17--chunk-0001-of-0008.json
+- Discovery: **12-02 21:01:09 JST** / worker muse / run muse-cont-20261202-w10::chunk-0004-of-0009
+  - 本文確認・分類 **20件** / accept **1件** / unrelated+borderline **19件**
+  - evidence: .survey/import-inbox/results/discovery/discovery-20261202-1355-muse-w10--chunk-0004-of-0009.json
 
 ### Codex探索成果の反映状況
 
@@ -288,7 +288,7 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | status | 件数 |
 |---|---:|
-| ready | **1980** |
+| ready | **1998** |
 
 ### 候補の重複・識別情報欠損
 
