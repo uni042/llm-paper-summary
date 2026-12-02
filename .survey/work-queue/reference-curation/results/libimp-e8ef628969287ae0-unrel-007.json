@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e8ef628969287ae0-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2503.01869",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2503.01869",
+    "identity_tokens": [
+      "arXiv:2503.01869"
+    ],
+    "reason": "Federalist Papersの著者帰属を小規模・大規模言語モデルの埋め込みで再検討する文体計量の研究であり、推論システムではなくテキスト分類の統計的応用である。",
+    "first_checked_at": "2026-12-02T17:40:24+00:00",
+    "last_checked_at": "2026-12-02T17:40:24+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "From Small to Large Language Models: Revisiting the Federalist Papers"
+  },
+  "processed_at": "2026-12-02T17:40:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e8ef62896928",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

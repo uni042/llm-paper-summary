@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e8ef628969287ae0-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2508.14951",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2508.14951",
+    "identity_tokens": [
+      "arXiv:2508.14951"
+    ],
+    "reason": "合成選好データを用いたDPO学習でスロベニア語機械翻訳のCOMETを改善する研究であり、LLM推論・サービングやデコード高速化への技術的貢献はabstractに示されていない。",
+    "first_checked_at": "2026-12-02T17:40:24+00:00",
+    "last_checked_at": "2026-12-02T17:40:24+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Improving LLMs for Machine Translation Using Synthetic Preference Data"
+  },
+  "processed_at": "2026-12-02T17:40:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e8ef62896928",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
