@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "LORA: A Latency-Oriented Recurrent Architecture for GPT Model on Multi-FPGA Platform with Communication Optimization",
+      "source_url": "https://doi.org/10.1109/FPL64840.2024.00053",
+      "year": 2024,
+      "published": "2024-09-02",
+      "venue": "International Conference on Field-Programmable Logic and Applications",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large Language Models (LLMs) have been widely deployed in data centers to provide various services, among which the most representative is the Generative Pre-trained Transformer (GPT). The GPT model has heavy memory and computing overhead, and its inference process has two stages with distinct computing characteristics: Prefill and Decode. Utilizing existing GPUs and FPGA accelerators to construct a platform for deploying GPT in data centers faces the challenges of needing more effective synchronization schemes or structures with higher computational intensity. This paper proposes LORA, a low latency end-to-end GPT acceleration platform utilizing multiple FPGAs. Firstly, we optimize the synchronization timing of the GPT model to reduce the computation and communication overhead. Secondly, we devise some efficient synchronization steps for specific layers of the GPT model that overlap part of the computation and communication delay to improve the latency of our platform. Finally, we deploy recurrent structures on each FPGA to accelerate the different stages of the GPT model. Implemented on the Xilinx Alveo U280 FPGAs, LORA achieves an average $11.1 \\times$ speedup over NVIDIA V100 GPUs on the modern GPT-2 model. Compared to the existing multi-FPGA accelerator appliance, LORA shows performance improvements of up to $4 \\times$ and $2.7 \\times$ in the Prefill and Decode stages.",
+      "identifiers": [
+        "SemanticScholar:58667c3dd702dd1003920f3d341e21d5cb486548"
+      ],
+      "semantic_scholar_id": "58667c3dd702dd1003920f3d341e21d5cb486548",
+      "doi": "10.1109/FPL64840.2024.00053",
+      "canonical_id": "DOI:10.1109/FPL64840.2024.00053",
+      "authors": [
+        "Zhen-Dong Zheng",
+        "Qian-Yu Cheng",
+        "Teng Wang",
+        "Lei Gong",
+        "Xiang-Lan Chen",
+        "Cheng Tang",
+        "Chao Wang",
+        "Xue-Hai Zhou"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 821,
+        "matched_prestigious_venue": null
+      },
+      "reason": "LORAはPrefillとDecodeで計算特性が異なるGPT推論を複数FPGA上で低遅延に実行するエンドツーエンド加速プラットフォームで、層ごとの同期タイミング最適化や並列計算と通信の重ね合わせにより計算・通信オーバーヘッドを削減する。要旨でGPT推論専用のハードウェア加速と通信最適化が具体的に確認できる、推論基盤への直接貢献である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Distributed Inference Software for Large Language Models",
+      "source_url": "https://doi.org/10.1109/ICANCS65819.2025.11377729",
+      "year": 2025,
+      "published": "2025-11-14",
+      "venue": "2025 International Conference on Advances in Next-Gen Computer Science (ICANCS)",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large Language Models (LLMs) such as LLaMA and BLOOM have revolutionized natural language processing by enabling advanced applications like dialogue systems, summarization, and reasoning. However, their extensive computational demands in terms of GPU memory, processing power, and bandwidth make them unsuitable for execution on consumer-grade or low-resource devices. Current solutions often rely on centralized cloud APIs, which introduce privacy risks, high costs, and dependency on external infrastructure. To overcome these limitations, this research proposes a distributed inference framework that partitions LLMs layer-wise across multiple devices connected via a trusted local network. Each device, acting as either a client or server, contributes according to its computational capacity. Servers host subsets of model layers, while clients orchestrate inference by routing inputs across available servers. The system integrates Hivemind's decentralized hash table (DHT) built on libp2p for expert discovery, pipeline parallelism for distributed execution, 8-bit quantization for memory efficiency, and KV catching for fault tolerance. Evaluation results across LAN and internet environments validate feasibility, demonstrating that models like GPT-2 can be executed on consumer laptops with 4GB VRAM. This work highlights the potential for democratizing access to powerful AI capabilities through collaborative inference.",
+      "identifiers": [
+        "SemanticScholar:4bdb720d0e7604aff7c238390860d9bd44c11b97"
+      ],
+      "semantic_scholar_id": "4bdb720d0e7604aff7c238390860d9bd44c11b97",
+      "doi": "10.1109/ICANCS65819.2025.11377729",
+      "canonical_id": "DOI:10.1109/ICANCS65819.2025.11377729",
+      "authors": [
+        "H. G.",
+        "P. Raj",
+        "Rishith P",
+        "Vasugi I"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 383,
+        "matched_prestigious_venue": null
+      },
+      "reason": "本論文はLLaMAやBLOOMを消費者級・低リソースデバイスで動かすため、信頼できるローカルネットワーク内の複数デバイスへLLMを層単位で分割配置し、各デバイスの計算能力に応じてクライアントが推論をルーティングする分散推論フレームワークを提案する。要旨で層分割による分散LLM推論ソフトウェアの構成が具体的に確認でき、分散推論への直接貢献に当たる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-43977b10abb4",
+    "round": "libimp-43977b10abb44f3d-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-43977b10abb44f3d-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-43977b10abb44f3d-pre01.json",
+    "receipt": "sha256:609fa8d4e8782bd6d13e85173bd5c0d50198d1d1460ba81df2174a4bd9701622"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-43977b10abb4",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

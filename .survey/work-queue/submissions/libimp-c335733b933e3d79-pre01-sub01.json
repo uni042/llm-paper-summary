@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "EcoThink: A Green Adaptive Inference Framework for Sustainable and Accessible Agents",
+      "source_url": "https://arxiv.org/abs/2603.25498",
+      "year": 2026,
+      "published": "2026-03-26",
+      "venue": "The Web Conference",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "As the Web transitions from static retrieval to generative interaction, the escalating environmental footprint of Large Language Models (LLMs) presents a critical sustainability challenge. Current paradigms indiscriminately apply computation-intensive strategies like Chain-of-Thought (CoT) to billions of daily queries, causing LLM overthinking, a redundancy that amplifies carbon emissions and operational barriers. This inefficiency directly undermines UN Sustainable Development Goals 13 (Climate Action) and 10 (Reduced Inequalities) by hindering equitable AI access in resource-constrained regions. To address this, we introduce EcoThink, an energy-aware adaptive inference framework designed to reconcile high-performance AI intelligence with environmental responsibility. EcoThink employs a lightweight, distillation-based router to dynamically assess query complexity, skipping unnecessary reasoning for factoid retrieval while reserving deep computation for complex logic. Extensive evaluations across 9 diverse benchmarks demonstrate that EcoThink reduces inference energy by 40.4% on average (up to 81.9% for web knowledge retrieval) without statistically significant performance loss. By mitigating algorithmic waste, EcoThink offers a scalable path toward a sustainable, inclusive, and energy-efficient generative AI Agent.",
+      "identifiers": [
+        "SemanticScholar:f893d95651261386990699536e9700919e3b8f4b"
+      ],
+      "semantic_scholar_id": "f893d95651261386990699536e9700919e3b8f4b",
+      "canonical_id": "arXiv:2603.25498",
+      "arxiv_id": "2603.25498",
+      "doi": "10.1145/3774904.3792995",
+      "authors": [
+        "Lin-Xiao Li",
+        "Zhixiang Lu"
+      ],
+      "priority": 104,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 104,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 251,
+        "matched_prestigious_venue": null
+      },
+      "reason": "蒸留ベースの軽量ルータがクエリ複雑度を判定し不要なChain-of-Thought推論を省略することでLLM推論エネルギーを平均40.4%削減する適応的推論フレームワークであり、推論時計算制御への直接貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-c335733b933e",
+    "round": "libimp-c335733b933e3d79-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-c335733b933e3d79-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-c335733b933e3d79-pre01.json",
+    "receipt": "sha256:d5ce360be2b8bd6681b952e651aa08fa84a563fffe7408f286823ad5b4765724"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-c335733b933e",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

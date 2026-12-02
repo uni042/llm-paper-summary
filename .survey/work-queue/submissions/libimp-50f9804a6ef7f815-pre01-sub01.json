@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Stay Within Your Bounds: Distance-Guided Decoding for Guaranteed Context-Free Grammar Compliance",
+      "source_url": "https://arxiv.org/abs/2608.28229",
+      "year": 2026,
+      "published": "2026-08-28",
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Grammar-constrained decoding helps large language models produce syntactically valid structured outputs, such as code, JSON, and SQL. For context-free grammars, many practical decoders enforce local prefix feasibility: each token must keep the current prefix extendable to some valid completion. Yet, under tokenizer-grammar mismatch and finite token budgets, feasible prefixes may still fail to reach acceptance. We propose a lookahead-guided decoding framework for context-free grammars based on pushdown automata. Offline, we compute bounded pushdown summaries with reachability labels and upper-bound distances to acceptance. Online, these estimates guide horizon-aware pruning and beam search. The resulting decoder is syntactically sound: every output is accepted by the target grammar. Experiments on JSON, SQL, and Linear Temporal Logic (LTL) show both consistent syntactic validity and improved completion quality over existing baselines.",
+      "identifiers": [
+        "SemanticScholar:9592d7f51955e208d6fde8136bb8aaee4a1bc1c7"
+      ],
+      "semantic_scholar_id": "9592d7f51955e208d6fde8136bb8aaee4a1bc1c7",
+      "canonical_id": "arXiv:2608.28229",
+      "arxiv_id": "2608.28229",
+      "doi": "10.48550/arXiv.2608.28229",
+      "authors": [
+        "Vincenzo Collura",
+        "Karim Tit",
+        "Eleonora Giunchiglia",
+        "Mike Papadakis",
+        "Maxime Cordy"
+      ],
+      "priority": 111,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 10,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 111,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 96,
+        "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+      },
+      "reason": "文脈自由文法への準拠を保証するため、押し下げ要約と受理までの距離上限をオフライン計算し、オンラインで地平線を意識した剪定とビーム探索を導く距離誘導デコードを提案しており、LLMの制約付きデコードへ直接貢献する。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "KCTS: Knowledge-Constrained Tree Search Decoding with Token-Level Hallucination Detection",
+      "source_url": "https://arxiv.org/abs/2310.09044",
+      "year": 2023,
+      "published": "2023-10-13",
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "citation_count": 69,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large Language Models (LLMs) have demonstrated remarkable human-level natural language generation capabilities. However, their potential to generate misinformation, often called the hallucination problem, poses a significant risk to their deployment. A common approach to address this issue is to retrieve relevant knowledge and fine-tune the LLM with the knowledge in its input. Unfortunately, this method incurs high training costs and may cause catastrophic forgetting for multi-tasking models. To overcome these limitations, we propose a knowledge-constrained decoding method called KCTS (Knowledge-Constrained Tree Search), which guides a frozen LM to generate text aligned with the reference knowledge at each decoding step using a knowledge classifier score and MCTS (Monte-Carlo Tree Search). To adapt the sequence-level knowledge classifier to token-level guidance, we also propose a novel token-level hallucination detection method called RIPA (Reward Inflection Point Approximation). Our empirical results on knowledge-grounded dialogue and abstractive summarization demonstrate the strength of KCTS as a plug-and-play, model-agnostic decoding method that can effectively reduce hallucinations in natural language generation.",
+      "identifiers": [
+        "SemanticScholar:e6f74f2746a9e8bc90701f2afcf3c47e5e98b2dd"
+      ],
+      "semantic_scholar_id": "e6f74f2746a9e8bc90701f2afcf3c47e5e98b2dd",
+      "canonical_id": "arXiv:2310.09044",
+      "arxiv_id": "2310.09044",
+      "doi": "10.48550/arXiv.2310.09044",
+      "authors": [
+        "Sehyun Choi",
+        "Tianqing Fang",
+        "Zhaowei Wang",
+        "Yang-Qiu Song"
+      ],
+      "priority": 79,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 69,
+        "citation_count": 69,
+        "total": 79,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1146,
+        "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+      },
+      "reason": "凍結した言語モデルに対し知識分類器スコアとモンテカルロ木探索で各デコード段階を誘導し、トークン単位の幻覚検出RIPAを組み合わせる知識制約付き木探索デコードKCTSは、LLMのデコード機構へ直接貢献する。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Tensorized Embedding Layers for Efficient Model Compression",
+      "source_url": "https://arxiv.org/abs/1901.10787",
+      "year": 2019,
+      "published": "2019-01-30",
+      "venue": "arXiv.org",
+      "citation_count": 78,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The embedding layers transforming input words into real vectors are the key components of deep neural networks used in natural language processing. However, when the vocabulary is large (e.g., 800k unique words in the One-Billion-Word dataset), the corresponding weight matrices can be enormous, which precludes their deployment in a limited resource setting. We introduce a novel way of parametrizing embedding layers based on the Tensor Train (TT) decomposition, which allows compressing the model significantly at the cost of a negligible drop or even a slight gain in performance. Importantly, our method does not take the pre-trained model and compress its weights but rather supplants the standard embedding layers with their TT-based counterparts. The resulting model is then trained end-to-end, however, it can capitalize on larger batches due to the reduced memory requirements. We evaluate our method on a wide range of benchmarks in sentiment analysis, neural machine translation, and language modeling, and analyze the trade-off between performance and compression ratios for a wide range of architectures, from MLPs to LSTMs and Transformers.",
+      "identifiers": [
+        "SemanticScholar:1ae89db458cb0dae764f42c74d97b262beff4e2a"
+      ],
+      "semantic_scholar_id": "1ae89db458cb0dae764f42c74d97b262beff4e2a",
+      "canonical_id": "arXiv:1901.10787",
+      "arxiv_id": "1901.10787",
+      "doi": "10.48550/arXiv.1901.10787",
+      "authors": [
+        "Valentin Khrulkov",
+        "Oleksii Hrinchuk",
+        "Leyla Mirvakhabova",
+        "I. Oseledets"
+      ],
+      "priority": 78,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 78,
+        "citation_count": 78,
+        "total": 78,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 2863,
+        "matched_prestigious_venue": null
+      },
+      "reason": "語彙が大きい埋め込み行列をTensor Train分解でパラメータ化し、性能低下を抑えつつモデルを大幅に圧縮して資源制約下の配置を可能にする手法で、Transformerを含むモデルの推論向け圧縮へ直接関係する技術である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-50f9804a6ef7",
+    "round": "libimp-50f9804a6ef7f815-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 3,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-50f9804a6ef7f815-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-50f9804a6ef7f815-pre01.json",
+    "receipt": "sha256:5a7e99f5f69d9aa33d4188492d87099d0478ed5ea670c3ddd25baa3d2caeb807"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-50f9804a6ef7",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

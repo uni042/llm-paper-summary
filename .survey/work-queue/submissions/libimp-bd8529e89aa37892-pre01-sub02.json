@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Where Should Agents Live? Energy-Memory Characterization of Agentic AI for the Edge-Cloud Continuum",
+      "source_url": "https://arxiv.org/abs/2609.18283",
+      "year": 2026,
+      "published": "2026-09-16",
+      "venue": "arXiv.org",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "As telecommunication networks evolve toward autonomous 5G-Advanced and 6G operations, agentic artificial intelligence (AI) workflows, where large language models (LLMs) execute multi-step reasoning, invoke diagnostic tools, retrieve domain knowledge, and coordinate across agent teams, are increasingly embedded across the edge-cloud continuum. While the biological brain accomplishes complex cognition on an exceptionally modest metabolic power budget of approximately 20W contemporary LLMs are profoundly energy- and memory-intensive, making sustainable lifecycle orchestration a critical operational priority. However, existing AI lifecycle metrics evaluate only isolated, single-model inferences or overlook multi-agent execution graphs entirely. Consequently, network operators lack foundational models to determine whether distributed agent communication incurs meaningful energy costs and where across edge-cloud tiers agent teams should physically reside. To address this gap, we introduce agentic-eCAL, generalizing the Energy Cost of AI Lifecycle (eCAL) metric to directed multi-agent workflows by coupling a closed-form two-rate single-call energy model (compute-bound prefill and memory-bound decode) with 7-layer OSI data transport. Grounded in hundreds of GPU benchmark configurations on NVIDIA A100 and H100, 16 open-weight models and 8 orchestration topologies, we validate components of the metric and study workflow placement implications. Our findings demonstrate that inter-agent text transport incurs 0.25% of workflow energy across 5G RAN, metro, and optical links. Therefore in edge-cloud agent placement the dominant energy cost of distribution is often not the transmission of inter-agent text itself, but the additional inference and context processing induced by that communication.",
+      "identifiers": [
+        "SemanticScholar:609d38df37ce06076f41d31ffa62a062223ed9e0"
+      ],
+      "semantic_scholar_id": "609d38df37ce06076f41d31ffa62a062223ed9e0",
+      "canonical_id": "arXiv:2609.18283",
+      "arxiv_id": "2609.18283",
+      "doi": "10.48550/arXiv.2609.18283",
+      "authors": [
+        "Carolina Fortuna",
+        "Vid Hanžel",
+        "Tim Strnad",
+        "Blaž Bertalanič"
+      ],
+      "priority": 102,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 102,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 77,
+        "matched_prestigious_venue": null
+      },
+      "reason": "プリフィルとデコードの二率モデルで多エージェントワークフローのエネルギーとメモリを定式化するagentic-eCALを提案し、エッジとクラウド間の配置をGPU実測で論じており、推論計測と分散配置への直接貢献である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-bd8529e89aa3",
+    "round": "libimp-bd8529e89aa37892-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 6,
+    "round_submission_count": 2,
+    "round_submission_index": 2,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-bd8529e89aa37892-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-bd8529e89aa37892-pre01.json",
+    "receipt": "sha256:a3f3d094c013845d2b48385278237aa6365639da2a9e5be55517e1d222e5876d"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-bd8529e89aa3",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
