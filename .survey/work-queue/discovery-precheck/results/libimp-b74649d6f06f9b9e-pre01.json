@@ -1,0 +1,241 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-b74649d6f06f9b9e-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-b74649d6f06f",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2605.30736",
+    "arXiv:2606.04964"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 2,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "da8bce9be9d6ea9ed7b921168b0e8b8d9e9b41bb",
+  "raw_search_result_count": 2,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 2,
+  "provider_progress": {
+    "requested_count": 2,
+    "status_counts": {
+      "allowed": 2,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-02T08:47:59.178773+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2605.30736",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2606.04964",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "OrcaRouter: A Production-Oriented LLM Router with Hybrid Offline-Online Learning",
+      "source_url": "https://arxiv.org/abs/2605.30736",
+      "year": 2026,
+      "published": "2026-05-29",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The rapid development of large language models, each with distinct capabilities and inference costs, raises a practical deployment question: given an incoming request, which model should handle it? We present OrcaRouter, a production-oriented LLM router that combines a LinUCB-based contextual bandit over lexical and sentence-embedding features with a hybrid offline-online learning protocol. Offline, OrcaRouter obtains full-information feedback by evaluating each candidate model on a curated set of routing prompts, yielding a reward matrix used to fit one ridge regressor per arm. At deployment time, it initializes from these parameters and can optionally continue learning from bandit feedback, updating only the selected model's arm after observing its reward. At the time of our RouterArena submission (May 20, 2026), OrcaRouter-Adaptive ranked second on the public RouterArena leaderboard with an arena score of 72.08, achieving 75.54% accuracy at a cost of USD 1.00 per 1,000 queries.",
+      "identifiers": [
+        "SemanticScholar:aa5d9151df30b61d65ddb4b67d6d6169efa5b5c3"
+      ],
+      "semantic_scholar_id": "aa5d9151df30b61d65ddb4b67d6d6169efa5b5c3",
+      "canonical_id": "arXiv:2605.30736",
+      "arxiv_id": "2605.30736",
+      "doi": "10.48550/arXiv.2605.30736",
+      "authors": [
+        "Zhenghua Bao",
+        "Feng Tian",
+        "Chris Zhang",
+        "Zhenjun Chen",
+        "Xi-Le Ma",
+        "Yi-Liang Shi"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 187,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "SemBlock: Semantic Boundary Dynamic Blocks for Diffusion LLMs",
+      "source_url": "https://arxiv.org/abs/2606.04964",
+      "year": 2026,
+      "published": "2026-06-03",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Diffusion language models (DLMs) generate text through iterative denoising, and blockwise decoding improves their practicality by committing tokens in local blocks. However, existing blockwise methods typically rely on fixed block sizes or delimiter-based runtime signals, which do not necessarily align with semantic boundaries. In this paper, we propose SemBlock, a semantic-boundary-driven dynamic block decoding framework for diffusion LLMs. SemBlock formulates dynamic block construction as semantic boundary prediction and trains lightweight predictors on frozen LLaDA hidden states. To provide supervision, we construct SemBound, a semantic-boundary dataset that derives boundary labels from discourse units, reasoning steps, and implementation spans across natural language, math, and code tasks. During inference, SemBlock uses predicted boundary probabilities to select the ending position of each dynamic block. Experiments on GSM8K, IFEval, MATH, and HumanEval show that SemBlock consistently improves over fixed-block decoding and AdaBlock. Our code is publicly available: https://github.com/TH-AI-Lab-PKU/SemBlock.",
+      "identifiers": [
+        "SemanticScholar:440ab1fca7d912881c315380a5238b5fc9f64b2f"
+      ],
+      "semantic_scholar_id": "440ab1fca7d912881c315380a5238b5fc9f64b2f",
+      "canonical_id": "arXiv:2606.04964",
+      "arxiv_id": "2606.04964",
+      "doi": "10.48550/arXiv.2606.04964",
+      "authors": [
+        "Xin-Rui Song",
+        "Zhuoran Wang",
+        "Ming-Ju Gao",
+        "Hao Tang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 182,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2605.30736",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2605.30736",
+        "id:SemanticScholar:aa5d9151df30b61d65ddb4b67d6d6169efa5b5c3",
+        "id:arXiv:2605.30736",
+        "title:orcarouter a productionoriented llm router with hybrid offlineonline learning",
+        "url:https://arxiv.org/abs/2605.30736"
+      ],
+      "record": {
+        "title": "OrcaRouter: A Production-Oriented LLM Router with Hybrid Offline-Online Learning",
+        "source_url": "https://arxiv.org/abs/2605.30736",
+        "year": 2026,
+        "published": "2026-05-29",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "The rapid development of large language models, each with distinct capabilities and inference costs, raises a practical deployment question: given an incoming request, which model should handle it? We present OrcaRouter, a production-oriented LLM router that combines a LinUCB-based contextual bandit over lexical and sentence-embedding features with a hybrid offline-online learning protocol. Offline, OrcaRouter obtains full-information feedback by evaluating each candidate model on a curated set of routing prompts, yielding a reward matrix used to fit one ridge regressor per arm. At deployment time, it initializes from these parameters and can optionally continue learning from bandit feedback, updating only the selected model's arm after observing its reward. At the time of our RouterArena submission (May 20, 2026), OrcaRouter-Adaptive ranked second on the public RouterArena leaderboard with an arena score of 72.08, achieving 75.54% accuracy at a cost of USD 1.00 per 1,000 queries.",
+        "identifiers": [
+          "SemanticScholar:aa5d9151df30b61d65ddb4b67d6d6169efa5b5c3"
+        ],
+        "semantic_scholar_id": "aa5d9151df30b61d65ddb4b67d6d6169efa5b5c3",
+        "canonical_id": "arXiv:2605.30736",
+        "arxiv_id": "2605.30736",
+        "doi": "10.48550/arXiv.2605.30736",
+        "authors": [
+          "Zhenghua Bao",
+          "Feng Tian",
+          "Chris Zhang",
+          "Zhenjun Chen",
+          "Xi-Le Ma",
+          "Yi-Liang Shi"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 187,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2606.04964",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2606.04964",
+        "id:SemanticScholar:440ab1fca7d912881c315380a5238b5fc9f64b2f",
+        "id:arXiv:2606.04964",
+        "title:semblock semantic boundary dynamic blocks for diffusion llms",
+        "url:https://arxiv.org/abs/2606.04964"
+      ],
+      "record": {
+        "title": "SemBlock: Semantic Boundary Dynamic Blocks for Diffusion LLMs",
+        "source_url": "https://arxiv.org/abs/2606.04964",
+        "year": 2026,
+        "published": "2026-06-03",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Diffusion language models (DLMs) generate text through iterative denoising, and blockwise decoding improves their practicality by committing tokens in local blocks. However, existing blockwise methods typically rely on fixed block sizes or delimiter-based runtime signals, which do not necessarily align with semantic boundaries. In this paper, we propose SemBlock, a semantic-boundary-driven dynamic block decoding framework for diffusion LLMs. SemBlock formulates dynamic block construction as semantic boundary prediction and trains lightweight predictors on frozen LLaDA hidden states. To provide supervision, we construct SemBound, a semantic-boundary dataset that derives boundary labels from discourse units, reasoning steps, and implementation spans across natural language, math, and code tasks. During inference, SemBlock uses predicted boundary probabilities to select the ending position of each dynamic block. Experiments on GSM8K, IFEval, MATH, and HumanEval show that SemBlock consistently improves over fixed-block decoding and AdaBlock. Our code is publicly available: https://github.com/TH-AI-Lab-PKU/SemBlock.",
+        "identifiers": [
+          "SemanticScholar:440ab1fca7d912881c315380a5238b5fc9f64b2f"
+        ],
+        "semantic_scholar_id": "440ab1fca7d912881c315380a5238b5fc9f64b2f",
+        "canonical_id": "arXiv:2606.04964",
+        "arxiv_id": "2606.04964",
+        "doi": "10.48550/arXiv.2606.04964",
+        "authors": [
+          "Xin-Rui Song",
+          "Zhuoran Wang",
+          "Ming-Ju Gao",
+          "Hao Tang"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 182,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:dee529dd32b17b4b8b8ae7e275f81ebf43dec797239ab869756c330dbf04c905",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

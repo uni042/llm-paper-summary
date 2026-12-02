@@ -1,0 +1,504 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-7e68410a638dc421-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-7e68410a638d",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1145/3767308.3836530",
+    "arXiv:2601.01298",
+    "arXiv:2606.01336",
+    "arXiv:2607.19712",
+    "arXiv:2609.16841"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 5,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "da8bce9be9d6ea9ed7b921168b0e8b8d9e9b41bb",
+  "raw_search_result_count": 5,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 5,
+  "provider_progress": {
+    "requested_count": 5,
+    "status_counts": {
+      "allowed": 5,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-02T08:47:58.701777+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1145/3767308.3836530",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2601.01298",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2606.01336",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2607.19712",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2609.16841",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Warp-Cortex: An Asynchronous, Memory-Efficient Architecture for Million-Agent Cognitive Scaling on Consumer Hardware",
+      "source_url": "https://arxiv.org/abs/2601.01298",
+      "year": 2026,
+      "published": "2026-01-03",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Current multi-agent Large Language Model (LLM) frameworks suffer from linear memory scaling, rendering\"System 2\"parallel reasoning impractical on consumer hardware. We present Warp Cortex, an asynchronous architecture that theoretically enables million-agent cognitive scaling by decoupling agent logic from physical memory. Through Singleton Weight Sharing and a novel Topological Synapse--inspired by hybrid landmarking techniques from Topological Data Analysis (TDA)--we reduce memory complexity from O(N * L) to O(1) for weights and O(N * k) for context, where k<<L. By treating the KV-cache as a point cloud in latent space, we apply witness-complex-inspired sparsification to preserve persistent homological features of the context manifold. On a single NVIDIA RTX 4090, we empirically demonstrate 100 concurrent agents at 2.2 GB total VRAM, with theoretical capacity exceeding 1,000 agents before compute latency becomes the bottleneck. We further introduce Referential Injection, a non-intrusive KV-cache update mechanism that allows asynchronous sub-agents to influence primary generation without stream disruption.",
+      "identifiers": [
+        "SemanticScholar:24dbb7632f793b1b2aec03176a36ff418dd1dd41"
+      ],
+      "semantic_scholar_id": "24dbb7632f793b1b2aec03176a36ff418dd1dd41",
+      "canonical_id": "arXiv:2601.01298",
+      "arxiv_id": "2601.01298",
+      "doi": "10.48550/arXiv.2601.01298",
+      "authors": [
+        "Jorge L. Ruiz Williams"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 333,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "LongAttnComp: Cross-Family Context Compression for Long-Context Reasoning",
+      "source_url": "https://arxiv.org/abs/2606.01336",
+      "year": 2026,
+      "published": "2026-05-31",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "As real-world applications increasingly require processing inputs of 100k+ tokens, the gap between context length and inference efficiency has become a critical bottleneck. Context compression offers a way to reduce prefill costs while preserving task accuracy. However, existing training-free attention-based methods leave substantial gaps in demanding long-context tasks such as code reasoning. We present LongAttnComp, a long-context adaptation of AttnComp that fine-tunes a lightweight cross-attention scoring layer and introduces tokenlevel chunking, a token-budget top-p algorithm, positional reordering, and a formatagnostic query parser. We further design a two-stage fine-tuning recipe for the compressor: Stage 1 builds a general retrieval foundation from NIAH-style data, and Stage 2 extends it with multi-hop and reasoning data for broader long-context task coverage. On InfiniteBench Code-Debug, LongAttnComp matches or exceeds full-context accuracy, substantially outperforms training-free baselines, and transfers across four target models from three families. On LongBench v2, the two-stage recipe largely closes the Stage 1 gap on multi-document reasoning while preserving Code-Debug performance.",
+      "identifiers": [
+        "SemanticScholar:c47d5a901d9e325126e2c61d921487399fc6c0b2"
+      ],
+      "semantic_scholar_id": "c47d5a901d9e325126e2c61d921487399fc6c0b2",
+      "canonical_id": "arXiv:2606.01336",
+      "arxiv_id": "2606.01336",
+      "doi": "10.48550/arXiv.2606.01336",
+      "authors": [
+        "Meng-Meng Ji",
+        "R. Raju",
+        "J. Li",
+        "Chenning Wu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 185,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "How Fast Can Reward Models Score? A Systems Study of C++ and PyTorch Inference Runtimes for RLHF",
+      "source_url": "https://arxiv.org/abs/2607.19712",
+      "year": 2026,
+      "published": "2026-07-22",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "In RLHF pipelines, reward scoring blocks policy updates. Slow scoring bottlenecks the entire loop, since no update runs until every rollout gets a score. And yet most setups just default to PyTorch eager mode or torch.compile, no one checks if that's actually fastest. Scoring itself is small. Rollout generation eats far more of a typical RLHF step. But scoring and generation fight over the same CPU and GPU resources, so a faster scoring engine doesn't shrink step time on its own. It mainly frees up capacity generation can use instead. We built a native C++ inference engine on ONNX Runtime. First step: confirm correctness. Output matched the PyTorch reference to 5.7 x 10^-6 on CPU and 4.2 x 10^-3 on GPU, close enough to trust. Then we tested it against PyTorch eager mode, torch.compile, and FastAPI, on both CPU and GPU. CPU was decisive. Our engine beat every baseline, confidence intervals didn't even overlap. GPU gave a different view: we beat PyTorch and FastAPI, but torch.compile came out ahead. Further testing traced the speedup to ONNX Runtime itself, not C++ as a language. And batching strategy mattered more than either the language or the runtime choice, more than we expected. The results are from repeated, independent runs, since single runs just aren't reliable enough to trust.",
+      "identifiers": [
+        "SemanticScholar:8c8bfceed6eb96353e38003f7ce683db6db85d6a"
+      ],
+      "semantic_scholar_id": "8c8bfceed6eb96353e38003f7ce683db6db85d6a",
+      "canonical_id": "arXiv:2607.19712",
+      "arxiv_id": "2607.19712",
+      "doi": "10.48550/arXiv.2607.19712",
+      "authors": [
+        "Venkata Naga Sai Vishnu Rohit Pulipaka",
+        "Anish Katta",
+        "Deva Rohit Reddy Peddireddy"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 133,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "StackTok: Accelerating VLMs Inference with Budget-Adaptive Visual Token Selection",
+      "source_url": "https://arxiv.org/abs/2609.16841",
+      "year": 2026,
+      "published": "2026-09-15",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Increasing image resolution produces ever-longer visual-token sequences in vision-language models (VLMs), substantially raising their inference cost. To reduce this overhead without retraining, existing methods select compact token subsets that prioritize query relevance, visual coverage, or a fixed trade-off between them. The appropriate balance, however, varies across queries and token budgets: localized questions favor relevance, whereas holistic questions demand broader visual coverage. We introduce StackTok, a training-free selector that treats query relevance as the objective and visual coverage as budget-calibrated support. StackTok builds a size-indexed coverage reference from a coverage-only greedy sequence and adjusts its support target using query--vision affinity entropy. A reference-gated interleaved selection policy then switches between relevance- and coverage-oriented additions according to the current subset's support deficit. For high-resolution inputs, StackTok allocates one shared token budget across crops according to the combined marginal gain of locally nominated tokens. Evaluated with five VLMs over ten distinct image-understanding benchmarks, StackTok ranks first among training-free selectors in every tested model--budget setting. On high-resolution LLaVA-NeXT-7B, it retains 95.26% of full-token performance with only 160 of 2{,}880 (5.6%) visual tokens.",
+      "identifiers": [
+        "SemanticScholar:48e3f7da14d7c415052a2302a686691c02117f0e"
+      ],
+      "semantic_scholar_id": "48e3f7da14d7c415052a2302a686691c02117f0e",
+      "canonical_id": "arXiv:2609.16841",
+      "arxiv_id": "2609.16841",
+      "doi": "10.48550/arXiv.2609.16841",
+      "authors": [
+        "Zhen-Bin Wang",
+        "Lei Zhang",
+        "Li-Tuan Wang",
+        "Wei Huang",
+        "Yan Wang",
+        "Zhen-Wei Zhang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 78,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Attention Switch is All You Need: Collaborative Token and KV Compression for Long Video Inference in Hybrid MLLMs",
+      "source_url": "https://doi.org/10.1145/3767308.3836530",
+      "year": 2026,
+      "published": "2026-11-09",
+      "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Multimodal Large Language Models (MLLMs) often adopt a hybrid Mamba-Transformer architecture to balance accuracy and inference efficiency. However, when processing long-video inputs, the interdependence between Mamba and Transformer layers renders traditional optimization techniques ineffective, as they are designed exclusively for single-architecture models. In this paper, we observe that Mamba and Transformer exhibit both consistent and complementary behaviors during inference. Building on these novel observations, we propose DeltaInfer, an attention-switch ?-guided collaborative compression framework for efficient inference. DeltaInfer operates in two stages. It first performs frame-level semantic condensation in Mamba layers to prune redundant backgrounds. It then selectively skips token-level Key-Value (KV) generation in Transformer layers for tokens whose semantics have been already encoded in Mamba's hidden states. This design jointly reduces prefill FLOPs and KV cache memory footprints. Both stages measure importance using the built-in parameter ?, which is natively available in Mamba layers, and therefore require neither auxiliary model inference nor attention-matrix materialization, unlike conventional attention-guided approaches. The importance threshold as a hyperparameter is adaptively determined in a data-driven manner, to ensure generalization. Extensive experiments on three hybrid MLLMs across five video understanding benchmarks demonstrate that DeltaInfer achieves 1.92× end-to-end acceleration and a 63.5% reduction in peak GPU memory, while reducing model-level average accuracy by less than 0.15 percentage points. DeltaInfer establishes a plug-and-play paradigm for efficient long-video inference in hybrid MLLMs.",
+      "identifiers": [
+        "SemanticScholar:1c403b99b39d969b8738b5627c4df57efbec0e2f"
+      ],
+      "semantic_scholar_id": "1c403b99b39d969b8738b5627c4df57efbec0e2f",
+      "doi": "10.1145/3767308.3836530",
+      "canonical_id": "DOI:10.1145/3767308.3836530",
+      "authors": [
+        "Fan Li",
+        "Yu Gu",
+        "Zhi-Gang Wang",
+        "Zheng-Hao Liu",
+        "Fang-Ling Leng",
+        "Xiao-Hua Li",
+        "Fang-Fang Li",
+        "Ge Yu",
+        "Yang Xiang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 23,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2601.01298",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2601.01298",
+        "id:SemanticScholar:24dbb7632f793b1b2aec03176a36ff418dd1dd41",
+        "id:arXiv:2601.01298",
+        "title:warpcortex an asynchronous memoryefficient architecture for millionagent cognitive scaling on consumer hardware",
+        "url:https://arxiv.org/abs/2601.01298"
+      ],
+      "record": {
+        "title": "Warp-Cortex: An Asynchronous, Memory-Efficient Architecture for Million-Agent Cognitive Scaling on Consumer Hardware",
+        "source_url": "https://arxiv.org/abs/2601.01298",
+        "year": 2026,
+        "published": "2026-01-03",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Current multi-agent Large Language Model (LLM) frameworks suffer from linear memory scaling, rendering\"System 2\"parallel reasoning impractical on consumer hardware. We present Warp Cortex, an asynchronous architecture that theoretically enables million-agent cognitive scaling by decoupling agent logic from physical memory. Through Singleton Weight Sharing and a novel Topological Synapse--inspired by hybrid landmarking techniques from Topological Data Analysis (TDA)--we reduce memory complexity from O(N * L) to O(1) for weights and O(N * k) for context, where k<<L. By treating the KV-cache as a point cloud in latent space, we apply witness-complex-inspired sparsification to preserve persistent homological features of the context manifold. On a single NVIDIA RTX 4090, we empirically demonstrate 100 concurrent agents at 2.2 GB total VRAM, with theoretical capacity exceeding 1,000 agents before compute latency becomes the bottleneck. We further introduce Referential Injection, a non-intrusive KV-cache update mechanism that allows asynchronous sub-agents to influence primary generation without stream disruption.",
+        "identifiers": [
+          "SemanticScholar:24dbb7632f793b1b2aec03176a36ff418dd1dd41"
+        ],
+        "semantic_scholar_id": "24dbb7632f793b1b2aec03176a36ff418dd1dd41",
+        "canonical_id": "arXiv:2601.01298",
+        "arxiv_id": "2601.01298",
+        "doi": "10.48550/arXiv.2601.01298",
+        "authors": [
+          "Jorge L. Ruiz Williams"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 333,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2606.01336",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2606.01336",
+        "id:SemanticScholar:c47d5a901d9e325126e2c61d921487399fc6c0b2",
+        "id:arXiv:2606.01336",
+        "title:longattncomp crossfamily context compression for longcontext reasoning",
+        "url:https://arxiv.org/abs/2606.01336"
+      ],
+      "record": {
+        "title": "LongAttnComp: Cross-Family Context Compression for Long-Context Reasoning",
+        "source_url": "https://arxiv.org/abs/2606.01336",
+        "year": 2026,
+        "published": "2026-05-31",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "As real-world applications increasingly require processing inputs of 100k+ tokens, the gap between context length and inference efficiency has become a critical bottleneck. Context compression offers a way to reduce prefill costs while preserving task accuracy. However, existing training-free attention-based methods leave substantial gaps in demanding long-context tasks such as code reasoning. We present LongAttnComp, a long-context adaptation of AttnComp that fine-tunes a lightweight cross-attention scoring layer and introduces tokenlevel chunking, a token-budget top-p algorithm, positional reordering, and a formatagnostic query parser. We further design a two-stage fine-tuning recipe for the compressor: Stage 1 builds a general retrieval foundation from NIAH-style data, and Stage 2 extends it with multi-hop and reasoning data for broader long-context task coverage. On InfiniteBench Code-Debug, LongAttnComp matches or exceeds full-context accuracy, substantially outperforms training-free baselines, and transfers across four target models from three families. On LongBench v2, the two-stage recipe largely closes the Stage 1 gap on multi-document reasoning while preserving Code-Debug performance.",
+        "identifiers": [
+          "SemanticScholar:c47d5a901d9e325126e2c61d921487399fc6c0b2"
+        ],
+        "semantic_scholar_id": "c47d5a901d9e325126e2c61d921487399fc6c0b2",
+        "canonical_id": "arXiv:2606.01336",
+        "arxiv_id": "2606.01336",
+        "doi": "10.48550/arXiv.2606.01336",
+        "authors": [
+          "Meng-Meng Ji",
+          "R. Raju",
+          "J. Li",
+          "Chenning Wu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 185,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2607.19712",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2607.19712",
+        "id:SemanticScholar:8c8bfceed6eb96353e38003f7ce683db6db85d6a",
+        "id:arXiv:2607.19712",
+        "title:how fast can reward models score a systems study of c and pytorch inference runtimes for rlhf",
+        "url:https://arxiv.org/abs/2607.19712"
+      ],
+      "record": {
+        "title": "How Fast Can Reward Models Score? A Systems Study of C++ and PyTorch Inference Runtimes for RLHF",
+        "source_url": "https://arxiv.org/abs/2607.19712",
+        "year": 2026,
+        "published": "2026-07-22",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "In RLHF pipelines, reward scoring blocks policy updates. Slow scoring bottlenecks the entire loop, since no update runs until every rollout gets a score. And yet most setups just default to PyTorch eager mode or torch.compile, no one checks if that's actually fastest. Scoring itself is small. Rollout generation eats far more of a typical RLHF step. But scoring and generation fight over the same CPU and GPU resources, so a faster scoring engine doesn't shrink step time on its own. It mainly frees up capacity generation can use instead. We built a native C++ inference engine on ONNX Runtime. First step: confirm correctness. Output matched the PyTorch reference to 5.7 x 10^-6 on CPU and 4.2 x 10^-3 on GPU, close enough to trust. Then we tested it against PyTorch eager mode, torch.compile, and FastAPI, on both CPU and GPU. CPU was decisive. Our engine beat every baseline, confidence intervals didn't even overlap. GPU gave a different view: we beat PyTorch and FastAPI, but torch.compile came out ahead. Further testing traced the speedup to ONNX Runtime itself, not C++ as a language. And batching strategy mattered more than either the language or the runtime choice, more than we expected. The results are from repeated, independent runs, since single runs just aren't reliable enough to trust.",
+        "identifiers": [
+          "SemanticScholar:8c8bfceed6eb96353e38003f7ce683db6db85d6a"
+        ],
+        "semantic_scholar_id": "8c8bfceed6eb96353e38003f7ce683db6db85d6a",
+        "canonical_id": "arXiv:2607.19712",
+        "arxiv_id": "2607.19712",
+        "doi": "10.48550/arXiv.2607.19712",
+        "authors": [
+          "Venkata Naga Sai Vishnu Rohit Pulipaka",
+          "Anish Katta",
+          "Deva Rohit Reddy Peddireddy"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 133,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2609.16841",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2609.16841",
+        "id:SemanticScholar:48e3f7da14d7c415052a2302a686691c02117f0e",
+        "id:arXiv:2609.16841",
+        "title:stacktok accelerating vlms inference with budgetadaptive visual token selection",
+        "url:https://arxiv.org/abs/2609.16841"
+      ],
+      "record": {
+        "title": "StackTok: Accelerating VLMs Inference with Budget-Adaptive Visual Token Selection",
+        "source_url": "https://arxiv.org/abs/2609.16841",
+        "year": 2026,
+        "published": "2026-09-15",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Increasing image resolution produces ever-longer visual-token sequences in vision-language models (VLMs), substantially raising their inference cost. To reduce this overhead without retraining, existing methods select compact token subsets that prioritize query relevance, visual coverage, or a fixed trade-off between them. The appropriate balance, however, varies across queries and token budgets: localized questions favor relevance, whereas holistic questions demand broader visual coverage. We introduce StackTok, a training-free selector that treats query relevance as the objective and visual coverage as budget-calibrated support. StackTok builds a size-indexed coverage reference from a coverage-only greedy sequence and adjusts its support target using query--vision affinity entropy. A reference-gated interleaved selection policy then switches between relevance- and coverage-oriented additions according to the current subset's support deficit. For high-resolution inputs, StackTok allocates one shared token budget across crops according to the combined marginal gain of locally nominated tokens. Evaluated with five VLMs over ten distinct image-understanding benchmarks, StackTok ranks first among training-free selectors in every tested model--budget setting. On high-resolution LLaVA-NeXT-7B, it retains 95.26% of full-token performance with only 160 of 2{,}880 (5.6%) visual tokens.",
+        "identifiers": [
+          "SemanticScholar:48e3f7da14d7c415052a2302a686691c02117f0e"
+        ],
+        "semantic_scholar_id": "48e3f7da14d7c415052a2302a686691c02117f0e",
+        "canonical_id": "arXiv:2609.16841",
+        "arxiv_id": "2609.16841",
+        "doi": "10.48550/arXiv.2609.16841",
+        "authors": [
+          "Zhen-Bin Wang",
+          "Lei Zhang",
+          "Li-Tuan Wang",
+          "Wei Huang",
+          "Yan Wang",
+          "Zhen-Wei Zhang"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 78,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1145/3767308.3836530",
+      "identity_tokens": [
+        "id:DOI:10.1145/3767308.3836530",
+        "id:SemanticScholar:1c403b99b39d969b8738b5627c4df57efbec0e2f",
+        "title:attention switch is all you need collaborative token and kv compression for long video inference in hybrid mllms",
+        "url:https://doi.org/10.1145/3767308.3836530"
+      ],
+      "record": {
+        "title": "Attention Switch is All You Need: Collaborative Token and KV Compression for Long Video Inference in Hybrid MLLMs",
+        "source_url": "https://doi.org/10.1145/3767308.3836530",
+        "year": 2026,
+        "published": "2026-11-09",
+        "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Multimodal Large Language Models (MLLMs) often adopt a hybrid Mamba-Transformer architecture to balance accuracy and inference efficiency. However, when processing long-video inputs, the interdependence between Mamba and Transformer layers renders traditional optimization techniques ineffective, as they are designed exclusively for single-architecture models. In this paper, we observe that Mamba and Transformer exhibit both consistent and complementary behaviors during inference. Building on these novel observations, we propose DeltaInfer, an attention-switch ?-guided collaborative compression framework for efficient inference. DeltaInfer operates in two stages. It first performs frame-level semantic condensation in Mamba layers to prune redundant backgrounds. It then selectively skips token-level Key-Value (KV) generation in Transformer layers for tokens whose semantics have been already encoded in Mamba's hidden states. This design jointly reduces prefill FLOPs and KV cache memory footprints. Both stages measure importance using the built-in parameter ?, which is natively available in Mamba layers, and therefore require neither auxiliary model inference nor attention-matrix materialization, unlike conventional attention-guided approaches. The importance threshold as a hyperparameter is adaptively determined in a data-driven manner, to ensure generalization. Extensive experiments on three hybrid MLLMs across five video understanding benchmarks demonstrate that DeltaInfer achieves 1.92× end-to-end acceleration and a 63.5% reduction in peak GPU memory, while reducing model-level average accuracy by less than 0.15 percentage points. DeltaInfer establishes a plug-and-play paradigm for efficient long-video inference in hybrid MLLMs.",
+        "identifiers": [
+          "SemanticScholar:1c403b99b39d969b8738b5627c4df57efbec0e2f"
+        ],
+        "semantic_scholar_id": "1c403b99b39d969b8738b5627c4df57efbec0e2f",
+        "doi": "10.1145/3767308.3836530",
+        "canonical_id": "DOI:10.1145/3767308.3836530",
+        "authors": [
+          "Fan Li",
+          "Yu Gu",
+          "Zhi-Gang Wang",
+          "Zheng-Hao Liu",
+          "Fang-Ling Leng",
+          "Xiao-Hua Li",
+          "Fang-Fang Li",
+          "Ge Yu",
+          "Yang Xiang"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 23,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:cca556a7b2d7fb2b8687d8697c18444e54c3802d929585a9cf8a8b4d309b6dc6",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

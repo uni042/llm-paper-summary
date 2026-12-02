@@ -1,0 +1,490 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-b7c1a25912556990-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-b7c1a2591255",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2603.30035",
+    "arXiv:2607.23913",
+    "arXiv:2610.22695",
+    "arXiv:2611.10418",
+    "arXiv:2611.16072"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 5,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "da8bce9be9d6ea9ed7b921168b0e8b8d9e9b41bb",
+  "raw_search_result_count": 5,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 5,
+  "provider_progress": {
+    "requested_count": 5,
+    "status_counts": {
+      "allowed": 5,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-02T08:48:05.395951+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2603.30035",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2607.23913",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2610.22695",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.10418",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.16072",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Reward-Based Online LLM Routing via NeuralUCB",
+      "source_url": "https://arxiv.org/abs/2603.30035",
+      "year": 2026,
+      "published": "2026-03-31",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "This study investigates the use of NeuralUCB for cost-aware large language model (LLM) routing. Existing routing approaches can be broadly grouped into supervised routing methods and partial-feedback methods, each with different tradeoffs in efficiency and adaptivity. We implement a NeuralUCB-based routing policy and evaluate it on RouterBench under a simulated online setting. Experimental results show that the proposed method consistently outperforms random and min-cost baselines in utility reward. Compared with the max-quality reference, our method achieves substantially lower inference cost while maintaining competitive reward. These findings suggest that NeuralUCB is a promising approach for cost-aware LLM routing, while also highlighting remaining challenges in action discrimination and exploration.",
+      "identifiers": [
+        "SemanticScholar:9663e29f1f3ad229edf10acac279eb0a8fb6b64d"
+      ],
+      "semantic_scholar_id": "9663e29f1f3ad229edf10acac279eb0a8fb6b64d",
+      "canonical_id": "arXiv:2603.30035",
+      "arxiv_id": "2603.30035",
+      "doi": "10.48550/arXiv.2603.30035",
+      "authors": [
+        "Ming-Hua Tsai",
+        "Phat Tran"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 246,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "GOTS: Greedy Orthogonal Token Selection for High-Resolution Vision-Language Models",
+      "source_url": "https://arxiv.org/abs/2607.23913",
+      "year": 2026,
+      "published": "2026-07-27",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Modern vision-language models (VLMs) increasingly rely on dynamic or high-resolution visual encoding, producing thousands of visual tokens that substantially increase downstream language-model inference cost. Existing token-reduction methods assess token utility through token-wise importance, query relevance, coverage, pairwise diversity, or subset-level objectives. Our key insight is to view visual token reduction through selected-span complementarity: instead of scoring a token in isolation or through pairwise relations, we assess how much of its feature is orthogonal to the span of the already retained subset. Based on this perspective, we propose Greedy Orthogonal Token Selection (GOTS), a training-free and query-agnostic method. At each step, GOTS selects the token with the largest residual energy orthogonal to the current retained span. This rule exactly maximizes the one-step augmented Gram determinant among candidate additions, giving each greedy step a precise local geometric guarantee for subset expansion. Across five high-resolution VLM backbones from the Qwen-VL and InternVL families and eleven diverse benchmarks, GOTS achieves higher average performance retention than the strongest evaluated baselines, and a controlled OCRBench study shows that it reduces model-side time-to-first-token after accounting for selection overhead. Code is available at https://github.com/newLLing/GOTS.",
+      "identifiers": [
+        "SemanticScholar:fb64ca2f849800e5067b6084eab3112853c95004"
+      ],
+      "semantic_scholar_id": "fb64ca2f849800e5067b6084eab3112853c95004",
+      "canonical_id": "arXiv:2607.23913",
+      "arxiv_id": "2607.23913",
+      "doi": "10.48550/arXiv.2607.23913",
+      "authors": [
+        "Jun Ling",
+        "Tao Huang",
+        "Junzhuo Liu",
+        "Bowen Tang",
+        "Peng Wang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 128,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Chance-Constrained Personalized LLM Routing with Online Preference Learning",
+      "source_url": "https://arxiv.org/abs/2610.22695",
+      "year": 2026,
+      "published": "2026-10-15",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "We study personalized LLM routing, where a router selects among heterogeneous models with different costs and capabilities. The router must minimize cumulative inference cost while ensuring reliable realized response quality, even though user preferences are unknown and must be learned from feedback during deployment. We formulate this problem as a constrained contextual bandit and develop an algorithm that learns preferences while balancing cost and quality. Under a logistic preference model and a strict-feasibility condition, we establish sublinear expected cost regret relative to an optimal stationary randomized contextual oracle and a high-probability guarantee on realized cumulative satisfaction. The framework extends beyond LLM routing to broader online model-selection problems with reliability requirements.",
+      "identifiers": [
+        "SemanticScholar:63eb099a3a2e9e8a769b4ad3dff312b814fbd8c0"
+      ],
+      "semantic_scholar_id": "63eb099a3a2e9e8a769b4ad3dff312b814fbd8c0",
+      "canonical_id": "arXiv:2610.22695",
+      "arxiv_id": "2610.22695",
+      "authors": [
+        "Ameya Anjarlekar",
+        "Rasoul Etesami",
+        "R. Srikant"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 48,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Beyond Query Similarity: Safety-Conditioned Cache Routing for LLM Response Reuse",
+      "source_url": "https://arxiv.org/abs/2611.10418",
+      "year": 2026,
+      "published": "2026-11-07",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Semantic response caching reuses a cached response for a semantically similar query to improve LLM inference efficiency. However, query similarity alone can lead to unsafe reuse when safety conditions change. Existing approaches improve cache safety through stricter similarity checks, context-aware validation, or response verification, yet they may still miss safety conflicts between the cached response and the new request or introduce unnecessary verification overhead. We argue that safe and efficient semantic caching requires a reuse policy that makes the cached response's safety conditions explicit and uses them to guide the reuse decision with a balance between safety and utility. In this paper, we propose SafeCache, a safety-aware framework that separates candidate retrieval from safety approval and formulates semantic response reuse as a safety-conditioned routing problem. SafeCache matches each cached-response condition against the new request and aggregates the per-condition mismatches into an overall risk score. A separate contradiction guard prevents explicit conflicts from being diluted by strong matches. It further estimates matching uncertainty and calibrates the routing policy under a required unsafe-reuse target and a verifier-call budget to choose among direct reuse, selective verification, or regeneration. Experiments show that SafeCache achieves the better safety-utility trade-off among the evaluated baselines, enabling safer response reuse at comparable cache utility.",
+      "identifiers": [
+        "SemanticScholar:731da1c3d8f90c5a2bf931bce6a543b3d620a614"
+      ],
+      "semantic_scholar_id": "731da1c3d8f90c5a2bf931bce6a543b3d620a614",
+      "canonical_id": "arXiv:2611.10418",
+      "arxiv_id": "2611.10418",
+      "authors": [
+        "Shi-Long Pan",
+        "Zhi-Liang Tian",
+        "Wei-Guo Chen",
+        "Zi-Hang Chen",
+        "Dong-Sheng Li"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 25,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "KVPath: Connecting Key-Value Representations Across Transformer Layers",
+      "source_url": "https://arxiv.org/abs/2611.16072",
+      "year": 2026,
+      "published": "2026-11-11",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Transformers typically cache an independent key-value (KV) representation for each token at every layer. Recent work reveals that a token's KV representations across neighboring layers are correlated and contain shared information. We hypothesize that this correlation implies incremental inter-layer changes, which can be effectively captured by low-dimensional deltas. Motivated by this, we propose KVPath, a new KV representation paradigm that connects KV representations across the network depth into a path. The path establishes a full-dimensional base KV at the first layer, while subsequent layers generate low-dimensional delta KVs to update the preceding KV, thereby constructing their own KV states. By caching the base KV once alongside these compact delta KVs, KVPath preserves distinct layer-specific representations without storing full KV states at every layer. We develop two variants of KVPath: KVPath-Residual, which updates vector values via residual addition, and KVPath-Rolling, which progressively updates feature dimensions in a rolling manner. Under matched parameter counts, KVPath reduces KV-cache storage by up to 68\\% for Grouped-Query Attention (GQA) and 55\\% for Multi-Head Latent Attention (MLA), while maintaining or even improving model performance.",
+      "identifiers": [
+        "SemanticScholar:9c250d6309e07b7e4bd579f5658487944205310d"
+      ],
+      "semantic_scholar_id": "9c250d6309e07b7e4bd579f5658487944205310d",
+      "canonical_id": "arXiv:2611.16072",
+      "arxiv_id": "2611.16072",
+      "authors": [
+        "Xuan Luo",
+        "Zhi-Yuan Wang",
+        "Han-Zhong Cao",
+        "Xi-Feng Yan"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 21,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2603.30035",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2603.30035",
+        "id:SemanticScholar:9663e29f1f3ad229edf10acac279eb0a8fb6b64d",
+        "id:arXiv:2603.30035",
+        "title:rewardbased online llm routing via neuralucb",
+        "url:https://arxiv.org/abs/2603.30035"
+      ],
+      "record": {
+        "title": "Reward-Based Online LLM Routing via NeuralUCB",
+        "source_url": "https://arxiv.org/abs/2603.30035",
+        "year": 2026,
+        "published": "2026-03-31",
+        "venue": "arXiv.org",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "This study investigates the use of NeuralUCB for cost-aware large language model (LLM) routing. Existing routing approaches can be broadly grouped into supervised routing methods and partial-feedback methods, each with different tradeoffs in efficiency and adaptivity. We implement a NeuralUCB-based routing policy and evaluate it on RouterBench under a simulated online setting. Experimental results show that the proposed method consistently outperforms random and min-cost baselines in utility reward. Compared with the max-quality reference, our method achieves substantially lower inference cost while maintaining competitive reward. These findings suggest that NeuralUCB is a promising approach for cost-aware LLM routing, while also highlighting remaining challenges in action discrimination and exploration.",
+        "identifiers": [
+          "SemanticScholar:9663e29f1f3ad229edf10acac279eb0a8fb6b64d"
+        ],
+        "semantic_scholar_id": "9663e29f1f3ad229edf10acac279eb0a8fb6b64d",
+        "canonical_id": "arXiv:2603.30035",
+        "arxiv_id": "2603.30035",
+        "doi": "10.48550/arXiv.2603.30035",
+        "authors": [
+          "Ming-Hua Tsai",
+          "Phat Tran"
+        ],
+        "priority": 101,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 101,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 246,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2607.23913",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2607.23913",
+        "id:SemanticScholar:fb64ca2f849800e5067b6084eab3112853c95004",
+        "id:arXiv:2607.23913",
+        "title:gots greedy orthogonal token selection for highresolution visionlanguage models",
+        "url:https://arxiv.org/abs/2607.23913"
+      ],
+      "record": {
+        "title": "GOTS: Greedy Orthogonal Token Selection for High-Resolution Vision-Language Models",
+        "source_url": "https://arxiv.org/abs/2607.23913",
+        "year": 2026,
+        "published": "2026-07-27",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Modern vision-language models (VLMs) increasingly rely on dynamic or high-resolution visual encoding, producing thousands of visual tokens that substantially increase downstream language-model inference cost. Existing token-reduction methods assess token utility through token-wise importance, query relevance, coverage, pairwise diversity, or subset-level objectives. Our key insight is to view visual token reduction through selected-span complementarity: instead of scoring a token in isolation or through pairwise relations, we assess how much of its feature is orthogonal to the span of the already retained subset. Based on this perspective, we propose Greedy Orthogonal Token Selection (GOTS), a training-free and query-agnostic method. At each step, GOTS selects the token with the largest residual energy orthogonal to the current retained span. This rule exactly maximizes the one-step augmented Gram determinant among candidate additions, giving each greedy step a precise local geometric guarantee for subset expansion. Across five high-resolution VLM backbones from the Qwen-VL and InternVL families and eleven diverse benchmarks, GOTS achieves higher average performance retention than the strongest evaluated baselines, and a controlled OCRBench study shows that it reduces model-side time-to-first-token after accounting for selection overhead. Code is available at https://github.com/newLLing/GOTS.",
+        "identifiers": [
+          "SemanticScholar:fb64ca2f849800e5067b6084eab3112853c95004"
+        ],
+        "semantic_scholar_id": "fb64ca2f849800e5067b6084eab3112853c95004",
+        "canonical_id": "arXiv:2607.23913",
+        "arxiv_id": "2607.23913",
+        "doi": "10.48550/arXiv.2607.23913",
+        "authors": [
+          "Jun Ling",
+          "Tao Huang",
+          "Junzhuo Liu",
+          "Bowen Tang",
+          "Peng Wang"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 128,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2610.22695",
+      "identity_tokens": [
+        "id:SemanticScholar:63eb099a3a2e9e8a769b4ad3dff312b814fbd8c0",
+        "id:arXiv:2610.22695",
+        "title:chanceconstrained personalized llm routing with online preference learning",
+        "url:https://arxiv.org/abs/2610.22695"
+      ],
+      "record": {
+        "title": "Chance-Constrained Personalized LLM Routing with Online Preference Learning",
+        "source_url": "https://arxiv.org/abs/2610.22695",
+        "year": 2026,
+        "published": "2026-10-15",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "We study personalized LLM routing, where a router selects among heterogeneous models with different costs and capabilities. The router must minimize cumulative inference cost while ensuring reliable realized response quality, even though user preferences are unknown and must be learned from feedback during deployment. We formulate this problem as a constrained contextual bandit and develop an algorithm that learns preferences while balancing cost and quality. Under a logistic preference model and a strict-feasibility condition, we establish sublinear expected cost regret relative to an optimal stationary randomized contextual oracle and a high-probability guarantee on realized cumulative satisfaction. The framework extends beyond LLM routing to broader online model-selection problems with reliability requirements.",
+        "identifiers": [
+          "SemanticScholar:63eb099a3a2e9e8a769b4ad3dff312b814fbd8c0"
+        ],
+        "semantic_scholar_id": "63eb099a3a2e9e8a769b4ad3dff312b814fbd8c0",
+        "canonical_id": "arXiv:2610.22695",
+        "arxiv_id": "2610.22695",
+        "authors": [
+          "Ameya Anjarlekar",
+          "Rasoul Etesami",
+          "R. Srikant"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 48,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.10418",
+      "identity_tokens": [
+        "id:SemanticScholar:731da1c3d8f90c5a2bf931bce6a543b3d620a614",
+        "id:arXiv:2611.10418",
+        "title:beyond query similarity safetyconditioned cache routing for llm response reuse",
+        "url:https://arxiv.org/abs/2611.10418"
+      ],
+      "record": {
+        "title": "Beyond Query Similarity: Safety-Conditioned Cache Routing for LLM Response Reuse",
+        "source_url": "https://arxiv.org/abs/2611.10418",
+        "year": 2026,
+        "published": "2026-11-07",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Semantic response caching reuses a cached response for a semantically similar query to improve LLM inference efficiency. However, query similarity alone can lead to unsafe reuse when safety conditions change. Existing approaches improve cache safety through stricter similarity checks, context-aware validation, or response verification, yet they may still miss safety conflicts between the cached response and the new request or introduce unnecessary verification overhead. We argue that safe and efficient semantic caching requires a reuse policy that makes the cached response's safety conditions explicit and uses them to guide the reuse decision with a balance between safety and utility. In this paper, we propose SafeCache, a safety-aware framework that separates candidate retrieval from safety approval and formulates semantic response reuse as a safety-conditioned routing problem. SafeCache matches each cached-response condition against the new request and aggregates the per-condition mismatches into an overall risk score. A separate contradiction guard prevents explicit conflicts from being diluted by strong matches. It further estimates matching uncertainty and calibrates the routing policy under a required unsafe-reuse target and a verifier-call budget to choose among direct reuse, selective verification, or regeneration. Experiments show that SafeCache achieves the better safety-utility trade-off among the evaluated baselines, enabling safer response reuse at comparable cache utility.",
+        "identifiers": [
+          "SemanticScholar:731da1c3d8f90c5a2bf931bce6a543b3d620a614"
+        ],
+        "semantic_scholar_id": "731da1c3d8f90c5a2bf931bce6a543b3d620a614",
+        "canonical_id": "arXiv:2611.10418",
+        "arxiv_id": "2611.10418",
+        "authors": [
+          "Shi-Long Pan",
+          "Zhi-Liang Tian",
+          "Wei-Guo Chen",
+          "Zi-Hang Chen",
+          "Dong-Sheng Li"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 25,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.16072",
+      "identity_tokens": [
+        "id:SemanticScholar:9c250d6309e07b7e4bd579f5658487944205310d",
+        "id:arXiv:2611.16072",
+        "title:kvpath connecting keyvalue representations across transformer layers",
+        "url:https://arxiv.org/abs/2611.16072"
+      ],
+      "record": {
+        "title": "KVPath: Connecting Key-Value Representations Across Transformer Layers",
+        "source_url": "https://arxiv.org/abs/2611.16072",
+        "year": 2026,
+        "published": "2026-11-11",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Transformers typically cache an independent key-value (KV) representation for each token at every layer. Recent work reveals that a token's KV representations across neighboring layers are correlated and contain shared information. We hypothesize that this correlation implies incremental inter-layer changes, which can be effectively captured by low-dimensional deltas. Motivated by this, we propose KVPath, a new KV representation paradigm that connects KV representations across the network depth into a path. The path establishes a full-dimensional base KV at the first layer, while subsequent layers generate low-dimensional delta KVs to update the preceding KV, thereby constructing their own KV states. By caching the base KV once alongside these compact delta KVs, KVPath preserves distinct layer-specific representations without storing full KV states at every layer. We develop two variants of KVPath: KVPath-Residual, which updates vector values via residual addition, and KVPath-Rolling, which progressively updates feature dimensions in a rolling manner. Under matched parameter counts, KVPath reduces KV-cache storage by up to 68\\% for Grouped-Query Attention (GQA) and 55\\% for Multi-Head Latent Attention (MLA), while maintaining or even improving model performance.",
+        "identifiers": [
+          "SemanticScholar:9c250d6309e07b7e4bd579f5658487944205310d"
+        ],
+        "semantic_scholar_id": "9c250d6309e07b7e4bd579f5658487944205310d",
+        "canonical_id": "arXiv:2611.16072",
+        "arxiv_id": "2611.16072",
+        "authors": [
+          "Xuan Luo",
+          "Zhi-Yuan Wang",
+          "Han-Zhong Cao",
+          "Xi-Feng Yan"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 21,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:eabe825e2a5561e4c34b9f3d100b660d20168b85bbbb751813a574cacc04b198",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
