@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261203-w06-c34::chunk-0001-of-0002",
+  "reference_main_sha": "397b08c9e2b7bbe640b3c884e8795cb8f585fe9d",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.03985",
+      "identity_tokens": [
+        "arXiv:2509.03985",
+        "https://arxiv.org/abs/2509.03985"
+      ],
+      "title": "NeuroBreak: Unveil Internal Jailbreak Mechanisms in Large Language Models",
+      "reason": "一次要旨はjailbreakの内部機構を層・ニューロン単位で可視化するNeuroBreakという視覚分析システムの提案であり、対象は安全性失敗の診断と解釈である。推論実行・サービング・デコード高速化等のLLM推論システム機構への具体的貢献は要旨に確認できないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2509.03985",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 334
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.08400",
+      "identity_tokens": [
+        "arXiv:2509.08400",
+        "https://arxiv.org/abs/2509.08400"
+      ],
+      "title": "Ubiquitous intelligence via wireless network-driven LLMs evolution",
+      "reason": "一次要旨は無線ネットワーク駆動でLLMが継続的に進化するubiquitous intelligenceという概念パラダイムを提示し、資源制約環境での能力成長を論じるが、推論サービングや実行時メモリ等の具体的な推論システム機構や評価は要旨で不明瞭であり、関連はあるが即Researchの根拠は弱いためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2509.08400",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 335
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.00373",
+      "identity_tokens": [
+        "arXiv:2510.00373",
+        "https://arxiv.org/abs/2510.00373"
+      ],
+      "title": "Combining Large Language Models and Gradient-Free Optimization for Automatic Control Policy Synthesis",
+      "reason": "一次要旨はLLMが生成する記号的制御ポリシーの数値パラメータを勾配なし最適化で分離して調整し制御タスクの報酬とサンプル効率を上げる応用であり、LLM自体の推論実行効率やサービング機構を対象としていないため、LLM推論システムへの直接貢献は確認できない。",
+      "source_url": "https://arxiv.org/abs/2510.00373",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 335
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.08255",
+      "identity_tokens": [
+        "arXiv:2510.08255",
+        "https://arxiv.org/abs/2510.08255"
+      ],
+      "title": "Opponent Shaping in LLM Agents",
+      "reason": "一次要旨はShapeLLMによりLLMエージェントがゲーム環境で相手の学習ダイナミクスを shaping できるかを調べるマルチエージェント学習の研究であり、対象は戦略的相互作用の挙動であって、推論サービング・デコード・メモリ等の推論システム技術ではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2510.08255",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 335
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.05929",
+      "identity_tokens": [
+        "arXiv:2512.05929",
+        "https://arxiv.org/abs/2512.05929"
+      ],
+      "title": "LLM Harms: A Taxonomy and Discussion",
+      "reason": "一次要旨はLLMの危害を開発前・直接出力・悪用・下流応用等のカテゴリで整理するタクソノミーと監査提案であり、リスク分類とガバナンスの議論にとどまる。推論システムの実行機構への技術的貢献は要旨に確認できないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2512.05929",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 336
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/s40747-024-01451-x",
+      "identity_tokens": [
+        "DOI:10.1007/s40747-024-01451-x",
+        "https://doi.org/10.1007/s40747-024-01451-x"
+      ],
+      "title": "Sla-former: conformer using shifted linear attention for audio-visual speech recognition",
+      "reason": "一次要旨は音声映像音声認識向けConformerのsoftmax attentionをshifted linear attentionへ置換しLRS2/LRS3で誤り率を下げる音声認識モデルの研究であり、対象タスクはlip readingを含むAVSRであってLLM推論ではない。線形attentionの効率化も当該音声モデルの範囲にとどまるため対象外とする。",
+      "source_url": "https://doi.org/10.1007/s40747-024-01451-x",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 500
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3658617.3697570",
+      "identity_tokens": [
+        "DOI:10.1145/3658617.3697570",
+        "https://doi.org/10.1145/3658617.3697570"
+      ],
+      "title": "3D-METRO: Deploy Large-Scale Transformer Model on A Chip Using Transistor-Less 3D-Metal-ROM-Based Compute-in-Memory Macro",
+      "reason": "一次要旨は大規模Transformerのメモリウォールに対しトランジスタレス3D-Metal-ROM型compute-in-memoryマクロ3D-METROとlocal recovering unitを提案し、LoRA前提で単一チップへの大規模モデル配置とLLM展開で28倍のエネルギー効率改善を具体的に示しており、LLM推論向けハードウェア配置への直接貢献が確認できるためacceptとする。",
+      "source_url": "https://doi.org/10.1145/3658617.3697570",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 46
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/CyberC62439.2024.00016",
+      "identity_tokens": [
+        "DOI:10.1109/CyberC62439.2024.00016",
+        "https://doi.org/10.1109/CyberC62439.2024.00016"
+      ],
+      "title": "DIFORMER: An Attention-Based IoT Device Identification Method",
+      "reason": "一次要旨はネットワークパケットとattention・残差ネットワークでIoTデバイス識別を行うDIFORMERの提案であり、対象はDDoS等の脅威下でのデバイス同定というセキュリティ応用である。LLM推論システムの実行・メモリ・スケジューリングへの貢献は要旨に確認できないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/CyberC62439.2024.00016",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 113
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/DSN-S65789.2025.00054",
+      "identity_tokens": [
+        "DOI:10.1109/DSN-S65789.2025.00054",
+        "https://doi.org/10.1109/DSN-S65789.2025.00054"
+      ],
+      "title": "Large-Scale AI Infra Reliability: Challenges, Strategies, and Llama 3 Training Experience",
+      "reason": "一次要旨は16K GPUクラスタでのLlama 3学習におけるハードウェア故障の種類・根本原因とAIインフラの信頼性戦略を実地経験として報告するもので、大規模LLM基盤とは関連するが対象は学習ジョブの信頼性であり推論サービングへの具体的適用は要旨に示されないためborderlineとする。",
+      "source_url": "https://doi.org/10.1109/DSN-S65789.2025.00054",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 113
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICASSP49660.2025.10890415",
+      "identity_tokens": [
+        "DOI:10.1109/ICASSP49660.2025.10890415",
+        "https://doi.org/10.1109/ICASSP49660.2025.10890415"
+      ],
+      "title": "Efficient Fusion of Computationally Diverse Modalities Using Chunking and Cross-Attention",
+      "reason": "一次要旨はCREMA-Dでの6クラス感情認識に向け、映像入力をchunk分割して音声とのcross-attentionを行うマルチモーダル融合手法であり、計算量削減も感情認識タスク内の工夫にとどまる。LLM推論システムへの直接の技術的貢献は要旨に確認できないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/ICASSP49660.2025.10890415",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 113
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ICDM59182.2024.00024",
+      "identity_tokens": [
+        "DOI:10.1109/ICDM59182.2024.00024",
+        "https://doi.org/10.1109/ICDM59182.2024.00024"
+      ],
+      "title": "ELiCiT: Effective and Lightweight Lossy Compression of Tensors",
+      "reason": "一次要旨は特徴ベースのindexモデルとクラスタリング量子化で高速なlossyテンソル圧縮ELiCiTを提案しニューラルネットワーク圧縮への拡張も示すが、主対象は汎用テンソルの保存・伝送圧縮でありLLM推論時の重み・KVキャッシュ等への具体的適用と評価は要旨で薄いためborderlineとする。",
+      "source_url": "https://doi.org/10.1109/ICDM59182.2024.00024",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 114
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ICECS66544.2025.11270824",
+      "identity_tokens": [
+        "DOI:10.1109/ICECS66544.2025.11270824",
+        "https://doi.org/10.1109/ICECS66544.2025.11270824"
+      ],
+      "title": "Integer Quantization of Nonlinear Operations towards Hardware-Friendly ViTs",
+      "reason": "一次要旨はViTのSoftmax・LayerNorm・GELU等の非線形演算を整数演算へ再定式化する完全整数量子化を提案しImageNetのDeiT/ViT/Swinで精度損失が小さいことを示すが、対象は画像ViTのエッジ展開でありLLMでの検証やLLM推論特有の機構は要旨に確認できないためborderlineとする。",
+      "source_url": "https://doi.org/10.1109/ICECS66544.2025.11270824",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 114
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICTAI66417.2025.00112",
+      "identity_tokens": [
+        "DOI:10.1109/ICTAI66417.2025.00112",
+        "https://doi.org/10.1109/ICTAI66417.2025.00112"
+      ],
+      "title": "Training Generative Judge with Hard Negative Mining: A Metric Learning Perspective",
+      "reason": "一次要旨はLLM-as-a-Judgeの学習においてGRPOとmargin ranking lossの等価性を示しhard negative miningで生成型judgeを訓練する手法であり、対象はjudgeモデルの学習品質であって推論実行の高速化・メモリ削減等の推論システム機構ではないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/ICTAI66417.2025.00112",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 114
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ISQED65160.2025.11014389",
+      "identity_tokens": [
+        "DOI:10.1109/ISQED65160.2025.11014389",
+        "https://doi.org/10.1109/ISQED65160.2025.11014389"
+      ],
+      "title": "Energy-Aware DNN Task Scheduling with Dynamic Batching and Frequency Adjustment",
+      "reason": "一次要旨はエネルギー・メモリ・締切制約下でDNN推論タスクに対しバッチサイズ動的調整・並行実行・GPU周波数調整を行うエネルギー配慮型スケジューラをCIFARで評価するもので、推論スケジューリングとは関連するが対象は汎用DNNの小規模画像タスクでありLLMサービングへの適用は要旨に示されないためborderlineとする。",
+      "source_url": "https://doi.org/10.1109/ISQED65160.2025.11014389",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 115
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/TNSE.2026.3695132",
+      "identity_tokens": [
+        "DOI:10.1109/TNSE.2026.3695132",
+        "https://doi.org/10.1109/TNSE.2026.3695132"
+      ],
+      "title": "Gsched: Coordinated Flow-Control and Priority Scheduling for DNN Training in AI Cluster",
+      "reason": "一次要旨はマルチテナントクラウドでの分散DNN学習が生む長時間フローをDSCP/SPQの優先度スケジューリングでインターリーブするGschedであり、対象は学習通信の競合解消に限られる。推論への具体的適用は要旨に確認できず学習単独の高速化は凍結範囲のため対象外とする。",
+      "source_url": "https://doi.org/10.1109/TNSE.2026.3695132",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 115
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.18653/v1/2025.mathnlp-main.11",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2025.mathnlp-main.11",
+        "https://doi.org/10.18653/v1/2025.mathnlp-main.11"
+      ],
+      "title": "Logically Constrained Decoding",
+      "reason": "一次要旨は正規表現や文脈自由文法による構文的制約デコードを拡張し、チェスの合法手や命題resolutionの健全なステップといった形式的・論理的制約を満たすようLLMのデコード出力を制約する手法を実装・実証しており、LLMのデコード機構への直接の技術的貢献が具体的に確認できるためacceptとする。",
+      "source_url": "https://doi.org/10.18653/v1/2025.mathnlp-main.11",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 115
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.24963/ijcai.2025/589",
+      "identity_tokens": [
+        "DOI:10.24963/ijcai.2025/589",
+        "https://doi.org/10.24963/ijcai.2025/589"
+      ],
+      "title": "Integrating Independent Layer-Wise Rank Selection with Low-Rank SVD Training for Model Compression: A Theory-Driven Approach",
+      "reason": "一次要旨は理論的な損失誤差 bound に基づく層別rank選択を低ランクSVD学習過程へ統合しモデル圧縮と精度の両立を図る手法であり、LLMの巨大化を動機に挙げるものの主眼はfine-tuning/re-training時の圧縮学習であり、推論時の圧縮展開としての具体的評価は要旨で薄いためborderlineとする。",
+      "source_url": "https://doi.org/10.24963/ijcai.2025/589",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 116
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2211.16703",
+      "identity_tokens": [
+        "arXiv:2211.16703",
+        "https://arxiv.org/abs/2211.16703"
+      ],
+      "title": "An Efficient Split Fine-tuning Framework for Edge and Cloud Collaborative Learning",
+      "reason": "一次要旨はエッジとクラウドで事前学習モデルをfine-tuningするsplit fine-tuning枠組みであり、行列分解による中間出力圧縮で通信量を96倍削減する効果も学習時の協調学習を対象とする。推論実行への具体的適用は要旨に確認できず学習単独の効率化は凍結範囲のため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2211.16703",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 116
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2406.06069",
+      "identity_tokens": [
+        "arXiv:2406.06069",
+        "https://arxiv.org/abs/2406.06069"
+      ],
+      "title": "PointABM:Integrating Bidirectional State Space Model with Multi-Head Self-Attention for Point Cloud Analysis",
+      "reason": "一次要旨は3D点群解析向けに双方向state space modelとmulti-head self-attentionを統合したPointABMのモデルアーキテクチャ提案であり、対象は点群の局所・大域特徴抽出という認識タスクである。LLM推論システムへの貢献は要旨に確認できないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2406.06069",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 116
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2407.08108",
+      "identity_tokens": [
+        "arXiv:2407.08108",
+        "https://arxiv.org/abs/2407.08108"
+      ],
+      "title": "CADC: Encoding User-Item Interactions for Compressing Recommendation Model Training Data",
+      "reason": "一次要旨は推薦モデルの学習データについてuser-item相互作用履歴を行列分解で埋め込みへ取り込んだ後にランダムサンプリングで圧縮するCADCであり、対象はDLRMの学習データ量削減である。LLM推論や推薦モデルの推論実行機構への貢献は要旨に確認できないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2407.08108",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 117
+    }
+  ],
+  "parent_run_key": "muse-20261203-w06-c34",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 24
+}

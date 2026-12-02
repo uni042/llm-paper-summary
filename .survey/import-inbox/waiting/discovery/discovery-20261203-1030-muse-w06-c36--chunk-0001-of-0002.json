@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261203-w06-c36::chunk-0001-of-0002",
+  "reference_main_sha": "397b08c9e2b7bbe640b3c884e8795cb8f585fe9d",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2511.13488",
+      "identity_tokens": [
+        "arXiv:2511.13488",
+        "https://arxiv.org/abs/2511.13488"
+      ],
+      "title": "InterMoE: Individual-Specific 3D Human Interaction Generation via Dynamic Temporal-Selective MoE",
+      "reason": "一次要旨では3D人間インタラクション生成が目的で、Dynamic Temporal-Selective MoEのルーティングもテキスト意味とモーション文脈で時間的モーション特徴を専門家へ振り分ける生成機構である。LLM推論の実行・メモリ・デコードへの適用は確認できないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2511.13488",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 345
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2511.23476",
+      "identity_tokens": [
+        "arXiv:2511.23476",
+        "https://arxiv.org/abs/2511.23476"
+      ],
+      "title": "Thinking by Doing: Building Efficient World Model Reasoning in LLMs via Multi-turn Interaction",
+      "reason": "一次要旨はLLMエージェントの世界モデル推論を多ターン相互作用と報酬リスケーリングで内在化する学習・推論様式の研究であり、効率の対象は相互作用の冗長削減という能力面である。サービングやデコード等の推論システム機構への貢献は確認できないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2511.23476",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 345
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.21778",
+      "identity_tokens": [
+        "arXiv:2512.21778",
+        "https://arxiv.org/abs/2512.21778"
+      ],
+      "title": "Scene-VLM: Multimodal Video Scene Segmentation via Vision-Language Models",
+      "reason": "一次要旨は長尺動画を意味的に一貫したシーンへ分割するScene-VLMのファインチューニング枠組みで、フレーム・転写・メタデータのマルチモーダル推論は動画理解タスク自体が目的である。LLM推論システムへの技術的貢献は確認できないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2512.21778",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 345
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "SemanticScholar:7a1ad871ad53bf6dc201101f7d2f59e1ebc2f61c",
+      "identity_tokens": [
+        "SemanticScholar:7a1ad871ad53bf6dc201101f7d2f59e1ebc2f61c",
+        "https://www.semanticscholar.org/paper/7a1ad871ad53bf6dc201101f7d2f59e1ebc2f61c"
+      ],
+      "title": "T WIN KV: A C OMPOSABLE R EPAIR P ASS FOR KV C ACHE E VICTION VIA P AIRWISE K EY R EDUNDANCY",
+      "reason": "一次要旨で、長文脈推論のKVキャッシュメモリがボトルネックであることを前提に、キー同士の近重複（twin）による冗長性信号で既存エビクションポリシーの保持集合を監査し、孤児トークンと冗長ドナーを予算不変で入れ替える学習不要・attention不要のTwinKV修復パスを具体的に提案し、LongBench等で既存ポリシーへの合成効果を評価している。KVキャッシュエビクションへの直接の技術的貢献が確認できるためacceptとする。",
+      "source_url": "https://www.semanticscholar.org/paper/7a1ad871ad53bf6dc201101f7d2f59e1ebc2f61c",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 3
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:cc1db851e3881be28564aca2ef0fecae133c45a1",
+      "identity_tokens": [
+        "SemanticScholar:cc1db851e3881be28564aca2ef0fecae133c45a1",
+        "https://www.semanticscholar.org/paper/cc1db851e3881be28564aca2ef0fecae133c45a1"
+      ],
+      "title": "Boosting coherence of language models",
+      "reason": "一次要旨では、遠方単語の効果を次トークン予測へ強めるcoherence boostingという推論時手続き（文脈長条件付き分布のlog-linear混合）を提案するが、狙いは生成文の長距離一貫性という品質改善であり、推論の速度・メモリ・スループット等のシステム効率への貢献は要旨に示されない。デコード手続きとして関連はあるが推論システムへの貢献が薄いためborderlineとする。",
+      "source_url": "https://www.semanticscholar.org/paper/cc1db851e3881be28564aca2ef0fecae133c45a1",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 15
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:18d3f9cf077dca8736001d28847930627e1064c3",
+      "identity_tokens": [
+        "SemanticScholar:18d3f9cf077dca8736001d28847930627e1064c3",
+        "https://www.semanticscholar.org/paper/18d3f9cf077dca8736001d28847930627e1064c3"
+      ],
+      "title": "Better Call SoL: Enhancing GPUs with a Sea-of-LUTs Core",
+      "reason": "一次要旨ではGPUへSea-of-LUTsコアを同居させカスタム演算子やデータフローを動的再構成で実行し、Softmax等のオフロードで1.34倍性能・エネルギー削減を示すが、対象はGEMM系を含む汎用GPUワークロードでありLLM推論固有の機構ではない。一般ハードウェア加速として関連するがLLM推論システムへの直接性が弱いためborderlineとする。",
+      "source_url": "https://www.semanticscholar.org/paper/18d3f9cf077dca8736001d28847930627e1064c3",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 33
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/HiPCW66559.2025.00021",
+      "identity_tokens": [
+        "DOI:10.1109/HiPCW66559.2025.00021",
+        "https://doi.org/10.1109/HiPCW66559.2025.00021"
+      ],
+      "title": "Evaluating CXL Memory Pooling for Scalable LLM Inference",
+      "reason": "一次要旨で、長文脈LLM推論のボトルネックがKVキャッシュ容量と帯域であることを明示し、HBM超過時の再計算・オフロードの代替としてCXL 3.xメモリプーリングを階層メモリとして検討、アクセラレータあたりスループット対文脈長の解析モデルで適用条件を評価している。LLM推論の階層メモリ／オフロードの計測・評価として直接の貢献が確認できるためacceptとする。",
+      "source_url": "https://doi.org/10.1109/HiPCW66559.2025.00021",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 37
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/IPCCC66453.2025.11304692",
+      "identity_tokens": [
+        "DOI:10.1109/IPCCC66453.2025.11304692",
+        "https://doi.org/10.1109/IPCCC66453.2025.11304692"
+      ],
+      "title": "Towards Profits Optimization in LLM Inference Model Deployment at the Network Edge",
+      "reason": "一次要旨では、ロボット・ドローン向けにネットワークエッジでLLM推論を行うため、高精度LLMを単一エッジサーバへ置けない問題をProfit-Centric Inference Chain Deploymentとして定式化し、サブモジュールの配置先を選ぶLMP-InCDアルゴリズムを提案している。分散LLM推論の配置・デプロイメント最適化への直接の貢献が確認できるためacceptとする。",
+      "source_url": "https://doi.org/10.1109/IPCCC66453.2025.11304692",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 46
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3680207.3765655",
+      "identity_tokens": [
+        "DOI:10.1145/3680207.3765655",
+        "https://doi.org/10.1145/3680207.3765655"
+      ],
+      "title": "Poster: Coda: Context-aware Acceleration for Distributed LLM Decoding in Edge",
+      "reason": "一次要旨で、損失のあるエッジネットワークでの分散LLMデコードが頻繁な同期で劣化する問題に対し、プリフィル段階で文脈ごとのニューロングループ活性化の疎パターンを特定しマッピングを更新してデコード同期を緩和するCodaを提案し、最大5.62倍の高速化を示している。分散推論デコード加速への直接の貢献が確認できるためacceptとする。",
+      "source_url": "https://doi.org/10.1145/3680207.3765655",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 46
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3737902.3768359",
+      "identity_tokens": [
+        "DOI:10.1145/3737902.3768359",
+        "https://doi.org/10.1145/3737902.3768359"
+      ],
+      "title": "Large Language Models on Mobile Devices: A Measurement Study of Single- and Multi-Instance Execution",
+      "reason": "一次要旨は、Android端末上でllama.cppとMNNという推論エンジンを用い、Llama 3.2 1B/3Bの4/6/8ビット量子化条件で単一・複数インスタンス実行のデコードスループット、トークンあたり時間、メモリ・CPU/GPU使用率を計測した測定研究である。オンデバイスLLM推論の計測として直接の貢献が確認できるためacceptとする。",
+      "source_url": "https://doi.org/10.1145/3737902.3768359",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 55
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/IECON55916.2024.10905965",
+      "identity_tokens": [
+        "DOI:10.1109/IECON55916.2024.10905965",
+        "https://doi.org/10.1109/IECON55916.2024.10905965"
+      ],
+      "title": "A 77.79 GOPs/W Retentive Network FPGA Inference Accelerator with Optimized Workload",
+      "reason": "一次要旨はRetNetと一般DNN向けのFPGA推論アクセラレータで、OBSデータフロー、モデル量子化による並列化、TransformerのKVキャッシュ問題への言及を含むが、対象はLLMではなくRetNet／DNN全般のハードウェア実装である。推論ハードウェアとして関連はあるがLLM推論への直接の貢献が薄いためborderlineとする。",
+      "source_url": "https://doi.org/10.1109/IECON55916.2024.10905965",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 58
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ASE63991.2025.00144",
+      "identity_tokens": [
+        "DOI:10.1109/ASE63991.2025.00144",
+        "https://doi.org/10.1109/ASE63991.2025.00144"
+      ],
+      "title": "Fixing Broken Graphs: LLM-Powered Automatic Code Optimization for DNN Programs",
+      "reason": "一次要旨では、DNNプログラムの計算グラフ捕捉失敗をLLM多エージェントGraphGlueで修復し深層学習コンパイラの推論時最適化利益を得る枠組みを提案するが、貢献の主体はLLMを使ったコード修復であり、LLM自体の推論実行を速くする機構ではない。コンパイラ最適化として関連するが直接性が弱いためborderlineとする。",
+      "source_url": "https://doi.org/10.1109/ASE63991.2025.00144",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 60
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:2268d2fddedd3b21c39fcfa6c9465a0ca649fbd9",
+      "identity_tokens": [
+        "SemanticScholar:2268d2fddedd3b21c39fcfa6c9465a0ca649fbd9",
+        "https://www.semanticscholar.org/paper/2268d2fddedd3b21c39fcfa6c9465a0ca649fbd9"
+      ],
+      "title": "Private and Verifiable Outsourcing of Open-Weight LLM Inference",
+      "reason": "一次要旨相当の公開情報では、オープンウェイトLLM推論を非共謀の悪意あるサーバ対へ秘匿かつ検証可能にアウトソースするプロトコルを提案し、先行する秘匿推論SIGMA比11〜14倍高速・Llama 2-70Bをローカル179MBで利用可能とするが、主目的はプライバシーと検証可能性という暗号プロトコル面であり、推論効率は秘匿推論同士の比較にとどまる。LLM推論の実行形態として関連は強いがシステム効率への貢献が主でないためborderlineとする。",
+      "source_url": "https://www.semanticscholar.org/paper/2268d2fddedd3b21c39fcfa6c9465a0ca649fbd9",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 50
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:0a7878f0e2200ef7d193b83e1504e1739868cb24",
+      "identity_tokens": [
+        "SemanticScholar:0a7878f0e2200ef7d193b83e1504e1739868cb24",
+        "https://www.semanticscholar.org/paper/0a7878f0e2200ef7d193b83e1504e1739868cb24"
+      ],
+      "title": "Spiking Brain Compression: Exploring One-Shot Post-Training Pruning and Quantization for Spiking Neural Networks",
+      "reason": "一次要旨ではスパイキングニューラルネットワーク向けにOptimal Brain Compressionを拡張したSpiking Brain Compressionで、スパイク列ベース目的関数のHessianによりワンショットのプルーニングと量子化を行う。対象はニューロモルフィックハードウェア上のSNNであり、LLM推論への適用は確認できないため対象外とする。",
+      "source_url": "https://www.semanticscholar.org/paper/0a7878f0e2200ef7d193b83e1504e1739868cb24",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 50
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/AIMLSystems67835.2025.11331297",
+      "identity_tokens": [
+        "DOI:10.1109/AIMLSystems67835.2025.11331297",
+        "https://doi.org/10.1109/AIMLSystems67835.2025.11331297"
+      ],
+      "title": "Scalable Inference Architectures for Operationalizing AI/ML in Enterprise Systems",
+      "reason": "公開された会議情報と関連版の要旨では、Salesforceの企業システムで複合AIシステムの推論基盤をサーバレス実行・動的オートスケーリング等で運用し尾部レイテンシやコストの改善を報告する実運用研究であり、対象はLLM固有ではなくAI/ML全般のエンタープライズ運用である。推論基盤として関連はあるが技術機構の具体性とLLM直接性が弱いためborderlineとする。",
+      "source_url": "https://doi.org/10.1109/AIMLSystems67835.2025.11331297",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 57
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/GCWCN66157.2025.11448523",
+      "identity_tokens": [
+        "DOI:10.1109/GCWCN66157.2025.11448523",
+        "https://doi.org/10.1109/GCWCN66157.2025.11448523"
+      ],
+      "title": "Parameter-Efficient Reinforcement Learning for LLM Summarization: A LoRA and DPO Hybrid Approach",
+      "reason": "一次要旨はccdv/arxiv-summarizationでの要約モデルをLoRAファインチューニングとDPOで訓練効率・推論能力を改善する研究であり、注意機構の変更も学習スループット目的である。要約タスクの学習が主目的で、LLM推論システムへの貢献は確認できないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/GCWCN66157.2025.11448523",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 61
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/GLOBECOM52923.2024.10901625",
+      "identity_tokens": [
+        "DOI:10.1109/GLOBECOM52923.2024.10901625",
+        "https://doi.org/10.1109/GLOBECOM52923.2024.10901625"
+      ],
+      "title": "Enhancing Deep Learning-Based CSI Feedback in Noisy Channels with a Soft Variational Approach",
+      "reason": "一次要旨はmassive MIMOのCSIフィードバックを深層結合ソースチャネル符号化とsoft variational手法で雑音チャネル下に改善する無線通信の研究である。LLM推論システムとの接点は確認できないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/GLOBECOM52923.2024.10901625",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 61
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/IIP57348.2022.00085",
+      "identity_tokens": [
+        "DOI:10.1109/IIP57348.2022.00085",
+        "https://doi.org/10.1109/IIP57348.2022.00085"
+      ],
+      "title": "A Mongolian-Chinese neural machine translation model based on Transformer’s two-branch gating structure",
+      "reason": "一次要旨はモンゴル語‐中国語のニューラル機械翻訳向けに注意を大域枝と動的畳み込みの局所枝へ分ける二分岐ゲーティングTransformerを設計しBLEU改善を示すもので、翻訳モデル自体の能力が目的である。LLM推論システムへの貢献は確認できないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/IIP57348.2022.00085",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 61
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/IJCNN55064.2022.9892465",
+      "identity_tokens": [
+        "DOI:10.1109/IJCNN55064.2022.9892465",
+        "https://doi.org/10.1109/IJCNN55064.2022.9892465"
+      ],
+      "title": "LRTD: A Low-rank Transformer with Dynamic Depth and Width for Speech Recognition",
+      "reason": "一次要旨は音声認識向け軽量Transformer LRTDで、学習時の行列分解による圧縮と学習後の動的深さ・幅プルーニングでパラメータを2.27倍削減する。対象はASRモデルの学習・圧縮であり、LLM推論への具体的適用は確認できないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/IJCNN55064.2022.9892465",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 62
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ITNEC60942.2024.10733231",
+      "identity_tokens": [
+        "DOI:10.1109/ITNEC60942.2024.10733231",
+        "https://doi.org/10.1109/ITNEC60942.2024.10733231"
+      ],
+      "title": "FAformer: Frequency Analysis Transformer for Multivariate Time Series Forecasting",
+      "reason": "一次要旨は多変量時系列予測向けに多レベル離散ウェーブレット変換で周波数成分へ分解するFAformerを提案するもので、予測タスクのモデル設計が目的である。LLM推論システムへの貢献は確認できないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/ITNEC60942.2024.10733231",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:30:00+09:00",
+      "last_checked_at": "2026-12-03T10:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 62
+    }
+  ],
+  "parent_run_key": "muse-20261203-w06-c36",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 22
+}

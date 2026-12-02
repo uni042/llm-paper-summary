@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "reference_main_sha": "397b08c9e2b7bbe640b3c884e8795cb8f585fe9d",
+  "run_key": "muse-20261203-w06-c32::chunk-0002-of-0002",
+  "record_count": 2,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2412.10663",
+      "identity_tokens": [
+        "arXiv:2412.10663",
+        "https://arxiv.org/abs/2412.10663"
+      ],
+      "title": "Memory-Efficient 4-bit Preconditioned Stochastic Optimization",
+      "reason": "一次要旨はShampooの前処理行列をコレスキー因子の4ビット量子化と誤差フィードバックで省メモリ化する学習用最適化手法であり、対象は大規模学習のオプティマイザのメモリ削減で推論への具体的適用は要旨に示されないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2412.10663",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:20:00+09:00",
+      "last_checked_at": "2026-12-03T10:20:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 110
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3762662",
+      "identity_tokens": [
+        "DOI:10.1145/3762662",
+        "https://doi.org/10.1145/3762662"
+      ],
+      "title": "NeutronAscend: Optimizing GNN Training with Ascend AI Processors",
+      "reason": "Crossrefの一次要旨のNeutronAscendはAscend AIプロセッサのAIコア間負荷不均衡を解消するGNN学習フレームワークであり、対象はグラフニューラルネットワークの学習高速化でLLM推論システムへの直接貢献はないためunrelatedとする。",
+      "source_url": "https://doi.org/10.1145/3762662",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:20:00+09:00",
+      "last_checked_at": "2026-12-03T10:20:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 109
+    }
+  ],
+  "parent_run_key": "muse-20261203-w06-c32",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 22
+}

@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "reference_main_sha": "397b08c9e2b7bbe640b3c884e8795cb8f585fe9d",
+  "run_key": "muse-20261203-w06-c32::chunk-0001-of-0002",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.01698",
+      "identity_tokens": [
+        "arXiv:2506.01698",
+        "https://arxiv.org/abs/2506.01698"
+      ],
+      "title": "When LLMs Team Up: The Emergence of Collaborative Affective Computing",
+      "reason": "一次要旨は感情コンピューティングにおけるLLM協調システムのサーベイであり、専門モデル同士の構造化・自律的協調の分類と課題整理が内容で、推論の実行機構・メモリ・スケジューリング等への技術的貢献は示されないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2506.01698",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:20:00+09:00",
+      "last_checked_at": "2026-12-03T10:20:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 324
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.04734",
+      "identity_tokens": [
+        "arXiv:2506.04734",
+        "https://arxiv.org/abs/2506.04734"
+      ],
+      "title": "Evaluation is All You Need: Strategic Overclaiming of LLM Reasoning Capabilities Through Evaluation Design",
+      "reason": "一次要旨はDeepSeek-R1-Distill系やQwQ-32Bの推論能力ベンチマーク結果が評価条件の微差で大きく変動し過大主張が生じることを実証し評価規範を提唱する研究であり、能力評価の方法論のみで推論システムへの直接貢献はないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2506.04734",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:20:00+09:00",
+      "last_checked_at": "2026-12-03T10:20:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 324
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2508.09473",
+      "identity_tokens": [
+        "arXiv:2508.09473",
+        "https://arxiv.org/abs/2508.09473"
+      ],
+      "title": "NeuronTune: Fine-Grained Neuron Modulation for Balanced Safety-Utility Alignment in LLMs",
+      "reason": "一次要旨のNeuronTuneは攻撃認識帰属で安全・有用性に関わる疎なニューロンを特定しメタ学習で活性を変調する微細粒度の安全-有用性アライメント手法であり、生成時のニューロン介入というモデル内部機構には触れるが目的は安全性調整で推論効率やサービングへの貢献は要旨で確認できないためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2508.09473",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:20:00+09:00",
+      "last_checked_at": "2026-12-03T10:20:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 325
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2508.19202",
+      "identity_tokens": [
+        "arXiv:2508.19202",
+        "https://arxiv.org/abs/2508.19202"
+      ],
+      "title": "Demystifying Scientific Problem-Solving in LLMs by Probing Knowledge and Reasoning",
+      "reason": "一次要旨は科学的推論ベンチマーク群SciReas／SciReas-Proと知識と推論の役割を分離するプロービング枠組みKRUXを提案する評価研究であり、LLMの能力分析のみで推論システムの実行機構への技術的貢献はないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2508.19202",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:20:00+09:00",
+      "last_checked_at": "2026-12-03T10:20:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 325
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.12355",
+      "identity_tokens": [
+        "arXiv:2510.12355",
+        "https://arxiv.org/abs/2510.12355"
+      ],
+      "title": "Fine-grained Analysis of Brain-LLM Alignment through Input Attribution",
+      "reason": "一次要旨は入力帰属によって脳活動とLLMの整合に重要な単語を同定し、次単語予測と脳整合が異なる単語集合に依存することを示す神経科学寄りの分析研究であり、推論システムへの直接貢献はないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2510.12355",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:20:00+09:00",
+      "last_checked_at": "2026-12-03T10:20:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 326
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.17062",
+      "identity_tokens": [
+        "arXiv:2510.17062",
+        "https://arxiv.org/abs/2510.17062"
+      ],
+      "title": "Investigating Thinking Behaviours of Reasoning-Based Language Models for Social Bias Mitigation",
+      "reason": "一次要旨は推論型言語モデルの思考過程で社会的ステレオタイプが集約される失敗様式を分析しプロンプトによる自己レビューでバイアスを緩和する研究であり、対象は公平性・バイアス緩和で推論システムの効率や実行機構への貢献はないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2510.17062",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:20:00+09:00",
+      "last_checked_at": "2026-12-03T10:20:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 326
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/s11042-023-17479-z",
+      "identity_tokens": [
+        "DOI:10.1007/s11042-023-17479-z",
+        "https://doi.org/10.1007/s11042-023-17479-z"
+      ],
+      "title": "Pre-training neural machine translation with alignment information via optimal transport",
+      "reason": "出版社ページの一次要旨は最適輸送で整列情報を生成する事前学習（OTAP）とReformerを軽量化したDR-Reformerによる神経機械翻訳の精度向上が内容であり、対象は翻訳モデルの学習でLLM推論システムへの直接貢献は確認できないためunrelatedとする。",
+      "source_url": "https://doi.org/10.1007/s11042-023-17479-z",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:20:00+09:00",
+      "last_checked_at": "2026-12-03T10:20:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 495
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/TMLCN.2025.3550119",
+      "identity_tokens": [
+        "DOI:10.1109/TMLCN.2025.3550119",
+        "https://doi.org/10.1109/TMLCN.2025.3550119"
+      ],
+      "title": "Randomized Quantization for Privacy in Resource Constrained Machine Learning at-the-Edge and Federated Learning",
+      "reason": "OpenAlexの一次要旨はランダム化量子化を差分プライバシーと統合し、エッジMLと連合学習の通信・計算負荷とプライバシーを両立させる手法であり、量子化技術自体は推論圧縮と関連するが適用先は連合学習の学習過程でLLM推論への具体的な適用は要旨で確認できないためborderlineとする。",
+      "source_url": "https://doi.org/10.1109/TMLCN.2025.3550119",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:20:00+09:00",
+      "last_checked_at": "2026-12-03T10:20:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 495
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3665314.3672281",
+      "identity_tokens": [
+        "DOI:10.1145/3665314.3672281",
+        "https://doi.org/10.1145/3665314.3672281"
+      ],
+      "title": "Heterogeneous Memory Integration and Optimization for Energy-Efficient Multi-Task NLP Edge Inference",
+      "reason": "OpenAlexの一次要旨はモバイルハードウェア上のマルチタスクNLP推論でタスクごとのパラメータ取得によるデータ移動コストが支配的になる問題に対し、異種スクラッチパッドメモリとモデル構造を協調最適化してタスク間パラメータ再利用を最大化しエネルギー・遅延・面積効率を改善する手法を具体的に示しており、エッジ推論のメモリ階層への直接の技術的貢献が確認できるためacceptとする。",
+      "source_url": "https://doi.org/10.1145/3665314.3672281",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:20:00+09:00",
+      "last_checked_at": "2026-12-03T10:20:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 496
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.21437/interspeech.2023-1528",
+      "identity_tokens": [
+        "DOI:10.21437/interspeech.2023-1528",
+        "https://doi.org/10.21437/interspeech.2023-1528"
+      ],
+      "title": "LightClone: Speaker-guided Parallel Subnet Selection for Few-shot Voice Cloning",
+      "reason": "OpenAlexの一次要旨のLightCloneは話者誘導の並列サブネット選択で少数ショット音声クローニングモデルを4倍圧縮し推論を3倍高速化するが、対象はTTS音声クローニングという特定応用のモデルであり、サブネット選択による推論高速化の関連はあるもののLLM推論システムへの貢献は要旨の範囲では限定的なためborderlineとする。",
+      "source_url": "https://doi.org/10.21437/interspeech.2023-1528",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:20:00+09:00",
+      "last_checked_at": "2026-12-03T10:20:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 496
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:3b25b71a9559144e0bd4f6e0007fd4ea49c0bdec",
+      "identity_tokens": [
+        "SemanticScholar:3b25b71a9559144e0bd4f6e0007fd4ea49c0bdec",
+        "https://www.semanticscholar.org/paper/3b25b71a9559144e0bd4f6e0007fd4ea49c0bdec"
+      ],
+      "title": "Effects of Dialogue Corpora Properties on Fine-Tuning a Moshi-Based Spoken Dialogue Model",
+      "reason": "出版社（IWSDS論文PDF）の一次要旨は日本語音声対話コーパスのターン交替特性をNISQAやタイミング指標で分析し、カリキュラム微調整したMoshiベースの全二重対話モデルの振る舞いがコーパス特性で変わることを示す研究であり、学習データと対話挙動の分析が主題で推論システムへの直接貢献はないためunrelatedとする。",
+      "source_url": "https://www.semanticscholar.org/paper/3b25b71a9559144e0bd4f6e0007fd4ea49c0bdec",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:20:00+09:00",
+      "last_checked_at": "2026-12-03T10:20:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 497
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:c1602dda2a41973ad944ab0a816c977b9abd64ef",
+      "identity_tokens": [
+        "SemanticScholar:c1602dda2a41973ad944ab0a816c977b9abd64ef",
+        "https://www.semanticscholar.org/paper/c1602dda2a41973ad944ab0a816c977b9abd64ef"
+      ],
+      "title": "Training With “Paraphrasing the Original Text” Improves Long-Context Performance",
+      "reason": "arXiv版の一次要旨は長文コンテキスト課題の検索能力不足に対し、回答へ原文の言い換えを含める教師あり微調整でLongBench等の性能を上げる学習データ設計であり、対象は学習による能力改善で推論時の実行機構や効率への技術的貢献は示されないためunrelatedとする。",
+      "source_url": "https://www.semanticscholar.org/paper/c1602dda2a41973ad944ab0a816c977b9abd64ef",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:20:00+09:00",
+      "last_checked_at": "2026-12-03T10:20:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 497
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2011.01668",
+      "identity_tokens": [
+        "arXiv:2011.01668",
+        "https://arxiv.org/abs/2011.01668"
+      ],
+      "title": "Towards a Unified Quadrature Framework for Large-Scale Kernel Machines",
+      "reason": "一次要旨は全対称補間則とモンテカルロ無作為化で大規模カーネルマシンの求積近似を効率化する数値計算の枠組みであり、対象はカーネル近似の数理でLLM推論システムへの適用や貢献は要旨に示されないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2011.01668",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:20:00+09:00",
+      "last_checked_at": "2026-12-03T10:20:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 497
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2110.10402",
+      "identity_tokens": [
+        "arXiv:2110.10402",
+        "https://arxiv.org/abs/2110.10402"
+      ],
+      "title": "An Investigation of Enhancing CTC Model for Triggered Attention-based Streaming ASR",
+      "reason": "一次要旨はMask-CTCの事前学習とトリガード注意を組み合わせ低遅延で高精度なストリーミング自動音声認識を実現する研究であり、自己回帰デコードの遅延削減という推論関連の工夫は含むが対象はASRという特定応用でLLM推論システムへの直接貢献は確認できないためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2110.10402",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:20:00+09:00",
+      "last_checked_at": "2026-12-03T10:20:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 498
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2309.16738",
+      "identity_tokens": [
+        "arXiv:2309.16738",
+        "https://arxiv.org/abs/2309.16738"
+      ],
+      "title": "ELIP: Efficient Discriminative Language-Image Pre-training with Fewer Vision Tokens",
+      "reason": "一次要旨のELIPは言語出力の監督で影響の小さい視覚トークンを段階的に剪定・マージし言語画像事前学習の計算・メモリコストを下げる手法であり、トークン削減は推論効率と関連するが主目的は視覚言語モデルの事前学習コスト削減でLLM推論サービングへの適用は要旨で確認できないためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2309.16738",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:20:00+09:00",
+      "last_checked_at": "2026-12-03T10:20:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 498
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2310.10168",
+      "identity_tokens": [
+        "arXiv:2310.10168",
+        "https://arxiv.org/abs/2310.10168"
+      ],
+      "title": "POSTER: DaPPA: A Data-Parallel Programming Framework for Processing-in-Memory Architectures",
+      "reason": "一次要旨のDaPPAはプロセッシング・イン・メモリ（PNM／PUM）向けにデータ並列パターンを単一界面で記述し基板固有のデータ配置・多段タイリングを自動生成するプログラミング枠組みであり、データ移動削減という推論基盤との関連はあるが対象は汎用データ集約ワークロードでLLM推論への具体的貢献はポスター要旨の範囲では不明瞭なためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2310.10168",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:20:00+09:00",
+      "last_checked_at": "2026-12-03T10:20:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 498
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2501.02432",
+      "identity_tokens": [
+        "arXiv:2501.02432",
+        "https://arxiv.org/abs/2501.02432"
+      ],
+      "title": "Swift Cross-Dataset Pruning: Enhancing Fine-Tuning Efficiency in Natural Language Understanding",
+      "reason": "一次要旨のSwift Cross-Dataset PruningはTF-IDF埋め込みと幾何中央値で微調整用データセットを高速に剪定し学習効率を上げる手法であり、対象は微調整の学習データ削減で推論システムへの具体的適用は確認できないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2501.02432",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:20:00+09:00",
+      "last_checked_at": "2026-12-03T10:20:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 499
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.05413",
+      "identity_tokens": [
+        "arXiv:2505.05413",
+        "https://arxiv.org/abs/2505.05413"
+      ],
+      "title": "DPQ-HD: Post-Training Compression for Ultra-Low Power Hyperdimensional Computing",
+      "reason": "一次要旨のDPQ-HDは分解・剪定・量子化を組み合わせ再学習なしで超低電力ハイパーディメンショナルコンピューティングを圧縮し、類似度スコアの逐次評価による省エネ推論も導入するが、対象アーキテクチャはHDCでありLLM／Transformer推論への適用は要旨で確認できないためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2505.05413",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:20:00+09:00",
+      "last_checked_at": "2026-12-03T10:20:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 499
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2505.15960",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2505.15960",
+        "https://doi.org/10.48550/arXiv.2505.15960"
+      ],
+      "title": "Training Step-Level Reasoning Verifiers with Formal Verification Tools",
+      "reason": "arXiv版の一次要旨のFoVerはZ3やIsabelle等の形式検証ツールでステップ単位の誤りラベルを生成しプロセス報酬モデルの学習データを合成する手法であり、対象は推論検証器の学習データ構築で推論システムの実行機構への貢献はないためunrelatedとする。",
+      "source_url": "https://doi.org/10.48550/arXiv.2505.15960",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:20:00+09:00",
+      "last_checked_at": "2026-12-03T10:20:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 109
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2412.08771",
+      "identity_tokens": [
+        "arXiv:2412.08771",
+        "https://arxiv.org/abs/2412.08771"
+      ],
+      "title": "LLaVA-Zip: Adaptive Visual Token Compression with Intrinsic Image Information",
+      "reason": "一次要旨のLLaVA-Zip（DFMR）はマルチモーダルLLMで視覚トークンが最大トークン枠を大量消費し計算需要を増やす問題に対し、特徴マップを動的に圧縮して視覚トークンを削減しトークン容量を解放することで複数画像・動画入力時の性能と処理を改善する手法を具体的に示しており、MLLM推論のトークン削減への直接の技術的貢献が確認できるためacceptとする。",
+      "source_url": "https://arxiv.org/abs/2412.08771",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T10:20:00+09:00",
+      "last_checked_at": "2026-12-03T10:20:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 110
+    }
+  ],
+  "parent_run_key": "muse-20261203-w06-c32",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 22
+}
