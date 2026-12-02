@@ -35,10 +35,15 @@
   "selection_reason": "ブロック単位拡散LLMの直列デコードに対し、自己修正編集を前提にブロックをウェーブフロント並列化し凍結プレフィックスのKVキャッシュ再利用とバッチング詰め込みを両立させ、スループット最大16倍・レイテンシ最大77%削減を示す並列デコード／サービング手法のため。",
   "semantic_scholar_id": "ed5cb7d76a7b6001258d9efd4a6c62696cff4f8f",
   "source_url": "https://arxiv.org/abs/2607.17652",
-  "status": "ready",
+  "status": "superseded",
   "title": "FlowBlock: Wavefront-Parallel Decoding for Self-Correcting Diffusion Language Models",
   "type": "research",
   "venue": "arXiv.org",
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-02T18:04:42+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/22-diffusion-decoding-efficiency/2026-2607.17652-flowblock-wavefront-parallel-decoding-for-self-correcting-diffusion-lang.md",
+  "represented_canonical_id": "arXiv:2607.17652",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

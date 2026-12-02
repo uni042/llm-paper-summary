@@ -24,7 +24,7 @@
 - [10-kv-cache-offload-recomputation](../10-kv-cache-offload-recomputation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（122本）
+## 自動生成の論文一覧（124本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/14-agentic-inference-serving-runtime/)
 
@@ -251,6 +251,10 @@
   実装：[✓](https://github.com/Guodanding/agentweave) ・ リポジトリ内被引用：0  
   集約型配置のブロッキングを、データを単位とする意味保存型のフロー分解と利得と費用を釣り合わせる適応スケジューラで解き、4種のエージェントでスループットを最大1.81倍へ上げる分散サービング方式。
 
+- **2026-09 · [Where Should Agents Live? Energy-Memory Characterization of Agentic AI for the Edge-Cloud Continuum](2026-2609.18283-where-should-agents-live-energy-memory-characterization-of-agentic-ai-fo.md)**  
+  実装：[✓](https://github.com/sensorlab/a-eCAL) ・ リポジトリ内被引用：0  
+  マルチエージェントLLMワークフロー向けのper-bitエネルギー・メモリモデルagentic-eCALを構築し、テキスト通信は全体の0.25%未満で真の支配要因は文脈再プリフィルとKV容量であり、安易な多エージェント化が電力のみ最大23.9倍増大させ得ることを示した。
+
 - **2026-09 · [When Can Agents Forget Their Reasoning? ICLR for Long-Horizon Agent Context Compression](2026-2609.29875-when-can-agents-forget-their-reasoning-iclr-for-long-horizon-agent-conte.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   実行済み推論を代理エントロピーで選んでオンラインに削除する学習不要の圧縮で、260課題の報酬を上げながら入力トークンを25.5パーセント削り、推論が忘れられるのは由来状態が外部化された後だと示した。
@@ -362,6 +366,10 @@
 - **2026-06 · [Libra: Efficient Resource Management for Agentic RL Post-Training](2026-2606.03077-libra-efficient-resource-management-for-agentic-rl-post-training.md)**  
   実装：[✓](https://github.com/NetX-lab/Libra) ・ リポジトリ内被引用：0  
   Libraは、ツール呼び出しを伴う大規模言語モデル（LLM）の強化学習後学習において、軌跡生成（Rollout）と勾配更新（学習）の双方を対象とする資源管理システムである。原著の最大改善はパイプライン処理能力4.2倍、報酬収束までの実時間2.7倍であり、初版の3.0倍・2.5倍と混同してはならない。
+
+- **2026-05 · [Share More, Search Less: Collaborative Parallel Thinking for Efficient Test-Time Scaling](2026-2605.27030-share-more-search-less-collaborative-parallel-thinking-for-efficient-tes.md)**  
+  実装：[✓](https://github.com/WangXinglin/CPT) ・ リポジトリ内被引用：0  
+  並列Test-Time Scalingでの重複再探索を解消するため、固定ステップ境界で簡潔な中間知見を抽出・重複排除して共有配信し適応スケジュール制御する学習不要枠組みCPTにより、数学推論での精度–遅延パレートフロンティアを向上させた。
 
 - **2026-05 · [MemReread: Enhancing Agentic Long-Context Reasoning via Memory-Guided Rereading](2026-2605.10268-memreread-enhancing-agentic-long-context-reasoning-via-memory-guided-rer.md)**  
   実装：[✓](https://github.com/iiGray/MemReread) ・ リポジトリ内被引用：0  

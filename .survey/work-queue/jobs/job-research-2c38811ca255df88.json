@@ -35,10 +35,15 @@
   "selection_reason": "Dual-Slotはループ型言語モデルの逐次ループ依存を潜在スロットと予測スロットへ再編し、自己回帰デコードのレイテンシ要因である逐次モジュール呼び出しを並列化しつつ、密・MoEモデルで通常デコードの93〜99%のスループットを保持すると示しており、LLM推論実行への直接貢献が確認できるためacceptとする。",
   "semantic_scholar_id": "8990bc0408f77775f2098670855c2353a9574204",
   "source_url": "https://arxiv.org/abs/2610.25086",
-  "status": "ready",
+  "status": "superseded",
   "title": "Dual-Slot: From Serial Loops to Parallel Slots in Language Models",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-02T18:04:42+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/20-linear-recurrent-language-models/2026-2610.25086-dual-slot-from-serial-loops-to-parallel-slots-in-language-models.md",
+  "represented_canonical_id": "arXiv:2610.25086",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

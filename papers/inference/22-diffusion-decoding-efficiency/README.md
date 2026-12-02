@@ -29,7 +29,7 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（47本）
+## 自動生成の論文一覧（48本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/22-diffusion-decoding-efficiency/)
 
@@ -127,6 +127,10 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
 - **2026-07 · [Towards Efficient and Effective Diffusion Language Model Inference via Semantic-Aware Adaptive Denoising](2026-e69ef400b29d-towards-efficient-and-effective-diffusion-language-model-inference-via-s.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   拡散言語モデルの無駄な再計算を、固定しきい値ではなく直近3ステップの信頼度軌跡のクラスタリングで意味的に安定したトークンを検出して凍結することで削り、品質を保ちながら短文脈で平均約4倍、長文脈で平均41倍高速化する方式Ada-DLM。
+
+- **2026-07 · [FlowBlock: Wavefront-Parallel Decoding for Self-Correcting Diffusion Language Models](2026-2607.17652-flowblock-wavefront-parallel-decoding-for-self-correcting-diffusion-lang.md)**  
+  実装：[✓](https://github.com/Red-EAD/FlowBlock) ・ リポジトリ内被引用：0  
+  自己修正型ブロック拡散LLMに対し、準備度ゲート付き波面並列デコーディングと非同期バッチパッキングにより学習不要で凍結プレフィックスKVを厳密保持しつつ、LLaDA-2.1比最大2.95倍（D2F比16倍超）の高速化と精度向上を両立した。
 
 - **2026-07 · [CORA-Diff: Confidence-Oriented Residual Acceptance for Efficient Diffusion Language Model Inference](2026-2608.11235-cora-diff-confidence-oriented-residual-acceptance-for-efficient-diffusio.md)**  
   実装：[✓](https://github.com/wyffffff/cora-diff-llada) ・ リポジトリ内被引用：0  

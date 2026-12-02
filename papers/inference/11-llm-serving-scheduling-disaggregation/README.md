@@ -3,7 +3,7 @@
 複数requestを複数GPU / nodeで処理するLLM servingについて、request順、batch、prefill / decodeのGPU配分、KV再利用・転送、request移動などを調整し、latencyとresource効率を改善する研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（732本）
+## 自動生成の論文一覧（734本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/11-llm-serving-scheduling-disaggregation/)
 
@@ -1158,6 +1158,10 @@
   実装：[✓](https://github.com/tensorcast-ai/tensorcast) ・ リポジトリ内被引用：0  
   モデル重み・KV・チェックポイントをArtifact/Operation/Planとして統一管理し、配置・移動・変換・実体化を実行エンジンから分離することで、個別専用基盤に近い性能と横断的な状態管理方針の合成を両立する分散テンソル基盤。
 
+- **2026-08 · [Stay Within Your Bounds: Distance-Guided Decoding for Guaranteed Context-Free Grammar Compliance](2026-2608.28229-stay-within-your-bounds-distance-guided-decoding-for-guaranteed-context-.md)**  
+  実装：[✓](https://github.com/Enzossssss/SWYB) ・ リポジトリ内被引用：0  
+  CFGをプッシュダウンオートマトン化して有界到達可能性・受理距離上界を事前計算し、残りトークン予算に基づく枝刈りと距離誘導スコア付きビームサーチを行うSWYBにより、JSON/SQL/LTLの全条件で100%構文適合とタスク精度向上を両立した。
+
 - **2026-08 · [Squeezing the Cache, Preserving the Truth: Monotonic Equipotential Allocation with Geodesia-KV](2026-2608.23599-squeezing-the-cache-preserving-the-truth-monotonic-equipotential-allocat.md)**  
   実装：[✓](https://github.com/geodesia-ai/geodesia-kv) ・ リポジトリ内被引用：0  
   Geodesia-KVは、長文脈LLM推論のKVキャッシュを単に一律4ビット化するのでなく、64トークン単位のブロックごとに異なる精度を割り当て、不要になった高精度表現を保持せず低精度側へ単調に移す方式である。しかしこの差は0.39%程度で、別コーパスPG-19の11冊では同一の優位は統計的に確立されない。
@@ -1325,6 +1329,10 @@
 - **2026-06 · [OrigaMI: An LLM Serving System with First-Class Interpretability Apps](2026-2607.22595-origami-an-llm-serving-system-with-first-class-interpretability-apps.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   MIアプリをCUDAグラフ対応のTritonカーネルと共有スクラッチ空間へコンパイルし、閾値付き注意スコア抽出カーネルFlashInspectおよびCUDA仮想メモリによる無停止の動的有効化・KVキャッシュ回収を実装したvLLM基盤OrigaMIを提案した。
+
+- **2026-06 · [OpenPCC: Open and Confidential LLM Serving on Commodity TEEs](2026-2606.11145-openpcc-open-and-confidential-llm-serving-on-commodity-tees.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  市販Intel TDXとH100 CCモード上で複合構成証明トークンにノード公開鍵を直接束縛し、トークンキャッシュによる負荷償却のもとLlama-3 8B vLLM配信で純保護オーバーヘッド中央値6.73%を達成したオープン機密推論基盤。
 
 - **2026-06 · [MOSAIC: Efficient Mixture-of-Agent Scheduling via Adaptive Aggregation and Inference Concurrency](2026-2606.03014-mosaic-efficient-mixture-of-agent-scheduling-via-adaptive-aggregation-an.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

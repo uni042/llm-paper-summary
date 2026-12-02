@@ -32,7 +32,7 @@
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（67本）
+## 自動生成の論文一覧（69本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/20-linear-recurrent-language-models/)
 
@@ -75,9 +75,17 @@
   実装：✓ ・ リポジトリ内被引用：0  
   多状態線形注意の集約重みを、セグメント内キーの一次・二次モーメントから復元した整列の平均と分散のゲート付き混合で決め、鋭く整列したキーを含むセグメントを取りこぼさないようにする集約機構。
 
+- **2026-10 · [LoopFold: Parallelizing Recurrent Depth in Looped Transformers](2026-2610.35556-loopfold-parallelizing-recurrent-depth-in-looped-transformers.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  同一トークンプレフィックス上の複数再帰深度を線形予測器・補正器付きで単一バッチへ畳み込み並列評価するLoopFoldにより、1.4Bモデルで9ループ相当計算を5段階に圧縮し遅延46%削減とゼロショット平均精度+2.20ポイント向上を実現した。
+
 - **2026-10 · [Dynamical Memory Transformer: Selective Recurrent Memories with Constant Cost Attention](2026-2610.41850-dynamical-memory-transformer-selective-recurrent-memories-with-constant-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   過去を複数の力学的な記憶単位の固定長状態へ圧縮し、注意はトークン履歴ではなく記憶の出力へ向ける分離型の仕組みで、選択的複写で九十八・六八パーセントと最良の精度と強い長さ外挿を示す一方、大規模な言語モデルではMambaに劣り、生成は一トークン約一・六ミリ秒で状態六十八キロバイト一定だったと報告した。
+
+- **2026-10 · [Dual-Slot: From Serial Loops to Parallel Slots in Language Models](2026-2610.25086-dual-slot-from-serial-loops-to-parallel-slots-in-language-models.md)**  
+  実装：[✓](https://github.com/LUMIA-Group/Dual-Slot) ・ リポジトリ内被引用：0  
+  ループ型LMのトークン内直列依存を隣接トークン間の並列潜在・予測2スロットへ組み替え、訓練時のみ2〜3回ヤコビ反復精錬するDual-Slotにより、1B密モデルでGSM8K +5.83ポイント改善とVanilla比93–96.5%の推論速度を両立した。
 
 - **2026-09 · [Switching Linear Attention](2026-2609.39034-switching-linear-attention.md)**  
   実装：[✓](https://github.com/lindermanlab/switching-linear-attention) ・ リポジトリ内被引用：0  

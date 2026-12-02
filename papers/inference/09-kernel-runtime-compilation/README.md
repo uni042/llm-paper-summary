@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（405本）
+## 自動生成の論文一覧（406本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -825,6 +825,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-05 · [GPU Forecasters: Language Models as Selective Surrogates for Kernel Runtime Optimization](2026-2605.31464-gpu-forecasters-kernel-runtime-surrogates.md)**  
   実装：[✓](https://github.com/codezakh/gpu-forecasters) ・ リポジトリ内被引用：0  
   実GPU計測をLLMの相対速度予測で選択的に代替し、同じGPU計測予算で候補数を4倍へ広げて6課題中4課題で基準と同等以上の高速カーネルを発見する。
+
+- **2026-05 · [From Human Guidance to Autonomy: Agent Skill System for End-to-End LLM Deployment on Spatial NPUs](2026-2606.07586-from-human-guidance-to-autonomy-agent-skill-system-for-end-to-end-llm-de.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  空間型NPU（AMD XDNA 2）上のLLM最適化軌跡を8フェーズ・数値ゲート付きエージェントスキル体系へ蒸留し、参照Llama-3.2-1Bで手調整比プリフィル 2.2倍・デコード 4.0倍を実現するとともに、未知のLLM 8種を0.5〜4時間でオープン環境自律展開した。
 
 - **2026-05 · [FlashSVD v1.5: Making Low-Rank Transformers Inference Actually Fast](2026-2605.08314-flashsvd-v1-5-making-low-rank-transformers-inference-actually-fast.md)**  
   実装：[✓](https://github.com/Zishan-Shao/FlashSVD) ・ リポジトリ内被引用：0  

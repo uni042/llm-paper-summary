@@ -33,7 +33,7 @@
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（36本）
+## 自動生成の論文一覧（37本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/23-model-routing-cascades/)
 
@@ -83,6 +83,10 @@
 - **2026-07 · [HybridInfer: Thermal-Aware Reinforcement-Learning Tier Routing for On-Device, Edge, and Cloud LLM Inference](2026-2609.30270-hybridinfer-thermal-aware-reinforcement-learning-tier-routing-for-on-dev.md)**  
   実装：[✓](https://github.com/SimranKoul2026/HybridInfer) ・ リポジトリ内被引用：0  
   実スマートフォン上の熱余裕度APIとクエリ複雑度を用いるQ学習ルーターに局所性ボーナスを組込み、端末GPUの不安定性を回避しながら品質・コスト・遅延を両立する。
+
+- **2026-05 · [When Should LLMs Reason? Adaptive Inference Routing via Entropy Dynamics](2026-2605.22873-when-should-llms-reason-adaptive-inference-routing-via-entropy-dynamics.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  先頭64トークンのエントロピー軌跡（累積値・単調傾向・局所変動比）に基づく学習不要3分岐ルーティング基盤EDRMにより、7種のLLM・15課題でCoT同等精度を保ちつつ16〜55%のトークン削減を達成した。
 
 - **2026-05 · [UCCI: Calibrated Uncertainty for Cost-Optimal LLM Cascade Routing](2026-2605.18796-ucci-calibrated-uncertainty-for-cost-optimal-llm-cascade-routing.md)**  
   実装：[✓](https://github.com/varunkotte6/ucci) ・ リポジトリ内被引用：0  

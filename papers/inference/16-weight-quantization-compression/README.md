@@ -25,7 +25,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（416本）
+## 自動生成の論文一覧（417本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/16-weight-quantization-compression/)
 
@@ -807,6 +807,10 @@
 - **2026-02 · [On the Importance of a Multi-Scale Calibration for Quantization](2026-2602.07465-on-the-importance-of-a-multi-scale-calibration-for-quantization.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   固定長キャリブレーションが落とす入力長依存の活性値分布を、複数長の系列を長さ正規化して系列単位で等しく混ぜるMaCaでヘッセ行列へ取り込み、低ビット量子化の精度を同一トークン予算で改善する。
+
+- **2026-02 · [OJBKQ: Objective-Joint Babai-Klein Quantization](2026-2602.08376-ojbkq-objective-joint-babai-klein-quantization.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  層単位PTQを誤差伝播抑止型の結合目標整合（JTA）付き有界整数最小二乗問題として定式化し、並列パス分離型Babai-Klein格子探索で3〜4bit低ビット精度と数値安定性を大幅に改善した。
 
 - **2026-02 · [LittleBit-2: Maximizing the Spectral Energy Gain in Sub-1-Bit LLMs via Latent Geometry Alignment](2026-2603.00042-littlebit-2-maximizing-the-spectral-energy-gain-in-sub-1-bit-llms-via-la.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
