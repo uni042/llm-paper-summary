@@ -1,0 +1,330 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261203-w04-c23",
+ "reference_main_sha": "5be50c5bfbd28569bad400446234e76d623edc81",
+ "record_count": 20,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2608.21278",
+   "identity_tokens": [
+    "arXiv:2608.21278",
+    "https://arxiv.org/abs/2608.21278"
+   ],
+   "title": "CLEAR: Continuous Latent Adapter Routing for Utility-Preserving LLM Safety Alignment",
+   "reason": "CLEARは隠れ状態ゲートで安全LoRAアダプタの活性化強度を連続制御しHarmBenchの攻撃成功率を下げるが、主目的は安全性アライメントと有用性のトレードオフ改善であり、推論サービングやデコード効率への機構的貢献は要旨で示されていないため境界とする。",
+   "source_url": "https://arxiv.org/abs/2608.21278",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 284
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.24783",
+   "identity_tokens": [
+    "arXiv:2608.24783",
+    "https://arxiv.org/abs/2608.24783"
+   ],
+   "title": "MoE-based Feature Adapter for Prompt-free Binary Coronary Artery Segmentation in X-ray Angiography",
+   "reason": "MoE特徴アダプタはX線血管造影での冠動脈セグメンテーション専用であり、対象は医用画像の血管抽出でLLMではなく、推論システム技術への直接貢献は要旨に確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2608.24783",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 284
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.25261",
+   "identity_tokens": [
+    "arXiv:2608.25261",
+    "https://arxiv.org/abs/2608.25261"
+   ],
+   "title": "Hierarchical MoE for Multi-Modal ILD Diagnosis",
+   "reason": "階層型マルチモーダルMoEは間質性肺疾患の診断分類に画像専門家とEHRを二段ゲーティングで統合する医療応用であり、LLM推論の実行・メモリ・サービング機構とは無関係なため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2608.25261",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 284
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2609.00662",
+   "identity_tokens": [
+    "arXiv:2609.00662",
+    "https://arxiv.org/abs/2609.00662"
+   ],
+   "title": "Drift-Aware LLM Routing with Sparse Contexts and Shared Budgets",
+   "reason": "複数モデルの言語サービスで計算・遅延・メモリ・費用の共有予算を守りながらリクエストをルーティングするDRSを提案し、監査ストリームからのオンライン推定と資源シャドウプライスでドリフト下のルーティングを制御する、LLMサービングのスケジューリングへの直接貢献が要旨で具体的に確認できる。",
+   "source_url": "https://arxiv.org/abs/2609.00662",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 285
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2609.14860",
+   "identity_tokens": [
+    "arXiv:2609.14860",
+    "https://arxiv.org/abs/2609.14860"
+   ],
+   "title": "One Example Is Enough to Pass Fairness Benchmarks: Rethinking Fairness Evaluation for Aligned LLMs",
+   "reason": "単一のBBQ例で公平性ベンチマークのスコアが跳ね上がることを示す公平性評価の批判であり、能力・公平性の評価論にとどまり推論システム機構への貢献は要旨にないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2609.14860",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 285
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2609.16682",
+   "identity_tokens": [
+    "arXiv:2609.16682",
+    "https://arxiv.org/abs/2609.16682"
+   ],
+   "title": "DeepShare: Assurance-Driven Deep Learning Job Scheduling for Multi-Tenant Clusters",
+   "reason": "DeepShareはテナント保証信号でGPUクラスタのクォータ借用・プリエンプション・MPSコロケーションを協調させるが、対象は深層学習ジョブ一般のスケジューリングでありLLM推論サービングへの具体的適用は要旨で確認できないため境界とする。",
+   "source_url": "https://arxiv.org/abs/2609.16682",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 285
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2609.30662",
+   "identity_tokens": [
+    "arXiv:2609.30662",
+    "https://arxiv.org/abs/2609.30662"
+   ],
+   "title": "LLM Parkinsonism: Executive-Control Failure, Token-Inefficient Persistence, and an Uncertainty-Aware Global Executive Control Architecture for Autonomous Language-Model Agents",
+   "reason": "Global Executive Controlはエージェントの行動生成と停止判断を分離しシミュレーションでトークン使用を36%削減するが、検証は合成シミュレーション中心のエージェント統治アーキテクチャであり、推論実行系の機構としての実装・評価は要旨で不明瞭なため境界とする。",
+   "source_url": "https://arxiv.org/abs/2609.30662",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 286
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2609.38025",
+   "identity_tokens": [
+    "arXiv:2609.38025",
+    "https://arxiv.org/abs/2609.38025"
+   ],
+   "title": "Dr. OPD: Learning What to Follow for Optimal On-Policy Distillation of Large Language Models",
+   "reason": "Dr. OPDは教師信号のトークン重みを二水準最適化で決めるオンポリシー蒸留の学習手法であり、対象は学生モデルの学習性能で、推論時の実行効率化への具体的適用は要旨に確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2609.38025",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 286
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.06257",
+   "identity_tokens": [
+    "arXiv:2610.06257",
+    "https://arxiv.org/abs/2610.06257"
+   ],
+   "title": "SimAuthor: Harnessing Foundation Models for Persistent Scientific Simulator Authoring",
+   "reason": "SimAuthorは基盤モデルで科学シミュレータのコードを反復改訂する著述ハーネスであり、評価対象も生体医用信号タスクで、LLM推論システムへの技術的貢献は要旨にないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2610.06257",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 286
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.11715",
+   "identity_tokens": [
+    "arXiv:2610.11715",
+    "https://arxiv.org/abs/2610.11715"
+   ],
+   "title": "Internalizer: Portable Context-to-Parameter Mapping for Very Large Language Models",
+   "reason": "Internalizerは文書をLoRAアダプタへ写像するハイパーネットワークで284Bモデルでも文脈をパラメータ化できサービング時の文脈保持を置換しうるが、要旨の主眼は生成精度と移植性で、推論速度やメモリ削減の実測は示されていないため境界とする。",
+   "source_url": "https://arxiv.org/abs/2610.11715",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 287
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.12183",
+   "identity_tokens": [
+    "arXiv:2610.12183",
+    "https://arxiv.org/abs/2610.12183"
+   ],
+   "title": "A Closer Look at Agentic BBO: Benchmarking LLM Agents for Black-Box Optimization",
+   "reason": "AgenticBBO-BenchはLLMエージェントによるブラックボックス最適化の横断ベンチマークであり、最適化タスクでの能力比較が主目的で推論システム機構への貢献は要旨に確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2610.12183",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 287
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.14030",
+   "identity_tokens": [
+    "arXiv:2610.14030",
+    "https://arxiv.org/abs/2610.14030"
+   ],
+   "title": "Rotate the Loop: Blockwise Conformality for Looped Transformers",
+   "reason": "ループTransformerの残差写像にブロック単位の共形回転を入れ反復ステップ間での状態保持を改善するアーキテクチャ研究で、実行時に深さを消費する点は推論と関わるが、要旨は状態追跡と言語モデリング精度の話で推論システムとしての効率評価はないため境界とする。",
+   "source_url": "https://arxiv.org/abs/2610.14030",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 287
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.20344",
+   "identity_tokens": [
+    "arXiv:2610.20344",
+    "https://arxiv.org/abs/2610.20344"
+   ],
+   "title": "Doc2Harness: Benchmarking LLMs on Long-Horizon Harness Engineering of Coding Agents",
+   "reason": "Doc2Harnessはコーディングエージェント用ハーネスの構築能力を測る二段階ベンチマークであり、評価基盤の提案にとどまりLLM推論の実行・サービング機構への貢献は要旨にないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2610.20344",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 288
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2610.20642",
+   "identity_tokens": [
+    "arXiv:2610.20642",
+    "https://arxiv.org/abs/2610.20642"
+   ],
+   "title": "CoTS: Competitive Token Selection for Latent Reasoning in Large Language Models",
+   "reason": "CoTSは学習不要で、各デコードステップの上位2候補の確率競合に応じて離散トークンと潜在表現の配分を連続制御し追加の順伝播なしに潜在推論を行う、デコード過程そのものへの推論時機構であり直接貢献が要旨で具体的に確認できる。",
+   "source_url": "https://arxiv.org/abs/2610.20642",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 288
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.25550",
+   "identity_tokens": [
+    "arXiv:2610.25550",
+    "https://arxiv.org/abs/2610.25550"
+   ],
+   "title": "Editing as Language: Teaching LLM Agents a Grammar for Native Context Editing",
+   "reason": "Native Context Editingは特殊トークンの文法でエージェント自身が文脈を編集しトークン使用を15〜36%削減するが、機構は学習で獲得させるエージェント能力として実装されており、推論サービング側の文脈管理機構としての分離や評価は要旨で不明瞭なため境界とする。",
+   "source_url": "https://arxiv.org/abs/2610.25550",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 289
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.25867",
+   "identity_tokens": [
+    "arXiv:2610.25867",
+    "https://arxiv.org/abs/2610.25867"
+   ],
+   "title": "Benefit-Targeted Routing and Bounded Revision for LLM-Based Evidence Screening in Manufacturing Supplier Discovery",
+   "reason": "製造業サプライヤ探索の証拠スクリーニングでモデル判定の追加配分を学習する応用研究であり、対象は製造ドメインの審査業務で、LLMサービング一般のルーティング技術としての貢献は要旨に確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2610.25867",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 289
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.25942",
+   "identity_tokens": [
+    "arXiv:2610.25942",
+    "https://arxiv.org/abs/2610.25942"
+   ],
+   "title": "Speech LLMs That Breathe: Modeling Non-Verbal Vocalizations in Dialogue",
+   "reason": "非言語発声を対話データと多段階ファインチューニングで音声LLMに生成させる研究であり、対象は音声対話の自然さで、推論システムの実行効率やサービング機構とは無関係なため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2610.25942",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 290
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.27190",
+   "identity_tokens": [
+    "arXiv:2610.27190",
+    "https://arxiv.org/abs/2610.27190"
+   ],
+   "title": "On the Fragility of Tasks under Composition: Implicit Budgeting in Language Models",
+   "reason": "課題合成時のエラー増加を暗黙の思考予算で説明する能力分析であり、トークン削減は課題グルーピングの観察的示唆にとどまり、推論システムへの機構的貢献は要旨に具体的に確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2610.27190",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 290
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.29498",
+   "identity_tokens": [
+    "arXiv:2610.29498",
+    "https://arxiv.org/abs/2610.29498"
+   ],
+   "title": "A Strong MoE Is All You Need for Process Supervision",
+   "reason": "強いMoEの専門家ルーティング統計を過程報酬モデルの教師信号として使う研究であり、MoEの用途は推論効率ではなく推論過程の監督学習で、推論システム技術への直接貢献は要旨にないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2610.29498",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 291
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.35801",
+   "identity_tokens": [
+    "arXiv:2610.35801",
+    "https://arxiv.org/abs/2610.35801"
+   ],
+   "title": "FOCUS: Active Critic Learning for Long-Horizon Language Model Agents",
+   "reason": "FOCUSは長期間エージェントの強化学習で批評家ネットワークの価値推定を能動学習する学習手法であり、対象はクレジット割り当ての学習効率で推論サービング機構への貢献は要旨に確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2610.35801",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 291
+  }
+ ]
+}

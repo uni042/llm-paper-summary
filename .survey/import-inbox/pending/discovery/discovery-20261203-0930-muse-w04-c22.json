@@ -1,0 +1,458 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261203-w04-c22",
+ "reference_main_sha": "5be50c5bfbd28569bad400446234e76d623edc81",
+ "record_count": 28,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.08140",
+   "identity_tokens": [
+    "arXiv:2604.08140",
+    "https://arxiv.org/abs/2604.08140"
+   ],
+   "title": "Multimodal Reasoning with LLM for Encrypted Traffic Interpretation: A Benchmark",
+   "reason": "一次要旨は、暗号化ネットワークトラフィックの解釈のために生バイトと専門家注釈を組み合わせたBGTDベンチマークと、トラフィックエンコーダ＋LLM生成器によるmmTrafficで証拠付き解釈レポートを生成する応用研究であり、推論サービングやデコード等の推論システム技術への貢献は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2604.08140",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 274
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.11510",
+   "identity_tokens": [
+    "arXiv:2604.11510",
+    "https://arxiv.org/abs/2604.11510"
+   ],
+   "title": "Policy Split: Incentivizing Dual-Mode Exploration in LLM Reinforcement with Dual-Mode Entropy Regularization",
+   "reason": "一次要旨は、LLMの強化学習で政策を通常モードと高エントロピーモードに分けるPolicy Splitと二重モードエントロピー正則化により探索多様性を高める学習手法であり、対象は学習時の探索であって推論システムへの具体的適用は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2604.11510",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 274
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2604.16736",
+   "identity_tokens": [
+    "arXiv:2604.16736",
+    "https://arxiv.org/abs/2604.16736"
+   ],
+   "title": "When Agents Go Quiet: Output Generation Capacity and Format-Cost Separation for LLM Document Synthesis",
+   "reason": "一次要旨は、文書生成エージェントの出力ストールに対しOutput Generation CapacityとFormat-Cost Separation定理を導入し、遅延テンプレート描画で生成トークンを48-72%削減するGEN-PILOTを示すが、機構はエージェント側の生成戦略・テンプレート分離でありサービング／デコード基盤への直接貢献は薄いため保留寄りとする。",
+   "source_url": "https://arxiv.org/abs/2604.16736",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 274
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.27920",
+   "identity_tokens": [
+    "arXiv:2604.27920",
+    "https://arxiv.org/abs/2604.27920"
+   ],
+   "title": "Beyond Semantics: Measuring Fine-Grained Emotion Preservation in Small Language Model-Based Machine Translation",
+   "reason": "一次要旨は、EuroLLM・Aya Expanse・Gemma等の小型言語モデルによる機械翻訳で感情のニュアンスが保持されるかをGoEmotionsと逆翻訳で評価する能力評価研究であり、推論システム技術への貢献は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2604.27920",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 275
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.07399",
+   "identity_tokens": [
+    "arXiv:2605.07399",
+    "https://arxiv.org/abs/2605.07399"
+   ],
+   "title": "GPO-V: Jailbreak Diffusion Vision Language Model by Global Probability Optimization",
+   "reason": "一次要旨は、拡散型視覚言語モデルのデノイジング軌跡を操作するGlobal Probability Optimizationによる脱獄攻撃GPO-Vとその安全性ギャップの指摘であり、推論効率やサービング機構への貢献ではなく安全性攻撃の研究であるため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2605.07399",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 275
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.15355",
+   "identity_tokens": [
+    "arXiv:2605.15355",
+    "https://arxiv.org/abs/2605.15355"
+   ],
+   "title": "Federated Learning of Spiking Neural Networks under Heterogeneous Temporal Resolutions",
+   "reason": "一次要旨は、時間解像度が異なるエッジデバイス間でスパイキングニューラルネットワークを連合学習する際のパラメータ集約・適応手法であり、対象はSNNの分散学習であってLLM推論システムではないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2605.15355",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 276
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.26911",
+   "identity_tokens": [
+    "arXiv:2605.26911",
+    "https://arxiv.org/abs/2605.26911"
+   ],
+   "title": "TADDLE: A Tool-Augmented Agent for Detecting Deficient LLM-Generated Peer Reviews",
+   "reason": "一次要旨は、LLMが生成した査読文の欠陥をVerify・Correct等のツール群で検出するエージェントTADDLEと専門家注釈ベンチマークの構築であり、査読品質検出という応用が主目的で推論システムへの貢献は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2605.26911",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 276
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.00243",
+   "identity_tokens": [
+    "arXiv:2606.00243",
+    "https://arxiv.org/abs/2606.00243"
+   ],
+   "title": "Dynamics and Representation Structure of Local Approximations to Gradient-Based Learning in Linear Recurrent Neural Networks",
+   "reason": "一次要旨は、線形回帰型ニューラルネットワークにおけるRFLOや切断BPTT等の局所近似学習の力学と表現構造を力学系理論で解析する学習理論研究であり、推論システムへの適用は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2606.00243",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 276
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.03444",
+   "identity_tokens": [
+    "arXiv:2606.03444",
+    "https://arxiv.org/abs/2606.03444"
+   ],
+   "title": "PRISM: Synergizing Vision Foundation Models via Self-organized Expert Specialization",
+   "reason": "一次要旨は、多様な視覚基盤モデルを二重ストリームMoEのPRISMで専門家特化・動的再構成により統合しPASCAL-ContextやNYUD-v2で評価する視覚モデル統合研究であり、MoEは視覚タスク用でLLM推論への適用は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2606.03444",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 277
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2606.06178",
+   "identity_tokens": [
+    "arXiv:2606.06178",
+    "https://arxiv.org/abs/2606.06178"
+   ],
+   "title": "Learning to Route LLMs from Implicit Cost-Performance Preferences via Meta-Learning",
+   "reason": "一次要旨は、コストと性能のトレードオフ下でクエリを最適なモデルへ送るLLMルーティングについて、ユーザーの暗黙のコスト性能選好を文脈バンディットとして定式化しメタ学習で少数対話から学習するMetaRouterを提案し、多モデルルーティングへの拡張性まで示すため、推論サービングのルーティング技術への直接貢献として採用とする。",
+   "source_url": "https://arxiv.org/abs/2606.06178",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 277
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.07629",
+   "identity_tokens": [
+    "arXiv:2606.07629",
+    "https://arxiv.org/abs/2606.07629"
+   ],
+   "title": "Large Language Models Should Learn Personalized Rather Than Aggregated Human Preferences",
+   "reason": "一次要旨は、人間選好を単一報酬へ集約せず個人化すべきだと社会選択理論と人口統計別分析から論じるアライメントのポジションペーパーであり、推論システムの機構や計測への技術的貢献は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2606.07629",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 278
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2606.24598",
+   "identity_tokens": [
+    "arXiv:2606.24598",
+    "https://arxiv.org/abs/2606.24598"
+   ],
+   "title": "Toward Self-Evolution-Ready Workflow Harnesses: A Reversible Migration Path and Convertibility Taxonomy for Expert LLM Pipelines",
+   "reason": "一次要旨は、専門家検証済みのLLM＋スクリプトワークフローを自己進化可能な形へ移行する可逆的Strangler-Fig移行経路とA/B/C変換可能性タクソノミーを提示するが、対象はレガシーワークフローの移行診断・ルーティング段階であり、推論実行系の効率や機構への直接貢献は不明瞭なため保留寄りとする。",
+   "source_url": "https://arxiv.org/abs/2606.24598",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 278
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2607.06054",
+   "identity_tokens": [
+    "arXiv:2607.06054",
+    "https://arxiv.org/abs/2607.06054"
+   ],
+   "title": "BlueMagpie-TTS: A Token-Efficient Tokenizer, Language Model, and TTS for Taiwanese-Accent Code-Switching Speech",
+   "reason": "一次要旨は、台湾系コードスイッチング音声合成向けにバイトレベルBPEのPangolinTokenizerでトークン率0.485 tokens/characterまで下げ、言語モデルBarbetをTTSフロントエンドとするBlueMagpie-TTSを示すが、トークン効率の改善はあるものの主目的は音響・アクセント適応であり推論システムへの貢献は副次的なため保留寄りとする。",
+   "source_url": "https://arxiv.org/abs/2607.06054",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 278
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.13568",
+   "identity_tokens": [
+    "arXiv:2607.13568",
+    "https://arxiv.org/abs/2607.13568"
+   ],
+   "title": "Graded Entity-Familiarity Readouts in Language Models: Polish Adaptation, Cross-Language Robustness, and Refusal Steering",
+   "reason": "一次要旨は、言語モデルの最終プロンプトトークン活性から実在実体への熟悉度を読み取るプローブと拒否ステアリングをポーランド語実体データで検証する解釈可能性・安全性研究であり、推論システム技術への貢献は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2607.13568",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 279
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2607.20483",
+   "identity_tokens": [
+    "arXiv:2607.20483",
+    "https://arxiv.org/abs/2607.20483"
+   ],
+   "title": "Tractable Hierarchical Control of Autoregressive Language Models",
+   "reason": "一次要旨は、自己回帰LLMの生成をLR(k)文法制約下で保証付きに有効化するため、LLMを扱いやすい確率モデルへ蒸留して制約充足確率を多項式時間で計算し生成をマスク・ステアリングする手法を示しており、従来の指数時間に対する改善とともに制約付きデコードという推論時生成制御への直接貢献が確認できるため採用とする。",
+   "source_url": "https://arxiv.org/abs/2607.20483",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 279
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.21616",
+   "identity_tokens": [
+    "arXiv:2607.21616",
+    "https://arxiv.org/abs/2607.21616"
+   ],
+   "title": "Lost in Context: Addressing Context Anxiety in Large Language Models",
+   "reason": "一次要旨は、推論モデルが能力不足ではなく課題完了に必要なトークン量の見積もり誤りによる『context anxiety』で早期に自己疑念に陥る現象の系統的分析であり、効率損失の指摘はあるものの推論システムの具体的機構の提案は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2607.21616",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 279
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.22898",
+   "identity_tokens": [
+    "arXiv:2607.22898",
+    "https://arxiv.org/abs/2607.22898"
+   ],
+   "title": "AssumptionMiner: Extracting, Tracing, and Revising Implicit Assumptions in LLM Code Generation",
+   "reason": "一次要旨は、LLMコード生成でプロンプトに明示されない暗黙の前提を抽出・追跡しAST依存グラフで影響範囲だけを再生成するAssumptionMinerとそのベンチマークであり、コード生成の透明性向上が主目的で推論システムへの貢献は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2607.22898",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 280
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.25554",
+   "identity_tokens": [
+    "arXiv:2607.25554",
+    "https://arxiv.org/abs/2607.25554"
+   ],
+   "title": "Distilling Temporal Search and Reasoning: Evolving LLMs for Future Prediction via Harness-Assisted Efficient Data Synthesis",
+   "reason": "一次要旨は、将来予測向けに時間切断ハーネスで時間リークを抑えた時系列探索・推論データを効率的に合成し学生モデルへ蒸留する学習データ合成研究であり、対象は学習用データ生成であって推論システムではないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2607.25554",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 280
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.05152",
+   "identity_tokens": [
+    "arXiv:2608.05152",
+    "https://arxiv.org/abs/2608.05152"
+   ],
+   "title": "Mean-Field Dynamics of Chain-of-Thought Reasoning in Large Language Models",
+   "reason": "一次要旨は、LLMのChain-of-Thought推論を手がかりグラフ上の誘導発見過程として定式化し、発見済み手がかり割合の平均場常微分方程式で統計的規則性を説明する理論研究であり、推論システムの機構への貢献は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2608.05152",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 280
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.06829",
+   "identity_tokens": [
+    "arXiv:2608.06829",
+    "https://arxiv.org/abs/2608.06829"
+   ],
+   "title": "How Reasoning Shapes Social Bias in LLM-Generated Code?",
+   "reason": "一次要旨は、推論型コード生成における社会的バイアスの系統的評価と、バイアスした推論トレースを検出・書き換えるProbeDebiasの提案であり、公平性・信頼性が主目的で推論システム技術への貢献は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2608.06829",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 281
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.09109",
+   "identity_tokens": [
+    "arXiv:2608.09109",
+    "https://arxiv.org/abs/2608.09109"
+   ],
+   "title": "Different Feedback, Different Updates: Selective Self-Learning from User Interactions for Large Language Models",
+   "reason": "一次要旨は、ユーザーフィードバックをFix・Spec・Nullへ分解しGeneralistとSpecialistの2つのLoRAアダプタで選択的に自己学習するSLIFTであり、対象は対話フィードバックからの学習・適応であって推論システムではないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2608.09109",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 281
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.09946",
+   "identity_tokens": [
+    "arXiv:2608.09946",
+    "https://arxiv.org/abs/2608.09946"
+   ],
+   "title": "HoosierHelp: Benchmarking LLM Agents for Social Service Navigation",
+   "reason": "一次要旨は、インディアナ州の公的社会サービス資源3,971件を基盤に、模擬ユーザーとの対話や制約充足を要するLLMエージェントを評価するHoosierHelpベンチマークであり、社会サービス案内という応用の能力評価であるため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2608.09946",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 281
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.11705",
+   "identity_tokens": [
+    "arXiv:2608.11705",
+    "https://arxiv.org/abs/2608.11705"
+   ],
+   "title": "Making Your LLMs More Objective: Stabilizing LLM Safety Behavior Across Traits with Trait-Invariant Safety Tuning",
+   "reason": "一次要旨は、システムプロンプトの特性によって安全性判断が変動する問題に対し、特性部分空間の中和によるTrait-Invariant Safety Tuningで自己蒸留する安全性学習手法であり、対象は安全アライメントの学習であって推論システムではないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2608.11705",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 282
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.16068",
+   "identity_tokens": [
+    "arXiv:2608.16068",
+    "https://arxiv.org/abs/2608.16068"
+   ],
+   "title": "CAPO: Constraint-Aware Prompt Optimization for LLM Agents",
+   "reason": "一次要旨は、ツール使用や形式・安全制約を満たすようエージェントのシステムプロンプトを主双対法とプール型書き換えで最適化するCAPO／DCAPOであり、プロンプト最適化が主目的で推論実行系の機構への貢献は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2608.16068",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 282
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.16637",
+   "identity_tokens": [
+    "arXiv:2608.16637",
+    "https://arxiv.org/abs/2608.16637"
+   ],
+   "title": "PDDLCoder: Agentic PDDL Generation for LLM-Assisted Symbolic Planning",
+   "reason": "一次要旨は、自然言語からPDDL計画仕様を反復生成・検証するエージェントPDDLCoderと自動検証付きベンチマークNL-pddlgymの構築であり、記号計画の生成応用が主目的で推論システムへの貢献は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2608.16637",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 282
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2608.17485",
+   "identity_tokens": [
+    "arXiv:2608.17485",
+    "https://arxiv.org/abs/2608.17485"
+   ],
+   "title": "KeyPooling: Measuring Where LLM API Relay Paths Collapse Prompt Cache Isolation",
+   "reason": "一次要旨は、LLM APIリレーが共有上流資格情報経由でプロンプトキャッシュの分離を崩す問題を、キャッシュ参照・書き込み経路で顧客identityを追跡するKeyPoolingで計測し、OpenRouterの対象トークン量の80.5%をカバーして跨顧客キャッシュ読み取りを実証したうえで、再利用の大半を保ちコスト増1.7-2.5%の防御契約まで示すため、プロンプトキャッシュという推論基盤の計測・分離技術への直接貢献として採用とする。",
+   "source_url": "https://arxiv.org/abs/2608.17485",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 283
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2608.17687",
+   "identity_tokens": [
+    "arXiv:2608.17687",
+    "https://arxiv.org/abs/2608.17687"
+   ],
+   "title": "Mixture-of-Expert Blocks Contain Strong Hallucination Detection Signals",
+   "reason": "一次要旨は、MoEアーキテクチャのルータエントロピーや専門家間の不一致などMoE固有の内部信号を単一フォワードパスで用いるトークン単位幻覚検出InnerExpertを示すが、主目的は幻覚検出でありMoE推論機構自体の効率化やサービング改善への貢献は薄いため保留寄りとする。",
+   "source_url": "https://arxiv.org/abs/2608.17687",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 283
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.20729",
+   "identity_tokens": [
+    "arXiv:2608.20729",
+    "https://arxiv.org/abs/2608.20729"
+   ],
+   "title": "Calibrating Criterion Revision in LLM Agents: Failure Modes and a Trace-Anchored Protocol",
+   "reason": "一次要旨は、LLMエージェントが成功基準を改訂したと言える条件を5つの非補償条件で較正するCMB-0.1の計測プロトコルとその失敗診断であり、エージェント評価方法論が主目的で推論システムへの貢献は確認できないため対象外とする。",
+   "source_url": "https://arxiv.org/abs/2608.20729",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T09:30:00+09:00",
+   "last_checked_at": "2026-12-03T09:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 283
+  }
+ ]
+}
