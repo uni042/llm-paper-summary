@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "DISCO: Distributed Long Context Scaling with Grounding-Reasoning Disaggregation",
+      "source_url": "https://arxiv.org/abs/2609.33485",
+      "year": 2026,
+      "published": "2026-09-27",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "While Large Language Models (LLMs) advertise million-token context windows, reasoning quality often collapses as inputs grow -- a phenomenon termed context rot. This failure stems from a structural entanglement in monolithic architectures, where the massive search burden of contextual grounding exhausts the representational capacity needed for complex reasoning. To resolve this, we propose Grounding-Reasoning Disaggregation via DIStributed long COntext scaling (DISCO). Inspired by distributed computing frameworks like Apache Spark, DISCO partitions long context across a fleet of Worker LLMs dedicated exclusively to parallel, localized grounding. A central Driver LLM, trained via Reinforcement Learning (GRPO) to optimize planning, orchestrates execution by dynamically mapping queries into atomic extraction tasks and reducing the gathered evidence to synthesize a final answer. By isolating reasoning from raw context noise, DISCO effectively eliminates context rot. On RULER-QA (1M tokens), it maintains 78.4% accuracy where standard baselines collapse. Furthermore, it outperforms full-context models by up to 9.8 points on LongBench v2 and matches frontier models like Gemini-3-Pro-Preview while reducing inference costs by over 80%, establishing a highly efficient paradigm for robust long-context inference.",
+      "identifiers": [
+        "SemanticScholar:44a13dcac7734bb236c44e44ff0f89d5fc18dca4"
+      ],
+      "semantic_scholar_id": "44a13dcac7734bb236c44e44ff0f89d5fc18dca4",
+      "canonical_id": "arXiv:2609.33485",
+      "arxiv_id": "2609.33485",
+      "doi": "10.48550/arXiv.2609.33485",
+      "authors": [
+        "Guan-Zheng Chen",
+        "Viet Dac Lai",
+        "Subhojyoti Mukherjee",
+        "Branislav Kveton",
+        "Seunghyun Yoon",
+        "Franck Dernoncourt",
+        "Qi-Zhe Xie",
+        "Trung Bui"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 66,
+        "matched_prestigious_venue": null
+      },
+      "reason": "長文脈をWorker LLM群へ分割して局所グラウンディングを並列化しDriver LLMが集約するGrounding-Reasoning分離の分散推論DISCOにより、100万トークンでも推論コストを80%以上削減する長文脈推論方式であり対象範囲に該当する。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-5a664f699f16",
+    "round": "libimp-5a664f699f1631a7-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-5a664f699f1631a7-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-5a664f699f1631a7-pre01.json",
+    "receipt": "sha256:a9ae1e50f94a0fdbcea6785d55151290cfeb4f6f0ca96017882af65b108b52df"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-5a664f699f16",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

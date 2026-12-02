@@ -1,0 +1,36 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-r3-20261202-w15::provider-gap",
+  "reference_main_sha": "ef484114823ed6099f92dadb2d1320b9d2e52991",
+  "origin": "discovery_worklist",
+  "record_count": 1,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2509.22984",
+      "identity_tokens": [
+        "arXiv:2509.22984"
+      ],
+      "title": "From Deferral to Learning: Online In-Context Knowledge Distillation for LLM Cascades",
+      "reason": "弱いモデルから強いモデルへ委譲するLLMカスケードをオンライン化し、解法戦略の再利用で強いモデル呼び出しを最大48%削減する推論効率化の仕組みを具体的に示している。",
+      "source_url": "https://arxiv.org/abs/2509.22984",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-02T18:50:00+09:00",
+      "last_checked_at": "2026-12-02T18:50:00+09:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "worklist_rank": 325
+    }
+  ],
+  "parent_run_key": "muse-r3-20261202-w15",
+  "chunk_index": 8,
+  "chunk_count": 9,
+  "source_record_count": 180,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261202-1850-muse-w15--chunk-0008-of-0009.json",
+  "provider_gap_ids": [
+    "arXiv:2509.22984"
+  ]
+}

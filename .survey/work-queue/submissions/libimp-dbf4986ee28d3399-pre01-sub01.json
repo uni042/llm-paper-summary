@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Enabling Large Model Inference in Dynamic and Heterogeneous Mobile Robots by Incorporating Collaborative Inference and Model Context Protocol",
+      "source_url": "https://doi.org/10.3390/s26216976",
+      "year": 2026,
+      "published": "2026-11-01",
+      "venue": "Italian National Conference on Sensors",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Modern robotic systems increasingly rely on transformer-based AI models to process sensor input and support high-level decision making. However, due to limited GPU resources in each ego robot, it is difficult to run a large model locally. Outsourcing the model inference to cloud providers could address this issue, which however suffers from limitations including unreliable network connection, high latency, and high monetary cost. In this work, we have developed an effective decision making framework for robotic systems by leveraging a few state-of-the-art technologies, such as collaborative inference and model context protocol (MCP). Our framework seamlessly integrates collaborative inference between edge servers and mobile robots, supporting inference of large models by relying on local resources instead of remote cloud-based resources. It excels in a few feature designs. First, it is designed for mobile robot deployments where the available computing resources may change over time. This is achieved by introducing “anchors”, adding redundant nodes to hold the model partitions, and switching among model variants of different sizes. Second, it can allow heterogeneous robotic peers to seamlessly join the system through MCP, a standardized interface for modern AI applications. We have implemented a prototype of the proposed framework and experimentally validated its efficiency.",
+      "identifiers": [
+        "SemanticScholar:c81dcb968c6fa127082ba2ff63125bf5c5109a8e"
+      ],
+      "semantic_scholar_id": "c81dcb968c6fa127082ba2ff63125bf5c5109a8e",
+      "doi": "10.3390/s26216976",
+      "canonical_id": "DOI:10.3390/s26216976",
+      "authors": [
+        "Qiang Han",
+        "Josh Dafoe",
+        "Bo Chen"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 31,
+        "matched_prestigious_venue": null
+      },
+      "reason": "移動ロボットとエッジサーバ間の協調推論とMCPにより、資源が変動する異種環境でも大規模モデル推論をクラウドへ出さず実行する枠組みを提示し、大規模モデル推論の分散配置という対象範囲へ直接貢献する",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-dbf4986ee28d",
+    "round": "libimp-dbf4986ee28d3399-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-dbf4986ee28d3399-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-dbf4986ee28d3399-pre01.json",
+    "receipt": "sha256:8332ed6d65712f5e0e1b635291c0a04e991eb6464638faec4378dc1e73d32fde"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-dbf4986ee28d",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
