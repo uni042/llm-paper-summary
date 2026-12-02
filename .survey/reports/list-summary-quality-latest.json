@@ -4012,6 +4012,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/04-conditional-computation/2026-2601.21494-the-path-of-least-resistance-guiding-llm-reasoning-trajectories-with-pre.md",
+      "status": "PASS",
+      "summary": "自己整合性デコードにおいて冒頭の短い推論プレフィックスをTF-IDFと階層クラスタリングで分類し支配的クラスタのみを最後まで展開することで、精度を保ったままトークン消費を最大60%・実時間遅延を最大50%削減する学習不要の推論時手法PoLR。",
+      "char_count": 121,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/04-conditional-computation/2026-2601.22959-triage-hierarchical-visual-budgeting-for-efficient-video-reasoning-in-vi.md",
       "status": "PASS",
       "summary": "フレーム選択の重要度をトークン配分へ引き継ぐ階層的な視覚予算配分で、動画推論のトークンを学習なしに削る。保持率を半分にしても精度はむしろ上がる条件がある。",
@@ -4061,6 +4070,15 @@
       "status": "PASS",
       "summary": "プリフィルでのみ深い層を飛ばしデコードでは全層を使う段階別枝刈りで、生成精度をほぼ保ったままプリフィルを最大1.37倍高速化した。",
       "char_count": 65,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/04-conditional-computation/2026-2602.03485-self-verification-dilemma-experience-driven-suppression-of-overused-chec.md",
+      "status": "PASS",
+      "summary": "推論モデルの反省のうち40〜58%を占める自己検算の85〜95%が結論を変えない過剰確認である実態を解明し、過去の検算成否を蓄積した経験プールへのBM25検索と強い抑制プロンプト挿入により戦略転換を守りつつ冗長検算だけを抑える学習不要の推論時制御（EDS）を提案した。",
+      "char_count": 134,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -4129,6 +4147,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/04-conditional-computation/2026-2602.16745-pets-a-principled-framework-towards-optimal-trajectory-allocation-for-ef.md",
+      "status": "PASS",
+      "summary": "無限予算多数決との一致率を最大化する軌跡配分最適化フレームワーク PETS を提案し、クラウドソーシング帰着型のオフラインOKG配分と4サンプル事前判定によるオンライン一括配分により、GPQAで完全自己一貫性に要する軌跡数を最大75%（オフライン）・55%（オンライン）削減した。",
+      "char_count": 140,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/04-conditional-computation/2026-2602.17196-entropyprune-matrix-entropy-guided-visual-token-pruning-for-multimodal-l.md",
       "status": "PASS",
       "summary": "層別の行列エントロピーから枝刈り位置を、トークン別のスペクトル情報量から削除対象を選択し、LLaVA-1.5-7Bの128トークン条件で演算量67.3%・KV容量77.8%を削減する視覚トークン圧縮方式。",
@@ -4142,6 +4169,15 @@
       "status": "PASS",
       "summary": "視覚側の局所クラスタ集約と、言語側のテキスト誘導の段階的ドロップを組み合わせた二段の視覚トークン削減。67パーセント削減でも精度の99パーセント前後を保ち、学習時間も3割減らす。",
       "char_count": 89,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/04-conditional-computation/2026-2602.19519-ada-rs-adaptive-rejection-sampling-for-selective-thinking.md",
+      "status": "PASS",
+      "summary": "オンライン正答率に応じた適応長さペナルティ付き確率的棄却サンプリングをDPO/DAPOの候補選別へ組み込むアルゴリズム非依存の選択的思考枠組みを提案し、Eコマースツール呼び出しで思考発動率を最大95%削減・出力トークンを最大80%削減しつつ高精度を維持した。",
+      "char_count": 129,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -4268,6 +4304,15 @@
       "status": "PASS",
       "summary": "音声埋め込みの意味境界を映像へ投影し、境界・特徴の独自性・注意の3信号で可変長区間を圧縮して、オムニモーダルLLMの入力トークン数とプリフィル遅延を削減する。",
       "char_count": 79,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/04-conditional-computation/2026-2603.19635-beaver-a-training-free-hierarchical-prompt-compression-method-via-struct.md",
+      "status": "PASS",
+      "summary": "長文脈プロンプトを自然境界つきの2次元ページテンソルへ構造化し、文脈内ITF付き二経路プーリングと意味・語彙・構造事前分布を組み合わせた学習不要の選択によって、128k文脈を1.20秒（LongLLMLingua比26.4倍高速）で圧縮しつつRULER平均83.7を記録するBEAVER。",
+      "char_count": 144,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -4534,6 +4579,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/04-conditional-computation/2026-2605.08070-veccisc-improving-confidence-informed-self-consistency-with-reasoning-tr.md",
+      "status": "PASS",
+      "summary": "信頼度重み付き自己整合性（CISC）の批評家LLM呼び出し負荷を削減するため、回答別に集約した推論軌道埋め込みをクラスタリングして重心近傍の代表軌道のみを評価し、全体トークン消費を47%削減しつつCISC以上の精度を保つVecCISC。",
+      "char_count": 118,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/04-conditional-computation/2026-2605.08568-different-prompts-different-ranks-prompt-aware-dynamic-rank-selection-fo.md",
       "status": "WARN",
       "summary": "SVD圧縮重みの特異値成分をrank expertとして入力別に選び、類似promptの選択パターンをキャッシュから再利用。品質改善とrouter負荷の削減を両立する。",
@@ -4558,6 +4612,15 @@
       "status": "PASS",
       "summary": "直前フレームから再構成できるトークンを時間的な反響として冗長とみなし、質問関連度と再構成誤差の差で一度に間引くことで、同じ予算で最大20倍のフレームを見て精度と速度を両方上げた学習不要の枝刈り方式。",
       "char_count": 99,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/04-conditional-computation/2026-2605.12309-g-2-tr-generation-guided-visual-token-reduction-for-separate-encoder-uni.md",
+      "status": "PASS",
+      "summary": "分離型エンコーダUMMにおいて生成側VAE潜在とのコサイン類似度で理解側ViTトークンの重要度を評価し、空間バランス選択と特徴マージをLLMプリフィル直前に行う学習不要・Flash-Attention互換手法 G2TR を提案し、KVキャッシュ1.90倍削減・プリフィルFLOPs 1.94倍削減しつつ画像理解と画像編集の両品質を高水準に維持した。",
+      "char_count": 174,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -4684,6 +4747,15 @@
       "status": "PASS",
       "summary": "視覚トークンを既選択分を条件に1個ずつ選び、学習した終了動作で個数も決める逐次選択方式で、固定比率の枝刈りを全削減水準で上回り、約9割削減でも精度の94.6パーセントを保った。",
       "char_count": 88,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/04-conditional-computation/2026-2606.17687-suco-sufficiency-guided-continuous-adaptive-reasoning.md",
+      "status": "PASS",
+      "summary": "正解確率の幾何平均で定義する最小十分思考連鎖（MSC）と、難易度パーセンタイルに応じた適応閾値・動的複雑性プール付きRL（MFT+SAPO）により離散モードなしで思考長を連続制御する SuCo を提案し、8ベンチマークで応答長を約75%削減しつつ精度も14〜17%相対向上させた。",
+      "char_count": 140,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -4968,6 +5040,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/04-conditional-computation/2026-2608.29988-autocrat-within-trajectory-joint-control-of-stochasticity-and-compute-fo.md",
+      "status": "PASS",
+      "summary": "基盤モデル内部へ触れず意味的境界ごとに温度と推論トークン上限を同時更新するオフライン学習型の推論軌跡内ジョイント制御手法を提案し、再学習なし転移を含め推論トークン数を13.8〜52.7%削減しつつ精度を2.2〜4.0%向上させた。",
+      "char_count": 115,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/04-conditional-computation/2026-2609.01004-sinkpruner-sink-free-visual-token-pruning-for-multimodal-large-language-.md",
       "status": "PASS",
       "summary": "注意を欺く高ノルム外れ値を先に取り除いて1個へ集約し、その後にテキスト誘導で絞る学習不要の視覚トークン枝刈りで、約9割削減でもLLaVA-1.5の性能の96.5パーセントを保った。",
@@ -5110,6 +5191,15 @@
       "summary": "入れ子状の低ランクパスをブロック単位のルーターでトークンごとに選ばせ、同じ有効パラメータ予算で静的低ランク圧縮よりLlama-2-7Bの下流平均正解率を最大7.6ポイント上げる条件付き圧縮。",
       "char_count": 95,
       "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/04-conditional-computation/2026-2610.17767-efficiently-learning-to-reason-or-not-to-reason-root-token-policy-optimi.md",
+      "status": "PASS",
+      "summary": "思考タグ直後のルート分岐トークン1個のみに勾配を限定し後続軌跡を環境出力として扱うRoot-token Policy Optimization（RPO）を提案し、従来適応推論強化学習の約2%の訓練計算量と大幅なVRAM削減で難易度依存の適応的思考を学習可能にした。",
+      "char_count": 132,
+      "japanese_ratio": 0.9072164948453608,
       "failures": [],
       "warnings": []
     },
@@ -12914,6 +13004,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/07-kv-cache-optimization-compression/2026-2603.27469-kv-cache-quantization-for-self-forcing-video-generation-a-33-method-empi.md",
+      "status": "PASS",
+      "summary": "Self-Forcing動画生成における33種のKVキャッシュ量子化・保持ポリシーを610観測・6評価軸で実測比較し、一時的BF16再構成が最大VRAM増大を招く実態とFlowCache Soft-Prune INT4の実用優位性を明らかにした実証研究。",
+      "char_count": 127,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/07-kv-cache-optimization-compression/2026-2603.27819-kvsculpt-kv-cache-compression-as-distillation.md",
       "status": "PASS",
       "summary": "KV鍵を元トークン位置に縛らず連続最適化し、値を最小二乗で復元して層・ヘッド別予算を調整し、出力KLを選別方式比3.5～4.1分の1にする。",
@@ -17886,6 +17985,15 @@
       "summary": "SHIELDはBF16活性値を符号・指数・仮数と寿命で分け、短命な仮数のeDRAM更新を止め、長寿命KVは周期を延ばして保持エネルギーを減らす方式。",
       "char_count": 74,
       "japanese_ratio": 0.9152542372881356,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/08-edge-on-device-llm-systems/2026-2604.08971-modality-aware-zero-shot-pruning-and-sparse-attention-for-efficient-mult.md",
+      "status": "PASS",
+      "summary": "モダリティ欠損マスクに応じてアテンションヘッド・FFN・Sparse-MoE内部チャネルを微調整なしでゼロショット枝刈りするSentryGateとスパースGQAのSentryAttendを統合し、エッジ実機でメモリ28.2%減・遅延最大1.63倍短縮・枝刈り精度12.7%改善を達成したSentryFuse。",
+      "char_count": 154,
+      "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
     },
@@ -23885,6 +23993,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2402.09997-loraretriever-input-aware-lora-retrieval-and-composition-for-mixed-tasks.md",
+      "status": "PASS",
+      "summary": "動的に増減するLoRAプールから入力プロンプトに応じて上位k個のLoRAを指示付き埋め込み検索器で動的に選択し、Mixture/Fusion統合とLoRAマッピング行列による異種バッチ一括推論で混在タスクの精度とスループットを両立するLoraRetriever。",
+      "char_count": 131,
+      "japanese_ratio": 0.9270833333333334,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2402.14808-relayattention-for-efficient-large-language-model-serving-with-long-syst.md",
       "status": "PASS",
       "summary": "共有システムプロンプトのKVをバッチで一度だけ読むよう因果注意を厳密に再定式化し、vLLMでリクエスト率を最大約2.2倍へ上げるRelayAttentionを提案する。",
@@ -28020,6 +28137,15 @@
       "status": "PASS",
       "summary": "出力長とプロンプト長からKVメモリ占有の時間積分を見積もり、小さいメモリ時間体積の要求を先に実行するSVFを比較して、SJFが無視するKV容量起因の先頭待ちを減らす。",
       "char_count": 83,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2606.22968-mocap-wafer-scale-chip-oriented-memory-orchestrated-chunked-pipelining-f.md",
+      "status": "PASS",
+      "summary": "ウェハスケールチップ上のプリフィル専用長文脈LLM推論において、固定前後半ステージ対によるKVキャッシュ再配置（MBKR）と動的計画法＋焼きなましによる非均一チャンク分割（LBCP）を組み合わせ、GPipe比で遅延76.4%減・スループット3.24倍、Terapipe比で最大系列長1.31倍を達成したMOCAP。",
+      "char_count": 157,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -33938,6 +34064,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/14-agentic-inference-serving-runtime/2026-2607.01916-contextsniper-anttrail-s-token-efficient-code-memory-for-repository-leve.md",
+      "status": "PASS",
+      "summary": "リポジトリ修復エージェント向けに3階層AGFS記憶・4信号ハイブリッド検索・意図認識型出力ゲート・2段階同期を備えた介入層 ContextSniper を提案し、ホストエージェントの推論ループを変えずにSWE-bench Lite/Proで総トークンを40〜51.5%・コストを最大36.4%削減した。",
+      "char_count": 151,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/14-agentic-inference-serving-runtime/2026-2607.06906-the-harness-effect-how-orchestration-design-sets-the-token-economics-of-.md",
       "status": "PASS",
       "summary": "課題とモデルを固定して編成層だけを入れ替える対照実験で、接頭辞の安定化や履歴圧縮などの6機構を持つ編成基盤が、品質を保ったまま費用を41パーセント、トークンを38パーセント減らすことを示し、編成層がモデル選択より大きな費用の決定要因になり得ると明らかにした。",
@@ -35207,6 +35342,15 @@
       "summary": "LLMエージェントの残トークン・外部資源を途中状態ごとに区間推定。早期停止で失敗軌跡のトークン28〜64%削減と成功率1.6〜4.2ポイント低下の交換条件を測定。",
       "char_count": 81,
       "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/15-inference-simulation-emulation/2026-2606.00279-bit-exact-ai-inference-verification-without-performance-tradeoffs.md",
+      "status": "PASS",
+      "summary": "GPU推論の非決定性を真のアトミック起因と総和木・ハードウェア差起因の非不変性に切り分け、性能劣化フラグなしでCUDA/CUTLASS/cuBLAS/FlashAttention-2の中間テンソルをCPUエミュレーションでビット完全再現・検証できることを実証した研究。",
+      "char_count": 134,
+      "japanese_ratio": 0.9375,
       "failures": [],
       "warnings": []
     },
@@ -54259,8 +54403,8 @@
   ],
   "coverage": {
     "mode": "changed_plus_rotation_merged",
-    "audited_today": 886,
-    "carried_forward": 5121,
-    "total": 6007
+    "audited_today": 856,
+    "carried_forward": 5167,
+    "total": 6023
   }
 }
