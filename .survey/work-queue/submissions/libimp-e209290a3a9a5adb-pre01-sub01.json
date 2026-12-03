@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "On Stable Long-Form Generation: Benchmarking and Mitigating Length Volatility",
+      "source_url": "https://arxiv.org/abs/2605.01357",
+      "year": 2026,
+      "published": "2026-05-02",
+      "venue": "arXiv.org",
+      "citation_count": 6,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large Language Models (LLMs) excel at long-context understanding but exhibit significant limitations in long-form generation. Existing studies primarily focus on single-generation quality, generally overlooking the volatility of the output. This volatility not only leads to significant computational costs but also severely impacts the models'reliable application. To address this gap, our work unfolds in three stages: benchmarking, probing, and mitigation. We first propose the VOlatility in Long-form Text Benchmark (VOLTBench), a novel heterogeneous-task benchmark designed to systematically quantify the length volatility of long-form generation. Subsequently, by analyzing attention traces, we conduct an in-depth probe to identify several common internal patterns that cause this volatility. Finally, to mitigate long-form output volatility, we propose Stable Generation via Logits Boosting (GLoBo), a lightweight decoding-stage optimization strategy, designed to significantly enhance both the length accuracy and stability of long-form generation without additional training. Extensive experiments on VOLTBench provide the first systematic confirmation of severe long-form output instability in mainstream models and validate that our proposed method successfully improves the mean output length of the base model by 148% and reduces the length volatility by 69%, while maintaining high generation quality.",
+      "identifiers": [
+        "SemanticScholar:f07d63c77f6d9c44322757d1caa0086e0918d87d"
+      ],
+      "semantic_scholar_id": "f07d63c77f6d9c44322757d1caa0086e0918d87d",
+      "canonical_id": "arXiv:2605.01357",
+      "arxiv_id": "2605.01357",
+      "doi": "10.48550/arXiv.2605.01357",
+      "authors": [
+        "Zhi-Tao He",
+        "Hao-Lin Yang",
+        "Rui Min",
+        "Ze-Yu Qin",
+        "Yi R. Fung"
+      ],
+      "priority": 106,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 6,
+        "citation_count": 6,
+        "total": 106,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 215,
+        "matched_prestigious_venue": null
+      },
+      "reason": "長文生成の長さ変動に対し、追加学習なしのデコード段階のロジットブースティング戦略GLoBoで長さ精度と安定性を改善しており、デコードへの直接の技術的貢献が具体的に確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-e209290a3a9a",
+    "round": "libimp-e209290a3a9a5adb-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-e209290a3a9a5adb-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-e209290a3a9a5adb-pre01.json",
+    "receipt": "sha256:d91fca67d3213786400aa9ab282e1a30ce5c16c7c1f3343cf061063fa1c30b63"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-e209290a3a9a",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

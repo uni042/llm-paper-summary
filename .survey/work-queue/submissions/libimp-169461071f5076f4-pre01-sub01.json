@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "RoboECC: Multi-Factor-Aware Edge-Cloud Collaborative Deployment for VLA Models",
+      "source_url": "https://arxiv.org/abs/2603.20711",
+      "year": 2026,
+      "published": "2026-03-21",
+      "venue": "IEEE International Joint Conference on Neural Network",
+      "citation_count": 8,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Vision-Language-Action (VLA) models are mainstream in embodied intelligence but face high inference costs. Edge-Cloud Collaborative (ECC) deployment offers an effective fix by easing edge-device computing pressure to meet real-time needs. However, existing ECC frameworks are suboptimal for VLA models due to two challenges: (1) Diverse model structures hinder optimal ECC segmentation point identification; (2) Even if the optimal split point is determined, changes in network bandwidth can cause performance drift. To address these issues, we propose a novel ECC deployment framework for various VLA models, termed RoboECC. Specifically, we propose a model-hardware co-aware segmentation strategy to help find the optimal segmentation point for various VLA models. Moreover, we propose a network-aware deployment adjustment approach to adapt to the network fluctuations for maintaining optimal performance. Experiments demonstrate that RoboECC achieves a speedup of up to 3.28x with only 2.55%~2.62% overhead.",
+      "identifiers": [
+        "SemanticScholar:ba796156b5b44250cfa55867b6b44d88564f71f9"
+      ],
+      "semantic_scholar_id": "ba796156b5b44250cfa55867b6b44d88564f71f9",
+      "canonical_id": "arXiv:2603.20711",
+      "arxiv_id": "2603.20711",
+      "doi": "10.1109/IJCNN69854.2026.11729048",
+      "authors": [
+        "Zi-Hao Zheng",
+        "Hang-Yu Cao",
+        "Jia-Yu Chen",
+        "Si-Cheng Tian",
+        "Chen-Yu Li",
+        "Mao-Liang Li",
+        "Xin-Hao Sun",
+        "Guo-Jie Luo",
+        "Xiang Chen"
+      ],
+      "priority": 108,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 8,
+        "citation_count": 8,
+        "total": 108,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 257,
+        "matched_prestigious_venue": null
+      },
+      "reason": "VLAモデルのエッジ・クラウド協調配備RoboECCは、モデルとハードウェアを共に考慮した分割点決定とネットワーク変動に応じた配備調整により推論を最大3.28倍高速化しており、分散・エッジ推論の配備機構への直接の技術的貢献がabstractで具体的に確認できるため採用とする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-169461071f50",
+    "round": "libimp-169461071f5076f4-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-169461071f5076f4-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-169461071f5076f4-pre01.json",
+    "receipt": "sha256:9a1edf00d62ce6356cb3026ad426de283bdcbd7b14bc7af3e263508369ba1576"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-169461071f50",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

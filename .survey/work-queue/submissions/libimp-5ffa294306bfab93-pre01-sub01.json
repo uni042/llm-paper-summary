@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Efficient Long-Horizon Vision-Language-Action Models via Static-Dynamic Disentanglement",
+      "source_url": "https://arxiv.org/abs/2602.03983",
+      "year": 2026,
+      "published": "2026-02-03",
+      "venue": "arXiv.org",
+      "citation_count": 12,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Vision-Language-Action (VLA) models have recently emerged as a promising paradigm for generalist robotic control. Built upon vision-language model (VLM) architectures, VLAs predict actions conditioned on visual observations and language instructions, achieving strong performance and generalization across tasks. However, VLAs face two major challenges: a limited context window for input frames and inefficient inference due to the quadratic attention complexity and large parameter counts. To this end, we propose DySta, a framework that disentangles visual inputs into multi-level static and dynamic tokens, which enables (1) retaining a single copy of static tokens across frames to significantly reduce context length, and (2) reusing the key-value (KV) cache of static tokens through a lightweight recache gate that updates only when necessary. This design enables efficient multi-frame integration and efficient inference. In addition, we introduce a new benchmark that more effectively evaluates the multi-frame integration ability of VLAs. Experiments show that Dysta improves multi-frame integration by 24.5% across metrics on our benchmark and 23.3% in absolute success rate on real-world memory-dependent tasks, while accelerating inference by 2.0x (with +2.3% success rate) on simulation benchmarks and 2.2x (with +10.6% success rate) on real-world general tasks.",
+      "identifiers": [
+        "SemanticScholar:ab2db0760a0496b8915edd68c17c97f0277a5fdd"
+      ],
+      "semantic_scholar_id": "ab2db0760a0496b8915edd68c17c97f0277a5fdd",
+      "canonical_id": "arXiv:2602.03983",
+      "arxiv_id": "2602.03983",
+      "doi": "10.48550/arXiv.2602.03983",
+      "authors": [
+        "Wei-Kang Qiu",
+        "Hua-Shuo Lei",
+        "Ting-Lin Huang",
+        "R. Ying"
+      ],
+      "priority": 112,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 12,
+        "citation_count": 12,
+        "total": 112,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 303,
+        "matched_prestigious_venue": null
+      },
+      "reason": "静的トークンの単一コピー保持とKVキャッシュの再利用を再キャッシュゲートで制御し、コンテキスト長削減と推論2.0〜2.2倍高速化を実現しており、KVキャッシュと推論効率への直接の技術的貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "A1: A Fully Transparent Open-Source, Adaptive and Efficient Truncated Vision-Language-Action Model",
+      "source_url": "https://arxiv.org/abs/2604.05672",
+      "year": 2026,
+      "published": "2026-04-07",
+      "venue": "arXiv.org",
+      "citation_count": 10,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Vision-Language-Action (VLA) models have emerged as a powerful paradigm for open-world robot manipulation, but their practical deployment is often constrained by cost: billion-scale VLM backbones and iterative diffusion/flow-based action heads incur high latency and compute, making real-time control expensive on commodity hardware. We present A1, a fully open-source and transparent VLA framework designed for low-cost, high-throughput inference without sacrificing manipulation success; Our approach leverages pretrained VLMs that provide implicit affordance priors for action generation. We release the full training stack (training code, data/data-processing pipeline, intermediate checkpoints, and evaluation scripts) to enable end-to-end reproducibility. Beyond optimizing the VLM alone, A1 targets the full inference pipeline by introducing a budget-aware adaptive inference scheme that jointly accelerates the backbone and the action head. Specifically, we monitor action consistency across intermediate VLM layers to trigger early termination, and propose Inter-Layer Truncated Flow Matching that warm-starts denoising across layers, enabling accurate actions with substantially fewer effective denoising iterations. Across simulation benchmarks (LIBERO, VLABench) and real robots (Franka, AgiBot), A1 achieves state-of-the-art success rates while significantly reducing inference cost (e.g., up to 72% lower per-episode latency for flow-matching inference and up to 76.6% backbone computation reduction with minor performance degradation). On RoboChallenge, A1 achieves an average success rate of 29.00%, outperforming baselines including pi0(28.33%), X-VLA (21.33%), and RDT-1B (15.00%).",
+      "identifiers": [
+        "SemanticScholar:d4f78e10ae9608ffe124a81cabd0b7089d5fc27e"
+      ],
+      "semantic_scholar_id": "d4f78e10ae9608ffe124a81cabd0b7089d5fc27e",
+      "canonical_id": "arXiv:2604.05672",
+      "arxiv_id": "2604.05672",
+      "doi": "10.48550/arXiv.2604.05672",
+      "authors": [
+        "Kai-Dong Zhang",
+        "Jian Zhang",
+        "Rong-Tao Xu",
+        "Yu Sun",
+        "Shuo-Shuo Xue",
+        "You-Peng Wen",
+        "Xiao-Yu Guo",
+        "Ming-Hao Guo",
+        "Weijia Liufu",
+        "Zi-Hou Liu",
+        "Kang-Yu Ji",
+        "Yang-Song Zhang",
+        "Jia-Run Zhu",
+        "Jing-Zhi Liu",
+        "Zi-Hang Li",
+        "Rui Chen",
+        "Meng Cao",
+        "Jing-Min Zhang",
+        "Shen Zhao",
+        "Xiao-Jun Chang",
+        "Feng Zheng",
+        "I. Laptev",
+        "Xiao-Dan Liang"
+      ],
+      "priority": 110,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 10,
+        "citation_count": 10,
+        "total": 110,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 240,
+        "matched_prestigious_venue": null
+      },
+      "reason": "予算認識型の適応推論でVLMバックボーンの早期終了とフロー・マッチングの反復削減を組み合わせ、推論パイプライン全体を対象にレイテンシ最大72%削減と高スループット化を示しており、推論高速化への直接の貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-5ffa294306bf",
+    "round": "libimp-5ffa294306bfab93-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-5ffa294306bfab93-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-5ffa294306bfab93-pre01.json",
+    "receipt": "sha256:11e366cc7fa955d3342b0d2d43b55572c5d8693c24c8f572fd1967db70a820f1"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-5ffa294306bf",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

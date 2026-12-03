@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "NUDIF: A Non-Uniform Deployment Framework for Distributed Inference in Heterogeneous Edge Clusters",
+      "source_url": "https://doi.org/10.3390/fi17040168",
+      "year": 2025,
+      "published": "2025-04-11",
+      "venue": "Future Internet",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Distributed inference in resource-constrained heterogeneous edge clusters is fundamentally limited by disparities in device capabilities and load imbalance issues. Existing methods predominantly focus on optimizing single-pipeline allocation schemes for partitioned sub-models. However, such approaches often lead to load imbalance and suboptimal resource utilization under concurrent batch processing scenarios. To address these challenges, we propose a non-uniform deployment inference framework (NUDIF), which achieves high-throughput distributed inference service by adapting to heterogeneous resources and balancing inter-stage processing capabilities. Formulated as a mixed-integer nonlinear programming (MINLP) problem, NUDIF is responsible for planning the number of instances for each sub-model and determining the specific devices for deploying these instances, while considering computational capacity, memory constraints, and communication latency. This optimization minimizes inter-stage processing discrepancies and maximizes resource utilization. Experimental evaluations demonstrate that NUDIF enhances system throughput by an average of 9.95% compared to traditional single-pipeline optimization methods under various scales of cluster device configurations.",
+      "identifiers": [
+        "SemanticScholar:008356de30e2264761cad2207ae5531b2da53908"
+      ],
+      "semantic_scholar_id": "008356de30e2264761cad2207ae5531b2da53908",
+      "doi": "10.3390/fi17040168",
+      "canonical_id": "DOI:10.3390/fi17040168",
+      "authors": [
+        "Peng Li",
+        "Chen Qing",
+        "Hao Liu"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 601,
+        "matched_prestigious_venue": null
+      },
+      "reason": "異種エッジクラスタでの分散推論を対象に、サブモデルごとのインスタンス数と配置をメモリ・通信遅延込みで最適化しスループットを平均9.95%向上させており、分散推論基盤への直接貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-efb7ab189a65",
+    "round": "libimp-efb7ab189a656c4e-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-efb7ab189a656c4e-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-efb7ab189a656c4e-pre01.json",
+    "receipt": "sha256:dd372b929aed5aa940ccddbaad9015e8a06bdb096ac11cce51f5a8ce7a1c0b7f"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-efb7ab189a65",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

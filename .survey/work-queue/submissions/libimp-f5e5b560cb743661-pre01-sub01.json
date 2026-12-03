@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Reasoning with Sampling: Cutting at Decision Points",
+      "source_url": "https://arxiv.org/abs/2605.30327",
+      "year": 2026,
+      "published": "2026-05-28",
+      "venue": "arXiv.org",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Frontier reasoning models are produced by post-training base language models with reinforcement learning. Recent work has challenged this by showing that sampling from a sharpened version of the base model's distribution, a so-called power distribution, elicits comparable reasoning without additional training, curated datasets, or verifiers. However, making this method practical requires efficiently sampling from the power distribution. A sampler needs to\"mix\"to the power distribution, which necessitates moving between modes of the target distribution; intuitively, e.g., trying different reasoning strategies. The samplers proposed in prior works repeatedly select a\"cut\"position in the current reasoning trace uniformly at random and resample the suffix from that position onward. However, reasoning traces typically contain a few consequential decisions (e.g., the choice of proof strategy or algorithm), and we observe that a uniformly chosen cut tends to rewrite local details rather than revisit decision points. We introduce an algorithm (Entropy-Cut Metropolis-Hastings) that uses the base model's next-token entropy as a proxy to identify key decision points and resample from those positions. We empirically verify that entropy jumps are a useful proxy for decision points and, in a stylized model of reasoning, prove that our method's mixing time scales with the number of decisions in a trace rather than with the number of tokens, which can be much larger. Across MATH500, HumanEval, GPQA Diamond, and AIME26, our method consistently improves over baselines and RL-trained models, including best-of-N at the same token budget.",
+      "identifiers": [
+        "SemanticScholar:f2ba6a82a0850beaea0ba36858acfcee264f6761"
+      ],
+      "semantic_scholar_id": "f2ba6a82a0850beaea0ba36858acfcee264f6761",
+      "canonical_id": "arXiv:2605.30327",
+      "arxiv_id": "2605.30327",
+      "doi": "10.48550/arXiv.2605.30327",
+      "authors": [
+        "Felix Zhou",
+        "Anay Mehrotra",
+        "Quan-Quan C. Liu"
+      ],
+      "priority": 104,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 104,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 189,
+        "matched_prestigious_venue": null
+      },
+      "reason": "累乗分布からの推論時サンプリングについて、次トークンエントロピーを決定点の代理指標とするEntropy-Cut Metropolis-Hastingsを提案し、混合時間がトークン数でなく決定数でスケールすることと同一トークン予算でのbest-of-N超えを示したデコード手法である",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "MVR-cache: Optimizing Semantic Caching via Multi-Vector Retrieval and Learned Prompt Segmentation",
+      "source_url": "https://arxiv.org/abs/2605.24914",
+      "year": 2026,
+      "published": "2026-05-24",
+      "venue": "arXiv.org",
+      "citation_count": 3,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "To reduce LLM costs and latency, semantic caching systems must accurately identify when a new prompt matches a cached one. Current methods often rely on simplistic similarity measures, which limit their effectiveness. We introduce MVR-cache, a novel semantic caching approach that significantly improves retrieval accuracy by integrating Multi-Vector Retrieval (MVR). MVR-cache is built upon a learnable segmentation model that intelligently splits prompts, enabling fine-grained similarity comparisons via MaxSim. We derive the model's training objective from a rigorous theoretical analysis. This can ensure that optimizing this objective directly maximizes cache hits under strict correctness constraints. To solve the resulting non-differentiable combinatorial optimization problem, we leverage a reinforcement learning-based training strategy with the theoretically grounded objectives as the reward. Experimental results on established benchmarks across diverse tasks confirm that in comparison to the state-of-the-art, MVR-cache consistently increases the cache hit rates by up to 37% while maintaining the same correctness guarantees. MVR-cache is available at https://github.com/PKU-SDS-lab/MVR-Cache",
+      "identifiers": [
+        "SemanticScholar:49d2e68ee90bad04bf4528d6f5f0e9e6bb6d7124"
+      ],
+      "semantic_scholar_id": "49d2e68ee90bad04bf4528d6f5f0e9e6bb6d7124",
+      "canonical_id": "arXiv:2605.24914",
+      "arxiv_id": "2605.24914",
+      "doi": "10.48550/arXiv.2605.24914",
+      "authors": [
+        "A. Noshad",
+        "Zishan Zheng",
+        "Yin-Jun Wu"
+      ],
+      "priority": 103,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 3,
+        "citation_count": 3,
+        "total": 103,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 193,
+        "matched_prestigious_venue": null
+      },
+      "reason": "LLM向けセマンティックキャッシュについて、学習可能なプロンプト分割とマルチベクトル検索によるMaxSim照合でキャッシュヒット精度を高め、コストとレイテンシを削減する直接の推論基盤技術である",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-f5e5b560cb74",
+    "round": "libimp-f5e5b560cb743661-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-f5e5b560cb743661-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-f5e5b560cb743661-pre01.json",
+    "receipt": "sha256:4bb9f568ab34ebf327fee2833d1e88ffc20da3b90dc702ca9b594e84fc07d31c"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-f5e5b560cb74",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
