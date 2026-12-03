@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2f9ef5b9cc57753c-border-018",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.05144",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.05144",
+    "identity_tokens": [
+      "arXiv:2608.05144"
+    ],
+    "reason": "長期タスク向けエージェント推論ランタイムでトークン削減も報告されるが、中核は役割分担と状態管理によるエージェント実行制御でありLLMサービング機構ではない。",
+    "first_checked_at": "2026-12-03T09:09:55+00:00",
+    "last_checked_at": "2026-12-03T09:09:55+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Argus: A General-Purpose Agentic Reasoning Runtime for Long-Horizon Tasks"
+  },
+  "processed_at": "2026-12-03T09:09:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2f9ef5b9cc57",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

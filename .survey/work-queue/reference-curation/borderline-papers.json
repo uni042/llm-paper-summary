@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-03T09:07:13+00:00",
-  "record_count": 12201,
+  "updated_at": "2026-12-03T09:09:58+00:00",
+  "record_count": 12211,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -193403,6 +193403,226 @@
       ],
       "borderline_recheck_count": 0,
       "title": "On the Effectiveness of Proposed Techniques to Reduce Energy Consumption in RAG Systems: A Controlled Experiment"
+    },
+    "arXiv:2607.01120": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.01120",
+      "identity_tokens": [
+        "arXiv:2607.01120"
+      ],
+      "reason": "自己進化エージェント向けオンラインRLシステムの標準軌跡プロトコルや進化制御プレーンを論じるが、主眼は学習基盤でありLLMサービング機構への直接貢献は薄い。",
+      "first_checked_at": "2026-12-03T09:09:54+00:00",
+      "last_checked_at": "2026-12-03T09:09:54+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Next-Generation Agentic Reinforcement Learning Systems Enable Self-Evolving Agents"
+    },
+    "arXiv:2607.07548": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.07548",
+      "identity_tokens": [
+        "arXiv:2607.07548"
+      ],
+      "reason": "階層型検索エージェントの役割ごとにモデル規模をどう配るかを分析し推論コスト配分には関連するが、サービング機構の提案ではなく能力配分の実証研究が主である。",
+      "first_checked_at": "2026-12-03T09:09:55+00:00",
+      "last_checked_at": "2026-12-03T09:09:55+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Think Big, Search Small: Where Capacity Matters in Hierarchical Search Agents?"
+    },
+    "arXiv:2607.14106": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.14106",
+      "identity_tokens": [
+        "arXiv:2607.14106"
+      ],
+      "reason": "トークンごとの時間を持つ連続拡散言語モデルで高スピードアップ時の生成品質を狙うが、主眼はモデルアーキテクチャでありサービングやデコード機構の提案ではない。",
+      "first_checked_at": "2026-12-03T09:09:55+00:00",
+      "last_checked_at": "2026-12-03T09:09:55+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Token Time Continuous Diffusion for Language Modeling"
+    },
+    "arXiv:2607.21596": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.21596",
+      "identity_tokens": [
+        "arXiv:2607.21596"
+      ],
+      "reason": "推論時にワークフローと実行可能スキルを共進化させトークン消費も減らすが、主目的はエージェントの課題遂行能力であり推論基盤の機構ではない。",
+      "first_checked_at": "2026-12-03T09:09:55+00:00",
+      "last_checked_at": "2026-12-03T09:09:55+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "FlowEvo: Self-Evolving Agents through the Co-Evolution of Workflows and Executable Skills"
+    },
+    "arXiv:2608.05144": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.05144",
+      "identity_tokens": [
+        "arXiv:2608.05144"
+      ],
+      "reason": "長期タスク向けエージェント推論ランタイムでトークン削減も報告されるが、中核は役割分担と状態管理によるエージェント実行制御でありLLMサービング機構ではない。",
+      "first_checked_at": "2026-12-03T09:09:55+00:00",
+      "last_checked_at": "2026-12-03T09:09:55+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Argus: A General-Purpose Agentic Reasoning Runtime for Long-Horizon Tasks"
+    },
+    "arXiv:2608.05707": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.05707",
+      "identity_tokens": [
+        "arXiv:2608.05707"
+      ],
+      "reason": "長尺動画向けに任意のフレーム予算へ切断できる単一ランキングで選択レイテンシを約半減させるが、主目的は動画理解の証拠選択であり推論基盤そのものではない。",
+      "first_checked_at": "2026-12-03T09:09:55+00:00",
+      "last_checked_at": "2026-12-03T09:09:55+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "One Ranking, Any Budget: Matryoshka Evidence-to-Context Frame Selection for Long-Video Understanding"
+    },
+    "DOI:10.1109/cvprf71909.2026.00149": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/cvprf71909.2026.00149",
+      "identity_tokens": [
+        "DOI:10.1109/cvprf71909.2026.00149"
+      ],
+      "reason": "VLAモデルで中間層早期終了とフロー・マッチングのデノイジング開始を組み合わせ推論時間を減らすが、対象はロボット用VLAに特化しLLMサービングへの直接適用は不明瞭である。",
+      "first_checked_at": "2026-12-03T09:09:55+00:00",
+      "last_checked_at": "2026-12-03T09:09:55+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "$A_{1}$: Adaptive Truncated Vision-Language-Action Model From Affordance to Action"
+    },
+    "arXiv:2608.12127": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.12127",
+      "identity_tokens": [
+        "arXiv:2608.12127"
+      ],
+      "reason": "コストを意識したVLMモデルルーティングと実行志向ベンチマークを提案し推論基盤の振り分けには関連するが、柱はルータ学習とベンチマーク構築でサービング機構の提案ではない。",
+      "first_checked_at": "2026-12-03T09:09:57+00:00",
+      "last_checked_at": "2026-12-03T09:09:57+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SCOPE-Router: Cost-Aware Open-Set VLM Routing for Execution-Oriented Tasks"
+    },
+    "arXiv:2610.11316": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.11316",
+      "identity_tokens": [
+        "arXiv:2610.11316"
+      ],
+      "reason": "候補スコアリング方式の推論効率や埋め込みキャッシュによるレイテンシ特性を比較するが、主成果は意思決定用エンコーダモデル自体でありサービング機構の提案は限定的である。",
+      "first_checked_at": "2026-12-03T09:09:57+00:00",
+      "last_checked_at": "2026-12-03T09:09:57+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MetaEncoder: Exploring the Limit of Bi-Encoders for Multimodal System One Decision Making with Natural Language Interface"
+    },
+    "arXiv:2610.15910": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.15910",
+      "identity_tokens": [
+        "arXiv:2610.15910"
+      ],
+      "reason": "ホストモデルのトークンロジットへ軽量に介入して深掘り調査エージェントの軌跡を推論時に矯正するが、主目的はエージェントの調査制御であり汎用デコード機構ではない。",
+      "first_checked_at": "2026-12-03T09:09:57+00:00",
+      "last_checked_at": "2026-12-03T09:09:57+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "RIVO: Lightweight Adaptive Rerouting for Deep Research Agents"
     }
   }
 }

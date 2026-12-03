@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ace0b3297291d5ae-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2608.14375",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2608.14375",
+    "identity_tokens": [
+      "arXiv:2608.14375"
+    ],
+    "reason": "誤答メッセージが他解法者へ与える軌跡価値を測る多エージェント推論の分析であり、推論システムへの技術的貢献はない。",
+    "first_checked_at": "2026-12-03T09:09:57+00:00",
+    "last_checked_at": "2026-12-03T09:09:57+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Wrong but Useful: Trajectory Value Beyond Answer Correctness in Multi-Agent Messages"
+  },
+  "processed_at": "2026-12-03T09:09:57+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ace0b3297291",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
