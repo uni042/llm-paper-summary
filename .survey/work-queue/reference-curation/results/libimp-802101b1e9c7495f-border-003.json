@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-802101b1e9c7495f-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2512.18622",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2512.18622",
+    "identity_tokens": [
+      "arXiv:2512.18622"
+    ],
+    "reason": "小規模言語モデルと実行フィードバックによるマルチエージェントText2SQL枠組みで単一GPU配置も示すが、主目的はSQL生成精度であり推論システム自体の機構的貢献は薄いため",
+    "first_checked_at": "2026-12-03T04:41:54+00:00",
+    "last_checked_at": "2026-12-03T04:41:54+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "A Multi-agent Text2SQL Framework using Small Language Models and Execution Feedback"
+  },
+  "processed_at": "2026-12-03T04:41:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-802101b1e9c7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c1f8d4847c441699-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.07084",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.07084",
+    "identity_tokens": [
+      "arXiv:2510.07084"
+    ],
+    "reason": "タイトル自体が時系列予測向けTransformerを明示しており、対象は予測モデルの埋め込み表現の改良であってLLM推論システムとは異なる応用分野であることがタイトルから明白であるためタイトル段階で対象外とする。",
+    "first_checked_at": "2026-12-03T04:41:55+00:00",
+    "last_checked_at": "2026-12-03T04:41:55+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "HTMformer: Hybrid Time and Multivariate Transformer for Time Series Forecasting"
+  },
+  "processed_at": "2026-12-03T04:41:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c1f8d4847c44",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-16f29e53de21ad3f-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.08466",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.08466",
+    "identity_tokens": [
+      "arXiv:2510.08466"
+    ],
+    "reason": "事前学習済みLLMの注意機構を利用して数値や画像データのクラスタリングを行う手法の提案であり、教師なしクラスタリングという応用タスクが目的で、LLM推論システムの処理機構や効率化への貢献は要旨に確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-02T22:22:34+00:00",
+    "last_checked_at": "2026-12-03T04:41:52+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w",
+      "worklist"
+    ],
+    "title": "In-Context Clustering with Large Language Models"
+  },
+  "processed_at": "2026-12-03T04:41:52+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-16f29e53de21",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

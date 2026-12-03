@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-333611340be09df3-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/ase63991.2025.00144",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/ase63991.2025.00144",
+    "identity_tokens": [
+      "DOI:10.1109/ase63991.2025.00144"
+    ],
+    "reason": "一次要旨では、DNNプログラムの計算グラフ捕捉失敗をLLM多エージェントGraphGlueで修復し深層学習コンパイラの推論時最適化利益を得る枠組みを提案するが、貢献の主体はLLMを使ったコード修復であり、LLM自体の推論実行を速くする機構ではない。コンパイラ最適化として関連するが直接性が弱いためborderlineとする。",
+    "first_checked_at": "2026-12-02T22:22:34+00:00",
+    "last_checked_at": "2026-12-03T04:41:53+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w",
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Fixing Broken Graphs: LLM-Powered Automatic Code Optimization for DNN Programs"
+  },
+  "processed_at": "2026-12-03T04:41:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-333611340be0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

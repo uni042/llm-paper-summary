@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-29001588d57d5ace-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2507.07414",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2507.07414",
+    "identity_tokens": [
+      "arXiv:2507.07414"
+    ],
+    "reason": "GNNとCNNを組み合わせたテキスト表現モデル自体の提案であり、効率性もモデルアーキテクチャの計算量の話にとどまり、既存LLMの推論・サービング基盤への貢献ではないため対象外である。",
+    "first_checked_at": "2026-12-03T04:41:52+00:00",
+    "last_checked_at": "2026-12-03T04:41:52+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "GNN-CNN: An Efficient Hybrid Model of Convolutional and Graph Neural Networks for Text Representation"
+  },
+  "processed_at": "2026-12-03T04:41:52+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-29001588d57d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

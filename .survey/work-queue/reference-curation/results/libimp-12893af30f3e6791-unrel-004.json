@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-12893af30f3e6791-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/access.2026.3720396",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/access.2026.3720396",
+    "identity_tokens": [
+      "DOI:10.1109/access.2026.3720396"
+    ],
+    "reason": "タイトル自体が医療分野向けの自己進化型LLMエージェントの分類とサーベイであることを明示しており、対象はヘルスケア応用のエージェント概説であって推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+    "first_checked_at": "2026-12-02T22:22:34+00:00",
+    "last_checked_at": "2026-12-03T04:41:52+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w",
+      "worklist"
+    ],
+    "title": "Beyond Static Agents: A Six-Dimensional Taxonomy and Survey of Self-Evolving LLM Agents for Healthcare"
+  },
+  "processed_at": "2026-12-03T04:41:52+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-12893af30f3e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

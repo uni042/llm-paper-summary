@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-16f29e53de21ad3f-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2508.21004",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2508.21004",
+    "identity_tokens": [
+      "arXiv:2508.21004"
+    ],
+    "reason": "バックドア攻撃を受けたLLMを、クリーンモデルのマージとプロンプトへの証拠挿入による知識希釈で浄化する防御手法であり、モデルセキュリティの改善が主題で推論システムの機構への貢献は要旨に示されていないためunrelatedとした。",
+    "first_checked_at": "2026-12-02T22:22:34+00:00",
+    "last_checked_at": "2026-12-03T04:41:52+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w",
+      "worklist"
+    ],
+    "title": "Lethe: Purifying Backdoored Large Language Models with Knowledge Dilution"
+  },
+  "processed_at": "2026-12-03T04:41:52+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-16f29e53de21",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

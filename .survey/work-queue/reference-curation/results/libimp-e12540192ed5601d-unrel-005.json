@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e12540192ed5601d-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.48550/arxiv.2510.15414",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.48550/arxiv.2510.15414",
+    "identity_tokens": [
+      "DOI:10.48550/arxiv.2510.15414",
+      "arXiv:2510.15414"
+    ],
+    "reason": "戦略ゲームでの自己対戦による強化学習でマルチエージェント推論能力を訓練する枠組みの提案であり、学習信号の設計と推論能力の向上が主題であって、推論基盤やサービングの効率化機構は扱われていないためunrelatedとした。",
+    "first_checked_at": "2026-12-02T22:22:35+00:00",
+    "last_checked_at": "2026-12-03T04:41:55+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w",
+      "worklist"
+    ],
+    "title": "MARS: Reinforcing Multi-Agent Reasoning of LLMs through Self-Play in Strategic Games"
+  },
+  "processed_at": "2026-12-03T04:41:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e12540192ed5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

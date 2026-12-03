@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-02472b045c98db4c-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2505.22905",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2505.22905",
+    "identity_tokens": [
+      "arXiv:2505.22905"
+    ],
+    "reason": "複数GPUでの機械学習ジョブの並列化やプロファイリングとLLM調整手法の影響をH100で分析するが、対象は学習ジョブ全般であり推論サービングの具体的機構は示されないため",
+    "first_checked_at": "2026-12-02T22:24:17+00:00",
+    "last_checked_at": "2026-12-03T04:41:51+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w",
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Profiling and Optimization of Multicard GPU Machine Learning Jobs"
+  },
+  "processed_at": "2026-12-03T04:41:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-02472b045c98",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

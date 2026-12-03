@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-802101b1e9c7495f-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2306.16903",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2306.16903",
+    "identity_tokens": [
+      "arXiv:2306.16903"
+    ],
+    "reason": "音声認識のデコードに発話間文脈を持つTransformer言語モデルをビーム探索へ組み込む研究であり、対象はASRの認識精度改善であってLLM推論システムではないため",
+    "first_checked_at": "2026-12-03T04:41:54+00:00",
+    "last_checked_at": "2026-12-03T04:41:54+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Leveraging Cross-Utterance Context For ASR Decoding"
+  },
+  "processed_at": "2026-12-03T04:41:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-802101b1e9c7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

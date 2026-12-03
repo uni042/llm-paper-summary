@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2508cddac5a5f634-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2510.18905",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2510.18905",
+    "identity_tokens": [
+      "arXiv:2510.18905"
+    ],
+    "reason": "精度・コスト・遅延の3目的最適化で推論スケーリング量を選ぶ枠組みを提案するが、評価はモンテカルロシミュレーションと模擬モデルに限られ、実推論システムでの実装や計測が示されないため、推論基盤のシミュレーションとして関連はあるものの貢献は間接的である。",
+    "first_checked_at": "2026-12-02T22:24:15+00:00",
+    "last_checked_at": "2026-12-03T04:41:52+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w",
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "3D Optimization for AI Inference Scaling: Balancing Accuracy, Cost, and Latency"
+  },
+  "processed_at": "2026-12-03T04:41:52+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2508cddac5a5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

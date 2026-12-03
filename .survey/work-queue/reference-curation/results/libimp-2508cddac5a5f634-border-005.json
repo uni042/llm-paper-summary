@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2508cddac5a5f634-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/gaclm67198.2025.11232016",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/gaclm67198.2025.11232016",
+    "identity_tokens": [
+      "DOI:10.1109/gaclm67198.2025.11232016"
+    ],
+    "reason": "xgrammarによる構造化出力と制約付き生成を関数呼び出しへ適用し後段パース方式と比較する内容で、デコード時の形式強制という推論機構には関係するが、基盤となる制約生成技術自体は既存のもので新規の推論システム貢献は限定的である。",
+    "first_checked_at": "2026-12-03T04:41:52+00:00",
+    "last_checked_at": "2026-12-03T04:41:52+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Enhancing LLM Function Calling with Structured Outputs"
+  },
+  "processed_at": "2026-12-03T04:41:52+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2508cddac5a5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

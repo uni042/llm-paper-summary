@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-03T04:36:27+00:00",
-  "record_count": 12021,
+  "updated_at": "2026-12-03T04:41:56+00:00",
+  "record_count": 12037,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -183375,10 +183375,18 @@
       "identity_tokens": [
         "DOI:10.1109/ase63991.2025.00144"
       ],
-      "reason": "LLM多エージェントでDNNプログラムの計算グラフ切断を修復しTorchDynamoの推論高速化とメモリ削減を狙うが、対象は汎用DNNでありLLM推論システム自体への直接貢献かは限定的で境界的である。",
+      "reason": "一次要旨では、DNNプログラムの計算グラフ捕捉失敗をLLM多エージェントGraphGlueで修復し深層学習コンパイラの推論時最適化利益を得る枠組みを提案するが、貢献の主体はLLMを使ったコード修復であり、LLM自体の推論実行を速くする機構ではない。コンパイラ最適化として関連するが直接性が弱いためborderlineとする。",
       "first_checked_at": "2026-12-02T22:22:34+00:00",
-      "last_checked_at": "2026-12-02T22:22:34+00:00",
+      "last_checked_at": "2026-12-03T04:41:53+00:00",
       "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w",
         "worklist"
       ],
       "borderline_recheck_count": 0,
@@ -183573,10 +183581,18 @@
       "identity_tokens": [
         "arXiv:2508.07571"
       ],
-      "reason": "テスト時計算の理論的理解をインコンテキスト線形回帰という玩具設定で論じており、推論時サンプリングに触れるものの実LLM推論システムへの具体的な機構や効果はabstractでは確認しにくいため境界に分類する。",
+      "reason": "テスト時計算という推論時の計算配分をインコンテキスト線形回帰の玩具設定で理論的に分析しデコード過程を模擬する研究であり、推論手法への関連は直接的だが実システムへの実装や計測を伴う貢献は要旨に確認できないためborderlineとした。",
       "first_checked_at": "2026-12-02T22:22:35+00:00",
-      "last_checked_at": "2026-12-02T22:22:35+00:00",
+      "last_checked_at": "2026-12-03T04:41:55+00:00",
       "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w",
         "worklist"
       ],
       "borderline_recheck_count": 0,
@@ -183900,10 +183916,18 @@
       "identity_tokens": [
         "DOI:10.1109/access.2026.3718025"
       ],
-      "reason": "RAGで質問種別に応じた検索とLLMによる文脈圧縮を組み合わせトークン消費を38〜58%削減するSAC-RAGだが、追加のLLM呼び出しでクエリ当たりレイテンシは増えており、主眼はRAGパイプラインの品質・効率トレードオフという応用側の最適化で推論システム機構としての貢献は薄い。",
+      "reason": "質問種別に応じた検索とLLMによる文脈圧縮でRAGのトークン消費を38〜58％削減するが、追加のLLM呼出しで遅延が増え、貢献の中心はRAG応用パイプラインの効率化にとどまるため",
       "first_checked_at": "2026-12-02T22:24:15+00:00",
-      "last_checked_at": "2026-12-02T22:24:15+00:00",
+      "last_checked_at": "2026-12-03T04:41:54+00:00",
       "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w",
         "worklist"
       ],
       "borderline_recheck_count": 0,
@@ -183915,10 +183939,18 @@
       "identity_tokens": [
         "DOI:10.1145/3737900.3770171"
       ],
-      "reason": "5GシステムログのQ&A向けに、ログ構造を利用した文脈プルーニングと信号処理でRAGの埋め込み・ベクトル演算コストを下げ高速化する構成を示すが、主目的は5Gログ解析という応用であり、汎用的なLLM推論基盤への貢献は限定的である。",
+      "reason": "5Gネットワークの大量ログに対するRAGで文脈剪定により検索の速度と精度を上げる応用研究であり、推論効率化の要素はあるが主目的はドメイン特化の質疑応答であるため",
       "first_checked_at": "2026-12-02T22:24:15+00:00",
-      "last_checked_at": "2026-12-02T22:24:15+00:00",
+      "last_checked_at": "2026-12-03T04:41:54+00:00",
       "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w",
         "worklist"
       ],
       "borderline_recheck_count": 0,
@@ -183930,29 +183962,22 @@
       "identity_tokens": [
         "arXiv:2403.07883"
       ],
-      "reason": "テキスト関連画像パッチ選択TRIPSで視覚系列を段階的に短縮し、視覚言語事前学習の訓練と推論の双方を40%高速化すると述べるが、中心はVLPモデルの事前学習効率であり、LLM推論システムへの直接適用は示されていないため関連に留まる。",
+      "reason": "テキスト関連画像パッチ選択で視覚系列を短縮し視覚言語事前学習の学習と推論を40％高速化するが、対象はVLPモデルでありLLM推論システムへの直接適用は示されていないため",
       "first_checked_at": "2026-12-02T22:24:15+00:00",
-      "last_checked_at": "2026-12-02T22:24:15+00:00",
+      "last_checked_at": "2026-12-03T04:41:54+00:00",
       "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w",
         "worklist"
       ],
       "borderline_recheck_count": 0,
       "title": "Efficient Vision-and-Language Pre-training with Text-Relevant Image Patch Selection"
-    },
-    "arXiv:2503.17539": {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2503.17539",
-      "identity_tokens": [
-        "arXiv:2503.17539"
-      ],
-      "reason": "Video Interface NetworksでDiffusion Transformerの動画チャンクを並列に推論し、FLOPsを25-40%削減しつつ長尺動画の一貫性を保つ生成手法だが、対象は動画拡散モデルのサンプリングでありLLM推論・サービングそのものではない。",
-      "first_checked_at": "2026-12-02T22:24:15+00:00",
-      "last_checked_at": "2026-12-02T22:24:15+00:00",
-      "linked_from": [
-        "worklist"
-      ],
-      "borderline_recheck_count": 0,
-      "title": "Generating, Fast and Slow: Scalable Parallel Video Generation with Video Interface Networks"
     },
     "arXiv:2506.08297": {
       "classification": "borderline",
@@ -183960,10 +183985,18 @@
       "identity_tokens": [
         "arXiv:2506.08297"
       ],
-      "reason": "一般化注意の分散性質を理論化し、トークン局所化と算術平均によるMamba風注意SEMAを設計してImageNet分類で評価しているが、検証はコンピュータビジョンのモデル精度であり、推論システムやカーネル実行効率の実測は要旨にない。",
+      "reason": "トークン局所化と平均化でMamba型注意を効率化するSEMAを提案するが評価はImageNet画像分類のみであり、LLM推論での検証やサービング機構は確認できないため",
       "first_checked_at": "2026-12-02T22:24:15+00:00",
-      "last_checked_at": "2026-12-02T22:24:15+00:00",
+      "last_checked_at": "2026-12-03T04:41:51+00:00",
       "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w",
         "worklist"
       ],
       "borderline_recheck_count": 0,
@@ -183975,10 +184008,18 @@
       "identity_tokens": [
         "arXiv:2508.12604"
       ],
-      "reason": "自己生成したステップ別選好信号によるRLプロセス監督SSPOで推論過程を圧縮し、過剰思考を抑えて短く正確な推論系列を得るとするが、手法の実体は後訓練の最適化であり、デコードやサービング機構への直接的変更は確認できない。",
+      "reason": "自己生成した段階別選好信号で推論過程を圧縮し過剰思考を抑える事後学習枠組みであり、生成トークン削減には関連するが貢献の中心は強化学習による学習手法であるため",
       "first_checked_at": "2026-12-02T22:24:15+00:00",
-      "last_checked_at": "2026-12-02T22:24:15+00:00",
+      "last_checked_at": "2026-12-03T04:41:51+00:00",
       "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w",
         "worklist"
       ],
       "borderline_recheck_count": 0,
@@ -183990,10 +184031,18 @@
       "identity_tokens": [
         "arXiv:2510.18905"
       ],
-      "reason": "精度・コスト・レイテンシを同時に校正する3次元最適化枠組みを、9つの模擬LLMとモンテカルロシミュレーションで評価した推論スケーリングの意思決定研究であり、実システムでの計測やサービング機構の実装は要旨に示されていない。",
+      "reason": "精度・コスト・遅延の3目的最適化で推論スケーリング量を選ぶ枠組みを提案するが、評価はモンテカルロシミュレーションと模擬モデルに限られ、実推論システムでの実装や計測が示されないため、推論基盤のシミュレーションとして関連はあるものの貢献は間接的である。",
       "first_checked_at": "2026-12-02T22:24:15+00:00",
-      "last_checked_at": "2026-12-02T22:24:15+00:00",
+      "last_checked_at": "2026-12-03T04:41:52+00:00",
       "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w",
         "worklist"
       ],
       "borderline_recheck_count": 0,
@@ -184028,29 +184077,22 @@
       "identity_tokens": [
         "DOI:10.1109/aimlsystems67835.2025.11330349"
       ],
-      "reason": "NVIDIA MIGで分割したGPUパーティションごとに消費電力を配分・推定するMLベース電力モデルで、GPU共有基盤のエネルギー・炭素会計を目的とするものであり、推論のスループットやレイテンシを改善する機構ではなく推論基盤との関連は計測周辺に留まる。",
+      "reason": "MIG分割ごとのGPU消費電力を機械学習モデルで推定しLLM推論ワークロードでも評価する計測手法であり、GPU共有基盤の管理には関連するがサービング最適化そのものではないため",
       "first_checked_at": "2026-12-02T22:24:17+00:00",
-      "last_checked_at": "2026-12-02T22:24:17+00:00",
+      "last_checked_at": "2026-12-03T04:41:54+00:00",
       "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w",
         "worklist"
       ],
       "borderline_recheck_count": 0,
       "title": "Data-Driven Partitioning of Aggregate GPU Power Among GPU (MIG) Partitions"
-    },
-    "arXiv:2306.16903": {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2306.16903",
-      "identity_tokens": [
-        "arXiv:2306.16903"
-      ],
-      "reason": "自動音声認識のデコード段で発話間コンテキストを持つ長文脈Transformer言語モデルをビームサーチへ組み込み単一発話より誤り率を下げる研究で、デコード手法そのものではあるが目的はASR精度の向上であり、推論の効率・コスト改善は示されていないため関連は薄い。",
-      "first_checked_at": "2026-12-02T22:24:17+00:00",
-      "last_checked_at": "2026-12-02T22:24:17+00:00",
-      "linked_from": [
-        "worklist"
-      ],
-      "borderline_recheck_count": 0,
-      "title": "Leveraging Cross-Utterance Context For ASR Decoding"
     },
     "arXiv:2505.22905": {
       "classification": "borderline",
@@ -184058,29 +184100,22 @@
       "identity_tokens": [
         "arXiv:2505.22905"
       ],
-      "reason": "マルチカードGPU上の画像認識ジョブの並列化戦略や、LLMのチューニング手法（DPO・LoRA・QLoRA・QAT）が反復時間・VRAM使用量へ与える影響をH100でプロファイリングした分析であり、推論基盤の計測に近いものの推論システムへの具体的な改善機構の提案ではない。",
+      "reason": "複数GPUでの機械学習ジョブの並列化やプロファイリングとLLM調整手法の影響をH100で分析するが、対象は学習ジョブ全般であり推論サービングの具体的機構は示されないため",
       "first_checked_at": "2026-12-02T22:24:17+00:00",
-      "last_checked_at": "2026-12-02T22:24:17+00:00",
+      "last_checked_at": "2026-12-03T04:41:51+00:00",
       "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w",
         "worklist"
       ],
       "borderline_recheck_count": 0,
       "title": "Profiling and Optimization of Multicard GPU Machine Learning Jobs"
-    },
-    "DOI:10.1109/apsipaasc63619.2025.10849166": {
-      "classification": "borderline",
-      "canonical_id": "DOI:10.1109/apsipaasc63619.2025.10849166",
-      "identity_tokens": [
-        "DOI:10.1109/apsipaasc63619.2025.10849166"
-      ],
-      "reason": "音源分離という音響応用向けに、入力依存畳み込み（CondConv）で推論時の計算量を標準畳み込み並みに保ちながらモデル容量を増やす手法であり、推論効率を意識した設計ではあるが対象は特定応用のモデル精度であり汎用の推論システム貢献は薄い。",
-      "first_checked_at": "2026-12-02T22:24:17+00:00",
-      "last_checked_at": "2026-12-02T22:24:17+00:00",
-      "linked_from": [
-        "worklist"
-      ],
-      "borderline_recheck_count": 0,
-      "title": "Inference Efficient Source Separation Using Input-dependent Convolutions"
     },
     "arXiv:2612.01720": {
       "classification": "borderline",
@@ -189140,6 +189175,428 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Efficient numeracy in language models through single-token number embeddings"
+    },
+    "DOI:10.1109/gaclm67198.2025.11232016": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/gaclm67198.2025.11232016",
+      "identity_tokens": [
+        "DOI:10.1109/gaclm67198.2025.11232016"
+      ],
+      "reason": "xgrammarによる構造化出力と制約付き生成を関数呼び出しへ適用し後段パース方式と比較する内容で、デコード時の形式強制という推論機構には関係するが、基盤となる制約生成技術自体は既存のもので新規の推論システム貢献は限定的である。",
+      "first_checked_at": "2026-12-03T04:41:52+00:00",
+      "last_checked_at": "2026-12-03T04:41:52+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Enhancing LLM Function Calling with Structured Outputs"
+    },
+    "DOI:10.1109/isaeece66033.2025.11159949": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/isaeece66033.2025.11159949",
+      "identity_tokens": [
+        "DOI:10.1109/isaeece66033.2025.11159949"
+      ],
+      "reason": "階層型テキストエージェントによるマルチエージェントRAG枠組みを提案するが、主目的は電力業界の業務ログ要約という産業応用であり、推論の遅延・スループット・メモリ等サービング技術への具体的な貢献は示されていない。",
+      "first_checked_at": "2026-12-03T04:41:52+00:00",
+      "last_checked_at": "2026-12-03T04:41:52+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Multi-Agent RAG-Based Framework for Personalized Interaction with Large Language Models"
+    },
+    "DOI:10.1145/3743093.3771043": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3743093.3771043",
+      "identity_tokens": [
+        "DOI:10.1145/3743093.3771043"
+      ],
+      "reason": "長尺動画理解のために推論タスクを単一のLLM呼び出しへ統合し視覚証拠の検索を最適化する枠組みで、呼び出し回数削減という効率面の工夫はあるが、主眼は動画理解の推論精度であり推論システム基盤への貢献は間接的である。",
+      "first_checked_at": "2026-12-03T04:41:52+00:00",
+      "last_checked_at": "2026-12-03T04:41:52+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "VidCog: Empowering LLM with Long Video Understanding via Human-like Temporal Cognitive Loop"
+    },
+    "DOI:10.48550/arxiv.2503.06238": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arxiv.2503.06238",
+      "identity_tokens": [
+        "DOI:10.48550/arxiv.2503.06238",
+        "arXiv:2503.06238"
+      ],
+      "reason": "LLMベース推薦でアイテム記述の代わりに画像を用いてトークン使用量を削減する表現手法であり、入力トークン削減という効率面の効果はあるものの、主目的は推薦精度の改善であり推論システム自体への貢献は限定的である。",
+      "first_checked_at": "2026-12-03T04:41:52+00:00",
+      "last_checked_at": "2026-12-03T04:41:52+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Image is All You Need: Towards Efficient and Effective Large Language Model-Based Recommender Systems"
+    },
+    "arXiv:2504.07907": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2504.07907",
+      "identity_tokens": [
+        "arXiv:2504.07907"
+      ],
+      "reason": "ChatGPTベースの調達審査応用をオンプレミス環境へ移行する過程と利害を、オープンソースモデルの透明性やハードウェアコストの観点から検討する事例研究であり、配置運用には関係するが新規の推論基盤技術は示されていない。",
+      "first_checked_at": "2026-12-03T04:41:52+00:00",
+      "last_checked_at": "2026-12-03T04:41:52+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Porting an LLM based Application from ChatGPT to an On-Premise Environment"
+    },
+    "arXiv:2505.10640": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.10640",
+      "identity_tokens": [
+        "arXiv:2505.10640"
+      ],
+      "reason": "基盤モデルを組み込んだソフトウェアの本番運用に向けた課題と技術ロードマップを示すチュートリアルであり、デプロイや最適化の問題には触れるものの、推論システムに関する具体的な技術提案や実測評価は含まれていない。",
+      "first_checked_at": "2026-12-03T04:41:52+00:00",
+      "last_checked_at": "2026-12-03T04:41:52+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "The Hitchhikers Guide to Production-ready Trustworthy Foundation Model Powered Software (FMware)"
+    },
+    "arXiv:2510.01237": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.01237",
+      "identity_tokens": [
+        "arXiv:2510.01237"
+      ],
+      "reason": "生成前の信頼度推定に基づきローカル生成・RAG・大規模モデル・人手へ振り分けるルーティングで計算コスト削減も示すが、主目的は幻覚緩和であり推論システムとしての機構の新規性は限定的である。",
+      "first_checked_at": "2026-12-03T04:41:52+00:00",
+      "last_checked_at": "2026-12-03T04:41:52+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Confidence-Aware Routing for Large Language Model Reliability Enhancement: A Multi-Signal Approach to Pre-Generation Hallucination Mitigation"
+    },
+    "arXiv:2512.05439": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.05439",
+      "identity_tokens": [
+        "arXiv:2512.05439"
+      ],
+      "reason": "トークントライで出力分布を探索し決定的な健全性 bound を与えるLLM検証フレームワークで、前方パス削減も示すが、対象は出力検証でありサービングやデコード自体の改善ではないため境界域とする。",
+      "first_checked_at": "2026-12-03T04:41:52+00:00",
+      "last_checked_at": "2026-12-03T04:41:52+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "BEAVER: An Efficient Deterministic LLM Verifier"
+    },
+    "DOI:10.1109/bigdata66926.2025.11400938": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/bigdata66926.2025.11400938",
+      "identity_tokens": [
+        "DOI:10.1109/bigdata66926.2025.11400938"
+      ],
+      "reason": "同型暗号とTEEを組み合わせてBERT-tinyの安全な推論を低レイテンシで行う手法だが、対象は小規模なエンコーダモデルであり、生成LLMのサービングやデコードへの直接適用は要旨からは限定的である。",
+      "first_checked_at": "2026-12-03T04:41:52+00:00",
+      "last_checked_at": "2026-12-03T04:41:52+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Accurate and Low-Latency Secure BERT Inference Leveraging Homomorphic Encryption and Trusted Execution Environment"
+    },
+    "SemanticScholar:cc1db851e3881be28564aca2ef0fecae133c45a1": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:cc1db851e3881be28564aca2ef0fecae133c45a1",
+      "identity_tokens": [
+        "SemanticScholar:cc1db851e3881be28564aca2ef0fecae133c45a1",
+        "https://www.semanticscholar.org/paper/cc1db851e3881be28564aca2ef0fecae133c45a1"
+      ],
+      "reason": "一次要旨では、遠方単語の効果を次トークン予測へ強めるcoherence boostingという推論時手続き（文脈長条件付き分布のlog-linear混合）を提案するが、狙いは生成文の長距離一貫性という品質改善であり、推論の速度・メモリ・スループット等のシステム効率への貢献は要旨に示されない。デコード手続きとして関連はあるが推論システムへの貢献が薄いためborderlineとする。",
+      "first_checked_at": "2026-12-03T04:41:53+00:00",
+      "last_checked_at": "2026-12-03T04:41:53+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Boosting coherence of language models"
+    },
+    "SemanticScholar:18d3f9cf077dca8736001d28847930627e1064c3": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:18d3f9cf077dca8736001d28847930627e1064c3",
+      "identity_tokens": [
+        "SemanticScholar:18d3f9cf077dca8736001d28847930627e1064c3",
+        "https://www.semanticscholar.org/paper/18d3f9cf077dca8736001d28847930627e1064c3"
+      ],
+      "reason": "一次要旨ではGPUへSea-of-LUTsコアを同居させカスタム演算子やデータフローを動的再構成で実行し、Softmax等のオフロードで1.34倍性能・エネルギー削減を示すが、対象はGEMM系を含む汎用GPUワークロードでありLLM推論固有の機構ではない。一般ハードウェア加速として関連するがLLM推論システムへの直接性が弱いためborderlineとする。",
+      "first_checked_at": "2026-12-03T04:41:53+00:00",
+      "last_checked_at": "2026-12-03T04:41:53+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Better Call SoL: Enhancing GPUs with a Sea-of-LUTs Core"
+    },
+    "DOI:10.1109/iecon55916.2024.10905965": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iecon55916.2024.10905965",
+      "identity_tokens": [
+        "DOI:10.1109/iecon55916.2024.10905965"
+      ],
+      "reason": "一次要旨はRetNetと一般DNN向けのFPGA推論アクセラレータで、OBSデータフロー、モデル量子化による並列化、TransformerのKVキャッシュ問題への言及を含むが、対象はLLMではなくRetNet／DNN全般のハードウェア実装である。推論ハードウェアとして関連はあるがLLM推論への直接の貢献が薄いためborderlineとする。",
+      "first_checked_at": "2026-12-03T04:41:53+00:00",
+      "last_checked_at": "2026-12-03T04:41:53+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A 77.79 GOPs/W Retentive Network FPGA Inference Accelerator with Optimized Workload"
+    },
+    "SemanticScholar:2268d2fddedd3b21c39fcfa6c9465a0ca649fbd9": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:2268d2fddedd3b21c39fcfa6c9465a0ca649fbd9",
+      "identity_tokens": [
+        "SemanticScholar:2268d2fddedd3b21c39fcfa6c9465a0ca649fbd9",
+        "https://www.semanticscholar.org/paper/2268d2fddedd3b21c39fcfa6c9465a0ca649fbd9"
+      ],
+      "reason": "一次要旨相当の公開情報では、オープンウェイトLLM推論を非共謀の悪意あるサーバ対へ秘匿かつ検証可能にアウトソースするプロトコルを提案し、先行する秘匿推論SIGMA比11〜14倍高速・Llama 2-70Bをローカル179MBで利用可能とするが、主目的はプライバシーと検証可能性という暗号プロトコル面であり、推論効率は秘匿推論同士の比較にとどまる。LLM推論の実行形態として関連は強いがシステム効率への貢献が主でないためborderlineとする。",
+      "first_checked_at": "2026-12-03T04:41:53+00:00",
+      "last_checked_at": "2026-12-03T04:41:53+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Private and Verifiable Outsourcing of Open-Weight LLM Inference"
+    },
+    "DOI:10.1109/aimlsystems67835.2025.11331297": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/aimlsystems67835.2025.11331297",
+      "identity_tokens": [
+        "DOI:10.1109/aimlsystems67835.2025.11331297"
+      ],
+      "reason": "公開された会議情報と関連版の要旨では、Salesforceの企業システムで複合AIシステムの推論基盤をサーバレス実行・動的オートスケーリング等で運用し尾部レイテンシやコストの改善を報告する実運用研究であり、対象はLLM固有ではなくAI/ML全般のエンタープライズ運用である。推論基盤として関連はあるが技術機構の具体性とLLM直接性が弱いためborderlineとする。",
+      "first_checked_at": "2026-12-03T04:41:53+00:00",
+      "last_checked_at": "2026-12-03T04:41:53+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Scalable Inference Architectures for Operationalizing AI/ML in Enterprise Systems"
+    },
+    "arXiv:2512.18622": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.18622",
+      "identity_tokens": [
+        "arXiv:2512.18622"
+      ],
+      "reason": "小規模言語モデルと実行フィードバックによるマルチエージェントText2SQL枠組みで単一GPU配置も示すが、主目的はSQL生成精度であり推論システム自体の機構的貢献は薄いため",
+      "first_checked_at": "2026-12-03T04:41:54+00:00",
+      "last_checked_at": "2026-12-03T04:41:54+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Multi-agent Text2SQL Framework using Small Language Models and Execution Feedback"
+    },
+    "DOI:10.1109/gcwkshps68340.2025.11590858": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/gcwkshps68340.2025.11590858",
+      "identity_tokens": [
+        "DOI:10.1109/gcwkshps68340.2025.11590858"
+      ],
+      "reason": "IoTエッジで軽量モデル変種を分散させるVariant Parallelismを蒸留とスライシングで改良するが、評価はResNet系画像分類でありLLM推論への適用や機構は確認できないため",
+      "first_checked_at": "2026-12-03T04:41:54+00:00",
+      "last_checked_at": "2026-12-03T04:41:54+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Variant Generation and Diversity Strategies for Enhanced Variant Parallelism in Edge AI"
+    },
+    "DOI:10.1109/vdat63601.2024.10705728": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/vdat63601.2024.10705728",
+      "identity_tokens": [
+        "DOI:10.1109/vdat63601.2024.10705728"
+      ],
+      "reason": "Vision Transformerの自己注意計算を対象にシストリックアレイ行列乗算器で電力効率の高いASICを設計し消費電力削減を示すが、対象は画像用ViTの推論ハードウェアでありLLM推論への直接適用や評価は要旨に確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-03T04:41:55+00:00",
+      "last_checked_at": "2026-12-03T04:41:55+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Power Efficient ASIC Design for Vision Transformer using Systolic Array Matrix Multiplier"
+    },
+    "arXiv:2312.00412": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2312.00412",
+      "identity_tokens": [
+        "arXiv:2312.00412"
+      ],
+      "reason": "Vision Transformerのチャネルミキサを疎なブロック対角MLPへ置換し推論時には追加枝を除去できる構造で精度とレイテンシの改善を示すが、評価対象は画像分類等のViTに限られLLM推論への適用は要旨に確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-03T04:41:55+00:00",
+      "last_checked_at": "2026-12-03T04:41:55+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SCHEME: Scalable Channel Mixer for Vision Transformers"
+    },
+    "arXiv:2312.17601": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2312.17601",
+      "identity_tokens": [
+        "arXiv:2312.17601"
+      ],
+      "reason": "タスク指向LLMシステムの設計空間を整理するスコーピングサーベイで計算・エネルギー効率への言及は不足の指摘にとどまり、推論システムの具体的な機構や計測結果の提示は要旨からは確認できないため、関連はあるが貢献が薄くborderlineとした。",
+      "first_checked_at": "2026-12-03T04:41:55+00:00",
+      "last_checked_at": "2026-12-03T04:41:55+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "The Tyranny of Possibilities in the Design of Task-Oriented LLM Systems: A Scoping Survey"
     }
   }
 }
