@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e30270d330750c80-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2208.01448",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2208.01448",
+    "identity_tokens": [
+      "arXiv:2208.01448"
+    ],
+    "reason": "20B多言語seq2seqモデルの事前学習とfew-shot性能の報告であり、推論・サービングやデコード高速化への技術的貢献はabstractに示されていない。",
+    "first_checked_at": "2026-12-03T18:14:22+00:00",
+    "last_checked_at": "2026-12-03T18:14:22+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "AlexaTM 20B: Few-Shot Learning Using a Large-Scale Multilingual Seq2Seq Model"
+  },
+  "processed_at": "2026-12-03T18:14:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e30270d33075",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

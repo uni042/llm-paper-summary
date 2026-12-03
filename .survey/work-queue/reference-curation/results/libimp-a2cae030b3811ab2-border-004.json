@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a2cae030b3811ab2-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:1906.01604",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:1906.01604",
+    "identity_tokens": [
+      "arXiv:1906.01604"
+    ],
+    "reason": "挿入型生成モデルが逐次デコードに加え対数時間の並列部分自己回帰デコードを可能にする点はデコード方式に関連するが、主眼は生成モデリングでありLLM推論システムへの貢献は間接的",
+    "first_checked_at": "2026-12-03T18:14:21+00:00",
+    "last_checked_at": "2026-12-03T18:14:21+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "KERMIT: Generative Insertion-Based Modeling for Sequences"
+  },
+  "processed_at": "2026-12-03T18:14:21+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a2cae030b381",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

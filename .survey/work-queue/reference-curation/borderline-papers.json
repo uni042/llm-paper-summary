@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-03T18:10:03+00:00",
-  "record_count": 12270,
+  "updated_at": "2026-12-03T18:14:23+00:00",
+  "record_count": 12290,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -194923,6 +194923,446 @@
       ],
       "borderline_recheck_count": 0,
       "title": "HIFICL: High-Fidelity In-Context Learning for Multimodal Tasks"
+    },
+    "DOI:10.1145/3661820": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3661820",
+      "identity_tokens": [
+        "DOI:10.1145/3661820"
+      ],
+      "reason": "TinyMLのニューラルネット圧縮技術分類を含むオンデバイス実行のレビューだが、LLM推論に特化せず新規の推論機構の提案はない",
+      "first_checked_at": "2026-12-03T18:14:18+00:00",
+      "last_checked_at": "2026-12-03T18:14:18+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Review on the emerging technology of TinyML"
+    },
+    "arXiv:2611.03868": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.03868",
+      "identity_tokens": [
+        "arXiv:2611.03868"
+      ],
+      "reason": "共有文脈で働くグループエージェント向け自己進化メモリハーネスだが、LLM推論のKVキャッシュやメモリ階層の技術ではなく貢献は間接的",
+      "first_checked_at": "2026-12-03T18:14:19+00:00",
+      "last_checked_at": "2026-12-03T18:14:19+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "EvoGroup: A Self-Evolving Harness for Group Agents in Shared Contexts"
+    },
+    "arXiv:2610.00328": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.00328",
+      "identity_tokens": [
+        "arXiv:2610.00328"
+      ],
+      "reason": "ツールコールの検証付き修復で生成トークン数を減らすが、主眼は修復精度とRL方策最適化で推論機構としての貢献は限定的",
+      "first_checked_at": "2026-12-03T18:14:20+00:00",
+      "last_checked_at": "2026-12-03T18:14:20+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ContractRL: Shielded Group-Relative Policy Optimization for Auditable Tool-Call Repair"
+    },
+    "arXiv:2610.05025": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.05025",
+      "identity_tokens": [
+        "arXiv:2610.05025"
+      ],
+      "reason": "VLAの汎用モデル呼び出しを不確実性で適応的に省略し呼び出し数を減らす推論枠組みだが、対象はロボット制御用VLAでLLMサービングではない",
+      "first_checked_at": "2026-12-03T18:14:20+00:00",
+      "last_checked_at": "2026-12-03T18:14:20+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Triggering Generalist Reasoning via Predictive Uncertainty for Dual-System VLA"
+    },
+    "arXiv:2610.07043": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.07043",
+      "identity_tokens": [
+        "arXiv:2610.07043"
+      ],
+      "reason": "NVFP4低精度実行とロールアウトスループット向上を含むが、主題はLLM強化学習訓練の安定化であり推論専用技術ではない",
+      "first_checked_at": "2026-12-03T18:14:20+00:00",
+      "last_checked_at": "2026-12-03T18:14:20+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "TRIAGE: Direction-Aware Mismatch Stabilization of Native NVFP4 Reinforcement Learning"
+    },
+    "arXiv:2610.10787": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.10787",
+      "identity_tokens": [
+        "arXiv:2610.10787"
+      ],
+      "reason": "推論・行動スレッドをスケジュールするランタイムと視覚トークン配分を含むが、航法ロボット向けハーネスが主目的でLLM推論基盤ではない",
+      "first_checked_at": "2026-12-03T18:14:20+00:00",
+      "last_checked_at": "2026-12-03T18:14:20+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "NavGPT-3: Harnessing Context in a Hierarchical Navigation Runtime"
+    },
+    "arXiv:2610.12599": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.12599",
+      "identity_tokens": [
+        "arXiv:2610.12599"
+      ],
+      "reason": "静的スパースメモリでデコード2倍高速化とGPUメモリ半減以下を示すが、主貢献は事前学習済みモデルのアップサイクリングレシピであり推論評価は副次的",
+      "first_checked_at": "2026-12-03T18:14:20+00:00",
+      "last_checked_at": "2026-12-03T18:14:20+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "STAPLE: Static Sparse Upcycling of Pretrained Checkpoints via Embedding Modules"
+    },
+    "arXiv:2610.14997": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.14997",
+      "identity_tokens": [
+        "arXiv:2610.14997"
+      ],
+      "reason": "VLAの非同期実行向けに学習不要の推論プラグインでチャンク当たり遅延を下げるが、対象はフロー型VLAの行動生成でLLM推論ではない",
+      "first_checked_at": "2026-12-03T18:14:20+00:00",
+      "last_checked_at": "2026-12-03T18:14:20+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Barrier-Constrained Guidance For Real-time Asynchronous VLA Execution"
+    },
+    "arXiv:2610.22100": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.22100",
+      "identity_tokens": [
+        "arXiv:2610.22100"
+      ],
+      "reason": "BLT推論時のエントロピーによるパッチ割り当てが予算下で計算済み値を飛ばす問題を分析するが、小規模モデルの検証にとどまりサービング機構の提案は薄い",
+      "first_checked_at": "2026-12-03T18:14:20+00:00",
+      "last_checked_at": "2026-12-03T18:14:20+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "When the next byte's type is fixed: why entropy patching skips computed values under tight budgets"
+    },
+    "arXiv:1906.01604": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:1906.01604",
+      "identity_tokens": [
+        "arXiv:1906.01604"
+      ],
+      "reason": "挿入型生成モデルが逐次デコードに加え対数時間の並列部分自己回帰デコードを可能にする点はデコード方式に関連するが、主眼は生成モデリングでありLLM推論システムへの貢献は間接的",
+      "first_checked_at": "2026-12-03T18:14:21+00:00",
+      "last_checked_at": "2026-12-03T18:14:21+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "KERMIT: Generative Insertion-Based Modeling for Sequences"
+    },
+    "arXiv:2501.12895": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2501.12895",
+      "identity_tokens": [
+        "arXiv:2501.12895"
+      ],
+      "reason": "推論時に報酬をテキスト批評へ変換して応答を反復改良するTest-time Preference Optimizationは推論時計算の使い方に関わるが、目的はアライメントでありサービング効率やデコード高速化への貢献は薄い",
+      "first_checked_at": "2026-12-03T18:14:21+00:00",
+      "last_checked_at": "2026-12-03T18:14:21+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Test-Time Preference Optimization: On-the-Fly Alignment via Iterative Textual Feedback"
+    },
+    "arXiv:2405.16789": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2405.16789",
+      "identity_tokens": [
+        "arXiv:2405.16789"
+      ],
+      "reason": "LLMと視覚エンコーダを推薦向けマルチモーダル表現に適応させる応用研究で、表現取得の効率に触れるものの推論サービングへの貢献は薄い。",
+      "first_checked_at": "2026-12-03T18:14:22+00:00",
+      "last_checked_at": "2026-12-03T18:14:22+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "NoteLLM-2: Multimodal Large Representation Models for Recommendation"
+    },
+    "arXiv:2503.04812": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.04812",
+      "identity_tokens": [
+        "arXiv:2503.04812"
+      ],
+      "reason": "マルチモーダル検索やRAGで使う埋め込みモデルの対照学習改善であり、検索側とは関連するが推論システム自体への貢献は限定的である。",
+      "first_checked_at": "2026-12-03T18:14:22+00:00",
+      "last_checked_at": "2026-12-03T18:14:22+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LLaVE: Large Language and Vision Embedding Models with Hardness-Weighted Contrastive Learning"
+    },
+    "arXiv:2406.19215": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2406.19215",
+      "identity_tokens": [
+        "arXiv:2406.19215"
+      ],
+      "reason": "LLM内部状態の不確実性で検索発動や再順位付けを決める適応型RAGで、生成時の制御には関わるがサービング機構への貢献は薄い。",
+      "first_checked_at": "2026-12-03T18:14:22+00:00",
+      "last_checked_at": "2026-12-03T18:14:22+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SeaKR: Self-aware Knowledge Retrieval for Adaptive Retrieval Augmented Generation"
+    },
+    "arXiv:2502.19613": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2502.19613",
+      "identity_tokens": [
+        "arXiv:2502.19613"
+      ],
+      "reason": "推論時に自己報酬と自己訂正を行い反復終了を判断する枠組みだが、abstractの中心は自己生成データによる二段階の学習構築であり推論システムへの寄与は間接的である。",
+      "first_checked_at": "2026-12-03T18:14:22+00:00",
+      "last_checked_at": "2026-12-03T18:14:22+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Self-rewarding correction for mathematical reasoning"
+    },
+    "arXiv:2608.09119": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.09119",
+      "identity_tokens": [
+        "arXiv:2608.09119"
+      ],
+      "reason": "圧縮KV表現を持つGDLAやMoE、多トークン予測で推論効率に触れるが、本体は事前学習モデル報告であり推論システムとしての機構の検証が中心ではない。",
+      "first_checked_at": "2026-12-03T18:14:22+00:00",
+      "last_checked_at": "2026-12-03T18:14:22+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Motif 3: Technical Report"
+    },
+    "arXiv:2608.14528": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.14528",
+      "identity_tokens": [
+        "arXiv:2608.14528"
+      ],
+      "reason": "セッション境界を越える文脈引き継ぎをメモリ制約付きのICL状態転送として理論化するが、KVキャッシュ等の推論実装ではなく理論・記録設計の段階にある。",
+      "first_checked_at": "2026-12-03T18:14:22+00:00",
+      "last_checked_at": "2026-12-03T18:14:22+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Handover of In-Context Learning State Across Session Boundaries"
+    },
+    "arXiv:2609.25195": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.25195",
+      "identity_tokens": [
+        "arXiv:2609.25195"
+      ],
+      "reason": "全二重音声対話と非同期タスク実行を前景・背景エージェントと実行時基盤で分離する構成だが、LLM推論・サービング自体の機構ではなくエージェント応用側の設計である。",
+      "first_checked_at": "2026-12-03T18:14:22+00:00",
+      "last_checked_at": "2026-12-03T18:14:22+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Qwen-Audio-Agent Technical Report"
+    },
+    "arXiv:2609.26760": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.26760",
+      "identity_tokens": [
+        "arXiv:2609.26760"
+      ],
+      "reason": "反復する制御判断を実行可能コードへ移してLLM呼び出しと推論コストを削減するハーネス学習であり、削減効果は示すが推論エンジン側の機構ではない。",
+      "first_checked_at": "2026-12-03T18:14:22+00:00",
+      "last_checked_at": "2026-12-03T18:14:22+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Grow the Harness, Not the Context: From Strategy-Free Scaffolds to Reusable Specialist Agents"
+    },
+    "arXiv:2609.35540": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.35540",
+      "identity_tokens": [
+        "arXiv:2609.35540"
+      ],
+      "reason": "毎ターン文脈を圧縮して有効プロンプトと累積入力を減らす継続的文脈管理を推論パラダイムとして示すが、対象はエージェントの履歴管理でありKVキャッシュやサービング機構ではない。",
+      "first_checked_at": "2026-12-03T18:14:22+00:00",
+      "last_checked_at": "2026-12-03T18:14:22+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Continuous Context Management"
     }
   }
 }

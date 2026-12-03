@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a2cae030b3811ab2-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2501.12895",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2501.12895",
+    "identity_tokens": [
+      "arXiv:2501.12895"
+    ],
+    "reason": "推論時に報酬をテキスト批評へ変換して応答を反復改良するTest-time Preference Optimizationは推論時計算の使い方に関わるが、目的はアライメントでありサービング効率やデコード高速化への貢献は薄い",
+    "first_checked_at": "2026-12-03T18:14:21+00:00",
+    "last_checked_at": "2026-12-03T18:14:21+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Test-Time Preference Optimization: On-the-Fly Alignment via Iterative Textual Feedback"
+  },
+  "processed_at": "2026-12-03T18:14:21+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a2cae030b381",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
