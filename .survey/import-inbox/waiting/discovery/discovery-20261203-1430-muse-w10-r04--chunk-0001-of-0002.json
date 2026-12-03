@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261203-w10-r04::chunk-0001-of-0002",
+  "reference_main_sha": "a766f62dd245e9ae75da1e2faabbb65ac1949107",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "SemanticScholar:5fdae4c5b603e0412376ec30d223bbb632778e51",
+      "identity_tokens": [
+        "SemanticScholar:5fdae4c5b603e0412376ec30d223bbb632778e51",
+        "https://www.semanticscholar.org/paper/5fdae4c5b603e0412376ec30d223bbb632778e51"
+      ],
+      "title": "LLM Inference Performance on Chiplet-based Architectures and Systems",
+      "reason": "チップレット／MCMアーキテクチャ上でLLM推論性能を実測・感度分析し、ダイ間帯域やキャッシュ方針がプリフィル・デコード性能へ与える影響を定量化した推論基盤の計測研究であり、直接の対象範囲に合致する。",
+      "source_url": "https://www.semanticscholar.org/paper/5fdae4c5b603e0412376ec30d223bbb632778e51",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T14:30:00+09:00",
+      "last_checked_at": "2026-12-03T14:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 51
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/ISCAS66217.2026.11562469",
+      "identity_tokens": [
+        "DOI:10.1109/ISCAS66217.2026.11562469",
+        "https://doi.org/10.1109/ISCAS66217.2026.11562469"
+      ],
+      "title": "Top-V: A Flexible and Programmable Top-K Acceleration Framework Based on the RISC-V ISA",
+      "reason": "MoEモデルのエッジ展開で律速となるTop-K専門家選択をRISC-Vベクトル拡張上の専用命令とハードウェアで高速化する枠組みであり、MoE推論の実行時ボトルネックへの直接的な技術貢献が要旨で確認できる。",
+      "source_url": "https://doi.org/10.1109/ISCAS66217.2026.11562469",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T14:30:00+09:00",
+      "last_checked_at": "2026-12-03T14:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 54
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2509.22319",
+      "identity_tokens": [
+        "arXiv:2509.22319",
+        "https://arxiv.org/abs/2509.22319"
+      ],
+      "title": "Progressive Weight Loading: Accelerating Initial Inference and Gradually Boosting Performance on Resource-Constrained Environments",
+      "reason": "軽量な学生モデルで初回推論を即座に開始し、教師モデルの層を段階的に読み替えて性能を高める漸進的重みロードを提案し、資源制約環境でのモデルロード時間と初期推論レイテンシを直接改善する手法である。",
+      "source_url": "https://arxiv.org/abs/2509.22319",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T14:30:00+09:00",
+      "last_checked_at": "2026-12-03T14:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 57
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "SemanticScholar:95c9ba47fee6380ebe3988a48df3f829b9307147",
+      "identity_tokens": [
+        "SemanticScholar:95c9ba47fee6380ebe3988a48df3f829b9307147",
+        "https://www.semanticscholar.org/paper/95c9ba47fee6380ebe3988a48df3f829b9307147"
+      ],
+      "title": "Gaze-Driven Efficient Inference for Vision-Language Models",
+      "reason": "人間の視線で得た関心領域へ視覚計算を寄せ、視覚トークン予算とプリフィルのFLOPs・レイテンシを大幅に削減する学習不要のVLM推論フレームワークであり、推論時計算量削減への直接貢献が確認できる。",
+      "source_url": "https://www.semanticscholar.org/paper/95c9ba47fee6380ebe3988a48df3f829b9307147",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T14:30:00+09:00",
+      "last_checked_at": "2026-12-03T14:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 52
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:a07a40bac490d9fd6b70b6603d4d6c8a39612344",
+      "identity_tokens": [
+        "SemanticScholar:a07a40bac490d9fd6b70b6603d4d6c8a39612344",
+        "https://www.semanticscholar.org/paper/a07a40bac490d9fd6b70b6603d4d6c8a39612344"
+      ],
+      "title": "CogCanvas: Compression-Resistant Cognitive Artifacts for Long LLM Conversations",
+      "reason": "長対話の履歴を逐語根拠付きアーティファクトとして抽出・検索する文脈管理手法で、推論時の文脈処理には関わるものの、主眼は要約劣化の回避と想起精度でありサービングや計算効率への技術貢献は薄い。",
+      "source_url": "https://www.semanticscholar.org/paper/a07a40bac490d9fd6b70b6603d4d6c8a39612344",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T14:30:00+09:00",
+      "last_checked_at": "2026-12-03T14:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 52
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:e7b24283b3d1ec414a0ff459a57c0d0bb45cd4d9",
+      "identity_tokens": [
+        "SemanticScholar:e7b24283b3d1ec414a0ff459a57c0d0bb45cd4d9",
+        "https://www.semanticscholar.org/paper/e7b24283b3d1ec414a0ff459a57c0d0bb45cd4d9"
+      ],
+      "title": "Lightweight Vision Transformer Coarse-to-Fine Search via Latency Profiling",
+      "reason": "オンデバイス遅延のプロファイリングとルックアップ表による遅延推定を用いた軽量ViTのアーキテクチャ探索であり、推論遅延の計測要素はあるが対象は画像分類用ViTの設計探索でLLM推論システムへの貢献は間接的である。",
+      "source_url": "https://www.semanticscholar.org/paper/e7b24283b3d1ec414a0ff459a57c0d0bb45cd4d9",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T14:30:00+09:00",
+      "last_checked_at": "2026-12-03T14:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 52
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:ef9e8ea5b1ca94507ab9d80b5732378e023d3c6b",
+      "identity_tokens": [
+        "SemanticScholar:ef9e8ea5b1ca94507ab9d80b5732378e023d3c6b",
+        "https://www.semanticscholar.org/paper/ef9e8ea5b1ca94507ab9d80b5732378e023d3c6b"
+      ],
+      "title": "Text-to-State Mapping for Non-Resolution Reasoning: A Formal Framework for Collapse Deferment in LLM Inference",
+      "reason": "曖昧な入力の解釈を潰さず状態空間へ写像する形式枠組みでLLM推論アーキテクチャを標榜するが、実体は意味解釈の保持に関する理論的枠組みであり、推論システムとしての機構や効率検証は不明瞭である。",
+      "source_url": "https://www.semanticscholar.org/paper/ef9e8ea5b1ca94507ab9d80b5732378e023d3c6b",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T14:30:00+09:00",
+      "last_checked_at": "2026-12-03T14:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 53
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arXiv.2404.01054",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2404.01054",
+        "https://doi.org/10.48550/arXiv.2404.01054"
+      ],
+      "title": "Regularized Best-of-N Sampling to Mitigate Reward Hacking for Language Model Alignment",
+      "reason": "Best-of-NサンプリングへMBR目的を近接正則化として組み込みデコード時の報酬ハッキングを抑える手法で、推論時サンプリングには関わるが目的はアライメント品質であり推論システムの効率や基盤への貢献ではない。",
+      "source_url": "https://doi.org/10.48550/arXiv.2404.01054",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T14:30:00+09:00",
+      "last_checked_at": "2026-12-03T14:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 58
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.15343",
+      "identity_tokens": [
+        "arXiv:2407.15343",
+        "https://arxiv.org/abs/2407.15343"
+      ],
+      "title": "Improving Minimum Bayes Risk Decoding with Multi-Prompt",
+      "reason": "複数のプロンプトから候補をデコードしMBRで統合するマルチプロンプト・デコーディングの提案で、推論時デコーディングの手順には触れるが狙いは生成品質の安定化であり、計算効率やサービング機構の改善ではない。",
+      "source_url": "https://arxiv.org/abs/2407.15343",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T14:30:00+09:00",
+      "last_checked_at": "2026-12-03T14:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 61
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.20802",
+      "identity_tokens": [
+        "arXiv:2605.20802",
+        "https://arxiv.org/abs/2605.20802"
+      ],
+      "title": "ELSA: An Elastic Snn Inference Architecture for Efficient Neuromorphic Computing",
+      "reason": "SNNの弾性的推論を活かす近SRAMデータフロー・アーキテクチャの提案で推論実行方式そのものを扱うが、対象はスパイキングニューラルネットワークでありLLM推論システムへの直接の適用や貢献は示されていない。",
+      "source_url": "https://arxiv.org/abs/2605.20802",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T14:30:00+09:00",
+      "last_checked_at": "2026-12-03T14:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 61
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.16745",
+      "identity_tokens": [
+        "arXiv:2604.16745",
+        "https://arxiv.org/abs/2604.16745"
+      ],
+      "title": "Why Training-Free Token Reduction Collapses: The Inherent Instability of Pairwise Scoring Signals",
+      "reason": "学習不要トークン削減が深層で崩壊する要因を診断し安定した削減手法CATISを構築する研究で、トークン削減という推論効率化要素はあるが対象はVision TransformerでありLLM／VLM推論への直接貢献は限定的である。",
+      "source_url": "https://arxiv.org/abs/2604.16745",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T14:30:00+09:00",
+      "last_checked_at": "2026-12-03T14:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 64
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2403.16854",
+      "identity_tokens": [
+        "arXiv:2403.16854",
+        "https://arxiv.org/abs/2403.16854"
+      ],
+      "title": "An Expert is Worth One Token: Synergizing Multiple Expert LLMs as Generalist via Expert Token Routing",
+      "reason": "複数の専門家LLMを特殊トークンとして語彙に組み込みメタLLMがルーティングする統合枠組みで、推論時ルーティングの要素は含むが主目的は汎用能力の統合であり推論効率やサービング最適化の検証はない。",
+      "source_url": "https://arxiv.org/abs/2403.16854",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T14:30:00+09:00",
+      "last_checked_at": "2026-12-03T14:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 68
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.14047",
+      "identity_tokens": [
+        "arXiv:2605.14047",
+        "https://arxiv.org/abs/2605.14047"
+      ],
+      "title": "Evolving Layer-Specific Scalar Functions for Hardware-Aware Transformer Adaptation",
+      "reason": "遺伝的プログラミングで層ごとのスカラー関数を進化させ正規化層をハードウェアフレンドリーに近似する手法で、エッジ展開時の計算削減に関わるが対象はViTの正規化近似でありLLM推論システムへの貢献は間接的である。",
+      "source_url": "https://arxiv.org/abs/2605.14047",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T14:30:00+09:00",
+      "last_checked_at": "2026-12-03T14:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 57
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1038/s41746-025-01653-8",
+      "identity_tokens": [
+        "DOI:10.1038/s41746-025-01653-8",
+        "https://doi.org/10.1038/s41746-025-01653-8"
+      ],
+      "title": "Small language models learn enhanced reasoning skills from medical textbooks",
+      "reason": "医療教科書から抽出した推論経路で小規模言語モデルを学習し医療試験課題の成績を上げる研究であり、対象は医療応用のモデル学習であってLLM推論システムの実行・提供技術への貢献は要旨に含まれない。",
+      "source_url": "https://doi.org/10.1038/s41746-025-01653-8",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T14:30:00+09:00",
+      "last_checked_at": "2026-12-03T14:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 58
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.01155",
+      "identity_tokens": [
+        "arXiv:2503.01155",
+        "https://arxiv.org/abs/2503.01155"
+      ],
+      "title": "Nature-Inspired Population-Based Evolution of Large Language Models",
+      "reason": "親LLM集団の重み交叉・突然変異・選択によってモデル集団を進化させる枠組みの提案であり、扱うのは学習・適応の過程そのもので、推論時の実行効率やサービング機構に関する技術的貢献はない。",
+      "source_url": "https://arxiv.org/abs/2503.01155",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T14:30:00+09:00",
+      "last_checked_at": "2026-12-03T14:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 58
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.20724",
+      "identity_tokens": [
+        "arXiv:2502.20724",
+        "https://arxiv.org/abs/2502.20724"
+      ],
+      "title": "Deep RC: A Scalable Data Engineering and Deep Learning Pipeline",
+      "reason": "遺伝学や気候モデリング等の科学データ向けにデータ工学と深層学習学習パイプラインをHPC上で統合する基盤の紹介であり、対象は学習用データ処理基盤であってLLM推論システムではない。",
+      "source_url": "https://arxiv.org/abs/2502.20724",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T14:30:00+09:00",
+      "last_checked_at": "2026-12-03T14:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 60
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.24174",
+      "identity_tokens": [
+        "arXiv:2505.24174",
+        "https://arxiv.org/abs/2505.24174"
+      ],
+      "title": "Adaptive LoRA Merge with Parameter Pruning for Low-Resource Generation",
+      "reason": "複数タスクのLoRAを微調整しながら統合・枝刈りして低資源言語生成へ適応させる手法であり、内容はパラメータ効率の良い適応学習であって、推論時の実行や提供に関するシステム貢献はない。",
+      "source_url": "https://arxiv.org/abs/2505.24174",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T14:30:00+09:00",
+      "last_checked_at": "2026-12-03T14:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 62
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1371/journal.pone.0346875",
+      "identity_tokens": [
+        "DOI:10.1371/journal.pone.0346875",
+        "https://doi.org/10.1371/journal.pone.0346875"
+      ],
+      "title": "CMAP-Fusion: A cross-modal feature selection and model pruning framework for laboratory and imaging data",
+      "reason": "医用画像と検査データのクロスモーダル融合による疾患診断モデルで、特徴選択と枝刈りは診断精度のための前処理であり、医療応用が主目的でLLM推論システムへの技術的貢献は確認できない。",
+      "source_url": "https://doi.org/10.1371/journal.pone.0346875",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T14:30:00+09:00",
+      "last_checked_at": "2026-12-03T14:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 63
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:f20a924bb7e7a59fd11a36ff2ed9733bc2329d49",
+      "identity_tokens": [
+        "SemanticScholar:f20a924bb7e7a59fd11a36ff2ed9733bc2329d49",
+        "https://www.semanticscholar.org/paper/f20a924bb7e7a59fd11a36ff2ed9733bc2329d49"
+      ],
+      "title": "Understanding and Enhancing Safety Mechanisms of LLMs via Safety-Specific Neuron",
+      "reason": "有害クエリへの防御に効く安全性ニューロンを同定しその部分だけをチューニングする安全性アライメントの研究であり、推論システムの効率・実行機構ではなくモデルの安全性挙動が主題である。",
+      "source_url": "https://www.semanticscholar.org/paper/f20a924bb7e7a59fd11a36ff2ed9733bc2329d49",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T14:30:00+09:00",
+      "last_checked_at": "2026-12-03T14:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 67
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2504.00255",
+      "identity_tokens": [
+        "arXiv:2504.00255",
+        "https://arxiv.org/abs/2504.00255"
+      ],
+      "title": "SciReplicate-Bench: Benchmarking LLMs in Agent-driven Algorithmic Reproduction from Research Papers",
+      "reason": "研究論文からアルゴリズムを再現実装するLLMエージェントのベンチマークとデュアルエージェント枠組みの評価であり、対象はコード生成能力の測定であって推論システムへの技術的貢献はない。",
+      "source_url": "https://arxiv.org/abs/2504.00255",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T14:30:00+09:00",
+      "last_checked_at": "2026-12-03T14:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 67
+    }
+  ],
+  "parent_run_key": "muse-20261203-w10-r04",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 25
+}
