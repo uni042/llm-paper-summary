@@ -38137,8 +38137,8 @@
     {
       "path": "papers/inference/16-weight-quantization-compression/2026-2602.08376-ojbkq-objective-joint-babai-klein-quantization.md",
       "status": "PASS",
-      "summary": "層単位PTQを誤差伝播抑止型の結合目標整合（JTA）付き有界整数最小二乗問題として定式化し、並列パス分離型Babai-Klein格子探索で3〜4bit低ビット精度と数値安定性を大幅に改善した。",
-      "char_count": 96,
+      "summary": "層単位の重み量子化を有界整数最小二乗問題として定式化し直し、ババイ点と確率的クライン丸めの複数候補を結合目標整合で採点して選ぶことで、3ビットやグループなし条件でもパープレキシティの崩壊を抑えた。",
+      "char_count": 98,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -54585,8 +54585,8 @@
   ],
   "coverage": {
     "mode": "changed_plus_rotation_merged",
-    "audited_today": 871,
-    "carried_forward": 5172,
+    "audited_today": 889,
+    "carried_forward": 5154,
     "total": 6043
   }
 }
