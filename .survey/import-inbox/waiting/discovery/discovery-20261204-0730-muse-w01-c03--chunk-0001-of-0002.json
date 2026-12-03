@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261204-w01-c03::chunk-0001-of-0002",
+  "reference_main_sha": "14983efeb160c8e05e8933aada6088d3e140370c",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:d54f95ce5cbb162753419dcc779891e906eba25a",
+      "identity_tokens": [
+        "SemanticScholar:d54f95ce5cbb162753419dcc779891e906eba25a",
+        "https://www.semanticscholar.org/paper/d54f95ce5cbb162753419dcc779891e906eba25a"
+      ],
+      "title": "Scaling Implicit Parallelism with Index Launches",
+      "reason": "Index LaunchesはLegion/Regentのタスク並列プログラミングで並列タスク群を効率的に表現し科学計算コードの分散実行をスケールさせる仕組みであり、abstractの評価対象も科学コードで、LLM推論のサービングやデコードへの適用は確認できないため対象外。",
+      "source_url": "https://www.semanticscholar.org/paper/d54f95ce5cbb162753419dcc779891e906eba25a",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:30:00+09:00",
+      "last_checked_at": "2026-12-04T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 61
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:ea35e49bd0b7634e260b1e78d8091f439b66a745",
+      "identity_tokens": [
+        "SemanticScholar:ea35e49bd0b7634e260b1e78d8091f439b66a745",
+        "https://www.semanticscholar.org/paper/ea35e49bd0b7634e260b1e78d8091f439b66a745"
+      ],
+      "title": "Post-Training Shifts Confidence: A Three-Stage Analysis of How SFT, RL, and OPD Shape Pre-, Intra-, and Post-CoT Calibration",
+      "reason": "SFT・RL・OPDで後学習したモデルのCoT信頼度を生成前・生成中・生成後に分けて較正し、PosConfで早期停止や回答集約に使える位置区間を示すが、主眼は後学習手法の較正特性の分析であり、推論システムとしての実行機構の提案は薄いためborderline。",
+      "source_url": "https://www.semanticscholar.org/paper/ea35e49bd0b7634e260b1e78d8091f439b66a745",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:30:00+09:00",
+      "last_checked_at": "2026-12-04T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 62
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2603.01025",
+      "identity_tokens": [
+        "arXiv:2603.01025",
+        "https://arxiv.org/abs/2603.01025"
+      ],
+      "title": "One-Token Verification for Reasoning Correctness Estimation",
+      "reason": "One-Token Verificationは学習可能な1トークンでKVキャッシュ内の推論信号を読み取り、生成途中でも推論トレースの正しさを1回の順伝播で推定し、正しさ誘導の早期終了でトークン使用量を最大90%削減する。best-of-N等の複数サンプルデコードの推論遅延へ直接効く機構がabstractで具体的に確認できるためaccept。",
+      "source_url": "https://arxiv.org/abs/2603.01025",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:30:00+09:00",
+      "last_checked_at": "2026-12-04T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 64
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1016/j.joi.2026.101799",
+      "identity_tokens": [
+        "DOI:10.1016/j.joi.2026.101799",
+        "https://doi.org/10.1016/j.joi.2026.101799"
+      ],
+      "title": "AI-generated text detection via multilevel Zipf's law",
+      "reason": "ZiTNHは多層Zipf則の幾何的差異からAI生成テキストと人間テキストを判別する検出フレームワークであり、対象は生成文の真偽・出所検出であって、LLM推論の実行効率やメモリ、デコード方式への貢献はabstractに確認できないため対象外。",
+      "source_url": "https://doi.org/10.1016/j.joi.2026.101799",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:30:00+09:00",
+      "last_checked_at": "2026-12-04T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 67
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.52202/079017-1678",
+      "identity_tokens": [
+        "DOI:10.52202/079017-1678",
+        "https://doi.org/10.52202/079017-1678"
+      ],
+      "title": "Alias-Free Mamba Neural Operator",
+      "reason": "MambaNOはMambaの状態空間スキャンで大域積分しalias-free構造で局所積分するO(N)の神経演算子で、対象は多様なPDEベンチマークの求解精度と効率であり、Mamba利用はPDE求解器としてのものでLLM推論への適用は確認できないため対象外。",
+      "source_url": "https://doi.org/10.52202/079017-1678",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:30:00+09:00",
+      "last_checked_at": "2026-12-04T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 70
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/s12652-021-03297-4",
+      "identity_tokens": [
+        "DOI:10.1007/s12652-021-03297-4",
+        "https://doi.org/10.1007/s12652-021-03297-4"
+      ],
+      "title": "Assessing BERT’s ability to learn Italian syntax: a study on null-subject and agreement phenomena",
+      "reason": "本論文はBERTがイタリア語の主語省略や一致現象をどこまで学習しているかを統語プローブで評価する言語学的な能力分析であり、推論の実行方式や効率化機構の提案ではなく、能力評価のみに当たるため対象外。",
+      "source_url": "https://doi.org/10.1007/s12652-021-03297-4",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:30:00+09:00",
+      "last_checked_at": "2026-12-04T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 71
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/s12559-023-10219-3",
+      "identity_tokens": [
+        "DOI:10.1007/s12559-023-10219-3",
+        "https://doi.org/10.1007/s12559-023-10219-3"
+      ],
+      "title": "Machine Un-learning: An Overview of Techniques, Applications, and Future Directions",
+      "reason": "Machine Un-learningの技法・応用・今後の方向を概観する総説であり、対象は学習済みモデルからのデータ忘却とプライバシー対応一般であって、LLM推論システムの実行・メモリ・デコードへの具体的な貢献は示されていないため対象外。",
+      "source_url": "https://doi.org/10.1007/s12559-023-10219-3",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:30:00+09:00",
+      "last_checked_at": "2026-12-04T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 72
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:79aeb9b0ac1dfb4d00e78957559f126e40a33e82",
+      "identity_tokens": [
+        "SemanticScholar:79aeb9b0ac1dfb4d00e78957559f126e40a33e82",
+        "https://www.semanticscholar.org/paper/79aeb9b0ac1dfb4d00e78957559f126e40a33e82"
+      ],
+      "title": "Coeditor: Leveraging Repo-level Diffs for Code Auto-editing",
+      "reason": "Coeditorはリポジトリ内の直近のdiffと静的解析で集めた文脈を条件にコード編集を予測するCodeT5微調整モデルであり、対象はコード自動編集タスクの精度向上であって、LLM推論システムの実行機構への貢献はabstractに確認できないため対象外。",
+      "source_url": "https://www.semanticscholar.org/paper/79aeb9b0ac1dfb4d00e78957559f126e40a33e82",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:30:00+09:00",
+      "last_checked_at": "2026-12-04T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 74
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.01149",
+      "identity_tokens": [
+        "arXiv:2510.01149",
+        "https://arxiv.org/abs/2510.01149"
+      ],
+      "title": "ModernVBERT: Towards Smaller Visual Document Retrievers",
+      "reason": "ModernVBERTは250Mパラメータの視覚文書検索エンコーダで、10倍大きいモデルを上回り安価なCPUでの効率的推論と索引遅延の削減をうたうが、対象は文書検索モデルの学習レシピと小型化であり、LLMサービングやデコードのシステム機構ではないためborderline。",
+      "source_url": "https://arxiv.org/abs/2510.01149",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:30:00+09:00",
+      "last_checked_at": "2026-12-04T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 75
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/s42452-025-07587-w",
+      "identity_tokens": [
+        "DOI:10.1007/s42452-025-07587-w",
+        "https://doi.org/10.1007/s42452-025-07587-w"
+      ],
+      "title": "Advancements in feature selection and extraction methods for text mining: a review",
+      "reason": "本論文はテキストマイニングにおける特徴選択・抽出手法の進展をまとめたレビューであり、対象はテキストデータからの知識抽出の前処理手法一般であって、LLM推論の実行効率やメモリ管理への具体的な貢献はabstractに確認できないため対象外。",
+      "source_url": "https://doi.org/10.1007/s42452-025-07587-w",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:30:00+09:00",
+      "last_checked_at": "2026-12-04T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 76
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/HPCA68181.2026.11408440",
+      "identity_tokens": [
+        "DOI:10.1109/HPCA68181.2026.11408440",
+        "https://doi.org/10.1109/HPCA68181.2026.11408440"
+      ],
+      "title": "QuCo: Efficient and Flexible Hardware-Driven Automatic Configuration of Tile Transfers in GPUs",
+      "reason": "QuCoはGPUの非同期タイル転送（TMA等のATT）についてハードウェア駆動で転送設定を自動構成し計算とデータ移動の重なりを改善するが、abstractの対象は汎用GPUワークロードのタイル転送であり、LLM推論カーネルやサービングへの具体的な適用までは確認できないためborderline。",
+      "source_url": "https://doi.org/10.1109/HPCA68181.2026.11408440",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:30:00+09:00",
+      "last_checked_at": "2026-12-04T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 77
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.52202/085713-5647",
+      "identity_tokens": [
+        "DOI:10.52202/085713-5647",
+        "https://doi.org/10.52202/085713-5647"
+      ],
+      "title": "Thinking vs. Doing: Improving Agent Reasoning by Scaling Test-Time Interaction",
+      "reason": "Test-Time Interactionはテスト時計算を長い推論トレースではなく環境との相互作用ホライズンの拡大へ振り向け、TTIというカリキュラム型オンラインRLでWebエージェントを学習させる。推論時計算の配分という観点は関連するが、貢献の中心はエージェントの学習と行動方策であり推論システム機構ではないためborderline。",
+      "source_url": "https://doi.org/10.52202/085713-5647",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:30:00+09:00",
+      "last_checked_at": "2026-12-04T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 79
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2406.04512",
+      "identity_tokens": [
+        "arXiv:2406.04512",
+        "https://arxiv.org/abs/2406.04512"
+      ],
+      "title": "To Distill or Not to Distill? On the Robustness of Robust Knowledge Distillation",
+      "reason": "本論文はアラビア語方言の自動音声認識のために大規模教師モデルから小型生徒モデルへ知識蒸留し方言データセットで評価するもので、蒸留の目的はASRモデルの効率化という音声応用内にとどまり、LLM推論システムへの適用は確認できないため対象外。",
+      "source_url": "https://arxiv.org/abs/2406.04512",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:30:00+09:00",
+      "last_checked_at": "2026-12-04T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 82
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.16825",
+      "identity_tokens": [
+        "arXiv:2502.16825",
+        "https://arxiv.org/abs/2502.16825"
+      ],
+      "title": "Finding the Sweet Spot: Preference Data Construction for Scaling Preference Optimization",
+      "reason": "本論文はDPOの選好ペア構築で報酬分布の位置を系統的に調べ、棄却応答を最低報酬ではなく平均マイナス2シグマから選ぶ方がよいとする学習データ構築の研究であり、対象はアライメント学習の性能であって推論時の実行機構への貢献は確認できないため対象外。",
+      "source_url": "https://arxiv.org/abs/2502.16825",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:30:00+09:00",
+      "last_checked_at": "2026-12-04T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 83
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.13346",
+      "identity_tokens": [
+        "arXiv:2505.13346",
+        "https://arxiv.org/abs/2505.13346"
+      ],
+      "title": "J4R: Learning to Judge with Equivalent Initial State Group Relative Policy Optimization",
+      "reason": "J4RはEIS-GRPOという強化学習でLLM-as-judgeモデルを学習し推論集約な領域での評価者としての精度を上げる研究であり、対象は自動評価モデルの学習とベンチマークであって、LLM推論システムの実行効率への貢献は確認できないため対象外。",
+      "source_url": "https://arxiv.org/abs/2505.13346",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:30:00+09:00",
+      "last_checked_at": "2026-12-04T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 84
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.00998",
+      "identity_tokens": [
+        "arXiv:2602.00998",
+        "https://arxiv.org/abs/2602.00998"
+      ],
+      "title": "Reliable Use of Lemmas via Eligibility Reasoning and Section-Aware Reinforcement Learning",
+      "reason": "RULESは補題の前提条件チェックと結論有用性チェックを2節出力で形式化し節対応RLで学習させる数学推論の研究であり、対象は補題適用の信頼性という推論内容の正確さであって、推論システムの実行・メモリ・デコード機構への貢献は確認できないため対象外。",
+      "source_url": "https://arxiv.org/abs/2602.00998",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:30:00+09:00",
+      "last_checked_at": "2026-12-04T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 85
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.11435",
+      "identity_tokens": [
+        "arXiv:2604.11435",
+        "https://arxiv.org/abs/2604.11435"
+      ],
+      "title": "Think Before you Write: QA-Guided Reasoning for Character Descriptions in Books",
+      "reason": "本論文は小説の登場人物記述生成のためにQA形式の推論トレースを作るモデルと生成モデルを分離する学習フレームワークであり、対象は物語テキストからの人物記述という生成応用の faithfulness であって、LLM推論システムへの技術的貢献は確認できないため対象外。",
+      "source_url": "https://arxiv.org/abs/2604.11435",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:30:00+09:00",
+      "last_checked_at": "2026-12-04T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 86
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.17475",
+      "identity_tokens": [
+        "arXiv:2604.17475",
+        "https://arxiv.org/abs/2604.17475"
+      ],
+      "title": "Waking Up Blind: Cold-Start Optimization of Supervision-Free Agentic Trajectories for Grounded Visual Perception",
+      "reason": "SPECTRAは小型視覚言語モデルのエージェント軌跡を教師なし冷開始RLで最適化しツール編成と視覚グラウンディングの精度を上げる研究であり、対象はマルチモーダルエージェントの学習と知覚応用であって、LLM推論の実行機構への貢献は確認できないため対象外。",
+      "source_url": "https://arxiv.org/abs/2604.17475",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:30:00+09:00",
+      "last_checked_at": "2026-12-04T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 87
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.01399",
+      "identity_tokens": [
+        "arXiv:2605.01399",
+        "https://arxiv.org/abs/2605.01399"
+      ],
+      "title": "Verbal-R3: Verbal Reranker as the Missing Bridge between Retrieval and Reasoning",
+      "reason": "Verbal-R3は検索結果と推論をつなぐ言語的注釈を返すVerbal Rerankerと反復検索するGeneratorからなるエージェント型RAGで、関連度誘導のテスト時スケーリングで計算配分も調整するが、主眼はQA精度の向上であり、サービングやデコードのシステム機構としての具体性は薄いためborderline。",
+      "source_url": "https://arxiv.org/abs/2605.01399",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:30:00+09:00",
+      "last_checked_at": "2026-12-04T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 88
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.28707",
+      "identity_tokens": [
+        "arXiv:2606.28707",
+        "https://arxiv.org/abs/2606.28707"
+      ],
+      "title": "BV-Blend: Uncertainty-Weighted Historical Baselines for Stable Critic-Free RL with Verifiable Rewards",
+      "reason": "BV-BlendはGRPO等の批評家なしRLVRで、意味クラスタごとの履歴報酬モーメントをEMAで保持し不確実性で重み付けして優勢推定を安定化させる学習アルゴリズムであり、対象はLLMの強化学習の安定性であって推論時の実行機構への貢献は確認できないため対象外。",
+      "source_url": "https://arxiv.org/abs/2606.28707",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:30:00+09:00",
+      "last_checked_at": "2026-12-04T07:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 89
+    }
+  ],
+  "parent_run_key": "muse-20261204-w01-c03",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 21
+}
