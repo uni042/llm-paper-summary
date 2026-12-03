@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1628aa8942858815-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.03459",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.03459",
+    "identity_tokens": [
+      "arXiv:2603.03459"
+    ],
+    "reason": "一次要旨はTransformer MLPの非線形性が必要な条件をゲート付き線形サロゲートで系統測定した解析研究で、25–56%の線形ルーティング等の知見は示すものの、成果はモデル内部計算の要否に関する理解と概念実証にとどまり、配備可能な推論高速化機構の評価は限定的なため境界とする。",
+    "first_checked_at": "2026-12-03T04:04:53+00:00",
+    "last_checked_at": "2026-12-03T04:04:53+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Half the Nonlinearity Is Wasted: Measuring and Reallocating the Transformer's MLP Budget"
+  },
+  "processed_at": "2026-12-03T04:04:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1628aa894285",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

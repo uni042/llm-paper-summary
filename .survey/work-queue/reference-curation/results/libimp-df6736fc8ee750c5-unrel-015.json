@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-df6736fc8ee750c5-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2603.21316",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2603.21316",
+    "identity_tokens": [
+      "arXiv:2603.21316"
+    ],
+    "reason": "HELIXは生音声理解に向け純Mamba・純注意・単一注意ボトルネックのハイブリッドをパラメータ一致条件で比較する音声表現学習の研究であり、評価は話者同定等の音声タスク精度である。LLM推論の実行効率化を目的とした機構ではなく対象外とする。",
+    "first_checked_at": "2026-12-03T04:04:58+00:00",
+    "last_checked_at": "2026-12-03T04:04:58+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "HELIX: Scaling Raw Audio Understanding with Hybrid Mamba-Attention Beyond the Quadratic Limit"
+  },
+  "processed_at": "2026-12-03T04:04:58+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-df6736fc8ee7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

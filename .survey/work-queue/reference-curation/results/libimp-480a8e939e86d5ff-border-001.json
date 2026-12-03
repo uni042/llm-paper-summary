@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-480a8e939e86d5ff-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/gaiis69281.2026.11519320",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/gaiis69281.2026.11519320",
+    "identity_tokens": [
+      "DOI:10.1109/gaiis69281.2026.11519320"
+    ],
+    "reason": "一次要旨はDE-Transformer-BiLSTM等の機械学習モデルでLLM推論遅延を予測し計算資源配分の最適化に役立てるという予測モデル自体が成果であり、推論実行系の機構（スケジューリングやバッチング等）への直接の実装・介入は確認できないため、計測・予測寄りの境界として扱う。",
+    "first_checked_at": "2026-12-03T04:04:54+00:00",
+    "last_checked_at": "2026-12-03T04:04:54+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "LLM inference delay prediction based on machine learning algorithms"
+  },
+  "processed_at": "2026-12-03T04:04:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-480a8e939e86",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

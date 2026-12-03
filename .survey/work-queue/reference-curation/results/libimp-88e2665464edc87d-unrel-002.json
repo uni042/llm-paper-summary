@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-88e2665464edc87d-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.22009",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.22009",
+    "identity_tokens": [
+      "arXiv:2610.22009"
+    ],
+    "reason": "タイトル自体がクルアーン引用の誤受容を視覚言語モデルで監査する宗教テキスト検証の評価であり、技術要素語を含まない明白な対象外主題のため、タイトル段階で対象外とする。",
+    "first_checked_at": "2026-12-03T04:04:56+00:00",
+    "last_checked_at": "2026-12-03T04:04:56+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Visual Sanad: Auditing Vision-Language Models for False Acceptance of Qur'anic Citations"
+  },
+  "processed_at": "2026-12-03T04:04:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-88e2665464ed",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

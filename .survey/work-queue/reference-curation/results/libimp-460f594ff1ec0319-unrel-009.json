@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-460f594ff1ec0319-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.03444",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.03444",
+    "identity_tokens": [
+      "arXiv:2606.03444"
+    ],
+    "reason": "一次要旨は、多様な視覚基盤モデルを二重ストリームMoEのPRISMで専門家特化・動的再構成により統合しPASCAL-ContextやNYUD-v2で評価する視覚モデル統合研究であり、MoEは視覚タスク用でLLM推論への適用は確認できないため対象外とする。",
+    "first_checked_at": "2026-12-03T04:04:54+00:00",
+    "last_checked_at": "2026-12-03T04:04:54+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "PRISM: Synergizing Vision Foundation Models via Self-organized Expert Specialization"
+  },
+  "processed_at": "2026-12-03T04:04:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-460f594ff1ec",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

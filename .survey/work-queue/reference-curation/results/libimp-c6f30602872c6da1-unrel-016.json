@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c6f30602872c6da1-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2512.03720",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2512.03720",
+    "identity_tokens": [
+      "arXiv:2512.03720"
+    ],
+    "reason": "一次要旨によればCAHLは関数呼び出しを悪用するTool-Completion Attackという脆弱性を特定し、指示区間の文脈相関で階層を動的に調整する学習機構と安全性ベンチマークを提案するもので、対象は敵対的指示への頑健性である。安全性のための学習手法であり推論システムの効率・実行機構への貢献はないため対象外とする。",
+    "first_checked_at": "2026-12-03T04:04:57+00:00",
+    "last_checked_at": "2026-12-03T04:04:57+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Context-Aware Hierarchical Learning: A Two-Step Paradigm towards Safer LLMs"
+  },
+  "processed_at": "2026-12-03T04:04:57+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c6f30602872c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

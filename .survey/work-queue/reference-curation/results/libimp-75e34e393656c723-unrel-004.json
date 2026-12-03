@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-75e34e393656c723-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2602.17602",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2602.17602",
+    "identity_tokens": [
+      "arXiv:2602.17602"
+    ],
+    "reason": "タイトル自体が階層的離散拡散モデルによる分子グラフ生成を明示しており、創薬・材料科学向けの分子生成という異分野主題であるため、タイトル先行走査で対象外とする。",
+    "first_checked_at": "2026-12-03T04:04:56+00:00",
+    "last_checked_at": "2026-12-03T04:04:56+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "MolHIT: Advancing Molecular-Graph Generation with Hierarchical Discrete Diffusion Models"
+  },
+  "processed_at": "2026-12-03T04:04:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-75e34e393656",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

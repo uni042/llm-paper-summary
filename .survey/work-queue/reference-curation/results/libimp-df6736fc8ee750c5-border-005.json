@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-df6736fc8ee750c5-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.18653/v1/2026.findings-acl.1329",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.18653/v1/2026.findings-acl.1329",
+    "identity_tokens": [
+      "DOI:10.18653/v1/2026.findings-acl.1329"
+    ],
+    "reason": "CCM-LoRAは入力依存にLoRAのランク方向の部分集合を活性化する動的ランクルーティングで、予算制約付き目的により推論時の実効ランクとFLOPsを下げるとする。しかし主目的はパラメータ効率ファインチューニングの精度・効率Pareto改善であり、推論は学習済みアダプタの実行時ランク削減にとどまるためborderlineとする。",
+    "first_checked_at": "2026-12-03T04:04:58+00:00",
+    "last_checked_at": "2026-12-03T04:04:58+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Context-Conditioned Masked LoRA: Dynamic Rank Routing for Compute-Efficient Parameter-Efficient Fine-Tuning"
+  },
+  "processed_at": "2026-12-03T04:04:58+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-df6736fc8ee7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

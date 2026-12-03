@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-460f594ff1ec0319-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.24598",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.24598",
+    "identity_tokens": [
+      "arXiv:2606.24598"
+    ],
+    "reason": "一次要旨は、専門家検証済みのLLM＋スクリプトワークフローを自己進化可能な形へ移行する可逆的Strangler-Fig移行経路とA/B/C変換可能性タクソノミーを提示するが、対象はレガシーワークフローの移行診断・ルーティング段階であり、推論実行系の効率や機構への直接貢献は不明瞭なため保留寄りとする。",
+    "first_checked_at": "2026-12-03T04:04:54+00:00",
+    "last_checked_at": "2026-12-03T04:04:54+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Toward Self-Evolution-Ready Workflow Harnesses: A Reversible Migration Path and Convertibility Taxonomy for Expert LLM Pipelines"
+  },
+  "processed_at": "2026-12-03T04:04:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-460f594ff1ec",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

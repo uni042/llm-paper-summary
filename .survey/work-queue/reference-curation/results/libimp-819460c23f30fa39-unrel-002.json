@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-819460c23f30fa39-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.17439",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.17439",
+    "identity_tokens": [
+      "arXiv:2604.17439"
+    ],
+    "reason": "本論文はコンピュータビジョンにおける非Transformer手法（畳み込み・MLP・状態空間等40論文）を効率・スケーラビリティ等の観点で分類整理したレビューであり、対象分野は視覚モデル一般である。LLM推論システムへの具体的な技術的貢献は含まれないため対象外とする。",
+    "first_checked_at": "2026-12-03T04:04:56+00:00",
+    "last_checked_at": "2026-12-03T04:04:56+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Attention Is not Everything: Efficient Alternatives for Vision"
+  },
+  "processed_at": "2026-12-03T04:04:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-819460c23f30",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

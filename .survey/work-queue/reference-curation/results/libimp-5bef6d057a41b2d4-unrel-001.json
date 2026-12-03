@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5bef6d057a41b2d4-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2603.09986",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2603.09986",
+    "identity_tokens": [
+      "arXiv:2603.09986"
+    ],
+    "reason": "一次要旨によれば本研究は医学教科書に基づくQAでLLaMA-70B-Instruct等のハルシネーション発生率（19.7%等）と臨床家の選好を、根拠 passages を固定した実験で定量化したものである。医療QAにおける事実性評価のみで、LLM推論システムの機構への貢献は確認できないため対象外とする。",
+    "first_checked_at": "2026-12-03T04:04:55+00:00",
+    "last_checked_at": "2026-12-03T04:04:55+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Quantifying Hallucinations in Language Language Models on Medical Textbooks"
+  },
+  "processed_at": "2026-12-03T04:04:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5bef6d057a41",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

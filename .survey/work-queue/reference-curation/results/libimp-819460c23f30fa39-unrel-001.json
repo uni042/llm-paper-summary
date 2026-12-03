@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-819460c23f30fa39-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.12967",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.12967",
+    "identity_tokens": [
+      "arXiv:2604.12967"
+    ],
+    "reason": "Cycle-Consistent Searchは検索エージェントの強化学習訓練に向け、検索軌跡から元の質問を再構成できることを代理報酬とし情報ボトルネックで漏洩を抑える学習枠組みであり、対象はエージェント方策の訓練信号である。推論時の検索・実行機構の効率化ではないため対象外とする。",
+    "first_checked_at": "2026-12-03T04:04:56+00:00",
+    "last_checked_at": "2026-12-03T04:04:56+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Cycle-Consistent Search: Question Reconstructability as a Proxy Reward for Search Agent Training"
+  },
+  "processed_at": "2026-12-03T04:04:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-819460c23f30",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

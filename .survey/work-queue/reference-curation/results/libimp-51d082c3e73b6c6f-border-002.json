@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-51d082c3e73b6c6f-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1007/s42979-026-05175-2",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1007/s42979-026-05175-2",
+    "identity_tokens": [
+      "DOI:10.1007/s42979-026-05175-2"
+    ],
+    "reason": "一次要旨は、Raspberry Pi 4B上でSanic非同期WebサーバとOllamaランタイムを用い、量子化LLM4種をApache Benchで同時実行負荷下に評価する枠組みSanicLLMPiABを提示し、トークン単位指標・遅延・CPU／メモリ安定性をリクエスト粒度で観測しているが、主眼はエッジ推論サービングの計測・評価であり、サービング機構自体の新規な効率化提案は薄いため境界とする。",
+    "first_checked_at": "2026-12-03T04:04:55+00:00",
+    "last_checked_at": "2026-12-03T04:04:55+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "SanicLLMPiAB: Sanic Web Framework on Raspberry Pi for Localized LLMs for Apache Benchmark Analysis"
+  },
+  "processed_at": "2026-12-03T04:04:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-51d082c3e73b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

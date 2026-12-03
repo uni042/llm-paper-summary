@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-79f2e26bed5e8fba-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.17687",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.17687",
+    "identity_tokens": [
+      "arXiv:2608.17687"
+    ],
+    "reason": "一次要旨は、MoEアーキテクチャのルータエントロピーや専門家間の不一致などMoE固有の内部信号を単一フォワードパスで用いるトークン単位幻覚検出InnerExpertを示すが、主目的は幻覚検出でありMoE推論機構自体の効率化やサービング改善への貢献は薄いため保留寄りとする。",
+    "first_checked_at": "2026-12-03T04:04:56+00:00",
+    "last_checked_at": "2026-12-03T04:04:56+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Mixture-of-Expert Blocks Contain Strong Hallucination Detection Signals"
+  },
+  "processed_at": "2026-12-03T04:04:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-79f2e26bed5e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

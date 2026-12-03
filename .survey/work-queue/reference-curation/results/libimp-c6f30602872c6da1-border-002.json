@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c6f30602872c6da1-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.18653/v1/2026.acl-long.1272",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.18653/v1/2026.acl-long.1272",
+    "identity_tokens": [
+      "DOI:10.18653/v1/2026.acl-long.1272"
+    ],
+    "reason": "一次要旨によればHetero-Designerは異種LLMと役割の依存をBinary-Star Transformerで符号化し、コスト効率の良いマルチエージェント系を自動生成するが、主目的は協調トポロジ設計による集団知能の向上である。モデル選択に推論コストの観点は含まれるものの、サービングやデコード等の推論システム機構の具体化は要旨で薄いためborderlineとする。",
+    "first_checked_at": "2026-12-03T04:04:57+00:00",
+    "last_checked_at": "2026-12-03T04:04:57+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Hetero-Designer: Automated Design of Multi-Agent Systems with Heterogeneous LLMs"
+  },
+  "processed_at": "2026-12-03T04:04:57+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c6f30602872c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

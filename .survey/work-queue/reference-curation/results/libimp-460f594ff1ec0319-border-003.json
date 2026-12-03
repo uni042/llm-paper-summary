@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-460f594ff1ec0319-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.16736",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.16736",
+    "identity_tokens": [
+      "arXiv:2604.16736"
+    ],
+    "reason": "一次要旨は、文書生成エージェントの出力ストールに対しOutput Generation CapacityとFormat-Cost Separation定理を導入し、遅延テンプレート描画で生成トークンを48-72%削減するGEN-PILOTを示すが、機構はエージェント側の生成戦略・テンプレート分離でありサービング／デコード基盤への直接貢献は薄いため保留寄りとする。",
+    "first_checked_at": "2026-12-03T04:04:54+00:00",
+    "last_checked_at": "2026-12-03T04:04:54+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "When Agents Go Quiet: Output Generation Capacity and Format-Cost Separation for LLM Document Synthesis"
+  },
+  "processed_at": "2026-12-03T04:04:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-460f594ff1ec",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

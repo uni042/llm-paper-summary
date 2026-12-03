@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-631baf6ad4097621-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2510.11400",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2510.11400",
+    "identity_tokens": [
+      "arXiv:2510.11400"
+    ],
+    "reason": "一次要旨は連合学習の訓練メモリ壁に対し、参加端末選定と計算グラフ解析に基づく実行計画、再計算と圧縮のハイブリッドなテンソル管理と活性化圧縮でメモリを削減するFedHybridの提案であり、テンソル管理機構は関連するが主目的は訓練過程で推論への適用は不明瞭なため境界とする。",
+    "first_checked_at": "2026-12-03T04:04:55+00:00",
+    "last_checked_at": "2026-12-03T04:04:55+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "FedHybrid: Breaking the Memory Wall of Federated Learning via Hybrid Tensor Management"
+  },
+  "processed_at": "2026-12-03T04:04:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-631baf6ad409",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

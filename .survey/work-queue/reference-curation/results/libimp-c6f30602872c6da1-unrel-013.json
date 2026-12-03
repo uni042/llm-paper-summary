@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c6f30602872c6da1-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2402.13572",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2402.13572",
+    "identity_tokens": [
+      "arXiv:2402.13572"
+    ],
+    "reason": "一次要旨によればAlgoFormerはループ型Transformerへアルゴリズム構造を組み込み、特定タスクでのアルゴリズム表現の効率を高める枠組みであり、対象は科学計算・視覚を含むアルゴリズム遂行能力である。ここでの効率は表現能力に関するもので、LLM推論システムの実行効率への具体的貢献は確認できないため対象外とする。",
+    "first_checked_at": "2026-12-03T04:04:57+00:00",
+    "last_checked_at": "2026-12-03T04:04:57+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "AlgoFormer: An Efficient Transformer Framework with Algorithmic Structures"
+  },
+  "processed_at": "2026-12-03T04:04:57+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c6f30602872c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

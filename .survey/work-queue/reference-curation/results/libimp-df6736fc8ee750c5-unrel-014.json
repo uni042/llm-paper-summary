@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-df6736fc8ee750c5-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2602.10079",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2602.10079",
+    "identity_tokens": [
+      "arXiv:2602.10079"
+    ],
+    "reason": "Forensimは画像のスプライシングとコピームーブ偽造を統合検出するため、視覚状態空間モデルと領域ブロック注意で改ざん元・先の両領域を局在化する偽造検出フレームワークであり、対象は画像フォレンジクスである。LLM推論への技術的適用は示されていないため対象外とする。",
+    "first_checked_at": "2026-12-03T04:04:58+00:00",
+    "last_checked_at": "2026-12-03T04:04:58+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Can Image Splicing and Copy-Move Forgery Be Detected by the Same Model? Forensim: An Attention-Based State-Space Approach"
+  },
+  "processed_at": "2026-12-03T04:04:58+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-df6736fc8ee7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

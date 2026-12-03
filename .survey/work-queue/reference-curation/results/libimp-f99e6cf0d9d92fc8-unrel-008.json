@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f99e6cf0d9d92fc8-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/icassp55912.2026.11463534",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/icassp55912.2026.11463534",
+    "identity_tokens": [
+      "DOI:10.1109/icassp55912.2026.11463534"
+    ],
+    "reason": "タイトル自体が、多変量時系列予測のためのMambaと線形Transformerの二チャネル予測モデルを明示しており、時系列予測という異分野応用が対象でLLM推論システムの主題は含まれないため、タイトル先行走査で対象外とする。",
+    "first_checked_at": "2026-12-03T04:04:59+00:00",
+    "last_checked_at": "2026-12-03T04:04:59+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "DC-Mamber: A Dual Channel Prediction Model Based on Mamba and Linear Transformer for Multivariate Time Series Forecasting"
+  },
+  "processed_at": "2026-12-03T04:04:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f99e6cf0d9d9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

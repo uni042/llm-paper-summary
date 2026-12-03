@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5bef6d057a41b2d4-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.00130",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.00130",
+    "identity_tokens": [
+      "arXiv:2604.00130"
+    ],
+    "reason": "一次要旨によればHi-CoTは計画と実行を交互に繰り返す階層的思考連鎖により、数学推論ベンチマークで平均精度を6.2%高めつつ推論トレース長を13.9%短縮するプロンプティング範式である。生成トークン削減は推論コストと関連するが、システム機構ではなくプロンプト手法でありサービングへの具体化は要旨にないためborderlineとする。",
+    "first_checked_at": "2026-12-03T04:04:55+00:00",
+    "last_checked_at": "2026-12-03T04:04:55+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Hierarchical Chain-of-Thought: Enhancing LLM Reasoning Performance and Efficiency"
+  },
+  "processed_at": "2026-12-03T04:04:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5bef6d057a41",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

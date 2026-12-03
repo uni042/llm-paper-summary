@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c6f30602872c6da1-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.5753/jbcs.2026.6153",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.5753/jbcs.2026.6153",
+    "identity_tokens": [
+      "DOI:10.5753/jbcs.2026.6153"
+    ],
+    "reason": "一次要旨によればCMBSは校正済み小規模言語モデルの信頼度でインスタンスを選別し、高信頼分は安価なSLM、低信頼分はLLMへ振り分けることでテキスト分類のコスト効率を高めるカスケード戦略である。モデルルーティングは推論コスト削減と直接関連するが、検証は感情・トピック分類への応用に限られサービング機構の具体化がないためborderlineとする。",
+    "first_checked_at": "2026-12-03T04:04:57+00:00",
+    "last_checked_at": "2026-12-03T04:04:57+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "\"Call My Big Sibling (CMBS)\" - A Confidence-Based Strategy Leveraging Instance Selection to Combine Small and Large Language Models for Cost-Effective Text Classification"
+  },
+  "processed_at": "2026-12-03T04:04:57+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c6f30602872c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

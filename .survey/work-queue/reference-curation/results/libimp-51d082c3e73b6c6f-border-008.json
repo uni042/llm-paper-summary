@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-51d082c3e73b6c6f-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/icassp55912.2026.11464454",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/icassp55912.2026.11464454",
+    "identity_tokens": [
+      "DOI:10.1109/icassp55912.2026.11464454"
+    ],
+    "reason": "一次要旨は、資源制約環境へのLLM配置の計算課題に対し、グループ相対最適化とPearson距離ベース蒸留損失による知識蒸留GRPDを提案し、14B教師から1.8B生徒への蒸留で性能の78.2%を保持し学習時間を32%削減したと示すが、貢献の中心は学習側の蒸留手法であり、推論実行時の機構ではないため境界とする。",
+    "first_checked_at": "2026-12-03T04:04:55+00:00",
+    "last_checked_at": "2026-12-03T04:04:55+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Efficient Distillation of Large Language Models Using Group Relative Policy Distillation"
+  },
+  "processed_at": "2026-12-03T04:04:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-51d082c3e73b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

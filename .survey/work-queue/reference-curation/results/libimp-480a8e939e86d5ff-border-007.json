@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-480a8e939e86d5ff-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.35425",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.35425",
+    "identity_tokens": [
+      "arXiv:2609.35425"
+    ],
+    "reason": "一次要旨のsemantic prefix oraclesは制約付きデコードに意味文法仕様を導入し、修復不能な接頭辞だけを安全に剪定する形式手法とコンパイラに対する差分検証が中心で、狙いは生成の意味的正しさでありデコードの速度・資源効率への具体的機構は確認できないため境界とする。",
+    "first_checked_at": "2026-12-03T04:04:54+00:00",
+    "last_checked_at": "2026-12-03T04:04:54+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Semantic Prefix Oracles for LLM Decoding: Contracts and Differential Validation"
+  },
+  "processed_at": "2026-12-03T04:04:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-480a8e939e86",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

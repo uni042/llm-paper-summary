@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-df6736fc8ee750c5-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.01683",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.01683",
+    "identity_tokens": [
+      "arXiv:2604.01683"
+    ],
+    "reason": "本論文は注意スコア計算前に各トークンのqueryとkeyを可逆なRealNVP型結合で共同に発展させる機構を提案し、Differential Attention等と合成可能でWikiText-103の言語モデリング性能が改善するとする。注意機構内部の変更として推論系との関連はあるが、評価はモデル品質のみで推論効率・実行時コストへの効果は示されていないためborderlineとする。",
+    "first_checked_at": "2026-12-03T04:04:58+00:00",
+    "last_checked_at": "2026-12-03T04:04:58+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Invertible Query-Key Coupling Composes with Attention Mechanisms"
+  },
+  "processed_at": "2026-12-03T04:04:58+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-df6736fc8ee7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

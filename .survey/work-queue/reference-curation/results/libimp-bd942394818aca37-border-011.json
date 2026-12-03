@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bd942394818aca37-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.14030",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.14030",
+    "identity_tokens": [
+      "arXiv:2610.14030"
+    ],
+    "reason": "ループTransformerの残差写像にブロック単位の共形回転を入れ反復ステップ間での状態保持を改善するアーキテクチャ研究で、実行時に深さを消費する点は推論と関わるが、要旨は状態追跡と言語モデリング精度の話で推論システムとしての効率評価はないため境界とする。",
+    "first_checked_at": "2026-12-03T04:04:57+00:00",
+    "last_checked_at": "2026-12-03T04:04:57+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Rotate the Loop: Blockwise Conformality for Looped Transformers"
+  },
+  "processed_at": "2026-12-03T04:04:57+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bd942394818a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

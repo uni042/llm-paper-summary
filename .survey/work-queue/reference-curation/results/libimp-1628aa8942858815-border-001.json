@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1628aa8942858815-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.19928",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.19928",
+    "identity_tokens": [
+      "arXiv:2610.19928"
+    ],
+    "reason": "一次要旨のMemDuetは小モデルによる証拠選択と大モデルによるメモリ更新検証をSFT・GRPOで学習させる二重過程メモリ枠組みで推論9.74倍速をうたうが、成果の中心は長文推論エージェントの学習済み方策であり、KV管理等の実行系機構ではないため境界とする。",
+    "first_checked_at": "2026-12-03T04:04:53+00:00",
+    "last_checked_at": "2026-12-03T04:04:53+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "MemDuet: Learning Dual-Process Memory for Long-Context Reasoning"
+  },
+  "processed_at": "2026-12-03T04:04:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1628aa894285",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-61082c3c0daea73d-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1016/j.knosys.2026.117193",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1016/j.knosys.2026.117193",
+    "identity_tokens": [
+      "DOI:10.1016/j.knosys.2026.117193"
+    ],
+    "reason": "要旨では、ステートレスなエージェントに時間感覚を与えるepisodic–semanticメモリ架构Pragma（重要度・経過時間によるsalience/decay、再固定化）を提案するが、対象はエージェントの長期記憶のライフサイクル管理であり、LLM推論システムの実行時メモリやKVキャッシュ等への具体的適用は示されていない。",
+    "first_checked_at": "2026-12-03T04:04:55+00:00",
+    "last_checked_at": "2026-12-03T04:04:55+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Giving stateless agents a sense of time: A reconsolidating episodic–semantic memory architecture"
+  },
+  "processed_at": "2026-12-03T04:04:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-61082c3c0dae",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

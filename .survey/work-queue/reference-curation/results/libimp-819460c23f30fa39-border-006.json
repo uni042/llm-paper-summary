@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-819460c23f30fa39-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.28109",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.28109",
+    "identity_tokens": [
+      "arXiv:2604.28109"
+    ],
+    "reason": "Auto-FlexSwitch系はタスクベクトルを二値疎マスク・符号ベクトル・スカラーへ分解する高圧縮表現と学習不要の動的マージにより、推論時モデルマージのストレージオーバーヘッド削減を狙う。しかし主目的はマルチタスク適応の性能維持であり、LLMサービングにおけるメモリ・運用面の定量評価は要旨で薄いためborderlineとする。",
+    "first_checked_at": "2026-12-03T04:04:56+00:00",
+    "last_checked_at": "2026-12-03T04:04:56+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Auto-FlexSwitch: Efficient Dynamic Model Merging via Learnable Task Vector Compression"
+  },
+  "processed_at": "2026-12-03T04:04:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-819460c23f30",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

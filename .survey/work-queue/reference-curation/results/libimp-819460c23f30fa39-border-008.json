@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-819460c23f30fa39-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.22936",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.22936",
+    "identity_tokens": [
+      "arXiv:2605.22936"
+    ],
+    "reason": "ACALSimは高性能システムの設計空間探索に向け、プラガブルなスレッド管理・イベント駆動実行・共有メモリデータモデルを持つ並列シミュレーションフレームワークで、A100級GPUシミュレータで実証されている。推論基盤のシミュレーションと関連はあるが対象はHPC一般のアクセラレータ設計探索であり、LLM推論システムの計測・シミュレーションとしての具体性は薄いためborderlineとする。",
+    "first_checked_at": "2026-12-03T04:04:56+00:00",
+    "last_checked_at": "2026-12-03T04:04:56+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "ACALSim: A Scalable Parallel Simulation Framework for High-Performance System Design Space Exploration"
+  },
+  "processed_at": "2026-12-03T04:04:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-819460c23f30",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
