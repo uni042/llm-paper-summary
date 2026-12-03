@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Poster: Coda: Context-aware Acceleration for Distributed LLM Decoding in Edge",
+      "source_url": "https://doi.org/10.1145/3680207.3765655",
+      "year": 2025,
+      "published": "2025-11-03",
+      "venue": "ACM/IEEE International Conference on Mobile Computing and Networking",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The inference of large language models (LLMs) on distributed edge devices is crucial for privacy-preserving applications. However, its performance is severely degraded in a practically lossy edge network due to frequent synchronization. In this paper, we propose Coda, a novel context-aware distributed acceleration framework tailored for packet loss scenarios. We observe the consistency of sparse patterns of neuron group activations in the same context. By identifying sparsity patterns during the prefill phase and updating neuron groups mapping strategically, we enable a relaxed synchronization for decoding, without slowing down, while preserving accuracy. Our approach offers up to 5.62x speedup, significantly outperforming the state-of-the-art in various scenarios.",
+      "identifiers": [
+        "SemanticScholar:b075a5e62bb197a19c7dc95051a51079c914bf3a"
+      ],
+      "semantic_scholar_id": "b075a5e62bb197a19c7dc95051a51079c914bf3a",
+      "doi": "10.1145/3680207.3765655",
+      "canonical_id": "DOI:10.1145/3680207.3765655",
+      "authors": [
+        "Peirong Zheng",
+        "Wen-Chao Xu",
+        "Hao-Zhao Wang",
+        "Jinyu Chen"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 395,
+        "matched_prestigious_venue": null
+      },
+      "reason": "一次要旨で、損失のあるエッジネットワークでの分散LLMデコードが頻繁な同期で劣化する問題に対し、プリフィル段階で文脈ごとのニューロングループ活性化の疎パターンを特定しマッピングを更新してデコード同期を緩和するCodaを提案し、最大5.62倍の高速化を示している。分散推論デコード加速への直接の貢献が確認できるためacceptとする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Large Language Models on Mobile Devices: A Measurement Study of Single- and Multi-Instance Execution",
+      "source_url": "https://doi.org/10.1145/3737902.3768359",
+      "year": 2025,
+      "published": "2025-11-04",
+      "venue": "Proceedings of the 2nd International Workshop on Edge and Mobile Foundation Models",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models (LLMs) are increasingly deployed on mobile devices for low-latency, privacy-preserving scenarios. We evaluate the performance of single- and multi-instance model executions under 4-bit, 6-bit, and 8-bit quantization. Our evaluations run with two popular inference engines, llama.cpp and MNN, on several Android mobile devices, with Llama 3.2 (1B, 3B) as the evaluated models. The evaluation metrics include decode throughput, per-token generation time, main memory usage, GPU usage of memory, and CPU utilization. In single-instance scenarios, inference performances differ non-trivially with different inference engines and operating systems. In multi-instance scenarios, MNN's performance is more impacted, while all inference instances have a close CPU utilization, memory usage, and GPU memory consumption to the corresponding single-instance setting. These findings provide empirical evidence and insights for developing and optimizing running LLMs on mobile devices, particularly for some increasingly common scenarios such as in-parallel applications and agentic workflows, where models can be run sequentially or in parallel.",
+      "identifiers": [
+        "SemanticScholar:c8fe63ff2f15ab4d1110442486e64fe06c6efead"
+      ],
+      "semantic_scholar_id": "c8fe63ff2f15ab4d1110442486e64fe06c6efead",
+      "doi": "10.1145/3737902.3768359",
+      "canonical_id": "DOI:10.1145/3737902.3768359",
+      "authors": [
+        "Qingzhe Guo",
+        "Tu Ouyang",
+        "An Wang"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 394,
+        "matched_prestigious_venue": null
+      },
+      "reason": "一次要旨は、Android端末上でllama.cppとMNNという推論エンジンを用い、Llama 3.2 1B/3Bの4/6/8ビット量子化条件で単一・複数インスタンス実行のデコードスループット、トークンあたり時間、メモリ・CPU/GPU使用率を計測した測定研究である。オンデバイスLLM推論の計測として直接の貢献が確認できるためacceptとする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Towards Profits Optimization in LLM Inference Model Deployment at the Network Edge",
+      "source_url": "https://doi.org/10.1109/IPCCC66453.2025.11304692",
+      "year": 2025,
+      "published": "2025-11-15",
+      "venue": "IEEE International Performance, Computing, and Communications Conference",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Recent advances in large language models (LLMs) have empowered robots and drones with autonomous decision-making capabilities. Due to the stringent real-time requirements of these applications, LLM inference must be performed at the network edge. However, hosting high-precision LLMs on a single edge server is often infeasible, creating challenges in efficiently distributing LLM deployments across edge networks. This work addresses these challenges by formulating and solving the profit maximization problem for distributed LLM inference deployment. We first formally define the Profit-Centric Inference Chain Deployment (PC-InCD) problem. To solve PC-InCD, we introduce a novel Local Maximal Profit (LMP) factor that enables effective edge server selection for hosting LLM sub-modules, and we propose the LMP-based Inference Chain Deployment (LMP-InCD) algorithm. Extensive simulations demonstrate that LMP-InCD significantly outperforms benchmark methods in maximizing profit across diverse network conditions.",
+      "identifiers": [
+        "SemanticScholar:5e81b2f3e7593b797a8878b996233660a5cb9228"
+      ],
+      "semantic_scholar_id": "5e81b2f3e7593b797a8878b996233660a5cb9228",
+      "doi": "10.1109/IPCCC66453.2025.11304692",
+      "canonical_id": "DOI:10.1109/IPCCC66453.2025.11304692",
+      "authors": [
+        "Yu-Qi Zhang",
+        "Dan-Yang Zheng",
+        "Huan-Lai Xing",
+        "Hong-Hui Xu",
+        "Cheng-Zong Peng",
+        "Chao Wang",
+        "Xiao-Jun Cao"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 383,
+        "matched_prestigious_venue": null
+      },
+      "reason": "一次要旨では、ロボット・ドローン向けにネットワークエッジでLLM推論を行うため、高精度LLMを単一エッジサーバへ置けない問題をProfit-Centric Inference Chain Deploymentとして定式化し、サブモジュールの配置先を選ぶLMP-InCDアルゴリズムを提案している。分散LLM推論の配置・デプロイメント最適化への直接の貢献が確認できるためacceptとする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Evaluating CXL Memory Pooling for Scalable LLM Inference",
+      "source_url": "https://doi.org/10.1109/HiPCW66559.2025.00021",
+      "year": 2025,
+      "published": "2025-12-17",
+      "venue": "2025 IEEE 32nd International Conference on High Performance Computing, Data and Analytics Workshop (HiPCW)",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large-context LLM inference increasingly faces bottlenecks in Key-Value (KV) cache capacity and bandwidth rather than raw compute. While on-package HBM delivers exceptional bandwidth, its capacity is limited; when long prompts or multi-tenant workloads exceed the HBM KV cache budget, operators turn to re-computation or offloading to system memory or storage—both with significant performance costs. Compute Express Link (CXL) introduces a flexible, low-latency, load/store memory tier that can be pooled and shared across nodes using PCIe 6.0 PHY, multi-level switching, and fabric features in CXL 3.x. This paper examines when and why CXL memory pooling helps LLM serving: we explain the inference pipeline and KV cache growth dynamics, discuss architectural advantages and deployment considerations for CXL pooling, and present a compact analytical model of per-accelerator throughput vs. context length that compares HBM-only with re-computation, HBM + distributed DDR, and HBM + CXL pooled memory. With realistic parameters from contemporary GPUs, 800 GbE networks, and CXL fabrics, our model shows that CXL pooling sustains substantially higher throughput beyond the HBM-fit regime (e.g., ≥ 100 k tokens) by reducing per-segment residual stalls compared to distributed DDR, while avoiding the severe collapse of re-computation. We close with sensitivity analyses, limitations, and guidance for deploying CXL fabrics in long-context serving stacks.",
+      "identifiers": [
+        "SemanticScholar:bdd6154afb972e583f506fdfbc0067da98c001f8"
+      ],
+      "semantic_scholar_id": "bdd6154afb972e583f506fdfbc0067da98c001f8",
+      "doi": "10.1109/HiPCW66559.2025.00021",
+      "canonical_id": "DOI:10.1109/HiPCW66559.2025.00021",
+      "authors": [
+        "Sai Krishna Vemuri",
+        "Venkata Ravi Shankar Jonnalagadda",
+        "Ajay Joshi",
+        "Rohit Sindhu",
+        "Vijay Kumar Motagi",
+        "Amandeep Singh",
+        "Praveen Kumar Rukmangada",
+        "Sachin Shaw",
+        "Vishal Tanna"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 351,
+        "matched_prestigious_venue": null
+      },
+      "reason": "一次要旨で、長文脈LLM推論のボトルネックがKVキャッシュ容量と帯域であることを明示し、HBM超過時の再計算・オフロードの代替としてCXL 3.xメモリプーリングを階層メモリとして検討、アクセラレータあたりスループット対文脈長の解析モデルで適用条件を評価している。LLM推論の階層メモリ／オフロードの計測・評価として直接の貢献が確認できるためacceptとする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-333611340be0",
+    "round": "libimp-333611340be09df3-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 4,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-333611340be09df3-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-333611340be09df3-pre01.json",
+    "receipt": "sha256:5367dd1a4535d7c9f7d870062e5362658e96cdb3e20d225cd97daa9fa0996884"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-333611340be0",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
