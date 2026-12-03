@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-fca608515ef91c6b-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.5715/jnlp.28.1299",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.5715/jnlp.28.1299",
+    "identity_tokens": [
+      "DOI:10.5715/jnlp.28.1299"
+    ],
+    "reason": "大規模ニューラルネットワーク学習を対象にモデル並列とデータ並列のハイブリッド自動並列化ミドルウェアを提案する研究であり、分散実行技術としては推論基盤と接点があるが目的が学習の並列化に置かれているため境界寄りとした。",
+    "first_checked_at": "2026-12-03T08:38:27+00:00",
+    "last_checked_at": "2026-12-03T08:38:27+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "RaNNC: Automatic Parallelization Middleware for Deep Learning"
+  },
+  "processed_at": "2026-12-03T08:38:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-fca608515ef9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

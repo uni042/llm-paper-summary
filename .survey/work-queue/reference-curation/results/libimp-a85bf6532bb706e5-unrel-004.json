@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a85bf6532bb706e5-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:67a0ddb6c344db2bea9568291583a214db673118",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:67a0ddb6c344db2bea9568291583a214db673118",
+    "identity_tokens": [
+      "SemanticScholar:67a0ddb6c344db2bea9568291583a214db673118",
+      "https://www.semanticscholar.org/paper/67a0ddb6c344db2bea9568291583a214db673118"
+    ],
+    "reason": "本件はSOFTの補足資料で、本編もImageNet等の視覚認識向けVision Transformerのsoftmaxなし線形注意であり、LLM推論システムを対象とした貢献ではないため対象外とした。",
+    "first_checked_at": "2026-12-03T08:38:25+00:00",
+    "last_checked_at": "2026-12-03T08:38:25+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Supplementary for SOFT: Softmax-free Transformer with Linear Complexity"
+  },
+  "processed_at": "2026-12-03T08:38:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a85bf6532bb7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

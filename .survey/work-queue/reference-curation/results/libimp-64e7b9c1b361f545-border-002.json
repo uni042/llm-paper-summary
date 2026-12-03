@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-64e7b9c1b361f545-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2501.07330",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2501.07330",
+    "identity_tokens": [
+      "arXiv:2501.07330"
+    ],
+    "reason": "432コアRISC-Vシステムが密・疎計算とLLM推論ワークロードの利用率を示すが、汎用ML・HPC向けハードウェアでありLLM推論特化の貢献ではないため",
+    "first_checked_at": "2026-12-03T08:38:23+00:00",
+    "last_checked_at": "2026-12-03T08:38:23+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Occamy: A 432-Core Dual-Chiplet Dual-HBM2E 768-DP-GFLOP/s RISC-V System for 8-to-64-bit Dense and Sparse Computing in 12-nm FinFET"
+  },
+  "processed_at": "2026-12-03T08:38:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-64e7b9c1b361",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

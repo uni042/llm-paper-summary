@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-fca608515ef91c6b-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.48550/arxiv.2503.00958",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.48550/arxiv.2503.00958",
+    "identity_tokens": [
+      "DOI:10.48550/arxiv.2503.00958",
+      "arXiv:2503.00958"
+    ],
+    "reason": "事前学習Transformerの各層の言語表現を用いて著者帰属の頑健性を高める文体分析の研究であり、対象はテキスト分類タスクの精度であり推論システムの処理効率や運用に関する貢献は認められない。",
+    "first_checked_at": "2026-12-03T08:38:27+00:00",
+    "last_checked_at": "2026-12-03T08:38:27+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Layered Insights: Generalizable Analysis of Authorial Style by Leveraging All Transformer Layers"
+  },
+  "processed_at": "2026-12-03T08:38:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-fca608515ef9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

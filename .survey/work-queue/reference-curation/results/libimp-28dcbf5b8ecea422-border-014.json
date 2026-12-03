@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-28dcbf5b8ecea422-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/mipr67560.2025.00091",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/mipr67560.2025.00091",
+    "identity_tokens": [
+      "DOI:10.1109/mipr67560.2025.00091"
+    ],
+    "reason": "学習可能な閾値で注意先を動的に枝刈りし線形スケーリングと遅延削減を狙うスパース注意枠組みであり注意効率化に関連するが、評価は画像データセット中心でLLM推論への適用が要旨では確認できないため保留寄りである。",
+    "first_checked_at": "2026-12-03T08:38:22+00:00",
+    "last_checked_at": "2026-12-03T08:38:22+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Scalable Adaptive Sparse Attention Pruning: A Dynamic Approach for Efficient Neural Attention Mechanisms"
+  },
+  "processed_at": "2026-12-03T08:38:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-28dcbf5b8ece",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

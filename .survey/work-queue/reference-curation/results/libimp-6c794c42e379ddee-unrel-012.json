@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6c794c42e379ddee-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2509.16508",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2509.16508",
+    "identity_tokens": [
+      "arXiv:2509.16508"
+    ],
+    "reason": "RAGのエンコーダ更新をエッジで連合学習するためのアダプタ挿入と分類器型検索の学習手法であり、主目的は訓練と検索精度であってLLM推論システムへの貢献は確認できない。",
+    "first_checked_at": "2026-12-02T22:44:32+00:00",
+    "last_checked_at": "2026-12-03T08:38:24+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w",
+      "worklist"
+    ],
+    "title": "Federated Learning with Ad-hoc Adapter Insertions: The Case of Soft-Embeddings for Training Classifier-as-Retriever"
+  },
+  "processed_at": "2026-12-03T08:38:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6c794c42e379",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-28dcbf5b8ecea422-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/iceace67491.2025.11439887",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/iceace67491.2025.11439887",
+    "identity_tokens": [
+      "DOI:10.1109/iceace67491.2025.11439887"
+    ],
+    "reason": "補間分解による低ランク化と知識蒸留でBERTの重み行列を圧縮する手法だが、要旨で強調される効果は学習時間やメモリ削減など訓練効率が中心であり、推論サービングへの直接の貢献は限定的なため保留寄りである。",
+    "first_checked_at": "2026-12-02T22:44:31+00:00",
+    "last_checked_at": "2026-12-03T08:38:22+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w",
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Efficient Compression of BERT via Knowledge Distillation and Interpolative Decomposition"
+  },
+  "processed_at": "2026-12-03T08:38:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-28dcbf5b8ece",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

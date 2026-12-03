@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-28dcbf5b8ecea422-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/iccet65872.2025.11082632",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/iccet65872.2025.11082632",
+    "identity_tokens": [
+      "DOI:10.1109/iccet65872.2025.11082632"
+    ],
+    "reason": "自己注意ブロックを多項式符号化で並列計算し一部ノード故障にも耐える分散計算方式を提案するが、要旨の中心は学習時の順伝播・逆伝播と重み更新の符号化であり、推論時の分散実行への効果が具体的に示されていないため保留寄りである。",
+    "first_checked_at": "2026-12-03T08:38:22+00:00",
+    "last_checked_at": "2026-12-03T08:38:22+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Distributed Computation of Self-Attention with Polynomial Encoding"
+  },
+  "processed_at": "2026-12-03T08:38:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-28dcbf5b8ece",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

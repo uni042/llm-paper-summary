@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b559f326e6703c4f-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/iccd65941.2025.00079",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/iccd65941.2025.00079",
+    "identity_tokens": [
+      "DOI:10.1109/iccd65941.2025.00079"
+    ],
+    "reason": "Transformer重みのビット反転故障に対する軽量な耐故障手法を提案しておりモデル運用の信頼性には関わるが、推論性能やサービング機構への直接貢献は薄い。",
+    "first_checked_at": "2026-12-03T08:38:26+00:00",
+    "last_checked_at": "2026-12-03T08:38:26+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "WSSR: Weight Set Segmentation and Recovery for Fault Resilient Transformers"
+  },
+  "processed_at": "2026-12-03T08:38:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b559f326e670",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

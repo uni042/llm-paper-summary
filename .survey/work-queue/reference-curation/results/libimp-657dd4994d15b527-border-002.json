@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-657dd4994d15b527-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2506.11558",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2506.11558",
+    "identity_tokens": [
+      "arXiv:2506.11558"
+    ],
+    "reason": "DaMOはVideo LLMの時間的推論精度を主目的とする階層型Fuseformer等のモデル構造提案であり、空間冗長性を減らすglobal residualで計算効率にも触れるが、推論サービングやデコード機構への直接の貢献は限定的なためborderlineとした。",
+    "first_checked_at": "2026-12-03T08:38:23+00:00",
+    "last_checked_at": "2026-12-03T08:38:23+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "DaMO: A Data-Efficient Multimodal Orchestrator for Temporal Reasoning with Video LLMs"
+  },
+  "processed_at": "2026-12-03T08:38:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-657dd4994d15",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

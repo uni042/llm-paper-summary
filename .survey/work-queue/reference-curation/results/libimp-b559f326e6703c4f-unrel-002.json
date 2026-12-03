@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b559f326e6703c4f-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/icarai67046.2025.11137913",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/icarai67046.2025.11137913",
+    "identity_tokens": [
+      "DOI:10.1109/icarai67046.2025.11137913"
+    ],
+    "reason": "Chain-of-ThoughtやReActなどLLMの推論能力そのもののレビューと将来展望であり、推論実行システムやサービング効率への技術的貢献は要旨に確認できない。",
+    "first_checked_at": "2026-12-02T22:22:36+00:00",
+    "last_checked_at": "2026-12-03T08:38:26+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w",
+      "worklist"
+    ],
+    "title": "Machine Reasoning Framework for Large Language Models"
+  },
+  "processed_at": "2026-12-03T08:38:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b559f326e670",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

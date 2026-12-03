@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-fca608515ef91c6b-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:14b39727fc9fa42770792e9062759037952aaed3",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:14b39727fc9fa42770792e9062759037952aaed3",
+    "identity_tokens": [
+      "SemanticScholar:14b39727fc9fa42770792e9062759037952aaed3",
+      "https://www.semanticscholar.org/paper/14b39727fc9fa42770792e9062759037952aaed3"
+    ],
+    "reason": "長文コンテキストの要約圧縮で情報が失われる問題を11モデルで実測し要約長の伸びが入力長に対し劣線形であることを示した分析であり、コンテキスト管理と関連は深いが新たな推論機構やシステム実装の提案ではないため境界寄りとした。",
+    "first_checked_at": "2026-12-03T08:38:27+00:00",
+    "last_checked_at": "2026-12-03T08:38:27+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Exploring The Effectiveness of Test Time Learning In LLMs for Long Contexts"
+  },
+  "processed_at": "2026-12-03T08:38:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-fca608515ef9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

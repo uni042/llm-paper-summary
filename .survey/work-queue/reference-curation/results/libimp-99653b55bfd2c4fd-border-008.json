@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-99653b55bfd2c4fd-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/wacv61042.2026.00381",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/wacv61042.2026.00381",
+    "identity_tokens": [
+      "DOI:10.1109/wacv61042.2026.00381"
+    ],
+    "reason": "Vision Transformerのトークンマージングに伴う注意歪みをヘッド別に補正し計算量を削減する手法だが、画像分類用ViTが対象でLLM推論への直接貢献ではないため境界とする。",
+    "first_checked_at": "2026-12-03T08:38:25+00:00",
+    "last_checked_at": "2026-12-03T08:38:25+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Efficient Vision Transformers via Token Merging with Head-Wise Attention Correction"
+  },
+  "processed_at": "2026-12-03T08:38:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-99653b55bfd2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

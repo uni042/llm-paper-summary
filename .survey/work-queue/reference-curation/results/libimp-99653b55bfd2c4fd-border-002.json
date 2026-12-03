@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-99653b55bfd2c4fd-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.11577",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.11577",
+    "identity_tokens": [
+      "arXiv:2608.11577"
+    ],
+    "reason": "GPU等の特殊関数ユニット向けに活性化関数の区分多項式近似を面積効率よく統一実装するハードウェア協調設計であり、LLM推論専用ではなく汎用DNN向けのため境界とする。",
+    "first_checked_at": "2026-12-03T08:38:25+00:00",
+    "last_checked_at": "2026-12-03T08:38:25+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Uni-SFU: Algorithm-HW Co-Design for Universal SFUs via Mixed-Degree Piecewise Approximation"
+  },
+  "processed_at": "2026-12-03T08:38:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-99653b55bfd2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

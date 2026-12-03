@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d690292558f6e81f-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1101/2023.09.19.558533",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1101/2023.09.19.558533",
+    "identity_tokens": [
+      "DOI:10.1101/2023.09.19.558533"
+    ],
+    "reason": "タイトル自体が病理組織画像を読み込むための畳み込み層のGPU RAM節約であることを明示しており、対象は病理画像解析という医用応用に紐づく手法であってLLM推論システムの主題ではないことがタイトルだけで明白であるためtitle-screenとした。",
+    "first_checked_at": "2026-12-02T22:24:15+00:00",
+    "last_checked_at": "2026-12-03T08:38:26+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w",
+      "worklist"
+    ],
+    "title": "Save GPU RAM Usage in Convolutional Layers to Load Larger Histopathological Images"
+  },
+  "processed_at": "2026-12-03T08:38:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d690292558f6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

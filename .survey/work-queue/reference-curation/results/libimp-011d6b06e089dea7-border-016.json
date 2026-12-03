@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-011d6b06e089dea7-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2409.18014",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2409.18014",
+    "identity_tokens": [
+      "arXiv:2409.18014"
+    ],
+    "reason": "無限長文書をオンライン処理する枠組みで、性能・価格・応答遅延に応じて複数LLMへ役割を割り当てる強化学習を提案するが、推論基盤機構としての具体性は限られるため。",
+    "first_checked_at": "2026-12-02T22:22:35+00:00",
+    "last_checked_at": "2026-12-03T08:38:21+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w",
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Role-RL: Online Long-Context Processing with Role Reinforcement Learning for Distinct LLMs in Their Optimal Roles"
+  },
+  "processed_at": "2026-12-03T08:38:21+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-011d6b06e089",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

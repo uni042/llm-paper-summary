@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6c794c42e379ddee-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.10544",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.10544",
+    "identity_tokens": [
+      "arXiv:2602.10544"
+    ],
+    "reason": "臨床EEGレポート生成でLLMの文脈窓に収める400対1級の圧縮と計測精度保証を扱うが、主目的は臨床応用であり圧縮も時系列信号の精度保持が中心で推論システム一般への貢献は限定的である。",
+    "first_checked_at": "2026-12-03T08:38:24+00:00",
+    "last_checked_at": "2026-12-03T08:38:24+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Bridging the Compression-Precision Paradox: A Hybrid Architecture for Clinical EEG Report Generation with Guaranteed Measurement Accuracy"
+  },
+  "processed_at": "2026-12-03T08:38:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6c794c42e379",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

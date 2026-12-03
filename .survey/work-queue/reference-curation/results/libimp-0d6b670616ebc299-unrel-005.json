@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0d6b670616ebc299-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.07974",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.07974",
+    "identity_tokens": [
+      "arXiv:2510.07974"
+    ],
+    "reason": "社会的推論タスクでLLMが陥る混乱に対し、テキスト世界モデルで実体状態と時系列を追跡して推論を補助する手法であり、目的は推論内容の正確さの改善にある。トークン削減は副次的効果にとどまり、推論システム機構への直接貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-03T08:38:22+00:00",
+    "last_checked_at": "2026-12-03T08:38:22+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Active Confusion Expression in Large Language Models: Leveraging World Models toward Better Social Reasoning"
+  },
+  "processed_at": "2026-12-03T08:38:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0d6b670616eb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-76b8830708772828-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2512.19004",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2512.19004",
+    "identity_tokens": [
+      "arXiv:2512.19004"
+    ],
+    "reason": "拡散言語モデルの初期化へ軽量補助モデルの事前情報を注入しデノイジング反復を約35％減らす学習不要の推論時手法だが、著者自身が予備的証拠と位置づけ精度低下という未解決課題と研究課題の提示を主眼とするためborderlineとした。",
+    "first_checked_at": "2026-12-03T08:38:24+00:00",
+    "last_checked_at": "2026-12-03T08:38:24+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Context-Aware Initialization for Reducing Generative Path Length in Diffusion Language Models"
+  },
+  "processed_at": "2026-12-03T08:38:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-76b883070877",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

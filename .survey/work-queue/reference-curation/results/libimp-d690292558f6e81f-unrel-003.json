@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d690292558f6e81f-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2512.10353",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2512.10353",
+    "identity_tokens": [
+      "arXiv:2512.10353"
+    ],
+    "reason": "タイトル自体が弱教師あり体積医用セグメンテーション向けのTransformer-Mambaハイブリッドであることを明示しており、対象は医用画像解析の応用であってLLM推論システムの主題ではないことがタイトルだけで明白であるためtitle-screenとした。",
+    "first_checked_at": "2026-12-02T22:22:33+00:00",
+    "last_checked_at": "2026-12-03T08:38:26+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w",
+      "worklist"
+    ],
+    "title": "Hybrid Transformer-Mamba for Weakly Supervised Volumetric Medical Segmentation"
+  },
+  "processed_at": "2026-12-03T08:38:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d690292558f6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

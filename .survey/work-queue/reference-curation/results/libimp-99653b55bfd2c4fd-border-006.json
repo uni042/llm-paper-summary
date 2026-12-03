@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-99653b55bfd2c4fd-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/icct-pacific63901.2025.11012790",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/icct-pacific63901.2025.11012790",
+    "identity_tokens": [
+      "DOI:10.1109/icct-pacific63901.2025.11012790"
+    ],
+    "reason": "エッジNPUへのViT配置に向け整数のみ・除算なしの非線形関数近似と学習後量子化を提案するが、対象は視覚TransformerでありLLM推論専用ではないため境界とする。",
+    "first_checked_at": "2026-12-03T08:38:25+00:00",
+    "last_checked_at": "2026-12-03T08:38:25+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Low-Cost Non-Linear Function Approximation for Transformer Deployment on Edge NPU"
+  },
+  "processed_at": "2026-12-03T08:38:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-99653b55bfd2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

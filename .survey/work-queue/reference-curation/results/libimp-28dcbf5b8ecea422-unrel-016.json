@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-28dcbf5b8ecea422-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/ricai68060.2025.11385306",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/ricai68060.2025.11385306",
+    "identity_tokens": [
+      "DOI:10.1109/ricai68060.2025.11385306"
+    ],
+    "reason": "拡散モデルとMamba注意ハイブリッドで自動運転の運動計画を行うプランナの提案であり、推論速度の改善があっても主目的は運転計画タスクの性能であってLLM推論基盤への貢献ではないため対象外である。",
+    "first_checked_at": "2026-12-03T08:38:22+00:00",
+    "last_checked_at": "2026-12-03T08:38:22+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "MHD-Planner: High-Efficiency Motion Planning for Autonomous Driving with Hybrid Mamba-Attention"
+  },
+  "processed_at": "2026-12-03T08:38:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-28dcbf5b8ece",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-99653b55bfd2c4fd-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2509.02560",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2509.02560",
+    "identity_tokens": [
+      "arXiv:2509.02560"
+    ],
+    "reason": "視覚幾何Transformerの推論時非効率に対しトークンマージングで高速化する手法だが、対象は3D知覚モデルでありLLM推論への直接貢献ではないため境界とする。",
+    "first_checked_at": "2026-12-03T08:38:25+00:00",
+    "last_checked_at": "2026-12-03T08:38:25+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "FastVGGT: Training-Free Acceleration of Visual Geometry Transformer"
+  },
+  "processed_at": "2026-12-03T08:38:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-99653b55bfd2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

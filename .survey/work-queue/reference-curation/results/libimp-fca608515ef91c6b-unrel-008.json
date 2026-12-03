@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-fca608515ef91c6b-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.48550/arxiv.2504.20771",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.48550/arxiv.2504.20771",
+    "identity_tokens": [
+      "DOI:10.48550/arxiv.2504.20771",
+      "arXiv:2504.20771"
+    ],
+    "reason": "チューリングマシンを題材にLLMの基礎的計算能力を測るベンチマークを提案する評価研究であり、モデルの能力測定が目的であって推論の実行方式・高速化・資源管理を扱うものではないため対象外とした。",
+    "first_checked_at": "2026-12-03T08:38:27+00:00",
+    "last_checked_at": "2026-12-03T08:38:27+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Turing Machine Evaluation for Large Language Model"
+  },
+  "processed_at": "2026-12-03T08:38:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-fca608515ef9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

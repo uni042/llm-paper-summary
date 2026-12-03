@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0d6b670616ebc299-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2311.02840",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2311.02840",
+    "identity_tokens": [
+      "arXiv:2311.02840"
+    ],
+    "reason": "Saturnはモデル選択やハイパーパラメータ探索における複数大規模モデルの学習を効率化するデータシステムであり、並列化手法の選択・GPU配分・ジョブスケジューリングはいずれも学習実行を対象とする。LLMの推論・サービングやデコード機構への貢献は要旨に確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-03T08:38:22+00:00",
+    "last_checked_at": "2026-12-03T08:38:22+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Saturn: Efficient Multi-Large-Model Deep Learning"
+  },
+  "processed_at": "2026-12-03T08:38:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0d6b670616eb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

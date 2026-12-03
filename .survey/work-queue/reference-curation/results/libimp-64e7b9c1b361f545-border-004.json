@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-64e7b9c1b361f545-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2508.12212",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2508.12212",
+    "identity_tokens": [
+      "arXiv:2508.12212"
+    ],
+    "reason": "タンパク質LLMの入力圧縮でプロンプト長を大幅に削減するが、対象はタンパク質機能予測という応用ドメインに特化しており汎用推論技術としての貢献は薄いため",
+    "first_checked_at": "2026-12-03T08:38:23+00:00",
+    "last_checked_at": "2026-12-03T08:38:23+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "ProtTeX-CC: Activating In-Context Learning in Protein LLM via Two-Stage Instruction Compression"
+  },
+  "processed_at": "2026-12-03T08:38:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-64e7b9c1b361",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

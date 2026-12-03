@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-64e7b9c1b361f545-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2512.07540",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2512.07540",
+    "identity_tokens": [
+      "arXiv:2512.07540"
+    ],
+    "reason": "機械翻訳評価の誤りスパン検出へMBRデコードを適用し蒸留で遅延を下げるが、主目的は評価精度であり汎用LLM推論基盤への直接貢献は限定的であるため",
+    "first_checked_at": "2026-12-03T08:38:23+00:00",
+    "last_checked_at": "2026-12-03T08:38:23+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Minimum Bayes Risk Decoding for Error Span Detection in Reference-Free Automatic Machine Translation Evaluation"
+  },
+  "processed_at": "2026-12-03T08:38:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-64e7b9c1b361",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

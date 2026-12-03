@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-256e9dde4e54e274-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:edff1e7a01420af4dfe373e7adbff4c06f87e75d",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:edff1e7a01420af4dfe373e7adbff4c06f87e75d",
+    "identity_tokens": [
+      "SemanticScholar:edff1e7a01420af4dfe373e7adbff4c06f87e75d",
+      "https://www.semanticscholar.org/paper/edff1e7a01420af4dfe373e7adbff4c06f87e75d"
+    ],
+    "reason": "タイトル自体がグラフニューラルネットワークによる株価予測を明示しており、対象は金融時系列の予測応用である。LLM推論システムの機構とは無関係であることがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+    "first_checked_at": "2026-12-03T08:38:22+00:00",
+    "last_checked_at": "2026-12-03T08:38:22+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Stock Forecasting using Neural Network with Graphs"
+  },
+  "processed_at": "2026-12-03T08:38:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-256e9dde4e54",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

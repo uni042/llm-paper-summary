@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-657dd4994d15b527-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2508.01805",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2508.01805",
+    "identity_tokens": [
+      "arXiv:2508.01805"
+    ],
+    "reason": "M3LLMはMCPで文脈を構造化し無線ネットワーク上のエッジ視覚エキスパートへ振り分ける分散マルチモーダル推論を提案するが、主眼は視覚エキスパートのルーティングと推論品質であり、サービング基盤としての評価が中心ではないためborderlineとした。",
+    "first_checked_at": "2026-12-02T22:22:36+00:00",
+    "last_checked_at": "2026-12-03T08:38:23+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w",
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "M3LLM: Model Context Protocol-aided Mixture of Vision Experts For Multimodal LLMs in Networks"
+  },
+  "processed_at": "2026-12-03T08:38:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-657dd4994d15",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
