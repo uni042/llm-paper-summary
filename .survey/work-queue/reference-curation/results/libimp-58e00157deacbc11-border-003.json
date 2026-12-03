@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-58e00157deacbc11-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:1802.00510",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:1802.00510",
+    "identity_tokens": [
+      "arXiv:1802.00510"
+    ],
+    "reason": "一次要旨は質問応答向けAdaptive Memory Networksで、入力エンティティ数に応じてメモリバンクを動的に構築し推論時に使うバンクを絞って精度と推論時間のトレードオフを作る内容であり、推論時間の最適化を目的には含むが対象はLLM以前のQAモデルアーキテクチャでLLM推論システムへの直接貢献は不明瞭なため境界とする。",
+    "first_checked_at": "2026-12-03T03:46:01+00:00",
+    "last_checked_at": "2026-12-03T03:46:01+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Adaptive Memory Networks"
+  },
+  "processed_at": "2026-12-03T03:46:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-58e00157deac",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

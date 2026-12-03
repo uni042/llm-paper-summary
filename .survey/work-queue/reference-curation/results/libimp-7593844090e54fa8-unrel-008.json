@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7593844090e54fa8-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:8f332fc9f72d144d1ee8e38130499281cd757d54",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:8f332fc9f72d144d1ee8e38130499281cd757d54",
+    "identity_tokens": [
+      "SemanticScholar:8f332fc9f72d144d1ee8e38130499281cd757d54",
+      "https://www.semanticscholar.org/paper/8f332fc9f72d144d1ee8e38130499281cd757d54"
+    ],
+    "reason": "一次要旨（NeurIPS proceedings）はCNNの中間特徴をメモリで検索して並列Procedural Unitへ振り分けるrouting-by-memoryで画像分類精度を上げる手法であり、対象はCNNの学習・推論構造でLLM推論システムへの貢献は確認できないため対象外とする。",
+    "first_checked_at": "2026-12-03T03:46:01+00:00",
+    "last_checked_at": "2026-12-03T03:46:01+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Neural Routing by Memory"
+  },
+  "processed_at": "2026-12-03T03:46:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7593844090e5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

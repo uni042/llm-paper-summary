@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1a402d9c12f4d8d7-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2509.26238",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2509.26238",
+    "identity_tokens": [
+      "arXiv:2509.26238"
+    ],
+    "reason": "一次要旨はLLMの活性化を監視する安全モニタについて、線形プローブを拡張したTruncated Polynomial Classifiersで項を段階的に評価しテスト時に早期停止できるようにして監視コストを入力難易度に応じて動的に変える提案だが、対象は安全性監視の計算配分でありLLMサービング自体の推論機構への直接貢献は限定的なため境界とする。",
+    "first_checked_at": "2026-12-03T03:46:00+00:00",
+    "last_checked_at": "2026-12-03T03:46:00+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Beyond Linear Probes: Dynamic Safety Monitoring for Language Models"
+  },
+  "processed_at": "2026-12-03T03:46:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1a402d9c12f4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

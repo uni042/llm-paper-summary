@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-96a8761807d60a84-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2511.00879",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2511.00879",
+    "identity_tokens": [
+      "arXiv:2511.00879"
+    ],
+    "reason": "一次要旨は推論ステップの知識接地を測るPrincipal Knowledge Collectionと評価指標・評価器LLMからなる評価スイートの構築であり、能力検証専用でLLM推論システムの実行機構への技術的貢献は確認できないため対象外とする。",
+    "first_checked_at": "2026-12-03T03:46:02+00:00",
+    "last_checked_at": "2026-12-03T03:46:02+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Assessing LLM Reasoning Steps via Principal Knowledge Grounding"
+  },
+  "processed_at": "2026-12-03T03:46:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-96a8761807d6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

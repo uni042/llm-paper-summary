@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b5f0bb1c93cfc276-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.48550/arxiv.2506.07160",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.48550/arxiv.2506.07160",
+    "identity_tokens": [
+      "DOI:10.48550/arxiv.2506.07160",
+      "arXiv:2506.07160"
+    ],
+    "reason": "一次要旨は幾何問題の補助線構成に文脈依存の報酬を与えるGroup Contrastive Policy Optimizationで小規模モデルを強化学習するGeometryZeroであり、対象は数学推論能力の学習であって推論システムではないため対象外とする。",
+    "first_checked_at": "2026-12-03T03:46:03+00:00",
+    "last_checked_at": "2026-12-03T03:46:03+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "GeometryZero: Improving Geometry Solving for LLM with Group Contrastive Policy Optimization"
+  },
+  "processed_at": "2026-12-03T03:46:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b5f0bb1c93cf",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

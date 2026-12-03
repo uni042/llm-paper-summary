@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1a402d9c12f4d8d7-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1016/j.knosys.2025.112965",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1016/j.knosys.2025.112965",
+    "identity_tokens": [
+      "DOI:10.1016/j.knosys.2025.112965"
+    ],
+    "reason": "一次要旨はエッジ–クラウド協調における深層学習のサーベイで、モデル分割（split inference）・知識蒸留・連合学習・動的オフロード・適応的モデル圧縮を整理するが、対象は汎用深層学習でLLM推論に特化した機構の提示ではなくサーベイにとどまるため境界とする。",
+    "first_checked_at": "2026-12-03T03:46:00+00:00",
+    "last_checked_at": "2026-12-03T03:46:00+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "A survey on Deep Learning in Edge-Cloud Collaboration: Model partitioning, privacy preservation, and prospects"
+  },
+  "processed_at": "2026-12-03T03:46:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1a402d9c12f4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-96a8761807d60a84-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2509.00125",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2509.00125",
+    "identity_tokens": [
+      "arXiv:2509.00125"
+    ],
+    "reason": "一次要旨は自己確信度から課題難易度を推定して探索と活用を調整するDACEというRLVF学習アルゴリズムの提案であり、対象は推論能力を高める強化学習そのもので推論システムの高速化ではないため対象外とする。",
+    "first_checked_at": "2026-12-03T03:46:02+00:00",
+    "last_checked_at": "2026-12-03T03:46:02+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Know When to Explore: Difficulty-Aware Certainty as a Guide for LLM Reinforcement Learning"
+  },
+  "processed_at": "2026-12-03T03:46:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-96a8761807d6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

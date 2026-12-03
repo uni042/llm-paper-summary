@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-96a8761807d60a84-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2510.21883",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2510.21883",
+    "identity_tokens": [
+      "arXiv:2510.21883"
+    ],
+    "reason": "一次要旨でLanguage Rankerは候補応答を0.5M未満の軽量モジュールで再順位付けし大規模報酬モデル並みの品質を低計算量で得るとするが、主眼は生成品質のランキングであり、推論オーバーヘッド削減は副次的でサービング機構の具体化が弱いためborderlineとする。",
+    "first_checked_at": "2026-12-03T03:46:02+00:00",
+    "last_checked_at": "2026-12-03T03:46:02+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Language Ranker: A Lightweight Ranking framework for LLM Decoding"
+  },
+  "processed_at": "2026-12-03T03:46:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-96a8761807d6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1a402d9c12f4d8d7-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:22cf24bad4fa50d4a54cb2b6fce7a1d22d980058",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:22cf24bad4fa50d4a54cb2b6fce7a1d22d980058",
+    "identity_tokens": [
+      "SemanticScholar:22cf24bad4fa50d4a54cb2b6fce7a1d22d980058",
+      "https://www.semanticscholar.org/paper/22cf24bad4fa50d4a54cb2b6fce7a1d22d980058"
+    ],
+    "reason": "一次要旨は大バッチ最適化向け勾配圧縮JointSpar／JointSpar-LARSで、通信用に捨てられる勾配座標の計算を省いて分散学習の反復時間を短縮する内容であり、学習単独の高速化で推論への具体的適用が確認できないため対象外とする。",
+    "first_checked_at": "2026-12-03T03:46:00+00:00",
+    "last_checked_at": "2026-12-03T03:46:00+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Communication-efficient Distributed Learning for Large Batch Optimization"
+  },
+  "processed_at": "2026-12-03T03:46:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1a402d9c12f4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

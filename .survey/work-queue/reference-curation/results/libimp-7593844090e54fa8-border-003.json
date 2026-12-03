@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7593844090e54fa8-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2511.00521",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2511.00521",
+    "identity_tokens": [
+      "arXiv:2511.00521"
+    ],
+    "reason": "一次要旨でEPICはクエリと推論手法の適合を学習し精度と計算コストのバランスで手法選択を行うが、対象は数学推論の手法選択・集約戦略であり、サービングやデコード等推論システム機構そのものの提案ではないためborderlineとする。",
+    "first_checked_at": "2026-12-03T03:46:01+00:00",
+    "last_checked_at": "2026-12-03T03:46:01+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Reasoning Planning for Language Models"
+  },
+  "processed_at": "2026-12-03T03:46:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7593844090e5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

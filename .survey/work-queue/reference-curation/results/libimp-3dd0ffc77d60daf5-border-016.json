@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3dd0ffc77d60daf5-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2412.09265",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2412.09265",
+    "identity_tokens": [
+      "arXiv:2412.09265"
+    ],
+    "reason": "一次要旨は拡散ベース視覚運動ポリシーをスコア・マッチングと分布マッチングの二段階蒸留で単一ステップ生成器へ変換し推論を6倍高速化するSDM Policyであり、推論加速の機構自体は関連するが対象はロボット制御ポリシーでLLM推論ではないため境界とする。",
+    "first_checked_at": "2026-12-03T03:46:00+00:00",
+    "last_checked_at": "2026-12-03T03:46:00+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Score and Distribution Matching Policy: Advanced Accelerated Visuomotor Policies via Matched Distillation"
+  },
+  "processed_at": "2026-12-03T03:46:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3dd0ffc77d60",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

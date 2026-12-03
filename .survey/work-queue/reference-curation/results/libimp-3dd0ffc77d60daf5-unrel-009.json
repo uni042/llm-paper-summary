@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3dd0ffc77d60daf5-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2306.08909",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2306.08909",
+    "identity_tokens": [
+      "arXiv:2306.08909"
+    ],
+    "reason": "一次要旨は教師のトップ1決定しか得られない場合に決定分布からロジットを推定する決定ベース知識蒸留を自然言語理解と読解で評価するもので、学生モデルの推論効率やサービングへの具体的適用は示されていないため対象外とする。",
+    "first_checked_at": "2026-12-03T03:46:01+00:00",
+    "last_checked_at": "2026-12-03T03:46:01+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Bridging the Gap between Decision and Logits in Decision-based Knowledge Distillation for Pre-trained Language Models"
+  },
+  "processed_at": "2026-12-03T03:46:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3dd0ffc77d60",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

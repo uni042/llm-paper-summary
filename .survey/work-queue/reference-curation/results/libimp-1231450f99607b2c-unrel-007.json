@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1231450f99607b2c-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2306.16004",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2306.16004",
+    "identity_tokens": [
+      "arXiv:2306.16004"
+    ],
+    "reason": "一次要旨はLLMによる対話的クエリ書き換えで検索意図を自然言語で明示する情報検索向け位置付け論文の枠組みであり、推論処理そのものの高速化・メモリ削減・サービング機構は扱われていないため。",
+    "first_checked_at": "2026-12-03T03:46:00+00:00",
+    "last_checked_at": "2026-12-03T03:46:00+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Query Understanding in the Age of Large Language Models"
+  },
+  "processed_at": "2026-12-03T03:46:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1231450f9960",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

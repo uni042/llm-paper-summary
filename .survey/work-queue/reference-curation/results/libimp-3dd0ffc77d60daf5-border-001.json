@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3dd0ffc77d60daf5-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2012.11881",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2012.11881",
+    "identity_tokens": [
+      "arXiv:2012.11881"
+    ],
+    "reason": "一次要旨はBERTの中間層（FFN層）を削減しても下流タスクの微調整精度がほぼ落ちずパラメータ数と学習時間が減ることを示す構造削減の分析であり、推論時の遅延やサービング効率の測定はなくLLM推論への直接貢献は薄いため境界とする。",
+    "first_checked_at": "2026-12-03T03:46:00+00:00",
+    "last_checked_at": "2026-12-03T03:46:00+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Undivided Attention: Are Intermediate Layers Necessary for BERT?"
+  },
+  "processed_at": "2026-12-03T03:46:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3dd0ffc77d60",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-03T03:41:44+00:00",
-  "record_count": 11871,
+  "updated_at": "2026-12-03T03:46:04+00:00",
+  "record_count": 11892,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -185782,6 +185782,472 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Tensor Decomposition for Model Reduction in Neural Networks: A Review [Feature]"
+    },
+    "arXiv:2407.11041": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.11041",
+      "identity_tokens": [
+        "arXiv:2407.11041"
+      ],
+      "reason": "一次要旨では6-bit/4-bit整数のみ量子化とSpartan-7 FPGAアクセラレータによるオンデバイス推論の資源・電力分析が示されるが、対象はAIoT時系列予測用小型Transformerであり、LLM推論への直接適用やLLM規模での評価は確認できないため。",
+      "first_checked_at": "2026-12-03T03:45:59+00:00",
+      "last_checked_at": "2026-12-03T03:45:59+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Integer-only Quantized Transformers for Embedded FPGA-based Time-series Forecasting in AIoT"
+    },
+    "arXiv:2505.19621": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.19621",
+      "identity_tokens": [
+        "arXiv:2505.19621"
+      ],
+      "reason": "一次要旨では推論時計算（test-time compute）の増加がLLMの選好・意見・信念に与える影響をPOBsベンチマークで評価しており、推論時計算と関連はするが、貢献は行動傾向の測定であり推論システムの効率化機構は示されていないため。",
+      "first_checked_at": "2026-12-03T03:45:59+00:00",
+      "last_checked_at": "2026-12-03T03:45:59+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Think Again! The Effect of Test-Time Compute on Preferences, Opinions, and Beliefs of Large Language Models"
+    },
+    "DOI:10.18653/v1/2026.findings-acl.217": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2026.findings-acl.217",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.findings-acl.217"
+      ],
+      "reason": "一次要旨のRepoDistillはGraphRAGで取得したリポジトリ文脈をCompression-Aware Budget Allocationで圧縮しLLMの注意希釈を抑える枠組みで、文脈圧縮として推論入力削減と関連するが、主目的はコード課題の精度であり推論スループットやレイテンシのシステム評価は示されていないため。",
+      "first_checked_at": "2026-12-03T03:45:59+00:00",
+      "last_checked_at": "2026-12-03T03:45:59+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "RepoDistill: Distilling Repository Knowledge through Compression-Aware Budget Allocation and Policy Optimization"
+    },
+    "arXiv:2210.14665": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2210.14665",
+      "identity_tokens": [
+        "arXiv:2210.14665"
+      ],
+      "reason": "一次要旨は次世代MLモデルサービング基盤が備えるべき性質とデータ中心設計を論じる位置付け論文で、モデル推論基盤に直接関係するが、具体的なサービング機構の実装や定量評価は示されずLLM特化でもないため。",
+      "first_checked_at": "2026-12-03T03:45:59+00:00",
+      "last_checked_at": "2026-12-03T03:45:59+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Desiderata for next generation of ML model serving"
+    },
+    "arXiv:2306.07061": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2306.07061",
+      "identity_tokens": [
+        "arXiv:2306.07061"
+      ],
+      "reason": "一次要旨は下位層の関係知識を用いる層プルーニングと蒸留で深層モデルの圧縮と同時にNLUの曖昧さの分布表現を改善する手法であり、モデル圧縮と関連するが主目的は曖昧性モデリングで推論効率の定量的なシステム貢献は中心ではないため。",
+      "first_checked_at": "2026-12-03T03:45:59+00:00",
+      "last_checked_at": "2026-12-03T03:45:59+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Deep Model Compression Also Helps Models Capture Ambiguity"
+    },
+    "DOI:10.1109/icse55347.2025.00230": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icse55347.2025.00230",
+      "identity_tokens": [
+        "DOI:10.1109/icse55347.2025.00230"
+      ],
+      "reason": "一次要旨のMorphはメタモルフィックコードに対する頑健性・精度・効率のPareto最適なLLM蒸留設定を多目的最適化で探索し圧縮モデルの頑健性低下に対処するもので、LLM圧縮と関連するが主対象はコード課題向け蒸留の頑健性であり推論サービング評価は示されていないため。",
+      "first_checked_at": "2026-12-03T03:46:00+00:00",
+      "last_checked_at": "2026-12-03T03:46:00+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Metamorphic-Based Many-Objective Distillation of LLMs for Code-Related Tasks"
+    },
+    "arXiv:2509.26238": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.26238",
+      "identity_tokens": [
+        "arXiv:2509.26238"
+      ],
+      "reason": "一次要旨はLLMの活性化を監視する安全モニタについて、線形プローブを拡張したTruncated Polynomial Classifiersで項を段階的に評価しテスト時に早期停止できるようにして監視コストを入力難易度に応じて動的に変える提案だが、対象は安全性監視の計算配分でありLLMサービング自体の推論機構への直接貢献は限定的なため境界とする。",
+      "first_checked_at": "2026-12-03T03:46:00+00:00",
+      "last_checked_at": "2026-12-03T03:46:00+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Beyond Linear Probes: Dynamic Safety Monitoring for Language Models"
+    },
+    "DOI:10.1016/j.knosys.2025.112965": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1016/j.knosys.2025.112965",
+      "identity_tokens": [
+        "DOI:10.1016/j.knosys.2025.112965"
+      ],
+      "reason": "一次要旨はエッジ–クラウド協調における深層学習のサーベイで、モデル分割（split inference）・知識蒸留・連合学習・動的オフロード・適応的モデル圧縮を整理するが、対象は汎用深層学習でLLM推論に特化した機構の提示ではなくサーベイにとどまるため境界とする。",
+      "first_checked_at": "2026-12-03T03:46:00+00:00",
+      "last_checked_at": "2026-12-03T03:46:00+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A survey on Deep Learning in Edge-Cloud Collaboration: Model partitioning, privacy preservation, and prospects"
+    },
+    "DOI:10.18653/v1/2025.findings-acl.917": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2025.findings-acl.917",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2025.findings-acl.917"
+      ],
+      "reason": "一次要旨は推薦システム向けに、層間・ヘッド間の知識蒸留C2KDで大規模モデルの推薦性能を小型言語モデルへ移しエッジデバイスへの展開を狙う内容で、蒸留による小型化は推論コスト削減に関連するが主目的は推薦性能の移転という応用でありLLM推論機構への直接貢献は薄いため境界とする。",
+      "first_checked_at": "2026-12-03T03:46:00+00:00",
+      "last_checked_at": "2026-12-03T03:46:00+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "C2KD: Cross-layer and Cross-head Knowledge Distillation for Small Language Model-based Recommendation"
+    },
+    "arXiv:2012.11881": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2012.11881",
+      "identity_tokens": [
+        "arXiv:2012.11881"
+      ],
+      "reason": "一次要旨はBERTの中間層（FFN層）を削減しても下流タスクの微調整精度がほぼ落ちずパラメータ数と学習時間が減ることを示す構造削減の分析であり、推論時の遅延やサービング効率の測定はなくLLM推論への直接貢献は薄いため境界とする。",
+      "first_checked_at": "2026-12-03T03:46:00+00:00",
+      "last_checked_at": "2026-12-03T03:46:00+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Undivided Attention: Are Intermediate Layers Necessary for BERT?"
+    },
+    "arXiv:2407.07523": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.07523",
+      "identity_tokens": [
+        "arXiv:2407.07523"
+      ],
+      "reason": "一次要旨は資源制約下の転移学習向けに中間出力を統合し後段層のみ使うSHERLで微調整時のピークメモリ需要を下げる手法であり、対象は学習・適応時のメモリ効率で推論実行時の機構ではないため境界とする。",
+      "first_checked_at": "2026-12-03T03:46:00+00:00",
+      "last_checked_at": "2026-12-03T03:46:00+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SHERL: Synthesizing High Accuracy and Efficient Memory for Resource-Limited Transfer Learning"
+    },
+    "SemanticScholar:8230561d45a2d8d83108183246f7cdda7472a3ba": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:8230561d45a2d8d83108183246f7cdda7472a3ba",
+      "identity_tokens": [
+        "SemanticScholar:8230561d45a2d8d83108183246f7cdda7472a3ba",
+        "https://www.semanticscholar.org/paper/8230561d45a2d8d83108183246f7cdda7472a3ba"
+      ],
+      "reason": "一次要旨は多モーダル融合の双線形注意の指数的複雑さを階層近似分解と加算ランダム特徴で線形化するMANを感情分析等の課題で評価するもので、注意の計算量削減という関連はあるがLLM推論への適用は示されていないため境界とする。",
+      "first_checked_at": "2026-12-03T03:46:00+00:00",
+      "last_checked_at": "2026-12-03T03:46:00+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Generalizable Multi-linear Attention Network"
+    },
+    "arXiv:2412.09265": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2412.09265",
+      "identity_tokens": [
+        "arXiv:2412.09265"
+      ],
+      "reason": "一次要旨は拡散ベース視覚運動ポリシーをスコア・マッチングと分布マッチングの二段階蒸留で単一ステップ生成器へ変換し推論を6倍高速化するSDM Policyであり、推論加速の機構自体は関連するが対象はロボット制御ポリシーでLLM推論ではないため境界とする。",
+      "first_checked_at": "2026-12-03T03:46:00+00:00",
+      "last_checked_at": "2026-12-03T03:46:00+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Score and Distribution Matching Policy: Advanced Accelerated Visuomotor Policies via Matched Distillation"
+    },
+    "SemanticScholar:ee4bece998eb06fada1a20db1981bbd9a3c83856": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:ee4bece998eb06fada1a20db1981bbd9a3c83856",
+      "identity_tokens": [
+        "SemanticScholar:ee4bece998eb06fada1a20db1981bbd9a3c83856",
+        "https://www.semanticscholar.org/paper/ee4bece998eb06fada1a20db1981bbd9a3c83856"
+      ],
+      "reason": "一次要旨はハッシュによるパラメータ共有圧縮ROASTで、キャッシュ階層に合わせたタイル単位マッピングによりメモリフットプリントを10〜100倍削減しHashedNet比で推論を約50倍高速化しBERTのエッジ展開を示すが、評価はテキスト・画像分類の汎用深層学習で学習時圧縮も含みLLM推論への直接適用は示されていないため境界とする。",
+      "first_checked_at": "2026-12-03T03:46:01+00:00",
+      "last_checked_at": "2026-12-03T03:46:01+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Hardware-Aware Compression with Random Operation Access Specific Tile (ROAST) Hashing"
+    },
+    "arXiv:1802.00510": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:1802.00510",
+      "identity_tokens": [
+        "arXiv:1802.00510"
+      ],
+      "reason": "一次要旨は質問応答向けAdaptive Memory Networksで、入力エンティティ数に応じてメモリバンクを動的に構築し推論時に使うバンクを絞って精度と推論時間のトレードオフを作る内容であり、推論時間の最適化を目的には含むが対象はLLM以前のQAモデルアーキテクチャでLLM推論システムへの直接貢献は不明瞭なため境界とする。",
+      "first_checked_at": "2026-12-03T03:46:01+00:00",
+      "last_checked_at": "2026-12-03T03:46:01+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Adaptive Memory Networks"
+    },
+    "arXiv:2511.00521": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.00521",
+      "identity_tokens": [
+        "arXiv:2511.00521"
+      ],
+      "reason": "一次要旨でEPICはクエリと推論手法の適合を学習し精度と計算コストのバランスで手法選択を行うが、対象は数学推論の手法選択・集約戦略であり、サービングやデコード等推論システム機構そのものの提案ではないためborderlineとする。",
+      "first_checked_at": "2026-12-03T03:46:01+00:00",
+      "last_checked_at": "2026-12-03T03:46:01+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Reasoning Planning for Language Models"
+    },
+    "arXiv:2408.02473": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2408.02473",
+      "identity_tokens": [
+        "arXiv:2408.02473"
+      ],
+      "reason": "一次要旨はRISC-Vクラスタと量子化AttentionアクセラレータによるTinyML向け異種アーキテクチャと自動配置フローで8ビットTransformer推論のエネルギー効率を示すが、対象は極小モデル向けエッジハードウェアでありLLM規模の推論への適用は示されていないためborderlineとする。",
+      "first_checked_at": "2026-12-03T03:46:01+00:00",
+      "last_checked_at": "2026-12-03T03:46:01+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Toward Attention-Based TinyML: A Heterogeneous Accelerated Architecture and Automated Deployment Flow"
+    },
+    "SemanticScholar:4755b3960c0259b132fabfd6f2ac729f8275751b": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:4755b3960c0259b132fabfd6f2ac729f8275751b",
+      "identity_tokens": [
+        "SemanticScholar:4755b3960c0259b132fabfd6f2ac729f8275751b",
+        "https://www.semanticscholar.org/paper/4755b3960c0259b132fabfd6f2ac729f8275751b"
+      ],
+      "reason": "一次要旨（ICLR 2025論文）は対照学習の温度がテキスト埋め込みの内在次元と相関し温度集約で埋め込みサイズを1桁圧縮できることを示すが、対象は検索用埋め込みモデルの学習時温度制御であり、LLM推論システムへの適用は間接的で薄いためborderlineとする。",
+      "first_checked_at": "2026-12-03T03:46:02+00:00",
+      "last_checked_at": "2026-12-03T03:46:02+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Effective post-training embedding compression via temperature control in contrastive training"
+    },
+    "arXiv:2510.21883": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.21883",
+      "identity_tokens": [
+        "arXiv:2510.21883"
+      ],
+      "reason": "一次要旨でLanguage Rankerは候補応答を0.5M未満の軽量モジュールで再順位付けし大規模報酬モデル並みの品質を低計算量で得るとするが、主眼は生成品質のランキングであり、推論オーバーヘッド削減は副次的でサービング機構の具体化が弱いためborderlineとする。",
+      "first_checked_at": "2026-12-03T03:46:02+00:00",
+      "last_checked_at": "2026-12-03T03:46:02+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Language Ranker: A Lightweight Ranking framework for LLM Decoding"
+    },
+    "DOI:10.18653/v1/2025.emnlp-main.574": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2025.emnlp-main.574",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2025.emnlp-main.574"
+      ],
+      "reason": "一次要旨でCollaborative Beam Searchは複数LLMによるステップ生成とperplexity合意検証、動的クォータ配分で並列inference-time scalingを行うが、主眼は推論精度の向上であり計算量はむしろ増える方向で、推論システム効率化への貢献が薄いためborderlineとする。",
+      "first_checked_at": "2026-12-03T03:46:02+00:00",
+      "last_checked_at": "2026-12-03T03:46:02+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Collaborative Beam Search: Enhancing LLM Reasoning via Collective Consensus"
+    },
+    "SemanticScholar:be84de11461790858e9870ea8a6a0287d86bd941": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:be84de11461790858e9870ea8a6a0287d86bd941",
+      "identity_tokens": [
+        "SemanticScholar:be84de11461790858e9870ea8a6a0287d86bd941",
+        "https://www.semanticscholar.org/paper/be84de11461790858e9870ea8a6a0287d86bd941"
+      ],
+      "reason": "一次要旨でAoT-O3はAoT形式計画へのSFTと簡潔な解を優遇するRLで解の長さを最大80%短縮し推論量削減につながるが、機構は計画推論の学習フレームワークであり、デコードやサービング等推論システム側の技術ではないためborderlineとする。",
+      "first_checked_at": "2026-12-03T03:46:02+00:00",
+      "last_checked_at": "2026-12-03T03:46:02+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LLMs Can Reason Faster Only If We Let Them"
     }
   }
 }

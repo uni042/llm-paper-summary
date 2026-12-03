@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-96a8761807d60a84-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:4755b3960c0259b132fabfd6f2ac729f8275751b",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:4755b3960c0259b132fabfd6f2ac729f8275751b",
+    "identity_tokens": [
+      "SemanticScholar:4755b3960c0259b132fabfd6f2ac729f8275751b",
+      "https://www.semanticscholar.org/paper/4755b3960c0259b132fabfd6f2ac729f8275751b"
+    ],
+    "reason": "一次要旨（ICLR 2025論文）は対照学習の温度がテキスト埋め込みの内在次元と相関し温度集約で埋め込みサイズを1桁圧縮できることを示すが、対象は検索用埋め込みモデルの学習時温度制御であり、LLM推論システムへの適用は間接的で薄いためborderlineとする。",
+    "first_checked_at": "2026-12-03T03:46:02+00:00",
+    "last_checked_at": "2026-12-03T03:46:02+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Effective post-training embedding compression via temperature control in contrastive training"
+  },
+  "processed_at": "2026-12-03T03:46:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-96a8761807d6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

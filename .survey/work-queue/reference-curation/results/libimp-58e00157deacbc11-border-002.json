@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-58e00157deacbc11-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:ee4bece998eb06fada1a20db1981bbd9a3c83856",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:ee4bece998eb06fada1a20db1981bbd9a3c83856",
+    "identity_tokens": [
+      "SemanticScholar:ee4bece998eb06fada1a20db1981bbd9a3c83856",
+      "https://www.semanticscholar.org/paper/ee4bece998eb06fada1a20db1981bbd9a3c83856"
+    ],
+    "reason": "一次要旨はハッシュによるパラメータ共有圧縮ROASTで、キャッシュ階層に合わせたタイル単位マッピングによりメモリフットプリントを10〜100倍削減しHashedNet比で推論を約50倍高速化しBERTのエッジ展開を示すが、評価はテキスト・画像分類の汎用深層学習で学習時圧縮も含みLLM推論への直接適用は示されていないため境界とする。",
+    "first_checked_at": "2026-12-03T03:46:01+00:00",
+    "last_checked_at": "2026-12-03T03:46:01+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Hardware-Aware Compression with Random Operation Access Specific Tile (ROAST) Hashing"
+  },
+  "processed_at": "2026-12-03T03:46:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-58e00157deac",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
