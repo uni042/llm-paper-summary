@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b9d5be060a003ee7-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2406.07348",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2406.07348",
+    "identity_tokens": [
+      "arXiv:2406.07348"
+    ],
+    "reason": "RAGの二段階検索でLLM呼び出しを1回に抑える効率面の工夫はあるが、主眼は多段QAの検索再現率と回答精度の改善であり、推論・サービング機構への直接貢献は薄いため",
+    "first_checked_at": "2026-12-03T18:29:55+00:00",
+    "last_checked_at": "2026-12-03T18:29:55+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "DR-RAG: Applying Dynamic Document Relevance to Retrieval-Augmented Generation for Question-Answering"
+  },
+  "processed_at": "2026-12-03T18:29:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b9d5be060a00",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

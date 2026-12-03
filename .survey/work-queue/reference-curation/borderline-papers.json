@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-03T18:26:13+00:00",
-  "record_count": 12312,
+  "updated_at": "2026-12-03T18:29:56+00:00",
+  "record_count": 12321,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -195847,6 +195847,205 @@
       ],
       "borderline_recheck_count": 0,
       "title": "MergeME: Model Merging Techniques for Homogeneous and Heterogeneous MoEs"
+    },
+    "arXiv:2505.04066": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.04066",
+      "identity_tokens": [
+        "arXiv:2505.04066"
+      ],
+      "reason": "小型・大型の2モデル構成とオンデバイス処理でリアルタイム会話支援を実現する点はオンデバイス推論に関連するが、主眼は先回り支援の対話体験とデータ構築であり推論機構の貢献は薄いため",
+      "first_checked_at": "2026-12-03T18:29:53+00:00",
+      "last_checked_at": "2026-12-03T18:29:53+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LLAMAPIE: Proactive In-Ear Conversation Assistants"
+    },
+    "arXiv:2107.03815": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2107.03815",
+      "identity_tokens": [
+        "arXiv:2107.03815"
+      ],
+      "reason": "専門家ネットワークの選択と早期終了による条件付き計算でFLOPs削減と高速化を狙う点は推論効率化に関連するが、対象はImageNet向け画像分類ネットワークでありLLM推論への直接の適用や検証はないため。",
+      "first_checked_at": "2026-12-03T18:29:54+00:00",
+      "last_checked_at": "2026-12-03T18:29:54+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Collaboration of Experts: Achieving 80% Top-1 Accuracy on ImageNet with 100M FLOPs"
+    },
+    "arXiv:2311.10847": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2311.10847",
+      "identity_tokens": [
+        "arXiv:2311.10847"
+      ],
+      "reason": "トークン単位でLoRAアダプタを勾配なしにルーティングし推論時の計算量を増やさないとする点は推論時アダプタ合成に関連するが、主目的は下流タスクへの汎化でありサービング機構としての評価や設計はないため。",
+      "first_checked_at": "2026-12-03T18:29:54+00:00",
+      "last_checked_at": "2026-12-03T18:29:54+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Token-Level Adaptation of LoRA Adapters for Downstream Task Generalization"
+    },
+    "arXiv:2508.21787": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2508.21787",
+      "identity_tokens": [
+        "arXiv:2508.21787"
+      ],
+      "reason": "best-of-n生成の候補選択に推論過程と最終回答の結合対数尤度を用いる訓練不要の推論時選択手法でデコード戦略と接点はあるが、主眼は正答選択の精度でありサービングや生成高速化への貢献は限定的なため保留寄り。",
+      "first_checked_at": "2026-12-03T18:29:54+00:00",
+      "last_checked_at": "2026-12-03T18:29:54+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PiCSAR: Probabilistic Confidence Selection and Ranking for Reasoning Chains"
+    },
+    "DOI:10.48550/arxiv.2305.11564": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arxiv.2305.11564",
+      "identity_tokens": [
+        "DOI:10.48550/arxiv.2305.11564",
+        "arXiv:2305.11564"
+      ],
+      "reason": "パラメータから知識を分離する微分可能なキー値外部メモリPlugLMはメモリ分離の発想が推論時の記憶管理と接点を持つが、主眼は事前学習と知識編集・更新であり、推論高速化やサービングへの直接貢献は薄いため保留寄り。",
+      "first_checked_at": "2026-12-03T18:29:55+00:00",
+      "last_checked_at": "2026-12-03T18:29:55+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Decouple knowledge from paramters for plug-and-play language modeling"
+    },
+    "arXiv:2406.07348": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2406.07348",
+      "identity_tokens": [
+        "arXiv:2406.07348"
+      ],
+      "reason": "RAGの二段階検索でLLM呼び出しを1回に抑える効率面の工夫はあるが、主眼は多段QAの検索再現率と回答精度の改善であり、推論・サービング機構への直接貢献は薄いため",
+      "first_checked_at": "2026-12-03T18:29:55+00:00",
+      "last_checked_at": "2026-12-03T18:29:55+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "DR-RAG: Applying Dynamic Document Relevance to Retrieval-Augmented Generation for Question-Answering"
+    },
+    "arXiv:2503.04618": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.04618",
+      "identity_tokens": [
+        "arXiv:2503.04618"
+      ],
+      "reason": "プロセス報酬モデルBiRMがBest-of-Nや探索型のテスト時推論を誘導する点で推論時探索に関連するが、提案の中心は推論過程の評価信号の学習でありサービング機構ではないため",
+      "first_checked_at": "2026-12-03T18:29:55+00:00",
+      "last_checked_at": "2026-12-03T18:29:55+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Better Process Supervision with Bi-directional Rewarding Signals"
+    },
+    "arXiv:2509.19284": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.19284",
+      "identity_tokens": [
+        "arXiv:2509.19284"
+      ],
+      "reason": "CoTの失敗ステップ割合によるテスト時候補ランキングという推論時選択への示唆はあるが、主体は推論モデルの系統的評価と特性分析であり推論機構の提案ではないため",
+      "first_checked_at": "2026-12-03T18:29:55+00:00",
+      "last_checked_at": "2026-12-03T18:29:55+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "What Characterizes Effective Reasoning? Revisiting Length, Review, and Structure of CoT"
+    },
+    "arXiv:2402.06859": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2402.06859",
+      "identity_tokens": [
+        "arXiv:2402.06859"
+      ],
+      "reason": "大規模ランキングモデルの本番サービングや量子化・語彙圧縮による提供手法を詳述するが、対象は推薦ランキングモデルでありLLM推論への直接貢献ではないため",
+      "first_checked_at": "2026-12-03T18:29:55+00:00",
+      "last_checked_at": "2026-12-03T18:29:55+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LiRank: Industrial Large Scale Ranking Models at LinkedIn"
     }
   }
 }

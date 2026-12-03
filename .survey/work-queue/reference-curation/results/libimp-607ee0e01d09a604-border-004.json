@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-607ee0e01d09a604-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2508.21787",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2508.21787",
+    "identity_tokens": [
+      "arXiv:2508.21787"
+    ],
+    "reason": "best-of-n生成の候補選択に推論過程と最終回答の結合対数尤度を用いる訓練不要の推論時選択手法でデコード戦略と接点はあるが、主眼は正答選択の精度でありサービングや生成高速化への貢献は限定的なため保留寄り。",
+    "first_checked_at": "2026-12-03T18:29:54+00:00",
+    "last_checked_at": "2026-12-03T18:29:54+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "PiCSAR: Probabilistic Confidence Selection and Ranking for Reasoning Chains"
+  },
+  "processed_at": "2026-12-03T18:29:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-607ee0e01d09",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

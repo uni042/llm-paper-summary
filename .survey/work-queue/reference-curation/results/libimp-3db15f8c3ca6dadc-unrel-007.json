@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3db15f8c3ca6dadc-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2405.16312",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2405.16312",
+    "identity_tokens": [
+      "arXiv:2405.16312"
+    ],
+    "reason": "時系列予測向け状態空間モデルの理論枠組みと基盤モデル提案であり、対象は予測精度とパラメータ規模であってLLM推論の実行機構ではないため。",
+    "first_checked_at": "2026-12-03T18:29:54+00:00",
+    "last_checked_at": "2026-12-03T18:29:54+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Time-SSM: Simplifying and Unifying State Space Models for Time Series Forecasting"
+  },
+  "processed_at": "2026-12-03T18:29:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3db15f8c3ca6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

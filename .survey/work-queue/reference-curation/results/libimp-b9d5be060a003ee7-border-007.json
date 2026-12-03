@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b9d5be060a003ee7-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2503.04618",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2503.04618",
+    "identity_tokens": [
+      "arXiv:2503.04618"
+    ],
+    "reason": "プロセス報酬モデルBiRMがBest-of-Nや探索型のテスト時推論を誘導する点で推論時探索に関連するが、提案の中心は推論過程の評価信号の学習でありサービング機構ではないため",
+    "first_checked_at": "2026-12-03T18:29:55+00:00",
+    "last_checked_at": "2026-12-03T18:29:55+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Better Process Supervision with Bi-directional Rewarding Signals"
+  },
+  "processed_at": "2026-12-03T18:29:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b9d5be060a00",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

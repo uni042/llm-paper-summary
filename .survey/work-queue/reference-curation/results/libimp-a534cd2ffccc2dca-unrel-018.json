@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a534cd2ffccc2dca-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2203.10694",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2203.10694",
+    "identity_tokens": [
+      "arXiv:2203.10694"
+    ],
+    "reason": "UAV動画の行動認識で人物と背景をフーリエ領域で分離する手法であり、LLM推論とは無関係なため対象外。",
+    "first_checked_at": "2026-12-03T18:29:55+00:00",
+    "last_checked_at": "2026-12-03T18:29:55+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "FAR: Fourier Aerial Video Recognition"
+  },
+  "processed_at": "2026-12-03T18:29:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a534cd2ffccc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
