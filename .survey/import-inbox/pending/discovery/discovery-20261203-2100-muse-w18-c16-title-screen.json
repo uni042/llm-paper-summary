@@ -1,0 +1,43 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261203-w18-c16",
+ "reference_main_sha": "d7f253976c42f2021aafa7e538036a5e019a56a4",
+ "record_count": 2,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2402.15761",
+   "identity_tokens": [
+    "arXiv:2402.15761",
+    "https://arxiv.org/abs/2402.15761"
+   ],
+   "title": "Res-VMamba: Fine-Grained Food Category Visual Classification Using Selective State Space Models with Deep Residual Learning",
+   "reason": "タイトルが食品カテゴリの画像分類という異分野応用を明示しており、LLM推論システムの対象外である。",
+   "source_url": "https://arxiv.org/abs/2402.15761",
+   "body_check": "title_screen_only; abstract_not_read; body_not_read",
+   "first_checked_at": "2026-12-03T21:00:00+09:00",
+   "last_checked_at": "2026-12-03T21:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 420
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:e36dfa8078c211ca9420f86b0dff2480150d5374",
+   "identity_tokens": [
+    "SemanticScholar:e36dfa8078c211ca9420f86b0dff2480150d5374",
+    "https://www.semanticscholar.org/paper/e36dfa8078c211ca9420f86b0dff2480150d5374"
+   ],
+   "title": "HotProtein: A Novel Framework for Protein Thermostability Prediction and Editing",
+   "reason": "タイトルがタンパク質の熱安定性の予測・編集という生物学応用を明示しており、LLM推論システムの対象外である。",
+   "source_url": "https://www.semanticscholar.org/paper/e36dfa8078c211ca9420f86b0dff2480150d5374",
+   "body_check": "title_screen_only; abstract_not_read; body_not_read",
+   "first_checked_at": "2026-12-03T21:00:00+09:00",
+   "last_checked_at": "2026-12-03T21:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 422
+  }
+ ],
+ "origin": "discovery_worklist_title_sweep"
+}
