@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5a21742ea23efb46-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/mlmc69743.2026.11686809",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/mlmc69743.2026.11686809",
+    "identity_tokens": [
+      "DOI:10.1109/mlmc69743.2026.11686809"
+    ],
+    "reason": "タイトルが示す主題はJPEG圧縮された画面コンテンツ画像の品質向上であり、Mambaによる画像復元・画質改善の応用であることが明白で、LLM推論の実行効率への技術的貢献は示されていない。",
+    "first_checked_at": "2026-12-03T22:39:35+00:00",
+    "last_checked_at": "2026-12-03T22:39:35+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "M2-SSM: Mask-Modulated Mamba-based Quality Enhancement for JPEG Compressed Screen Content Image"
+  },
+  "processed_at": "2026-12-03T22:39:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5a21742ea23e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

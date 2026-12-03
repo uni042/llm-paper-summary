@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b4f56787fed89c88-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2411.12649",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2411.12649",
+    "identity_tokens": [
+      "arXiv:2411.12649"
+    ],
+    "reason": "Elasticsearchと重み付きBM25で論文中の疑似コードをファセット検索できるPseudoSeerの設計と索引化を述べる研究であり、対象は学術論文検索という情報検索応用であって、LLM推論の実行・サービング効率への貢献は確認できない。",
+    "first_checked_at": "2026-12-03T22:39:37+00:00",
+    "last_checked_at": "2026-12-03T22:39:37+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "PseudoSeer: a Search Engine for Pseudocode"
+  },
+  "processed_at": "2026-12-03T22:39:37+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b4f56787fed8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

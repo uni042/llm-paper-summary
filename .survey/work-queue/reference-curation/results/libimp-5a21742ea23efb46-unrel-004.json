@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5a21742ea23efb46-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/icsft67370.2026.11566269",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/icsft67370.2026.11566269",
+    "identity_tokens": [
+      "DOI:10.1109/icsft67370.2026.11566269"
+    ],
+    "reason": "タイトルが示す主題は遠隔医療（テレメディシン）向けNLPのデータセット・表現・特徴選択に関するサーベイであり、医療情報応用の総説であることが明白で、LLM推論システムへの技術的貢献は示されていない。",
+    "first_checked_at": "2026-12-03T22:39:35+00:00",
+    "last_checked_at": "2026-12-03T22:39:35+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Feature-Centric Telemedicine NLP: A Survey of Datasets, Representations, and Selection Methods for Virtual Care"
+  },
+  "processed_at": "2026-12-03T22:39:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5a21742ea23e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

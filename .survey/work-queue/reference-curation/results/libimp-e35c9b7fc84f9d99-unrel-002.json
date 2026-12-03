@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e35c9b7fc84f9d99-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1117/1.jei.35.2.023033",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1117/1.jei.35.2.023033",
+    "identity_tokens": [
+      "DOI:10.1117/1.jei.35.2.023033"
+    ],
+    "reason": "タイトルが赤外線UAV（ドローン）検出のための多重パディング戦略MP-YOLOを明示し、対象は無人機の物体検出という画像認識応用であり、LLM推論システムへの貢献はタイトル上示されていないため対象外。",
+    "first_checked_at": "2026-12-03T22:39:38+00:00",
+    "last_checked_at": "2026-12-03T22:39:38+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "MP-YOLO: a multi-padding strategy framework for enhanced infrared UAV detection"
+  },
+  "processed_at": "2026-12-03T22:39:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e35c9b7fc84f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

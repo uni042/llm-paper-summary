@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-03T22:37:07+00:00",
-  "record_count": 12363,
+  "updated_at": "2026-12-03T22:39:39+00:00",
+  "record_count": 12387,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -196863,6 +196863,534 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Quantization Everywhere with Rotated Fourier Surrogate"
+    },
+    "arXiv:2504.17454": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2504.17454",
+      "identity_tokens": [
+        "arXiv:2504.17454"
+      ],
+      "reason": "LLM・検索モデル・ツールをモジュール化した生成情報アクセスシステムについて、クエリごとに相互作用を動的構成し計算オーバーヘッド最小化を目指す適応オーケストレーションの展望とロードマップを述べるが、実装された推論機構や定量評価は示されておらず貢献は概念段階にとどまる。",
+      "first_checked_at": "2026-12-03T22:39:35+00:00",
+      "last_checked_at": "2026-12-03T22:39:35+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Adaptive Orchestration of Modular Generative Information Access Systems"
+    },
+    "arXiv:2509.15577": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.15577",
+      "identity_tokens": [
+        "arXiv:2509.15577"
+      ],
+      "reason": "検索文書の関連性と生成効用のギャップに対し、書き換えと回答の共同観測で効用を近似するR2UによりRAGの橋渡しモジュールを学習するが、狙いはオープンQAの回答品質向上であり、検索拡張生成の構成要素ではあるものの推論コストやサービング効率の改善は示されていない。",
+      "first_checked_at": "2026-12-03T22:39:35+00:00",
+      "last_checked_at": "2026-12-03T22:39:35+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Relevance to Utility: Process-Supervised Rewrite for RAG"
+    },
+    "DOI:10.1016/j.array.2026.101216": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1016/j.array.2026.101216",
+      "identity_tokens": [
+        "DOI:10.1016/j.array.2026.101216"
+      ],
+      "reason": "本調査は画像テキスト学習の意味アライメントと融合を扱い、コネクタ型アライメントやマルチモーダルLLMの言語中心融合、計算効率とのトレードオフも論じるため関連はあるが、対象は手法分類と課題整理であり、LLM推論システムへの具体的な実行時貢献はabstractでは不明瞭なためborderline。",
+      "first_checked_at": "2026-12-03T22:39:36+00:00",
+      "last_checked_at": "2026-12-03T22:39:36+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Semantic alignment and multimodal fusion in image-text learning: A coupling-aware survey of methods, challenges, and future directions"
+    },
+    "DOI:10.1108/jeim-12-2025-1269": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1108/jeim-12-2025-1269",
+      "identity_tokens": [
+        "DOI:10.1108/jeim-12-2025-1269"
+      ],
+      "reason": "本研究はNPU加速推論上のCPUスレッド調整がQwen2.5-3BのスループットやP95遅延へ与える影響を70ワークロードで測るが、主目的はその結果をSECI知識フローや組織レジリエンスへ結ぶI2KO経路の提示であり、推論基盤そのものの機構貢献はスレッド調整の実測に留まるためborderline。",
+      "first_checked_at": "2026-12-03T22:39:36+00:00",
+      "last_checked_at": "2026-12-03T22:39:36+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Optimising distribution-aware GenAI infrastructure for enterprise knowledge services: supporting SECI knowledge flows, digital transformation, and organisational resilience"
+    },
+    "DOI:10.1109/ccnc65079.2026.11366568": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ccnc65079.2026.11366568",
+      "identity_tokens": [
+        "DOI:10.1109/ccnc65079.2026.11366568"
+      ],
+      "reason": "MambaVLAはEagle視覚エンコーダとQwen-7B-Chat-Int4をMamba状態空間アーキテクチャで統合し線形時間の系列モデリングと低計算コスト・高速推論をうたうが、主目的はロボット制御のための視覚言語行動モデルの構築であり、LLMサービングやKV管理等への直接貢献はabstractでは薄いためborderline。",
+      "first_checked_at": "2026-12-03T22:39:36+00:00",
+      "last_checked_at": "2026-12-03T22:39:36+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MambaVLA: A Scalable and Efficient Vision-Language-Action Model with State Space Architecture"
+    },
+    "DOI:10.52202/085713-3903": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.52202/085713-3903",
+      "identity_tokens": [
+        "DOI:10.52202/085713-3903"
+      ],
+      "reason": "DARGOはLLMからSLMへの知識蒸留をICLで訓練フリーに行い、成功軌跡のメモリを検索して推論時に動的蒸留する枠組みで、ローカル配置の小モデル活用という推論側の狙いはあるものの、主目的はデータ分析コード生成（WikiTQ・TabMWP・BIRD-SQL）の精度向上であり、推論システム機構としての貢献は薄い。",
+      "first_checked_at": "2026-12-03T22:39:36+00:00",
+      "last_checked_at": "2026-12-03T22:39:36+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Unlocking SLM Potential for Data Analysis Code Generation via Non-Parametric Knowledge Distillation"
+    },
+    "arXiv:2505.24496": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.24496",
+      "identity_tokens": [
+        "arXiv:2505.24496"
+      ],
+      "reason": "音声トークンの短距離依存に着目し、プロンプトと局所トークンを保持しつつ長距離スパンを圧縮表現へ畳むcompressed-to-fine言語モデリングは、長系列コンテキストの冗長削減という推論時処理に触れるものの、主目的はニューラルコーデック言語モデルによる音声生成の品質であり、LLM推論システムとしての効率機構は具体化されていない。",
+      "first_checked_at": "2026-12-03T22:39:36+00:00",
+      "last_checked_at": "2026-12-03T22:39:36+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Speech Token Prediction via Compressed-to-fine Language Modeling for Speech Generation"
+    },
+    "arXiv:2601.13797": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.13797",
+      "identity_tokens": [
+        "arXiv:2601.13797"
+      ],
+      "reason": "PREGENは凍結したVLMの最終トークンの隠れ状態を層ごとに抽出し軽量エンコーダで検索埋め込みを作ることで、VLMのファインチューニングと遅いキャプション生成を避ける効率面の工夫を含むが、対象は合成動画検索（CoVR）の精度とその処理であり、LLM推論システムへの貢献は間接的で薄い。",
+      "first_checked_at": "2026-12-03T22:39:36+00:00",
+      "last_checked_at": "2026-12-03T22:39:36+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PREGEN: Uncovering Latent Thoughts in Composed Video Retrieval"
+    },
+    "arXiv:2602.11726": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.11726",
+      "identity_tokens": [
+        "arXiv:2602.11726"
+      ],
+      "reason": "Dopamineは神経調節に着想を得て重みを凍結しニューロンごとの閾値とゲインを学ぶ活性化空間のPEFTで、推論時にゲートを硬化させれば条件付き計算になるとするが、検証はMNISTの小規模MLPでの概念実証にとどまり、LLM推論システムへの適用や効率効果は要旨で具体化されていない。",
+      "first_checked_at": "2026-12-03T22:39:37+00:00",
+      "last_checked_at": "2026-12-03T22:39:37+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Dopamine: Brain Modes, Not Brains"
+    },
+    "arXiv:2403.09418": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2403.09418",
+      "identity_tokens": [
+        "arXiv:2403.09418"
+      ],
+      "reason": "量子回路でTransformerの主要構成要素と生成的事前学習を実装する量子計算版GPTの枠組みを提示する探索的研究であり、量子実行という推論実行形態には触れるが、古典的なLLMサービングやデコード効率への具体的な機構・定量評価は要旨に示されておらず貢献は薄い。",
+      "first_checked_at": "2026-12-03T22:39:37+00:00",
+      "last_checked_at": "2026-12-03T22:39:37+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "GPT on a Quantum Computer"
+    },
+    "arXiv:2407.17546": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.17546",
+      "identity_tokens": [
+        "arXiv:2407.17546"
+      ],
+      "reason": "小規模言語モデルによるドメイン別報酬モデルを内部MoEルーター・外部ルーター・アダプタ搭載の3方式で構成し総パラメータ数を減らすが、対象はRLHFの報酬モデルのドメイン頑健性と軽量化であり、LLM推論システムの実行基盤への直接の貢献は限定的である。",
+      "first_checked_at": "2026-12-03T22:39:37+00:00",
+      "last_checked_at": "2026-12-03T22:39:37+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Exploring Domain Robust Lightweight Reward Models based on Router Mechanism"
+    },
+    "arXiv:2507.20888": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2507.20888",
+      "identity_tokens": [
+        "arXiv:2507.20888"
+      ],
+      "reason": "内部APIの使用例と意味記述から知識ベースを構築しRAG型コード補完の完全一致を22.72%改善するが、狙いはプロジェクト固有コード補完の精度向上であり、検索を伴う生成の仕組みはあるもののLLM推論システムのスループットやコスト削減機構は示されていない。",
+      "first_checked_at": "2026-12-03T22:39:37+00:00",
+      "last_checked_at": "2026-12-03T22:39:37+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Enhancing Project-Specific Code Completion by Inferring Internal API Information"
+    },
+    "DOI:10.1109/isca59077.2024.00026": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/isca59077.2024.00026",
+      "identity_tokens": [
+        "DOI:10.1109/isca59077.2024.00026"
+      ],
+      "reason": "30PB級データセットのネットワーク転送の時間・エネルギーに対し、SSDを磁気浮上チューブで物理的に運ぶデータセンターハイパーループを提案するが、対象は学習・分析を含むデータ移動一般の投機的アーキテクチャであり、LLM推論時のデータ移動や階層メモリへの具体化は要旨にないため貢献は薄い。",
+      "first_checked_at": "2026-12-03T22:39:37+00:00",
+      "last_checked_at": "2026-12-03T22:39:37+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "The Case For Data Centre Hyperloops"
+    },
+    "DOI:10.18653/v1/2026.acl-long.1729": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2026.acl-long.1729",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.acl-long.1729"
+      ],
+      "reason": "判別型と生成型の報酬モデルを非パラメトリックなメタ報酬で結合しルーブリック型テスト時スケーリングで選好整合を高めるDUAL RMだが、主目的は人間選好の報酬モデリング精度であり、テスト時計算の効率配分は副次的でLLM推論システムへの直接貢献は薄い。",
+      "first_checked_at": "2026-12-03T22:39:37+00:00",
+      "last_checked_at": "2026-12-03T22:39:37+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "DUAL RM: Beyond Rule-based Preference Reward Modeling via Meta-Reward"
+    },
+    "DOI:10.18653/v1/2026.findings-acl.581": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2026.findings-acl.581",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.findings-acl.581"
+      ],
+      "reason": "生の履歴を3階層の抽象化状態へ再構成するHiSAでGUIエージェントのトークン消費を69.85%・コストを55.10%削減するが、削減機構はエージェントの履歴管理という応用層の文脈圧縮であり、LLMサービングやデコード基盤そのものへの貢献ではないため境界に置く。",
+      "first_checked_at": "2026-12-03T22:39:37+00:00",
+      "last_checked_at": "2026-12-03T22:39:37+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "HiSA: Hierarchical State Abstraction for Scalable GUI Agents"
+    },
+    "arXiv:2306.11550": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2306.11550",
+      "identity_tokens": [
+        "arXiv:2306.11550"
+      ],
+      "reason": "2層BERTクエリエンコーダへの非教師あり蒸留と適切な初期化で密検索の性能92.5%を保ちオンライン効率を高める非対称アーキテクチャだが、対象はDual Encoder検索器のクエリ符号化であり、LLM生成推論のサービング機構ではないため貢献は間接的である。",
+      "first_checked_at": "2026-12-03T22:39:37+00:00",
+      "last_checked_at": "2026-12-03T22:39:37+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Query Encoder Distillation via Embedding Alignment is a Strong Baseline Method to Boost Dense Retriever Online Efficiency"
+    },
+    "arXiv:2405.03764": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2405.03764",
+      "identity_tokens": [
+        "arXiv:2405.03764"
+      ],
+      "reason": "複数教師の非教師あり蒸留を勾配方向投票で統合するGOVERNにより、アンサンブルの推論予算の1%で性能99.5%を達成し商用QAへ展開するが、主対象は知識蒸留の学習過程とQA精度であり、LLM推論基盤への貢献は学生モデルの小型化を通じた間接的なものにとどまる。",
+      "first_checked_at": "2026-12-03T22:39:37+00:00",
+      "last_checked_at": "2026-12-03T22:39:37+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "GOVERN: Gradient Orientation Vote Ensemble for Multi-Teacher Reinforced Distillation"
+    },
+    "DOI:10.1109/infocom59046.2026.11571647": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/infocom59046.2026.11571647",
+      "identity_tokens": [
+        "DOI:10.1109/infocom59046.2026.11571647"
+      ],
+      "reason": "モバイルエッジ計算環境でのRAGについて、検索深度・帯域・送信電力を同時最適化し攻撃成功率とエネルギー効率をSecurity Cost Ratioで扱うが、貢献の中心は無線資源配分と検索パラメータの数理最適化であり、LLM推論エンジンやサービング実行機構そのものへの寄与は間接的で薄い。",
+      "first_checked_at": "2026-12-03T22:39:37+00:00",
+      "last_checked_at": "2026-12-03T22:39:37+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Joint Optimization of Secure and Energy Efficient Retrieval Augmented Generation for Mobile Edge Computing"
+    },
+    "DOI:10.1109/iscait69154.2026.11477291": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iscait69154.2026.11477291",
+      "identity_tokens": [
+        "DOI:10.1109/iscait69154.2026.11477291"
+      ],
+      "reason": "大規模モデル・アズ・ア・サービス（LMaaS）の料金設定を階層型Stackelbergゲームで定式化しQoSや遅延の不確実性を織り込むが、扱うのは市場均衡と価格決定という経済機構であり、推論システムの実行技術への貢献は要旨からは確認できず関連は薄い。",
+      "first_checked_at": "2026-12-03T22:39:37+00:00",
+      "last_checked_at": "2026-12-03T22:39:37+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Robust and QoS-Aware Pricing for Large Model-as-a-Service: A Hierarchical Stackelberg Game Approach"
+    },
+    "DOI:10.1109/tcsvt.2026.3723106": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tcsvt.2026.3723106",
+      "identity_tokens": [
+        "DOI:10.1109/tcsvt.2026.3723106"
+      ],
+      "reason": "長尺動画理解のEventLensは、イベント単位の階層的証拠構築とクエリ誘導の証拠選択で限られたフレーム予算内に収まるキーフレーム群を学習なしで抽出しMLLMの文脈窓制約に対処するが、主目的は動画理解の精度向上であり、推論トークン削減はその手段として従属的で推論システムへの貢献は薄い。",
+      "first_checked_at": "2026-12-03T22:39:37+00:00",
+      "last_checked_at": "2026-12-03T22:39:37+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "EventLens: Event-Aware Hierarchical Evidence Construction for Long-Video Understanding"
+    },
+    "DOI:10.1145/3802045": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3802045",
+      "identity_tokens": [
+        "DOI:10.1145/3802045"
+      ],
+      "reason": "Laserはオンディスクのグラフ型近似最近傍探索について、ボトルネックがI/Oでなく計算であることを示しSIMD向けレイアウトやノードキャッシュで高速化する検索基盤であり、ベクトル検索はRAGサービングと隣接するがLLM推論自体への直接適用はabstractで確認できないためborderline。",
+      "first_checked_at": "2026-12-03T22:39:38+00:00",
+      "last_checked_at": "2026-12-03T22:39:38+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Efficient Index Layout and Search Strategy for Large-scale High-dimensional Vector Similarity Search"
+    },
+    "DOI:10.1145/3843967.3844679": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3843967.3844679",
+      "identity_tokens": [
+        "DOI:10.1145/3843967.3844679"
+      ],
+      "reason": "PlanLayerはエージェントAIのモデル呼び出しに計画ID・段階役割・コミット印を付けて計画単位で計算消費を会計し、リトライ予算で無駄な計算を抑える実行時層であり、推論コストの計測・管理には関わるがサービング実行機構そのものの改善ではないためborderline。",
+      "first_checked_at": "2026-12-03T22:39:38+00:00",
+      "last_checked_at": "2026-12-03T22:39:38+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Short: Plan as the Unit of Accounting in Agentic AI"
+    },
+    "DOI:10.18653/v1/2026.findings-acl.517": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2026.findings-acl.517",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.findings-acl.517"
+      ],
+      "reason": "Flex-M3は任意のモダリティ組合せに対応する大規模マルチモーダルモデルで、二段階圧縮によりモダリティトークン数を削減する点は推論時トークン処理と関わるが、主貢献は欠損モダリティ下でのモデル学習方式であり推論システムとしての検証は薄いためborderline。",
+      "first_checked_at": "2026-12-03T22:39:38+00:00",
+      "last_checked_at": "2026-12-03T22:39:38+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Learning Flexible Large Multimodal Models with Arbitrary Modality Combinations"
+    },
+    "DOI:10.3390/ai7080317": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/ai7080317",
+      "identity_tokens": [
+        "DOI:10.3390/ai7080317"
+      ],
+      "reason": "FroLineRはITヘルプデスクの一次返信をRAGとプロンプト設計で下書きする応用システムで、Q4_K_M量子化GGUFをllama-cpp-pythonとGPUオフロードで本番運用し遅延を短縮した記述はあるが、主目的はヘルプデスク業務であり推論機構の新規貢献は薄いためborderline。",
+      "first_checked_at": "2026-12-03T22:39:38+00:00",
+      "last_checked_at": "2026-12-03T22:39:38+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "FroLineR: Front-Line Response with Retrieval-Augmented Prompt-Engineered Reply Generation for IT Help Desks"
     }
   }
 }

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b4f56787fed89c88-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2507.20888",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2507.20888",
+    "identity_tokens": [
+      "arXiv:2507.20888"
+    ],
+    "reason": "内部APIの使用例と意味記述から知識ベースを構築しRAG型コード補完の完全一致を22.72%改善するが、狙いはプロジェクト固有コード補完の精度向上であり、検索を伴う生成の仕組みはあるもののLLM推論システムのスループットやコスト削減機構は示されていない。",
+    "first_checked_at": "2026-12-03T22:39:37+00:00",
+    "last_checked_at": "2026-12-03T22:39:37+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Enhancing Project-Specific Code Completion by Inferring Internal API Information"
+  },
+  "processed_at": "2026-12-03T22:39:37+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b4f56787fed8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

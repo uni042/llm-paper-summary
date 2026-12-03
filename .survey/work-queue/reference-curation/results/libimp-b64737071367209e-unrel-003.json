@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b64737071367209e-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/idap71869.2026.11728239",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/idap71869.2026.11728239",
+    "identity_tokens": [
+      "DOI:10.1109/idap71869.2026.11728239"
+    ],
+    "reason": "GSM8K上でCoT・Tree-of-Thoughts・自己整合性など4種の文脈内学習プロンプト戦略をLlama 3.1 8BとClaude Haikuで比較する実証評価であり、推論コストとのパレート関係への言及も評価の副次的観察にとどまり、推論システムの機構提案は要旨に確認できない。",
+    "first_checked_at": "2026-12-03T22:39:37+00:00",
+    "last_checked_at": "2026-12-03T22:39:37+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "In-Context Learning: Chain-of-Thought vs. Tree-of-Thoughts Prompting on Multi-Step Reasoning"
+  },
+  "processed_at": "2026-12-03T22:39:37+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b64737071367",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

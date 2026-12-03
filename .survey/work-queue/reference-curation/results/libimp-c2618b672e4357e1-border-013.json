@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c2618b672e4357e1-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.3390/ai7080317",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.3390/ai7080317",
+    "identity_tokens": [
+      "DOI:10.3390/ai7080317"
+    ],
+    "reason": "FroLineRはITヘルプデスクの一次返信をRAGとプロンプト設計で下書きする応用システムで、Q4_K_M量子化GGUFをllama-cpp-pythonとGPUオフロードで本番運用し遅延を短縮した記述はあるが、主目的はヘルプデスク業務であり推論機構の新規貢献は薄いためborderline。",
+    "first_checked_at": "2026-12-03T22:39:38+00:00",
+    "last_checked_at": "2026-12-03T22:39:38+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "FroLineR: Front-Line Response with Retrieval-Augmented Prompt-Engineered Reply Generation for IT Help Desks"
+  },
+  "processed_at": "2026-12-03T22:39:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c2618b672e43",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
