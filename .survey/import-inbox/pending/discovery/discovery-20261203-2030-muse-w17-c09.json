@@ -1,0 +1,474 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261203-w17-c09",
+ "reference_main_sha": "8caa338fa393f4e01273d0911320512d9cb13988",
+ "record_count": 29,
+ "records": [
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2606.11716",
+   "identity_tokens": [
+    "arXiv:2606.11716",
+    "https://arxiv.org/abs/2606.11716"
+   ],
+   "title": "A Fast Locality Simulator for GEMM Design-Space Exploration on Multi-Chiplet GPUs",
+   "reason": "マルチチップレットGPU上でLLMの支配的演算であるGEMMのデータ配置・CTA走査・L2キャッシュ局所性をモデル化する高速シミュレータであり、リモートHBMトラフィックを最大18.3倍削減する構成探索を可能にする、推論基盤の計測・シミュレーションへの直接貢献。",
+   "source_url": "https://arxiv.org/abs/2606.11716",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 345
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2607.27830",
+   "identity_tokens": [
+    "arXiv:2607.27830",
+    "https://arxiv.org/abs/2607.27830"
+   ],
+   "title": "Thinking Once Is Enough: Intermediate-Layer Evidence Routing for High-Resolution VQA",
+   "reason": "高解像度VQAで中間層の注意を再構成して証拠トークンを後段層へルーティングし、追加の視覚エンコードなしに単一パスで推論時間とピークメモリを削減する、学習不要のMLLM推論時最適化手法。",
+   "source_url": "https://arxiv.org/abs/2607.27830",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 353
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2606.15971",
+   "identity_tokens": [
+    "arXiv:2606.15971",
+    "https://arxiv.org/abs/2606.15971"
+   ],
+   "title": "SAG: SQL-Retrieval Augmented Generation with Query-Time Dynamic Hyperedges",
+   "reason": "LLM向けRAGの構造化検索アーキテクチャで検索精度の改善が主眼であり、推論実行・サービング・デコード機構への直接の技術的貢献は示されていないため保留寄り。",
+   "source_url": "https://arxiv.org/abs/2606.15971",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 346
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2606.27871",
+   "identity_tokens": [
+    "arXiv:2606.27871",
+    "https://arxiv.org/abs/2606.27871"
+   ],
+   "title": "LocalNav: Distilling Frontier VLMs and Embodied RL for On-Device Object Goal Navigation",
+   "reason": "量子化併用でオンデバイスVLM実行の推論レイテンシを80%削減する要素はあるが、主目的はロボットの物体目標ナビゲーションという応用タスクの成功率改善である。",
+   "source_url": "https://arxiv.org/abs/2606.27871",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 347
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2606.29425",
+   "identity_tokens": [
+    "arXiv:2606.29425",
+    "https://arxiv.org/abs/2606.29425"
+   ],
+   "title": "Mixture of Debaters: Learn to Debate at Architectural Level in Multi-Agent Reasoning",
+   "reason": "MoEのデュアルルーティングで単一モデル内自己討論を実現しレイテンシとトークン消費を下げるとするが、主眼は多エージェント推論の精度向上であり推論システム機構としての新規性は間接的。",
+   "source_url": "https://arxiv.org/abs/2606.29425",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 347
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2607.02512",
+   "identity_tokens": [
+    "arXiv:2607.02512",
+    "https://arxiv.org/abs/2607.02512"
+   ],
+   "title": "Program-as-Weights: A Programming Paradigm for Fuzzy Functions",
+   "reason": "0.6Bインタプリタで32B直接プロンプティング並みの性能と約1/50の推論メモリをうたうが、主眼はファジー関数を重みへコンパイルするプログラミングパラダイムであり推論基盤技術ではない。",
+   "source_url": "https://arxiv.org/abs/2607.02512",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 348
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2607.08497",
+   "identity_tokens": [
+    "arXiv:2607.08497",
+    "https://arxiv.org/abs/2607.08497"
+   ],
+   "title": "Cognitive-structured Multimodal Agent for Multimodal Understanding, Generation, and Editing",
+   "reason": "視覚情報をエピソード記憶へ外部化しターン当たり推論時間をほぼ半減させる要素はあるが、主目的はマルチモーダルエージェントの理解・生成・編集能力であり文脈管理も応用層の設計にとどまる。",
+   "source_url": "https://arxiv.org/abs/2607.08497",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 349
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2607.16372",
+   "identity_tokens": [
+    "arXiv:2607.16372",
+    "https://arxiv.org/abs/2607.16372"
+   ],
+   "title": "Theorem-Proving Agent over Abstract Syntax Tree",
+   "reason": "AST上の証明エージェントでトークン消費とAPIコストを数倍削減するが、対象は定理証明という応用エージェントの効率化であり汎用のLLM推論機構への貢献は限定的。",
+   "source_url": "https://arxiv.org/abs/2607.16372",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 351
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2607.16806",
+   "identity_tokens": [
+    "arXiv:2607.16806",
+    "https://arxiv.org/abs/2607.16806"
+   ],
+   "title": "Token-Wise Latent Streaming from Slow Reasoners to Fast Planners for Dynamic Vision Language Navigation",
+   "reason": "低速VLMのトークン生成途中の隠れ状態を高速プランナへ逐次ストリーミングする推論時設計を含むが、主目的は動的環境での視覚言語ナビゲーションの安全性・成功率である。",
+   "source_url": "https://arxiv.org/abs/2607.16806",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 351
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.18831",
+   "identity_tokens": [
+    "arXiv:2606.18831",
+    "https://arxiv.org/abs/2606.18831"
+   ],
+   "title": "Beyond Reward Engineering: A Data Recipe for Long-Context Reinforcement Learning",
+   "reason": "長文脈強化学習のための学習データレシピの提案であり、推論実行やサービングへの直接貢献はない学習側の研究。",
+   "source_url": "https://arxiv.org/abs/2606.18831",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 346
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.21884",
+   "identity_tokens": [
+    "arXiv:2606.21884",
+    "https://arxiv.org/abs/2606.21884"
+   ],
+   "title": "A Verifiable Search Is Not a Learnable Chain-of-Thought",
+   "reason": "検証可能な探索手順がCoT蒸留で学習可能かを分析した推論能力・学習可能性の研究であり、推論システムの高速化や実行機構には触れていない。",
+   "source_url": "https://arxiv.org/abs/2606.21884",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 346
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.29480",
+   "identity_tokens": [
+    "arXiv:2606.29480",
+    "https://arxiv.org/abs/2606.29480"
+   ],
+   "title": "DTM-Codec: Dynamic Token Masking for VFR Speech Coding with Efficient Boundary Selection",
+   "reason": "ニューラル音声コーデックの可変フレームレート符号化であり、LLM推論とは無関係な音声信号処理の研究。",
+   "source_url": "https://arxiv.org/abs/2606.29480",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 347
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.02814",
+   "identity_tokens": [
+    "arXiv:2607.02814",
+    "https://arxiv.org/abs/2607.02814"
+   ],
+   "title": "SovereignNegotiation-Bench: Evaluating User-Owned Personal Agents In Delegated Bargaining Under Privacy, Consent, Evidence, And Institutional Pressure",
+   "reason": "個人エージェントの交渉における義務遵守を測るベンチマークによる能力評価のみであり、推論システムへの技術的貢献はない。",
+   "source_url": "https://arxiv.org/abs/2607.02814",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 348
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.05104",
+   "identity_tokens": [
+    "arXiv:2607.05104",
+    "https://arxiv.org/abs/2607.05104"
+   ],
+   "title": "Grokking Is Conditional and Fragile: A Fully-Tractable, Multi-Seed Study at 12K Parameters",
+   "reason": "12Kパラメータの小規模モデルでgrokkingの条件と脆弱性を解析した学習現象の研究であり、推論実行とは無関係。",
+   "source_url": "https://arxiv.org/abs/2607.05104",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 348
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.05363",
+   "identity_tokens": [
+    "arXiv:2607.05363",
+    "https://arxiv.org/abs/2607.05363"
+   ],
+   "title": "SovereignPA-Bench: Evaluating User-Owned Personal Agents under Evolving Intent, Platform Mediation, and Consent Constraints",
+   "reason": "個人エージェントの意図追従や同意制約を評価するベンチマークであり、能力評価のみで推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2607.05363",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 349
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.06893",
+   "identity_tokens": [
+    "arXiv:2607.06893",
+    "https://arxiv.org/abs/2607.06893"
+   ],
+   "title": "Computing with Stochastic Oracles in AI-Augmented Computation",
+   "reason": "確率的オラクルを持つチューリング機械の計算可能性とトークンコスト上限を論じる理論計算量の研究であり、実際のLLM推論基盤の機構ではない。",
+   "source_url": "https://arxiv.org/abs/2607.06893",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 349
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.08605",
+   "identity_tokens": [
+    "arXiv:2607.08605",
+    "https://arxiv.org/abs/2607.08605"
+   ],
+   "title": "When Structured Sparse Autoencoders Learn Consistent Concepts Across Modalities",
+   "reason": "視覚言語モデルのスパースオートエンコーダによる概念整合という解釈可能性の研究であり、推論高速化への貢献はない。",
+   "source_url": "https://arxiv.org/abs/2607.08605",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 350
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.10744",
+   "identity_tokens": [
+    "arXiv:2607.10744",
+    "https://arxiv.org/abs/2607.10744"
+   ],
+   "title": "Traj-VLN: Learning Pixel-Space Interaction via Autoregressive Trajectory Generation",
+   "reason": "視覚言語ナビゲーションで画素空間軌跡を自己回帰生成する学習手法であり、具身エージェント応用で推論システムの対象外。",
+   "source_url": "https://arxiv.org/abs/2607.10744",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 350
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.13220",
+   "identity_tokens": [
+    "arXiv:2607.13220",
+    "https://arxiv.org/abs/2607.13220"
+   ],
+   "title": "Networked Intelligence: Active Shared Context Graphs for Human-AI Team Science",
+   "reason": "人間とAIのチーム科学のための共有文脈グラフ基盤の提案であり、科学ワークフロー支援が主題でLLM推論機構とは無関係。",
+   "source_url": "https://arxiv.org/abs/2607.13220",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 350
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.13454",
+   "identity_tokens": [
+    "arXiv:2607.13454",
+    "https://arxiv.org/abs/2607.13454"
+   ],
+   "title": "GeoAnchor: Collaborative Reasoning via Latent Decomposition for 3D Spatial Understanding",
+   "reason": "潜在表現の分解による3D空間理解の精度向上を目指すマルチモーダル推論能力の研究であり、推論実行効率への貢献はない。",
+   "source_url": "https://arxiv.org/abs/2607.13454",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 351
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.19032",
+   "identity_tokens": [
+    "arXiv:2607.19032",
+    "https://arxiv.org/abs/2607.19032"
+   ],
+   "title": "IMMoE: Incomplete Multi-View Anomaly Detection via Mixture of View Experts Fusion",
+   "reason": "産業用多視点異常検知に視点専門家の混合を用いる画像異常検知の研究であり、LLMのMoE推論とは無関係な応用。",
+   "source_url": "https://arxiv.org/abs/2607.19032",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 352
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.20868",
+   "identity_tokens": [
+    "arXiv:2607.20868",
+    "https://arxiv.org/abs/2607.20868"
+   ],
+   "title": "ViSTR-Bench: Can MLLMs Reason from Continuous Visual Cues in Dynamic Scenes?",
+   "reason": "動的シーンの視覚的手がかりからのMLLM推論能力を測るベンチマークであり、能力評価のみで推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2607.20868",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 352
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.26775",
+   "identity_tokens": [
+    "arXiv:2607.26775",
+    "https://arxiv.org/abs/2607.26775"
+   ],
+   "title": "Journey Operators for Structured Multi-Axis Composition",
+   "reason": "多軸構造のための位置埋め込み・注意モデルの理論と新アーキテクチャ提案であり、学習側のモデル設計であって推論実行への直接貢献は示されていない。",
+   "source_url": "https://arxiv.org/abs/2607.26775",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 352
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.27770",
+   "identity_tokens": [
+    "arXiv:2607.27770",
+    "https://arxiv.org/abs/2607.27770"
+   ],
+   "title": "Beyond the Best Teacher: Expanding and Compressing the Reasoning Solution Manifold",
+   "reason": "複数教師のRL方策を単一学生へ蒸留する学習フレームワークであり、推論は単一モデル維持の副次的効果にとどまる学習側の研究。",
+   "source_url": "https://arxiv.org/abs/2607.27770",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 353
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.28595",
+   "identity_tokens": [
+    "arXiv:2607.28595",
+    "https://arxiv.org/abs/2607.28595"
+   ],
+   "title": "Beacon: Knowing When and How to Perform Agentic Visual Reasoning",
+   "reason": "ツール使用の適応性をSFTとRLで学習させるエージェント視覚推論モデルの能力改善であり、推論システム機構の提案ではない。",
+   "source_url": "https://arxiv.org/abs/2607.28595",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 353
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.00005",
+   "identity_tokens": [
+    "arXiv:2608.00005",
+    "https://arxiv.org/abs/2608.00005"
+   ],
+   "title": "RubricReviewer: From Direct Critique to Objective and Comprehensive Rubric-Driven Peer Review",
+   "reason": "LLMによる査読支援をルーブリック駆動にする応用フレームワークであり、学術査読という応用が主題で推論基盤とは無関係。",
+   "source_url": "https://arxiv.org/abs/2608.00005",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 354
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.01715",
+   "identity_tokens": [
+    "arXiv:2608.01715",
+    "https://arxiv.org/abs/2608.01715"
+   ],
+   "title": "Coding Agents as Test-Suite Auditors: Finding What Official Suites Miss While Approaching What They Catch",
+   "reason": "コーディングエージェントをテストスイート監査に使う評価・検証の研究であり、LLM推論実行への技術的貢献はない。",
+   "source_url": "https://arxiv.org/abs/2608.01715",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 354
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.02918",
+   "identity_tokens": [
+    "arXiv:2608.02918",
+    "https://arxiv.org/abs/2608.02918"
+   ],
+   "title": "Efficient Audio Enhancement With a Differentiable Psychoacoustic Loss",
+   "reason": "心理音響損失とMambaによる音声強調・帯域拡張の研究であり、対象は音響信号処理でLLM推論システムとは無関係。",
+   "source_url": "https://arxiv.org/abs/2608.02918",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 354
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.03471",
+   "identity_tokens": [
+    "arXiv:2608.03471",
+    "https://arxiv.org/abs/2608.03471"
+   ],
+   "title": "Hi-Token: Hierarchical Coordinate Tokenization for Generative Visual Grounding",
+   "reason": "視覚グラウンディングのための階層座標トークン化とGRPO学習の提案であり、表現・学習側の工夫で推論実行機構への貢献はない。",
+   "source_url": "https://arxiv.org/abs/2608.03471",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 355
+  }
+ ]
+}

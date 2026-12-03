@@ -1,0 +1,410 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261203-w17-c08",
+ "reference_main_sha": "8caa338fa393f4e01273d0911320512d9cb13988",
+ "record_count": 25,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2605.10344",
+   "identity_tokens": [
+    "arXiv:2605.10344",
+    "https://arxiv.org/abs/2605.10344"
+   ],
+   "title": "TMAS: Scaling Test-Time Compute via Multi-Agent Synergy",
+   "reason": "テスト時計算を複数エージェントの協調と階層メモリによる中間結論の再利用でスケールさせる枠組みだが、主眼は推論精度の反復改善とRL学習であり、サービング機構自体の提案ではないため保留とした。",
+   "source_url": "https://arxiv.org/abs/2605.10344",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 335
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.11403",
+   "identity_tokens": [
+    "arXiv:2605.11403",
+    "https://arxiv.org/abs/2605.11403"
+   ],
+   "title": "fg-expo: Frontier-guided exploration-prioritized policy optimization via adaptive kl and gaussian curriculum",
+   "reason": "GRPOのKL係数適応と問題サンプリング優先付けによるRLVR学習アルゴリズムの改良であり、推論時の処理系への貢献ではなく学習側の最適化に留まる。",
+   "source_url": "https://arxiv.org/abs/2605.11403",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 336
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.11505",
+   "identity_tokens": [
+    "arXiv:2605.11505",
+    "https://arxiv.org/abs/2605.11505"
+   ],
+   "title": "Selective Off-Policy Reference Tuning with Plan Guidance",
+   "reason": "全ロールアウト失敗時に計画ガイダンスで学習信号を作るオフポリシー強化学習の調整手法で、推論システムではなく推論モデルの学習改善が主題である。",
+   "source_url": "https://arxiv.org/abs/2605.11505",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 336
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.12206",
+   "identity_tokens": [
+    "arXiv:2605.12206",
+    "https://arxiv.org/abs/2605.12206"
+   ],
+   "title": "On the Importance of Multistability for Horizon Generalization in Reinforcement Learning",
+   "reason": "部分観測強化学習で短い訓練ホライズンの方策が長いホライズンでも最適になる条件をリカレントメモリの力学から理論的に特徴付ける研究で、LLM推論とは無関係である。",
+   "source_url": "https://arxiv.org/abs/2605.12206",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 336
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.14503",
+   "identity_tokens": [
+    "arXiv:2605.14503",
+    "https://arxiv.org/abs/2605.14503"
+   ],
+   "title": "Not All RAGs Are Created Equal: A Component-Wise Empirical Study for Software Engineering Tasks",
+   "reason": "ソフトウェア工学タスク向けRAGの構成要素を網羅比較した実証研究で、精度面の構成指針が主題であり、推論基盤のスループットやメモリ機構への技術的貢献はない。",
+   "source_url": "https://arxiv.org/abs/2605.14503",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 337
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2605.15529",
+   "identity_tokens": [
+    "arXiv:2605.15529",
+    "https://arxiv.org/abs/2605.15529"
+   ],
+   "title": "Process Rewards with Learned Reliability",
+   "reason": "過程報酬モデルの信頼度学習が核だが、その信号でBest-of-Nの計算配分を適応制御しトークン量を最大33%削減する推論時配分手法ACAも提案しており、推論計算制御に接点があるため保留とした。",
+   "source_url": "https://arxiv.org/abs/2605.15529",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 337
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.16714",
+   "identity_tokens": [
+    "arXiv:2605.16714",
+    "https://arxiv.org/abs/2605.16714"
+   ],
+   "title": "GRID: Graph Representation of Intelligence Data for Security Text Knowledge Graph Construction",
+   "reason": "サイバー脅威インテリジェンス文書からセキュリティ知識グラフを構築する学習枠組みであり、セキュリティ分野の情報抽出応用でLLM推論システムの対象外である。",
+   "source_url": "https://arxiv.org/abs/2605.16714",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 337
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.17421",
+   "identity_tokens": [
+    "arXiv:2605.17421",
+    "https://arxiv.org/abs/2605.17421"
+   ],
+   "title": "MUSE: Multimodal Uncertainty Quantification of State Estimation",
+   "reason": "視覚慣性オドメトリの状態推定の不確実性をMambaで推定するロボット知覚の研究であり、LLMの推論・サービングとは分野が異なる。",
+   "source_url": "https://arxiv.org/abs/2605.17421",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 338
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.18500",
+   "identity_tokens": [
+    "arXiv:2605.18500",
+    "https://arxiv.org/abs/2605.18500"
+   ],
+   "title": "Implicit Hierarchical GRPO: Decoupling Tool Invocation from Execution for Tool-Integrated Mathematical Reasoning",
+   "reason": "ツール呼び出しと実行の分離を階層的GRPOで学習させるツール統合数学推論の学習手法であり、推論実行系の分離機構ではなく方策学習が主題である。",
+   "source_url": "https://arxiv.org/abs/2605.18500",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 338
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.18534",
+   "identity_tokens": [
+    "arXiv:2605.18534",
+    "https://arxiv.org/abs/2605.18534"
+   ],
+   "title": "XCTFormer: Leveraging Cross-Channel and Cross-Time Dependencies for Enhanced Time-Series Analysis",
+   "reason": "多変量時系列のチャネル間・時間間依存を捉えるTransformerアーキテクチャの提案で、時系列予測・補完向けモデルでありLLM推論システムとは無関係である。",
+   "source_url": "https://arxiv.org/abs/2605.18534",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 338
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.19266",
+   "identity_tokens": [
+    "arXiv:2605.19266",
+    "https://arxiv.org/abs/2605.19266"
+   ],
+   "title": "FormalASR: End-to-End Spoken Chinese to Formal Text",
+   "reason": "話し言葉中国語を直接書き言葉へ変換する小型ASRモデルのデータ構築と微調整の研究で、音声認識応用でありLLM推論基盤への貢献はない。",
+   "source_url": "https://arxiv.org/abs/2605.19266",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 339
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.19639",
+   "identity_tokens": [
+    "arXiv:2605.19639",
+    "https://arxiv.org/abs/2605.19639"
+   ],
+   "title": "Benchmarking and Evolving Reason-Reflect-Rectify for Reflective Visual Generation",
+   "reason": "反省的画像生成のReason-Reflect-RectifyループのベンチマークとGRPOによる改良手法であり、画像生成モデルの能力改善が主題で推論システムではない。",
+   "source_url": "https://arxiv.org/abs/2605.19639",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 339
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.20865",
+   "identity_tokens": [
+    "arXiv:2605.20865",
+    "https://arxiv.org/abs/2605.20865"
+   ],
+   "title": "Multi-Step Likelihood-Ratio Correction for Reinforcement Learning with Verifiable Rewards",
+   "reason": "PPOサロゲート目的に複数ステップ尤度比補正を加えるRLVR学習アルゴリズムの提案であり、検証可能報酬での学習安定化が目的で推論側の機構ではない。",
+   "source_url": "https://arxiv.org/abs/2605.20865",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 340
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.25384",
+   "identity_tokens": [
+    "arXiv:2605.25384",
+    "https://arxiv.org/abs/2605.25384"
+   ],
+   "title": "GeoMathCode: Understanding Interleaved Math-Code Reasoning for Geometry Problem Solving",
+   "reason": "幾何問題で数学推論とコード生成を交互に行う表現とその潜在空間分析の研究であり、マルチモーダルモデルの推論能力の分析に留まり推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2605.25384",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 340
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.26735",
+   "identity_tokens": [
+    "arXiv:2605.26735",
+    "https://arxiv.org/abs/2605.26735"
+   ],
+   "title": "Rethinking the Multilingual Reasoning Gap with Layer Swap",
+   "reason": "多言語推論で層交換や英語ピボット推論を大規模微調整で比較する研究であり、言語間の推論能力差の分析が主題で推論処理系の改善ではない。",
+   "source_url": "https://arxiv.org/abs/2605.26735",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 341
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.27737",
+   "identity_tokens": [
+    "arXiv:2605.27737",
+    "https://arxiv.org/abs/2605.27737"
+   ],
+   "title": "Bounded-Compute Multimodal Regression for Product-Rating Prediction",
+   "reason": "厳しいレイテンシ予算下でVLMの言語モデルヘッドを回帰ヘッドへ替える商品評価予測の効率化だが、対象は単一タスクの回帰モデル適応でありLLMサービング機構の提案ではない。",
+   "source_url": "https://arxiv.org/abs/2605.27737",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 341
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.28354",
+   "identity_tokens": [
+    "arXiv:2605.28354",
+    "https://arxiv.org/abs/2605.28354"
+   ],
+   "title": "Plan Before Search: Search Agents Need Plan",
+   "reason": "検索エージェントが検索前に部分質問へ分解する計画行動とそのRL学習時の失敗モード分析であり、エージェントの学習・振る舞い設計が主題で推論基盤ではない。",
+   "source_url": "https://arxiv.org/abs/2605.28354",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 341
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.29119",
+   "identity_tokens": [
+    "arXiv:2605.29119",
+    "https://arxiv.org/abs/2605.29119"
+   ],
+   "title": "PRO-CUA: Process-Reward Optimization for Computer Use Agents",
+   "reason": "コンピュータ操作エージェントを過程報酬によるステップ単位強化学習で訓練する枠組みであり、GUIエージェントの学習効率化が主題でLLM推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2605.29119",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 342
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.29643",
+   "identity_tokens": [
+    "arXiv:2605.29643",
+    "https://arxiv.org/abs/2605.29643"
+   ],
+   "title": "AgentCVR: Active Multi-Agent Cross-Video Reasoning via Script-Simulated Reinforcement Learning",
+   "reason": "複数動画を跨ぐ推論をマルチエージェント化し、テキスト模擬環境で強化学習する枠組みであり、マルチモーダルエージェントの能力・学習が主題で推論基盤ではない。",
+   "source_url": "https://arxiv.org/abs/2605.29643",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 342
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.29860",
+   "identity_tokens": [
+    "arXiv:2605.29860",
+    "https://arxiv.org/abs/2605.29860"
+   ],
+   "title": "ESPO: Early-Stopping Proximal Policy Optimization",
+   "reason": "強化学習のロールアウトを失敗検出で早期終了し訓練トークンを2割以上節約するPPO変種であり、節約先は学習時の生成であって推論サービングの高速化ではない。",
+   "source_url": "https://arxiv.org/abs/2605.29860",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 342
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.30265",
+   "identity_tokens": [
+    "arXiv:2605.30265",
+    "https://arxiv.org/abs/2605.30265"
+   ],
+   "title": "LoMo: Local Modality Substitution for Deeper Vision-Language Fusion",
+   "reason": "テキスト質問を画像化しても性能が落ちる担体感度の問題を学習データ偏りに帰し融合学習を論じるVLM研究であり、推論システムの機構とは無関係である。",
+   "source_url": "https://arxiv.org/abs/2605.30265",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 343
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.00301",
+   "identity_tokens": [
+    "arXiv:2606.00301",
+    "https://arxiv.org/abs/2606.00301"
+   ],
+   "title": "FLaG: Fine-Grained Latent Grouping for Hallucination Detection",
+   "reason": "凍結モデルの表現・トークン信号を潜在グループで集約するハルシネーション検出ヘッドの提案であり、検出精度が主題で推論処理の高速化やメモリ機構への貢献はない。",
+   "source_url": "https://arxiv.org/abs/2606.00301",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 343
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.05009",
+   "identity_tokens": [
+    "arXiv:2606.05009",
+    "https://arxiv.org/abs/2606.05009"
+   ],
+   "title": "DAR: Deontic Reasoning with Agentic Harnesses",
+   "reason": "法規・政策をオンデマンド参照するエージェントハーネスで義務論的推論を評価する研究であり、法務推論タスクの能力評価が主題で推論基盤の改善ではない。",
+   "source_url": "https://arxiv.org/abs/2606.05009",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 344
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.05336",
+   "identity_tokens": [
+    "arXiv:2606.05336",
+    "https://arxiv.org/abs/2606.05336"
+   ],
+   "title": "Self-supervised User Profile Generation for Personalization",
+   "reason": "ユーザ履歴から自然言語プロファイルを自己教師ありGRPOで学習生成し個人化に使う手法であり、プロンプト前置による個人化応用で推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2606.05336",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 344
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.05671",
+   "identity_tokens": [
+    "arXiv:2606.05671",
+    "https://arxiv.org/abs/2606.05671"
+   ],
+   "title": "QueryAgent-R1: Bridging Query Generation and Product Retrieval for E-Commerce Query Recommendation",
+   "reason": "EC検索のクエリ推薦を実在庫検索と連動させ強化学習で最適化するエージェント枠組みであり、電子商取引への応用が主目的でLLM推論基盤の対象外である。",
+   "source_url": "https://arxiv.org/abs/2606.05671",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T20:30:00+09:00",
+   "last_checked_at": "2026-12-03T20:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 345
+  }
+ ]
+}
