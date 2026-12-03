@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ba1797a19194d231-border-019",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2106.08630",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2106.08630",
+    "identity_tokens": [
+      "arXiv:2106.08630"
+    ],
+    "reason": "一次要旨は、ハードウェア対応NASのためにデバイス固有のレイテンシ推定をメタ学習として定式化し、少量の計測で未知デバイスのレイテンシを予測するHELPの提案であり、推論レイテンシ計測には関連するものの貢献はアーキテクチャ探索用の予測器にとどまり、推論実行機構そのものではないためborderlineとする。",
+    "first_checked_at": "2026-12-03T03:41:43+00:00",
+    "last_checked_at": "2026-12-03T03:41:43+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "HELP: Hardware-Adaptive Efficient Latency Predictor for NAS via Meta-Learning"
+  },
+  "processed_at": "2026-12-03T03:41:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ba1797a19194",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

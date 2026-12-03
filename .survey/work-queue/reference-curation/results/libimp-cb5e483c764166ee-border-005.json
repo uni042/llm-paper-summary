@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cb5e483c764166ee-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2411.17787",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2411.17787",
+    "identity_tokens": [
+      "arXiv:2411.17787"
+    ],
+    "reason": "一次要旨は視覚自己回帰モデルVAR向け協調デコードCoDeで、大モデルを低周波の下書き役・小モデルを高周波の仕上げ役に分担させ1.7倍高速化とメモリ約50%削減（FID 1.95→1.98）を得るが、対象は画像生成の推論でありLLMのデコードへの直接適用は示されていないため境界とする。",
+    "first_checked_at": "2026-12-03T03:41:43+00:00",
+    "last_checked_at": "2026-12-03T03:41:43+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Collaborative Decoding Makes Visual Auto-Regressive Modeling Efficient"
+  },
+  "processed_at": "2026-12-03T03:41:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cb5e483c7641",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

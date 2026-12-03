@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ed8beecad7365b18-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2002.03184",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2002.03184",
+    "identity_tokens": [
+      "arXiv:2002.03184"
+    ],
+    "reason": "一次要旨は注意の代替として和カーネルサイズを適応予測するTime-aware Large Kernel畳み込みで系列符号化をO(n)化し機械翻訳・要約・言語モデリングで評価するが、2020年時点のNLPモデル向け符号化手法であり現代のLLM推論システムへの適用や推論時評価は示されていないため境界とする。",
+    "first_checked_at": "2026-12-03T03:41:44+00:00",
+    "last_checked_at": "2026-12-03T03:41:44+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Time-aware Large Kernel Convolutions"
+  },
+  "processed_at": "2026-12-03T03:41:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ed8beecad736",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-76e37e465597bc4e-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.30713",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.30713",
+    "identity_tokens": [
+      "arXiv:2605.30713"
+    ],
+    "reason": "本論文は視覚言語モデルにおけるテスト時計算（多数決や特徴スコアリング）を系統的に検証し、予測エントロピーでモデルアンサンブルの出力を選ぶETTCを提案するが、対象はVLMアンサンブルの予測選択という推論時アルゴリズム層であり、サービングや実行機構への直接の技術的貢献は限られる。",
+    "first_checked_at": "2026-12-02T22:24:15+00:00",
+    "last_checked_at": "2026-12-03T03:41:41+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w",
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Diversity Matters: Revisiting Test-Time Compute in Vision-Language Models"
+  },
+  "processed_at": "2026-12-03T03:41:41+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-76e37e465597",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

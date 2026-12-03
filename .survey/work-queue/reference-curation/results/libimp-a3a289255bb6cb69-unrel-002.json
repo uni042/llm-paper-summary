@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a3a289255bb6cb69-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1007/978-3-031-24349-3_6",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1007/978-3-031-24349-3_6",
+    "identity_tokens": [
+      "DOI:10.1007/978-3-031-24349-3_6"
+    ],
+    "reason": "出版社ページの章概要は、NLPの最先端をTransformerアーキテクチャを中心に概観し、言語実体の表現学習・発話生成・質問応答・機械翻訳等の応用を紹介する教科書的な章であり、推論の実行効率やサービング機構への技術的貢献は示されていないため対象外とする。",
+    "first_checked_at": "2026-12-03T03:41:42+00:00",
+    "last_checked_at": "2026-12-03T03:41:42+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Transformers in Natural Language Processing"
+  },
+  "processed_at": "2026-12-03T03:41:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a3a289255bb6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cb5e483c764166ee-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2401.03006",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2401.03006",
+    "identity_tokens": [
+      "arXiv:2401.03006"
+    ],
+    "reason": "一次要旨は拡散モデルの時系列予測への応用（条件付け手法、11実装の比較、時系列固有の課題）を辿るサーベイであり、対象は時系列予測分野であってLLM推論ではないため対象外とする。",
+    "first_checked_at": "2026-12-03T03:41:43+00:00",
+    "last_checked_at": "2026-12-03T03:41:43+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "The Rise of Diffusion Models in Time-Series Forecasting"
+  },
+  "processed_at": "2026-12-03T03:41:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cb5e483c7641",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

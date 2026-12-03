@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a8cd07b57a1354be-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:1599c498f8c933fdb56c9a063f490030cda6cdd9",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:1599c498f8c933fdb56c9a063f490030cda6cdd9",
+    "identity_tokens": [
+      "SemanticScholar:1599c498f8c933fdb56c9a063f490030cda6cdd9",
+      "https://www.semanticscholar.org/paper/1599c498f8c933fdb56c9a063f490030cda6cdd9"
+    ],
+    "reason": "一次要旨（NeurIPS 2025）は、vLLM等のrollout生成とFSDP学習で同一重みでもトークン確率がずれるrollout-training mismatchをtruncated importance samplingで補正し量子化rollout下でも学習を安定化する内容で、推論エンジンの挙動に直結するが主たる貢献はRL学習側の補正アルゴリズムであるため境界とする。",
+    "first_checked_at": "2026-12-03T03:41:43+00:00",
+    "last_checked_at": "2026-12-03T03:41:43+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "On the Rollout-Training Mismatch in Modern RL Systems"
+  },
+  "processed_at": "2026-12-03T03:41:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a8cd07b57a13",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

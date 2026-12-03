@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0a370c8685b92c48-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:1788e12ea7f52586adeb3fc18ae260e3442d14bd",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:1788e12ea7f52586adeb3fc18ae260e3442d14bd",
+    "identity_tokens": [
+      "SemanticScholar:1788e12ea7f52586adeb3fc18ae260e3442d14bd",
+      "https://www.semanticscholar.org/paper/1788e12ea7f52586adeb3fc18ae260e3442d14bd"
+    ],
+    "reason": "一次要旨はLlama-3.1（8B/70B）を医療コーパスで継続事前学習・指示調整した医療LLM群と医療QAベンチマーク結果であり、MediTreeもTree-of-Thoughts型の臨床推論パイプラインであって推論サービング効率化の機構ではないため対象外とする。",
+    "first_checked_at": "2026-12-03T03:41:40+00:00",
+    "last_checked_at": "2026-12-03T03:41:40+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Llama-3-Meditron: An Open-Weight Suite of Medical LLMs Based on Llama-3.1"
+  },
+  "processed_at": "2026-12-03T03:41:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0a370c8685b9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

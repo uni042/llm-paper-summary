@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a3a289255bb6cb69-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2512.20092",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2512.20092",
+    "identity_tokens": [
+      "arXiv:2512.20092"
+    ],
+    "reason": "一次要旨は、複数セッション対話の時間推論のため、時間・関連性フィルタで対話履歴を粗く剪定し強化学習エージェントが証拠セッションを選択する時間認識メモリ選択方策Memory-T1（128kトークンでも頑健、7Bで新SOTA）であり、文脈の選択・削減という推論入力管理に触れるものの、主目的はエージェントの時間推論能力の向上で推論実行機構そのものの改善ではないため境界とする。",
+    "first_checked_at": "2026-12-03T03:41:42+00:00",
+    "last_checked_at": "2026-12-03T03:41:42+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Memory-T1: Reinforcement Learning for Temporal Reasoning in Multi-session Agents"
+  },
+  "processed_at": "2026-12-03T03:41:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a3a289255bb6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

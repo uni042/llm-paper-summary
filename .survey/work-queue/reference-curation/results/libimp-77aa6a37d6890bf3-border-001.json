@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-77aa6a37d6890bf3-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.14066",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.14066",
+    "identity_tokens": [
+      "arXiv:2609.14066"
+    ],
+    "reason": "一次要旨はマルチエージェントRAGの多段推論を動的マルチモーダルメモリグラフとTopology-Aware Policy Optimizationで編成するGraMRAGであり、メモリ構造はLLMシステムに隣接するが、貢献の中心は知識集約質問への推論品質と検索冗長性の抑制で、サービング・デコード・KVキャッシュ等の推論実行機構への直接貢献は確認できないためborderlineとする。",
+    "first_checked_at": "2026-12-03T03:41:42+00:00",
+    "last_checked_at": "2026-12-03T03:41:42+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "GraMRAG: Orchestrating Multi-Agent Multi-Step Reasoning via Graph Memory with Reinforcement Learning"
+  },
+  "processed_at": "2026-12-03T03:41:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-77aa6a37d689",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

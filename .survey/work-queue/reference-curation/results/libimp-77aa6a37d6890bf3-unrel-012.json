@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-77aa6a37d6890bf3-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2106.06560",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2106.06560",
+    "identity_tokens": [
+      "arXiv:2106.06560"
+    ],
+    "reason": "一次要旨はセグメンテーションや姿勢推定などの高解像度密予測向けに軽量Transformerを含む探索空間を設計するニューラルアーキテクチャ探索HR-NASであり、対象はコンピュータビジョンのモデル探索であってLLM推論の実行機構とは関係しないため対象外とする。",
+    "first_checked_at": "2026-12-03T03:41:42+00:00",
+    "last_checked_at": "2026-12-03T03:41:42+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "HR-NAS: Searching Efficient High-Resolution Neural Architectures with Lightweight Transformers"
+  },
+  "processed_at": "2026-12-03T03:41:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-77aa6a37d689",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

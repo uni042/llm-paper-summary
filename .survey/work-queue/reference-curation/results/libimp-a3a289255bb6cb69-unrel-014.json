@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a3a289255bb6cb69-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.21264",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.21264",
+    "identity_tokens": [
+      "arXiv:2604.21264"
+    ],
+    "reason": "一次要旨は、オンライン採用の人材-求人マッチングにおいて、LLMによる求人記述のデータ増強とカテゴリ認識MoEで類似ペアの識別を改善し実プラットフォームのA/Bテストで転換率19.4%向上を示す応用研究であり、MoEはマッチング分類器の構成要素にすぎずLLM推論機構への貢献は確認できないため対象外とする。",
+    "first_checked_at": "2026-12-03T03:41:43+00:00",
+    "last_checked_at": "2026-12-03T03:41:43+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Enhancing Online Recruitment with Category-Aware MoE and LLM-based Data Augmentation"
+  },
+  "processed_at": "2026-12-03T03:41:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a3a289255bb6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

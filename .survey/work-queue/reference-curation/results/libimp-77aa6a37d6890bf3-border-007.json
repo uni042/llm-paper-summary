@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-77aa6a37d6890bf3-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:1911.08717",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:1911.08717",
+    "identity_tokens": [
+      "arXiv:1911.08717"
+    ],
+    "reason": "一次要旨は全トークンを並列生成して推論を高速化する非自己回帰翻訳モデル（NAT）を、自己回帰生成から段階的に切り替えるカリキュラムファインチューニングで精度改善する研究であり、推論高速なデコード方式を対象とする点は関連するが、貢献の実体は学習手順であり推論システム機構の新規性は薄いためborderlineとする。",
+    "first_checked_at": "2026-12-03T03:41:42+00:00",
+    "last_checked_at": "2026-12-03T03:41:42+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Fine-Tuning by Curriculum Learning for Non-Autoregressive Neural Machine Translation"
+  },
+  "processed_at": "2026-12-03T03:41:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-77aa6a37d689",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

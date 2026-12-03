@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-76e37e465597bc4e-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.09627",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.09627",
+    "identity_tokens": [
+      "arXiv:2603.09627"
+    ],
+    "reason": "Speech-Omni-Liteは視覚言語モデルのバックボーンを凍結したまま、軽量な音声プロジェクタと音声トークン生成器を追加して音声入出力を付与する枠組みであり、モジュール自体は軽量だが主眼はマルチモーダル能力の拡張であって、推論効率やサービング機構への技術的貢献は薄い。",
+    "first_checked_at": "2026-12-03T03:41:41+00:00",
+    "last_checked_at": "2026-12-03T03:41:41+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Speech-Omni-Lite: Portable Speech Interfaces for Vision-Language Models"
+  },
+  "processed_at": "2026-12-03T03:41:41+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-76e37e465597",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

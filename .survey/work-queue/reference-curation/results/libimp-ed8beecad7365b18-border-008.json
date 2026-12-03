@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ed8beecad7365b18-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2512.04519",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2512.04519",
+    "identity_tokens": [
+      "arXiv:2512.04519"
+    ],
+    "reason": "一次要旨は自己回帰拡散による長尺動画生成VideoSSMで、状態空間モデルを全系列の全域メモリとし文脈窓を局所メモリとするハイブリッド記憶により線形時間で分単位の一貫性を保つが、対象は動画生成モデルでありLLM推論への直接適用は示されていないため境界とする。",
+    "first_checked_at": "2026-12-03T03:41:44+00:00",
+    "last_checked_at": "2026-12-03T03:41:44+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "VideoSSM: Autoregressive Long Video Generation with Hybrid State-Space Memory"
+  },
+  "processed_at": "2026-12-03T03:41:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ed8beecad736",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

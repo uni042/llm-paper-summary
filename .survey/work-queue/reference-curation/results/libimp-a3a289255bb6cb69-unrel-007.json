@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a3a289255bb6cb69-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:ae650862de2a38b8deef5710d0ac9360ece3e035",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:ae650862de2a38b8deef5710d0ac9360ece3e035",
+    "identity_tokens": [
+      "SemanticScholar:ae650862de2a38b8deef5710d0ac9360ece3e035",
+      "https://www.semanticscholar.org/paper/ae650862de2a38b8deef5710d0ac9360ece3e035"
+    ],
+    "reason": "一次要旨（PMLR 152・COPA 2021 proceedingsで確認）は、Transformer系パラフレーズ検出モデルへ共形予測（conformal prediction）を重ね、元の精度を保ちながら妥当な信頼度付き予測集合を出す手法の研究であり、対象は言い換え検出というNLPタスクの較正であってLLM推論システムではないため対象外とする。",
+    "first_checked_at": "2026-12-03T03:41:42+00:00",
+    "last_checked_at": "2026-12-03T03:41:42+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Transformer-based conformal predictors for paraphrase detection"
+  },
+  "processed_at": "2026-12-03T03:41:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a3a289255bb6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

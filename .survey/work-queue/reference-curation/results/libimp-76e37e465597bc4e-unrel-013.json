@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-76e37e465597bc4e-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2608.02867",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2608.02867",
+    "identity_tokens": [
+      "arXiv:2608.02867"
+    ],
+    "reason": "BODHIはRLVR学習済みモデルのテスト時探索を、迷路課題と意味的等価性で推論セグメントを束ねるBODHI-TREEs表現で分析し、多様性低下とトレース妥当性向上の併存を示す分析研究であり、推論機構の提案や効率改善の貢献はない。",
+    "first_checked_at": "2026-12-02T22:24:15+00:00",
+    "last_checked_at": "2026-12-03T03:41:42+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w",
+      "worklist"
+    ],
+    "title": "BODHI: Do LLMs Branch Out and Discover Heterogeneous Inferences?"
+  },
+  "processed_at": "2026-12-03T03:41:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-76e37e465597",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

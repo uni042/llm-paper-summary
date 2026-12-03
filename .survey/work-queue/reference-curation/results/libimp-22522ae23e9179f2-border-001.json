@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-22522ae23e9179f2-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.01009",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.01009",
+    "identity_tokens": [
+      "arXiv:2606.01009"
+    ],
+    "reason": "MelTは神経音響モデルの前処理であるSTFT＋Mel集約を、非一様DFT基底を事前計算して単一GEMMで実行する形へ置き換え、GPUでのレイテンシとエネルギー利得を実測する計算最適化だが、対象は音声フロントエンドでありLLM推論スタックへの直接の適用は示されていない。",
+    "first_checked_at": "2026-12-03T03:41:41+00:00",
+    "last_checked_at": "2026-12-03T03:41:41+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "MelT: A Portable, Single-GEMM Mel Audio Frontend via Non-Uniform DFT with Measured Latency and Energy Gains on GPUs"
+  },
+  "processed_at": "2026-12-03T03:41:41+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-22522ae23e91",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

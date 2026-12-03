@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2709f84384c0d4c7-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2504.02009",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2504.02009",
+    "identity_tokens": [
+      "arXiv:2504.02009"
+    ],
+    "reason": "タイトル自体がLLM時代の都市計算（urban computing）という都市分野への応用・概観を明示しており、LLM推論システムの技術主題はタイトルに含まれないため、タイトル先行走査で対象外とする。",
+    "first_checked_at": "2026-12-03T03:41:41+00:00",
+    "last_checked_at": "2026-12-03T03:41:41+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Urban Computing in the Era of Large Language Models"
+  },
+  "processed_at": "2026-12-03T03:41:41+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2709f84384c0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

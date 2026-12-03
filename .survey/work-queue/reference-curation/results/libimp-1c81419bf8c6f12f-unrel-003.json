@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1c81419bf8c6f12f-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.22138",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.22138",
+    "identity_tokens": [
+      "arXiv:2610.22138"
+    ],
+    "reason": "本論文は10エージェントの事実討論に敵対エージェントを混ぜたとき、良性エージェントの私的回答が虚偽へ崩れる割合を6モデル・3データセットで測定するマルチエージェントLLMの振る舞い評価であり、推論システム技術の提案は含まれていない。",
+    "first_checked_at": "2026-12-02T22:24:15+00:00",
+    "last_checked_at": "2026-12-03T03:41:40+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w",
+      "worklist"
+    ],
+    "title": "Believed but Not Said: Measuring Hidden Belief Collapse in Multi-Agent LLM Discussions"
+  },
+  "processed_at": "2026-12-03T03:41:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1c81419bf8c6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

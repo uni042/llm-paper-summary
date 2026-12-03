@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1c81419bf8c6f12f-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2605.14563",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2605.14563",
+    "identity_tokens": [
+      "arXiv:2605.14563"
+    ],
+    "reason": "MemDocAgentはリポジトリ規模のコード文書生成のため、依存関係を尊重する走査順序と読み書き・検証を行う共有RepoMemoryを備えた長期エージェント枠組みだが、目的は文書生成の品質と一貫性であり、記憶は生成タスクの手段で、推論システムの効率機構は提案されていない。",
+    "first_checked_at": "2026-12-03T03:41:40+00:00",
+    "last_checked_at": "2026-12-03T03:41:40+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Remember Your Trace: Memory-Guided Long-Horizon Agentic Framework for Consistent and Hierarchical Repository-Level Code Documentation"
+  },
+  "processed_at": "2026-12-03T03:41:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1c81419bf8c6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ed8beecad7365b18-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2507.17745",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2507.17745",
+    "identity_tokens": [
+      "arXiv:2507.17745"
+    ],
+    "reason": "一次要旨は疎ボクセル拡散による3D生成Ultra3Dで、VecSetによる粗レイアウト生成と部位内局所注意Part Attentionで潜在生成を最大6.7倍高速化するが、対象は3Dコンテンツ生成モデルでありLLM推論への直接適用は示されていないため境界とする。",
+    "first_checked_at": "2026-12-03T03:41:44+00:00",
+    "last_checked_at": "2026-12-03T03:41:44+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Ultra3D: Efficient and High-Fidelity 3D Generation with Part Attention"
+  },
+  "processed_at": "2026-12-03T03:41:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ed8beecad736",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

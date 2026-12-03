@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1c81419bf8c6f12f-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.07969",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.07969",
+    "identity_tokens": [
+      "arXiv:2604.07969"
+    ],
+    "reason": "Kathleenはトークナイザも注意機構も使わず、減衰正弦畳み込みとFFT回転ウェーブテーブルで生UTF-8バイト列を処理する47万パラメータ未満のテキスト分類アーキテクチャであり、対象は小規模分類器の設計であってLLM推論システムではない。",
+    "first_checked_at": "2026-12-03T03:41:40+00:00",
+    "last_checked_at": "2026-12-03T03:41:40+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Kathleen: Oscillator-Based Byte-Level Text Classification Without Tokenization or Attention"
+  },
+  "processed_at": "2026-12-03T03:41:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1c81419bf8c6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

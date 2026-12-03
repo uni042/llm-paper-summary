@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ed8beecad7365b18-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1007/s11227-024-06637-1",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1007/s11227-024-06637-1",
+    "identity_tokens": [
+      "DOI:10.1007/s11227-024-06637-1"
+    ],
+    "reason": "一次要旨（OSTI／Springerで確認）はHPC上でLLMの継続事前学習・微調整・Web/APIサービス配置・評価を束ねるend-to-endパイプラインとHPC質問応答チャットボットchatHPC（Frontierで1時間未満のアラインメント）の構築であり、配置工程は含むものの主目的はHPC利用者向け応用開発で推論システム機構の新規性は薄いため境界とする。",
+    "first_checked_at": "2026-12-03T03:41:44+00:00",
+    "last_checked_at": "2026-12-03T03:41:44+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "chatHPC: Empowering HPC users with large language models"
+  },
+  "processed_at": "2026-12-03T03:41:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ed8beecad736",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

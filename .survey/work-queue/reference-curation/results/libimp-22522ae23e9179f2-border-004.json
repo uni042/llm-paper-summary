@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-22522ae23e9179f2-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.00962",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.00962",
+    "identity_tokens": [
+      "arXiv:2608.00962"
+    ],
+    "reason": "PMMCはLVLMエージェントの長期記憶について、将来の質問候補を予測し質問条件付き記憶プログラムへ事前コンパイルすることで、記憶推論の一部を問い合わせ時から統合時へ移す枠組みで、問い合わせ時効率への言及はあるが、主体はマルチモーダルエージェントの記憶応用であり推論システム機構への貢献は間接的である。",
+    "first_checked_at": "2026-12-03T03:41:41+00:00",
+    "last_checked_at": "2026-12-03T03:41:41+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "PMMC: Prospective Multimodal Memory Compilation for Long-Term LVLM Agents"
+  },
+  "processed_at": "2026-12-03T03:41:41+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-22522ae23e91",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

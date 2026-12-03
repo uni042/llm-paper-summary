@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ba1797a19194d231-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2304.01246",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2304.01246",
+    "identity_tokens": [
+      "arXiv:2304.01246"
+    ],
+    "reason": "一次要旨は、自動緊急ブレーキ等を対象にChatGPTでSTPA安全分析を行うケーススタディであり、プロンプト指針や協働形態が分析結果へ与える影響の検討が主題で、LLM推論システムへの貢献は確認できないため対象外とする。",
+    "first_checked_at": "2026-12-03T03:41:43+00:00",
+    "last_checked_at": "2026-12-03T03:41:43+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Safety Analysis in the Era of Large Language Models: A Case Study of STPA using ChatGPT"
+  },
+  "processed_at": "2026-12-03T03:41:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ba1797a19194",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

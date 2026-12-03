@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0a370c8685b92c48-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2408.08343",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2408.08343",
+    "identity_tokens": [
+      "arXiv:2408.08343"
+    ],
+    "reason": "一次要旨はAPIカバレッジでSFTデータを選別・合成するDataScopeによる大規模コードモデルの微調整データ構築であり、学習データ側の手法で推論システムへの貢献は確認できないため対象外とする。",
+    "first_checked_at": "2026-12-03T03:41:40+00:00",
+    "last_checked_at": "2026-12-03T03:41:40+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "API-Guided Dataset Synthesis to Finetune Large Code Models"
+  },
+  "processed_at": "2026-12-03T03:41:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0a370c8685b9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-76e37e465597bc4e-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1007/s40305-026-00672-w",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1007/s40305-026-00672-w",
+    "identity_tokens": [
+      "DOI:10.1007/s40305-026-00672-w"
+    ],
+    "reason": "本論文はLLMの文脈ウィンドウ拡張を、モデルパラメータを調整せずベイズ混合整数最適化で拡張パラメータを探索する手法として提案しており、長文脈推論の前提技術にはなるが、提案の中核は位置埋め込み拡張のためのパラメータ探索手続きであり、推論システム機構そのものへの貢献ではない。",
+    "first_checked_at": "2026-12-03T03:41:41+00:00",
+    "last_checked_at": "2026-12-03T03:41:41+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Alternating Bayesian Mixed Integer Optimization for Context Window Extension in Large Language Models Without Tuning Model Parameters"
+  },
+  "processed_at": "2026-12-03T03:41:41+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-76e37e465597",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

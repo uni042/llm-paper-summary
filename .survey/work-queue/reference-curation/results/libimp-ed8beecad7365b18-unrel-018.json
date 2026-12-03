@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ed8beecad7365b18-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2401.04997",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2401.04997",
+    "identity_tokens": [
+      "arXiv:2401.04997"
+    ],
+    "reason": "一次要旨はLLMを推薦システムとして使うためのプロンプト設計枠組みと2データセットでの実証分析（公開可否・調整戦略・モデル規模・文脈長の影響）であり、対象は推薦応用での能力活用であって推論システム機構ではないため対象外とする。",
+    "first_checked_at": "2026-12-03T03:41:44+00:00",
+    "last_checked_at": "2026-12-03T03:41:44+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Tapping the Potential of Large Language Models as Recommender Systems: A Comprehensive Framework and Empirical Analysis"
+  },
+  "processed_at": "2026-12-03T03:41:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ed8beecad736",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

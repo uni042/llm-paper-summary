@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a3a289255bb6cb69-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2505.15179",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2505.15179",
+    "identity_tokens": [
+      "arXiv:2505.15179"
+    ],
+    "reason": "一次要旨は、Tencent WXGの内部C++コード16万ファイル超をコードベースとして、産業コード補完におけるRAGと微調整を効果・効率・パラメータ感度の3観点で比較する実証研究であり、対象はドメイン適応手法の選択という応用評価であって、LLM推論システムへの技術的貢献は確認できないため対象外とする。",
+    "first_checked_at": "2026-12-03T03:41:42+00:00",
+    "last_checked_at": "2026-12-03T03:41:42+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "RAG or Fine-tuning? A Comparative Study on LCMs-based Code Completion in Industry"
+  },
+  "processed_at": "2026-12-03T03:41:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a3a289255bb6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

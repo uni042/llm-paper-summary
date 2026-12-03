@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ed8beecad7365b18-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:ea8aaec0b6e70e4764f775cf4da30da7aac8c3ab",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:ea8aaec0b6e70e4764f775cf4da30da7aac8c3ab",
+    "identity_tokens": [
+      "SemanticScholar:ea8aaec0b6e70e4764f775cf4da30da7aac8c3ab",
+      "https://www.semanticscholar.org/paper/ea8aaec0b6e70e4764f775cf4da30da7aac8c3ab"
+    ],
+    "reason": "一次要旨（NSDI '21論文で確認）はミリ秒級の細粒度タスク向け分散futuresシステムOwnershipで、オブジェクト所有者による分散制御により水平スケーリング・タスク当たり1ms遅延・高速障害処理を実現するが、汎用分散実行基盤でありLLM推論（モデルサービングは応用例の一つ）への直接貢献は間接的であるため境界とする。",
+    "first_checked_at": "2026-12-03T03:41:44+00:00",
+    "last_checked_at": "2026-12-03T03:41:44+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Ownership: A Distributed Futures System for Fine-Grained Tasks"
+  },
+  "processed_at": "2026-12-03T03:41:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ed8beecad736",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

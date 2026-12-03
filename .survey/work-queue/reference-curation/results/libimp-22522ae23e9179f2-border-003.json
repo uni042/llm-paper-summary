@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-22522ae23e9179f2-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2607.04617",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2607.04617",
+    "identity_tokens": [
+      "arXiv:2607.04617"
+    ],
+    "reason": "MRMSは長期稼働AIエージェントの記憶基盤として、構造化レコード・ベクトル表現・グラフ関係の表現軸と短期〜長期の時間軸を同期させ、適格性判定と矛盾裁定を経て文脈へ投影するアーキテクチャを提案するが、対象はエージェントの応用層記憶であり、推論エンジンやKVキャッシュ等の実行時機構ではない。",
+    "first_checked_at": "2026-12-03T03:41:41+00:00",
+    "last_checked_at": "2026-12-03T03:41:41+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "MRMS: A Multi-Resolution Memory Substrate for Long-Lived AI Agents"
+  },
+  "processed_at": "2026-12-03T03:41:41+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-22522ae23e91",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

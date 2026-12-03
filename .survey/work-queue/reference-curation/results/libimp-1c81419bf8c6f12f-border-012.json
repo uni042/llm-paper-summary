@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1c81419bf8c6f12f-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2601.21012",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2601.21012",
+    "identity_tokens": [
+      "arXiv:2601.21012"
+    ],
+    "reason": "OATTAは分布シフト下のストリーミング推論で、学習した動的遷移行列を時間的事前分布とする勾配なし再帰ベイズ推定と、証拠が乏しい場合に基礎予測へ戻す尤度比ゲートでテスト時適応を行うが、主眼は適応の頑健性であり、画像・生理信号等が対象でLLM推論システム機構への貢献は限定的である。",
+    "first_checked_at": "2026-12-03T03:41:40+00:00",
+    "last_checked_at": "2026-12-03T03:41:40+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Order-Aware Test-Time Adaptation: Leveraging Temporal Dynamics for Robust Streaming Inference"
+  },
+  "processed_at": "2026-12-03T03:41:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1c81419bf8c6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a8cd07b57a1354be-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2512.07850",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2512.07850",
+    "identity_tokens": [
+      "arXiv:2512.07850"
+    ],
+    "reason": "一次要旨は、LLMエージェントの失敗が環境を変更するmutatingステップの決定的逸脱に集中することを軌跡分析で示し、その保護策を動機づける内容で、エージェント実行の信頼性には関わるが、推論サービングやデコード等の推論システム機構自体の改良ではないため境界とする。",
+    "first_checked_at": "2026-12-03T03:41:43+00:00",
+    "last_checked_at": "2026-12-03T03:41:43+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "SABER: Small Actions, Big Errors - Safeguarding Mutating Steps in LLM Agents"
+  },
+  "processed_at": "2026-12-03T03:41:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a8cd07b57a13",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

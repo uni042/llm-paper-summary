@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-77aa6a37d6890bf3-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.15675",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.15675",
+    "identity_tokens": [
+      "arXiv:2610.15675"
+    ],
+    "reason": "一次要旨はINT4やNVFP4へ量子化したVision-Language-Actionポリシーの精度低下を、量子化条件付きオフラインRL（QCRL）で回復する研究であり、低ビットデプロイという推論側の題材を扱うものの、提案の実体は進捗ベース優位推定などの学習手法で、推論実行・量子化カーネル等のシステム貢献は薄いためborderlineとする。",
+    "first_checked_at": "2026-12-03T03:41:42+00:00",
+    "last_checked_at": "2026-12-03T03:41:42+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Recovering Low-Bit Failures in Vision-Language-Action Policies via Quantization-Conditioned Reinforcement Learning"
+  },
+  "processed_at": "2026-12-03T03:41:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-77aa6a37d689",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

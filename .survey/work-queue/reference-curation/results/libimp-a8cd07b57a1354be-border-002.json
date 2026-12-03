@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a8cd07b57a1354be-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:11b03b30df9aa3421c8176862da532d2f734dc5b",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:11b03b30df9aa3421c8176862da532d2f734dc5b",
+    "identity_tokens": [
+      "SemanticScholar:11b03b30df9aa3421c8176862da532d2f734dc5b",
+      "https://www.semanticscholar.org/paper/11b03b30df9aa3421c8176862da532d2f734dc5b"
+    ],
+    "reason": "一次要旨（MLSys proceedings）は、数億規模ラベルの極端多ラベル分類でloss shortcutやハイブリッドなデータ／モデル並列によりend-to-end学習を1桁高速化するReneeを示すが、対象は分類モデルの学習システムでありLLM推論ではないため、MLシステム最適化として境界とする。",
+    "first_checked_at": "2026-12-03T03:41:43+00:00",
+    "last_checked_at": "2026-12-03T03:41:43+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Renee: End-To-End Training of Extreme Classification Models"
+  },
+  "processed_at": "2026-12-03T03:41:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a8cd07b57a13",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

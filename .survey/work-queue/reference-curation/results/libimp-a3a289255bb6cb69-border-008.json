@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a3a289255bb6cb69-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2405.11301",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2405.11301",
+    "identity_tokens": [
+      "arXiv:2405.11301"
+    ],
+    "reason": "一次要旨は、CLIPが不確かな画像だけを大型視覚言語モデルへ回すカスケードCascadeVLMで細粒度画像分類のゼロショット精度（Stanford Carsで85.6%）を上げる枠組みであり、不確かさに基づくモデルカスケードの構造は推論段数削減の考え方に通じるものの、主目的は画像分類の精度でありLLM推論への直接適用は示されていないため境界とする。",
+    "first_checked_at": "2026-12-03T03:41:42+00:00",
+    "last_checked_at": "2026-12-03T03:41:42+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Enhancing Fine-Grained Image Classifications via Cascaded Vision Language Models"
+  },
+  "processed_at": "2026-12-03T03:41:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a3a289255bb6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
