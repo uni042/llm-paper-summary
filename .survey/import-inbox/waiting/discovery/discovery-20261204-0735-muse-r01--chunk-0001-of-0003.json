@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261204-latest-b01::chunk-0001-of-0003",
+  "origin": "discovery_latest_search",
+  "reference_main_sha": "14983efeb160c8e05e8933aada6088d3e140370c",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.04321",
+      "identity_tokens": [
+        "arXiv:2612.04321"
+      ],
+      "title": "Unwrite: Deleting Records from Linear Attention Memory without Replay",
+      "reason": "要旨を確認した結果、本論文は線形注意の固定長再帰状態から特定レコードの影響をリプレイなしで削除するUnwriteを提案し、並行して記録なし状態を低ランク差分で保持することで削除を1回の加算で済ませ1.4ms・最大739倍高速な削除を示しており、推論時の状態・メモリ管理機構へ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.04321",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:35:00+09:00",
+      "last_checked_at": "2026-12-04T07:35:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.04294",
+      "identity_tokens": [
+        "arXiv:2612.04294"
+      ],
+      "title": "Cadence: Regulating the Speculation Externality in LLM Serving",
+      "reason": "要旨を確認した結果、本論文は投機的デコードがバッチ内他リクエストへ遅延を転嫁するspeculation externalityを特定し、リクエストごとの遅延上限でドラフト配分を制御するCadenceを提案して高負荷時にスループット1.30倍と回帰率の大幅削減を実測しており、サービングにおける投機的デコード制御へ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.04294",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:35:00+09:00",
+      "last_checked_at": "2026-12-04T07:35:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.04218",
+      "identity_tokens": [
+        "arXiv:2612.04218"
+      ],
+      "title": "Preserving Regularity in Finite-Precision Transformer Approximation",
+      "reason": "要旨を確認した結果、本論文は有限精度Transformerが近似精度・保存複雑性・規則性 boundを同時に満たせるかを構成的に示す近似理論の研究であり、低ビット配備を動機にはするが、推論実行や量子化手法としての具体機構の提案・実測はないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2612.04218",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:35:00+09:00",
+      "last_checked_at": "2026-12-04T07:35:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.04162",
+      "identity_tokens": [
+        "arXiv:2612.04162"
+      ],
+      "title": "DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale",
+      "reason": "要旨を確認した結果、本論文はロボット強化学習のシミュレーション・データ保存・方策最適化を分離して継続学習をライブ編集可能にするDexScaleという学習基盤の提案であり、disaggregatedは学習ジョブの分離を指し、LLM推論・サービングの機構を対象とするものではないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2612.04162",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:35:00+09:00",
+      "last_checked_at": "2026-12-04T07:35:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.03678",
+      "identity_tokens": [
+        "arXiv:2612.03678"
+      ],
+      "title": "HealthRouter: Routing Each Image to the Right Collection of Expert Models",
+      "reason": "要旨を確認した結果、本論文は医用画像ごとに基盤モデルの集合を選ぶHealthRouterという医療画像応用のルーティング研究であり、MoEは比較対象のゲートとして現れるだけで、LLM推論システムの実行機構への貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2612.03678",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:35:00+09:00",
+      "last_checked_at": "2026-12-04T07:35:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.03658",
+      "identity_tokens": [
+        "arXiv:2612.03658"
+      ],
+      "title": "Adaptive Quantization in Generative Flow Networks for Probabilistic Sequential Prediction",
+      "reason": "要旨を確認した結果、本論文は確率的時系列予測のためのTemporal GFNで、量子化は連続値を離散行動として表すための符号化を指し、ニューラルネット推論の量子化・圧縮とは無関係な応用手法であるためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2612.03658",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:35:00+09:00",
+      "last_checked_at": "2026-12-04T07:35:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.03585",
+      "identity_tokens": [
+        "arXiv:2612.03585"
+      ],
+      "title": "Fine-Tuning Large Models on Smaller GPUs: Does Streaming the Model One Layer at a Time (Layer-Streamed QLoRA) Match Standard QLoRA?",
+      "reason": "要旨を確認した結果、本論文は層をCPU・GPU間でストリーミングしてQLoRAファインチューニングのピークメモリを下げる手法の比較研究であり、対象は学習時のメモリ削減であって、推論への具体的適用は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2612.03585",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:35:00+09:00",
+      "last_checked_at": "2026-12-04T07:35:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.03406",
+      "identity_tokens": [
+        "arXiv:2612.03406"
+      ],
+      "title": "MAB-Sparse: Accelerating MLLM Prefill via Modality-Aware Balanced N:M Activation Sparsity",
+      "reason": "要旨を確認した結果、本論文はMLLMプリフィルのN:M活性化スパース性についてモダリティ別チャネル並べ替えとヘッド配慮グルーピング、融合CUDAパッキングカーネルからなるMAB-Sparseを提案し、デコーダプリフィルを最大1.62倍高速化しており、プリフィル実行機構へ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.03406",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:35:00+09:00",
+      "last_checked_at": "2026-12-04T07:35:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.03361",
+      "identity_tokens": [
+        "arXiv:2612.03361"
+      ],
+      "title": "Stabilizing Zeroth-Order Fine-Tuning of Mixture-of-Experts via One-Sided Estimation and Expert Replay",
+      "reason": "要旨を確認した結果、本論文はMoEのゼロ次ファインチューニングで専門家選択の不連続が有限差分推定を乱す問題へ専門家リプレイで対処するZOMoEという学習アルゴリズムの提案であり、推論システムの実行機構を対象とするものではないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2612.03361",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:35:00+09:00",
+      "last_checked_at": "2026-12-04T07:35:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.03270",
+      "identity_tokens": [
+        "arXiv:2612.03270"
+      ],
+      "title": "Where Compression Hurts: Function-Space Sensitivity for Mixed-Precision Neural Network Quantization",
+      "reason": "要旨を確認した結果、本論文は混合精度学習後量子化の層別精度配分に向け、実際の量子化方向をlogitヤコビアンで伝播させた関数空間感度を診断・配分信号として検証した研究だが、評価はCNNと小型ViTが中心でLLM推論への適用や実行機構の実測は示されていないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2612.03270",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:35:00+09:00",
+      "last_checked_at": "2026-12-04T07:35:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.03186",
+      "identity_tokens": [
+        "arXiv:2612.03186"
+      ],
+      "title": "Language-Guided Vision-Token Selection for Communication-Efficient Split Inference of Vision-Language-Action Models",
+      "reason": "要旨を確認した結果、本論文はVLAモデルの分割推論で言語指示と視覚トークンの類似度で送信トークンを選び通信量を2桁削減する手法を提案する。分割推論の通信削減機構ではあるが対象はロボット操作のVLA応用に固有であり、LLM推論システムへの直接貢献は限定的なためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2612.03186",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:35:00+09:00",
+      "last_checked_at": "2026-12-04T07:35:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.03136",
+      "identity_tokens": [
+        "arXiv:2612.03136"
+      ],
+      "title": "Specialization Before Routing: Router-Free Competition Unlocks High Hindsight Performance in Mixture-of-Experts",
+      "reason": "要旨を確認した結果、本論文はルータなし競合で専門家を先に特化させるSPARというMoEの学習手続きと予測性能の研究であり、主題はアーキテクチャの学習方法であって推論時の実行効率やサービング機構を対象とするものではないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2612.03136",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:35:00+09:00",
+      "last_checked_at": "2026-12-04T07:35:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.03084",
+      "identity_tokens": [
+        "arXiv:2612.03084"
+      ],
+      "title": "Mixing Expertise with Confidence: A Mixture of Experts Framework for Robust Multi-Modal Continual Learning",
+      "reason": "要旨を確認した結果、本論文はマルチモーダル継続学習における壊滅的忘却へMoEで対処する学習フレームワークの提案であり、MoEは継続学習の構成要素として使われるだけで、LLM推論・サービングの機構への貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2612.03084",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:35:00+09:00",
+      "last_checked_at": "2026-12-04T07:35:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.03002",
+      "identity_tokens": [
+        "arXiv:2612.03002"
+      ],
+      "title": "UnCommit: Unlearning Overcommitment to Reduce Hallucinations in Large Language Models",
+      "reason": "要旨を確認した結果、本論文は幻覚の原因となるovercommitmentをLoRAアダプタで抑えるUnCommitという事後学習フレームワークの提案であり、MoEモデルも評価対象に含むが主題は学習による行動修正であって推論システムの実行機構ではないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2612.03002",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:35:00+09:00",
+      "last_checked_at": "2026-12-04T07:35:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.02990",
+      "identity_tokens": [
+        "arXiv:2612.02990"
+      ],
+      "title": "DLA: Decomposed Latent Attention for Looped Language Models",
+      "reason": "要旨を確認した結果、本論文はループ言語モデルで複数ループ分のKV状態を保持する負担に対し、全ループ平均と低次元contrast codeへ分解して必要時に再構成するDLAとスライディング窓版DLA-SWを提案し、常駐メモリを最大23.5%削減しており、KVキャッシュ圧縮機構へ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.02990",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:35:00+09:00",
+      "last_checked_at": "2026-12-04T07:35:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.02983",
+      "identity_tokens": [
+        "arXiv:2612.02983"
+      ],
+      "title": "PreLat: Prefill States as Latent Messages Between Model Families",
+      "reason": "要旨を確認した結果、本論文は送信側モデルのプリフィル状態を潜在スロットへ圧縮し別系統の受信モデルへ渡すPreLatを提案し、テキスト経由より8倍超低い遅延を示す。プリフィル状態の再利用ではあるが主題はモデル間通信インタフェースであり、推論サービングの実行機構への貢献は間接的なためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2612.02983",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:35:00+09:00",
+      "last_checked_at": "2026-12-04T07:35:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.02874",
+      "identity_tokens": [
+        "arXiv:2612.02874"
+      ],
+      "title": "MLP Cache: A Post-Hoc Memory-Compute Trade-off for Transformer Inference",
+      "reason": "要旨を確認した結果、本論文は凍結したTransformerのMLP計算を、入力空間の領域ごとに学習した局所予測器で代替する事後キャッシュMLP Cacheを提案し、バッチ1デコードで1.20〜1.38倍の高速化を実測しており、推論計算の再利用機構へ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.02874",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:35:00+09:00",
+      "last_checked_at": "2026-12-04T07:35:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.02787",
+      "identity_tokens": [
+        "arXiv:2612.02787"
+      ],
+      "title": "Frozen Vision-Language Models for Low-SWaP Spacecraft Inspection",
+      "reason": "要旨を確認した結果、本論文は宇宙機検査という応用タスクで凍結VLMのオンボード実行を評価し、INT8量子化がむしろ遅くなる等の配備知見を報告する応用評価であり、推論システムの新規機構の提案は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2612.02787",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:35:00+09:00",
+      "last_checked_at": "2026-12-04T07:35:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.02762",
+      "identity_tokens": [
+        "arXiv:2612.02762"
+      ],
+      "title": "SparseGUI: Accelerating Long-Horizon GUI Agents with Learned Sparse Attention",
+      "reason": "要旨を確認した結果、本論文はGUIエージェントの長履歴スクリーンショットに対する学習型スパース注意とKVオフロードでデコードを1.84倍高速化するSparseGUIを提案する。スパース注意・KV機構は推論効率に直結するが、対象はGUIエージェントの視覚履歴という応用文脈に固有であり直接貢献は限定的なためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2612.02762",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:35:00+09:00",
+      "last_checked_at": "2026-12-04T07:35:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.02487",
+      "identity_tokens": [
+        "arXiv:2612.02487"
+      ],
+      "title": "Write, Return, Reserve: KV Memory for Multi-User CPU LLM Servers under a Memory Budget",
+      "reason": "要旨を確認した結果、本論文はCPU上のllama.cpp系マルチユーザLLMサーバでKVキャッシュの事前確保がメモリを圧迫する問題に対し、初回書き込み時のページ確保・終了時の返却・予算内予約を行うproxy方式を実装し、ピークメモリ12.3倍削減と余剰時のスループット改善を実測しており、KVメモリ管理へ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.02487",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T07:35:00+09:00",
+      "last_checked_at": "2026-12-04T07:35:00+09:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "parent_run_key": "muse-20261204-latest-b01",
+  "chunk_index": 1,
+  "chunk_count": 3,
+  "source_record_count": 45
+}
