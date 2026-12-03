@@ -1,0 +1,316 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-16653516f7b45a17-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-16653516f7b4",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2612.00989",
+    "arXiv:2612.01154",
+    "arXiv:2612.02459"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 3,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "e43898a9c24af0285dd1609f924b66ea76ad68f7",
+  "raw_search_result_count": 3,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 3,
+  "provider_progress": {
+    "requested_count": 3,
+    "status_counts": {
+      "allowed": 3,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-03T22:44:18.949240+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2612.00989",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.01154",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.02459",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
+      "source_url": "https://arxiv.org/abs/2612.02459",
+      "year": 2026,
+      "published": "2026-10-30",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Softmax attention costs O(T^2) in sequence length because the exponential kernel has no finite feature map, so linear-time variants approximate it. We observe that Born-rule attention, whose weights are quantum-measurement probabilities ||^2 over complex queries and keys, is an exact finite kernel with the rank-one density-matrix feature map rho_x = x x^dagger, since ||^2 = tr(rho_Q rho_K). As the complex degree-two case of polynomial-kernel linear attention, it admits an exact O(T d^2) causal recurrence and constant-state decoding, independent of T, and keeps rotary positions exactly. On an A100, constant-state decoding uses 6.4 MB per layer at 0.12 ms per token at any length, against a 3.2 GB FlashAttention-2 cache at 2.26 ms per token at 1M tokens; a fused prefill overtakes FlashAttention-2 between 16k and 32k tokens (4x at 128k). Whether the operator matches softmax is a separate modeling question, answered here at small scale: bolted into a real-valued GPT it trails softmax by 0.12 nats at 1k context and 0.77 at 16k (attention dilution, which a decay kept exactly in the state repairs), while inside a fully complex residual stream it matches softmax at 1k; gated linear attention beats both. At 128k context on PG-19, Born with a fixed decay is 0.32 nats ahead of softmax and within 0.04 of gated linear attention, which is 1.8x faster. Streamed in constant state over the PG-19 test set in 5M-byte windows, 4M-complex-parameter byte models score 1.66 (Born with decay) and 1.70 (gated) bits per byte, where a 350M-parameter hierarchical model built for that window reports 2.45.",
+      "identifiers": [
+        "SemanticScholar:b69b17ab30862ea83a7673690ea1df139b9ceca4"
+      ],
+      "semantic_scholar_id": "b69b17ab30862ea83a7673690ea1df139b9ceca4",
+      "canonical_id": "arXiv:2612.02459",
+      "arxiv_id": "2612.02459",
+      "authors": [
+        "M. Crâsmaru"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 34,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Speculative Loop: An Empirical Analysis of Draft Depth for Loop Transformers",
+      "source_url": "https://arxiv.org/abs/2612.00989",
+      "year": 2026,
+      "published": "2026-12-01",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Loop Transformers reuse a shared block to increase computation per token, but every iteration lengthens autoregressive decoding. This report examines draft depth in native self-speculation: fewer loop iterations produce proposals, and standard full-depth verification preserves the target output distribution. We document this procedure in Speculative Loop and analyze its cost per emitted token. Joint loop depth and draft window examinations on Huginn show that additional draft iterations can retain longer prefixes while reducing throughput. Across three released checkpoints and four public benchmarks, mean vLLM speedups are $1.85\\times$ on Huginn, $1.93\\times$ on Parcae, and $1.83\\times$ on Ouro using full-recomputation verification, with target depths from $4$ to $32$. We also evaluate a PyTorch implementation and give a sufficient condition for reusing draft states. On Huginn's HumanEval and MT-Bench workloads, the trained EAGLE-1 drafter is faster than native drafting at depth $8$, despite the native drafter retaining longer prefixes without additional parameters or training. The results characterize how draft depth, draft window size, and workload affect the cost of native drafting.",
+      "identifiers": [
+        "SemanticScholar:d5d50367d2a909769b0770ccb96edb5f7423a5bc"
+      ],
+      "semantic_scholar_id": "d5d50367d2a909769b0770ccb96edb5f7423a5bc",
+      "canonical_id": "arXiv:2612.00989",
+      "arxiv_id": "2612.00989",
+      "authors": [
+        "Pei-Hao Yang",
+        "Bo Gao",
+        "Teng Ma",
+        "Ting-He Zhu",
+        "Zheng Liu",
+        "Tao Ma Alibaba Cloud Computing",
+        "Independent Researcher"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Adaptive Token Selection via Dynamic Routing Tree for Video Large Language Models",
+      "source_url": "https://arxiv.org/abs/2612.01154",
+      "year": 2026,
+      "published": "2026-12-01",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "While Video Large Language Models (Video LLMs) have demonstrated remarkable capabilities in video understanding, they face significant computational bottlenecks due to overwhelming amount of video tokens. Existing token compression methods, whether applying uniform compression or distributing varying budgets across segments, remain constrained by a predetermined global budget. Consequently, they fail to adapt to the diverse video content, resulting in either redundancy or information loss. Motivated by rate-distortion theory, we propose AdaInfoSelector, a novel training-free, adaptive token compression framework. Specifically, to adaptively capture key visual information, we design a top-down Information-Density-based Dynamic Routing Tree (DRT) to partition video tokens into subsets of descending priority. We further develop an Information-Theory-Guided Adaptive Selection strategy (IAS), which dynamically constructs a compact and representative token subset across the prioritized subsets within a prescribed information loss tolerance. Finally, the remaining unselected tokens are merged into the subset based on feature similarity, substantially eliminating spatiotemporal redundancy. Extensive experiments demonstrate that AdaInfoSelector achieves superior performance across representative Video LLMs and comprehensive video benchmarks, including VideoMME, MLVU, LongVideoBench, and EgoSchema. Notably, AdaInfoSelector retains 96.1% of the original performance on Qwen2.5-VL while compressing tokens by 92.2%. Furthermore, it preserves 95.2% relative accuracy on Qwen3-VL with 90.3% token reduction.",
+      "identifiers": [
+        "SemanticScholar:693245676241f8578010a666dd0c66b2316d09cd"
+      ],
+      "semantic_scholar_id": "693245676241f8578010a666dd0c66b2316d09cd",
+      "canonical_id": "arXiv:2612.01154",
+      "arxiv_id": "2612.01154",
+      "authors": [
+        "Yi-Xin Li",
+        "Yue Wu",
+        "Shu-Hui Wang",
+        "Qing-Ming Huang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2612.02459",
+      "identity_tokens": [
+        "id:SemanticScholar:b69b17ab30862ea83a7673690ea1df139b9ceca4",
+        "id:arXiv:2612.02459",
+        "title:born attention is linear exact subquadratic attention and constantstate inference from quantum measurement",
+        "url:https://arxiv.org/abs/2612.02459"
+      ],
+      "record": {
+        "title": "Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
+        "source_url": "https://arxiv.org/abs/2612.02459",
+        "year": 2026,
+        "published": "2026-10-30",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Softmax attention costs O(T^2) in sequence length because the exponential kernel has no finite feature map, so linear-time variants approximate it. We observe that Born-rule attention, whose weights are quantum-measurement probabilities ||^2 over complex queries and keys, is an exact finite kernel with the rank-one density-matrix feature map rho_x = x x^dagger, since ||^2 = tr(rho_Q rho_K). As the complex degree-two case of polynomial-kernel linear attention, it admits an exact O(T d^2) causal recurrence and constant-state decoding, independent of T, and keeps rotary positions exactly. On an A100, constant-state decoding uses 6.4 MB per layer at 0.12 ms per token at any length, against a 3.2 GB FlashAttention-2 cache at 2.26 ms per token at 1M tokens; a fused prefill overtakes FlashAttention-2 between 16k and 32k tokens (4x at 128k). Whether the operator matches softmax is a separate modeling question, answered here at small scale: bolted into a real-valued GPT it trails softmax by 0.12 nats at 1k context and 0.77 at 16k (attention dilution, which a decay kept exactly in the state repairs), while inside a fully complex residual stream it matches softmax at 1k; gated linear attention beats both. At 128k context on PG-19, Born with a fixed decay is 0.32 nats ahead of softmax and within 0.04 of gated linear attention, which is 1.8x faster. Streamed in constant state over the PG-19 test set in 5M-byte windows, 4M-complex-parameter byte models score 1.66 (Born with decay) and 1.70 (gated) bits per byte, where a 350M-parameter hierarchical model built for that window reports 2.45.",
+        "identifiers": [
+          "SemanticScholar:b69b17ab30862ea83a7673690ea1df139b9ceca4"
+        ],
+        "semantic_scholar_id": "b69b17ab30862ea83a7673690ea1df139b9ceca4",
+        "canonical_id": "arXiv:2612.02459",
+        "arxiv_id": "2612.02459",
+        "authors": [
+          "M. Crâsmaru"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 34,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.00989",
+      "identity_tokens": [
+        "id:SemanticScholar:d5d50367d2a909769b0770ccb96edb5f7423a5bc",
+        "id:arXiv:2612.00989",
+        "title:speculative loop an empirical analysis of draft depth for loop transformers",
+        "url:https://arxiv.org/abs/2612.00989"
+      ],
+      "record": {
+        "title": "Speculative Loop: An Empirical Analysis of Draft Depth for Loop Transformers",
+        "source_url": "https://arxiv.org/abs/2612.00989",
+        "year": 2026,
+        "published": "2026-12-01",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Loop Transformers reuse a shared block to increase computation per token, but every iteration lengthens autoregressive decoding. This report examines draft depth in native self-speculation: fewer loop iterations produce proposals, and standard full-depth verification preserves the target output distribution. We document this procedure in Speculative Loop and analyze its cost per emitted token. Joint loop depth and draft window examinations on Huginn show that additional draft iterations can retain longer prefixes while reducing throughput. Across three released checkpoints and four public benchmarks, mean vLLM speedups are $1.85\\times$ on Huginn, $1.93\\times$ on Parcae, and $1.83\\times$ on Ouro using full-recomputation verification, with target depths from $4$ to $32$. We also evaluate a PyTorch implementation and give a sufficient condition for reusing draft states. On Huginn's HumanEval and MT-Bench workloads, the trained EAGLE-1 drafter is faster than native drafting at depth $8$, despite the native drafter retaining longer prefixes without additional parameters or training. The results characterize how draft depth, draft window size, and workload affect the cost of native drafting.",
+        "identifiers": [
+          "SemanticScholar:d5d50367d2a909769b0770ccb96edb5f7423a5bc"
+        ],
+        "semantic_scholar_id": "d5d50367d2a909769b0770ccb96edb5f7423a5bc",
+        "canonical_id": "arXiv:2612.00989",
+        "arxiv_id": "2612.00989",
+        "authors": [
+          "Pei-Hao Yang",
+          "Bo Gao",
+          "Teng Ma",
+          "Ting-He Zhu",
+          "Zheng Liu",
+          "Tao Ma Alibaba Cloud Computing",
+          "Independent Researcher"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 2,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.01154",
+      "identity_tokens": [
+        "id:SemanticScholar:693245676241f8578010a666dd0c66b2316d09cd",
+        "id:arXiv:2612.01154",
+        "title:adaptive token selection via dynamic routing tree for video large language models",
+        "url:https://arxiv.org/abs/2612.01154"
+      ],
+      "record": {
+        "title": "Adaptive Token Selection via Dynamic Routing Tree for Video Large Language Models",
+        "source_url": "https://arxiv.org/abs/2612.01154",
+        "year": 2026,
+        "published": "2026-12-01",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "While Video Large Language Models (Video LLMs) have demonstrated remarkable capabilities in video understanding, they face significant computational bottlenecks due to overwhelming amount of video tokens. Existing token compression methods, whether applying uniform compression or distributing varying budgets across segments, remain constrained by a predetermined global budget. Consequently, they fail to adapt to the diverse video content, resulting in either redundancy or information loss. Motivated by rate-distortion theory, we propose AdaInfoSelector, a novel training-free, adaptive token compression framework. Specifically, to adaptively capture key visual information, we design a top-down Information-Density-based Dynamic Routing Tree (DRT) to partition video tokens into subsets of descending priority. We further develop an Information-Theory-Guided Adaptive Selection strategy (IAS), which dynamically constructs a compact and representative token subset across the prioritized subsets within a prescribed information loss tolerance. Finally, the remaining unselected tokens are merged into the subset based on feature similarity, substantially eliminating spatiotemporal redundancy. Extensive experiments demonstrate that AdaInfoSelector achieves superior performance across representative Video LLMs and comprehensive video benchmarks, including VideoMME, MLVU, LongVideoBench, and EgoSchema. Notably, AdaInfoSelector retains 96.1% of the original performance on Qwen2.5-VL while compressing tokens by 92.2%. Furthermore, it preserves 95.2% relative accuracy on Qwen3-VL with 90.3% token reduction.",
+        "identifiers": [
+          "SemanticScholar:693245676241f8578010a666dd0c66b2316d09cd"
+        ],
+        "semantic_scholar_id": "693245676241f8578010a666dd0c66b2316d09cd",
+        "canonical_id": "arXiv:2612.01154",
+        "arxiv_id": "2612.01154",
+        "authors": [
+          "Yi-Xin Li",
+          "Yue Wu",
+          "Shu-Hui Wang",
+          "Qing-Ming Huang"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 2,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:631765f7e39580804483433411e6d2a0012d4477fb31e9f1ceb37e355b27acc3",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

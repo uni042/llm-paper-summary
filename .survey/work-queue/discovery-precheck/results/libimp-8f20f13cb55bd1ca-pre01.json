@@ -1,0 +1,587 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-8f20f13cb55bd1ca-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-8f20f13cb55b",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2612.02487",
+    "arXiv:2612.02874",
+    "arXiv:2612.02990",
+    "arXiv:2612.03406",
+    "arXiv:2612.04294",
+    "arXiv:2612.04321"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 6,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "e43898a9c24af0285dd1609f924b66ea76ad68f7",
+  "raw_search_result_count": 6,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 6,
+  "provider_progress": {
+    "requested_count": 6,
+    "status_counts": {
+      "allowed": 6,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-03T22:44:14.913355+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2612.02487",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.02874",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.02990",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.03406",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.04294",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.04321",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Write, Return, Reserve: KV Memory for Multi-User CPU LLM Servers under a Memory Budget",
+      "source_url": "https://arxiv.org/abs/2612.02487",
+      "year": 2026,
+      "published": "2026-11-27",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Memory limits how many requests a CPU language-model server can handle at once. llama.cpp commits its entire key-value (KV) cache before requests use it. Our kernel measurements identify start-up zero-filling and cache clearing as the cause. We adapt its multi-user server to commit pages on first write, return each finished request's pages to the kernel, and admit requests through an external proxy. The proxy reserves each request's maximum KV requirement, calculated from the model configuration, within a memory budget. In our tests, greedy output and perplexity match unmodified llama.cpp. For Qwen2.5-1.5B on identical requests with 16k context per slot and prompt caching disabled, unmodified llama.cpp uses 12.3 times as much peak memory. Across three sessions, we find no statistically detectable throughput difference (modified/unmodified ratio 0.996, 95% CI 0.92-1.08). Against unmodified llama.cpp running only the slots that fit and queueing other users, extra concurrency raises throughput 1.17-1.26x below CPU saturation. Once the CPU is saturated, throughput is similar. Requests start sooner, but each output token takes longer. We test 1-14B models on Intel and ARM. Of 199 outcomes predicted before testing, 179 match. We report every miss. Returning unused KV memory to the OS lets a CPU server handle more requests at once, but only improves throughput while the CPU has spare capacity.",
+      "identifiers": [
+        "SemanticScholar:b2940eb953c5522a7e4c529835074643a15c7884"
+      ],
+      "semantic_scholar_id": "b2940eb953c5522a7e4c529835074643a15c7884",
+      "canonical_id": "arXiv:2612.02487",
+      "arxiv_id": "2612.02487",
+      "authors": [
+        "Hariraam Kethisvarasuthan",
+        "S. Peiris"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 6,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "MLP Cache: A Post-Hoc Memory-Compute Trade-off for Transformer Inference",
+      "source_url": "https://arxiv.org/abs/2612.02874",
+      "year": 2026,
+      "published": "2026-12-01",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "MLPs impose substantial inference cost in Transformers by applying a full, high-capacity transformation to every token. Deployed workloads revisit recurring regions of the MLP input space, which creates an opportunity for compute reuse beyond exact-match caching. We introduce MLP Cache, a post-hoc cache that stores compact local predictors of a frozen MLP without retraining the backbone. The central challenge is to allocate limited memory across region scale and predictor capacity: broader regions cover more inputs but may require larger predictors, while finer regions are easier to approximate but require more entries. MLP Cache constructs a coarse-to-fine hierarchy using shared graph-spectral coordinates, whose signs define candidate regions and whose continuous values provide features for region-specific predictors. Tree dynamic programming selects region-predictor pairs to maximize workload coverage under memory and approximation-error budgets. On frozen Qwen3.5-9B, MLP Cache replaces 24-28% of MLP calls in the cached layers on MME-Coarse and MMStar-Coarse. A cached layer saves time when its hit rate times the time one hit saves exceeds its fixed cost of routing and lookup, so the gain is largest in batch-one decoding, where a hit skips the layer's weight reads. At batch one on an Apple M5 Pro, a cache that holds 1.2 GiB in memory makes decoding 1.20x faster with a 0.56-point change in MME-Coarse accuracy, and one that holds about 8 GiB makes it 1.38x faster at a cost of about 3 points; with this larger cache, decoding stays faster up to batch 8. On an A100, batch-one decoding is 1.09-1.15x faster against a baseline that runs each decode step as one CUDA graph. A controlled single-MLP benchmark shows that the gain grows with the size of the MLP. Project page: https://huzeyann.github.io/mlp-cache.html",
+      "identifiers": [
+        "SemanticScholar:42559afca28b79b1093e5aef721c14997a5a0211"
+      ],
+      "semantic_scholar_id": "42559afca28b79b1093e5aef721c14997a5a0211",
+      "canonical_id": "arXiv:2612.02874",
+      "arxiv_id": "2612.02874",
+      "authors": [
+        "Hu-Zheng Yang",
+        "Yi-Qiao Huang",
+        "Qing-Qiao Hu",
+        "Dong-Di Zhao",
+        "Jia-Xin Zhang",
+        "Di Fu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "DLA: Decomposed Latent Attention for Looped Language Models",
+      "source_url": "https://arxiv.org/abs/2612.02990",
+      "year": 2026,
+      "published": "2026-12-02",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Looped language models increase test-time computation by repeatedly applying shared Transformer layers, but storing key-value (KV) states from multiple loops introduces substantial inference memory overhead. We introduce Decomposed Latent Attention (DLA), which stores the full-dimensional mean across loops and compresses the remaining variation into low-dimensional contrast codes. Each loop reconstructs its historical KV states on demand. To address the discrepancy between parallel training and token-sequential inference, we further introduce DLA-SW, a sliding-window variant that retains exact KV states for recent tokens and completed compressed codes for distant history. When the training block fits within the window, block-parallel training preserves the cache dependencies of tokenwise decoding on the same prefix. DLA and DLA-SW are trained with the task loss only, without additional reconstruction supervision. We evaluate DLA and DLA-SW on Ouro-1.4B-Thinking and Huginn-3.5B across MATH-500, MBPP+, and QASPER using fixed cache hyperparameters. Averaged over these six settings, DLA reduces resident memory by 23.5% relative to LLA, while DLA-SW reduces by 15.2% relative to HLA. Across all twelve paired comparisons, the DLA variants improve task scores by 2.29 points on average.",
+      "identifiers": [
+        "SemanticScholar:67fb9b1a1880ce212c6dca7afdfae9ad6847c315"
+      ],
+      "semantic_scholar_id": "67fb9b1a1880ce212c6dca7afdfae9ad6847c315",
+      "canonical_id": "arXiv:2612.02990",
+      "arxiv_id": "2612.02990",
+      "authors": [
+        "Zhen-He Wu",
+        "Wei-Hua He",
+        "Xin-Lai Kang",
+        "Ya-Ping Jin",
+        "Hao-Yu Wang",
+        "Han-Lin Xu",
+        "Wei-Zhe Lin",
+        "Yong Dong",
+        "Yi-Hang Luo",
+        "Xian-Jie Wu",
+        "Yao-Yuan Wang",
+        "Jie Hu",
+        "Han-Ting Chen"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "MAB-Sparse: Accelerating MLLM Prefill via Modality-Aware Balanced N:M Activation Sparsity",
+      "source_url": "https://arxiv.org/abs/2612.03406",
+      "year": 2026,
+      "published": "2026-12-02",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Multimodal large language models (MLLMs) process many visual and text tokens during prefill, making decoder linear layers a major inference bottleneck. N:M activation sparsity can reduce this cost, but existing methods overlook multimodal activation characteristics. Our work presents the first systematic study of N:M activation sparsity for MLLM prefill and identifies two key challenges: visual and text tokens rely on different important channels, and important channels compete for a fixed retention budget within local groups. To this end, we propose MAB-Sparse, a Modality-Aware Balanced N:M Activation Sparsity framework. First, Modality-aware Channel Reordering (MCR) combines modality-specific activation statistics with weight sensitivity to distribute important channels across local groups at three activation sites. Second, Head-aware Balanced Grouping (HBG) exploits head-level importance to construct stratified cross-head groups at shared within-head dimensions. Third, a fused CUDA packing kernel performs mapped reads, dynamic Top-$N$ selection, and sparse packing for direct sparse-GEMM execution. Experiments on four MLLMs and nine multimodal benchmarks show that MAB-Sparse better preserves performance than existing methods under 2:4, 4:8, and 8:16 sparsity, while achieving up to $1.62\\times$ decoder-prefill speedup.",
+      "identifiers": [
+        "SemanticScholar:2387b7a66bfeb26ad6de0901dad32fb723bf42fc"
+      ],
+      "semantic_scholar_id": "2387b7a66bfeb26ad6de0901dad32fb723bf42fc",
+      "canonical_id": "arXiv:2612.03406",
+      "arxiv_id": "2612.03406",
+      "authors": [
+        "Yao-Xin Yang",
+        "Peng Ye",
+        "Mao-Sen Zhao",
+        "Chen-Yu Huang",
+        "Xu-Dong Tan",
+        "Jia Hao",
+        "Tao Chen"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Cadence: Regulating the Speculation Externality in LLM Serving",
+      "source_url": "https://arxiv.org/abs/2612.04294",
+      "year": 2026,
+      "published": "2026-12-02",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Speculative decoding (SD) speeds up LLM inference: a small model drafts several tokens, which the target model verifies in one pass. Speculating for mean throughput hides a cost: every request in a batch waits through the same decode step, so one request's draft tokens can lengthen the step for all, while only requests whose draft tokens are accepted are repaid. We call this shared cost the speculation externality: the step's latency beyond one autoregressive (AR) step, which generates one token per request. Acceptance varies across requests and over time, and requests with too few accepted draft tokens regress, running slower than under AR decoding. In one step with 112 requests, SGLang's default SD (SGL-SD) raises throughput 13% over AR decoding while 26% of requests regress. We introduce Cadence, a per-step controller that caps each request's delay, the time it loses compared with AR steps. Every step generates at least one token per request, so the most a step can add to any request's delay is its latency beyond one AR step, known before drafting. The caps therefore reduce to one allowed step latency, set by the request closest to its cap. Within this limit, an all-or-none floor makes every speculative step verify each request's first draft token whenever there is headroom for one per request. Cadence then fills the rest of each possible step within this limit with the draft tokens expected to add the most utility, using one offline acceptance curve, the same for every request, and runs the one that an operator's utility scores highest. On Qwen3-32B under high load (33.8 requests/s on average), Cadence raises throughput 1.30x over AR decoding and 1.26x over SGL-SD while cutting the regression rate, the share of requests that regress, from SGL-SD's 31.4% to 0.53%.",
+      "identifiers": [
+        "SemanticScholar:840ca160bfb58db85b171f20d57cb8a03ae522ca"
+      ],
+      "semantic_scholar_id": "840ca160bfb58db85b171f20d57cb8a03ae522ca",
+      "canonical_id": "arXiv:2612.04294",
+      "arxiv_id": "2612.04294",
+      "authors": [
+        "Swapnil Gandhi",
+        "Christos Kozyrakis"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Unwrite: Deleting Records from Linear Attention Memory without Replay",
+      "source_url": "https://arxiv.org/abs/2612.04321",
+      "year": 2026,
+      "published": "2026-12-02",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Deleting a record read at inference time is important for language model assistants when a user has entered wrong or sensitive information. Softmax attention can drop the keys and values of the record, but linear attention mixes every token into fixed-size recurrent states without per-token entries. We identify two limitations of the existing remedies: (i) replay reprocesses everything read after the record, and (ii) cheaper remedies subtract a difference saved when the record is read and miss the record's effect on later tokens. We propose Unwrite, which addresses both limitations by maintaining the record-free state alongside the model as it reads the text. Specifically, Unwrite runs the model on a copy of its state that skips the record and stores the difference between the two states at low rank. This copy reads every later token in the same forward pass as the model and thus captures the record's effect on these tokens. While needing neither the text nor a checkpoint, a single deletion is one addition that equals replay at full rank on purely recurrent models. Empirically, Unwrite matches replay on answers on three linear attention models and removes more of the record's effect than attention masking on a hybrid model. Since its extra work is done during reading, a deletion takes about 1.4 ms and is up to $739\\times$ faster than checkpoint replay on Gated DeltaNet 1.3B.",
+      "identifiers": [
+        "SemanticScholar:e80a9170fdd71593d0c230fe7db293935bbbff1c"
+      ],
+      "semantic_scholar_id": "e80a9170fdd71593d0c230fe7db293935bbbff1c",
+      "canonical_id": "arXiv:2612.04321",
+      "arxiv_id": "2612.04321",
+      "authors": [
+        "Yi-Hao Qiao",
+        "Si-Hao Hu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2612.02487",
+      "identity_tokens": [
+        "id:SemanticScholar:b2940eb953c5522a7e4c529835074643a15c7884",
+        "id:arXiv:2612.02487",
+        "title:write return reserve kv memory for multiuser cpu llm servers under a memory budget",
+        "url:https://arxiv.org/abs/2612.02487"
+      ],
+      "record": {
+        "title": "Write, Return, Reserve: KV Memory for Multi-User CPU LLM Servers under a Memory Budget",
+        "source_url": "https://arxiv.org/abs/2612.02487",
+        "year": 2026,
+        "published": "2026-11-27",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Memory limits how many requests a CPU language-model server can handle at once. llama.cpp commits its entire key-value (KV) cache before requests use it. Our kernel measurements identify start-up zero-filling and cache clearing as the cause. We adapt its multi-user server to commit pages on first write, return each finished request's pages to the kernel, and admit requests through an external proxy. The proxy reserves each request's maximum KV requirement, calculated from the model configuration, within a memory budget. In our tests, greedy output and perplexity match unmodified llama.cpp. For Qwen2.5-1.5B on identical requests with 16k context per slot and prompt caching disabled, unmodified llama.cpp uses 12.3 times as much peak memory. Across three sessions, we find no statistically detectable throughput difference (modified/unmodified ratio 0.996, 95% CI 0.92-1.08). Against unmodified llama.cpp running only the slots that fit and queueing other users, extra concurrency raises throughput 1.17-1.26x below CPU saturation. Once the CPU is saturated, throughput is similar. Requests start sooner, but each output token takes longer. We test 1-14B models on Intel and ARM. Of 199 outcomes predicted before testing, 179 match. We report every miss. Returning unused KV memory to the OS lets a CPU server handle more requests at once, but only improves throughput while the CPU has spare capacity.",
+        "identifiers": [
+          "SemanticScholar:b2940eb953c5522a7e4c529835074643a15c7884"
+        ],
+        "semantic_scholar_id": "b2940eb953c5522a7e4c529835074643a15c7884",
+        "canonical_id": "arXiv:2612.02487",
+        "arxiv_id": "2612.02487",
+        "authors": [
+          "Hariraam Kethisvarasuthan",
+          "S. Peiris"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 6,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.02874",
+      "identity_tokens": [
+        "id:SemanticScholar:42559afca28b79b1093e5aef721c14997a5a0211",
+        "id:arXiv:2612.02874",
+        "title:mlp cache a posthoc memorycompute tradeoff for transformer inference",
+        "url:https://arxiv.org/abs/2612.02874"
+      ],
+      "record": {
+        "title": "MLP Cache: A Post-Hoc Memory-Compute Trade-off for Transformer Inference",
+        "source_url": "https://arxiv.org/abs/2612.02874",
+        "year": 2026,
+        "published": "2026-12-01",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "MLPs impose substantial inference cost in Transformers by applying a full, high-capacity transformation to every token. Deployed workloads revisit recurring regions of the MLP input space, which creates an opportunity for compute reuse beyond exact-match caching. We introduce MLP Cache, a post-hoc cache that stores compact local predictors of a frozen MLP without retraining the backbone. The central challenge is to allocate limited memory across region scale and predictor capacity: broader regions cover more inputs but may require larger predictors, while finer regions are easier to approximate but require more entries. MLP Cache constructs a coarse-to-fine hierarchy using shared graph-spectral coordinates, whose signs define candidate regions and whose continuous values provide features for region-specific predictors. Tree dynamic programming selects region-predictor pairs to maximize workload coverage under memory and approximation-error budgets. On frozen Qwen3.5-9B, MLP Cache replaces 24-28% of MLP calls in the cached layers on MME-Coarse and MMStar-Coarse. A cached layer saves time when its hit rate times the time one hit saves exceeds its fixed cost of routing and lookup, so the gain is largest in batch-one decoding, where a hit skips the layer's weight reads. At batch one on an Apple M5 Pro, a cache that holds 1.2 GiB in memory makes decoding 1.20x faster with a 0.56-point change in MME-Coarse accuracy, and one that holds about 8 GiB makes it 1.38x faster at a cost of about 3 points; with this larger cache, decoding stays faster up to batch 8. On an A100, batch-one decoding is 1.09-1.15x faster against a baseline that runs each decode step as one CUDA graph. A controlled single-MLP benchmark shows that the gain grows with the size of the MLP. Project page: https://huzeyann.github.io/mlp-cache.html",
+        "identifiers": [
+          "SemanticScholar:42559afca28b79b1093e5aef721c14997a5a0211"
+        ],
+        "semantic_scholar_id": "42559afca28b79b1093e5aef721c14997a5a0211",
+        "canonical_id": "arXiv:2612.02874",
+        "arxiv_id": "2612.02874",
+        "authors": [
+          "Hu-Zheng Yang",
+          "Yi-Qiao Huang",
+          "Qing-Qiao Hu",
+          "Dong-Di Zhao",
+          "Jia-Xin Zhang",
+          "Di Fu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 2,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.02990",
+      "identity_tokens": [
+        "id:SemanticScholar:67fb9b1a1880ce212c6dca7afdfae9ad6847c315",
+        "id:arXiv:2612.02990",
+        "title:dla decomposed latent attention for looped language models",
+        "url:https://arxiv.org/abs/2612.02990"
+      ],
+      "record": {
+        "title": "DLA: Decomposed Latent Attention for Looped Language Models",
+        "source_url": "https://arxiv.org/abs/2612.02990",
+        "year": 2026,
+        "published": "2026-12-02",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Looped language models increase test-time computation by repeatedly applying shared Transformer layers, but storing key-value (KV) states from multiple loops introduces substantial inference memory overhead. We introduce Decomposed Latent Attention (DLA), which stores the full-dimensional mean across loops and compresses the remaining variation into low-dimensional contrast codes. Each loop reconstructs its historical KV states on demand. To address the discrepancy between parallel training and token-sequential inference, we further introduce DLA-SW, a sliding-window variant that retains exact KV states for recent tokens and completed compressed codes for distant history. When the training block fits within the window, block-parallel training preserves the cache dependencies of tokenwise decoding on the same prefix. DLA and DLA-SW are trained with the task loss only, without additional reconstruction supervision. We evaluate DLA and DLA-SW on Ouro-1.4B-Thinking and Huginn-3.5B across MATH-500, MBPP+, and QASPER using fixed cache hyperparameters. Averaged over these six settings, DLA reduces resident memory by 23.5% relative to LLA, while DLA-SW reduces by 15.2% relative to HLA. Across all twelve paired comparisons, the DLA variants improve task scores by 2.29 points on average.",
+        "identifiers": [
+          "SemanticScholar:67fb9b1a1880ce212c6dca7afdfae9ad6847c315"
+        ],
+        "semantic_scholar_id": "67fb9b1a1880ce212c6dca7afdfae9ad6847c315",
+        "canonical_id": "arXiv:2612.02990",
+        "arxiv_id": "2612.02990",
+        "authors": [
+          "Zhen-He Wu",
+          "Wei-Hua He",
+          "Xin-Lai Kang",
+          "Ya-Ping Jin",
+          "Hao-Yu Wang",
+          "Han-Lin Xu",
+          "Wei-Zhe Lin",
+          "Yong Dong",
+          "Yi-Hang Luo",
+          "Xian-Jie Wu",
+          "Yao-Yuan Wang",
+          "Jie Hu",
+          "Han-Ting Chen"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.03406",
+      "identity_tokens": [
+        "id:SemanticScholar:2387b7a66bfeb26ad6de0901dad32fb723bf42fc",
+        "id:arXiv:2612.03406",
+        "title:mabsparse accelerating mllm prefill via modalityaware balanced nm activation sparsity",
+        "url:https://arxiv.org/abs/2612.03406"
+      ],
+      "record": {
+        "title": "MAB-Sparse: Accelerating MLLM Prefill via Modality-Aware Balanced N:M Activation Sparsity",
+        "source_url": "https://arxiv.org/abs/2612.03406",
+        "year": 2026,
+        "published": "2026-12-02",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Multimodal large language models (MLLMs) process many visual and text tokens during prefill, making decoder linear layers a major inference bottleneck. N:M activation sparsity can reduce this cost, but existing methods overlook multimodal activation characteristics. Our work presents the first systematic study of N:M activation sparsity for MLLM prefill and identifies two key challenges: visual and text tokens rely on different important channels, and important channels compete for a fixed retention budget within local groups. To this end, we propose MAB-Sparse, a Modality-Aware Balanced N:M Activation Sparsity framework. First, Modality-aware Channel Reordering (MCR) combines modality-specific activation statistics with weight sensitivity to distribute important channels across local groups at three activation sites. Second, Head-aware Balanced Grouping (HBG) exploits head-level importance to construct stratified cross-head groups at shared within-head dimensions. Third, a fused CUDA packing kernel performs mapped reads, dynamic Top-$N$ selection, and sparse packing for direct sparse-GEMM execution. Experiments on four MLLMs and nine multimodal benchmarks show that MAB-Sparse better preserves performance than existing methods under 2:4, 4:8, and 8:16 sparsity, while achieving up to $1.62\\times$ decoder-prefill speedup.",
+        "identifiers": [
+          "SemanticScholar:2387b7a66bfeb26ad6de0901dad32fb723bf42fc"
+        ],
+        "semantic_scholar_id": "2387b7a66bfeb26ad6de0901dad32fb723bf42fc",
+        "canonical_id": "arXiv:2612.03406",
+        "arxiv_id": "2612.03406",
+        "authors": [
+          "Yao-Xin Yang",
+          "Peng Ye",
+          "Mao-Sen Zhao",
+          "Chen-Yu Huang",
+          "Xu-Dong Tan",
+          "Jia Hao",
+          "Tao Chen"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.04294",
+      "identity_tokens": [
+        "id:SemanticScholar:840ca160bfb58db85b171f20d57cb8a03ae522ca",
+        "id:arXiv:2612.04294",
+        "title:cadence regulating the speculation externality in llm serving",
+        "url:https://arxiv.org/abs/2612.04294"
+      ],
+      "record": {
+        "title": "Cadence: Regulating the Speculation Externality in LLM Serving",
+        "source_url": "https://arxiv.org/abs/2612.04294",
+        "year": 2026,
+        "published": "2026-12-02",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Speculative decoding (SD) speeds up LLM inference: a small model drafts several tokens, which the target model verifies in one pass. Speculating for mean throughput hides a cost: every request in a batch waits through the same decode step, so one request's draft tokens can lengthen the step for all, while only requests whose draft tokens are accepted are repaid. We call this shared cost the speculation externality: the step's latency beyond one autoregressive (AR) step, which generates one token per request. Acceptance varies across requests and over time, and requests with too few accepted draft tokens regress, running slower than under AR decoding. In one step with 112 requests, SGLang's default SD (SGL-SD) raises throughput 13% over AR decoding while 26% of requests regress. We introduce Cadence, a per-step controller that caps each request's delay, the time it loses compared with AR steps. Every step generates at least one token per request, so the most a step can add to any request's delay is its latency beyond one AR step, known before drafting. The caps therefore reduce to one allowed step latency, set by the request closest to its cap. Within this limit, an all-or-none floor makes every speculative step verify each request's first draft token whenever there is headroom for one per request. Cadence then fills the rest of each possible step within this limit with the draft tokens expected to add the most utility, using one offline acceptance curve, the same for every request, and runs the one that an operator's utility scores highest. On Qwen3-32B under high load (33.8 requests/s on average), Cadence raises throughput 1.30x over AR decoding and 1.26x over SGL-SD while cutting the regression rate, the share of requests that regress, from SGL-SD's 31.4% to 0.53%.",
+        "identifiers": [
+          "SemanticScholar:840ca160bfb58db85b171f20d57cb8a03ae522ca"
+        ],
+        "semantic_scholar_id": "840ca160bfb58db85b171f20d57cb8a03ae522ca",
+        "canonical_id": "arXiv:2612.04294",
+        "arxiv_id": "2612.04294",
+        "authors": [
+          "Swapnil Gandhi",
+          "Christos Kozyrakis"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.04321",
+      "identity_tokens": [
+        "id:SemanticScholar:e80a9170fdd71593d0c230fe7db293935bbbff1c",
+        "id:arXiv:2612.04321",
+        "title:unwrite deleting records from linear attention memory without replay",
+        "url:https://arxiv.org/abs/2612.04321"
+      ],
+      "record": {
+        "title": "Unwrite: Deleting Records from Linear Attention Memory without Replay",
+        "source_url": "https://arxiv.org/abs/2612.04321",
+        "year": 2026,
+        "published": "2026-12-02",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Deleting a record read at inference time is important for language model assistants when a user has entered wrong or sensitive information. Softmax attention can drop the keys and values of the record, but linear attention mixes every token into fixed-size recurrent states without per-token entries. We identify two limitations of the existing remedies: (i) replay reprocesses everything read after the record, and (ii) cheaper remedies subtract a difference saved when the record is read and miss the record's effect on later tokens. We propose Unwrite, which addresses both limitations by maintaining the record-free state alongside the model as it reads the text. Specifically, Unwrite runs the model on a copy of its state that skips the record and stores the difference between the two states at low rank. This copy reads every later token in the same forward pass as the model and thus captures the record's effect on these tokens. While needing neither the text nor a checkpoint, a single deletion is one addition that equals replay at full rank on purely recurrent models. Empirically, Unwrite matches replay on answers on three linear attention models and removes more of the record's effect than attention masking on a hybrid model. Since its extra work is done during reading, a deletion takes about 1.4 ms and is up to $739\\times$ faster than checkpoint replay on Gated DeltaNet 1.3B.",
+        "identifiers": [
+          "SemanticScholar:e80a9170fdd71593d0c230fe7db293935bbbff1c"
+        ],
+        "semantic_scholar_id": "e80a9170fdd71593d0c230fe7db293935bbbff1c",
+        "canonical_id": "arXiv:2612.04321",
+        "arxiv_id": "2612.04321",
+        "authors": [
+          "Yi-Hao Qiao",
+          "Si-Hao Hu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:29f3a66c4a3935276924b13bfc4e32de2dfa85194e886a6a678855d1f53c2a2b",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
