@@ -1,0 +1,410 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261204-w01-c06",
+ "reference_main_sha": "14983efeb160c8e05e8933aada6088d3e140370c",
+ "record_count": 25,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2408.00365",
+   "identity_tokens": [
+    "arXiv:2408.00365",
+    "https://arxiv.org/abs/2408.00365"
+   ],
+   "title": "Multimodal Fusion and Coherence Modeling for Video Topic Segmentation",
+   "reason": "動画トピック分割（VTS）に対しクロスアテンションとMoEによるマルチモーダル融合と対照学習によるコヒーレンスモデル化を提案するが、対象は講義動画の話題境界検出という動画理解タスクであり、LLM推論の実行・サービング効率への技術的貢献は要旨に確認できない。",
+   "source_url": "https://arxiv.org/abs/2408.00365",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T07:30:00+09:00",
+   "last_checked_at": "2026-12-04T07:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 151
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2411.09694",
+   "identity_tokens": [
+    "arXiv:2411.09694",
+    "https://arxiv.org/abs/2411.09694"
+   ],
+   "title": "A Bayesian Optimization Approach to Machine Translation Reranking",
+   "reason": "機械翻訳のリランキングをベイズ最適化として定式化し、スコアリングする候補を探索・活用のバランスで選ぶことで評価回数を180回から70回へ減らすが、対象は翻訳候補の品質スコアリング削減というアルゴリズム的工夫であり、LLM推論システムの実行基盤への貢献は間接的で薄い。",
+   "source_url": "https://arxiv.org/abs/2411.09694",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T07:30:00+09:00",
+   "last_checked_at": "2026-12-04T07:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 152
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2501.15219",
+   "identity_tokens": [
+    "arXiv:2501.15219",
+    "https://arxiv.org/abs/2501.15219"
+   ],
+   "title": "Faster Machine Translation Ensembling with Reinforcement Learning and Competitive Correction",
+   "reason": "SmartGenは強化学習（DQN）で候補選択ブロックを改善し少数のNMTモデルだけを融合ブロックへ渡すことで、全候補モデル推論のΩ(L)オーバーヘッドを下げるが、対象はニューラル機械翻訳アンサンブルの品質・コスト調整であり、LLMサービングやデコード基盤への直接の機構は示されていない。",
+   "source_url": "https://arxiv.org/abs/2501.15219",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T07:30:00+09:00",
+   "last_checked_at": "2026-12-04T07:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 153
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2506.16787",
+   "identity_tokens": [
+    "arXiv:2506.16787",
+    "https://arxiv.org/abs/2506.16787"
+   ],
+   "title": "Revisiting LoRA through the Lens of Parameter Redundancy: Spectral Encoding Helps",
+   "reason": "SeLoRAはLoRAのパラメータ冗長性を密度の観点で分析し、スペクトル基底による再パラメータ化でファインチューニングの表現力を保ちながらパラメータを減らす手法であり、対象は学習・適応過程そのもので、推論時の実行効率やサービングへの具体的適用は要旨に確認できない。",
+   "source_url": "https://arxiv.org/abs/2506.16787",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T07:30:00+09:00",
+   "last_checked_at": "2026-12-04T07:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 154
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2511.12429",
+   "identity_tokens": [
+    "arXiv:2511.12429",
+    "https://arxiv.org/abs/2511.12429"
+   ],
+   "title": "Tailored Primitive Initialization is the Secret Key to Reinforcement Learning",
+   "reason": "TailorはLLMの強化学習に先立ち、多様で高品質な推論プリミティブを自動発見・収集して初期化するファインチューニングパイプラインであり、狙いはRL学習のサンプル効率と安定性の改善であって、推論システムの実行・配信機構への貢献ではない。",
+   "source_url": "https://arxiv.org/abs/2511.12429",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T07:30:00+09:00",
+   "last_checked_at": "2026-12-04T07:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 156
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1007/s42514-024-00200-3",
+   "identity_tokens": [
+    "DOI:10.1007/s42514-024-00200-3",
+    "https://doi.org/10.1007/s42514-024-00200-3"
+   ],
+   "title": "Optimizing depthwise separable convolution on DCU",
+   "reason": "DCUアクセラレータ上で深さ方向分離畳み込みのカーネルを行データ再利用と動的タイリングで最適化しMIOpenを上回る性能を示すカーネル最適化だが、対象はCNN系畳み込み演算の移植・高速化であり、LLM推論に特化したメモリ階層やサービング機構は要旨に具体化されていない。",
+   "source_url": "https://doi.org/10.1007/s42514-024-00200-3",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T07:30:00+09:00",
+   "last_checked_at": "2026-12-04T07:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 157
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.18653/v1/2026.acl-long.1775",
+   "identity_tokens": [
+    "DOI:10.18653/v1/2026.acl-long.1775",
+    "https://doi.org/10.18653/v1/2026.acl-long.1775"
+   ],
+   "title": "When Efficiency Becomes a Vulnerability: Computational Cost Attacks on WebAgents",
+   "reason": "CostBombはWebページへの悪意あるプロンプト注入でWebAgentに不要な長推論をさせ計算コストを増やすComputational Cost Attacksを生成・選択する攻撃枠組みであり、推論コストという観点には関係するが、主目的はエージェントの脆弱性実証と防御の必要性の指摘で、推論システムの効率化技術ではない。",
+   "source_url": "https://doi.org/10.18653/v1/2026.acl-long.1775",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T07:30:00+09:00",
+   "last_checked_at": "2026-12-04T07:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 160
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.52202/079017-4244",
+   "identity_tokens": [
+    "DOI:10.52202/079017-4244",
+    "https://doi.org/10.52202/079017-4244"
+   ],
+   "title": "Any2Policy: Learning Visuomotor Policy with Any-Modality",
+   "reason": "Any2Policyはテキスト・音声・画像・点群など任意モダリティの指示と観測を受け付ける汎用モダリティネットワークを方策ネットワークへ接続するロボット学習システムであり、30種のロボットタスクで評価される身体化エージェントの研究で、LLM推論システムへの貢献はない。",
+   "source_url": "https://doi.org/10.52202/079017-4244",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T07:30:00+09:00",
+   "last_checked_at": "2026-12-04T07:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 162
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2303.09663",
+   "identity_tokens": [
+    "arXiv:2303.09663",
+    "https://arxiv.org/abs/2303.09663"
+   ],
+   "title": "Efficient Computation Sharing for Multi-Task Visual Scene Understanding",
+   "reason": "個別学習した単一タスクTransformer間で活性化とパラメータを共有し、NYUD-v2等の視覚シーン理解で計算・保存コストを下げつつ精度を保つ枠組みだが、対象はマルチタスク視覚認識であり、LLM推論の実行基盤や言語モデルサービングへの適用は確認できない。",
+   "source_url": "https://arxiv.org/abs/2303.09663",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T07:30:00+09:00",
+   "last_checked_at": "2026-12-04T07:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 163
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2401.00028",
+   "identity_tokens": [
+    "arXiv:2401.00028",
+    "https://arxiv.org/abs/2401.00028"
+   ],
+   "title": "An Empirical Study of Scaling Law for OCR",
+   "reason": "OCRにおけるモデルサイズ・データ量・計算量と性能の冪乗則を実証し、REBU-Synデータセットとシーンテキスト認識モデルでSOTA精度を示す研究であり、対象は文字認識モデルの学習スケーリングと精度であって、LLM推論システムの効率化ではない。",
+   "source_url": "https://arxiv.org/abs/2401.00028",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T07:30:00+09:00",
+   "last_checked_at": "2026-12-04T07:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 164
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2403.14628",
+   "identity_tokens": [
+    "arXiv:2403.14628",
+    "https://arxiv.org/abs/2403.14628"
+   ],
+   "title": "Zero-Shot Multi-object Scene Completion",
+   "reason": "OctMAEはOctree U-Netと潜在3D MAEで単一RGB-D画像から複数物体の完全形状を復元し、遮蔽マスキングで実行時間とメモリを改善するが、対象は3Dシーン補完という視覚タスクであり、LLM推論システムへの技術的貢献は要旨にない。",
+   "source_url": "https://arxiv.org/abs/2403.14628",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T07:30:00+09:00",
+   "last_checked_at": "2026-12-04T07:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 165
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2405.17139",
+   "identity_tokens": [
+    "arXiv:2405.17139",
+    "https://arxiv.org/abs/2405.17139"
+   ],
+   "title": "Synergy and Diversity in CLIP: Enhancing Performance Through Adaptive Backbone Ensembling",
+   "reason": "CLIP学習済みの異なる視覚バックボーン間の表現差と相補性を分析し、クラス当たり最小1例で適応的にアンサンブルして分類精度を最大39.1%上げる手法だが、対象は画像分類の精度向上であり、推論コスト削減やLLM推論基盤を目的としていない。",
+   "source_url": "https://arxiv.org/abs/2405.17139",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T07:30:00+09:00",
+   "last_checked_at": "2026-12-04T07:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 166
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2406.05045",
+   "identity_tokens": [
+    "arXiv:2406.05045",
+    "https://arxiv.org/abs/2406.05045"
+   ],
+   "title": "A Tensor Decomposition Perspective on Second-order RNNs",
+   "reason": "2次RNNのパラメータテンソルをCP分解でパラメータ化したCPRNNについて、ランクと隠れ次元が容量へ与える影響を理論・Penn Treebank実験で分析する研究であり、対象はRNN系列モデルの表現力の理論解析で、LLM推論システムの実行効率への貢献は示されていない。",
+   "source_url": "https://arxiv.org/abs/2406.05045",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T07:30:00+09:00",
+   "last_checked_at": "2026-12-04T07:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 167
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2409.19014",
+   "identity_tokens": [
+    "arXiv:2409.19014",
+    "https://arxiv.org/abs/2409.19014"
+   ],
+   "title": "FLEX: Expert-level False-Less EXecution Metric for Reliable Text-to-SQL Benchmark",
+   "reason": "FLEXはExecution Accuracyの偽陽性・偽陰性を減らすためLLMに専門家水準のSQL評価を模倣させるText-to-SQLベンチマークの評価指標であり、対象は生成SQLの正確さの測定方法であって、LLM推論の速度・メモリ・サービング機構を扱うものではない。",
+   "source_url": "https://arxiv.org/abs/2409.19014",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T07:30:00+09:00",
+   "last_checked_at": "2026-12-04T07:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 168
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2505.19656",
+   "identity_tokens": [
+    "arXiv:2505.19656",
+    "https://arxiv.org/abs/2505.19656"
+   ],
+   "title": "ReDDiT: Rehashing Noise for Discrete Visual Generation",
+   "reason": "ReDDiTは離散拡散Transformerの吸収状態ノイズを多重インデックス破損で再ハッシュ化し、視覚生成の多様性と品質（gFID 6.18→1.61）を改善する手法であり、対象は離散視覚生成モデルのサンプリング品質で、LLM推論システムへの貢献は確認できない。",
+   "source_url": "https://arxiv.org/abs/2505.19656",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T07:30:00+09:00",
+   "last_checked_at": "2026-12-04T07:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 169
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2506.08972",
+   "identity_tokens": [
+    "arXiv:2506.08972",
+    "https://arxiv.org/abs/2506.08972"
+   ],
+   "title": "Atomic-to-Compositional Generalization for Mobile Agents with A New Benchmark and Scheduling System",
+   "reason": "UI-NEXUSベンチマークと、長期間タスクを自己完結な原子サブタスクへ動的分解するAGENT-NEXUSスケジューリングを提案し、推論オーバーヘッドを大きく増やさず成功率を24〜40%上げるが、スケジューリングの対象はモバイルエージェントのタスク実行計画であり、LLM推論基盤のスケジューリング機構ではないため貢献は薄い。",
+   "source_url": "https://arxiv.org/abs/2506.08972",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T07:30:00+09:00",
+   "last_checked_at": "2026-12-04T07:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 170
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.06217",
+   "identity_tokens": [
+    "arXiv:2510.06217",
+    "https://arxiv.org/abs/2510.06217"
+   ],
+   "title": "TaTToo: Tool-Grounded Thinking PRM for Test-Time Scaling in Tabular Reasoning",
+   "reason": "TaTTooは表推論向けにツール検証を組み込んだプロセス報酬モデル（PRM）をSFTとRLで学習し、テスト時スケーリング下で下流ポリシーを改善するが、対象は表推論の報酬監督と推論品質であり、推論システムのスループットやコストを下げる実行機構ではない。",
+   "source_url": "https://arxiv.org/abs/2510.06217",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T07:30:00+09:00",
+   "last_checked_at": "2026-12-04T07:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 171
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.18281",
+   "identity_tokens": [
+    "arXiv:2510.18281",
+    "https://arxiv.org/abs/2510.18281"
+   ],
+   "title": "Online Time Series Forecasting with Theoretical Guarantees",
+   "reason": "TOTは分布シフト下のオンライン時系列予測について、潜在変数の供給がベイズリスクを締める理論保証と、時間デコーダとノイズ推定器によるモデル非依存ブループリントを与える研究であり、対象は時系列予測の理論と精度で、LLM推論システムとは無関係である。",
+   "source_url": "https://arxiv.org/abs/2510.18281",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T07:30:00+09:00",
+   "last_checked_at": "2026-12-04T07:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 172
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1007/s11227-025-07066-4",
+   "identity_tokens": [
+    "DOI:10.1007/s11227-025-07066-4",
+    "https://doi.org/10.1007/s11227-025-07066-4"
+   ],
+   "title": "PointUltra: ultra-efficient mamba framework for transformative point cloud analysis",
+   "reason": "PointUltraはTransformerの二次計算量を避けるためMambaベースのハイブリッド枠組みで点群解析を行う研究であり、線形時間の状態空間モデルを使うものの対象は3D点群の分類・理解タスクであって、LLM推論のメモリやサービング効率を扱うものではない。",
+   "source_url": "https://doi.org/10.1007/s11227-025-07066-4",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T07:30:00+09:00",
+   "last_checked_at": "2026-12-04T07:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 173
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/JIOT.2025.3554008",
+   "identity_tokens": [
+    "DOI:10.1109/JIOT.2025.3554008",
+    "https://doi.org/10.1109/JIOT.2025.3554008"
+   ],
+   "title": "Lightweight Hybrid Device Identification for IoT Applications",
+   "reason": "LHDIは生トラフィックのハイブリッド表現と軽量モデルでエッジ側IoTデバイス識別を行う手法であり、ネットワーク遅延と計算コストへの配慮はあるが、対象はIoTデバイス識別というネットワーク管理タスクで、LLM推論システムへの貢献は確認できない。",
+   "source_url": "https://doi.org/10.1109/JIOT.2025.3554008",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T07:30:00+09:00",
+   "last_checked_at": "2026-12-04T07:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 174
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3785665",
+   "identity_tokens": [
+    "DOI:10.1145/3785665",
+    "https://doi.org/10.1145/3785665"
+   ],
+   "title": "Adversarial Machine Learning in IoT Security: A Comprehensive Survey",
+   "reason": "IoTセキュリティにおける敵対的機械学習を侵入検知システム中心に総合分析するサーベイであり、MITRE ATT&CKに基づく攻撃枠組みやリソース制約下の課題を整理するが、対象はIoTセキュリティ分野であり、LLM推論システムの技術的貢献を提示するものではない。",
+   "source_url": "https://doi.org/10.1145/3785665",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T07:30:00+09:00",
+   "last_checked_at": "2026-12-04T07:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 176
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.48550/arXiv.2309.08918",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2309.08918",
+    "https://doi.org/10.48550/arXiv.2309.08918"
+   ],
+   "title": "Exploration of TPUs for AI Applications",
+   "reason": "Cloud/Edge TPUのアーキテクチャ、コンパイル技術、他チップとの性能比較を概観する探索的サーベイであり、AIアクセラレータ一般の推論ハードウェアには関係するが、LLM推論に特化した新しい実行機構や定量的なサービング改善は提示されておらず貢献は薄い。",
+   "source_url": "https://doi.org/10.48550/arXiv.2309.08918",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T07:30:00+09:00",
+   "last_checked_at": "2026-12-04T07:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 177
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:0f9973068b0d06d1b959bb565ec476cf1748b7c5",
+   "identity_tokens": [
+    "SemanticScholar:0f9973068b0d06d1b959bb565ec476cf1748b7c5",
+    "https://www.semanticscholar.org/paper/0f9973068b0d06d1b959bb565ec476cf1748b7c5"
+   ],
+   "title": "Table-based Fact Verification with Self-labeled Keypoint Alignment",
+   "reason": "LKAは表ベース事実検証で文と表の証拠相関を捉える自己ラベル付きキーポイント整列モデルであり、双方向整列モジュールとMoEブロックで分類精度を狙うが、対象はTABFACT等の事実検証タスクの精度であり、LLM推論システムの実行効率への貢献はない。",
+   "source_url": "https://www.semanticscholar.org/paper/0f9973068b0d06d1b959bb565ec476cf1748b7c5",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T07:30:00+09:00",
+   "last_checked_at": "2026-12-04T07:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 178
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2110.08554",
+   "identity_tokens": [
+    "arXiv:2110.08554",
+    "https://arxiv.org/abs/2110.08554"
+   ],
+   "title": "PAGnol: An Extra-Large French Generative Model",
+   "reason": "PAGnolはスケーリング則を用いてフランス語GPTモデル群（最大1.5B）を事前学習し、フランス語タスクでの性能とデータ品質の影響を報告するモデル開発研究であり、対象は事前学習とモデル公開であって推論システムの機構ではない。",
+   "source_url": "https://arxiv.org/abs/2110.08554",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T07:30:00+09:00",
+   "last_checked_at": "2026-12-04T07:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 179
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2211.05975",
+   "identity_tokens": [
+    "arXiv:2211.05975",
+    "https://arxiv.org/abs/2211.05975"
+   ],
+   "title": "From RDMA to RDCA: Toward High-Speed Last Mile of Data Center Networks Using Remote Direct Cache Access",
+   "reason": "LamdaはRDMAネットワークでホストメモリ帯域競合を避けるため受信データをCPUキャッシュで処理し分散ストレージのスループットを上げるデータセンターネットワークシステムだが、対象は分散ストレージとHPC通信であり、LLM推論のデータ移動やサービングへの適用は要旨に示されていない。",
+   "source_url": "https://arxiv.org/abs/2211.05975",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T07:30:00+09:00",
+   "last_checked_at": "2026-12-04T07:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 180
+  }
+ ]
+}

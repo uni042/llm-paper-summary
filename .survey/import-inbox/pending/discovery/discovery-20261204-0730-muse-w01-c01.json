@@ -1,0 +1,170 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261204-w01-c01",
+ "reference_main_sha": "14983efeb160c8e05e8933aada6088d3e140370c",
+ "record_count": 10,
+ "records": [
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1145/3820171.3806875",
+   "identity_tokens": [
+    "DOI:10.1145/3820171.3806875",
+    "https://doi.org/10.1145/3820171.3806875"
+   ],
+   "title": "SageServe: Optimizing LLM Serving on Cloud Data Centers with Forecast Aware Auto-Scaling",
+   "reason": "SageServeはクラウドデータセンター上のLLMサービングを対象に、トラフィック予測とILPで短期のリクエストルーティングと長期のGPU VMスケーリング・モデル配置を同時最適化し、予測awareなオートスケーリングという直接のサービング基盤貢献がabstractで確認できるためaccept。",
+   "source_url": "https://doi.org/10.1145/3820171.3806875",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T07:30:00+09:00",
+   "last_checked_at": "2026-12-04T07:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 1
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "SemanticScholar:26737389fd1c3ab8d0a5c9157c64be732c4684bd",
+   "identity_tokens": [
+    "SemanticScholar:26737389fd1c3ab8d0a5c9157c64be732c4684bd",
+    "https://www.semanticscholar.org/paper/26737389fd1c3ab8d0a5c9157c64be732c4684bd"
+   ],
+   "title": "BALANCE: Hybrid Autoregressive-Speculative LLM Inference in Wireless Edge Networks",
+   "reason": "BALANCEは無線エッジでのLLM推論を対象に、自己回帰デコードと投機的デコードを同一エッジサーバで併用し、ユーザ受付と計算資源配分を遅延・メモリ制約の下で共同決定するハイブリッド推論フレームワークであり、推論システムへの直接貢献が確認できるためaccept。",
+   "source_url": "https://www.semanticscholar.org/paper/26737389fd1c3ab8d0a5c9157c64be732c4684bd",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T07:30:00+09:00",
+   "last_checked_at": "2026-12-04T07:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 3
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1016/j.future.2026.108735",
+   "identity_tokens": [
+    "DOI:10.1016/j.future.2026.108735",
+    "https://doi.org/10.1016/j.future.2026.108735"
+   ],
+   "title": "Data-driven optimization of GPU efficiency for distributed LLM-adapter serving",
+   "reason": "本論文は分散LLMアダプタサービングを対象に、デジタルツインと蒸留した性能予測モデルでGPUごとの最大スループットを推定し、必要GPU数を最小化するアダプタ配置を貪欲に求める手法であり、サービングの資源効率への直接貢献が確認できるためaccept。",
+   "source_url": "https://doi.org/10.1016/j.future.2026.108735",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T07:30:00+09:00",
+   "last_checked_at": "2026-12-04T07:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 4
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.18653/v1/2024.acl-long.270",
+   "identity_tokens": [
+    "DOI:10.18653/v1/2024.acl-long.270",
+    "https://doi.org/10.18653/v1/2024.acl-long.270"
+   ],
+   "title": "RelayAttention for Efficient Large Language Model Serving with Long System Prompts",
+   "reason": "RelayAttentionは長いシステムプロンプトを共有するLLMサービングを対象に、バッチ内各リクエストで重複していたシステムプロンプトのKV隠れ状態のDRAM読み出しを1回に削減する注意機構の再定式化であり、推論メモリI/Oへの直接貢献が確認できるためaccept。",
+   "source_url": "https://doi.org/10.18653/v1/2024.acl-long.270",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T07:30:00+09:00",
+   "last_checked_at": "2026-12-04T07:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 6
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "SemanticScholar:1e09ef02e0b8ce7d60e0c1ca2592bdec03877761",
+   "identity_tokens": [
+    "SemanticScholar:1e09ef02e0b8ce7d60e0c1ca2592bdec03877761",
+    "https://www.semanticscholar.org/paper/1e09ef02e0b8ce7d60e0c1ca2592bdec03877761"
+   ],
+   "title": "Eﬀicient One-shot Compression via Low-Rank Local Feature Distillation",
+   "reason": "LillamaはLLMの構造化プルーニングを対象に、重みではなく活性化が低ランクである観測に基づき、SVD初期化と教師・生徒活性化の局所蒸留でワンショット圧縮後の精度回復学習を不要化する圧縮手法であり、推論向けモデル圧縮への直接貢献が確認できるためaccept。",
+   "source_url": "https://www.semanticscholar.org/paper/1e09ef02e0b8ce7d60e0c1ca2592bdec03877761",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T07:30:00+09:00",
+   "last_checked_at": "2026-12-04T07:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 7
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:df1a50ea44b44e49744c995f5e67686ec681c513",
+   "identity_tokens": [
+    "SemanticScholar:df1a50ea44b44e49744c995f5e67686ec681c513",
+    "https://www.semanticscholar.org/paper/df1a50ea44b44e49744c995f5e67686ec681c513"
+   ],
+   "title": "GTR: Graph-Table-RAG for Cross-Table Question Answering",
+   "reason": "GTRは複数テーブルに分散した知識への質問応答を対象に、テーブル群を異種グラフ化し階層的検索とグラフawareプロンプティングでLLMの表推論精度を上げるRAGフレームワークとベンチマークの提案であり、推論システムの効率・実行機構への技術的貢献はabstractに確認できないためunrelated。",
+   "source_url": "https://www.semanticscholar.org/paper/df1a50ea44b44e49744c995f5e67686ec681c513",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T07:30:00+09:00",
+   "last_checked_at": "2026-12-04T07:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 16
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1109/LCA.2026.3679449",
+   "identity_tokens": [
+    "DOI:10.1109/LCA.2026.3679449",
+    "https://doi.org/10.1109/LCA.2026.3679449"
+   ],
+   "title": "Xami: Expert-Aware Adaptive Compression for Mixture-of-Experts on Sparse Tensor Cores",
+   "reason": "XamiはMoEモデルの全エキスパート保持によるメモリ過大を対象に、層ごとの活性化分布をプロファイルして頻出エキスパートは高忠実・低頻度エキスパートは強圧縮とする専門家aware適応圧縮を2:4スパーステンソルコア実行と両立させる手法であり、MoE推論への直接貢献が確認できるためaccept。",
+   "source_url": "https://doi.org/10.1109/LCA.2026.3679449",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T07:30:00+09:00",
+   "last_checked_at": "2026-12-04T07:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 22
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "SemanticScholar:3bc3677edfc4b601977157a74750b290826c2331",
+   "identity_tokens": [
+    "SemanticScholar:3bc3677edfc4b601977157a74750b290826c2331",
+    "https://www.semanticscholar.org/paper/3bc3677edfc4b601977157a74750b290826c2331"
+   ],
+   "title": "LLM Inference Optimization",
+   "reason": "本論文はLLM推論のプロンプトキャッシングを対象に、会話長の異質性を無視するLRUがテールレイテンシで劣化する問題へ、将来ターンに影響しにくいエントリを優先的に追い出すTail-Optimized LRUでKVキャッシュ容量を再配分する方策を提案しており、キャッシュ方策への直接貢献が確認できるためaccept。",
+   "source_url": "https://www.semanticscholar.org/paper/3bc3677edfc4b601977157a74750b290826c2331",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T07:30:00+09:00",
+   "last_checked_at": "2026-12-04T07:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 23
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2603.19338",
+   "identity_tokens": [
+    "arXiv:2603.19338",
+    "https://arxiv.org/abs/2603.19338"
+   ],
+   "title": "DAPA: Distribution Aware Piecewise Activation Functions for On-Device Transformer Inference and Training",
+   "reason": "DAPAはオンデバイスTransformer推論を対象に、活性化前のデータ分布に応じて非一様な区分近似を割り当て分布重み付きMSEで量子化するハードウェアフレンドリーな活性化関数であり、HLS実装でGELU計算16倍高速化とDSP使用量削減を示す推論ハードウェアへの直接貢献が確認できるためaccept。",
+   "source_url": "https://arxiv.org/abs/2603.19338",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T07:30:00+09:00",
+   "last_checked_at": "2026-12-04T07:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 24
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1016/j.physa.2025.131085",
+   "identity_tokens": [
+    "DOI:10.1016/j.physa.2025.131085",
+    "https://doi.org/10.1016/j.physa.2025.131085"
+   ],
+   "title": "Free energy of neural network can predict accuracy after pruning",
+   "reason": "本論文は重みプルーニングの水準選択を対象に、ネットワークの自由エネルギーから最適プルーニング閾値を高速に推定する熱力学的分析を提案するが、対象はMLPやCNNを含む汎用分類モデルで、高速化されるのは閾値探索自体でありLLM推論システムへの具体的適用が薄いためborderline。",
+   "source_url": "https://doi.org/10.1016/j.physa.2025.131085",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T07:30:00+09:00",
+   "last_checked_at": "2026-12-04T07:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 30
+  }
+ ]
+}
