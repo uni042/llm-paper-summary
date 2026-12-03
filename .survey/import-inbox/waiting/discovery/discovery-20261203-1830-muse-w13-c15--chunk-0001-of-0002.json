@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261203-w13-c15::chunk-0001-of-0002",
+  "reference_main_sha": "86ef578d4279be01555a01ccee9b9a67930dc59b",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.17596",
+      "identity_tokens": [
+        "arXiv:2601.17596",
+        "https://arxiv.org/abs/2601.17596"
+      ],
+      "title": "Learning to Ideate for Machine Learning Engineering Agents",
+      "reason": "MLEエージェントの着想役と実装役を分離しMLE-Benchで性能を上げる枠組みであり、LLMの推論・サービング機構そのものへの技術的貢献はabstractに示されていないため対象外である。",
+      "source_url": "https://arxiv.org/abs/2601.17596",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 383
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.18285",
+      "identity_tokens": [
+        "arXiv:2601.18285",
+        "https://arxiv.org/abs/2601.18285"
+      ],
+      "title": "U-Fold: Dynamic Intent-Aware Context Folding for User-Centric Agents",
+      "reason": "ユーザー中心対話で意図を追跡しながら対話履歴とツールログを要約・折り畳む文脈管理手法であり、文脈長制約への対処として推論運用に関連するが、KVキャッシュやサービング機構の具体的な提案ではないため境界域とする。",
+      "source_url": "https://arxiv.org/abs/2601.18285",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 383
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.13606",
+      "identity_tokens": [
+        "arXiv:2601.13606",
+        "https://arxiv.org/abs/2601.13606"
+      ],
+      "title": "ChartVerse: Scaling Chart Reasoning via Reliable Programmatic Synthesis from Scratch",
+      "reason": "図表推論用VLMの学習データをプログラム合成で生成するChartVerseとSFT・RL用データセットの構築が主題であり、推論システムの高速化やサービング改善への直接の貢献は確認できないため対象外である。",
+      "source_url": "https://arxiv.org/abs/2601.13606",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 384
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.03447",
+      "identity_tokens": [
+        "arXiv:2603.03447",
+        "https://arxiv.org/abs/2603.03447"
+      ],
+      "title": "Proact-VL: A Proactive VideoLLM for Real-Time AI Companions",
+      "reason": "ストリーミング入力下での低遅延推論と応答タイミング判断を掲げるリアルタイム対話エージェント枠組みであり、実時間推論に関連するが、遅延削減の具体的な推論機構や計測がabstractでは不明確なため境界域とする。",
+      "source_url": "https://arxiv.org/abs/2603.03447",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 384
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.28069",
+      "identity_tokens": [
+        "arXiv:2603.28069",
+        "https://arxiv.org/abs/2603.28069"
+      ],
+      "title": "MolmoPoint: Better Pointing for VLMs with Grounding Tokens",
+      "reason": "VLMが座標テキストの代わりに視覚トークンを直接選択してポインティングする精度向上手法であり、対象は視覚グラウンディング能力であってLLM推論システムの効率や基盤への貢献ではないため対象外である。",
+      "source_url": "https://arxiv.org/abs/2603.28069",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 384
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.12539",
+      "identity_tokens": [
+        "arXiv:2601.12539",
+        "https://arxiv.org/abs/2601.12539"
+      ],
+      "title": "MemeLens: Multilingual Multitask VLMs for Memes",
+      "reason": "ミーム理解のための多言語・マルチタスクVLMと38データセットの統合分析が主題であり、異分野のコンテンツ理解タスクであって推論・サービング技術への直接の貢献はないため対象外である。",
+      "source_url": "https://arxiv.org/abs/2601.12539",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 385
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.08783",
+      "identity_tokens": [
+        "arXiv:2602.08783",
+        "https://arxiv.org/abs/2602.08783"
+      ],
+      "title": "Dynamics Within Latent Chain-of-Thought: An Empirical Study of Causal Structure",
+      "reason": "潜在的思考連鎖を構造的因果モデルで介入分析する解釈可能性の実証研究であり、推論過程の分析に留まり、デコードやサービングを改善する具体的なシステム提案はabstractにないため対象外である。",
+      "source_url": "https://arxiv.org/abs/2602.08783",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 385
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.13949",
+      "identity_tokens": [
+        "arXiv:2602.13949",
+        "https://arxiv.org/abs/2602.13949"
+      ],
+      "title": "Experiential Reinforcement Learning",
+      "reason": "環境フィードバックへの内省を強化学習の学習過程へ組み込むExperiential RLという学習パラダイムであり、展開時の追加推論コストなしを謳うものの主題は学習手法であって推論システムではないため対象外である。",
+      "source_url": "https://arxiv.org/abs/2602.13949",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 385
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.11931",
+      "identity_tokens": [
+        "arXiv:2602.11931",
+        "https://arxiv.org/abs/2602.11931"
+      ],
+      "title": "AdaptEvolve: Improving Efficiency of Evolutionary AI Agents through Adaptive Model Selection",
+      "reason": "進化的精緻化の各生成ステップで生成信頼度に基づきLLMを動的に選択し推論コストを平均37.9%削減すると報告しており、推論時のモデル選択・ルーティングに関連するが、対象が進化型エージェント運用に限られるため境界域とする。",
+      "source_url": "https://arxiv.org/abs/2602.11931",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 386
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.20683",
+      "identity_tokens": [
+        "arXiv:2606.20683",
+        "https://arxiv.org/abs/2606.20683"
+      ],
+      "title": "From Question Answering to Task Completion: A Survey on Agent System and Harness Design",
+      "reason": "LLMエージェントを基盤モデルと実行ハーネスの結合として論じるサーベイであり、ハーネスの責務分解は含むもののLLM推論システム自体の技術や計測を主題とするものではないため対象外である。",
+      "source_url": "https://arxiv.org/abs/2606.20683",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 386
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.02927",
+      "identity_tokens": [
+        "arXiv:2607.02927",
+        "https://arxiv.org/abs/2607.02927"
+      ],
+      "title": "VideoSearcher: Empowering Video Deep Research with Multi-Tool Agentic Reasoning via Reinforcement Learning",
+      "reason": "ビデオ深掘り調査のために複数ツールを扱うVLMエージェントとその強化学習BiSPOが主題であり、対象は映像情報探索タスクの精度であって推論基盤への直接の貢献は確認できないため対象外である。",
+      "source_url": "https://arxiv.org/abs/2607.02927",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 386
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.06860",
+      "identity_tokens": [
+        "arXiv:2601.06860",
+        "https://arxiv.org/abs/2601.06860"
+      ],
+      "title": "ET-Agent: Incentivizing Effective Tool-Integrated Reasoning Agent via Behavior Calibration",
+      "reason": "ツール統合推論エージェントの冗長なツール呼び出し等の振る舞いを較正する学習枠組みET-Agentであり、主題はエージェントの学習・微調整であって推論システムの機構ではないため対象外である。",
+      "source_url": "https://arxiv.org/abs/2601.06860",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 387
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.13942",
+      "identity_tokens": [
+        "arXiv:2604.13942",
+        "https://arxiv.org/abs/2604.13942"
+      ],
+      "title": "Goal2Skill: Long-Horizon Manipulation with Adaptive Planning and Reflection",
+      "reason": "長期ホライズンのロボット操作のためにVLMプランナとVLA実行器を分離した二重システム枠組みであり、対象は身体性操作タスクであってLLM推論・サービング技術への貢献ではないため対象外である。",
+      "source_url": "https://arxiv.org/abs/2604.13942",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 387
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.01566",
+      "identity_tokens": [
+        "arXiv:2605.01566",
+        "https://arxiv.org/abs/2605.01566"
+      ],
+      "title": "Multi-Agent Reasoning Improves Compute Efficiency: Pareto-Optimal Test-Time Scaling",
+      "reason": "自己整合性・自己洗練・マルチエージェント討論等の推論時スケーリング戦略を計算予算とのパレート最適の観点で体系的に分析しており、テスト時計算の効率計測として関連するが、新たなサービング機構の提案ではないため境界域とする。",
+      "source_url": "https://arxiv.org/abs/2605.01566",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 387
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.05607",
+      "identity_tokens": [
+        "arXiv:2601.05607",
+        "https://arxiv.org/abs/2601.05607"
+      ],
+      "title": "Orchestrating Tokens and Sequences: Dynamic Hybrid Policy Optimization for RLVR",
+      "reason": "GRPOとGSPOを混合するDynamic Hybrid Policy Optimizationという検証可能報酬強化学習の学習アルゴリズムであり、主題は方策学習の安定化であって推論システムへの直接の貢献はないため対象外である。",
+      "source_url": "https://arxiv.org/abs/2601.05607",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 388
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.09269",
+      "identity_tokens": [
+        "arXiv:2601.09269",
+        "https://arxiv.org/abs/2601.09269"
+      ],
+      "title": "RISER: Orchestrating Latent Reasoning Skills for Adaptive Activation Steering",
+      "reason": "推論ベクトルのライブラリをルータで動的に合成して活性化を操舵するRISERはCoT比でトークン効率2〜3倍を主張し推論時の介入として関連するが、主目的は推論精度の向上でありサービング機構の提案ではないため境界域とする。",
+      "source_url": "https://arxiv.org/abs/2601.09269",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 388
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.00305",
+      "identity_tokens": [
+        "arXiv:2606.00305",
+        "https://arxiv.org/abs/2606.00305"
+      ],
+      "title": "Bridging Reasoning Trajectories in On-Policy Distillation via Near-Future Guidance",
+      "reason": "オンポリシー蒸留の学習信号を軌跡認識型に改めるTOPDという学生モデルの学習手法であり、主題は蒸留訓練の改善であって展開時の推論システムへの直接の貢献は示されていないため対象外である。",
+      "source_url": "https://arxiv.org/abs/2606.00305",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 388
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.22900",
+      "identity_tokens": [
+        "arXiv:2601.22900",
+        "https://arxiv.org/abs/2601.22900"
+      ],
+      "title": "MulFeRL: Enhancing Reinforcement Learning with Verbal Feedback in a Multi-turn Loop",
+      "reason": "失敗サンプルへの言語フィードバックを複数ターンで活用するMulFeRLという検証可能報酬強化学習の枠組みであり、主題は推論能力の学習であって推論・サービング機構ではないため対象外である。",
+      "source_url": "https://arxiv.org/abs/2601.22900",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 389
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.14877",
+      "identity_tokens": [
+        "arXiv:2603.14877",
+        "https://arxiv.org/abs/2603.14877"
+      ],
+      "title": "SoulX-Duplug: Plug-and-Play Streaming State Prediction Module for Realtime Full-Duplex Speech Conversation",
+      "reason": "全二重音声対話向けにストリーミングASRを兼ねる状態予測モジュールSoulX-Duplugは低遅延な対話制御を報告するが、対象は音声対話という応用システムに特化し汎用LLM推論基盤の機構は不明確なため境界域とする。",
+      "source_url": "https://arxiv.org/abs/2603.14877",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 389
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.18000",
+      "identity_tokens": [
+        "arXiv:2603.18000",
+        "https://arxiv.org/abs/2603.18000"
+      ],
+      "title": "AgentFactory: A Self-Evolving Framework Through Executable Subagent Accumulation and Reuse",
+      "reason": "成功したタスク解法を実行可能なサブエージェントのコードとして蓄積・再利用する自己進化枠組みAgentFactoryであり、対象はエージェントの能力蓄積であって推論システムへの貢献ではないため対象外である。",
+      "source_url": "https://arxiv.org/abs/2603.18000",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 389
+    }
+  ],
+  "parent_run_key": "muse-20261203-w13-c15",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 28
+}

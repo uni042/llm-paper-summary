@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261203-w13-c14::chunk-0001-of-0002",
+  "reference_main_sha": "86ef578d4279be01555a01ccee9b9a67930dc59b",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.01193",
+      "identity_tokens": [
+        "arXiv:2604.01193",
+        "https://arxiv.org/abs/2604.01193"
+      ],
+      "title": "Embarrassingly Simple Self-Distillation Improves Code Generation",
+      "reason": "自己生成サンプルへの教師なし自己蒸留によるコード生成の事後学習手法であり、デコーディング分布の分析はあるが推論サービングや実行系への技術的貢献ではないため対象外。",
+      "source_url": "https://arxiv.org/abs/2604.01193",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 373
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.25473",
+      "identity_tokens": [
+        "arXiv:2606.25473",
+        "https://arxiv.org/abs/2606.25473"
+      ],
+      "title": "Causal-rCM: A Unified Teacher-Forcing and Self-Forcing Open Recipe for Autoregressive Diffusion Distillation in Streaming Video Generation and Interactive World Models",
+      "reason": "自己回帰ビデオ拡散モデルの蒸留学習レシピであり、対象はストリーミング映像生成であってLLM推論システムへの直接貢献は確認できないため対象外。",
+      "source_url": "https://arxiv.org/abs/2606.25473",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 373
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/TCSVT.2025.3647673",
+      "identity_tokens": [
+        "DOI:10.1109/TCSVT.2025.3647673",
+        "https://doi.org/10.1109/TCSVT.2025.3647673"
+      ],
+      "title": "Hierarchical Sequential Context Modeling for High-Fidelity Image Inpainting",
+      "reason": "状態空間モデルによる画像インペインティングの階層的文脈モデリングであり、LLMの推論・サービング機構とは無関係のため対象外。",
+      "source_url": "https://doi.org/10.1109/TCSVT.2025.3647673",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 374
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2107.08147",
+      "identity_tokens": [
+        "arXiv:2107.08147",
+        "https://arxiv.org/abs/2107.08147"
+      ],
+      "title": "AutoFL: Enabling Heterogeneity-Aware Energy Efficient Federated Learning",
+      "reason": "異種エッジデバイス上の連合学習の収束時間とエネルギー効率を強化学習で最適化する学習実行の研究であり、LLM推論基盤への貢献ではないため対象外。",
+      "source_url": "https://arxiv.org/abs/2107.08147",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 374
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2210.07700",
+      "identity_tokens": [
+        "arXiv:2210.07700",
+        "https://arxiv.org/abs/2210.07700"
+      ],
+      "title": "Language Generation Models Can Cause Harm: So What Can We Do About It? An Actionable Survey",
+      "reason": "言語生成モデルの社会的危害とその緩和策のサーベイであり、推論システムの機構や性能への技術的貢献を含まないため対象外。",
+      "source_url": "https://arxiv.org/abs/2210.07700",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 374
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2108.11333",
+      "identity_tokens": [
+        "arXiv:2108.11333",
+        "https://arxiv.org/abs/2108.11333"
+      ],
+      "title": "Lightweight Self-Attentive Sequential Recommendation",
+      "reason": "逐次推薦向けに埋め込み行列と自己注意を軽量化する推薦モデルの研究であり、LLM推論の対象機構への貢献ではないため対象外。",
+      "source_url": "https://arxiv.org/abs/2108.11333",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 375
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.19591",
+      "identity_tokens": [
+        "arXiv:2505.19591",
+        "https://arxiv.org/abs/2505.19591"
+      ],
+      "title": "Multi-Agent Collaboration via Evolving Orchestration",
+      "reason": "中央オーケストレータがLLMエージェントの順序付けを動的に行い計算コスト削減をうたうが、貢献の中心はマルチエージェント協調の推論構造であり、サービングやデコード機構自体の提案ではないため境界扱い。",
+      "source_url": "https://arxiv.org/abs/2505.19591",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 375
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.02358",
+      "identity_tokens": [
+        "arXiv:2601.02358",
+        "https://arxiv.org/abs/2601.02358"
+      ],
+      "title": "VINO: A Unified Visual Generator with Interleaved OmniModal Context",
+      "reason": "VLMと拡散トランスフォーマを結合した画像・動画生成・編集の統合生成モデルであり、LLM推論システムへの直接貢献はないため対象外。",
+      "source_url": "https://arxiv.org/abs/2601.02358",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 376
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.16914",
+      "identity_tokens": [
+        "arXiv:2601.16914",
+        "https://arxiv.org/abs/2601.16914"
+      ],
+      "title": "LoL: Longer than Longer, Scaling Video Generation to Hour",
+      "reason": "自己回帰動画生成における注意シンク崩壊をRoPEの周期性と多頭注意の競合として分析し学習不要のジッタで抑える点は注意機構に関連するが、適用対象が動画生成でLLM推論への効果は示されていないため境界扱い。",
+      "source_url": "https://arxiv.org/abs/2601.16914",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 376
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.18401",
+      "identity_tokens": [
+        "arXiv:2605.18401",
+        "https://arxiv.org/abs/2605.18401"
+      ],
+      "title": "SkillsVote: Lifecycle Governance of Agent Skills from Collection, Recommendation to Evolution",
+      "reason": "エージェントスキルの収集・推薦・進化を統治するライフサイクル管理とベンチマークの研究であり、推論実行系の機構への貢献ではないため対象外。",
+      "source_url": "https://arxiv.org/abs/2605.18401",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 376
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.08325",
+      "identity_tokens": [
+        "arXiv:2601.08325",
+        "https://arxiv.org/abs/2601.08325"
+      ],
+      "title": "ActiveVLA: Injecting Active Perception into Vision-Language-Action Models for Precise 3D Robotic Manipulation",
+      "reason": "能動的知覚をVLAモデルへ組み込むロボット操作フレームワークであり、対象は視点選択と操作精度であってLLM推論システムではないため対象外。",
+      "source_url": "https://arxiv.org/abs/2601.08325",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 377
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.02142",
+      "identity_tokens": [
+        "arXiv:2602.02142",
+        "https://arxiv.org/abs/2602.02142"
+      ],
+      "title": "FD-VLA: Force-Distilled Vision-Language-Action Model for Contact-Rich Manipulation",
+      "reason": "力覚センサなしで力トークンを蒸留予測する接触リッチ操作向けVLAの研究であり、推論基盤への技術的貢献は確認できないため対象外。",
+      "source_url": "https://arxiv.org/abs/2602.02142",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 377
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.12978",
+      "identity_tokens": [
+        "arXiv:2602.12978",
+        "https://arxiv.org/abs/2602.12978"
+      ],
+      "title": "Learning Native Continuation for Action Chunking Flow Policies",
+      "reason": "アクションチャンク型フロー方策で訓練時と推論時のデノイジング整合や推論遅延への対応を扱いリアルタイム実行に触れるが、対象はロボット方策の推論でありLLM推論機構への貢献は間接的であるため境界扱い。",
+      "source_url": "https://arxiv.org/abs/2602.12978",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 377
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2307.13770",
+      "identity_tokens": [
+        "arXiv:2307.13770",
+        "https://arxiv.org/abs/2307.13770"
+      ],
+      "title": "E2VPT: An Effective and Efficient Approach for Visual Prompt Tuning",
+      "reason": "視覚プロンプトチューニングのパラメータ効率とプロンプト剪定による適応効率の研究であり、学習時の微調整が主題でLLM推論システムではないため対象外。",
+      "source_url": "https://arxiv.org/abs/2307.13770",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 378
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2311.11797",
+      "identity_tokens": [
+        "arXiv:2311.11797",
+        "https://arxiv.org/abs/2311.11797"
+      ],
+      "title": "Igniting Language Intelligence: The Hitchhiker’s Guide from Chain-of-Thought Reasoning to Language Agents",
+      "reason": "思考連鎖推論から言語エージェントまでの展開をまとめたサーベイであり、推論サービングやデコード等のシステム機構の新規貢献を含まないため対象外。",
+      "source_url": "https://arxiv.org/abs/2311.11797",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 378
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.06222",
+      "identity_tokens": [
+        "arXiv:2605.06222",
+        "https://arxiv.org/abs/2605.06222"
+      ],
+      "title": "When to Trust Imagination: Adaptive Action Execution for World Action Models",
+      "reason": "世界行動モデルで想像と現実の整合を検証し再計画を適応的に行い計画呼び出し回数を削減するが、対象はロボット行動モデルの実行制御でありLLMのテスト時計算配分への一般化は示されていないため境界扱い。",
+      "source_url": "https://arxiv.org/abs/2605.06222",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 378
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.09512",
+      "identity_tokens": [
+        "arXiv:2601.09512",
+        "https://arxiv.org/abs/2601.09512"
+      ],
+      "title": "CLARE: Continual Learning for Vision-Language-Action Models via Autonomous Adapter Routing and Expansion",
+      "reason": "VLAの継続学習のためにアダプタを自律的に拡張・ルーティングする枠組みであり、学習と保持が主題で推論システムへの貢献ではないため対象外。",
+      "source_url": "https://arxiv.org/abs/2601.09512",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 379
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.07488",
+      "identity_tokens": [
+        "arXiv:2602.07488",
+        "https://arxiv.org/abs/2602.07488"
+      ],
+      "title": "Deriving Neural Scaling Laws from the statistics of natural language",
+      "reason": "自然言語の統計性質からデータ制限下のニューラルスケーリング則の指数を導く理論研究であり、学習規模の法則であって推論実行への貢献はないため対象外。",
+      "source_url": "https://arxiv.org/abs/2602.07488",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 379
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.21606",
+      "identity_tokens": [
+        "arXiv:2605.21606",
+        "https://arxiv.org/abs/2605.21606"
+      ],
+      "title": "When Are Teacher Tokens Reliable? Position-Weighted On-Policy Self-Distillation for Reasoning",
+      "reason": "特権教師を用いるオンポリシー自己蒸留で教師トークンの信頼性を位置で重み付ける推論モデルの学習手法であり、推論システムではなく学習目的関数の改良であるため対象外。",
+      "source_url": "https://arxiv.org/abs/2605.21606",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 379
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.04767",
+      "identity_tokens": [
+        "arXiv:2601.04767",
+        "https://arxiv.org/abs/2601.04767"
+      ],
+      "title": "AT2PO: Agentic Turn-based Policy Optimization via Tree Search",
+      "reason": "マルチターンエージェント強化学習のためにターン単位の木探索と信用割当を行う事後学習フレームワークであり、推論サービングへの直接貢献ではないため対象外。",
+      "source_url": "https://arxiv.org/abs/2601.04767",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T18:30:00+09:00",
+      "last_checked_at": "2026-12-03T18:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 380
+    }
+  ],
+  "parent_run_key": "muse-20261203-w13-c14",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 28
+}
