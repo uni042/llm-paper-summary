@@ -1,0 +1,351 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261203-latest2-b01",
+ "origin": "discovery_latest_search",
+ "reference_main_sha": "bacf8ec8d163d256ab97a5f1d3c6fbb41018dbfb",
+ "record_count": 20,
+ "records": [
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.02898",
+   "identity_tokens": [
+    "arXiv:2612.02898"
+   ],
+   "title": "$μ$Smith: An Agentic Factory for the Fastest Specialized LLM Serving Engines",
+   "reason": "要旨を確認した結果、本論文はコーディングエージェントがモデル・ハードウェア・用途ごとに特化したLLMサービングエンジンを構築するμSmithを提案し、カーネル融合と重なりの最適化でvLLM・SGLang・TensorRT-LLMの公表最良値をParetoフロンティア全体で上回る実測を示しており、サービングエンジン構築機構へ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.02898",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T15:00:00+09:00",
+   "last_checked_at": "2026-12-03T15:00:00+09:00",
+   "linked_from": [
+    "latest_search"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2612.02954",
+   "identity_tokens": [
+    "arXiv:2612.02954"
+   ],
+   "title": "Beyond Routing Flips: Asymmetric Silencing, Phase Bifurcation, and Bitwise-Exact Diagnosis of MoE Reinforcement Learning",
+   "reason": "要旨を確認した結果、本論文はMoE強化学習におけるtrain-inference mismatchとルーティング反転をビット単位で再現可能な参照実装で診断し、PPOクリッピングによる非対称な信号抑制を定量化した学習安定性の分析研究であり、整数KVキャッシュは参照実装の副産物に留まり、LLM推論・サービングの実行機構への貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2612.02954",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T15:00:00+09:00",
+   "last_checked_at": "2026-12-03T15:00:00+09:00",
+   "linked_from": [
+    "latest_search"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.02985",
+   "identity_tokens": [
+    "arXiv:2612.02985"
+   ],
+   "title": "LinearSpec: Drafting from the Target's Memory for Long-Context Speculative Decoding in Hybrid Vision-Language Models",
+   "reason": "要旨を確認した結果、本論文はハイブリッド視覚言語モデルが保持するGated DeltaNet状態と少数層のKVキャッシュをドラフタがそのまま読み、自身のKVキャッシュとプリフィルを持たない投機的デコードLinearSpecを提案し、SGLang上で128Kトークン文書に対しDFlash比17%高速なデコードを示しており、投機的デコード機構へ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.02985",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T15:00:00+09:00",
+   "last_checked_at": "2026-12-03T15:00:00+09:00",
+   "linked_from": [
+    "latest_search"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.02987",
+   "identity_tokens": [
+    "arXiv:2612.02987"
+   ],
+   "title": "PACER: Accelerating Mixture-of-Experts LLM Inference on High Bandwidth Flash Memory via Resource-Aware Expert Prefetching and Caching",
+   "reason": "要旨を確認した結果、本論文は高帯域フラッシュ（HBF）搭載推論アクセラレータ向けに、HBMの空き帯域・KVキャッシュ未使用容量・読み出し擾乱を資源として意識する専門家プリフェッチとキャッシュ管理PACERを提案し、MoE推論のデコードスループット改善を目指す設計を示しており、MoE推論の専門家配送機構へ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.02987",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T15:00:00+09:00",
+   "last_checked_at": "2026-12-03T15:00:00+09:00",
+   "linked_from": [
+    "latest_search"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.03021",
+   "identity_tokens": [
+    "arXiv:2612.03021"
+   ],
+   "title": "Multi-Signal Internal-State Online Quality Monitoring for LLM Serving",
+   "reason": "要旨を確認した結果、本論文はLLMサービング中に内部状態プローブを多数同時に走らせるため、観測単位で捕捉計画をコンパイルしCUDAグラフ内で一度だけ活性を捕捉するMISOをvLLMへ実装し、TPOT追加を最大0.4%に抑える実測を示す。サービングエンジン組み込みの機構ではあるが主題は出力品質・安全性の監視であり、推論効率そのものへの貢献は薄いためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.03021",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T15:00:00+09:00",
+   "last_checked_at": "2026-12-03T15:00:00+09:00",
+   "linked_from": [
+    "latest_search"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.03029",
+   "identity_tokens": [
+    "arXiv:2612.03029"
+   ],
+   "title": "Local Affine Quantization for KV Caches: From Shared Ranges to Prediction Error",
+   "reason": "要旨を確認した結果、本論文は局所4ビットKVキャッシュ量子化がモデルにより大きく失敗する要因として、共有レンジを消費するチャネルオフセットと丸めコード変化を特定し、量子化前のバイアス差し引きと復元で深刻な劣化が修復できることを示した分析研究である。KV量子化の診断と修復の知見はあるが、新規の量子化方式としての確立した提案とは言い難いためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.03029",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T15:00:00+09:00",
+   "last_checked_at": "2026-12-03T15:00:00+09:00",
+   "linked_from": [
+    "latest_search"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.03052",
+   "identity_tokens": [
+    "arXiv:2612.03052"
+   ],
+   "title": "Strassen-Winograd Matrix Multiplies and Apple Silicon: Two Fast Things That Go Fast Together",
+   "reason": "要旨を確認した結果、本論文はApple Silicon上のローカルLLMサービングでプリフィルの84〜94%を占める行列積に対し、Strassen-Winograd型の準三次アルゴリズムと低精度量子化の逆量子化融合を組み合わせたDropKSを提案し、mlx-lmでLlama-3のTTFTを5.5〜12.3%短縮する実測を示しており、プリフィル計算カーネルへ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.03052",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T15:00:00+09:00",
+   "last_checked_at": "2026-12-03T15:00:00+09:00",
+   "linked_from": [
+    "latest_search"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.03240",
+   "identity_tokens": [
+    "arXiv:2612.03240"
+   ],
+   "title": "Policy Forcing: Learning KV Cache Masking Policy for AR Video Generation",
+   "reason": "要旨を確認した結果、本論文は自己回帰動画拡散モデルで保持するKVキャッシュ項目を、反実仮想比較で学習した軽量ポリシーによりデノイジング段階ごとにマスクするPolicy Forcingを提案し、長時間動画の時間的一貫性改善を示す。KVキャッシュ保持ポリシーの機構は関連するが対象は動画生成に固有であり、LLM推論システムへの直接貢献は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.03240",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T15:00:00+09:00",
+   "last_checked_at": "2026-12-03T15:00:00+09:00",
+   "linked_from": [
+    "latest_search"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.03253",
+   "identity_tokens": [
+    "arXiv:2612.03253"
+   ],
+   "title": "WeaveLayer: A General-Purpose Inference Framework Designed to Be Built by Coding Agents",
+   "reason": "要旨を確認した結果、本論文はコーディングエージェントが構築・保守する汎用推論フレームワークWeaveLayerを提示し、モデル非依存ランタイムと層の織り込みによる設計を示すが、要旨の主題はエージェント駆動の開発方法論にあり、推論実行機構そのものの新規性や性能改善の実測は限定的であるためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.03253",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T15:00:00+09:00",
+   "last_checked_at": "2026-12-03T15:00:00+09:00",
+   "linked_from": [
+    "latest_search"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.03269",
+   "identity_tokens": [
+    "arXiv:2612.03269"
+   ],
+   "title": "Time Tells Difference: Temporal Mahalanobis-Guided Token Pruning in Large Video-Language Models",
+   "reason": "要旨を確認した結果、本論文は動画言語モデルの視覚トークンについて、フレーム間の時間的新規性を測ってフレームごとの予算を配分しMahalanobis距離でトークンを選ぶ学習不要の剪定TimeTDを提案する。トークン削減は推論コストに関わるが、対象は動画理解タスクの時間的冗長性に固有であり、LLM推論システムへの直接貢献は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.03269",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T15:00:00+09:00",
+   "last_checked_at": "2026-12-03T15:00:00+09:00",
+   "linked_from": [
+    "latest_search"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.03308",
+   "identity_tokens": [
+    "arXiv:2612.03308"
+   ],
+   "title": "CHARM: Compressible Hilbert Order Autoregressive Model for Image Generation",
+   "reason": "要旨を確認した結果、本論文はHilbert順序で生成順序を設計し、学習済み要約トークンで空間ブロックを単一のKVキャッシュ項目に圧縮する画像生成モデルCHARMを提案し、KV空間を対数オーダーに抑えることを示す。KVキャッシュ圧縮の機構は含むが対象は画像生成モデルのアーキテクチャ設計であり、LLM推論システムへの直接貢献は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.03308",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T15:00:00+09:00",
+   "last_checked_at": "2026-12-03T15:00:00+09:00",
+   "linked_from": [
+    "latest_search"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.03418",
+   "identity_tokens": [
+    "arXiv:2612.03418"
+   ],
+   "title": "LoopD: Diffusion Drafting for Looped Language Models",
+   "reason": "要旨を確認した結果、本論文はループ型言語モデル向けに、浅いループを低ランク適応した拡散ドラフタで将来トークンのブロックを並列に提案し、トークンツリーのスケジューラでドラフトを検証のクリティカルパスから外す自己投機的デコードLoopDを提案しており、投機的デコード機構へ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.03418",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T15:00:00+09:00",
+   "last_checked_at": "2026-12-03T15:00:00+09:00",
+   "linked_from": [
+    "latest_search"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.03576",
+   "identity_tokens": [
+    "arXiv:2612.03576"
+   ],
+   "title": "Far, Not Just Long: What Limits Long-Context Speculative Decoding",
+   "reason": "要旨を確認した結果、本論文は長文脈で投機的デコードの受理率が落ちる主因がドラフタの有効到達距離を超える距離にあることをEAGLE-3等の複数ドラフタで示し、必要文をドラフタの有効範囲内へ移す学習不要・無損失のFreeLongで受理率を回復させる実測を示しており、投機的デコード機構へ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.03576",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T15:00:00+09:00",
+   "last_checked_at": "2026-12-03T15:00:00+09:00",
+   "linked_from": [
+    "latest_search"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.03651",
+   "identity_tokens": [
+    "arXiv:2612.03651"
+   ],
+   "title": "AutoCache: Agentic Search for LLM Prefix Cache Compression",
+   "reason": "要旨を確認した結果、本論文はLLMプリフィックスキャッシュの圧縮と再構成プログラムをエージェント探索で自動発見するAutoCacheを提案し、32K文脈のRULERで最強ベースライン16倍に対し291.1倍のKVキャッシュ圧縮を達成したと示しており、プリフィックスキャッシュ圧縮機構へ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.03651",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T15:00:00+09:00",
+   "last_checked_at": "2026-12-03T15:00:00+09:00",
+   "linked_from": [
+    "latest_search"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.03685",
+   "identity_tokens": [
+    "arXiv:2612.03685"
+   ],
+   "title": "Is High-Bandwidth Flash Cost-Effective? A Cross-Layer Analysis of When and Where It Pays Off in LLM Serving",
+   "reason": "要旨を確認した結果、本論文は高帯域フラッシュ（HBF）を用いたLLMサービングの費用対効果を、vLLMスケジューリングとSLO制約下スループットを組み込んだ階層横断コストモデルHBFCostSimで分析する研究であり、サービングの設計判断には関わるが推論実行機構そのものの改善提案ではないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.03685",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T15:00:00+09:00",
+   "last_checked_at": "2026-12-03T15:00:00+09:00",
+   "linked_from": [
+    "latest_search"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.03697",
+   "identity_tokens": [
+    "arXiv:2612.03697"
+   ],
+   "title": "Fast but Forgetful: Cross-Agent KV Reuse Breaks Decision Fidelity in LLM Security Review",
+   "reason": "要旨を確認した結果、本論文はエージェント間のKVキャッシュ再利用（KVCOMM・CacheBlend）がセキュリティレビューの判定忠実度をどう損なうかを533件の対照実行で評価した研究であり、新規の再利用機構の提案ではない。KV再利用の運用上の知見としては関連するが直接の技術的貢献は薄いためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.03697",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T15:00:00+09:00",
+   "last_checked_at": "2026-12-03T15:00:00+09:00",
+   "linked_from": [
+    "latest_search"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.03838",
+   "identity_tokens": [
+    "arXiv:2612.03838"
+   ],
+   "title": "MiniMesh: Breaking Interconnect, DVFS, and Routing Walls for Distributed LLM Inference on Commodity Apple Silicon Clusters",
+   "reason": "要旨を確認した結果、本論文は汎用Apple Siliconクラスタでの分散LLM推論を阻む相互接続・DVFS・MoEルーティングの壁を実測で特定し、1ホップリング構成のテンソル・パイプライン並列と投機的検証のスナップショットロールバックを備えた分散MLXランタイムMiniMeshを提案しており、分散推論システムへ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.03838",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T15:00:00+09:00",
+   "last_checked_at": "2026-12-03T15:00:00+09:00",
+   "linked_from": [
+    "latest_search"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.03907",
+   "identity_tokens": [
+    "arXiv:2612.03907"
+   ],
+   "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+   "reason": "要旨を確認した結果、本論文は深さ方向とトークン方向の重み共有ループを統合したRecurloop Transformerを提案し、同一パラメータ数でのFLOP効率改善を事前学習規模で示す。効率化の主張はあるが主題はモデルアーキテクチャの設計であり、既存モデルの推論システムの実行機構への直接貢献は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.03907",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T15:00:00+09:00",
+   "last_checked_at": "2026-12-03T15:00:00+09:00",
+   "linked_from": [
+    "latest_search"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.03959",
+   "identity_tokens": [
+    "arXiv:2612.03959"
+   ],
+   "title": "VP-OBS: Visual Token Pruning with Multi-Objective Optimal Brain Surgeon",
+   "reason": "要旨を確認した結果、本論文は視覚トークン剪定を選択と補償の結合問題として定式化し、カーネル被覆による選択と注意寄与を保つ再重み付け補償を組み合わせたVP-OBSを提案し、視覚トークン保持率50%でプリフィル計算とKVキャッシュ費用を削減しつつ精度をほぼ維持する実測を示しており、MLLM推論のトークン削減機構へ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.03959",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T15:00:00+09:00",
+   "last_checked_at": "2026-12-03T15:00:00+09:00",
+   "linked_from": [
+    "latest_search"
+   ],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.04175",
+   "identity_tokens": [
+    "arXiv:2612.04175"
+   ],
+   "title": "SoftmaxPIM: An HBM-Based PIM Architecture for Accelerating GeMV-Softmax Execution Pipeline",
+   "reason": "要旨を確認した結果、本論文はLLM注意のGeMVとsoftmaxをHBMスタック内で実行するPIMアーキテクチャSoftmaxPIMを提案し、削減演算を省く近似softmaxユニットをバンク近傍に統合してホスト転送を排除し、先行するインメモリ注意アクセラレータ比1.45倍の高速化をシミュレーションで示しており、注意実行ハードウェアへ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.04175",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T15:00:00+09:00",
+   "last_checked_at": "2026-12-03T15:00:00+09:00",
+   "linked_from": [
+    "latest_search"
+   ],
+   "origin": "discovery_latest_search"
+  }
+ ]
+}
