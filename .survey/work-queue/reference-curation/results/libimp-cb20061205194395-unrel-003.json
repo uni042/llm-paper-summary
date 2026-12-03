@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cb20061205194395-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:45e773d94cf1f5cd9ed93835851c850bd972ad31",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:45e773d94cf1f5cd9ed93835851c850bd972ad31",
+    "identity_tokens": [
+      "SemanticScholar:45e773d94cf1f5cd9ed93835851c850bd972ad31",
+      "https://www.semanticscholar.org/paper/45e773d94cf1f5cd9ed93835851c850bd972ad31"
+    ],
+    "reason": "要旨を確認すると、拡散モデルが学習データを記憶する現象がフィードフォワード層の共通部分空間に局在することを示し、重み剪定でその記憶を除去する研究であり、対象は拡散モデルの記憶現象の解析であってLLM推論システムへの貢献はないため対象外とした。",
+    "first_checked_at": "2026-12-03T08:44:02+00:00",
+    "last_checked_at": "2026-12-03T08:44:02+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Memorization is Localized within a Small Subspace in Diffusion Models"
+  },
+  "processed_at": "2026-12-03T08:44:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cb2006120519",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a02fd89fcc8b34a4-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2403.16854",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2403.16854",
+    "identity_tokens": [
+      "arXiv:2403.16854"
+    ],
+    "reason": "複数の専門家LLMを特殊トークンとして語彙に組み込みメタLLMがルーティングする統合枠組みで、推論時ルーティングの要素は含むが主目的は汎用能力の統合であり推論効率やサービング最適化の検証はない。",
+    "first_checked_at": "2026-12-03T08:44:01+00:00",
+    "last_checked_at": "2026-12-03T08:44:01+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "An Expert is Worth One Token: Synergizing Multiple Expert LLMs as Generalist via Expert Token Routing"
+  },
+  "processed_at": "2026-12-03T08:44:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a02fd89fcc8b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

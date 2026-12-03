@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8492d0c6d8cdab1a-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.03240",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.03240",
+    "identity_tokens": [
+      "arXiv:2612.03240"
+    ],
+    "reason": "要旨を確認した結果、本論文は自己回帰動画拡散モデルで保持するKVキャッシュ項目を、反実仮想比較で学習した軽量ポリシーによりデノイジング段階ごとにマスクするPolicy Forcingを提案し、長時間動画の時間的一貫性改善を示す。KVキャッシュ保持ポリシーの機構は関連するが対象は動画生成に固有であり、LLM推論システムへの直接貢献は限定的なためborderlineとした。",
+    "first_checked_at": "2026-12-03T08:44:01+00:00",
+    "last_checked_at": "2026-12-03T08:44:01+00:00",
+    "linked_from": [
+      "latest_search"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Policy Forcing: Learning KV Cache Masking Policy for AR Video Generation"
+  },
+  "processed_at": "2026-12-03T08:44:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8492d0c6d8cd",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

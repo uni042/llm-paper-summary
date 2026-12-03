@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-eabb46637fcbe049-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:84c06ce4b0e86835af5aa4cb2fb9d2f259fb2e6f",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:84c06ce4b0e86835af5aa4cb2fb9d2f259fb2e6f",
+    "identity_tokens": [
+      "SemanticScholar:84c06ce4b0e86835af5aa4cb2fb9d2f259fb2e6f",
+      "https://www.semanticscholar.org/paper/84c06ce4b0e86835af5aa4cb2fb9d2f259fb2e6f"
+    ],
+    "reason": "感情分析にTransformerを適用する分類応用が主題であり、LLM推論・デコード・サービングへの技術的貢献は確認できないため対象外とする。",
+    "first_checked_at": "2026-12-03T08:44:03+00:00",
+    "last_checked_at": "2026-12-03T08:44:03+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Transformer for Sentiment Analysis"
+  },
+  "processed_at": "2026-12-03T08:44:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-eabb46637fcb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

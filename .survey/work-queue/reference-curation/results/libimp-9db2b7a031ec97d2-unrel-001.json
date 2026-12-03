@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9db2b7a031ec97d2-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:b2e637f5bc6a145edba5e43e715cd50b0eaec31e",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:b2e637f5bc6a145edba5e43e715cd50b0eaec31e",
+    "identity_tokens": [
+      "SemanticScholar:b2e637f5bc6a145edba5e43e715cd50b0eaec31e",
+      "https://www.semanticscholar.org/paper/b2e637f5bc6a145edba5e43e715cd50b0eaec31e"
+    ],
+    "reason": "タイトル自体が電子商取引の価格ガバナンスに向けた調達コスト推論という異分野応用を明示しており、LLM推論システムの研究ではないためタイトル段階で除外した。",
+    "first_checked_at": "2026-12-03T08:44:01+00:00",
+    "last_checked_at": "2026-12-03T08:44:01+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Cost-LLM: Efﬁcient Multimodal Procurement-Cost Reasoning for E-Commerce Price Governance"
+  },
+  "processed_at": "2026-12-03T08:44:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9db2b7a031ec",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

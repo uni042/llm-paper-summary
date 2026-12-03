@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5939e376c056056b-border-009",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:ec8a3baa68d0f7de674edcc83d4ccd182879df6d",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:ec8a3baa68d0f7de674edcc83d4ccd182879df6d",
+    "identity_tokens": [
+      "SemanticScholar:ec8a3baa68d0f7de674edcc83d4ccd182879df6d",
+      "https://www.semanticscholar.org/paper/ec8a3baa68d0f7de674edcc83d4ccd182879df6d"
+    ],
+    "reason": "プリフィル時の残差ストリーム活性から各モデルの正答確率を予測してクエリを振り分けるLLMルーターであり、推論時ルーティングには関わるが中核は正しさ予測プローブで、サービング機構の実装や効率評価は薄いため境界領域と判断した。",
+    "first_checked_at": "2026-12-03T08:44:00+00:00",
+    "last_checked_at": "2026-12-03T08:44:00+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "LLM Router: Prefill is All You Need"
+  },
+  "processed_at": "2026-12-03T08:44:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5939e376c056",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

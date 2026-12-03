@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a02fd89fcc8b34a4-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2504.00255",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2504.00255",
+    "identity_tokens": [
+      "arXiv:2504.00255"
+    ],
+    "reason": "研究論文からアルゴリズムを再現実装するLLMエージェントのベンチマークとデュアルエージェント枠組みの評価であり、対象はコード生成能力の測定であって推論システムへの技術的貢献はない。",
+    "first_checked_at": "2026-12-03T08:44:01+00:00",
+    "last_checked_at": "2026-12-03T08:44:01+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "SciReplicate-Bench: Benchmarking LLMs in Agent-driven Algorithmic Reproduction from Research Papers"
+  },
+  "processed_at": "2026-12-03T08:44:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a02fd89fcc8b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

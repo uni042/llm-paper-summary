@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cb20061205194395-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:18817c36dc1218db3015c1adf4e70e4a1c5eadab",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:18817c36dc1218db3015c1adf4e70e4a1c5eadab",
+    "identity_tokens": [
+      "SemanticScholar:18817c36dc1218db3015c1adf4e70e4a1c5eadab",
+      "https://www.semanticscholar.org/paper/18817c36dc1218db3015c1adf4e70e4a1c5eadab"
+    ],
+    "reason": "要旨を確認すると、Fisher情報に基づくカリキュラム学習とLoRAの疎なパラメータ更新によりLLMの連合微調整の計算・通信コストを下げる研究であり、扱うのは学習・微調整の過程であって推論・サービングのシステムではないため対象外とした。",
+    "first_checked_at": "2026-12-03T08:44:02+00:00",
+    "last_checked_at": "2026-12-03T08:44:02+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Fisher Information-based Eﬀicient Curriculum Federated Learning with Large Language Models"
+  },
+  "processed_at": "2026-12-03T08:44:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cb2006120519",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

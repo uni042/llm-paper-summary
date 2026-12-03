@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-03T08:38:27+00:00",
-  "record_count": 12075,
+  "updated_at": "2026-12-03T08:44:03+00:00",
+  "record_count": 12098,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -190684,6 +190684,457 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Exploring The Effectiveness of Test Time Learning In LLMs for Long Contexts"
+    },
+    "SemanticScholar:9d0ab1aad741cdd8aca079e7a372af0dda85734d": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:9d0ab1aad741cdd8aca079e7a372af0dda85734d",
+      "identity_tokens": [
+        "SemanticScholar:9d0ab1aad741cdd8aca079e7a372af0dda85734d",
+        "https://www.semanticscholar.org/paper/9d0ab1aad741cdd8aca079e7a372af0dda85734d"
+      ],
+      "reason": "事前学習済み言語モデルへ知覚モジュールを効率的に接続するマルチモーダル適応手法であり、効率化の主眼は適応学習のパラメータと事前学習コストにあって推論サービング自体ではないため境界領域と判断した。",
+      "first_checked_at": "2026-12-03T08:43:59+00:00",
+      "last_checked_at": "2026-12-03T08:43:59+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "eP-ALM: Eﬀicient Perceptual Augmentation of Language Models"
+    },
+    "SemanticScholar:a282eb6c5afe293d52cfe41d3274271dbd718297": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:a282eb6c5afe293d52cfe41d3274271dbd718297",
+      "identity_tokens": [
+        "SemanticScholar:a282eb6c5afe293d52cfe41d3274271dbd718297",
+        "https://www.semanticscholar.org/paper/a282eb6c5afe293d52cfe41d3274271dbd718297"
+      ],
+      "reason": "LLaMA 2へのLoRA実装で浮動小数点演算とGPUメモリを削減したと述べるが、中心はファインチューニング適応の実装報告であり、推論サービング機構の新規性は薄いため境界領域と判断した。",
+      "first_checked_at": "2026-12-03T08:44:00+00:00",
+      "last_checked_at": "2026-12-03T08:44:00+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "IMPLEMENTASI LOW-RANK ADAPTATION OF LARGE LANGUANGE MODEL (LORA) UNTUK EFFISIENSI LARGE LANGUAGE MODEL"
+    },
+    "SemanticScholar:ec8a3baa68d0f7de674edcc83d4ccd182879df6d": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:ec8a3baa68d0f7de674edcc83d4ccd182879df6d",
+      "identity_tokens": [
+        "SemanticScholar:ec8a3baa68d0f7de674edcc83d4ccd182879df6d",
+        "https://www.semanticscholar.org/paper/ec8a3baa68d0f7de674edcc83d4ccd182879df6d"
+      ],
+      "reason": "プリフィル時の残差ストリーム活性から各モデルの正答確率を予測してクエリを振り分けるLLMルーターであり、推論時ルーティングには関わるが中核は正しさ予測プローブで、サービング機構の実装や効率評価は薄いため境界領域と判断した。",
+      "first_checked_at": "2026-12-03T08:44:00+00:00",
+      "last_checked_at": "2026-12-03T08:44:00+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LLM Router: Prefill is All You Need"
+    },
+    "arXiv:2612.03021": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.03021",
+      "identity_tokens": [
+        "arXiv:2612.03021"
+      ],
+      "reason": "要旨を確認した結果、本論文はLLMサービング中に内部状態プローブを多数同時に走らせるため、観測単位で捕捉計画をコンパイルしCUDAグラフ内で一度だけ活性を捕捉するMISOをvLLMへ実装し、TPOT追加を最大0.4%に抑える実測を示す。サービングエンジン組み込みの機構ではあるが主題は出力品質・安全性の監視であり、推論効率そのものへの貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-03T08:44:01+00:00",
+      "last_checked_at": "2026-12-03T08:44:01+00:00",
+      "linked_from": [
+        "latest_search"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Multi-Signal Internal-State Online Quality Monitoring for LLM Serving"
+    },
+    "arXiv:2612.03029": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.03029",
+      "identity_tokens": [
+        "arXiv:2612.03029"
+      ],
+      "reason": "要旨を確認した結果、本論文は局所4ビットKVキャッシュ量子化がモデルにより大きく失敗する要因として、共有レンジを消費するチャネルオフセットと丸めコード変化を特定し、量子化前のバイアス差し引きと復元で深刻な劣化が修復できることを示した分析研究である。KV量子化の診断と修復の知見はあるが、新規の量子化方式としての確立した提案とは言い難いためborderlineとした。",
+      "first_checked_at": "2026-12-03T08:44:01+00:00",
+      "last_checked_at": "2026-12-03T08:44:01+00:00",
+      "linked_from": [
+        "latest_search"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Local Affine Quantization for KV Caches: From Shared Ranges to Prediction Error"
+    },
+    "arXiv:2612.03240": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.03240",
+      "identity_tokens": [
+        "arXiv:2612.03240"
+      ],
+      "reason": "要旨を確認した結果、本論文は自己回帰動画拡散モデルで保持するKVキャッシュ項目を、反実仮想比較で学習した軽量ポリシーによりデノイジング段階ごとにマスクするPolicy Forcingを提案し、長時間動画の時間的一貫性改善を示す。KVキャッシュ保持ポリシーの機構は関連するが対象は動画生成に固有であり、LLM推論システムへの直接貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-03T08:44:01+00:00",
+      "last_checked_at": "2026-12-03T08:44:01+00:00",
+      "linked_from": [
+        "latest_search"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Policy Forcing: Learning KV Cache Masking Policy for AR Video Generation"
+    },
+    "arXiv:2612.03253": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.03253",
+      "identity_tokens": [
+        "arXiv:2612.03253"
+      ],
+      "reason": "要旨を確認した結果、本論文はコーディングエージェントが構築・保守する汎用推論フレームワークWeaveLayerを提示し、モデル非依存ランタイムと層の織り込みによる設計を示すが、要旨の主題はエージェント駆動の開発方法論にあり、推論実行機構そのものの新規性や性能改善の実測は限定的であるためborderlineとした。",
+      "first_checked_at": "2026-12-03T08:44:01+00:00",
+      "last_checked_at": "2026-12-03T08:44:01+00:00",
+      "linked_from": [
+        "latest_search"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "WeaveLayer: A General-Purpose Inference Framework Designed to Be Built by Coding Agents"
+    },
+    "arXiv:2612.03269": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.03269",
+      "identity_tokens": [
+        "arXiv:2612.03269"
+      ],
+      "reason": "要旨を確認した結果、本論文は動画言語モデルの視覚トークンについて、フレーム間の時間的新規性を測ってフレームごとの予算を配分しMahalanobis距離でトークンを選ぶ学習不要の剪定TimeTDを提案する。トークン削減は推論コストに関わるが、対象は動画理解タスクの時間的冗長性に固有であり、LLM推論システムへの直接貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-03T08:44:01+00:00",
+      "last_checked_at": "2026-12-03T08:44:01+00:00",
+      "linked_from": [
+        "latest_search"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Time Tells Difference: Temporal Mahalanobis-Guided Token Pruning in Large Video-Language Models"
+    },
+    "arXiv:2612.03308": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.03308",
+      "identity_tokens": [
+        "arXiv:2612.03308"
+      ],
+      "reason": "要旨を確認した結果、本論文はHilbert順序で生成順序を設計し、学習済み要約トークンで空間ブロックを単一のKVキャッシュ項目に圧縮する画像生成モデルCHARMを提案し、KV空間を対数オーダーに抑えることを示す。KVキャッシュ圧縮の機構は含むが対象は画像生成モデルのアーキテクチャ設計であり、LLM推論システムへの直接貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-03T08:44:01+00:00",
+      "last_checked_at": "2026-12-03T08:44:01+00:00",
+      "linked_from": [
+        "latest_search"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CHARM: Compressible Hilbert Order Autoregressive Model for Image Generation"
+    },
+    "arXiv:2612.03685": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.03685",
+      "identity_tokens": [
+        "arXiv:2612.03685"
+      ],
+      "reason": "要旨を確認した結果、本論文は高帯域フラッシュ（HBF）を用いたLLMサービングの費用対効果を、vLLMスケジューリングとSLO制約下スループットを組み込んだ階層横断コストモデルHBFCostSimで分析する研究であり、サービングの設計判断には関わるが推論実行機構そのものの改善提案ではないためborderlineとした。",
+      "first_checked_at": "2026-12-03T08:44:01+00:00",
+      "last_checked_at": "2026-12-03T08:44:01+00:00",
+      "linked_from": [
+        "latest_search"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Is High-Bandwidth Flash Cost-Effective? A Cross-Layer Analysis of When and Where It Pays Off in LLM Serving"
+    },
+    "arXiv:2612.03697": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.03697",
+      "identity_tokens": [
+        "arXiv:2612.03697"
+      ],
+      "reason": "要旨を確認した結果、本論文はエージェント間のKVキャッシュ再利用（KVCOMM・CacheBlend）がセキュリティレビューの判定忠実度をどう損なうかを533件の対照実行で評価した研究であり、新規の再利用機構の提案ではない。KV再利用の運用上の知見としては関連するが直接の技術的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-03T08:44:01+00:00",
+      "last_checked_at": "2026-12-03T08:44:01+00:00",
+      "linked_from": [
+        "latest_search"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Fast but Forgetful: Cross-Agent KV Reuse Breaks Decision Fidelity in LLM Security Review"
+    },
+    "arXiv:2612.03907": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.03907",
+      "identity_tokens": [
+        "arXiv:2612.03907"
+      ],
+      "reason": "要旨を確認した結果、本論文は深さ方向とトークン方向の重み共有ループを統合したRecurloop Transformerを提案し、同一パラメータ数でのFLOP効率改善を事前学習規模で示す。効率化の主張はあるが主題はモデルアーキテクチャの設計であり、既存モデルの推論システムの実行機構への直接貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-03T08:44:01+00:00",
+      "last_checked_at": "2026-12-03T08:44:01+00:00",
+      "linked_from": [
+        "latest_search"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Recurloop Transformer: Superposition Across Depth and Tokens"
+    },
+    "SemanticScholar:a07a40bac490d9fd6b70b6603d4d6c8a39612344": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:a07a40bac490d9fd6b70b6603d4d6c8a39612344",
+      "identity_tokens": [
+        "SemanticScholar:a07a40bac490d9fd6b70b6603d4d6c8a39612344",
+        "https://www.semanticscholar.org/paper/a07a40bac490d9fd6b70b6603d4d6c8a39612344"
+      ],
+      "reason": "長対話の履歴を逐語根拠付きアーティファクトとして抽出・検索する文脈管理手法で、推論時の文脈処理には関わるものの、主眼は要約劣化の回避と想起精度でありサービングや計算効率への技術貢献は薄い。",
+      "first_checked_at": "2026-12-03T08:44:01+00:00",
+      "last_checked_at": "2026-12-03T08:44:01+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CogCanvas: Compression-Resistant Cognitive Artifacts for Long LLM Conversations"
+    },
+    "SemanticScholar:e7b24283b3d1ec414a0ff459a57c0d0bb45cd4d9": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:e7b24283b3d1ec414a0ff459a57c0d0bb45cd4d9",
+      "identity_tokens": [
+        "SemanticScholar:e7b24283b3d1ec414a0ff459a57c0d0bb45cd4d9",
+        "https://www.semanticscholar.org/paper/e7b24283b3d1ec414a0ff459a57c0d0bb45cd4d9"
+      ],
+      "reason": "オンデバイス遅延のプロファイリングとルックアップ表による遅延推定を用いた軽量ViTのアーキテクチャ探索であり、推論遅延の計測要素はあるが対象は画像分類用ViTの設計探索でLLM推論システムへの貢献は間接的である。",
+      "first_checked_at": "2026-12-03T08:44:01+00:00",
+      "last_checked_at": "2026-12-03T08:44:01+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Lightweight Vision Transformer Coarse-to-Fine Search via Latency Profiling"
+    },
+    "SemanticScholar:ef9e8ea5b1ca94507ab9d80b5732378e023d3c6b": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:ef9e8ea5b1ca94507ab9d80b5732378e023d3c6b",
+      "identity_tokens": [
+        "SemanticScholar:ef9e8ea5b1ca94507ab9d80b5732378e023d3c6b",
+        "https://www.semanticscholar.org/paper/ef9e8ea5b1ca94507ab9d80b5732378e023d3c6b"
+      ],
+      "reason": "曖昧な入力の解釈を潰さず状態空間へ写像する形式枠組みでLLM推論アーキテクチャを標榜するが、実体は意味解釈の保持に関する理論的枠組みであり、推論システムとしての機構や効率検証は不明瞭である。",
+      "first_checked_at": "2026-12-03T08:44:01+00:00",
+      "last_checked_at": "2026-12-03T08:44:01+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Text-to-State Mapping for Non-Resolution Reasoning: A Formal Framework for Collapse Deferment in LLM Inference"
+    },
+    "DOI:10.48550/arxiv.2404.01054": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arxiv.2404.01054",
+      "identity_tokens": [
+        "DOI:10.48550/arxiv.2404.01054",
+        "arXiv:2404.01054"
+      ],
+      "reason": "Best-of-NサンプリングへMBR目的を近接正則化として組み込みデコード時の報酬ハッキングを抑える手法で、推論時サンプリングには関わるが目的はアライメント品質であり推論システムの効率や基盤への貢献ではない。",
+      "first_checked_at": "2026-12-03T08:44:01+00:00",
+      "last_checked_at": "2026-12-03T08:44:01+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Regularized Best-of-N Sampling to Mitigate Reward Hacking for Language Model Alignment"
+    },
+    "arXiv:2407.15343": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.15343",
+      "identity_tokens": [
+        "arXiv:2407.15343"
+      ],
+      "reason": "複数のプロンプトから候補をデコードしMBRで統合するマルチプロンプト・デコーディングの提案で、推論時デコーディングの手順には触れるが狙いは生成品質の安定化であり、計算効率やサービング機構の改善ではない。",
+      "first_checked_at": "2026-12-03T08:44:01+00:00",
+      "last_checked_at": "2026-12-03T08:44:01+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Improving Minimum Bayes Risk Decoding with Multi-Prompt"
+    },
+    "arXiv:2605.20802": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.20802",
+      "identity_tokens": [
+        "arXiv:2605.20802"
+      ],
+      "reason": "SNNの弾性的推論を活かす近SRAMデータフロー・アーキテクチャの提案で推論実行方式そのものを扱うが、対象はスパイキングニューラルネットワークでありLLM推論システムへの直接の適用や貢献は示されていない。",
+      "first_checked_at": "2026-12-03T08:44:01+00:00",
+      "last_checked_at": "2026-12-03T08:44:01+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ELSA: An Elastic Snn Inference Architecture for Efficient Neuromorphic Computing"
+    },
+    "arXiv:2604.16745": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.16745",
+      "identity_tokens": [
+        "arXiv:2604.16745"
+      ],
+      "reason": "学習不要トークン削減が深層で崩壊する要因を診断し安定した削減手法CATISを構築する研究で、トークン削減という推論効率化要素はあるが対象はVision TransformerでありLLM／VLM推論への直接貢献は限定的である。",
+      "first_checked_at": "2026-12-03T08:44:01+00:00",
+      "last_checked_at": "2026-12-03T08:44:01+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Why Training-Free Token Reduction Collapses: The Inherent Instability of Pairwise Scoring Signals"
+    },
+    "arXiv:2403.16854": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2403.16854",
+      "identity_tokens": [
+        "arXiv:2403.16854"
+      ],
+      "reason": "複数の専門家LLMを特殊トークンとして語彙に組み込みメタLLMがルーティングする統合枠組みで、推論時ルーティングの要素は含むが主目的は汎用能力の統合であり推論効率やサービング最適化の検証はない。",
+      "first_checked_at": "2026-12-03T08:44:01+00:00",
+      "last_checked_at": "2026-12-03T08:44:01+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "An Expert is Worth One Token: Synergizing Multiple Expert LLMs as Generalist via Expert Token Routing"
+    },
+    "arXiv:2605.14047": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.14047",
+      "identity_tokens": [
+        "arXiv:2605.14047"
+      ],
+      "reason": "遺伝的プログラミングで層ごとのスカラー関数を進化させ正規化層をハードウェアフレンドリーに近似する手法で、エッジ展開時の計算削減に関わるが対象はViTの正規化近似でありLLM推論システムへの貢献は間接的である。",
+      "first_checked_at": "2026-12-03T08:44:01+00:00",
+      "last_checked_at": "2026-12-03T08:44:01+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Evolving Layer-Specific Scalar Functions for Hardware-Aware Transformer Adaptation"
+    },
+    "DOI:10.1109/cstic61820.2024.10531966": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/cstic61820.2024.10531966",
+      "identity_tokens": [
+        "DOI:10.1109/cstic61820.2024.10531966"
+      ],
+      "reason": "要旨では整数演算ベースで活性化認識型のGELU近似をハードウェア実装し、ViT系モデルのエネルギー効率を2.14倍に改善するとあり、演算最適化として推論効率に触れるものの、対象は画像系Transformerの専用ハードウェア設計でLLM推論への適用は示されないため保留とした。",
+      "first_checked_at": "2026-12-03T08:44:02+00:00",
+      "last_checked_at": "2026-12-03T08:44:02+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Integer Arithmetic-Based and Activation-Aware GELU Optimization for Vision Transformer"
+    },
+    "SemanticScholar:24b955e5bdc3b1cd7c62c0e04236a18bed937e09": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:24b955e5bdc3b1cd7c62c0e04236a18bed937e09",
+      "identity_tokens": [
+        "SemanticScholar:24b955e5bdc3b1cd7c62c0e04236a18bed937e09",
+        "https://www.semanticscholar.org/paper/24b955e5bdc3b1cd7c62c0e04236a18bed937e09"
+      ],
+      "reason": "出版版Frames2LoRAの要旨では、動画をLoRAアダプタへ内在化してクエリ時の視覚トークンをゼロにしTTFTを6〜80倍短縮するとあり、VLMの推論コスト削減に直接触れるものの、手法の本体はハイパーネットワークによるモデル側の表現変換でありサービング機構の提案ではないため保留とした。",
+      "first_checked_at": "2026-12-03T08:44:02+00:00",
+      "last_checked_at": "2026-12-03T08:44:02+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "V IDEO 2L O RA: Parametric Video Internalization for Vision-Language Models"
     }
   }
 }

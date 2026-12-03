@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-65a3283f814798dd-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:2a5c611d6a4cfc0ed66562bd754f1cbb5426f702",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:2a5c611d6a4cfc0ed66562bd754f1cbb5426f702",
+    "identity_tokens": [
+      "SemanticScholar:2a5c611d6a4cfc0ed66562bd754f1cbb5426f702",
+      "https://www.semanticscholar.org/paper/2a5c611d6a4cfc0ed66562bd754f1cbb5426f702"
+    ],
+    "reason": "タイトル自体がニューラル機械翻訳向けのTransformerアーキテクチャであることを明示しており、翻訳という応用課題のためのモデル提案であってLLM推論システムへの貢献ではないためタイトル段階で対象外とした。",
+    "first_checked_at": "2026-12-03T08:44:00+00:00",
+    "last_checked_at": "2026-12-03T08:44:00+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Multi-Unit Transformer for Neural Machine Translation"
+  },
+  "processed_at": "2026-12-03T08:44:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-65a3283f8147",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
