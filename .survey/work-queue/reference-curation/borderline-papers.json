@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-03T22:32:50+00:00",
-  "record_count": 12349,
+  "updated_at": "2026-12-03T22:37:07+00:00",
+  "record_count": 12363,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -196653,6 +196653,216 @@
       ],
       "borderline_recheck_count": 0,
       "title": "A Communication-Minimizing 4D Hybrid Algorithm for Large-Scale DNN Training"
+    },
+    "arXiv:2612.02465": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.02465",
+      "identity_tokens": [
+        "arXiv:2612.02465"
+      ],
+      "reason": "要旨を確認した結果、本論文は衛星・航空・地上ノードでドラフトと検証を分担する協調推論基盤と投機的デコード枠組みSAGE-SDを提案する展望的フレームワークであり、TTFT・TPOT改善の評価は示すが対象は未実在の軌道データセンター配備で実装の具体性が薄いためborderlineとした。",
+      "first_checked_at": "2026-12-03T22:37:04+00:00",
+      "last_checked_at": "2026-12-03T22:37:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Tokens in Orbit: Collaborative Large AI Inference across Space, Aerial, and Ground Networks"
+    },
+    "arXiv:2612.02199": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.02199",
+      "identity_tokens": [
+        "arXiv:2612.02199"
+      ],
+      "reason": "要旨を確認した結果、本論文は量子化・蒸留で近似化された拡散モデルのサンプリングで、固定計算予算を低精度多ステップとFP少ステップのどちらへ配分すべきかをELBO解析と実測で示した研究であり、低精度推論の費用配分には関わるが対象は拡散モデル生成でLLM推論システムへの直接貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-03T22:37:04+00:00",
+      "last_checked_at": "2026-12-03T22:37:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "STORK: STeps Or Reduced-precision Kernels?"
+    },
+    "arXiv:2612.02106": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.02106",
+      "identity_tokens": [
+        "arXiv:2612.02106"
+      ],
+      "reason": "要旨を確認した結果、本論文は視覚言語モデルの量子化誤差の蓄積に対し、ブロックごとの動的混合精度ルーティングと意味フロー補正を行うSCOREを提案する。量子化の実行経路選択の機構ではあるが目的はマルチモーダル整列の維持であり、LLM推論効率への直接貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-03T22:37:04+00:00",
+      "last_checked_at": "2026-12-03T22:37:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SCORE: Turning Quantization Perturbations into Multimodal Alignment Gains through Dynamic Routing"
+    },
+    "arXiv:2612.01722": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.01722",
+      "identity_tokens": [
+        "arXiv:2612.01722"
+      ],
+      "reason": "要旨を確認した結果、本論文はMoE言語モデルの専門家がドメイン特化しているかを検証し、ドメイン別ランキングで専門家を最大25%物理削除しても困惑度の劣化が小さいことを示した研究であり、削除によるメモリ削減は配備に関わるが新規の推論実行機構ではなく分析と静的剪定に留まるためborderlineとした。",
+      "first_checked_at": "2026-12-03T22:37:04+00:00",
+      "last_checked_at": "2026-12-03T22:37:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Laying Off Experts: Domain-Conditioned Pruning of Mixture-of-Experts Models"
+    },
+    "arXiv:2612.01085": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.01085",
+      "identity_tokens": [
+        "arXiv:2612.01085"
+      ],
+      "reason": "要旨を確認した結果、本論文はvLLMで貪欲デコード評価の再現性がリクエスト順・コンパイルキャッシュ・動的バッチング等のサーバ状態で崩れる要因を分解した実測研究であり、新規のサービング機構の提案ではない。推論基盤の計測知見としては関連するが直接貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-03T22:37:04+00:00",
+      "last_checked_at": "2026-12-03T22:37:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Where Greedy Evaluation Noise Comes From: Request Order, Compile Cache, Device, and Server State in vLLM on Blackwell GPUs"
+    },
+    "arXiv:2612.00940": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.00940",
+      "identity_tokens": [
+        "arXiv:2612.00940"
+      ],
+      "reason": "要旨を確認した結果、本論文は推論エージェントのツール呼び出しを、広い結果が狭い呼び出しを包含する性質で投機実行するSWANを提案しツール待ち時間を隠蔽する。投機実行の枠組みではあるが対象はトークン生成ではなくツール実行の遅延隠蔽であり、LLM推論システムへの直接貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-03T22:37:04+00:00",
+      "last_checked_at": "2026-12-03T22:37:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Speculate Wide, Answer Narrow: Lossless Speculative Tool Execution for Reasoning Agents"
+    },
+    "arXiv:2612.00738": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.00738",
+      "identity_tokens": [
+        "arXiv:2612.00738"
+      ],
+      "reason": "要旨を確認した結果、本論文はMoE言語モデルで専門家の使用がタスク機能ごとに分かれることを実測し、専門家キャッシュでサービングメモリを減らせる可能性を示唆する分析研究であり、キャッシュ機構自体の提案・実測はなく推論システムへの直接貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-03T22:37:04+00:00",
+      "last_checked_at": "2026-12-03T22:37:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Cognitive Chunking in Digital Brains? Function-Specific Expert Sets in Mixture of Experts Language Models (Preliminary Report)"
+    },
+    "arXiv:2612.04218": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.04218",
+      "identity_tokens": [
+        "arXiv:2612.04218"
+      ],
+      "reason": "要旨を確認した結果、本論文は有限精度Transformerが近似精度・保存複雑性・規則性 boundを同時に満たせるかを構成的に示す近似理論の研究であり、低ビット配備を動機にはするが、推論実行や量子化手法としての具体機構の提案・実測はないためborderlineとした。",
+      "first_checked_at": "2026-12-03T22:37:05+00:00",
+      "last_checked_at": "2026-12-03T22:37:05+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Preserving Regularity in Finite-Precision Transformer Approximation"
+    },
+    "arXiv:2612.03270": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.03270",
+      "identity_tokens": [
+        "arXiv:2612.03270"
+      ],
+      "reason": "要旨を確認した結果、本論文は混合精度学習後量子化の層別精度配分に向け、実際の量子化方向をlogitヤコビアンで伝播させた関数空間感度を診断・配分信号として検証した研究だが、評価はCNNと小型ViTが中心でLLM推論への適用や実行機構の実測は示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-03T22:37:05+00:00",
+      "last_checked_at": "2026-12-03T22:37:05+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Where Compression Hurts: Function-Space Sensitivity for Mixed-Precision Neural Network Quantization"
+    },
+    "arXiv:2612.03186": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.03186",
+      "identity_tokens": [
+        "arXiv:2612.03186"
+      ],
+      "reason": "要旨を確認した結果、本論文はVLAモデルの分割推論で言語指示と視覚トークンの類似度で送信トークンを選び通信量を2桁削減する手法を提案する。分割推論の通信削減機構ではあるが対象はロボット操作のVLA応用に固有であり、LLM推論システムへの直接貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-03T22:37:06+00:00",
+      "last_checked_at": "2026-12-03T22:37:06+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Language-Guided Vision-Token Selection for Communication-Efficient Split Inference of Vision-Language-Action Models"
+    },
+    "arXiv:2612.02983": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.02983",
+      "identity_tokens": [
+        "arXiv:2612.02983"
+      ],
+      "reason": "要旨を確認した結果、本論文は送信側モデルのプリフィル状態を潜在スロットへ圧縮し別系統の受信モデルへ渡すPreLatを提案し、テキスト経由より8倍超低い遅延を示す。プリフィル状態の再利用ではあるが主題はモデル間通信インタフェースであり、推論サービングの実行機構への貢献は間接的なためborderlineとした。",
+      "first_checked_at": "2026-12-03T22:37:06+00:00",
+      "last_checked_at": "2026-12-03T22:37:06+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PreLat: Prefill States as Latent Messages Between Model Families"
+    },
+    "arXiv:2612.02762": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.02762",
+      "identity_tokens": [
+        "arXiv:2612.02762"
+      ],
+      "reason": "要旨を確認した結果、本論文はGUIエージェントの長履歴スクリーンショットに対する学習型スパース注意とKVオフロードでデコードを1.84倍高速化するSparseGUIを提案する。スパース注意・KV機構は推論効率に直結するが、対象はGUIエージェントの視覚履歴という応用文脈に固有であり直接貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-03T22:37:06+00:00",
+      "last_checked_at": "2026-12-03T22:37:06+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SparseGUI: Accelerating Long-Horizon GUI Agents with Learned Sparse Attention"
+    },
+    "arXiv:2612.00664": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.00664",
+      "identity_tokens": [
+        "arXiv:2612.00664"
+      ],
+      "reason": "要旨を確認した結果、本論文は量子化された逐次ニューラル計算のスケーリング則を構造プロファイルから第一原理で導く理論研究であり、ビット幅と誤差の関係は推論量子化の基礎には関わるが、LLM推論システムの具体機構や実測による裏付けは示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-03T22:37:06+00:00",
+      "last_checked_at": "2026-12-03T22:37:06+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Scaling Laws for Quantized Neural Computation: Geometry, Synthesis, and Execution"
+    },
+    "arXiv:2612.00568": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.00568",
+      "identity_tokens": [
+        "arXiv:2612.00568"
+      ],
+      "reason": "要旨を確認した結果、本論文は量子化の勾配推定器STEをフーリエサロゲートで拡張するRFSを提案しLLMを含む多様な量子化設定で改善を示すが、主題は量子化学習の最適化手法であり、推論時の実行・保持機構への直接貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-03T22:37:06+00:00",
+      "last_checked_at": "2026-12-03T22:37:06+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Quantization Everywhere with Rotated Fourier Surrogate"
     }
   }
 }

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8f20f13cb55bd1ca-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.03186",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.03186",
+    "identity_tokens": [
+      "arXiv:2612.03186"
+    ],
+    "reason": "要旨を確認した結果、本論文はVLAモデルの分割推論で言語指示と視覚トークンの類似度で送信トークンを選び通信量を2桁削減する手法を提案する。分割推論の通信削減機構ではあるが対象はロボット操作のVLA応用に固有であり、LLM推論システムへの直接貢献は限定的なためborderlineとした。",
+    "first_checked_at": "2026-12-03T22:37:06+00:00",
+    "last_checked_at": "2026-12-03T22:37:06+00:00",
+    "linked_from": [
+      "latest_search arxiv_api"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Language-Guided Vision-Token Selection for Communication-Efficient Split Inference of Vision-Language-Action Models"
+  },
+  "processed_at": "2026-12-03T22:37:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8f20f13cb55b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8f20f13cb55bd1ca-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.02762",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.02762",
+    "identity_tokens": [
+      "arXiv:2612.02762"
+    ],
+    "reason": "要旨を確認した結果、本論文はGUIエージェントの長履歴スクリーンショットに対する学習型スパース注意とKVオフロードでデコードを1.84倍高速化するSparseGUIを提案する。スパース注意・KV機構は推論効率に直結するが、対象はGUIエージェントの視覚履歴という応用文脈に固有であり直接貢献は限定的なためborderlineとした。",
+    "first_checked_at": "2026-12-03T22:37:06+00:00",
+    "last_checked_at": "2026-12-03T22:37:06+00:00",
+    "linked_from": [
+      "latest_search arxiv_api"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "SparseGUI: Accelerating Long-Horizon GUI Agents with Learned Sparse Attention"
+  },
+  "processed_at": "2026-12-03T22:37:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8f20f13cb55b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

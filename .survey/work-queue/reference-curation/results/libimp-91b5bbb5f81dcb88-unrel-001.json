@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-91b5bbb5f81dcb88-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2612.00731",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2612.00731",
+    "identity_tokens": [
+      "arXiv:2612.00731"
+    ],
+    "reason": "要旨を確認した結果、本論文は音声自己教師あり学習の疑似ラベル生成をランダム射影量子化器で行うBiRQ・Auto-BiRQという学習手法であり、量子化はラベル離散化を指し、LLM推論システムの実行機構とは無関係なためunrelatedとした。",
+    "first_checked_at": "2026-12-03T22:37:06+00:00",
+    "last_checked_at": "2026-12-03T22:37:06+00:00",
+    "linked_from": [
+      "latest_search arxiv_api"
+    ],
+    "title": "Auto-BiRQ: Automatic Self-Label Selection Bilevel Random Quantization for Speech SSL"
+  },
+  "processed_at": "2026-12-03T22:37:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-91b5bbb5f81d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

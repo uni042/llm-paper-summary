@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f01ca181966e935d-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2612.03068",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2612.03068",
+    "identity_tokens": [
+      "arXiv:2612.03068"
+    ],
+    "reason": "タイトル自体が視覚バックボーン流用によるEEG復号の研究であることを明示しており、対象は脳波信号処理の応用タスクであってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+    "first_checked_at": "2026-12-03T22:37:07+00:00",
+    "last_checked_at": "2026-12-03T22:37:07+00:00",
+    "linked_from": [
+      "latest_search arxiv_api"
+    ],
+    "title": "Strong EEG Decoding without EEG-Specific Pretraining: A Simple Reversible Interface for Vision Backbones"
+  },
+  "processed_at": "2026-12-03T22:37:07+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f01ca181966e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-03T22:32:50+00:00",
-  "record_count": 24331,
+  "updated_at": "2026-12-03T22:37:07+00:00",
+  "record_count": 24365,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -362403,6 +362403,482 @@
         "worklist"
       ],
       "title": "A Survey of Methods, Challenges and Perspectives in Causality"
+    },
+    "arXiv:2612.02472": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.02472",
+      "identity_tokens": [
+        "arXiv:2612.02472"
+      ],
+      "reason": "要旨を確認した結果、本論文はバイタルサインとトリアージ文から敗血症を予測するSEERという臨床予測モデルの開発・検証であり、MoEはアンサンブルの比喩として使われる臨床応用であって、LLM推論・サービングの機構を対象とするものではないためunrelatedとした。",
+      "first_checked_at": "2026-12-03T22:37:04+00:00",
+      "last_checked_at": "2026-12-03T22:37:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Predicting Sepsis in Low-Resource Environments: A Deployable, Light Mixture of Experts Model"
+    },
+    "arXiv:2612.02466": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.02466",
+      "identity_tokens": [
+        "arXiv:2612.02466"
+      ],
+      "reason": "要旨を確認した結果、本論文はMoE言語モデルの専門家や注意ヘッドを病変させて意味性認知症等の臨床マーカーを再現する認知神経科学的な分析研究であり、推論システムの効率・実行機構への貢献は確認できないためunrelatedとした。",
+      "first_checked_at": "2026-12-03T22:37:04+00:00",
+      "last_checked_at": "2026-12-03T22:37:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Dissociating word retrieval from semantic control in lesioned language models"
+    },
+    "arXiv:2612.02448": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.02448",
+      "identity_tokens": [
+        "arXiv:2612.02448"
+      ],
+      "reason": "要旨を確認した結果、本論文はオフポリシーLLM強化学習でサンプラと学習器の数値差が勾配ドリフトを生む問題へ系列レベルscore centeringで対処する学習手法であり、MoE学習の安定化が主題で推論システムの実行機構ではないためunrelatedとした。",
+      "first_checked_at": "2026-12-03T22:37:04+00:00",
+      "last_checked_at": "2026-12-03T22:37:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning"
+    },
+    "arXiv:2612.02058": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.02058",
+      "identity_tokens": [
+        "arXiv:2612.02058"
+      ],
+      "reason": "要旨を確認した結果、本論文はLLM強化学習で推論エンジン側の古い重み・低精度ロールアウトが生む学習推論ミスマッチを、リフレッシュと打ち切りで補正するGRACEという学習手法であり、推論エンジンはサンプラとして現れるだけで推論機構への貢献は確認できないためunrelatedとした。",
+      "first_checked_at": "2026-12-03T22:37:04+00:00",
+      "last_checked_at": "2026-12-03T22:37:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Refresh or Reweight? Two Kinds of Training-Inference Mismatch in LLM Reinforcement Learning"
+    },
+    "arXiv:2612.01915": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.01915",
+      "identity_tokens": [
+        "arXiv:2612.01915"
+      ],
+      "reason": "要旨を確認した結果、本論文は二段構えの意図分析防御で過剰拒否が生む問題へ段境界の明示で対処する安全性ワークフローの研究であり、量子化モデルも評価対象に含むが主題は拒否挙動の調整であって推論効率・実行機構への貢献は確認できないためunrelatedとした。",
+      "first_checked_at": "2026-12-03T22:37:04+00:00",
+      "last_checked_at": "2026-12-03T22:37:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Closing the Stage Boundary: Inter-Stage Handoff Repair Reduces Over-Refusal in LLM Intention Analysis"
+    },
+    "arXiv:2612.01316": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.01316",
+      "identity_tokens": [
+        "arXiv:2612.01316"
+      ],
+      "reason": "要旨を確認した結果、本論文はLatentMoEの事前学習をスペクトルノルム制御で安定化させる学習手法の提案であり、対象は学習時の最適化安定性であって、推論システムへの具体的適用は確認できないためunrelatedとした。",
+      "first_checked_at": "2026-12-03T22:37:04+00:00",
+      "last_checked_at": "2026-12-03T22:37:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Spectral Control for LatentMoE"
+    },
+    "arXiv:2612.01273": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.01273",
+      "identity_tokens": [
+        "arXiv:2612.01273"
+      ],
+      "reason": "要旨を確認した結果、本論文はDiLoCoによるMoE事前学習で同期頻度とルーティング安定性の関係を実測した分散学習の研究であり、分散は学習のデータ並列を指し、推論への具体的適用は確認できないためunrelatedとした。",
+      "first_checked_at": "2026-12-03T22:37:04+00:00",
+      "last_checked_at": "2026-12-03T22:37:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Distributed MoE Pretraining with DiLoCo: Routing Stability Under Infrequent Synchronization"
+    },
+    "arXiv:2612.01222": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.01222",
+      "identity_tokens": [
+        "arXiv:2612.01222"
+      ],
+      "reason": "要旨を確認した結果、本論文はMoE学習で専門家をGPU間移動させても最適化更新をビット単位で保存する再グループ化手法の提案であり、対象は学習時の通信・最適化器処理であって推論システムの実行機構ではないためunrelatedとした。",
+      "first_checked_at": "2026-12-03T22:37:04+00:00",
+      "last_checked_at": "2026-12-03T22:37:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Preserving Optimizer Updates When Experts Move in MoE Training"
+    },
+    "arXiv:2612.01198": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.01198",
+      "identity_tokens": [
+        "arXiv:2612.01198"
+      ],
+      "reason": "要旨を確認した結果、本論文は精神科記録からの投薬情報抽出という臨床応用で、LLM事前注釈の効率とFP8・NVFP4量子化の品質保持を検証した応用研究であり、量子化は配備評価の一側面にすぎず推論システムの機構への貢献は確認できないためunrelatedとした。",
+      "first_checked_at": "2026-12-03T22:37:04+00:00",
+      "last_checked_at": "2026-12-03T22:37:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "NeuroBlu Medication Insights Model: Expert-Reviewed LLM Pre-Annotation and Quantization for Efficient Medication Extraction from Clinical Notes"
+    },
+    "arXiv:2612.01009": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.01009",
+      "identity_tokens": [
+        "arXiv:2612.01009"
+      ],
+      "reason": "要旨を確認した結果、本論文は量子化・剪定されたLLMの公平性ドリフトをHarsanyi相互作用で追跡するFairDriftという監査手法の提案であり、圧縮は監査対象として現れるだけで推論効率・実行機構への貢献は確認できないためunrelatedとした。",
+      "first_checked_at": "2026-12-03T22:37:04+00:00",
+      "last_checked_at": "2026-12-03T22:37:04+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Direct, Proxy, or Joint? Tracing Compression-Induced Fairness Drift in LLMs with Harsanyi Interactions"
+    },
+    "arXiv:2612.04162": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.04162",
+      "identity_tokens": [
+        "arXiv:2612.04162"
+      ],
+      "reason": "要旨を確認した結果、本論文はロボット強化学習のシミュレーション・データ保存・方策最適化を分離して継続学習をライブ編集可能にするDexScaleという学習基盤の提案であり、disaggregatedは学習ジョブの分離を指し、LLM推論・サービングの機構を対象とするものではないためunrelatedとした。",
+      "first_checked_at": "2026-12-03T22:37:06+00:00",
+      "last_checked_at": "2026-12-03T22:37:06+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale"
+    },
+    "arXiv:2612.03678": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.03678",
+      "identity_tokens": [
+        "arXiv:2612.03678"
+      ],
+      "reason": "要旨を確認した結果、本論文は医用画像ごとに基盤モデルの集合を選ぶHealthRouterという医療画像応用のルーティング研究であり、MoEは比較対象のゲートとして現れるだけで、LLM推論システムの実行機構への貢献は確認できないためunrelatedとした。",
+      "first_checked_at": "2026-12-03T22:37:06+00:00",
+      "last_checked_at": "2026-12-03T22:37:06+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "HealthRouter: Routing Each Image to the Right Collection of Expert Models"
+    },
+    "arXiv:2612.03658": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.03658",
+      "identity_tokens": [
+        "arXiv:2612.03658"
+      ],
+      "reason": "要旨を確認した結果、本論文は確率的時系列予測のためのTemporal GFNで、量子化は連続値を離散行動として表すための符号化を指し、ニューラルネット推論の量子化・圧縮とは無関係な応用手法であるためunrelatedとした。",
+      "first_checked_at": "2026-12-03T22:37:06+00:00",
+      "last_checked_at": "2026-12-03T22:37:06+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Adaptive Quantization in Generative Flow Networks for Probabilistic Sequential Prediction"
+    },
+    "arXiv:2612.03585": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.03585",
+      "identity_tokens": [
+        "arXiv:2612.03585"
+      ],
+      "reason": "要旨を確認した結果、本論文は層をCPU・GPU間でストリーミングしてQLoRAファインチューニングのピークメモリを下げる手法の比較研究であり、対象は学習時のメモリ削減であって、推論への具体的適用は確認できないためunrelatedとした。",
+      "first_checked_at": "2026-12-03T22:37:06+00:00",
+      "last_checked_at": "2026-12-03T22:37:06+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Fine-Tuning Large Models on Smaller GPUs: Does Streaming the Model One Layer at a Time (Layer-Streamed QLoRA) Match Standard QLoRA?"
+    },
+    "arXiv:2612.03361": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.03361",
+      "identity_tokens": [
+        "arXiv:2612.03361"
+      ],
+      "reason": "要旨を確認した結果、本論文はMoEのゼロ次ファインチューニングで専門家選択の不連続が有限差分推定を乱す問題へ専門家リプレイで対処するZOMoEという学習アルゴリズムの提案であり、推論システムの実行機構を対象とするものではないためunrelatedとした。",
+      "first_checked_at": "2026-12-03T22:37:06+00:00",
+      "last_checked_at": "2026-12-03T22:37:06+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Stabilizing Zeroth-Order Fine-Tuning of Mixture-of-Experts via One-Sided Estimation and Expert Replay"
+    },
+    "arXiv:2612.03136": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.03136",
+      "identity_tokens": [
+        "arXiv:2612.03136"
+      ],
+      "reason": "要旨を確認した結果、本論文はルータなし競合で専門家を先に特化させるSPARというMoEの学習手続きと予測性能の研究であり、主題はアーキテクチャの学習方法であって推論時の実行効率やサービング機構を対象とするものではないためunrelatedとした。",
+      "first_checked_at": "2026-12-03T22:37:06+00:00",
+      "last_checked_at": "2026-12-03T22:37:06+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Specialization Before Routing: Router-Free Competition Unlocks High Hindsight Performance in Mixture-of-Experts"
+    },
+    "arXiv:2612.03084": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.03084",
+      "identity_tokens": [
+        "arXiv:2612.03084"
+      ],
+      "reason": "要旨を確認した結果、本論文はマルチモーダル継続学習における壊滅的忘却へMoEで対処する学習フレームワークの提案であり、MoEは継続学習の構成要素として使われるだけで、LLM推論・サービングの機構への貢献は確認できないためunrelatedとした。",
+      "first_checked_at": "2026-12-03T22:37:06+00:00",
+      "last_checked_at": "2026-12-03T22:37:06+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Mixing Expertise with Confidence: A Mixture of Experts Framework for Robust Multi-Modal Continual Learning"
+    },
+    "arXiv:2612.03002": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.03002",
+      "identity_tokens": [
+        "arXiv:2612.03002"
+      ],
+      "reason": "要旨を確認した結果、本論文は幻覚の原因となるovercommitmentをLoRAアダプタで抑えるUnCommitという事後学習フレームワークの提案であり、MoEモデルも評価対象に含むが主題は学習による行動修正であって推論システムの実行機構ではないためunrelatedとした。",
+      "first_checked_at": "2026-12-03T22:37:06+00:00",
+      "last_checked_at": "2026-12-03T22:37:06+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "UnCommit: Unlearning Overcommitment to Reduce Hallucinations in Large Language Models"
+    },
+    "arXiv:2612.02787": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.02787",
+      "identity_tokens": [
+        "arXiv:2612.02787"
+      ],
+      "reason": "要旨を確認した結果、本論文は宇宙機検査という応用タスクで凍結VLMのオンボード実行を評価し、INT8量子化がむしろ遅くなる等の配備知見を報告する応用評価であり、推論システムの新規機構の提案は確認できないためunrelatedとした。",
+      "first_checked_at": "2026-12-03T22:37:06+00:00",
+      "last_checked_at": "2026-12-03T22:37:06+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Frozen Vision-Language Models for Low-SWaP Spacecraft Inspection"
+    },
+    "arXiv:2612.00731": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.00731",
+      "identity_tokens": [
+        "arXiv:2612.00731"
+      ],
+      "reason": "要旨を確認した結果、本論文は音声自己教師あり学習の疑似ラベル生成をランダム射影量子化器で行うBiRQ・Auto-BiRQという学習手法であり、量子化はラベル離散化を指し、LLM推論システムの実行機構とは無関係なためunrelatedとした。",
+      "first_checked_at": "2026-12-03T22:37:06+00:00",
+      "last_checked_at": "2026-12-03T22:37:06+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Auto-BiRQ: Automatic Self-Label Selection Bilevel Random Quantization for Speech SSL"
+    },
+    "arXiv:2612.00686": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.00686",
+      "identity_tokens": [
+        "arXiv:2612.00686"
+      ],
+      "reason": "要旨を確認した結果、本論文はLLMが生成した並列科学コード変換の振る舞い保存を経験的に検証するLASSI-Verifyという検証基盤の提案であり、対象はコード変換の正しさ検証であってLLM推論・サービングの機構ではないためunrelatedとした。",
+      "first_checked_at": "2026-12-03T22:37:06+00:00",
+      "last_checked_at": "2026-12-03T22:37:06+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "LASSI-Verify: Adaptive Empirical Verification of LLM-Generated Parallel Scientific Code Transformations"
+    },
+    "arXiv:2612.00301": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.00301",
+      "identity_tokens": [
+        "arXiv:2612.00301"
+      ],
+      "reason": "要旨を確認した結果、本論文はLDPC符号の誤り訂正復号を注意の代わりに再帰的メッセージパッシングで行うNeural Syndrome Flowの提案であり、decodingは通信符号の復号を指す応用タスクであってLLM推論システムへの貢献は確認できないためunrelatedとした。",
+      "first_checked_at": "2026-12-03T22:37:06+00:00",
+      "last_checked_at": "2026-12-03T22:37:06+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Recurrence Strikes Back: Efficient Neural Decoding Beyond Transformers"
+    },
+    "arXiv:2612.04304": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.04304",
+      "identity_tokens": [
+        "arXiv:2612.04304"
+      ],
+      "reason": "タイトル自体がタンパク質言語モデルの変異効果予測を扱う研究であることを明示しており、対象は生物学応用タスクであってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-12-03T22:37:07+00:00",
+      "last_checked_at": "2026-12-03T22:37:07+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction"
+    },
+    "arXiv:2612.04273": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.04273",
+      "identity_tokens": [
+        "arXiv:2612.04273"
+      ],
+      "reason": "タイトル自体がセンサネットワーク上の停電予測のための2専門家ハイブリッドモデルの研究であることを明示しており、対象はインフラ予測の応用タスクであってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-12-03T22:37:07+00:00",
+      "last_checked_at": "2026-12-03T22:37:07+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "PRiCE: A Two-Expert Hybrid Model for Outage Forecasting over Sensor Networks"
+    },
+    "arXiv:2612.03979": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.03979",
+      "identity_tokens": [
+        "arXiv:2612.03979"
+      ],
+      "reason": "タイトル自体が金融ニュースから翌日の株式リターンを予測する研究であることを明示しており、対象は株価予測の応用タスクであってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-12-03T22:37:07+00:00",
+      "last_checked_at": "2026-12-03T22:37:07+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Financial News and Next-Day Equity Returns: A Controlled Study of Text Representations, Automatic News Selection, and LLM Forecasts"
+    },
+    "arXiv:2612.03972": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.03972",
+      "identity_tokens": [
+        "arXiv:2612.03972"
+      ],
+      "reason": "タイトル自体がCT画像読影の空間VQAベンチマーク研究であることを明示しており、対象は医用画像の応用タスクであってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-12-03T22:37:07+00:00",
+      "last_checked_at": "2026-12-03T22:37:07+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "The Value of the CT in the Scores: A Text-Only Baseline and a Multimodal LLM CT Reader on CT-SpatialVQA"
+    },
+    "arXiv:2612.03312": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.03312",
+      "identity_tokens": [
+        "arXiv:2612.03312"
+      ],
+      "reason": "タイトル自体が膝MRIの多ラベル分類におけるLLM疑似ラベリングの評価研究であることを明示しており、対象は医用画像分類の応用タスクであってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-12-03T22:37:07+00:00",
+      "last_checked_at": "2026-12-03T22:37:07+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "LLM Report Pseudo-Labeling for Multi-Label Knee MRI Classification: Shared Errors, Bounded Student Gains, and Evaluation Pitfalls"
+    },
+    "arXiv:2612.03068": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.03068",
+      "identity_tokens": [
+        "arXiv:2612.03068"
+      ],
+      "reason": "タイトル自体が視覚バックボーン流用によるEEG復号の研究であることを明示しており、対象は脳波信号処理の応用タスクであってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-12-03T22:37:07+00:00",
+      "last_checked_at": "2026-12-03T22:37:07+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "Strong EEG Decoding without EEG-Specific Pretraining: A Simple Reversible Interface for Vision Backbones"
+    },
+    "arXiv:2612.01891": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.01891",
+      "identity_tokens": [
+        "arXiv:2612.01891"
+      ],
+      "reason": "タイトル自体がオンデバイス向け多言語音声認識モデルの技術報告であることを明示しており、対象はASRの応用モデルであってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-12-03T22:37:07+00:00",
+      "last_checked_at": "2026-12-03T22:37:07+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use"
+    },
+    "arXiv:2612.00768": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.00768",
+      "identity_tokens": [
+        "arXiv:2612.00768"
+      ],
+      "reason": "タイトル自体が歯科領域で視覚言語モデルを評価するベンチマーク研究であることを明示しており、対象は医療応用の能力評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-12-03T22:37:07+00:00",
+      "last_checked_at": "2026-12-03T22:37:07+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "DACE-Bench: Evaluating Vision-Language Models in Dentistry from Atomic Capabilities to Composite Clinical Tasks"
+    },
+    "arXiv:2612.01462": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.01462",
+      "identity_tokens": [
+        "arXiv:2612.01462"
+      ],
+      "reason": "タイトル自体が五十肩の治療日誌から知識グラフを構築する情報抽出の研究であることを明示しており、対象は医療文書の応用タスクであってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-12-03T22:37:07+00:00",
+      "last_checked_at": "2026-12-03T22:37:07+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "From Treatment Diary of Frozen Shoulder to Knowledge Graph: LLM-Based Information Extraction"
+    },
+    "arXiv:2612.01020": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.01020",
+      "identity_tokens": [
+        "arXiv:2612.01020"
+      ],
+      "reason": "タイトル自体が希少疾患の臨床診断における言語モデルを分離評価するベンチマーク研究であることを明示しており、対象は医療応用の能力評価であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-12-03T22:37:07+00:00",
+      "last_checked_at": "2026-12-03T22:37:07+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "DiagRare-Bench: Separating Disease Priors from Patient Evidence in Language Models for Clinical Diagnosis"
+    },
+    "arXiv:2612.02083": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.02083",
+      "identity_tokens": [
+        "arXiv:2612.02083"
+      ],
+      "reason": "タイトル自体がタトゥー電極による手指ジェスチャ復号のハードウェア研究であることを明示しており、対象は生体信号計測の応用デバイスであってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-12-03T22:37:07+00:00",
+      "last_checked_at": "2026-12-03T22:37:07+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "High-density, conformable temporary tattoo electrodes enable decoding hand gestures from intrinsic hand muscles"
+    },
+    "arXiv:2612.02693": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.02693",
+      "identity_tokens": [
+        "arXiv:2612.02693"
+      ],
+      "reason": "タイトル自体がゲノム比較の全対計算をGPUで高速化するモデリング研究であることを明示しており、対象はバイオインフォマティクスの応用計算であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+      "first_checked_at": "2026-12-03T22:37:07+00:00",
+      "last_checked_at": "2026-12-03T22:37:07+00:00",
+      "linked_from": [
+        "latest_search arxiv_api"
+      ],
+      "title": "When Does a GPU Shorten All-Pairs Genome Comparison? End-to-End Modelling and Scaling with cuDDL"
     }
   }
 }

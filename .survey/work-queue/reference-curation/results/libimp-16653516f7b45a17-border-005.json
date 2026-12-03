@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-16653516f7b45a17-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.02199",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.02199",
+    "identity_tokens": [
+      "arXiv:2612.02199"
+    ],
+    "reason": "要旨を確認した結果、本論文は量子化・蒸留で近似化された拡散モデルのサンプリングで、固定計算予算を低精度多ステップとFP少ステップのどちらへ配分すべきかをELBO解析と実測で示した研究であり、低精度推論の費用配分には関わるが対象は拡散モデル生成でLLM推論システムへの直接貢献は限定的なためborderlineとした。",
+    "first_checked_at": "2026-12-03T22:37:04+00:00",
+    "last_checked_at": "2026-12-03T22:37:04+00:00",
+    "linked_from": [
+      "latest_search arxiv_api"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "STORK: STeps Or Reduced-precision Kernels?"
+  },
+  "processed_at": "2026-12-03T22:37:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-16653516f7b4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

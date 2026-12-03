@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8f20f13cb55bd1ca-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.03270",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.03270",
+    "identity_tokens": [
+      "arXiv:2612.03270"
+    ],
+    "reason": "要旨を確認した結果、本論文は混合精度学習後量子化の層別精度配分に向け、実際の量子化方向をlogitヤコビアンで伝播させた関数空間感度を診断・配分信号として検証した研究だが、評価はCNNと小型ViTが中心でLLM推論への適用や実行機構の実測は示されていないためborderlineとした。",
+    "first_checked_at": "2026-12-03T22:37:05+00:00",
+    "last_checked_at": "2026-12-03T22:37:05+00:00",
+    "linked_from": [
+      "latest_search arxiv_api"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Where Compression Hurts: Function-Space Sensitivity for Mixed-Precision Neural Network Quantization"
+  },
+  "processed_at": "2026-12-03T22:37:05+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8f20f13cb55b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

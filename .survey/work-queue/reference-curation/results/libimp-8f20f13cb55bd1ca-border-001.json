@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8f20f13cb55bd1ca-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.04218",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.04218",
+    "identity_tokens": [
+      "arXiv:2612.04218"
+    ],
+    "reason": "要旨を確認した結果、本論文は有限精度Transformerが近似精度・保存複雑性・規則性 boundを同時に満たせるかを構成的に示す近似理論の研究であり、低ビット配備を動機にはするが、推論実行や量子化手法としての具体機構の提案・実測はないためborderlineとした。",
+    "first_checked_at": "2026-12-03T22:37:05+00:00",
+    "last_checked_at": "2026-12-03T22:37:05+00:00",
+    "linked_from": [
+      "latest_search arxiv_api"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Preserving Regularity in Finite-Precision Transformer Approximation"
+  },
+  "processed_at": "2026-12-03T22:37:05+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8f20f13cb55b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8f20f13cb55bd1ca-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.02983",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.02983",
+    "identity_tokens": [
+      "arXiv:2612.02983"
+    ],
+    "reason": "要旨を確認した結果、本論文は送信側モデルのプリフィル状態を潜在スロットへ圧縮し別系統の受信モデルへ渡すPreLatを提案し、テキスト経由より8倍超低い遅延を示す。プリフィル状態の再利用ではあるが主題はモデル間通信インタフェースであり、推論サービングの実行機構への貢献は間接的なためborderlineとした。",
+    "first_checked_at": "2026-12-03T22:37:06+00:00",
+    "last_checked_at": "2026-12-03T22:37:06+00:00",
+    "linked_from": [
+      "latest_search arxiv_api"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "PreLat: Prefill States as Latent Messages Between Model Families"
+  },
+  "processed_at": "2026-12-03T22:37:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8f20f13cb55b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
