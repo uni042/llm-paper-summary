@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "D2SQA: An Edge-Cloud Collaborative Slow Query Analysis Framework Deployed at DBAPPSecurity",
+      "source_url": "https://doi.org/10.1109/ICDE65706.2026.00285",
+      "year": 2026,
+      "published": "2026-05-01",
+      "venue": "IEEE International Conference on Data Engineering",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Recent studies have explored the use of large language models (LLMs) for Slow Query Analysis (SQA) and have demonstrated strong potential. However, existing solutions are deployed solely in the cloud, where powerful computing resources are available for LLM training. In practice, edge users often require real-time SQA to promptly detect and mitigate performance bottlenecks. Cloud-based solutions, however, typically involve massive data transmission and remote inference latency, rendering them unsuitable for time-sensitive edge scenarios. Conversely, deploying LLMs directly on edge devices is also ineffective, as fragmented and limited local data prevent edge models from capturing complex query patterns. These limitations highlight the need for an Edge-Cloud Collaborative SQA framework that harnesses the cloud's computational power and global knowledge while enabling low-latency, real-time inference at the edge. In collaboration with DBAPPSecurity, a leading AI-driven digital security and data element company, we develop and deploy D2SQA, a Dynamic Distillation Slow Query Analysis Framework via Edge-Cloud Collaboration. D2SQA features: (i) a powerful cloud-side model (LLaMA-8B) combined with a lightweight edge-side model (distilled LLaMA-1B), enabling edge devices to perform real-time diagnosis with minimal latency; (ii) a Structured-Unstructured Hybrid Pruning (SUHP) strategy that compresses both models, especially reducing the edge model to 6.5% of original parameters and cutting memory usage by 68%, with marginal accuracy loss; and (iii) an incremental update mechanism that ensures secure, continuous adaptation of both cloud and edge models. Deployed in DBAPPSecurity's production environment for over six months, D2SQA diagnoses an average of 535 slow queries per day across 153 database instances. On the real-world industrial dataset AH, it achieves a 20.25% accuracy improvement over state-of-the-art baselines, while yielding gains of $\\mathbf{1. 8 9 \\% - 3. 1 8 \\%}$ on synthetic benchmark datasets. These results show that D2SQA effectively bridges research innovations in LLM-based diagnosis with industrial-scale deployment feasibility.",
+      "identifiers": [
+        "SemanticScholar:ea90f84cabf1a6d7d9554a23bd845633357624d4"
+      ],
+      "semantic_scholar_id": "ea90f84cabf1a6d7d9554a23bd845633357624d4",
+      "doi": "10.1109/ICDE65706.2026.00285",
+      "canonical_id": "DOI:10.1109/ICDE65706.2026.00285",
+      "authors": [
+        "Zi-Quan Fang",
+        "Xiang-Heng Wang",
+        "Zi-Jun Jia",
+        "Bo Liu",
+        "Yuan Fan",
+        "Hai-Chuan Zhang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 216,
+        "matched_prestigious_venue": null
+      },
+      "reason": "LLMによるスロークエリ解析をエッジ―クラウド協調で実運用するD2SQAで、クラウド側LLaMA-8Bからエッジ側1Bモデルへ動的蒸留し、構造化・非構造化ハイブリッドプルーニングでエッジモデルを元の6.5％へ圧縮してメモリを68％削減し低遅延のリアルタイム推論を実現しており、LLM推論の配置・圧縮への直接貢献が具体的に確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Reconfigurable Computing Challenge: Deploying SmolVLA Model on an AMD XDNA NPU",
+      "source_url": "https://doi.org/10.1109/FCCM68464.2026.00075",
+      "year": 2026,
+      "published": "2026-05-13",
+      "venue": "IEEE Symposium on Field-Programmable Custom Computing Machines",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Vision–Language–Action (VLA) models have demonstrated strong generalization across robotic tasks and embodiments. However, current deployments rely on GPU-based inference that is power inefficient for edge platforms, motivating the exploration of more efficient hardware targets. We present an initial exploration of the deployment of a VLA model on an AMD XDNA1 NPU, targeting SmolVLA and using Allo, a Python-based dataflow DSL. Operational intensity profiling identifies GEMM as the dominant kernel and the primary NPU target. To support SmolVLA’s wide dynamic shape variation, we develop a pre-cached profiling database augmented by an LLM-assisted tiling agent. Normalization and activation kernels are further optimized through vectorization and approximations. This work results in a functionally correct end-to-end prototype. As an initial exploration, we also discuss current limitations and optimization opportunities toward practical VLA deployment on NPUs.",
+      "identifiers": [
+        "SemanticScholar:ff42bd9cde142c68e12f23ed73727e2da87de316"
+      ],
+      "semantic_scholar_id": "ff42bd9cde142c68e12f23ed73727e2da87de316",
+      "doi": "10.1109/FCCM68464.2026.00075",
+      "canonical_id": "DOI:10.1109/FCCM68464.2026.00075",
+      "authors": [
+        "Xiao-Yu Liang",
+        "Elaine Cao",
+        "Chunyu Kao",
+        "D. Lin",
+        "Jia-Jie Li",
+        "Zhi-Ru Zhang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 204,
+        "matched_prestigious_venue": null
+      },
+      "reason": "VLAモデルSmolVLAをAMD XDNA NPUへデプロイする初期実装で、演算強度プロファイリングで支配的カーネルGEMMを特定し、動的形状変動に対応する事前キャッシュ済みプロファイルDBとLLM支援タイリング、カーネルのベクトル化・近似で電力効率の悪いGPU推論を置き換える、オンデバイス推論実行そのものへの直接貢献が要旨で確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-b64737071367",
+    "round": "libimp-b64737071367209e-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-b64737071367209e-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-b64737071367209e-pre01.json",
+    "receipt": "sha256:a604b22dc9eb1deb24ac2f4271d8631ad332123c3843dc4b0e891d3a949e9046"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-b64737071367",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

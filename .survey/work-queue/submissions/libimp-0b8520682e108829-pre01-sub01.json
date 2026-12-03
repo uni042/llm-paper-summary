@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "DAPA: Distribution Aware Piecewise Activation Functions for On-Device Transformer Inference and Training",
+      "source_url": "https://arxiv.org/abs/2603.19338",
+      "year": 2026,
+      "published": "2026-03-19",
+      "venue": "Design Automation Conference",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Non-linear activation functions play a pivotal role in on-device inference and training, as they not only consume substantial hardware resources but also impose a significant impact on system performance and energy efficiency. In this work, we propose Distribution-Aware Piecewise Activation (DAPA), a differentiable and hardware-friendly activation function for Transformer architectures by exploiting the distribution of pre-activation data. DAPA employs a non-uniform piecewise approximation that allocates finer segments to high-probability regions of the distribution, improving generalizability over prior piecewise linear methods. The resulting approximation is further quantized using Distribution-Weighted Mean Square Error to reduce latency and resource utilization for hardware deployment. Our HLS implementation demonstrates that DAPA speeds up GELU computation by 16× and decreases DSP utilization by 16× while maintaining comparable or better performance across vision Transformers and GPT-2 models.",
+      "identifiers": [
+        "SemanticScholar:5b6bc1d9ec7ce58ffe149b57bc3eb5b86968e3b3"
+      ],
+      "semantic_scholar_id": "5b6bc1d9ec7ce58ffe149b57bc3eb5b86968e3b3",
+      "canonical_id": "arXiv:2603.19338",
+      "arxiv_id": "2603.19338",
+      "doi": "10.1145/3770743.3804274",
+      "authors": [
+        "Mao-Yang Xiang",
+        "Bo Wang"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 259,
+        "matched_prestigious_venue": null
+      },
+      "reason": "DAPAはオンデバイスTransformer推論を対象に、活性化前のデータ分布に応じて非一様な区分近似を割り当て分布重み付きMSEで量子化するハードウェアフレンドリーな活性化関数であり、HLS実装でGELU計算16倍高速化とDSP使用量削減を示す推論ハードウェアへの直接貢献が確認できるためaccept。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "LLM Inference Optimization",
+      "source_url": "https://www.semanticscholar.org/paper/3bc3677edfc4b601977157a74750b290826c2331",
+      "year": null,
+      "published": null,
+      "venue": null,
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": null,
+      "identifiers": [
+        "SemanticScholar:3bc3677edfc4b601977157a74750b290826c2331"
+      ],
+      "semantic_scholar_id": "3bc3677edfc4b601977157a74750b290826c2331",
+      "canonical_id": "SemanticScholar:3bc3677edfc4b601977157a74750b290826c2331",
+      "authors": [
+        "Saad Ahmad"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": null,
+        "matched_prestigious_venue": null
+      },
+      "reason": "本論文はLLM推論のプロンプトキャッシングを対象に、会話長の異質性を無視するLRUがテールレイテンシで劣化する問題へ、将来ターンに影響しにくいエントリを優先的に追い出すTail-Optimized LRUでKVキャッシュ容量を再配分する方策を提案しており、キャッシュ方策への直接貢献が確認できるためaccept。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-0b8520682e10",
+    "round": "libimp-0b8520682e108829-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-0b8520682e108829-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-0b8520682e108829-pre01.json",
+    "receipt": "sha256:7f1068e39201cfa89cff488eaee2f7cfcdc50bb96505abe780e6e51f56646f83"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-0b8520682e10",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

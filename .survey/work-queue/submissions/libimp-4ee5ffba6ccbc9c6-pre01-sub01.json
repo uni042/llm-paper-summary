@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "One-Token Verification for Reasoning Correctness Estimation",
+      "source_url": "https://arxiv.org/abs/2603.01025",
+      "year": 2026,
+      "published": "2026-03-01",
+      "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Recent breakthroughs in large language models (LLMs) have led to notable successes in complex reasoning tasks, such as mathematical problem solving. A common strategy for improving performance is parallel thinking, in which multiple reasoning traces are generated and the final prediction is made using aggregation schemes like majority voting or best-of-$N$ decoding. However, two key challenges persist. First, multi-sample decoding incurs substantial inference latency, especially for long-form outputs. Second, effective mechanisms for reliably assessing the correctness of individual reasoning traces are still limited. To address these challenges, we introduce One-Token Verification (OTV), a computational method that estimates reasoning correctness in a single forward pass during generation. OTV is activated by a learnable token and integrated into the LLM via low-rank adaptation to probe internal reasoning signals through the key-value cache, supporting token-level correctness estimation at any stage of generation without disrupting primary reasoning. Experiments on mathematical reasoning benchmarks demonstrate that OTV consistently surpasses existing verifiers. Additionally, OTV reduces token usage by up to $90\\%$ through correctness-guided early termination, prioritizing shorter, more reliable solutions.",
+      "identifiers": [
+        "SemanticScholar:4412c22c8870efadc756a610e852f4f844378dfd"
+      ],
+      "semantic_scholar_id": "4412c22c8870efadc756a610e852f4f844378dfd",
+      "canonical_id": "arXiv:2603.01025",
+      "arxiv_id": "2603.01025",
+      "doi": "10.48550/arXiv.2603.01025",
+      "authors": [
+        "Zhan Zhuang",
+        "Xie-Qun Wang",
+        "Ze-Bin Chen",
+        "Fei-Yang Ye",
+        "Ying Wei",
+        "Ke-De Ma",
+        "Yu Zhang"
+      ],
+      "priority": 112,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 10,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 112,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 277,
+        "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+      },
+      "reason": "One-Token Verificationは学習可能な1トークンでKVキャッシュ内の推論信号を読み取り、生成途中でも推論トレースの正しさを1回の順伝播で推定し、正しさ誘導の早期終了でトークン使用量を最大90%削減する。best-of-N等の複数サンプルデコードの推論遅延へ直接効く機構がabstractで具体的に確認できるためaccept。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-4ee5ffba6ccb",
+    "round": "libimp-4ee5ffba6ccbc9c6-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-4ee5ffba6ccbc9c6-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-4ee5ffba6ccbc9c6-pre01.json",
+    "receipt": "sha256:6a1847f40e40f94d30feeb6ac3e2f5a3ad384029d86b35236c59197ad01ccc7e"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-4ee5ffba6ccb",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
