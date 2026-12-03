@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-eb58ff8641b7ec76-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2609.19801",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2609.19801",
+    "identity_tokens": [
+      "arXiv:2609.19801"
+    ],
+    "reason": "配達業務の長期計画を学ぶ強化学習環境の提案であり、エージェント訓練・評価用環境であってLLM推論システムではない。",
+    "first_checked_at": "2026-12-03T18:10:02+00:00",
+    "last_checked_at": "2026-12-03T18:10:02+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "DeliveryGym: An RL Environment for Long-Horizon Embodied Agent Planning with Adaptive Curriculum"
+  },
+  "processed_at": "2026-12-03T18:10:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-eb58ff8641b7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

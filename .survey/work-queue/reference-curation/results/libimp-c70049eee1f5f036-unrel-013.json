@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c70049eee1f5f036-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.15676",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.15676",
+    "identity_tokens": [
+      "arXiv:2604.15676"
+    ],
+    "reason": "フィードバック駆動で知識グラフRAGを自動進化させる手法であり、検索知識の更新が主眼でLLM推論基盤への直接貢献はないため。",
+    "first_checked_at": "2026-12-03T18:10:01+00:00",
+    "last_checked_at": "2026-12-03T18:10:01+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "EvoRAG: Making Knowledge Graph-based RAG Automatically Evolve through Feedback-driven Backpropagation"
+  },
+  "processed_at": "2026-12-03T18:10:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c70049eee1f5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

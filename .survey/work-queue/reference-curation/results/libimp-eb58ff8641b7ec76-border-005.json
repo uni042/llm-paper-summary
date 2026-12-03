@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-eb58ff8641b7ec76-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.09928",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.09928",
+    "identity_tokens": [
+      "arXiv:2609.09928"
+    ],
+    "reason": "潜在CoTへの過程監督で出力トークン長を半分以下に圧縮するが、手法の本体は学習時の監督設計であり推論実行系の機構ではないため境界的である。",
+    "first_checked_at": "2026-12-03T18:10:02+00:00",
+    "last_checked_at": "2026-12-03T18:10:02+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Structural Process Supervision for Latent Chain-of-Thought Reasoning"
+  },
+  "processed_at": "2026-12-03T18:10:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-eb58ff8641b7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

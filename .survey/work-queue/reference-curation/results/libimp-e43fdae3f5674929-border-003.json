@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e43fdae3f5674929-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.29425",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.29425",
+    "identity_tokens": [
+      "arXiv:2606.29425"
+    ],
+    "reason": "MoEのデュアルルーティングで単一モデル内自己討論を実現しレイテンシとトークン消費を下げるとするが、主眼は多エージェント推論の精度向上であり推論システム機構としての新規性は間接的。",
+    "first_checked_at": "2026-12-03T18:10:02+00:00",
+    "last_checked_at": "2026-12-03T18:10:02+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Mixture of Debaters: Learn to Debate at Architectural Level in Multi-Agent Reasoning"
+  },
+  "processed_at": "2026-12-03T18:10:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e43fdae3f567",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

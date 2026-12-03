@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-da497fb401c61004-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.21466",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.21466",
+    "identity_tokens": [
+      "arXiv:2603.21466"
+    ],
+    "reason": "SSD上のフィルタ付き近似最近傍探索で述語確認を先行させI/Oを約10倍削減する検索基盤であり、RAG検索には関わるがLLM推論自体の機構ではないため保留とした。",
+    "first_checked_at": "2026-12-03T18:10:01+00:00",
+    "last_checked_at": "2026-12-03T18:10:01+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "GateANN: I/O-Efficient Filtered Vector Search on SSDs"
+  },
+  "processed_at": "2026-12-03T18:10:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-da497fb401c6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8de837e215e3f727-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.04432",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.04432",
+    "identity_tokens": [
+      "arXiv:2606.04432"
+    ],
+    "reason": "自己回帰型動画拡散モデルでフレームごとの信頼度に応じて拡散ステップ数を動的に割り当て推論を高速化するが、対象はLLMではなく動画拡散モデルの推論であり、LLM推論への直接適用は示されていないため保留とした。",
+    "first_checked_at": "2026-12-03T18:10:00+00:00",
+    "last_checked_at": "2026-12-03T18:10:00+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "DSA: Dynamic Step Allocation for Fast Autoregressive Video Generation"
+  },
+  "processed_at": "2026-12-03T18:10:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8de837e215e3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

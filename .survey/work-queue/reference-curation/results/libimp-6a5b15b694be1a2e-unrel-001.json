@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6a5b15b694be1a2e-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2601.09238",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2601.09238",
+    "identity_tokens": [
+      "arXiv:2601.09238"
+    ],
+    "reason": "変電所メーターの欠陥画像生成という電力設備向け画像生成応用がタイトルで明白であり、LLM推論システムの対象外であるため。",
+    "first_checked_at": "2026-12-03T18:09:59+00:00",
+    "last_checked_at": "2026-12-03T18:09:59+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Knowledge-Embedded and Hypernetwork-Guided Few-Shot Substation Meter Defect Image Generation Method"
+  },
+  "processed_at": "2026-12-03T18:09:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6a5b15b694be",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

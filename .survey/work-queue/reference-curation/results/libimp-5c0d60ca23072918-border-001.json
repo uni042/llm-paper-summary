@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5c0d60ca23072918-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2601.04157",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2601.04157",
+    "identity_tokens": [
+      "arXiv:2601.04157"
+    ],
+    "reason": "推論時に説明を要約したプロンプト接頭辞を付けて誤りを抑える手法だが、対象はモデル挙動の改善であり、サービングやデコード等の推論システム機構への貢献は薄いため。",
+    "first_checked_at": "2026-12-03T18:09:58+00:00",
+    "last_checked_at": "2026-12-03T18:09:58+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "FLEx: Language Modeling with Few-shot Language Explanations"
+  },
+  "processed_at": "2026-12-03T18:09:58+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5c0d60ca2307",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

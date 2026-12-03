@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-fab67396f367f8b0-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.10863",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.10863",
+    "identity_tokens": [
+      "arXiv:2603.10863"
+    ],
+    "reason": "マルチモーダルRoPEのモダリティ間距離バイアスを緩和する位置符号化で長文脈時の視覚注意の減衰を抑えるが、主目的はモデル精度であり推論効率の機構は不明瞭なため保留とした。",
+    "first_checked_at": "2026-12-03T18:10:02+00:00",
+    "last_checked_at": "2026-12-03T18:10:02+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Beyond Sequential Distance: Inter-Modal Distance Invariant Position Encoding"
+  },
+  "processed_at": "2026-12-03T18:10:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-fab67396f367",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

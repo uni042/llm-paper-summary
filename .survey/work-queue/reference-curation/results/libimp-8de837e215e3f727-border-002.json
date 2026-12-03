@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8de837e215e3f727-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.26172",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.26172",
+    "identity_tokens": [
+      "arXiv:2605.26172"
+    ],
+    "reason": "テスト時サンプリングで得た複数推論軌跡の多数決失敗を、同一モデルの隠れ状態等の証拠で補正する推論時選択手法だが、主眼は数学推論の精度回復であり推論システムの効率やスループット改善ではないため保留とした。",
+    "first_checked_at": "2026-12-03T18:10:00+00:00",
+    "last_checked_at": "2026-12-03T18:10:00+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "ARBITER: Reasoning Trajectory Basins and Majority Vote Failures in Test-Time Sampling"
+  },
+  "processed_at": "2026-12-03T18:10:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8de837e215e3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

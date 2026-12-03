@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a3a77dcdb7c39c86-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2310.08992",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2310.08992",
+    "identity_tokens": [
+      "arXiv:2310.08992"
+    ],
+    "reason": "LLMのコード生成を自己改訂の連鎖と代表サブモジュール再利用でモジュール化する推論時プロンプティング枠組みであり、生成品質の手法であって推論システムへの技術的貢献はない。",
+    "first_checked_at": "2026-12-03T18:10:00+00:00",
+    "last_checked_at": "2026-12-03T18:10:00+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "CodeChain: Towards Modular Code Generation Through Chain of Self-revisions with Representative Sub-modules"
+  },
+  "processed_at": "2026-12-03T18:10:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a3a77dcdb7c3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

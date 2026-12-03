@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0b343fd6e3e57616-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.10344",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.10344",
+    "identity_tokens": [
+      "arXiv:2605.10344"
+    ],
+    "reason": "テスト時計算を複数エージェントの協調と階層メモリによる中間結論の再利用でスケールさせる枠組みだが、主眼は推論精度の反復改善とRL学習であり、サービング機構自体の提案ではないため保留とした。",
+    "first_checked_at": "2026-12-03T18:09:56+00:00",
+    "last_checked_at": "2026-12-03T18:09:56+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "TMAS: Scaling Test-Time Compute via Multi-Agent Synergy"
+  },
+  "processed_at": "2026-12-03T18:09:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0b343fd6e3e5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

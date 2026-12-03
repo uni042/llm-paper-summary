@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c70049eee1f5f036-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.04496",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.04496",
+    "identity_tokens": [
+      "arXiv:2605.04496"
+    ],
+    "reason": "クエリ十分な部分集合だけを探索して百万トークン長文処理のトークン消費を最大8倍削減するが、主眼は長文理解の精度と探索手法であり、注意機構やKVキャッシュ等の推論基盤への直接貢献は限定的なため。",
+    "first_checked_at": "2026-12-03T18:10:01+00:00",
+    "last_checked_at": "2026-12-03T18:10:01+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "SCOUT: Active Information Foraging for Long-Text Understanding with Decoupled Epistemic States"
+  },
+  "processed_at": "2026-12-03T18:10:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c70049eee1f5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
