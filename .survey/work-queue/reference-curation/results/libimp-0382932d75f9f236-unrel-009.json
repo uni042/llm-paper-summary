@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0382932d75f9f236-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:4cfe3d64ad5aada8c5de6177f0f70bb79d3d4ae6",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:4cfe3d64ad5aada8c5de6177f0f70bb79d3d4ae6",
+    "identity_tokens": [
+      "SemanticScholar:4cfe3d64ad5aada8c5de6177f0f70bb79d3d4ae6",
+      "https://www.semanticscholar.org/paper/4cfe3d64ad5aada8c5de6177f0f70bb79d3d4ae6"
+    ],
+    "reason": "Vision Transformerによるセマンティックセグメンテーション向けに、パッチ統合によるSuperToken生成と高信頼トークンの早期剪定を組み合わせ計算量を最大3倍削減するSTEPの提案であり、視覚タスク専用のトークン削減で、LLM推論のKVキャッシュやデコード機構への直接貢献はない。",
+    "first_checked_at": "2026-12-03T22:32:47+00:00",
+    "last_checked_at": "2026-12-03T22:32:47+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "STEP: SuperToken and Early-Pruning for Efﬁcient Semantic Segmentation"
+  },
+  "processed_at": "2026-12-03T22:32:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0382932d75f9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

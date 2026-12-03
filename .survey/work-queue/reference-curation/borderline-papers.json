@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-03T18:29:56+00:00",
-  "record_count": 12321,
+  "updated_at": "2026-12-03T22:32:50+00:00",
+  "record_count": 12349,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -196046,6 +196046,613 @@
       ],
       "borderline_recheck_count": 0,
       "title": "LiRank: Industrial Large Scale Ranking Models at LinkedIn"
+    },
+    "SemanticScholar:ffdec0b185c2ca9ed9106b0f7d0bd6376fbf8b01": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:ffdec0b185c2ca9ed9106b0f7d0bd6376fbf8b01",
+      "identity_tokens": [
+        "SemanticScholar:ffdec0b185c2ca9ed9106b0f7d0bd6376fbf8b01",
+        "https://www.semanticscholar.org/paper/ffdec0b185c2ca9ed9106b0f7d0bd6376fbf8b01"
+      ],
+      "reason": "可逆Transformerにより活性化を再計算で復元し学習時メモリを削減する逆伝播の並列化（PaReprop）を扱う学位論文で、メモリ効率化の機構自体は推論とも無関係ではないが、主対象は視覚タスクを含むTransformerの学習効率であり、LLM推論への直接の適用・評価は示されていないため境界とする。",
+      "first_checked_at": "2026-12-03T22:32:47+00:00",
+      "last_checked_at": "2026-12-03T22:32:47+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Making Reversible Transformers Accurate, Efficient, and Fast"
+    },
+    "DOI:10.1016/j.comnet.2025.111592": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1016/j.comnet.2025.111592",
+      "identity_tokens": [
+        "DOI:10.1016/j.comnet.2025.111592"
+      ],
+      "reason": "異種エッジネットワークでのDNNパイプライン学習に対し、DQN-GRUによるモデル分割・デバイススケジューリングと適応的隣接スケジューリングでバブル率を平均36.96%削減するDGPASの提案で、パイプライン並列のスケジューリング技術としては関連するが、対象は視覚検出DNNの学習でありLLM推論への直接貢献ではないため境界とする。",
+      "first_checked_at": "2026-12-03T22:32:47+00:00",
+      "last_checked_at": "2026-12-03T22:32:47+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "DGPAS: DQN-GRU guided distributed DNN pipeline training and adjacent scheduling in edge networks"
+    },
+    "DOI:10.1007/s42979-025-04536-7": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1007/s42979-025-04536-7",
+      "identity_tokens": [
+        "DOI:10.1007/s42979-025-04536-7"
+      ],
+      "reason": "ベトナム語要約のためにVistral 7BをQDoRAとデータフィルタリングで微調整しDeepSpeedで学習を最適化する応用研究であり、低メモリ適応などの資源効率技術は既存手法の適用にとどまり、主目的は特定言語タスクの性能向上で、推論システムへの新規な直接貢献は薄いため境界とする。",
+      "first_checked_at": "2026-12-03T22:32:47+00:00",
+      "last_checked_at": "2026-12-03T22:32:47+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Resource-Efficient Vietnamese Text Summarization: Enhancing Vistral 7B Performance Through Data Filtering, QDoRA’s Low-Memory Footprint, and DeepSpeed’s Training Optimization"
+    },
+    "DOI:10.1016/j.yofte.2026.104704": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1016/j.yofte.2026.104704",
+      "identity_tokens": [
+        "DOI:10.1016/j.yofte.2026.104704"
+      ],
+      "reason": "地理的に分散した大規模モデル学習を異種光WAN上で行う際の、メモリと光スペクトルを意識した計算・ネットワーク協調スケジューリングを扱う研究で、大規模モデル基盤のスケジューリングとしては関連するが、対象は学習ジョブと光回線の割当でありLLM推論の提供機構への直接貢献ではないため境界とする。",
+      "first_checked_at": "2026-12-03T22:32:47+00:00",
+      "last_checked_at": "2026-12-03T22:32:47+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Memory-aware and spectrum-efficient co-scheduling for large model training over heterogeneous optical WANs"
+    },
+    "SemanticScholar:60ce9c42f2289de8eefbfb89ac82b9f9b428cc4c": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:60ce9c42f2289de8eefbfb89ac82b9f9b428cc4c",
+      "identity_tokens": [
+        "SemanticScholar:60ce9c42f2289de8eefbfb89ac82b9f9b428cc4c",
+        "https://www.semanticscholar.org/paper/60ce9c42f2289de8eefbfb89ac82b9f9b428cc4c"
+      ],
+      "reason": "NVLink等のスケールアップGPUファブリックをソフトウェア定義化するため、ロード/ストアトランザクションに対する検証可能な演算子を合成するプログラミングモデルSUMOを提案する研究で、AIクラスタの通信オフロード基盤として推論・学習双方に関連するが、位置付け論文であり推論機構自体の実証は限定的なため境界とする。",
+      "first_checked_at": "2026-12-03T22:32:47+00:00",
+      "last_checked_at": "2026-12-03T22:32:47+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Programmable Scale-Up Switches for Software-Defined GPU Fabrics"
+    },
+    "DOI:10.1016/j.physa.2025.131085": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1016/j.physa.2025.131085",
+      "identity_tokens": [
+        "DOI:10.1016/j.physa.2025.131085"
+      ],
+      "reason": "本論文は重みプルーニングの水準選択を対象に、ネットワークの自由エネルギーから最適プルーニング閾値を高速に推定する熱力学的分析を提案するが、対象はMLPやCNNを含む汎用分類モデルで、高速化されるのは閾値探索自体でありLLM推論システムへの具体的適用が薄いためborderline。",
+      "first_checked_at": "2026-12-03T22:32:47+00:00",
+      "last_checked_at": "2026-12-03T22:32:47+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Free energy of neural network can predict accuracy after pruning"
+    },
+    "DOI:10.48550/arxiv.2309.08918": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arxiv.2309.08918",
+      "identity_tokens": [
+        "DOI:10.48550/arxiv.2309.08918",
+        "arXiv:2309.08918"
+      ],
+      "reason": "Cloud/Edge TPUのアーキテクチャ、コンパイル技術、他チップとの性能比較を概観する探索的サーベイであり、AIアクセラレータ一般の推論ハードウェアには関係するが、LLM推論に特化した新しい実行機構や定量的なサービング改善は提示されておらず貢献は薄い。",
+      "first_checked_at": "2026-12-03T22:32:48+00:00",
+      "last_checked_at": "2026-12-03T22:32:48+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Exploration of TPUs for AI Applications"
+    },
+    "arXiv:2411.09694": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2411.09694",
+      "identity_tokens": [
+        "arXiv:2411.09694"
+      ],
+      "reason": "機械翻訳のリランキングをベイズ最適化として定式化し、スコアリングする候補を探索・活用のバランスで選ぶことで評価回数を180回から70回へ減らすが、対象は翻訳候補の品質スコアリング削減というアルゴリズム的工夫であり、LLM推論システムの実行基盤への貢献は間接的で薄い。",
+      "first_checked_at": "2026-12-03T22:32:48+00:00",
+      "last_checked_at": "2026-12-03T22:32:48+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Bayesian Optimization Approach to Machine Translation Reranking"
+    },
+    "arXiv:2501.15219": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2501.15219",
+      "identity_tokens": [
+        "arXiv:2501.15219"
+      ],
+      "reason": "SmartGenは強化学習（DQN）で候補選択ブロックを改善し少数のNMTモデルだけを融合ブロックへ渡すことで、全候補モデル推論のΩ(L)オーバーヘッドを下げるが、対象はニューラル機械翻訳アンサンブルの品質・コスト調整であり、LLMサービングやデコード基盤への直接の機構は示されていない。",
+      "first_checked_at": "2026-12-03T22:32:48+00:00",
+      "last_checked_at": "2026-12-03T22:32:48+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Faster Machine Translation Ensembling with Reinforcement Learning and Competitive Correction"
+    },
+    "DOI:10.1007/s42514-024-00200-3": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1007/s42514-024-00200-3",
+      "identity_tokens": [
+        "DOI:10.1007/s42514-024-00200-3"
+      ],
+      "reason": "DCUアクセラレータ上で深さ方向分離畳み込みのカーネルを行データ再利用と動的タイリングで最適化しMIOpenを上回る性能を示すカーネル最適化だが、対象はCNN系畳み込み演算の移植・高速化であり、LLM推論に特化したメモリ階層やサービング機構は要旨に具体化されていない。",
+      "first_checked_at": "2026-12-03T22:32:48+00:00",
+      "last_checked_at": "2026-12-03T22:32:48+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Optimizing depthwise separable convolution on DCU"
+    },
+    "DOI:10.18653/v1/2026.acl-long.1775": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2026.acl-long.1775",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.acl-long.1775"
+      ],
+      "reason": "CostBombはWebページへの悪意あるプロンプト注入でWebAgentに不要な長推論をさせ計算コストを増やすComputational Cost Attacksを生成・選択する攻撃枠組みであり、推論コストという観点には関係するが、主目的はエージェントの脆弱性実証と防御の必要性の指摘で、推論システムの効率化技術ではない。",
+      "first_checked_at": "2026-12-03T22:32:48+00:00",
+      "last_checked_at": "2026-12-03T22:32:48+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "When Efficiency Becomes a Vulnerability: Computational Cost Attacks on WebAgents"
+    },
+    "arXiv:2506.08972": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.08972",
+      "identity_tokens": [
+        "arXiv:2506.08972"
+      ],
+      "reason": "UI-NEXUSベンチマークと、長期間タスクを自己完結な原子サブタスクへ動的分解するAGENT-NEXUSスケジューリングを提案し、推論オーバーヘッドを大きく増やさず成功率を24〜40%上げるが、スケジューリングの対象はモバイルエージェントのタスク実行計画であり、LLM推論基盤のスケジューリング機構ではないため貢献は薄い。",
+      "first_checked_at": "2026-12-03T22:32:48+00:00",
+      "last_checked_at": "2026-12-03T22:32:48+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Atomic-to-Compositional Generalization for Mobile Agents with A New Benchmark and Scheduling System"
+    },
+    "SemanticScholar:ea35e49bd0b7634e260b1e78d8091f439b66a745": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:ea35e49bd0b7634e260b1e78d8091f439b66a745",
+      "identity_tokens": [
+        "SemanticScholar:ea35e49bd0b7634e260b1e78d8091f439b66a745",
+        "https://www.semanticscholar.org/paper/ea35e49bd0b7634e260b1e78d8091f439b66a745"
+      ],
+      "reason": "SFT・RL・OPDで後学習したモデルのCoT信頼度を生成前・生成中・生成後に分けて較正し、PosConfで早期停止や回答集約に使える位置区間を示すが、主眼は後学習手法の較正特性の分析であり、推論システムとしての実行機構の提案は薄いためborderline。",
+      "first_checked_at": "2026-12-03T22:32:48+00:00",
+      "last_checked_at": "2026-12-03T22:32:48+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Post-Training Shifts Confidence: A Three-Stage Analysis of How SFT, RL, and OPD Shape Pre-, Intra-, and Post-CoT Calibration"
+    },
+    "arXiv:2510.01149": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.01149",
+      "identity_tokens": [
+        "arXiv:2510.01149"
+      ],
+      "reason": "ModernVBERTは250Mパラメータの視覚文書検索エンコーダで、10倍大きいモデルを上回り安価なCPUでの効率的推論と索引遅延の削減をうたうが、対象は文書検索モデルの学習レシピと小型化であり、LLMサービングやデコードのシステム機構ではないためborderline。",
+      "first_checked_at": "2026-12-03T22:32:48+00:00",
+      "last_checked_at": "2026-12-03T22:32:48+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ModernVBERT: Towards Smaller Visual Document Retrievers"
+    },
+    "DOI:10.1109/hpca68181.2026.11408440": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/hpca68181.2026.11408440",
+      "identity_tokens": [
+        "DOI:10.1109/hpca68181.2026.11408440"
+      ],
+      "reason": "QuCoはGPUの非同期タイル転送（TMA等のATT）についてハードウェア駆動で転送設定を自動構成し計算とデータ移動の重なりを改善するが、abstractの対象は汎用GPUワークロードのタイル転送であり、LLM推論カーネルやサービングへの具体的な適用までは確認できないためborderline。",
+      "first_checked_at": "2026-12-03T22:32:48+00:00",
+      "last_checked_at": "2026-12-03T22:32:48+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "QuCo: Efficient and Flexible Hardware-Driven Automatic Configuration of Tile Transfers in GPUs"
+    },
+    "DOI:10.52202/085713-5647": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.52202/085713-5647",
+      "identity_tokens": [
+        "DOI:10.52202/085713-5647"
+      ],
+      "reason": "Test-Time Interactionはテスト時計算を長い推論トレースではなく環境との相互作用ホライズンの拡大へ振り向け、TTIというカリキュラム型オンラインRLでWebエージェントを学習させる。推論時計算の配分という観点は関連するが、貢献の中心はエージェントの学習と行動方策であり推論システム機構ではないためborderline。",
+      "first_checked_at": "2026-12-03T22:32:48+00:00",
+      "last_checked_at": "2026-12-03T22:32:48+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Thinking vs. Doing: Improving Agent Reasoning by Scaling Test-Time Interaction"
+    },
+    "arXiv:2605.01399": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.01399",
+      "identity_tokens": [
+        "arXiv:2605.01399"
+      ],
+      "reason": "Verbal-R3は検索結果と推論をつなぐ言語的注釈を返すVerbal Rerankerと反復検索するGeneratorからなるエージェント型RAGで、関連度誘導のテスト時スケーリングで計算配分も調整するが、主眼はQA精度の向上であり、サービングやデコードのシステム機構としての具体性は薄いためborderline。",
+      "first_checked_at": "2026-12-03T22:32:48+00:00",
+      "last_checked_at": "2026-12-03T22:32:48+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Verbal-R3: Verbal Reranker as the Missing Bridge between Retrieval and Reasoning"
+    },
+    "DOI:10.1016/j.neunet.2024.106272": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1016/j.neunet.2024.106272",
+      "identity_tokens": [
+        "DOI:10.1016/j.neunet.2024.106272"
+      ],
+      "reason": "一次要旨では、視覚言語事前学習モデルの大規模パラメータが資源制約デバイスへの配備を妨げる問題に対し、教師の中間層も使う層別マルチモーダル知識蒸留とモダリティ分離入力・2つの補助損失を提案している。モデル圧縮という点で推論効率と関連するが、貢献の中心は学習時の蒸留手法であり、推論時の実行機構・メモリ・スケジューリングへの具体的な仕組みは要旨に示されていないため。",
+      "first_checked_at": "2026-12-03T22:32:49+00:00",
+      "last_checked_at": "2026-12-03T22:32:49+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Layerwised multimodal knowledge distillation for vision-language pretrained model"
+    },
+    "arXiv:2409.20075": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2409.20075",
+      "identity_tokens": [
+        "arXiv:2409.20075"
+      ],
+      "reason": "一次要旨では、ECドメインのRAGについて、ドメインコーパスで継続事前学習した共有バックボーンに検索用と生成用のLoRAモジュールを差し込むBSharedRAGを提案し、検索Hit@3と生成BLEUの改善を示している。バックボーン共有は推論時の構成と関わりうるが、主目的はEC応用の検索・生成精度であり、推論コストや遅延への機構的貢献は要旨で具体化されていないため。",
+      "first_checked_at": "2026-12-03T22:32:49+00:00",
+      "last_checked_at": "2026-12-03T22:32:49+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "BSharedRAG: Backbone Shared Retrieval-Augmented Generation for the E-commerce Domain"
+    },
+    "arXiv:2503.23439": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.23439",
+      "identity_tokens": [
+        "arXiv:2503.23439"
+      ],
+      "reason": "一次要旨では、音声対話の発話終了検出（ETD）について、端末上の軽量GRUモデルとサーバ上のWav2vecモデルを協調させるSpeculativeETDを提案し、低計算量で精度を上げる協調推論フレームワークをうたっている。推論配置の工夫はあるが、対象は音声チャットボットのターン検出という限定タスクであり、LLM生成推論そのものへの機構的貢献は薄いため。",
+      "first_checked_at": "2026-12-03T22:32:49+00:00",
+      "last_checked_at": "2026-12-03T22:32:49+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Speculative End-Turn Detector for Efficient Speech Chatbot Assistant"
+    },
+    "arXiv:2505.24442": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.24442",
+      "identity_tokens": [
+        "arXiv:2505.24442"
+      ],
+      "reason": "一次要旨では、LLMマルチエージェントの計算オーバーヘッドと情報損失に対し、残差接続、埋め込み類似度による多様性選択、Residual Extraction／Aggregation Agent、残差収束に基づく適応的終了を組み合わせたRMoAを提案し、計算量削減を示している。推論効率への言及はあるが、主眼はエージェント応答の集約品質と推論タスク性能であり、サービング機構としての具体性は限定的なため。",
+      "first_checked_at": "2026-12-03T22:32:49+00:00",
+      "last_checked_at": "2026-12-03T22:32:49+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "RMoA: Optimizing Mixture-of-Agents through Diversity Maximization and Residual Compensation"
+    },
+    "arXiv:2210.05156": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2210.05156",
+      "identity_tokens": [
+        "arXiv:2210.05156"
+      ],
+      "reason": "一次要旨では、オープンドメイン質問応答の密検索について、質問用と文書用の二つのエンコーダを分けず共有ブロックと特化ブロックを交互配置するTASERを提案し、パラメータを約60％に抑えつつBM25を上回る精度と頑健性を示している。モデルパラメータ効率には関わるが、対象は検索エンコーダの学習アーキテクチャであり、LLM推論・サービング機構への貢献は間接的なため。",
+      "first_checked_at": "2026-12-03T22:32:49+00:00",
+      "last_checked_at": "2026-12-03T22:32:49+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Task-Aware Specialization for Efficient and Robust Dense Retrieval for Open-Domain Question Answering"
+    },
+    "arXiv:2409.13931": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2409.13931",
+      "identity_tokens": [
+        "arXiv:2409.13931"
+      ],
+      "reason": "一次要旨では、オンデバイスLLMの連合学習における計算資源とデータの異質性に対し、汎用エキスパートを共有し専門エキスパートを各ユーザに局所化するCoMiGSを、ルータを検証集合で最適化する二段階最適化として提案している。オンデバイス配置と関わるが、貢献の中心はプライベートな協調学習の仕組みであり、推論時の実行効率への機構は要旨で示されていないため。",
+      "first_checked_at": "2026-12-03T22:32:49+00:00",
+      "last_checked_at": "2026-12-03T22:32:49+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "On-device Collaborative Language Modeling via a Mixture of Generalists and Specialists"
+    },
+    "arXiv:2503.09527": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.09527",
+      "identity_tokens": [
+        "arXiv:2503.09527"
+      ],
+      "reason": "一次要旨では、3DアクションRPGの戦闘タスク向けに、行動思考（AoT）系列で学習した3Bの視覚言語行動モデルCombatVLAと、切り詰めたAoTによる効率的推論で50倍の高速化をうたっている。推論高速化の数値は具体的だが、対象はゲーム戦闘という特定応用のVLAモデルであり、LLM推論システム一般への機構的貢献としては限定的なため。",
+      "first_checked_at": "2026-12-03T22:32:49+00:00",
+      "last_checked_at": "2026-12-03T22:32:49+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CombatVLA: An Efficient Vision-Language-Action Model for Combat Tasks in 3D Action Role-Playing Games"
+    },
+    "arXiv:2510.25122": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.25122",
+      "identity_tokens": [
+        "arXiv:2510.25122"
+      ],
+      "reason": "一次要旨では、資源制約エッジデバイス上のロボット操作向けに、視覚言語の早期融合を後段へ移してキャッシュ可能にし推論オーバーヘッドと遅延を減らす分離、長短アクションチャンキング、タスク複雑度で軽量／重量バックボーンを切り替える動的ルーティングを備えたNanoVLAを提案し、最大52倍の推論高速化を示している。キャッシュとルーティングは推論機構そのものだが、対象がロボットポリシーという特定応用のVLAであり、LLM推論システムへの直接性は限られるため。",
+      "first_checked_at": "2026-12-03T22:32:49+00:00",
+      "last_checked_at": "2026-12-03T22:32:49+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "NanoVLA: Routing Decoupled Vision-Language Understanding for Nano-sized Generalist Robotic Policies"
+    },
+    "DOI:10.1177/10943420211029302": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1177/10943420211029302",
+      "identity_tokens": [
+        "DOI:10.1177/10943420211029302"
+      ],
+      "reason": "ExaLearnはDOEのエクサスケール計算向けにMLソフトウェア基盤を提供するco-designセンターの概要であり、HPC for MLという計算基盤の方向性は推論基盤と隣接するものの、要旨はプロジェクト全体像の紹介で、LLM推論に固有の機構や実測による貢献は示されていないためborderlineとする。",
+      "first_checked_at": "2026-12-03T22:32:50+00:00",
+      "last_checked_at": "2026-12-03T22:32:50+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Co-design Center for Exascale Machine Learning Technologies (ExaLearn)"
+    },
+    "arXiv:2505.11932": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.11932",
+      "identity_tokens": [
+        "arXiv:2505.11932"
+      ],
+      "reason": "QCompilerはRAGシステムで複雑な検索クエリをBNF文法で形式化しASTへコンパイルして部分クエリ単位の検索精度を上げるニューロシンボリック枠組みであり、LLM利用システムの前処理として関連はあるが、推論の実行効率・サービング・デコードへの貢献は要旨に示されていないためborderlineとする。",
+      "first_checked_at": "2026-12-03T22:32:50+00:00",
+      "last_checked_at": "2026-12-03T22:32:50+00:00",
+      "linked_from": [
+        "worklist"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Neuro-Symbolic Query Compiler"
+    },
+    "SemanticScholar:94e5c2a5298f7152c343c5f212a6cc51c30f062b": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:94e5c2a5298f7152c343c5f212a6cc51c30f062b",
+      "identity_tokens": [
+        "SemanticScholar:94e5c2a5298f7152c343c5f212a6cc51c30f062b",
+        "https://www.semanticscholar.org/paper/94e5c2a5298f7152c343c5f212a6cc51c30f062b"
+      ],
+      "reason": "大規模DNN学習の集団通信ボトルネックに対し、3Dテンソル並列とデータ並列を組み合わせた4Dハイブリッド並列（AxoNN）と通信・計算オーバーラップ、解析モデルによる構成探索を提案し80B GPT学習でMegatron-LMを26%上回るが、対象は学習側の並列化でありLLM推論への直接貢献ではないため境界とする。",
+      "first_checked_at": "2026-12-03T22:32:50+00:00",
+      "last_checked_at": "2026-12-03T22:32:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Communication-Minimizing 4D Hybrid Algorithm for Large-Scale DNN Training"
     }
   }
 }

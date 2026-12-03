@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5a283c11a6d2ced4-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2409.20075",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2409.20075",
+    "identity_tokens": [
+      "arXiv:2409.20075"
+    ],
+    "reason": "一次要旨では、ECドメインのRAGについて、ドメインコーパスで継続事前学習した共有バックボーンに検索用と生成用のLoRAモジュールを差し込むBSharedRAGを提案し、検索Hit@3と生成BLEUの改善を示している。バックボーン共有は推論時の構成と関わりうるが、主目的はEC応用の検索・生成精度であり、推論コストや遅延への機構的貢献は要旨で具体化されていないため。",
+    "first_checked_at": "2026-12-03T22:32:49+00:00",
+    "last_checked_at": "2026-12-03T22:32:49+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "BSharedRAG: Backbone Shared Retrieval-Augmented Generation for the E-commerce Domain"
+  },
+  "processed_at": "2026-12-03T22:32:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5a283c11a6d2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

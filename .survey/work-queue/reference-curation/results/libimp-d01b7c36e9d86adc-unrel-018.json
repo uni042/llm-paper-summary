@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d01b7c36e9d86adc-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2509.23575",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2509.23575",
+    "identity_tokens": [
+      "arXiv:2509.23575"
+    ],
+    "reason": "CLAPは言語整合3Dキーポイントを用いる粗密階層型のロボットマニピュレーションポリシーであり、対象はロボット操作の汎化性能であって、VLMのファインチューニングも操作タスクのためでありLLM推論システムへの貢献は確認できないため対象外とする。",
+    "first_checked_at": "2026-12-03T22:32:50+00:00",
+    "last_checked_at": "2026-12-03T22:32:50+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Generalizable Coarse-to-Fine Robot Manipulation via Language-Aligned 3D Keypoints"
+  },
+  "processed_at": "2026-12-03T22:32:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d01b7c36e9d8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

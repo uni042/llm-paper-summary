@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-66097f601a280056-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2608.05169",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2608.05169",
+    "identity_tokens": [
+      "arXiv:2608.05169"
+    ],
+    "reason": "ConWriterは物語の状態と遷移制約、記号的状態推論で長編ストーリー生成の一貫性を場面単位で検査・修復する学習不要フレームワークであり、対象は物語生成の一貫性という応用品質であって、推論効率や実行システムへの貢献は確認できないため対象外。",
+    "first_checked_at": "2026-12-03T22:32:49+00:00",
+    "last_checked_at": "2026-12-03T22:32:49+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "ConWriter: Transition-Constrained Stateful Long-Form Story Generation with Lightweight Neuro-Symbolic Consistency Control"
+  },
+  "processed_at": "2026-12-03T22:32:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-66097f601a28",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

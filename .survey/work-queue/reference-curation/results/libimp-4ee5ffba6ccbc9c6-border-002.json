@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4ee5ffba6ccbc9c6-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:ea35e49bd0b7634e260b1e78d8091f439b66a745",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:ea35e49bd0b7634e260b1e78d8091f439b66a745",
+    "identity_tokens": [
+      "SemanticScholar:ea35e49bd0b7634e260b1e78d8091f439b66a745",
+      "https://www.semanticscholar.org/paper/ea35e49bd0b7634e260b1e78d8091f439b66a745"
+    ],
+    "reason": "SFT・RL・OPDで後学習したモデルのCoT信頼度を生成前・生成中・生成後に分けて較正し、PosConfで早期停止や回答集約に使える位置区間を示すが、主眼は後学習手法の較正特性の分析であり、推論システムとしての実行機構の提案は薄いためborderline。",
+    "first_checked_at": "2026-12-03T22:32:48+00:00",
+    "last_checked_at": "2026-12-03T22:32:48+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Post-Training Shifts Confidence: A Three-Stage Analysis of How SFT, RL, and OPD Shape Pre-, Intra-, and Post-CoT Calibration"
+  },
+  "processed_at": "2026-12-03T22:32:48+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4ee5ffba6ccb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

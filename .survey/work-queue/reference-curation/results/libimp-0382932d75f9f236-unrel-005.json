@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0382932d75f9f236-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:f17115602ab3500127eaada1bb2a59ff6608a13a",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:f17115602ab3500127eaada1bb2a59ff6608a13a",
+    "identity_tokens": [
+      "SemanticScholar:f17115602ab3500127eaada1bb2a59ff6608a13a",
+      "https://www.semanticscholar.org/paper/f17115602ab3500127eaada1bb2a59ff6608a13a"
+    ],
+    "reason": "LLMが指示に従い文書検索のためのURLを直接生成できることを示し、数例のQuery-URL提示で約90%の文書に正答が含まれるという検索応用の知見であり、生成型検索エンジンという応用利用の検証であって、LLM推論システムの機構への技術的貢献はない。",
+    "first_checked_at": "2026-12-03T22:32:47+00:00",
+    "last_checked_at": "2026-12-03T22:32:47+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Language Models as Generative Search Engines"
+  },
+  "processed_at": "2026-12-03T22:32:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0382932d75f9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

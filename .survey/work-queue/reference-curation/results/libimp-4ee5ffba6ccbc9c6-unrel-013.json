@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4ee5ffba6ccbc9c6-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2502.16825",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2502.16825",
+    "identity_tokens": [
+      "arXiv:2502.16825"
+    ],
+    "reason": "本論文はDPOの選好ペア構築で報酬分布の位置を系統的に調べ、棄却応答を最低報酬ではなく平均マイナス2シグマから選ぶ方がよいとする学習データ構築の研究であり、対象はアライメント学習の性能であって推論時の実行機構への貢献は確認できないため対象外。",
+    "first_checked_at": "2026-12-03T22:32:48+00:00",
+    "last_checked_at": "2026-12-03T22:32:48+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Finding the Sweet Spot: Preference Data Construction for Scaling Preference Optimization"
+  },
+  "processed_at": "2026-12-03T22:32:48+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4ee5ffba6ccb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4ee5ffba6ccbc9c6-border-018",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.01399",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.01399",
+    "identity_tokens": [
+      "arXiv:2605.01399"
+    ],
+    "reason": "Verbal-R3は検索結果と推論をつなぐ言語的注釈を返すVerbal Rerankerと反復検索するGeneratorからなるエージェント型RAGで、関連度誘導のテスト時スケーリングで計算配分も調整するが、主眼はQA精度の向上であり、サービングやデコードのシステム機構としての具体性は薄いためborderline。",
+    "first_checked_at": "2026-12-03T22:32:48+00:00",
+    "last_checked_at": "2026-12-03T22:32:48+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Verbal-R3: Verbal Reranker as the Missing Bridge between Retrieval and Reasoning"
+  },
+  "processed_at": "2026-12-03T22:32:48+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4ee5ffba6ccb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

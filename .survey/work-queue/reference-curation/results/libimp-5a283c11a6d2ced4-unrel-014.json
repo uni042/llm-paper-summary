@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5a283c11a6d2ced4-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2506.01301",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2506.01301",
+    "identity_tokens": [
+      "arXiv:2506.01301"
+    ],
+    "reason": "一次要旨では、マルチモーダルな心の理論推論を段階的なベイズ更新へ分解するプランナと、小規模LMが尤度推定を担い大規模LMへ推論振る舞いを移すweak-to-strong制御を提案し、ToMベンチマークの精度改善を示している。対象は社会認知推論の能力であり、推論システムの効率や実行機構への貢献は確認できないため。",
+    "first_checked_at": "2026-12-03T22:32:49+00:00",
+    "last_checked_at": "2026-12-03T22:32:49+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Overcoming Multi-step Complexity in Multimodal Theory-of-Mind Reasoning: A Scalable Bayesian Planner"
+  },
+  "processed_at": "2026-12-03T22:32:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5a283c11a6d2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

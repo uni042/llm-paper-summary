@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4ee5ffba6ccbc9c6-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:d54f95ce5cbb162753419dcc779891e906eba25a",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:d54f95ce5cbb162753419dcc779891e906eba25a",
+    "identity_tokens": [
+      "SemanticScholar:d54f95ce5cbb162753419dcc779891e906eba25a",
+      "https://www.semanticscholar.org/paper/d54f95ce5cbb162753419dcc779891e906eba25a"
+    ],
+    "reason": "Index LaunchesはLegion/Regentのタスク並列プログラミングで並列タスク群を効率的に表現し科学計算コードの分散実行をスケールさせる仕組みであり、abstractの評価対象も科学コードで、LLM推論のサービングやデコードへの適用は確認できないため対象外。",
+    "first_checked_at": "2026-12-03T22:32:48+00:00",
+    "last_checked_at": "2026-12-03T22:32:48+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Scaling Implicit Parallelism with Index Launches"
+  },
+  "processed_at": "2026-12-03T22:32:48+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4ee5ffba6ccb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

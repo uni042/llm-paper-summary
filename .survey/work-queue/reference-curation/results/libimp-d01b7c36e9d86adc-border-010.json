@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d01b7c36e9d86adc-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2505.11932",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2505.11932",
+    "identity_tokens": [
+      "arXiv:2505.11932"
+    ],
+    "reason": "QCompilerはRAGシステムで複雑な検索クエリをBNF文法で形式化しASTへコンパイルして部分クエリ単位の検索精度を上げるニューロシンボリック枠組みであり、LLM利用システムの前処理として関連はあるが、推論の実行効率・サービング・デコードへの貢献は要旨に示されていないためborderlineとする。",
+    "first_checked_at": "2026-12-03T22:32:50+00:00",
+    "last_checked_at": "2026-12-03T22:32:50+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Neuro-Symbolic Query Compiler"
+  },
+  "processed_at": "2026-12-03T22:32:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d01b7c36e9d8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

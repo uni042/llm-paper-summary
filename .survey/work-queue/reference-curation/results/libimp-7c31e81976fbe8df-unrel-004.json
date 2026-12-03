@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7c31e81976fbe8df-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1007/s10489-022-04263-z",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1007/s10489-022-04263-z",
+    "identity_tokens": [
+      "DOI:10.1007/s10489-022-04263-z"
+    ],
+    "reason": "タイトルが二値位置符号化を用いる長期時系列予測モデルSeformerを明示し、対象は時系列予測タスクそのものであって、LLM推論システムへの適用はタイトル上示されていないため対象外。",
+    "first_checked_at": "2026-12-03T22:32:49+00:00",
+    "last_checked_at": "2026-12-03T22:32:49+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Seformer: a long sequence time-series forecasting model based on binary position encoding and information transfer regularization"
+  },
+  "processed_at": "2026-12-03T22:32:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7c31e81976fb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

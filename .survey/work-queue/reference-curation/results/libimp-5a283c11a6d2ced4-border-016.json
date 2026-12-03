@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5a283c11a6d2ced4-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2510.25122",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2510.25122",
+    "identity_tokens": [
+      "arXiv:2510.25122"
+    ],
+    "reason": "一次要旨では、資源制約エッジデバイス上のロボット操作向けに、視覚言語の早期融合を後段へ移してキャッシュ可能にし推論オーバーヘッドと遅延を減らす分離、長短アクションチャンキング、タスク複雑度で軽量／重量バックボーンを切り替える動的ルーティングを備えたNanoVLAを提案し、最大52倍の推論高速化を示している。キャッシュとルーティングは推論機構そのものだが、対象がロボットポリシーという特定応用のVLAであり、LLM推論システムへの直接性は限られるため。",
+    "first_checked_at": "2026-12-03T22:32:49+00:00",
+    "last_checked_at": "2026-12-03T22:32:49+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "NanoVLA: Routing Decoupled Vision-Language Understanding for Nano-sized Generalist Robotic Policies"
+  },
+  "processed_at": "2026-12-03T22:32:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5a283c11a6d2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

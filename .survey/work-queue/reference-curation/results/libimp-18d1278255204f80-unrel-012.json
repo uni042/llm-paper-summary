@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-18d1278255204f80-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2405.17139",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2405.17139",
+    "identity_tokens": [
+      "arXiv:2405.17139"
+    ],
+    "reason": "CLIP学習済みの異なる視覚バックボーン間の表現差と相補性を分析し、クラス当たり最小1例で適応的にアンサンブルして分類精度を最大39.1%上げる手法だが、対象は画像分類の精度向上であり、推論コスト削減やLLM推論基盤を目的としていない。",
+    "first_checked_at": "2026-12-03T22:32:48+00:00",
+    "last_checked_at": "2026-12-03T22:32:48+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Synergy and Diversity in CLIP: Enhancing Performance Through Adaptive Backbone Ensembling"
+  },
+  "processed_at": "2026-12-03T22:32:48+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-18d127825520",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

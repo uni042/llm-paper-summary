@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5a283c11a6d2ced4-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2505.24442",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2505.24442",
+    "identity_tokens": [
+      "arXiv:2505.24442"
+    ],
+    "reason": "一次要旨では、LLMマルチエージェントの計算オーバーヘッドと情報損失に対し、残差接続、埋め込み類似度による多様性選択、Residual Extraction／Aggregation Agent、残差収束に基づく適応的終了を組み合わせたRMoAを提案し、計算量削減を示している。推論効率への言及はあるが、主眼はエージェント応答の集約品質と推論タスク性能であり、サービング機構としての具体性は限定的なため。",
+    "first_checked_at": "2026-12-03T22:32:49+00:00",
+    "last_checked_at": "2026-12-03T22:32:49+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "RMoA: Optimizing Mixture-of-Agents through Diversity Maximization and Residual Compensation"
+  },
+  "processed_at": "2026-12-03T22:32:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5a283c11a6d2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

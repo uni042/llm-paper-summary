@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d01b7c36e9d86adc-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.24794",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.24794",
+    "identity_tokens": [
+      "arXiv:2510.24794"
+    ],
+    "reason": "MR-Alignは大規模推論モデルの思考過程の状態遷移確率から暗黙報酬を作り事実性を高めるアライメント学習手法であり、対象は推論モデルそのものの訓練による品質改善であって、推論システムの実行効率やサービング機構への貢献ではないため対象外とする。",
+    "first_checked_at": "2026-12-03T22:32:50+00:00",
+    "last_checked_at": "2026-12-03T22:32:50+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "MR-Align: Meta-Reasoning Informed Factuality Alignment for Large Reasoning Models"
+  },
+  "processed_at": "2026-12-03T22:32:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d01b7c36e9d8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

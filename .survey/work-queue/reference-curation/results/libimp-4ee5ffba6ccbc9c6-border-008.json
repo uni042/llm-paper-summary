@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4ee5ffba6ccbc9c6-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2510.01149",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2510.01149",
+    "identity_tokens": [
+      "arXiv:2510.01149"
+    ],
+    "reason": "ModernVBERTは250Mパラメータの視覚文書検索エンコーダで、10倍大きいモデルを上回り安価なCPUでの効率的推論と索引遅延の削減をうたうが、対象は文書検索モデルの学習レシピと小型化であり、LLMサービングやデコードのシステム機構ではないためborderline。",
+    "first_checked_at": "2026-12-03T22:32:48+00:00",
+    "last_checked_at": "2026-12-03T22:32:48+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "ModernVBERT: Towards Smaller Visual Document Retrievers"
+  },
+  "processed_at": "2026-12-03T22:32:48+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4ee5ffba6ccb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

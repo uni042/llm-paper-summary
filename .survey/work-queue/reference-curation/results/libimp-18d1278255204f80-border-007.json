@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-18d1278255204f80-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.18653/v1/2026.acl-long.1775",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.18653/v1/2026.acl-long.1775",
+    "identity_tokens": [
+      "DOI:10.18653/v1/2026.acl-long.1775"
+    ],
+    "reason": "CostBombはWebページへの悪意あるプロンプト注入でWebAgentに不要な長推論をさせ計算コストを増やすComputational Cost Attacksを生成・選択する攻撃枠組みであり、推論コストという観点には関係するが、主目的はエージェントの脆弱性実証と防御の必要性の指摘で、推論システムの効率化技術ではない。",
+    "first_checked_at": "2026-12-03T22:32:48+00:00",
+    "last_checked_at": "2026-12-03T22:32:48+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "When Efficiency Becomes a Vulnerability: Computational Cost Attacks on WebAgents"
+  },
+  "processed_at": "2026-12-03T22:32:48+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-18d127825520",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

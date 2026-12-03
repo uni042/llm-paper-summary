@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d01b7c36e9d86adc-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2508.03012",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2508.03012",
+    "identity_tokens": [
+      "arXiv:2508.03012"
+    ],
+    "reason": "ToolTrainはリポジトリ検索ツールを使うLLMエージェントを拒否サンプリングSFTとツール統合強化学習で訓練しissue localization精度を上げる学習枠組みであり、貢献はエージェントの訓練方法にあり、推論サービングやデコード機構の効率化ではないため対象外とする。",
+    "first_checked_at": "2026-12-03T22:32:50+00:00",
+    "last_checked_at": "2026-12-03T22:32:50+00:00",
+    "linked_from": [
+      "worklist"
+    ],
+    "title": "Tool-integrated Reinforcement Learning for Repo Deep Search"
+  },
+  "processed_at": "2026-12-03T22:32:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d01b7c36e9d8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

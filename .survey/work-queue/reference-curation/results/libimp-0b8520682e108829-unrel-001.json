@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0b8520682e108829-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:df1a50ea44b44e49744c995f5e67686ec681c513",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:df1a50ea44b44e49744c995f5e67686ec681c513",
+    "identity_tokens": [
+      "SemanticScholar:df1a50ea44b44e49744c995f5e67686ec681c513",
+      "https://www.semanticscholar.org/paper/df1a50ea44b44e49744c995f5e67686ec681c513"
+    ],
+    "reason": "GTRは複数テーブルに分散した知識への質問応答を対象に、テーブル群を異種グラフ化し階層的検索とグラフawareプロンプティングでLLMの表推論精度を上げるRAGフレームワークとベンチマークの提案であり、推論システムの効率・実行機構への技術的貢献はabstractに確認できないためunrelated。",
+    "first_checked_at": "2026-12-03T22:32:47+00:00",
+    "last_checked_at": "2026-12-03T22:32:47+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "GTR: Graph-Table-RAG for Cross-Table Question Answering"
+  },
+  "processed_at": "2026-12-03T22:32:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0b8520682e10",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

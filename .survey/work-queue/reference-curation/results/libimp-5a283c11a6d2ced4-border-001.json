@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5a283c11a6d2ced4-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1016/j.neunet.2024.106272",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1016/j.neunet.2024.106272",
+    "identity_tokens": [
+      "DOI:10.1016/j.neunet.2024.106272"
+    ],
+    "reason": "一次要旨では、視覚言語事前学習モデルの大規模パラメータが資源制約デバイスへの配備を妨げる問題に対し、教師の中間層も使う層別マルチモーダル知識蒸留とモダリティ分離入力・2つの補助損失を提案している。モデル圧縮という点で推論効率と関連するが、貢献の中心は学習時の蒸留手法であり、推論時の実行機構・メモリ・スケジューリングへの具体的な仕組みは要旨に示されていないため。",
+    "first_checked_at": "2026-12-03T22:32:49+00:00",
+    "last_checked_at": "2026-12-03T22:32:49+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Layerwised multimodal knowledge distillation for vision-language pretrained model"
+  },
+  "processed_at": "2026-12-03T22:32:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5a283c11a6d2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-18d1278255204f80-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2411.09694",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2411.09694",
+    "identity_tokens": [
+      "arXiv:2411.09694"
+    ],
+    "reason": "機械翻訳のリランキングをベイズ最適化として定式化し、スコアリングする候補を探索・活用のバランスで選ぶことで評価回数を180回から70回へ減らすが、対象は翻訳候補の品質スコアリング削減というアルゴリズム的工夫であり、LLM推論システムの実行基盤への貢献は間接的で薄い。",
+    "first_checked_at": "2026-12-03T22:32:48+00:00",
+    "last_checked_at": "2026-12-03T22:32:48+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "A Bayesian Optimization Approach to Machine Translation Reranking"
+  },
+  "processed_at": "2026-12-03T22:32:48+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-18d127825520",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4ee5ffba6ccbc9c6-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:79aeb9b0ac1dfb4d00e78957559f126e40a33e82",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:79aeb9b0ac1dfb4d00e78957559f126e40a33e82",
+    "identity_tokens": [
+      "SemanticScholar:79aeb9b0ac1dfb4d00e78957559f126e40a33e82",
+      "https://www.semanticscholar.org/paper/79aeb9b0ac1dfb4d00e78957559f126e40a33e82"
+    ],
+    "reason": "Coeditorはリポジトリ内の直近のdiffと静的解析で集めた文脈を条件にコード編集を予測するCodeT5微調整モデルであり、対象はコード自動編集タスクの精度向上であって、LLM推論システムの実行機構への貢献はabstractに確認できないため対象外。",
+    "first_checked_at": "2026-12-03T22:32:48+00:00",
+    "last_checked_at": "2026-12-03T22:32:48+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Coeditor: Leveraging Repo-level Diffs for Code Auto-editing"
+  },
+  "processed_at": "2026-12-03T22:32:48+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4ee5ffba6ccb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

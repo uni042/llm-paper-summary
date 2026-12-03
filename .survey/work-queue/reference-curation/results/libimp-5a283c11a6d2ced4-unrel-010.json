@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5a283c11a6d2ced4-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2309.05375",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2309.05375",
+    "identity_tokens": [
+      "arXiv:2309.05375"
+    ],
+    "reason": "一次要旨では、RetNetを畳み込みの観点から解釈し、自己注意行列への要素別学習可能マスクや2パラメータのガウス混合マスクでViTの局所モデリングを改善する視覚向け変種を提案している。画像認識モデル側の改変であり、LLM推論システムへの具体的適用は要旨で確認できないため。",
+    "first_checked_at": "2026-12-03T22:32:49+00:00",
+    "last_checked_at": "2026-12-03T22:32:49+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Toward a deeper understanding: RetNet viewed through Convolution"
+  },
+  "processed_at": "2026-12-03T22:32:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5a283c11a6d2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
