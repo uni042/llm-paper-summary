@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-03T09:09:58+00:00",
-  "record_count": 12211,
+  "updated_at": "2026-12-03T09:15:51+00:00",
+  "record_count": 12220,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -193623,6 +193623,204 @@
       ],
       "borderline_recheck_count": 0,
       "title": "RIVO: Lightweight Adaptive Rerouting for Deep Research Agents"
+    },
+    "arXiv:2605.11388": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.11388",
+      "identity_tokens": [
+        "arXiv:2605.11388"
+      ],
+      "reason": "LLMエージェント向けにメタ推論で課題固有の推論足場を推論時に構築する手法を提案しており推論時計算の構成には関連するが、機構は推論戦略の生成でありサービングやデコード等のシステム技術ではないため。",
+      "first_checked_at": "2026-12-03T09:15:47+00:00",
+      "last_checked_at": "2026-12-03T09:15:47+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Deep Reasoning in General Purpose Agents via Structured Meta-Cognition"
+    },
+    "arXiv:2603.26515": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.26515",
+      "identity_tokens": [
+        "arXiv:2603.26515"
+      ],
+      "reason": "音響・言語表現を融合しASRと並行実行して低遅延のターン交替検出を行う軽量枠組みでリアルタイム対話処理には関連するが、対象は音声検出モデルでありLLM推論基盤そのものへの貢献は限定的なため。",
+      "first_checked_at": "2026-12-03T09:15:49+00:00",
+      "last_checked_at": "2026-12-03T09:15:49+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "JAL-Turn: Joint Acoustic-Linguistic Modeling for Real-Time and Robust Turn-Taking Detection in Full-Duplex Spoken Dialogue Systems"
+    },
+    "arXiv:2604.02891": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.02891",
+      "identity_tokens": [
+        "arXiv:2604.02891"
+      ],
+      "reason": "MLLMによる長尺動画理解で、区間からキーフレームへ段階的に絞り込み計算予算を抑える凝縮エージェントを提案しており推論コスト削減に関連するが、主目的は動画理解の前処理的なフレーム選択でサービング技術ではないため。",
+      "first_checked_at": "2026-12-03T09:15:49+00:00",
+      "last_checked_at": "2026-12-03T09:15:49+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Progressive Video Condensation with MLLM Agent for Long-form Video Understanding"
+    },
+    "arXiv:2605.10057": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.10057",
+      "identity_tokens": [
+        "arXiv:2605.10057"
+      ],
+      "reason": "異種の専門エージェント間の失敗様態に応じたルーティングを状態条件付き遷移方策として外部化する枠組みで、エージェント実行のスケジューリングに関連するが、対象は時空間推論の品質回復であり推論基盤のルーティングではないため。",
+      "first_checked_at": "2026-12-03T09:15:49+00:00",
+      "last_checked_at": "2026-12-03T09:15:49+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "STAR: Failure-Aware Markovian Routing for Multi-Agent Spatiotemporal Reasoning"
+    },
+    "arXiv:2605.10318": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.10318",
+      "identity_tokens": [
+        "arXiv:2605.10318"
+      ],
+      "reason": "Text2Cypherで信頼度スコア・文法検証・スキーマ制約を生成後に逐次適用するテスト時推論の枠組みを拡張しており推論時処理に関連するが、貢献はクエリ生成の正確性検証に限られ推論システム全般への寄与は薄いため。",
+      "first_checked_at": "2026-12-03T09:15:49+00:00",
+      "last_checked_at": "2026-12-03T09:15:49+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Extending Confidence-Based Text2Cypher with Grammar and Schema Aware Filtering"
+    },
+    "arXiv:2602.10494": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.10494",
+      "identity_tokens": [
+        "arXiv:2602.10494"
+      ],
+      "reason": "HTML Canvas上の状態をその場で書き換えて再生成を避けトークン消費を抑える発想は推論時のコンテキスト管理に関連するが、主目的はマルチモーダル推論の表現形式と精度であり、推論システムとしての機構は薄いため保留である。",
+      "first_checked_at": "2026-12-03T09:15:50+00:00",
+      "last_checked_at": "2026-12-03T09:15:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Canvas-of-Thought: Grounding Reasoning via Mutable Structured States"
+    },
+    "arXiv:2602.22286": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.22286",
+      "identity_tokens": [
+        "arXiv:2602.22286"
+      ],
+      "reason": "多モーダルデータ向けの軽量な学習型ロスレス圧縮器でエッジデバイスでの準リアルタイム推論も示すが、圧縮対象は一般データの保存・伝送であり、LLMのモデル圧縮やKVキャッシュ等への直接の適用は示されていないため保留である。",
+      "first_checked_at": "2026-12-03T09:15:50+00:00",
+      "last_checked_at": "2026-12-03T09:15:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "OmniZip: Learning a Unified and Lightweight Lossless Compressor for Multi-Modal Data"
+    },
+    "arXiv:2603.07307": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.07307",
+      "identity_tokens": [
+        "arXiv:2603.07307"
+      ],
+      "reason": "ViTの自己注意のトークン統合でエンコーダFLOPsを25〜30%削減する高速化手法だが、対象はSAM系の画像セグメンテーションモデルであり、LLM推論への適用や効果は示されていないため保留である。",
+      "first_checked_at": "2026-12-03T09:15:50+00:00",
+      "last_checked_at": "2026-12-03T09:15:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "StructSAM: Structure- and Spectrum-Preserving Token Merging for Segment Anything Models"
+    },
+    "arXiv:2603.16415": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.16415",
+      "identity_tokens": [
+        "arXiv:2603.16415"
+      ],
+      "reason": "橋渡し事実を索引時に生成して推論時を単一検索と単一LLM呼び出しに抑えるRAG設計でオンライン推論の削減にはつながるが、核は検索・索引の手法でありサービングやデコード機構の提案ではないため保留である。",
+      "first_checked_at": "2026-12-03T09:15:50+00:00",
+      "last_checked_at": "2026-12-03T09:15:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "IndexRAG: Index-Time Reasoning for Multi-Hop Retrieval-Augmented Generation"
     }
   }
 }

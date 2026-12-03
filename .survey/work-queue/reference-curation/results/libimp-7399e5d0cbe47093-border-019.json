@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7399e5d0cbe47093-border-019",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.10318",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.10318",
+    "identity_tokens": [
+      "arXiv:2605.10318"
+    ],
+    "reason": "Text2Cypherで信頼度スコア・文法検証・スキーマ制約を生成後に逐次適用するテスト時推論の枠組みを拡張しており推論時処理に関連するが、貢献はクエリ生成の正確性検証に限られ推論システム全般への寄与は薄いため。",
+    "first_checked_at": "2026-12-03T09:15:49+00:00",
+    "last_checked_at": "2026-12-03T09:15:49+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Extending Confidence-Based Text2Cypher with Grammar and Schema Aware Filtering"
+  },
+  "processed_at": "2026-12-03T09:15:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7399e5d0cbe4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

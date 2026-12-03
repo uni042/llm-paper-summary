@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a0bff2a77d968d82-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.07307",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.07307",
+    "identity_tokens": [
+      "arXiv:2603.07307"
+    ],
+    "reason": "ViTの自己注意のトークン統合でエンコーダFLOPsを25〜30%削減する高速化手法だが、対象はSAM系の画像セグメンテーションモデルであり、LLM推論への適用や効果は示されていないため保留である。",
+    "first_checked_at": "2026-12-03T09:15:50+00:00",
+    "last_checked_at": "2026-12-03T09:15:50+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "StructSAM: Structure- and Spectrum-Preserving Token Merging for Segment Anything Models"
+  },
+  "processed_at": "2026-12-03T09:15:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a0bff2a77d96",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

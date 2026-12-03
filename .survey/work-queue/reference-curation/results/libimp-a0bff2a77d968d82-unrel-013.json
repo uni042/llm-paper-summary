@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a0bff2a77d968d82-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2603.09692",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2603.09692",
+    "identity_tokens": [
+      "arXiv:2603.09692"
+    ],
+    "reason": "不確実性に基づく能動学習でRLHF用選好データの注釈コストを下げるデータ生成パイプラインであり、学習データ側の効率化であってLLM推論システムへの貢献ではないため対象外である。",
+    "first_checked_at": "2026-12-03T09:15:50+00:00",
+    "last_checked_at": "2026-12-03T09:15:50+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "ActiveUltraFeedback: Efficient Preference Data Generation using Active Learning"
+  },
+  "processed_at": "2026-12-03T09:15:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a0bff2a77d96",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

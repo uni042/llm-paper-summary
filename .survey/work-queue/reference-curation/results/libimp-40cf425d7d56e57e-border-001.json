@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-40cf425d7d56e57e-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.11388",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.11388",
+    "identity_tokens": [
+      "arXiv:2605.11388"
+    ],
+    "reason": "LLMエージェント向けにメタ推論で課題固有の推論足場を推論時に構築する手法を提案しており推論時計算の構成には関連するが、機構は推論戦略の生成でありサービングやデコード等のシステム技術ではないため。",
+    "first_checked_at": "2026-12-03T09:15:47+00:00",
+    "last_checked_at": "2026-12-03T09:15:47+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Deep Reasoning in General Purpose Agents via Structured Meta-Cognition"
+  },
+  "processed_at": "2026-12-03T09:15:48+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-40cf425d7d56",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a0bff2a77d968d82-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.16415",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.16415",
+    "identity_tokens": [
+      "arXiv:2603.16415"
+    ],
+    "reason": "橋渡し事実を索引時に生成して推論時を単一検索と単一LLM呼び出しに抑えるRAG設計でオンライン推論の削減にはつながるが、核は検索・索引の手法でありサービングやデコード機構の提案ではないため保留である。",
+    "first_checked_at": "2026-12-03T09:15:50+00:00",
+    "last_checked_at": "2026-12-03T09:15:50+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "IndexRAG: Index-Time Reasoning for Multi-Hop Retrieval-Augmented Generation"
+  },
+  "processed_at": "2026-12-03T09:15:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a0bff2a77d96",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
