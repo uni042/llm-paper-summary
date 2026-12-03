@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "AOLO: Analysis and Optimization For Low-Carbon Oriented Wireless Large Language Model Services",
+      "source_url": "https://arxiv.org/abs/2503.04418",
+      "year": 2025,
+      "published": "2025-03-06",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Recent advancements in large language models (LLMs) have led to their widespread adoption and large-scale deployment across various domains. However, their environmental impact, particularly during inference, has become a growing concern due to their substantial energy consumption and carbon footprint. Existing research has focused on inference computation alone, overlooking the analysis and optimization of carbon footprint in network-aided LLM service systems. To address this gap, we propose AOLO, a framework for analysis and optimization for low-carbon oriented wireless LLM services. AOLO introduces a comprehensive carbon footprint model that quantifies greenhouse gas emissions across the entire LLM service chain, including computational inference and wireless communication. Furthermore, we formulate an optimization problem aimed at minimizing the overall carbon footprint, which is solved through joint optimization of inference outputs and transmit power under quality-of-experience and system performance constraints. To achieve this joint optimization, we leverage the energy efficiency of spiking neural networks (SNNs) by adopting SNN as the actor network and propose a low-carbon-oriented optimization algorithm, i.e., SNN-based deep reinforcement learning (SDRL). Comprehensive simulations demonstrate that SDRL algorithm significantly reduces overall carbon footprint, achieving an 18.77% reduction compared to the benchmark soft actor-critic, highlighting its potential for enabling more sustainable LLM inference services.",
+      "identifiers": [
+        "SemanticScholar:a1ffb8501f2342c4fb2d1cbc86705f468973383b"
+      ],
+      "semantic_scholar_id": "a1ffb8501f2342c4fb2d1cbc86705f468973383b",
+      "canonical_id": "arXiv:2503.04418",
+      "arxiv_id": "2503.04418",
+      "doi": "10.48550/arXiv.2503.04418",
+      "authors": [
+        "Xiaoqi Wang",
+        "Hong-Yang Du",
+        "Yue-Hong Gao",
+        "Dong In Kim"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 637,
+        "matched_prestigious_venue": null
+      },
+      "reason": "無線経由のLLMサービス全体について推論計算と通信を含む炭素排出モデルを構築し、排出最小化の最適化問題として定式化・解法を示すAOLOは、LLMサービング基盤の計測と最適化への直接の貢献があるため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-f41434d616e5",
+    "round": "libimp-f41434d616e51612-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-f41434d616e51612-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-f41434d616e51612-pre01.json",
+    "receipt": "sha256:311a3c8214fd8ee6c909fdd6e826739f8bbfa4ac79ac265613e71bce47b83458"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-f41434d616e5",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

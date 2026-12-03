@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Effective Activation Scratchpad Management in NPUs for LLMs via Inter- and Intra-Decoder Allocation",
+      "source_url": "https://doi.org/10.1109/ICCE63647.2025.10930181",
+      "year": 2025,
+      "published": "2025-01-11",
+      "venue": "IEEE International Conference on Consumer Electronics",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "To accelerate emerging Large Language Models (LLMs), modern Neural Processing Units (NPUs) typically adopt a scratchpad memory for activations as on-chip memory. However, managing an activation scratchpad in NPUs becomes challenge, as the size of LLMs and their context sequence lengths continue to grow. Suboptimal activation memory management may cause low on-chip memory usage and excessive off-chip memory accesses due to large activation data, leading to significant performance degradation during LLM inference on NPUs. This challenge necessitates careful methods to maximize on-chip memory utilization. To address the problem, this work proposes an effective activation scratchpad management in NPUs for LLMs via inter-and intra-decoder allocation. Specifically, inter-decoder optimization facilitates the sharing of on-chip memory across stacked decoders, and intra-decoder one interleaves on-chip memory usage among operations in a decoder. We evaluate our approach with OPT models. The experimental results demonstrate that the proposed approach achieves 56–79 × reduction in memory usage to naïve on-chip memory management methods.",
+      "identifiers": [
+        "SemanticScholar:4ea2be172935c47682b2580a3b990a073791abc2"
+      ],
+      "semantic_scholar_id": "4ea2be172935c47682b2580a3b990a073791abc2",
+      "doi": "10.1109/ICCE63647.2025.10930181",
+      "canonical_id": "DOI:10.1109/ICCE63647.2025.10930181",
+      "authors": [
+        "Minseok Seo",
+        "Seongho Jeong",
+        "Jungi Hyun",
+        "Hyuk-Jae Lee",
+        "Xuan Truong Nguyen"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 691,
+        "matched_prestigious_venue": null
+      },
+      "reason": "NPU上のLLM推論で増大する活性化データのオンチップ保持を対象に、デコーダ間の共有とデコーダ内演算間のインターリーブを行うスクラッチパッド管理方式を提案し、OPTモデルでメモリ使用量の大幅削減を示す直接の推論ハードウェア貢献であるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-d56308e68284",
+    "round": "libimp-d56308e68284512c-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-d56308e68284512c-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-d56308e68284512c-pre01.json",
+    "receipt": "sha256:bbb437b0821a8aaffd5ad70f14154732fb2214f442cfc8cdb872901918c6a777"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-d56308e68284",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

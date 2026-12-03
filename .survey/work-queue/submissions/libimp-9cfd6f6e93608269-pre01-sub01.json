@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "HAMS: High Availability for Distributed Machine Learning Service Graphs",
+      "source_url": "https://doi.org/10.1109/DSN48063.2020.00036",
+      "year": 2020,
+      "published": "2020-06-01",
+      "venue": "Dependable Systems and Networks",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Mission-critical services often deploy multiple Machine Learning (ML) models in a distributed graph manner, where each model can be deployed on a distinct physical host. Practical fault tolerance for such ML service graphs should meet three crucial requirements: high availability (fast failover), low normal case performance overhead, and global consistency under non-determinism (e.g., threads in a GPU can do floating point additions in random order). Unfortunately, despite much effort, existing fault tolerance systems, including those taking the primary-backup approach or the checkpoint-replay approach, cannot meet all these three requirements. To tackle this problem, we present HAMS, which starts from the primary-backup approach to replicate each stateful ML model, and we leverage the causal logging technique from the checkpoint-replay approach to eliminate the notorious stop-and-buffer delay in the primary-backup approach. Extensive evaluation on 25 ML models and six ML services shows that: (1) in normal case, HAMS achieved 0.5%-3.7% overhead on latency compared with bare metal; (2) HAMS took 116.12ms-254.19ms to recover one stateful model in all services, 155.1X-1067.9X faster than a relevant system Lineage Stash (LS); and (3) HAMS recovered these services with global consistency even when the GPU non-determinism exists, not supported by LS. HAMS's code is released ongithub.com/hku-systems/hams.",
+      "identifiers": [
+        "SemanticScholar:c9b9428708f7925274a4487f958235863e32b19f"
+      ],
+      "semantic_scholar_id": "c9b9428708f7925274a4487f958235863e32b19f",
+      "doi": "10.1109/DSN48063.2020.00036",
+      "canonical_id": "DOI:10.1109/DSN48063.2020.00036",
+      "authors": [
+        "Shi-Xiong Zhao",
+        "Xu-Sheng Chen",
+        "Cheng Wang",
+        "Fanxin Li",
+        "Q. Ji",
+        "Heming Cui",
+        "Cheng Li",
+        "Sen Wang"
+      ],
+      "priority": 2,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 2,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 2376,
+        "matched_prestigious_venue": null
+      },
+      "reason": "分散配置されたMLモデル群をサービスグラフとして運用する際の高可用化を扱い、primary-backupと因果ロギングの組合せで通常時レイテンシ増0.5〜3.7%のまま高速フェイルオーバーを実現しており、推論サービング基盤への直接の技術的貢献が確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-9cfd6f6e9360",
+    "round": "libimp-9cfd6f6e93608269-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-9cfd6f6e93608269-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-9cfd6f6e93608269-pre01.json",
+    "receipt": "sha256:7a9f7f691221b863c9345323e45cec1a465863ebc741a36e4a2b7b577ef0ac9a"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-9cfd6f6e9360",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

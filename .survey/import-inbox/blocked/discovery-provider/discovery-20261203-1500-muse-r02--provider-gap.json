@@ -1,0 +1,195 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261203-latest2-b01::provider-gap",
+  "origin": "discovery_latest_search",
+  "reference_main_sha": "bacf8ec8d163d256ab97a5f1d3c6fbb41018dbfb",
+  "record_count": 10,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.02898",
+      "identity_tokens": [
+        "arXiv:2612.02898"
+      ],
+      "title": "$μ$Smith: An Agentic Factory for the Fastest Specialized LLM Serving Engines",
+      "reason": "要旨を確認した結果、本論文はコーディングエージェントがモデル・ハードウェア・用途ごとに特化したLLMサービングエンジンを構築するμSmithを提案し、カーネル融合と重なりの最適化でvLLM・SGLang・TensorRT-LLMの公表最良値をParetoフロンティア全体で上回る実測を示しており、サービングエンジン構築機構へ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.02898",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T15:00:00+09:00",
+      "last_checked_at": "2026-12-03T15:00:00+09:00",
+      "linked_from": [
+        "latest_search"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.02985",
+      "identity_tokens": [
+        "arXiv:2612.02985"
+      ],
+      "title": "LinearSpec: Drafting from the Target's Memory for Long-Context Speculative Decoding in Hybrid Vision-Language Models",
+      "reason": "要旨を確認した結果、本論文はハイブリッド視覚言語モデルが保持するGated DeltaNet状態と少数層のKVキャッシュをドラフタがそのまま読み、自身のKVキャッシュとプリフィルを持たない投機的デコードLinearSpecを提案し、SGLang上で128Kトークン文書に対しDFlash比17%高速なデコードを示しており、投機的デコード機構へ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.02985",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T15:00:00+09:00",
+      "last_checked_at": "2026-12-03T15:00:00+09:00",
+      "linked_from": [
+        "latest_search"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.02987",
+      "identity_tokens": [
+        "arXiv:2612.02987"
+      ],
+      "title": "PACER: Accelerating Mixture-of-Experts LLM Inference on High Bandwidth Flash Memory via Resource-Aware Expert Prefetching and Caching",
+      "reason": "要旨を確認した結果、本論文は高帯域フラッシュ（HBF）搭載推論アクセラレータ向けに、HBMの空き帯域・KVキャッシュ未使用容量・読み出し擾乱を資源として意識する専門家プリフェッチとキャッシュ管理PACERを提案し、MoE推論のデコードスループット改善を目指す設計を示しており、MoE推論の専門家配送機構へ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.02987",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T15:00:00+09:00",
+      "last_checked_at": "2026-12-03T15:00:00+09:00",
+      "linked_from": [
+        "latest_search"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.03052",
+      "identity_tokens": [
+        "arXiv:2612.03052"
+      ],
+      "title": "Strassen-Winograd Matrix Multiplies and Apple Silicon: Two Fast Things That Go Fast Together",
+      "reason": "要旨を確認した結果、本論文はApple Silicon上のローカルLLMサービングでプリフィルの84〜94%を占める行列積に対し、Strassen-Winograd型の準三次アルゴリズムと低精度量子化の逆量子化融合を組み合わせたDropKSを提案し、mlx-lmでLlama-3のTTFTを5.5〜12.3%短縮する実測を示しており、プリフィル計算カーネルへ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.03052",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T15:00:00+09:00",
+      "last_checked_at": "2026-12-03T15:00:00+09:00",
+      "linked_from": [
+        "latest_search"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.03418",
+      "identity_tokens": [
+        "arXiv:2612.03418"
+      ],
+      "title": "LoopD: Diffusion Drafting for Looped Language Models",
+      "reason": "要旨を確認した結果、本論文はループ型言語モデル向けに、浅いループを低ランク適応した拡散ドラフタで将来トークンのブロックを並列に提案し、トークンツリーのスケジューラでドラフトを検証のクリティカルパスから外す自己投機的デコードLoopDを提案しており、投機的デコード機構へ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.03418",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T15:00:00+09:00",
+      "last_checked_at": "2026-12-03T15:00:00+09:00",
+      "linked_from": [
+        "latest_search"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.03576",
+      "identity_tokens": [
+        "arXiv:2612.03576"
+      ],
+      "title": "Far, Not Just Long: What Limits Long-Context Speculative Decoding",
+      "reason": "要旨を確認した結果、本論文は長文脈で投機的デコードの受理率が落ちる主因がドラフタの有効到達距離を超える距離にあることをEAGLE-3等の複数ドラフタで示し、必要文をドラフタの有効範囲内へ移す学習不要・無損失のFreeLongで受理率を回復させる実測を示しており、投機的デコード機構へ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.03576",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T15:00:00+09:00",
+      "last_checked_at": "2026-12-03T15:00:00+09:00",
+      "linked_from": [
+        "latest_search"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.03651",
+      "identity_tokens": [
+        "arXiv:2612.03651"
+      ],
+      "title": "AutoCache: Agentic Search for LLM Prefix Cache Compression",
+      "reason": "要旨を確認した結果、本論文はLLMプリフィックスキャッシュの圧縮と再構成プログラムをエージェント探索で自動発見するAutoCacheを提案し、32K文脈のRULERで最強ベースライン16倍に対し291.1倍のKVキャッシュ圧縮を達成したと示しており、プリフィックスキャッシュ圧縮機構へ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.03651",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T15:00:00+09:00",
+      "last_checked_at": "2026-12-03T15:00:00+09:00",
+      "linked_from": [
+        "latest_search"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.03838",
+      "identity_tokens": [
+        "arXiv:2612.03838"
+      ],
+      "title": "MiniMesh: Breaking Interconnect, DVFS, and Routing Walls for Distributed LLM Inference on Commodity Apple Silicon Clusters",
+      "reason": "要旨を確認した結果、本論文は汎用Apple Siliconクラスタでの分散LLM推論を阻む相互接続・DVFS・MoEルーティングの壁を実測で特定し、1ホップリング構成のテンソル・パイプライン並列と投機的検証のスナップショットロールバックを備えた分散MLXランタイムMiniMeshを提案しており、分散推論システムへ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.03838",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T15:00:00+09:00",
+      "last_checked_at": "2026-12-03T15:00:00+09:00",
+      "linked_from": [
+        "latest_search"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.03959",
+      "identity_tokens": [
+        "arXiv:2612.03959"
+      ],
+      "title": "VP-OBS: Visual Token Pruning with Multi-Objective Optimal Brain Surgeon",
+      "reason": "要旨を確認した結果、本論文は視覚トークン剪定を選択と補償の結合問題として定式化し、カーネル被覆による選択と注意寄与を保つ再重み付け補償を組み合わせたVP-OBSを提案し、視覚トークン保持率50%でプリフィル計算とKVキャッシュ費用を削減しつつ精度をほぼ維持する実測を示しており、MLLM推論のトークン削減機構へ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.03959",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T15:00:00+09:00",
+      "last_checked_at": "2026-12-03T15:00:00+09:00",
+      "linked_from": [
+        "latest_search"
+      ],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.04175",
+      "identity_tokens": [
+        "arXiv:2612.04175"
+      ],
+      "title": "SoftmaxPIM: An HBM-Based PIM Architecture for Accelerating GeMV-Softmax Execution Pipeline",
+      "reason": "要旨を確認した結果、本論文はLLM注意のGeMVとsoftmaxをHBMスタック内で実行するPIMアーキテクチャSoftmaxPIMを提案し、削減演算を省く近似softmaxユニットをバンク近傍に統合してホスト転送を排除し、先行するインメモリ注意アクセラレータ比1.45倍の高速化をシミュレーションで示しており、注意実行ハードウェアへ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.04175",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T15:00:00+09:00",
+      "last_checked_at": "2026-12-03T15:00:00+09:00",
+      "linked_from": [
+        "latest_search"
+      ],
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "parent_run_key": "muse-20261203-latest2-b01",
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261203-1500-muse-r02.json",
+  "provider_gap_ids": [
+    "arXiv:2612.02898",
+    "arXiv:2612.02985",
+    "arXiv:2612.02987",
+    "arXiv:2612.03052",
+    "arXiv:2612.03418",
+    "arXiv:2612.03576",
+    "arXiv:2612.03651",
+    "arXiv:2612.03838",
+    "arXiv:2612.03959",
+    "arXiv:2612.04175"
+  ]
+}

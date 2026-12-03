@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261203-w14-c22::chunk-0001-of-0002",
+  "reference_main_sha": "082c19563c9a3e63e9261b524256b863823612ae",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.10878",
+      "identity_tokens": [
+        "arXiv:2608.10878",
+        "https://arxiv.org/abs/2608.10878"
+      ],
+      "title": "X2-Turn: Frame-Synchronous Dual-Head Modeling for Joint Streaming ASR and Turn State Prediction",
+      "reason": "ストリーミングASRとターン状態予測をフレーム同期で同時に行う音声対話モデルが主題であり、LLM推論やサービングの機構への貢献はないため。",
+      "source_url": "https://arxiv.org/abs/2608.10878",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T19:00:00+09:00",
+      "last_checked_at": "2026-12-03T19:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 453
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.12764",
+      "identity_tokens": [
+        "arXiv:2608.12764",
+        "https://arxiv.org/abs/2608.12764"
+      ],
+      "title": "Beyond Outcome Rewards: Step-Level Self-Distilled Policy Optimization for Deep Search Agents",
+      "reason": "深層探索エージェントの強化学習におけるステップ単位の自己蒸留による方策最適化であり、学習手法であって推論システムの技術ではないため。",
+      "source_url": "https://arxiv.org/abs/2608.12764",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T19:00:00+09:00",
+      "last_checked_at": "2026-12-03T19:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 453
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.18933",
+      "identity_tokens": [
+        "arXiv:2608.18933",
+        "https://arxiv.org/abs/2608.18933"
+      ],
+      "title": "SkillForge: Self-Distilling Agents for Project-Specific Issue Resolution",
+      "reason": "リポジトリ固有知識を自己蒸留で獲得しソフトウェア課題解決エージェントの精度を上げる手法であり、推論の高速化やサービング機構は扱っていないため。",
+      "source_url": "https://arxiv.org/abs/2608.18933",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T19:00:00+09:00",
+      "last_checked_at": "2026-12-03T19:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 454
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.10915",
+      "identity_tokens": [
+        "arXiv:2609.10915",
+        "https://arxiv.org/abs/2609.10915"
+      ],
+      "title": "IMLE-VLA: Fast Single-Step Action Generation for Vision-Language-Action Policies",
+      "reason": "拡散型アクションヘッドの反復サンプリングを単一ステップ生成へ置換しVLA方策の推論頻度を3.67倍にするが、対象はロボット行動生成でありLLM推論への直接貢献は限定的なため。",
+      "source_url": "https://arxiv.org/abs/2609.10915",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T19:00:00+09:00",
+      "last_checked_at": "2026-12-03T19:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 454
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.12658",
+      "identity_tokens": [
+        "arXiv:2609.12658",
+        "https://arxiv.org/abs/2609.12658"
+      ],
+      "title": "LiveProBench: Can Streaming Video Models Really Interact Like Humans?",
+      "reason": "ストリーミング動画モデルが能動的に応答できるかを測る評価ベンチマークの提案であり、能力評価のみで推論システムへの技術的貢献はないため。",
+      "source_url": "https://arxiv.org/abs/2609.12658",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T19:00:00+09:00",
+      "last_checked_at": "2026-12-03T19:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 454
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.32130",
+      "identity_tokens": [
+        "arXiv:2609.32130",
+        "https://arxiv.org/abs/2609.32130"
+      ],
+      "title": "REBASE: Device-Cloud Experience Coherence for GUI Agents Across App Updates",
+      "reason": "端末上の小規模モデルとクラウドで保持するGUIエージェントの経験キャッシュをアプリ更新後も整合させるプロトコルで通信量とクラウド呼び出しを大幅に減らすが、対象は経験の整合性管理でありモデル推論機構そのものではないため。",
+      "source_url": "https://arxiv.org/abs/2609.32130",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T19:00:00+09:00",
+      "last_checked_at": "2026-12-03T19:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 455
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.18010",
+      "identity_tokens": [
+        "arXiv:2610.18010",
+        "https://arxiv.org/abs/2610.18010"
+      ],
+      "title": "Fish Audio Drama 3 Technical Report",
+      "reason": "35BのMoEバックボーンを持つ音声ドラマ生成モデルの技術報告で推論エンジンが1台のH200で271fpsのデコードをうたうが、主貢献はモデルと学習レシピであり推論機構の詳細な提案は薄いため。",
+      "source_url": "https://arxiv.org/abs/2610.18010",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T19:00:00+09:00",
+      "last_checked_at": "2026-12-03T19:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 455
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3767295.3769361",
+      "identity_tokens": [
+        "DOI:10.1145/3767295.3769361",
+        "https://doi.org/10.1145/3767295.3769361"
+      ],
+      "title": "Carbon-Aware Continuous Learning for Sustainable Real-Time Machine Learning Analytics",
+      "reason": "エッジ上のリアルタイムML分析における継続学習の再学習を炭素排出の観点で調整する方式であり、LLM推論ではなく再学習コストの管理が主題のため。",
+      "source_url": "https://doi.org/10.1145/3767295.3769361",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T19:00:00+09:00",
+      "last_checked_at": "2026-12-03T19:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 457
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3796542",
+      "identity_tokens": [
+        "DOI:10.1145/3796542",
+        "https://doi.org/10.1145/3796542"
+      ],
+      "title": "Selective Forgetting in Machine Learning and Beyond: A Survey",
+      "reason": "機械学習における選択的忘却の概念・分類・倫理を概観するサーベイであり、LLM推論やサービングの仕組みへの技術的貢献はないため。",
+      "source_url": "https://doi.org/10.1145/3796542",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T19:00:00+09:00",
+      "last_checked_at": "2026-12-03T19:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 457
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3805712.3808565",
+      "identity_tokens": [
+        "DOI:10.1145/3805712.3808565",
+        "https://doi.org/10.1145/3805712.3808565"
+      ],
+      "title": "A Replicability Study of Joint Product Quantisation for Effective Space-Efficient Dense Retrieval",
+      "reason": "密検索の埋め込みを積量子化で圧縮し索引容量を大幅に削減するJPQの再現性研究でRAG検索にも適用しているが、対象は検索埋め込みの圧縮でありLLM推論の量子化・圧縮への貢献は間接的なため。",
+      "source_url": "https://doi.org/10.1145/3805712.3808565",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T19:00:00+09:00",
+      "last_checked_at": "2026-12-03T19:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 458
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1609/aaai.v40i29.39595",
+      "identity_tokens": [
+        "DOI:10.1609/aaai.v40i29.39595",
+        "https://doi.org/10.1609/aaai.v40i29.39595"
+      ],
+      "title": "QuoTA: Query-oriented Token Assignment via CoT Query Decouple for Long Video Comprehension",
+      "reason": "クエリとの関連度に基づきフレーム単位の重要度で視覚トークンをデコーダ投入前に割り当てる学習不要のモジュールであり、LVLM推論のトークン予算利用を最適化する直接の技術的貢献が確認できるため。",
+      "source_url": "https://doi.org/10.1609/aaai.v40i29.39595",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T19:00:00+09:00",
+      "last_checked_at": "2026-12-03T19:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 458
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2602.02934",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2602.02934",
+        "https://doi.org/10.48550/arXiv.2602.02934"
+      ],
+      "title": "Beyond Blame: Rethinking SZZ with Knowledge Graph Search",
+      "reason": "知識グラフ探索とLLMエージェントでバグ混入コミットを特定するソフトウェア工学手法であり、推論システムの高速化やサービングは扱っていないため。",
+      "source_url": "https://doi.org/10.48550/arXiv.2602.02934",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T19:00:00+09:00",
+      "last_checked_at": "2026-12-03T19:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 459
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arXiv.2602.06575",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2602.06575",
+        "https://doi.org/10.48550/arXiv.2602.06575"
+      ],
+      "title": "Think Proprioceptively: Embodied Visual Reasoning for VLA Manipulation",
+      "reason": "固有感覚トークンをクエリとして視覚パッチをVLM計算前に選別し視覚トークンの約12%保持で推論レイテンシを下げているが、主目的はロボット操作における視覚根拠付けでありLLM推論への貢献は応用寄りのため。",
+      "source_url": "https://doi.org/10.48550/arXiv.2602.06575",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T19:00:00+09:00",
+      "last_checked_at": "2026-12-03T19:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 459
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2405.19707",
+      "identity_tokens": [
+        "arXiv:2405.19707",
+        "https://arxiv.org/abs/2405.19707"
+      ],
+      "title": "DeMamba: AI-Generated Video Detection on Million-Scale GenVideo Benchmark",
+      "reason": "AI生成動画を検出するための大規模データセットGenVideoと検出器評価が主題であり、LLM推論システムとは無関係な動画真贋判定応用であるため。",
+      "source_url": "https://arxiv.org/abs/2405.19707",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T19:00:00+09:00",
+      "last_checked_at": "2026-12-03T19:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 459
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.02522",
+      "identity_tokens": [
+        "arXiv:2601.02522",
+        "https://arxiv.org/abs/2601.02522"
+      ],
+      "title": "On the Effectiveness of Proposed Techniques to Reduce Energy Consumption in RAG Systems: A Controlled Experiment",
+      "reason": "実運用に近いRAGシステムで検索閾値・埋め込み次元・ベクトル索引等の技法がエネルギー消費・レイテンシ・精度へ与える影響を統制実験で計測しているが、新たな推論機構の提案ではなく計測知見に留まるため。",
+      "source_url": "https://arxiv.org/abs/2601.02522",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T19:00:00+09:00",
+      "last_checked_at": "2026-12-03T19:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 460
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.08064",
+      "identity_tokens": [
+        "arXiv:2601.08064",
+        "https://arxiv.org/abs/2601.08064"
+      ],
+      "title": "Calibration Is Not Enough: Evaluating Confidence Estimation Under Language Variations",
+      "reason": "言語変動下でのLLMの信頼度推定を頑健性・安定性・感度の観点で評価する枠組みであり、能力・信頼性評価のみで推論システムへの貢献はないため。",
+      "source_url": "https://arxiv.org/abs/2601.08064",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T19:00:00+09:00",
+      "last_checked_at": "2026-12-03T19:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 460
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.20617",
+      "identity_tokens": [
+        "arXiv:2601.20617",
+        "https://arxiv.org/abs/2601.20617"
+      ],
+      "title": "Agent Benchmarks Fail Public Sector Requirements",
+      "reason": "公共部門の要件を満たすエージェントベンチマークが存在するかを分析した研究であり、評価基準の検討のみで推論基盤の技術は扱っていないため。",
+      "source_url": "https://arxiv.org/abs/2601.20617",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T19:00:00+09:00",
+      "last_checked_at": "2026-12-03T19:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 460
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.21449",
+      "identity_tokens": [
+        "arXiv:2601.21449",
+        "https://arxiv.org/abs/2601.21449"
+      ],
+      "title": "Nimbus: A Unified Embodied Synthetic Data Generation Framework",
+      "reason": "身体性AIの学習用合成データを生成する分散フレームワークでスループットを2〜3倍にするが、対象は学習データ生成基盤でありLLM推論ではないため。",
+      "source_url": "https://arxiv.org/abs/2601.21449",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T19:00:00+09:00",
+      "last_checked_at": "2026-12-03T19:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 461
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.22708",
+      "identity_tokens": [
+        "arXiv:2601.22708",
+        "https://arxiv.org/abs/2601.22708"
+      ],
+      "title": "A Unified Study of LoRA Variants: Taxonomy, Review, Codebase, and Empirical Evaluation",
+      "reason": "LoRA派生手法群の分類・理論整理と統一コードベースによる実証評価であり、パラメータ効率のよい微調整の研究であって推論システムの技術ではないため。",
+      "source_url": "https://arxiv.org/abs/2601.22708",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T19:00:00+09:00",
+      "last_checked_at": "2026-12-03T19:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 461
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.23058",
+      "identity_tokens": [
+        "arXiv:2601.23058",
+        "https://arxiv.org/abs/2601.23058"
+      ],
+      "title": "From Absolute to Relative: Rethinking Reward Shaping in Group-Based Reinforcement Learning",
+      "reason": "グループベース強化学習の報酬整形を絶対値から相対ランキングへ変える学習枠組みであり、LLMの学習手法であって推論機構への貢献はないため。",
+      "source_url": "https://arxiv.org/abs/2601.23058",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T19:00:00+09:00",
+      "last_checked_at": "2026-12-03T19:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 461
+    }
+  ],
+  "parent_run_key": "muse-20261203-w14-c22",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 24
+}
