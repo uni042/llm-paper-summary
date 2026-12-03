@@ -1,0 +1,282 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261203-w12-c07",
+ "reference_main_sha": "86ef578d4279be01555a01ccee9b9a67930dc59b",
+ "record_count": 17,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2603.26438",
+   "identity_tokens": [
+    "arXiv:2603.26438",
+    "https://arxiv.org/abs/2603.26438"
+   ],
+   "title": "A Lightweight High-Throughput Collective-Capable NoC for Large-Scale ML Accelerators",
+   "reason": "大規模MLアクセラレータ向けに集団通信対応NoCを提案しバリア同期やマルチキャスト・リダクションを扱うが、LLM推論への直接適用ではなく汎用加速器相互接続の貢献にとどまるため。",
+   "source_url": "https://arxiv.org/abs/2603.26438",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 238
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1109/AICAS69579.2026.11762264",
+   "identity_tokens": [
+    "DOI:10.1109/AICAS69579.2026.11762264",
+    "https://doi.org/10.1109/AICAS69579.2026.11762264"
+   ],
+   "title": "Area- and Energy-Efficient Base-2 Softmax Design for DNN Inference With 1.95x Scaled Efficiency",
+   "reason": "base-2演算と指数関数の線形近似で乗算器や大規模LUTを排したSoftmaxマクロをDNN推論向けに設計し、精度劣化0.01%未満で面積・エネルギー効率を高めており、推論カーネルのハードウェア貢献が具体的であるため。",
+   "source_url": "https://doi.org/10.1109/AICAS69579.2026.11762264",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 257
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1109/ICDCS63083.2025.00022",
+   "identity_tokens": [
+    "DOI:10.1109/ICDCS63083.2025.00022",
+    "https://doi.org/10.1109/ICDCS63083.2025.00022"
+   ],
+   "title": "CAFGD: Reduce Fragmentation in Large-Scale Multi-tenant Clusters for GPU Sharing Workloads",
+   "reason": "大規模マルチテナントGPUクラスタの断片化を階層多次元パッキングとして定式化し動的に資源配分するCAFGDを提案しており、GPU共有基盤のスケジューリングに直接の貢献があるため。",
+   "source_url": "https://doi.org/10.1109/ICDCS63083.2025.00022",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 307
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3712676.3714438",
+   "identity_tokens": [
+    "DOI:10.1145/3712676.3714438",
+    "https://doi.org/10.1145/3712676.3714438"
+   ],
+   "title": "LL-Sparse: Low-Latency 6-DoF Field of View Prediction",
+   "reason": "6-DoF点群ビデオストリーミングの視野予測モデルの低遅延化であり、LLM推論システムへの技術的貢献は確認できないため。",
+   "source_url": "https://doi.org/10.1145/3712676.3714438",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 308
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2306.17453",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2306.17453",
+    "https://doi.org/10.48550/arXiv.2306.17453"
+   ],
+   "title": "High-throughput Simulation of Federated Learning via Resource-Aware Client Placement",
+   "reason": "連合学習シミュレーションを資源配分で高速化するPollenの提案であり、対象は学習シミュレーションであってLLM推論の実行基盤ではないため。",
+   "source_url": "https://doi.org/10.48550/arXiv.2306.17453",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 308
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2106.02549",
+   "identity_tokens": [
+    "arXiv:2106.02549",
+    "https://arxiv.org/abs/2106.02549"
+   ],
+   "title": "Detect the Interactions that Matter in Matter: Geometric Attention for Many-Body Systems",
+   "reason": "多体系・分子力場における幾何学的注意機構の提案であり、物理シミュレーション応用が目的でLLM推論への貢献はないため。",
+   "source_url": "https://arxiv.org/abs/2106.02549",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 308
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2211.08544",
+   "identity_tokens": [
+    "arXiv:2211.08544",
+    "https://arxiv.org/abs/2211.08544"
+   ],
+   "title": "Exploiting the Partly Scratch-off Lottery Ticket for Quantization-Aware Training",
+   "reason": "量子化認識学習において早期に最適水準へ達した重みの勾配を止める学習効率化の観察と手法であり、推論実行ではなくQAT学習過程の高速化であるため。",
+   "source_url": "https://arxiv.org/abs/2211.08544",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 309
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2411.06506",
+   "identity_tokens": [
+    "arXiv:2411.06506",
+    "https://arxiv.org/abs/2411.06506"
+   ],
+   "title": "CULL-MT: Compression Using Language and Layer pruning for Machine Translation",
+   "reason": "多言語機械翻訳モデルの推論コストを下げるため不要な言語・層を pruning する圧縮法CULL-MTであり、推論向け圧縮ではあるが対象が翻訳モデル専用でLLMサービング機構は薄いため。",
+   "source_url": "https://arxiv.org/abs/2411.06506",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 310
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2503.03070",
+   "identity_tokens": [
+    "arXiv:2503.03070",
+    "https://arxiv.org/abs/2503.03070"
+   ],
+   "title": "Environment-Aware Dynamic Pruning for Pipelined Edge Inference",
+   "reason": "IoTエッジ推論パイプライン向けに環境変化へ動的に反応するプルーニングと配置再構成を提案し、資源制約下のエッジ推論実行を直接扱っているため。",
+   "source_url": "https://arxiv.org/abs/2503.03070",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 310
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2508.15294",
+   "identity_tokens": [
+    "arXiv:2508.15294",
+    "https://arxiv.org/abs/2508.15294"
+   ],
+   "title": "A Multi-Memory Segment System for Generating High-Quality Long-Term Memory Content in Agents",
+   "reason": "エージェントの長期記憶コンテンツの生成品質を扱う多セグメント記憶システムであり、推論システムの実行効率への貢献ではないため。",
+   "source_url": "https://arxiv.org/abs/2508.15294",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 311
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.20883",
+   "identity_tokens": [
+    "arXiv:2509.20883",
+    "https://arxiv.org/abs/2509.20883"
+   ],
+   "title": "RecIS: Sparse to Dense, A Unified Training Framework for Recommendation Models",
+   "reason": "推薦モデルのスパース・デンス統合学習フレームワークRecISであり、学習基盤の最適化であってLLM推論ではないため。",
+   "source_url": "https://arxiv.org/abs/2509.20883",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 311
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2512.07352",
+   "identity_tokens": [
+    "arXiv:2512.07352",
+    "https://arxiv.org/abs/2512.07352"
+   ],
+   "title": "MultiAPI Spoof: A Multi-API Dataset and Local-Attention Network for Speech Anti-spoofing Detection",
+   "reason": "音声アンチスプーフィング用のデータセット構築と局所注意検出ネットワークの提案であり、音声偽造検出という応用課題が目的のため。",
+   "source_url": "https://arxiv.org/abs/2512.07352",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 312
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2512.16099",
+   "identity_tokens": [
+    "arXiv:2512.16099",
+    "https://arxiv.org/abs/2512.16099"
+   ],
+   "title": "An Online Fragmentation-Aware Scheduler for Managing GPU-Sharing Workloads on Multi-Instance GPUs",
+   "reason": "MIG上のGPU共有ワークロード向けに断片化を意識したオンラインスケジューラを提案し、PCIe競合やMIG構成制約下の資源配分を扱う推論基盤スケジューリングの貢献があるため。",
+   "source_url": "https://arxiv.org/abs/2512.16099",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 312
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2406.13025",
+   "identity_tokens": [
+    "arXiv:2406.13025",
+    "https://arxiv.org/abs/2406.13025"
+   ],
+   "title": "ABNet: Attention BarrierNet for Safe and Scalable Robot Learning",
+   "reason": "安全なロボット学習のための注意付きバリアネットワークABNetであり、ロボット制御の安全性が目的でLLM推論への貢献はないため。",
+   "source_url": "https://arxiv.org/abs/2406.13025",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 309
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2409.02596",
+   "identity_tokens": [
+    "arXiv:2409.02596",
+    "https://arxiv.org/abs/2409.02596"
+   ],
+   "title": "An Analysis of Linear Complexity Attention Substitutes With Best-RQ",
+   "reason": "線形複雑度の注意代替手法を音声自己教師あり学習で速度・VRAM・性能の観点から分析しており、注意効率の知見はあるが対象は音声SSLでLLM推論ではないため。",
+   "source_url": "https://arxiv.org/abs/2409.02596",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 309
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2505.17988",
+   "identity_tokens": [
+    "arXiv:2505.17988",
+    "https://arxiv.org/abs/2505.17988"
+   ],
+   "title": "Towards Revealing the Effectiveness of Small-Scale Fine-tuning in R1-style Reinforcement Learning",
+   "reason": "R1式強化学習における小規模SFTの効率を分析し再蒸留を提案する学習手法の研究であり、推論システムへの直接貢献はないため。",
+   "source_url": "https://arxiv.org/abs/2505.17988",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 310
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2511.17962",
+   "identity_tokens": [
+    "arXiv:2511.17962",
+    "https://arxiv.org/abs/2511.17962"
+   ],
+   "title": "VITAL: Vision-Encoder-centered Pre-training for LMMs in Visual Quality Assessment",
+   "reason": "視覚品質評価用LMMのビジョンエンコーダ中心事前学習VITALであり、学習と評価モデル構築が目的で推論基盤の貢献はないため。",
+   "source_url": "https://arxiv.org/abs/2511.17962",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 311
+  }
+ ]
+}

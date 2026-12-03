@@ -1,0 +1,426 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261203-w12-c08",
+ "reference_main_sha": "86ef578d4279be01555a01ccee9b9a67930dc59b",
+ "record_count": 26,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/DAC63849.2025.11132765",
+   "identity_tokens": [
+    "DOI:10.1109/DAC63849.2025.11132765",
+    "https://doi.org/10.1109/DAC63849.2025.11132765"
+   ],
+   "title": "Principle-based Dataflow Optimization for Communication Lower Bound in Operator-Fused Tensor Accelerator",
+   "reason": "テンソルアクセラレータ向けに演算子融合時の通信下限を与えるデータフロー原則とFuseCUを提案しデータ移動削減を示すが、対象は汎用テンソル演算でありLLM推論への直接適用は示されていないためborderlineとした。",
+   "source_url": "https://doi.org/10.1109/DAC63849.2025.11132765",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 314
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1109/DSN48063.2020.00036",
+   "identity_tokens": [
+    "DOI:10.1109/DSN48063.2020.00036",
+    "https://doi.org/10.1109/DSN48063.2020.00036"
+   ],
+   "title": "HAMS: High Availability for Distributed Machine Learning Service Graphs",
+   "reason": "分散配置されたMLモデル群をサービスグラフとして運用する際の高可用化を扱い、primary-backupと因果ロギングの組合せで通常時レイテンシ増0.5〜3.7%のまま高速フェイルオーバーを実現しており、推論サービング基盤への直接の技術的貢献が確認できるためacceptとした。",
+   "source_url": "https://doi.org/10.1109/DSN48063.2020.00036",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 314
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ICASSP49357.2023.10096438",
+   "identity_tokens": [
+    "DOI:10.1109/ICASSP49357.2023.10096438",
+    "https://doi.org/10.1109/ICASSP49357.2023.10096438"
+   ],
+   "title": "Embrace Smaller Attention: Efficient Cross-Modal Matching with Dual Gated Attention Fusion",
+   "reason": "クロスモーダルマッチング向けに軽量な単一ヘッド注意をゲートとして使うDual Gated Attention Fusionのモデル手法であり、LLM推論やサービングの仕組みへの貢献ではないためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/ICASSP49357.2023.10096438",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 314
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ICITES62688.2024.10777444",
+   "identity_tokens": [
+    "DOI:10.1109/ICITES62688.2024.10777444",
+    "https://doi.org/10.1109/ICITES62688.2024.10777444"
+   ],
+   "title": "PointABM: Integrating Bidirectional Mamba and Multi-Head Self-Attention for Point Cloud Analysis",
+   "reason": "MambaとTransformerを組み合わせたPointABMによる3D点群解析モデルの提案であり、対象は点群認識タスクであってLLM推論システムではないためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/ICITES62688.2024.10777444",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 315
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/IPDPSW55747.2022.00173",
+   "identity_tokens": [
+    "DOI:10.1109/IPDPSW55747.2022.00173",
+    "https://doi.org/10.1109/IPDPSW55747.2022.00173"
+   ],
+   "title": "A Methodology to Build Decision Analysis Tools Applied to Distributed Reinforcement Learning",
+   "reason": "分散強化学習の学習フェーズについてフレームワークや配置構成を選ぶ意思決定支援手法を提案するもので、推論ではなく学習側の開発方法論であるためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/IPDPSW55747.2022.00173",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 315
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/JSYST.2024.3456864",
+   "identity_tokens": [
+    "DOI:10.1109/JSYST.2024.3456864",
+    "https://doi.org/10.1109/JSYST.2024.3456864"
+   ],
+   "title": "Average Sparse Attention for Dense Video Captioning From Multiperspective Edge-Computing Cameras",
+   "reason": "エッジカメラ向け密な映像キャプション生成で平均スパース注意と軽量な画像 stitching によりFPS向上を示すが、対象は映像キャプションという特定応用モデルでありLLM推論基盤への汎用貢献は薄いためborderlineとした。",
+   "source_url": "https://doi.org/10.1109/JSYST.2024.3456864",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 315
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/QRS62785.2024.00054",
+   "identity_tokens": [
+    "DOI:10.1109/QRS62785.2024.00054",
+    "https://doi.org/10.1109/QRS62785.2024.00054"
+   ],
+   "title": "Transferrable DP-Adapter Tuning: A Privacy-Preserving Multimodal Parameter-Efficient Fine-Tuning Framework",
+   "reason": "マルチモーダル事前学習モデルのパラメータ効率的ファインチューニングを差分プライバシー付きで行うTDPATの提案であり、推論ではなく学習時のプライバシー保護が主題であるためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/QRS62785.2024.00054",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 316
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/TCSVT.2024.3479313",
+   "identity_tokens": [
+    "DOI:10.1109/TCSVT.2024.3479313",
+    "https://doi.org/10.1109/TCSVT.2024.3479313"
+   ],
+   "title": "Adaptive Ensemble Learning With Category-Aware Attention and Local Contrastive Loss",
+   "reason": "カテゴリ認識注意と局所対照損失で分類器アンサンブルの重みを適応させる学習手法であり、推論システムやLLMサービングへの貢献はないためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/TCSVT.2024.3479313",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 316
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3757110.3757171",
+   "identity_tokens": [
+    "DOI:10.1145/3757110.3757171",
+    "https://doi.org/10.1145/3757110.3757171"
+   ],
+   "title": "MESA: A Multimodal Sentiment Analysis Model Integrating Multi-Expert Mechanism and Enhanced Semantic Attention",
+   "reason": "BERTとResNet50を用いるマルチモーダル感情分析モデルMESAで専門家融合と意味注意を扱うが、対象は感情分析タスクのモデル精度でありMoE推論やサービング機構ではないためunrelatedとした。",
+   "source_url": "https://doi.org/10.1145/3757110.3757171",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 316
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2405.01066",
+   "identity_tokens": [
+    "arXiv:2405.01066",
+    "https://arxiv.org/abs/2405.01066"
+   ],
+   "title": "HandS3C: 3D Hand Mesh Reconstruction with State Space Spatial Channel Attention from RGB images",
+   "reason": "状態空間モデルによる空間・チャネル注意で単一RGB画像から3D手メッシュを再構成するHandS3Cの提案であり、画像再構成タスク専用でLLM推論とは無関係であるためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2405.01066",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 317
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2406.05546",
+   "identity_tokens": [
+    "arXiv:2406.05546",
+    "https://arxiv.org/abs/2406.05546"
+   ],
+   "title": "Training Through Failure: Effects of Data Consistency in Parallel Machine Learning Training",
+   "reason": "パラメータサーバ障害時にデータ整合性を緩める並列機械学習の学習継続戦略を比較する研究であり、対象は学習の耐障害性であって推論サービングではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2406.05546",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 317
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2412.19125",
+   "identity_tokens": [
+    "arXiv:2412.19125",
+    "https://arxiv.org/abs/2412.19125"
+   ],
+   "title": "Advanced Knowledge Transfer: Refined Feature Distillation for Zero-Shot Quantization in Edge Computing",
+   "reason": "ゼロショット量子化で低ビット量子化モデルの学習能力を特徴蒸留により高めるAKTを提案し推論向け圧縮と関連するが、評価はCIFAR上の画像分類で手法の主眼も量子化モデルの訓練にあるためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2412.19125",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 317
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2503.21261",
+   "identity_tokens": [
+    "arXiv:2503.21261",
+    "https://arxiv.org/abs/2503.21261"
+   ],
+   "title": "HOT: Hadamard-based Optimized Training",
+   "reason": "行列積の逆伝播にHadamard量子化や低ランク近似を適用して学習メモリと計算を削減するHOTの提案であり、学習単独の高速化にあたるためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2503.21261",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 318
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2504.02013",
+   "identity_tokens": [
+    "arXiv:2504.02013",
+    "https://arxiv.org/abs/2504.02013"
+   ],
+   "title": "Attention Mamba: Time Series Modeling with Adaptive Pooling Acceleration and Receptive Field Enhancements",
+   "reason": "適応プーリングで注意計算を速めるAttention Mambaを時系列モデリング向けに提案するモデル研究であり、対象は時系列予測であってLLM推論システムではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2504.02013",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 318
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2505.04269",
+   "identity_tokens": [
+    "arXiv:2505.04269",
+    "https://arxiv.org/abs/2505.04269"
+   ],
+   "title": "Accelerating Triangle Counting with Real Processing-in-Memory Systems",
+   "reason": "UPMEMのプロセッシング・イン・メモリ上でグラフの三角形数え上げを高速化する研究であり、対象はグラフ解析ワークロードでLLM推論とは無関係であるためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2505.04269",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 318
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2505.17939",
+   "identity_tokens": [
+    "arXiv:2505.17939",
+    "https://arxiv.org/abs/2505.17939"
+   ],
+   "title": "Directed Semi-Simplicial Learning with Applications to Brain Activity Decoding",
+   "reason": "有向な高次関係を扱うSemi-Simplicial Neural Networksを脳活動デコーディングへ応用するグラフ学習研究であり、LLM推論への貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2505.17939",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 319
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2508.06058",
+   "identity_tokens": [
+    "arXiv:2508.06058",
+    "https://arxiv.org/abs/2508.06058"
+   ],
+   "title": "Lightweight Quad Bayer HybridEVS Demosaicing via State Space Augmented Cross-Attention",
+   "reason": "状態空間拡張クロス注意によるQuad Bayer HybridEVSのデモザイキング向け軽量ネットワークTSANetの提案であり、画像信号処理タスク専用であるためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2508.06058",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 319
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2510.00183",
+   "identity_tokens": [
+    "arXiv:2510.00183",
+    "https://arxiv.org/abs/2510.00183"
+   ],
+   "title": "Lattica: A Decentralized Cross-NAT Communication Framework for Scalable AI Inference and Training",
+   "reason": "NAT越えP2PメッシュとCRDTストア、DHTによるモデル同期を備えた分散AI向け通信基盤Latticaを提案し分散推論の土台とは関連するが、推論サービング自体の機構や推論性能の評価は示されていないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2510.00183",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 319
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.02272",
+   "identity_tokens": [
+    "arXiv:2510.02272",
+    "https://arxiv.org/abs/2510.02272"
+   ],
+   "title": "Parallel Scaling Law: Unveiling Reasoning Generalization through A Cross-Linguistic Perspective",
+   "reason": "英語中心LLMの数学的推論能力が他言語へどの程度転移するかをベンチマークで評価する研究であり、能力評価のみで推論システムへの技術的貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2510.02272",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 320
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2512.07536",
+   "identity_tokens": [
+    "arXiv:2512.07536",
+    "https://arxiv.org/abs/2512.07536"
+   ],
+   "title": "Bandwidth-Aware Network Topology Optimization for Decentralized Learning",
+   "reason": "分散学習のパラメータ同期を速める帯域考慮ネットワークトポロジ最適化の提案であり、対象は分散学習の訓練時間短縮であって推論ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2512.07536",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 320
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2601.19907",
+   "identity_tokens": [
+    "arXiv:2601.19907",
+    "https://arxiv.org/abs/2601.19907"
+   ],
+   "title": "RAPID-Graph: Recursive All-Pairs Shortest Paths Using Processing-in-Memory for Dynamic Programming on Graphs",
+   "reason": "プロセッシング・イン・メモリ上で全点対最短路を計算するRAPID-Graphの提案であり、対象はグラフ解析の動的計画法ワークロードでLLM推論とは無関係であるためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2601.19907",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 320
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ICAD65464.2025.11114067",
+   "identity_tokens": [
+    "DOI:10.1109/ICAD65464.2025.11114067",
+    "https://doi.org/10.1109/ICAD65464.2025.11114067"
+   ],
+   "title": "Analyzing Deep-Learning Kernel Statistics Through Timm",
+   "reason": "Timmリポジトリの画像分類モデル群をカーネル単位に分解して統計を調査する分析であり、対象はビジョンモデルのカーネル傾向把握でLLM推論基盤の計測や最適化ではないためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/ICAD65464.2025.11114067",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 321
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ICASSP49660.2025.10887988",
+   "identity_tokens": [
+    "DOI:10.1109/ICASSP49660.2025.10887988",
+    "https://doi.org/10.1109/ICASSP49660.2025.10887988"
+   ],
+   "title": "MambaNext: An Enhanced Backbone Network with Focus Linear Attention",
+   "reason": "焦点線形注意とStar Fusionを備えた視覚バックボーンMambaNextの提案であり、画像分類・検出・セグメンテーション向けモデルアーキテクチャであって推論システムではないためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/ICASSP49660.2025.10887988",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 322
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ICME57554.2024.10687992",
+   "identity_tokens": [
+    "DOI:10.1109/ICME57554.2024.10687992",
+    "https://doi.org/10.1109/ICME57554.2024.10687992"
+   ],
+   "title": "SPformer: Hybrid Sequential-Parallel Architectures for Automatic Speech Recognition",
+   "reason": "畳み込みと自己注意の逐次・並列接続を組み合わせた自動音声認識エンコーダSPformerの提案であり、音声認識モデル専用でLLM推論への貢献はないためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/ICME57554.2024.10687992",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 322
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ISCAS56072.2025.11043541",
+   "identity_tokens": [
+    "DOI:10.1109/ISCAS56072.2025.11043541",
+    "https://doi.org/10.1109/ISCAS56072.2025.11043541"
+   ],
+   "title": "3D IGZO Charge-Coupled Memory DTCO & STCO Analysis for Compute-near-Memory Applications",
+   "reason": "Compute-near-Memory向けに3D IGZO電荷結合メモリをオンチップの重みバッファとして設計しSRAM比の面積・エネルギー効率を示すが、デバイス／回路レベルの検討でLLM推論システムへの直接適用は示されていないためborderlineとした。",
+   "source_url": "https://doi.org/10.1109/ISCAS56072.2025.11043541",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 322
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/MASCOTS67699.2025.11283230",
+   "identity_tokens": [
+    "DOI:10.1109/MASCOTS67699.2025.11283230",
+    "https://doi.org/10.1109/MASCOTS67699.2025.11283230"
+   ],
+   "title": "Parameterized Algorithms and Parameter Selection for Fast GPU-GPU Collective Communication",
+   "reason": "GPU間Allgather／Allreduce向けにLogGPモデルでパラメータを選ぶ集合通信アルゴリズムを提案し分散推論でも使う集合通信と関連するが、対象はスーパーコンピュータ上の汎用HPC通信でありLLM推論への直接適用は示されていないためborderlineとした。",
+   "source_url": "https://doi.org/10.1109/MASCOTS67699.2025.11283230",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 323
+  }
+ ]
+}

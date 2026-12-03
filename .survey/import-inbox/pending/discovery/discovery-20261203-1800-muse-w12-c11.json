@@ -1,0 +1,154 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261203-w12-c11",
+ "reference_main_sha": "86ef578d4279be01555a01ccee9b9a67930dc59b",
+ "record_count": 9,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.3390/s25216536",
+   "identity_tokens": [
+    "DOI:10.3390/s25216536",
+    "https://doi.org/10.3390/s25216536"
+   ],
+   "title": "Traffic Scene Semantic Segmentation Enhancement Based on Cylinder3D with Multi-Scale 3D Attention",
+   "reason": "交通シーンの点群セマンティックセグメンテーションの精度改善であり、自動運転向け3D知覚の応用研究でLLM推論システムへの技術的貢献はない。",
+   "source_url": "https://doi.org/10.3390/s25216536",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 343
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.4236/ica.2026.173004",
+   "identity_tokens": [
+    "DOI:10.4236/ica.2026.173004",
+    "https://doi.org/10.4236/ica.2026.173004"
+   ],
+   "title": "Workload-Dependent Thermal Locality in AI GPU Nodes: Evidence from H100 and B200 Intra-Node Thermal Divergence",
+   "reason": "H100/B200ノード内GPU間の温度ばらつきをワークロード別に実測したAI基盤の計測研究だが、対象は熱挙動と冷却・配置判断であり、推論サービング性能への直接の技術的貢献は薄い。",
+   "source_url": "https://doi.org/10.4236/ica.2026.173004",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 343
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2205.12904",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2205.12904",
+    "https://doi.org/10.48550/arXiv.2205.12904"
+   ],
+   "title": "A Neural Tangent Kernel Formula for Ensembles of Soft Trees with Arbitrary Architectures",
+   "reason": "ソフトツリーアンサンブルのNeural Tangent Kernelの理論解析であり、学習挙動と汎化に関する純粋理論で推論システムとは無関係である。",
+   "source_url": "https://doi.org/10.48550/arXiv.2205.12904",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 344
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.48550/arXiv.2408.11417",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2408.11417",
+    "https://doi.org/10.48550/arXiv.2408.11417"
+   ],
+   "title": "Stream-K++: Adaptive GPU GEMM Kernel Scheduling and Selection using Bloom Filters",
+   "reason": "Bloomフィルタによる構成選択を備えたGPU向けGEMMカーネルスケジューリングの改善だが、対象は汎用GEMMでありLLM推論での適用や評価がabstractで確認できない。",
+   "source_url": "https://doi.org/10.48550/arXiv.2408.11417",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 344
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2409.08372",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2409.08372",
+    "https://doi.org/10.48550/arXiv.2409.08372"
+   ],
+   "title": "FedProphet: Memory-Efficient Federated Adversarial Training via Theoretic-Robustness and Low-Inconsistency Cascade Learning",
+   "reason": "メモリ効率の高い連合敵対的学習フレームワークであり、対象はエッジデバイス上の学習の高速化・省メモリ化で推論への直接貢献はない。",
+   "source_url": "https://doi.org/10.48550/arXiv.2409.08372",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 344
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.63317/5o97c4anqod5",
+   "identity_tokens": [
+    "DOI:10.63317/5o97c4anqod5",
+    "https://doi.org/10.63317/5o97c4anqod5"
+   ],
+   "title": "Multi-Scale Model Compression via Nested Matrix Learning",
+   "reason": "LLMを入れ子行列学習で多サイズの学生モデルへ圧縮し、最大10分の1のモデルをそのまま効率的推論へデプロイ可能にする、推論向けモデル圧縮の具体的貢献である。",
+   "source_url": "https://doi.org/10.63317/5o97c4anqod5",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 345
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2208.03791",
+   "identity_tokens": [
+    "arXiv:2208.03791",
+    "https://arxiv.org/abs/2208.03791"
+   ],
+   "title": "Global Hierarchical Attention for 3D Point Cloud Analysis",
+   "reason": "3D点群解析向けの階層的注意機構であり、セグメンテーションや3D物体検出の精度改善が目的でLLM推論とは無関係である。",
+   "source_url": "https://arxiv.org/abs/2208.03791",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 352
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2301.05099",
+   "identity_tokens": [
+    "arXiv:2301.05099",
+    "https://arxiv.org/abs/2301.05099"
+   ],
+   "title": "Improving Inference Performance of Machine Learning with the Divide-and-Conquer Principle",
+   "reason": "ONNX Runtime上で推論ジョブを分割統治でCPUコアへ割り当てる推論高速化だが、対象はOCRやBERT等の汎用ML推論でLLMサービングへの直接性は薄い。",
+   "source_url": "https://arxiv.org/abs/2301.05099",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 352
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2311.03826",
+   "identity_tokens": [
+    "arXiv:2311.03826",
+    "https://arxiv.org/abs/2311.03826"
+   ],
+   "title": "Accelerating Unstructured SpGEMM using Structured In-situ Computing",
+   "reason": "in-situコンピューティングによる非構造SpGEMM加速器の提案でカーネル・ハードウェア面の貢献はあるが、汎用SpGEMM対象でありLLM推論への特化や評価は確認できない。",
+   "source_url": "https://arxiv.org/abs/2311.03826",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T18:00:00+09:00",
+   "last_checked_at": "2026-12-03T18:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 353
+  }
+ ]
+}
