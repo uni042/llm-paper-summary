@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-05b4ad171e39ed65-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.20959",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.20959",
+    "identity_tokens": [
+      "arXiv:2610.20959"
+    ],
+    "reason": "一次要旨はデータエージェントにおける意味層・マルチエージェント編成・メモリ圧縮（compaction）の3つの文脈工学手法を、精度とコストの両面から行動特性別に分析した実証研究である。推論時のコンテキスト圧縮のコストに触れるが、新たな推論システム機構の提案ではなく行動分析が主眼のためborderlineとする。",
+    "first_checked_at": "2026-12-03T04:10:43+00:00",
+    "last_checked_at": "2026-12-03T04:10:43+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Same Context, Different Agents: A Behavioral Study of Semantic Layers, Multi-Agent Orchestration and Memory Compaction in Data Agents"
+  },
+  "processed_at": "2026-12-03T04:10:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-05b4ad171e39",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

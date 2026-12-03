@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-05b4ad171e39ed65-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.16998",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.16998",
+    "identity_tokens": [
+      "arXiv:2610.16998"
+    ],
+    "reason": "一次要旨はDeepSearchエージェントの学習データ構築・学習レシピ（CM-GSPO）・評価の透明性をまとめたGlasseekの報告であり、主眼はエージェントの学習と評価の信頼性である。文脈圧縮の学習時／推論時ミスマッチへの言及はあるが、推論システム機構への具体的貢献は確認できないため対象外とする。",
+    "first_checked_at": "2026-12-03T04:10:43+00:00",
+    "last_checked_at": "2026-12-03T04:10:43+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Glasseek: A Transparent Recipe for Training and Trustworthy Evaluation of DeepSearch Agents"
+  },
+  "processed_at": "2026-12-03T04:10:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-05b4ad171e39",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

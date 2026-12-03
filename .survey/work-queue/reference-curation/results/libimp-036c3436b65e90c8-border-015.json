@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-036c3436b65e90c8-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.34818",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.34818",
+    "identity_tokens": [
+      "arXiv:2609.34818"
+    ],
+    "reason": "一次要旨はTPU v5eの8チップスライス上でAlphaFold2推論がチップを使い切れていないことを実測し、JAXのvmap／pmapによる作業配置とスループットを測定した研究である。推論基盤の計測・並列配置という観点は関連するが、対象モデルはAlphaFold2でありLLM推論への知見の一般化は要旨で示されていないためborderlineとする。",
+    "first_checked_at": "2026-12-03T04:10:43+00:00",
+    "last_checked_at": "2026-12-03T04:10:43+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Accelerator Choice Is Not Enough: AlphaFold2 Inference on Cloud TPUs"
+  },
+  "processed_at": "2026-12-03T04:10:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-036c3436b65e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

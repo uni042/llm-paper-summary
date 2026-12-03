@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-603114804c5da7fd-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/cvpr52733.2024.02341",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/cvpr52733.2024.02341",
+    "identity_tokens": [
+      "DOI:10.1109/cvpr52733.2024.02341"
+    ],
+    "reason": "出版社・OpenAlex経由の要旨では、適応的計算量削減を行う効率的Vision Transformerに対し、画像の8%の敵対的パッチで計算量と消費電力を最大まで引き上げるSlowFormer攻撃を示す視覚モデルのセキュリティ研究であり、LLM推論システムへの直接貢献は確認できない。",
+    "first_checked_at": "2026-12-03T04:10:45+00:00",
+    "last_checked_at": "2026-12-03T04:10:45+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "SlowFormer: Adversarial Attack on Compute and Energy Consumption of Efficient Vision Transformers"
+  },
+  "processed_at": "2026-12-03T04:10:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-603114804c5d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

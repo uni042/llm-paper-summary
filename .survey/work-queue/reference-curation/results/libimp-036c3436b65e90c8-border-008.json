@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-036c3436b65e90c8-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.16303",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.16303",
+    "identity_tokens": [
+      "arXiv:2608.16303"
+    ],
+    "reason": "一次要旨は低密度な長期感情支援対話向けに、事実・時間・感情を束ねたFTA Unitで長期メモリを構築・検索するFTA-Memを提案しLoCoMo等でQA精度を評価している。LLMエージェントの長期メモリ機構ではあるが、主目的は対話応用のパーソナライゼーションであり推論実行効率への貢献は確認できないためborderlineとする。",
+    "first_checked_at": "2026-12-03T04:10:43+00:00",
+    "last_checked_at": "2026-12-03T04:10:43+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "FTA-Mem: Fact-Time-Affect Anchored Memory for Low-Density Long-Term Dialogue"
+  },
+  "processed_at": "2026-12-03T04:10:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-036c3436b65e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

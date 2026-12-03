@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-036c3436b65e90c8-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.09929",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.09929",
+    "identity_tokens": [
+      "arXiv:2606.09929"
+    ],
+    "reason": "一次要旨は非線形発振器ネットワーク（物理リザバー計算）における記憶・勾配安定性・表現力のトリレンマという理論解析であり、対象は学習可能な散逸発振器の力学系である。LLM推論の実行・メモリ・デコード機構への具体的適用は確認できないため対象外とする。",
+    "first_checked_at": "2026-12-03T04:10:43+00:00",
+    "last_checked_at": "2026-12-03T04:10:43+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Between Amnesia and Chaos: A Memory Stability Expressivity Trilemma for Trainable Dissipative Oscillator Networks"
+  },
+  "processed_at": "2026-12-03T04:10:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-036c3436b65e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

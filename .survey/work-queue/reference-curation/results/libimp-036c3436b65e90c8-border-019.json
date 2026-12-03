@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-036c3436b65e90c8-border-019",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.08917",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.08917",
+    "identity_tokens": [
+      "arXiv:2610.08917"
+    ],
+    "reason": "一次要旨はVLA推論の高速化手法（行動チャンキング、視覚トークン剪定等）について、加速起因の失敗リスクを有限標本で保証し最速の認定候補を選ぶCAREを提案している。推論加速の選択・認証という観点は関連するが、対象はVLA制御であり機構自体は既存加速手法の評価枠組みにとどまるためborderlineとする。",
+    "first_checked_at": "2026-12-03T04:10:43+00:00",
+    "last_checked_at": "2026-12-03T04:10:43+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "CARE: Certifying Acceleration for Vision-Language-Action Inference"
+  },
+  "processed_at": "2026-12-03T04:10:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-036c3436b65e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

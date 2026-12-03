@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-603114804c5da7fd-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.06049",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.06049",
+    "identity_tokens": [
+      "arXiv:2611.06049"
+    ],
+    "reason": "要旨では、個人エージェントのメモリとコンテキスト構築ハーネスを再帰的自己改善で進化させるReglosがMem0等を上回るとされるが、対象はパーソナルエージェントの長期記憶の内容管理とハーネス改修であり、LLM推論の実行時メモリ管理やサービング効率への具体的機構は示されていない。",
+    "first_checked_at": "2026-12-03T04:10:45+00:00",
+    "last_checked_at": "2026-12-03T04:10:45+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Reglos: A Self-Evolving Personal Memory Agent with Recursive Self-Improvement"
+  },
+  "processed_at": "2026-12-03T04:10:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-603114804c5d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

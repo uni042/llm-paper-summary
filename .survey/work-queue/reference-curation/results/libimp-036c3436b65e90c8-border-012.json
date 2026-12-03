@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-036c3436b65e90c8-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.22684",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.22684",
+    "identity_tokens": [
+      "arXiv:2609.22684"
+    ],
+    "reason": "一次要旨はVLAポリシー向けに単一状態の残差メモリと予測誤差による適応的ルーティングでキャッシュ済みプレフィックスを再利用し、VLMプレフィックスの再計算率を20.25%削減するStateMemの提案である。プレフィックス再利用という推論効率機構を含むが、対象はロボット操作ポリシーでありLLM推論への直接適用は示されていないためborderlineとする。",
+    "first_checked_at": "2026-12-03T04:10:43+00:00",
+    "last_checked_at": "2026-12-03T04:10:43+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "StateMem: Single-State Residual Memory with Adaptive Inference for Vision-Language-Action Policies"
+  },
+  "processed_at": "2026-12-03T04:10:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-036c3436b65e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

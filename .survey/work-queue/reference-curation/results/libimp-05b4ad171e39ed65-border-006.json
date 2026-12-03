@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-05b4ad171e39ed65-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.23904",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.23904",
+    "identity_tokens": [
+      "arXiv:2610.23904"
+    ],
+    "reason": "一次要旨は長尺動画エージェントのメモリ設計を、トークン・レイテンシ予算の下で多目的コード探索として自動最適化するLVMHと、発見された証拠メモリ方策SEEMの提案である。推論時のコンテキスト管理と予算の観点は関連するが、対象は動画エージェントの応用方策でありLLMサービング機構への貢献は薄いためborderlineとする。",
+    "first_checked_at": "2026-12-03T04:10:43+00:00",
+    "last_checked_at": "2026-12-03T04:10:43+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "LVMH: A Meta-Optimization Harness for Long-Video Agent Memory"
+  },
+  "processed_at": "2026-12-03T04:10:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-05b4ad171e39",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

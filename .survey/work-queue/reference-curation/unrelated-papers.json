@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-03T04:04:59+00:00",
-  "record_count": 22969,
+  "updated_at": "2026-12-03T04:10:47+00:00",
+  "record_count": 22995,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -332502,6 +332502,553 @@
         "w"
       ],
       "title": "DC-Mamber: A Dual Channel Prediction Model Based on Mamba and Linear Transformer for Multivariate Time Series Forecasting"
+    },
+    "arXiv:2606.09929": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.09929",
+      "identity_tokens": [
+        "arXiv:2606.09929"
+      ],
+      "reason": "一次要旨は非線形発振器ネットワーク（物理リザバー計算）における記憶・勾配安定性・表現力のトリレンマという理論解析であり、対象は学習可能な散逸発振器の力学系である。LLM推論の実行・メモリ・デコード機構への具体的適用は確認できないため対象外とする。",
+      "first_checked_at": "2026-12-03T04:10:43+00:00",
+      "last_checked_at": "2026-12-03T04:10:43+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Between Amnesia and Chaos: A Memory Stability Expressivity Trilemma for Trainable Dissipative Oscillator Networks"
+    },
+    "arXiv:2606.13443": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.13443",
+      "identity_tokens": [
+        "arXiv:2606.13443"
+      ],
+      "reason": "一次要旨は時間依存PDEを解くニューラルオペレータ（FNO系）向けに過去状態のメモリ重みをゲートで適応させるAMGFNOの提案であり、評価もKuramoto-Sivashinsky方程式等の数値解法精度である。LLM推論システムへの貢献は確認できないため対象外とする。",
+      "first_checked_at": "2026-12-03T04:10:43+00:00",
+      "last_checked_at": "2026-12-03T04:10:43+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "How Much Memory Do We Need? Adaptive Memory Gate for Neural Operators"
+    },
+    "arXiv:2606.14821": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.14821",
+      "identity_tokens": [
+        "arXiv:2606.14821"
+      ],
+      "reason": "一次要旨はQwen3-8BのファインチューニングでHTMLから再利用可能なスクレイパを合成するWebデータ抽出フレームワークであり、成果指標はSWDEのF1と再利用成功率である。LLMを道具として使う応用であり、推論システム技術への貢献はないため対象外とする。",
+      "first_checked_at": "2026-12-03T04:10:43+00:00",
+      "last_checked_at": "2026-12-03T04:10:43+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Co-Scraper: query-aware DOM Pruning and Reusable Scraper Synthesis for Lightweight Web Data Extraction"
+    },
+    "arXiv:2607.26410": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.26410",
+      "identity_tokens": [
+        "arXiv:2607.26410"
+      ],
+      "reason": "一次要旨はagentic音声認識向けに、凍結した補正器がドメイン別memory.mdを読んで発話ごとに補正可否を決めるinference-onlyスキームであり、成果はHyPoradiseでのWER改善である。対象はASRの誤り補正という応用であり、LLM推論システム機構への貢献は確認できないため対象外とする。",
+      "first_checked_at": "2026-12-03T04:10:43+00:00",
+      "last_checked_at": "2026-12-03T04:10:43+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Voice Memory for Agentic Speech Recognition"
+    },
+    "arXiv:2609.32574": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.32574",
+      "identity_tokens": [
+        "arXiv:2609.32574"
+      ],
+      "reason": "一次要旨は暗黙的なマルチモーダル手がかりから長期ユーザメモリを問うベンチマークCUE-Memの構築と、既存メモリシステムの能力評価である。評価専用の研究であり、推論システム技術への具体的貢献は確認できないため対象外とする。",
+      "first_checked_at": "2026-12-03T04:10:43+00:00",
+      "last_checked_at": "2026-12-03T04:10:43+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "CUE-Mem: Benchmarking Long-Term User Memory via Implicit Cues in Multimodal Conversations"
+    },
+    "arXiv:2609.32592": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.32592",
+      "identity_tokens": [
+        "arXiv:2609.32592"
+      ],
+      "reason": "一次要旨はストリーミング動画メモリの容量制約下でのエビクションを、凍結JEPAによる将来表現の反実仮想予測で制御するSPACEの提案であり、対象は動画理解の表現メモリである。エビクションという語は共有するがLLM推論のKVキャッシュ等への適用は示されておらず対象外とする。",
+      "first_checked_at": "2026-12-03T04:10:43+00:00",
+      "last_checked_at": "2026-12-03T04:10:43+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "SPACE: Sparse Predictive Attractor via Counterfactual Eviction for Streaming Video Memory"
+    },
+    "arXiv:2609.34911": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.34911",
+      "identity_tokens": [
+        "arXiv:2609.34911"
+      ],
+      "reason": "一次要旨はロボットポリシーが破棄する将来行動チャンクの尾部を再利用して再計画回数を1.2〜1.7倍削減するAction Upcyclingの提案であり、対象は操作タスクのポリシー実行である。LLM推論のデコードやサービングへの適用は確認できないため対象外とする。",
+      "first_checked_at": "2026-12-03T04:10:43+00:00",
+      "last_checked_at": "2026-12-03T04:10:43+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Don't Throw Away the Tail: Action Upcycling for Policy Acceleration"
+    },
+    "arXiv:2609.35290": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.35290",
+      "identity_tokens": [
+        "arXiv:2609.35290"
+      ],
+      "reason": "一次要旨はエージェントの意思決定手順を進化させ、その痕跡でモデルをファインチューニングして内在化するEvoInというエージェント学習フレームワークである。最終目的は推論時ではなく学習による能力向上であり、推論システムへの具体的貢献は確認できないため対象外とする。",
+      "first_checked_at": "2026-12-03T04:10:43+00:00",
+      "last_checked_at": "2026-12-03T04:10:43+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "EvoIn: Bridging Evolution and Internalization for Agent Fine-Tuning"
+    },
+    "arXiv:2610.11218": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.11218",
+      "identity_tokens": [
+        "arXiv:2610.11218"
+      ],
+      "reason": "一次要旨はLSRエネルギーを持つ稠密連想メモリの検索ダイナミクスに対する差分プライバシー機構BRACEの理論解析であり、最小最大最適性や中心極限定理が成果である。プライバシー理論の研究であり、LLM推論システムへの具体的貢献は確認できないため対象外とする。",
+      "first_checked_at": "2026-12-03T04:10:43+00:00",
+      "last_checked_at": "2026-12-03T04:10:43+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "BRACE: Differential Privacy for Dense Associative Memory with LSR Energy"
+    },
+    "arXiv:2610.16998": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.16998",
+      "identity_tokens": [
+        "arXiv:2610.16998"
+      ],
+      "reason": "一次要旨はDeepSearchエージェントの学習データ構築・学習レシピ（CM-GSPO）・評価の透明性をまとめたGlasseekの報告であり、主眼はエージェントの学習と評価の信頼性である。文脈圧縮の学習時／推論時ミスマッチへの言及はあるが、推論システム機構への具体的貢献は確認できないため対象外とする。",
+      "first_checked_at": "2026-12-03T04:10:43+00:00",
+      "last_checked_at": "2026-12-03T04:10:43+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Glasseek: A Transparent Recipe for Training and Trustworthy Evaluation of DeepSearch Agents"
+    },
+    "arXiv:2610.24380": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.24380",
+      "identity_tokens": [
+        "arXiv:2610.24380"
+      ],
+      "reason": "一次要旨はマルチエージェントシステムの協調学習をADMMによる分散最適化で分散訓練する枠組みであり、対象は学習の分散化である。推論の分散実行やサービングへの適用は要旨に確認できず、学習単独の高速化は対象範囲外のため対象外とする。",
+      "first_checked_at": "2026-12-03T04:10:43+00:00",
+      "last_checked_at": "2026-12-03T04:10:43+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Train Locally, Learn Together: Distributed Multi-Agent Training via ADMM"
+    },
+    "arXiv:2606.22625": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.22625",
+      "identity_tokens": [
+        "arXiv:2606.22625"
+      ],
+      "reason": "タイトル自体が劣化文書画像の二値化という画像処理応用を明示しており、推論時ドメイン適応の語はその応用内の手法名である。LLM推論システムの技術主題はタイトルに含まれないため、タイトル先行走査で対象外とする。",
+      "first_checked_at": "2026-12-03T04:10:44+00:00",
+      "last_checked_at": "2026-12-03T04:10:44+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "DR-Mamba: Automatic Inference-Time Domain Adaptation for Document Image Binarization via Sample-Conditioned Detail-Background Suppression"
+    },
+    "arXiv:2609.04878": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.04878",
+      "identity_tokens": [
+        "arXiv:2609.04878"
+      ],
+      "reason": "タイトル自体が難読化されたSMSのリスク分類というテキスト分類応用を明示しており、LLM推論システムの技術主題はタイトルに含まれないため、タイトル先行走査で対象外とする。",
+      "first_checked_at": "2026-12-03T04:10:44+00:00",
+      "last_checked_at": "2026-12-03T04:10:44+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "ReCAST: Restoration-aware Cascaded Stage-wise Training for Obfuscated SMS Risk Classification"
+    },
+    "arXiv:2610.29352": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.29352",
+      "identity_tokens": [
+        "arXiv:2610.29352"
+      ],
+      "reason": "要旨では、長文脈継続事前学習（LCCP）のトークン予算と長文脈性能の関係を冪乗則でモデル化しConstant-Last4プロトコルで検証する学習スケーリングの研究であり、対象は事前学習の効率と性能予測であって、推論時の実行・サービングへの具体的適用は示されていない。",
+      "first_checked_at": "2026-12-03T04:10:45+00:00",
+      "last_checked_at": "2026-12-03T04:10:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Don't Stop Long-Context Continual Pre-Training Too Early: An Empirical Scaling Law"
+    },
+    "arXiv:2610.31859": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.31859",
+      "identity_tokens": [
+        "arXiv:2610.31859"
+      ],
+      "reason": "要旨では、bf16のままfp32マスターコピーなしでVLAモデルをフルウェイト微調整するとAdamW更新の79%以上が丸めで消失する問題をLIBEROで実証しfp32コピー保持を修正とする学習数値精度の研究であり、推論効率化への具体的適用は確認できない。",
+      "first_checked_at": "2026-12-03T04:10:45+00:00",
+      "last_checked_at": "2026-12-03T04:10:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Full-Weight VLA Fine-Tuning Without an fp32 Master Copy Silently Erases Most Updates"
+    },
+    "arXiv:2610.34422": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.34422",
+      "identity_tokens": [
+        "arXiv:2610.34422"
+      ],
+      "reason": "要旨では、コーディングエージェントClaude CodeによるPyTorchプロジェクトのGPUからTPUへの移行を148件のデータセットと10件の実移行で評価し、失敗率や人的介入・コストを報告する移行可能性の実証研究であり、推論システム技術への直接の貢献は確認できない。",
+      "first_checked_at": "2026-12-03T04:10:45+00:00",
+      "last_checked_at": "2026-12-03T04:10:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "From GPU to TPU with Coding Agents: What Works, What Fails, and What It Costs?"
+    },
+    "arXiv:2610.39446": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.39446",
+      "identity_tokens": [
+        "arXiv:2610.39446"
+      ],
+      "reason": "要旨では、ハイブリッド行動空間と永続的空間メモリを持つ具身ナビゲーション用ハーネスEvoLifeを8ベンチマークで評価するロボティクス応用の研究であり、LLM推論システムの実行効率への貢献は確認できない。",
+      "first_checked_at": "2026-12-03T04:10:45+00:00",
+      "last_checked_at": "2026-12-03T04:10:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Ask to Evolve: A Unified Harness for Lifelong Embodied Navigation with Hybrid Action Space and Persistent Memory"
+    },
+    "DOI:10.1109/cvpr52733.2024.02341": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/cvpr52733.2024.02341",
+      "identity_tokens": [
+        "DOI:10.1109/cvpr52733.2024.02341"
+      ],
+      "reason": "出版社・OpenAlex経由の要旨では、適応的計算量削減を行う効率的Vision Transformerに対し、画像の8%の敵対的パッチで計算量と消費電力を最大まで引き上げるSlowFormer攻撃を示す視覚モデルのセキュリティ研究であり、LLM推論システムへの直接貢献は確認できない。",
+      "first_checked_at": "2026-12-03T04:10:45+00:00",
+      "last_checked_at": "2026-12-03T04:10:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "SlowFormer: Adversarial Attack on Compute and Energy Consumption of Efficient Vision Transformers"
+    },
+    "DOI:10.1145/3430937": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3430937",
+      "identity_tokens": [
+        "DOI:10.1145/3430937"
+      ],
+      "reason": "OpenAlex経由で得られた要旨は、自己注意は現在のNLPで標準だが意味のあるモデルには注意だけでは不十分だと述べるにとどまる論考であり、LLM推論システムの機構や評価に関する具体的な技術的貢献は確認できない。",
+      "first_checked_at": "2026-12-03T04:10:45+00:00",
+      "last_checked_at": "2026-12-03T04:10:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Transformers aftermath"
+    },
+    "arXiv:1802.03308": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:1802.03308",
+      "identity_tokens": [
+        "arXiv:1802.03308"
+      ],
+      "reason": "要旨では、線形活性化の再帰ニューラルネットワークで時系列関数を近似し遷移行列の固有値スペクトルで構造を削減するLRNNを、重ね合わせ振動子や株価予測等の時系列タスクで評価する研究であり、LLM推論システムへの貢献は確認できない。",
+      "first_checked_at": "2026-12-03T04:10:45+00:00",
+      "last_checked_at": "2026-12-03T04:10:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Efficient time-series approximation with linear recurrent neural networks: architecture learning and predictive power"
+    },
+    "arXiv:2409.03274": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2409.03274",
+      "identity_tokens": [
+        "arXiv:2409.03274"
+      ],
+      "reason": "要旨では、LLMに対する攻撃ベクトルと防御機構の現状をレビューするセキュリティ分野のサーベイであり、推論システムの実行効率やサービング機構に関する技術的貢献は扱われていない。",
+      "first_checked_at": "2026-12-03T04:10:45+00:00",
+      "last_checked_at": "2026-12-03T04:10:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Recent Advances in Attack and Defense Approaches of Large Language Models"
+    },
+    "arXiv:2506.00069": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.00069",
+      "identity_tokens": [
+        "arXiv:2506.00069"
+      ],
+      "reason": "要旨では、多ターン対話で事前文脈の量と性質を変えたベンチマークによりLLMの性能が最大73%低下すること等を測る文脈感度の能力評価研究であり、推論システム技術への直接貢献は確認できない。",
+      "first_checked_at": "2026-12-03T04:10:45+00:00",
+      "last_checked_at": "2026-12-03T04:10:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Evaluating the Sensitivity of LLMs to Prior Context"
+    },
+    "arXiv:2509.05946": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.05946",
+      "identity_tokens": [
+        "arXiv:2509.05946"
+      ],
+      "reason": "要旨では、6G無線ネットワークの資源配分や軌道設計等の最適化にLLMを活用する枠組みを体系化する応用分野のサーベイ・チュートリアルであり、LLM推論システム自体への技術的貢献は確認できない。",
+      "first_checked_at": "2026-12-03T04:10:45+00:00",
+      "last_checked_at": "2026-12-03T04:10:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Large Language Models for Next-Generation Wireless Network Management: A Survey and Tutorial"
+    },
+    "DOI:10.26599/bdma.2025.9020031": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.26599/bdma.2025.9020031",
+      "identity_tokens": [
+        "DOI:10.26599/bdma.2025.9020031"
+      ],
+      "reason": "OpenAlex経由の要旨では、地理的に分散した異種GPUクラスタで大規模モデルの並列学習戦略を計画するHGTrainerが学習スループットを平均1.49倍改善したとされるが、対象は学習の並列化であり推論への具体的適用は示されていない。",
+      "first_checked_at": "2026-12-03T04:10:45+00:00",
+      "last_checked_at": "2026-12-03T04:10:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Training Large Models on Heterogeneous and Geo-Distributed Resource with Constricted Networks"
+    },
+    "arXiv:2508.04546": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2508.04546",
+      "identity_tokens": [
+        "arXiv:2508.04546"
+      ],
+      "reason": "要旨では、オンライン動画テンポラルグラウンディング向けに階層イベントメモリで過去イベントを保持し将来予測ブランチで開始時刻を回帰する手法をTACoS等で評価する動画理解タスクの研究であり、LLM推論システムへの貢献は確認できない。",
+      "first_checked_at": "2026-12-03T04:10:45+00:00",
+      "last_checked_at": "2026-12-03T04:10:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Hierarchical Event Memory for Accurate and Low-Latency Online Video Temporal Grounding"
+    },
+    "DOI:10.48550/arxiv.2305.14766": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arxiv.2305.14766",
+      "identity_tokens": [
+        "DOI:10.48550/arxiv.2305.14766",
+        "arXiv:2305.14766"
+      ],
+      "reason": "要旨では、LLMに反復的に関連クエリを生成させてゼロショット開放型質問応答の精度を上げるALLIES（BeamSearchQA）をNQ・WebQ・TriviaQAで評価するQAタスク手法であり、推論の実行効率やサービング機構への貢献は確認できない。",
+      "first_checked_at": "2026-12-03T04:10:45+00:00",
+      "last_checked_at": "2026-12-03T04:10:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "BeamSearchQA: Large Language Models are Strong Zero-Shot QA Solver"
     }
   }
 }

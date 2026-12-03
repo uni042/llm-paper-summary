@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-03T04:04:59+00:00",
-  "record_count": 11947,
+  "updated_at": "2026-12-03T04:10:47+00:00",
+  "record_count": 11971,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -187459,6 +187459,534 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Invertible Query-Key Coupling Composes with Attention Mechanisms"
+    },
+    "arXiv:2606.28349": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.28349",
+      "identity_tokens": [
+        "arXiv:2606.28349"
+      ],
+      "reason": "一次要旨は長文脈を階層型マルチエージェントの管理メモリとして扱い、証拠ページ単位で検索・統合するHMARSを提案し証拠被覆率で評価している。長文脈推論時のコンテキスト管理に関連するが、主眼はエージェントの検索精度であり、サービング・KVキャッシュ等の推論実行機構への具体的貢献は薄いためborderlineとする。",
+      "first_checked_at": "2026-12-03T04:10:43+00:00",
+      "last_checked_at": "2026-12-03T04:10:43+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "HMARS: A Hierarchical Multi-Agent Memory System for Long-Context Reasoning"
+    },
+    "arXiv:2607.16254": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.16254",
+      "identity_tokens": [
+        "arXiv:2607.16254"
+      ],
+      "reason": "一次要旨は長文脈検索におけるFFNの残差書き込みを層ごとにスケーリングして符号付きの抑制／増幅役割を診断し、抑制層の減衰ポリシーを示す解釈性分析である。推論時の内部機構に触れるが、提示されるのは診断と限定的なポリシーであり推論システムの効率化機構としての貢献は薄いためborderlineとする。",
+      "first_checked_at": "2026-12-03T04:10:43+00:00",
+      "last_checked_at": "2026-12-03T04:10:43+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "More Than Memory: Task-Conditioned Signed FFN Writes in Long-Context Retrieval"
+    },
+    "arXiv:2608.07213": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.07213",
+      "identity_tokens": [
+        "arXiv:2608.07213"
+      ],
+      "reason": "一次要旨はtext-to-SQLで検証済みの修復エピソードをメモリとして保持・再利用する効果を、再生・保持・転移に分けて測定する評価研究である。テスト時計算の再利用という推論時メモリの論点には触れるが、主目的は特定応用の精度向上と測定であり、推論システム機構の提案ではないためborderlineとする。",
+      "first_checked_at": "2026-12-03T04:10:43+00:00",
+      "last_checked_at": "2026-12-03T04:10:43+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "From Test-Time Scaling to Reusable Memory: Measuring Crystallization in Text-to-SQL"
+    },
+    "arXiv:2608.16303": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.16303",
+      "identity_tokens": [
+        "arXiv:2608.16303"
+      ],
+      "reason": "一次要旨は低密度な長期感情支援対話向けに、事実・時間・感情を束ねたFTA Unitで長期メモリを構築・検索するFTA-Memを提案しLoCoMo等でQA精度を評価している。LLMエージェントの長期メモリ機構ではあるが、主目的は対話応用のパーソナライゼーションであり推論実行効率への貢献は確認できないためborderlineとする。",
+      "first_checked_at": "2026-12-03T04:10:43+00:00",
+      "last_checked_at": "2026-12-03T04:10:43+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "FTA-Mem: Fact-Time-Affect Anchored Memory for Low-Density Long-Term Dialogue"
+    },
+    "arXiv:2608.22141": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.22141",
+      "identity_tokens": [
+        "arXiv:2608.22141"
+      ],
+      "reason": "一次要旨は企業データ向けに多段階層・二重メモリ・オンデマンド昇格を備えたメモリ管理システムMEMONDEMANDを提案し、618Mトークン規模のEnterpriseRAG-Benchで検索性能を示している。大規模コンテキスト外メモリの管理という点で関連するが、対象はRAG検索基盤でありLLM推論の実行機構そのものへの貢献は薄いためborderlineとする。",
+      "first_checked_at": "2026-12-03T04:10:43+00:00",
+      "last_checked_at": "2026-12-03T04:10:43+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MEMONDEMAND: A Memory Management System for Large-Scale Enterprise Data"
+    },
+    "arXiv:2609.10712": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.10712",
+      "identity_tokens": [
+        "arXiv:2609.10712"
+      ],
+      "reason": "一次要旨はNemotronの事後学習レシピと、生成・検証・洗練を繰り返す自然言語のテスト時計算パイプラインでIMO金メダル水準に達した報告である。テスト時推論の設計要素は含むが、論文の主眼は数学能力の達成と学習レシピであり、推論システムの効率・実行機構への具体的貢献は薄いためborderlineとする。",
+      "first_checked_at": "2026-12-03T04:10:43+00:00",
+      "last_checked_at": "2026-12-03T04:10:43+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "An Open Recipe for IMO Gold: Training Nemotron for Olympiad Mathematics"
+    },
+    "arXiv:2609.11951": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.11951",
+      "identity_tokens": [
+        "arXiv:2609.11951"
+      ],
+      "reason": "一次要旨は長期メモリ検索を多段階の探索・反省プロセスとして学習するMemRetrieverを提案し、証拠被覆とコンテキスト浪費の削減を狙っている。推論時のコンテキスト取得の効率に関連するが、主眼はエージェントの検索精度向上であり、サービングやKV管理等の実行機構への貢献は薄いためborderlineとする。",
+      "first_checked_at": "2026-12-03T04:10:43+00:00",
+      "last_checked_at": "2026-12-03T04:10:43+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MemRetriever: Learning to Search, Reflect, and Retrieve from Long-Term Memory"
+    },
+    "arXiv:2609.22684": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.22684",
+      "identity_tokens": [
+        "arXiv:2609.22684"
+      ],
+      "reason": "一次要旨はVLAポリシー向けに単一状態の残差メモリと予測誤差による適応的ルーティングでキャッシュ済みプレフィックスを再利用し、VLMプレフィックスの再計算率を20.25%削減するStateMemの提案である。プレフィックス再利用という推論効率機構を含むが、対象はロボット操作ポリシーでありLLM推論への直接適用は示されていないためborderlineとする。",
+      "first_checked_at": "2026-12-03T04:10:43+00:00",
+      "last_checked_at": "2026-12-03T04:10:43+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "StateMem: Single-State Residual Memory with Adaptive Inference for Vision-Language-Action Policies"
+    },
+    "arXiv:2609.34818": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.34818",
+      "identity_tokens": [
+        "arXiv:2609.34818"
+      ],
+      "reason": "一次要旨はTPU v5eの8チップスライス上でAlphaFold2推論がチップを使い切れていないことを実測し、JAXのvmap／pmapによる作業配置とスループットを測定した研究である。推論基盤の計測・並列配置という観点は関連するが、対象モデルはAlphaFold2でありLLM推論への知見の一般化は要旨で示されていないためborderlineとする。",
+      "first_checked_at": "2026-12-03T04:10:43+00:00",
+      "last_checked_at": "2026-12-03T04:10:43+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Accelerator Choice Is Not Enough: AlphaFold2 Inference on Cloud TPUs"
+    },
+    "arXiv:2610.02666": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.02666",
+      "identity_tokens": [
+        "arXiv:2610.02666"
+      ],
+      "reason": "一次要旨はVLAモデルの拡散アクション専門家向けに、生成済み行動チャンクと拡散ステップ情報を用いて活性化スケールを適応させるW4A4の学習後量子化CHASE-VLAを提案している。推論向け量子化の技術ではあるが、対象はロボット用VLAモデルでありLLM推論への直接の適用・評価は示されていないためborderlineとする。",
+      "first_checked_at": "2026-12-03T04:10:43+00:00",
+      "last_checked_at": "2026-12-03T04:10:43+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CHASE-VLA: Post-Training Quantization Framework for Vision-Language-Action Models with Chunk-Aware Scale Estimation"
+    },
+    "arXiv:2610.08917": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.08917",
+      "identity_tokens": [
+        "arXiv:2610.08917"
+      ],
+      "reason": "一次要旨はVLA推論の高速化手法（行動チャンキング、視覚トークン剪定等）について、加速起因の失敗リスクを有限標本で保証し最速の認定候補を選ぶCAREを提案している。推論加速の選択・認証という観点は関連するが、対象はVLA制御であり機構自体は既存加速手法の評価枠組みにとどまるためborderlineとする。",
+      "first_checked_at": "2026-12-03T04:10:43+00:00",
+      "last_checked_at": "2026-12-03T04:10:43+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CARE: Certifying Acceleration for Vision-Language-Action Inference"
+    },
+    "arXiv:2610.13073": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.13073",
+      "identity_tokens": [
+        "arXiv:2610.13073"
+      ],
+      "reason": "一次要旨は大チャンクのテスト時学習（TTT）における固定サイズメモリの容量・結合・選択性の失敗を分析し、多段階書き込みと双方向の変化感応書き込みを持つDouble-Takeを提案している。長文脈推論時のメモリ機構に関連するが、提案はモデルアーキテクチャ／学習方式の改変であり推論システムの実行効率への直接貢献は薄いためborderlineとする。",
+      "first_checked_at": "2026-12-03T04:10:43+00:00",
+      "last_checked_at": "2026-12-03T04:10:43+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Double-Take: Improving Capacity, Binding, and Selectivity In Long-Context Within Bidirectional Memory"
+    },
+    "arXiv:2610.16020": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.16020",
+      "identity_tokens": [
+        "arXiv:2610.16020"
+      ],
+      "reason": "一次要旨は層別学習後量子化で前層から継承した量子化誤差を補償する手法について、線形ネットワークでの平均二乗誤差の保証とReLU等での反例を与える理論研究である。推論向け量子化に直接関わる理論だが、対象は一般のネットワークでLLM推論での適用・評価は要旨に確認できないためborderlineとする。",
+      "first_checked_at": "2026-12-03T04:10:43+00:00",
+      "last_checked_at": "2026-12-03T04:10:43+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "When Does Compensating Inherited Quantization Error Help? Mean-Square Guarantees for Layer-Wise Quantization and Their Limits"
+    },
+    "arXiv:2610.20959": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.20959",
+      "identity_tokens": [
+        "arXiv:2610.20959"
+      ],
+      "reason": "一次要旨はデータエージェントにおける意味層・マルチエージェント編成・メモリ圧縮（compaction）の3つの文脈工学手法を、精度とコストの両面から行動特性別に分析した実証研究である。推論時のコンテキスト圧縮のコストに触れるが、新たな推論システム機構の提案ではなく行動分析が主眼のためborderlineとする。",
+      "first_checked_at": "2026-12-03T04:10:43+00:00",
+      "last_checked_at": "2026-12-03T04:10:43+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Same Context, Different Agents: A Behavioral Study of Semantic Layers, Multi-Agent Orchestration and Memory Compaction in Data Agents"
+    },
+    "arXiv:2610.23904": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.23904",
+      "identity_tokens": [
+        "arXiv:2610.23904"
+      ],
+      "reason": "一次要旨は長尺動画エージェントのメモリ設計を、トークン・レイテンシ予算の下で多目的コード探索として自動最適化するLVMHと、発見された証拠メモリ方策SEEMの提案である。推論時のコンテキスト管理と予算の観点は関連するが、対象は動画エージェントの応用方策でありLLMサービング機構への貢献は薄いためborderlineとする。",
+      "first_checked_at": "2026-12-03T04:10:43+00:00",
+      "last_checked_at": "2026-12-03T04:10:43+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LVMH: A Meta-Optimization Harness for Long-Video Agent Memory"
+    },
+    "arXiv:2610.24671": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.24671",
+      "identity_tokens": [
+        "arXiv:2610.24671"
+      ],
+      "reason": "要旨では、6種の明示的メモリシステムと生履歴RAGをLongMemEval-SとBEAM-100Kで統制比較し、明示的メモリの利得は限局的で構築コストが時間単位に達するとする評価研究であり、会話エージェントのメモリ構築・検索の知見はあるものの、LLM推論の実行効率を改善する機構の提案は確認できない。",
+      "first_checked_at": "2026-12-03T04:10:45+00:00",
+      "last_checked_at": "2026-12-03T04:10:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Do Conversational Agents Need Explicit Memory? A Controlled Comparison with Raw-History Retrieval"
+    },
+    "arXiv:2610.28887": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.28887",
+      "identity_tokens": [
+        "arXiv:2610.28887"
+      ],
+      "reason": "要旨では、異なる専門性を持つAI研究者エージェントのチームが適応的な実験配分でlinear attentionアーキテクチャを自律探索しGDN2を上回る構成を得たとされるが、主たる貢献は研究チームの組織設計と探索過程であり、発見されたアーキテクチャ自体の推論機構や推論時評価の詳細は要旨で具体化されていない。",
+      "first_checked_at": "2026-12-03T04:10:45+00:00",
+      "last_checked_at": "2026-12-03T04:10:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Building AI Research Teams for Autonomous Discovery of Linear Attention Architectures"
+    },
+    "arXiv:2610.31446": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.31446",
+      "identity_tokens": [
+        "arXiv:2610.31446"
+      ],
+      "reason": "要旨では、長期稼働エージェントが記憶に基づいて行動する前に、行動の結果の重大さに応じて再検証すべき記憶前提を選ぶAMV-Guard（情報価値に基づく逐次停止ゲート）を提案し検証コスト33.9%削減を示すが、対象はエージェントの記憶の正しさの検証であり、LLM推論システムの実行時メモリや推論パイプラインへの適用機構は示されていない。",
+      "first_checked_at": "2026-12-03T04:10:45+00:00",
+      "last_checked_at": "2026-12-03T04:10:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "When Is a Memory Safe Enough to Act On? Action-Conditioned Verification for Long-Lived Agents"
+    },
+    "arXiv:2610.38661": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.38661",
+      "identity_tokens": [
+        "arXiv:2610.38661"
+      ],
+      "reason": "要旨では、タスク成功率を直接ガイドに重み・活性化のビット幅を割り当てるVLAモデル向け混合精度量子化QbD-VLAが平均約4bit重み・6bit未満活性化でタスク性能を維持したとされるが、対象はロボット制御用VLAであり、推論遅延やスループットの実測による推論システムへの効果は要旨で確認できない。",
+      "first_checked_at": "2026-12-03T04:10:45+00:00",
+      "last_checked_at": "2026-12-03T04:10:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Quantize by Doing: Task-Guided Mixed-Precision Quantization of Vision-Language-Action Models"
+    },
+    "arXiv:2611.05093": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.05093",
+      "identity_tokens": [
+        "arXiv:2611.05093"
+      ],
+      "reason": "要旨では、量子化済みVLAの閉ループ評価ベンチマークLoopQが同一チェックポイント・同一エンジンでRTN・AWQ・GPTQ等を比較し、H100では量子化が16bitより速くならない等の実測を示すが、主たる成果はVLA量子化の評価基盤と知見であり、LLM推論へ直接適用できる新しい推論機構の提案ではない。",
+      "first_checked_at": "2026-12-03T04:10:45+00:00",
+      "last_checked_at": "2026-12-03T04:10:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LoopQ: Fair, Closed-Loop Evaluation of Quantized Vision-Language-Action Models"
+    },
+    "arXiv:2611.06049": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.06049",
+      "identity_tokens": [
+        "arXiv:2611.06049"
+      ],
+      "reason": "要旨では、個人エージェントのメモリとコンテキスト構築ハーネスを再帰的自己改善で進化させるReglosがMem0等を上回るとされるが、対象はパーソナルエージェントの長期記憶の内容管理とハーネス改修であり、LLM推論の実行時メモリ管理やサービング効率への具体的機構は示されていない。",
+      "first_checked_at": "2026-12-03T04:10:45+00:00",
+      "last_checked_at": "2026-12-03T04:10:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Reglos: A Self-Evolving Personal Memory Agent with Recursive Self-Improvement"
+    },
+    "arXiv:2611.08697": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.08697",
+      "identity_tokens": [
+        "arXiv:2611.08697"
+      ],
+      "reason": "要旨では、エッジCPU上で単一・複数エージェントタスクの遅延に対するPコア周波数・アンコア周波数・コア数・SMTの影響をTerminalBenchで測定しPコア周波数が最大の改善要因とする計測研究であり、エージェント実行のハードウェア特性付けとして関連するものの、推論システム側の機構提案は確認できない。",
+      "first_checked_at": "2026-12-03T04:10:45+00:00",
+      "last_checked_at": "2026-12-03T04:10:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CPU Micro-Architectural Characteristic Sensitivity Study on CPU-Side Agentic Task Latency"
+    },
+    "arXiv:2611.12944": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.12944",
+      "identity_tokens": [
+        "arXiv:2611.12944"
+      ],
+      "reason": "要旨では、アクセラレータ設計向けグリッド型プログラミングモデルSPMWとMLIRコンパイラがシストリックアレイやmini-TPUの生成でGEMM遅延4.36倍改善等を示すが、対象は汎用のハードウェア設計・コンパイル基盤であり、LLM推論の実行時システムへの具体的適用は要旨で示されていない。",
+      "first_checked_at": "2026-12-03T04:10:45+00:00",
+      "last_checked_at": "2026-12-03T04:10:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SPMW: A Grid-Based Programming Model for Scalable Accelerator Design"
+    },
+    "arXiv:2007.05891": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2007.05891",
+      "identity_tokens": [
+        "arXiv:2007.05891"
+      ],
+      "reason": "要旨では、分解可能なハイパーネットワークでタスク別に重み行列領域を特化させるマルチタスク学習HyperGridをT5に適用しGLUE等で性能を示し、複数モデルを個別にサービングする負担の軽減を動機とするものの、主たる貢献はマルチタスク学習の精度であり推論時の実行効率の機構や実測は示されていない。",
+      "first_checked_at": "2026-12-03T04:10:45+00:00",
+      "last_checked_at": "2026-12-03T04:10:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "HyperGrid: Efficient Multi-Task Transformers with Grid-wise Decomposable Hyper Projections"
     }
   }
 }

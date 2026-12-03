@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-603114804c5da7fd-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.31446",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.31446",
+    "identity_tokens": [
+      "arXiv:2610.31446"
+    ],
+    "reason": "要旨では、長期稼働エージェントが記憶に基づいて行動する前に、行動の結果の重大さに応じて再検証すべき記憶前提を選ぶAMV-Guard（情報価値に基づく逐次停止ゲート）を提案し検証コスト33.9%削減を示すが、対象はエージェントの記憶の正しさの検証であり、LLM推論システムの実行時メモリや推論パイプラインへの適用機構は示されていない。",
+    "first_checked_at": "2026-12-03T04:10:45+00:00",
+    "last_checked_at": "2026-12-03T04:10:45+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "When Is a Memory Safe Enough to Act On? Action-Conditioned Verification for Long-Lived Agents"
+  },
+  "processed_at": "2026-12-03T04:10:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-603114804c5d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
