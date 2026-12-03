@@ -1,0 +1,314 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261204-w02-c12",
+ "reference_main_sha": "5779f2bad684d1562ebf20ec9afb896c99d8c02d",
+ "record_count": 19,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2602.13789",
+   "identity_tokens": [
+    "arXiv:2602.13789",
+    "https://arxiv.org/abs/2602.13789"
+   ],
+   "title": "Laminar: A Probe-First Scheduling Paradigm with Deterministic Runtime Survival",
+   "reason": "Laminarはエクサスケール向けGPUクラスタで分散プローブ優先スケジューリングと、メモリ圧迫時に停止・回復・再配置・回収を優先順位付きで行うAirlockというランタイム生存層を提案するが、対象は汎用GPUジョブのクラスタスケジューリングであり、LLM推論サービング特有のトークン生成やKVキャッシュへの適用は要旨に確認できないため貢献は間接的である。",
+   "source_url": "https://arxiv.org/abs/2602.13789",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 331
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.14910",
+   "identity_tokens": [
+    "arXiv:2602.14910",
+    "https://arxiv.org/abs/2602.14910"
+   ],
+   "title": "Position: Introspective Experience from Conversational Environments as a Path to Better Learning",
+   "reason": "対話環境から内在化される内省的経験が推論の質を育てるというVygotsky発達心理学に基づく立場表明であり、テスト時計算への言及も学習観の主張に留まり、LLM推論システムの実行機構や効率化技術は提示されていない。",
+   "source_url": "https://arxiv.org/abs/2602.14910",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 332
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.17893",
+   "identity_tokens": [
+    "arXiv:2602.17893",
+    "https://arxiv.org/abs/2602.17893"
+   ],
+   "title": "COMBA: Cross Batch Aggregation for Learning Large Graphs with Context Gating State Space Models",
+   "reason": "COMBAはグラフ文脈ゲーティングとバッチ横断集約により状態空間モデルで大規模グラフ学習を可能にする手法であり、対象はグラフニューラルネットワークの学習スケーリングという応用タスクで、LLM推論のメモリやサービング効率を扱うものではない。",
+   "source_url": "https://arxiv.org/abs/2602.17893",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 333
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.05582",
+   "identity_tokens": [
+    "arXiv:2603.05582",
+    "https://arxiv.org/abs/2603.05582"
+   ],
+   "title": "Bias In, Bias Out? Finding Unbiased Subnetworks in Vanilla Models",
+   "reason": "BISEは通常学習済みモデル内部からバイアスに依存しないサブネットワークを剪定で抽出し公平性を改善する手法であり、主目的はアルゴリズム的バイアスの除去であって、剪定による推論高速化やLLMサービングへの具体的適用は示されていない。",
+   "source_url": "https://arxiv.org/abs/2603.05582",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 337
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2603.09347",
+   "identity_tokens": [
+    "arXiv:2603.09347",
+    "https://arxiv.org/abs/2603.09347"
+   ],
+   "title": "The Virtuous Cycle: AI-Powered Vector Search and Vector Search-Augmented AI",
+   "reason": "ベクトル検索とAIの相互強化を概説するチュートリアルであり、学習型索引・適応的剪定やRAGによるLLMの知識統合など推論周辺技術に触れるが、新しい推論システム機構の提案ではなく既存研究の整理が主体であるため、直接貢献としての根拠は弱い。",
+   "source_url": "https://arxiv.org/abs/2603.09347",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 339
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.11321",
+   "identity_tokens": [
+    "arXiv:2603.11321",
+    "https://arxiv.org/abs/2603.11321"
+   ],
+   "title": "Hindsight-Anchored Policy Optimization: Learning Through Hindsight with Thompson Sampling-Inspired Adaptive Gating",
+   "reason": "HAPOは検証可能報酬による強化学習で教師介入をBeta-Binomial信頼ゲーティングで一時的に開閉し数学推論の学習安定性を高める手法であり、対象はLLMの学習過程そのもので、推論時の実行・配信効率への貢献ではない。",
+   "source_url": "https://arxiv.org/abs/2603.11321",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 340
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.14651",
+   "identity_tokens": [
+    "arXiv:2603.14651",
+    "https://arxiv.org/abs/2603.14651"
+   ],
+   "title": "EARCP: Self-Regulating Coherence-Aware Ensemble Architecture for Sequential Decision Making - Ensemble Auto-Regule par Coherence et Performance",
+   "reason": "EARCPは専門モデル群の重みを性能とモデル間コヒーレンスでオンライン適応させる汎用アンサンブルアーキテクチャであり、評価も時系列予測・活動認識・金融予測であって、LLM推論システムのスケジューリングや実行基盤を対象としていない。",
+   "source_url": "https://arxiv.org/abs/2603.14651",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 341
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.29090",
+   "identity_tokens": [
+    "arXiv:2603.29090",
+    "https://arxiv.org/abs/2603.29090"
+   ],
+   "title": "HCLSM: Hierarchical Causal Latent State Machines for Object-Centric World Modeling",
+   "reason": "HCLSMはスロットアテンションによる物体中心分解と階層的状態空間ダイナミクスでロボット操作の世界モデルを学習する研究であり、TritonカーネルによるSSMスキャン高速化も世界モデル学習内部の実装で、LLM推論システムへの貢献は確認できない。",
+   "source_url": "https://arxiv.org/abs/2603.29090",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 345
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.00019",
+   "identity_tokens": [
+    "arXiv:2604.00019",
+    "https://arxiv.org/abs/2604.00019"
+   ],
+   "title": "The Chronicles of RiDiC: Generating Datasets with Controlled Popularity Distribution for Long-form Factuality Evaluation",
+   "reason": "RiDiCはWikipedia・Wikidataから人気度を制御した多言語エンティティ集合を生成しLLMの長文事実性を評価するデータセット構築パイプラインであり、対象は能力評価の材料提供であって、推論の速度・メモリ・サービング機構を扱うものではない。",
+   "source_url": "https://arxiv.org/abs/2604.00019",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 346
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.02201",
+   "identity_tokens": [
+    "arXiv:2604.02201",
+    "https://arxiv.org/abs/2604.02201"
+   ],
+   "title": "On the Role of Depth in the Expressivity of RNNs",
+   "reason": "深さがRNNのメモリ容量と表現力をパラメータ効率の観点で高めることを理論的に示し乗算的相互作用を持つ2RNNへ拡張する研究であり、対象は系列モデルの表現力の理論解析で、LLM推論システムの実行効率への具体的貢献は示されていない。",
+   "source_url": "https://arxiv.org/abs/2604.02201",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 347
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2604.06392",
+   "identity_tokens": [
+    "arXiv:2604.06392",
+    "https://arxiv.org/abs/2604.06392"
+   ],
+   "title": "Qualixar OS: A Universal Operating System for AI Agent Orchestration",
+   "reason": "Qualixar OSは10種のLLMプロバイダと複数エージェントフレームワークを束ねるアプリ層OSで、Q学習等による3層モデルルーティングを含むが、主眼は異種エージェントの編成・統治・帰属管理であり、推論サービング自体のスループットやメモリ効率を改善する機構は要旨で具体化されていない。",
+   "source_url": "https://arxiv.org/abs/2604.06392",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 348
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2604.08368",
+   "identity_tokens": [
+    "arXiv:2604.08368",
+    "https://arxiv.org/abs/2604.08368"
+   ],
+   "title": "SOLAR: Communication-Efficient Model Adaptation via Subspace-Oriented Latent Adapter Reparametrization",
+   "reason": "SOLARは基底モデルの特異ベクトルで作る基底の線形結合としてPEFTアダプタを再パラメータ化し、送信・保存すべきパラメータ数を減らす学習後圧縮であり、分散・エッジ配置での通信削減には関係するが、対象はファインチューニング用アダプタの表現であり推論時の重み圧縮や実行高速化ではない。",
+   "source_url": "https://arxiv.org/abs/2604.08368",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 350
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.10335",
+   "identity_tokens": [
+    "arXiv:2604.10335",
+    "https://arxiv.org/abs/2604.10335"
+   ],
+   "title": "Adaptive Multi-Expert Reasoning via Difficulty-Aware Routing and Uncertainty-Guided Aggregation",
+   "reason": "AMRは問題文から難易度と不確実性を予測してサンプリング幅と3種の推論専門家を切り替え、検証器とクラスタリング集約で数学推論の正答率を上げる枠組みであり、ルーティングの対象は推論戦略の選択であって、LLM推論システムの計算コスト削減機構ではない。",
+   "source_url": "https://arxiv.org/abs/2604.10335",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 351
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.12421",
+   "identity_tokens": [
+    "arXiv:2604.12421",
+    "https://arxiv.org/abs/2604.12421"
+   ],
+   "title": "Agentic Insight Generation in VSM Simulations",
+   "reason": "バリューストリームマップ・シミュレーションから洞察を得るために編成とデータ分析を分離したエージェントアーキテクチャを提案しLLMで多段推論する応用研究であり、対象は製造業シミュレーションの分析支援で、LLM推論基盤への技術的貢献はない。",
+   "source_url": "https://arxiv.org/abs/2604.12421",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 352
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.17614",
+   "identity_tokens": [
+    "arXiv:2604.17614",
+    "https://arxiv.org/abs/2604.17614"
+   ],
+   "title": "Characterizing Model-Native Skills",
+   "reason": "系列レベルの活性化から直交基底を復元してモデル固有のスキル軸を同定し、SFTデータ選択と推論時ステアリングに使う研究であり、主眼はモデルの振る舞いの特徴付けと学習データ選択で、推論システムの効率化機構は提示されていない。",
+   "source_url": "https://arxiv.org/abs/2604.17614",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 355
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.20606",
+   "identity_tokens": [
+    "arXiv:2604.20606",
+    "https://arxiv.org/abs/2604.20606"
+   ],
+   "title": "Beyond ZOH: Advanced Discretization Strategies for Vision Mamba",
+   "reason": "Vision Mambaのゼロ次ホールド離散化を一次ホールドや双線形変換等6方式と比較し画像分類・セグメンテーション・検出での精度と学習時計算のトレードオフを示す研究であり、対象は視覚用状態空間モデルの学習精度で、LLM推論への適用は確認できない。",
+   "source_url": "https://arxiv.org/abs/2604.20606",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 356
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.23397",
+   "identity_tokens": [
+    "arXiv:2604.23397",
+    "https://arxiv.org/abs/2604.23397"
+   ],
+   "title": "ARCHES: Adaptive Real-Time Switching of AI Models for the RAN",
+   "reason": "ARCHESは無線アクセスネットワークの物理層でAI推定器と従来型MMSE推定器をスロット境界でCUDAカーネルにより無停止で切り替える枠組みであり、GPU上の専門家切替という要素はあるが対象は通信信号処理であり、LLM推論サービングへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2604.23397",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 357
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2604.26176",
+   "identity_tokens": [
+    "arXiv:2604.26176",
+    "https://arxiv.org/abs/2604.26176"
+   ],
+   "title": "CacheRAG: A Semantic Caching System for Retrieval-Augmented Generation in Knowledge Graph Question Answering",
+   "reason": "CacheRAGは知識グラフ質問応答で過去のクエリパターンを意味キャッシュとして再利用し、多様性を最適化した階層索引と有界ヒューリスティクス展開で検索の網羅性と正答率を上げるRAGアーキテクチャであり、キャッシュ機構自体は推論周辺だが、主目的と評価はKGQAの精度改善で、推論コスト削減の機構は具体化されていない。",
+   "source_url": "https://arxiv.org/abs/2604.26176",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 358
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2605.01710",
+   "identity_tokens": [
+    "arXiv:2605.01710",
+    "https://arxiv.org/abs/2605.01710"
+   ],
+   "title": "Model Routing as a Trust Problem: Route Receipts for Adaptive AI Systems",
+   "reason": "モデルルーティングがコスト・品質・説明責任へ与える影響を信頼の問題として捉え、どの経路で回答が生成されたかを記録するroute receiptの概念とスキーマを提案するが、貢献はサービング経路の透明性・文書化であり、推論効率を改善する実行機構ではないため直接貢献は薄い。",
+   "source_url": "https://arxiv.org/abs/2605.01710",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 360
+  }
+ ]
+}

@@ -1,0 +1,250 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261204-w02-c10",
+ "reference_main_sha": "5779f2bad684d1562ebf20ec9afb896c99d8c02d",
+ "record_count": 15,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3770855.3817956",
+   "identity_tokens": [
+    "DOI:10.1145/3770855.3817956",
+    "https://doi.org/10.1145/3770855.3817956"
+   ],
+   "title": "Diagnosing Evidence Utilization in Multimodal Document Question Answering",
+   "reason": "本論文はRAG設定のマルチモーダル文書質問応答で7種のMLLMがテキスト・画像・表・図表等の根拠種別をどう利用するかを注意配分の分析含め実証診断した研究であり、評価・分析のみで推論実行の高速化やメモリ削減の機構提案はないため対象外。",
+   "source_url": "https://doi.org/10.1145/3770855.3817956",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 275
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3774748.3776599",
+   "identity_tokens": [
+    "DOI:10.1145/3774748.3776599",
+    "https://doi.org/10.1145/3774748.3776599"
+   ],
+   "title": "Vibe Engineering: Software Engineering for Software Makers",
+   "reason": "Vibe Engineeringは非技術者が成果物記述でアプリを作るバイブコーディングに対し、意図工学とマルチエージェント実行環境による構造化フレームワークを提示する技術ブリーフィングであり、LLM推論の実行時システムへの貢献はabstractに確認できないため対象外。",
+   "source_url": "https://doi.org/10.1145/3774748.3776599",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 276
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3793656.3793688",
+   "identity_tokens": [
+    "DOI:10.1145/3793656.3793688",
+    "https://doi.org/10.1145/3793656.3793688"
+   ],
+   "title": "Autofy: Automated Synthesis of Formally Verified Code",
+   "reason": "Autofyは複数のLLM役割を編成しGNATprove等と連携して形式検証済みSPARK/Adaコードを合成するシステムで、主目的はコード生成の正しさ保証であり、LLM推論のスループット・遅延・メモリを改善する機構ではないため対象外。",
+   "source_url": "https://doi.org/10.1145/3793656.3793688",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 277
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1145/3802045",
+   "identity_tokens": [
+    "DOI:10.1145/3802045",
+    "https://doi.org/10.1145/3802045"
+   ],
+   "title": "Efficient Index Layout and Search Strategy for Large-scale High-dimensional Vector Similarity Search",
+   "reason": "Laserはオンディスクのグラフ型近似最近傍探索について、ボトルネックがI/Oでなく計算であることを示しSIMD向けレイアウトやノードキャッシュで高速化する検索基盤であり、ベクトル検索はRAGサービングと隣接するがLLM推論自体への直接適用はabstractで確認できないためborderline。",
+   "source_url": "https://doi.org/10.1145/3802045",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 278
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3822454.3822464",
+   "identity_tokens": [
+    "DOI:10.1145/3822454.3822464",
+    "https://doi.org/10.1145/3822454.3822464"
+   ],
+   "title": "4SM: Selective Spiking State Space Models for Neuromorphic Sequence Learning",
+   "reason": "4SMは選択的状態空間モデルをスパイキング制御で実装しニューロモルフィックハードウェア向け系列学習を狙うアーキテクチャだが、評価はMNISTやListOps等の一般系列課題であり、LLM推論への適用や推論時効率の検証はabstractにないため対象外。",
+   "source_url": "https://doi.org/10.1145/3822454.3822464",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 281
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1145/3843967.3844679",
+   "identity_tokens": [
+    "DOI:10.1145/3843967.3844679",
+    "https://doi.org/10.1145/3843967.3844679"
+   ],
+   "title": "Short: Plan as the Unit of Accounting in Agentic AI",
+   "reason": "PlanLayerはエージェントAIのモデル呼び出しに計画ID・段階役割・コミット印を付けて計画単位で計算消費を会計し、リトライ予算で無駄な計算を抑える実行時層であり、推論コストの計測・管理には関わるがサービング実行機構そのものの改善ではないためborderline。",
+   "source_url": "https://doi.org/10.1145/3843967.3844679",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 282
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.14778/3827998.3828006",
+   "identity_tokens": [
+    "DOI:10.14778/3827998.3828006",
+    "https://doi.org/10.14778/3827998.3828006"
+   ],
+   "title": "DBAgent: An RL-Based Agent for Autonomous Database Operations and Maintenance",
+   "reason": "DBAgentはHuawei Cloudのデータウェアハウス運用保守を対象に、テレメトリとアラートから強化学習ポリシーで診断・修復を行う自律エージェントであり、対象はデータベース運用という業務応用でLLM推論システムへの貢献はないため対象外。",
+   "source_url": "https://doi.org/10.14778/3827998.3828006",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 284
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.18653/v1/2025.findings-emnlp.938",
+   "identity_tokens": [
+    "DOI:10.18653/v1/2025.findings-emnlp.938",
+    "https://doi.org/10.18653/v1/2025.findings-emnlp.938"
+   ],
+   "title": "Ko-LongRAG: A Korean Long-Context RAG Benchmark Built with a Retrieval-Free Approach",
+   "reason": "Ko-LongRAGは韓国語の長文脈RAG能力を測る初のベンチマークを検索フリーの専門知識ベースで構築し各モデルの性能を比較した評価研究であり、推論システムの機構提案ではなく能力評価のみのため対象外。",
+   "source_url": "https://doi.org/10.18653/v1/2025.findings-emnlp.938",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 285
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.18653/v1/2026.acl-long.258",
+   "identity_tokens": [
+    "DOI:10.18653/v1/2026.acl-long.258",
+    "https://doi.org/10.18653/v1/2026.acl-long.258"
+   ],
+   "title": "Compete to Complete: Co-opetition Adversarial Learning for Retrieval-Augmented Generation",
+   "reason": "CARLはRAGの検索器と生成器をミニマックスゲームとして敵対的に協調学習させる訓練フレームワークであり、改善対象は検索・生成の学習品質であって、推論時の実行・スケジューリング・メモリ機構ではないため対象外。",
+   "source_url": "https://doi.org/10.18653/v1/2026.acl-long.258",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 286
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.18653/v1/2026.findings-acl.1913",
+   "identity_tokens": [
+    "DOI:10.18653/v1/2026.findings-acl.1913",
+    "https://doi.org/10.18653/v1/2026.findings-acl.1913"
+   ],
+   "title": "From Scaffolding to Assimilation: Progressive Structural Internalization for Format-Constrained Creative Text Generation",
+   "reason": "PSIは詩歌等の形式制約付き創作文生成で、明示的計画の足場と段階的強化学習により制約をモデルへ内在化させる学習手法であり、制約付きデコードの遅延への言及はあるが推論システムの機構提案ではないため対象外。",
+   "source_url": "https://doi.org/10.18653/v1/2026.findings-acl.1913",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 287
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.18653/v1/2026.findings-acl.517",
+   "identity_tokens": [
+    "DOI:10.18653/v1/2026.findings-acl.517",
+    "https://doi.org/10.18653/v1/2026.findings-acl.517"
+   ],
+   "title": "Learning Flexible Large Multimodal Models with Arbitrary Modality Combinations",
+   "reason": "Flex-M3は任意のモダリティ組合せに対応する大規模マルチモーダルモデルで、二段階圧縮によりモダリティトークン数を削減する点は推論時トークン処理と関わるが、主貢献は欠損モダリティ下でのモデル学習方式であり推論システムとしての検証は薄いためborderline。",
+   "source_url": "https://doi.org/10.18653/v1/2026.findings-acl.517",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 288
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.24963/ijcai.2026/551",
+   "identity_tokens": [
+    "DOI:10.24963/ijcai.2026/551",
+    "https://doi.org/10.24963/ijcai.2026/551"
+   ],
+   "title": "Bridging Inter-View and Client Heterogeneity: Federated Multi-View Clustering Under Non-IID Data",
+   "reason": "H2-FedMVCは非IIDな分散マルチビュー・データの連合クラスタリングで、ビュー間とクライアント間の異質性をリーダー誘導学習と専門家適応集約で扱う手法であり、LLM推論とは無関係な一般機械学習のため対象外。",
+   "source_url": "https://doi.org/10.24963/ijcai.2026/551",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 290
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.3390/ai7080317",
+   "identity_tokens": [
+    "DOI:10.3390/ai7080317",
+    "https://doi.org/10.3390/ai7080317"
+   ],
+   "title": "FroLineR: Front-Line Response with Retrieval-Augmented Prompt-Engineered Reply Generation for IT Help Desks",
+   "reason": "FroLineRはITヘルプデスクの一次返信をRAGとプロンプト設計で下書きする応用システムで、Q4_K_M量子化GGUFをllama-cpp-pythonとGPUオフロードで本番運用し遅延を短縮した記述はあるが、主目的はヘルプデスク業務であり推論機構の新規貢献は薄いためborderline。",
+   "source_url": "https://doi.org/10.3390/ai7080317",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 293
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.3390/electronics15143170",
+   "identity_tokens": [
+    "DOI:10.3390/electronics15143170",
+    "https://doi.org/10.3390/electronics15143170"
+   ],
+   "title": "Evaluation of Multi-Model Architecture Against Single-Model PPO in the MiniGrid Environment",
+   "reason": "本論文はMiniGrid環境で計画・ルーティング・部分タスク解決を分けたマルチモデル強化学習アーキテクチャを単一モデルPPOと比較した評価であり、対象は強化学習エージェントの課題解決であってLLM推論システムとは無関係なため対象外。",
+   "source_url": "https://doi.org/10.3390/electronics15143170",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 295
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.3390/make8070203",
+   "identity_tokens": [
+    "DOI:10.3390/make8070203",
+    "https://doi.org/10.3390/make8070203"
+   ],
+   "title": "Compact Models for Structured Argument and Stance Analysis: A Framing-Aware, Retrieval-Augmented Pipeline",
+   "reason": "本論文は議論・スタンス分析向けにModernBERT系の小型モデルと対照検索TargetMatchを組んだ検索拡張パイプラインで、展開コストへの言及はあるが対象は計算的議論分析というNLPタスクでありLLM推論の実行機構への貢献はないため対象外。",
+   "source_url": "https://doi.org/10.3390/make8070203",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 297
+  }
+ ]
+}

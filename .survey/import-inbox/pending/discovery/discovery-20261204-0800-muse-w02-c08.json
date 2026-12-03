@@ -1,0 +1,154 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261204-w02-c08",
+ "reference_main_sha": "5779f2bad684d1562ebf20ec9afb896c99d8c02d",
+ "record_count": 9,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.21828",
+   "identity_tokens": [
+    "arXiv:2510.21828",
+    "https://arxiv.org/abs/2510.21828"
+   ],
+   "title": "Structured and Abstractive Reasoning on Multi-modal Relational Knowledge Images",
+   "reason": "STARはマルチモーダル関係知識画像に対する構造化・抽象推論を対象に、STAR-64Kデータセットと2段階の能力強化学習フレームワークでMLLMの推論能力を上げる研究であり、対象はデータ生成と学習による能力向上で、LLM推論の実行・KV・サービングへのシステム貢献はabstractで確認できないためunrelated。",
+   "source_url": "https://arxiv.org/abs/2510.21828",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 211
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2511.05509",
+   "identity_tokens": [
+    "arXiv:2511.05509",
+    "https://arxiv.org/abs/2511.05509"
+   ],
+   "title": "Randomized-MLP Regularization Improves Domain Adaptation and Interpretability in DINOv2",
+   "reason": "Randomized-MLP正則化はDINOv2のファインチューニング時に注意や特徴マップの解釈可能性とドメイン適応を改善する対照学習手法であり、対象は視覚Transformersの表現学習であって、LLM推論システムへの具体的適用はabstractで確認できないためunrelated。",
+   "source_url": "https://arxiv.org/abs/2511.05509",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 212
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2512.08923",
+   "identity_tokens": [
+    "arXiv:2512.08923",
+    "https://arxiv.org/abs/2512.08923"
+   ],
+   "title": "Same Content, Different Answers: Cross-Modal Inconsistency in MLLMs",
+   "reason": "REST/REST+は同一内容を画像・テキスト・混合で提示した際のMLLMのクロスモーダル不整合を測るベンチマークで、15モデルの能力評価と要因分析に留まり、推論実行を高速化・省メモリ化する機構の提案はabstractで確認できないためunrelated。",
+   "source_url": "https://arxiv.org/abs/2512.08923",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 213
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1007/s13042-026-03090-9",
+   "identity_tokens": [
+    "DOI:10.1007/s13042-026-03090-9",
+    "https://doi.org/10.1007/s13042-026-03090-9"
+   ],
+   "title": "State-guided policy learning for effective decision making",
+   "reason": "State-Guided Decision Transformerはオフライン強化学習で、価値の高い将来状態を予測するエージェントと系列モデリングを組み合わせて軌跡つなぎ合わせやreturn-to-go依存の問題に対処する方策学習手法であり、LLM推論のデコードやサービングへの適用はabstractで確認できないためunrelated。",
+   "source_url": "https://doi.org/10.1007/s13042-026-03090-9",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 221
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1016/j.array.2026.101216",
+   "identity_tokens": [
+    "DOI:10.1016/j.array.2026.101216",
+    "https://doi.org/10.1016/j.array.2026.101216"
+   ],
+   "title": "Semantic alignment and multimodal fusion in image-text learning: A coupling-aware survey of methods, challenges, and future directions",
+   "reason": "本調査は画像テキスト学習の意味アライメントと融合を扱い、コネクタ型アライメントやマルチモーダルLLMの言語中心融合、計算効率とのトレードオフも論じるため関連はあるが、対象は手法分類と課題整理であり、LLM推論システムへの具体的な実行時貢献はabstractでは不明瞭なためborderline。",
+   "source_url": "https://doi.org/10.1016/j.array.2026.101216",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 222
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1016/j.neunet.2026.109400",
+   "identity_tokens": [
+    "DOI:10.1016/j.neunet.2026.109400",
+    "https://doi.org/10.1016/j.neunet.2026.109400"
+   ],
+   "title": "MambaMVC: Learning state space model enhanced representation for contrastive multi-view clustering.",
+   "reason": "MambaMVCは深層多視点クラスタリング向けに、単層融合や視点間依存の不足を状態空間モデル強化表現と対照学習で補う手法であり、対象はクラスタリングの表現学習であって、LLM推論システムへの適用はabstractで確認できないためunrelated。",
+   "source_url": "https://doi.org/10.1016/j.neunet.2026.109400",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 228
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1108/jeim-12-2025-1269",
+   "identity_tokens": [
+    "DOI:10.1108/jeim-12-2025-1269",
+    "https://doi.org/10.1108/jeim-12-2025-1269"
+   ],
+   "title": "Optimising distribution-aware GenAI infrastructure for enterprise knowledge services: supporting SECI knowledge flows, digital transformation, and organisational resilience",
+   "reason": "本研究はNPU加速推論上のCPUスレッド調整がQwen2.5-3BのスループットやP95遅延へ与える影響を70ワークロードで測るが、主目的はその結果をSECI知識フローや組織レジリエンスへ結ぶI2KO経路の提示であり、推論基盤そのものの機構貢献はスレッド調整の実測に留まるためborderline。",
+   "source_url": "https://doi.org/10.1108/jeim-12-2025-1269",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 234
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/AICSIP69702.2026.11744034",
+   "identity_tokens": [
+    "DOI:10.1109/AICSIP69702.2026.11744034",
+    "https://doi.org/10.1109/AICSIP69702.2026.11744034"
+   ],
+   "title": "Selective Rigidity: An Impossibility Result and Benchmark for Identity-Preserving Agent Learning",
+   "reason": "Selective Rigidityはエージェントのアイデンティティを侵害する圧力への抵抗と正当な訂正の受容を両立させる性質について不可能性結果とIdentity Erosion Chamberベンチマークを示す研究であり、対象はエージェント学習の評価とゲート機構で、LLM推論の実行効率への貢献はabstractで確認できないためunrelated。",
+   "source_url": "https://doi.org/10.1109/AICSIP69702.2026.11744034",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 235
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/CCNC65079.2026.11366568",
+   "identity_tokens": [
+    "DOI:10.1109/CCNC65079.2026.11366568",
+    "https://doi.org/10.1109/CCNC65079.2026.11366568"
+   ],
+   "title": "MambaVLA: A Scalable and Efficient Vision-Language-Action Model with State Space Architecture",
+   "reason": "MambaVLAはEagle視覚エンコーダとQwen-7B-Chat-Int4をMamba状態空間アーキテクチャで統合し線形時間の系列モデリングと低計算コスト・高速推論をうたうが、主目的はロボット制御のための視覚言語行動モデルの構築であり、LLMサービングやKV管理等への直接貢献はabstractでは薄いためborderline。",
+   "source_url": "https://doi.org/10.1109/CCNC65079.2026.11366568",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 237
+  }
+ ]
+}

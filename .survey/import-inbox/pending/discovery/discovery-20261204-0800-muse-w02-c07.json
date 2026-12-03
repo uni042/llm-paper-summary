@@ -1,0 +1,394 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261204-w02-c07",
+ "reference_main_sha": "5779f2bad684d1562ebf20ec9afb896c99d8c02d",
+ "record_count": 24,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2403.09418",
+   "identity_tokens": [
+    "arXiv:2403.09418",
+    "https://arxiv.org/abs/2403.09418"
+   ],
+   "title": "GPT on a Quantum Computer",
+   "reason": "量子回路でTransformerの主要構成要素と生成的事前学習を実装する量子計算版GPTの枠組みを提示する探索的研究であり、量子実行という推論実行形態には触れるが、古典的なLLMサービングやデコード効率への具体的な機構・定量評価は要旨に示されておらず貢献は薄い。",
+   "source_url": "https://arxiv.org/abs/2403.09418",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 181
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2407.17546",
+   "identity_tokens": [
+    "arXiv:2407.17546",
+    "https://arxiv.org/abs/2407.17546"
+   ],
+   "title": "Exploring Domain Robust Lightweight Reward Models based on Router Mechanism",
+   "reason": "小規模言語モデルによるドメイン別報酬モデルを内部MoEルーター・外部ルーター・アダプタ搭載の3方式で構成し総パラメータ数を減らすが、対象はRLHFの報酬モデルのドメイン頑健性と軽量化であり、LLM推論システムの実行基盤への直接の貢献は限定的である。",
+   "source_url": "https://arxiv.org/abs/2407.17546",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 182
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2411.01474",
+   "identity_tokens": [
+    "arXiv:2411.01474",
+    "https://arxiv.org/abs/2411.01474"
+   ],
+   "title": "MoCE: Adaptive Mixture of Contextualization Experts for Byte-based Neural Machine Translation",
+   "reason": "バイト単位機械翻訳でアテンションヘッドを文脈化エキスパートとして適応的に混合するMoCEによりTed-59でサブワードモデルを上回るが、対象は翻訳モデルの文脈化アーキテクチャと翻訳精度であり、LLM推論のサービングやメモリ効率を扱うものではない。",
+   "source_url": "https://arxiv.org/abs/2411.01474",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 183
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2502.13811",
+   "identity_tokens": [
+    "arXiv:2502.13811",
+    "https://arxiv.org/abs/2502.13811"
+   ],
+   "title": "On the Duality between Gradient Transformations and Adapters",
+   "reason": "線形勾配変換によるメモリ効率的最適化とアダプタ再パラメータ化の等価性を示しGaLoreと片側LoRAを統一する理論研究であり、対象は学習時の勾配蓄積とオプティマイザ状態のメモリ削減であって、推論時の実行効率への具体的適用は確認できない。",
+   "source_url": "https://arxiv.org/abs/2502.13811",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 184
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2504.08020",
+   "identity_tokens": [
+    "arXiv:2504.08020",
+    "https://arxiv.org/abs/2504.08020"
+   ],
+   "title": "Learning Fine-grained Domain Generalization via Hyperbolic State Space Hallucination",
+   "reason": "状態空間幻覚と双曲多様体一貫性でスタイル変化に頑健な細粒度ドメイン汎化を学ぶHSSHを提案するが、対象は画像の細粒度カテゴリ認識におけるドメイン汎化精度であり、状態空間モデルを使うもののLLM推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2504.08020",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 185
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2505.23484",
+   "identity_tokens": [
+    "arXiv:2505.23484",
+    "https://arxiv.org/abs/2505.23484"
+   ],
+   "title": "VCapsBench: A Large-scale Fine-grained Benchmark for Video Caption Quality Evaluation",
+   "reason": "5,677本の動画と約11万件のQA対で動画キャプション品質を21の細粒度次元で評価するVCapsBenchとLLMによる自動評価パイプラインを提示するが、対象はテキスト・トゥ・ビデオ向けキャプションの品質評価であり、LLM推論の実行効率を扱うものではない。",
+   "source_url": "https://arxiv.org/abs/2505.23484",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 186
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2507.20888",
+   "identity_tokens": [
+    "arXiv:2507.20888",
+    "https://arxiv.org/abs/2507.20888"
+   ],
+   "title": "Enhancing Project-Specific Code Completion by Inferring Internal API Information",
+   "reason": "内部APIの使用例と意味記述から知識ベースを構築しRAG型コード補完の完全一致を22.72%改善するが、狙いはプロジェクト固有コード補完の精度向上であり、検索を伴う生成の仕組みはあるもののLLM推論システムのスループットやコスト削減機構は示されていない。",
+   "source_url": "https://arxiv.org/abs/2507.20888",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 187
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.25773",
+   "identity_tokens": [
+    "arXiv:2509.25773",
+    "https://arxiv.org/abs/2509.25773"
+   ],
+   "title": "v-HUB: A Benchmark for Video Humor Understanding from Vision and Sound",
+   "reason": "非言語の短編動画と環境音注釈からマルチモーダルLLMのユーモア理解を測るv-HUBベンチマークを構築し音声追加の効果を示すが、対象は動画ユーモア理解という能力評価であり、LLM推論システムの技術的貢献は要旨にない。",
+   "source_url": "https://arxiv.org/abs/2509.25773",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 188
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.26160",
+   "identity_tokens": [
+    "arXiv:2510.26160",
+    "https://arxiv.org/abs/2510.26160"
+   ],
+   "title": "CRAG-MM: Multi-modal Multi-turn Comprehensive RAG Benchmark",
+   "reason": "ウェアラブル機器の自我中心的画像を含む6.5K件の三つ組と2K件のマルチターン会話でマルチモーダルRAGを評価するCRAG-MMベンチマークであり、単純なRAGの真実性が32〜43%にとどまることを示す能力評価であって、推論システムの効率化機構ではない。",
+   "source_url": "https://arxiv.org/abs/2510.26160",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 189
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1007/s11071-024-10730-8",
+   "identity_tokens": [
+    "DOI:10.1007/s11071-024-10730-8",
+    "https://doi.org/10.1007/s11071-024-10730-8"
+   ],
+   "title": "State space model: a magical tool for state prediction in Nonlinear systems",
+   "reason": "非線形予測における大規模深層モデルの記憶依存に対し、パラメータ規模が小さく学習・推論が速い状態空間モデルを非線形力学系の状態予測へ適用する研究であり、対象は非線形時系列予測であって言語モデルの推論サービングやKV管理等への適用は示されていない。",
+   "source_url": "https://doi.org/10.1007/s11071-024-10730-8",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 190
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1016/j.neucom.2025.132505",
+   "identity_tokens": [
+    "DOI:10.1016/j.neucom.2025.132505",
+    "https://doi.org/10.1016/j.neucom.2025.132505"
+   ],
+   "title": "Informed machine learning for complex data",
+   "reason": "構造認識・安全性・物理原則・倫理等のドメイン知識を機械学習へ組み込むinformed MLの必要性を論じる総説的論文であり、対象は画像・テキスト・グラフ等複雑データ一般への知識統合の枠組みであって、LLM推論システムへの具体的な技術的貢献は提示されていない。",
+   "source_url": "https://doi.org/10.1016/j.neucom.2025.132505",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 191
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ISCA59077.2024.00026",
+   "identity_tokens": [
+    "DOI:10.1109/ISCA59077.2024.00026",
+    "https://doi.org/10.1109/ISCA59077.2024.00026"
+   ],
+   "title": "The Case For Data Centre Hyperloops",
+   "reason": "30PB級データセットのネットワーク転送の時間・エネルギーに対し、SSDを磁気浮上チューブで物理的に運ぶデータセンターハイパーループを提案するが、対象は学習・分析を含むデータ移動一般の投機的アーキテクチャであり、LLM推論時のデータ移動や階層メモリへの具体化は要旨にないため貢献は薄い。",
+   "source_url": "https://doi.org/10.1109/ISCA59077.2024.00026",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 192
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.18653/v1/2026.acl-long.1729",
+   "identity_tokens": [
+    "DOI:10.18653/v1/2026.acl-long.1729",
+    "https://doi.org/10.18653/v1/2026.acl-long.1729"
+   ],
+   "title": "DUAL RM: Beyond Rule-based Preference Reward Modeling via Meta-Reward",
+   "reason": "判別型と生成型の報酬モデルを非パラメトリックなメタ報酬で結合しルーブリック型テスト時スケーリングで選好整合を高めるDUAL RMだが、主目的は人間選好の報酬モデリング精度であり、テスト時計算の効率配分は副次的でLLM推論システムへの直接貢献は薄い。",
+   "source_url": "https://doi.org/10.18653/v1/2026.acl-long.1729",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 195
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.18653/v1/2026.findings-acl.581",
+   "identity_tokens": [
+    "DOI:10.18653/v1/2026.findings-acl.581",
+    "https://doi.org/10.18653/v1/2026.findings-acl.581"
+   ],
+   "title": "HiSA: Hierarchical State Abstraction for Scalable GUI Agents",
+   "reason": "生の履歴を3階層の抽象化状態へ再構成するHiSAでGUIエージェントのトークン消費を69.85%・コストを55.10%削減するが、削減機構はエージェントの履歴管理という応用層の文脈圧縮であり、LLMサービングやデコード基盤そのものへの貢献ではないため境界に置く。",
+   "source_url": "https://doi.org/10.18653/v1/2026.findings-acl.581",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 196
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2312.14428",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2312.14428",
+    "https://doi.org/10.48550/arXiv.2312.14428"
+   ],
+   "title": "A Unified Industrial Large Knowledge Model Framework in Smart Manufacturing",
+   "reason": "産業ドメイン知識を欠くLLMの製造業適用ギャップに対し統一的産業大知識モデル（ILKM）の枠組みと6S原則を提示する展望論文であり、対象はスマート製造へのLLM応用戦略であって、推論システムの実行機構や効率化技術は扱われていない。",
+   "source_url": "https://doi.org/10.48550/arXiv.2312.14428",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 198
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2306.11550",
+   "identity_tokens": [
+    "arXiv:2306.11550",
+    "https://arxiv.org/abs/2306.11550"
+   ],
+   "title": "Query Encoder Distillation via Embedding Alignment is a Strong Baseline Method to Boost Dense Retriever Online Efficiency",
+   "reason": "2層BERTクエリエンコーダへの非教師あり蒸留と適切な初期化で密検索の性能92.5%を保ちオンライン効率を高める非対称アーキテクチャだが、対象はDual Encoder検索器のクエリ符号化であり、LLM生成推論のサービング機構ではないため貢献は間接的である。",
+   "source_url": "https://arxiv.org/abs/2306.11550",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 200
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2310.16251",
+   "identity_tokens": [
+    "arXiv:2310.16251",
+    "https://arxiv.org/abs/2310.16251"
+   ],
+   "title": "Speakerly: A Voice-based Writing Assistant for Text Composition",
+   "reason": "小規模タスク特化モデルと事前学習言語モデルを組み合わせ音声入力から整形済み文書を生成するリアルタイム作文支援システムSpeakerlyの構築・運用報告であり、対象はメールやメモ作成という製品応用であって、推論システムの新しい効率化機構は示されていない。",
+   "source_url": "https://arxiv.org/abs/2310.16251",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 201
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2405.03764",
+   "identity_tokens": [
+    "arXiv:2405.03764",
+    "https://arxiv.org/abs/2405.03764"
+   ],
+   "title": "GOVERN: Gradient Orientation Vote Ensemble for Multi-Teacher Reinforced Distillation",
+   "reason": "複数教師の非教師あり蒸留を勾配方向投票で統合するGOVERNにより、アンサンブルの推論予算の1%で性能99.5%を達成し商用QAへ展開するが、主対象は知識蒸留の学習過程とQA精度であり、LLM推論基盤への貢献は学生モデルの小型化を通じた間接的なものにとどまる。",
+   "source_url": "https://arxiv.org/abs/2405.03764",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 202
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2411.12649",
+   "identity_tokens": [
+    "arXiv:2411.12649",
+    "https://arxiv.org/abs/2411.12649"
+   ],
+   "title": "PseudoSeer: a Search Engine for Pseudocode",
+   "reason": "Elasticsearchと重み付きBM25で論文中の疑似コードをファセット検索できるPseudoSeerの設計と索引化を述べる研究であり、対象は学術論文検索という情報検索応用であって、LLM推論の実行・サービング効率への貢献は確認できない。",
+   "source_url": "https://arxiv.org/abs/2411.12649",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 203
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2412.14684",
+   "identity_tokens": [
+    "arXiv:2412.14684",
+    "https://arxiv.org/abs/2412.14684"
+   ],
+   "title": "Bel Esprit: Multi-Agent Framework for Building AI Model Pipelines",
+   "reason": "ユーザ要件からAIモデルパイプラインを明確化・構築・検証する対話型マルチエージェントBel Espritを提示するが、対象はモデルパイプライン構築の自動化という応用であり、LLM推論システムのスループット・メモリ・スケジューリング機構を扱うものではない。",
+   "source_url": "https://arxiv.org/abs/2412.14684",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 204
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2503.04807",
+   "identity_tokens": [
+    "arXiv:2503.04807",
+    "https://arxiv.org/abs/2503.04807"
+   ],
+   "title": "Call for Rigor in Reporting Quality of Instruction Tuning Data",
+   "reason": "指示チューニングデータ品質の検証で学習ハイパーパラメータが恣意的に選ばれ結論が左右される問題をLIMA・Alpaca実験で示す方法論論文であり、対象は学習データ品質評価の厳密さであって、推論システムへの技術的貢献はない。",
+   "source_url": "https://arxiv.org/abs/2503.04807",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 205
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2504.17454",
+   "identity_tokens": [
+    "arXiv:2504.17454",
+    "https://arxiv.org/abs/2504.17454"
+   ],
+   "title": "Adaptive Orchestration of Modular Generative Information Access Systems",
+   "reason": "LLM・検索モデル・ツールをモジュール化した生成情報アクセスシステムについて、クエリごとに相互作用を動的構成し計算オーバーヘッド最小化を目指す適応オーケストレーションの展望とロードマップを述べるが、実装された推論機構や定量評価は示されておらず貢献は概念段階にとどまる。",
+   "source_url": "https://arxiv.org/abs/2504.17454",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 206
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2509.15577",
+   "identity_tokens": [
+    "arXiv:2509.15577",
+    "https://arxiv.org/abs/2509.15577"
+   ],
+   "title": "Relevance to Utility: Process-Supervised Rewrite for RAG",
+   "reason": "検索文書の関連性と生成効用のギャップに対し、書き換えと回答の共同観測で効用を近似するR2UによりRAGの橋渡しモジュールを学習するが、狙いはオープンQAの回答品質向上であり、検索拡張生成の構成要素ではあるものの推論コストやサービング効率の改善は示されていない。",
+   "source_url": "https://arxiv.org/abs/2509.15577",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 209
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.21552",
+   "identity_tokens": [
+    "arXiv:2509.21552",
+    "https://arxiv.org/abs/2509.21552"
+   ],
+   "title": "Learning GUI Grounding with Spatial Reasoning from Visual Feedback",
+   "reason": "GUIグラウンディングをカーソル移動の対話的探索として再定式化し多段階オンライン強化学習で学習するGUI-Cursorを提案するが、対象は画面要素の座標予測精度というエージェント能力であり、LLM推論システムの実行効率への貢献は確認できない。",
+   "source_url": "https://arxiv.org/abs/2509.21552",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T08:00:00+09:00",
+   "last_checked_at": "2026-12-04T08:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 210
+  }
+ ]
+}
