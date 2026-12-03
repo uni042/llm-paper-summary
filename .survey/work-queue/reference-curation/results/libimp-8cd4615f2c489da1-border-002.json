@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8cd4615f2c489da1-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.06552",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.06552",
+    "identity_tokens": [
+      "arXiv:2602.06552"
+    ],
+    "reason": "モデルマージをコンポーネント単位で行い推論時に入力応じてモジュールをオンデマンドで再結合してストレージ効率とバッチ推論の再利用性を狙うが、主貢献はマージ手法であり推論システムへの寄与は部分的であるため。",
+    "first_checked_at": "2026-12-03T09:07:10+00:00",
+    "last_checked_at": "2026-12-03T09:07:10+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Fine-Grained Model Merging via Modular Expert Recombination"
+  },
+  "processed_at": "2026-12-03T09:07:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8cd4615f2c48",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

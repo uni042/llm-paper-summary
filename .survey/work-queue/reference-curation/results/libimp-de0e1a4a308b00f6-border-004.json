@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-de0e1a4a308b00f6-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2601.06176",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2601.06176",
+    "identity_tokens": [
+      "arXiv:2601.06176"
+    ],
+    "reason": "凍結したVLMを能動的な動画探索と仮説検証で使う学習不要なTIR-Flowは、推論時の処理枠組みとしてクエリ分解と証拠蓄積のワークスペースを備えるが、主目的は動画質問応答の精度向上であり、推論基盤や文脈管理機構そのものの提案ではないため境界扱いとする。",
+    "first_checked_at": "2026-12-03T09:07:12+00:00",
+    "last_checked_at": "2026-12-03T09:07:12+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "TIR-Flow: Active Video Search and Reasoning with Frozen VLMs"
+  },
+  "processed_at": "2026-12-03T09:07:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-de0e1a4a308b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

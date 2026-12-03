@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-169461071f5076f4-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.06660",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.06660",
+    "identity_tokens": [
+      "arXiv:2606.06660"
+    ],
+    "reason": "弱いロボット方策の活性化プローブで危険なステップを検知し強い方策へ選択的に切り替えるAEGISは、推論時のモデルエスカレーションによる計算配分として関連するが、対象はロボット操作方策の実行制御でありLLM推論機構への一般化は示されていないため境界扱いとする。",
+    "first_checked_at": "2026-12-03T09:07:08+00:00",
+    "last_checked_at": "2026-12-03T09:07:08+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "AEGIS: A Backup Reflex for Physical AI"
+  },
+  "processed_at": "2026-12-03T09:07:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-169461071f50",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

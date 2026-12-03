@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ed44b79273427c21-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2601.02522",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2601.02522",
+    "identity_tokens": [
+      "arXiv:2601.02522"
+    ],
+    "reason": "実運用に近いRAGシステムで検索閾値・埋め込み次元・ベクトル索引等の技法がエネルギー消費・レイテンシ・精度へ与える影響を統制実験で計測しているが、新たな推論機構の提案ではなく計測知見に留まるため。",
+    "first_checked_at": "2026-12-03T09:07:12+00:00",
+    "last_checked_at": "2026-12-03T09:07:12+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "On the Effectiveness of Proposed Techniques to Reduce Energy Consumption in RAG Systems: A Controlled Experiment"
+  },
+  "processed_at": "2026-12-03T09:07:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ed44b7927342",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

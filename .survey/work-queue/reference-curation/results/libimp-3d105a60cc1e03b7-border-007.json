@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3d105a60cc1e03b7-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.04581",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.04581",
+    "identity_tokens": [
+      "arXiv:2602.04581"
+    ],
+    "reason": "安全性を分布外検出として扱うガードレール手法で、vLLMへ統合しトークン生成中の継続的ガードを6%未満のオーバーヘッドで示すが、主目的は安全性判定であり推論基盤自体の改善ではない。",
+    "first_checked_at": "2026-12-03T09:07:08+00:00",
+    "last_checked_at": "2026-12-03T09:07:08+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Trust The Typical"
+  },
+  "processed_at": "2026-12-03T09:07:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3d105a60cc1e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

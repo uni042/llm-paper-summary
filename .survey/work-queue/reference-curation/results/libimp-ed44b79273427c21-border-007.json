@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ed44b79273427c21-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.18010",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.18010",
+    "identity_tokens": [
+      "arXiv:2610.18010"
+    ],
+    "reason": "35BのMoEバックボーンを持つ音声ドラマ生成モデルの技術報告で推論エンジンが1台のH200で271fpsのデコードをうたうが、主貢献はモデルと学習レシピであり推論機構の詳細な提案は薄いため。",
+    "first_checked_at": "2026-12-03T09:07:12+00:00",
+    "last_checked_at": "2026-12-03T09:07:12+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Fish Audio Drama 3 Technical Report"
+  },
+  "processed_at": "2026-12-03T09:07:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ed44b7927342",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

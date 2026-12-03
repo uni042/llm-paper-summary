@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-06af04bb404a0132-unrel-020",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2605.09422",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2605.09422",
+    "identity_tokens": [
+      "arXiv:2605.09422"
+    ],
+    "reason": "LMMの因果発見 deficit を摂動で診断する評価プロトコルの提案であり、モデル能力の評価のみで推論機構とは無関係",
+    "first_checked_at": "2026-12-03T09:07:07+00:00",
+    "last_checked_at": "2026-12-03T09:07:07+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Perception Without Engagement: Dissecting the Causal Discovery Deficit in LMMs"
+  },
+  "processed_at": "2026-12-03T09:07:07+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-06af04bb404a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

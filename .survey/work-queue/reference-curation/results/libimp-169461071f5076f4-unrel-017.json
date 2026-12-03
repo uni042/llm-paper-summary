@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-169461071f5076f4-unrel-017",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2607.28449",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2607.28449",
+    "identity_tokens": [
+      "arXiv:2607.28449"
+    ],
+    "reason": "教師と参照モデルの文体差に由来するバイアスを交差適合で除去するLightning OPD 2.0というオンポリシー蒸留の学習手法であり、主題は蒸留訓練の改善であって展開時の推論システムへの貢献ではないため対象外である。",
+    "first_checked_at": "2026-12-03T09:07:08+00:00",
+    "last_checked_at": "2026-12-03T09:07:08+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Lightning OPD 2.0: Mitigating Style Bias in Cross-Teacher On-Policy Distillation for Large Reasoning Models"
+  },
+  "processed_at": "2026-12-03T09:07:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-169461071f50",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

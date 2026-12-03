@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-03T09:05:48+00:00",
-  "record_count": 12175,
+  "updated_at": "2026-12-03T09:07:13+00:00",
+  "record_count": 12201,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -192830,6 +192830,579 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Think Dense, Not Long: Dynamic Decoupled Conditional Advantage for Efficient Reasoning"
+    },
+    "arXiv:2603.14623": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.14623",
+      "identity_tokens": [
+        "arXiv:2603.14623"
+      ],
+      "reason": "ブラックボックスモデルと低コストな代替モデル間の入力ベースルーティングを扱うが、対象はOpenMLの表形式データなど汎用MLであり、LLM推論サービングへの直接の適用や機構は示されていない",
+      "first_checked_at": "2026-12-03T09:07:07+00:00",
+      "last_checked_at": "2026-12-03T09:07:07+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Proactive Routing to Interpretable Surrogates with Distribution-Free Safety Guarantees"
+    },
+    "arXiv:2603.18091": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.18091",
+      "identity_tokens": [
+        "arXiv:2603.18091"
+      ],
+      "reason": "VLAポリシーのテスト時サンプリングで候補行動をバッチ採点し観測プレフィックスのKVキャッシュ再利用を使うが、主目的はロボット行動選択の精度であり、LLM推論基盤への貢献は副次的",
+      "first_checked_at": "2026-12-03T09:07:07+00:00",
+      "last_checked_at": "2026-12-03T09:07:07+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "TokenPB: Enabling VLA Action Self-Verification via VLM Token Probability Bucketing"
+    },
+    "arXiv:2604.17422": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.17422",
+      "identity_tokens": [
+        "arXiv:2604.17422"
+      ],
+      "reason": "MLLMの長尺動画処理コストを下げるキーフレーム選択を扱うが、主目的は動画理解の精度であり、選択機構も検索・ルーティングの応用に留まるため推論システムへの貢献は間接的",
+      "first_checked_at": "2026-12-03T09:07:07+00:00",
+      "last_checked_at": "2026-12-03T09:07:07+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Where to Focus: Query-Modulated Multimodal Keyframe Selection for Long Video Understanding"
+    },
+    "arXiv:2602.14798": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.14798",
+      "identity_tokens": [
+        "arXiv:2602.14798"
+      ],
+      "reason": "MCPツールの登録構成がLLMエージェントを循環実行に陥らせトークン使用量と遅延を4.3〜20.3倍に増幅させる構造的過思考を計測しガード機構も検討するが、対象はエージェントのツール呼び出し軌跡のリスク分析であり、サービングやデコード機構自体の提案ではないため境界扱いとする。",
+      "first_checked_at": "2026-12-03T09:07:08+00:00",
+      "last_checked_at": "2026-12-03T09:07:08+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Overthinking Loops in Agents: A Structural Risk via MCP Tools"
+    },
+    "arXiv:2606.03803": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.03803",
+      "identity_tokens": [
+        "arXiv:2606.03803"
+      ],
+      "reason": "因果的音響オートエンコーダの潜在空間で伴奏を生成するLiveBandは、ローリング注意状態によるストリーミング推論と学習・推論計算の一致で実時間生成を実現するが、対象は音楽伴奏生成という音響応用でありLLM推論への転用可能性に留まるため境界扱いとする。",
+      "first_checked_at": "2026-12-03T09:07:08+00:00",
+      "last_checked_at": "2026-12-03T09:07:08+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LiveBand: Live Accompaniment Generation in the Audio Domain"
+    },
+    "arXiv:2606.06660": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.06660",
+      "identity_tokens": [
+        "arXiv:2606.06660"
+      ],
+      "reason": "弱いロボット方策の活性化プローブで危険なステップを検知し強い方策へ選択的に切り替えるAEGISは、推論時のモデルエスカレーションによる計算配分として関連するが、対象はロボット操作方策の実行制御でありLLM推論機構への一般化は示されていないため境界扱いとする。",
+      "first_checked_at": "2026-12-03T09:07:08+00:00",
+      "last_checked_at": "2026-12-03T09:07:08+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "AEGIS: A Backup Reflex for Physical AI"
+    },
+    "arXiv:2601.11359": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.11359",
+      "identity_tokens": [
+        "arXiv:2601.11359"
+      ],
+      "reason": "長尺動画理解でフレーム選択を工夫し推論時間を最大で半減させるとする学習不要の枠組みだが、主眼は動画理解の精度とサンプリングであり汎用の推論基盤技術としての位置づけは弱い。",
+      "first_checked_at": "2026-12-03T09:07:08+00:00",
+      "last_checked_at": "2026-12-03T09:07:08+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Think-Clip-Sample: Slow-Fast Frame Selection for Video Understanding"
+    },
+    "arXiv:2602.04581": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.04581",
+      "identity_tokens": [
+        "arXiv:2602.04581"
+      ],
+      "reason": "安全性を分布外検出として扱うガードレール手法で、vLLMへ統合しトークン生成中の継続的ガードを6%未満のオーバーヘッドで示すが、主目的は安全性判定であり推論基盤自体の改善ではない。",
+      "first_checked_at": "2026-12-03T09:07:08+00:00",
+      "last_checked_at": "2026-12-03T09:07:08+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Trust The Typical"
+    },
+    "arXiv:2602.06552": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.06552",
+      "identity_tokens": [
+        "arXiv:2602.06552"
+      ],
+      "reason": "モデルマージをコンポーネント単位で行い推論時に入力応じてモジュールをオンデマンドで再結合してストレージ効率とバッチ推論の再利用性を狙うが、主貢献はマージ手法であり推論システムへの寄与は部分的であるため。",
+      "first_checked_at": "2026-12-03T09:07:10+00:00",
+      "last_checked_at": "2026-12-03T09:07:10+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Fine-Grained Model Merging via Modular Expert Recombination"
+    },
+    "arXiv:2602.10146": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.10146",
+      "identity_tokens": [
+        "arXiv:2602.10146"
+      ],
+      "reason": "長文脈VLMで視覚証拠を取得する注意ヘッドを同定し不確実性に応じて証拠を言語化する学習不要の枠組みであり、注意機構の分析に触れるものの目的は理解精度の向上で推論効率への貢献は薄いため。",
+      "first_checked_at": "2026-12-03T09:07:10+00:00",
+      "last_checked_at": "2026-12-03T09:07:10+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "VERA: Identifying and Leveraging Visual Evidence Retrieval Heads in Long-Context Understanding"
+    },
+    "arXiv:2602.21379": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.21379",
+      "identity_tokens": [
+        "arXiv:2602.21379"
+      ],
+      "reason": "Matryoshka表現学習でベクトル次元を可変にし推論・保存コストを下げるとうたう多言語エンコーダ群だが、主貢献はエンコーダの事前学習とドメイン適応であり推論システムへの貢献は付随的なため。",
+      "first_checked_at": "2026-12-03T09:07:10+00:00",
+      "last_checked_at": "2026-12-03T09:07:10+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MrBERT: Modern Multilingual Encoders via Vocabulary, Domain, and Dimensional Adaptation"
+    },
+    "arXiv:2603.11352": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.11352",
+      "identity_tokens": [
+        "arXiv:2603.11352"
+      ],
+      "reason": "時系列基盤モデル向けに動的パッチングでトークン化を適応化し効率を上げる機構は推論効率化と関連するが、対象が時系列予測でありLLM推論への直接貢献は限定的なため",
+      "first_checked_at": "2026-12-03T09:07:10+00:00",
+      "last_checked_at": "2026-12-03T09:07:10+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "TimeSqueeze: Dynamic Patching for Efficient Time Series Forecasting"
+    },
+    "arXiv:2603.24326": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.24326",
+      "identity_tokens": [
+        "arXiv:2603.24326"
+      ],
+      "reason": "文書解析用VLMで視覚トークンの冗長性を粗密処理で抑え計算コストを下げる点は推論効率化に関連するが、主目的が文書解析タスクの性能向上でありLLMサービング機構としての貢献は薄いため",
+      "first_checked_at": "2026-12-03T09:07:10+00:00",
+      "last_checked_at": "2026-12-03T09:07:10+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Boosting Document Parsing Efficiency and Performance with Coarse-to-Fine Visual Processing"
+    },
+    "arXiv:2604.04648": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.04648",
+      "identity_tokens": [
+        "arXiv:2604.04648"
+      ],
+      "reason": "推論時計算スケーリングにおけるBest-of-Nサンプリングの報酬ハッキングを悲観主義で抑える手法はデコード戦略に関連するが、サービング基盤や高速化機構ではなく選択アルゴリズムに留まるため",
+      "first_checked_at": "2026-12-03T09:07:10+00:00",
+      "last_checked_at": "2026-12-03T09:07:10+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "From Curiosity to Caution: Mitigating Reward Hacking for Best-of-N with Pessimism"
+    },
+    "arXiv:2604.18547": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.18547",
+      "identity_tokens": [
+        "arXiv:2604.18547"
+      ],
+      "reason": "ラベルなしで検証器をアンサンブルするFUSEはLLM出力検証という推論時にも使われる要素に関連するが、主眼は検証品質の改善でありサービングやデコード機構への貢献は間接的なため",
+      "first_checked_at": "2026-12-03T09:07:10+00:00",
+      "last_checked_at": "2026-12-03T09:07:10+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "FUSE: Ensembling Verifiers with Zero Labeled Data"
+    },
+    "arXiv:2606.01667": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.01667",
+      "identity_tokens": [
+        "arXiv:2606.01667"
+      ],
+      "reason": "テスト時スケーリングの計算配分をLLMオーケストレータに委ねるATLASは推論時計算の配分・スケジューリングに関連するが、システムレベルのスループットやレイテンシ機構ではなく制御方策の提案に留まるため",
+      "first_checked_at": "2026-12-03T09:07:10+00:00",
+      "last_checked_at": "2026-12-03T09:07:10+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ATLAS: Agentic Test-time Learning-to-Allocate Scaling"
+    },
+    "DOI:10.1609/aaai.v40i41.40828": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1609/aaai.v40i41.40828",
+      "identity_tokens": [
+        "DOI:10.1609/aaai.v40i41.40828"
+      ],
+      "reason": "外れ値活性化に基づくモデルマージORCAは推論モデルの応答長を55%削減しつつ精度を保ち、推論時のプローブでマージ係数を動的に調整する点は推論コスト削減に直接関わるが、手法の本体は学習済みモデルの融合でありサービングやデコード機構の提案ではないため境界扱いとする。",
+      "first_checked_at": "2026-12-03T09:07:12+00:00",
+      "last_checked_at": "2026-12-03T09:07:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Outlier Matters: Efficient Long-to-Short Reasoning via Outlier-Guided Model Merging"
+    },
+    "arXiv:2601.06176": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.06176",
+      "identity_tokens": [
+        "arXiv:2601.06176"
+      ],
+      "reason": "凍結したVLMを能動的な動画探索と仮説検証で使う学習不要なTIR-Flowは、推論時の処理枠組みとしてクエリ分解と証拠蓄積のワークスペースを備えるが、主目的は動画質問応答の精度向上であり、推論基盤や文脈管理機構そのものの提案ではないため境界扱いとする。",
+      "first_checked_at": "2026-12-03T09:07:12+00:00",
+      "last_checked_at": "2026-12-03T09:07:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "TIR-Flow: Active Video Search and Reasoning with Frozen VLMs"
+    },
+    "arXiv:2605.09611": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.09611",
+      "identity_tokens": [
+        "arXiv:2605.09611"
+      ],
+      "reason": "RAGのチャンク単位バイト完全一致重複除去によるコンテキスト削減と推論計算量削減を実測しているが、既知の重複除去の実証分析が中心で新たな推論機構の提案は薄い。",
+      "first_checked_at": "2026-12-03T09:07:12+00:00",
+      "last_checked_at": "2026-12-03T09:07:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Byte-Exact Deduplication in Retrieval-Augmented Generation: A Three-Regime Empirical Analysis Across Public Benchmarks"
+    },
+    "arXiv:2608.05475": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.05475",
+      "identity_tokens": [
+        "arXiv:2608.05475"
+      ],
+      "reason": "凍結した言語モデルが軽量インターフェース経由で読む外部因子化演算子としてスキルをKV的な表現で保持しプロンプト位置を増やさない設計だが、主目的は知識の有効性でサービングやKVキャッシュ管理の効果測定は示されていない。",
+      "first_checked_at": "2026-12-03T09:07:12+00:00",
+      "last_checked_at": "2026-12-03T09:07:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "KV-Skill: Forging Expertise in the Model's Native Language"
+    },
+    "arXiv:2609.10915": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.10915",
+      "identity_tokens": [
+        "arXiv:2609.10915"
+      ],
+      "reason": "拡散型アクションヘッドの反復サンプリングを単一ステップ生成へ置換しVLA方策の推論頻度を3.67倍にするが、対象はロボット行動生成でありLLM推論への直接貢献は限定的なため。",
+      "first_checked_at": "2026-12-03T09:07:12+00:00",
+      "last_checked_at": "2026-12-03T09:07:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "IMLE-VLA: Fast Single-Step Action Generation for Vision-Language-Action Policies"
+    },
+    "arXiv:2609.32130": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.32130",
+      "identity_tokens": [
+        "arXiv:2609.32130"
+      ],
+      "reason": "端末上の小規模モデルとクラウドで保持するGUIエージェントの経験キャッシュをアプリ更新後も整合させるプロトコルで通信量とクラウド呼び出しを大幅に減らすが、対象は経験の整合性管理でありモデル推論機構そのものではないため。",
+      "first_checked_at": "2026-12-03T09:07:12+00:00",
+      "last_checked_at": "2026-12-03T09:07:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "REBASE: Device-Cloud Experience Coherence for GUI Agents Across App Updates"
+    },
+    "arXiv:2610.18010": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.18010",
+      "identity_tokens": [
+        "arXiv:2610.18010"
+      ],
+      "reason": "35BのMoEバックボーンを持つ音声ドラマ生成モデルの技術報告で推論エンジンが1台のH200で271fpsのデコードをうたうが、主貢献はモデルと学習レシピであり推論機構の詳細な提案は薄いため。",
+      "first_checked_at": "2026-12-03T09:07:12+00:00",
+      "last_checked_at": "2026-12-03T09:07:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Fish Audio Drama 3 Technical Report"
+    },
+    "DOI:10.1145/3805712.3808565": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3805712.3808565",
+      "identity_tokens": [
+        "DOI:10.1145/3805712.3808565"
+      ],
+      "reason": "密検索の埋め込みを積量子化で圧縮し索引容量を大幅に削減するJPQの再現性研究でRAG検索にも適用しているが、対象は検索埋め込みの圧縮でありLLM推論の量子化・圧縮への貢献は間接的なため。",
+      "first_checked_at": "2026-12-03T09:07:12+00:00",
+      "last_checked_at": "2026-12-03T09:07:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Replicability Study of Joint Product Quantisation for Effective Space-Efficient Dense Retrieval"
+    },
+    "DOI:10.48550/arxiv.2602.06575": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arxiv.2602.06575",
+      "identity_tokens": [
+        "DOI:10.48550/arxiv.2602.06575",
+        "arXiv:2602.06575"
+      ],
+      "reason": "固有感覚トークンをクエリとして視覚パッチをVLM計算前に選別し視覚トークンの約12%保持で推論レイテンシを下げているが、主目的はロボット操作における視覚根拠付けでありLLM推論への貢献は応用寄りのため。",
+      "first_checked_at": "2026-12-03T09:07:12+00:00",
+      "last_checked_at": "2026-12-03T09:07:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Think Proprioceptively: Embodied Visual Reasoning for VLA Manipulation"
+    },
+    "arXiv:2601.02522": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.02522",
+      "identity_tokens": [
+        "arXiv:2601.02522"
+      ],
+      "reason": "実運用に近いRAGシステムで検索閾値・埋め込み次元・ベクトル索引等の技法がエネルギー消費・レイテンシ・精度へ与える影響を統制実験で計測しているが、新たな推論機構の提案ではなく計測知見に留まるため。",
+      "first_checked_at": "2026-12-03T09:07:12+00:00",
+      "last_checked_at": "2026-12-03T09:07:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "On the Effectiveness of Proposed Techniques to Reduce Energy Consumption in RAG Systems: A Controlled Experiment"
     }
   }
 }

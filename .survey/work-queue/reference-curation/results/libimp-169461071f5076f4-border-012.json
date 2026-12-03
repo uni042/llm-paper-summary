@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-169461071f5076f4-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.03803",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.03803",
+    "identity_tokens": [
+      "arXiv:2606.03803"
+    ],
+    "reason": "因果的音響オートエンコーダの潜在空間で伴奏を生成するLiveBandは、ローリング注意状態によるストリーミング推論と学習・推論計算の一致で実時間生成を実現するが、対象は音楽伴奏生成という音響応用でありLLM推論への転用可能性に留まるため境界扱いとする。",
+    "first_checked_at": "2026-12-03T09:07:08+00:00",
+    "last_checked_at": "2026-12-03T09:07:08+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "LiveBand: Live Accompaniment Generation in the Audio Domain"
+  },
+  "processed_at": "2026-12-03T09:07:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-169461071f50",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

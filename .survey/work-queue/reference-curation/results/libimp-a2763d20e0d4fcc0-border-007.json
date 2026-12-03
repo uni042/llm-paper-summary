@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a2763d20e0d4fcc0-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.24326",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.24326",
+    "identity_tokens": [
+      "arXiv:2603.24326"
+    ],
+    "reason": "文書解析用VLMで視覚トークンの冗長性を粗密処理で抑え計算コストを下げる点は推論効率化に関連するが、主目的が文書解析タスクの性能向上でありLLMサービング機構としての貢献は薄いため",
+    "first_checked_at": "2026-12-03T09:07:10+00:00",
+    "last_checked_at": "2026-12-03T09:07:10+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Boosting Document Parsing Efficiency and Performance with Coarse-to-Fine Visual Processing"
+  },
+  "processed_at": "2026-12-03T09:07:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a2763d20e0d4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a2763d20e0d4fcc0-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.18547",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.18547",
+    "identity_tokens": [
+      "arXiv:2604.18547"
+    ],
+    "reason": "ラベルなしで検証器をアンサンブルするFUSEはLLM出力検証という推論時にも使われる要素に関連するが、主眼は検証品質の改善でありサービングやデコード機構への貢献は間接的なため",
+    "first_checked_at": "2026-12-03T09:07:10+00:00",
+    "last_checked_at": "2026-12-03T09:07:10+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "FUSE: Ensembling Verifiers with Zero Labeled Data"
+  },
+  "processed_at": "2026-12-03T09:07:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a2763d20e0d4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

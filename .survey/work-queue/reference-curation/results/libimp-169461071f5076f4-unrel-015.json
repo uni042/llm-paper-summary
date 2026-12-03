@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-169461071f5076f4-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.28356",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.28356",
+    "identity_tokens": [
+      "arXiv:2606.28356"
+    ],
+    "reason": "推薦エージェントが生成エンジン最適化で書き換えられた情報源に誘導され欠陥製品を推薦してしまうリスクを測るSafeGEO評価スイートの研究であり、安全性の評価と防御の検証に留まり推論機構の提案はないため対象外である。",
+    "first_checked_at": "2026-12-03T09:07:08+00:00",
+    "last_checked_at": "2026-12-03T09:07:08+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "SafeGEO: Understanding Generative Engine Optimization Risks in Recommendation Agents"
+  },
+  "processed_at": "2026-12-03T09:07:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-169461071f50",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

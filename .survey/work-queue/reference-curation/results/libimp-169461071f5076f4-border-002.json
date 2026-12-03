@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-169461071f5076f4-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.14798",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.14798",
+    "identity_tokens": [
+      "arXiv:2602.14798"
+    ],
+    "reason": "MCPツールの登録構成がLLMエージェントを循環実行に陥らせトークン使用量と遅延を4.3〜20.3倍に増幅させる構造的過思考を計測しガード機構も検討するが、対象はエージェントのツール呼び出し軌跡のリスク分析であり、サービングやデコード機構自体の提案ではないため境界扱いとする。",
+    "first_checked_at": "2026-12-03T09:07:08+00:00",
+    "last_checked_at": "2026-12-03T09:07:08+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Overthinking Loops in Agents: A Structural Risk via MCP Tools"
+  },
+  "processed_at": "2026-12-03T09:07:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-169461071f50",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

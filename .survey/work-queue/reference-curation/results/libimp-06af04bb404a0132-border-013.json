@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-06af04bb404a0132-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.17422",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.17422",
+    "identity_tokens": [
+      "arXiv:2604.17422"
+    ],
+    "reason": "MLLMの長尺動画処理コストを下げるキーフレーム選択を扱うが、主目的は動画理解の精度であり、選択機構も検索・ルーティングの応用に留まるため推論システムへの貢献は間接的",
+    "first_checked_at": "2026-12-03T09:07:07+00:00",
+    "last_checked_at": "2026-12-03T09:07:07+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Where to Focus: Query-Modulated Multimodal Keyframe Selection for Long Video Understanding"
+  },
+  "processed_at": "2026-12-03T09:07:07+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-06af04bb404a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
