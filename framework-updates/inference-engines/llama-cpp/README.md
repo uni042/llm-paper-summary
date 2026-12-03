@@ -100,6 +100,19 @@ b11888からb11912までの差分を追加。すべてpre-release開発ビルド
 
 一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b11901 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11905 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11909 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11910 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11912
 
+## 2026-12-03 — llama.cpp b12932〜b12969（開発ビルド）
+
+b12931の続き。開発ビルドは b12969（2026-12-03 19:27 UTC）まで進んだ。いずれもpre-releaseの開発ビルドであり正式版ではない。番号の範囲であって全番号にreleaseがある意味ではない。重要変更だけを拾う（b12931→b12969の差分は38 commit）。
+
+- **Vulkan: Flash AttentionへのKV rows対応**（PR #33172）。KV cacheの行単位読出しをVulkanのFlash Attentionでも扱えるようにする経路の拡張。あわせて **SSM_SCANの最適化とcoopmat2対応**（PR #32916）と、**mul_mat_vecqでのK-quant逆量子化のhoist**（PR #31022）。いずれもVulkan固有の変更で、速度倍率は公表されていない。
+- **ggml: 内部演算（internal ops）の追加**（PR #33000）とCUDA側の同対応（PR #33600）。あわせて、BF16 kernelを持たない演算ではBF16入力をsupports_opで拒否するよう変更（PR #33190、CPU / CUDA）。backendの能力判定の正確性に関わる変更で、対応していない演算を誤って選択する経路を減らす。
+- **CPU（ARM）: SVEによる q6_k 8x8 / q8_k のGEMV実装**（PR #29256）。ARM SVE環境での量子化行列・ベクトル積の経路追加であり、x86やCUDAの速度を示すものではない。
+- **CUDA: state cellがpastの場合のshort conv fusion許可**（PR #33504）と、**DeepSeek系indexerの候補maskメモリ削減**（PR #33495）。特定architectureの推論経路の変更で、一般モデルの速度倍率は公表されていない。あわせてInkling 2のdepth_mixのfloat4ベクトル化（PR #33507）と、小さい非連続CONCAT向けflat 1D kernel（PR #33389）。
+- **OpenVINO: OV 2026.5への更新とモデル・multimodal（mtmd）対応の追加**（PR #33505）。Metalではhead sizeが32の倍数でない量子化Flash Attention kernelを削除（PR #33534）、Metal / VulkanではELU等のTaylor級数実装（PR #33226）、Hexagonではconv2d_dw 5x5の性能改善（PR #32979）も入ったが、いずれも倍率は公表されていない。
+- 新モデル対応として **qwen4**（PR #33626、b12969のrelease本体）とAmazon-FMR/Ergo（PR #33485）、convertでのDeepSeek-V4 FP8 block scale認識（PR #33510）が入ったが、対応追加自体は主要能力の変更として扱わず、モデル自体の新規公開としても数えない。正式版はv1.1.0のまま。
+
+一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b12969 ; https://github.com/ggml-org/llama.cpp/compare/b12931...b12969
+
 ## 2026-12-02 — llama.cpp b12910〜b12931（開発ビルド）
 
 b12909の続き。開発ビルドは b12931（2026-12-02 21:19 UTC）まで進んだ。いずれもpre-releaseの開発ビルドであり正式版ではない。番号の範囲であって全番号にreleaseがある意味ではない。重要変更だけを拾う（b12909→b12931の差分は22 commit）。

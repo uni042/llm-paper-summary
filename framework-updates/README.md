@@ -69,6 +69,10 @@
 
 ## 最新更新
 
+### 2026-12-04 — llama.cpp開発ビルド b12969まで
+
+- **llama.cpp開発ビルド b12932〜b12969（2026-12-03 UTC）**: Vulkan Flash AttentionへのKV rows対応とSSM_SCAN最適化／coopmat2対応、ggml内部演算の追加とBF16対応可否判定の厳格化、ARM SVEの量子化GEMV、OpenVINO 2026.5更新等。正式版はv1.1.0のまま、速度倍率は未公表。[llama.cpp](inference-engines/llama-cpp/)
+
 ### 2026-12-03 — llama.cpp開発ビルド b12931まで／ExLlamaV3 v1.6.9
 
 - **llama.cpp開発ビルド b12910〜b12931（2026-12-02 UTC）**: RPCのSUPPORTS_OP（遠隔backendの演算対応を実graphで問い合わせ）、RDNAでのMMA Flash Attention（maskなしattention）、CUDAのNVFP4向けfew-row MMQ、serverのcheckpoint replayでの再検証回避等。正式版はv1.1.0のまま、速度倍率は未公表。[llama.cpp](inference-engines/llama-cpp/)
