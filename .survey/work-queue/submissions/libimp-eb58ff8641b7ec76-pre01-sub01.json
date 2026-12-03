@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Region-Level Policy Optimization for Fine-grained MLLM Perception",
+      "source_url": "https://arxiv.org/abs/2609.19745",
+      "year": 2026,
+      "published": "2026-09-17",
+      "venue": "arXiv.org",
+      "citation_count": 3,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Fine-grained visual perception in MLLMs is commonly improved by raising the resolution, but the added visual tokens inflate vision-encoding and language-model prefilling costs. We show that the two operations underlying fine-grained perception, localizing the region of interest (RoI) and recognizing its content, have different resolution requirements. In a controlled diagnostic, localization tolerates roughly 3 to 4 times stronger token compression than recognition, which motivates localizing from a coarse view and concentrating resolution on the selected evidence. Decoding coordinates with the MLLM can be trained end-to-end from answers, but costs a full model pass per query and depends on grounding ability. A lightweight proposal network distilled from the model's attention is fast, but inherits the noise of its attention targets. The RoI from the proposal network reaches the answer through a discrete region choice, so its faithfulness to the answer cannot supervise the network. We therefore optimize the proposal network with region-level reinforcement learning, which we call Vision-RL2. It treats coherent regions as actions, and a frozen MLLM reader scores each one by how its removal changes the answer likelihood. Complementary subtractive and additive objectives suppress distracting proposals and recover missing evidence, updating only the predictor without region annotations, response sampling, or reasoning trajectories. The refined proposal further enables a sparse encoding that magnifies evidence and excludes background tokens. Across six fine-grained benchmarks and four MLLM backbones, Vision-RL2 improves accuracy over the base model at every token budget and surpasses its largest-budget accuracy with about 4 times fewer visual tokens. Code is available at https://github.com/YuHengsss/VisionRL2 .",
+      "identifiers": [
+        "SemanticScholar:2fe7b53ad395bfbadd5c25ea0c95ed12360b7f93"
+      ],
+      "semantic_scholar_id": "2fe7b53ad395bfbadd5c25ea0c95ed12360b7f93",
+      "canonical_id": "arXiv:2609.19745",
+      "arxiv_id": "2609.19745",
+      "doi": "10.48550/arXiv.2609.19745",
+      "authors": [
+        "Yuheng Shi",
+        "Xiao-Huan Pei",
+        "Min-Jing Dong",
+        "Chang Xu"
+      ],
+      "priority": 103,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 3,
+        "citation_count": 3,
+        "total": 103,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 77,
+        "matched_prestigious_venue": null
+      },
+      "reason": "局所化と認識で必要な解像度が異なることに着目し、粗い視点で領域を選び証拠だけを疎に符号化することで視覚トークンを約4分の1に削減しつつMLLMの精度を上げる、推論時のトークン削減・プリフィルコスト低減への直接貢献である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Harness Tokenomics: A Router for the Enterprise Agentic Control Plane",
+      "source_url": "https://arxiv.org/abs/2609.28919",
+      "year": 2026,
+      "published": "2026-09-24",
+      "venue": "arXiv.org",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Harnesses, the products that run AI coding agents, are multiplying, and enterprises are rolling them out to their employees. What started as pilots with a few hundred seats is now scaling to tens of thousands. Enterprises rarely build these harnesses and usually adopt the ones model vendors bundle with their seats and APIs, such as Anthropic's Claude Code or OpenAI's Codex. A harness decides which model answers, what the model reads, how the prompt cache is used and which subagents run, so it picks the rate on the price sheet and sets the volume bought at it. Enterprises that keep a proprietary or untuned harness at its defaults inherit these choices and their bill. We build a fast, customisable router in which Jev, a classifier with calibrated probabilities, labels every prompt against a bring-your-own taxonomy of agentic requests. One user turn is many requests over a prompt cache that belongs to one model, so the router moves work only where no running conversation has to rebuild its cache. It routes at session start, in side lanes and at subagent launch. From the price sheet we derive when a mid-task switch pays back. We also find a crossover, in which the highest-priced model costs less than the next tier on long tool-heavy sessions, and repricing about 10,000 real sessions from public datasets confirms it. In an emulated enterprise of 10,000 seats with user behaviour taken from these datasets, the router recovers 13 to 21% of model spend at Anthropic's list prices of 21 September 2026, \\$3.3M to \\$5.1M a year. The paper also maps the risks across twenty-one harnesses, prices the dependence on one vendor's models, and proposes a control plane that enterprises can run from within, starting now, with a ladder for deciding later whether to own the harness.",
+      "identifiers": [
+        "SemanticScholar:30a3e8646164a4f6569e845fe09fe0821409987e"
+      ],
+      "semantic_scholar_id": "30a3e8646164a4f6569e845fe09fe0821409987e",
+      "canonical_id": "arXiv:2609.28919",
+      "arxiv_id": "2609.28919",
+      "doi": "10.48550/arXiv.2609.28919",
+      "authors": [
+        "Ted Kwartler",
+        "Alan Aqrawi",
+        "Arian Abbasi"
+      ],
+      "priority": 102,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 102,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 70,
+        "matched_prestigious_venue": null
+      },
+      "reason": "プロンプトを分類し、プロンプトキャッシュを壊さない範囲でのみモデル間ルーティングを行い、セッション開始時・サイドレーン・サブエージェント起動時に振り分けるキャッシュ配慮型ルータを構築し、実セッションの再価格付けでモデル支出の13〜21%削減を示した推論ルーティングへの直接貢献である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-eb58ff8641b7",
+    "round": "libimp-eb58ff8641b7ec76-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-eb58ff8641b7ec76-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-eb58ff8641b7ec76-pre01.json",
+    "receipt": "sha256:34bfa8fb0ea547bd8cb7b62c8d44908a15bfaad01b8745015b8c75f746dd8160"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-eb58ff8641b7",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
