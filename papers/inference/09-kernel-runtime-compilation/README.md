@@ -1216,6 +1216,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：[✓](https://github.com/FlyFoxPlayer/FlexQ) ・ リポジトリ内被引用：1  
   FlexQは、LLMの重みと活性値を6bitへ量子化して品質を維持しつつ、GPU上で本当に高速に実行するための方式である。
 
+- **2025-07 · [PoTPTQ: A Two-step Power-of-Two Post-training for LLMs](2025-2507.11959-potptq-a-two-step-power-of-two-post-training-for-llms.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  重みを2の冪で表す量子化のスケールを、重みだけのグリッド探索と少量較正での残差学習の2段で決め、ビット操作の逆量子化で推論も速くする学習後量子化。3.25ビットで一様量子化の最先端を上回り、逆量子化は最大3.67倍高速。
+
 - **2025-07 · [Cloud Native System for LLM Inference Serving](2025-2507.18007-cloud-native-system-for-llm-inference-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   本研究は、LLM推論を一体のモデルプロセスとして固定配置する方式では、あるTransformer層だけが過負荷になってもモデル全体を複製するしかなく、必要な資源へ局所的に対処しにくいと指摘する。実験はLLaMA-2-13B、A100 80GBを備えた3ノードのKubernetesクラスタで行う。
@@ -1327,10 +1331,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2025-07 · [Toward Efficient SpMV in Sparse LLMs via Block Extraction and Compressed Storage](2025-2507.12205-toward-efficient-spmv-in-sparse-llms-via-block-extraction-and-compressed.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   非構造化剪定は、大規模言語モデルの重みを疎にしてメモリ容量を減らす。しかしゼロ要素を単に削除しただけでは、GPUでの生成が速くなるとは限らない。特にローカルLLMのようにバッチサイズが1の自己回帰デコードでは、線形層の重み行列と入力ベクトルの積が繰り返される。まず非ゼロ要素の共通列を持つ行を組み合わせ、複数の粒度でブロックを抽出する。
-
-- **2025-07 · [PoTPTQ: A Two-step Power-of-Two Post-training for LLMs](2025-2507.11959-potptq-a-two-step-power-of-two-post-training-for-llms.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  重みを2の冪で表す量子化のスケールを、重みだけのグリッド探索と少量較正での残差学習の2段で決め、ビット操作の逆量子化で推論も速くする学習後量子化。3.25ビットで一様量子化の最先端を上回り、逆量子化は最大3.67倍高速。
 
 - **2025-07 · [GeneralSparse: Bridging the Gap in SpMM for Pruned Large Language Model Inference on GPUs](2025-092f003ff9f0-generalsparse-bridging-the-gap-in-spmm-for-pruned-large-language-model-i.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
