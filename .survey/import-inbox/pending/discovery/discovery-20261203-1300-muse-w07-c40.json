@@ -1,0 +1,234 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261203-w07-c40",
+ "reference_main_sha": "0b12ffcc74332f78ae9f506e2aa8afe2083206bc",
+ "record_count": 14,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2506.19732",
+   "identity_tokens": [
+    "arXiv:2506.19732",
+    "https://arxiv.org/abs/2506.19732"
+   ],
+   "title": "Who Does What in Deep Learning? Multidimensional Game-Theoretic Attribution of Function of Neural Units",
+   "reason": "神経ユニットの寄与をゲーム理論で帰属させる解釈手法であり、Mixtral等への適用も説明可能性が目的で、推論実行やサービングの高速化への直接貢献は要旨に示されていないため対象外である。",
+   "source_url": "https://arxiv.org/abs/2506.19732",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T13:00:00+09:00",
+   "last_checked_at": "2026-12-03T13:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 355
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2506.21638",
+   "identity_tokens": [
+    "arXiv:2506.21638",
+    "https://arxiv.org/abs/2506.21638"
+   ],
+   "title": "R1-Ranker: Teaching LLM Rankers to Reason",
+   "reason": "LLMランカーに推論能力を持たせる強化学習フレームワークであり、対象はランキング精度の向上であって、推論システムの実行効率やデコード機構への技術的貢献は確認できないため対象外である。",
+   "source_url": "https://arxiv.org/abs/2506.21638",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T13:00:00+09:00",
+   "last_checked_at": "2026-12-03T13:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 355
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2507.07414",
+   "identity_tokens": [
+    "arXiv:2507.07414",
+    "https://arxiv.org/abs/2507.07414"
+   ],
+   "title": "GNN-CNN: An Efficient Hybrid Model of Convolutional and Graph Neural Networks for Text Representation",
+   "reason": "GNNとCNNを組み合わせたテキスト表現モデル自体の提案であり、効率性もモデルアーキテクチャの計算量の話にとどまり、既存LLMの推論・サービング基盤への貢献ではないため対象外である。",
+   "source_url": "https://arxiv.org/abs/2507.07414",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T13:00:00+09:00",
+   "last_checked_at": "2026-12-03T13:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 355
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2507.16727",
+   "identity_tokens": [
+    "arXiv:2507.16727",
+    "https://arxiv.org/abs/2507.16727"
+   ],
+   "title": "Deliberative Searcher: Improving LLM Reliability via Reinforcement Learning with constraints",
+   "reason": "検索と確実性較正を組み合わせてオープンQAの信頼性を高めるエージェントの学習手法であり、推論レイテンシやスループットなど推論システムへの直接の技術的貢献は要旨にないため対象外である。",
+   "source_url": "https://arxiv.org/abs/2507.16727",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T13:00:00+09:00",
+   "last_checked_at": "2026-12-03T13:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 356
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2508.06004",
+   "identity_tokens": [
+    "arXiv:2508.06004",
+    "https://arxiv.org/abs/2508.06004"
+   ],
+   "title": "When a Paper Has 1000 Authors: Rethinking Citation Metrics in the Era of LLMs",
+   "reason": "大規模共著論文における著者レベルの引用指標SBCIを提案する計量書誌学の論文であり、LLMは事例として登場するだけで推論システム技術とは無関係であるため対象外である。",
+   "source_url": "https://arxiv.org/abs/2508.06004",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T13:00:00+09:00",
+   "last_checked_at": "2026-12-03T13:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 356
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.00777",
+   "identity_tokens": [
+    "arXiv:2510.00777",
+    "https://arxiv.org/abs/2510.00777"
+   ],
+   "title": "In-Place Feedback: Reliable Refinement for Multi-Turn Expert-LLM Collaboration",
+   "reason": "専門家がLLMの応答をその場で編集して改訂を確実にする対話パラダイムの提案であり、トークン削減は副次的効果で、推論実行機構やサービングへの技術的貢献ではないため対象外である。",
+   "source_url": "https://arxiv.org/abs/2510.00777",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T13:00:00+09:00",
+   "last_checked_at": "2026-12-03T13:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 356
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2510.01237",
+   "identity_tokens": [
+    "arXiv:2510.01237",
+    "https://arxiv.org/abs/2510.01237"
+   ],
+   "title": "Confidence-Aware Routing for Large Language Model Reliability Enhancement: A Multi-Signal Approach to Pre-Generation Hallucination Mitigation",
+   "reason": "生成前の信頼度推定に基づきローカル生成・RAG・大規模モデル・人手へ振り分けるルーティングで計算コスト削減も示すが、主目的は幻覚緩和であり推論システムとしての機構の新規性は限定的である。",
+   "source_url": "https://arxiv.org/abs/2510.01237",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T13:00:00+09:00",
+   "last_checked_at": "2026-12-03T13:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 357
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.07581",
+   "identity_tokens": [
+    "arXiv:2510.07581",
+    "https://arxiv.org/abs/2510.07581"
+   ],
+   "title": "Expanding the Action Space of LLMs to Reason Beyond Language",
+   "reason": "LLMの行動空間を語彙外の環境アクションへ拡張する強化学習の提案であり、対象はエージェントの推論・計画能力であって、推論実行の効率やサービング機構への技術的貢献ではないため対象外である。",
+   "source_url": "https://arxiv.org/abs/2510.07581",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T13:00:00+09:00",
+   "last_checked_at": "2026-12-03T13:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 357
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2511.16540",
+   "identity_tokens": [
+    "arXiv:2511.16540",
+    "https://arxiv.org/abs/2511.16540"
+   ],
+   "title": "Beyond Tokens in Language Models: Interpreting Activations through Text Genre Chunks",
+   "reason": "プロンプトのテキストジャンルをLLMの活性化から予測する解釈可能性の概念実証であり、推論の高速化やメモリ削減など推論システムへの直接貢献は要旨に示されていないため対象外である。",
+   "source_url": "https://arxiv.org/abs/2511.16540",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T13:00:00+09:00",
+   "last_checked_at": "2026-12-03T13:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 358
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2512.05439",
+   "identity_tokens": [
+    "arXiv:2512.05439",
+    "https://arxiv.org/abs/2512.05439"
+   ],
+   "title": "BEAVER: An Efficient Deterministic LLM Verifier",
+   "reason": "トークントライで出力分布を探索し決定的な健全性 bound を与えるLLM検証フレームワークで、前方パス削減も示すが、対象は出力検証でありサービングやデコード自体の改善ではないため境界域とする。",
+   "source_url": "https://arxiv.org/abs/2512.05439",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T13:00:00+09:00",
+   "last_checked_at": "2026-12-03T13:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 358
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.18653/v1/2025.findings-emnlp.914",
+   "identity_tokens": [
+    "DOI:10.18653/v1/2025.findings-emnlp.914",
+    "https://doi.org/10.18653/v1/2025.findings-emnlp.914"
+   ],
+   "title": "FAEDKV: Infinite-Window Fourier Transform for Unbiased KV Cache Compression",
+   "reason": "無限窓フーリエ変換でKVキャッシュを周波数領域へ移し全トークンの寄与を均等化する学習不要なKVキャッシュ圧縮FAEDKVを提案し、長文脈でのメモリと計算の削減を実証しており推論システムへの直接貢献が明確である。",
+   "source_url": "https://doi.org/10.18653/v1/2025.findings-emnlp.914",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T13:00:00+09:00",
+   "last_checked_at": "2026-12-03T13:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 2
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.18653/v1/2024.acl-long.270",
+   "identity_tokens": [
+    "DOI:10.18653/v1/2024.acl-long.270",
+    "https://doi.org/10.18653/v1/2024.acl-long.270"
+   ],
+   "title": "RelayAttention for Efficient Large Language Model Serving with Long System Prompts",
+   "reason": "長いシステムプロンプトを共有するバッチリクエストでKVの冗長なDRAM読み出しを一度に抑えるRelayAttentionを提案し、再学習なしでLLMサービングのスループットとレイテンシを改善する直接の貢献が確認できる。",
+   "source_url": "https://doi.org/10.18653/v1/2024.acl-long.270",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T13:00:00+09:00",
+   "last_checked_at": "2026-12-03T13:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 6
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1117/12.3034772",
+   "identity_tokens": [
+    "DOI:10.1117/12.3034772",
+    "https://doi.org/10.1117/12.3034772"
+   ],
+   "title": "PREFormer: improving transformer with pointwise convolution and residual attention mechanism",
+   "reason": "音声認識向けにTransformerへ点単位畳み込みと残差注意を加えたPREFormerの提案であり、対象はASRモデルの精度と頑健性であって、LLM推論システムの実行基盤への貢献ではないため対象外である。",
+   "source_url": "https://doi.org/10.1117/12.3034772",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T13:00:00+09:00",
+   "last_checked_at": "2026-12-03T13:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 11
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/BigData66926.2025.11400938",
+   "identity_tokens": [
+    "DOI:10.1109/BigData66926.2025.11400938",
+    "https://doi.org/10.1109/BigData66926.2025.11400938"
+   ],
+   "title": "Accurate and Low-Latency Secure BERT Inference Leveraging Homomorphic Encryption and Trusted Execution Environment",
+   "reason": "同型暗号とTEEを組み合わせてBERT-tinyの安全な推論を低レイテンシで行う手法だが、対象は小規模なエンコーダモデルであり、生成LLMのサービングやデコードへの直接適用は要旨からは限定的である。",
+   "source_url": "https://doi.org/10.1109/BigData66926.2025.11400938",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T13:00:00+09:00",
+   "last_checked_at": "2026-12-03T13:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 13
+  }
+ ]
+}
