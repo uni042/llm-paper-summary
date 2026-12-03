@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "reference_main_sha": "0b12ffcc74332f78ae9f506e2aa8afe2083206bc",
+  "run_key": "muse-20261203-w07-c38::chunk-0001-of-0002",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2512.05525",
+      "identity_tokens": [
+        "arXiv:2512.05525",
+        "https://arxiv.org/abs/2512.05525"
+      ],
+      "title": "Poodle: Seamlessly Scaling Down Large Language Models with Just-in-Time Model Replacement",
+      "reason": "反復タスクを検出して大規模言語モデルを安価な専用モデルへ即時置換するPoodleを提案し、推論時間を最大7.5倍短縮しコストを削減しており、LLMサービングの直接的な最適化であるため",
+      "source_url": "https://arxiv.org/abs/2512.05525",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T13:00:00+09:00",
+      "last_checked_at": "2026-12-03T13:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 73
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.05887",
+      "identity_tokens": [
+        "arXiv:2512.05887",
+        "https://arxiv.org/abs/2512.05887"
+      ],
+      "title": "Bootstrapping Fuzzers for Compilers of Low-Resource Language Dialects Using Language Models",
+      "reason": "MLIR方言コンパイラ向けに文法と事前学習言語モデルでファザーのシードを生成する研究であり、LLM推論やサービングの機構への技術的貢献は要旨に確認できないため",
+      "source_url": "https://arxiv.org/abs/2512.05887",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T13:00:00+09:00",
+      "last_checked_at": "2026-12-03T13:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 73
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.12576",
+      "identity_tokens": [
+        "arXiv:2512.12576",
+        "https://arxiv.org/abs/2512.12576"
+      ],
+      "title": "Coupled Variational Reinforcement Learning for Language Model General Reasoning",
+      "reason": "検証可能な報酬なしで言語モデルの汎用推論能力を高める変分強化学習CoVRLの学習手法であり、推論システムやデコード効率ではなく学習時の探索改善が主題であるため",
+      "source_url": "https://arxiv.org/abs/2512.12576",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T13:00:00+09:00",
+      "last_checked_at": "2026-12-03T13:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 74
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.18622",
+      "identity_tokens": [
+        "arXiv:2512.18622",
+        "https://arxiv.org/abs/2512.18622"
+      ],
+      "title": "A Multi-agent Text2SQL Framework using Small Language Models and Execution Feedback",
+      "reason": "小規模言語モデルと実行フィードバックによるマルチエージェントText2SQL枠組みで単一GPU配置も示すが、主目的はSQL生成精度であり推論システム自体の機構的貢献は薄いため",
+      "source_url": "https://arxiv.org/abs/2512.18622",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T13:00:00+09:00",
+      "last_checked_at": "2026-12-03T13:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 74
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.25063",
+      "identity_tokens": [
+        "arXiv:2512.25063",
+        "https://arxiv.org/abs/2512.25063"
+      ],
+      "title": "Many Minds from One Model: Bayesian-Inspired Transformers for Population Diversity",
+      "reason": "正規化層へ確率性を注入して単一LLMから多様な振る舞いの個体群をサンプリングする生成多様性の研究であり、推論速度やサービング基盤への貢献は示されていないため",
+      "source_url": "https://arxiv.org/abs/2512.25063",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T13:00:00+09:00",
+      "last_checked_at": "2026-12-03T13:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 74
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ACCESS.2026.3718025",
+      "identity_tokens": [
+        "DOI:10.1109/ACCESS.2026.3718025",
+        "https://doi.org/10.1109/ACCESS.2026.3718025"
+      ],
+      "title": "SAC-RAG: Semantic Adaptive Context Compression for Retrieval-Augmented Generation",
+      "reason": "質問種別に応じた検索とLLMによる文脈圧縮でRAGのトークン消費を38〜58％削減するが、追加のLLM呼出しで遅延が増え、貢献の中心はRAG応用パイプラインの効率化にとどまるため",
+      "source_url": "https://doi.org/10.1109/ACCESS.2026.3718025",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T13:00:00+09:00",
+      "last_checked_at": "2026-12-03T13:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 120
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/AIMLSystems67835.2025.11330349",
+      "identity_tokens": [
+        "DOI:10.1109/AIMLSystems67835.2025.11330349",
+        "https://doi.org/10.1109/AIMLSystems67835.2025.11330349"
+      ],
+      "title": "Data-Driven Partitioning of Aggregate GPU Power Among GPU (MIG) Partitions",
+      "reason": "MIG分割ごとのGPU消費電力を機械学習モデルで推定しLLM推論ワークロードでも評価する計測手法であり、GPU共有基盤の管理には関連するがサービング最適化そのものではないため",
+      "source_url": "https://doi.org/10.1109/AIMLSystems67835.2025.11330349",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T13:00:00+09:00",
+      "last_checked_at": "2026-12-03T13:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 120
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/APSIPAASC63619.2025.10849166",
+      "identity_tokens": [
+        "DOI:10.1109/APSIPAASC63619.2025.10849166",
+        "https://doi.org/10.1109/APSIPAASC63619.2025.10849166"
+      ],
+      "title": "Inference Efficient Source Separation Using Input-dependent Convolutions",
+      "reason": "入力依存畳み込みで音声源分離CNNの容量を増やしつつ推論計算量を保つ研究であり、対象は音響信号処理であってLLM推論システムへの直接貢献はないため",
+      "source_url": "https://doi.org/10.1109/APSIPAASC63619.2025.10849166",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T13:00:00+09:00",
+      "last_checked_at": "2026-12-03T13:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 121
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/GCWkshps68340.2025.11590858",
+      "identity_tokens": [
+        "DOI:10.1109/GCWkshps68340.2025.11590858",
+        "https://doi.org/10.1109/GCWkshps68340.2025.11590858"
+      ],
+      "title": "Variant Generation and Diversity Strategies for Enhanced Variant Parallelism in Edge AI",
+      "reason": "IoTエッジで軽量モデル変種を分散させるVariant Parallelismを蒸留とスライシングで改良するが、評価はResNet系画像分類でありLLM推論への適用や機構は確認できないため",
+      "source_url": "https://doi.org/10.1109/GCWkshps68340.2025.11590858",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T13:00:00+09:00",
+      "last_checked_at": "2026-12-03T13:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 121
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICDE65448.2025.00372",
+      "identity_tokens": [
+        "DOI:10.1109/ICDE65448.2025.00372",
+        "https://doi.org/10.1109/ICDE65448.2025.00372"
+      ],
+      "title": "Training Data Distribution Estimation for Optimized Pre-training Data Management",
+      "reason": "LLMの生成出力から事前学習データの分布を推定し学習データ管理を最適化する手法であり、学習前のデータ推定が主題で推論システムへの貢献はないため",
+      "source_url": "https://doi.org/10.1109/ICDE65448.2025.00372",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T13:00:00+09:00",
+      "last_checked_at": "2026-12-03T13:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 121
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/NICE65350.2025.11065250",
+      "identity_tokens": [
+        "DOI:10.1109/NICE65350.2025.11065250",
+        "https://doi.org/10.1109/NICE65350.2025.11065250"
+      ],
+      "title": "A LIF-based Legendre Memory Unit as neuromorphic State Space Model benchmarked on a second-long spatio-temporal task",
+      "reason": "LIFニューロンでLegendre Memory Unitを再設計したニューロモルフィック状態空間モデルを点字読解で評価する研究であり、LLM推論やその基盤とは直接関係しないため",
+      "source_url": "https://doi.org/10.1109/NICE65350.2025.11065250",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T13:00:00+09:00",
+      "last_checked_at": "2026-12-03T13:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 122
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1117/12.2644245",
+      "identity_tokens": [
+        "DOI:10.1117/12.2644245",
+        "https://doi.org/10.1117/12.2644245"
+      ],
+      "title": "LDAM: line descriptors augmented by attention mechanism",
+      "reason": "画像間の線特徴記述子を二種の注意機構で強化し対応付け精度を上げるコンピュータビジョン手法であり、LLM推論システムへの技術的貢献は要旨にないため",
+      "source_url": "https://doi.org/10.1117/12.2644245",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T13:00:00+09:00",
+      "last_checked_at": "2026-12-03T13:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 123
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3737900.3770171",
+      "identity_tokens": [
+        "DOI:10.1145/3737900.3770171",
+        "https://doi.org/10.1145/3737900.3770171"
+      ],
+      "title": "Log Pruning for Efficient Q&A in 5G Networks",
+      "reason": "5Gネットワークの大量ログに対するRAGで文脈剪定により検索の速度と精度を上げる応用研究であり、推論効率化の要素はあるが主目的はドメイン特化の質疑応答であるため",
+      "source_url": "https://doi.org/10.1145/3737900.3770171",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T13:00:00+09:00",
+      "last_checked_at": "2026-12-03T13:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 123
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.18653/v1/2025.ijcnlp-long.184",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2025.ijcnlp-long.184",
+        "https://doi.org/10.18653/v1/2025.ijcnlp-long.184"
+      ],
+      "title": "FINDR: A Fast Influential Data Selector for NL2Code Pretraining",
+      "reason": "NL2Code事前学習向けに影響度で学習データを高速選択するFINDRの提案であり、事前学習用データ選別が主題で推論時の処理やサービングへの貢献はないため",
+      "source_url": "https://doi.org/10.18653/v1/2025.ijcnlp-long.184",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T13:00:00+09:00",
+      "last_checked_at": "2026-12-03T13:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 123
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2303.16100",
+      "identity_tokens": [
+        "arXiv:2303.16100",
+        "https://arxiv.org/abs/2303.16100"
+      ],
+      "title": "Energy-efficient Task Adaptation for NLP Edge Inference Leveraging Heterogeneous Memory Architectures",
+      "reason": "複数NLPタスクでパラメータを再利用するadapter-ALBERTと異種オンチップメモリへの写像によりエッジ推論の遅延・エネルギー・面積を改善しており、オンデバイス推論の直接的な最適化であるため",
+      "source_url": "https://arxiv.org/abs/2303.16100",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T13:00:00+09:00",
+      "last_checked_at": "2026-12-03T13:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 124
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2305.01547",
+      "identity_tokens": [
+        "arXiv:2305.01547",
+        "https://arxiv.org/abs/2305.01547"
+      ],
+      "title": "Accelerating Neural Self-Improvement via Bootstrapping",
+      "reason": "ブートストラップ型メタ学習で少数ショット学習器自身の学習を加速する手法をMini-ImageNetで評価する研究であり、LLM推論やデコードのシステム機構とは関係しないため",
+      "source_url": "https://arxiv.org/abs/2305.01547",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T13:00:00+09:00",
+      "last_checked_at": "2026-12-03T13:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 124
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2306.16903",
+      "identity_tokens": [
+        "arXiv:2306.16903",
+        "https://arxiv.org/abs/2306.16903"
+      ],
+      "title": "Leveraging Cross-Utterance Context For ASR Decoding",
+      "reason": "音声認識のデコードに発話間文脈を持つTransformer言語モデルをビーム探索へ組み込む研究であり、対象はASRの認識精度改善であってLLM推論システムではないため",
+      "source_url": "https://arxiv.org/abs/2306.16903",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T13:00:00+09:00",
+      "last_checked_at": "2026-12-03T13:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 124
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2312.15388",
+      "identity_tokens": [
+        "arXiv:2312.15388",
+        "https://arxiv.org/abs/2312.15388"
+      ],
+      "title": "DEAP: Design Space Exploration for DNN Accelerator Parallelism",
+      "reason": "LLM推論ワークロードを対象にモデル並列とマルチアクセラレータ・シミュレーションで設計空間を探索し電力・サイクル・遅延を報告するDEAPであり、推論基盤のシミュレーションに直接貢献するため",
+      "source_url": "https://arxiv.org/abs/2312.15388",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T13:00:00+09:00",
+      "last_checked_at": "2026-12-03T13:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 125
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2403.07883",
+      "identity_tokens": [
+        "arXiv:2403.07883",
+        "https://arxiv.org/abs/2403.07883"
+      ],
+      "title": "Efficient Vision-and-Language Pre-training with Text-Relevant Image Patch Selection",
+      "reason": "テキスト関連画像パッチ選択で視覚系列を短縮し視覚言語事前学習の学習と推論を40％高速化するが、対象はVLPモデルでありLLM推論システムへの直接適用は示されていないため",
+      "source_url": "https://arxiv.org/abs/2403.07883",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T13:00:00+09:00",
+      "last_checked_at": "2026-12-03T13:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 125
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.20764",
+      "identity_tokens": [
+        "arXiv:2502.20764",
+        "https://arxiv.org/abs/2502.20764"
+      ],
+      "title": "Visual Attention Exploration in Vision-Based Mamba Models",
+      "reason": "視覚Mambaモデル内のパッチ間注意分布や順序の影響を可視化する分析ツールの研究であり、推論効率やサービング機構の改善ではなくモデル解釈が主題であるため",
+      "source_url": "https://arxiv.org/abs/2502.20764",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T13:00:00+09:00",
+      "last_checked_at": "2026-12-03T13:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 126
+    }
+  ],
+  "parent_run_key": "muse-20261203-w07-c38",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 27
+}
