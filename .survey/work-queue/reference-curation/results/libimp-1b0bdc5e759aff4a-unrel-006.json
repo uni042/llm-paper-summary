@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1b0bdc5e759aff4a-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2603.11321",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2603.11321",
+    "identity_tokens": [
+      "arXiv:2603.11321"
+    ],
+    "reason": "HAPOは検証可能報酬による強化学習で教師介入をBeta-Binomial信頼ゲーティングで一時的に開閉し数学推論の学習安定性を高める手法であり、対象はLLMの学習過程そのもので、推論時の実行・配信効率への貢献ではない。",
+    "first_checked_at": "2026-12-03T22:46:15+00:00",
+    "last_checked_at": "2026-12-03T22:46:15+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Hindsight-Anchored Policy Optimization: Learning Through Hindsight with Thompson Sampling-Inspired Adaptive Gating"
+  },
+  "processed_at": "2026-12-03T22:46:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1b0bdc5e759a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

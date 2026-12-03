@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-03T22:39:39+00:00",
-  "record_count": 12387,
+  "updated_at": "2026-12-03T22:46:17+00:00",
+  "record_count": 12393,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -197391,6 +197391,138 @@
       ],
       "borderline_recheck_count": 0,
       "title": "FroLineR: Front-Line Response with Retrieval-Augmented Prompt-Engineered Reply Generation for IT Help Desks"
+    },
+    "arXiv:2602.13789": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.13789",
+      "identity_tokens": [
+        "arXiv:2602.13789"
+      ],
+      "reason": "Laminarはエクサスケール向けGPUクラスタで分散プローブ優先スケジューリングと、メモリ圧迫時に停止・回復・再配置・回収を優先順位付きで行うAirlockというランタイム生存層を提案するが、対象は汎用GPUジョブのクラスタスケジューリングであり、LLM推論サービング特有のトークン生成やKVキャッシュへの適用は要旨に確認できないため貢献は間接的である。",
+      "first_checked_at": "2026-12-03T22:46:15+00:00",
+      "last_checked_at": "2026-12-03T22:46:15+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Laminar: A Probe-First Scheduling Paradigm with Deterministic Runtime Survival"
+    },
+    "arXiv:2603.09347": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.09347",
+      "identity_tokens": [
+        "arXiv:2603.09347"
+      ],
+      "reason": "ベクトル検索とAIの相互強化を概説するチュートリアルであり、学習型索引・適応的剪定やRAGによるLLMの知識統合など推論周辺技術に触れるが、新しい推論システム機構の提案ではなく既存研究の整理が主体であるため、直接貢献としての根拠は弱い。",
+      "first_checked_at": "2026-12-03T22:46:15+00:00",
+      "last_checked_at": "2026-12-03T22:46:15+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "The Virtuous Cycle: AI-Powered Vector Search and Vector Search-Augmented AI"
+    },
+    "arXiv:2604.06392": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.06392",
+      "identity_tokens": [
+        "arXiv:2604.06392"
+      ],
+      "reason": "Qualixar OSは10種のLLMプロバイダと複数エージェントフレームワークを束ねるアプリ層OSで、Q学習等による3層モデルルーティングを含むが、主眼は異種エージェントの編成・統治・帰属管理であり、推論サービング自体のスループットやメモリ効率を改善する機構は要旨で具体化されていない。",
+      "first_checked_at": "2026-12-03T22:46:15+00:00",
+      "last_checked_at": "2026-12-03T22:46:15+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Qualixar OS: A Universal Operating System for AI Agent Orchestration"
+    },
+    "arXiv:2604.08368": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.08368",
+      "identity_tokens": [
+        "arXiv:2604.08368"
+      ],
+      "reason": "SOLARは基底モデルの特異ベクトルで作る基底の線形結合としてPEFTアダプタを再パラメータ化し、送信・保存すべきパラメータ数を減らす学習後圧縮であり、分散・エッジ配置での通信削減には関係するが、対象はファインチューニング用アダプタの表現であり推論時の重み圧縮や実行高速化ではない。",
+      "first_checked_at": "2026-12-03T22:46:15+00:00",
+      "last_checked_at": "2026-12-03T22:46:15+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SOLAR: Communication-Efficient Model Adaptation via Subspace-Oriented Latent Adapter Reparametrization"
+    },
+    "arXiv:2604.26176": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.26176",
+      "identity_tokens": [
+        "arXiv:2604.26176"
+      ],
+      "reason": "CacheRAGは知識グラフ質問応答で過去のクエリパターンを意味キャッシュとして再利用し、多様性を最適化した階層索引と有界ヒューリスティクス展開で検索の網羅性と正答率を上げるRAGアーキテクチャであり、キャッシュ機構自体は推論周辺だが、主目的と評価はKGQAの精度改善で、推論コスト削減の機構は具体化されていない。",
+      "first_checked_at": "2026-12-03T22:46:15+00:00",
+      "last_checked_at": "2026-12-03T22:46:15+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CacheRAG: A Semantic Caching System for Retrieval-Augmented Generation in Knowledge Graph Question Answering"
+    },
+    "arXiv:2605.01710": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.01710",
+      "identity_tokens": [
+        "arXiv:2605.01710"
+      ],
+      "reason": "モデルルーティングがコスト・品質・説明責任へ与える影響を信頼の問題として捉え、どの経路で回答が生成されたかを記録するroute receiptの概念とスキーマを提案するが、貢献はサービング経路の透明性・文書化であり、推論効率を改善する実行機構ではないため直接貢献は薄い。",
+      "first_checked_at": "2026-12-03T22:46:15+00:00",
+      "last_checked_at": "2026-12-03T22:46:15+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Model Routing as a Trust Problem: Route Receipts for Adaptive AI Systems"
     }
   }
 }

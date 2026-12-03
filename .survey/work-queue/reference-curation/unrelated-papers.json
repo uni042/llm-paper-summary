@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-03T22:39:39+00:00",
-  "record_count": 24487,
+  "updated_at": "2026-12-03T22:46:17+00:00",
+  "record_count": 24511,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -365449,6 +365449,510 @@
         "w"
       ],
       "title": "TripScore: Benchmarking and rewarding real-world travel planning with fine-grained evaluation"
+    },
+    "arXiv:2602.14910": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.14910",
+      "identity_tokens": [
+        "arXiv:2602.14910"
+      ],
+      "reason": "対話環境から内在化される内省的経験が推論の質を育てるというVygotsky発達心理学に基づく立場表明であり、テスト時計算への言及も学習観の主張に留まり、LLM推論システムの実行機構や効率化技術は提示されていない。",
+      "first_checked_at": "2026-12-03T22:46:15+00:00",
+      "last_checked_at": "2026-12-03T22:46:15+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Position: Introspective Experience from Conversational Environments as a Path to Better Learning"
+    },
+    "arXiv:2602.17893": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.17893",
+      "identity_tokens": [
+        "arXiv:2602.17893"
+      ],
+      "reason": "COMBAはグラフ文脈ゲーティングとバッチ横断集約により状態空間モデルで大規模グラフ学習を可能にする手法であり、対象はグラフニューラルネットワークの学習スケーリングという応用タスクで、LLM推論のメモリやサービング効率を扱うものではない。",
+      "first_checked_at": "2026-12-03T22:46:15+00:00",
+      "last_checked_at": "2026-12-03T22:46:15+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "COMBA: Cross Batch Aggregation for Learning Large Graphs with Context Gating State Space Models"
+    },
+    "arXiv:2603.05582": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.05582",
+      "identity_tokens": [
+        "arXiv:2603.05582"
+      ],
+      "reason": "BISEは通常学習済みモデル内部からバイアスに依存しないサブネットワークを剪定で抽出し公平性を改善する手法であり、主目的はアルゴリズム的バイアスの除去であって、剪定による推論高速化やLLMサービングへの具体的適用は示されていない。",
+      "first_checked_at": "2026-12-03T22:46:15+00:00",
+      "last_checked_at": "2026-12-03T22:46:15+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Bias In, Bias Out? Finding Unbiased Subnetworks in Vanilla Models"
+    },
+    "arXiv:2603.11321": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.11321",
+      "identity_tokens": [
+        "arXiv:2603.11321"
+      ],
+      "reason": "HAPOは検証可能報酬による強化学習で教師介入をBeta-Binomial信頼ゲーティングで一時的に開閉し数学推論の学習安定性を高める手法であり、対象はLLMの学習過程そのもので、推論時の実行・配信効率への貢献ではない。",
+      "first_checked_at": "2026-12-03T22:46:15+00:00",
+      "last_checked_at": "2026-12-03T22:46:15+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Hindsight-Anchored Policy Optimization: Learning Through Hindsight with Thompson Sampling-Inspired Adaptive Gating"
+    },
+    "arXiv:2603.14651": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.14651",
+      "identity_tokens": [
+        "arXiv:2603.14651"
+      ],
+      "reason": "EARCPは専門モデル群の重みを性能とモデル間コヒーレンスでオンライン適応させる汎用アンサンブルアーキテクチャであり、評価も時系列予測・活動認識・金融予測であって、LLM推論システムのスケジューリングや実行基盤を対象としていない。",
+      "first_checked_at": "2026-12-03T22:46:15+00:00",
+      "last_checked_at": "2026-12-03T22:46:15+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "EARCP: Self-Regulating Coherence-Aware Ensemble Architecture for Sequential Decision Making - Ensemble Auto-Regule par Coherence et Performance"
+    },
+    "arXiv:2603.29090": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.29090",
+      "identity_tokens": [
+        "arXiv:2603.29090"
+      ],
+      "reason": "HCLSMはスロットアテンションによる物体中心分解と階層的状態空間ダイナミクスでロボット操作の世界モデルを学習する研究であり、TritonカーネルによるSSMスキャン高速化も世界モデル学習内部の実装で、LLM推論システムへの貢献は確認できない。",
+      "first_checked_at": "2026-12-03T22:46:15+00:00",
+      "last_checked_at": "2026-12-03T22:46:15+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "HCLSM: Hierarchical Causal Latent State Machines for Object-Centric World Modeling"
+    },
+    "arXiv:2604.00019": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.00019",
+      "identity_tokens": [
+        "arXiv:2604.00019"
+      ],
+      "reason": "RiDiCはWikipedia・Wikidataから人気度を制御した多言語エンティティ集合を生成しLLMの長文事実性を評価するデータセット構築パイプラインであり、対象は能力評価の材料提供であって、推論の速度・メモリ・サービング機構を扱うものではない。",
+      "first_checked_at": "2026-12-03T22:46:15+00:00",
+      "last_checked_at": "2026-12-03T22:46:15+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "The Chronicles of RiDiC: Generating Datasets with Controlled Popularity Distribution for Long-form Factuality Evaluation"
+    },
+    "arXiv:2604.02201": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.02201",
+      "identity_tokens": [
+        "arXiv:2604.02201"
+      ],
+      "reason": "深さがRNNのメモリ容量と表現力をパラメータ効率の観点で高めることを理論的に示し乗算的相互作用を持つ2RNNへ拡張する研究であり、対象は系列モデルの表現力の理論解析で、LLM推論システムの実行効率への具体的貢献は示されていない。",
+      "first_checked_at": "2026-12-03T22:46:15+00:00",
+      "last_checked_at": "2026-12-03T22:46:15+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "On the Role of Depth in the Expressivity of RNNs"
+    },
+    "arXiv:2604.10335": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.10335",
+      "identity_tokens": [
+        "arXiv:2604.10335"
+      ],
+      "reason": "AMRは問題文から難易度と不確実性を予測してサンプリング幅と3種の推論専門家を切り替え、検証器とクラスタリング集約で数学推論の正答率を上げる枠組みであり、ルーティングの対象は推論戦略の選択であって、LLM推論システムの計算コスト削減機構ではない。",
+      "first_checked_at": "2026-12-03T22:46:15+00:00",
+      "last_checked_at": "2026-12-03T22:46:15+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Adaptive Multi-Expert Reasoning via Difficulty-Aware Routing and Uncertainty-Guided Aggregation"
+    },
+    "arXiv:2604.12421": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.12421",
+      "identity_tokens": [
+        "arXiv:2604.12421"
+      ],
+      "reason": "バリューストリームマップ・シミュレーションから洞察を得るために編成とデータ分析を分離したエージェントアーキテクチャを提案しLLMで多段推論する応用研究であり、対象は製造業シミュレーションの分析支援で、LLM推論基盤への技術的貢献はない。",
+      "first_checked_at": "2026-12-03T22:46:15+00:00",
+      "last_checked_at": "2026-12-03T22:46:15+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Agentic Insight Generation in VSM Simulations"
+    },
+    "arXiv:2604.17614": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.17614",
+      "identity_tokens": [
+        "arXiv:2604.17614"
+      ],
+      "reason": "系列レベルの活性化から直交基底を復元してモデル固有のスキル軸を同定し、SFTデータ選択と推論時ステアリングに使う研究であり、主眼はモデルの振る舞いの特徴付けと学習データ選択で、推論システムの効率化機構は提示されていない。",
+      "first_checked_at": "2026-12-03T22:46:15+00:00",
+      "last_checked_at": "2026-12-03T22:46:15+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Characterizing Model-Native Skills"
+    },
+    "arXiv:2604.20606": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.20606",
+      "identity_tokens": [
+        "arXiv:2604.20606"
+      ],
+      "reason": "Vision Mambaのゼロ次ホールド離散化を一次ホールドや双線形変換等6方式と比較し画像分類・セグメンテーション・検出での精度と学習時計算のトレードオフを示す研究であり、対象は視覚用状態空間モデルの学習精度で、LLM推論への適用は確認できない。",
+      "first_checked_at": "2026-12-03T22:46:15+00:00",
+      "last_checked_at": "2026-12-03T22:46:15+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Beyond ZOH: Advanced Discretization Strategies for Vision Mamba"
+    },
+    "arXiv:2604.23397": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.23397",
+      "identity_tokens": [
+        "arXiv:2604.23397"
+      ],
+      "reason": "ARCHESは無線アクセスネットワークの物理層でAI推定器と従来型MMSE推定器をスロット境界でCUDAカーネルにより無停止で切り替える枠組みであり、GPU上の専門家切替という要素はあるが対象は通信信号処理であり、LLM推論サービングへの貢献はない。",
+      "first_checked_at": "2026-12-03T22:46:15+00:00",
+      "last_checked_at": "2026-12-03T22:46:15+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "ARCHES: Adaptive Real-Time Switching of AI Models for the RAN"
+    },
+    "arXiv:2602.21877": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.21877",
+      "identity_tokens": [
+        "arXiv:2602.21877"
+      ],
+      "reason": "タイトルが示す主題は印象的な写真を撮るための利用者への実践的フィードバックであり、写真撮影支援という応用分野であることがタイトル自体から明白で、LLM推論システム技術への貢献は示されていない。",
+      "first_checked_at": "2026-12-03T22:46:17+00:00",
+      "last_checked_at": "2026-12-03T22:46:17+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "How to Take a Memorable Picture? Empowering Users with Actionable Feedback"
+    },
+    "arXiv:2603.01116": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.01116",
+      "identity_tokens": [
+        "arXiv:2603.01116"
+      ],
+      "reason": "タイトルが示す主題は災害ドメイン横断の建物被害評価であり、リモートセンシング等による被害判定という異分野応用であることがタイトル自体から明白で、LLM推論システムへの貢献は示されていない。",
+      "first_checked_at": "2026-12-03T22:46:17+00:00",
+      "last_checked_at": "2026-12-03T22:46:17+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Improved MambdaBDA Framework for Robust Building Damage Assessment Across Disaster Domains"
+    },
+    "arXiv:2603.03229": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.03229",
+      "identity_tokens": [
+        "arXiv:2603.03229"
+      ],
+      "reason": "タイトルが示す主題は衝撃応答スペクトル曲線からの衝撃時系列の逆再構成であり、機械工学の信号再構成への機械学習応用であることがタイトル自体から明白で、LLM推論システムへの貢献はない。",
+      "first_checked_at": "2026-12-03T22:46:17+00:00",
+      "last_checked_at": "2026-12-03T22:46:17+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Inverse Reconstruction of Shock Time Series from Shock Response Spectrum Curves using Machine Learning"
+    },
+    "arXiv:2603.06542": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.06542",
+      "identity_tokens": [
+        "arXiv:2603.06542"
+      ],
+      "reason": "タイトルが示す主題は呼吸音に対する質問応答であり、医療音響データの解析という異分野応用であることがタイトル自体から明白で、LLM推論の実行・サービング技術への貢献は示されていない。",
+      "first_checked_at": "2026-12-03T22:46:17+00:00",
+      "last_checked_at": "2026-12-03T22:46:17+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "RAMoEA-QA: Hierarchical Specialization for Robust Respiratory Audio Question Answering"
+    },
+    "arXiv:2603.17637": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.17637",
+      "identity_tokens": [
+        "arXiv:2603.17637"
+      ],
+      "reason": "タイトルが示す主題はMambaを骨格とするクラス条件付き画像合成であり、画像生成という応用タスクであることがタイトル自体から明白で、状態空間モデルの利用も生成モデル側にありLLM推論システムへの貢献はない。",
+      "first_checked_at": "2026-12-03T22:46:17+00:00",
+      "last_checked_at": "2026-12-03T22:46:17+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "DSS-GAN: Directional State Space GAN with Mamba backbone for Class-Conditional Image Synthesis"
+    },
+    "arXiv:2603.22316": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.22316",
+      "identity_tokens": [
+        "arXiv:2603.22316"
+      ],
+      "reason": "タイトルが示す主題は長時間の集団振付生成のための時空間拡散モデルであり、ダンス動作生成という応用分野であることがタイトル自体から明白で、LLM推論システム技術とは無関係である。",
+      "first_checked_at": "2026-12-03T22:46:17+00:00",
+      "last_checked_at": "2026-12-03T22:46:17+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "ST-GDance++: A Scalable Spatial-Temporal Diffusion for Long-Duration Group Choreography"
+    },
+    "arXiv:2603.26705": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.26705",
+      "identity_tokens": [
+        "arXiv:2603.26705"
+      ],
+      "reason": "タイトルが示す主題はフローマッチングによるタンパク質主鎖生成であり、タンパク質設計というバイオ応用であることがタイトル自体から明白で、Mambaの線形時間性も生成モデル側の話でLLM推論システムへの貢献はない。",
+      "first_checked_at": "2026-12-03T22:46:17+00:00",
+      "last_checked_at": "2026-12-03T22:46:17+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "PI-Mamba: linear-time protein backbone generation via spectrally initialized flow matching"
+    },
+    "arXiv:2604.07577": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.07577",
+      "identity_tokens": [
+        "arXiv:2604.07577"
+      ],
+      "reason": "タイトルが示す主題は手術動画における手術器具受け渡しのイベント検出であり、医療動画理解という異分野応用であることがタイトル自体から明白で、LLM推論システムへの貢献は示されていない。",
+      "first_checked_at": "2026-12-03T22:46:17+00:00",
+      "last_checked_at": "2026-12-03T22:46:17+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Event-Level Detection of Surgical Instrument Handovers in Videos with Interpretable Vision Models"
+    },
+    "arXiv:2604.13426": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.13426",
+      "identity_tokens": [
+        "arXiv:2604.13426"
+      ],
+      "reason": "タイトルが示す主題はRGB・イベントカメラによる物体追跡であり、コンピュータビジョンの追跡タスクへの状態遷移モデルの応用であることがタイトル自体から明白で、LLM推論システムへの貢献はない。",
+      "first_checked_at": "2026-12-03T22:46:17+00:00",
+      "last_checked_at": "2026-12-03T22:46:17+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Event-Adaptive State Transition and Gated Fusion for RGB-Event Object Tracking"
+    },
+    "arXiv:2604.15823": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.15823",
+      "identity_tokens": [
+        "arXiv:2604.15823"
+      ],
+      "reason": "タイトルが示す主題は映画視聴を通じた一人称視点の感情理解であり、身体化コンパニオン向けの感情認識という応用分野であることがタイトル自体から明白で、LLM推論システム技術への貢献は示されていない。",
+      "first_checked_at": "2026-12-03T22:46:17+00:00",
+      "last_checked_at": "2026-12-03T22:46:17+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Watching Movies Like a Human: Egocentric Emotion Understanding for Embodied Companions"
+    },
+    "arXiv:2604.27654": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.27654",
+      "identity_tokens": [
+        "arXiv:2604.27654"
+      ],
+      "reason": "タイトルが示す主題は頸椎のCT-MRI位置合わせであり、医用画像レジストレーションという異分野応用であることがタイトル自体から明白で、LLM推論システムへの貢献は示されていない。",
+      "first_checked_at": "2026-12-03T22:46:17+00:00",
+      "last_checked_at": "2026-12-03T22:46:17+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "MSR:Hybrid Field Modeling for CT-MRI Rigid-Deformable Registration of the Cervical Spine with an Annotated Dataset"
     }
   }
 }
