@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-06e5c1e7201ad077-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/iscas56072.2025.11043541",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/iscas56072.2025.11043541",
+    "identity_tokens": [
+      "DOI:10.1109/iscas56072.2025.11043541"
+    ],
+    "reason": "Compute-near-Memory向けに3D IGZO電荷結合メモリをオンチップの重みバッファとして設計しSRAM比の面積・エネルギー効率を示すが、デバイス／回路レベルの検討でLLM推論システムへの直接適用は示されていないためborderlineとした。",
+    "first_checked_at": "2026-12-03T08:46:10+00:00",
+    "last_checked_at": "2026-12-03T08:46:10+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "3D IGZO Charge-Coupled Memory DTCO & STCO Analysis for Compute-near-Memory Applications"
+  },
+  "processed_at": "2026-12-03T08:46:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-06e5c1e7201a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

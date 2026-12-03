@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-03T08:44:03+00:00",
-  "record_count": 12098,
+  "updated_at": "2026-12-03T08:46:13+00:00",
+  "record_count": 12111,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -191135,6 +191135,292 @@
       ],
       "borderline_recheck_count": 0,
       "title": "V IDEO 2L O RA: Parametric Video Internalization for Vision-Language Models"
+    },
+    "DOI:10.1109/iscas56072.2025.11043541": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iscas56072.2025.11043541",
+      "identity_tokens": [
+        "DOI:10.1109/iscas56072.2025.11043541"
+      ],
+      "reason": "Compute-near-Memory向けに3D IGZO電荷結合メモリをオンチップの重みバッファとして設計しSRAM比の面積・エネルギー効率を示すが、デバイス／回路レベルの検討でLLM推論システムへの直接適用は示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-03T08:46:10+00:00",
+      "last_checked_at": "2026-12-03T08:46:10+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "3D IGZO Charge-Coupled Memory DTCO & STCO Analysis for Compute-near-Memory Applications"
+    },
+    "DOI:10.1109/mascots67699.2025.11283230": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/mascots67699.2025.11283230",
+      "identity_tokens": [
+        "DOI:10.1109/mascots67699.2025.11283230"
+      ],
+      "reason": "GPU間Allgather／Allreduce向けにLogGPモデルでパラメータを選ぶ集合通信アルゴリズムを提案し分散推論でも使う集合通信と関連するが、対象はスーパーコンピュータ上の汎用HPC通信でありLLM推論への直接適用は示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-03T08:46:11+00:00",
+      "last_checked_at": "2026-12-03T08:46:11+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Parameterized Algorithms and Parameter Selection for Fast GPU-GPU Collective Communication"
+    },
+    "arXiv:2603.26438": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.26438",
+      "identity_tokens": [
+        "arXiv:2603.26438"
+      ],
+      "reason": "大規模MLアクセラレータ向けに集団通信対応NoCを提案しバリア同期やマルチキャスト・リダクションを扱うが、LLM推論への直接適用ではなく汎用加速器相互接続の貢献にとどまるため。",
+      "first_checked_at": "2026-12-03T08:46:12+00:00",
+      "last_checked_at": "2026-12-03T08:46:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Lightweight High-Throughput Collective-Capable NoC for Large-Scale ML Accelerators"
+    },
+    "arXiv:2411.06506": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2411.06506",
+      "identity_tokens": [
+        "arXiv:2411.06506"
+      ],
+      "reason": "多言語機械翻訳モデルの推論コストを下げるため不要な言語・層を pruning する圧縮法CULL-MTであり、推論向け圧縮ではあるが対象が翻訳モデル専用でLLMサービング機構は薄いため。",
+      "first_checked_at": "2026-12-03T08:46:12+00:00",
+      "last_checked_at": "2026-12-03T08:46:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CULL-MT: Compression Using Language and Layer pruning for Machine Translation"
+    },
+    "arXiv:2409.02596": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2409.02596",
+      "identity_tokens": [
+        "arXiv:2409.02596"
+      ],
+      "reason": "線形複雑度の注意代替手法を音声自己教師あり学習で速度・VRAM・性能の観点から分析しており、注意効率の知見はあるが対象は音声SSLでLLM推論ではないため。",
+      "first_checked_at": "2026-12-03T08:46:12+00:00",
+      "last_checked_at": "2026-12-03T08:46:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "An Analysis of Linear Complexity Attention Substitutes With Best-RQ"
+    },
+    "DOI:10.1109/dac63849.2025.11132765": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/dac63849.2025.11132765",
+      "identity_tokens": [
+        "DOI:10.1109/dac63849.2025.11132765"
+      ],
+      "reason": "テンソルアクセラレータ向けに演算子融合時の通信下限を与えるデータフロー原則とFuseCUを提案しデータ移動削減を示すが、対象は汎用テンソル演算でありLLM推論への直接適用は示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-03T08:46:12+00:00",
+      "last_checked_at": "2026-12-03T08:46:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Principle-based Dataflow Optimization for Communication Lower Bound in Operator-Fused Tensor Accelerator"
+    },
+    "DOI:10.1109/jsyst.2024.3456864": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/jsyst.2024.3456864",
+      "identity_tokens": [
+        "DOI:10.1109/jsyst.2024.3456864"
+      ],
+      "reason": "エッジカメラ向け密な映像キャプション生成で平均スパース注意と軽量な画像 stitching によりFPS向上を示すが、対象は映像キャプションという特定応用モデルでありLLM推論基盤への汎用貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-03T08:46:12+00:00",
+      "last_checked_at": "2026-12-03T08:46:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Average Sparse Attention for Dense Video Captioning From Multiperspective Edge-Computing Cameras"
+    },
+    "arXiv:2412.19125": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2412.19125",
+      "identity_tokens": [
+        "arXiv:2412.19125"
+      ],
+      "reason": "ゼロショット量子化で低ビット量子化モデルの学習能力を特徴蒸留により高めるAKTを提案し推論向け圧縮と関連するが、評価はCIFAR上の画像分類で手法の主眼も量子化モデルの訓練にあるためborderlineとした。",
+      "first_checked_at": "2026-12-03T08:46:12+00:00",
+      "last_checked_at": "2026-12-03T08:46:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Advanced Knowledge Transfer: Refined Feature Distillation for Zero-Shot Quantization in Edge Computing"
+    },
+    "arXiv:2510.00183": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.00183",
+      "identity_tokens": [
+        "arXiv:2510.00183"
+      ],
+      "reason": "NAT越えP2PメッシュとCRDTストア、DHTによるモデル同期を備えた分散AI向け通信基盤Latticaを提案し分散推論の土台とは関連するが、推論サービング自体の機構や推論性能の評価は示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-03T08:46:12+00:00",
+      "last_checked_at": "2026-12-03T08:46:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Lattica: A Decentralized Cross-NAT Communication Framework for Scalable AI Inference and Training"
+    },
+    "DOI:10.26615/978-954-452-098-4-146": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.26615/978-954-452-098-4-146",
+      "identity_tokens": [
+        "DOI:10.26615/978-954-452-098-4-146"
+      ],
+      "reason": "RAG用埋め込みエンコーダのマルチヘッド注意をヘッド単位で分析し、ヘッド剪定や抽出層選択の指針を示すが、推論システム自体への技術的貢献は分析と指針の提示に留まるため。",
+      "first_checked_at": "2026-12-03T08:46:13+00:00",
+      "last_checked_at": "2026-12-03T08:46:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Deep Dive into Multi-Head Attention and Multi-Aspect Embedding"
+    },
+    "arXiv:2409.00068": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2409.00068",
+      "identity_tokens": [
+        "arXiv:2409.00068"
+      ],
+      "reason": "翻訳タスクの注意スコア関数について帯行列への射影を用いた代替定式化を数学的に提案するが、LLM推論の効率やサービングへの効果は示されていないため。",
+      "first_checked_at": "2026-12-03T08:46:13+00:00",
+      "last_checked_at": "2026-12-03T08:46:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "An alternative formulation of attention pooling function in translation"
+    },
+    "arXiv:2504.12494": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2504.12494",
+      "identity_tokens": [
+        "arXiv:2504.12494"
+      ],
+      "reason": "認知症同定という臨床応用が主目的だが、ルールフィルタ・SVM・BERTの段階的カスケードにより21億件の臨床ノート処理をデュアルGPUで完遂するなど、推論処理のGPU需要削減が具体的に示されているため。",
+      "first_checked_at": "2026-12-03T08:46:13+00:00",
+      "last_checked_at": "2026-12-03T08:46:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Accelerating Clinical NLP at Scale with a Hybrid Framework with Reduced GPU Demands: A Case Study in Dementia Identification"
+    },
+    "arXiv:2510.24113": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.24113",
+      "identity_tokens": [
+        "arXiv:2510.24113"
+      ],
+      "reason": "大規模モデル推論のHBM/DRAM間転送を動機としてチップレットアクセラレータのNoIトポロジ合成を行うが、対象はDLワークロード一般の相互接続設計であり、LLM推論システムへの直接性は薄いため。",
+      "first_checked_at": "2026-12-03T08:46:13+00:00",
+      "last_checked_at": "2026-12-03T08:46:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Taming the Tail: NoI Topology Synthesis for Mixed DL Workloads on Chiplet-Based Accelerators"
     }
   }
 }

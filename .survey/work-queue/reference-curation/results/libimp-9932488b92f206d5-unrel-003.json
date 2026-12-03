@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9932488b92f206d5-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.48550/arxiv.2306.17453",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.48550/arxiv.2306.17453",
+    "identity_tokens": [
+      "DOI:10.48550/arxiv.2306.17453",
+      "arXiv:2306.17453"
+    ],
+    "reason": "連合学習シミュレーションを資源配分で高速化するPollenの提案であり、対象は学習シミュレーションであってLLM推論の実行基盤ではないため。",
+    "first_checked_at": "2026-12-03T08:46:12+00:00",
+    "last_checked_at": "2026-12-03T08:46:12+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "High-throughput Simulation of Federated Learning via Resource-Aware Client Placement"
+  },
+  "processed_at": "2026-12-03T08:46:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9932488b92f2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
