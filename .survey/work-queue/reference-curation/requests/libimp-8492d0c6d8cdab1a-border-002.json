@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-8492d0c6d8cdab1a-border-002",
+  "operation": "mark_borderline",
+  "canonical_id": "arXiv:2612.03021",
+  "reason": "要旨を確認した結果、本論文はLLMサービング中に内部状態プローブを多数同時に走らせるため、観測単位で捕捉計画をコンパイルしCUDAグラフ内で一度だけ活性を捕捉するMISOをvLLMへ実装し、TPOT追加を最大0.4%に抑える実測を示す。サービングエンジン組み込みの機構ではあるが主題は出力品質・安全性の監視であり、推論効率そのものへの貢献は薄いためborderlineとした。",
+  "title": "Multi-Signal Internal-State Online Quality Monitoring for LLM Serving",
+  "identity_tokens": [
+    "arXiv:2612.03021"
+  ],
+  "linked_from": [
+    "latest_search"
+  ],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8492d0c6d8cd",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
