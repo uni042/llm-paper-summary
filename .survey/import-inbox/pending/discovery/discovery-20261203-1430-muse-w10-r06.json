@@ -1,0 +1,186 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261203-w10-r06",
+ "reference_main_sha": "a766f62dd245e9ae75da1e2faabbb65ac1949107",
+ "record_count": 11,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:77e4c6e347e35627671907ea941ac881c7466c5e",
+   "identity_tokens": [
+    "SemanticScholar:77e4c6e347e35627671907ea941ac881c7466c5e",
+    "https://www.semanticscholar.org/paper/77e4c6e347e35627671907ea941ac881c7466c5e"
+   ],
+   "title": "The Troubling Emergence of Hallucination in Large Language The Troubling Emergence of Hallucination in Large Language Models--An Extensive Definition, Quantification, and Prescriptive Models--An Extensive Definition, Quantification, and Prescriptive Remediations Remediations",
+   "reason": "LLMの幻覚を度合い・方向・カテゴリで細分化して定義し緩和策を整理したサーベイであり、推論処理やサービング機構への技術的貢献は要旨に示されていないため対象外と判断した。",
+   "source_url": "https://www.semanticscholar.org/paper/77e4c6e347e35627671907ea941ac881c7466c5e",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T14:30:00+09:00",
+   "last_checked_at": "2026-12-03T14:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 221
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:8f3db98670ae54ff40aa3ad5f8b9bf4d844dbecc",
+   "identity_tokens": [
+    "SemanticScholar:8f3db98670ae54ff40aa3ad5f8b9bf4d844dbecc",
+    "https://www.semanticscholar.org/paper/8f3db98670ae54ff40aa3ad5f8b9bf4d844dbecc"
+   ],
+   "title": "Towards Proactive Personalization of LLMs through Profile Customization for Individual Users in Dialogues",
+   "reason": "対話からユーザー嗜好を推論してプロファイルを更新する生涯パーソナライゼーションエージェントの提案であり、推論速度やメモリ等の推論システム面の貢献は要旨にないため対象外と判断した。",
+   "source_url": "https://www.semanticscholar.org/paper/8f3db98670ae54ff40aa3ad5f8b9bf4d844dbecc",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T14:30:00+09:00",
+   "last_checked_at": "2026-12-03T14:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 222
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "SemanticScholar:9d0ab1aad741cdd8aca079e7a372af0dda85734d",
+   "identity_tokens": [
+    "SemanticScholar:9d0ab1aad741cdd8aca079e7a372af0dda85734d",
+    "https://www.semanticscholar.org/paper/9d0ab1aad741cdd8aca079e7a372af0dda85734d"
+   ],
+   "title": "eP-ALM: Eﬀicient Perceptual Augmentation of Language Models",
+   "reason": "事前学習済み言語モデルへ知覚モジュールを効率的に接続するマルチモーダル適応手法であり、効率化の主眼は適応学習のパラメータと事前学習コストにあって推論サービング自体ではないため境界領域と判断した。",
+   "source_url": "https://www.semanticscholar.org/paper/9d0ab1aad741cdd8aca079e7a372af0dda85734d",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T14:30:00+09:00",
+   "last_checked_at": "2026-12-03T14:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 222
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:9d79ee47b4ec5341ae43be3c5eacd441565f6eea",
+   "identity_tokens": [
+    "SemanticScholar:9d79ee47b4ec5341ae43be3c5eacd441565f6eea",
+    "https://www.semanticscholar.org/paper/9d79ee47b4ec5341ae43be3c5eacd441565f6eea"
+   ],
+   "title": "Document Level Hierarchical Transformer",
+   "reason": "文書レベルの階層Transformerで文間一貫性を保ち長文生成を行うモデル構造の提案であり、狙いは生成品質の改善で、推論処理の高速化やメモリ削減の機構は要旨に示されていないため対象外と判断した。",
+   "source_url": "https://www.semanticscholar.org/paper/9d79ee47b4ec5341ae43be3c5eacd441565f6eea",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T14:30:00+09:00",
+   "last_checked_at": "2026-12-03T14:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 223
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "SemanticScholar:a282eb6c5afe293d52cfe41d3274271dbd718297",
+   "identity_tokens": [
+    "SemanticScholar:a282eb6c5afe293d52cfe41d3274271dbd718297",
+    "https://www.semanticscholar.org/paper/a282eb6c5afe293d52cfe41d3274271dbd718297"
+   ],
+   "title": "IMPLEMENTASI LOW-RANK ADAPTATION OF LARGE LANGUANGE MODEL (LORA) UNTUK EFFISIENSI LARGE LANGUAGE MODEL",
+   "reason": "LLaMA 2へのLoRA実装で浮動小数点演算とGPUメモリを削減したと述べるが、中心はファインチューニング適応の実装報告であり、推論サービング機構の新規性は薄いため境界領域と判断した。",
+   "source_url": "https://www.semanticscholar.org/paper/a282eb6c5afe293d52cfe41d3274271dbd718297",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T14:30:00+09:00",
+   "last_checked_at": "2026-12-03T14:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 224
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:a297b5fe3b1235251ddf4d7aa681cee49f19f6b9",
+   "identity_tokens": [
+    "SemanticScholar:a297b5fe3b1235251ddf4d7aa681cee49f19f6b9",
+    "https://www.semanticscholar.org/paper/a297b5fe3b1235251ddf4d7aa681cee49f19f6b9"
+   ],
+   "title": "Demystify Optimization Challenges in Multilingual Transformers",
+   "reason": "多言語翻訳モデルの学習時にデータ不均衡が招く最適化の緊張を分析し頑健な最適化を論じる研究であり、学習側の課題を扱い推論システムへの貢献は要旨にないため対象外と判断した。",
+   "source_url": "https://www.semanticscholar.org/paper/a297b5fe3b1235251ddf4d7aa681cee49f19f6b9",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T14:30:00+09:00",
+   "last_checked_at": "2026-12-03T14:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 224
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:9e80d01eeb740ab0ca6cba07e15f85b8e02d4315",
+   "identity_tokens": [
+    "SemanticScholar:9e80d01eeb740ab0ca6cba07e15f85b8e02d4315",
+    "https://www.semanticscholar.org/paper/9e80d01eeb740ab0ca6cba07e15f85b8e02d4315"
+   ],
+   "title": "A G ENERATIVE A PPROACH TO LLM H ARMFULNESS D ETECTION WITH R ED F LAG T OKENS",
+   "reason": "有害コンテンツ生成時に特殊なレッドフラッグトークンを挿入するよう学習させる安全対策の生成的手法であり、安全性の事後学習が主題で推論システムの機構ではないため対象外と判断した。",
+   "source_url": "https://www.semanticscholar.org/paper/9e80d01eeb740ab0ca6cba07e15f85b8e02d4315",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T14:30:00+09:00",
+   "last_checked_at": "2026-12-03T14:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 223
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:e277bef6465198c2ea2786dbb832834cd9a0dfc3",
+   "identity_tokens": [
+    "SemanticScholar:e277bef6465198c2ea2786dbb832834cd9a0dfc3",
+    "https://www.semanticscholar.org/paper/e277bef6465198c2ea2786dbb832834cd9a0dfc3"
+   ],
+   "title": "M ATH -S HEPHERD : A L ABEL -F REE S TEP - BY -S TEP V ERIFIER FOR LLM S IN M ATHEMATICAL R EASONING",
+   "reason": "数学推論の各ステップへ報酬を与えるプロセス報酬モデルを自動構築データで学習し検証と強化学習に使う研究であり、推論基盤ではなく推論能力の検証器が主題のため対象外と判断した。",
+   "source_url": "https://www.semanticscholar.org/paper/e277bef6465198c2ea2786dbb832834cd9a0dfc3",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T14:30:00+09:00",
+   "last_checked_at": "2026-12-03T14:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 228
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "SemanticScholar:ec8a3baa68d0f7de674edcc83d4ccd182879df6d",
+   "identity_tokens": [
+    "SemanticScholar:ec8a3baa68d0f7de674edcc83d4ccd182879df6d",
+    "https://www.semanticscholar.org/paper/ec8a3baa68d0f7de674edcc83d4ccd182879df6d"
+   ],
+   "title": "LLM Router: Prefill is All You Need",
+   "reason": "プリフィル時の残差ストリーム活性から各モデルの正答確率を予測してクエリを振り分けるLLMルーターであり、推論時ルーティングには関わるが中核は正しさ予測プローブで、サービング機構の実装や効率評価は薄いため境界領域と判断した。",
+   "source_url": "https://www.semanticscholar.org/paper/ec8a3baa68d0f7de674edcc83d4ccd182879df6d",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T14:30:00+09:00",
+   "last_checked_at": "2026-12-03T14:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 229
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:ecee650f26bfdb1d03f3526f56616d5346b91be0",
+   "identity_tokens": [
+    "SemanticScholar:ecee650f26bfdb1d03f3526f56616d5346b91be0",
+    "https://www.semanticscholar.org/paper/ecee650f26bfdb1d03f3526f56616d5346b91be0"
+   ],
+   "title": "Large Language Models for Self-Adaptive Systems: Feedback-Loop Integration and Agentic Adaptation",
+   "reason": "自己適応システムのフィードバックループへLLMを組み込む方式とエージェント方式を比較したアーキテクチャ研究であり、対象は適応制御であってLLM推論システムそのものではないため対象外と判断した。",
+   "source_url": "https://www.semanticscholar.org/paper/ecee650f26bfdb1d03f3526f56616d5346b91be0",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T14:30:00+09:00",
+   "last_checked_at": "2026-12-03T14:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 230
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:b0a19601dc36fb86031095a0215434c387d7a580",
+   "identity_tokens": [
+    "SemanticScholar:b0a19601dc36fb86031095a0215434c387d7a580",
+    "https://www.semanticscholar.org/paper/b0a19601dc36fb86031095a0215434c387d7a580"
+   ],
+   "title": "L pCoder ∞ : Scaling Code Intelligence via Looped Language Models",
+   "reason": "ループ型言語モデルで深さとパラメータを増やさずコード推論能力を高めるモデル設計の研究であり、狙いはコード知能の能力向上で、推論サービングや実行効率の機構は主題でないため対象外と判断した。",
+   "source_url": "https://www.semanticscholar.org/paper/b0a19601dc36fb86031095a0215434c387d7a580",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T14:30:00+09:00",
+   "last_checked_at": "2026-12-03T14:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 226
+  }
+ ]
+}
