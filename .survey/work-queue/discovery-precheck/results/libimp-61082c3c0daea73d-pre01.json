@@ -1,0 +1,322 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-61082c3c0daea73d-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-61082c3c0dae",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/icassp55912.2026.11460991",
+    "DOI:10.1109/icip61757.2026.11629936",
+    "DOI:10.1109/mm.2025.3589955"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 3,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "eec4d5a7e513f79ef39cdbe776e20bd672b2d2b3",
+  "raw_search_result_count": 3,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 3,
+  "provider_progress": {
+    "requested_count": 3,
+    "status_counts": {
+      "allowed": 3,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-03T04:08:58.640687+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/icassp55912.2026.11460991",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1109/icip61757.2026.11629936",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1109/mm.2025.3589955",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "HSSP: Training-Free Visual Token Pruning with Head Selection and Spatial Constraints",
+      "source_url": "https://doi.org/10.1109/icip61757.2026.11629936",
+      "year": 2026,
+      "published": "2026-09-01",
+      "venue": "International Conference on Information Photonics",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": null,
+      "identifiers": [
+        "SemanticScholar:9898258494e5da05b1b8400c38197d1e2c63e72d"
+      ],
+      "semantic_scholar_id": "9898258494e5da05b1b8400c38197d1e2c63e72d",
+      "doi": "10.1109/icip61757.2026.11629936",
+      "canonical_id": "DOI:10.1109/icip61757.2026.11629936",
+      "authors": [
+        "Yuan-Hsi Lo",
+        "H. Hung",
+        "Huei-Fang Yang"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 93,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "From TeAAL to FuseMax: Separation of Concerns for Attention Accelerator Design",
+      "source_url": "https://doi.org/10.1109/MM.2025.3589955",
+      "year": 2025,
+      "published": "2025-07-01",
+      "venue": "IEEE Micro",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": null,
+      "identifiers": [
+        "SemanticScholar:babde43f114d49ce53607db04b746413715403eb"
+      ],
+      "semantic_scholar_id": "babde43f114d49ce53607db04b746413715403eb",
+      "doi": "10.1109/MM.2025.3589955",
+      "canonical_id": "DOI:10.1109/MM.2025.3589955",
+      "authors": [
+        "Nandeeka Nayak",
+        "Toluwanimi O. Odemuyiwa",
+        "Xin-Rui Wu",
+        "M. Pellauer",
+        "J. Emer",
+        "C. Fletcher"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 520,
+        "matched_prestigious_venue": "MICRO"
+      }
+    },
+    {
+      "title": "Efficient Audio-Visual Inference Via Token Clustering And Modality Fusion",
+      "source_url": "https://doi.org/10.1109/icassp55912.2026.11460991",
+      "year": 2026,
+      "published": "2026-05-03",
+      "venue": "IEEE International Conference on Acoustics, Speech, and Signal Processing",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": null,
+      "identifiers": [
+        "SemanticScholar:f52df5546a9f90507d60534630a9328e07f25704"
+      ],
+      "semantic_scholar_id": "f52df5546a9f90507d60534630a9328e07f25704",
+      "doi": "10.1109/icassp55912.2026.11460991",
+      "canonical_id": "DOI:10.1109/icassp55912.2026.11460991",
+      "authors": [
+        "Chen-Jie Pan",
+        "Yi Zhu",
+        "Song-Kai Ning",
+        "Xiangyang Liu",
+        "Wei-Ping Zheng",
+        "Chenyou Fan"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 214,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.1109/icip61757.2026.11629936",
+      "identity_tokens": [
+        "id:DOI:10.1109/icip61757.2026.11629936",
+        "id:SemanticScholar:9898258494e5da05b1b8400c38197d1e2c63e72d",
+        "title:hssp trainingfree visual token pruning with head selection and spatial constraints",
+        "url:https://doi.org/10.1109/icip61757.2026.11629936"
+      ],
+      "record": {
+        "title": "HSSP: Training-Free Visual Token Pruning with Head Selection and Spatial Constraints",
+        "source_url": "https://doi.org/10.1109/icip61757.2026.11629936",
+        "year": 2026,
+        "published": "2026-09-01",
+        "venue": "International Conference on Information Photonics",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": null,
+        "identifiers": [
+          "SemanticScholar:9898258494e5da05b1b8400c38197d1e2c63e72d"
+        ],
+        "semantic_scholar_id": "9898258494e5da05b1b8400c38197d1e2c63e72d",
+        "doi": "10.1109/icip61757.2026.11629936",
+        "canonical_id": "DOI:10.1109/icip61757.2026.11629936",
+        "authors": [
+          "Yuan-Hsi Lo",
+          "H. Hung",
+          "Huei-Fang Yang"
+        ],
+        "priority": 101,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 101,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 93,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/mm.2025.3589955",
+      "identity_tokens": [
+        "id:DOI:10.1109/mm.2025.3589955",
+        "id:SemanticScholar:babde43f114d49ce53607db04b746413715403eb",
+        "title:from teaal to fusemax separation of concerns for attention accelerator design",
+        "url:https://doi.org/10.1109/MM.2025.3589955"
+      ],
+      "record": {
+        "title": "From TeAAL to FuseMax: Separation of Concerns for Attention Accelerator Design",
+        "source_url": "https://doi.org/10.1109/MM.2025.3589955",
+        "year": 2025,
+        "published": "2025-07-01",
+        "venue": "IEEE Micro",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": null,
+        "identifiers": [
+          "SemanticScholar:babde43f114d49ce53607db04b746413715403eb"
+        ],
+        "semantic_scholar_id": "babde43f114d49ce53607db04b746413715403eb",
+        "doi": "10.1109/MM.2025.3589955",
+        "canonical_id": "DOI:10.1109/MM.2025.3589955",
+        "authors": [
+          "Nandeeka Nayak",
+          "Toluwanimi O. Odemuyiwa",
+          "Xin-Rui Wu",
+          "M. Pellauer",
+          "J. Emer",
+          "C. Fletcher"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 10,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 520,
+          "matched_prestigious_venue": "MICRO"
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/icassp55912.2026.11460991",
+      "identity_tokens": [
+        "id:DOI:10.1109/icassp55912.2026.11460991",
+        "id:SemanticScholar:f52df5546a9f90507d60534630a9328e07f25704",
+        "title:efficient audiovisual inference via token clustering and modality fusion",
+        "url:https://doi.org/10.1109/icassp55912.2026.11460991"
+      ],
+      "record": {
+        "title": "Efficient Audio-Visual Inference Via Token Clustering And Modality Fusion",
+        "source_url": "https://doi.org/10.1109/icassp55912.2026.11460991",
+        "year": 2026,
+        "published": "2026-05-03",
+        "venue": "IEEE International Conference on Acoustics, Speech, and Signal Processing",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": null,
+        "identifiers": [
+          "SemanticScholar:f52df5546a9f90507d60534630a9328e07f25704"
+        ],
+        "semantic_scholar_id": "f52df5546a9f90507d60534630a9328e07f25704",
+        "doi": "10.1109/icassp55912.2026.11460991",
+        "canonical_id": "DOI:10.1109/icassp55912.2026.11460991",
+        "authors": [
+          "Chen-Jie Pan",
+          "Yi Zhu",
+          "Song-Kai Ning",
+          "Xiangyang Liu",
+          "Wei-Ping Zheng",
+          "Chenyou Fan"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 214,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:ebe72da8efa08f108f0317a2523caf75af9047b90a410b1b343aef7f18f0812f",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

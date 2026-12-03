@@ -1,0 +1,1107 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-480a8e939e86d5ff-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-480a8e939e86",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/iscas66217.2026.11563057",
+    "DOI:10.1109/iseda70083.2026.11751399",
+    "DOI:10.1109/mipro70003.2026.11591742",
+    "DOI:10.1117/12.3102025",
+    "DOI:10.1145/3770743.3803904",
+    "DOI:10.23919/date69613.2026.11539126",
+    "arXiv:2602.06252",
+    "arXiv:2606.13968",
+    "arXiv:2610.26040",
+    "arXiv:2611.00654",
+    "arXiv:2611.05104",
+    "arXiv:2611.09239"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 12,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "eec4d5a7e513f79ef39cdbe776e20bd672b2d2b3",
+  "raw_search_result_count": 12,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 12,
+  "provider_progress": {
+    "requested_count": 12,
+    "status_counts": {
+      "allowed": 12,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-03T04:09:06.889848+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/iscas66217.2026.11563057",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1109/iseda70083.2026.11751399",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1109/mipro70003.2026.11591742",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1117/12.3102025",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1145/3770743.3803904",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.23919/date69613.2026.11539126",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2602.06252",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2606.13968",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2610.26040",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.00654",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.05104",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.09239",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "D-Legion: A Scalable Many-Core Architecture for Accelerating Matrix Multiplication in Quantized LLMs",
+      "source_url": "https://arxiv.org/abs/2602.06252",
+      "year": 2026,
+      "published": "2026-02-05",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The performance gains obtained by large language models (LLMs) are closely linked to their substantial computational and memory requirements. Quantized LLMs offer significant advantages with extremely quantized models, motivating the development of specialized architectures to accelerate their workloads. This paper proposes D-Legion, a novel scalable many-core architecture, designed using many adaptive-precision systolic array cores, to accelerate matrix multiplication in quantized LLMs. The proposed architecture consists of a set of Legions where each Legion has a group of adaptive-precision systolic arrays. D-Legion supports multiple computation modes, including quantized sparse and dense matrix multiplications. The block structured sparsity is exploited within a fully-sparse, or partially-sparse windows. In addition, memory accesses of partial summations (psums) are spatially reduced through parallel accumulators. Furthermore, data reuse is maximized through optimized scheduling techniques by multicasting matrix tiles across the Legions. A comprehensive design space exploration is performed in terms of Legion/core granularity to determine the optimal Legion configuration. Moreover, D-Legion is evaluated on attention workloads from two BitNet models, delivering up to 8.2$\\times$ lower latency, up to 3.8$\\times$ higher memory savings, and up to 3$\\times$ higher psum memory savings compared to state-of-the-art work. D-Legion, with eight Legions and 64 total cores, achieves a peak throughput of 135.68 TOPS at a frequency of 1 GHz. A scaled version of D-Legion, with 32 Legions, is compared to Google TPUv4i, achieving up to 2.5$\\times$ lower total latency, up to 2.3$\\times$ higher total throughput, and up to 2.7$\\times$ higher total memory savings.",
+      "identifiers": [
+        "SemanticScholar:8c922175a28ba6f8da9ecd5bc8aae393b529cc91"
+      ],
+      "semantic_scholar_id": "8c922175a28ba6f8da9ecd5bc8aae393b529cc91",
+      "canonical_id": "arXiv:2602.06252",
+      "arxiv_id": "2602.06252",
+      "doi": "10.48550/arXiv.2602.06252",
+      "authors": [
+        "Ahmed J. Abd El-Maksoud",
+        "Cristian Sestito",
+        "Shiwei Wang",
+        "T. Prodromakis"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 301,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Lightweight compression and acceleration techniques for large language models in English text processing",
+      "source_url": "https://doi.org/10.1117/12.3102025",
+      "year": 2026,
+      "published": "2026-02-23",
+      "venue": "International Conference on Big Data, Computational Intelligence and Applications",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models (LLMs) have achieved strong performance in English text processing, yet their substantial computational and memory requirements limit deployment in environments where latency, hardware availability, and energy consumption must be tightly controlled. Existing compression approaches often lead to unstable accuracy degradation on linguistically complex English tasks, insufficient handling of token-level variability during quantization, and weakened semantic coherence after model distillation. To address these limitations, this study proposes an integrated lightweight framework combining an Adaptive Structural Pruning Module (ASPM), a Token-Aware Hybrid Quantization (TAHQ) strategy, and a Distillation-with-Contrastive-Alignment (DCA) mechanism. ASPM reduces structural redundancy through gradient-based salience scoring; TAHQ assigns mixed precision using entropy-guided token evaluation; and DCA maintains contextual consistency between teacher and student models. The proposed framework’s applications extend to optical data processing, where computational efficiency is critical for real-time image analysis and pattern recognition. Experiments conducted on three English datasets demonstrate that the proposed approach reduces model parameters from 310M to 182M, achieves a 2.7×±0.3× improvement in inference speed, lowers perplexity by 9.8%±1.2%, and improves classification accuracy by 3.7%±0.9% compared with standard 8-bit quantization. Robustness evaluations further show 4–8% performance gains under paraphrasing and token perturbation. These results indicate that the framework offers a practical balance between efficiency and linguistic fidelity, supporting resource-moderate deployment of LLMs for both English text applications and optical data tasks, such as real-time image processing.",
+      "identifiers": [
+        "SemanticScholar:64dfaa8f819aa7bba21e8a94f56891bb26a3f731"
+      ],
+      "semantic_scholar_id": "64dfaa8f819aa7bba21e8a94f56891bb26a3f731",
+      "doi": "10.1117/12.3102025",
+      "canonical_id": "DOI:10.1117/12.3102025",
+      "authors": [
+        "Shui Bei"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 283,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "DyNAMoE: Dynamic Reconfigurable NoC-based Accelerator for Mixture-of-Expert Models",
+      "source_url": "https://doi.org/10.23919/DATE69613.2026.11539126",
+      "year": 2026,
+      "published": "2026-04-20",
+      "venue": "Design, Automation and Test in Europe",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Our characterization of MoE execution on GPUs revealed that while GPUs can parallelize expert execution well, expert index computation and routing of MoE inputs lead to bottlenecks. This work introduces DyNAMoE, an accelerator designed to map and execute MoE layers efficiently for increased performance and energy efficiency. Specifically, DyNAMoE proposes specialized dynamically reconfigurable NoCs for routing tokens, distributing inputs and weights and reducing results at runtime for accelerating MoE layers. Our results show DyNAMoE realizing more than 40× faster latency than edge GPUs and more than 13.7× faster than statically scheduled systolic array architectures.",
+      "identifiers": [
+        "SemanticScholar:74e5ff2eae939385f0b2c74a329a5513c8197df5"
+      ],
+      "semantic_scholar_id": "74e5ff2eae939385f0b2c74a329a5513c8197df5",
+      "doi": "10.23919/DATE69613.2026.11539126",
+      "canonical_id": "DOI:10.23919/DATE69613.2026.11539126",
+      "authors": [
+        "Mohit Upadhyay",
+        "L. Peh"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 227,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "NICE: 3D-NAND-Based In-Memory-Computing with In-Situ ECC-Protection for Fault-Tolerant and Efficient LLM Inference",
+      "source_url": "https://doi.org/10.1109/ISEDA70083.2026.11751399",
+      "year": 2026,
+      "published": "2026-05-01",
+      "venue": "2026 International Symposium of Electronics Design Automation (ISEDA)",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models (LLMs) demand massive weight storage, making edge deployment challenging. 3D NAND Flash offers high density for hosting LLM weights, and analog compute-in-memory (CIM) can improve throughput by reducing data movement and enabling multi-wordline parallelism. However, analog NAND-CIM reliability is limited by raw bit error rate (RBER) and read-out variation, while conventional NAND ECC and prior CIM-oriented codes are not directly compatible with in-situ MAC pipelines. We propose NICE, an ECC-protected analog 3D NAND-CIM architecture that interleaves parity/check-bit columns along the page direction and computes syndromes in parallel with MAC outputs, enabling on-die correction without reducing CIM parallelism. On HellaSwag with Qwen3-30B-A3B (W8A4, 6-bit ADC), NICE reduces codeword FER by 66.4%/34.9% versus No-ECC/single error correction at the highest error point, improving accuracy to 62.0% from 24.7% and 51.9%. End-to-end, NICE incurs only 0.7% throughput loss versus CIM w/o ECC (7.63→7.58 tokens/s) while achieving a 4.59× speedup over a von Neumann baseline.",
+      "identifiers": [
+        "SemanticScholar:f32af29ffd83151e3a06a95ed1ff32c062338ef2"
+      ],
+      "semantic_scholar_id": "f32af29ffd83151e3a06a95ed1ff32c062338ef2",
+      "doi": "10.1109/ISEDA70083.2026.11751399",
+      "canonical_id": "DOI:10.1109/ISEDA70083.2026.11751399",
+      "authors": [
+        "Bo-Yi Fu",
+        "Wei-Kai Xu",
+        "Tong Xie",
+        "Jin Luo",
+        "Yao-Yu Tao",
+        "Meng Li"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 216,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "3D-TANoC: Thermal-Aware 3D LLM Accelerator with Hierarchical NoC and Operator-Aware Dataflow Mapping Strategy",
+      "source_url": "https://doi.org/10.1109/ISCAS66217.2026.11563057",
+      "year": 2026,
+      "published": "2026-05-24",
+      "venue": "International Symposium on Circuits and Systems",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models (LLM) have demonstrated unprecedented performance across natural language processing tasks. However, this comes at the cost of their huge model size. Three-dimensional (3D) LLM accelerators have shown potential to alleviate this challenge with highly integrated computation units and memory, yet critical challenges remain: 1) thermal wall caused by high power density, which significantly degrades chip performance; 2) imbalanced workloads between LLM operators that lead to high communication latency and limited throughput. To this end, this paper proposes 3D-TANoC, a heterogeneous 3D integrated (H3D) accelerator with hierarchical network-on-chip (NoC) for efficient LLM inference. The main contributions are: 1) a thermal-aware H3D memory-on-logic architecture with hierarchical NoC to balance the temperature distribution; 2) operator-aware dataflow mapping strategy that supports efficient communication to achieve high performance and throughput. Experiments on LLaMA and OPT inference demonstrate that the proposed accelerator achieves 13.85–14.80× higher energy efficiency and 12.90–13.71× speedup over the A800 GPU baseline.",
+      "identifiers": [
+        "SemanticScholar:b282efcfdfeebb49176a26c8b2213317e3696298"
+      ],
+      "semantic_scholar_id": "b282efcfdfeebb49176a26c8b2213317e3696298",
+      "doi": "10.1109/ISCAS66217.2026.11563057",
+      "canonical_id": "DOI:10.1109/ISCAS66217.2026.11563057",
+      "authors": [
+        "Yuan Song",
+        "Xing-Yu Xu",
+        "Dengke Liu",
+        "Zi-Han Zou",
+        "Xi-Long Kang",
+        "Hui Kou",
+        "Hao Cai",
+        "Bo Liu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 193,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Characterizing Prefill and Decode Regimes for Edge LLM Inference",
+      "source_url": "https://doi.org/10.1109/MIPRO70003.2026.11591742",
+      "year": 2026,
+      "published": "2026-05-25",
+      "venue": "International Convention on Information and Communication Technology, Electronics and Microelectronics",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models (LLMs) are increasingly deployed on edge devices to reduce latency, preserve privacy, and enable offline operation. However, edge platforms impose strict constraints on memory capacity, power consumption, and thermal dissipation, which shape inference behavior. Modern LLM inference consists of distinct execution regimes—prompt evaluation and autoregressive decoding—with different scaling and stability characteristics, yet are often assessed using aggregate performance metrics.In this work, we experimentally characterize LLM inference on representative edge hardware by isolating prefill and decode behavior under input length scaling and sustained execution. We evaluate a CPU-only Raspberry Pi 5 and a GPU-enabled NVIDIA Jetson Orin Nano using a common inference runtime and quantized LLaMA models. Our results show that increasing input length degrades both prefill and decode performance, with decode throughput decreasing as context length grows and thermal effects amplifying this degradation on CPU-only platforms. Under sustained workloads, the Jetson Orin Nano maintains stable performance and favorable energy efficiency, while the Raspberry Pi 5 exhibits throughput and efficiency degradation due to passive cooling and thermal throttling.These results underscore the importance of regime-aware evaluation and thermal considerations for practical LLM deployment on edge devices.",
+      "identifiers": [
+        "SemanticScholar:f6af39993cdddb9f30c1af508318d60ed3010807"
+      ],
+      "semantic_scholar_id": "f6af39993cdddb9f30c1af508318d60ed3010807",
+      "doi": "10.1109/MIPRO70003.2026.11591742",
+      "canonical_id": "DOI:10.1109/MIPRO70003.2026.11591742",
+      "authors": [
+        "Jonas Scheffler",
+        "S. Naumann",
+        "Florian Mohr",
+        "L. Fazlic"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 192,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "STREAM: Multi-Tier LLM Inference Middleware with Dual-Channel HPC Token Streaming",
+      "source_url": "https://arxiv.org/abs/2606.13968",
+      "year": 2026,
+      "published": "2026-06-11",
+      "venue": "Practice and Experience in Advanced Research Computing",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Researchers and practitioners working with large language models face a fragmented landscape: local models are free and private but hardware limits the model size and context windows a researcher can use; institutional HPC centers offer powerful GPU resources at no marginal cost and keep data within institutional boundaries, but operate behind firewalls and are designed for batch jobs rather than interactive use; commercial cloud APIs provide frontier-model quality on demand but impose significant cost and data retention policies unsuitable for sensitive research data. No existing system unifies all three. STREAM (Smart Tiered Routing Engine for AI Models) addresses this gap with four contributions: (1) a three-tier routing architecture combining local, HPC, and cloud inference with a local LLM-based complexity judge; (2) a dual-channel HPC streaming architecture that separates the Globus Compute control plane (authentication and job dispatch) from a WebSocket relay data plane (token delivery), enabling sub-second TTFT (0.54 s median, 21.1 × over batch mode’s 11.40 s) through institutional firewalls without VPN or firewall rule changes, with end-to-end AES-256-GCM encryption ensuring the relay operator cannot read token payloads; (3) tier-aware context summarization that prevents long conversations from forcing simple queries onto expensive tiers; and (4) an HPC-as-API proxy mode that exposes HPC inference as an OpenAI-compatible endpoint callable from any standard client with no HPC expertise, a deployment pattern made practical only by the sub-second TTFT of contribution (2). Llama 3.2 3B achieves 85.1% free-tier retention on a 1,200-query benchmark spanning ten domains. Measured TTFT: 0.26 s local, 0.54 s HPC (relay), 1.68 s cloud.",
+      "identifiers": [
+        "SemanticScholar:862c3c3f3a2bd0a2c489ceeea1f0821d9e6bb57e"
+      ],
+      "semantic_scholar_id": "862c3c3f3a2bd0a2c489ceeea1f0821d9e6bb57e",
+      "canonical_id": "arXiv:2606.13968",
+      "arxiv_id": "2606.13968",
+      "doi": "10.1145/3785462.3815847",
+      "authors": [
+        "A. Nassar",
+        "S. Mohr",
+        "L. Apanasevich",
+        "H. Sharma"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 175,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "KL-MoE: A Hierarchical MoE Pruning Framework Exploiting KL Divergence",
+      "source_url": "https://doi.org/10.1145/3770743.3803904",
+      "year": 2026,
+      "published": "2026-07-26",
+      "venue": "Design Automation Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Mixture of Experts (MoE) improves LLM expressiveness without proportional compute, yet its large parameter footprint hinders deployment in storage- and latency-constrained environments. Existing pruning methods attempt to reduce redundancy but often suffer severe accuracy loss at high pruning ratios due to limited pruning metrics. To tackle this challenge, we propose KL-MoE, a hierarchical pruning framework based on KL divergence scoring mechanism. KL-MoE first clusters experts by the similarity of experts. Then we develop a KL-based Scoring mechanism to retain the most representative expert within each cluster by jointly capturing the local and global functionality. In addition, we introduce the Linear Restore strategy, a lightweight mapping strategy that refines the outputs of the pruned MoE layer to approximate the original layer, thus recovering the accuracy of the pruned models. Extensive experiments across multiple models and tasks demonstrate that KL-MoE yields average gains of 12.89%, 7.24% and 6.14% over state-of-the-art methods O-Prune, MoE-I2 and HC-SMoE, respectively, while delivering a 1.31× inference speedup. Our code is available at https://anonymous.4open.science/r/KL-MoE-a.",
+      "identifiers": [
+        "SemanticScholar:4bc0c572e2fd1ba46a49e1ae939d8a7736ee96cb"
+      ],
+      "semantic_scholar_id": "4bc0c572e2fd1ba46a49e1ae939d8a7736ee96cb",
+      "doi": "10.1145/3770743.3803904",
+      "canonical_id": "DOI:10.1145/3770743.3803904",
+      "authors": [
+        "Ze-Yu Zhu",
+        "Gang Li",
+        "Min-Nan Pei",
+        "Zi-Tao Mo",
+        "Pei-Hua Ni",
+        "Pei-Song Wang",
+        "Tie-Long Liu",
+        "Jian Cheng"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 130,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Balance-Aware Pivot Selection for Parallel Diffusion LLM Decoding",
+      "source_url": "https://arxiv.org/abs/2610.26040",
+      "year": 2026,
+      "published": "2026-10-19",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Diffusion language models enable parallel token generation, offering a promising alternative to sequential autoregressive decoding. Existing acceleration methods use predictive confidence to enable parallel token commitment while preserving generation quality. However, confidence-based selection prioritizes reliable token predictions without explicitly considering how token positions shape the remaining decoding schedule. Moreover, such ordering does not always reflect inter-token dependencies, suggesting that confidence need not be the sole criterion for token selection. Motivated by this limitation, we propose Balance-Aware Pivot Decoding (BPD), which favors central pivots within contiguous masked intervals and decodes the selected positions in parallel. Balanced pivots yield logarithmic decoding depth in the interval length. Our practical method accounts for model uncertainty by combining confidence-based prefilling with confidence-thresholded center selection. We evaluate the resulting quality-efficiency tradeoff on LLaDA and Dream across five mathematical reasoning, code generation, and instruction-following benchmarks. Our implementation is available at: https://anonymous.4open.science/r/DLM_random_pivot-EE62/",
+      "identifiers": [
+        "SemanticScholar:7bb2ba54cf3e0d14998698bc3256a4236be35b04"
+      ],
+      "semantic_scholar_id": "7bb2ba54cf3e0d14998698bc3256a4236be35b04",
+      "canonical_id": "arXiv:2610.26040",
+      "arxiv_id": "2610.26040",
+      "authors": [
+        "Ye-Jin Lee",
+        "Hyundong Jin",
+        "Yo-Sub Han"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 45,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "GateTrim: Adaptive-Rank Quantization for Large Language Models",
+      "source_url": "https://arxiv.org/abs/2611.00654",
+      "year": 2026,
+      "published": "2026-10-31",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "We introduce GateTrim, an adaptive-rank post-training quantization method for large language models that learns matrix-specific ranks through gate optimization and threshold-based rank selection. GateTrim standardizes the low-rank factors of a quantized low-rank--residual representation, learns a separate gate vector for each target weight matrix, and uses a shared threshold to automatically determine its retained rank. The resulting ranks can differ across matrices, and the compact quantized representations are subsequently reconstructed. We evaluate GateTrim under W4A8 on Qwen3-4B/8B/14B, Llama-3.2-3B-Instruct, and Llama-3.1-8B-Instruct. Across all five models, we observe a counterintuitive finding: increasing the threshold from $\\tau=0.3$ to $\\tau=0.7$ reduces the mean retained rank by 46.60%--67.89% while simultaneously lowering WikiText-2 perplexity by 0.59%--5.17%. Threshold 0.7 achieves the lowest mean retained rank and final perplexity among the three tested thresholds, 0.3, 0.5, and 0.7, and reduces measured target-export size by 1.50%--4.25% relative to 0.3. GateTrim uses an $8\\times512$-token fitting pool and a separate development pool of the same size. Its Qwen3-4B/8B/14B perplexities at $\\tau=0.7$ are numerically below TwinQuant's published W4A8 values, reported with a $128\\times2048$-token calibration pool, in a cross-study comparison. On Qwen3-8B, the threshold-0.7 configuration already has the lowest perplexity before reconstruction under both tested initialization seeds; reconstruction improves it further without increasing retained rank or export size.",
+      "identifiers": [
+        "SemanticScholar:b694966da69845539c90f408632bb335be588dbe"
+      ],
+      "semantic_scholar_id": "b694966da69845539c90f408632bb335be588dbe",
+      "canonical_id": "arXiv:2611.00654",
+      "arxiv_id": "2611.00654",
+      "authors": [
+        "Hong-Wei Ren",
+        "Jin-Cheng Ren",
+        "Yu-Chuan Zhou",
+        "Jing-Chun Ling"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 33,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Workload-Static Optical Circuit Switching For Scalable LLM Inference Decode",
+      "source_url": "https://arxiv.org/abs/2611.05104",
+      "year": 2026,
+      "published": "2026-11-03",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "LLM inference decode executes fine-grained collectives whose latency directly limits per-user interactivity, yet scale-up fabrics are still built from electronic packet switches designed for training. We observe that, for a given model deployment and parallelization, the communication structure of decode is fixed, and propose workload-static optical circuit switching (OCS): circuits are configured once per deployment, co-designed with model parallelism and with topology-aware collective schedules that turn spare accelerator ports into fewer communication phases or higher bandwidth. We evaluate this design with GXNET, a graph-based workload emulator coupled to analytical and flit-level network models grounded in hardware measurements. In a 576-accelerator scale-up domain serving 5T-parameter MoE models with up to 5M tokens of context, all-OCS fabrics improve interactivity by up to 65% and energy efficiency by up to 119% over 4:1 oversubscribed packet-switched fabrics.",
+      "identifiers": [
+        "SemanticScholar:c83d517d076f47941a7404ea36d05267aa8cee5f"
+      ],
+      "semantic_scholar_id": "c83d517d076f47941a7404ea36d05267aa8cee5f",
+      "canonical_id": "arXiv:2611.05104",
+      "arxiv_id": "2611.05104",
+      "authors": [
+        "Maximilian Thürmer",
+        "Nicolas Scotto di Perto",
+        "Eloise Stein",
+        "Natanijel Vasic",
+        "Mikaeil Bagherli",
+        "Zhen-Guo Wu",
+        "Benjamin Klenk",
+        "H. Fröning",
+        "Johannes Feldmann"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 30,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "DUET: Dual-Sparse Inference for Block Diffusion Language Models",
+      "source_url": "https://arxiv.org/abs/2611.09239",
+      "year": 2026,
+      "published": "2026-11-06",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Diffusion language models (DLMs) enable parallel token generation through iterative denoising, yet their inference remains costly due to repeated attention over a growing historical prefix and repeated processing of the entire current generation block. Historical attention becomes increasingly expensive as generation progresses, while all current-block positions are propagated through the Transformer at every denoising step even though only a small fraction are typically resolved at that step. In this paper, we introduce Duet, a training-free dual-sparse inference framework that addresses these challenges through prefix Key-Value (KV) sparsity and early query sparsity, respectively. Specifically, Duet exploits the concentration and cross-step stability of historical attention within each generation block to construct a compact historical KV subset that is reused across denoising steps. For query sparsity, Duet predicts update positions from shallow representations and propagates only the corresponding queries through the suffix Transformer layers, avoiding deep computation at positions unlikely to be updated in the current step. Experiments show that Duet maintains competitive accuracy while achieving 1.34$\\times$/2.83$\\times$ end-to-end/per-step speedups on LLaDA2.1-mini and 2.41$\\times$/4.72$\\times$ on SDAR-8B-Chat-b32 at a 32K context length.",
+      "identifiers": [
+        "SemanticScholar:4543dcaa9b7bddd8c24d73126da6295a0d10a796"
+      ],
+      "semantic_scholar_id": "4543dcaa9b7bddd8c24d73126da6295a0d10a796",
+      "canonical_id": "arXiv:2611.09239",
+      "arxiv_id": "2611.09239",
+      "authors": [
+        "Si-Yuan Yan",
+        "Shen-Hua Gu",
+        "Xiao-Xing Ma",
+        "Chun Cao",
+        "Jing-Wei Xu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 27,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2602.06252",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2602.06252",
+        "id:SemanticScholar:8c922175a28ba6f8da9ecd5bc8aae393b529cc91",
+        "id:arXiv:2602.06252",
+        "title:dlegion a scalable manycore architecture for accelerating matrix multiplication in quantized llms",
+        "url:https://arxiv.org/abs/2602.06252"
+      ],
+      "record": {
+        "title": "D-Legion: A Scalable Many-Core Architecture for Accelerating Matrix Multiplication in Quantized LLMs",
+        "source_url": "https://arxiv.org/abs/2602.06252",
+        "year": 2026,
+        "published": "2026-02-05",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "The performance gains obtained by large language models (LLMs) are closely linked to their substantial computational and memory requirements. Quantized LLMs offer significant advantages with extremely quantized models, motivating the development of specialized architectures to accelerate their workloads. This paper proposes D-Legion, a novel scalable many-core architecture, designed using many adaptive-precision systolic array cores, to accelerate matrix multiplication in quantized LLMs. The proposed architecture consists of a set of Legions where each Legion has a group of adaptive-precision systolic arrays. D-Legion supports multiple computation modes, including quantized sparse and dense matrix multiplications. The block structured sparsity is exploited within a fully-sparse, or partially-sparse windows. In addition, memory accesses of partial summations (psums) are spatially reduced through parallel accumulators. Furthermore, data reuse is maximized through optimized scheduling techniques by multicasting matrix tiles across the Legions. A comprehensive design space exploration is performed in terms of Legion/core granularity to determine the optimal Legion configuration. Moreover, D-Legion is evaluated on attention workloads from two BitNet models, delivering up to 8.2$\\times$ lower latency, up to 3.8$\\times$ higher memory savings, and up to 3$\\times$ higher psum memory savings compared to state-of-the-art work. D-Legion, with eight Legions and 64 total cores, achieves a peak throughput of 135.68 TOPS at a frequency of 1 GHz. A scaled version of D-Legion, with 32 Legions, is compared to Google TPUv4i, achieving up to 2.5$\\times$ lower total latency, up to 2.3$\\times$ higher total throughput, and up to 2.7$\\times$ higher total memory savings.",
+        "identifiers": [
+          "SemanticScholar:8c922175a28ba6f8da9ecd5bc8aae393b529cc91"
+        ],
+        "semantic_scholar_id": "8c922175a28ba6f8da9ecd5bc8aae393b529cc91",
+        "canonical_id": "arXiv:2602.06252",
+        "arxiv_id": "2602.06252",
+        "doi": "10.48550/arXiv.2602.06252",
+        "authors": [
+          "Ahmed J. Abd El-Maksoud",
+          "Cristian Sestito",
+          "Shiwei Wang",
+          "T. Prodromakis"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 301,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1117/12.3102025",
+      "identity_tokens": [
+        "id:DOI:10.1117/12.3102025",
+        "id:SemanticScholar:64dfaa8f819aa7bba21e8a94f56891bb26a3f731",
+        "title:lightweight compression and acceleration techniques for large language models in english text processing",
+        "url:https://doi.org/10.1117/12.3102025"
+      ],
+      "record": {
+        "title": "Lightweight compression and acceleration techniques for large language models in English text processing",
+        "source_url": "https://doi.org/10.1117/12.3102025",
+        "year": 2026,
+        "published": "2026-02-23",
+        "venue": "International Conference on Big Data, Computational Intelligence and Applications",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large language models (LLMs) have achieved strong performance in English text processing, yet their substantial computational and memory requirements limit deployment in environments where latency, hardware availability, and energy consumption must be tightly controlled. Existing compression approaches often lead to unstable accuracy degradation on linguistically complex English tasks, insufficient handling of token-level variability during quantization, and weakened semantic coherence after model distillation. To address these limitations, this study proposes an integrated lightweight framework combining an Adaptive Structural Pruning Module (ASPM), a Token-Aware Hybrid Quantization (TAHQ) strategy, and a Distillation-with-Contrastive-Alignment (DCA) mechanism. ASPM reduces structural redundancy through gradient-based salience scoring; TAHQ assigns mixed precision using entropy-guided token evaluation; and DCA maintains contextual consistency between teacher and student models. The proposed framework’s applications extend to optical data processing, where computational efficiency is critical for real-time image analysis and pattern recognition. Experiments conducted on three English datasets demonstrate that the proposed approach reduces model parameters from 310M to 182M, achieves a 2.7×±0.3× improvement in inference speed, lowers perplexity by 9.8%±1.2%, and improves classification accuracy by 3.7%±0.9% compared with standard 8-bit quantization. Robustness evaluations further show 4–8% performance gains under paraphrasing and token perturbation. These results indicate that the framework offers a practical balance between efficiency and linguistic fidelity, supporting resource-moderate deployment of LLMs for both English text applications and optical data tasks, such as real-time image processing.",
+        "identifiers": [
+          "SemanticScholar:64dfaa8f819aa7bba21e8a94f56891bb26a3f731"
+        ],
+        "semantic_scholar_id": "64dfaa8f819aa7bba21e8a94f56891bb26a3f731",
+        "doi": "10.1117/12.3102025",
+        "canonical_id": "DOI:10.1117/12.3102025",
+        "authors": [
+          "Shui Bei"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 283,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.23919/date69613.2026.11539126",
+      "identity_tokens": [
+        "id:DOI:10.23919/date69613.2026.11539126",
+        "id:SemanticScholar:74e5ff2eae939385f0b2c74a329a5513c8197df5",
+        "title:dynamoe dynamic reconfigurable nocbased accelerator for mixtureofexpert models",
+        "url:https://doi.org/10.23919/DATE69613.2026.11539126"
+      ],
+      "record": {
+        "title": "DyNAMoE: Dynamic Reconfigurable NoC-based Accelerator for Mixture-of-Expert Models",
+        "source_url": "https://doi.org/10.23919/DATE69613.2026.11539126",
+        "year": 2026,
+        "published": "2026-04-20",
+        "venue": "Design, Automation and Test in Europe",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Our characterization of MoE execution on GPUs revealed that while GPUs can parallelize expert execution well, expert index computation and routing of MoE inputs lead to bottlenecks. This work introduces DyNAMoE, an accelerator designed to map and execute MoE layers efficiently for increased performance and energy efficiency. Specifically, DyNAMoE proposes specialized dynamically reconfigurable NoCs for routing tokens, distributing inputs and weights and reducing results at runtime for accelerating MoE layers. Our results show DyNAMoE realizing more than 40× faster latency than edge GPUs and more than 13.7× faster than statically scheduled systolic array architectures.",
+        "identifiers": [
+          "SemanticScholar:74e5ff2eae939385f0b2c74a329a5513c8197df5"
+        ],
+        "semantic_scholar_id": "74e5ff2eae939385f0b2c74a329a5513c8197df5",
+        "doi": "10.23919/DATE69613.2026.11539126",
+        "canonical_id": "DOI:10.23919/DATE69613.2026.11539126",
+        "authors": [
+          "Mohit Upadhyay",
+          "L. Peh"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 227,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/iseda70083.2026.11751399",
+      "identity_tokens": [
+        "id:DOI:10.1109/iseda70083.2026.11751399",
+        "id:SemanticScholar:f32af29ffd83151e3a06a95ed1ff32c062338ef2",
+        "title:nice 3dnandbased inmemorycomputing with insitu eccprotection for faulttolerant and efficient llm inference",
+        "url:https://doi.org/10.1109/ISEDA70083.2026.11751399"
+      ],
+      "record": {
+        "title": "NICE: 3D-NAND-Based In-Memory-Computing with In-Situ ECC-Protection for Fault-Tolerant and Efficient LLM Inference",
+        "source_url": "https://doi.org/10.1109/ISEDA70083.2026.11751399",
+        "year": 2026,
+        "published": "2026-05-01",
+        "venue": "2026 International Symposium of Electronics Design Automation (ISEDA)",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large language models (LLMs) demand massive weight storage, making edge deployment challenging. 3D NAND Flash offers high density for hosting LLM weights, and analog compute-in-memory (CIM) can improve throughput by reducing data movement and enabling multi-wordline parallelism. However, analog NAND-CIM reliability is limited by raw bit error rate (RBER) and read-out variation, while conventional NAND ECC and prior CIM-oriented codes are not directly compatible with in-situ MAC pipelines. We propose NICE, an ECC-protected analog 3D NAND-CIM architecture that interleaves parity/check-bit columns along the page direction and computes syndromes in parallel with MAC outputs, enabling on-die correction without reducing CIM parallelism. On HellaSwag with Qwen3-30B-A3B (W8A4, 6-bit ADC), NICE reduces codeword FER by 66.4%/34.9% versus No-ECC/single error correction at the highest error point, improving accuracy to 62.0% from 24.7% and 51.9%. End-to-end, NICE incurs only 0.7% throughput loss versus CIM w/o ECC (7.63→7.58 tokens/s) while achieving a 4.59× speedup over a von Neumann baseline.",
+        "identifiers": [
+          "SemanticScholar:f32af29ffd83151e3a06a95ed1ff32c062338ef2"
+        ],
+        "semantic_scholar_id": "f32af29ffd83151e3a06a95ed1ff32c062338ef2",
+        "doi": "10.1109/ISEDA70083.2026.11751399",
+        "canonical_id": "DOI:10.1109/ISEDA70083.2026.11751399",
+        "authors": [
+          "Bo-Yi Fu",
+          "Wei-Kai Xu",
+          "Tong Xie",
+          "Jin Luo",
+          "Yao-Yu Tao",
+          "Meng Li"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 216,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/iscas66217.2026.11563057",
+      "identity_tokens": [
+        "id:DOI:10.1109/iscas66217.2026.11563057",
+        "id:SemanticScholar:b282efcfdfeebb49176a26c8b2213317e3696298",
+        "title:3dtanoc thermalaware 3d llm accelerator with hierarchical noc and operatoraware dataflow mapping strategy",
+        "url:https://doi.org/10.1109/ISCAS66217.2026.11563057"
+      ],
+      "record": {
+        "title": "3D-TANoC: Thermal-Aware 3D LLM Accelerator with Hierarchical NoC and Operator-Aware Dataflow Mapping Strategy",
+        "source_url": "https://doi.org/10.1109/ISCAS66217.2026.11563057",
+        "year": 2026,
+        "published": "2026-05-24",
+        "venue": "International Symposium on Circuits and Systems",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large language models (LLM) have demonstrated unprecedented performance across natural language processing tasks. However, this comes at the cost of their huge model size. Three-dimensional (3D) LLM accelerators have shown potential to alleviate this challenge with highly integrated computation units and memory, yet critical challenges remain: 1) thermal wall caused by high power density, which significantly degrades chip performance; 2) imbalanced workloads between LLM operators that lead to high communication latency and limited throughput. To this end, this paper proposes 3D-TANoC, a heterogeneous 3D integrated (H3D) accelerator with hierarchical network-on-chip (NoC) for efficient LLM inference. The main contributions are: 1) a thermal-aware H3D memory-on-logic architecture with hierarchical NoC to balance the temperature distribution; 2) operator-aware dataflow mapping strategy that supports efficient communication to achieve high performance and throughput. Experiments on LLaMA and OPT inference demonstrate that the proposed accelerator achieves 13.85–14.80× higher energy efficiency and 12.90–13.71× speedup over the A800 GPU baseline.",
+        "identifiers": [
+          "SemanticScholar:b282efcfdfeebb49176a26c8b2213317e3696298"
+        ],
+        "semantic_scholar_id": "b282efcfdfeebb49176a26c8b2213317e3696298",
+        "doi": "10.1109/ISCAS66217.2026.11563057",
+        "canonical_id": "DOI:10.1109/ISCAS66217.2026.11563057",
+        "authors": [
+          "Yuan Song",
+          "Xing-Yu Xu",
+          "Dengke Liu",
+          "Zi-Han Zou",
+          "Xi-Long Kang",
+          "Hui Kou",
+          "Hao Cai",
+          "Bo Liu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 193,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/mipro70003.2026.11591742",
+      "identity_tokens": [
+        "id:DOI:10.1109/mipro70003.2026.11591742",
+        "id:SemanticScholar:f6af39993cdddb9f30c1af508318d60ed3010807",
+        "title:characterizing prefill and decode regimes for edge llm inference",
+        "url:https://doi.org/10.1109/MIPRO70003.2026.11591742"
+      ],
+      "record": {
+        "title": "Characterizing Prefill and Decode Regimes for Edge LLM Inference",
+        "source_url": "https://doi.org/10.1109/MIPRO70003.2026.11591742",
+        "year": 2026,
+        "published": "2026-05-25",
+        "venue": "International Convention on Information and Communication Technology, Electronics and Microelectronics",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large language models (LLMs) are increasingly deployed on edge devices to reduce latency, preserve privacy, and enable offline operation. However, edge platforms impose strict constraints on memory capacity, power consumption, and thermal dissipation, which shape inference behavior. Modern LLM inference consists of distinct execution regimes—prompt evaluation and autoregressive decoding—with different scaling and stability characteristics, yet are often assessed using aggregate performance metrics.In this work, we experimentally characterize LLM inference on representative edge hardware by isolating prefill and decode behavior under input length scaling and sustained execution. We evaluate a CPU-only Raspberry Pi 5 and a GPU-enabled NVIDIA Jetson Orin Nano using a common inference runtime and quantized LLaMA models. Our results show that increasing input length degrades both prefill and decode performance, with decode throughput decreasing as context length grows and thermal effects amplifying this degradation on CPU-only platforms. Under sustained workloads, the Jetson Orin Nano maintains stable performance and favorable energy efficiency, while the Raspberry Pi 5 exhibits throughput and efficiency degradation due to passive cooling and thermal throttling.These results underscore the importance of regime-aware evaluation and thermal considerations for practical LLM deployment on edge devices.",
+        "identifiers": [
+          "SemanticScholar:f6af39993cdddb9f30c1af508318d60ed3010807"
+        ],
+        "semantic_scholar_id": "f6af39993cdddb9f30c1af508318d60ed3010807",
+        "doi": "10.1109/MIPRO70003.2026.11591742",
+        "canonical_id": "DOI:10.1109/MIPRO70003.2026.11591742",
+        "authors": [
+          "Jonas Scheffler",
+          "S. Naumann",
+          "Florian Mohr",
+          "L. Fazlic"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 192,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2606.13968",
+      "identity_tokens": [
+        "id:DOI:10.1145/3785462.3815847",
+        "id:SemanticScholar:862c3c3f3a2bd0a2c489ceeea1f0821d9e6bb57e",
+        "id:arXiv:2606.13968",
+        "title:stream multitier llm inference middleware with dualchannel hpc token streaming",
+        "url:https://arxiv.org/abs/2606.13968"
+      ],
+      "record": {
+        "title": "STREAM: Multi-Tier LLM Inference Middleware with Dual-Channel HPC Token Streaming",
+        "source_url": "https://arxiv.org/abs/2606.13968",
+        "year": 2026,
+        "published": "2026-06-11",
+        "venue": "Practice and Experience in Advanced Research Computing",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Researchers and practitioners working with large language models face a fragmented landscape: local models are free and private but hardware limits the model size and context windows a researcher can use; institutional HPC centers offer powerful GPU resources at no marginal cost and keep data within institutional boundaries, but operate behind firewalls and are designed for batch jobs rather than interactive use; commercial cloud APIs provide frontier-model quality on demand but impose significant cost and data retention policies unsuitable for sensitive research data. No existing system unifies all three. STREAM (Smart Tiered Routing Engine for AI Models) addresses this gap with four contributions: (1) a three-tier routing architecture combining local, HPC, and cloud inference with a local LLM-based complexity judge; (2) a dual-channel HPC streaming architecture that separates the Globus Compute control plane (authentication and job dispatch) from a WebSocket relay data plane (token delivery), enabling sub-second TTFT (0.54 s median, 21.1 × over batch mode’s 11.40 s) through institutional firewalls without VPN or firewall rule changes, with end-to-end AES-256-GCM encryption ensuring the relay operator cannot read token payloads; (3) tier-aware context summarization that prevents long conversations from forcing simple queries onto expensive tiers; and (4) an HPC-as-API proxy mode that exposes HPC inference as an OpenAI-compatible endpoint callable from any standard client with no HPC expertise, a deployment pattern made practical only by the sub-second TTFT of contribution (2). Llama 3.2 3B achieves 85.1% free-tier retention on a 1,200-query benchmark spanning ten domains. Measured TTFT: 0.26 s local, 0.54 s HPC (relay), 1.68 s cloud.",
+        "identifiers": [
+          "SemanticScholar:862c3c3f3a2bd0a2c489ceeea1f0821d9e6bb57e"
+        ],
+        "semantic_scholar_id": "862c3c3f3a2bd0a2c489ceeea1f0821d9e6bb57e",
+        "canonical_id": "arXiv:2606.13968",
+        "arxiv_id": "2606.13968",
+        "doi": "10.1145/3785462.3815847",
+        "authors": [
+          "A. Nassar",
+          "S. Mohr",
+          "L. Apanasevich",
+          "H. Sharma"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 175,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1145/3770743.3803904",
+      "identity_tokens": [
+        "id:DOI:10.1145/3770743.3803904",
+        "id:SemanticScholar:4bc0c572e2fd1ba46a49e1ae939d8a7736ee96cb",
+        "title:klmoe a hierarchical moe pruning framework exploiting kl divergence",
+        "url:https://doi.org/10.1145/3770743.3803904"
+      ],
+      "record": {
+        "title": "KL-MoE: A Hierarchical MoE Pruning Framework Exploiting KL Divergence",
+        "source_url": "https://doi.org/10.1145/3770743.3803904",
+        "year": 2026,
+        "published": "2026-07-26",
+        "venue": "Design Automation Conference",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Mixture of Experts (MoE) improves LLM expressiveness without proportional compute, yet its large parameter footprint hinders deployment in storage- and latency-constrained environments. Existing pruning methods attempt to reduce redundancy but often suffer severe accuracy loss at high pruning ratios due to limited pruning metrics. To tackle this challenge, we propose KL-MoE, a hierarchical pruning framework based on KL divergence scoring mechanism. KL-MoE first clusters experts by the similarity of experts. Then we develop a KL-based Scoring mechanism to retain the most representative expert within each cluster by jointly capturing the local and global functionality. In addition, we introduce the Linear Restore strategy, a lightweight mapping strategy that refines the outputs of the pruned MoE layer to approximate the original layer, thus recovering the accuracy of the pruned models. Extensive experiments across multiple models and tasks demonstrate that KL-MoE yields average gains of 12.89%, 7.24% and 6.14% over state-of-the-art methods O-Prune, MoE-I2 and HC-SMoE, respectively, while delivering a 1.31× inference speedup. Our code is available at https://anonymous.4open.science/r/KL-MoE-a.",
+        "identifiers": [
+          "SemanticScholar:4bc0c572e2fd1ba46a49e1ae939d8a7736ee96cb"
+        ],
+        "semantic_scholar_id": "4bc0c572e2fd1ba46a49e1ae939d8a7736ee96cb",
+        "doi": "10.1145/3770743.3803904",
+        "canonical_id": "DOI:10.1145/3770743.3803904",
+        "authors": [
+          "Ze-Yu Zhu",
+          "Gang Li",
+          "Min-Nan Pei",
+          "Zi-Tao Mo",
+          "Pei-Hua Ni",
+          "Pei-Song Wang",
+          "Tie-Long Liu",
+          "Jian Cheng"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 130,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2610.26040",
+      "identity_tokens": [
+        "id:SemanticScholar:7bb2ba54cf3e0d14998698bc3256a4236be35b04",
+        "id:arXiv:2610.26040",
+        "title:balanceaware pivot selection for parallel diffusion llm decoding",
+        "url:https://arxiv.org/abs/2610.26040"
+      ],
+      "record": {
+        "title": "Balance-Aware Pivot Selection for Parallel Diffusion LLM Decoding",
+        "source_url": "https://arxiv.org/abs/2610.26040",
+        "year": 2026,
+        "published": "2026-10-19",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Diffusion language models enable parallel token generation, offering a promising alternative to sequential autoregressive decoding. Existing acceleration methods use predictive confidence to enable parallel token commitment while preserving generation quality. However, confidence-based selection prioritizes reliable token predictions without explicitly considering how token positions shape the remaining decoding schedule. Moreover, such ordering does not always reflect inter-token dependencies, suggesting that confidence need not be the sole criterion for token selection. Motivated by this limitation, we propose Balance-Aware Pivot Decoding (BPD), which favors central pivots within contiguous masked intervals and decodes the selected positions in parallel. Balanced pivots yield logarithmic decoding depth in the interval length. Our practical method accounts for model uncertainty by combining confidence-based prefilling with confidence-thresholded center selection. We evaluate the resulting quality-efficiency tradeoff on LLaDA and Dream across five mathematical reasoning, code generation, and instruction-following benchmarks. Our implementation is available at: https://anonymous.4open.science/r/DLM_random_pivot-EE62/",
+        "identifiers": [
+          "SemanticScholar:7bb2ba54cf3e0d14998698bc3256a4236be35b04"
+        ],
+        "semantic_scholar_id": "7bb2ba54cf3e0d14998698bc3256a4236be35b04",
+        "canonical_id": "arXiv:2610.26040",
+        "arxiv_id": "2610.26040",
+        "authors": [
+          "Ye-Jin Lee",
+          "Hyundong Jin",
+          "Yo-Sub Han"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 45,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.00654",
+      "identity_tokens": [
+        "id:SemanticScholar:b694966da69845539c90f408632bb335be588dbe",
+        "id:arXiv:2611.00654",
+        "title:gatetrim adaptiverank quantization for large language models",
+        "url:https://arxiv.org/abs/2611.00654"
+      ],
+      "record": {
+        "title": "GateTrim: Adaptive-Rank Quantization for Large Language Models",
+        "source_url": "https://arxiv.org/abs/2611.00654",
+        "year": 2026,
+        "published": "2026-10-31",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "We introduce GateTrim, an adaptive-rank post-training quantization method for large language models that learns matrix-specific ranks through gate optimization and threshold-based rank selection. GateTrim standardizes the low-rank factors of a quantized low-rank--residual representation, learns a separate gate vector for each target weight matrix, and uses a shared threshold to automatically determine its retained rank. The resulting ranks can differ across matrices, and the compact quantized representations are subsequently reconstructed. We evaluate GateTrim under W4A8 on Qwen3-4B/8B/14B, Llama-3.2-3B-Instruct, and Llama-3.1-8B-Instruct. Across all five models, we observe a counterintuitive finding: increasing the threshold from $\\tau=0.3$ to $\\tau=0.7$ reduces the mean retained rank by 46.60%--67.89% while simultaneously lowering WikiText-2 perplexity by 0.59%--5.17%. Threshold 0.7 achieves the lowest mean retained rank and final perplexity among the three tested thresholds, 0.3, 0.5, and 0.7, and reduces measured target-export size by 1.50%--4.25% relative to 0.3. GateTrim uses an $8\\times512$-token fitting pool and a separate development pool of the same size. Its Qwen3-4B/8B/14B perplexities at $\\tau=0.7$ are numerically below TwinQuant's published W4A8 values, reported with a $128\\times2048$-token calibration pool, in a cross-study comparison. On Qwen3-8B, the threshold-0.7 configuration already has the lowest perplexity before reconstruction under both tested initialization seeds; reconstruction improves it further without increasing retained rank or export size.",
+        "identifiers": [
+          "SemanticScholar:b694966da69845539c90f408632bb335be588dbe"
+        ],
+        "semantic_scholar_id": "b694966da69845539c90f408632bb335be588dbe",
+        "canonical_id": "arXiv:2611.00654",
+        "arxiv_id": "2611.00654",
+        "authors": [
+          "Hong-Wei Ren",
+          "Jin-Cheng Ren",
+          "Yu-Chuan Zhou",
+          "Jing-Chun Ling"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 33,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.05104",
+      "identity_tokens": [
+        "id:SemanticScholar:c83d517d076f47941a7404ea36d05267aa8cee5f",
+        "id:arXiv:2611.05104",
+        "title:workloadstatic optical circuit switching for scalable llm inference decode",
+        "url:https://arxiv.org/abs/2611.05104"
+      ],
+      "record": {
+        "title": "Workload-Static Optical Circuit Switching For Scalable LLM Inference Decode",
+        "source_url": "https://arxiv.org/abs/2611.05104",
+        "year": 2026,
+        "published": "2026-11-03",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "LLM inference decode executes fine-grained collectives whose latency directly limits per-user interactivity, yet scale-up fabrics are still built from electronic packet switches designed for training. We observe that, for a given model deployment and parallelization, the communication structure of decode is fixed, and propose workload-static optical circuit switching (OCS): circuits are configured once per deployment, co-designed with model parallelism and with topology-aware collective schedules that turn spare accelerator ports into fewer communication phases or higher bandwidth. We evaluate this design with GXNET, a graph-based workload emulator coupled to analytical and flit-level network models grounded in hardware measurements. In a 576-accelerator scale-up domain serving 5T-parameter MoE models with up to 5M tokens of context, all-OCS fabrics improve interactivity by up to 65% and energy efficiency by up to 119% over 4:1 oversubscribed packet-switched fabrics.",
+        "identifiers": [
+          "SemanticScholar:c83d517d076f47941a7404ea36d05267aa8cee5f"
+        ],
+        "semantic_scholar_id": "c83d517d076f47941a7404ea36d05267aa8cee5f",
+        "canonical_id": "arXiv:2611.05104",
+        "arxiv_id": "2611.05104",
+        "authors": [
+          "Maximilian Thürmer",
+          "Nicolas Scotto di Perto",
+          "Eloise Stein",
+          "Natanijel Vasic",
+          "Mikaeil Bagherli",
+          "Zhen-Guo Wu",
+          "Benjamin Klenk",
+          "H. Fröning",
+          "Johannes Feldmann"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 30,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.09239",
+      "identity_tokens": [
+        "id:SemanticScholar:4543dcaa9b7bddd8c24d73126da6295a0d10a796",
+        "id:arXiv:2611.09239",
+        "title:duet dualsparse inference for block diffusion language models",
+        "url:https://arxiv.org/abs/2611.09239"
+      ],
+      "record": {
+        "title": "DUET: Dual-Sparse Inference for Block Diffusion Language Models",
+        "source_url": "https://arxiv.org/abs/2611.09239",
+        "year": 2026,
+        "published": "2026-11-06",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Diffusion language models (DLMs) enable parallel token generation through iterative denoising, yet their inference remains costly due to repeated attention over a growing historical prefix and repeated processing of the entire current generation block. Historical attention becomes increasingly expensive as generation progresses, while all current-block positions are propagated through the Transformer at every denoising step even though only a small fraction are typically resolved at that step. In this paper, we introduce Duet, a training-free dual-sparse inference framework that addresses these challenges through prefix Key-Value (KV) sparsity and early query sparsity, respectively. Specifically, Duet exploits the concentration and cross-step stability of historical attention within each generation block to construct a compact historical KV subset that is reused across denoising steps. For query sparsity, Duet predicts update positions from shallow representations and propagates only the corresponding queries through the suffix Transformer layers, avoiding deep computation at positions unlikely to be updated in the current step. Experiments show that Duet maintains competitive accuracy while achieving 1.34$\\times$/2.83$\\times$ end-to-end/per-step speedups on LLaDA2.1-mini and 2.41$\\times$/4.72$\\times$ on SDAR-8B-Chat-b32 at a 32K context length.",
+        "identifiers": [
+          "SemanticScholar:4543dcaa9b7bddd8c24d73126da6295a0d10a796"
+        ],
+        "semantic_scholar_id": "4543dcaa9b7bddd8c24d73126da6295a0d10a796",
+        "canonical_id": "arXiv:2611.09239",
+        "arxiv_id": "2611.09239",
+        "authors": [
+          "Si-Yuan Yan",
+          "Shen-Hua Gu",
+          "Xiao-Xing Ma",
+          "Chun Cao",
+          "Jing-Wei Xu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 27,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:094e86a9bfda96175e8fa44359639a4b1c2076d3f3a6bb71063b502594b51748",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
