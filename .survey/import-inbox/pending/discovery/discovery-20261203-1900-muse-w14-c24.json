@@ -1,0 +1,474 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261203-w14-c24",
+ "reference_main_sha": "082c19563c9a3e63e9261b524256b863823612ae",
+ "record_count": 29,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.31433",
+   "identity_tokens": [
+    "arXiv:2605.31433",
+    "https://arxiv.org/abs/2605.31433"
+   ],
+   "title": "SCOPE: Self-Play via Co-Evolving Policies for Open-Ended Tasks",
+   "reason": "文書接地タスクを共進化させる自己対戦による言語モデル学習の枠組みであり、推論サービングやデコードへの技術的貢献はない。",
+   "source_url": "https://arxiv.org/abs/2605.31433",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 473
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.31545",
+   "identity_tokens": [
+    "arXiv:2605.31545",
+    "https://arxiv.org/abs/2605.31545"
+   ],
+   "title": "Preference-Aware Rubric Learning for Personalized Evaluation",
+   "reason": "個人化されたLLM応答の評価用ルーブリック学習であり、能力・整合性評価の手法であって推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2605.31545",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 473
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.04516",
+   "identity_tokens": [
+    "arXiv:2606.04516",
+    "https://arxiv.org/abs/2606.04516"
+   ],
+   "title": "GeoMin: Data-Efficient Semi-Supervised RLVR via Geometric Distribution Modeling",
+   "reason": "半教師ありRLVRのデータ効率を幾何分布モデリングで改善する学習手法であり、推論実行系とは無関係である。",
+   "source_url": "https://arxiv.org/abs/2606.04516",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 474
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.05404",
+   "identity_tokens": [
+    "arXiv:2606.05404",
+    "https://arxiv.org/abs/2606.05404"
+   ],
+   "title": "Harnessing Generalist Agents for Contextualized Time Series",
+   "reason": "時系列解析ワークフロー向けのエージェントハーネスという応用であり、LLM推論基盤への直接貢献は確認できない。",
+   "source_url": "https://arxiv.org/abs/2606.05404",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 474
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.23557",
+   "identity_tokens": [
+    "arXiv:2606.23557",
+    "https://arxiv.org/abs/2606.23557"
+   ],
+   "title": "Dense Reward for Multi-View 3D Reasoning with Global Maps and Local Views",
+   "reason": "多視点3D VQAに対する密な報酬による学習フレームワークであり、視覚推論モデルの訓練が主題で推論システムではない。",
+   "source_url": "https://arxiv.org/abs/2606.23557",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 474
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.27715",
+   "identity_tokens": [
+    "arXiv:2606.27715",
+    "https://arxiv.org/abs/2606.27715"
+   ],
+   "title": "Aurora: A Leverage-Aware Spectral Optimizer",
+   "reason": "Muon系オプティマイザの行ノルム不均一を直す学習用最適化手法であり、学習単独の改善で推論への貢献はない。",
+   "source_url": "https://arxiv.org/abs/2606.27715",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 475
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2607.01120",
+   "identity_tokens": [
+    "arXiv:2607.01120",
+    "https://arxiv.org/abs/2607.01120"
+   ],
+   "title": "Next-Generation Agentic Reinforcement Learning Systems Enable Self-Evolving Agents",
+   "reason": "自己進化エージェント向けオンラインRLシステムの標準軌跡プロトコルや進化制御プレーンを論じるが、主眼は学習基盤でありLLMサービング機構への直接貢献は薄い。",
+   "source_url": "https://arxiv.org/abs/2607.01120",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 475
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2607.01179",
+   "identity_tokens": [
+    "arXiv:2607.01179",
+    "https://arxiv.org/abs/2607.01179"
+   ],
+   "title": "QuasiMoTTo: Quasi-Monte Carlo Test-Time Scaling",
+   "reason": "準モンテカルロによる相関付き並列サンプルで推論時計算のサンプル効率を高め、同一精度を25〜47%少ないサンプルで達成するテスト時スケーリング手法であり、推論・デコードへの直接貢献が具体的である。",
+   "source_url": "https://arxiv.org/abs/2607.01179",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 475
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.01191",
+   "identity_tokens": [
+    "arXiv:2607.01191",
+    "https://arxiv.org/abs/2607.01191"
+   ],
+   "title": "Perceive-to-Reason: Decoupling Perception and Reasoning for Fine-Grained Visual Reasoning",
+   "reason": "視覚証拠の局在化と推論を分離するVLMの視覚推論手法であり、モデル能力の改善であって推論システムの機構ではない。",
+   "source_url": "https://arxiv.org/abs/2607.01191",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 476
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2607.07548",
+   "identity_tokens": [
+    "arXiv:2607.07548",
+    "https://arxiv.org/abs/2607.07548"
+   ],
+   "title": "Think Big, Search Small: Where Capacity Matters in Hierarchical Search Agents?",
+   "reason": "階層型検索エージェントの役割ごとにモデル規模をどう配るかを分析し推論コスト配分には関連するが、サービング機構の提案ではなく能力配分の実証研究が主である。",
+   "source_url": "https://arxiv.org/abs/2607.07548",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 476
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.07674",
+   "identity_tokens": [
+    "arXiv:2607.07674",
+    "https://arxiv.org/abs/2607.07674"
+   ],
+   "title": "Max Out GRPO Signal: Adaptive Trace Prefix Control for Hard Reasoning Problems",
+   "reason": "GRPOで難問の成功率を接頭辞長制御で保つ学習手法であり、訓練時の信号改善であって推論実行への貢献はない。",
+   "source_url": "https://arxiv.org/abs/2607.07674",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 476
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.10238",
+   "identity_tokens": [
+    "arXiv:2607.10238",
+    "https://arxiv.org/abs/2607.10238"
+   ],
+   "title": "Benchmarking Dynamic Affective Reasoning: A Viewer-Centric Video Emotion Dataset",
+   "reason": "視聴者中心の動画感情遷移を測るベンチマークデータセットの構築であり、能力評価のみで推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2607.10238",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 477
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2607.14106",
+   "identity_tokens": [
+    "arXiv:2607.14106",
+    "https://arxiv.org/abs/2607.14106"
+   ],
+   "title": "Token Time Continuous Diffusion for Language Modeling",
+   "reason": "トークンごとの時間を持つ連続拡散言語モデルで高スピードアップ時の生成品質を狙うが、主眼はモデルアーキテクチャでありサービングやデコード機構の提案ではない。",
+   "source_url": "https://arxiv.org/abs/2607.14106",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 477
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2607.21596",
+   "identity_tokens": [
+    "arXiv:2607.21596",
+    "https://arxiv.org/abs/2607.21596"
+   ],
+   "title": "FlowEvo: Self-Evolving Agents through the Co-Evolution of Workflows and Executable Skills",
+   "reason": "推論時にワークフローと実行可能スキルを共進化させトークン消費も減らすが、主目的はエージェントの課題遂行能力であり推論基盤の機構ではない。",
+   "source_url": "https://arxiv.org/abs/2607.21596",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 477
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.29125",
+   "identity_tokens": [
+    "arXiv:2607.29125",
+    "https://arxiv.org/abs/2607.29125"
+   ],
+   "title": "M3-DuplexBench: A Multi-Turn, Multilingual, Multidomain Benchmark for Full-Duplex Spoken Dialogue Models",
+   "reason": "全二重音声対話モデルの多言語・多ドメインベンチマークであり、能力評価のみで推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2607.29125",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 478
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.02023",
+   "identity_tokens": [
+    "arXiv:2608.02023",
+    "https://arxiv.org/abs/2608.02023"
+   ],
+   "title": "SwanTale: Unified Multi-Speaker Speech and Audio Generation for Instruct and Zero-Shot Tasks",
+   "reason": "複数話者の音声・オーディオ生成モデルの提案という生成応用であり、LLM推論システムとは無関係である。",
+   "source_url": "https://arxiv.org/abs/2608.02023",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 478
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.03092",
+   "identity_tokens": [
+    "arXiv:2608.03092",
+    "https://arxiv.org/abs/2608.03092"
+   ],
+   "title": "SMOPD: Multi-Reward Reinforcement Learning via Specialize-and-Merge Online Policy Distillation",
+   "reason": "多報酬RLで報酬次元ごとの専門化と統合を行うオンライン方策蒸留の学習手法であり、推論実行系への貢献はない。",
+   "source_url": "https://arxiv.org/abs/2608.03092",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 478
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.04007",
+   "identity_tokens": [
+    "arXiv:2608.04007",
+    "https://arxiv.org/abs/2608.04007"
+   ],
+   "title": "TurnSight: Turn-Level Hindsight Self-Distillation for Tool-Integrated Reasoning",
+   "reason": "ツール統合推論に対するターン単位の自己蒸留というRL学習手法であり、推論サービングの機構ではない。",
+   "source_url": "https://arxiv.org/abs/2608.04007",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 479
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2608.05144",
+   "identity_tokens": [
+    "arXiv:2608.05144",
+    "https://arxiv.org/abs/2608.05144"
+   ],
+   "title": "Argus: A General-Purpose Agentic Reasoning Runtime for Long-Horizon Tasks",
+   "reason": "長期タスク向けエージェント推論ランタイムでトークン削減も報告されるが、中核は役割分担と状態管理によるエージェント実行制御でありLLMサービング機構ではない。",
+   "source_url": "https://arxiv.org/abs/2608.05144",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 479
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2608.05707",
+   "identity_tokens": [
+    "arXiv:2608.05707",
+    "https://arxiv.org/abs/2608.05707"
+   ],
+   "title": "One Ranking, Any Budget: Matryoshka Evidence-to-Context Frame Selection for Long-Video Understanding",
+   "reason": "長尺動画向けに任意のフレーム予算へ切断できる単一ランキングで選択レイテンシを約半減させるが、主目的は動画理解の証拠選択であり推論基盤そのものではない。",
+   "source_url": "https://arxiv.org/abs/2608.05707",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 479
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2608.12127",
+   "identity_tokens": [
+    "arXiv:2608.12127",
+    "https://arxiv.org/abs/2608.12127"
+   ],
+   "title": "SCOPE-Router: Cost-Aware Open-Set VLM Routing for Execution-Oriented Tasks",
+   "reason": "コストを意識したVLMモデルルーティングと実行志向ベンチマークを提案し推論基盤の振り分けには関連するが、柱はルータ学習とベンチマーク構築でサービング機構の提案ではない。",
+   "source_url": "https://arxiv.org/abs/2608.12127",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 480
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.14375",
+   "identity_tokens": [
+    "arXiv:2608.14375",
+    "https://arxiv.org/abs/2608.14375"
+   ],
+   "title": "Wrong but Useful: Trajectory Value Beyond Answer Correctness in Multi-Agent Messages",
+   "reason": "誤答メッセージが他解法者へ与える軌跡価値を測る多エージェント推論の分析であり、推論システムへの技術的貢献はない。",
+   "source_url": "https://arxiv.org/abs/2608.14375",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 480
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.14718",
+   "identity_tokens": [
+    "arXiv:2608.14718",
+    "https://arxiv.org/abs/2608.14718"
+   ],
+   "title": "VideoGAIA: A Benchmark for General AI Assistants on Agentic Video Understanding",
+   "reason": "一般AIアシスタントのエージェント的動画理解を測るベンチマークであり、能力評価のみで推論基盤への貢献はない。",
+   "source_url": "https://arxiv.org/abs/2608.14718",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 480
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.24310",
+   "identity_tokens": [
+    "arXiv:2608.24310",
+    "https://arxiv.org/abs/2608.24310"
+   ],
+   "title": "OPDSearch+: On-Policy Distillation with RL Refinement for Search-Augmented Reasoning",
+   "reason": "検索拡張推論向けのオンポリシー蒸留とRL改良という小規模モデルの学習手法であり、推論実行系の提案ではない。",
+   "source_url": "https://arxiv.org/abs/2608.24310",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 481
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2609.06746",
+   "identity_tokens": [
+    "arXiv:2609.06746",
+    "https://arxiv.org/abs/2609.06746"
+   ],
+   "title": "Reason Through the Latent! Making Latent Visual Reasoning Necessary",
+   "reason": "潜在視覚推論を因果的に必須化するマルチモーダル推論手法であり、モデル内部の推論様式の研究で推論システムではない。",
+   "source_url": "https://arxiv.org/abs/2609.06746",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 481
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2609.12872",
+   "identity_tokens": [
+    "arXiv:2609.12872",
+    "https://arxiv.org/abs/2609.12872"
+   ],
+   "title": "DuplexDrama: A Synthesized Dialogue Dataset with Scenarios, Full-Duplex Behaviors, Expressive Speech, and Sound Events",
+   "reason": "全二重振る舞いを含む合成音声対話データセットの構築であり、データ提供が主題で推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2609.12872",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 481
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.11316",
+   "identity_tokens": [
+    "arXiv:2610.11316",
+    "https://arxiv.org/abs/2610.11316"
+   ],
+   "title": "MetaEncoder: Exploring the Limit of Bi-Encoders for Multimodal System One Decision Making with Natural Language Interface",
+   "reason": "候補スコアリング方式の推論効率や埋め込みキャッシュによるレイテンシ特性を比較するが、主成果は意思決定用エンコーダモデル自体でありサービング機構の提案は限定的である。",
+   "source_url": "https://arxiv.org/abs/2610.11316",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 482
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.12126",
+   "identity_tokens": [
+    "arXiv:2610.12126",
+    "https://arxiv.org/abs/2610.12126"
+   ],
+   "title": "SuperNav: An Agentic Navigation System for Any Task in Any Scene",
+   "reason": "サービスロボットの汎用ナビゲーションシステムというロボティクス応用であり、LLM推論基盤への直接貢献はない。",
+   "source_url": "https://arxiv.org/abs/2610.12126",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 482
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.15910",
+   "identity_tokens": [
+    "arXiv:2610.15910",
+    "https://arxiv.org/abs/2610.15910"
+   ],
+   "title": "RIVO: Lightweight Adaptive Rerouting for Deep Research Agents",
+   "reason": "ホストモデルのトークンロジットへ軽量に介入して深掘り調査エージェントの軌跡を推論時に矯正するが、主目的はエージェントの調査制御であり汎用デコード機構ではない。",
+   "source_url": "https://arxiv.org/abs/2610.15910",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 482
+  }
+ ]
+}

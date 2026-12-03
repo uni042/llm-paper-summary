@@ -1,0 +1,474 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261203-w14-c20",
+ "reference_main_sha": "082c19563c9a3e63e9261b524256b863823612ae",
+ "record_count": 29,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.10480",
+   "identity_tokens": [
+    "arXiv:2602.10480",
+    "https://arxiv.org/abs/2602.10480"
+   ],
+   "title": "Neuro-Symbolic Synergy for World Modeling",
+   "reason": "LLMと記号的ルールを組み合わせる世界モデルの予測精度と学習データ効率の改善が主題で、推論サービングやデコード等のシステム技術への貢献はabstractにない。",
+   "source_url": "https://arxiv.org/abs/2602.10480",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 433
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.12916",
+   "identity_tokens": [
+    "arXiv:2602.12916",
+    "https://arxiv.org/abs/2602.12916"
+   ],
+   "title": "Reliable Thinking with Images",
+   "reason": "マルチモーダルCoTの視覚手がかりの信頼性推定と投票による推論精度改善が主題で、LLM推論システムの高速化・資源削減の機構は示されていない。",
+   "source_url": "https://arxiv.org/abs/2602.12916",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 433
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.01221",
+   "identity_tokens": [
+    "arXiv:2603.01221",
+    "https://arxiv.org/abs/2603.01221"
+   ],
+   "title": "Epistemic Gain, Aleatoric Cost: Uncertainty Decomposition in Multi-Agent Debate for Math Reasoning",
+   "reason": "マルチエージェント討論の不確実性分解とそれに基づく強化学習による数学推論の改善であり、推論基盤やデコード機構への直接貢献はない。",
+   "source_url": "https://arxiv.org/abs/2603.01221",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 434
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.01241",
+   "identity_tokens": [
+    "arXiv:2603.01241",
+    "https://arxiv.org/abs/2603.01241"
+   ],
+   "title": "TARSE: Test-Time Adaptation via Retrieval of Skills and Experience for Reasoning Agents",
+   "reason": "臨床質問応答でスキルと経験を検索してテスト時に適応させる応用手法であり、対象は臨床推論の正確さでLLM推論システム技術ではない。",
+   "source_url": "https://arxiv.org/abs/2603.01241",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 434
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.26653",
+   "identity_tokens": [
+    "arXiv:2603.26653",
+    "https://arxiv.org/abs/2603.26653"
+   ],
+   "title": "PerceptionComp: A Video Benchmark for Complex Perception-Centric Reasoning",
+   "reason": "複雑な知覚中心の動画推論を測るベンチマークの提案とモデル評価のみで、推論システムへの技術的貢献はない。",
+   "source_url": "https://arxiv.org/abs/2603.26653",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 434
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.08457",
+   "identity_tokens": [
+    "arXiv:2604.08457",
+    "https://arxiv.org/abs/2604.08457"
+   ],
+   "title": "CrashSight: A Phase-Aware, Infrastructure-Centric Video Benchmark for Traffic Crash Scene Understanding and Reasoning",
+   "reason": "交通事故場面の理解と推論を測る視覚言語ベンチマークの構築と評価であり、異分野の能力評価に留まる。",
+   "source_url": "https://arxiv.org/abs/2604.08457",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 435
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2605.01357",
+   "identity_tokens": [
+    "arXiv:2605.01357",
+    "https://arxiv.org/abs/2605.01357"
+   ],
+   "title": "On Stable Long-Form Generation: Benchmarking and Mitigating Length Volatility",
+   "reason": "長文生成の長さ変動に対し、追加学習なしのデコード段階のロジットブースティング戦略GLoBoで長さ精度と安定性を改善しており、デコードへの直接の技術的貢献が具体的に確認できる。",
+   "source_url": "https://arxiv.org/abs/2605.01357",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 435
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.05965",
+   "identity_tokens": [
+    "arXiv:2605.05965",
+    "https://arxiv.org/abs/2605.05965"
+   ],
+   "title": "Selective Successor Eligibility Traces for RLVR",
+   "reason": "RLVRにおけるトークン単位の信用割当を改善する学習アルゴリズムの提案であり、学習側の手法で推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2605.05965",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 435
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2605.09611",
+   "identity_tokens": [
+    "arXiv:2605.09611",
+    "https://arxiv.org/abs/2605.09611"
+   ],
+   "title": "Byte-Exact Deduplication in Retrieval-Augmented Generation: A Three-Regime Empirical Analysis Across Public Benchmarks",
+   "reason": "RAGのチャンク単位バイト完全一致重複除去によるコンテキスト削減と推論計算量削減を実測しているが、既知の重複除去の実証分析が中心で新たな推論機構の提案は薄い。",
+   "source_url": "https://arxiv.org/abs/2605.09611",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 436
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.11665",
+   "identity_tokens": [
+    "arXiv:2605.11665",
+    "https://arxiv.org/abs/2605.11665"
+   ],
+   "title": "Nautilus: From One Prompt to Plug-and-Play Robot Learning",
+   "reason": "ロボット学習の再現・評価・展開ワークフローを一つのプロンプトから生成するハーネスの提案で、LLM推論システムとは対象が異なる。",
+   "source_url": "https://arxiv.org/abs/2605.11665",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 436
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.15224",
+   "identity_tokens": [
+    "arXiv:2605.15224",
+    "https://arxiv.org/abs/2605.15224"
+   ],
+   "title": "ICRL: Learning to Internalize Self-Critique with Reinforcement Learning",
+   "reason": "自己批判を内面化させるソルバーと批評家の共同強化学習フレームワークであり、学習手法であって推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2605.15224",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 436
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.17526",
+   "identity_tokens": [
+    "arXiv:2605.17526",
+    "https://arxiv.org/abs/2605.17526"
+   ],
+   "title": "SaaSBench: Exploring the Boundaries of Coding Agents in Long-Horizon Enterprise SaaS Engineering",
+   "reason": "企業向けSaaS開発におけるコーディングエージェントの長期的タスク遂行能力を測るベンチマークであり、能力評価のみで推論技術の提案はない。",
+   "source_url": "https://arxiv.org/abs/2605.17526",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 437
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.20752",
+   "identity_tokens": [
+    "arXiv:2605.20752",
+    "https://arxiv.org/abs/2605.20752"
+   ],
+   "title": "GaussianDream: A Feed-Forward 3D Gaussian World Model for Robotic Manipulation",
+   "reason": "ロボット操作向けに3次元ガウス世界モデルをVLA政策のプラグインとする手法で、対象は embodied 制御でありLLM推論システムではない。",
+   "source_url": "https://arxiv.org/abs/2605.20752",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 437
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.28548",
+   "identity_tokens": [
+    "arXiv:2605.28548",
+    "https://arxiv.org/abs/2605.28548"
+   ],
+   "title": "GEM: Generative Supervision Helps Embodied Intelligence",
+   "reason": "深度マップ生成を事前学習に組み込む embodied 視覚言語モデルの学習手法であり、推論基盤への貢献はabstractにない。",
+   "source_url": "https://arxiv.org/abs/2605.28548",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 437
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.03972",
+   "identity_tokens": [
+    "arXiv:2606.03972",
+    "https://arxiv.org/abs/2606.03972"
+   ],
+   "title": "AAD-1: Asymmetric Adversarial Distillation for One-Step Autoregressive Video Generation",
+   "reason": "1ステップ自己回帰動画生成のための敵対的蒸留という動画生成モデルの学習手法であり、LLMの推論・サービング技術ではない。",
+   "source_url": "https://arxiv.org/abs/2606.03972",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 438
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.24484",
+   "identity_tokens": [
+    "arXiv:2606.24484",
+    "https://arxiv.org/abs/2606.24484"
+   ],
+   "title": "Advancing WordArt-Oriented Scene Text Recognition: Datasets and Methods",
+   "reason": "芸術的文字を含む場面文字認識のデータセットと認識モデルの研究であり、LLM推論システムと無関係である。",
+   "source_url": "https://arxiv.org/abs/2606.24484",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 438
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.04941",
+   "identity_tokens": [
+    "arXiv:2607.04941",
+    "https://arxiv.org/abs/2607.04941"
+   ],
+   "title": "DuplexChat: Constructing Speaker-Separated Full-Duplex Dialogue Speech at Scale for Spoken Dialogue Language Modeling",
+   "reason": "ポッドキャストから話者分離した全二重音声対話コーパスを構築するデータパイプラインの提案で、推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2607.04941",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 438
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.20785",
+   "identity_tokens": [
+    "arXiv:2607.20785",
+    "https://arxiv.org/abs/2607.20785"
+   ],
+   "title": "Robostral Navigate",
+   "reason": "単眼RGBのみで航行するロボット用視覚言語モデルの提案であり、言及されるprefix-cachingも学習レシピ用途で推論システムの提案ではない。",
+   "source_url": "https://arxiv.org/abs/2607.20785",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 439
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2608.05475",
+   "identity_tokens": [
+    "arXiv:2608.05475",
+    "https://arxiv.org/abs/2608.05475"
+   ],
+   "title": "KV-Skill: Forging Expertise in the Model's Native Language",
+   "reason": "凍結した言語モデルが軽量インターフェース経由で読む外部因子化演算子としてスキルをKV的な表現で保持しプロンプト位置を増やさない設計だが、主目的は知識の有効性でサービングやKVキャッシュ管理の効果測定は示されていない。",
+   "source_url": "https://arxiv.org/abs/2608.05475",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 439
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.11829",
+   "identity_tokens": [
+    "arXiv:2608.11829",
+    "https://arxiv.org/abs/2608.11829"
+   ],
+   "title": "Towards Understanding On-Policy Distillation through the Lens of Test-Time Scaling",
+   "reason": "オンポリシー蒸留の効果をテスト時サンプリング予算の観点で分析し教師選択指標を提案する学習・評価の研究であり、推論システムの機構提案ではない。",
+   "source_url": "https://arxiv.org/abs/2608.11829",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 439
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1038/s41593-026-02382-1",
+   "identity_tokens": [
+    "DOI:10.1038/s41593-026-02382-1",
+    "https://doi.org/10.1038/s41593-026-02382-1"
+   ],
+   "title": "The compositionality continuum as a principle for studying the neural basis of intelligence",
+   "reason": "知能の神経基盤における構成性の連続体を論じる神経科学のレビューであり、LLM推論システムとは無関係である。",
+   "source_url": "https://doi.org/10.1038/s41593-026-02382-1",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 440
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1038/s41598-026-44374-y",
+   "identity_tokens": [
+    "DOI:10.1038/s41598-026-44374-y",
+    "https://doi.org/10.1038/s41598-026-44374-y"
+   ],
+   "title": "WMambaFuse: an infrared and visible image fusion network based on wavelet mamba",
+   "reason": "ウェーブレットMambaを用いた赤外・可視画像融合ネットワークの提案であり、画像融合が対象でLLM推論システムへの貢献はない。",
+   "source_url": "https://doi.org/10.1038/s41598-026-44374-y",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 440
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2103.01937",
+   "identity_tokens": [
+    "arXiv:2103.01937",
+    "https://arxiv.org/abs/2103.01937"
+   ],
+   "title": "Neural Production Systems",
+   "reason": "ルール適用型の生産システムで視覚ダイナミクスを学ぶアーキテクチャの古典的研究であり、LLM推論システムとは対象が異なる。",
+   "source_url": "https://arxiv.org/abs/2103.01937",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 441
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2601.11359",
+   "identity_tokens": [
+    "arXiv:2601.11359",
+    "https://arxiv.org/abs/2601.11359"
+   ],
+   "title": "Think-Clip-Sample: Slow-Fast Frame Selection for Video Understanding",
+   "reason": "長尺動画理解でフレーム選択を工夫し推論時間を最大で半減させるとする学習不要の枠組みだが、主眼は動画理解の精度とサンプリングであり汎用の推論基盤技術としての位置づけは弱い。",
+   "source_url": "https://arxiv.org/abs/2601.11359",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 441
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2601.20323",
+   "identity_tokens": [
+    "arXiv:2601.20323",
+    "https://arxiv.org/abs/2601.20323"
+   ],
+   "title": "ECG-Agent: On-Device Tool-Calling Agent for ECG Multi-Turn Dialogue",
+   "reason": "心電図の多ターン対話向けオンデバイス対応ツール呼び出しエージェントの構築と精度評価であり、オンデバイス推論の最適化機構自体の提案はない。",
+   "source_url": "https://arxiv.org/abs/2601.20323",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 441
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.02405",
+   "identity_tokens": [
+    "arXiv:2602.02405",
+    "https://arxiv.org/abs/2602.02405"
+   ],
+   "title": "Making Expert Reasoning Learnable with Self-Distillation",
+   "reason": "専門家の解法を自己蒸留で学習可能にする分布整合型模倣学習の提案であり、学習側の手法で推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2602.02405",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 442
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2602.04581",
+   "identity_tokens": [
+    "arXiv:2602.04581",
+    "https://arxiv.org/abs/2602.04581"
+   ],
+   "title": "Trust The Typical",
+   "reason": "安全性を分布外検出として扱うガードレール手法で、vLLMへ統合しトークン生成中の継続的ガードを6%未満のオーバーヘッドで示すが、主目的は安全性判定であり推論基盤自体の改善ではない。",
+   "source_url": "https://arxiv.org/abs/2602.04581",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 442
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.06391",
+   "identity_tokens": [
+    "arXiv:2602.06391",
+    "https://arxiv.org/abs/2602.06391"
+   ],
+   "title": "POINTS-GUI-G: GUI-Grounding Journey",
+   "reason": "GUIエージェントの基礎能力であるGUIグラウンディングのデータ整備と学習戦略の研究であり、LLM推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2602.06391",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 442
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.08355",
+   "identity_tokens": [
+    "arXiv:2602.08355",
+    "https://arxiv.org/abs/2602.08355"
+   ],
+   "title": "E-VAds: An E-commerce Short Videos Understanding Benchmark for MLLMs",
+   "reason": "EC短編動画理解のベンチマーク構築と強化学習による推論モデルの評価が主題であり、推論システム技術の提案ではない。",
+   "source_url": "https://arxiv.org/abs/2602.08355",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T19:00:00+09:00",
+   "last_checked_at": "2026-12-03T19:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 443
+  }
+ ]
+}
