@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-03T18:14:23+00:00",
-  "record_count": 12290,
+  "updated_at": "2026-12-03T18:26:13+00:00",
+  "record_count": 12312,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -195363,6 +195363,490 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Continuous Context Management"
+    },
+    "arXiv:2510.06710": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.06710",
+      "identity_tokens": [
+        "arXiv:2510.06710"
+      ],
+      "reason": "VLA強化学習の学習パイプライン内で描画・推論・学習への資源配分と細粒度パイプラインにより学習を高速化するが、対象はRL学習基盤でありLLM推論サービング自体への直接貢献は限定的なため",
+      "first_checked_at": "2026-12-03T18:26:08+00:00",
+      "last_checked_at": "2026-12-03T18:26:08+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "RLinf-VLA: A Unified and Efficient Framework for Reinforcement Learning of Vision-Language-Action Models"
+    },
+    "arXiv:2312.11897": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2312.11897",
+      "identity_tokens": [
+        "arXiv:2312.11897"
+      ],
+      "reason": "テキスト条件で長尺動画の視覚特徴を間引きLLMへ渡す軽量リサンプラで入力トークン削減に通じるが、主目的は動画理解精度であり推論システムの機構は示されないため",
+      "first_checked_at": "2026-12-03T18:26:08+00:00",
+      "last_checked_at": "2026-12-03T18:26:08+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Text-Conditioned Resampler For Long Form Video Understanding"
+    },
+    "DOI:10.52202/079017-2398": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.52202/079017-2398",
+      "identity_tokens": [
+        "DOI:10.52202/079017-2398"
+      ],
+      "reason": "木構造トポロジと線形複雑度の動的計画法で状態空間モデルの長距離依存と効率を改善するが、視覚・テキスト汎用アーキテクチャでありLLM推論機構への直接適用は確認できないため",
+      "first_checked_at": "2026-12-03T18:26:08+00:00",
+      "last_checked_at": "2026-12-03T18:26:08+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MambaTree: Tree Topology is All You Need in State Space Model"
+    },
+    "arXiv:2404.08871": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2404.08871",
+      "identity_tokens": [
+        "arXiv:2404.08871"
+      ],
+      "reason": "PIM搭載DIMMの処理要素間集合通信を高速化する基盤フレームワークで分散処理の通信削減に通じるが、評価は汎用並列アルゴリズムでありLLM推論への適用は示されないため",
+      "first_checked_at": "2026-12-03T18:26:08+00:00",
+      "last_checked_at": "2026-12-03T18:26:08+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PID-Comm: A Fast and Flexible Collective Communication Framework for Commodity Processing-in-DIMM Devices"
+    },
+    "arXiv:2507.00008": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2507.00008",
+      "identity_tokens": [
+        "arXiv:2507.00008"
+      ],
+      "reason": "GUIグラウンディングにおけるテスト時スケーリングを扱い推論時計算の使い方に触れるが、主目的はGUI要素特定の精度向上であり、LLM推論基盤への貢献は間接的で薄い。",
+      "first_checked_at": "2026-12-03T18:26:09+00:00",
+      "last_checked_at": "2026-12-03T18:26:09+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "DiMo-GUI: Advancing Test-time Scaling in GUI Grounding via Modality-Aware Visual Reasoning"
+    },
+    "arXiv:2408.13656": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2408.13656",
+      "identity_tokens": [
+        "arXiv:2408.13656"
+      ],
+      "reason": "微調整モデルの局所領域だけを縫合するモデルマージは圧縮やストレージ削減にも触れるが、LLM推論の高速化やサービング機構そのものへの貢献はabstractでは限定的である。",
+      "first_checked_at": "2026-12-03T18:26:10+00:00",
+      "last_checked_at": "2026-12-03T18:26:10+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Localize-and-Stitch: Efficient Model Merging via Sparse Task Arithmetic"
+    },
+    "arXiv:2406.05303": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2406.05303",
+      "identity_tokens": [
+        "arXiv:2406.05303"
+      ],
+      "reason": "AIの学習と推論を含む炭素排出の特性評価とデータセンタ効率化の機会を論じるが、具体的な推論システム機構の提案ではなく持続可能性の観点が主である。",
+      "first_checked_at": "2026-12-03T18:26:10+00:00",
+      "last_checked_at": "2026-12-03T18:26:10+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Beyond Efficiency: Scaling AI Sustainably"
+    },
+    "arXiv:2407.01102": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.01102",
+      "identity_tokens": [
+        "arXiv:2407.01102"
+      ],
+      "reason": "RAG構成要素を再現可能に比較するベンチマークライブラリでありLLM利用パイプラインには関連するが、サービングやデコードの高速化技術ではない。",
+      "first_checked_at": "2026-12-03T18:26:10+00:00",
+      "last_checked_at": "2026-12-03T18:26:10+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "BERGEN: A Benchmarking Library for Retrieval-Augmented Generation"
+    },
+    "arXiv:2502.18407": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2502.18407",
+      "identity_tokens": [
+        "arXiv:2502.18407"
+      ],
+      "reason": "報酬モデルで方策モデルを誘導するテスト時探索を用いるが、貢献の中心はエージェント汎化のための報酬モデルの学習であり、推論サービングやデコード基盤への直接の技術貢献は薄い。",
+      "first_checked_at": "2026-12-03T18:26:11+00:00",
+      "last_checked_at": "2026-12-03T18:26:11+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "AgentRM: Enhancing Agent Generalization with Reward Modeling"
+    },
+    "arXiv:2407.00125": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.00125",
+      "identity_tokens": [
+        "arXiv:2407.00125"
+      ],
+      "reason": "AIシステムの障害解析と故障注入を6層にわたり整理し推論基盤の信頼性評価と接点はあるが、LLM推論・サービングそのものへの具体的な機構や改善はabstractで確認できない。",
+      "first_checked_at": "2026-12-03T18:26:11+00:00",
+      "last_checked_at": "2026-12-03T18:26:11+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Survey on Failure Analysis and Fault Injection in AI Systems"
+    },
+    "DOI:10.18653/v1/2024.findings-emnlp.150": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2024.findings-emnlp.150",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2024.findings-emnlp.150"
+      ],
+      "reason": "長文DocQA向けの多視点コンテンツ認識インデックス構築で検索側の効率化には関わるが、LLM推論やサービング機構そのものへの貢献は確認できない。",
+      "first_checked_at": "2026-12-03T18:26:11+00:00",
+      "last_checked_at": "2026-12-03T18:26:11+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MC-indexing: Effective Long Document Retrieval via Multi-view Content-aware Indexing"
+    },
+    "arXiv:2505.15561": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.15561",
+      "identity_tokens": [
+        "arXiv:2505.15561"
+      ],
+      "reason": "RAGにおける位置バイアスと妨害パッセージの影響を分析しておりLLM利用文脈処理に関連するが、推論機構やサービングへの具体的技術貢献は示されていない。",
+      "first_checked_at": "2026-12-03T18:26:11+00:00",
+      "last_checked_at": "2026-12-03T18:26:11+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Do RAG Systems Really Suffer From Positional Bias?"
+    },
+    "arXiv:2509.24403": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.24403",
+      "identity_tokens": [
+        "arXiv:2509.24403"
+      ],
+      "reason": "Text-to-SQL向けに内部・逐次・並列のテスト時スケーリングを統括する枠組みで、推論時計算量の配分という推論側の要素を含むが、貢献の主目的はSQL生成精度であり汎用推論機構は不明瞭である。",
+      "first_checked_at": "2026-12-03T18:26:12+00:00",
+      "last_checked_at": "2026-12-03T18:26:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Agentar-Scale-SQL: Advancing Text-to-SQL through Orchestrated Test-Time Scaling"
+    },
+    "arXiv:2202.08556": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2202.08556",
+      "identity_tokens": [
+        "arXiv:2202.08556"
+      ],
+      "reason": "GPU上のSpMMカーネルを入力の疎性動態に適応させる自動チューニング手法でカーネル最適化の要素はあるが、対象はGNN等の汎用疎行列演算でありLLM推論への直接の適用は示されていない。",
+      "first_checked_at": "2026-12-03T18:26:12+00:00",
+      "last_checked_at": "2026-12-03T18:26:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Heuristic Adaptability to Input Dynamics for SpMM on GPUs"
+    },
+    "arXiv:2511.10518": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.10518",
+      "identity_tokens": [
+        "arXiv:2511.10518"
+      ],
+      "reason": "視覚トークンの意味整合スパース化によりVLAの推論レイテンシを2.7倍削減する具体的手法を含むが、主目的はロボット操作の性能向上でありLLM推論基盤への一般化は限定的である。",
+      "first_checked_at": "2026-12-03T18:26:12+00:00",
+      "last_checked_at": "2026-12-03T18:26:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SemanticVLA: Semantic-Aligned Sparsification and Enhancement for Efficient Robotic Manipulation"
+    },
+    "arXiv:2406.01549": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2406.01549",
+      "identity_tokens": [
+        "arXiv:2406.01549"
+      ],
+      "reason": "RAGの検索パッセージのノイズを情報ボトルネックで圧縮・除去し生成時の文脈を絞る手法で、文脈処理効率に関連するが主眼は回答正確性と圧縮率であり推論基盤への貢献は限定的である。",
+      "first_checked_at": "2026-12-03T18:26:12+00:00",
+      "last_checked_at": "2026-12-03T18:26:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "An Information Bottleneck Perspective for Effective Noise Filtering on Retrieval-Augmented Generation"
+    },
+    "arXiv:2505.20096": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.20096",
+      "identity_tokens": [
+        "arXiv:2505.20096"
+      ],
+      "reason": "複数エージェントが検索・抽出・回答を分担するMA-RAGフレームワークでRAGパイプライン構成には関連するが、主たる成果は多ホップQAの精度向上であり推論効率・サービング機構への貢献は薄い。",
+      "first_checked_at": "2026-12-03T18:26:12+00:00",
+      "last_checked_at": "2026-12-03T18:26:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MA-RAG: Multi-Agent Retrieval-Augmented Generation via Collaborative Chain-of-Thought Reasoning"
+    },
+    "arXiv:2512.16918": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.16918",
+      "identity_tokens": [
+        "arXiv:2512.16918"
+      ],
+      "reason": "視覚ツールを本当に必要な場合だけ呼ぶ適応的ツール利用でMLLMの推論オーバーヘッド削減を狙うが、核はAT-GRPOによる視覚推論の強化学習であり、サービングやデコード機構への直接貢献は薄いため。",
+      "first_checked_at": "2026-12-03T18:26:12+00:00",
+      "last_checked_at": "2026-12-03T18:26:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "AdaTooler-V: Adaptive Tool-Use for Images and Videos"
+    },
+    "arXiv:2002.09928": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2002.09928",
+      "identity_tokens": [
+        "arXiv:2002.09928"
+      ],
+      "reason": "自己回帰モデルの高速な推論特性を利用してサンプリング呼び出し回数と生成時間を削減する予測サンプリングを提案するが、評価対象は画像・音声の自己回帰モデルであり、LLMデコードへの直接適用は示されていないため。",
+      "first_checked_at": "2026-12-03T18:26:12+00:00",
+      "last_checked_at": "2026-12-03T18:26:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Predictive Sampling with Forecasting Autoregressive Models"
+    },
+    "arXiv:2405.15738": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2405.15738",
+      "identity_tokens": [
+        "arXiv:2405.15738"
+      ],
+      "reason": "階層型畳み込みバックボーンで高解像度画像の視覚トークン数を576に圧縮しLMMの計算量を削減する具体的手法だが、主眼は視覚エンコーダのモデル構造であり推論基盤としての機構は限定的である。",
+      "first_checked_at": "2026-12-03T18:26:12+00:00",
+      "last_checked_at": "2026-12-03T18:26:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ConvLLaVA: Hierarchical Backbones as Visual Encoder for Large Multimodal Models"
+    },
+    "arXiv:2507.06485": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2507.06485",
+      "identity_tokens": [
+        "arXiv:2507.06485"
+      ],
+      "reason": "動画推論向けに疎から密へフレームを増やすテスト時スケーリングで推論時の計算配分を適応化する点は推論に関連するが、主目的は動画推論能力の向上であり汎用LLMサービング技術ではない。",
+      "first_checked_at": "2026-12-03T18:26:13+00:00",
+      "last_checked_at": "2026-12-03T18:26:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Video-RTS: Rethinking Reinforcement Learning and Test-Time Scaling for Efficient and Enhanced Video Reasoning"
+    },
+    "arXiv:2502.00997": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2502.00997",
+      "identity_tokens": [
+        "arXiv:2502.00997"
+      ],
+      "reason": "専門LLMを単一MoEへ統合するモデルマージ手法でMoEモデル構築には関わるが、MoE推論の実行効率やサービング機構への貢献はabstractで確認できない。",
+      "first_checked_at": "2026-12-03T18:26:13+00:00",
+      "last_checked_at": "2026-12-03T18:26:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MergeME: Model Merging Techniques for Homogeneous and Heterogeneous MoEs"
     }
   }
 }

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cdb604f2cd673105-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2412.12151",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2412.12151",
+    "identity_tokens": [
+      "arXiv:2412.12151"
+    ],
+    "reason": "LLMのツール使用の自己認識と較正を評価するSMARTCALの研究であり、能力・信頼性評価のみで推論基盤への貢献はない。",
+    "first_checked_at": "2026-12-03T18:26:13+00:00",
+    "last_checked_at": "2026-12-03T18:26:13+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "SMARTCAL: An Approach to Self-Aware Tool-Use Evaluation and Calibration"
+  },
+  "processed_at": "2026-12-03T18:26:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cdb604f2cd67",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

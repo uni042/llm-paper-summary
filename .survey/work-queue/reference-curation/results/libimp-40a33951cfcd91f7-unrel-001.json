@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-40a33951cfcd91f7-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2412.05263",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2412.05263",
+    "identity_tokens": [
+      "arXiv:2412.05263"
+    ],
+    "reason": "複数イベントの時間制御を扱う動画生成の研究であり、タイトルから動画生成という応用分野の仕事でLLM推論システムとは無関係と判断できる。",
+    "first_checked_at": "2026-12-03T18:26:09+00:00",
+    "last_checked_at": "2026-12-03T18:26:09+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Mind the Time: Temporally-Controlled Multi-Event Video Generation"
+  },
+  "processed_at": "2026-12-03T18:26:09+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-40a33951cfcd",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

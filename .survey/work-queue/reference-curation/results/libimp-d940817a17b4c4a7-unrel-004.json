@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d940817a17b4c4a7-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2504.08231",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2504.08231",
+    "identity_tokens": [
+      "arXiv:2504.08231"
+    ],
+    "reason": "文体や文法などの言語的変動がRAGの検索・生成性能を大きく低下させる脆弱性を分析した研究であり、推論高速化やサービングの機構提案はないため。",
+    "first_checked_at": "2026-12-03T18:26:13+00:00",
+    "last_checked_at": "2026-12-03T18:26:13+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Out of Style: RAG's Fragility to Linguistic Variation"
+  },
+  "processed_at": "2026-12-03T18:26:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d940817a17b4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

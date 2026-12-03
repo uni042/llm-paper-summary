@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0ecb8423081e6c58-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2312.11897",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2312.11897",
+    "identity_tokens": [
+      "arXiv:2312.11897"
+    ],
+    "reason": "テキスト条件で長尺動画の視覚特徴を間引きLLMへ渡す軽量リサンプラで入力トークン削減に通じるが、主目的は動画理解精度であり推論システムの機構は示されないため",
+    "first_checked_at": "2026-12-03T18:26:08+00:00",
+    "last_checked_at": "2026-12-03T18:26:08+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Text-Conditioned Resampler For Long Form Video Understanding"
+  },
+  "processed_at": "2026-12-03T18:26:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0ecb8423081e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

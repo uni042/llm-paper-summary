@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b47e68cc8b61684d-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2406.01549",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2406.01549",
+    "identity_tokens": [
+      "arXiv:2406.01549"
+    ],
+    "reason": "RAGの検索パッセージのノイズを情報ボトルネックで圧縮・除去し生成時の文脈を絞る手法で、文脈処理効率に関連するが主眼は回答正確性と圧縮率であり推論基盤への貢献は限定的である。",
+    "first_checked_at": "2026-12-03T18:26:12+00:00",
+    "last_checked_at": "2026-12-03T18:26:12+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "An Information Bottleneck Perspective for Effective Noise Filtering on Retrieval-Augmented Generation"
+  },
+  "processed_at": "2026-12-03T18:26:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b47e68cc8b61",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b8cb925c77382ffe-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2512.16918",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2512.16918",
+    "identity_tokens": [
+      "arXiv:2512.16918"
+    ],
+    "reason": "視覚ツールを本当に必要な場合だけ呼ぶ適応的ツール利用でMLLMの推論オーバーヘッド削減を狙うが、核はAT-GRPOによる視覚推論の強化学習であり、サービングやデコード機構への直接貢献は薄いため。",
+    "first_checked_at": "2026-12-03T18:26:12+00:00",
+    "last_checked_at": "2026-12-03T18:26:12+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "AdaTooler-V: Adaptive Tool-Use for Images and Videos"
+  },
+  "processed_at": "2026-12-03T18:26:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b8cb925c7738",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
