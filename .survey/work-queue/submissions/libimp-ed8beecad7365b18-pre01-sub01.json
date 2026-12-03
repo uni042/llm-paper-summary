@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Parameter and Memory Efficient Pretraining via Low-rank Riemannian Optimization",
+      "source_url": "https://www.semanticscholar.org/paper/44af7adad3f9cb2efdf7aef98ca400f69e415ded",
+      "year": 2025,
+      "published": null,
+      "venue": "International Conference on Learning Representations",
+      "citation_count": 38,
+      "citation_count_source": "semantic_scholar",
+      "abstract": null,
+      "identifiers": [
+        "SemanticScholar:44af7adad3f9cb2efdf7aef98ca400f69e415ded"
+      ],
+      "semantic_scholar_id": "44af7adad3f9cb2efdf7aef98ca400f69e415ded",
+      "canonical_id": "SemanticScholar:44af7adad3f9cb2efdf7aef98ca400f69e415ded",
+      "authors": [
+        "Zhan-Feng Mo",
+        "Long-Kai Huang",
+        "S. J. Pan"
+      ],
+      "priority": 48,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 38,
+        "citation_count": 38,
+        "total": 48,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 520,
+        "matched_prestigious_venue": "International Conference on Learning Representations"
+      },
+      "reason": "一次要旨（ICLR 2025 proceedingsで確認）は低ランクRiemann最適化器LOROにより重みを低ランク因子積のまま事前学習し、LLaMA 1Bでモデルメモリ54%削減と推論2.2倍高速化を実測しており、低ランクパラメータ化が推論時のメモリと速度へ直接効く圧縮手法として確認できるため採用とする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-ed8beecad736",
+    "round": "libimp-ed8beecad7365b18-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-ed8beecad7365b18-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-ed8beecad7365b18-pre01.json",
+    "receipt": "sha256:358472dfc69378807730e426714542dd6f7a3e336a8fbaf291960183b35121e7"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-ed8beecad736",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "canonical_id": "DOI:10.18653/v1/2025.emnlp-industry.90",
+      "doi": "10.18653/v1/2025.emnlp-industry.90",
+      "identifiers": [
+        "DOI:10.18653/v1/2025.emnlp-industry.90"
+      ],
+      "title": "TTD-SQL: Tree-Guided Token Decoding for Efficient and Schema-Aware SQL Generation",
+      "source_url": "https://aclanthology.org/2025.emnlp-industry.90/",
+      "authors": [
+        "Chetan Sharma",
+        "Ramasuri Narayanam",
+        "Soumyabrata Pal",
+        "Kalidas Yeturu",
+        "Shiv Kumar Saini",
+        "Koyel Mukherjee"
+      ],
+      "published": "2025/11",
+      "year": 2025,
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 520,
+        "matched_prestigious_venue": null
+      },
+      "reason": "一次要旨でTTD-SQLはSQL文法とスキーマ制約をトークン決定木としてデコードへ組み込み、一意に決まるトークンを自動補完して冗長なforward passを省きtoken rateを最大19.96%向上させると具体的に示され、LLMデコード高速化への直接貢献が確認できるためacceptとする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-96a8761807d6",
+    "round": "libimp-96a8761807d60a84-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-96a8761807d60a84-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-96a8761807d60a84-pre01.json",
+    "receipt": "sha256:6f4768f9270eeb9137784e1c02a901d53f8f919a2ed17de73feaacd14fcc4d90"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-96a8761807d6",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "ASPEN: Breaking Operator Barriers for Efficient Parallelization of Deep Neural Networks",
+      "source_url": "https://www.semanticscholar.org/paper/cc930c0691f1e20029931b2253fc7c5438275d0f",
+      "year": 2023,
+      "published": null,
+      "venue": "Neural Information Processing Systems",
+      "citation_count": 7,
+      "citation_count_source": "semantic_scholar",
+      "abstract": null,
+      "identifiers": [
+        "SemanticScholar:cc930c0691f1e20029931b2253fc7c5438275d0f"
+      ],
+      "semantic_scholar_id": "cc930c0691f1e20029931b2253fc7c5438275d0f",
+      "canonical_id": "SemanticScholar:cc930c0691f1e20029931b2253fc7c5438275d0f",
+      "authors": [
+        "Jongseok Park",
+        "Kyungmin Bin",
+        "Gi-Ho Park",
+        "Sangtae Ha",
+        "Kyunghan Lee"
+      ],
+      "priority": 17,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 7,
+        "citation_count": 7,
+        "total": 17,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1251,
+        "matched_prestigious_venue": "Neural Information Processing Systems"
+      },
+      "reason": "一次要旨はDNN実行基盤ASPENの提案で、演算子単位の同期バリアを取り除きDNNを細粒度タイルのデータフローグラフとして表現し、実行時に並列機会を動的に発見・スケジューリングすることでTorchScriptやTVM等の既存推論システムを最大3.2倍・4.3倍上回ることを示しており、推論実行時並列化への直接の技術的貢献が確認できるため採用とする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-1a402d9c12f4",
+    "round": "libimp-1a402d9c12f4d8d7-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-1a402d9c12f4d8d7-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-1a402d9c12f4d8d7-pre01.json",
+    "receipt": "sha256:0fcebca0c245f141fda6ccabfdbd874e21e7f1352fd318510d7872b134e38288"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-1a402d9c12f4",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
