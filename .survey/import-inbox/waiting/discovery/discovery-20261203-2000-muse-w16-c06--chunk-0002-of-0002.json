@@ -1,0 +1,94 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261203-w16-c06::chunk-0002-of-0002",
+  "reference_main_sha": "fcd503b8120ed0308ee2114370dceb39374f61c1",
+  "record_count": 5,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.19665",
+      "identity_tokens": [
+        "arXiv:2603.19665",
+        "https://arxiv.org/abs/2603.19665"
+      ],
+      "title": "GenFacet: End-to-End Generative Faceted Search via Multi-Task Preference Alignment in E-Commerce",
+      "reason": "ECサイトのファセット検索をLLM生成で置き換える産業応用であり、推論システムへの直接貢献は示されていない。",
+      "source_url": "https://arxiv.org/abs/2603.19665",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T20:00:00+09:00",
+      "last_checked_at": "2026-12-03T20:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 322
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.21466",
+      "identity_tokens": [
+        "arXiv:2603.21466",
+        "https://arxiv.org/abs/2603.21466"
+      ],
+      "title": "GateANN: I/O-Efficient Filtered Vector Search on SSDs",
+      "reason": "SSD上のフィルタ付き近似最近傍探索で述語確認を先行させI/Oを約10倍削減する検索基盤であり、RAG検索には関わるがLLM推論自体の機構ではないため保留とした。",
+      "source_url": "https://arxiv.org/abs/2603.21466",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T20:00:00+09:00",
+      "last_checked_at": "2026-12-03T20:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 323
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.26270",
+      "identity_tokens": [
+        "arXiv:2603.26270",
+        "https://arxiv.org/abs/2603.26270"
+      ],
+      "title": "Knowdit: Agentic Smart Contract Vulnerability Detection with Auditing Knowledge Summarization",
+      "reason": "監査知識グラフとエージェントでスマートコントラクトの脆弱性を検出する応用研究で、推論基盤とは無関係である。",
+      "source_url": "https://arxiv.org/abs/2603.26270",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T20:00:00+09:00",
+      "last_checked_at": "2026-12-03T20:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 324
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.28096",
+      "identity_tokens": [
+        "arXiv:2603.28096",
+        "https://arxiv.org/abs/2603.28096"
+      ],
+      "title": "Beyond Traffic Matrix: DELTA - A DAG-Aware OCS Logical Topology Optimization for AIDCs",
+      "reason": "LLMワークロードの計算・通信DAGに基づきAIデータセンターの光回路トポロジを最適化し通信時間を削減するが、イテレーションmakespanなど学習寄りの評価が中心で推論特化ではないため保留とした。",
+      "source_url": "https://arxiv.org/abs/2603.28096",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T20:00:00+09:00",
+      "last_checked_at": "2026-12-03T20:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 324
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.03231",
+      "identity_tokens": [
+        "arXiv:2604.03231",
+        "https://arxiv.org/abs/2604.03231"
+      ],
+      "title": "CoME-VL: Scaling Complementary Multi-Encoder Vision-Language Learning",
+      "reason": "対照学習系と自己教師系の二つの視覚エンコーダを融合する視覚言語モデルの学習・精度研究で、推論効率への貢献はない。",
+      "source_url": "https://arxiv.org/abs/2604.03231",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T20:00:00+09:00",
+      "last_checked_at": "2026-12-03T20:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 325
+    }
+  ],
+  "parent_run_key": "muse-20261203-w16-c06",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 25
+}

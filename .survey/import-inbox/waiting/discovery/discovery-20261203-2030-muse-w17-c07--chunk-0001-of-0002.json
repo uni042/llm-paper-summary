@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261203-w17-c07::chunk-0001-of-0002",
+  "reference_main_sha": "8caa338fa393f4e01273d0911320512d9cb13988",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.10799",
+      "identity_tokens": [
+        "arXiv:2604.10799",
+        "https://arxiv.org/abs/2604.10799"
+      ],
+      "title": "Advancing Polish Language Modeling through Tokenizer Optimization in the Bielik v3 7B and 11B Series",
+      "reason": "ポーランド語向けトークナイザ最適化でfertility低下による推論コスト削減と実効コンテキスト拡大に触れるが、主眼はBielik v3の事前学習・整列を含む言語モデル開発であり、推論機構自体への貢献は間接的であるため。",
+      "source_url": "https://arxiv.org/abs/2604.10799",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T20:30:00+09:00",
+      "last_checked_at": "2026-12-03T20:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 326
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.14789",
+      "identity_tokens": [
+        "arXiv:2604.14789",
+        "https://arxiv.org/abs/2604.14789"
+      ],
+      "title": "A Comparative Study of CNN Optimization Methods for Edge AI: Exploring the Role of Early Exits",
+      "reason": "プルーニング・量子化と早期終了を実エッジデバイスで比較し推論レイテンシ削減を示すが、対象はCNNでありLLM推論システムへの直接の適用や検証がないため。",
+      "source_url": "https://arxiv.org/abs/2604.14789",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T20:30:00+09:00",
+      "last_checked_at": "2026-12-03T20:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 327
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.02396",
+      "identity_tokens": [
+        "arXiv:2605.02396",
+        "https://arxiv.org/abs/2605.02396"
+      ],
+      "title": "HeavySkill: Heavy Thinking as the Inner Skill in Agentic Harness",
+      "reason": "並列推論と要約からなるheavy thinkingをBest-of-Nと比較しテスト時推論の振る舞いを論じるが、主眼はエージェント基盤の分析と強化学習による内在化であり、デコードやサービング機構の提案ではないため。",
+      "source_url": "https://arxiv.org/abs/2605.02396",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T20:30:00+09:00",
+      "last_checked_at": "2026-12-03T20:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 332
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.04496",
+      "identity_tokens": [
+        "arXiv:2605.04496",
+        "https://arxiv.org/abs/2605.04496"
+      ],
+      "title": "SCOUT: Active Information Foraging for Long-Text Understanding with Decoupled Epistemic States",
+      "reason": "クエリ十分な部分集合だけを探索して百万トークン長文処理のトークン消費を最大8倍削減するが、主眼は長文理解の精度と探索手法であり、注意機構やKVキャッシュ等の推論基盤への直接貢献は限定的なため。",
+      "source_url": "https://arxiv.org/abs/2605.04496",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T20:30:00+09:00",
+      "last_checked_at": "2026-12-03T20:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 333
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.04763",
+      "identity_tokens": [
+        "arXiv:2605.04763",
+        "https://arxiv.org/abs/2605.04763"
+      ],
+      "title": "How Does Chunking Affect Retrieval-Augmented Code Completion? A Controlled Empirical Study",
+      "reason": "RAGコード補完でチャンク戦略と跨ファイル文脈長がコスト品質パレートに与える影響を実測するが、推論システムの機構提案ではなく検索構成の経験的評価が主目的のため。",
+      "source_url": "https://arxiv.org/abs/2605.04763",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T20:30:00+09:00",
+      "last_checked_at": "2026-12-03T20:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 334
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.07805",
+      "identity_tokens": [
+        "arXiv:2605.07805",
+        "https://arxiv.org/abs/2605.07805"
+      ],
+      "title": "Flexible Routing via Uncertainty Decomposition",
+      "reason": "不確実性分解により安価なモデルと高コストなオラクル間のクエリルーティングを論じるが、分類一般を対象とする理論的枠組みでLLMサービングでの検証や実装がないため。",
+      "source_url": "https://arxiv.org/abs/2605.07805",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T20:30:00+09:00",
+      "last_checked_at": "2026-12-03T20:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 334
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.05571",
+      "identity_tokens": [
+        "arXiv:2604.05571",
+        "https://arxiv.org/abs/2604.05571"
+      ],
+      "title": "Understanding User Privacy Perceptions of GenAI Smartphones",
+      "reason": "GenAIスマートフォン利用者22名へのインタビューでプライバシー認識を調査する質的研究であり、オンデバイス推論を含む推論システムへの技術的貢献はないため。",
+      "source_url": "https://arxiv.org/abs/2604.05571",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T20:30:00+09:00",
+      "last_checked_at": "2026-12-03T20:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 325
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.06085",
+      "identity_tokens": [
+        "arXiv:2604.06085",
+        "https://arxiv.org/abs/2604.06085"
+      ],
+      "title": "gyaradax: Local Gyrokinetics JAX Code",
+      "reason": "核融合プラズマのジャイロ運動論シミュレーション用JAXコードの紹介であり、LLM推論とは無関係な物理シミュレーション分野のため。",
+      "source_url": "https://arxiv.org/abs/2604.06085",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T20:30:00+09:00",
+      "last_checked_at": "2026-12-03T20:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 325
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.06725",
+      "identity_tokens": [
+        "arXiv:2604.06725",
+        "https://arxiv.org/abs/2604.06725"
+      ],
+      "title": "Enhancing MLLM Spatial Understanding via Active 3D Scene Exploration for Multi-Perspective Reasoning",
+      "reason": "能動的3Dシーン探索でMLLMの空間理解を高める学習・推論時探索手法であり、LLM推論システムの高速化やサービングへの貢献はないため。",
+      "source_url": "https://arxiv.org/abs/2604.06725",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T20:30:00+09:00",
+      "last_checked_at": "2026-12-03T20:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 326
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.07634",
+      "identity_tokens": [
+        "arXiv:2604.07634",
+        "https://arxiv.org/abs/2604.07634"
+      ],
+      "title": "VSAS-Bench: Real-Time Evaluation of Visual Streaming Assistant Models",
+      "reason": "ストリーミング視覚言語モデルの応答適時性や一貫性を測るベンチマークと評価プロトコルの提案であり、能力評価のみで推論機構への貢献はないため。",
+      "source_url": "https://arxiv.org/abs/2604.07634",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T20:30:00+09:00",
+      "last_checked_at": "2026-12-03T20:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 326
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.10949",
+      "identity_tokens": [
+        "arXiv:2604.10949",
+        "https://arxiv.org/abs/2604.10949"
+      ],
+      "title": "Pseudo-Unification: Entropy Probing Reveals Divergent Information Patterns in Unified Multimodal Models",
+      "reason": "統合マルチモーダルモデルのエントロピー探査による情報パターン分析であり、推論高速化やメモリ管理等の推論システムへの貢献はないため。",
+      "source_url": "https://arxiv.org/abs/2604.10949",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T20:30:00+09:00",
+      "last_checked_at": "2026-12-03T20:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 327
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.12966",
+      "identity_tokens": [
+        "arXiv:2604.12966",
+        "https://arxiv.org/abs/2604.12966"
+      ],
+      "title": "Boosting Visual Instruction Tuning with Self-Supervised Guidance",
+      "reason": "自己教師ありガイダンスで視覚指示チューニングを強化する学習手法であり、対象はMLLMの学習であり推論システムではないため。",
+      "source_url": "https://arxiv.org/abs/2604.12966",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T20:30:00+09:00",
+      "last_checked_at": "2026-12-03T20:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 327
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.15676",
+      "identity_tokens": [
+        "arXiv:2604.15676",
+        "https://arxiv.org/abs/2604.15676"
+      ],
+      "title": "EvoRAG: Making Knowledge Graph-based RAG Automatically Evolve through Feedback-driven Backpropagation",
+      "reason": "フィードバック駆動で知識グラフRAGを自動進化させる手法であり、検索知識の更新が主眼でLLM推論基盤への直接貢献はないため。",
+      "source_url": "https://arxiv.org/abs/2604.15676",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T20:30:00+09:00",
+      "last_checked_at": "2026-12-03T20:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 328
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.16972",
+      "identity_tokens": [
+        "arXiv:2604.16972",
+        "https://arxiv.org/abs/2604.16972"
+      ],
+      "title": "MCPO: Mastery-Consolidated Policy Optimization for Large Reasoning Models",
+      "reason": "検証可能報酬による強化学習で大規模推論モデルの学習効率を上げる政策最適化手法であり、学習単独の改善で推論システムへの貢献はないため。",
+      "source_url": "https://arxiv.org/abs/2604.16972",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T20:30:00+09:00",
+      "last_checked_at": "2026-12-03T20:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 328
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.17147",
+      "identity_tokens": [
+        "arXiv:2604.17147",
+        "https://arxiv.org/abs/2604.17147"
+      ],
+      "title": "ScenarioControl: Vision-Language Controllable Vectorized Latent Scenario Generation",
+      "reason": "テキストや画像から運転シナリオを生成する視覚言語制御機構であり、自動運転向け生成応用でLLM推論とは無関係なため。",
+      "source_url": "https://arxiv.org/abs/2604.17147",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T20:30:00+09:00",
+      "last_checked_at": "2026-12-03T20:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 328
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.19457",
+      "identity_tokens": [
+        "arXiv:2604.19457",
+        "https://arxiv.org/abs/2604.19457"
+      ],
+      "title": "Four-Axis Decision Alignment for Long-Horizon Enterprise AI Agents",
+      "reason": "長期企業エージェントの意思決定を4軸で評価する整合性枠組みであり、エージェント評価が主眼で推論サービングへの技術的貢献はないため。",
+      "source_url": "https://arxiv.org/abs/2604.19457",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T20:30:00+09:00",
+      "last_checked_at": "2026-12-03T20:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 329
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.21444",
+      "identity_tokens": [
+        "arXiv:2604.21444",
+        "https://arxiv.org/abs/2604.21444"
+      ],
+      "title": "HiCrew: Hierarchical Reasoning for Long-Form Video Understanding via Question-Aware Multi-Agent Collaboration",
+      "reason": "質問認識型マルチエージェント協調による長尺動画理解手法であり、動画理解応用が主目的でLLM推論システムへの貢献はないため。",
+      "source_url": "https://arxiv.org/abs/2604.21444",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T20:30:00+09:00",
+      "last_checked_at": "2026-12-03T20:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 330
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.22446",
+      "identity_tokens": [
+        "arXiv:2604.22446",
+        "https://arxiv.org/abs/2604.22446"
+      ],
+      "title": "From Skills to Talent: Organising Heterogeneous Agents as a Real-World Company",
+      "reason": "異種エージェントを実企業のように組織化するマルチエージェント構成の提案であり、推論基盤やデコード機構とは無関係なため。",
+      "source_url": "https://arxiv.org/abs/2604.22446",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T20:30:00+09:00",
+      "last_checked_at": "2026-12-03T20:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 330
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.23620",
+      "identity_tokens": [
+        "arXiv:2604.23620",
+        "https://arxiv.org/abs/2604.23620"
+      ],
+      "title": "Move-Then-Operate: Behavioral Phasing for Human-Like Robotic Manipulation",
+      "reason": "ロボット操作を移動と操作の2相に分ける視覚言語行動フレームワークであり、ロボット工学応用でLLM推論システムへの貢献はないため。",
+      "source_url": "https://arxiv.org/abs/2604.23620",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T20:30:00+09:00",
+      "last_checked_at": "2026-12-03T20:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 330
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.24637",
+      "identity_tokens": [
+        "arXiv:2604.24637",
+        "https://arxiv.org/abs/2604.24637"
+      ],
+      "title": "Cortex-Inspired Continual Learning: Unsupervised Instantiation and Recovery of Functional Task Networks",
+      "reason": "皮質に着想を得た継続学習のパラメータ分離手法であり、推論時の言及はタスク同定に限られLLM推論システムとは無関係なため。",
+      "source_url": "https://arxiv.org/abs/2604.24637",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-03T20:30:00+09:00",
+      "last_checked_at": "2026-12-03T20:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 331
+    }
+  ],
+  "parent_run_key": "muse-20261203-w17-c07",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 28
+}
