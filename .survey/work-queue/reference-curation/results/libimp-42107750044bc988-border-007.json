@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-42107750044bc988-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2511.02530",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2511.02530",
+    "identity_tokens": [
+      "arXiv:2511.02530"
+    ],
+    "reason": "Stable Diffusionの主要カーネルを汎用CGRAアクセラレータIMAX3へ実装しオンデバイス生成の性能と電力効率を評価しているが、対象は画像生成ワークロードとハードウェアであり、LLM推論への直接適用は示されていないため境界領域とする。",
+    "first_checked_at": "2026-12-03T09:05:45+00:00",
+    "last_checked_at": "2026-12-03T09:05:45+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Implementation and Evaluation of Stable Diffusion on a General-Purpose CGLA Accelerator"
+  },
+  "processed_at": "2026-12-03T09:05:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-42107750044b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

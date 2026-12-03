@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6003f6868351fd35-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.11858",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.11858",
+    "identity_tokens": [
+      "arXiv:2602.11858"
+    ],
+    "reason": "推論時の反復ズームによる高レイテンシを、学習時蒸留で単一フォワードパス化して回避する発想は推論コスト削減に関連するが、主貢献は知覚能力向上のための学習手法であるため。",
+    "first_checked_at": "2026-12-03T09:05:45+00:00",
+    "last_checked_at": "2026-12-03T09:05:45+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Zooming without Zooming: Region-to-Image Distillation for Fine-Grained Multimodal Perception"
+  },
+  "processed_at": "2026-12-03T09:05:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6003f6868351",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

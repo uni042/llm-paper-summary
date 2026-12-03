@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-42107750044bc988-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2503.01727",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2503.01727",
+    "identity_tokens": [
+      "arXiv:2503.01727"
+    ],
+    "reason": "Mambaブロックへの段階的知識蒸留でモデルを小型化しFLOPsを削減する圧縮手法だが、評価はMNISTとCIFAR-10の画像分類に限られ、LLM推論システムへの適用や推論時効率の検証は示されていないため関連はあるが貢献は薄い。",
+    "first_checked_at": "2026-12-03T09:05:45+00:00",
+    "last_checked_at": "2026-12-03T09:05:45+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Mamba base PKD for efficient knowledge compression"
+  },
+  "processed_at": "2026-12-03T09:05:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-42107750044b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

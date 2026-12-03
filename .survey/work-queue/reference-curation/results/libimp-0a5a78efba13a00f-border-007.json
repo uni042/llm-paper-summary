@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0a5a78efba13a00f-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.01194",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.01194",
+    "identity_tokens": [
+      "arXiv:2605.01194"
+    ],
+    "reason": "VLAモデルに不確実性に応じた適応的テスト時計算と相対行動批評を導入しサンプリングコストの償却も図るが、対象はロボット操作モデルの推論でありLLM推論への適用可能性は間接的であるため境界扱い。",
+    "first_checked_at": "2026-12-03T09:05:44+00:00",
+    "last_checked_at": "2026-12-03T09:05:44+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "VLA-ATTC: Adaptive Test-Time Compute for VLA Models with Relative Action Critic Model"
+  },
+  "processed_at": "2026-12-03T09:05:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0a5a78efba13",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

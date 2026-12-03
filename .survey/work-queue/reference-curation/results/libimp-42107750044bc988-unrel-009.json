@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-42107750044bc988-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2512.02409",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2512.02409",
+    "identity_tokens": [
+      "arXiv:2512.02409"
+    ],
+    "reason": "データプルーニングや合成データ等の学習時データキュレーションをスペクトル動力学で理論化した研究であり、扱っているのは学習効率とスケーリングであって推論時の処理やサービングではないため対象外である。",
+    "first_checked_at": "2026-12-03T09:05:45+00:00",
+    "last_checked_at": "2026-12-03T09:05:45+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Data Curation Through the Lens of Spectral Dynamics: Static Limits, Dynamic Acceleration, and Practical Oracles"
+  },
+  "processed_at": "2026-12-03T09:05:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-42107750044b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

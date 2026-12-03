@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d9ab38f4f9c3327b-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.06491",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.06491",
+    "identity_tokens": [
+      "arXiv:2606.06491"
+    ],
+    "reason": "視覚言語行動モデルの実行速度を条件付けで制御するTempoVLAと軌跡拡張が主題であり、KVキャッシュ再利用は先行研究への言及に留まり、対象はロボット操作の速度制御であってLLM推論ではないため対象外である。",
+    "first_checked_at": "2026-12-03T09:05:48+00:00",
+    "last_checked_at": "2026-12-03T09:05:48+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "TempoVLA: Learning Speed-Controllable Vision-Language-Action Policies"
+  },
+  "processed_at": "2026-12-03T09:05:48+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d9ab38f4f9c3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

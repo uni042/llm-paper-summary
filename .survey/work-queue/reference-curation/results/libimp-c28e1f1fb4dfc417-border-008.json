@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c28e1f1fb4dfc417-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2311.03826",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2311.03826",
+    "identity_tokens": [
+      "arXiv:2311.03826"
+    ],
+    "reason": "in-situコンピューティングによる非構造SpGEMM加速器の提案でカーネル・ハードウェア面の貢献はあるが、汎用SpGEMM対象でありLLM推論への特化や評価は確認できない。",
+    "first_checked_at": "2026-12-03T09:05:47+00:00",
+    "last_checked_at": "2026-12-03T09:05:47+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Accelerating Unstructured SpGEMM using Structured In-situ Computing"
+  },
+  "processed_at": "2026-12-03T09:05:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c28e1f1fb4df",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

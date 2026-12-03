@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2491c93ccaa25d07-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.12235",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.12235",
+    "identity_tokens": [
+      "arXiv:2602.12235"
+    ],
+    "reason": "ソフト圧縮したトークン表現の情報溢れを軽量プローブで検出し圧縮起因の誤りを事前に防ぐ手法だが、圧縮機構そのものではなく検出診断の提案に留まる。",
+    "first_checked_at": "2026-12-03T09:05:44+00:00",
+    "last_checked_at": "2026-12-03T09:05:44+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Detecting Overflow in Compressed Token Representations for Retrieval-Augmented Generation"
+  },
+  "processed_at": "2026-12-03T09:05:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2491c93ccaa2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

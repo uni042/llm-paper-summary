@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2ece95b7e350c2ad-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2602.09552",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2602.09552",
+    "identity_tokens": [
+      "arXiv:2602.09552"
+    ],
+    "reason": "多ドメイン対話QAにおける各種RAG手法の包括的な比較評価研究であり、新しい推論機構の提案ではなく能力・手法評価に留まる。",
+    "first_checked_at": "2026-12-03T09:05:44+00:00",
+    "last_checked_at": "2026-12-03T09:05:44+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Comprehensive Comparison of RAG Methods Across Multi-Domain Conversational QA"
+  },
+  "processed_at": "2026-12-03T09:05:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2ece95b7e350",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

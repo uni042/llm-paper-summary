@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2491c93ccaa25d07-border-009",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.23045",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.23045",
+    "identity_tokens": [
+      "arXiv:2608.23045"
+    ],
+    "reason": "深掘り調査エージェントの文脈を分離してノイズと慣性バイアスを抑えトークンコストを33%削減するが、主眼はエージェントの判断客観性の改善であり推論基盤機構は副次的である。",
+    "first_checked_at": "2026-12-03T09:05:44+00:00",
+    "last_checked_at": "2026-12-03T09:05:44+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "From Inertia to Objectivity: Improving Deep Research Agents with Noise Isolation"
+  },
+  "processed_at": "2026-12-03T09:05:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2491c93ccaa2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

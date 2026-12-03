@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8d7ffe4cdc6eb61c-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2603.21065",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2603.21065",
+    "identity_tokens": [
+      "arXiv:2603.21065"
+    ],
+    "reason": "Lean4形式推論用MoEモデルのエージェント型強化学習による学習手法であり、言及される推論エンジン差異も学習安定化の文脈で推論基盤の提案ではないため。",
+    "first_checked_at": "2026-12-03T09:05:46+00:00",
+    "last_checked_at": "2026-12-03T09:05:46+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "LongCat-Flash-Prover: Advancing Native Formal Reasoning via Agentic Tool-Integrated Reinforcement Learning"
+  },
+  "processed_at": "2026-12-03T09:05:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8d7ffe4cdc6e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

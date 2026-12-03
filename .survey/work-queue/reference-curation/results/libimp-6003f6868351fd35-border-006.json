@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6003f6868351fd35-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2008.03911",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2008.03911",
+    "identity_tokens": [
+      "arXiv:2008.03911"
+    ],
+    "reason": "大規模機械学習の計算並列化や近似によるスケーラビリティを扱うサーベイでMLシステムに隣接するが、対象は学習全般でありLLM推論への直接の貢献は薄いため。",
+    "first_checked_at": "2026-12-03T09:05:45+00:00",
+    "last_checked_at": "2026-12-03T09:05:45+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "A Survey on Large-Scale Machine Learning"
+  },
+  "processed_at": "2026-12-03T09:05:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6003f6868351",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

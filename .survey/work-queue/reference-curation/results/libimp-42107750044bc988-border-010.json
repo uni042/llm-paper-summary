@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-42107750044bc988-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2512.03244",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2512.03244",
+    "identity_tokens": [
+      "arXiv:2512.03244"
+    ],
+    "reason": "推論時スケーリングとして自己整合性やメタ批評による検証計算を増やして過程報酬モデルの学習ラベルを合成する手法で、推論時計算の使い方には関係するが目的は報酬モデルの学習であり推論システムの効率化ではないため境界領域とする。",
+    "first_checked_at": "2026-12-03T09:05:45+00:00",
+    "last_checked_at": "2026-12-03T09:05:45+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "ScalePRM: Training Process Reward Models by Scaling Verification Compute Without Ground Truth"
+  },
+  "processed_at": "2026-12-03T09:05:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-42107750044b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

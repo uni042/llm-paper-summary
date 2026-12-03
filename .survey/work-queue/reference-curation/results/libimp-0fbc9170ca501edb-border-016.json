@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0fbc9170ca501edb-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.06222",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.06222",
+    "identity_tokens": [
+      "arXiv:2605.06222"
+    ],
+    "reason": "世界行動モデルで想像と現実の整合を検証し再計画を適応的に行い計画呼び出し回数を削減するが、対象はロボット行動モデルの実行制御でありLLMのテスト時計算配分への一般化は示されていないため境界扱い。",
+    "first_checked_at": "2026-12-03T09:05:44+00:00",
+    "last_checked_at": "2026-12-03T09:05:44+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "When to Trust Imagination: Adaptive Action Execution for World Action Models"
+  },
+  "processed_at": "2026-12-03T09:05:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0fbc9170ca50",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

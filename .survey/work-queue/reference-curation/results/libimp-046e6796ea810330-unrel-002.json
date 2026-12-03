@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-046e6796ea810330-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2301.08227",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2301.08227",
+    "identity_tokens": [
+      "arXiv:2301.08227"
+    ],
+    "reason": "拡散モデルと構造化状態空間モデルによる12誘導心電図の合成データ生成が主題であり、タイトル自体が心電図という医療応用を明示する対象外主題で、LLM推論システムとの接点はタイトル上確認できないためタイトルスクリーニングで分離する。",
+    "first_checked_at": "2026-12-03T09:05:43+00:00",
+    "last_checked_at": "2026-12-03T09:05:43+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Diffusion-based Conditional ECG Generation with Structured State Space Models"
+  },
+  "processed_at": "2026-12-03T09:05:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-046e6796ea81",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
