@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "RACC: Regret-Aware Confidence Calibration for Consistent Masked Discrete Diffusion Decoding",
+      "source_url": "https://doi.org/10.18653/v1/2026.findings-acl.1138",
+      "year": 2026,
+      "published": null,
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": ",",
+      "identifiers": [
+        "SemanticScholar:998b60ea59ad226565b571c00783b7ed57d54031"
+      ],
+      "semantic_scholar_id": "998b60ea59ad226565b571c00783b7ed57d54031",
+      "doi": "10.18653/v1/2026.findings-acl.1138",
+      "canonical_id": "DOI:10.18653/v1/2026.findings-acl.1138",
+      "authors": [
+        "Qing-Lin Zeng",
+        "Jusheng Zhang",
+        "Jing Yang",
+        "Ning-Yuan Liu",
+        "Ke-Ze Wang"
+      ],
+      "priority": 11,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 11,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 155,
+        "matched_prestigious_venue": "Association for Computational Linguistics"
+      },
+      "reason": "RACCはマスク型離散拡散モデルのデコーディングに対し、信頼度の軌跡を追うmomentum anchorと確率急落時のregret信号で不安定な候補を降格させる学習不要のデコーディング枠組みであり、追加の推論オーバーヘッドゼロで生成一貫性を改善すると一次要旨で具体的に示されている。拡散言語モデルのデコード機構への直接貢献としてacceptとする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Rectified Sparse Attention for Efficient Long-Sequence Generation",
+      "source_url": "https://doi.org/10.18653/v1/2026.findings-acl.348",
+      "year": 2026,
+      "published": null,
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": ",",
+      "identifiers": [
+        "SemanticScholar:4c9e7a7a155b92890cf42bfd544c5f714099bb82"
+      ],
+      "semantic_scholar_id": "4c9e7a7a155b92890cf42bfd544c5f714099bb82",
+      "doi": "10.18653/v1/2026.findings-acl.348",
+      "canonical_id": "DOI:10.18653/v1/2026.findings-acl.348",
+      "authors": [
+        "Yutao Sun",
+        "Tian-Zhu Ye",
+        "Li Dong",
+        "Yu-Qing Xia",
+        "Jian Chen",
+        "Yi-Zhao Gao",
+        "Shi-Jie Cao",
+        "Jian-Yong Wang",
+        "Fu-Ru Wei"
+      ],
+      "priority": 11,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 11,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 155,
+        "matched_prestigious_venue": "Association for Computational Linguistics"
+      },
+      "reason": "Rectified Sparse Attention（ReSA）はブロック疎注意と周期的な密なforwardによるKVキャッシュ再整列（rectification）を組み合わせ、疎デコードで蓄積する近似誤差を有界化する手法であり、256K長デコードで最大3.77倍のend-to-end高速化とほぼ無劣化の生成品質を一次要旨で示している。長系列生成の推論効率化への直接貢献としてacceptとする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Knowledge Access Beats Model Size: Memory Augmented Routing for Persistent AI Agents",
+      "source_url": "https://arxiv.org/abs/2603.23013",
+      "year": 2026,
+      "published": "2026-03-24",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Production AI agents frequently receive user-specific queries that are highly repetitive, with up to 47\\% being semantically similar to prior interactions, yet each query is typically processed with the same computational cost. We argue that this redundancy can be exploited through conversational memory, transforming repetition from a cost burden into an efficiency advantage. We propose a memory-augmented inference framework in which a lightweight 8B-parameter model leverages retrieved conversational context to answer all queries via a low-cost inference path. Without any additional training or labeled data, this approach achieves 30.5\\% F1, recovering 69\\% of the performance of a full-context 235B model while reducing effective cost by 96\\%. Notably, a 235B model without memory (13.7\\% F1) underperforms even the standalone 8B model (15.4\\% F1), indicating that for user-specific queries, access to relevant knowledge outweighs model scale. We further analyze the role of routing and confidence. At practical confidence thresholds, routing alone already directs 96\\% of queries to the small model, but yields poor accuracy (13.0\\% F1) due to confident hallucinations. Memory does not substantially alter routing decisions; instead, it improves correctness by grounding responses in retrieved user-specific information. As conversational memory accumulates over time, coverage of recurring topics increases, further narrowing the performance gap. We evaluate on 152 LoCoMo questions (Qwen3-8B/235B) and 500 LongMemEval questions. Incorporating hybrid retrieval (BM25 + cosine similarity) improves performance by an additional +7.7 F1, demonstrating that retrieval quality directly enhances end-to-end system performance. Overall, our results highlight that memory, rather than model size, is the primary driver of accuracy and efficiency in persistent AI agents.",
+      "identifiers": [
+        "SemanticScholar:fbdd7ec29a177531243a1f18442de412fe747072"
+      ],
+      "semantic_scholar_id": "fbdd7ec29a177531243a1f18442de412fe747072",
+      "canonical_id": "arXiv:2603.23013",
+      "arxiv_id": "2603.23013",
+      "doi": "10.48550/arXiv.2603.23013",
+      "authors": [
+        "Xun-Zhuo Liu",
+        "Bo-Wei He",
+        "Xue Liu",
+        "Andy Luo",
+        "Hai-Chen Zhang",
+        "Hua-Min Chen"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 254,
+        "matched_prestigious_venue": null
+      },
+      "reason": "本論文は本番AIエージェントで最大47%のクエリが過去対話と意味的に類似する冗長性に着目し、検索した会話メモリで接地する8Bモデルへの低コスト推論パスと信頼度ルーティングからなるメモリ拡張推論フレームワークを提案し、235Bモデルの性能の69%を回復しつつ実効コストを96%削減すると示している。エージェント推論のコスト削減機構への直接貢献としてacceptとする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Hardware-Validated HLS Engines and Design-Time HBM Partitioning for AI Inference on AMD Alveo V80",
+      "source_url": "https://doi.org/10.3390/electronics15143093",
+      "year": 2026,
+      "published": "2026-07-14",
+      "venue": "Electronics",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Field-programmable gate arrays (FPGAs) with on-package high-bandwidth memory (HBM) are an attractive substrate for low-latency, precision-customizable AI inference, yet high-level synthesis (HLS) flows expose little control over how tensors are distributed across many independent memory channels. The AMD Alveo V80 spreads its nominal 820 GB/s across 64 pseudo-channels, each capped at 12.8 GB/s, so delivered bandwidth is governed by an explicit tensor-to-channel partitioning decision that existing framework-based flows do not surface. This paper presents a methodology for HLS-based inference on the V80 built on two coupled contributions: a design-time partitioning framework that assigns each tensor to on-chip (BRAM/URAM) storage, a single HBM channel, or a stripe across several channels according to its reuse and access pattern, and a three-stage HLS flow that separates functional baseline, unroll-and-partition throughput extraction, and precision-aware DSP packing. The methodology is developed through five model kernels—a parameterized GEMM, ResNet-18, ViT-Small, a BERT attention block, and GPT-2 Small—and realized as nine engines spanning GEMM (FP32, INT8, INT4), convolution, attention, layer normalization, SoftMax, pooling, and embedding lookup. All nine engines are synthesized in Vitis HLS 2024.2 and placed, routed, and executed on the physical Alveo V80 at 400 MHz (2.5 ns period), and every engine closes timing with positive worst-case slack. We report per-engine cycle counts, post-route utilization, and post-route dynamic-power estimates, and compare engine latency and energy against NVIDIA Titan RTX (GPU) and Intel Xeon W-3223 (CPU) baselines on identical kernels. A central result, confirmed on silicon, is that INT8 roughly halves the GEMM DSP58 footprint relative to FP32 (27 to 14 slices), whereas INT4 yields no further compute reduction and acts purely as a memory-placement lever. The full-model compositions, the roofline classification, and the tensor-to-channel placement framework are analytical, design-time results rather than end-to-end measured performance. The bandwidth-scaling premise underlying the placement framework is confirmed directly on the V80: a 1-to-64 channel sweep shows aggregate HBM bandwidth scaling near-linearly to within 5–13% of the device peak, and placing the GPT-2 LM-head operand on a single channel versus the eight the framework assigns it yields a measured 6.81× speedup—a direct on-board test of the striping decision. The resulting design guidelines target HLS practitioners working with HBM-equipped FPGAs.",
+      "identifiers": [
+        "SemanticScholar:c5d9cdbb2fe6bbd536b5c6ee38a6b442285c6746"
+      ],
+      "semantic_scholar_id": "c5d9cdbb2fe6bbd536b5c6ee38a6b442285c6746",
+      "doi": "10.3390/electronics15143093",
+      "canonical_id": "DOI:10.3390/electronics15143093",
+      "authors": [
+        "A. Ulmamei",
+        "Vlad-Gabriel Șerbu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 142,
+        "matched_prestigious_venue": null
+      },
+      "reason": "本論文はAMD Alveo V80 FPGA上のAI推論に向け、テンソルの再利用・アクセスパターンに応じてBRAM/URAM・単一HBMチャネル・複数チャネルストライピングへ割り当てる設計時HBMパーティショニングと3段階HLSフローを提案し、BERT注意ブロックやGPT-2 Smallを含む9種の推論エンジンを実機検証している。推論ハードウェアのメモリ帯域活用への直接貢献としてacceptとする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-df6736fc8ee7",
+    "round": "libimp-df6736fc8ee750c5-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 4,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-df6736fc8ee750c5-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-df6736fc8ee750c5-pre01.json",
+    "receipt": "sha256:6ef1e0f45262bd2dfd408d0a9e5e9b9d4ba79456d7a1d16ba7e1b4e4c80c6d04"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-df6736fc8ee7",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

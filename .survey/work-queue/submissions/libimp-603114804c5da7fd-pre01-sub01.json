@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "TeQCo: Temporal Quota Consistency for Training-Free Video Token Compression",
+      "source_url": "https://arxiv.org/abs/2610.32991",
+      "year": 2026,
+      "published": "2026-09-29",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Video token compression must control both temporal coverage and task relevance, but sequential stages can conflict: a content-driven allocation stage may be overwritten by a global ranking that removes entire temporal positions. We identify this as an allocation conflict and propose TeQCo, a training-free framework that resolves it through temporal quota consistency. TeQCo allocates candidate capacity from first-order changes in normalized frame representations and aggregates all tokens within each frame into a compact candidate set. Candidates are then scored by prior-corrected task attention and selected within integer frame quotas inherited from the first-stage counts. Content variation determines temporal capacity; question relevance determines which candidates fill it. This design guarantees an exact token budget and a per-frame coverage floor whenever feasible. On the 2,700-question Video-MME benchmark with Qwen3-VL-8B, TeQCo achieves 68.52% accuracy at 510 ms TTFT, a 32.9% TTFT reduction with a 1.00-percentage-point accuracy decrease.",
+      "identifiers": [
+        "SemanticScholar:f02cc206cbf5267580cd44e655d3fbe2ea1099ba"
+      ],
+      "semantic_scholar_id": "f02cc206cbf5267580cd44e655d3fbe2ea1099ba",
+      "canonical_id": "arXiv:2610.32991",
+      "arxiv_id": "2610.32991",
+      "authors": [
+        "Yu-Qi Li",
+        "Xiang-Long Wang",
+        "Neilier Rodrigues",
+        "Yi-Ru Fang",
+        "Wei-Lun Feng",
+        "Chuan Yan",
+        "Chuan-Guang Yang",
+        "Ying-Li Tian",
+        "Zhong-Wei Cheng",
+        "Wei Li",
+        "Lin Chen"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 65,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨では、学習不要の動画トークン圧縮TeQCoが時間クォータ一貫性によりフレーム別候補容量とタスク関連スコアリングの競合を解消し、Qwen3-VL-8BのVideo-MMEで正確なトークン予算とカバレッジ下限を保証しつつTTFTを32.9%削減（510ms）したとされ、VLM推論のプリフィル遅延を直接削減する機構が具体的に確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "RESYNC: Residual Latent-State Synchronization for Deadline-Bound Streaming Inference",
+      "source_url": "https://arxiv.org/abs/2611.16523",
+      "year": 2026,
+      "published": "2026-11-12",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Predicting every observation in a high-rate stream requires a model to finish before the next arrival. A large model may offer better predictions but miss that deadline. We propose RESYNC: the large model runs asynchronously, while a fast path updates its latest exact but stale latent state using the observations received since that state was computed and applies its unchanged prediction head. The updater learns from the frozen model's representations without task labels. Across one real and two synthetic streams and five architecture families, RESYNC beats the best compact or distilled alternative with a paired 95% interval above zero in all twelve dataset--architecture pairs with a material teacher advantage at anchor ages of 4--12 observations, and in eleven pairs at older tested ages up to 32. The share of the teacher's gain preserved remains complete on the real stream but is lower and generally declines with anchor age on the synthetic streams. In live replay with 1 ms arrivals, the synchronous large models cannot deliver any predictions on time while RESYNC serves at least 99.4% of arrivals within the interval, with 0.35--0.62 ms median latency on one CPU thread: around the same speed as or faster than the compact model, and 7.9--17.7$\\times$ faster than synchronous large-model inference. RESYNC targets settings with background compute available but a strict per-observation response deadline.",
+      "identifiers": [
+        "SemanticScholar:cd1bb176655b35704903dac391a6d338c9698aa4"
+      ],
+      "semantic_scholar_id": "cd1bb176655b35704903dac391a6d338c9698aa4",
+      "canonical_id": "arXiv:2611.16523",
+      "arxiv_id": "2611.16523",
+      "authors": [
+        "Eljas Linna",
+        "Hao Dong",
+        "J. Kanniainen"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 21,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨では、締切付きストリーミング推論向けRESYNCが大規模モデルを非同期実行し、その最新だが古い潜在状態を到着済み観測で高速パスが更新して予測ヘッドを再利用することで、1ms到着間隔のライブ再生で99.4%以上を締切内に配信し中央値0.35–0.62msを達成したとされ、推論の非同期実行と状態同期による遅延削減機構が具体的に確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-603114804c5d",
+    "round": "libimp-603114804c5da7fd-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-603114804c5da7fd-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-603114804c5da7fd-pre01.json",
+    "receipt": "sha256:b7034ac200b08752a91982b83c1478dc8e572059e64f21c22da9689f41713bde"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-603114804c5d",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

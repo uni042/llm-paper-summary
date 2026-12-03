@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Workload-Static Optical Circuit Switching For Scalable LLM Inference Decode",
+      "source_url": "https://arxiv.org/abs/2611.05104",
+      "year": 2026,
+      "published": "2026-11-03",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "LLM inference decode executes fine-grained collectives whose latency directly limits per-user interactivity, yet scale-up fabrics are still built from electronic packet switches designed for training. We observe that, for a given model deployment and parallelization, the communication structure of decode is fixed, and propose workload-static optical circuit switching (OCS): circuits are configured once per deployment, co-designed with model parallelism and with topology-aware collective schedules that turn spare accelerator ports into fewer communication phases or higher bandwidth. We evaluate this design with GXNET, a graph-based workload emulator coupled to analytical and flit-level network models grounded in hardware measurements. In a 576-accelerator scale-up domain serving 5T-parameter MoE models with up to 5M tokens of context, all-OCS fabrics improve interactivity by up to 65% and energy efficiency by up to 119% over 4:1 oversubscribed packet-switched fabrics.",
+      "identifiers": [
+        "SemanticScholar:c83d517d076f47941a7404ea36d05267aa8cee5f"
+      ],
+      "semantic_scholar_id": "c83d517d076f47941a7404ea36d05267aa8cee5f",
+      "canonical_id": "arXiv:2611.05104",
+      "arxiv_id": "2611.05104",
+      "authors": [
+        "Maximilian Thürmer",
+        "Nicolas Scotto di Perto",
+        "Eloise Stein",
+        "Natanijel Vasic",
+        "Mikaeil Bagherli",
+        "Zhen-Guo Wu",
+        "Benjamin Klenk",
+        "H. Fröning",
+        "Johannes Feldmann"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 30,
+        "matched_prestigious_venue": null
+      },
+      "reason": "一次要旨はデコード時の通信構造が配備ごとに固定である点に着目し、モデル並列と協調設計したワークロード静的な光回路スイッチング（OCS）と位相を減らす集団通信スケジュールを提案し、576アクセラレータ規模で対話性最大65%・電力効率最大119%改善をエミュレーション評価しており、分散デコード基盤への直接貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "DUET: Dual-Sparse Inference for Block Diffusion Language Models",
+      "source_url": "https://arxiv.org/abs/2611.09239",
+      "year": 2026,
+      "published": "2026-11-06",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Diffusion language models (DLMs) enable parallel token generation through iterative denoising, yet their inference remains costly due to repeated attention over a growing historical prefix and repeated processing of the entire current generation block. Historical attention becomes increasingly expensive as generation progresses, while all current-block positions are propagated through the Transformer at every denoising step even though only a small fraction are typically resolved at that step. In this paper, we introduce Duet, a training-free dual-sparse inference framework that addresses these challenges through prefix Key-Value (KV) sparsity and early query sparsity, respectively. Specifically, Duet exploits the concentration and cross-step stability of historical attention within each generation block to construct a compact historical KV subset that is reused across denoising steps. For query sparsity, Duet predicts update positions from shallow representations and propagates only the corresponding queries through the suffix Transformer layers, avoiding deep computation at positions unlikely to be updated in the current step. Experiments show that Duet maintains competitive accuracy while achieving 1.34$\\times$/2.83$\\times$ end-to-end/per-step speedups on LLaDA2.1-mini and 2.41$\\times$/4.72$\\times$ on SDAR-8B-Chat-b32 at a 32K context length.",
+      "identifiers": [
+        "SemanticScholar:4543dcaa9b7bddd8c24d73126da6295a0d10a796"
+      ],
+      "semantic_scholar_id": "4543dcaa9b7bddd8c24d73126da6295a0d10a796",
+      "canonical_id": "arXiv:2611.09239",
+      "arxiv_id": "2611.09239",
+      "authors": [
+        "Si-Yuan Yan",
+        "Shen-Hua Gu",
+        "Xiao-Xing Ma",
+        "Chun Cao",
+        "Jing-Wei Xu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 27,
+        "matched_prestigious_venue": null
+      },
+      "reason": "一次要旨のDUETはブロック拡散言語モデル向けに履歴KVの部分集合を再利用するprefix KVスパース性と、浅い表現から更新位置を予測するearly queryスパース性を組み合わせた学習不要の二重スパース推論で、32K文脈で最大2.41倍のエンドツーエンド高速化を報告しており、拡散LLM推論高速化への直接貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-480a8e939e86",
+    "round": "libimp-480a8e939e86d5ff-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 12,
+    "round_submission_count": 3,
+    "round_submission_index": 3,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-480a8e939e86d5ff-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-480a8e939e86d5ff-pre01.json",
+    "receipt": "sha256:094e86a9bfda96175e8fa44359639a4b1c2076d3f3a6bb71063b502594b51748"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-480a8e939e86",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

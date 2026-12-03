@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "HSSP: Training-Free Visual Token Pruning with Head Selection and Spatial Constraints",
+      "source_url": "https://doi.org/10.1109/icip61757.2026.11629936",
+      "year": 2026,
+      "published": "2026-09-01",
+      "venue": "International Conference on Information Photonics",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": null,
+      "identifiers": [
+        "SemanticScholar:9898258494e5da05b1b8400c38197d1e2c63e72d"
+      ],
+      "semantic_scholar_id": "9898258494e5da05b1b8400c38197d1e2c63e72d",
+      "doi": "10.1109/icip61757.2026.11629936",
+      "canonical_id": "DOI:10.1109/icip61757.2026.11629936",
+      "authors": [
+        "Yuan-Hsi Lo",
+        "H. Hung",
+        "Huei-Fang Yang"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 93,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨では、VLM向けに学習不要の視覚トークン剪定HSSP（head選択型attentionスコア、空間制約、剪定トークンの再利用）を提案し、性能を維持・改善しながら視覚トークン起因の計算オーバーヘッドを削減しており、マルチモーダルLLM推論の効率化への直接の技術的貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "From TeAAL to FuseMax: Separation of Concerns for Attention Accelerator Design",
+      "source_url": "https://doi.org/10.1109/MM.2025.3589955",
+      "year": 2025,
+      "published": "2025-07-01",
+      "venue": "IEEE Micro",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": null,
+      "identifiers": [
+        "SemanticScholar:babde43f114d49ce53607db04b746413715403eb"
+      ],
+      "semantic_scholar_id": "babde43f114d49ce53607db04b746413715403eb",
+      "doi": "10.1109/MM.2025.3589955",
+      "canonical_id": "DOI:10.1109/MM.2025.3589955",
+      "authors": [
+        "Nandeeka Nayak",
+        "Toluwanimi O. Odemuyiwa",
+        "Xin-Rui Wu",
+        "M. Pellauer",
+        "J. Emer",
+        "C. Fletcher"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 520,
+        "matched_prestigious_venue": "MICRO"
+      },
+      "reason": "要旨では、attentionアクセラレータ設計手法TeAALの解析を拡張して設計したFuseMaxが、attentionで平均6.7倍、Transformer推論エンドツーエンドで5.3倍の高速化を従来最良FLAT比で達成しエネルギーも削減しており、Transformer推論のカーネル／アクセラレータへの直接の技術的貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Efficient Audio-Visual Inference Via Token Clustering And Modality Fusion",
+      "source_url": "https://doi.org/10.1109/icassp55912.2026.11460991",
+      "year": 2026,
+      "published": "2026-05-03",
+      "venue": "IEEE International Conference on Acoustics, Speech, and Signal Processing",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": null,
+      "identifiers": [
+        "SemanticScholar:f52df5546a9f90507d60534630a9328e07f25704"
+      ],
+      "semantic_scholar_id": "f52df5546a9f90507d60534630a9328e07f25704",
+      "doi": "10.1109/icassp55912.2026.11460991",
+      "canonical_id": "DOI:10.1109/icassp55912.2026.11460991",
+      "authors": [
+        "Chen-Jie Pan",
+        "Yi Zhu",
+        "Song-Kai Ning",
+        "Xiangyang Liu",
+        "Wei-Ping Zheng",
+        "Chenyou Fan"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 214,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨では、MLLMの音声・映像QA推論向けに時間ブロック内トークンクラスタリングで冗長な音声トークンを削減するEAVIが、FLOPsを54%、KVキャッシュ使用量を65%削減しつつ精度を改善しており、マルチモーダルLLM推論の効率化への直接の技術的貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-61082c3c0dae",
+    "round": "libimp-61082c3c0daea73d-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 3,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-61082c3c0daea73d-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-61082c3c0daea73d-pre01.json",
+    "receipt": "sha256:ebe72da8efa08f108f0317a2523caf75af9047b90a410b1b343aef7f18f0812f"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-61082c3c0dae",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

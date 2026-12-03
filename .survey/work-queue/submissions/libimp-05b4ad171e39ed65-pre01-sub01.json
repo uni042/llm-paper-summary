@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Compression Does Not End at Selection: Post-Selection Positional Geometry for Sparse KV Caches",
+      "source_url": "https://arxiv.org/abs/2610.21126",
+      "year": 2026,
+      "published": "2026-10-15",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Sparse KV compression reduces long-context inference costs by retaining selected historical states, yet these states typically keep their coordinates from the full history. Under Rotary Position Embedding (RoPE), gaps left by evicted tokens continue to affect query-key matching, potentially limiting the use of retained evidence. We study post-selection positional geometry on a fixed selector-produced cache, examining how positional organization affects the use of retained information and which coordinate and continuation rules improve answer quality. To reorganize this geometry, we propose RoPERelay, which assigns compact, order-preserving RoPE coordinates, relocates cached key phases through inverse rotation and re-rotation, and synchronizes the current query and subsequent generation. It reuses existing K/V without renewed selection, historical re-prefill, or additional cache budget. Across 36 comparisons spanning two models, six sparse selectors, and three long-term memory tasks, RoPERelay improves answer quality in 32 cases. For Llama-3.1-8B-Instruct with BM25 on LongMemEval-S, accuracy increases from 23.6% to 35.4%. Measured complete-request time overhead is approximately 1%-3% in the evaluated configurations. These findings establish positional organization as a distinct optimization dimension for sparse KV caches after content selection.",
+      "identifiers": [
+        "SemanticScholar:586358f2814812c09affaf06a7044346b192336c"
+      ],
+      "semantic_scholar_id": "586358f2814812c09affaf06a7044346b192336c",
+      "canonical_id": "arXiv:2610.21126",
+      "arxiv_id": "2610.21126",
+      "authors": [
+        "Wan-Yang Hong",
+        "Zhao-Ning Zhang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 49,
+        "matched_prestigious_venue": null
+      },
+      "reason": "一次要旨はスパースKVキャッシュで保持された状態が元の位置座標を保つことで生じるRoPEの不整合に対し、コンパクトな位置再割当てとキー位相の再回転を行うRoPERelayを提案し、追加のキャッシュ予算なしに36比較中32件で回答品質を改善している。KVキャッシュ圧縮後の位置幾何というLLM推論機構への直接の技術的貢献が具体的に確認できるためacceptとする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-05b4ad171e39",
+    "round": "libimp-05b4ad171e39ed65-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-05b4ad171e39ed65-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-05b4ad171e39ed65-pre01.json",
+    "receipt": "sha256:24656b2ccdd81ce39198634c2f5b0f9e4e170901b466d4afb2f7b6f09a3de433"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-05b4ad171e39",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

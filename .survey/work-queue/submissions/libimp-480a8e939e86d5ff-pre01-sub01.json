@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "D-Legion: A Scalable Many-Core Architecture for Accelerating Matrix Multiplication in Quantized LLMs",
+      "source_url": "https://arxiv.org/abs/2602.06252",
+      "year": 2026,
+      "published": "2026-02-05",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The performance gains obtained by large language models (LLMs) are closely linked to their substantial computational and memory requirements. Quantized LLMs offer significant advantages with extremely quantized models, motivating the development of specialized architectures to accelerate their workloads. This paper proposes D-Legion, a novel scalable many-core architecture, designed using many adaptive-precision systolic array cores, to accelerate matrix multiplication in quantized LLMs. The proposed architecture consists of a set of Legions where each Legion has a group of adaptive-precision systolic arrays. D-Legion supports multiple computation modes, including quantized sparse and dense matrix multiplications. The block structured sparsity is exploited within a fully-sparse, or partially-sparse windows. In addition, memory accesses of partial summations (psums) are spatially reduced through parallel accumulators. Furthermore, data reuse is maximized through optimized scheduling techniques by multicasting matrix tiles across the Legions. A comprehensive design space exploration is performed in terms of Legion/core granularity to determine the optimal Legion configuration. Moreover, D-Legion is evaluated on attention workloads from two BitNet models, delivering up to 8.2$\\times$ lower latency, up to 3.8$\\times$ higher memory savings, and up to 3$\\times$ higher psum memory savings compared to state-of-the-art work. D-Legion, with eight Legions and 64 total cores, achieves a peak throughput of 135.68 TOPS at a frequency of 1 GHz. A scaled version of D-Legion, with 32 Legions, is compared to Google TPUv4i, achieving up to 2.5$\\times$ lower total latency, up to 2.3$\\times$ higher total throughput, and up to 2.7$\\times$ higher total memory savings.",
+      "identifiers": [
+        "SemanticScholar:8c922175a28ba6f8da9ecd5bc8aae393b529cc91"
+      ],
+      "semantic_scholar_id": "8c922175a28ba6f8da9ecd5bc8aae393b529cc91",
+      "canonical_id": "arXiv:2602.06252",
+      "arxiv_id": "2602.06252",
+      "doi": "10.48550/arXiv.2602.06252",
+      "authors": [
+        "Ahmed J. Abd El-Maksoud",
+        "Cristian Sestito",
+        "Shiwei Wang",
+        "T. Prodromakis"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 301,
+        "matched_prestigious_venue": null
+      },
+      "reason": "一次要旨のD-Legionは量子化LLMの行列積を対象に適応精度シストリックアレイ多数コアと疎行列積対応・psum並列蓄積・タイルマルチキャストを備えたスケーラブルなアクセラレータであり、BitNet系注意ワークロードで最大8.2倍の低遅延を報告しており、量子化推論ハードウェアへの直接貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Lightweight compression and acceleration techniques for large language models in English text processing",
+      "source_url": "https://doi.org/10.1117/12.3102025",
+      "year": 2026,
+      "published": "2026-02-23",
+      "venue": "International Conference on Big Data, Computational Intelligence and Applications",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models (LLMs) have achieved strong performance in English text processing, yet their substantial computational and memory requirements limit deployment in environments where latency, hardware availability, and energy consumption must be tightly controlled. Existing compression approaches often lead to unstable accuracy degradation on linguistically complex English tasks, insufficient handling of token-level variability during quantization, and weakened semantic coherence after model distillation. To address these limitations, this study proposes an integrated lightweight framework combining an Adaptive Structural Pruning Module (ASPM), a Token-Aware Hybrid Quantization (TAHQ) strategy, and a Distillation-with-Contrastive-Alignment (DCA) mechanism. ASPM reduces structural redundancy through gradient-based salience scoring; TAHQ assigns mixed precision using entropy-guided token evaluation; and DCA maintains contextual consistency between teacher and student models. The proposed framework’s applications extend to optical data processing, where computational efficiency is critical for real-time image analysis and pattern recognition. Experiments conducted on three English datasets demonstrate that the proposed approach reduces model parameters from 310M to 182M, achieves a 2.7×±0.3× improvement in inference speed, lowers perplexity by 9.8%±1.2%, and improves classification accuracy by 3.7%±0.9% compared with standard 8-bit quantization. Robustness evaluations further show 4–8% performance gains under paraphrasing and token perturbation. These results indicate that the framework offers a practical balance between efficiency and linguistic fidelity, supporting resource-moderate deployment of LLMs for both English text applications and optical data tasks, such as real-time image processing.",
+      "identifiers": [
+        "SemanticScholar:64dfaa8f819aa7bba21e8a94f56891bb26a3f731"
+      ],
+      "semantic_scholar_id": "64dfaa8f819aa7bba21e8a94f56891bb26a3f731",
+      "doi": "10.1117/12.3102025",
+      "canonical_id": "DOI:10.1117/12.3102025",
+      "authors": [
+        "Shui Bei"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 283,
+        "matched_prestigious_venue": null
+      },
+      "reason": "一次要旨は勾配サリエンスによる適応構造プルーニング（ASPM）、エントロピー誘導のトークン認識型混合精度量子化（TAHQ）、対照アライメント蒸留（DCA）を統合し、310M→182M・推論2.7倍速を報告するLLM圧縮・高速化フレームワークであり、推論向け圧縮への直接貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "DyNAMoE: Dynamic Reconfigurable NoC-based Accelerator for Mixture-of-Expert Models",
+      "source_url": "https://doi.org/10.23919/DATE69613.2026.11539126",
+      "year": 2026,
+      "published": "2026-04-20",
+      "venue": "Design, Automation and Test in Europe",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Our characterization of MoE execution on GPUs revealed that while GPUs can parallelize expert execution well, expert index computation and routing of MoE inputs lead to bottlenecks. This work introduces DyNAMoE, an accelerator designed to map and execute MoE layers efficiently for increased performance and energy efficiency. Specifically, DyNAMoE proposes specialized dynamically reconfigurable NoCs for routing tokens, distributing inputs and weights and reducing results at runtime for accelerating MoE layers. Our results show DyNAMoE realizing more than 40× faster latency than edge GPUs and more than 13.7× faster than statically scheduled systolic array architectures.",
+      "identifiers": [
+        "SemanticScholar:74e5ff2eae939385f0b2c74a329a5513c8197df5"
+      ],
+      "semantic_scholar_id": "74e5ff2eae939385f0b2c74a329a5513c8197df5",
+      "doi": "10.23919/DATE69613.2026.11539126",
+      "canonical_id": "DOI:10.23919/DATE69613.2026.11539126",
+      "authors": [
+        "Mohit Upadhyay",
+        "L. Peh"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 227,
+        "matched_prestigious_venue": null
+      },
+      "reason": "一次要旨はGPU上のMoE実行で専門家索引計算と入力ルーティングがボトルネックになるという特性評価に基づき、動的再構成可能NoCでトークン・重み配送と結果集約を行うMoEアクセラレータDyNAMoEを提案しエッジGPU比40倍超の低遅延を報告しており、MoE推論高速化への直接貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "NICE: 3D-NAND-Based In-Memory-Computing with In-Situ ECC-Protection for Fault-Tolerant and Efficient LLM Inference",
+      "source_url": "https://doi.org/10.1109/ISEDA70083.2026.11751399",
+      "year": 2026,
+      "published": "2026-05-01",
+      "venue": "2026 International Symposium of Electronics Design Automation (ISEDA)",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models (LLMs) demand massive weight storage, making edge deployment challenging. 3D NAND Flash offers high density for hosting LLM weights, and analog compute-in-memory (CIM) can improve throughput by reducing data movement and enabling multi-wordline parallelism. However, analog NAND-CIM reliability is limited by raw bit error rate (RBER) and read-out variation, while conventional NAND ECC and prior CIM-oriented codes are not directly compatible with in-situ MAC pipelines. We propose NICE, an ECC-protected analog 3D NAND-CIM architecture that interleaves parity/check-bit columns along the page direction and computes syndromes in parallel with MAC outputs, enabling on-die correction without reducing CIM parallelism. On HellaSwag with Qwen3-30B-A3B (W8A4, 6-bit ADC), NICE reduces codeword FER by 66.4%/34.9% versus No-ECC/single error correction at the highest error point, improving accuracy to 62.0% from 24.7% and 51.9%. End-to-end, NICE incurs only 0.7% throughput loss versus CIM w/o ECC (7.63→7.58 tokens/s) while achieving a 4.59× speedup over a von Neumann baseline.",
+      "identifiers": [
+        "SemanticScholar:f32af29ffd83151e3a06a95ed1ff32c062338ef2"
+      ],
+      "semantic_scholar_id": "f32af29ffd83151e3a06a95ed1ff32c062338ef2",
+      "doi": "10.1109/ISEDA70083.2026.11751399",
+      "canonical_id": "DOI:10.1109/ISEDA70083.2026.11751399",
+      "authors": [
+        "Bo-Yi Fu",
+        "Wei-Kai Xu",
+        "Tong Xie",
+        "Jin Luo",
+        "Yao-Yu Tao",
+        "Meng Li"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 216,
+        "matched_prestigious_venue": null
+      },
+      "reason": "一次要旨のNICEは3D NANDアナログCIMの信頼性問題に対し、ページ方向にパリティ列を挿みMACと並行にシンドロームを計算するin-situ ECC保護を提案し、Qwen3-30B-A3BのLLM推論でスループット損失0.7%に抑えつつ精度を回復しており、推論向けメモリ内計算機構への直接貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "3D-TANoC: Thermal-Aware 3D LLM Accelerator with Hierarchical NoC and Operator-Aware Dataflow Mapping Strategy",
+      "source_url": "https://doi.org/10.1109/ISCAS66217.2026.11563057",
+      "year": 2026,
+      "published": "2026-05-24",
+      "venue": "International Symposium on Circuits and Systems",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models (LLM) have demonstrated unprecedented performance across natural language processing tasks. However, this comes at the cost of their huge model size. Three-dimensional (3D) LLM accelerators have shown potential to alleviate this challenge with highly integrated computation units and memory, yet critical challenges remain: 1) thermal wall caused by high power density, which significantly degrades chip performance; 2) imbalanced workloads between LLM operators that lead to high communication latency and limited throughput. To this end, this paper proposes 3D-TANoC, a heterogeneous 3D integrated (H3D) accelerator with hierarchical network-on-chip (NoC) for efficient LLM inference. The main contributions are: 1) a thermal-aware H3D memory-on-logic architecture with hierarchical NoC to balance the temperature distribution; 2) operator-aware dataflow mapping strategy that supports efficient communication to achieve high performance and throughput. Experiments on LLaMA and OPT inference demonstrate that the proposed accelerator achieves 13.85–14.80× higher energy efficiency and 12.90–13.71× speedup over the A800 GPU baseline.",
+      "identifiers": [
+        "SemanticScholar:b282efcfdfeebb49176a26c8b2213317e3696298"
+      ],
+      "semantic_scholar_id": "b282efcfdfeebb49176a26c8b2213317e3696298",
+      "doi": "10.1109/ISCAS66217.2026.11563057",
+      "canonical_id": "DOI:10.1109/ISCAS66217.2026.11563057",
+      "authors": [
+        "Yuan Song",
+        "Xing-Yu Xu",
+        "Dengke Liu",
+        "Zi-Han Zou",
+        "Xi-Long Kang",
+        "Hui Kou",
+        "Hao Cai",
+        "Bo Liu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 193,
+        "matched_prestigious_venue": null
+      },
+      "reason": "一次要旨は熱壁と演算子間負荷不均衡に対し、階層NoCを持つ異種3D集積LLMアクセラレータ3D-TANoCと演算子認識データフロー写像を提案し、LLaMA/OPT推論でA800比12.90–13.71倍速・13.85–14.80倍の電力効率を報告しており、推論アクセラレータへの直接貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-480a8e939e86",
+    "round": "libimp-480a8e939e86d5ff-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 12,
+    "round_submission_count": 3,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-480a8e939e86d5ff-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-480a8e939e86d5ff-pre01.json",
+    "receipt": "sha256:094e86a9bfda96175e8fa44359639a4b1c2076d3f3a6bb71063b502594b51748"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-480a8e939e86",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

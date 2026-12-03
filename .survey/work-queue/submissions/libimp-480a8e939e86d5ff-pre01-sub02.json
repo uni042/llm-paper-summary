@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Characterizing Prefill and Decode Regimes for Edge LLM Inference",
+      "source_url": "https://doi.org/10.1109/MIPRO70003.2026.11591742",
+      "year": 2026,
+      "published": "2026-05-25",
+      "venue": "International Convention on Information and Communication Technology, Electronics and Microelectronics",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models (LLMs) are increasingly deployed on edge devices to reduce latency, preserve privacy, and enable offline operation. However, edge platforms impose strict constraints on memory capacity, power consumption, and thermal dissipation, which shape inference behavior. Modern LLM inference consists of distinct execution regimes—prompt evaluation and autoregressive decoding—with different scaling and stability characteristics, yet are often assessed using aggregate performance metrics.In this work, we experimentally characterize LLM inference on representative edge hardware by isolating prefill and decode behavior under input length scaling and sustained execution. We evaluate a CPU-only Raspberry Pi 5 and a GPU-enabled NVIDIA Jetson Orin Nano using a common inference runtime and quantized LLaMA models. Our results show that increasing input length degrades both prefill and decode performance, with decode throughput decreasing as context length grows and thermal effects amplifying this degradation on CPU-only platforms. Under sustained workloads, the Jetson Orin Nano maintains stable performance and favorable energy efficiency, while the Raspberry Pi 5 exhibits throughput and efficiency degradation due to passive cooling and thermal throttling.These results underscore the importance of regime-aware evaluation and thermal considerations for practical LLM deployment on edge devices.",
+      "identifiers": [
+        "SemanticScholar:f6af39993cdddb9f30c1af508318d60ed3010807"
+      ],
+      "semantic_scholar_id": "f6af39993cdddb9f30c1af508318d60ed3010807",
+      "doi": "10.1109/MIPRO70003.2026.11591742",
+      "canonical_id": "DOI:10.1109/MIPRO70003.2026.11591742",
+      "authors": [
+        "Jonas Scheffler",
+        "S. Naumann",
+        "Florian Mohr",
+        "L. Fazlic"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 192,
+        "matched_prestigious_venue": null
+      },
+      "reason": "一次要旨はRaspberry Pi 5とJetson Orin Nano上で量子化LLaMAを用い、prefillとdecodeのレジームを入力長スケーリングと持続実行・熱スロットリングの観点で分離計測したエッジLLM推論の実測特性評価であり、推論基盤の計測として直接の知見を提供する。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "STREAM: Multi-Tier LLM Inference Middleware with Dual-Channel HPC Token Streaming",
+      "source_url": "https://arxiv.org/abs/2606.13968",
+      "year": 2026,
+      "published": "2026-06-11",
+      "venue": "Practice and Experience in Advanced Research Computing",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Researchers and practitioners working with large language models face a fragmented landscape: local models are free and private but hardware limits the model size and context windows a researcher can use; institutional HPC centers offer powerful GPU resources at no marginal cost and keep data within institutional boundaries, but operate behind firewalls and are designed for batch jobs rather than interactive use; commercial cloud APIs provide frontier-model quality on demand but impose significant cost and data retention policies unsuitable for sensitive research data. No existing system unifies all three. STREAM (Smart Tiered Routing Engine for AI Models) addresses this gap with four contributions: (1) a three-tier routing architecture combining local, HPC, and cloud inference with a local LLM-based complexity judge; (2) a dual-channel HPC streaming architecture that separates the Globus Compute control plane (authentication and job dispatch) from a WebSocket relay data plane (token delivery), enabling sub-second TTFT (0.54 s median, 21.1 × over batch mode’s 11.40 s) through institutional firewalls without VPN or firewall rule changes, with end-to-end AES-256-GCM encryption ensuring the relay operator cannot read token payloads; (3) tier-aware context summarization that prevents long conversations from forcing simple queries onto expensive tiers; and (4) an HPC-as-API proxy mode that exposes HPC inference as an OpenAI-compatible endpoint callable from any standard client with no HPC expertise, a deployment pattern made practical only by the sub-second TTFT of contribution (2). Llama 3.2 3B achieves 85.1% free-tier retention on a 1,200-query benchmark spanning ten domains. Measured TTFT: 0.26 s local, 0.54 s HPC (relay), 1.68 s cloud.",
+      "identifiers": [
+        "SemanticScholar:862c3c3f3a2bd0a2c489ceeea1f0821d9e6bb57e"
+      ],
+      "semantic_scholar_id": "862c3c3f3a2bd0a2c489ceeea1f0821d9e6bb57e",
+      "canonical_id": "arXiv:2606.13968",
+      "arxiv_id": "2606.13968",
+      "doi": "10.1145/3785462.3815847",
+      "authors": [
+        "A. Nassar",
+        "S. Mohr",
+        "L. Apanasevich",
+        "H. Sharma"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 175,
+        "matched_prestigious_venue": null
+      },
+      "reason": "一次要旨のSTREAMはローカル・HPC・クラウドの3層ルーティングと、Globus Compute制御面とWebSocketトークン配送面を分けた二重チャネルHPCストリーミングにより中央値TTFT 0.54秒（バッチ比21.1倍）を実現するLLM推論ミドルウェアであり、サービング基盤への直接貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "KL-MoE: A Hierarchical MoE Pruning Framework Exploiting KL Divergence",
+      "source_url": "https://doi.org/10.1145/3770743.3803904",
+      "year": 2026,
+      "published": "2026-07-26",
+      "venue": "Design Automation Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Mixture of Experts (MoE) improves LLM expressiveness without proportional compute, yet its large parameter footprint hinders deployment in storage- and latency-constrained environments. Existing pruning methods attempt to reduce redundancy but often suffer severe accuracy loss at high pruning ratios due to limited pruning metrics. To tackle this challenge, we propose KL-MoE, a hierarchical pruning framework based on KL divergence scoring mechanism. KL-MoE first clusters experts by the similarity of experts. Then we develop a KL-based Scoring mechanism to retain the most representative expert within each cluster by jointly capturing the local and global functionality. In addition, we introduce the Linear Restore strategy, a lightweight mapping strategy that refines the outputs of the pruned MoE layer to approximate the original layer, thus recovering the accuracy of the pruned models. Extensive experiments across multiple models and tasks demonstrate that KL-MoE yields average gains of 12.89%, 7.24% and 6.14% over state-of-the-art methods O-Prune, MoE-I2 and HC-SMoE, respectively, while delivering a 1.31× inference speedup. Our code is available at https://anonymous.4open.science/r/KL-MoE-a.",
+      "identifiers": [
+        "SemanticScholar:4bc0c572e2fd1ba46a49e1ae939d8a7736ee96cb"
+      ],
+      "semantic_scholar_id": "4bc0c572e2fd1ba46a49e1ae939d8a7736ee96cb",
+      "doi": "10.1145/3770743.3803904",
+      "canonical_id": "DOI:10.1145/3770743.3803904",
+      "authors": [
+        "Ze-Yu Zhu",
+        "Gang Li",
+        "Min-Nan Pei",
+        "Zi-Tao Mo",
+        "Pei-Hua Ni",
+        "Pei-Song Wang",
+        "Tie-Long Liu",
+        "Jian Cheng"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 130,
+        "matched_prestigious_venue": null
+      },
+      "reason": "一次要旨のKL-MoEは専門家クラスタリングとKLダイバージェンス評点で代表専門家を残す階層MoEプルーニングとLinear Restoreによる出力復元を提案し、推論1.31倍速と精度改善を報告しており、MoE推論の圧縮への直接貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Balance-Aware Pivot Selection for Parallel Diffusion LLM Decoding",
+      "source_url": "https://arxiv.org/abs/2610.26040",
+      "year": 2026,
+      "published": "2026-10-19",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Diffusion language models enable parallel token generation, offering a promising alternative to sequential autoregressive decoding. Existing acceleration methods use predictive confidence to enable parallel token commitment while preserving generation quality. However, confidence-based selection prioritizes reliable token predictions without explicitly considering how token positions shape the remaining decoding schedule. Moreover, such ordering does not always reflect inter-token dependencies, suggesting that confidence need not be the sole criterion for token selection. Motivated by this limitation, we propose Balance-Aware Pivot Decoding (BPD), which favors central pivots within contiguous masked intervals and decodes the selected positions in parallel. Balanced pivots yield logarithmic decoding depth in the interval length. Our practical method accounts for model uncertainty by combining confidence-based prefilling with confidence-thresholded center selection. We evaluate the resulting quality-efficiency tradeoff on LLaDA and Dream across five mathematical reasoning, code generation, and instruction-following benchmarks. Our implementation is available at: https://anonymous.4open.science/r/DLM_random_pivot-EE62/",
+      "identifiers": [
+        "SemanticScholar:7bb2ba54cf3e0d14998698bc3256a4236be35b04"
+      ],
+      "semantic_scholar_id": "7bb2ba54cf3e0d14998698bc3256a4236be35b04",
+      "canonical_id": "arXiv:2610.26040",
+      "arxiv_id": "2610.26040",
+      "authors": [
+        "Ye-Jin Lee",
+        "Hyundong Jin",
+        "Yo-Sub Han"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 45,
+        "matched_prestigious_venue": null
+      },
+      "reason": "一次要旨のBalance-Aware Pivot Decodingは拡散言語モデルの並列トークン確定において信頼度だけでなくマスク区間の中央ピボットを選ぶことでデコード深さを対数的に抑え、信頼度プレフィルと組み合わせてLLaDA/Dreamで品質・効率トレードオフを評価しており、並列デコード高速化への直接貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "GateTrim: Adaptive-Rank Quantization for Large Language Models",
+      "source_url": "https://arxiv.org/abs/2611.00654",
+      "year": 2026,
+      "published": "2026-10-31",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "We introduce GateTrim, an adaptive-rank post-training quantization method for large language models that learns matrix-specific ranks through gate optimization and threshold-based rank selection. GateTrim standardizes the low-rank factors of a quantized low-rank--residual representation, learns a separate gate vector for each target weight matrix, and uses a shared threshold to automatically determine its retained rank. The resulting ranks can differ across matrices, and the compact quantized representations are subsequently reconstructed. We evaluate GateTrim under W4A8 on Qwen3-4B/8B/14B, Llama-3.2-3B-Instruct, and Llama-3.1-8B-Instruct. Across all five models, we observe a counterintuitive finding: increasing the threshold from $\\tau=0.3$ to $\\tau=0.7$ reduces the mean retained rank by 46.60%--67.89% while simultaneously lowering WikiText-2 perplexity by 0.59%--5.17%. Threshold 0.7 achieves the lowest mean retained rank and final perplexity among the three tested thresholds, 0.3, 0.5, and 0.7, and reduces measured target-export size by 1.50%--4.25% relative to 0.3. GateTrim uses an $8\\times512$-token fitting pool and a separate development pool of the same size. Its Qwen3-4B/8B/14B perplexities at $\\tau=0.7$ are numerically below TwinQuant's published W4A8 values, reported with a $128\\times2048$-token calibration pool, in a cross-study comparison. On Qwen3-8B, the threshold-0.7 configuration already has the lowest perplexity before reconstruction under both tested initialization seeds; reconstruction improves it further without increasing retained rank or export size.",
+      "identifiers": [
+        "SemanticScholar:b694966da69845539c90f408632bb335be588dbe"
+      ],
+      "semantic_scholar_id": "b694966da69845539c90f408632bb335be588dbe",
+      "canonical_id": "arXiv:2611.00654",
+      "arxiv_id": "2611.00654",
+      "authors": [
+        "Hong-Wei Ren",
+        "Jin-Cheng Ren",
+        "Yu-Chuan Zhou",
+        "Jing-Chun Ling"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 33,
+        "matched_prestigious_venue": null
+      },
+      "reason": "一次要旨のGateTrimは量子化低ランク残差表現に対し行列ごとのゲート学習と閾値による適応ランク選択を行う学習後量子化手法で、W4A8でQwen3/Llama系の perplexity と書き出しサイズを同時に改善しており、推論向け量子化への直接貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-480a8e939e86",
+    "round": "libimp-480a8e939e86d5ff-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 12,
+    "round_submission_count": 3,
+    "round_submission_index": 2,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-480a8e939e86d5ff-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-480a8e939e86d5ff-pre01.json",
+    "receipt": "sha256:094e86a9bfda96175e8fa44359639a4b1c2076d3f3a6bb71063b502594b51748"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-480a8e939e86",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
