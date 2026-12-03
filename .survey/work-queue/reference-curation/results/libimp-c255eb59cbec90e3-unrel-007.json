@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c255eb59cbec90e3-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/access.2025.3643829",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/access.2025.3643829",
+    "identity_tokens": [
+      "DOI:10.1109/access.2025.3643829"
+    ],
+    "reason": "一次要旨は、低資源NLPのテキスト注釈信頼性をMixture-of-Agents協調で高める応用フレームワークと新規信頼性指標の提案であり、トルコ語分類ベンチマークでの注釈品質改善が目的で、LLM推論システム技術ではないためunrelatedとする。",
+    "first_checked_at": "2026-12-03T04:36:26+00:00",
+    "last_checked_at": "2026-12-03T04:36:26+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Toward Reliable Annotation in Low-Resource NLP: A Mixture of Agents Framework and Multi-LLM Benchmarking"
+  },
+  "processed_at": "2026-12-03T04:36:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c255eb59cbec",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

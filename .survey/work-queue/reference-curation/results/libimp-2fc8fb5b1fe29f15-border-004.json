@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2fc8fb5b1fe29f15-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2505.03748",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2505.03748",
+    "identity_tokens": [
+      "arXiv:2505.03748"
+    ],
+    "reason": "一次要旨はDNNアクセラレータで部分和の量子化APSQと再構成可能アーキテクチャによりエネルギーコストを28-87%削減し、BERT等に加えLLaMA2-7Bへの拡張実験も示すが、主対象は汎用DNNデータフローの部分和アクセスでありLLM推論システムとしての評価は拡張実験の位置づけにとどまるためborderlineとする。",
+    "first_checked_at": "2026-12-03T04:36:24+00:00",
+    "last_checked_at": "2026-12-03T04:36:24+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "APSQ: Additive Partial Sum Quantization with Algorithm-Hardware Co-Design"
+  },
+  "processed_at": "2026-12-03T04:36:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2fc8fb5b1fe2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

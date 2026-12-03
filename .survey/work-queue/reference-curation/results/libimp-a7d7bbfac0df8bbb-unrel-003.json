@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a7d7bbfac0df8bbb-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.00373",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.00373",
+    "identity_tokens": [
+      "arXiv:2510.00373"
+    ],
+    "reason": "一次要旨はLLMが生成する記号的制御ポリシーの数値パラメータを勾配なし最適化で分離して調整し制御タスクの報酬とサンプル効率を上げる応用であり、LLM自体の推論実行効率やサービング機構を対象としていないため、LLM推論システムへの直接貢献は確認できない。",
+    "first_checked_at": "2026-12-03T04:36:26+00:00",
+    "last_checked_at": "2026-12-03T04:36:26+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Combining Large Language Models and Gradient-Free Optimization for Automatic Control Policy Synthesis"
+  },
+  "processed_at": "2026-12-03T04:36:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a7d7bbfac0df",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2a1b5ae4fbaaeacc-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2006.01659",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2006.01659",
+    "identity_tokens": [
+      "arXiv:2006.01659"
+    ],
+    "reason": "一次要旨は自己回帰モデルのsurprisal（負の対数尤度）を入力難易度の指標とし小さい高速ネットと大きい低速ネットを切り替える条件付き計算で音声認識のFLOPsを15%削減するが、対象は音声認識モデルでありLLM推論への適用は示されていないため境界とする。",
+    "first_checked_at": "2026-12-03T04:36:24+00:00",
+    "last_checked_at": "2026-12-03T04:36:24+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Surprisal-Triggered Conditional Computation with Neural Networks"
+  },
+  "processed_at": "2026-12-03T04:36:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2a1b5ae4fbaa",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

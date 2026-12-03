@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-57e3bd876af65b37-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.3390/s22197457",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.3390/s22197457",
+    "identity_tokens": [
+      "DOI:10.3390/s22197457"
+    ],
+    "reason": "タイトル自体が構造的事前知識なしの交通量予測に効率的注意機構を比較する研究を明示しており、交通予測という異分野応用が主題でLLM推論システムではないことがタイトルから明白なため、タイトル先行走査で対象外とする。",
+    "first_checked_at": "2026-12-03T04:36:25+00:00",
+    "last_checked_at": "2026-12-03T04:36:25+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "A Comparative Analysis between Efficient Attention Mechanisms for Traffic Forecasting without Structural Priors"
+  },
+  "processed_at": "2026-12-03T04:36:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-57e3bd876af6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

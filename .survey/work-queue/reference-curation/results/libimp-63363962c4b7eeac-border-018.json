@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-63363962c4b7eeac-border-018",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2407.11780",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2407.11780",
+    "identity_tokens": [
+      "arXiv:2407.11780"
+    ],
+    "reason": "一次要旨は継続指示チューニングの破滅的忘却に対し、パラメータ効率チューニング済みモデル群へ計算を振り分けるスイッチング機構SwitchCITで効率性・拡張性・携帯性を示す内容であり、モデル切替によるルーティング要素は推論時のモデル選択と接するものの主目的は継続学習への適応であり推論サービング機構としての評価は確認できないため境界とする。",
+    "first_checked_at": "2026-12-03T04:36:25+00:00",
+    "last_checked_at": "2026-12-03T04:36:25+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "SwitchCIT: Switching for Continual Instruction Tuning of Large Language Models"
+  },
+  "processed_at": "2026-12-03T04:36:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-63363962c4b7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

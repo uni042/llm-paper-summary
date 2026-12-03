@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-da7052217efba299-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.12355",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.12355",
+    "identity_tokens": [
+      "arXiv:2510.12355"
+    ],
+    "reason": "一次要旨は入力帰属によって脳活動とLLMの整合に重要な単語を同定し、次単語予測と脳整合が異なる単語集合に依存することを示す神経科学寄りの分析研究であり、推論システムへの直接貢献はないためunrelatedとする。",
+    "first_checked_at": "2026-12-03T04:36:27+00:00",
+    "last_checked_at": "2026-12-03T04:36:27+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Fine-grained Analysis of Brain-LLM Alignment through Input Attribution"
+  },
+  "processed_at": "2026-12-03T04:36:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-da7052217efb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

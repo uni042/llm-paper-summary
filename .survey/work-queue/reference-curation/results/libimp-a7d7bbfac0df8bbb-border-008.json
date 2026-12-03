@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a7d7bbfac0df8bbb-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/dsn-s65789.2025.00054",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/dsn-s65789.2025.00054",
+    "identity_tokens": [
+      "DOI:10.1109/dsn-s65789.2025.00054"
+    ],
+    "reason": "一次要旨は16K GPUクラスタでのLlama 3学習におけるハードウェア故障の種類・根本原因とAIインフラの信頼性戦略を実地経験として報告するもので、大規模LLM基盤とは関連するが対象は学習ジョブの信頼性であり推論サービングへの具体的適用は要旨に示されないためborderlineとする。",
+    "first_checked_at": "2026-12-03T04:36:26+00:00",
+    "last_checked_at": "2026-12-03T04:36:26+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Large-Scale AI Infra Reliability: Challenges, Strategies, and Llama 3 Training Experience"
+  },
+  "processed_at": "2026-12-03T04:36:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a7d7bbfac0df",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

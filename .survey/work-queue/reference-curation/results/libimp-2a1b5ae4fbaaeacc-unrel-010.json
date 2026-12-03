@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2a1b5ae4fbaaeacc-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.48550/arxiv.2206.08297",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.48550/arxiv.2206.08297",
+    "identity_tokens": [
+      "DOI:10.48550/arxiv.2206.08297",
+      "arXiv:2206.08297"
+    ],
+    "reason": "一次要旨はCNNフロントエンドとTransformerエンコーダで50万サンプル超の文脈を持つ生音声の自己回帰生成モデルを提案しWaveNet等と比較する音声生成アーキテクチャ研究であり、対象は音声波形モデリングでLLM推論への直接適用は示されていないため対象外とする。",
+    "first_checked_at": "2026-12-03T04:36:24+00:00",
+    "last_checked_at": "2026-12-03T04:36:24+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "GoodBye WaveNet - A Language Model for Raw Audio with Context of 1/2 Million Samples"
+  },
+  "processed_at": "2026-12-03T04:36:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2a1b5ae4fbaa",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

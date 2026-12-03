@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a7d7bbfac0df8bbb-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2512.05929",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2512.05929",
+    "identity_tokens": [
+      "arXiv:2512.05929"
+    ],
+    "reason": "一次要旨はLLMの危害を開発前・直接出力・悪用・下流応用等のカテゴリで整理するタクソノミーと監査提案であり、リスク分類とガバナンスの議論にとどまる。推論システムの実行機構への技術的貢献は要旨に確認できないため対象外とする。",
+    "first_checked_at": "2026-12-03T04:36:26+00:00",
+    "last_checked_at": "2026-12-03T04:36:26+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "LLM Harms: A Taxonomy and Discussion"
+  },
+  "processed_at": "2026-12-03T04:36:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a7d7bbfac0df",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

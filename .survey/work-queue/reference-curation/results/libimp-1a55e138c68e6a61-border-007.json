@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1a55e138c68e6a61-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2409.13447",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2409.13447",
+    "identity_tokens": [
+      "arXiv:2409.13447"
+    ],
+    "reason": "一次要旨は質問特性に応じ複数LLM間の通信グラフ構成を文脈付き多腕バンディットで適応選択するAQAを示し、LLMの編成（オーケストレーション）による効率化には関わるが、貢献の中心はQA戦略の選択であり、推論システムの実行機構そのものへの寄与は限定的なためborderlineとする。",
+    "first_checked_at": "2026-12-03T04:36:24+00:00",
+    "last_checked_at": "2026-12-03T04:36:24+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "AQA: Adaptive Question Answering in a Society of LLMs via Contextual Multi-Armed Bandit"
+  },
+  "processed_at": "2026-12-03T04:36:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1a55e138c68e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

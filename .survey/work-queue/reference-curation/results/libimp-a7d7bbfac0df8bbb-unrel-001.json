@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a7d7bbfac0df8bbb-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2509.03985",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2509.03985",
+    "identity_tokens": [
+      "arXiv:2509.03985"
+    ],
+    "reason": "一次要旨はjailbreakの内部機構を層・ニューロン単位で可視化するNeuroBreakという視覚分析システムの提案であり、対象は安全性失敗の診断と解釈である。推論実行・サービング・デコード高速化等のLLM推論システム機構への具体的貢献は要旨に確認できないため対象外とする。",
+    "first_checked_at": "2026-12-03T04:36:26+00:00",
+    "last_checked_at": "2026-12-03T04:36:26+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "NeuroBreak: Unveil Internal Jailbreak Mechanisms in Large Language Models"
+  },
+  "processed_at": "2026-12-03T04:36:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a7d7bbfac0df",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

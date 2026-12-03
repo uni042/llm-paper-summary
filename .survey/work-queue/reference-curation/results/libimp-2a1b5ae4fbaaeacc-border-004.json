@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2a1b5ae4fbaaeacc-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:a435c7f6999d98c30b45032cd4de60ac9d17fbff",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:a435c7f6999d98c30b45032cd4de60ac9d17fbff",
+    "identity_tokens": [
+      "SemanticScholar:a435c7f6999d98c30b45032cd4de60ac9d17fbff",
+      "https://www.semanticscholar.org/paper/a435c7f6999d98c30b45032cd4de60ac9d17fbff"
+    ],
+    "reason": "一次要旨はBPPSAとして逆伝播をscan演算へ再定式化し修正Blelloch scanでモデル並列時の勾配計算をΘ(n)からΘ(log n)ステップへ短縮する学習並列化技術だが、評価はRNN学習でありLLM推論ではなく学習システム側の機構のため境界とする。",
+    "first_checked_at": "2026-12-03T04:36:24+00:00",
+    "last_checked_at": "2026-12-03T04:36:24+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Scaling Back-propagation by Parallel Scan Algorithm"
+  },
+  "processed_at": "2026-12-03T04:36:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2a1b5ae4fbaa",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

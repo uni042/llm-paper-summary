@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-537cc227ebc6035f-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2410.10039",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2410.10039",
+    "identity_tokens": [
+      "arXiv:2410.10039"
+    ],
+    "reason": "一次要旨では、複数LLMと時系列グラフDB・ベクトルDBを組み合わせたオーケストレーションエンジンで個人化された文脈豊かな支援を行うアーキテクチャが示される。複数モデルの編成というシステム要素はあるが、主目的は幻覚対策と個人化支援であり、ルーティングやスケジューリングの効率機構は要旨で具体化されていないためborderlineとする。",
+    "first_checked_at": "2026-12-03T04:36:25+00:00",
+    "last_checked_at": "2026-12-03T04:36:25+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "A Multi-LLM Orchestration Engine for Personalized, Context-Rich Assistance"
+  },
+  "processed_at": "2026-12-03T04:36:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-537cc227ebc6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

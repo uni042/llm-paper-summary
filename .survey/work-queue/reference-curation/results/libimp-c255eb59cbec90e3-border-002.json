@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c255eb59cbec90e3-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2512.15653",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2512.15653",
+    "identity_tokens": [
+      "arXiv:2512.15653"
+    ],
+    "reason": "一次要旨で、Mamba系SSMの固定メモリ推論で失われる情報の種類をauto-encoder再構成で特徴付ける分析であり、推論時メモリの制約に直接関係する知見だが、新しい推論機構やシステム技術の提案ではなく分析に留まるためborderlineとする。",
+    "first_checked_at": "2026-12-03T04:36:26+00:00",
+    "last_checked_at": "2026-12-03T04:36:26+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Characterizing Mamba's Selective Memory using Auto-Encoders"
+  },
+  "processed_at": "2026-12-03T04:36:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c255eb59cbec",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

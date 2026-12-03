@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2fc8fb5b1fe29f15-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2503.02508",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2503.02508",
+    "identity_tokens": [
+      "arXiv:2503.02508"
+    ],
+    "reason": "一次要旨はDiffusion Transformer向けに量子化とキャッシュ機構を組み合わせる際の校正データ有効性低下と露出バイアスをTAPと分散補償で解消し12.7倍高速化する手法であり、生成モデル推論の量子化・キャッシュとは関連するが対象は画像生成DiTでありLLM推論への適用は要旨に示されないためborderlineとする。",
+    "first_checked_at": "2026-12-03T04:36:24+00:00",
+    "last_checked_at": "2026-12-03T04:36:24+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Q&C: When Quantization Meets Cache in Efficient Image Generation"
+  },
+  "processed_at": "2026-12-03T04:36:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2fc8fb5b1fe2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

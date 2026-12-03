@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-63363962c4b7eeac-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2509.22650",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2509.22650",
+    "identity_tokens": [
+      "arXiv:2509.22650"
+    ],
+    "reason": "一次要旨は拡散Transformerの注意スコアを特徴として利用し、ストップワードが注意を集めるattention magnetやglobal attention sinkを抑制・再配分して学習なしで参照セグメンテーションを行うRefAMの提案であり、対象は画像・動画の視覚グラウンディングであってLLM推論システムではないため対象外とする。",
+    "first_checked_at": "2026-12-02T22:24:15+00:00",
+    "last_checked_at": "2026-12-03T04:36:25+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w",
+      "worklist"
+    ],
+    "title": "RefAM: Attention Magnets for Zero-Shot Referral Segmentation"
+  },
+  "processed_at": "2026-12-03T04:36:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-63363962c4b7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

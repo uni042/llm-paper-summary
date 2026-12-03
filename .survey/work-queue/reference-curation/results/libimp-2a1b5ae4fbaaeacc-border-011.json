@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2a1b5ae4fbaaeacc-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:45a4d6e30418d812a6b1498ee148f44130b8633a",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:45a4d6e30418d812a6b1498ee148f44130b8633a",
+    "identity_tokens": [
+      "SemanticScholar:45a4d6e30418d812a6b1498ee148f44130b8633a",
+      "https://www.semanticscholar.org/paper/45a4d6e30418d812a6b1498ee148f44130b8633a"
+    ],
+    "reason": "一次要旨はマスク拡散言語モデル（DREAM-7B・LLaDA-8B）のサンプリングに位置対照ガイダンスPCG（左→右デコードを促すソフト順序バイアスと位置不確実性による確率再正規化）を導入し精度とスループットを改善するが、主眼は生成品質のためのガイダンス機構でありサービング等のシステム貢献は薄いため境界とする。",
+    "first_checked_at": "2026-12-03T04:36:24+00:00",
+    "last_checked_at": "2026-12-03T04:36:24+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Improved Sampling from Masked Diffusion Models with Position Contrastive Guidance"
+  },
+  "processed_at": "2026-12-03T04:36:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2a1b5ae4fbaa",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

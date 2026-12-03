@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-da7052217efba299-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2501.02432",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2501.02432",
+    "identity_tokens": [
+      "arXiv:2501.02432"
+    ],
+    "reason": "一次要旨のSwift Cross-Dataset PruningはTF-IDF埋め込みと幾何中央値で微調整用データセットを高速に剪定し学習効率を上げる手法であり、対象は微調整の学習データ削減で推論システムへの具体的適用は確認できないためunrelatedとする。",
+    "first_checked_at": "2026-12-03T04:36:27+00:00",
+    "last_checked_at": "2026-12-03T04:36:27+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Swift Cross-Dataset Pruning: Enhancing Fine-Tuning Efficiency in Natural Language Understanding"
+  },
+  "processed_at": "2026-12-03T04:36:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-da7052217efb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

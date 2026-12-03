@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a7d7bbfac0df8bbb-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/isqed65160.2025.11014389",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/isqed65160.2025.11014389",
+    "identity_tokens": [
+      "DOI:10.1109/isqed65160.2025.11014389"
+    ],
+    "reason": "一次要旨はエネルギー・メモリ・締切制約下でDNN推論タスクに対しバッチサイズ動的調整・並行実行・GPU周波数調整を行うエネルギー配慮型スケジューラをCIFARで評価するもので、推論スケジューリングとは関連するが対象は汎用DNNの小規模画像タスクでありLLMサービングへの適用は要旨に示されないためborderlineとする。",
+    "first_checked_at": "2026-12-02T22:24:15+00:00",
+    "last_checked_at": "2026-12-03T04:36:26+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w",
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Energy-Aware DNN Task Scheduling with Dynamic Batching and Frequency Adjustment"
+  },
+  "processed_at": "2026-12-03T04:36:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a7d7bbfac0df",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

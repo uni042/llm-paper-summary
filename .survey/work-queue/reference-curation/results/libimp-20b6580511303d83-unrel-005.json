@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-20b6580511303d83-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2511.07299",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2511.07299",
+    "identity_tokens": [
+      "arXiv:2511.07299"
+    ],
+    "reason": "一次要旨のVADERはキーフレームの物体関係特徴と対照学習による関係符号化をLLMへ統合し動画異常の説明と因果推論を行う枠組みであり、対象は動画異常理解という映像応用であって、LLM推論システム自体への技術貢献ではないためunrelatedとする。",
+    "first_checked_at": "2026-12-03T04:36:24+00:00",
+    "last_checked_at": "2026-12-03T04:36:24+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "VADER: Towards Causal Video Anomaly Understanding with Relation-Aware Large Language Models"
+  },
+  "processed_at": "2026-12-03T04:36:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-20b658051130",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

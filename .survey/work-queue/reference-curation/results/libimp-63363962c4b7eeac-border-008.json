@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-63363962c4b7eeac-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/access.2026.3730474",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/access.2026.3730474",
+    "identity_tokens": [
+      "DOI:10.1109/access.2026.3730474"
+    ],
+    "reason": "一次要旨は航空電子工学テスト手順の自然言語→DSL変換で、決定論層が処理できない残余スロットにだけ信頼度ゲート付きでオンプレミスRAG-LLMを呼び出し、LLM呼び出しを37％（BM25版では14％）まで抑えて純LLMと同等の完全一致率を保つ選択的ハイブリッドであり、呼び出し削減の機構は推論コスト削減と関連するが主目的は安全性重視の文書変換応用のため境界とする。",
+    "first_checked_at": "2026-12-03T04:36:25+00:00",
+    "last_checked_at": "2026-12-03T04:36:25+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "When to Invoke an LLM in Industrial Natural-Language-to-DSL Conversion: A Taxonomy-Driven, Confidence-Gated Selective Hybrid for Safety-Critical Avionics Test-Script Authoring"
+  },
+  "processed_at": "2026-12-03T04:36:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-63363962c4b7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

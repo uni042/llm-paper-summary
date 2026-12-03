@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-560429a4db64d74a-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:72dc8c5489b257cfe6a37f3ebc3af3381a6b9fa3",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:72dc8c5489b257cfe6a37f3ebc3af3381a6b9fa3",
+    "identity_tokens": [
+      "SemanticScholar:72dc8c5489b257cfe6a37f3ebc3af3381a6b9fa3",
+      "https://www.semanticscholar.org/paper/72dc8c5489b257cfe6a37f3ebc3af3381a6b9fa3"
+    ],
+    "reason": "一次要旨（Crossref掲載の同書誌版で確認）は深層学習による対話システムと雑談対話の研究動向を概観するモノグラフであり、対象は対話システム研究の総説であって、LLM推論システムの効率や実行機構への技術貢献は示されないためunrelatedとする。",
+    "first_checked_at": "2026-12-03T04:36:25+00:00",
+    "last_checked_at": "2026-12-03T04:36:25+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Deep Learning for Dialogue Systems: Chit-Chat and Beyond"
+  },
+  "processed_at": "2026-12-03T04:36:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-560429a4db64",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

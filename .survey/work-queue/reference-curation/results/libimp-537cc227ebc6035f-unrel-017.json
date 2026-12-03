@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-537cc227ebc6035f-unrel-017",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1007/s00521-025-11329-9",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1007/s00521-025-11329-9",
+    "identity_tokens": [
+      "DOI:10.1007/s00521-025-11329-9"
+    ],
+    "reason": "出版社ページの要旨説明では、対話システムの自然言語理解における意図検出とスロット充填を古典的手法から深層学習まで分類・整理するレビューであることが確認でき、対象はNLUタスクの手法整理であってLLM推論システムへの技術的貢献は確認できないため対象外とする。",
+    "first_checked_at": "2026-12-03T04:36:25+00:00",
+    "last_checked_at": "2026-12-03T04:36:25+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "A joint learning classification for intent detection and slot filling from classical to deep learning: a review"
+  },
+  "processed_at": "2026-12-03T04:36:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-537cc227ebc6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

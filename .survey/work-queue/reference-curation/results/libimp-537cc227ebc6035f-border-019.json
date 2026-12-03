@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-537cc227ebc6035f-border-019",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:88dff94f46f243c645748caafb889925ce593272",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:88dff94f46f243c645748caafb889925ce593272",
+    "identity_tokens": [
+      "SemanticScholar:88dff94f46f243c645748caafb889925ce593272",
+      "https://www.semanticscholar.org/paper/88dff94f46f243c645748caafb889925ce593272"
+    ],
+    "reason": "一次要旨では、ストリーミング動画からの3D再構成においてFFN残差の大きさでKVキャッシュを固定予算へ圧縮するSelf-Selective Cachingと、座標重要トークンの追い出しを防ぐDynamic Anchor Protectionによりメモリ・計算量をO(1)に抑えるOVGGTが示される。KVキャッシュ圧縮という推論機構は具体的だが、対象モデルは視覚幾何TransformerでありLLMではないためborderlineとする。",
+    "first_checked_at": "2026-12-03T04:36:25+00:00",
+    "last_checked_at": "2026-12-03T04:36:25+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "OVGGT: O (1) Constant-Cost Streaming Visual Geometry Transformer"
+  },
+  "processed_at": "2026-12-03T04:36:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-537cc227ebc6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

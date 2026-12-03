@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c255eb59cbec90e3-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2505.24054",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2505.24054",
+    "identity_tokens": [
+      "arXiv:2505.24054"
+    ],
+    "reason": "一次要旨で、per-head入力依存ゲーティングで注意ノイズを抑えるMultihead Differential Gated Self-Attentionを提案し既存Transformerへ最小オーバーヘッドで統合できるとするが、主たる成果は破損入力への頑健性向上であり、推論速度・メモリ等の推論システム指標での貢献は要旨で示されないためborderlineとする。",
+    "first_checked_at": "2026-12-02T22:24:15+00:00",
+    "last_checked_at": "2026-12-03T04:36:26+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w",
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Differential Gated Self-Attention"
+  },
+  "processed_at": "2026-12-03T04:36:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c255eb59cbec",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

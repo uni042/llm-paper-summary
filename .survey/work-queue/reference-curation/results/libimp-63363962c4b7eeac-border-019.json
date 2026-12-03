@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-63363962c4b7eeac-border-019",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2408.09434",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2408.09434",
+    "identity_tokens": [
+      "arXiv:2408.09434"
+    ],
+    "reason": "一次要旨は製薬規制報告のHTML表を意味的JSONへ変換するHySemで、文脈長最適化技法により大きな表を扱い商品ハードウェア上の微調整済み小規模モデルでGPT-4oに競合する精度を出すパイプラインであり、文脈長の制約処理はLLM推論の運用と関連するが主目的は表抽出という文書処理応用で推論機構自体の提案ではないため境界とする。",
+    "first_checked_at": "2026-12-03T04:36:25+00:00",
+    "last_checked_at": "2026-12-03T04:36:25+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "HySem: A context length optimized LLM pipeline for unstructured tabular extraction"
+  },
+  "processed_at": "2026-12-03T04:36:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-63363962c4b7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

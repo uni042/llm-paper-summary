@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a7d7bbfac0df8bbb-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/icdm59182.2024.00024",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/icdm59182.2024.00024",
+    "identity_tokens": [
+      "DOI:10.1109/icdm59182.2024.00024"
+    ],
+    "reason": "一次要旨は特徴ベースのindexモデルとクラスタリング量子化で高速なlossyテンソル圧縮ELiCiTを提案しニューラルネットワーク圧縮への拡張も示すが、主対象は汎用テンソルの保存・伝送圧縮でありLLM推論時の重み・KVキャッシュ等への具体的適用と評価は要旨で薄いためborderlineとする。",
+    "first_checked_at": "2026-12-02T22:24:15+00:00",
+    "last_checked_at": "2026-12-03T04:36:26+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w",
+      "worklist"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "ELiCiT: Effective and Lightweight Lossy Compression of Tensors"
+  },
+  "processed_at": "2026-12-03T04:36:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a7d7bbfac0df",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

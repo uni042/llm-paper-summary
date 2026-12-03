@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-da7052217efba299-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2310.10168",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2310.10168",
+    "identity_tokens": [
+      "arXiv:2310.10168"
+    ],
+    "reason": "一次要旨のDaPPAはプロセッシング・イン・メモリ（PNM／PUM）向けにデータ並列パターンを単一界面で記述し基板固有のデータ配置・多段タイリングを自動生成するプログラミング枠組みであり、データ移動削減という推論基盤との関連はあるが対象は汎用データ集約ワークロードでLLM推論への具体的貢献はポスター要旨の範囲では不明瞭なためborderlineとする。",
+    "first_checked_at": "2026-12-03T04:36:27+00:00",
+    "last_checked_at": "2026-12-03T04:36:27+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "POSTER: DaPPA: A Data-Parallel Programming Framework for Processing-in-Memory Architectures"
+  },
+  "processed_at": "2026-12-03T04:36:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-da7052217efb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

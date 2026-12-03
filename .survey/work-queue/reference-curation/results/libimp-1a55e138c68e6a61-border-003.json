@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1a55e138c68e6a61-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:be7add3efaf0107edabb2069d2cca79c7e8e73b0",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:be7add3efaf0107edabb2069d2cca79c7e8e73b0",
+    "identity_tokens": [
+      "SemanticScholar:be7add3efaf0107edabb2069d2cca79c7e8e73b0",
+      "https://www.semanticscholar.org/paper/be7add3efaf0107edabb2069d2cca79c7e8e73b0"
+    ],
+    "reason": "一次要旨（arXiv版で確認）のRayはタスク並列とアクター計算を統一し分散スケジューラと耐障害ストアで毎秒180万タスク超へ拡張する汎用ML分散実行基盤であり、LLMサービングの土台にはなり得るが、対象は新興AI応用一般でLLM推論への直接貢献は要旨に示されないためborderlineとする。",
+    "first_checked_at": "2026-12-03T04:36:24+00:00",
+    "last_checked_at": "2026-12-03T04:36:24+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Ray: A Distributed Execution Engine for the Machine Learning Ecosystem"
+  },
+  "processed_at": "2026-12-03T04:36:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1a55e138c68e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-20b6580511303d83-border-009",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1145/3593856.3595897",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1145/3593856.3595897",
+    "identity_tokens": [
+      "DOI:10.1145/3593856.3595897"
+    ],
+    "reason": "一次要旨のSkadiは分離型データセンター向けに状態を持つサーバレス実行基盤と分散タスク実行モデルを備えたデータシステム用分散ランタイムの構想と試作であり、分散実行基盤として推論基盤と接続し得るが、LLM推論ワークロードへの直接の適用・評価は要旨に示されないためborderlineとする。",
+    "first_checked_at": "2026-12-03T04:36:24+00:00",
+    "last_checked_at": "2026-12-03T04:36:24+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Skadi: Building a Distributed Runtime for Data Systems in Disaggregated Data Centers"
+  },
+  "processed_at": "2026-12-03T04:36:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-20b658051130",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

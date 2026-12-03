@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a7d7bbfac0df8bbb-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/icecs66544.2025.11270824",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/icecs66544.2025.11270824",
+    "identity_tokens": [
+      "DOI:10.1109/icecs66544.2025.11270824"
+    ],
+    "reason": "一次要旨はViTのSoftmax・LayerNorm・GELU等の非線形演算を整数演算へ再定式化する完全整数量子化を提案しImageNetのDeiT/ViT/Swinで精度損失が小さいことを示すが、対象は画像ViTのエッジ展開でありLLMでの検証やLLM推論特有の機構は要旨に確認できないためborderlineとする。",
+    "first_checked_at": "2026-12-03T04:36:26+00:00",
+    "last_checked_at": "2026-12-03T04:36:26+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Integer Quantization of Nonlinear Operations towards Hardware-Friendly ViTs"
+  },
+  "processed_at": "2026-12-03T04:36:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a7d7bbfac0df",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

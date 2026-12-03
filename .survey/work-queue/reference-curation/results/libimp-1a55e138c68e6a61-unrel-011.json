@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1a55e138c68e6a61-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2304.01905",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2304.01905",
+    "identity_tokens": [
+      "arXiv:2304.01905"
+    ],
+    "reason": "一次要旨のdual-attention neural biasingはウェイクワード検出で実行経路を切り替え音声認識のFLOPsを90%削減するが、対象はウェイクワードスポッティングという音声処理応用のモデル構造であり、LLM推論システムの技術ではないことが要旨から明らかなためunrelatedとする。",
+    "first_checked_at": "2026-12-03T04:36:24+00:00",
+    "last_checked_at": "2026-12-03T04:36:24+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Dual-Attention Neural Transducers for Efficient Wake Word Spotting in Speech Recognition"
+  },
+  "processed_at": "2026-12-03T04:36:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1a55e138c68e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
