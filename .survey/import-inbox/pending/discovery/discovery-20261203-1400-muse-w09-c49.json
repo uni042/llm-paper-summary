@@ -1,0 +1,106 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261203-w09-c49",
+ "reference_main_sha": "1b16386284f49811530394802bc7d34b90c20d61",
+ "record_count": 6,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "SemanticScholar:5965614a00442fe6809b51280712956260afa665",
+   "identity_tokens": [
+    "SemanticScholar:5965614a00442fe6809b51280712956260afa665",
+    "https://www.semanticscholar.org/paper/5965614a00442fe6809b51280712956260afa665"
+   ],
+   "title": "SySMOL: Co-designing Algorithms and Hardware for Neural Networks with Heterogeneous Precisions",
+   "reason": "細粒度の異種精度量子化を対象に学習・推論最適化とハードウェアを協調設計し推論遅延と圧縮率を改善するが、対象はCNN等の一般ニューラルネットでLLM推論への直接適用は要旨で示されないため保留寄りにした。",
+   "source_url": "https://www.semanticscholar.org/paper/5965614a00442fe6809b51280712956260afa665",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T14:00:00+09:00",
+   "last_checked_at": "2026-12-03T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 373
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:5a50fe8e58556b111e42530baea10bc0540c2464",
+   "identity_tokens": [
+    "SemanticScholar:5a50fe8e58556b111e42530baea10bc0540c2464",
+    "https://www.semanticscholar.org/paper/5a50fe8e58556b111e42530baea10bc0540c2464"
+   ],
+   "title": "VLM-3R: Vision-Language Models Augmented with Instruction-Aligned 3D Reconstruction",
+   "reason": "指示整合型の3D再構成で視覚言語モデルを拡張し3D場面理解を目指すマルチモーダル応用であり、LLMの推論・サービング・デコード効率への技術的貢献は要旨に含まれないため対象外とした。",
+   "source_url": "https://www.semanticscholar.org/paper/5a50fe8e58556b111e42530baea10bc0540c2464",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T14:00:00+09:00",
+   "last_checked_at": "2026-12-03T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 374
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "SemanticScholar:75e59bb9374cdbc546a3421540ccec5445d16c30",
+   "identity_tokens": [
+    "SemanticScholar:75e59bb9374cdbc546a3421540ccec5445d16c30",
+    "https://www.semanticscholar.org/paper/75e59bb9374cdbc546a3421540ccec5445d16c30"
+   ],
+   "title": "Language Model for Query Auto-Completion",
+   "reason": "クエリ自動補完で文字レベルモデルの遅さをサブワード言語モデルで緩和する高速化の話だが、対象は検索補完専用システムで汎用的なLLM推論基盤への貢献は限定的なため境界とした。",
+   "source_url": "https://www.semanticscholar.org/paper/75e59bb9374cdbc546a3421540ccec5445d16c30",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T14:00:00+09:00",
+   "last_checked_at": "2026-12-03T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 376
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:67a0ddb6c344db2bea9568291583a214db673118",
+   "identity_tokens": [
+    "SemanticScholar:67a0ddb6c344db2bea9568291583a214db673118",
+    "https://www.semanticscholar.org/paper/67a0ddb6c344db2bea9568291583a214db673118"
+   ],
+   "title": "Supplementary for SOFT: Softmax-free Transformer with Linear Complexity",
+   "reason": "本件はSOFTの補足資料で、本編もImageNet等の視覚認識向けVision Transformerのsoftmaxなし線形注意であり、LLM推論システムを対象とした貢献ではないため対象外とした。",
+   "source_url": "https://www.semanticscholar.org/paper/67a0ddb6c344db2bea9568291583a214db673118",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T14:00:00+09:00",
+   "last_checked_at": "2026-12-03T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 375
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:abdfc218f21709f4c3cf454ddd70878f8f0cd6ea",
+   "identity_tokens": [
+    "SemanticScholar:abdfc218f21709f4c3cf454ddd70878f8f0cd6ea",
+    "https://www.semanticscholar.org/paper/abdfc218f21709f4c3cf454ddd70878f8f0cd6ea"
+   ],
+   "title": "Anticipating Future Tokens to Help Transformer LLMs Plan",
+   "reason": "将来トークンの予測信号を anticipator head で生成過程へ注入し計画能力と生成品質を高める手法で、計算量はむしろ増え、推論高速化やサービングへの貢献は要旨にないため対象外とした。",
+   "source_url": "https://www.semanticscholar.org/paper/abdfc218f21709f4c3cf454ddd70878f8f0cd6ea",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T14:00:00+09:00",
+   "last_checked_at": "2026-12-03T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 381
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:6533d1a7fb4dfe9241d7e6cc6ff7ee6751e0cc03",
+   "identity_tokens": [
+    "SemanticScholar:6533d1a7fb4dfe9241d7e6cc6ff7ee6751e0cc03",
+    "https://www.semanticscholar.org/paper/6533d1a7fb4dfe9241d7e6cc6ff7ee6751e0cc03"
+   ],
+   "title": "TransformerFTC: Scaling Low-Dimensional Transformers for Higher Performance",
+   "reason": "深いTransformerを時間・特徴の圧縮ブロックで構成し機械翻訳の学習を25%高速化する学習効率の研究であり、LLMの推論・デコード・サービングを対象としていないため対象外とした。",
+   "source_url": "https://www.semanticscholar.org/paper/6533d1a7fb4dfe9241d7e6cc6ff7ee6751e0cc03",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-03T14:00:00+09:00",
+   "last_checked_at": "2026-12-03T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 374
+  }
+ ]
+}
