@@ -1,0 +1,440 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-a3a289255bb6cb69-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-a3a289255bb6",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1145/3566097.3567867",
+    "arXiv:2102.06336",
+    "arXiv:2410.09344",
+    "arXiv:2605.25558"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 4,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "41dfd104d63929f8731c7fe6edaeeb1ab3ca3866",
+  "raw_search_result_count": 4,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 4,
+  "provider_progress": {
+    "requested_count": 4,
+    "status_counts": {
+      "allowed": 4,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-03T03:44:27.793651+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1145/3566097.3567867",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2102.06336",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2410.09344",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2605.25558",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Beyond Query Memorization: Large Language Model Routing with Query Decomposition and Historical Matching",
+      "source_url": "https://arxiv.org/abs/2605.25558",
+      "year": 2026,
+      "published": "2026-05-25",
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Optimizing the trade-off among predictive performance and computational cost is a central focus in the deployment of Large Language Models (LLMs). Current routing methods primarily rely on direct mapping from queries to models based on surface-level features, making them susceptible to the memorization trap and leading to poor generalizability on out-of-distribution (OOD) data. In this paper, we propose DecoR, a novel routing framework that recasts the routing task as a matching process of sifting similar queries from historical logs, effectively mitigating the memorization trap. To enhance matching accuracy, we introduce a query capability deconstruction method that decouples linguistic surface forms from task-intrinsic requirements, directing matching toward capability dimensions to ground decisions in essential task attributes. Furthermore, we develop CodaSet, a comprehensive benchmark for assessing routing generalization, where experimental results demonstrate that DecoR maintains superior accuracy while substantially lowering inference costs across both in-distribution and OOD settings. All the codes and data are available at https://github.com/lvbotenbest/DecoR.",
+      "identifiers": [
+        "SemanticScholar:06163753b516be6599542b8339fdf2f74fb600b5"
+      ],
+      "semantic_scholar_id": "06163753b516be6599542b8339fdf2f74fb600b5",
+      "canonical_id": "arXiv:2605.25558",
+      "arxiv_id": "2605.25558",
+      "doi": "10.18653/v1/2026.acl-long.1852",
+      "authors": [
+        "Bo Lv",
+        "Jingbo Sun",
+        "Jian-Wei Lv",
+        "Chen Tang",
+        "Shao-Jie Zhang",
+        "Na-Yu Liu",
+        "Guo-Xin Yu",
+        "Zi-Hao Li",
+        "Qi-Chao Zhang",
+        "Dong-Bin Zhao",
+        "Ping Luo",
+        "Yue Yu"
+      ],
+      "priority": 112,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 10,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 112,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 192,
+        "matched_prestigious_venue": "Association for Computational Linguistics"
+      }
+    },
+    {
+      "title": "DARE the Extreme: Revisiting Delta-Parameter Pruning For Fine-Tuned Models",
+      "source_url": "https://arxiv.org/abs/2410.09344",
+      "year": 2024,
+      "published": "2024-10-12",
+      "venue": "International Conference on Learning Representations",
+      "citation_count": 16,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Storing open-source fine-tuned models separately introduces redundancy and increases response times in applications utilizing multiple models. Delta-parameter pruning (DPP), particularly the random drop and rescale (DARE) method proposed by Yu et al., addresses this by pruning the majority of delta parameters--the differences between fine-tuned and pre-trained model weights--while typically maintaining minimal performance loss. However, DARE fails when either the pruning rate or the magnitude of the delta parameters is large. We highlight two key reasons for this failure: (1) an excessively large rescaling factor as pruning rates increase, and (2) high mean and variance in the delta parameters. To push DARE's limits, we introduce DAREx (DARE the eXtreme), which features two algorithmic improvements: (1) DAREx-q, a rescaling factor modification that significantly boosts performance at high pruning rates (e.g.,>30 % on COLA and SST2 for encoder models, with even greater gains in decoder models), and (2) DAREx-L2, which combines DARE with AdamR, an in-training method that applies appropriate delta regularization before DPP. We also demonstrate that DAREx-q can be seamlessly combined with vanilla parameter-efficient fine-tuning techniques like LoRA and can facilitate structural DPP. Additionally, we revisit the application of importance-based pruning techniques within DPP, demonstrating that they outperform random-based methods when delta parameters are large. Through this comprehensive study, we develop a pipeline for selecting the most appropriate DPP method under various practical scenarios.",
+      "identifiers": [
+        "SemanticScholar:b8afc2c9db13c8804d82ae4c4e76557653ca94ed"
+      ],
+      "semantic_scholar_id": "b8afc2c9db13c8804d82ae4c4e76557653ca94ed",
+      "canonical_id": "arXiv:2410.09344",
+      "arxiv_id": "2410.09344",
+      "doi": "10.48550/arXiv.2410.09344",
+      "authors": [
+        "Wen-Long Deng",
+        "Yi-Ze Zhao",
+        "Vala Vakilian",
+        "Ming-Hui Chen",
+        "Xiao-Xiao Li",
+        "Christos Thrampoulidis"
+      ],
+      "priority": 26,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 16,
+        "citation_count": 16,
+        "total": 26,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 782,
+        "matched_prestigious_venue": "International Conference on Learning Representations"
+      }
+    },
+    {
+      "title": "Dancing along Battery: Enabling Transformer with Run-time Reconfigurability on Mobile Devices",
+      "source_url": "https://arxiv.org/abs/2102.06336",
+      "year": 2021,
+      "published": "2021-02-12",
+      "venue": "Design Automation Conference",
+      "citation_count": 21,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "A pruning-based AutoML framework for run-time reconfigurability, namely RT3, is proposed in this work. This enables Transformer-based large Natural Language Processing (NLP) models to be efficiently executed on resource-constrained mobile devices and reconfigured (i.e., switching models for dynamic hardware conditions) at run-time. Such reconfigurability is the key to save energy for battery-powered mobile devices, which widely use dynamic voltage and frequency scaling (DVFS) technique for hardware reconfiguration to prolong battery life. In this work, we creatively explore a hybrid block-structured pruning (BP) and pattern pruning (PP) for Transformer-based models and first attempt to combine hardware and software reconfiguration to maximally save energy for battery-powered mobile devices. Specifically, RT3 integrates two-level optimizations: First, it utilizes an efficient BP as the first-step compression for resource-constrained mobile devices; then, RT3 heuristically generates a shrunken search space based on the first level optimization and searches multiple pattern sets with diverse sparsity for PP via reinforcement learning to support lightweight software reconfiguration, which corresponds to available frequency levels of DVFS (i.e., hardware reconfiguration). At run-time, RT3 can switch the lightweight pattern sets within 45ms to guarantee the required real-time constraint at different frequency levels. Results further show that RT3 can prolong battery life over $ 4\\times$ improvement with less than 1% accuracy loss for Transformer and 1.5% score decrease for DistilBERT.",
+      "identifiers": [
+        "SemanticScholar:345cf6d745140c65622dfb4e77bd454db62a7301"
+      ],
+      "semantic_scholar_id": "345cf6d745140c65622dfb4e77bd454db62a7301",
+      "canonical_id": "arXiv:2102.06336",
+      "arxiv_id": "2102.06336",
+      "doi": "10.48550/arXiv.2102.06336",
+      "authors": [
+        "Yu-Hong Song",
+        "Wei-Wen Jiang",
+        "Bingbing Li",
+        "Panjie Qi",
+        "Q. Zhuge",
+        "E. Sha",
+        "Sakyasingha Dasgupta",
+        "Y. Shi",
+        "Caiwen Ding"
+      ],
+      "priority": 21,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 21,
+        "citation_count": 21,
+        "total": 21,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 2120,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "TiC-SAT: Tightly-coupled Systolic Accelerator for Transformers",
+      "source_url": "https://doi.org/10.1145/3566097.3567867",
+      "year": 2023,
+      "published": "2023-01-16",
+      "venue": "Asia and South Pacific Design Automation Conference",
+      "citation_count": 21,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Transformer models have achieved impressive results in various AI scenarios, ranging from vision to natural language processing. However, their computational complexity and their vast number of parameters hinder their implementations on resource-constrained platforms. Furthermore, while loosely-coupled hardware accelerators have been proposed in the literature, data transfer costs limit their speed-up potential. We address this challenge along two axes. First, we introduce tightly-coupled, small-scale systolic arrays (TiC-SATs), governed by dedicated ISA extensions, as dedicated functional units to speed up execution. Then, thanks to the tightly-coupled architecture, we employ software optimizations to maximize data reuse, thus lowering miss rates across cache hierarchies. Full system simulations across various BERT and VisionTransformer models are employed to validate our strategy, resulting in substantial application-wide speed-ups (e.g., up to 89.5X for BERT-large). TiC-SAT is available as an open-source framework1.",
+      "identifiers": [
+        "SemanticScholar:02d724dd3df54e8bd8fafd0a71968e740699d6c6"
+      ],
+      "semantic_scholar_id": "02d724dd3df54e8bd8fafd0a71968e740699d6c6",
+      "doi": "10.1145/3566097.3567867",
+      "canonical_id": "DOI:10.1145/3566097.3567867",
+      "authors": [
+        "Alireza Amirshahi",
+        "J. Klein",
+        "G. Ansaloni",
+        "David Atienza Alonso"
+      ],
+      "priority": 21,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 21,
+        "citation_count": 21,
+        "total": 21,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1417,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2605.25558",
+      "identity_tokens": [
+        "id:DOI:10.18653/v1/2026.acl-long.1852",
+        "id:SemanticScholar:06163753b516be6599542b8339fdf2f74fb600b5",
+        "id:arXiv:2605.25558",
+        "title:beyond query memorization large language model routing with query decomposition and historical matching",
+        "url:https://arxiv.org/abs/2605.25558"
+      ],
+      "record": {
+        "title": "Beyond Query Memorization: Large Language Model Routing with Query Decomposition and Historical Matching",
+        "source_url": "https://arxiv.org/abs/2605.25558",
+        "year": 2026,
+        "published": "2026-05-25",
+        "venue": "Annual Meeting of the Association for Computational Linguistics",
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Optimizing the trade-off among predictive performance and computational cost is a central focus in the deployment of Large Language Models (LLMs). Current routing methods primarily rely on direct mapping from queries to models based on surface-level features, making them susceptible to the memorization trap and leading to poor generalizability on out-of-distribution (OOD) data. In this paper, we propose DecoR, a novel routing framework that recasts the routing task as a matching process of sifting similar queries from historical logs, effectively mitigating the memorization trap. To enhance matching accuracy, we introduce a query capability deconstruction method that decouples linguistic surface forms from task-intrinsic requirements, directing matching toward capability dimensions to ground decisions in essential task attributes. Furthermore, we develop CodaSet, a comprehensive benchmark for assessing routing generalization, where experimental results demonstrate that DecoR maintains superior accuracy while substantially lowering inference costs across both in-distribution and OOD settings. All the codes and data are available at https://github.com/lvbotenbest/DecoR.",
+        "identifiers": [
+          "SemanticScholar:06163753b516be6599542b8339fdf2f74fb600b5"
+        ],
+        "semantic_scholar_id": "06163753b516be6599542b8339fdf2f74fb600b5",
+        "canonical_id": "arXiv:2605.25558",
+        "arxiv_id": "2605.25558",
+        "doi": "10.18653/v1/2026.acl-long.1852",
+        "authors": [
+          "Bo Lv",
+          "Jingbo Sun",
+          "Jian-Wei Lv",
+          "Chen Tang",
+          "Shao-Jie Zhang",
+          "Na-Yu Liu",
+          "Guo-Xin Yu",
+          "Zi-Hao Li",
+          "Qi-Chao Zhang",
+          "Dong-Bin Zhao",
+          "Ping Luo",
+          "Yue Yu"
+        ],
+        "priority": 112,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 10,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 112,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 192,
+          "matched_prestigious_venue": "Association for Computational Linguistics"
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2410.09344",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2410.09344",
+        "id:SemanticScholar:b8afc2c9db13c8804d82ae4c4e76557653ca94ed",
+        "id:arXiv:2410.09344",
+        "title:dare the extreme revisiting deltaparameter pruning for finetuned models",
+        "url:https://arxiv.org/abs/2410.09344"
+      ],
+      "record": {
+        "title": "DARE the Extreme: Revisiting Delta-Parameter Pruning For Fine-Tuned Models",
+        "source_url": "https://arxiv.org/abs/2410.09344",
+        "year": 2024,
+        "published": "2024-10-12",
+        "venue": "International Conference on Learning Representations",
+        "citation_count": 16,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Storing open-source fine-tuned models separately introduces redundancy and increases response times in applications utilizing multiple models. Delta-parameter pruning (DPP), particularly the random drop and rescale (DARE) method proposed by Yu et al., addresses this by pruning the majority of delta parameters--the differences between fine-tuned and pre-trained model weights--while typically maintaining minimal performance loss. However, DARE fails when either the pruning rate or the magnitude of the delta parameters is large. We highlight two key reasons for this failure: (1) an excessively large rescaling factor as pruning rates increase, and (2) high mean and variance in the delta parameters. To push DARE's limits, we introduce DAREx (DARE the eXtreme), which features two algorithmic improvements: (1) DAREx-q, a rescaling factor modification that significantly boosts performance at high pruning rates (e.g.,>30 % on COLA and SST2 for encoder models, with even greater gains in decoder models), and (2) DAREx-L2, which combines DARE with AdamR, an in-training method that applies appropriate delta regularization before DPP. We also demonstrate that DAREx-q can be seamlessly combined with vanilla parameter-efficient fine-tuning techniques like LoRA and can facilitate structural DPP. Additionally, we revisit the application of importance-based pruning techniques within DPP, demonstrating that they outperform random-based methods when delta parameters are large. Through this comprehensive study, we develop a pipeline for selecting the most appropriate DPP method under various practical scenarios.",
+        "identifiers": [
+          "SemanticScholar:b8afc2c9db13c8804d82ae4c4e76557653ca94ed"
+        ],
+        "semantic_scholar_id": "b8afc2c9db13c8804d82ae4c4e76557653ca94ed",
+        "canonical_id": "arXiv:2410.09344",
+        "arxiv_id": "2410.09344",
+        "doi": "10.48550/arXiv.2410.09344",
+        "authors": [
+          "Wen-Long Deng",
+          "Yi-Ze Zhao",
+          "Vala Vakilian",
+          "Ming-Hui Chen",
+          "Xiao-Xiao Li",
+          "Christos Thrampoulidis"
+        ],
+        "priority": 26,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 10,
+          "citations": 16,
+          "citation_count": 16,
+          "total": 26,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 782,
+          "matched_prestigious_venue": "International Conference on Learning Representations"
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2102.06336",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2102.06336",
+        "id:SemanticScholar:345cf6d745140c65622dfb4e77bd454db62a7301",
+        "id:arXiv:2102.06336",
+        "title:dancing along battery enabling transformer with runtime reconfigurability on mobile devices",
+        "url:https://arxiv.org/abs/2102.06336"
+      ],
+      "record": {
+        "title": "Dancing along Battery: Enabling Transformer with Run-time Reconfigurability on Mobile Devices",
+        "source_url": "https://arxiv.org/abs/2102.06336",
+        "year": 2021,
+        "published": "2021-02-12",
+        "venue": "Design Automation Conference",
+        "citation_count": 21,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "A pruning-based AutoML framework for run-time reconfigurability, namely RT3, is proposed in this work. This enables Transformer-based large Natural Language Processing (NLP) models to be efficiently executed on resource-constrained mobile devices and reconfigured (i.e., switching models for dynamic hardware conditions) at run-time. Such reconfigurability is the key to save energy for battery-powered mobile devices, which widely use dynamic voltage and frequency scaling (DVFS) technique for hardware reconfiguration to prolong battery life. In this work, we creatively explore a hybrid block-structured pruning (BP) and pattern pruning (PP) for Transformer-based models and first attempt to combine hardware and software reconfiguration to maximally save energy for battery-powered mobile devices. Specifically, RT3 integrates two-level optimizations: First, it utilizes an efficient BP as the first-step compression for resource-constrained mobile devices; then, RT3 heuristically generates a shrunken search space based on the first level optimization and searches multiple pattern sets with diverse sparsity for PP via reinforcement learning to support lightweight software reconfiguration, which corresponds to available frequency levels of DVFS (i.e., hardware reconfiguration). At run-time, RT3 can switch the lightweight pattern sets within 45ms to guarantee the required real-time constraint at different frequency levels. Results further show that RT3 can prolong battery life over $ 4\\times$ improvement with less than 1% accuracy loss for Transformer and 1.5% score decrease for DistilBERT.",
+        "identifiers": [
+          "SemanticScholar:345cf6d745140c65622dfb4e77bd454db62a7301"
+        ],
+        "semantic_scholar_id": "345cf6d745140c65622dfb4e77bd454db62a7301",
+        "canonical_id": "arXiv:2102.06336",
+        "arxiv_id": "2102.06336",
+        "doi": "10.48550/arXiv.2102.06336",
+        "authors": [
+          "Yu-Hong Song",
+          "Wei-Wen Jiang",
+          "Bingbing Li",
+          "Panjie Qi",
+          "Q. Zhuge",
+          "E. Sha",
+          "Sakyasingha Dasgupta",
+          "Y. Shi",
+          "Caiwen Ding"
+        ],
+        "priority": 21,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 21,
+          "citation_count": 21,
+          "total": 21,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 2120,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1145/3566097.3567867",
+      "identity_tokens": [
+        "id:DOI:10.1145/3566097.3567867",
+        "id:SemanticScholar:02d724dd3df54e8bd8fafd0a71968e740699d6c6",
+        "title:ticsat tightlycoupled systolic accelerator for transformers",
+        "url:https://doi.org/10.1145/3566097.3567867"
+      ],
+      "record": {
+        "title": "TiC-SAT: Tightly-coupled Systolic Accelerator for Transformers",
+        "source_url": "https://doi.org/10.1145/3566097.3567867",
+        "year": 2023,
+        "published": "2023-01-16",
+        "venue": "Asia and South Pacific Design Automation Conference",
+        "citation_count": 21,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Transformer models have achieved impressive results in various AI scenarios, ranging from vision to natural language processing. However, their computational complexity and their vast number of parameters hinder their implementations on resource-constrained platforms. Furthermore, while loosely-coupled hardware accelerators have been proposed in the literature, data transfer costs limit their speed-up potential. We address this challenge along two axes. First, we introduce tightly-coupled, small-scale systolic arrays (TiC-SATs), governed by dedicated ISA extensions, as dedicated functional units to speed up execution. Then, thanks to the tightly-coupled architecture, we employ software optimizations to maximize data reuse, thus lowering miss rates across cache hierarchies. Full system simulations across various BERT and VisionTransformer models are employed to validate our strategy, resulting in substantial application-wide speed-ups (e.g., up to 89.5X for BERT-large). TiC-SAT is available as an open-source framework1.",
+        "identifiers": [
+          "SemanticScholar:02d724dd3df54e8bd8fafd0a71968e740699d6c6"
+        ],
+        "semantic_scholar_id": "02d724dd3df54e8bd8fafd0a71968e740699d6c6",
+        "doi": "10.1145/3566097.3567867",
+        "canonical_id": "DOI:10.1145/3566097.3567867",
+        "authors": [
+          "Alireza Amirshahi",
+          "J. Klein",
+          "G. Ansaloni",
+          "David Atienza Alonso"
+        ],
+        "priority": 21,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 21,
+          "citation_count": 21,
+          "total": 21,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 1417,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:096fcd12423548c142c09daee352b7e7ac6b0c031dfc266dda17a23ea63d4441",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

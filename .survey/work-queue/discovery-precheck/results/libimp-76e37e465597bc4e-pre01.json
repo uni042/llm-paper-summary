@@ -1,0 +1,161 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-76e37e465597bc4e-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-76e37e465597",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1145/3801489.3806912",
+    "arXiv:2604.27536"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 2,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": false,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "41dfd104d63929f8731c7fe6edaeeb1ab3ca3866",
+  "raw_search_result_count": 2,
+  "retrieval_duplicate_filtered_count": 1,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 1,
+  "provider_progress": {
+    "requested_count": 2,
+    "status_counts": {
+      "allowed": 1,
+      "filtered_by_snapshot": 1,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-03T03:44:13.035018+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1145/3801489.3806912",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "title:wisp waste and interferencesuppressed distributed speculative llm serving at the edge via dynamic drafting and sloaware batching"
+    },
+    {
+      "requested_id": "arXiv:2604.27536",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Belief-Guided Inference Control for Large Language Model Services via Verifiable Observations",
+      "source_url": "https://arxiv.org/abs/2604.27536",
+      "year": 2026,
+      "published": "2026-04-30",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "In black-box large language model (LLM) services, response reliability is often only partially observable at decision time, while stronger inference pathways incur substantial computational cost, inducing a budgeted sequential decision problem: for each request, the system should decide whether the default low-cost response is sufficiently reliable or whether additional computation should be allocated to improve response quality. In this paper, we propose \\textbf{Ver}ifiable \\textbf{O}bservations for Risk-aware \\textbf{I}nference \\textbf{C}ontrol (\\textsc{Veroic}), a framework for adaptive inference control in black-box LLM settings, which formulates request-time control as a \\textit{partially observable Markov decision process} to capture partial observability and sequential budget coupling. It constructs a lightweight verifiable observation channel from the input-output pair by aggregating heterogeneous quality signals into a belief state over latent response reliability, which is then used by a budget-aware policy to decide whether to return the default output or trigger a higher-cost inference pathway. Experiments on diverse tasks show that \\textsc{Veroic} achieves improved quality-cost trade-offs, stronger risk estimation and calibration, and more robust long-horizon inference control than competitive baselines.",
+      "identifiers": [
+        "SemanticScholar:dda67d7b618b68f6df3704f33c2e37279c92efe7"
+      ],
+      "semantic_scholar_id": "dda67d7b618b68f6df3704f33c2e37279c92efe7",
+      "canonical_id": "arXiv:2604.27536",
+      "arxiv_id": "2604.27536",
+      "doi": "10.48550/arXiv.2604.27536",
+      "authors": [
+        "Wen-Hao Yuan",
+        "Chen-Chen Lin",
+        "Jian Chen",
+        "Jin-Feng Xu",
+        "Shuo Yang",
+        "E. Ngai"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 217,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2604.27536",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2604.27536",
+        "id:SemanticScholar:dda67d7b618b68f6df3704f33c2e37279c92efe7",
+        "id:arXiv:2604.27536",
+        "title:beliefguided inference control for large language model services via verifiable observations",
+        "url:https://arxiv.org/abs/2604.27536"
+      ],
+      "record": {
+        "title": "Belief-Guided Inference Control for Large Language Model Services via Verifiable Observations",
+        "source_url": "https://arxiv.org/abs/2604.27536",
+        "year": 2026,
+        "published": "2026-04-30",
+        "venue": "arXiv.org",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "In black-box large language model (LLM) services, response reliability is often only partially observable at decision time, while stronger inference pathways incur substantial computational cost, inducing a budgeted sequential decision problem: for each request, the system should decide whether the default low-cost response is sufficiently reliable or whether additional computation should be allocated to improve response quality. In this paper, we propose \\textbf{Ver}ifiable \\textbf{O}bservations for Risk-aware \\textbf{I}nference \\textbf{C}ontrol (\\textsc{Veroic}), a framework for adaptive inference control in black-box LLM settings, which formulates request-time control as a \\textit{partially observable Markov decision process} to capture partial observability and sequential budget coupling. It constructs a lightweight verifiable observation channel from the input-output pair by aggregating heterogeneous quality signals into a belief state over latent response reliability, which is then used by a budget-aware policy to decide whether to return the default output or trigger a higher-cost inference pathway. Experiments on diverse tasks show that \\textsc{Veroic} achieves improved quality-cost trade-offs, stronger risk estimation and calibration, and more robust long-horizon inference control than competitive baselines.",
+        "identifiers": [
+          "SemanticScholar:dda67d7b618b68f6df3704f33c2e37279c92efe7"
+        ],
+        "semantic_scholar_id": "dda67d7b618b68f6df3704f33c2e37279c92efe7",
+        "canonical_id": "arXiv:2604.27536",
+        "arxiv_id": "2604.27536",
+        "doi": "10.48550/arXiv.2604.27536",
+        "authors": [
+          "Wen-Hao Yuan",
+          "Chen-Chen Lin",
+          "Jian Chen",
+          "Jin-Feng Xu",
+          "Shuo Yang",
+          "E. Ngai"
+        ],
+        "priority": 101,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 101,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 217,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:b481509e0940e89178ec8fc61f842d46111e42d6a4bd5c65876827a41f28d2a4",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
