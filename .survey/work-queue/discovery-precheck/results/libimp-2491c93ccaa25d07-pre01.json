@@ -1,0 +1,151 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-2491c93ccaa25d07-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-2491c93ccaa2",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2606.19719"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 1,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "4b48d0cc2bdce9a82f6daad0e8a89f052c166897",
+  "raw_search_result_count": 1,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 1,
+  "provider_progress": {
+    "requested_count": 1,
+    "status_counts": {
+      "allowed": 1,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-03T09:14:01.347955+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2606.19719",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Closing the Operational Gap in Semantic Caching",
+      "source_url": "https://arxiv.org/abs/2606.19719",
+      "year": 2026,
+      "published": "2026-06-18",
+      "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: Industry Track",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Semantic caching cuts LLM inference costs by serving a cached response to semantically similar queries. Standard practice evaluates these systems using PR-AUC, a metric that only measures how well scores rank and ignores whether they are usable at a fixed threshold. We show this mismatch leads to systematically poor deployment choices, as models with the highest PR-AUC are often the worst in operation. We introduce Precision--Cache Hit Ratio (P-CHR) AUC, a cache-aware metric that measures precision across cache utilization levels, and Operational Retention Rate (ORR), which captures how much offline ranking quality survives at deployment. We decompose the operational gap between offline and deployed quality into a recoverable threshold-utility component and an irreducible structural component fixed by the dataset's positive rate. Our experiments show that the threshold-utility gap is governed by the training objective rather than data scale, and yields only to re-normalizing scores over the candidate pool or changing the training objective. Ultimately, model selection for semantic caching is a threshold-utility problem, not a ranking one, and measuring it is the first step to closing the gap.",
+      "identifiers": [
+        "SemanticScholar:39059bb82b90da93591226d520559798099de803"
+      ],
+      "semantic_scholar_id": "39059bb82b90da93591226d520559798099de803",
+      "canonical_id": "arXiv:2606.19719",
+      "arxiv_id": "2606.19719",
+      "doi": "10.18653/2026.emnlp-industry.60",
+      "authors": [
+        "Aditeya Baral",
+        "Radoslav Ralev",
+        "Iliya Zhechev",
+        "S. Rajamohan",
+        "Jen Agarwal"
+      ],
+      "priority": 111,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 10,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 111,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 168,
+        "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2606.19719",
+      "identity_tokens": [
+        "id:DOI:10.18653/2026.emnlp-industry.60",
+        "id:SemanticScholar:39059bb82b90da93591226d520559798099de803",
+        "id:arXiv:2606.19719",
+        "title:closing the operational gap in semantic caching",
+        "url:https://arxiv.org/abs/2606.19719"
+      ],
+      "record": {
+        "title": "Closing the Operational Gap in Semantic Caching",
+        "source_url": "https://arxiv.org/abs/2606.19719",
+        "year": 2026,
+        "published": "2026-06-18",
+        "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: Industry Track",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Semantic caching cuts LLM inference costs by serving a cached response to semantically similar queries. Standard practice evaluates these systems using PR-AUC, a metric that only measures how well scores rank and ignores whether they are usable at a fixed threshold. We show this mismatch leads to systematically poor deployment choices, as models with the highest PR-AUC are often the worst in operation. We introduce Precision--Cache Hit Ratio (P-CHR) AUC, a cache-aware metric that measures precision across cache utilization levels, and Operational Retention Rate (ORR), which captures how much offline ranking quality survives at deployment. We decompose the operational gap between offline and deployed quality into a recoverable threshold-utility component and an irreducible structural component fixed by the dataset's positive rate. Our experiments show that the threshold-utility gap is governed by the training objective rather than data scale, and yields only to re-normalizing scores over the candidate pool or changing the training objective. Ultimately, model selection for semantic caching is a threshold-utility problem, not a ranking one, and measuring it is the first step to closing the gap.",
+        "identifiers": [
+          "SemanticScholar:39059bb82b90da93591226d520559798099de803"
+        ],
+        "semantic_scholar_id": "39059bb82b90da93591226d520559798099de803",
+        "canonical_id": "arXiv:2606.19719",
+        "arxiv_id": "2606.19719",
+        "doi": "10.18653/2026.emnlp-industry.60",
+        "authors": [
+          "Aditeya Baral",
+          "Radoslav Ralev",
+          "Iliya Zhechev",
+          "S. Rajamohan",
+          "Jen Agarwal"
+        ],
+        "priority": 111,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 10,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 111,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 168,
+          "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:eba2c875dbe951fa4fdc2f06cc27ce472c512128c868a3e053e66570284c4ff6",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

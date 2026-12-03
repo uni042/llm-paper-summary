@@ -1,0 +1,336 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-a0bff2a77d968d82-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-a0bff2a77d96",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2601.22484",
+    "arXiv:2602.02143",
+    "arXiv:2602.23553"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 3,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "4b48d0cc2bdce9a82f6daad0e8a89f052c166897",
+  "raw_search_result_count": 3,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 3,
+  "provider_progress": {
+    "requested_count": 3,
+    "status_counts": {
+      "allowed": 3,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-03T09:14:15.525271+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2601.22484",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2602.02143",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2602.23553",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Learning Generative Selection for Best-of-N",
+      "source_url": "https://arxiv.org/abs/2602.02143",
+      "year": 2026,
+      "published": "2026-02-02",
+      "venue": "arXiv.org",
+      "citation_count": 3,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Scaling test-time compute via parallel sampling can substantially improve LLM reasoning, but is often limited by Best-of-N selection quality. Generative selection methods, such as GenSelect, address this bottleneck, yet strong selection performance remains largely limited to large models. We show that small reasoning models can acquire strong GenSelect capabilities through targeted reinforcement learning. To this end, we synthesize selection tasks from large-scale math and code instruction datasets by filtering to instances with both correct and incorrect candidate solutions, and train 1.7B-parameter models with DAPO to reward correct selections. Across math (AIME24, AIME25, HMMT25) and code (LiveCodeBench) reasoning benchmarks, our models consistently outperform prompting and majority-voting baselines, often approaching or exceeding much larger models. Moreover, these gains generalize to selecting outputs from stronger models despite training only on outputs from weaker models. Overall, our results establish reinforcement learning as a scalable way to unlock strong generative selection in small models, enabling efficient test-time scaling.",
+      "identifiers": [
+        "SemanticScholar:3a78bf9b17048d25e077a67564861f1cef4455b7"
+      ],
+      "semantic_scholar_id": "3a78bf9b17048d25e077a67564861f1cef4455b7",
+      "canonical_id": "arXiv:2602.02143",
+      "arxiv_id": "2602.02143",
+      "doi": "10.48550/arXiv.2602.02143",
+      "authors": [
+        "Shubham Toshniwal",
+        "Aleksander Ficek",
+        "Siddhartha Jain",
+        "Wei Du",
+        "Vahid Noroozi",
+        "Sadegh Mahdavi",
+        "Somshubra Majumdar",
+        "I. Gitman"
+      ],
+      "priority": 103,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 3,
+        "citation_count": 3,
+        "total": 103,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 304,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Mitigating Cognitive Inertia in Large Reasoning Models via Latent Spike Steering",
+      "source_url": "https://arxiv.org/abs/2601.22484",
+      "year": 2026,
+      "published": "2026-01-30",
+      "venue": "arXiv.org",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "While Large Reasoning Models (LRMs) have achieved remarkable performance by scaling test-time compute, they frequently suffer from Cognitive Inertia, a failure pattern manifesting as either overthinking (inertia of motion) or reasoning rigidity (inertia of direction). Existing detection methods, typically relying on superficial textual heuristics like self-correction tokens, often fail to capture the model's unvoiced internal conflicts. To address this, we propose STARS (Spike-Triggered Adaptive Reasoning Steering), a training-free framework designed to rectify cognitive inertia by monitoring latent dynamics. STARS identifies Cognitive Pivots-critical moments of reasoning transition-by detecting distinct L2 distance spikes in the hidden states. Upon detection, the framework employs geometric trajectory analysis to diagnose the structural nature of the transition and injects state-aware language cues to steer the model in real-time. Our experiments across diverse benchmarks confirm that STARS efficiently curtails redundant loops while improving accuracy through the adaptive correction of erroneous trajectories. STARS offers a robust, unsupervised mechanism to optimize the reasoning process of LRMs without requiring additional fine-tuning.",
+      "identifiers": [
+        "SemanticScholar:faac6be7fe41ac9330af14828d2466e539f1b54b"
+      ],
+      "semantic_scholar_id": "faac6be7fe41ac9330af14828d2466e539f1b54b",
+      "canonical_id": "arXiv:2601.22484",
+      "arxiv_id": "2601.22484",
+      "doi": "10.48550/arXiv.2601.22484",
+      "authors": [
+        "Seojin Lee",
+        "Byeongjeong Kim",
+        "Hwanhee Lee"
+      ],
+      "priority": 102,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 102,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 307,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "RT-NeuS: Towards Real-Time Neuro-Symbolic Video Understanding via Adaptive Temporal Verification",
+      "source_url": "https://arxiv.org/abs/2602.23553",
+      "year": 2026,
+      "published": "2026-02-26",
+      "venue": null,
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Long-form video question answering (LVQA) requires answering natural-language queries about videos spanning minutes to hours, demanding temporal reasoning across thousands of frames. Standard vision-language models (VLMs) struggle with this task: their fixed frame budgets force aggressive downsampling that misses the temporal structure that complex queries depend on. Neuro-symbolic approaches address this by decomposing queries into atomic propositions, translating them into temporal logic specifications, and applying formal model checking to retrieve segments satisfying the specification. This yields up to 10% higher accuracy on temporally complex benchmarks, with interpretability and formal guarantees. However, constructing the video automaton requires grounding every proposition at every frame window via VLM calls, resulting in up to 130x slower inference than standard VLM prompting. We present RT-NeuS, a framework that preserves the accuracy and formal guarantees of temporal-logic-guided LVQA while closing this latency gap. RT-NeuS introduces coarse-to-fine adaptive sampling to identify the small set of query-relevant, visually distinct frames, and batched proposition detection with KV-cache reuse to evaluate all propositions per window in a single forward pass. We derive latency upper bounds as a function of video length, proposition count, and sampling density. Experiments on LongVideoBench, Video-MME, and MLVU reduce inference latency by up to 13x on a single NVIDIA H200 GPU, while matching or exceeding prior neuro-symbolic accuracy.",
+      "identifiers": [
+        "SemanticScholar:a713dc5d46e28c8e577cfd3a5a55ee0d5e31c0c6"
+      ],
+      "semantic_scholar_id": "a713dc5d46e28c8e577cfd3a5a55ee0d5e31c0c6",
+      "canonical_id": "arXiv:2602.23553",
+      "arxiv_id": "2602.23553",
+      "authors": [
+        "Shawn Liang",
+        "Sahil Shah",
+        "Cheng-Wei Zhou",
+        "S. Sharan",
+        "Harsh Goel",
+        "Arnab Sanyal",
+        "Sandeep P. Chinchali",
+        "G. Datta"
+      ],
+      "priority": 102,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 102,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 280,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2602.02143",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2602.02143",
+        "id:SemanticScholar:3a78bf9b17048d25e077a67564861f1cef4455b7",
+        "id:arXiv:2602.02143",
+        "title:learning generative selection for bestofn",
+        "url:https://arxiv.org/abs/2602.02143"
+      ],
+      "record": {
+        "title": "Learning Generative Selection for Best-of-N",
+        "source_url": "https://arxiv.org/abs/2602.02143",
+        "year": 2026,
+        "published": "2026-02-02",
+        "venue": "arXiv.org",
+        "citation_count": 3,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Scaling test-time compute via parallel sampling can substantially improve LLM reasoning, but is often limited by Best-of-N selection quality. Generative selection methods, such as GenSelect, address this bottleneck, yet strong selection performance remains largely limited to large models. We show that small reasoning models can acquire strong GenSelect capabilities through targeted reinforcement learning. To this end, we synthesize selection tasks from large-scale math and code instruction datasets by filtering to instances with both correct and incorrect candidate solutions, and train 1.7B-parameter models with DAPO to reward correct selections. Across math (AIME24, AIME25, HMMT25) and code (LiveCodeBench) reasoning benchmarks, our models consistently outperform prompting and majority-voting baselines, often approaching or exceeding much larger models. Moreover, these gains generalize to selecting outputs from stronger models despite training only on outputs from weaker models. Overall, our results establish reinforcement learning as a scalable way to unlock strong generative selection in small models, enabling efficient test-time scaling.",
+        "identifiers": [
+          "SemanticScholar:3a78bf9b17048d25e077a67564861f1cef4455b7"
+        ],
+        "semantic_scholar_id": "3a78bf9b17048d25e077a67564861f1cef4455b7",
+        "canonical_id": "arXiv:2602.02143",
+        "arxiv_id": "2602.02143",
+        "doi": "10.48550/arXiv.2602.02143",
+        "authors": [
+          "Shubham Toshniwal",
+          "Aleksander Ficek",
+          "Siddhartha Jain",
+          "Wei Du",
+          "Vahid Noroozi",
+          "Sadegh Mahdavi",
+          "Somshubra Majumdar",
+          "I. Gitman"
+        ],
+        "priority": 103,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 3,
+          "citation_count": 3,
+          "total": 103,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 304,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2601.22484",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2601.22484",
+        "id:SemanticScholar:faac6be7fe41ac9330af14828d2466e539f1b54b",
+        "id:arXiv:2601.22484",
+        "title:mitigating cognitive inertia in large reasoning models via latent spike steering",
+        "url:https://arxiv.org/abs/2601.22484"
+      ],
+      "record": {
+        "title": "Mitigating Cognitive Inertia in Large Reasoning Models via Latent Spike Steering",
+        "source_url": "https://arxiv.org/abs/2601.22484",
+        "year": 2026,
+        "published": "2026-01-30",
+        "venue": "arXiv.org",
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "While Large Reasoning Models (LRMs) have achieved remarkable performance by scaling test-time compute, they frequently suffer from Cognitive Inertia, a failure pattern manifesting as either overthinking (inertia of motion) or reasoning rigidity (inertia of direction). Existing detection methods, typically relying on superficial textual heuristics like self-correction tokens, often fail to capture the model's unvoiced internal conflicts. To address this, we propose STARS (Spike-Triggered Adaptive Reasoning Steering), a training-free framework designed to rectify cognitive inertia by monitoring latent dynamics. STARS identifies Cognitive Pivots-critical moments of reasoning transition-by detecting distinct L2 distance spikes in the hidden states. Upon detection, the framework employs geometric trajectory analysis to diagnose the structural nature of the transition and injects state-aware language cues to steer the model in real-time. Our experiments across diverse benchmarks confirm that STARS efficiently curtails redundant loops while improving accuracy through the adaptive correction of erroneous trajectories. STARS offers a robust, unsupervised mechanism to optimize the reasoning process of LRMs without requiring additional fine-tuning.",
+        "identifiers": [
+          "SemanticScholar:faac6be7fe41ac9330af14828d2466e539f1b54b"
+        ],
+        "semantic_scholar_id": "faac6be7fe41ac9330af14828d2466e539f1b54b",
+        "canonical_id": "arXiv:2601.22484",
+        "arxiv_id": "2601.22484",
+        "doi": "10.48550/arXiv.2601.22484",
+        "authors": [
+          "Seojin Lee",
+          "Byeongjeong Kim",
+          "Hwanhee Lee"
+        ],
+        "priority": 102,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 102,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 307,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2602.23553",
+      "identity_tokens": [
+        "id:SemanticScholar:a713dc5d46e28c8e577cfd3a5a55ee0d5e31c0c6",
+        "id:arXiv:2602.23553",
+        "title:rtneus towards realtime neurosymbolic video understanding via adaptive temporal verification",
+        "url:https://arxiv.org/abs/2602.23553"
+      ],
+      "record": {
+        "title": "RT-NeuS: Towards Real-Time Neuro-Symbolic Video Understanding via Adaptive Temporal Verification",
+        "source_url": "https://arxiv.org/abs/2602.23553",
+        "year": 2026,
+        "published": "2026-02-26",
+        "venue": null,
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Long-form video question answering (LVQA) requires answering natural-language queries about videos spanning minutes to hours, demanding temporal reasoning across thousands of frames. Standard vision-language models (VLMs) struggle with this task: their fixed frame budgets force aggressive downsampling that misses the temporal structure that complex queries depend on. Neuro-symbolic approaches address this by decomposing queries into atomic propositions, translating them into temporal logic specifications, and applying formal model checking to retrieve segments satisfying the specification. This yields up to 10% higher accuracy on temporally complex benchmarks, with interpretability and formal guarantees. However, constructing the video automaton requires grounding every proposition at every frame window via VLM calls, resulting in up to 130x slower inference than standard VLM prompting. We present RT-NeuS, a framework that preserves the accuracy and formal guarantees of temporal-logic-guided LVQA while closing this latency gap. RT-NeuS introduces coarse-to-fine adaptive sampling to identify the small set of query-relevant, visually distinct frames, and batched proposition detection with KV-cache reuse to evaluate all propositions per window in a single forward pass. We derive latency upper bounds as a function of video length, proposition count, and sampling density. Experiments on LongVideoBench, Video-MME, and MLVU reduce inference latency by up to 13x on a single NVIDIA H200 GPU, while matching or exceeding prior neuro-symbolic accuracy.",
+        "identifiers": [
+          "SemanticScholar:a713dc5d46e28c8e577cfd3a5a55ee0d5e31c0c6"
+        ],
+        "semantic_scholar_id": "a713dc5d46e28c8e577cfd3a5a55ee0d5e31c0c6",
+        "canonical_id": "arXiv:2602.23553",
+        "arxiv_id": "2602.23553",
+        "authors": [
+          "Shawn Liang",
+          "Sahil Shah",
+          "Cheng-Wei Zhou",
+          "S. Sharan",
+          "Harsh Goel",
+          "Arnab Sanyal",
+          "Sandeep P. Chinchali",
+          "G. Datta"
+        ],
+        "priority": 102,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 102,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 280,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:900da0443e93e158b40f28b91d7e80701a5888c4a93ef6e49c1c490215bb40b8",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
