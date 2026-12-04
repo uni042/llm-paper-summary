@@ -1,0 +1,394 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261204-w19-d31",
+ "reference_main_sha": "180807fbf5eaf4dd7a424fc32fd981578b8c4798",
+ "record_count": 24,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2510.26008",
+   "identity_tokens": [
+    "arXiv:2510.26008",
+    "https://arxiv.org/abs/2510.26008"
+   ],
+   "title": "Detecting Anomalies in Machine Learning Infrastructure via Hardware Telemetry",
+   "reason": "ホスト側ハードウェアテレメトリのみでクラウドMLワークロードのサイレントな非効率を検出・修復するUnveilを提案し、LLMサービングでもスループット損失の回復と推論レイテンシ最大43.48%削減を評価しているが、対象はLLM推論専用でなく汎用ML基盤の観測・診断が主目的のため保留寄り。",
+   "source_url": "https://arxiv.org/abs/2510.26008",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:15:00+09:00",
+   "last_checked_at": "2026-12-04T22:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 397
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2512.14471",
+   "identity_tokens": [
+    "arXiv:2512.14471",
+    "https://arxiv.org/abs/2512.14471"
+   ],
+   "title": "Kinetic-Mamba: Mamba-Assisted Predictions of Stiff Chemical Kinetics",
+   "reason": "燃焼シミュレーションの硬い化学反応速度論をMambaベース神経オペレータKinetic-Mambaで予測する研究で、対象は熱化学状態の時間発展モデリングであり、LLM推論システムへの貢献はないため対象外。",
+   "source_url": "https://arxiv.org/abs/2512.14471",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:15:00+09:00",
+   "last_checked_at": "2026-12-04T22:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 402
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2512.19354",
+   "identity_tokens": [
+    "arXiv:2512.19354",
+    "https://arxiv.org/abs/2512.19354"
+   ],
+   "title": "ReasonCD: A Multimodal Reasoning Large Model for Implicit Change-of-Interest Semantic Mining",
+   "reason": "リモートセンシング画像の変化検出ReasonCDで、マルチモーダル大規模モデルの推論能力を暗黙的な関心変化領域の意味マイニングに利用する応用研究であり、LLM推論機構そのものへの貢献はないため対象外。",
+   "source_url": "https://arxiv.org/abs/2512.19354",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:15:00+09:00",
+   "last_checked_at": "2026-12-04T22:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 403
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1109/EECCT71142.2026.11746543",
+   "identity_tokens": [
+    "DOI:10.1109/EECCT71142.2026.11746543",
+    "https://doi.org/10.1109/EECCT71142.2026.11746543"
+   ],
+   "title": "Pipelined KV Cache Migration for Disaggregated LLM Serving on Heterogeneous Edge-Cloud Testbeds",
+   "reason": "エッジ・クラウド間の分離型LLMサービングでボトルネックとなるKVキャッシュ移行を、PiKV-Serveの層単位パイプライン移行プロトコルでデコード開始と重ねて隠蔽し、配置コントローラも備える実働サービングシステムであり、推論システムへの直接貢献が確認できるため対象。",
+   "source_url": "https://doi.org/10.1109/EECCT71142.2026.11746543",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:15:00+09:00",
+   "last_checked_at": "2026-12-04T22:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 404
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1109/TC.2026.3731999",
+   "identity_tokens": [
+    "DOI:10.1109/TC.2026.3731999",
+    "https://doi.org/10.1109/TC.2026.3731999"
+   ],
+   "title": "LevelKV: Hierarchical KV Cache Pruning for Efficient and Reliable LLM Inference",
+   "reason": "LevelKVはKey/Value双方の重要活性を統合指標で判定する階層的KVキャッシュ剪定と特権プロンプトを構造的に優先する保持機構により、効率と信頼性を両立するLLM推論向けKVキャッシュ圧縮であり、直接貢献が確認できるため対象。",
+   "source_url": "https://doi.org/10.1109/TC.2026.3731999",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:15:00+09:00",
+   "last_checked_at": "2026-12-04T22:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 405
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1145/3815789.3827960",
+   "identity_tokens": [
+    "DOI:10.1145/3815789.3827960",
+    "https://doi.org/10.1145/3815789.3827960"
+   ],
+   "title": "MosaicKV: SLO-Aware KV-Cache Virtualization for Multi-Tenant LLM Serving in the Cloud",
+   "reason": "MosaicKVはマルチテナントLLMサービング向けにKVキャッシュをスケジューリング・移行可能な資源として仮想化し、HBMとホストDRAM間のページ配置・プリフェッチ・マイクロバッチをSLO意識で最適化する機構であり、直接貢献が確認できるため対象。",
+   "source_url": "https://doi.org/10.1145/3815789.3827960",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:15:00+09:00",
+   "last_checked_at": "2026-12-04T22:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 406
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/TCSI.2025.3561245",
+   "identity_tokens": [
+    "DOI:10.1109/TCSI.2025.3561245",
+    "https://doi.org/10.1109/TCSI.2025.3561245"
+   ],
+   "title": "SHMT: An SRAM and HBM Hybrid Computing-in-Memory Architecture With Optimized KV Cache for Multimodal Transformer",
+   "reason": "SHMTはSRAM/HBMハイブリッドCIMアーキテクチャでマルチモーダルTransformerのエンコーダ・デコーダ全体を加速し、自己回帰デコーダの冗長なKVキャッシュアクセス削減も扱うが、対象は画像キャプション等のマルチモーダルTransformerでありLLM推論専用ではないため保留寄り。",
+   "source_url": "https://doi.org/10.1109/TCSI.2025.3561245",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:15:00+09:00",
+   "last_checked_at": "2026-12-04T22:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 407
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2605.29135",
+   "identity_tokens": [
+    "arXiv:2605.29135",
+    "https://arxiv.org/abs/2605.29135"
+   ],
+   "title": "Rotary GPU: Exploring Local Execution Paths for Large Mixture-of-Experts Models Under Limited GPU Memory",
+   "reason": "Rotary GPUはVRAM 8GBのコンシューマノートPC上でQwen系MoEモデルをローカル実行し6.3GB使用・21トークン/秒のデコードを報告するオンデバイス推論の探索的検討だが、ロータリ型常駐方式の機構詳細が要旨で不明瞭なため保留寄り。",
+   "source_url": "https://arxiv.org/abs/2605.29135",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:15:00+09:00",
+   "last_checked_at": "2026-12-04T22:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 408
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1016/j.inffus.2026.104792",
+   "identity_tokens": [
+    "DOI:10.1016/j.inffus.2026.104792",
+    "https://doi.org/10.1016/j.inffus.2026.104792"
+   ],
+   "title": "Fusion of Mixture-of-Experts and Lyapunov Learning for Trajectory Optimization and Task Offloading in Multi-UAVs Networks",
+   "reason": "複数UAVのMECネットワークにおける軌道・オフロード協調最適化LM-MARLが対象で、Mixture-of-Expertsはマルチエージェント強化学習のエージェント相互作用モデルとして使われるに過ぎず、LLMのMoE推論とは無関係なため対象外。",
+   "source_url": "https://doi.org/10.1016/j.inffus.2026.104792",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:15:00+09:00",
+   "last_checked_at": "2026-12-04T22:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 409
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1609/aaai.v40i25.39187",
+   "identity_tokens": [
+    "DOI:10.1609/aaai.v40i25.39187",
+    "https://doi.org/10.1609/aaai.v40i25.39187"
+   ],
+   "title": "DesireKV: Decoupling Sensitivity and Importance for Reasoning-Aware KV Cache Compression",
+   "reason": "DesireKVは推論時のCoT生成で膨らむKVキャッシュを、注意由来の重要度と量子化感度の2次元座標で分類し、重要かつ高感度トークンの保護・量子化・追い出しを使い分ける推論特化のKVキャッシュ圧縮であり、直接貢献が確認できるため対象。",
+   "source_url": "https://doi.org/10.1609/aaai.v40i25.39187",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:15:00+09:00",
+   "last_checked_at": "2026-12-04T22:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 410
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1145/3748173.3779572",
+   "identity_tokens": [
+    "DOI:10.1145/3748173.3779572",
+    "https://doi.org/10.1145/3748173.3779572"
+   ],
+   "title": "FARE: A Fine-grained Pipelined Reconfigurable FlashAttention Kernel",
+   "reason": "FAREはGPUのメモリアクセスボトルネックを緩和するFlashAttentionカーネルに細粒度パイプラインと再構成可能性を持たせた注意カーネル／アクセラレータ設計であり、Transformer推論レイテンシへの直接貢献が確認できるため対象。",
+   "source_url": "https://doi.org/10.1145/3748173.3779572",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:15:00+09:00",
+   "last_checked_at": "2026-12-04T22:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 411
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1145/3770743.3804337",
+   "identity_tokens": [
+    "DOI:10.1145/3770743.3804337",
+    "https://doi.org/10.1145/3770743.3804337"
+   ],
+   "title": "HBSpec: A Hybrid-Bonding-based Heterogeneous Accelerator for Efficient Tree-Structured Speculative Decoding",
+   "reason": "HBSpecはツリー構造投機的デコード専用のハイブリッドボンディング型ヘテロジニアスアクセラレータで、ロジックダイ上の処理要素強化と通信最適化データマッピングによりLLM推論レイテンシ削減を狙うハードウェアであり、直接貢献が確認できるため対象。",
+   "source_url": "https://doi.org/10.1145/3770743.3804337",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:15:00+09:00",
+   "last_checked_at": "2026-12-04T22:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 412
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.21483",
+   "identity_tokens": [
+    "arXiv:2610.21483",
+    "https://arxiv.org/abs/2610.21483"
+   ],
+   "title": "FlashAttention with Statistics: Low-Overhead Attention Features for Compact Hallucination Detectors",
+   "reason": "FlashAttentionのパス内で注意統計量を物質化せず蓄積し、幻覚検出器向けの低オーバーヘッド特徴量を提供する改変だが、主目的はLLM応答の幻覚検出という評価・検出応用であり、注意カーネル改変はその手段に留まるため保留寄り。",
+   "source_url": "https://arxiv.org/abs/2610.21483",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:15:00+09:00",
+   "last_checked_at": "2026-12-04T22:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 413
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2611.20565",
+   "identity_tokens": [
+    "arXiv:2611.20565",
+    "https://arxiv.org/abs/2611.20565"
+   ],
+   "title": "Memory-Efficient Speculative Decoding with Quantized Draft KV Cache",
+   "reason": "投機的デコードで二重に保持されるKVキャッシュのうちドラフト側をK4V4（チャネル単位キー・トークン単位バリュー）で量子化し、ドラフトキャッシュメモリを66.20%削減しつつ受理率低下を抑える機構であり、推論メモリ効率への直接貢献が確認できるため対象。",
+   "source_url": "https://arxiv.org/abs/2611.20565",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:15:00+09:00",
+   "last_checked_at": "2026-12-04T22:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 414
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.25456",
+   "identity_tokens": [
+    "arXiv:2610.25456",
+    "https://arxiv.org/abs/2610.25456"
+   ],
+   "title": "System X: An LLM Decision Model That Replies from Its Own KV Cache",
+   "reason": "System XはLLM意思決定モデルがテキスト応答時に自らのKVキャッシュから継続生成してプリフィル再実行を避けレイテンシを15〜37%削減するが、主内容はLoRA微調整による意思決定・応答モデルの精度と較正の評価であり、KV再利用は副次的機構のため保留寄り。",
+   "source_url": "https://arxiv.org/abs/2610.25456",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:15:00+09:00",
+   "last_checked_at": "2026-12-04T22:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 415
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1109/ICCD65941.2025.00047",
+   "identity_tokens": [
+    "DOI:10.1109/ICCD65941.2025.00047",
+    "https://doi.org/10.1109/ICCD65941.2025.00047"
+   ],
+   "title": "Taming Sparse Giants: Deploying Mixture-of-Experts on 3D Heterogeneous Compute-in-Memory Systems",
+   "reason": "OPTIMEXは3DヘテロジニアスCIM（SRAM/ReRAM階層）上へのMoEエキスパート射影を面積・エネルギー・レイテンシ・パープレキシティで多目的最適化する配置フレームワークで、大規模MoEモデルの展開・推論実行への直接貢献が確認できるため対象。",
+   "source_url": "https://doi.org/10.1109/ICCD65941.2025.00047",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:15:00+09:00",
+   "last_checked_at": "2026-12-04T22:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 416
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3397271.3401178",
+   "identity_tokens": [
+    "DOI:10.1145/3397271.3401178",
+    "https://doi.org/10.1145/3397271.3401178"
+   ],
+   "title": "Recommendation for New Users and New Items via Randomized Training and Mixture-of-Experts Transformation",
+   "reason": "新規ユーザー・新規アイテムのコールドスタート推薦をランダム化訓練とMixture-of-Experts変換で解く推薦システム研究で、MoEは補助情報から協調フィルタリングへの変換器として使われ、LLM推論とは無関係なため対象外。",
+   "source_url": "https://doi.org/10.1145/3397271.3401178",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:15:00+09:00",
+   "last_checked_at": "2026-12-04T22:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 417
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/TMM.2021.3117064",
+   "identity_tokens": [
+    "DOI:10.1109/TMM.2021.3117064",
+    "https://doi.org/10.1109/TMM.2021.3117064"
+   ],
+   "title": "Enhancing Mixture-of-Experts by Leveraging Attention for Fine-Grained Recognition",
+   "reason": "細粒度視覚認識において注意機構で各エキスパートへ粒度の異なるデータを供給し多様性を高めるMixture-of-Expertsの学習法であり、画像分類の精度向上が目的でLLM推論システムへの貢献はないため対象外。",
+   "source_url": "https://doi.org/10.1109/TMM.2021.3117064",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:15:00+09:00",
+   "last_checked_at": "2026-12-04T22:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 418
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2508.01077",
+   "identity_tokens": [
+    "arXiv:2508.01077",
+    "https://arxiv.org/abs/2508.01077"
+   ],
+   "title": "The Lattice Geometry of Neural Network Quantization - A Short Equivalence Proof of GPTQ and Babai's algorithm",
+   "reason": "GPTQが格子の最近ベクトル問題に対するBabaiの最近平面アルゴリズムと等価であることを証明する理論研究で、対象は推論向け重み量子化GPTQの幾何学的解釈だが、新たな量子化・推論機構の提案ではなく証明と示唆に留まるため保留寄り。",
+   "source_url": "https://arxiv.org/abs/2508.01077",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:15:00+09:00",
+   "last_checked_at": "2026-12-04T22:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 419
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/IBDAP69915.2026.11677748",
+   "identity_tokens": [
+    "DOI:10.1109/IBDAP69915.2026.11677748",
+    "https://doi.org/10.1109/IBDAP69915.2026.11677748"
+   ],
+   "title": "Fine-Tuning Whisper with Sparse Mixture-of-Experts for Bilingual Thai–English ASR",
+   "reason": "Whisper-smallのFFNをスパースMoEへ再パラメータ化してタイ語・英語バイリンガルASRの精度を上げる変換・微調整研究で、トークン当たり活性パラメータ削減はあるものの主目的は音声認識応用の精度であり、LLM推論機構への貢献は薄いため保留寄り。",
+   "source_url": "https://doi.org/10.1109/IBDAP69915.2026.11677748",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:15:00+09:00",
+   "last_checked_at": "2026-12-04T22:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 420
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/TGRS.2025.3543498",
+   "identity_tokens": [
+    "DOI:10.1109/TGRS.2025.3543498",
+    "https://doi.org/10.1109/TGRS.2025.3543498"
+   ],
+   "title": "Joint Classification of Hyperspectral Images and LiDAR Data Based on Candidate Pseudo Labels Pruning and Dual Mixture of Experts",
+   "reason": "ハイパースペクトル画像とLiDARの統合分類CPLP-DMoEsで、候補擬似ラベル剪定とデュアルMixture-of-Expertsによるマルチモーダル融合を行うリモートセンシング分類研究であり、LLM推論とは無関係なため対象外。",
+   "source_url": "https://doi.org/10.1109/TGRS.2025.3543498",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:15:00+09:00",
+   "last_checked_at": "2026-12-04T22:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 421
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.12240",
+   "identity_tokens": [
+    "arXiv:2606.12240",
+    "https://arxiv.org/abs/2606.12240"
+   ],
+   "title": "Multi-Rate Mixture of Experts for Accelerating Liquid Neural Network Training",
+   "reason": "液体ニューラルネットワークの多変量時系列予測に複数時間スケールのエキスパートを持つMulti-Rate MoEを導入するモデル設計で、タイトルに訓練高速化を掲げるものの要旨の主眼は時系列モデリング精度であり、LLM推論システムへの貢献はないため対象外。",
+   "source_url": "https://arxiv.org/abs/2606.12240",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:15:00+09:00",
+   "last_checked_at": "2026-12-04T22:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 422
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.07207",
+   "identity_tokens": [
+    "arXiv:2610.07207",
+    "https://arxiv.org/abs/2610.07207"
+   ],
+   "title": "Distributionally Robust Mixture-of-Experts Training",
+   "reason": "DRMoETはMoE Transformerの学習目的関数として、ルーティング不良時に訓練不足エキスパートへ送られる問題へ分布ロバスト最適化を適用する学習手法であり、推論時の機構ではなく学習単独の改善のため対象外。",
+   "source_url": "https://arxiv.org/abs/2610.07207",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:15:00+09:00",
+   "last_checked_at": "2026-12-04T22:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 423
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3696409.3700169",
+   "identity_tokens": [
+    "DOI:10.1145/3696409.3700169",
+    "https://doi.org/10.1145/3696409.3700169"
+   ],
+   "title": "MoE-Polyp: Shifting More Attention to Small Polyp Segmentation via Mixture-of-Experts",
+   "reason": "大腸内視鏡画像の小ポリープセグメンテーションMoE-Polypで、境界・空間・グローバルの各エキスパートを持つMoE型デコーダを提案する医療画像解析研究であり、LLM推論とは無関係なため対象外。",
+   "source_url": "https://doi.org/10.1145/3696409.3700169",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:15:00+09:00",
+   "last_checked_at": "2026-12-04T22:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 424
+  }
+ ]
+}
