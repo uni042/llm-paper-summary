@@ -1,0 +1,158 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261204-w10-r11::chunk-0002-of-0002",
+  "reference_main_sha": "43a262dfaa32abfe9a9f74e304fe40950f417d4e",
+  "record_count": 9,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/CVPR52733.2024.01748",
+      "identity_tokens": [
+        "DOI:10.1109/CVPR52733.2024.01748",
+        "https://doi.org/10.1109/CVPR52733.2024.01748"
+      ],
+      "title": "Neighbor Relations Matter in Video Scene Detection",
+      "reason": "動画のショット間類似度に近傍文脈を取り入れてシーン検出精度を高める映像解析手法である。推論の高速化や実行基盤に関する提案はabstractになく、映像理解タスクの精度改善が主題のため対象外である。",
+      "source_url": "https://doi.org/10.1109/CVPR52733.2024.01748",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:50:00+09:00",
+      "last_checked_at": "2026-12-04T13:50:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 284
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/TCAD.2024.3518413",
+      "identity_tokens": [
+        "DOI:10.1109/TCAD.2024.3518413",
+        "https://doi.org/10.1109/TCAD.2024.3518413"
+      ],
+      "title": "Enabling Efficient Sparse Multiplications on GPUs With Heuristic Adaptability",
+      "reason": "モデル推論の基本演算である疎行列積SpMMulについて、設計空間探索の不足・前処理オーバーヘッド・動的入力への静的データフローの不適合を解消する、データ適応型ヒューリスティクスを持つGPU実装DA-SpMMulを提案している。エンドツーエンド推論の効率化を明示しカーネル水準の具体的な最適化がabstractで確認できるためacceptとする。",
+      "source_url": "https://doi.org/10.1109/TCAD.2024.3518413",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:50:00+09:00",
+      "last_checked_at": "2026-12-04T13:50:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 285
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3748239.3748247",
+      "identity_tokens": [
+        "DOI:10.1145/3748239.3748247",
+        "https://doi.org/10.1145/3748239.3748247"
+      ],
+      "title": "Frugal AI: Introduction, Concepts, Development and Open Questions",
+      "reason": "資源制約下でのAIの効率・持続可能性を扱うFrugal AIの概念整理と未解決課題の概説であり、AIシステム最適化というテーマ自体は推論効率と接点を持つ。しかし具体的な推論機構や実測を提示する研究ではなく、概念紹介と論点提示にとどまるためborderlineとする。",
+      "source_url": "https://doi.org/10.1145/3748239.3748247",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:50:00+09:00",
+      "last_checked_at": "2026-12-04T13:50:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 286
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3390/e27080853",
+      "identity_tokens": [
+        "DOI:10.3390/e27080853",
+        "https://doi.org/10.3390/e27080853"
+      ],
+      "title": "Efficient AES Side-Channel Attacks Based on Residual Mamba Enhanced CNN",
+      "reason": "AES実装へのサイドチャネル攻撃に残差Mamba強化CNNを用い、少ないトレースで鍵推測エントロピーを下げるセキュリティ応用である。Efficientは攻撃モデルの学習・推測効率を指し、推論システムの効率化とは無関係なため対象外である。",
+      "source_url": "https://doi.org/10.3390/e27080853",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:50:00+09:00",
+      "last_checked_at": "2026-12-04T13:50:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 287
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2006.03631",
+      "identity_tokens": [
+        "arXiv:2006.03631",
+        "https://arxiv.org/abs/2006.03631"
+      ],
+      "title": "UFO-BLO: Unbiased First-Order Bilevel Optimization",
+      "reason": "バイレベル最適化の一階近似に不偏な勾配推定を与え収束を保証する最適化理論の研究であり、用途はハイパーパラメータ最適化やメタ学習等の学習過程である。推論時の計算を扱うものではないため対象外である。",
+      "source_url": "https://arxiv.org/abs/2006.03631",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:50:00+09:00",
+      "last_checked_at": "2026-12-04T13:50:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 288
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2403.17902",
+      "identity_tokens": [
+        "arXiv:2403.17902",
+        "https://arxiv.org/abs/2403.17902"
+      ],
+      "title": "Serpent: Scalable and Efficient Image Restoration via Multi-scale Structured State Space Models",
+      "reason": "画像復元向けに状態空間モデルと多重スケール信号処理を組み合わせ、注意の二次コストを避け線形スケーリングで大域受容野を得るアーキテクチャである。効率性は復元モデル自体の設計上の利点にとどまり、推論システムとして汎用的な機構やサービングへの知見はabstractに示されていないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2403.17902",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:50:00+09:00",
+      "last_checked_at": "2026-12-04T13:50:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 289
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2405.13057",
+      "identity_tokens": [
+        "arXiv:2405.13057",
+        "https://arxiv.org/abs/2405.13057"
+      ],
+      "title": "Can Github issues be solved with Tree Of Thoughts?",
+      "reason": "Tree of Thoughts推論枠組みをGitHub issue解決へ適用し既存手法を超えられないことを分析した、LLMの推論能力に関する実験研究である。推論過程の探索は能力評価の文脈であり、推論システムの効率化機構は提案されていないため対象外である。",
+      "source_url": "https://arxiv.org/abs/2405.13057",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:50:00+09:00",
+      "last_checked_at": "2026-12-04T13:50:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 290
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2408.08055",
+      "identity_tokens": [
+        "arXiv:2408.08055",
+        "https://arxiv.org/abs/2408.08055"
+      ],
+      "title": "DeNOTS: Stable Deep Neural ODEs for Time Series",
+      "reason": "不規則時系列向けNeural ODEの安定化を積分時間ホライズンのスケーリングと負帰還で実現するモデリング研究であり、対象は時系列モデルの表現力と頑健性である。推論サービングや実行効率の機構とは無関係なため対象外である。",
+      "source_url": "https://arxiv.org/abs/2408.08055",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:50:00+09:00",
+      "last_checked_at": "2026-12-04T13:50:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 291
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2410.14940",
+      "identity_tokens": [
+        "arXiv:2410.14940",
+        "https://arxiv.org/abs/2410.14940"
+      ],
+      "title": "Baichuan Alignment Technical Report",
+      "reason": "Baichuan系列のアライメント手法（プロンプト増強、SFT、選好アライメント）の工程と評価をまとめた技術報告であり、主題は学習・調整による能力向上である。推論効率やサービングに関する技術は扱われていないため対象外である。",
+      "source_url": "https://arxiv.org/abs/2410.14940",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:50:00+09:00",
+      "last_checked_at": "2026-12-04T13:50:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 292
+    }
+  ],
+  "parent_run_key": "muse-20261204-w10-r11",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 29
+}
