@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "GMM: An Efficient GPU Memory Management-based Model Serving System for Multiple DNN Inference Models",
+      "source_url": "https://doi.org/10.1145/3673038.3673122",
+      "year": 2024,
+      "published": "2024-08-12",
+      "venue": "International Conference on Parallel Processing",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Recent DNN model serving systems have begun to use multi-GPUs and distributed systems to serve a variety of inference models as services to users. However, modern GPU-based model serving systems cannot execute multiple inference models beyond the GPU memory size. This is because inference models occupy and execute on their own pre-allocated GPU memory that cannot be shared with other inference models. As a result, more GPUs or large systems are required as the demand for more inference models increases. This paper proposes an efficient GPU Memory Management-based model serving system, called GMM, to serve multiple inference models beyond the GPU memory limit. The GMM initializes the GPU memory space as a large tensor to allow all models to cache anywhere in the GPU memory without any constraints. Then to ensure that inference models can execute on the GPU without any conflicts, the GMM finds unused GPU memory space and uses the memory overwriting method to cache model’s parameters for execution. The proposed system allows for more inference models to be executed parallel on a single GPU than previous systems, resulting in higher throughput and in some cases, shorter inference time.",
+      "identifiers": [
+        "SemanticScholar:031e762cca93e0de4a225b92753f71bdafab1cf5"
+      ],
+      "semantic_scholar_id": "031e762cca93e0de4a225b92753f71bdafab1cf5",
+      "doi": "10.1145/3673038.3673122",
+      "canonical_id": "DOI:10.1145/3673038.3673122",
+      "authors": [
+        "Xin-Yu Piao",
+        "Jong-Kook Kim"
+      ],
+      "priority": 2,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 2,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 844,
+        "matched_prestigious_venue": null
+      },
+      "reason": "GMMはGPUメモリを大テンソルとして初期化し未使用領域へのパラメータ上書きキャッシュでGPUメモリ総量を超える複数DNN推論モデルを単一GPUで並行サービングするモデルサービングシステムであり、推論システムへの直接貢献が確認できるためaccept。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Divide and Compute: Distributed Model Offloading for Computation",
+      "source_url": "https://doi.org/10.1109/ICBDA65366.2025.11211291",
+      "year": 2025,
+      "published": "2025-03-13",
+      "venue": "Journées Bases de Données Avancées",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models (LLMs) and deep learning models generally demand high computational resources, particularly GPUs, which are expensive and energy-intensive. This reliance on specialized hardware restricts the availability and scalability of these models for real-time applications, especially in resource constrained environments. In this paper, we present a novel approach that distributes the inference of LLMs and deep learning models across a cluster of heterogeneous edge devices. By partitioning and deploying models onto edge devices, it utilizes the aggregate computing power to do inference in an efficient manner. Pipeline parallelism is utilized to split the models layerwise, hence ensuring optimal assignment of computational tasks among the edge devices. It thereby enables inference of complex models in locations where conventional hardware configurations cannot be afforded, thereby reducing cost expenditure without sacrificing the inference accuracy. This approach shows how edge computing can democratize access to powerful models in real time, on demand AI inference at any location. which allows for the deployment of powerful models at any place with minimum infrastructures.",
+      "identifiers": [
+        "SemanticScholar:f72826637310acde9bd60ea0e5911e0b870969b2"
+      ],
+      "semantic_scholar_id": "f72826637310acde9bd60ea0e5911e0b870969b2",
+      "doi": "10.1109/ICBDA65366.2025.11211291",
+      "canonical_id": "DOI:10.1109/ICBDA65366.2025.11211291",
+      "authors": [
+        "Akhilesh M K",
+        "Abhinav R. Bharadwaj",
+        "Nandan N Prabhu",
+        "A. A",
+        "P. Auradkar"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 631,
+        "matched_prestigious_venue": null
+      },
+      "reason": "LLMと深層学習モデルを異種エッジデバイス群へ層単位のパイプライン並列で分割配置し、集約計算力で資源制約環境でもリアルタイム推論を可能にする分散推論オフロード方式であり、LLM推論システムへの直接貢献が確認できるためaccept。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-5d8950a5e7a1",
+    "round": "libimp-5d8950a5e7a120e6-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-5d8950a5e7a120e6-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-5d8950a5e7a120e6-pre01.json",
+    "receipt": "sha256:c7a640ec44863faf657aa4f04a3f8dd7c96a7224fb3424f47e507bff4f018fb2"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-5d8950a5e7a1",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

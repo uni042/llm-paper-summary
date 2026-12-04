@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "SURMA: Efficient Fine-Grained Communication Offload for SuperPOD",
+      "source_url": "https://arxiv.org/abs/2611.21274",
+      "year": 2026,
+      "published": "2026-11-16",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "GPU SuperPODs underpin large language model (LLM) serving, but growing bandwidth and round-trip times make inter-GPU communication consume increasing compute resources. SM-driven remote memory access occupies shared memory or registers for in-flight data and competes for SM-to-NoC bandwidth. Dedicated engines can free these resources, but must handle fine-grained transfers, down to a 576\\,B KV-cache entry. NVIDIA's CopyEngine uses less than 1\\% of NVLink bandwidth at 7\\,KB granularity. We present SURMA, an on-die Scale-Up Remote Memory Access engine. Adapting RDMA requires overcoming slow doorbell submission, excessive per-application connection state, head-of-line blocking of completion notifications on shared connections, and costly ordering for multipath transfers. SURMA uses a credit-based shared send queue to reduce submission latency from 1.2\\,$\\mu$s to 400\\,ns; fused write-with-atomic semantics to share connections while independently notifying each transaction; and Network Per Path Ordering to ensure data arrives before the completion flag without Sender or Receiver Ordering. We implement SURMA in RTL on a two-FPGA prototype and evaluate it with two 8-GPU NVLink servers. At 512\\,B granularity, SURMA saturates attainable bandwidth with a single SM, whereas NVLink needs over 14\\% of the SMs. SURMA occupies under 0.5\\% of GPU area and accelerates inference on four models by 1.05--1.26$\\times$ over NVLink.",
+      "identifiers": [
+        "SemanticScholar:42ce7425d77a42caba35be5c2354ec859a5d3f28"
+      ],
+      "semantic_scholar_id": "42ce7425d77a42caba35be5c2354ec859a5d3f28",
+      "canonical_id": "arXiv:2611.21274",
+      "arxiv_id": "2611.21274",
+      "authors": [
+        "Hao-Ran Shang",
+        "Wei-Feng Zhang",
+        "Meng-Zhu Li",
+        "Hui-Zheng Wang",
+        "Si-Han Guan",
+        "Xin-Yang Huang",
+        "Bo-Wen Liu",
+        "Ran Shu",
+        "Xin-Ru Tang",
+        "Ruo-Yu Wu",
+        "Yin-Ben Xia",
+        "Xiang Li",
+        "Ze-Kun He",
+        "Ya-Chen Wang",
+        "Xian-Neng Zou",
+        "Jin-Yi Deng",
+        "Yang Hu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 18,
+        "matched_prestigious_venue": null
+      },
+      "reason": "LLMサービングを支えるGPU SuperPOD向けに、576B級のKVキャッシュエントリなど細粒度転送まで扱うオンダイのリモートメモリアクセスオフロードエンジンSURMAを提案し、SM駆動通信の資源競合を解消する分散推論基盤への直接貢献が要旨で具体的に確認できるためaccept。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-bdf8f4216a94",
+    "round": "libimp-bdf8f4216a945985-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-bdf8f4216a945985-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-bdf8f4216a945985-pre01.json",
+    "receipt": "sha256:3a913a62fa26651ab0df1e89ebf95a4f8b4be76268e3f057122eea6541f0a886"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-bdf8f4216a94",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
