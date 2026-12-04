@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "1cf535977a8d1a75535a1ed5cd01f7aeffcd0bf2",
+  "base_commit": "333d461191f0767b29f87ff1be34eb83a4aa35ab",
   "last_full_scan_at": "2026-12-03T22:40:09+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -753,6 +753,7 @@
     "2026-2601.14910-synperf-a-hybrid-analytical-ml-framework-for-gpu-performance-prediction.json",
     "2026-2601.15296-entropy-tree-tree-based-decoding-with-entropy-guided-exploration.json",
     "2026-2601.15380-you-need-better-attention-priors.json",
+    "2026-2601.16032-sawtooth-wavefront-reordering-enhanced-cutile-flashattention-on-nvidia-g.json",
     "2026-2601.16863-mixture-of-models-distributed-inference-over-heterogeneous-llms-as-model-level-mixture-of-experts.json",
     "2026-2601.17702-s3-attention-attention-aligned-endogenous-retrieval-for-memory-bounded-long-context-inference.json",
     "2026-2601.17902-dllm-asr-a-faster-diffusion-llm-based-framework-for-speech-recognition.json",
@@ -1115,6 +1116,7 @@
     "2026-2605.23914-vinelm-trie-based-fine-grained-control-for-agentic-workflows.json",
     "2026-2605.24019-mgvq-synergizing-multi-dimensional-sensitivity-aware-and-gradient-hessian-fusion-for-vector-quantization.json",
     "2026-2605.24217-identifying-and-mitigating-systemic-measurement-bias-in-production-llm-inference-benchmarks.json",
+    "2026-2605.24259-resident-kv-claims-a-conformance-contract-for-future-reuse-under-active.json",
     "2026-2605.24930-h2mt-semantic-hierarchy-aware-hierarchical-memory-transformer.json",
     "2026-2605.25179-locality-matters-for-training-free-audio-token-compression-in-audio-language-models.json",
     "2026-2605.25716-an-efficient-and-privacy-preserving-architecture-for-cross-institutional-collaborative-rag.json",
@@ -1401,6 +1403,7 @@
     "2026-2608.15762-global-simulation-guided-dynamic-operator-scheduling-for-efficient-multi-tenant-model-serving.json",
     "2026-2608.15817-rlcascaderouter-quality-estimator-free-cascade-routing-via-reinforcement-learning.json",
     "2026-2608.16425-paratempo-efficient-parallel-reasoning-via-temporal-confidence.json",
+    "2026-2608.16947-a-deterministic-constant-competitive-algorithm-for-dynamic-mixture-of-ex.json",
     "2026-2608.17071-kernelarc-a-multi-agent-framework-for-gpu-kernel-optimization.json",
     "2026-2608.17336-tilemix-tile-centric-mixed-precision-attention-for-llm-inference-acceleration.json",
     "2026-2608.17616-mone-modular-neural-memory-for-efficient-long-context-inference.json",
@@ -1827,6 +1830,7 @@
     "2026-2610.23532-exploiting-the-flexibility-of-llm-inference-for-frequency-regulation-service.json",
     "2026-2610.23787-dlite-history-free-speculative-decoding-for-agentic-ai.json",
     "2026-2610.23796-futransformer-fp8-prefill-and-int4-decode-for-llama-style-inference-on-hopper.json",
+    "2026-2610.23861-polygraph-plan-buffered-cuda-graphs-for-adaptive-speculative-decoding.json",
     "2026-2610.23935-factorization-guided-training-and-inference-for-diffusion-drafted-speculative-decoding.json",
     "2026-2610.23939-peekkv-the-first-content-token-already-knows-which-heads-matter.json",
     "2026-2610.23951-latlm-line-parallel-language-models-with-deferred-commitment.json",
@@ -60467,6 +60471,42 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2601.16032": {
+      "order": [
+        "2026-12-04T17:38:02+00:00",
+        "2026-2601.16032-sawtooth-wavefront-reordering-enhanced-cutile-flashattention-on-nvidia-g.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2605.24259": {
+      "order": [
+        "2026-12-04T17:38:05+00:00",
+        "2026-2605.24259-resident-kv-claims-a-conformance-contract-for-future-reuse-under-active.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2608.16947": {
+      "order": [
+        "2026-12-04T17:38:07+00:00",
+        "2026-2608.16947-a-deterministic-constant-competitive-algorithm-for-dynamic-mixture-of-ex.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.23861": {
+      "order": [
+        "2026-12-04T17:38:10+00:00",
+        "2026-2610.23861-polygraph-plan-buffered-cuda-graphs-for-adaptive-speculative-decoding.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -75638,6 +75678,18 @@
     ],
     "arxiv:2511.02647": [
       "papers/inference/99-other-inference-systems/2025-2511.02647-federated-attention-a-distributed-paradigm-for-collaborative-llm-inferen.md"
+    ],
+    "arxiv:2601.16032": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2601.16032-sawtooth-wavefront-reordering-enhanced-cutile-flashattention-on-nvidia-g.md"
+    ],
+    "arxiv:2605.24259": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2605.24259-resident-kv-claims-a-conformance-contract-for-future-reuse-under-active-.md"
+    ],
+    "arxiv:2608.16947": [
+      "papers/inference/12-moe-parallelism-communication/2026-2608.16947-a-deterministic-constant-competitive-algorithm-for-dynamic-mixture-of-ex.md"
+    ],
+    "arxiv:2610.23861": [
+      "papers/inference/05-speculative-decoding-moe/2026-2610.23861-polygraph-plan-buffered-cuda-graphs-for-adaptive-speculative-decoding.md"
     ]
   }
 }

@@ -24,7 +24,7 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - [02-adaptive-expert-computation-compression](../02-adaptive-expert-computation-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（87本）
+## 自動生成の論文一覧（88本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/12-moe-parallelism-communication/)
 
@@ -57,6 +57,10 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
   実装：✓ ・ リポジトリ内被引用：2  
   ルータ応答から専門家の機能類似性を推定し、類似専門家をエッジ間へ分散配置して、品質予算内なら遠隔の正確な専門家を局所類似専門家で代替し通信と遅延を削減する。
 
+- **2026-07 · [Mixture-of-Experts Serving](2026-2607.17880-mixture-of-experts-serving-online-algorithms.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  本研究は時間変動する専門家需要へのGPU割当をサービス遅延と再構成費のオンライン最適化として定式化し、分数解の丸め・貪欲更新で再配置コストを抑える理論保証を示す。
+
 - **2026-05 · [Surviving Partial Rank Failures in Wide Expert-Parallel MoE Inference](2026-2605.10670-surviving-partial-rank-failures-wide-ep-moe.md)**  
   実装：[✓](https://github.com/kvcache-ai/Mooncake) ・ リポジトリ内被引用：2  
   専門家並列の部分ランク障害を、通信相手・専門家被覆・CUDAグラフ可視経路の個別修復で全体再起動なしに復旧するEEPを提案する。
@@ -72,10 +76,6 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - **2026-08 · [EasyBalance: Cross-Layer Load Balancing in Distributed MoE Inference](2026-2608.07964-easybalance-cross-layer-load-balancing-in-distributed-moe-inference.md)**  
   実装：[✓](https://github.com/yize-wu/EasyInfra) ・ リポジトリ内被引用：1  
   EasyBalanceが対象とするのは、混合専門家モデル（Mixture-of-Experts; MoE）の専門家並列（専門家 parallelism; EP）推論で、GPU間に配った専門家の処理量が入力ごとに偏る問題である。各バッチ内の層順序は保持するため、専門家選択やモデルの数値演算を近似する方式ではない。
-
-- **2026-07 · [Mixture-of-Experts Serving](2026-2607.17880-mixture-of-experts-serving-online-algorithms.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  本研究は時間変動する専門家需要へのGPU割当をサービス遅延と再構成費のオンライン最適化として定式化し、分数解の丸め・貪欲更新で再配置コストを抑える理論保証を示す。
 
 - **2026-06 · [Coordinated Scheduling for MoE LLM Serving](2026-2606.15177-gimbal-coordinated-moe-serving-scheduling.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -182,6 +182,10 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - **2026-08 · [AirMoE: Realizing Over-the-Air Distributed Mixture-of-Experts Inference at the Wireless Edge](2026-2608.22932-airmoe.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   MoE専門家の無線分散実行で、複数端末の専門家出力を空中計算で同時集約し、層感度を考慮した電力制御と専門家配置によって無線歪みによる推論精度低下を抑える。
+
+- **2026-08 · [A Deterministic Constant-Competitive Algorithm for Dynamic Mixture-of-Experts Serving](2026-2608.16947-a-deterministic-constant-competitive-algorithm-for-dynamic-mixture-of-ex.md)**  
+  実装：[✓](https://doi.org/10.5281/zenodo.22119372) ・ リポジトリ内被引用：0  
+  将来負荷未知の動的MoEレプリカGPU配置に対し、正値多面体追跡への帰着とヒステリシス付き決定論的経路丸めを導入し、乱択不要で専門家数・予算に依存しない定数競合比O(1)をLean 4で機械証明した。
 
 - **2026-07 · [UBEP: Re-architecting Expert Parallelism Communication Library for Production Superpods](2026-2607.06202-ubep-re-architecting-expert-parallelism-communication-library-for-produc.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

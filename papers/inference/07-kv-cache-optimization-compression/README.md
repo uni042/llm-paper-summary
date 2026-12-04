@@ -16,7 +16,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 方向は異なるが、いずれも**KV cacheがdecode時のmemory容量やmemory bandwidthのボトルネックになることを直接緩和する**研究として扱う。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（756本）
+## 自動生成の論文一覧（757本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/07-kv-cache-optimization-compression/)
 
@@ -1954,6 +1954,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-05 · [Rotation-Aligned Key Channel Pruning for Efficient Vision-Language Model Inference](2026-2605.19218-rotation-aligned-key-channel-pruning-for-efficient-vision-language-model.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   従来は重要度の低い視覚トークンを丸ごと削除する方式が多いが、文書の小さな文字や画像全体に散らばる情報を必要とする質問では、削除した位置の証拠を復元できない。
+
+- **2026-05 · [Resident KV Claims: A Conformance Contract for Future Reuse under Active KV Pressure](2026-2605.24259-resident-kv-claims-a-conformance-contract-for-future-reuse-under-active-.md)**  
+  実装：[✓](https://github.com/gustavgauge/kv-residency-vllm-arbiter) ・ リポジトリ内被引用：0  
+  将来再利用用KV（常駐KV）と実行中アクティブKVが容量競合する際、書込み拒否やチャンク化では常駐崩壊を防げない境界をvLLMプローブで実証し、実体化述語と明示的な拒否・降格帰属を義務付ける適合性契約Resident KV Claimsを提案した。
 
 - **2026-05 · [ProxyKV: Cross-Model Proxy Pruning for Efficient Long-Context LLM Inference](2026-2605.16360-proxykv-cross-model-proxy-pruning-for-efficient-long-context-llm-inferen.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
