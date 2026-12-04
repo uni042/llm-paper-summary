@@ -35,10 +35,15 @@
   "selection_reason": "一次要旨はスパースKVキャッシュで保持された状態が元の位置座標を保つことで生じるRoPEの不整合に対し、コンパクトな位置再割当てとキー位相の再回転を行うRoPERelayを提案し、追加のキャッシュ予算なしに36比較中32件で回答品質を改善している。KVキャッシュ圧縮後の位置幾何というLLM推論機構への直接の技術的貢献が具体的に確認できるためacceptとする。",
   "semantic_scholar_id": "586358f2814812c09affaf06a7044346b192336c",
   "source_url": "https://arxiv.org/abs/2610.21126",
-  "status": "ready",
+  "status": "superseded",
   "title": "Compression Does Not End at Selection: Post-Selection Positional Geometry for Sparse KV Caches",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-04T17:59:14+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/07-kv-cache-optimization-compression/2026-2610.21126-compression-does-not-end-at-selection-post-selection-positional-geometry.md",
+  "represented_canonical_id": "arXiv:2610.21126",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

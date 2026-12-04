@@ -23,7 +23,7 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - [09-kernel-runtime-compilation](../09-kernel-runtime-compilation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（159本）
+## 自動生成の論文一覧（160本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/15-inference-simulation-emulation/)
 
@@ -249,6 +249,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2026-09 · [HeteroReason: Heterogeneous FPGA-GPU Acceleration for Disaggregated Speculative Reasoning](2026-2609.28717-heteroreason-heterogeneous-fpga-gpu-acceleration-for-disaggregated-specu.md)**  
   実装：[✓](https://github.com/zehuanzhang/HeteroReason) ・ リポジトリ内被引用：0  
   HeteroReasonはアルゴリズムとハードウェアを同時設計し、(1)不良な思考ステップへ後戻りするBRSD、(2)軽量ドラフトをFPGA、PRMとターゲットを別GPUへ分ける構成、(3)ターゲットの修正中にFPGAのKVを更新するshadow synchronization…
+
+- **2026-09 · [Harness Tokenomics: A Router for the Enterprise Agentic Control Plane](2026-2609.28919-harness-tokenomics-a-router-for-the-enterprise-agentic-control-plane.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  AI エージェント実行ハーネスのモデル専有プロンプトキャッシュ構造を数理モデル化し、長大ツールセッションでは最上位モデルのキャッシュ読込単価優位によりコスト逆転が起きる現象と損益分岐則を解明したうえで、既存会話を壊さず開始時・サイドレーン・サブエージェント起動時のみ振り分けるキャッシュ安全型ルーター（年間 13〜21% 削減）を提案した。
 
 - **2026-09 · [FlashGPU-sim: Enabling GPU Modeling for Modern Architectures and AI Workloads](2026-2609.15311-flashgpu-sim-enabling-gpu-modeling-for-modern-architectures-and-ai-workloads.md)**  
   実装：[✓](https://github.com/FlashGPU-Sim/FlashGPU-Sim) ・ リポジトリ内被引用：0  

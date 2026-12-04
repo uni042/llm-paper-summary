@@ -2268,6 +2268,10 @@
   実装：✓ ・ リポジトリ内被引用：2  
   GPUの2:4疎行列演算では4重み中2つをゼロにすることで、通常の非構造化疎性よりも実行時に利用しやすい規則性が得られる。
 
+- **2025-12 · [Rhea: Role-aware Heuristic Episodic Attention for Conversational LLMs](2025-2512.06869-rhea-role-aware-heuristic-episodic-attention-for-conversational-llms.md)**  
+  実装：[✓](https://github.com/ddInference/Rhea) ・ リポジトリ内被引用：1  
+  会話履歴を指示メモリとエピソードメモリへ役割分離し、応答だけの潜在圧縮と類似度による粒度付き検索で文脈の汚染・希釈・ドリフトを抑え、Long-MT-Bench+の精度を6.32から7.36へ上げる多ターン対話の文脈管理。
+
 - **2025-12 · [Rethinking Chain-of-Thought Reasoning for Videos](2025-2512.09616-rethinking-chain-of-thought-reasoning-for-videos.md)**  
   実装：[✓](https://github.com/LaVi-Lab/Rethink_CoT_Video) ・ リポジトリ内被引用：1  
   本論文は、長い人間風の思考列が動画理解に必須かを疑い、短い推論文、視覚トークン圧縮、強化学習による事後学習を組み合わせる代替構成を検証する。
@@ -2499,10 +2503,6 @@
 - **2025-12 · [RouteRAG: Efficient Retrieval-Augmented Generation from Text and Graph via Reinforcement Learning](2025-2512.09487-routerag-efficient-retrieval-augmented-generation-from-text-and-graph-vi.md)**  
   実装：[✓](https://github.com/YucanGuo/RouteRAG) ・ リポジトリ内被引用：0  
   RouteRAGは、言語モデルが推論途中に外部知識を調べる際、通常の文書検索、知識グラフ検索、両者の混合検索を状況に応じて切り替える方策を強化学習で獲得する検索拡張生成方式である。
-
-- **2025-12 · [Rhea: Role-aware Heuristic Episodic Attention for Conversational LLMs](2025-2512.06869-rhea-role-aware-heuristic-episodic-attention-for-conversational-llms.md)**  
-  実装：[✓](https://github.com/ddInference/Rhea) ・ リポジトリ内被引用：0  
-  会話履歴を指示メモリとエピソードメモリへ役割分離し、応答だけの潜在圧縮と類似度による粒度付き検索で文脈の汚染・希釈・ドリフトを抑え、Long-MT-Bench+の精度を6.32から7.36へ上げる多ターン対話の文脈管理。
 
 - **2025-12 · [Prefill vs. Decode Bottlenecks: SRAM-Frequency Tradeoffs and the Memory-Bandwidth Ceiling](2025-2512.22066-prefill-vs-decode-bottlenecks-sram-frequency-tradeoffs-and-the-memory-ba.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

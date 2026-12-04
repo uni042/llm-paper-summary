@@ -24,7 +24,7 @@
 - [10-kv-cache-offload-recomputation](../10-kv-cache-offload-recomputation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（124本）
+## 自動生成の論文一覧（129本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/14-agentic-inference-serving-runtime/)
 
@@ -57,13 +57,13 @@
   実装：✓ ・ リポジトリ内被引用：10  
   ReAct型エージェントを追跡し、高い文脈再利用により実行がデコード支配となる一方、長寿命KV状態・再入場・ツール失敗が主要なシステム負荷になることを実測した研究。
 
+- **2026-05 · [Leyline: KV Cache Directives for Agentic Inference](2026-2606.01065-leyline-kv-cache-directives-for-agentic-inference.md)**  
+  実装：✓ ・ リポジトリ内被引用：8  
+  従来のKVキャッシュ管理は、プロンプト到着後は末尾へトークンが追加され続けるチャット型負荷を暗黙に前提とする。そのため完全一致する接頭辞を再利用する接頭辞キャッシュや、古いKVを前から追い出す方式が成立する。
+
 - **2026-02 · [RelayCaching：協調LLMの生成KVキャッシュ再利用](2026-2603.13289-relaycaching-accelerating-llm-collaboration-via-decoding-kv-cache-reuse.md)**  
   実装：✓ ・ リポジトリ内被引用：8  
   前段エージェントのデコードKVを後段プリフィルへ渡し、位置補正と中間層・重要トークンだけの疎な再計算で80%以上を再利用し、TTFTを最大4.7倍短縮する。
-
-- **2026-05 · [Leyline: KV Cache Directives for Agentic Inference](2026-2606.01065-leyline-kv-cache-directives-for-agentic-inference.md)**  
-  実装：✓ ・ リポジトリ内被引用：7  
-  従来のKVキャッシュ管理は、プロンプト到着後は末尾へトークンが追加され続けるチャット型負荷を暗黙に前提とする。そのため完全一致する接頭辞を再利用する接頭辞キャッシュや、古いKVを前から追い出す方式が成立する。
 
 - **2026-04 · [KAIROS: Stateful, Context-Aware Power-Efficient Agentic Inference Serving](2026-2604.16682-kairos-stateful-context-aware-power-efficient-agentic-inference-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：6  
@@ -235,9 +235,17 @@
   実装：✓ ・ リポジトリ内被引用：0  
   数分のバーストがKVプールを溢れさせ、ヒット率約1割の劣化が負荷回復後も続く準安定故障を対照実験で示し、受付済みセッションの一時停止とKV需要の予算制御が回復と予防に効くことを示した研究。
 
+- **2026-10 · [vLLM-Omni Technical Report: A Unified Serving Runtime for Omni-Modality Generation](2026-2610.09307-vllm-omni-technical-report-a-unified-serving-runtime-for-omni-modality-g.md)**  
+  実装：[✓](https://github.com/vllm-project/vllm-omni) ・ リポジトリ内被引用：0  
+  自己回帰・拡散・全二重音声・ロボット行動等の異種マルチステージ生成を、中央オーケストレータ・StagePool レプリカ群・OmniConnector（共有メモリ／RDMA データプレーン）と asyncchunk・セッション制御で統合する vLLM-Omni のアーキテクチャおよび H100/H200 実機評価を体系報告した。
+
 - **2026-10 · [Thought Blocks: Non-Autoregressive Latent Communication for Multi-Agent Systems via Trajectory-to-State Compilation](2026-2610.23056-thought-blocks-non-autoregressive-latent-communication-for-multi-agent-s.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   マルチエージェント間の潜在メッセージを、自己回帰的な潜在軌跡を実行せず固定サイズのKVブロックとして一括構築する方式で、テキスト通信と比べて平均遅延を8.6倍削減する。
+
+- **2026-10 · [Request Order Matters: Cache-History Sensitivity in Selective KV-Cache Reuse for Rolling Agents](2026-2610.05833-request-order-matters-cache-history-sensitivity-in-selective-kv-cache-re.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  ローリング更新を行う長期エージェントの非プレフィックス KV 再利用でリクエスト処理順序により同一プロンプトの出力が変質する「キャッシュ履歴依存性」を明らかにし、連続性を保つ文書整列再計算で回答変動を 69.0%→26.1% へ抑制した（5.74倍高速化維持）。
 
 - **2026-10 · [LADS: Lease-Aware Delivery Scheduling of Tool Results for Language Model Agents](2026-2611.00881-lads-lease-aware-delivery-scheduling-of-tool-results-for-language-model-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -307,6 +315,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   共有KVキャッシュ記憶を意味類似度だけで検索せず、生体認証で所有者候補を先に絞ってからMemArtの検索・KV再利用を行う物理ユーザー認可層。
 
+- **2026-09 · [AttnCompress: Dynamic Attention-Guided Trajectory Compression for Software Engineering Agents](2026-2609.08318-attncompress-dynamic-attention-guided-trajectory-compression-for-softwar.md)**  
+  実装：[✓](https://github.com/ZZR0/AttnCompress) ・ リポジトリ内被引用：0  
+  SEエージェント軌道のPPLスパイク構造分割・プロキシ注意重み評価・プリフィックスキャッシュ維持型3層ローリング再評価を組み合わせたAttnCompressにより、SWE-Bench-Verifiedで53.17%の解決率を保ちつつトークン21.6%・コスト33.6%削減を実現した。
+
 - **2026-08 · [TideRL: Boosting Agentic RL Goodput with Readiness-Aware Scheduling](2026-2608.10402-tiderl-boosting-agentic-rl-goodput-with-readiness-aware-scheduling.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   TideRLは、言語モデルを外部環境と何度も対話させて強化学習する際、GPUを稼働させるだけでは学習の進捗が増えないという問題を扱う。さらに一つの課題が終了するまでのターン数は予測しにくい。
@@ -322,6 +334,10 @@
 - **2026-08 · [AsmEvo: Agentic Assembly-Level Optimization of AMD GPU Kernels with Functional Equivalence Verification](2026-2608.20711-asmevo-agentic-assembly-level-optimization-of-amd-gpu-kernels-with-funct.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   コンパイル済みAMDGPUバイナリだけを正しさの基準として、復元・ABI保持の再構築・差分検証のゲートの下でLLMエージェントがアセンブリを編集するコンパイル後最適化器で、ベンチマークとvLLM等の生産カーネルの両方で検証付きの高速化を示した研究。
+
+- **2026-07 · [Tool-Relevance-Aware Cache Eviction with Conformal Guarantees for Agentic Inference](2026-2611.34954-tool-relevance-aware-cache-eviction-with-conformal-guarantees-for-agenti.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  エージェント推論でKVキャッシュの79〜92%を占めるツールスキーマに対し、ターン毎の関連度ランキングとConformal Risk Control（CRC）による保持数校正を組み合わせたTRACEにより、タスク成功率劣化を統計的に抑えながら3.9〜6.2倍のスキーマKVキャッシュ削減を実現した。
 
 - **2026-07 · [The Harness Effect: How Orchestration Design Sets the Token Economics of Enterprise Agentic AI](2026-2607.06906-the-harness-effect-how-orchestration-design-sets-the-token-economics-of-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -374,6 +390,10 @@
 - **2026-05 · [Share More, Search Less: Collaborative Parallel Thinking for Efficient Test-Time Scaling](2026-2605.27030-share-more-search-less-collaborative-parallel-thinking-for-efficient-tes.md)**  
   実装：[✓](https://github.com/WangXinglin/CPT) ・ リポジトリ内被引用：0  
   並列Test-Time Scalingでの重複再探索を解消するため、固定ステップ境界で簡潔な中間知見を抽出・重複排除して共有配信し適応スケジュール制御する学習不要枠組みCPTにより、数学推論での精度–遅延パレートフロンティアを向上させた。
+
+- **2026-05 · [MVR-cache: Optimizing Semantic Caching via Multi-Vector Retrieval and Learned Prompt Segmentation](2026-2605.24914-mvr-cache-optimizing-semantic-caching-via-multi-vector-retrieval-and-lea.md)**  
+  実装：[✓](https://github.com/PKU-SDS-lab/MVR-Cache) ・ リポジトリ内被引用：0  
+  学習型ポインタネットワークでプロンプトを句読点境界から適応分割し対称正規化 MaxSim（SMaxSim）で多ベクトル照合する MVR-cache を提案し、vCache 誤り上界制約下の強化学習訓練と HNSW Top-20 再ランクにより、保証を守ったままキャッシュヒット率を最大 37% 向上（ICML 2026 採択）。
 
 - **2026-05 · [MemReread: Enhancing Agentic Long-Context Reasoning via Memory-Guided Rereading](2026-2605.10268-memreread-enhancing-agentic-long-context-reasoning-via-memory-guided-rer.md)**  
   実装：[✓](https://github.com/iiGray/MemReread) ・ リポジトリ内被引用：0  

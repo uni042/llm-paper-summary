@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（341本）
+## 自動生成の論文一覧（342本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -693,6 +693,10 @@
 - **2026-06 · [Cold Start Latency of Quantized Small Language Models on Serverless CPU Infrastructure](2026-9a95feba0c73-cold-start-latency-of-quantized-small-language-models-on-serverless-cpu-.md)**  
   実装：[✓](https://github.com/mingwho/slm-research) ・ リポジトリ内被引用：0  
   本論文は、アクセス頻度の低い小型言語モデル（Small Language モデル; SLM）を、要求が来たときだけ起動するサーバーレス基盤で提供する際の遅延を測る研究である。利用者の要求がないときに実行環境をゼロへ縮退させられる反面、次の要求時にはコンテナを起こし、量子化重みを読み込み、トークンを生成する必要がある。
+
+- **2026-06 · [Closing the Operational Gap in Semantic Caching](2026-2606.19719-closing-the-operational-gap-in-semantic-caching.md)**  
+  実装：[✓](https://github.com/aditeyabaral/operational-gap-semantic-caching) ・ リポジトリ内被引用：0  
+  セマンティックキャッシュのオフライン指標 PR-AUC と固定しきい値運用の乖離を測る P-CHR AUC・ORR とギャップ分解を導入し、9検索器×10リランカー（74kクエリ）実験で PR-AUC 最高の BCE モデルが運用時に最悪となる逆転とプール内 softmax・学習目的の決定力を実証した（EMNLP 2026 採択）。
 
 - **2026-06 · [Characterizing Software Aging in GPU-Based LLM Serving Systems](2026-2606.11916-characterizing-software-aging-in-gpu-based-llm-serving-systems.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

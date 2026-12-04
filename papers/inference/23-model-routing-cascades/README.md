@@ -54,6 +54,10 @@
   実装：✓ ・ リポジトリ内被引用：2  
   常に最高性能のモデルを呼ぶと料金が膨らむ一方、全問い合わせに固定額を課すと、容易な問い合わせで節約した予算を難しい問い合わせへ振り向けられない。過去のモデル応答をすべて持つWR-Offlineと、限られた応答だけを逐次観測するWR-Onlineの二方式がある。
 
+- **2026-05 · [UCCI: Calibrated Uncertainty for Cost-Optimal LLM Cascade Routing](2026-2605.18796-ucci-calibrated-uncertainty-for-cost-optimal-llm-cascade-routing.md)**  
+  実装：[✓](https://github.com/varunkotte6/ucci) ・ リポジトリ内被引用：1  
+  トークン単位の上位2候補確率マージンを等張回帰で真の誤り確率へ校正（ECE 0.12→0.03）した上で制約付きコスト最小閾値を選び、H100実測カスケード評価で31%コスト削減とコスト最適理論保証を示す手法。
+
 - **2026-03 · [Robust Batch-Level Query Routing for Large Language Models under Cost and Capacity Constraints](2026-2603.26796-robust-batch-level-query-routing-for-large-language-models-under-cost-an.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   バッチ全体の割当てを整数線形計画で解いて費用と容量を直接守る経路選択の枠組みで、敵対的なバッチ構成では問い単位の方式より最大24パーセント高い精度を示した。
@@ -87,10 +91,6 @@
 - **2026-05 · [When Should LLMs Reason? Adaptive Inference Routing via Entropy Dynamics](2026-2605.22873-when-should-llms-reason-adaptive-inference-routing-via-entropy-dynamics.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   先頭64トークンのエントロピー軌跡（累積値・単調傾向・局所変動比）に基づく学習不要3分岐ルーティング基盤EDRMにより、7種のLLM・15課題でCoT同等精度を保ちつつ16〜55%のトークン削減を達成した。
-
-- **2026-05 · [UCCI: Calibrated Uncertainty for Cost-Optimal LLM Cascade Routing](2026-2605.18796-ucci-calibrated-uncertainty-for-cost-optimal-llm-cascade-routing.md)**  
-  実装：[✓](https://github.com/varunkotte6/ucci) ・ リポジトリ内被引用：0  
-  トークン単位の上位2候補確率マージンを等張回帰で真の誤り確率へ校正（ECE 0.12→0.03）した上で制約付きコスト最小閾値を選び、H100実測カスケード評価で31%コスト削減とコスト最適理論保証を示す手法。
 
 - **2026-05 · [Semantic-Aware Intelligent Request Routing in Multi-Model LLM Backend Gateways](2026-5c886960494f-semantic-aware-intelligent-request-routing-in-multi-model-llm-backend-ga.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -138,6 +138,10 @@
   実装：✓ ・ リポジトリ内被引用：2  
   外部の判定模型を使わず、小さい模型のロジット最大値から段ごとの確信度を測り、混合正規分布の事後確率で次の段を小さい模型に任せるか大きい模型へ回すかを決める段単位の振り分けで、難関数学課題では大きい模型だけより正解率が二割上がり計算量が四八パーセント減ったと報告した。
 
+- **2025-06 · [Arch-Router: Aligning LLM Routing with Human Preferences](2025-2506.16655-arch-router-aligning-llm-routing-with-human-preferences.md)**  
+  実装：[✓](https://github.com/katanemo/archgw) ・ リポジトリ内被引用：2  
+  Domain-Action二階層の自然言語ルート方針への生成型マッチングとモデル割り当て分離により、再学習なしで新モデルを追加でき商用大型モデルを上回る嗜好整合ルーティングを1.5Bモデルで実現する。
+
 - **2025-09 · [IPR: Intelligent Prompt Routing with User-Controlled Quality-Cost Trade-offs](2025-2509.06274-ipr-intelligent-prompt-routing-with-user-controlled-quality-cost-trade-o.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   入力文だけから各候補モデルの応答品質を連続値で予測し、利用者が許容度で決める閾値以上の候補から最も安いものを選ぶ振り分けで、クロード系列で最強モデルと品質同等を保ちながら費用を四十三・九パーセント削減し、新モデル追加も凍結した符号器への軽い適合だけで済むようにしたと報告した。
@@ -145,10 +149,6 @@
 - **2025-06 · [SPECS: Faster Test-Time Scaling through Speculative Drafts and Dynamic Switching](2025-2506.15733-specs-faster-test-time-scaling-through-speculative-drafts-and-dynamic-sw.md)**  
   実装：[✓](https://github.com/mert-cemri/SPECS) ・ リポジトリ内被引用：1  
   第二に、最初は大型モデルで推論経路を確立し、途中報酬が十分高くなった時点で小型モデルへ切り替えることで、難しい初期推論と比較的容易な続きを分担する。原著v2のQwen2.5モデル対によるMATH500・ビーム幅8の評価では、大型モデルのみのビーム探索が正答率71.3%、平均13.6秒に対し、SPECSは79.5%、11.3秒であった。
-
-- **2025-06 · [Arch-Router: Aligning LLM Routing with Human Preferences](2025-2506.16655-arch-router-aligning-llm-routing-with-human-preferences.md)**  
-  実装：[✓](https://github.com/katanemo/archgw) ・ リポジトリ内被引用：1  
-  Domain-Action二階層の自然言語ルート方針への生成型マッチングとモデル割り当て分離により、再学習なしで新モデルを追加でき商用大型モデルを上回る嗜好整合ルーティングを1.5Bモデルで実現する。
 
 - **2025-02 · [GATEKEEPER: Improving Model Cascades Through Confidence Tuning](2025-2502.19335-gatekeeper-improving-model-cascades-through-confidence-tuning.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -179,7 +179,7 @@
 ### 4年前（2023-01〜2023-12）
 
 - **2023-05 · [FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance](2023-2305.05176-frugalgpt-how-to-use-large-language-models-while-reducing-cost-and-impro.md)**  
-  実装：[✓](https://github.com/stanford-futuredata/FrugalGPT) ・ リポジトリ内被引用：146  
+  実装：[✓](https://github.com/stanford-futuredata/FrugalGPT) ・ リポジトリ内被引用：147  
   FrugalGPTは、価格・正確さ・誤答の種類が異なる複数の大規模言語モデル（LLM）を、予算を超えずに組み合わせる推論時のサービス選択方式である。
 
 - **2023-11 · [Routing to the Expert: Efficient Reward-guided Ensemble of Large Language Models](2023-2311.08692-routing-to-the-expert-efficient-reward-guided-ensemble-of-large-language.md)**  

@@ -32,7 +32,7 @@
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（69本）
+## 自動生成の論文一覧（70本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/20-linear-recurrent-language-models/)
 
@@ -151,6 +151,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   異なるGPUや端末で同じ系列モデルを提供する場合、計算予算ごとに別の小型モデルを学習する方法は、学習費用とモデル管理の両方を増やす。学習済みの幅・層数を後から単純に削っても、小型化された部分が単独で有効な予測器になるとは限らない。学習後は成分の接頭辞を物理的に切り出し、別の学習やチャネル選別を行わずに、複数のパラメータ数・実行予算に対応する。
 
+- **2026-01 · [AIRE-Prune: Asymptotic Impulse-Response Energy for State Pruning in State Space Models](2026-2602.00534-aire-prune-asymptotic-impulse-response-energy-for-state-pruning-in-state.md)**  
+  実装：[✓](https://github.com/falcon-arrow/AIRE-Prune) ・ リポジトリ内被引用：0  
+  SSMの各状態を無限時間軸のインパルス応答出力エネルギーで閉形式評価し、層別接頭辞正規化で全層比較・枝刈りするAIRE-Pruneにより、再学習なしでS5の状態数を平均60.8%削減（精度低下0.29%pt）し、H100上で1.23〜2.86倍の実推論高速化を達成した。
+
 ### 2年前（2025-01〜2025-12）
 
 - **2025-02 · [PICASO: Permutation-Invariant Context Composition with State Space Models](2025-2502.17605-picaso-permutation-invariant-context-composition-with-state-space-models.md)**  
@@ -250,7 +254,7 @@
 ### 4年前（2023-01〜2023-12）
 
 - **2023-12 · [Mamba: Linear-Time Sequence Modeling with Selective State Spaces](2023-2312.00752-mamba-selective-state-space-linear-time-inference.md)**  
-  実装：[✓](https://github.com/state-spaces/mamba) ・ リポジトリ内被引用：375  
+  実装：[✓](https://github.com/state-spaces/mamba) ・ リポジトリ内被引用：376  
   入力依存の選択的状態空間層とGPU向け融合走査を統合し、注意機構なしでTransformer級品質と4〜5倍の生成スループットを両立する。
 
 - **2023-05 · [RWKV: Reinventing RNNs for the Transformer Era](2023-2305.13048-rwkv-reinventing-rnns-for-the-transformer-era.md)**  

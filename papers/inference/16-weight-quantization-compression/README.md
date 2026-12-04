@@ -25,7 +25,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（417本）
+## 自動生成の論文一覧（418本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/16-weight-quantization-compression/)
 
@@ -327,6 +327,10 @@
 - **2026-11 · [BitPrefill: W1.58A4 Tensor-Core Acceleration for Compute-Bound LLM Prefill](2026-2611.26657-bitprefill-w1-58a4-tensor-core-acceleration-for-compute-bound-llm-prefil.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   三値重みと4ビット活性値をネイティブINT4テンソルコア行列積へ載せ、形状適応型のカーネル選択と融合した逆量子化で計算律速のプリフィルを速くする演算子で、BitNet-b1.58 3BのプリフィルをBF16比1.42倍にしエネルギーも42パーセント減らす。
+
+- **2026-10 · [When Lower Reconstruction Loss Hurts: Distributionally Robust Refinement for Low-Bit LLM Quantization](2026-2610.11226-when-lower-reconstruction-loss-hurts-distributionally-robust-refinement-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  低ビット PTQ で校正再構成損失の低下が評価時・校正時モデル精度を悪化させる逆転現象を解明し、推論フォーマット不変のまま入力分布変動下の最悪再構成損失を最小化する事後整数コード洗練法 DRQ により、密モデルと MoE（Qwen3-30B-A3B）で追加推論負荷ゼロの精度改善を達成した。
 
 - **2026-10 · [Trainable Vector Quantization for Large Language Models](2026-2610.41822-trainable-vector-quantization-for-large-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -871,7 +875,7 @@
 ### 2年前（2025-01〜2025-12）
 
 - **2025-04 · [SpinQuant: LLM quantization with learned rotations](2025-2405.16406-spinquant-llm-quantization-with-learned-rotations.md)**  
-  実装：[✓](https://github.com/facebookresearch/SpinQuant) ・ リポジトリ内被引用：281  
+  実装：[✓](https://github.com/facebookresearch/SpinQuant) ・ リポジトリ内被引用：282  
   外れ値が低ビット量子化の誤差を大きくする問題に対して、全精度の機能を保つ旋回行列を学習し、重み・活性値・KVキャッシュの量子化に合わせる。
 
 - **2025-04 · [HIGGS: Pushing the Limits of Large Language Model Quantization via the Linearity Theorem](2025-2411.17525-higgs-pushing-the-limits-of-large-language-model-quantization-via-the-li.md)**  
@@ -1547,7 +1551,7 @@
   大規模言語モデルの重みを16ビットから4ビット、3ビット、2ビットへ縮めると、保存容量と重み転送量を大きく削減できる。一方、極低ビットでは重みや活性値の少数の外れ値が量子化範囲を広げ、重要な値の量子化刻みが粗くなって出力品質が崩れる。LLaMA-2 7B～70Bは128個の校正系列とA100 40GB 1基で1～16時間の処理が可能と報告される。
 
 - **2023-07 · [QuIP: 2-Bit Quantization of Large Language Models With Guarantees](2023-2307.13304-quip-2-bit-quantization-of-large-language-models-with-guarantees.md)**  
-  実装：✓ ・ リポジトリ内被引用：256  
+  実装：✓ ・ リポジトリ内被引用：257  
   重みと代理ヘッセ行列（proxy Hessian）の座標依存の偏りをランダム直交変換で崩してから、LDL分解に基づく適応丸めを行う。Llama 2 70Bでは2ビット重みでもWikiText2パープレキシティ6.326を保ち、同条件のOPTQの123.908から大幅に改善する。
 
 - **2023-06 · [SqueezeLLM: Dense-and-Sparse Quantization](2023-2306.07629-squeezellm-dense-and-sparse-quantization.md)**  
@@ -1653,7 +1657,7 @@
 ### 5年前（2022-01〜2022-12）
 
 - **2022-10 · [GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers](2022-2210.17323-gptq.md)**  
-  実装：[✓](https://github.com/IST-DASLab/gptq) ・ リポジトリ内被引用：885  
+  実装：[✓](https://github.com/IST-DASLab/gptq) ・ リポジトリ内被引用：887  
   二次情報に基づく誤差補償をGPU向けに再設計し、175B級LLMを数時間で3〜4bit化して単一A100実行と約3.24倍の生成高速化を実現した基礎的GPTQ研究。
 
 - **2022-11 · [SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models](2022-2211.10438-smoothquant-accurate-and-efficient-post-training-quantization-for-large-language-models.md)**  

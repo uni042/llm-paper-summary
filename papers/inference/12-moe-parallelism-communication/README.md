@@ -24,7 +24,7 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - [02-adaptive-expert-computation-compression](../02-adaptive-expert-computation-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（88本）
+## 自動生成の論文一覧（89本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/12-moe-parallelism-communication/)
 
@@ -138,6 +138,10 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - **2026-10 · [Democratizing MoE inference on commodity GPUs with CoMoE](2026-2610.09424-democratizing-moe-inference-on-commodity-gpus-with-comoe.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   民生GPUのホスト経由トポロジーを逆手に取り、ホスト裏付けトークンマルチキャストとトークン単位のステージング集約でMoE通信の冗長転送と全体同期を消し、安価なGPUでデータセンター級のスループットに迫る通信システム。
+
+- **2026-10 · [A New Lens on Multi-GPU Communication: API-Level Memory Models for Portable Optimization](2026-2610.16190-a-new-lens-on-multi-gpu-communication-api-level-memory-models-for-portab.md)**  
+  実装：[✓](https://github.com/ROCm/formal-models) ・ リポジトリ内被引用：0  
+  GPU デバイス主導片側通信（SHMEM）向けの厳密な API レベル記憶一貫性モデルを形式化し、comid による対象限定順序付けとネットワークデータのキャッシュバイパスを rocSHMEM（MI300X）へ適用することで、L2 フラッシュ遅延を省き集団通信最大 2.48 倍・GEMM 融合通信 1.77 倍・DeepEP 1.18 倍の高速化を実証した。
 
 - **2026-10 · [3D-MoE: Complementarity-Guided Hardware-Software Co-Design for MoE Decode on 3D-Stacked NMP](2026-2610.26991-3d-moe-complementarity-guided-hardware-software-co-design-for-moe-decode.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -262,7 +266,7 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
   トークンと専門家の活性化親和性を事前学習し、専門家配置と要求・トークン配置を協調させてMoEの全対全通信を削減する推論方式。
 
 - **2025-11 · [GPU-Initiated Networking for NCCL](2025-2511.15076-gpu-initiated-networking-for-nccl.md)**  
-  実装：[✓](https://github.com/NVIDIA/nccl) ・ リポジトリ内被引用：11  
+  実装：[✓](https://github.com/NVIDIA/nccl) ・ リポジトリ内被引用：12  
   NCCL 2.28へGPUカーネルからRDMAを直接起動できるGINを追加し、直接GPU→NICとCPU代理を同一APIで切替。DeepEPのMoE通信をNVSHMEM相当の性能でNCCLへ統合する。
 
 - **2025-09 · [GRACE-MoE: Grouping and Replication with Locality-Aware Routing for Efficient Distributed MoE Inference](2025-2509.25041-grace-moe-grouping-and-replication-with-locality-aware-routing-for-efficient-distributed-moe-inference.md)**  
