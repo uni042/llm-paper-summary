@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261204-w06-c36::chunk-0001-of-0002",
+  "reference_main_sha": "12982a68f25926578c5c41b8508b170e10cf1f24",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:9e76bd1931c2e233ac57a33219609d30749747c3",
+      "identity_tokens": [
+        "SemanticScholar:9e76bd1931c2e233ac57a33219609d30749747c3",
+        "https://www.semanticscholar.org/paper/9e76bd1931c2e233ac57a33219609d30749747c3"
+      ],
+      "title": "Reinforcement Learning Training for Dynamic Context Management in Mathematical Reasoning",
+      "reason": "強化学習でモデル自身に<clean>トークンを発行させ文脈をリセットさせる学習手法であり、数学推論の精度向上が目的である。文脈管理は学習対象の振る舞いとして扱われ、推論システム側のKVキャッシュ管理やサービング効率化への技術的貢献はabstractに示されていない。",
+      "source_url": "https://www.semanticscholar.org/paper/9e76bd1931c2e233ac57a33219609d30749747c3",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 51
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/s00371-025-03823-x",
+      "identity_tokens": [
+        "DOI:10.1007/s00371-025-03823-x",
+        "https://doi.org/10.1007/s00371-025-03823-x"
+      ],
+      "title": "Mamba-enhanced hierarchical attention network for precise visualization of hippocampus and amygdala",
+      "reason": "脳MRIにおける海馬と扁桃体の同時セグメンテーションを目的としたMEHA-Netの提案であり、Mambaと階層的注意は医用画像解析の精度向上のために用いられている。LLM推論やサービングの効率化とは無関係な医用画像応用である。",
+      "source_url": "https://doi.org/10.1007/s00371-025-03823-x",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 52
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1016/j.procir.2026.02.208",
+      "identity_tokens": [
+        "DOI:10.1016/j.procir.2026.02.208",
+        "https://doi.org/10.1016/j.procir.2026.02.208"
+      ],
+      "title": "Agentic Memory: Enabling Situational Resonance in Human-Robot Collaboration",
+      "reason": "人間とロボットの協働（EVバッテリー解体等）において、ロボットが状況認識型の記憶を形成・検索するAgentic Memoryフレームワークの提案であり、評価もタスク成功率と明示コマンド比率である。LLM推論基盤の効率化を扱うものではない応用研究である。",
+      "source_url": "https://doi.org/10.1016/j.procir.2026.02.208",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 53
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/SDS66131.2025.00033",
+      "identity_tokens": [
+        "DOI:10.1109/SDS66131.2025.00033",
+        "https://doi.org/10.1109/SDS66131.2025.00033"
+      ],
+      "title": "Integrating the Attention Mechanism Into State Space Models",
+      "reason": "注意機構と状態空間モデル（SSM）をシステム理論の観点（FIR/IIR）から分析し、注意類似の類似度概念を導入するSSM拡張を提案している。ただし拡張の実装と検証は今後の課題と明記され、推論効率の実測や具体的機構の確立には至っていないため、関連はあるが貢献が未確定である。",
+      "source_url": "https://doi.org/10.1109/SDS66131.2025.00033",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 54
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:072d94880d003acc3759a81f8095c655c9cc875f",
+      "identity_tokens": [
+        "SemanticScholar:072d94880d003acc3759a81f8095c655c9cc875f",
+        "https://www.semanticscholar.org/paper/072d94880d003acc3759a81f8095c655c9cc875f"
+      ],
+      "title": "DLRover: An elastic deep training extension with auto job resource computation",
+      "reason": "DLRoverは分散深層学習の学習ジョブに対して初期リソースの自動設定と実行中の動的調整を行う弾性学習フレームワークであり、対象は学習ジョブの完了時間とリソース利用率である。推論サービングではなく学習単独の高速化・効率化にあたる。",
+      "source_url": "https://www.semanticscholar.org/paper/072d94880d003acc3759a81f8095c655c9cc875f",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 55
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:2908f9def53718b630df29b817b3d1c0eae4190c",
+      "identity_tokens": [
+        "SemanticScholar:2908f9def53718b630df29b817b3d1c0eae4190c",
+        "https://www.semanticscholar.org/paper/2908f9def53718b630df29b817b3d1c0eae4190c"
+      ],
+      "title": "FORESIGHT: Joint Time and Space Scheduling for Efficient Distributed ML Training",
+      "reason": "FORESIGHTは分散ML学習における通信スケジューリングを時間・空間両面で共同最適化し、学習イテレーション時間を最大46%改善するシステムである。対象は学習ワークロードのネットワーク競合であり、推論処理への適用や貢献は示されていない。",
+      "source_url": "https://www.semanticscholar.org/paper/2908f9def53718b630df29b817b3d1c0eae4190c",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 56
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:6028f9fc843f642053a215c837085df32bb1fb61",
+      "identity_tokens": [
+        "SemanticScholar:6028f9fc843f642053a215c837085df32bb1fb61",
+        "https://www.semanticscholar.org/paper/6028f9fc843f642053a215c837085df32bb1fb61"
+      ],
+      "title": "Log Pruning for Eﬀicient Q&A in 5G Networks",
+      "reason": "PRISMは5Gネットワークの大量ログに対するRAG型Q&Aで、テンプレート化と相関ベースの剪定によりLLM推論前のトークン数を最大85%圧縮し生成レイテンシを3倍以上削減する。推論前コンテキスト削減という具体的技術を含むが、5Gログ解析という特定応用のパイプラインが主目的である。",
+      "source_url": "https://www.semanticscholar.org/paper/6028f9fc843f642053a215c837085df32bb1fb61",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 57
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:6910570b97c7393ca222650c01062138d89e187e",
+      "identity_tokens": [
+        "SemanticScholar:6910570b97c7393ca222650c01062138d89e187e",
+        "https://www.semanticscholar.org/paper/6910570b97c7393ca222650c01062138d89e187e"
+      ],
+      "title": "Understanding Attention Glitches with Threshold Relative Attention",
+      "reason": "Threshold Relative Attention（TRA）という新しい注意機構を提案し、flip-flop言語モデリングで自己注意の汎化失敗の原因を分析している。注意機構そのものの提案ではあるが、目的は汎化性能の解明であり、推論効率・計算量・メモリに関する評価や貢献はabstractに含まれない。",
+      "source_url": "https://www.semanticscholar.org/paper/6910570b97c7393ca222650c01062138d89e187e",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 58
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:8e6752adbbefdd38d3600a97d83880a02edcb0b3",
+      "identity_tokens": [
+        "SemanticScholar:8e6752adbbefdd38d3600a97d83880a02edcb0b3",
+        "https://www.semanticscholar.org/paper/8e6752adbbefdd38d3600a97d83880a02edcb0b3"
+      ],
+      "title": "Scout 1.0: Post-Training a Model for SRE Investigations",
+      "reason": "DatadogのSRE調査エージェント向けにオープンウェイトモデルを強化学習で事後学習したScout 1.0の技術報告であり、実インシデント由来の学習環境とAlertEvalでの評価が中心である。推論コストの低さは小規模な特化モデル採用の結果として述べられるに留まり、推論システムへの技術的貢献はない。",
+      "source_url": "https://www.semanticscholar.org/paper/8e6752adbbefdd38d3600a97d83880a02edcb0b3",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 59
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:a250d6aad52f4ec52980edd7e3260f2e8176adba",
+      "identity_tokens": [
+        "SemanticScholar:a250d6aad52f4ec52980edd7e3260f2e8176adba",
+        "https://www.semanticscholar.org/paper/a250d6aad52f4ec52980edd7e3260f2e8176adba"
+      ],
+      "title": "L ANGUAGE M ODEL P RE - TRAINING WITH L INGUISTI - CALLY M OTIVATED C URRICULUM L EARNING",
+      "reason": "頻出語から希少語へ段階的に語彙を導入する言語学的動機付けのカリキュラムでBERTを事前学習し、下流ベンチマークの性能を改善するデータ中心の学習手法である。事前学習の方法論が対象であり、推論効率化への貢献は示されていない。",
+      "source_url": "https://www.semanticscholar.org/paper/a250d6aad52f4ec52980edd7e3260f2e8176adba",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 60
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:e9901cd7af1ef42e37774263487154caec09749c",
+      "identity_tokens": [
+        "SemanticScholar:e9901cd7af1ef42e37774263487154caec09749c",
+        "https://www.semanticscholar.org/paper/e9901cd7af1ef42e37774263487154caec09749c"
+      ],
+      "title": "RecStream: Graph-aware Stream Management for Concurrent Recommendation Model Online Serving",
+      "reason": "RecStreamは推薦モデルのオンラインサービングにおいて、モデル特性と同時実行数に応じてCUDAストリーム構成をGNNで最適化し、推論レイテンシを最大74%削減するシステムである。サービング最適化そのものだが、対象はLLMではなく推薦モデルであり、本サーベイの中心であるLLM推論への直接適用は示されていない。",
+      "source_url": "https://www.semanticscholar.org/paper/e9901cd7af1ef42e37774263487154caec09749c",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 61
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:6f370b047624dafea4e59df20ac4cbec538dc44a",
+      "identity_tokens": [
+        "SemanticScholar:6f370b047624dafea4e59df20ac4cbec538dc44a",
+        "https://www.semanticscholar.org/paper/6f370b047624dafea4e59df20ac4cbec538dc44a"
+      ],
+      "title": "MICN: Multi-scale Local and Global Context Modeling for Long-term Series Forecasting",
+      "reason": "MICNは長期時系列予測のために局所特徴と全体相関を多スケール畳み込みで捉えるネットワークであり、6つの予測ベンチマークでの精度改善が成果である。線形計算量の主張はあるが、対象は時系列予測という異分野応用でありLLM推論とは無関係である。",
+      "source_url": "https://www.semanticscholar.org/paper/6f370b047624dafea4e59df20ac4cbec538dc44a",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 62
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:a33e869645d8bb49c928e747056d0eae2654d947",
+      "identity_tokens": [
+        "SemanticScholar:a33e869645d8bb49c928e747056d0eae2654d947",
+        "https://www.semanticscholar.org/paper/a33e869645d8bb49c928e747056d0eae2654d947"
+      ],
+      "title": "Palimpzest: Optimizing AI-Powered Analytics with Declarative Query Processing",
+      "reason": "PalimpzestはAI分析クエリを宣言的に記述し、モデル選択・プロンプト・推論ハードウェア等を含むコスト最適化で実行計画を決めるデータ管理システムであり、GPT-4ベースライン比で高速化とコスト削減を示す。推論コスト最適化を含むが、非構造化データ分析という応用とクエリ処理基盤が主眼であり、LLM推論システム自体への貢献は間接的である。",
+      "source_url": "https://www.semanticscholar.org/paper/a33e869645d8bb49c928e747056d0eae2654d947",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 63
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1609/aaai.v40i29.39595",
+      "identity_tokens": [
+        "DOI:10.1609/aaai.v40i29.39595",
+        "https://doi.org/10.1609/aaai.v40i29.39595"
+      ],
+      "title": "QuoTA: Query-oriented Token Assignment via CoT Query Decouple for Long Video Comprehension",
+      "reason": "QuoTAは長動画理解LVLMにおいて、クエリとの関連度に基づきフレーム単位の重要度を評価し、デコーダ層に入る前に視覚トークンを割り当てる学習不要のモジュールである。ただし同一の視覚トークン予算内での精度改善が成果であり、トークン削減による推論計算量の削減そのものは示されていない。",
+      "source_url": "https://doi.org/10.1609/aaai.v40i29.39595",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 65
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.52202/085713-1347",
+      "identity_tokens": [
+        "DOI:10.52202/085713-1347",
+        "https://doi.org/10.52202/085713-1347"
+      ],
+      "title": "MobileUse: A Hierarchical Reflection-Driven GUI Agent for Autonomous Mobile Operation",
+      "reason": "MobileUseはモバイルGUIエージェントの階層的リフレクションと能動的探索によりAndroidWorld等でのタスク成功率を高めるエージェント手法である。Reflection-on-Demandで無駄な反省を抑える工夫はあるが、主目的はエージェントのタスク遂行能力であり、推論システムの効率化ではない。",
+      "source_url": "https://doi.org/10.52202/085713-1347",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 68
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3386367.3432588",
+      "identity_tokens": [
+        "DOI:10.1145/3386367.3432588",
+        "https://doi.org/10.1145/3386367.3432588"
+      ],
+      "title": "Job scheduling for large-scale machine learning clusters",
+      "reason": "MLFSはデータ並列・モデル並列のMLジョブを対象に、ヒューリスティクスと深層強化学習でクラスタのジョブスケジューリングを行い、ジョブ完了時間を削減するシステムである。対象は学習ジョブのスケジューリングであり、推論サービングのスケジューリングではない。",
+      "source_url": "https://doi.org/10.1145/3386367.3432588",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 70
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:6883a825e8267459080fc0668df716853d1c83b0",
+      "identity_tokens": [
+        "SemanticScholar:6883a825e8267459080fc0668df716853d1c83b0",
+        "https://www.semanticscholar.org/paper/6883a825e8267459080fc0668df716853d1c83b0"
+      ],
+      "title": "Target-Side Input Augmentation for Sequence to Sequence Generation",
+      "reason": "Target-Side Input Augmentationは系列変換生成の学習時にターゲット側入力を拡張し、exposure biasを緩和して生成品質を上げる学習データ拡張手法である（後続研究の説明でも学習時拡張として位置付けられる）。推論時の処理や効率化を扱うものではない。",
+      "source_url": "https://www.semanticscholar.org/paper/6883a825e8267459080fc0668df716853d1c83b0",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 72
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.52202/079017-0020",
+      "identity_tokens": [
+        "DOI:10.52202/079017-0020",
+        "https://doi.org/10.52202/079017-0020"
+      ],
+      "title": "Slot-VLM: Object-Event Slots for Video-Language Modeling",
+      "reason": "Slot-VLMはCLIPの密な動画トークンをオブジェクト中心・イベント中心の少数のスロットへ集約し、LLMへ入力する視覚トークンを圧縮する枠組みであり、推論時の視覚トークン削減という観点では関連する。ただし主たる成果は動画質問応答の精度であり、推論スループットやレイテンシの実測による効率化の検証は示されていない。",
+      "source_url": "https://doi.org/10.52202/079017-0020",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 73
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2508.05385",
+      "identity_tokens": [
+        "arXiv:2508.05385",
+        "https://arxiv.org/abs/2508.05385"
+      ],
+      "title": "A Scalable Pipeline for Enabling Non-Verbal Speech Generation and Understanding",
+      "reason": "非言語発声（笑い・ため息等）の自動アノテーション枠組みと38K件のデータセットNonVerbalSpeech-38Kを構築し、音声生成・理解での制御可能性を示す研究であり、対象は音声データセットと音声モデルの能力である。LLM推論システムの効率化とは無関係である。",
+      "source_url": "https://arxiv.org/abs/2508.05385",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 74
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/s11227-026-08224-y",
+      "identity_tokens": [
+        "DOI:10.1007/s11227-026-08224-y",
+        "https://doi.org/10.1007/s11227-026-08224-y"
+      ],
+      "title": "M-Mamba: multi-resolution Mamba for long-term time series forecasting",
+      "reason": "M-Mambaは長期時系列予測において固定解像度モデルの限界に対し、複数解像度のMambaで多スケールの時間パターンを捉える予測モデルであり、出版社ページの記述でも予測精度と解釈可能性が課題と成果の中心である。時系列予測という異分野応用であり、LLM推論とは無関係である。",
+      "source_url": "https://doi.org/10.1007/s11227-026-08224-y",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 75
+    }
+  ],
+  "parent_run_key": "muse-20261204-w06-c36",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 25
+}

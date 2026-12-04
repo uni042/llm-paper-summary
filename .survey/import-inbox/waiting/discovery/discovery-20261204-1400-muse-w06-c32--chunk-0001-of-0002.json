@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261204-w06-c32::chunk-0001-of-0002",
+  "reference_main_sha": "12982a68f25926578c5c41b8508b170e10cf1f24",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.17584",
+      "identity_tokens": [
+        "arXiv:2608.17584",
+        "https://arxiv.org/abs/2608.17584"
+      ],
+      "title": "HODAgent: Towards On-Demand, Responsive Humanoids for Physical World Human Interaction",
+      "reason": "ヒューマノイドロボット向けのSystem-2身体性エージェントHODAgentの提案で、Env-Interactor・Planner・Executorと階層メモリによる対話・計画・タスク状態の維持が主眼である。評価も人型ロボットのサービスタスク成功率であり、LLM推論の高速化やメモリ削減といった推論システムへの技術的貢献はabstractに示されていない。",
+      "source_url": "https://arxiv.org/abs/2608.17584",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 432
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.21407",
+      "identity_tokens": [
+        "arXiv:2608.21407",
+        "https://arxiv.org/abs/2608.21407"
+      ],
+      "title": "Mamba-based Selective State Space Modeling Improves the Accuracy-Complexity Tradeoff of SmolVLA Vision-Language-Action Experts",
+      "reason": "SmolVLAのアクションエキスパート内の因果的自己注意をMambaの選択的状態空間モデルへ置換し、実行ホライズンを伸ばした際の成功率維持と計算量のトレードオフ改善を示している。推論時の計算効率に触れてはいるが、対象はロボット制御ポリシーのモデルアーキテクチャ置換であり、LLM推論・サービング機構への直接の貢献は薄いためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2608.21407",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 433
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.21811",
+      "identity_tokens": [
+        "arXiv:2608.21811",
+        "https://arxiv.org/abs/2608.21811"
+      ],
+      "title": "Hints, Critics, and Teachers: Prior Injection for Sparse-Reward RL in Vision-Language Math Reasoning",
+      "reason": "視覚数学推論のスパース報酬RLにおいて、ヒント・教師蒸留・価値批評家という事前知識注入の11手法を同一条件で比較した学習手法の研究であり、中心的な発見も評価指標と汎化の相関に関する分析である。学習そのものの改善が目的で、推論システムへの貢献はabstractに示されていない。",
+      "source_url": "https://arxiv.org/abs/2608.21811",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 434
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.24214",
+      "identity_tokens": [
+        "arXiv:2608.24214",
+        "https://arxiv.org/abs/2608.24214"
+      ],
+      "title": "MetaRAG: Belief-Action Aligned Policy Optimization for Agentic RAG",
+      "reason": "エージェント型RAGの検索継続判断を信念と行動の整合として定式化し、検証先行生成と内部信念プローブによる整合報酬で方策を最適化するMetaRAGの提案である。信念プローブは学習時のみ使用され推論時オーバーヘッドがないことが明言されており、貢献はRL学習手法にあって推論システム機構ではない。",
+      "source_url": "https://arxiv.org/abs/2608.24214",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 435
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2608.27244",
+      "identity_tokens": [
+        "arXiv:2608.27244",
+        "https://arxiv.org/abs/2608.27244"
+      ],
+      "title": "Compositional Online Learning for Semantic Data Processing Systems",
+      "reason": "意味的データ処理システムにおいてLLM呼び出しがクエリコストの80-90%を占める前提で、呼び出し境界でオンライン学習器を合成する枠組みを提案し、本番のCortex AISQLでメモ化層・フィルタ順序学習器・カスケードルーティング学習器を組み合わせて行あたりLLMコストを条件付きで最大11.4倍削減する分解を示している。LLM推論コスト削減のためのカスケードルーティングとメモ化という推論システムへの直接の技術的貢献がabstractで具体的に確認できる。",
+      "source_url": "https://arxiv.org/abs/2608.27244",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 437
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.00562",
+      "identity_tokens": [
+        "arXiv:2609.00562",
+        "https://arxiv.org/abs/2609.00562"
+      ],
+      "title": "BiMTokenizer: Preserving Semantic-Acoustic Balance in Low-Bitrate Speech Tokenization via Bidirectional State-Space Modeling",
+      "reason": "約1.1kbpsの低ビットレート音声コーデックBiMTokenizerの提案で、双方向状態空間バックボーンと残差球面リーチ量子化により意味と音響のバランスを保つ単一タワー設計が主眼である。対象は音声信号の符号化・再構成品質であり、LLM推論向けの量子化や圧縮など推論システムへの貢献とは別分野である。",
+      "source_url": "https://arxiv.org/abs/2609.00562",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 438
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.03716",
+      "identity_tokens": [
+        "arXiv:2609.03716",
+        "https://arxiv.org/abs/2609.03716"
+      ],
+      "title": "Artificial Intelligence for Energy Optimization in Data Centers",
+      "reason": "データセンターのエネルギー最適化に関する約194本の文献をスクリーニングし63本をコード化したコーパス分析と、制御と需要を結合するCLEAR-DCという報告スキーマの提案であり、学習済みシステムではないことが明言されている。施設運用・持続可能性の方法論研究で、LLM推論システムへの技術的貢献はない。",
+      "source_url": "https://arxiv.org/abs/2609.03716",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 439
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.04698",
+      "identity_tokens": [
+        "arXiv:2609.04698",
+        "https://arxiv.org/abs/2609.04698"
+      ],
+      "title": "LookThere! Sparse Vision by Reinforced Selection",
+      "reason": "Vision Transformerの推論で処理すべき画像トークンを強化学習で選択する適応的計算LookThereを提案し、入力の0.2%までの極端なスパース性でも精度を維持して計算量を削減する。推論高速化の機構自体は示されているが、対象は画像分類・セグメンテーション等の視覚タスクであり、LLM推論・サービングへの直接の適用や貢献はabstractからは薄いためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2609.04698",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 440
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.06100",
+      "identity_tokens": [
+        "arXiv:2609.06100",
+        "https://arxiv.org/abs/2609.06100"
+      ],
+      "title": "VERPO: Verified Evidence Regularized Policy Optimization",
+      "reason": "GRPOの系列一様な優位付けに対し、証拠条件付き自己蒸留を報酬整合的なトークンレベルのクレジット割り当てへ変換するVERPOと、Fisher Evidence Contrastという正則化を提案する強化学習の学習手法研究である。推論時の機構には触れておらず、推論システムへの貢献は示されていない。",
+      "source_url": "https://arxiv.org/abs/2609.06100",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 441
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.08472",
+      "identity_tokens": [
+        "arXiv:2609.08472",
+        "https://arxiv.org/abs/2609.08472"
+      ],
+      "title": "From Evidence to Effect: Authority Semantics and Runtime Infrastructure for Stateful Agents",
+      "reason": "状態を持つエージェントの権限十分な観測と永続的効果を形式化し、ランタイムアダプタとトランザクション的公開・回復を行うWTB基盤を提案する研究で、主眼はエージェントの権限意味論と効果の受理制御にある。エージェント実行基盤ではあるが、LLM推論の効率化やサービング機構への技術的貢献はabstractに示されていない。",
+      "source_url": "https://arxiv.org/abs/2609.08472",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 442
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.13800",
+      "identity_tokens": [
+        "arXiv:2609.13800",
+        "https://arxiv.org/abs/2609.13800"
+      ],
+      "title": "Do Not Restart: Residual Completion for Stateful Agent Handoffs",
+      "reason": "モデル間のルーティングやカスケードでツールエージェントのコストを下げる文脈で、状態的ハンドオフにおける残余完遂をコミットメント制約付き問題として定式化するCFRCを提案し、同等精度でコスト22.0-34.6%を達成している。コスト削減はルーティング文脈に由来するが、主貢献は引き継ぎの正しさ保証というエージェント実行意味論であり、推論サービング機構への直接性は限定的なためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2609.13800",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 444
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.14896",
+      "identity_tokens": [
+        "arXiv:2609.14896",
+        "https://arxiv.org/abs/2609.14896"
+      ],
+      "title": "Forty Shades of Blue: Quality-Diversity Alignment via Mode-Conditioned Reinforcement Learning",
+      "reason": "アラインメント学習によるモード崩壊に対し、役割条件付きの単一ポリシーをオンライン事後学習RLで訓練し生成の品質と多様性を両立させるMoDAの提案であり、評価も多様性指標と能力ベンチマークである。学習アルゴリズムの研究で、推論システムへの技術的貢献は示されていない。",
+      "source_url": "https://arxiv.org/abs/2609.14896",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 445
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.17848",
+      "identity_tokens": [
+        "arXiv:2609.17848",
+        "https://arxiv.org/abs/2609.17848"
+      ],
+      "title": "SFT or RL for Tool-Calling Agents? A Controlled Study Across Data, Method, and Scale",
+      "reason": "ツール呼び出しエージェントについて、SFT（LoRA）・GRPOによるRL・その併用をQwen3の0.6Bから32Bまでの6モデルで統制比較した実証研究であり、結論も学習データ混合やLoRAの有効性に関するものである。学習手法の比較研究であり、推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2609.17848",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 446
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.25745",
+      "identity_tokens": [
+        "arXiv:2609.25745",
+        "https://arxiv.org/abs/2609.25745"
+      ],
+      "title": "Modular Norm RandOpt: Population-Efficient Ensembling through Architecture-Aware Perturbations",
+      "reason": "重み摂動でサンプルした言語モデル群を多数決でアンサンブルするRandOptに対し、モジュール単位の自然ノルムで摂動スケールを較正して候補数を減らすModular Norm RandOptの提案である。主眼は勾配なし探索とアンサンブルの精度・候補効率であり、複数候補の投票を前提とするため推論サービング機構への技術的貢献とは言えない。",
+      "source_url": "https://arxiv.org/abs/2609.25745",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 449
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.27958",
+      "identity_tokens": [
+        "arXiv:2609.27958",
+        "https://arxiv.org/abs/2609.27958"
+      ],
+      "title": "ScoutNeRV: Rapid Encoding of Grid-Based Video INRs via ScoutNet",
+      "reason": "階層グリッド型の映像INRであるHiNeRVの映像ごとの最適化コストを、事前学習済みエキスパートの初期化転移で削減するScoutNeRVの提案で、9.25倍の符号化高速化を示している。対象は映像圧縮の符号化最適化であり、LLM推論システムとは無関係の分野である。",
+      "source_url": "https://arxiv.org/abs/2609.27958",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 450
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.31092",
+      "identity_tokens": [
+        "arXiv:2609.31092",
+        "https://arxiv.org/abs/2609.31092"
+      ],
+      "title": "The Power of Indirection: Scaling Switches Beyond Silicon Boundaries",
+      "reason": "チップレット化した複数ネットワークASICを束ねるスイッチにおいて回線交換型の間接層でトラフィックを局所化し、ASIC間帯域要件を下げるFastrouteアーキテクチャを提案し、LLM学習ワークロードでハードウェア試作を評価している。計算基盤のネットワークアーキテクチャとして推論基盤と関連はあるが、対象は学習クラスタ向けスイッチであり推論サービングへの直接の貢献は薄いためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2609.31092",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 453
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.32213",
+      "identity_tokens": [
+        "arXiv:2609.32213",
+        "https://arxiv.org/abs/2609.32213"
+      ],
+      "title": "HM-ROUTER: Joint Model and Harness Routing for Agentic Systems",
+      "reason": "エージェントのクエリごとにモデルとハーネスの組を共同選択するHM-Routerを提案し、CPテンソル分解に着想を得た相互作用項で未観測の組合せへの汎化とコスト予算下でのルーティングを示している。モデルルーティングは推論サービングの機構に関わるが、本論文の主眼は適合性予測としてのルーティング精度であり、レイテンシやスループット等のサービング機構への貢献は限定的なためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2609.32213",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 454
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.32687",
+      "identity_tokens": [
+        "arXiv:2609.32687",
+        "https://arxiv.org/abs/2609.32687"
+      ],
+      "title": "Dude, Where's My State? Execution Information Requirements for Stateful Agents",
+      "reason": "長期実行エージェントが保持すべき実行情報の下界EIRを定義し、タスク生成フレームワークLACUNAと実行トレースから情報需要を測るVESTIGEで保持・回復の失敗を分析する評価・分析研究である。エージェントの能力評価と計測が主目的で、推論システムの効率化機構への貢献は示されていない。",
+      "source_url": "https://arxiv.org/abs/2609.32687",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 455
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.34096",
+      "identity_tokens": [
+        "arXiv:2609.34096",
+        "https://arxiv.org/abs/2609.34096"
+      ],
+      "title": "HiThink Turn: An Intent-Aware Turn-Taking Control Module for Full-Duplex Dialogue",
+      "reason": "全二重対話のターン制御のため、応答意図と意味的完結性を分離した意図認識型ストリーミング状態予測器HiThink Turnを提案し、240msチャンクでの低遅延な割り込み制御を示す研究である。対象は音声対話モデルの制御コンポーネントの精度と応答性であり、LLM推論システムへの技術的貢献ではない。",
+      "source_url": "https://arxiv.org/abs/2609.34096",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 456
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.34599",
+      "identity_tokens": [
+        "arXiv:2609.34599",
+        "https://arxiv.org/abs/2609.34599"
+      ],
+      "title": "The Low-Rank Structure of VLA Reinforcement Learning",
+      "reason": "フロー型VLAモデルへのRL事後学習がパラメータ更新を低ランク化し、アクションエキスパートのTimestep Modulesに集中することをモジュール置換実験で分析した研究である。学習がポリシーをどう変形させるかの理解が主眼で、推論効率化の機構提案ではない。",
+      "source_url": "https://arxiv.org/abs/2609.34599",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:00:00+09:00",
+      "last_checked_at": "2026-12-04T14:00:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 457
+    }
+  ],
+  "parent_run_key": "muse-20261204-w06-c32",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 22
+}
