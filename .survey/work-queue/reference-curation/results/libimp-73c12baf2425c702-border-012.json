@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-73c12baf2425c702-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2502.06304",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2502.06304",
+    "identity_tokens": [
+      "arXiv:2502.06304"
+    ],
+    "reason": "GPUとFPGAの異種システム上で入力データ特性を動的に解析しワークロードを分割・再スケジューリングするDyPeを提案するが、abstractでは対象が汎用ワークロードでありLLM推論との結びつきは明示されていないため。",
+    "first_checked_at": "2026-12-04T10:11:51+00:00",
+    "last_checked_at": "2026-12-04T10:11:51+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Data-aware Dynamic Execution of Irregular Workloads on Heterogeneous Systems"
+  },
+  "processed_at": "2026-12-04T10:11:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-73c12baf2425",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

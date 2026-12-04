@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-04T10:07:30+00:00",
-  "record_count": 12760,
+  "updated_at": "2026-12-04T10:11:54+00:00",
+  "record_count": 12776,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -205625,6 +205625,358 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Global Optimizations & Lightweight Dynamic Logic for Concurrency"
+    },
+    "DOI:10.1109/icuis64676.2024.10867014": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icuis64676.2024.10867014",
+      "identity_tokens": [
+        "DOI:10.1109/icuis64676.2024.10867014"
+      ],
+      "reason": "生成AIモデルのモダリティ横断レビューであり、主要モデルの機能と効率の比較は扱うが、推論・サービングの具体的な機構やシステム改善の提案はabstractで確認できないため。",
+      "first_checked_at": "2026-12-04T10:11:51+00:00",
+      "last_checked_at": "2026-12-04T10:11:51+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Generative AI in Focus : A Comprehensive Review of Leading Models Across Modalities"
+    },
+    "DOI:10.1109/ojcoms.2026.3668242": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ojcoms.2026.3668242",
+      "identity_tokens": [
+        "DOI:10.1109/ojcoms.2026.3668242"
+      ],
+      "reason": "スパースMoEのゲーティングでモデル容量と計算量を分離する機構はLLMのMoE推論と関連するが、目的はEdge-IIoT向け侵入検知であり、量子KAN等を含むIDS応用が主目的のため。",
+      "first_checked_at": "2026-12-04T10:11:51+00:00",
+      "last_checked_at": "2026-12-04T10:11:51+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SMoQKE-IDS: Sparse Mixture of Quantum Kolmogorov–Arnold Network Experts for FL-IDS in Edge-IIoT"
+    },
+    "DOI:10.1145/3722212.3725640": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3722212.3725640",
+      "identity_tokens": [
+        "DOI:10.1145/3722212.3725640"
+      ],
+      "reason": "画像AIパイプラインのストレージ形式や中間データ圧縮・再利用・並列化を扱うチュートリアルで、データ管理の観点は関連するが、対象は画像AIでありLLM推論への直接貢献は薄いため。",
+      "first_checked_at": "2026-12-04T10:11:51+00:00",
+      "last_checked_at": "2026-12-04T10:11:51+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Data Storage and Management for Image AI Pipelines"
+    },
+    "DOI:10.18653/v1/2025.wmt-1.40": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2025.wmt-1.40",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2025.wmt-1.40"
+      ],
+      "reason": "Qwen2.5-72Bで512候補をサンプリングし品質推定モデルで選択するテスト時スケーリングのパイプラインだが、機械翻訳タスクへの適用が主目的で、推論の効率やサービング機構の改善は示されていないため。",
+      "first_checked_at": "2026-12-04T10:11:51+00:00",
+      "last_checked_at": "2026-12-04T10:11:51+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Simple Test Time Scaling for Machine Translation: Kaze-MT at the WMT25 General Translation Task"
+    },
+    "arXiv:2502.06304": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2502.06304",
+      "identity_tokens": [
+        "arXiv:2502.06304"
+      ],
+      "reason": "GPUとFPGAの異種システム上で入力データ特性を動的に解析しワークロードを分割・再スケジューリングするDyPeを提案するが、abstractでは対象が汎用ワークロードでありLLM推論との結びつきは明示されていないため。",
+      "first_checked_at": "2026-12-04T10:11:51+00:00",
+      "last_checked_at": "2026-12-04T10:11:51+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Data-aware Dynamic Execution of Irregular Workloads on Heterogeneous Systems"
+    },
+    "arXiv:2503.07470": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.07470",
+      "identity_tokens": [
+        "arXiv:2503.07470"
+      ],
+      "reason": "ベトナム語情報検索のベンチマークと埋め込みモデルの学習目的関数を提示しRAGの検索要素とは関連するが、検索・リランキングのタスク評価が中心で推論システムへの貢献は薄いため。",
+      "first_checked_at": "2026-12-04T10:11:51+00:00",
+      "last_checked_at": "2026-12-04T10:11:51+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Advancing Vietnamese Information Retrieval with Learning Objective and Benchmark"
+    },
+    "arXiv:2505.16256": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.16256",
+      "identity_tokens": [
+        "arXiv:2505.16256"
+      ],
+      "reason": "画像とテキストの可逆圧縮をMoEルーティング等で軽量化しCPUで準リアルタイム推論するDualCompだが、対象はデータ圧縮器そのものであり、LLMのモデル圧縮や推論サービングではないため。",
+      "first_checked_at": "2026-12-04T10:11:51+00:00",
+      "last_checked_at": "2026-12-04T10:11:51+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "DualComp: End-to-End Learning of a Unified Dual-Modality Lossless Compressor"
+    },
+    "arXiv:2505.23117": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.23117",
+      "identity_tokens": [
+        "arXiv:2505.23117"
+      ],
+      "reason": "SVD分解で重み行列を整列させてモデルマージを行うDRMをLlama3.1-8B等で示すが、マルチタスクモデル構築のためのマージ手法であり、推論実行の機構への貢献は示されていないため。",
+      "first_checked_at": "2026-12-04T10:11:51+00:00",
+      "last_checked_at": "2026-12-04T10:11:51+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Decom-Renorm-Merge: Model Merging on the Right Space Improves Multitasking"
+    },
+    "arXiv:2502.11330": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2502.11330",
+      "identity_tokens": [
+        "arXiv:2502.11330"
+      ],
+      "reason": "オープンソースモデルでユーザー指示に合うシステムメッセージを生成するSysGenパイプラインと学習効果を示すが、対象はデータ生成・微調整であり推論システムの機構ではないため周辺的である。",
+      "first_checked_at": "2026-12-04T10:11:52+00:00",
+      "last_checked_at": "2026-12-04T10:11:52+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "System Message Generation for User Preferences using Open-Source Models"
+    },
+    "arXiv:2504.20109": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2504.20109",
+      "identity_tokens": [
+        "arXiv:2504.20109"
+      ],
+      "reason": "神経科学に着想した継続学習で個人化AGIをエッジデバイスに置く構想をレビュー・提案するが、具体的なLLM推論・サービング機構や実測がabstractで示されず関連は薄い。",
+      "first_checked_at": "2026-12-04T10:11:52+00:00",
+      "last_checked_at": "2026-12-04T10:11:52+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Personalized Artificial General Intelligence (AGI) via Neuroscience-Inspired Continuous Learning Systems"
+    },
+    "arXiv:2508.12857": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2508.12857",
+      "identity_tokens": [
+        "arXiv:2508.12857"
+      ],
+      "reason": "異種・分散GPUのコミュニティ基盤でAIワークロードの割当をTransformer強化学習でスケジューリングし完了率を上げるが、LLM推論特化ではなくシミュレーション評価に留まるため周辺的である。",
+      "first_checked_at": "2026-12-04T10:11:52+00:00",
+      "last_checked_at": "2026-12-04T10:11:52+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "REACH: Reinforcement Learning for Efficient Allocation in Community and Heterogeneous Networks"
+    },
+    "arXiv:2509.20603": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.20603",
+      "identity_tokens": [
+        "arXiv:2509.20603"
+      ],
+      "reason": "HPCセンターでvLLM等のコンテナ化GenAI推論サーバをKubernetesとHPCに展開した実践報告であり、サービング運用に直接関わるが新規の推論機構の提案ではないため周辺的とみる。",
+      "first_checked_at": "2026-12-04T10:11:52+00:00",
+      "last_checked_at": "2026-12-04T10:11:52+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Experience Deploying Containerized GenAI Services at an HPC Center"
+    },
+    "arXiv:2510.06627": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.06627",
+      "identity_tokens": [
+        "arXiv:2510.06627"
+      ],
+      "reason": "微調整済みLLMの重み差分にMuon風射影と特異値分解を適用して追加学習なしで性能を上げる後処理編集手法であり、対象はモデル編集であって推論効率化の機構ではない。",
+      "first_checked_at": "2026-12-04T10:11:52+00:00",
+      "last_checked_at": "2026-12-04T10:11:52+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "POME: Post Optimization Model Edit via Muon-style Projection"
+    },
+    "arXiv:2510.14697": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.14697",
+      "identity_tokens": [
+        "arXiv:2510.14697"
+      ],
+      "reason": "タスクベクトルの知識関連成分を共分散に基づく特異値分解で残し冗長成分を除くモデルマージ手法であり、LLMの統合技術ではあるが推論システムへの貢献は間接的である。",
+      "first_checked_at": "2026-12-04T10:11:52+00:00",
+      "last_checked_at": "2026-12-04T10:11:52+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Purifying Task Vectors in Knowledge-Aware Subspace for Model Merging"
+    },
+    "arXiv:2511.14275": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.14275",
+      "identity_tokens": [
+        "arXiv:2511.14275"
+      ],
+      "reason": "LLMに言語化した確率分布を出させて信頼度推定の推論を促し推論時スケーリングで計算効率も論じるが、主眼は信頼度推定であり推論システム機構の提案ではない。",
+      "first_checked_at": "2026-12-04T10:11:52+00:00",
+      "last_checked_at": "2026-12-04T10:11:52+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Let the Model Distribute Its Doubt: Confidence Estimation through Verbalized Probability Distribution"
+    },
+    "arXiv:2511.21686": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.21686",
+      "identity_tokens": [
+        "arXiv:2511.21686"
+      ],
+      "reason": "中央オーケストレータを排したP2P型のマルチエージェント合成データ生成基盤でLLM推論を分散サービスとして扱い大規模並行を実現するが、主目的はデータ生成であり推論サービング自体の改良ではない。",
+      "first_checked_at": "2026-12-04T10:11:52+00:00",
+      "last_checked_at": "2026-12-04T10:11:52+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Matrix: Peer-to-Peer Multi-Agent Synthetic Data Generation Framework"
     }
   }
 }
