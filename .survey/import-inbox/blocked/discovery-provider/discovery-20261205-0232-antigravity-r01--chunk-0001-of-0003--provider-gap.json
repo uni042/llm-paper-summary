@@ -1,0 +1,119 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "antigravity-local",
+  "run_key": "antigravity-20261205-0232-r01::provider-gap",
+  "reference_main_sha": "421457b50bdd8979a4c35e2bb234d9ba3ae1cd83",
+  "record_count": 6,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.06276",
+      "identity_tokens": [
+        "id:arXiv:2612.06276",
+        "url:https://arxiv.org/abs/2612.06276"
+      ],
+      "title": "Not Every Token Deserves Softmax",
+      "reason": "Attention Routing Kernels (Ark)はトークン・層・KVグループごとに学習ルータでsoftmax KVキャッシュと固定サイズ再帰状態へ振り分け、メモリと計算を適応削減するため本調査の対象。",
+      "source_url": "https://arxiv.org/abs/2612.06276",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T02:32:00+09:00",
+      "last_checked_at": "2026-12-05T02:32:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.05921",
+      "identity_tokens": [
+        "id:arXiv:2612.05921",
+        "url:https://arxiv.org/abs/2612.05921"
+      ],
+      "title": "XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving",
+      "reason": "XPoolはPD分離Sparse-Attention LLMサービング向けにHBM-Host DRAM間の重複を排除したGPU-as-Capacity多階層KVプールと非同期PCIe/Token-Level KV管理を提案しており、KVオフロード系統の中核。",
+      "source_url": "https://arxiv.org/abs/2612.05921",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T02:32:00+09:00",
+      "last_checked_at": "2026-12-05T02:32:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.05815",
+      "identity_tokens": [
+        "id:arXiv:2612.05815",
+        "url:https://arxiv.org/abs/2612.05815"
+      ],
+      "title": "RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement",
+      "reason": "RSInferはコーディングエージェントによる推論エンジン自己改善向けに、状態所有権とCUDAグラフ・GPUバインディングを制御契約として分離し1秒台リロードを実現する新サービング基盤。",
+      "source_url": "https://arxiv.org/abs/2612.05815",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T02:32:00+09:00",
+      "last_checked_at": "2026-12-05T02:32:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.06227",
+      "identity_tokens": [
+        "id:arXiv:2612.06227",
+        "url:https://arxiv.org/abs/2612.06227"
+      ],
+      "title": "HeadStart: Verifier-Guided Parallel Drafting for Speculative Decoding",
+      "reason": "HeadStartは検証器の中間表現から最初の棄却位置と修正トークンを予測してドラフト生成と検証をオーバーラップさせる投機的デコード高速化手法であり、05系統の中核。",
+      "source_url": "https://arxiv.org/abs/2612.06227",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T02:32:00+09:00",
+      "last_checked_at": "2026-12-05T02:32:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.05672",
+      "identity_tokens": [
+        "id:arXiv:2612.05672",
+        "url:https://arxiv.org/abs/2612.05672"
+      ],
+      "title": "Beyond the Drafting Boundary: Bi-Grained Self-Speculative Decoding via Verifier-Aligned Draft Subnets",
+      "reason": "Bi-SSDは対象モデル内のブロック単位・MLPチャネル単位の二粒度サブネット探索により追加学習なしでドラフト計算冗長性を削減する自己投機的デコード研究。",
+      "source_url": "https://arxiv.org/abs/2612.05672",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T02:32:00+09:00",
+      "last_checked_at": "2026-12-05T02:32:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.05572",
+      "identity_tokens": [
+        "id:arXiv:2612.05572",
+        "url:https://arxiv.org/abs/2612.05572"
+      ],
+      "title": "LOON: Efficient Self-Speculative Decoding for Looped Language Models on Mobile NPUs",
+      "reason": "LOONはモバイルNPU上のLooped LLM向けに複数ラウンド間の重み共有バッチ化（StepPack）と早期棄却を備えた訓練不要自己投機的デコード実行系を提案。",
+      "source_url": "https://arxiv.org/abs/2612.05572",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T02:32:00+09:00",
+      "last_checked_at": "2026-12-05T02:32:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "parent_run_key": "antigravity-20261205-0232-r01",
+  "chunk_index": 1,
+  "chunk_count": 3,
+  "source_record_count": 60,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261205-0232-antigravity-r01--chunk-0001-of-0003.json",
+  "provider_gap_ids": [
+    "arXiv:2612.05572",
+    "arXiv:2612.05672",
+    "arXiv:2612.05815",
+    "arXiv:2612.05921",
+    "arXiv:2612.06227",
+    "arXiv:2612.06276"
+  ]
+}
