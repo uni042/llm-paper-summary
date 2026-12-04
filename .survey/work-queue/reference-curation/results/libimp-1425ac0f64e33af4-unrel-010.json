@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1425ac0f64e33af4-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2611.02956",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2611.02956",
+    "identity_tokens": [
+      "arXiv:2611.02956"
+    ],
+    "reason": "入力仕様の不完全さを明示的に扱い、予測不確実性を仕様不確実性・残余偶然性・認識論的不確実性へ分解する確率的枠組みの理論的提案である。LLMの入力明確化を動機とするものの、内容は不確実性の定式化とリスク分解であり、推論効率やシステム機構とは無関係なため対象外とした。",
+    "first_checked_at": "2026-12-04T04:47:30+00:00",
+    "last_checked_at": "2026-12-04T04:47:30+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Specification-Aware Predictive Uncertainty Decomposition"
+  },
+  "processed_at": "2026-12-04T04:47:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1425ac0f64e3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

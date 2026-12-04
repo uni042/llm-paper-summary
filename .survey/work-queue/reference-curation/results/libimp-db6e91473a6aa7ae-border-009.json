@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-db6e91473a6aa7ae-border-009",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2510.20609",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2510.20609",
+    "identity_tokens": [
+      "arXiv:2510.20609"
+    ],
+    "reason": "計算予算の下でコード向け生成タスクの検索設計（チャンク戦略・類似度・分割粒度）を比較したCode RAGの実務研究で、疎なBM25が稠密手法より高速で有効という知見など、RAG構成の効率面の検討を含む。ただし主題は検索品質と設計選択の比較であり、推論サービング基盤の提案ではないためborderlineとした。",
+    "first_checked_at": "2026-12-04T04:47:35+00:00",
+    "last_checked_at": "2026-12-04T04:47:35+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Practical Code RAG at Scale: Task-Aware Retrieval Design Choices under Compute Budgets"
+  },
+  "processed_at": "2026-12-04T04:47:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-db6e91473a6a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

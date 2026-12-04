@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1425ac0f64e33af4-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.00756",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.00756",
+    "identity_tokens": [
+      "arXiv:2611.00756"
+    ],
+    "reason": "ストリーミング3D再構成モデルが過去フレームを再帰状態やKVキャッシュに保持する際の書き込み規則として、カメラポーズの被覆に基づく学習不要なキーフレーム選択SceneBoundを提案し、状態量の増大を抑える理論的 bound を示している。メモリ保持量の制御という点でKVキャッシュ管理に関連するが、対象は3D再構成モデルでありLLM推論への適用や効果は示されていないためborderlineとした。",
+    "first_checked_at": "2026-12-04T04:47:30+00:00",
+    "last_checked_at": "2026-12-04T04:47:30+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "SceneBound: How Much Should a Streaming 3D Reconstruction Model Remember?"
+  },
+  "processed_at": "2026-12-04T04:47:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1425ac0f64e3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

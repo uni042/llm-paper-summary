@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-98e12bbb37b4eadb-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:9fd842136603b9391d45c7735ceac85d0f1eafe4",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:9fd842136603b9391d45c7735ceac85d0f1eafe4",
+    "identity_tokens": [
+      "SemanticScholar:9fd842136603b9391d45c7735ceac85d0f1eafe4",
+      "https://www.semanticscholar.org/paper/9fd842136603b9391d45c7735ceac85d0f1eafe4"
+    ],
+    "reason": "治療特性を持つmRNAの多目的生成設計という創薬・生物学応用をタイトル自体が明示しており、生成対象は核酸配列であって、LLM推論システムとは無関係な異分野応用のためタイトル段階で対象外とする。",
+    "first_checked_at": "2026-12-04T04:47:33+00:00",
+    "last_checked_at": "2026-12-04T04:47:33+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Multi-Objective-Guided Generative Design of mRNA with Therapeutic Properties"
+  },
+  "processed_at": "2026-12-04T04:47:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-98e12bbb37b4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

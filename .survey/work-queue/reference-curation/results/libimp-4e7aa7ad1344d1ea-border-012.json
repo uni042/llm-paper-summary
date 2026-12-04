@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4e7aa7ad1344d1ea-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2504.16005",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2504.16005",
+    "identity_tokens": [
+      "arXiv:2504.16005"
+    ],
+    "reason": "自動プロンプト最適化のLLM呼び出し回数と入力トークンの多さというコストに対し、レーシングによる評価打ち切りとプロンプト長へのペナルティを含む多目的進化最適化で、性能を保ちながら予算を削減するCAPOを提案している。ただし対象はプロンプト探索プロセス自体の費用効率であり、モデルのサービングやデコード機構への直接の貢献ではないためborderline。",
+    "first_checked_at": "2026-12-04T04:47:31+00:00",
+    "last_checked_at": "2026-12-04T04:47:31+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "CAPO: Cost-Aware Prompt Optimization"
+  },
+  "processed_at": "2026-12-04T04:47:31+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4e7aa7ad1344",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c523b15b9e06c351-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2405.04834",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2405.04834",
+    "identity_tokens": [
+      "arXiv:2405.04834"
+    ],
+    "reason": "制御可能なテキスト画像生成において重み分解により複数モダリティ条件を統合し、学習可能パラメータ41%削減とメモリ使用量30%削減をうたう点は生成モデルの効率化に関連する。ただし削減の主眼は学習可能パラメータとデータ効率にあり、推論時の生成レイテンシやサービングコストの改善がabstractで具体化されていないため、推論への貢献は限定的である。",
+    "first_checked_at": "2026-12-04T04:47:34+00:00",
+    "last_checked_at": "2026-12-04T04:47:34+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "FlexEControl: Flexible and Efficient Multimodal Control for Text-to-Image Generation"
+  },
+  "processed_at": "2026-12-04T04:47:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c523b15b9e06",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

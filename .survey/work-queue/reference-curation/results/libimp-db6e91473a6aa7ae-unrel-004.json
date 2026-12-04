@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-db6e91473a6aa7ae-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2507.19333",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2507.19333",
+    "identity_tokens": [
+      "arXiv:2507.19333"
+    ],
+    "reason": "検索拡張生成でノイズのある検索パッセージへ頑健にするため、推論過程へ外部知識を注入する手法の提案であり、狙いはRAGの回答信頼性・品質の向上である。推論の効率やサービング基盤の改善ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-04T04:47:35+00:00",
+    "last_checked_at": "2026-12-04T04:47:35+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Injecting External Knowledge into the Reasoning Process Enhances Retrieval-Augmented Generation"
+  },
+  "processed_at": "2026-12-04T04:47:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-db6e91473a6a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

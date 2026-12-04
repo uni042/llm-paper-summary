@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c164b81010be9534-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2202.12411",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2202.12411",
+    "identity_tokens": [
+      "arXiv:2202.12411"
+    ],
+    "reason": "BERTの中間層を削減しても下流タスク精度の低下が小さいことを示し、モデルサイズと学習時間を大きく減らすTrimBERTの検討で、モデル小型化は推論コスト低減にもつながりうる。ただしabstractの主眼は層構成の正当化と学習時間・精度トレードオフの分析で、推論実行の測定やサービング技術は示されていないためborderlineとした。",
+    "first_checked_at": "2026-12-04T04:47:34+00:00",
+    "last_checked_at": "2026-12-04T04:47:34+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "TrimBERT: Tailoring BERT for Trade-offs"
+  },
+  "processed_at": "2026-12-04T04:47:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c164b81010be",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

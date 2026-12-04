@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4e7aa7ad1344d1ea-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2508.07363",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2508.07363",
+    "identity_tokens": [
+      "arXiv:2508.07363"
+    ],
+    "reason": "音声キーワードスポッティングにMambaを時間軸へ適用し、Transformerの自己注意の置換も試して、Google Speech Commandsで少ないパラメータと計算量で高い精度を得たとする音声応用モデルである。効率の言及は当該タスクのモデル規模の話で、LLM推論システムへの汎用的な技術貢献とは言えないためunrelated。",
+    "first_checked_at": "2026-12-04T04:47:31+00:00",
+    "last_checked_at": "2026-12-04T04:47:31+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Keyword Mamba: Spoken Keyword Spotting with State Space Models"
+  },
+  "processed_at": "2026-12-04T04:47:31+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4e7aa7ad1344",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

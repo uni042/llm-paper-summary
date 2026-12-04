@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1425ac0f64e33af4-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2611.01740",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2611.01740",
+    "identity_tokens": [
+      "arXiv:2611.01740"
+    ],
+    "reason": "CoT教師あり学習が推論能力をどう教えるかを、勾配降下軌跡で学習する文脈内重み予測モデルを用いて高次元漸近解析で理論的に調べた研究である。学習時の教師量と推論時の失敗モードの関係を扱う学習理論であり、推論システムの効率化への貢献はないため対象外とした。",
+    "first_checked_at": "2026-12-04T04:47:30+00:00",
+    "last_checked_at": "2026-12-04T04:47:30+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "How Does Chain-of-Thought Supervision Teach Models to Reason? A Theoretical Analysis"
+  },
+  "processed_at": "2026-12-04T04:47:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1425ac0f64e3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

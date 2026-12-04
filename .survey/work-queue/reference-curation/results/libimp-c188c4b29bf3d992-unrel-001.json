@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c188c4b29bf3d992-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:c2157e928e83e271f0b2579642476ae812e17c44",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:c2157e928e83e271f0b2579642476ae812e17c44",
+    "identity_tokens": [
+      "SemanticScholar:c2157e928e83e271f0b2579642476ae812e17c44",
+      "https://www.semanticscholar.org/paper/c2157e928e83e271f0b2579642476ae812e17c44"
+    ],
+    "reason": "タイトル自体が動脈血圧の予測という医療分野の予測応用を明示しており、LLM推論・サービング等の対象主題はタイトルに現れないため、タイトル走査で対象外と判定した。",
+    "first_checked_at": "2026-12-04T04:47:34+00:00",
+    "last_checked_at": "2026-12-04T04:47:34+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Machine Learning for Arterial Blood Pressure Prediction"
+  },
+  "processed_at": "2026-12-04T04:47:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c188c4b29bf3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

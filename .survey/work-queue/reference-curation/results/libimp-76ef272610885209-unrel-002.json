@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-76ef272610885209-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2506.21406",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2506.21406",
+    "identity_tokens": [
+      "arXiv:2506.21406"
+    ],
+    "reason": "スーパーコンピュータのネットワークにおいて、同一フローのパケットを複数経路へ適応的に流しても到着順序を保証するflowcut switchingというルーティングアルゴリズムの提案である。対象はHPC相互接続網とTCP/RoCE等の転送であり、LLM推論の分散実行やスケジューリングとは結びついていないため対象外とした。",
+    "first_checked_at": "2026-12-04T04:47:32+00:00",
+    "last_checked_at": "2026-12-04T04:47:32+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Flowcut Switching: High-Performance Adaptive Routing With In-Order Delivery Guarantees"
+  },
+  "processed_at": "2026-12-04T04:47:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-76ef27261088",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

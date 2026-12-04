@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4e7aa7ad1344d1ea-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2511.13283",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2511.13283",
+    "identity_tokens": [
+      "arXiv:2511.13283"
+    ],
+    "reason": "表画像のMLLM理解に対し、質問をVision Transformerの層へ段階的に注入する条件付けと、背景トークンを除去するプルーニング、保持トークンへ情報を集約させるtoken focusingで、FLOPsを27%・メモリを30%削減しつつ最高精度を得たとしている。視覚トークン削減は推論効率に直結するが、表理解という単一タスク向けのモデル改変にとどまるためborderline。",
+    "first_checked_at": "2026-12-04T04:47:31+00:00",
+    "last_checked_at": "2026-12-04T04:47:31+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "TabFlash: Efficient Table Understanding with Progressive Question Conditioning and Token Focusing"
+  },
+  "processed_at": "2026-12-04T04:47:31+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4e7aa7ad1344",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

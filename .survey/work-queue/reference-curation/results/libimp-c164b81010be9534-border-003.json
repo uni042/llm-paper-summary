@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c164b81010be9534-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/tsc.2022.3187118",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/tsc.2022.3187118",
+    "identity_tokens": [
+      "DOI:10.1109/tsc.2022.3187118"
+    ],
+    "reason": "TreeNetに基づく階層モデルで分類タスクを分解し、資源制約のあるエッジデバイスでの深層学習推論の計算コスト削減と実時間性改善を狙う点はエッジ推論と関連する。ただし貢献は分類モデルの構造分解というモデル側手法にとどまり、推論サービングや実行基盤の仕組みではないためborderlineとした。",
+    "first_checked_at": "2026-12-04T04:47:34+00:00",
+    "last_checked_at": "2026-12-04T04:47:34+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "TreeNet Based Fast Task Decomposition for Resource-Constrained Edge Intelligence"
+  },
+  "processed_at": "2026-12-04T04:47:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c164b81010be",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

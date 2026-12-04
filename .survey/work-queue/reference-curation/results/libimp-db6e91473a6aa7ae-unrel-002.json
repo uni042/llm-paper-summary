@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-db6e91473a6aa7ae-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2506.22035",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2506.22035",
+    "identity_tokens": [
+      "arXiv:2506.22035"
+    ],
+    "reason": "ステンシル計算を疎テンソルコアで高速化するSPIDERの提案で、対象は科学技術計算のステンシル演算であり、行列積への変換で生じる疎性を最適化に変えるカーネル技術である。機械学習推論のワークロードを対象としていないためunrelatedとした。",
+    "first_checked_at": "2026-12-04T04:47:35+00:00",
+    "last_checked_at": "2026-12-04T04:47:35+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "SPIDER: Unleashing Sparse Tensor Cores for Stencil Computation via Strided Swapping"
+  },
+  "processed_at": "2026-12-04T04:47:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-db6e91473a6a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-914311d8838ed506-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.07487",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.07487",
+    "identity_tokens": [
+      "arXiv:2604.07487"
+    ],
+    "reason": "LLMエージェント向けに、過去の実行軌跡を反省エージェントが対比分析して要約し、その要約で微調整と強化学習を行った文脈増強モデルがタスク固有の文脈を生成するCLEARを提案し、検索した文脈の流用に伴う実行側LLMの推論負担軽減を狙う点で推論時の文脈処理と関連するが、abstractで示される評価の主軸はタスク遂行性能であり、トークン削減等の推論効率の定量効果が明瞭でないため境界とする。",
+    "first_checked_at": "2026-12-04T04:47:33+00:00",
+    "last_checked_at": "2026-12-04T04:47:33+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "CLEAR: Context Augmentation from Contrastive Learning of Experience via Agentic Reflection"
+  },
+  "processed_at": "2026-12-04T04:47:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-914311d8838e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

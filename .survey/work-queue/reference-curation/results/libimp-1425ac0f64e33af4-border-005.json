@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1425ac0f64e33af4-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.37609",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.37609",
+    "identity_tokens": [
+      "arXiv:2610.37609"
+    ],
+    "reason": "言語エージェントの強化学習において、環境―タスク対をグラフとしてモデル化し、ロールアウト履歴からスケジューリング価値を学習する環境認識スケジューラEnvSchedを提案している。ロールアウト生成の効率化という推論隣接の要素はあるが、最終目的はRL学習のデータ効率であり推論サービングの効率化ではないためborderlineとした。",
+    "first_checked_at": "2026-12-04T04:47:30+00:00",
+    "last_checked_at": "2026-12-04T04:47:30+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "EnvSched: Environment-Aware Scheduling for Rollout-Efficient Agent Reinforcement Learning"
+  },
+  "processed_at": "2026-12-04T04:47:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1425ac0f64e3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-914311d8838ed506-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.03606",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.03606",
+    "identity_tokens": [
+      "arXiv:2604.03606"
+    ],
+    "reason": "連合学習研究向けに、フリー スレッド共有メモリ実行とクライアントごとの乱数ストリーム分離で高速かつ決定的な単一ノード・シミュレーションを実現するBlazeFLを提案する研究であり、高速化の対象は学習シミュレーションそのものであって、推論基盤の計測・シミュレーションや推論実行の効率化ではない。",
+    "first_checked_at": "2026-12-04T04:47:33+00:00",
+    "last_checked_at": "2026-12-04T04:47:33+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "BlazeFL: Fast and Deterministic Federated Learning Simulation"
+  },
+  "processed_at": "2026-12-04T04:47:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-914311d8838e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

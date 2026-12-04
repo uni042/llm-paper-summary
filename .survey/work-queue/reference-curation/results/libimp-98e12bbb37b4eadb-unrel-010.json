@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-98e12bbb37b4eadb-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2204.05994",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2204.05994",
+    "identity_tokens": [
+      "arXiv:2204.05994"
+    ],
+    "reason": "Androidマルウェア検出のためのPerceiverモデルというセキュリティ分類応用をタイトル自体が明示しており、階層的マルチモーダル特徴も検出器の構成要素に過ぎず、LLM推論とは無関係なためタイトル段階で対象外とする。",
+    "first_checked_at": "2026-12-04T04:47:33+00:00",
+    "last_checked_at": "2026-12-04T04:47:33+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Malceiver: Perceiver with Hierarchical and Multi-modal Features for Android Malware Detection"
+  },
+  "processed_at": "2026-12-04T04:47:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-98e12bbb37b4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

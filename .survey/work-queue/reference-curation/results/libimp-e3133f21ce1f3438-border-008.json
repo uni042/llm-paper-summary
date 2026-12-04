@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e3133f21ce1f3438-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/jiot.2024.3512598",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/jiot.2024.3512598",
+    "identity_tokens": [
+      "DOI:10.1109/jiot.2024.3512598"
+    ],
+    "reason": "マルチタスク点群学習向けに、Transformerの二次計算量を避けて線形計算量のMambaを用いる事前学習ネットワークHFMambaを提案し、IoTシステムの計算コスト低減をうたう点は、エッジ・IoT環境でのモデル実行効率に関連する。ただし主目的は遮蔽下での点群再構成や知覚タスクの精度であり、推論システムとしての機構提案ではなく応用モデル側の工夫に留まる。",
+    "first_checked_at": "2026-12-04T04:47:35+00:00",
+    "last_checked_at": "2026-12-04T04:47:35+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Hybrid-Fusion Mamba for Multitask Point Cloud Learning With Visual Perception Sensors"
+  },
+  "processed_at": "2026-12-04T04:47:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e3133f21ce1f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

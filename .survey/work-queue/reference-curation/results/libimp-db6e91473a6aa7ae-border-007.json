@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-db6e91473a6aa7ae-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2509.19020",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2509.19020",
+    "identity_tokens": [
+      "arXiv:2509.19020"
+    ],
+    "reason": "機械翻訳におけるテスト時スケーリングを、複数候補生成と再ランキングによるbest-of-N枠組みで初めて系統的に調べた研究で、推論時計算の配分という推論側の主題と直接関わる。ただし対象は翻訳品質と計算量の関係の評価研究にとどまり、サービングやデコードの仕組み自体の提案はないためborderlineとした。",
+    "first_checked_at": "2026-12-04T04:47:35+00:00",
+    "last_checked_at": "2026-12-04T04:47:35+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Investigating Test-Time Scaling with Reranking for Machine Translation"
+  },
+  "processed_at": "2026-12-04T04:47:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-db6e91473a6a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

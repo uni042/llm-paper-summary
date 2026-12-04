@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c523b15b9e06c351-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2406.08486",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2406.08486",
+    "identity_tokens": [
+      "arXiv:2406.08486"
+    ],
+    "reason": "体積医用セグメンテーションモデルに対する敵対的攻撃への頑健性を、畳み込み・Transformer・Mamba系アーキテクチャで実証評価した研究であり、対象は医療画像モデルの信頼性評価である。推論の効率や実行機構に関する提案はなく、能力・頑健性評価のみに留まる。",
+    "first_checked_at": "2026-12-04T04:47:35+00:00",
+    "last_checked_at": "2026-12-04T04:47:35+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "On Evaluating Adversarial Robustness of Volumetric Medical Segmentation Models"
+  },
+  "processed_at": "2026-12-04T04:47:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c523b15b9e06",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

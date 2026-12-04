@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e3133f21ce1f3438-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2511.15613",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2511.15613",
+    "identity_tokens": [
+      "arXiv:2511.15613"
+    ],
+    "reason": "視覚言語モデルのテスト時思考において、不確実性信号と画像へのルックバック促し、幅探索を組み合わせた学習不要のデコード戦略を提案し、固定したトークン予算の下で推論性能を改善する点は、デコード過程への介入という意味で推論時処理に直接関係する。ただし目的は効率化ではなく視覚推論の正確さ向上であり、複数パス生成により計算量が増える側面もあるため、推論効率への貢献としては限定的である。",
+    "first_checked_at": "2026-12-04T04:47:35+00:00",
+    "last_checked_at": "2026-12-04T04:47:35+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "When to Think and When to Look: Uncertainty-Guided Lookback"
+  },
+  "processed_at": "2026-12-04T04:47:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e3133f21ce1f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

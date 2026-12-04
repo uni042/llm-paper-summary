@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bf400876cd963f0d-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2407.03250",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2407.03250",
+    "identity_tokens": [
+      "arXiv:2407.03250"
+    ],
+    "reason": "関数生成行列の低ランク近似に関する理論論文で、内積・距離・シフト不変カーネルの3クラスについてランクの上限を与え、文脈としてTransformerの注意への応用にも触れている。ただし提示されるのは数学的な近似保証であり、注意機構の実装や推論高速化の実測はなく、推論システムへの貢献は間接的で薄い。",
+    "first_checked_at": "2026-12-04T04:47:34+00:00",
+    "last_checked_at": "2026-12-04T04:47:34+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "When big data actually are low-rank, or entrywise approximation of certain function-generated matrices"
+  },
+  "processed_at": "2026-12-04T04:47:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bf400876cd96",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

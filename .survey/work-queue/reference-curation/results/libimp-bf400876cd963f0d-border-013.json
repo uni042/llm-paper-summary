@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bf400876cd963f0d-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2511.06256",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2511.06256",
+    "identity_tokens": [
+      "arXiv:2511.06256"
+    ],
+    "reason": "循環一貫した動的視覚プルーニングやメモリ強化特徴集約で視覚トークンを圧縮し、パラメータを7Bから1.3Bへ81%削減した軽量MLLMを提案する点は推論効率化と関連する。しかし評価と目的の中心はCARLAでの閉ループ運転スコアであり、主目的は言語接地型自動運転という応用であるため、推論システムへの貢献は限定的である。",
+    "first_checked_at": "2026-12-04T04:47:34+00:00",
+    "last_checked_at": "2026-12-04T04:47:34+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "VLDrive: Vision-Augmented Lightweight MLLMs for Efficient Language-Grounded Autonomous Driving"
+  },
+  "processed_at": "2026-12-04T04:47:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bf400876cd96",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

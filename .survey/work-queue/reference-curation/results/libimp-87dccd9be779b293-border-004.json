@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-87dccd9be779b293-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2411.02207",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2411.02207",
+    "identity_tokens": [
+      "arXiv:2411.02207"
+    ],
+    "reason": "微調整で特化した複数モデルの特徴平均によるマージの限界をCKAで分析し、層をまたぐルーティング型のマージ戦略を検討した研究で、モデル統合や動的ルーティングという推論構成と接点のある主題を扱う。ただし成果は表現の非互換性に関する分析と課題提起が中心で、推論効率やサービング性能の具体的機構・実測は示されておらず、貢献は間接的である。",
+    "first_checked_at": "2026-12-04T04:47:33+00:00",
+    "last_checked_at": "2026-12-04T04:47:33+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Collective Model Intelligence Requires Compatible Specialization"
+  },
+  "processed_at": "2026-12-04T04:47:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-87dccd9be779",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

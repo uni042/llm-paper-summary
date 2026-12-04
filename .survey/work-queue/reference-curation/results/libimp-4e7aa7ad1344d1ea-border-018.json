@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4e7aa7ad1344d1ea-border-018",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1145/3580305.3599816",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1145/3580305.3599816",
+    "identity_tokens": [
+      "DOI:10.1145/3580305.3599816"
+    ],
+    "reason": "WalmartのEコマース検索におけるクエリ理解（固有表現認識やクエリ分類）をタスク別ネットワークで処理することによる開発負荷とレイテンシ・資源消費の増大に対し、エンゲージメントデータから取得したエンティティでクエリ表現を拡張するマルチタスク学習EAMTを提案し、オンライン実験で精度とレイテンシの改善を示している。大規模サービングの効率とは関連するが、検索応用固有のモデル統合でありLLM推論機構への貢献は薄いためborderline。",
+    "first_checked_at": "2026-12-04T04:47:31+00:00",
+    "last_checked_at": "2026-12-04T04:47:31+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Entity-aware Multi-task Learning for Query Understanding at Walmart"
+  },
+  "processed_at": "2026-12-04T04:47:31+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4e7aa7ad1344",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

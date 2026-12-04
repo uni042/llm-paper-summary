@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c523b15b9e06c351-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2505.22487",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2505.22487",
+    "identity_tokens": [
+      "arXiv:2505.22487"
+    ],
+    "reason": "音声Transformerが実際に利用する文脈長である実効文脈を測る2つの測定法を提案し、自己教師ありモデルでは実効文脈が短いこと、HuBERTを変更なしにストリーミング実行できることを示す点は、文脈長と推論形態の関係を扱う計測研究として関連する。ただし対象は音声モデルの分析であり、LLM推論のメモリや計算を削減する機構の提案ではないため、貢献は間接的である。",
+    "first_checked_at": "2026-12-04T04:47:34+00:00",
+    "last_checked_at": "2026-12-04T04:47:34+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Effective Context in Neural Speech Models"
+  },
+  "processed_at": "2026-12-04T04:47:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c523b15b9e06",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

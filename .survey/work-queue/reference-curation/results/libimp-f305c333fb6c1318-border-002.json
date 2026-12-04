@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f305c333fb6c1318-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2512.21430",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2512.21430",
+    "identity_tokens": [
+      "arXiv:2512.21430"
+    ],
+    "reason": "凍結した生成方策にVLM検証器群を組み合わせ、テスト時に候補行動を精錬するgenerator-verifier枠組みで、追加学習なしにロボットタスクの成功率を上げる。推論時計算の使い方には関連するが、目的は制御性能の向上で推論効率の改善ではなく、対象もLLMサービングではないためborderline。",
+    "first_checked_at": "2026-12-04T04:47:36+00:00",
+    "last_checked_at": "2026-12-04T04:47:36+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "EVE: A Generator-Verifier System for Generative Policies"
+  },
+  "processed_at": "2026-12-04T04:47:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f305c333fb6c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c523b15b9e06c351-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2107.12807",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2107.12807",
+    "identity_tokens": [
+      "arXiv:2107.12807"
+    ],
+    "reason": "テンソル・行列・表などのデータ抽象に対する演算子ベースアーキテクチャHPTMTを提示し、CylonやTwister2による高性能データ集約フレームワークの設計原則を論じる点で計算基盤一般とは関係する。しかし対象はビッグデータ処理全般であり、LLM推論やサービング固有の機構、推論ワークロードでの評価はabstractに現れないため、関連は間接的である。",
+    "first_checked_at": "2026-12-04T04:47:34+00:00",
+    "last_checked_at": "2026-12-04T04:47:34+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "HPTMT: Operator-Based Architecture for Scalable High-Performance Data-Intensive Frameworks"
+  },
+  "processed_at": "2026-12-04T04:47:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c523b15b9e06",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

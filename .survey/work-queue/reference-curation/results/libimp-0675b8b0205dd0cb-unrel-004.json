@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0675b8b0205dd0cb-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2506.24124",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2506.24124",
+    "identity_tokens": [
+      "arXiv:2506.24124"
+    ],
+    "reason": "タイトル自体が時系列予測（Forecasting）を主題とする応用であることを明示しており、視覚・テキスト視点の整列は予測タスクのための表現手法であって推論システムの技術要素ではないため、タイトル走査で対象外と判定した。",
+    "first_checked_at": "2026-12-04T04:47:30+00:00",
+    "last_checked_at": "2026-12-04T04:47:30+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Teaching Time Series to See and Speak: Forecasting with Aligned Visual and Textual Perspectives"
+  },
+  "processed_at": "2026-12-04T04:47:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0675b8b0205d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

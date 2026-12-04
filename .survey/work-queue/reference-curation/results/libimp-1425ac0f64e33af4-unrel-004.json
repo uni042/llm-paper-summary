@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1425ac0f64e33af4-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.36589",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.36589",
+    "identity_tokens": [
+      "arXiv:2610.36589"
+    ],
+    "reason": "Megatron-LMやvLLM等のAIインフラへの実PRを再実装させるコーディングエージェント向けベンチマークInfraDevの提案である。題材に推論基盤リポジトリを含むものの、貢献はエージェントの開発能力を測る評価設計と採点手法であり、推論システム自体の技術的貢献ではないため対象外とした。",
+    "first_checked_at": "2026-12-04T04:47:30+00:00",
+    "last_checked_at": "2026-12-04T04:47:30+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "InfraDev: Can Coding Agents Develop AI Infrastructure, and How Can We Tell?"
+  },
+  "processed_at": "2026-12-04T04:47:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1425ac0f64e3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

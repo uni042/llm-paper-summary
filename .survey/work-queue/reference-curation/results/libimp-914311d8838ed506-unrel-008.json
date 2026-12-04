@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-914311d8838ed506-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2603.03197",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2603.03197",
+    "identity_tokens": [
+      "arXiv:2603.03197"
+    ],
+    "reason": "開世界での細粒度画像分類において、推論型大規模マルチモーダルモデルが過度に一般的なラベルを出す問題に対し、検証器ベースの動的報酬で特異性を促す強化学習フレームワークSpeciaRLで微調整する研究であり、対象は分類の正しさと具体性の両立という能力改善であって、推論効率化への貢献は示されていない。",
+    "first_checked_at": "2026-12-04T04:47:33+00:00",
+    "last_checked_at": "2026-12-04T04:47:33+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Specificity-aware reinforcement learning for fine-grained open-world classification"
+  },
+  "processed_at": "2026-12-04T04:47:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-914311d8838e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

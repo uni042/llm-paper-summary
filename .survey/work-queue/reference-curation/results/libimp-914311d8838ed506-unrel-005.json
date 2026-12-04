@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-914311d8838ed506-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2602.11069",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2602.11069",
+    "identity_tokens": [
+      "arXiv:2602.11069"
+    ],
+    "reason": "高速モードと低速モードが混在する力学系について、リザバーコンピューティングの入力層設計で制御可能性を制限し、学習可能な低速モードの数を抑えてカオスアトラクタの再構成を安定化させる非線形科学の研究であり、対象は時系列力学の学習・再現であってLLM等の推論効率化ではない。",
+    "first_checked_at": "2026-12-04T04:47:33+00:00",
+    "last_checked_at": "2026-12-04T04:47:33+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Inducing fast-slow separation enables robust learning of complex dynamics"
+  },
+  "processed_at": "2026-12-04T04:47:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-914311d8838e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

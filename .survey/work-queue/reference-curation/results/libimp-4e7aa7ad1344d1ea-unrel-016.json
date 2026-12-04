@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4e7aa7ad1344d1ea-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2512.11099",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2512.11099",
+    "identity_tokens": [
+      "arXiv:2512.11099"
+    ],
+    "reason": "凍結したMLLMをエンコーダとして推論を担わせ、検出器の提案ボックスをクエリとするデコーダで対象ボックスを選ぶことで、自己回帰デコードの遅さと幻覚を回避し一定の高速な推論レイテンシを保つ視覚グラウンディングモデルVGentの研究である。高速化はアーキテクチャ選択の副次的効果で、主貢献はグラウンディング精度の大幅改善にあるため、推論システムへの直接貢献とはみなさずunrelatedとする。",
+    "first_checked_at": "2026-12-04T04:47:32+00:00",
+    "last_checked_at": "2026-12-04T04:47:32+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "VGent: Visual Grounding via Modular Design for Disentangling Reasoning and Prediction"
+  },
+  "processed_at": "2026-12-04T04:47:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4e7aa7ad1344",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

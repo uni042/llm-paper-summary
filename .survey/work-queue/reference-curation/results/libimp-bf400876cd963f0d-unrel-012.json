@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bf400876cd963f0d-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2509.12434",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2509.12434",
+    "identity_tokens": [
+      "arXiv:2509.12434"
+    ],
+    "reason": "多ターン・ツール使用型コーディングエージェント向けにエントロピーを保持する選好最適化EntroPOで微調整し、SWE-benchでの性能を競う学習手法の研究である。テスト時スケーリングは出力多様性の文脈で触れられるのみで、貢献の本体は学習アルゴリズムであり推論システムの効率化ではない。",
+    "first_checked_at": "2026-12-04T04:47:34+00:00",
+    "last_checked_at": "2026-12-04T04:47:34+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Building Coding Agents via Entropy-Enhanced Multi-Turn Preference Optimization"
+  },
+  "processed_at": "2026-12-04T04:47:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bf400876cd96",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

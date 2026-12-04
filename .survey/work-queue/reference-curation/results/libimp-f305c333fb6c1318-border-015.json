@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f305c333fb6c1318-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2410.01724",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2410.01724",
+    "identity_tokens": [
+      "arXiv:2410.01724"
+    ],
+    "reason": "複数入力をまとめて処理するバッチプロンプティングで、前の質問と生成出力のペアを後続のデモンストレーションに再利用し、長文脈化による性能劣化をトークン使用量の微増で抑える手法である。LLM利用時の処理方式には関わるが、サービング側のバッチングやスループット改善ではなくプロンプト設計の工夫のためborderline。",
+    "first_checked_at": "2026-12-04T04:47:36+00:00",
+    "last_checked_at": "2026-12-04T04:47:36+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Auto-Demo Prompting: Leveraging Generated Outputs as Demonstrations for Enhanced Batch Prompting"
+  },
+  "processed_at": "2026-12-04T04:47:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f305c333fb6c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

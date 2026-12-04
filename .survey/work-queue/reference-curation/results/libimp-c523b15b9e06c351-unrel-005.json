@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c523b15b9e06c351-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2312.03292",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2312.03292",
+    "identity_tokens": [
+      "arXiv:2312.03292"
+    ],
+    "reason": "分子グラフから生化学的性質を予測する分子特性予測タスクに対し、協調型専門家の混合MoCEを予測器として用いるGNNアーキテクチャの提案である。Mixture of Expertsの語を含むが、その用途は創薬向け予測精度の改善であり、MoEモデルの推論実行や専門家並列などの推論システム技術とは無関係である。",
+    "first_checked_at": "2026-12-04T04:47:35+00:00",
+    "last_checked_at": "2026-12-04T04:47:35+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Enhancing Molecular Property Prediction via Mixture of Collaborative Experts"
+  },
+  "processed_at": "2026-12-04T04:47:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c523b15b9e06",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
