@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "ASGE-RR: Agentic Service Graph Embedding with Revisable Reservations for Dynamic AI-Agent Calls",
+      "source_url": "https://arxiv.org/abs/2608.06033",
+      "year": 2026,
+      "published": "2026-08-06",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "AI-agent workflows often involve remote calls to models, memory stores, and tools distributed across a network. As execution progresses, these dependency calls collectively form an agentic service graph (ASG). Unlike traditional service requests, many dependency calls are revealed only at runtime. Consequently, allocating resources to a currently visible call may consume capacity later needed by a call from a higher-value workflow. We formulate this challenge as Agentic Service Graph Embedding (ASGE), an online network-control problem that maps runtime-revealed workflow calls to service replicas and network paths under capacity, cost and deadline constraints. We present ASGE-RR, an online ASGE controller with revisable reservations. ASGE-RR protects capacity for likely future calls while enforcing the constraints. ASGE-RR evaluates candidate replica-and-path mappings against predicted workflow continuations and updates reservations as new execution information becomes available. We evaluate ASGE-RR using OpenHands and GPT Researcher workflows executed with gpt-5.6-luna and replayed over in two complementary experimental environments, a controlled Docker testbed and a WAN testbed. The investigation shows that all the evaluated AI-agent tasks expose at least one runtime-revealed dependency call that can be steered before connection establishment. Exploiting this control point, even though the experimental environments are small-scale, ASGE-RR already demonstrates noticeable potential: It completes (up to) 10% more workflow value than a same-information rolling-horizon controller and a current-call steering controller on the WAN testbed. The results suggest that runtime-revealed workflow structure creates a new network control opportunity: protecting resources for likely future calls allows more AI-agent workflows to finish in time.",
+      "identifiers": [
+        "SemanticScholar:9ea46da2d6a011aec1b5c9bceeab4da013034a56"
+      ],
+      "semantic_scholar_id": "9ea46da2d6a011aec1b5c9bceeab4da013034a56",
+      "canonical_id": "arXiv:2608.06033",
+      "arxiv_id": "2608.06033",
+      "doi": "10.48550/arXiv.2608.06033",
+      "authors": [
+        "Trond Vatten",
+        "Yu-Ming Jiang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 120,
+        "matched_prestigious_venue": null
+      },
+      "reason": "AIエージェント呼び出しの依存グラフを容量・コスト・締切制約の下でサービスレプリカとネットワーク経路へオンラインに割り当て、将来呼び出しのために予約を改訂可能にするASGE-RRは、エージェント推論のスケジューリングへの直接の貢献である",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Clustering and Token Denoising for Faster and More Robust VLMs",
+      "source_url": "https://arxiv.org/abs/2608.19285",
+      "year": 2026,
+      "published": "2026-08-19",
+      "venue": "Computer Vision and Image Understanding",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Recent Visual-Language Models (VLMs) have enhanced the capabilities of pre-trained LLMs by adding vision tokens alongside text, with approaches like LLaVA showing impressive results. However, the computational burden of processing up to 576 or 729 visual tokens makes edge deployment challenging. While various token pruning techniques require retraining, some are training-free and thus can easily adapt to architecture changes. We introduce ClustRS, a two-part, training-free algorithm for robust token pruning. Its first component is an attention-weighted, clustering algorithm that selects representative tokens from each semantic cluster. The second component, Residual Shrinkage, is a one-pass denoising step on the selected tokens. These training-free lightweight steps make LLaVA ready for real-world data, improving robustness to a wide range of image-noise types and intensities. Experimental results on the ScienceQA-IMG and MM-VET benchmarks show our method outperforms attention- and diversity-based methods by up to 20\\% under extreme noise and token conditions (reducing tokens by 97\\%, down to 16 tokens) on LLaVA 1.5 7b and achieves exceptional results on LLaVA-OneVision, where we match baseline performance with fewer than one-third of their tokens under mild noise conditions. Our study demonstrates a simple yet powerful alternative to both score-only and diversity-only pruning rules, paving the way for compute-efficient and noise-resilient VLM deployment.",
+      "identifiers": [
+        "SemanticScholar:fb6d6e8569153454967fdbeebe05e39d4e310c51"
+      ],
+      "semantic_scholar_id": "fb6d6e8569153454967fdbeebe05e39d4e310c51",
+      "canonical_id": "arXiv:2608.19285",
+      "arxiv_id": "2608.19285",
+      "doi": "10.48550/arXiv.2608.19285",
+      "authors": [
+        "Baptiste Rossigneux",
+        "I. Kucher",
+        "Vincent Lorrain",
+        "E. Casseau"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 107,
+        "matched_prestigious_venue": null
+      },
+      "reason": "VLMの視覚トークンを注意重み付きクラスタリングと残差収縮で学習不要に間引き、トークンを97%削減してエッジ展開を可能にするClustRSは、VLM推論の計算量削減への直接の貢献である",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Ankhdjet: An Open-Source Compiler for Mask-Programmed Ternary Compute-in-ROM on an Open PDK",
+      "source_url": "https://arxiv.org/abs/2608.26206",
+      "year": 2026,
+      "published": "2026-08-26",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large-language-model inference is dominated by weight movement: every generated token re-reads every weight. Ternary quantization (BitNet b1.58) shrinks each weight to 1.58 bits with reported parity at the 2B-parameter scale, small enough that hardwiring the weights into a read-only mask becomes plausible, and a commercial chip (Taalas HC1) has validated hardwired weights on an advanced node behind closed tooling. This paper asks whether model-specific silicon can be made reproducible with entirely open infrastructure. We present Ankhdjet, an open-source compiler that lowers a HuggingFace ternary checkpoint (BitNet b1.58 and its kin) to a via-mask program of a fixed compute-in-ROM macro on the open SKY130 PDK, verified end to end with open tools. We defend two claims: (1) the first open-source weights-to-mask compute-in-ROM compiler on a fabricable open PDK, taken through full open-toolchain signoff (KLayout DRC zero, netgen LVS zero, clean timing) twice with two different weight matrices through an identical flow in which only the mask differs; and (2) the first compute-in-ROM macro submitted for fabrication on an open PDK (TinyTapeout/ChipFoundry SKY130 shuttle ttsky26c, silicon expected 2027). The compiler's read is fully digital (full-swing bitline sampling into standard cells, so the emission ports to any node by synthesis); an analog comparator readout of the same machine is retained as a measured variant, replaced by the digital readout at one eighth the area. We additionally report the per-level adversarial verification methodology that caught three DRC-invisible silent shorts, a negative result on storing two ternary weights per transistor at 130 nm, and which analog sense techniques survive at which nodes. Read energy is from extracted-parasitic simulation (0.98-1.73 pJ per sensed weight); no energy measurements are claimed, and the fabricated vehicles are demonstrators.",
+      "identifiers": [
+        "SemanticScholar:720b9de956ee718de4bf648b1c3e62f296ba3d91"
+      ],
+      "semantic_scholar_id": "720b9de956ee718de4bf648b1c3e62f296ba3d91",
+      "canonical_id": "arXiv:2608.26206",
+      "arxiv_id": "2608.26206",
+      "doi": "10.48550/arXiv.2608.26206",
+      "authors": [
+        "Mohnish Pai"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 100,
+        "matched_prestigious_venue": null
+      },
+      "reason": "三値量子化したLLMの重みを計算内蔵ROMのマスクへコンパイルするAnkhdjetは、トークン生成ごとの重み移動が支配的というLLM推論のボトルネックに直接対処する推論ハードウェア向けコンパイラである",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-43bc781bafc0",
+    "round": "libimp-43bc781bafc0893d-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 3,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-43bc781bafc0893d-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-43bc781bafc0893d-pre01.json",
+    "receipt": "sha256:48d4a3b841d1920c43432d8f90506e0a76c0b4eb0d285f33734433a2db9187b5"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-43bc781bafc0",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Adaptive Self-Consistency: From Black-Box Sampling to Distribution-Valued Feedback",
+      "source_url": "https://arxiv.org/abs/2609.38931",
+      "year": 2026,
+      "published": "2026-09-30",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Self-consistency samples many reasoning trajectories and aggregates their final answers, treating the LLM as a black box that returns one answer per trajectory. Yet the final answer of each trajectory is sampled from a softmax vector that is available from the model's log-probabilities. We refer to this as the grey-box setting in which each trajectory reveals this answer distribution rather than a single draw from it. We formulate efficient inference in this setting as sequential mode identification with distribution-valued observations: sample trajectories one at a time and stop as soon as the LLM's modal answer is identified at a prescribed confidence level. We characterize the asymptotic stopping rate of mode identification with distribution-valued observations exactly and show that it is never worse than the black-box rate. We then propose the ASC-D algorithm, a betting stopping rule that attains this asymptotic stopping rate. On MMLU-Redux, ASC-D uses $46.4$--$95.6\\%$ fewer trajectories than answer-only adaptive self-consistency baselines and achieves the highest fixed-budget correct-certification rate across three open-source models.",
+      "identifiers": [
+        "SemanticScholar:9547d3623c6bc5ced9ae0015937e9c0f9cda7bcd"
+      ],
+      "semantic_scholar_id": "9547d3623c6bc5ced9ae0015937e9c0f9cda7bcd",
+      "canonical_id": "arXiv:2609.38931",
+      "arxiv_id": "2609.38931",
+      "doi": "10.48550/arXiv.2609.38931",
+      "authors": [
+        "Jing-Kai Huang",
+        "Yun-Fan Zhang",
+        "Will Ma",
+        "Wei-Hua Zhou",
+        "Zheng-Yuan Zhou"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 65,
+        "matched_prestigious_venue": null
+      },
+      "reason": "自己整合性を分布値フィードバック付きの逐次モード同定として定式化し、信頼水準を満たした時点でサンプリングを打ち切るASC-Dにより推論時の軌跡サンプリング量を削減する、推論効率への直接的貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-a732b6e04068",
+    "round": "libimp-a732b6e0406812da-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-a732b6e0406812da-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-a732b6e0406812da-pre01.json",
+    "receipt": "sha256:e17aa4b105f8f908760d5ab2425100c57791bb8344b2bee5f7f28041ee828402"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-a732b6e04068",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

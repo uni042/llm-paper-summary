@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Reduce Tokens, Refine Semantics: Training-Free Acceleration of Vision-Language Models",
+      "source_url": "https://arxiv.org/abs/2607.27700",
+      "year": 2026,
+      "published": "2026-07-30",
+      "venue": null,
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Long visual token sequences impose substantial inference costs on large vision-language models (VLMs), motivating methods that reduce visual tokens while preserving semantic fidelity. Existing methods primarily focus on pruning or compressing redundant tokens without sufficiently examining whether the resulting compact representations remain semantically consistent with the full visual input. Reducing an N-token sequence to K tokens can discard, dilute, or misassign critical visual cues, causing semantic drift that compromises visual understanding. We introduce RefineV, a training-free framework that couples token reduction with semantic refinement by calibrating compact visual representations before reasoning. RefineV comprises two complementary modules.Perturbation-Robust Calibration Anchoring selects compact anchors with stable model-side influence across multiple perturbation directions. Confidence-Gated Token Calibration then screens residual tokens according to attribution reliability and injects qualified signals into the anchors, refining their representations without increasing the token budget.Extensive evaluations across diverse VLM architectures and benchmarks show that RefineV outperforms state-of-the-art visual token reduction baselines in overall performance. On LLaVA-NeXT-7B, RefineV retains 96.4% of full-token performance while pruning 94.4% of visual tokens. Across the evaluated settings, it achieves up to a 2.30 times end-to-end inference speedup over unpruned models.",
+      "identifiers": [
+        "SemanticScholar:c56ba2a5577bd6972f161f69418fcf55118ab92e"
+      ],
+      "semantic_scholar_id": "c56ba2a5577bd6972f161f69418fcf55118ab92e",
+      "canonical_id": "arXiv:2607.27700",
+      "arxiv_id": "2607.27700",
+      "authors": [
+        "Jiasheng Li",
+        "Zhong Ji",
+        "Yan Zhang",
+        "Huihui Li"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 127,
+        "matched_prestigious_venue": null
+      },
+      "reason": "学習不要のRefineVにより視覚トークン削減と意味較正を組み合わせ、VLMの推論コストを下げつつ意味ドリフトを抑える手法であり、視覚トークン圧縮による推論高速化への直接貢献がある。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Malicious 3PC secure neural network inference system with efficient communication and low round complexity via dynamic ring and bit-injection",
+      "source_url": "https://doi.org/10.1016/j.neucom.2026.135038",
+      "year": 2026,
+      "published": "2026-09-01",
+      "venue": "Neurocomputing",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": null,
+      "identifiers": [
+        "SemanticScholar:ca97948a5e2800ef0812fa1545ef36cc0c7be58b"
+      ],
+      "semantic_scholar_id": "ca97948a5e2800ef0812fa1545ef36cc0c7be58b",
+      "doi": "10.1016/j.neucom.2026.135038",
+      "canonical_id": "DOI:10.1016/j.neucom.2026.135038",
+      "authors": [
+        "Bie Xin",
+        "Zhen-Hua Liu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 94,
+        "matched_prestigious_venue": null
+      },
+      "reason": "秘密共有ベースの3者間セキュア計算で量子化ニューラルネットワーク推論を定数ラウンド化し、動的リングとビット注入で通信量とラウンド複雑性を下げる推論システムそのものの提案であり、低帯域・高遅延網でのセキュア推論実行への直接貢献がある。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Are We Pruning the Right Tokens? Refining Text-Guided Relevance for Visual Token Pruning",
+      "source_url": "https://doi.org/10.1145/3767308.3835414",
+      "year": 2026,
+      "published": "2026-11-09",
+      "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Text-guided visual token pruning mitigates the computational burden of Large Vision-Language Models by retaining only the image patches that are relevant to the query. Most existing paradigms rely on cosine similarity to assess the relevance of visual tokens. However, our analysis reveals that this raw similarity signal carries systematic nuisance baselines that misrank candidates before any selection takes place. To overcome these limitations, we propose TEDPrune, a training-free pruning pipeline. First, Double-Centered Correction debiases the raw similarity matrix to isolate query-relevant regions. Second, Energy Distance formulates token retention as a distribution-matching problem and refines the debiased pool with a set-dependent criterion. This two-stage approach yields a refined subset that aligns with relevant areas and restores the coverage lost to redundancy. Furthermore, Double-Centered Correction functions as an independent module that seamlessly improves existing text-guided methods, providing a robust baseline for future text-guided pruning. Extensive experiments across multiple LVLM backbones demonstrate that TEDPrune achieves a strong overall trade-off between computational efficiency and generation quality under aggressive pruning.",
+      "identifiers": [
+        "SemanticScholar:7a74deccec5376af94ba39b78d49033ceb4bea80"
+      ],
+      "semantic_scholar_id": "7a74deccec5376af94ba39b78d49033ceb4bea80",
+      "doi": "10.1145/3767308.3835414",
+      "canonical_id": "DOI:10.1145/3767308.3835414",
+      "authors": [
+        "Zhuoxin Liye",
+        "Hai-Chen Bai",
+        "Wei Jing",
+        "Qi Wang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 25,
+        "matched_prestigious_venue": null
+      },
+      "reason": "テキスト誘導型の視覚トークン剪定TEDPruneを学習不要のパイプラインとして提案し、類似度のバイアス補正と分布マッチングでLVLMの計算負担を下げる、推論時トークン削減への直接貢献である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "A Cost-Aware Approach for Collaborating Large Language Models and Small Language Models",
+      "source_url": "https://doi.org/10.1145/3746252.3760990",
+      "year": 2025,
+      "published": "2025-11-10",
+      "venue": "International Conference on Information and Knowledge Management",
+      "citation_count": 6,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The emerging reasoning ability of large language models (LLMs) and accompanying commercial applications offer a promising path for service providers to deploy intelligent agents on their own products through API calls. However, the black-box nature of LLMs has driven providers to try prompt tuning to improve reasoning quality for competitiveness, while the generated reasoning logic results in additional service costs. Although some works have proposed collaborating LLMs and Small Language Models (SLMs) to reduce the frequency of LLM calls, most overlook the actual number of tokens interacting with the LLMs, which results in a potentially high cost still. Furthermore, directly compressing the prompt to reduce tokens often leads to a significant accuracy loss. To address the above challenges, we propose a cost-aware approach for collaborating LLMs and SLMs, named Coco. In our method, a confidence-based task assignment method is designed which leverages the result confidence of SLMs to assess task complexity and determine whether LLM involvement is necessary. For complex tasks, the SLM adapts the input by compressing unnecessary information according to confidence. Considering the potential loss of accuracy, prompt tuning-based reasoning optimization methods are introduced to guide the LLM in generating both the reasoning logic sketch and the final result. Finally, logic alignment is applied to fuse sketches from both models, ensuring the rationality of the reasoning logic. Experimental results on three open-source datasets demonstrate that our approach effectively reduces the cost of API calls to LLMs while ensuring the reasoning accuracy and the reasonableness of generated logic.",
+      "identifiers": [
+        "SemanticScholar:8494f5f24cc2e312c0fb73be363bab4fb36208ba"
+      ],
+      "semantic_scholar_id": "8494f5f24cc2e312c0fb73be363bab4fb36208ba",
+      "doi": "10.1145/3746252.3760990",
+      "canonical_id": "DOI:10.1145/3746252.3760990",
+      "authors": [
+        "Zheng Li",
+        "Xu-Yun Zhang",
+        "Sheng Lu",
+        "Hua Deng",
+        "Hao Tian",
+        "Wan-Chun Dou"
+      ],
+      "priority": 6,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 6,
+        "citation_count": 6,
+        "total": 6,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 389,
+        "matched_prestigious_venue": null
+      },
+      "reason": "SLMの信頼度でタスクを振り分け複雑な場合のみLLMを呼び、入力圧縮でLLMとのトークン交換量も抑えるCocoは、LLM呼び出し頻度とコストを下げる推論時協調機構の直接提案である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-41453de16f62",
+    "round": "libimp-41453de16f62b531-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 4,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-41453de16f62b531-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-41453de16f62b531-pre01.json",
+    "receipt": "sha256:a5fcc972ea7131aa4ee145d066f9579012b2bd9ea735f59c4c25ac16599e87e7"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-41453de16f62",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
