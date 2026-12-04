@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-04 19:41:44 JST**
+> 自動生成: **2026-12-04 20:24:38 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -11,11 +11,11 @@
 
 | 指標 | 現在値 |
 |---|---:|
-| 収録候補論文数 | **2283** |
-| 未claim Research job | **2283** |
-| 直近24hのResearch処理完了 | **1** |
+| 収録候補論文数 | **2307** |
+| 未claim Research job | **2307** |
+| 直近24hのResearch処理完了 | **0** |
 | 最終Research処理完了 | **12-03 20:00:00 JST** |
-| 最終Discovery探索完了 | **12-04 19:37:25 JST** |
+| 最終Discovery探索完了 | **12-04 19:45:44 JST** |
 | 整合性異常 | **0** |
 
 ## 16KB未満論文サマリーの再監査
@@ -41,9 +41,9 @@
 
 | 指標 | 件数 |
 |---|---:|
-| canonical_id確認済みの一意な候補論文 | **2283** |
+| canonical_id確認済みの一意な候補論文 | **2307** |
 | canonical_idなしの候補Research job | **0** |
-| 非終端Research job合計 | **2283** |
+| 非終端Research job合計 | **2307** |
 
 `canonical_id` がないjobは同一論文か別論文かを直接証明できないため、候補論文数へ推定加算しません。
 
@@ -52,10 +52,10 @@
 | 指標 | 件数 |
 |---|---:|
 | 探索候補総数 | **157239** |
-| 処理済み | **45012** |
-| 未処理Discovery候補 | **112227** |
+| 処理済み | **45036** |
+| 未処理Discovery候補 | **112203** |
 | 収録済み | **6035** |
-| Research / Audit候補へ昇格済み | **599** |
+| Research / Audit候補へ昇格済み | **623** |
 | 無関係として除外 | **25856** |
 | 微妙として除外 | **12522** |
 
@@ -63,18 +63,18 @@
 
 | 判定段階 | 件数 |
 |---|---:|
-| 未処理候補（フィルタ前） | **112227** |
+| 未処理候補（フィルタ前） | **112203** |
 | 機械規則による暫定隔離 | **2226** |
 | 拡張機械規則による追加隔離 | **1436** |
-| 機械規則通過後 | **108565** |
-| 系統内前方引用スコアによる選抜保留 | **27141** |
-| 暫定隔離合計 | **30803** |
-| **読解可能候補（隔離後）** | **81424** |
+| 機械規則通過後 | **108541** |
+| 系統内前方引用スコアによる選抜保留 | **27135** |
+| 暫定隔離合計 | **30797** |
+| **読解可能候補（隔離後）** | **81406** |
 | 前方引用が同一系統で2本以上の候補 | **409** |
 | 前方引用が同一系統で3本以上の候補 | **78** |
 
 - 選抜順: **同一系統の前方引用本数（最多系統）→系統内引用合計→技術的関連語→従来の優先度**。
-- 可逆選抜: **quarantine** / 機械規則通過候補から **75.0%** / 目標 **81424件**（監査復活枠なし）。
+- 可逆選抜: **quarantine** / 機械規則通過候補から **75.0%** / 目標 **81406件**（監査復活枠なし）。
 
 ### 拡張規則の判定と適用状況
 
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-04 07:24:52 JST（12時間16分前）** |
+| 最終maintenance完了 | **12-04 07:24:52 JST（12時間59分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
@@ -137,18 +137,18 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 | 指標 | 現在値 |
 |---|---:|
 | 直近6hのResearch完了 | **0** |
-| 直近6hのDiscovery run | **111** |
-| 直近6hのDiscovery本文確認・分類 | **1198** |
+| 直近6hのDiscovery run | **63** |
+| 直近6hのDiscovery本文確認・分類 | **696** |
 | 最終Research完了 | **12-03 20:00:00 JST** |
-| 最終Discovery完了 | **12-04 19:37:25 JST** |
+| 最終Discovery完了 | **12-04 19:45:44 JST** |
 
 ### 最新Library-first run
 
 - Research: **12-03 20:00:00 JST** / worker — / run muse-20261203-reaudit-ojbkq / 成果 **1件**
   - evidence: .survey/import-inbox/results/research/2026-2602.08376-ojbkq-objective-joint-babai-klein-quantization.json
-- Discovery: **12-04 19:37:25 JST** / worker muse / run muse-20261204-w15-d11::chunk-0001-of-0002
-  - 本文確認・分類 **20件** / accept **0件** / unrelated+borderline **20件**
-  - evidence: .survey/import-inbox/results/discovery/discovery-20261204-2045-muse-w15-d11--chunk-0001-of-0002.json
+- Discovery: **12-04 19:45:44 JST** / worker muse / run muse-20261204-w13-r27
+  - 本文確認・分類 **14件** / accept **1件** / unrelated+borderline **13件**
+  - evidence: .survey/import-inbox/results/discovery/discovery-20261204-2005-muse-w13-r27.json
 
 ### Codex探索成果の反映状況
 
@@ -288,7 +288,7 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | status | 件数 |
 |---|---:|
-| ready | **2283** |
+| ready | **2307** |
 
 ### 候補の重複・識別情報欠損
 
