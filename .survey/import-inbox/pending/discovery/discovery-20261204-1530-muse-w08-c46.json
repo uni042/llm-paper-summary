@@ -1,0 +1,266 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261204-w08-c46",
+ "reference_main_sha": "27aefabea29631fd95f96b4396e708b8010a3ddb",
+ "record_count": 16,
+ "records": [
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2604.12891",
+   "identity_tokens": [
+    "arXiv:2604.12891",
+    "https://arxiv.org/abs/2604.12891"
+   ],
+   "title": "TCL: Enabling Fast and Efficient Cross-Hardware Tensor Program Optimization via Continual Learning",
+   "reason": "DLコンパイラのテンソルプログラム最適化フレームワークで、能動学習によるデータ効率化、Mambaベースの軽量コストモデル、ハードウェア間知識蒸留によりチューニング時間を平均16.8倍（CPU）／12.48倍（GPU）高速化し、推論レイテンシも1.20倍／1.13倍低減したとabstractで実測しており、コンパイル済みモデルの推論実行効率への直接の技術的貢献が確認できる。",
+   "source_url": "https://arxiv.org/abs/2604.12891",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T15:30:00+09:00",
+   "last_checked_at": "2026-12-04T15:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 352
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2604.16880",
+   "identity_tokens": [
+    "arXiv:2604.16880",
+    "https://arxiv.org/abs/2604.16880"
+   ],
+   "title": "Symphony: Taming Step Misalignments in the Network for Ring-based Collective Operations",
+   "reason": "リング型集合通信のステップずれをプログラマブルスイッチ内の進捗追跡と輻輳信号による選択的スロットリングで緩和し、集合通信時間を最大54%改善するが、abstractの主目的と評価（Astra-Sim）は分散AI学習のジョブ完了時間であり、分散推論への適用や推論ワークロードでの実測は示されていないため、関連はあるが推論への貢献は間接的である。",
+   "source_url": "https://arxiv.org/abs/2604.16880",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T15:30:00+09:00",
+   "last_checked_at": "2026-12-04T15:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 354
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.19761",
+   "identity_tokens": [
+    "arXiv:2604.19761",
+    "https://arxiv.org/abs/2604.19761"
+   ],
+   "title": "EvoForest: A Novel Machine-Learning Paradigm via Open-Ended Evolution of Computational Graphs",
+   "reason": "計算グラフ自体をLLM駆動変異で開-endedに進化させる汎用機械学習パラダイムの提案で、評価も構造変化検出コンペの予測精度であり、推論レイテンシ・スループット・メモリ等の推論システム効率への言及や実測がabstractにない。",
+   "source_url": "https://arxiv.org/abs/2604.19761",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T15:30:00+09:00",
+   "last_checked_at": "2026-12-04T15:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 355
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.27644",
+   "identity_tokens": [
+    "arXiv:2604.27644",
+    "https://arxiv.org/abs/2604.27644"
+   ],
+   "title": "ANCORA: Learning to Question via Manifold-Anchored Self-Play for Verifiable Reasoning",
+   "reason": "検証可能な問題を自ら生成して解く自己対戦カリキュラムで形式検証（Dafny2Verus等）のpass@1を上げる学習手法であり、貢献は学習時の自己改善と推論時のテストタイム学習の枠組みであって、推論システムの効率化機構ではない。",
+   "source_url": "https://arxiv.org/abs/2604.27644",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T15:30:00+09:00",
+   "last_checked_at": "2026-12-04T15:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 358
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.06310",
+   "identity_tokens": [
+    "arXiv:2605.06310",
+    "https://arxiv.org/abs/2605.06310"
+   ],
+   "title": "Perceive, Route and Modulate: Dynamic Pattern Recalibration for Time Series Forecasting",
+   "reason": "時系列予測モデルにトークン単位の動的パターン再較正（Perceive-Route-Modulate）を加える予測精度の研究で、ルーティングは予測モデルの内部機構であり、LLM推論やサービングの効率化を目的としていない。",
+   "source_url": "https://arxiv.org/abs/2605.06310",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T15:30:00+09:00",
+   "last_checked_at": "2026-12-04T15:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 362
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.08452",
+   "identity_tokens": [
+    "arXiv:2605.08452",
+    "https://arxiv.org/abs/2605.08452"
+   ],
+   "title": "NICE FACT: Diagnosing and Calibrating VLMs in Quantitative Reasoning for Kinematic Physics",
+   "reason": "運動学物理の定量推論におけるVLMの視覚的忠実性・物理法則理解・信頼度較正を診断する評価研究であり、較正手法もモデルの能力診断のためのもので、推論システムへの技術的貢献はない。",
+   "source_url": "https://arxiv.org/abs/2605.08452",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T15:30:00+09:00",
+   "last_checked_at": "2026-12-04T15:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 363
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2605.08863",
+   "identity_tokens": [
+    "arXiv:2605.08863",
+    "https://arxiv.org/abs/2605.08863"
+   ],
+   "title": "Max-pooling Network Revisited: Analyzing the Role of Semantic Probability in Multiple Instance Learning for Hallucination Detection",
+   "reason": "LLMの幻覚検出を文分類として再構成し、追加サンプリングや意味的一貫性計算なしに検出できる軽量検出器で、端末間応答時間への上乗せを中央値0.5%に抑え（従来の意味重み付き手法は7〜34倍）とabstractで示すため推論時オーバーヘッド削減の具体性はあるが、貢献の中心は検出精度と検出器設計であり生成推論自体の高速化ではない。",
+   "source_url": "https://arxiv.org/abs/2605.08863",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T15:30:00+09:00",
+   "last_checked_at": "2026-12-04T15:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 364
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.10391",
+   "identity_tokens": [
+    "arXiv:2605.10391",
+    "https://arxiv.org/abs/2605.10391"
+   ],
+   "title": "Phoenix-VL 1.5 Medium Technical Report",
+   "reason": "123Bパラメータのマルチモーダル基盤モデルPhoenix-VL 1.5 Mediumの技術報告で、内容は地域適応のための継続事前学習・事後学習とベンチマーク結果が中心であり、推論性能への言及は一筆あるのみで推論効率化の機構は示されていない。",
+   "source_url": "https://arxiv.org/abs/2605.10391",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T15:30:00+09:00",
+   "last_checked_at": "2026-12-04T15:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 365
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2605.11852",
+   "identity_tokens": [
+    "arXiv:2605.11852",
+    "https://arxiv.org/abs/2605.11852"
+   ],
+   "title": "Avoiding Cross-Datacenter Collective Congestion via Disaggregated Buffering",
+   "reason": "データセンタ間集合通信が宛先DC内トラフィックと衝突する際の輻輳崩壊を、スイッチ分離バッファへ落としたパケットを退避させるSpillwayで回避しイテレーション時間を最大14%削減するが、abstractの対象は数万GPU規模のLLM学習であり、分散推論の集合通信への実測や適用検証は示されていないため推論への貢献は間接的である。",
+   "source_url": "https://arxiv.org/abs/2605.11852",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T15:30:00+09:00",
+   "last_checked_at": "2026-12-04T15:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 366
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2605.14036",
+   "identity_tokens": [
+    "arXiv:2605.14036",
+    "https://arxiv.org/abs/2605.14036"
+   ],
+   "title": "Enhanced and Efficient Reasoning in Large Learning Models",
+   "reason": "データをUnary Relational Integracodeへ再符号化してから学習させることでLLMの原理的推論を計算可能なコストで実現すると主張するが、abstractはRobust Logicによる学習可能性の理論的裏付けが中心で、推論レイテンシやスループット等の推論効率の実測も、サービング機構の具体像も示されておらず、推論効率化への貢献は不明瞭である。",
+   "source_url": "https://arxiv.org/abs/2605.14036",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T15:30:00+09:00",
+   "last_checked_at": "2026-12-04T15:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 367
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.15311",
+   "identity_tokens": [
+    "arXiv:2605.15311",
+    "https://arxiv.org/abs/2605.15311"
+   ],
+   "title": "Time-Varying Deep State Space Models for Sequences with Switching Dynamics",
+   "reason": "時変ダイナミクスを持つ系列向けに基底関数の辞書で時間変化する状態空間モデルを提案する汎用系列モデリングの研究で、評価は合成データと音声ノイズ除去であり、計算複雑度が同等という言及はあるもののLLM推論の効率化を目的とした機構ではない。",
+   "source_url": "https://arxiv.org/abs/2605.15311",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T15:30:00+09:00",
+   "last_checked_at": "2026-12-04T15:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 368
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.16632",
+   "identity_tokens": [
+    "arXiv:2605.16632",
+    "https://arxiv.org/abs/2605.16632"
+   ],
+   "title": "Learning How to Cube",
+   "reason": "SATソルバのCube-and-Conquerにおける分割ヒューリスティクスをTransformerに学習させる神経記号ポストトレーニングの研究で、対象はSAT解法の探索効率でありLLM推論システムとは無関係である。",
+   "source_url": "https://arxiv.org/abs/2605.16632",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T15:30:00+09:00",
+   "last_checked_at": "2026-12-04T15:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 369
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2605.18498",
+   "identity_tokens": [
+    "arXiv:2605.18498",
+    "https://arxiv.org/abs/2605.18498"
+   ],
+   "title": "DBES: A Systematic Benchmark and Metric Suite for Evaluating Expert Specialization in Large-Scale MoEs",
+   "reason": "大規模MoEの専門家特化を測る診断ベンチマークDBESと5つの指標（ルーティング特化・実効ランク・ドメイン分離等）を提案し、特化度の高い専門家経路の同定が事後学習の効率化に使えることを示すが、abstractの主成果はMoEの評価・診断方法論であり、推論時のルーティング高速化やメモリ削減といった推論機構の実測はない。",
+   "source_url": "https://arxiv.org/abs/2605.18498",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T15:30:00+09:00",
+   "last_checked_at": "2026-12-04T15:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 370
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.20262",
+   "identity_tokens": [
+    "arXiv:2605.20262",
+    "https://arxiv.org/abs/2605.20262"
+   ],
+   "title": "Residual Paving: Diagnosing the Routing Bottleneck in Selective Refusal Editing",
+   "reason": "凍結した指示チューニング済みTransformerにルーティング付き残差編集を加えて選択的拒否行動を編集するモデル編集の研究で、対象はモデルの振る舞い制御とその診断であり、推論効率やサービングへの貢献は示されていない。",
+   "source_url": "https://arxiv.org/abs/2605.20262",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T15:30:00+09:00",
+   "last_checked_at": "2026-12-04T15:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 372
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.26037",
+   "identity_tokens": [
+    "arXiv:2605.26037",
+    "https://arxiv.org/abs/2605.26037"
+   ],
+   "title": "Peak-Then-Collapse and the Four Interface Channels of Knowledge-Graph Tool Use",
+   "reason": "知識グラフツールAPIに対するRLVR（GRPO）学習のピーク後崩壊という失敗様式と、その界面フィードバック不足という原因を分析した学習・評価の研究であり、推論システムの効率化機構は扱っていない。",
+   "source_url": "https://arxiv.org/abs/2605.26037",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T15:30:00+09:00",
+   "last_checked_at": "2026-12-04T15:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 376
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2605.30080",
+   "identity_tokens": [
+    "arXiv:2605.30080",
+    "https://arxiv.org/abs/2605.30080"
+   ],
+   "title": "Adaptive Targeted Dynamic Chunking for Tokenization-Free Hierarchical Model",
+   "reason": "トークナイゼーション不要の階層モデル向けに動的チャンク圧縮比をカリキュラム学習で適応させるATDCを提案し、バイト単位処理の圧縮比は推論時の系列長・処理量に関わりうるが、abstractの評価はBits-Per-Byteや下流タスク性能と学習の安定性が中心で、推論レイテンシ等の効率実測は示されていない。",
+   "source_url": "https://arxiv.org/abs/2605.30080",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T15:30:00+09:00",
+   "last_checked_at": "2026-12-04T15:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 378
+  }
+ ]
+}

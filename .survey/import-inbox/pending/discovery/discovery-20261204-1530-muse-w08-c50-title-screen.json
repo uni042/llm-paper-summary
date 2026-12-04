@@ -1,0 +1,44 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "reference_main_sha": "27aefabea29631fd95f96b4396e708b8010a3ddb",
+ "run_key": "muse-20261204-w08-c50-title",
+ "record_count": 2,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.17978",
+   "identity_tokens": [
+    "arXiv:2610.17978",
+    "https://arxiv.org/abs/2610.17978"
+   ],
+   "title": "NetCoFi: A Budget-Aware Coarse-Fine Dual-Branch Model for Encrypted Traffic Classification",
+   "reason": "暗号化トラフィック分類というネットワークセキュリティ応用をタイトル自体が明示しており、粗細二分岐モデルや予算配分はその分類器の構成要素に過ぎず、LLM推論システムとは無関係な異分野応用のためタイトル段階で対象外とする。",
+   "source_url": "https://arxiv.org/abs/2610.17978",
+   "body_check": "title_screen_only; abstract_not_read; body_not_read",
+   "first_checked_at": "2026-12-04T15:30:00+09:00",
+   "last_checked_at": "2026-12-04T15:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 479,
+   "origin": "discovery_worklist_title_sweep"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.33396",
+   "identity_tokens": [
+    "arXiv:2610.33396",
+    "https://arxiv.org/abs/2610.33396"
+   ],
+   "title": "Fast Instinct, Slow Reason: A Dual-Speed Agentic Framework for Self-Configuring Multi-Object Tracking in Satellite Video",
+   "reason": "衛星動画における複数物体追跡という映像監視応用をタイトル自体が明示しており、二速度エージェント枠組みも追跡器設定の自己構成のためのもので、LLM推論システムとは無関係な異分野応用のためタイトル段階で対象外とする。",
+   "source_url": "https://arxiv.org/abs/2610.33396",
+   "body_check": "title_screen_only; abstract_not_read; body_not_read",
+   "first_checked_at": "2026-12-04T15:30:00+09:00",
+   "last_checked_at": "2026-12-04T15:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 499,
+   "origin": "discovery_worklist_title_sweep"
+  }
+ ]
+}
