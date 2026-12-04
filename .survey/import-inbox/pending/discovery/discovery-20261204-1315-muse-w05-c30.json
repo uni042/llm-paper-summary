@@ -1,0 +1,474 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261204-w05-c30",
+ "reference_main_sha": "9390ed14c2880732e62f54194ab3498a99fef935",
+ "record_count": 29,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2605.18776",
+   "identity_tokens": [
+    "arXiv:2605.18776",
+    "https://arxiv.org/abs/2605.18776"
+   ],
+   "title": "Mask-to-Correct+: Leveraging Retriever Diversity for Masking-guided Faithful Fact Correction",
+   "reason": "検索拡張による事実訂正の推論専用フレームワークだが、貢献は訂正精度と忠実性であり、推論効率化の機構は示されていない。",
+   "source_url": "https://arxiv.org/abs/2605.18776",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:15:00+09:00",
+   "last_checked_at": "2026-12-04T13:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 371
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.19805",
+   "identity_tokens": [
+    "arXiv:2605.19805",
+    "https://arxiv.org/abs/2605.19805"
+   ],
+   "title": "Latent Laplace Diffusion for Irregular Multivariate Time Series",
+   "reason": "不規則多変量時系列の長期予測と欠損補完のための拡散生成モデルであり、LLM推論システムとは無関係。",
+   "source_url": "https://arxiv.org/abs/2605.19805",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:15:00+09:00",
+   "last_checked_at": "2026-12-04T13:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 372
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.21108",
+   "identity_tokens": [
+    "arXiv:2605.21108",
+    "https://arxiv.org/abs/2605.21108"
+   ],
+   "title": "Efficient Learning of Deep State Space Models via Importance Smoothing",
+   "reason": "深い状態空間モデルの学習を並列変分モンテカルロで10倍高速化する学習手法であり、推論高速化ではない。",
+   "source_url": "https://arxiv.org/abs/2605.21108",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:15:00+09:00",
+   "last_checked_at": "2026-12-04T13:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 373
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2605.22832",
+   "identity_tokens": [
+    "arXiv:2605.22832",
+    "https://arxiv.org/abs/2605.22832"
+   ],
+   "title": "Mathematical Foundations for Peer-to-Peer Lattice Computation",
+   "reason": "P2P格子計算の数学的基礎でMoE疎活性化モデル下の遅延比にも触れるが、証明中心で推論システムの具体的機構は不明瞭。",
+   "source_url": "https://arxiv.org/abs/2605.22832",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:15:00+09:00",
+   "last_checked_at": "2026-12-04T13:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 374
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2605.24259",
+   "identity_tokens": [
+    "arXiv:2605.24259",
+    "https://arxiv.org/abs/2605.24259"
+   ],
+   "title": "Resident KV Claims: A Conformance Contract for Future Reuse under Active KV Pressure",
+   "reason": "vLLMのアロケータ探査に基づき、常駐KVとアクティブKVが競合する下でのKVキャッシュ再利用の適合性契約と保護機構を提案し、KV圧力下の再利用をスケジューラ可視に変える直接の貢献がある。",
+   "source_url": "https://arxiv.org/abs/2605.24259",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:15:00+09:00",
+   "last_checked_at": "2026-12-04T13:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 375
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.25220",
+   "identity_tokens": [
+    "arXiv:2605.25220",
+    "https://arxiv.org/abs/2605.25220"
+   ],
+   "title": "Multi-view Consistent 3D Gaussian Head Avatars 'without' Multi-view Generation",
+   "reason": "単一画像から3Dガウシアン頭部アバターを生成する手法であり、推論システムの対象外。",
+   "source_url": "https://arxiv.org/abs/2605.25220",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:15:00+09:00",
+   "last_checked_at": "2026-12-04T13:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 376
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.26562",
+   "identity_tokens": [
+    "arXiv:2605.26562",
+    "https://arxiv.org/abs/2605.26562"
+   ],
+   "title": "Beyond Holistic Models: Systematic Component-level Benchmarking of Deep Multivariate Time-Series Forecasting",
+   "reason": "深層多変量時系列予測モデルの前処理・エンコーディング・アーキテクチャ等の構成要素を大規模に分解評価するベンチマーク研究であり、LLM推論・サービングの効率化とは無関係。",
+   "source_url": "https://arxiv.org/abs/2605.26562",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:15:00+09:00",
+   "last_checked_at": "2026-12-04T13:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 377
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2605.28160",
+   "identity_tokens": [
+    "arXiv:2605.28160",
+    "https://arxiv.org/abs/2605.28160"
+   ],
+   "title": "Look on Demand: A Cognitive Scheduling Framework for Visual Evidence Acquisition in Multimodal Reasoning",
+   "reason": "視覚証拠の取得タイミングを言語モデルが制御するスケジューリング枠組みだが、評価は推論精度中心で効率化の定量的な貢献は不明瞭。",
+   "source_url": "https://arxiv.org/abs/2605.28160",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:15:00+09:00",
+   "last_checked_at": "2026-12-04T13:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 378
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.30838",
+   "identity_tokens": [
+    "arXiv:2605.30838",
+    "https://arxiv.org/abs/2605.30838"
+   ],
+   "title": "COMPASS: Cognitive MCTS-Guided Process Alignment for Safe Search Agents",
+   "reason": "検索エージェントの安全性アライメントのためのMCTS誘導学習枠組みであり、推論効率化ではない。",
+   "source_url": "https://arxiv.org/abs/2605.30838",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:15:00+09:00",
+   "last_checked_at": "2026-12-04T13:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 379
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2606.00017",
+   "identity_tokens": [
+    "arXiv:2606.00017",
+    "https://arxiv.org/abs/2606.00017"
+   ],
+   "title": "MindGames Arena Generalization Track: In2AI Solution with Delayed Per-Step Reward Attribution",
+   "reason": "vLLMのcontinuous batchingによる非同期ロールアウト生成を用いるが、主貢献はマルチエージェントRLの報酬帰属という学習側の設計。",
+   "source_url": "https://arxiv.org/abs/2606.00017",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:15:00+09:00",
+   "last_checked_at": "2026-12-04T13:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 380
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.00811",
+   "identity_tokens": [
+    "arXiv:2606.00811",
+    "https://arxiv.org/abs/2606.00811"
+   ],
+   "title": "Certificates without Electrons? Theory and Evidence on Impacts from AI-Driven Power Demand",
+   "reason": "AI需要が電力市場や再生可能エネルギー証書に与える影響の経済学分析であり、推論システムとは無関係。",
+   "source_url": "https://arxiv.org/abs/2606.00811",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:15:00+09:00",
+   "last_checked_at": "2026-12-04T13:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 381
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2606.01126",
+   "identity_tokens": [
+    "arXiv:2606.01126",
+    "https://arxiv.org/abs/2606.01126"
+   ],
+   "title": "STARFISH: faST Accuracy Recovery in pruned networks From Internal State Healing",
+   "reason": "枝刈りによる推論高速化を前提に、少量キャリブレーションで内部表現を揃えて精度を回復する手法で、圧縮推論を支えるが手法自体は精度回復の最適化。",
+   "source_url": "https://arxiv.org/abs/2606.01126",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:15:00+09:00",
+   "last_checked_at": "2026-12-04T13:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 382
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.02958",
+   "identity_tokens": [
+    "arXiv:2606.02958",
+    "https://arxiv.org/abs/2606.02958"
+   ],
+   "title": "Echelon: Auditable Aggregate-Only Language-Model Adaptation Across Privacy Boundaries",
+   "reason": "プライバシー境界を越えない言語モデルの分散・連合学習アーキテクチャであり、対象は学習であって推論ではない。",
+   "source_url": "https://arxiv.org/abs/2606.02958",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:15:00+09:00",
+   "last_checked_at": "2026-12-04T13:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 383
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.03800",
+   "identity_tokens": [
+    "arXiv:2606.03800",
+    "https://arxiv.org/abs/2606.03800"
+   ],
+   "title": "Trading Human Curation for Synthetic Augmentation in RLVR",
+   "reason": "RLVR向け学習タスクの合成拡張と人間キュレーションの代替可能性の研究であり、学習データ供給の話。",
+   "source_url": "https://arxiv.org/abs/2606.03800",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:15:00+09:00",
+   "last_checked_at": "2026-12-04T13:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 384
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.05800",
+   "identity_tokens": [
+    "arXiv:2606.05800",
+    "https://arxiv.org/abs/2606.05800"
+   ],
+   "title": "SALT: When More Rollouts Don't Help in Group-Based Policy Optimization and How to Make Them Matter",
+   "reason": "GRPO系ポリシー最適化でロールアウト増加時の勾配打ち消しを抑える学習アルゴリズムの改良。",
+   "source_url": "https://arxiv.org/abs/2606.05800",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:15:00+09:00",
+   "last_checked_at": "2026-12-04T13:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 385
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2606.07383",
+   "identity_tokens": [
+    "arXiv:2606.07383",
+    "https://arxiv.org/abs/2606.07383"
+   ],
+   "title": "RhinoVLA Technical Report",
+   "reason": "エッジSoC向けに視覚・文脈トークン削減、ハードウェア意識コンパイル、混合精度実行、視覚エンコード並列化でVLAモデルのリアルタイム配備を最適化しており、オンデバイス推論への直接貢献がある。",
+   "source_url": "https://arxiv.org/abs/2606.07383",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:15:00+09:00",
+   "last_checked_at": "2026-12-04T13:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 386
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2606.09399",
+   "identity_tokens": [
+    "arXiv:2606.09399",
+    "https://arxiv.org/abs/2606.09399"
+   ],
+   "title": "RunAgent SuperBrowser: A Theory of Autonomous Web Navigation Grounded in Human Browsing Behaviour",
+   "reason": "自律Webナビゲーションエージェントの文脈保持・破棄や非同期プリフェッチを含む設計だが、主目的はエージェントの閲覧能力であり推論効率の貢献は薄い。",
+   "source_url": "https://arxiv.org/abs/2606.09399",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:15:00+09:00",
+   "last_checked_at": "2026-12-04T13:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 388
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.12419",
+   "identity_tokens": [
+    "arXiv:2606.12419",
+    "https://arxiv.org/abs/2606.12419"
+   ],
+   "title": "GeoDial: A Multimodal Conversational Tutoring Dataset for Geometry Problem-Solving with Visual Tutor Turns",
+   "reason": "幾何教育のためのマルチモーダル対話データセットの構築と評価であり、推論システムとは無関係。",
+   "source_url": "https://arxiv.org/abs/2606.12419",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:15:00+09:00",
+   "last_checked_at": "2026-12-04T13:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 389
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.17615",
+   "identity_tokens": [
+    "arXiv:2606.17615",
+    "https://arxiv.org/abs/2606.17615"
+   ],
+   "title": "SkillMoV: Mixture-of-View Routing with Prototype-Conditioned Gating for Unified Multi-View Proficiency Estimation",
+   "reason": "多視点ビデオからの技能習熟度推定への応用で、MoEは視点ルーティングへの転用にすぎずLLM推論とは無関係。",
+   "source_url": "https://arxiv.org/abs/2606.17615",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:15:00+09:00",
+   "last_checked_at": "2026-12-04T13:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 390
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.18599",
+   "identity_tokens": [
+    "arXiv:2606.18599",
+    "https://arxiv.org/abs/2606.18599"
+   ],
+   "title": "MIDS: Detecting Stealthy Masquerade and Tampering Attacks on CAN Bus via Bidirectional Mamba",
+   "reason": "車載CANバスへのなりすまし攻撃検知というセキュリティ応用であり、推論システムの対象外。",
+   "source_url": "https://arxiv.org/abs/2606.18599",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:15:00+09:00",
+   "last_checked_at": "2026-12-04T13:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 391
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.20880",
+   "identity_tokens": [
+    "arXiv:2606.20880",
+    "https://arxiv.org/abs/2606.20880"
+   ],
+   "title": "Adversarial observations in probabilistic State-Space Models for robust Reinforcement Learning",
+   "reason": "確率的状態空間モデルへの敵対的観測と強化学習の頑健性分析であり、LLM推論ではない。",
+   "source_url": "https://arxiv.org/abs/2606.20880",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:15:00+09:00",
+   "last_checked_at": "2026-12-04T13:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 392
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.21930",
+   "identity_tokens": [
+    "arXiv:2606.21930",
+    "https://arxiv.org/abs/2606.21930"
+   ],
+   "title": "MindTailor: Personalized Emotional Support via Post History-Grounded Case Formulation and Collaborative Refinement",
+   "reason": "ソーシャルメディアの投稿履歴からケースフォーミュレーションを構築して個別化された情緒的支援応答を生成するメンタルヘルス応用であり、推論システムへの技術的貢献はない。",
+   "source_url": "https://arxiv.org/abs/2606.21930",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:15:00+09:00",
+   "last_checked_at": "2026-12-04T13:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 393
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.23064",
+   "identity_tokens": [
+    "arXiv:2606.23064",
+    "https://arxiv.org/abs/2606.23064"
+   ],
+   "title": "STAR-VAE: Structured Topology-Aware Regularization for Audio Reconstruction and Generation",
+   "reason": "ニューラル音声生成向け連続VAEトークナイザの潜在空間形状を成長ベース制約で整える学習戦略であり、対象は音声モデルの表現学習でLLM推論の効率化ではない。",
+   "source_url": "https://arxiv.org/abs/2606.23064",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:15:00+09:00",
+   "last_checked_at": "2026-12-04T13:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 394
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.24259",
+   "identity_tokens": [
+    "arXiv:2606.24259",
+    "https://arxiv.org/abs/2606.24259"
+   ],
+   "title": "SURGELLM: Rethinking Multi-Task Evaluation through Task-Aware Feature Gating with Class-Balanced Normalization",
+   "reason": "微調整済みエンコーダの多タスクNLP評価と特徴ゲーティングの研究であり、推論効率化ではない。",
+   "source_url": "https://arxiv.org/abs/2606.24259",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:15:00+09:00",
+   "last_checked_at": "2026-12-04T13:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 395
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.25757",
+   "identity_tokens": [
+    "arXiv:2606.25757",
+    "https://arxiv.org/abs/2606.25757"
+   ],
+   "title": "OPERA: Aligning Open-Ended Reasoning via Objective Perplexity-based Reinforcement Learning",
+   "reason": "perplexity由来の内在報酬によるオープンエンド推論のRLアライメントであり、学習手法。",
+   "source_url": "https://arxiv.org/abs/2606.25757",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:15:00+09:00",
+   "last_checked_at": "2026-12-04T13:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 396
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.28413",
+   "identity_tokens": [
+    "arXiv:2606.28413",
+    "https://arxiv.org/abs/2606.28413"
+   ],
+   "title": "On the Necessity of a Liquid Substrate for Mesh Intelligence",
+   "reason": "メッシュ型エージェントの潜在状態推定基盤に関する理論的必要条件の証明で、LLM推論システムへの具体的貢献はない。",
+   "source_url": "https://arxiv.org/abs/2606.28413",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:15:00+09:00",
+   "last_checked_at": "2026-12-04T13:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 397
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2606.31031",
+   "identity_tokens": [
+    "arXiv:2606.31031",
+    "https://arxiv.org/abs/2606.31031"
+   ],
+   "title": "GenPage: Towards End-to-End Generative Homepage Construction at Netflix",
+   "reason": "Netflixホームページ生成の本番適用でサービング遅延20%削減を含む効率化にも触れるが、主貢献は推薦スタックの生成モデルへの置換。",
+   "source_url": "https://arxiv.org/abs/2606.31031",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:15:00+09:00",
+   "last_checked_at": "2026-12-04T13:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 398
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.02966",
+   "identity_tokens": [
+    "arXiv:2607.02966",
+    "https://arxiv.org/abs/2607.02966"
+   ],
+   "title": "Distill Where the Student Goes: Teacher-Regularized RL for English-Evidence Cross-Lingual RAG",
+   "reason": "英語証拠の多言語RAG向け教師正則化RLという事後学習レシピであり、推論システムの貢献ではない。",
+   "source_url": "https://arxiv.org/abs/2607.02966",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:15:00+09:00",
+   "last_checked_at": "2026-12-04T13:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 399
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.04577",
+   "identity_tokens": [
+    "arXiv:2607.04577",
+    "https://arxiv.org/abs/2607.04577"
+   ],
+   "title": "Beyond the Need for Speed: Energy-Aware Code Generation via Simulation-Guided Reinforcement Learning",
+   "reason": "エネルギー効率の良いコード生成のためのシミュレーション誘導RL学習であり、推論高速化ではない。",
+   "source_url": "https://arxiv.org/abs/2607.04577",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:15:00+09:00",
+   "last_checked_at": "2026-12-04T13:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 400
+  }
+ ]
+}
