@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261204-w09-r01::chunk-0001-of-0002",
+  "reference_main_sha": "8a8045077ad077367814cad269ae31534e88e378",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/CLOUD72782.2026.00040",
+      "identity_tokens": [
+        "DOI:10.1109/CLOUD72782.2026.00040",
+        "https://doi.org/10.1109/CLOUD72782.2026.00040"
+      ],
+      "title": "Energy Efficiency and Fairness of Local Large Language Models in Data Stream Processing",
+      "reason": "データストリーム処理へのLLM適用可能性を、クレジットカード不正検出のユースケースで従来型機械学習と比較し、エネルギー消費・公平性・幻覚率を実測した評価研究である。LLMのエネルギー消費が大きいという計測結果は示されるが、推論システム自体の効率化機構やサービング技術への貢献はなく、応用分野での能力・特性評価にとどまるため対象外とした。",
+      "source_url": "https://doi.org/10.1109/CLOUD72782.2026.00040",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:45:00+09:00",
+      "last_checked_at": "2026-12-04T13:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 31
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2610.34782",
+      "identity_tokens": [
+        "arXiv:2610.34782",
+        "https://arxiv.org/abs/2610.34782"
+      ],
+      "title": "ToDoPro: Faster and Better Reference-Based Generation: Early Token Reduction via Downsampled Self-Probing",
+      "reason": "参照画像生成のDiffusion Transformerにおいて、参照画像トークンの爆発が二次計算量とピークVRAMを増大させる問題に対し、低解像度参照で数ステップのデノイジングを行いモデル自身でトークン重要度を探るToDoProを提案している。重要度に応じてトークンを破棄・低解像度置換・保持する階層的削減を本処理前に適用し、推論高速化とピークメモリ削減を実測で示す、生成推論のトークン削減による直接的な効率化貢献である。",
+      "source_url": "https://arxiv.org/abs/2610.34782",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:45:00+09:00",
+      "last_checked_at": "2026-12-04T13:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 235
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.35690",
+      "identity_tokens": [
+        "arXiv:2610.35690",
+        "https://arxiv.org/abs/2610.35690"
+      ],
+      "title": "EvoRouter: Cost-Efficient Multi-Agent Routing via Insight-Guided On-Policy Distillation",
+      "reason": "マルチエージェントシステムのサービングにおけるモデル・協調形態・エージェント数等の構成選択を、洞察ガイド付きオンポリシー蒸留とコスト意識型強化学習で学習するルーティング枠組みであり、推論計算コスト50.95%削減を報告している。ただし貢献の中心はルータ方策の学習手法であり、推論システムの機構そのものへの技術的貢献は間接的であるためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2610.35690",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:45:00+09:00",
+      "last_checked_at": "2026-12-04T13:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 236
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.36384",
+      "identity_tokens": [
+        "arXiv:2610.36384",
+        "https://arxiv.org/abs/2610.36384"
+      ],
+      "title": "SOMA: A Benchmark for Fine-Grained Egocentric Behavior and Body-Motion Understanding",
+      "reason": "一人称視点ビデオにおける身体の構成・運動ダイナミクス・時間推論を問うMLLM向けベンチマークSOMAの提案と、37モデルの能力評価である。推論効率やサービング機構に関する内容はなく、モデル能力の評価のみを扱うため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2610.36384",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:45:00+09:00",
+      "last_checked_at": "2026-12-04T13:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 237
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.36589",
+      "identity_tokens": [
+        "arXiv:2610.36589",
+        "https://arxiv.org/abs/2610.36589"
+      ],
+      "title": "InfraDev: Can Coding Agents Develop AI Infrastructure, and How Can We Tell?",
+      "reason": "Megatron-LMやvLLM等のAIインフラへの実PRを再実装させるコーディングエージェント向けベンチマークInfraDevの提案である。題材に推論基盤リポジトリを含むものの、貢献はエージェントの開発能力を測る評価設計と採点手法であり、推論システム自体の技術的貢献ではないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2610.36589",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:45:00+09:00",
+      "last_checked_at": "2026-12-04T13:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 238
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.37609",
+      "identity_tokens": [
+        "arXiv:2610.37609",
+        "https://arxiv.org/abs/2610.37609"
+      ],
+      "title": "EnvSched: Environment-Aware Scheduling for Rollout-Efficient Agent Reinforcement Learning",
+      "reason": "言語エージェントの強化学習において、環境―タスク対をグラフとしてモデル化し、ロールアウト履歴からスケジューリング価値を学習する環境認識スケジューラEnvSchedを提案している。ロールアウト生成の効率化という推論隣接の要素はあるが、最終目的はRL学習のデータ効率であり推論サービングの効率化ではないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2610.37609",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:45:00+09:00",
+      "last_checked_at": "2026-12-04T13:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 239
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.38678",
+      "identity_tokens": [
+        "arXiv:2610.38678",
+        "https://arxiv.org/abs/2610.38678"
+      ],
+      "title": "AskStream: When and What to Ask Proactively under Uncertainty in Streaming Video Understanding",
+      "reason": "ストリーミングビデオ理解において不確実性がある場合にモデルが能動的に質問する行為を扱うベンチマークAskStreamの提案と評価である。対話パラダイムとモデル能力の評価が中心で、推論システムの効率化機構への貢献はないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2610.38678",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:45:00+09:00",
+      "last_checked_at": "2026-12-04T13:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 240
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.41143",
+      "identity_tokens": [
+        "arXiv:2610.41143",
+        "https://arxiv.org/abs/2610.41143"
+      ],
+      "title": "TalentRL: Strategy-Guided Reinforcement Learning for Hierarchical Skill Routing",
+      "reason": "LLMエージェントのスキル再利用において、上位戦略（タレント）と個別スキルを階層化し、強化学習でルーティングを学習するTalentRLの提案である。対象はエージェントの手続き記憶の選択という能力面の設計であり、推論コストやサービング効率を扱うものではないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2610.41143",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:45:00+09:00",
+      "last_checked_at": "2026-12-04T13:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 241
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.00756",
+      "identity_tokens": [
+        "arXiv:2611.00756",
+        "https://arxiv.org/abs/2611.00756"
+      ],
+      "title": "SceneBound: How Much Should a Streaming 3D Reconstruction Model Remember?",
+      "reason": "ストリーミング3D再構成モデルが過去フレームを再帰状態やKVキャッシュに保持する際の書き込み規則として、カメラポーズの被覆に基づく学習不要なキーフレーム選択SceneBoundを提案し、状態量の増大を抑える理論的 bound を示している。メモリ保持量の制御という点でKVキャッシュ管理に関連するが、対象は3D再構成モデルでありLLM推論への適用や効果は示されていないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2611.00756",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:45:00+09:00",
+      "last_checked_at": "2026-12-04T13:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 242
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.01740",
+      "identity_tokens": [
+        "arXiv:2611.01740",
+        "https://arxiv.org/abs/2611.01740"
+      ],
+      "title": "How Does Chain-of-Thought Supervision Teach Models to Reason? A Theoretical Analysis",
+      "reason": "CoT教師あり学習が推論能力をどう教えるかを、勾配降下軌跡で学習する文脈内重み予測モデルを用いて高次元漸近解析で理論的に調べた研究である。学習時の教師量と推論時の失敗モードの関係を扱う学習理論であり、推論システムの効率化への貢献はないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2611.01740",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:45:00+09:00",
+      "last_checked_at": "2026-12-04T13:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 243
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.02956",
+      "identity_tokens": [
+        "arXiv:2611.02956",
+        "https://arxiv.org/abs/2611.02956"
+      ],
+      "title": "Specification-Aware Predictive Uncertainty Decomposition",
+      "reason": "入力仕様の不完全さを明示的に扱い、予測不確実性を仕様不確実性・残余偶然性・認識論的不確実性へ分解する確率的枠組みの理論的提案である。LLMの入力明確化を動機とするものの、内容は不確実性の定式化とリスク分解であり、推論効率やシステム機構とは無関係なため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2611.02956",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:45:00+09:00",
+      "last_checked_at": "2026-12-04T13:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 244
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.05129",
+      "identity_tokens": [
+        "arXiv:2611.05129",
+        "https://arxiv.org/abs/2611.05129"
+      ],
+      "title": "WayTrace: A Map-to-Language-to-Trace Hierarchy for Embodied Urban Navigation",
+      "reason": "ウェブ地図の経路案内を言語コマンドへ変換しオンボードの軌跡予測と強化学習方策でロボットを誘導する階層型都市ナビゲーションシステムWayTraceの提案である。身体性ナビゲーションという応用が主目的であり、LLM推論システムへの技術的貢献はないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2611.05129",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:45:00+09:00",
+      "last_checked_at": "2026-12-04T13:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 245
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.07595",
+      "identity_tokens": [
+        "arXiv:2611.07595",
+        "https://arxiv.org/abs/2611.07595"
+      ],
+      "title": "Evolver: Turning Agent Exploration into Evolving Capabilities",
+      "reason": "エージェントの探索経験を構造化されたGene資産として蓄積・検索・進化させ基盤モデルを更新せずに能力を高めるEvolverの提案で、タスク実行時のトークン消費削減も副次的に報告している。しかし主目的はエージェント能力の向上であり、トークン削減の機構的な分析や推論システムへの直接貢献は薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2611.07595",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:45:00+09:00",
+      "last_checked_at": "2026-12-04T13:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 246
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.09847",
+      "identity_tokens": [
+        "arXiv:2611.09847",
+        "https://arxiv.org/abs/2611.09847"
+      ],
+      "title": "Computer-Use Agents Are Embodied Generalists",
+      "reason": "物理環境を画面描画するソフトウェアを介してコンピュータ利用エージェントに身体タスクを行わせるという主張と、ECCVワークショップ競技での実証である。エージェントの汎化能力に関する研究であり、推論効率化やサービング機構への貢献はないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2611.09847",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:45:00+09:00",
+      "last_checked_at": "2026-12-04T13:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 247
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.12311",
+      "identity_tokens": [
+        "arXiv:2611.12311",
+        "https://arxiv.org/abs/2611.12311"
+      ],
+      "title": "MNN-Pocket-0.3B Technical Report",
+      "reason": "オンデバイス配備向け300Mパラメータ言語モデルMNN-Pocket-0.3Bの技術報告で、INT4で173MBのフットプリント、iPad Pro M5上で最大466 tokens/sのデコードスループットを実現している。ハードウェアを意識したアーキテクチャ選定、語彙プルーニング、量子化対応学習に加え、MNN推論エンジン側のハードウェア固有最適化による高速・省メモリ推論と長文脈処理が具体的に示されており、オンデバイス推論への直接的な貢献である。",
+      "source_url": "https://arxiv.org/abs/2611.12311",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:45:00+09:00",
+      "last_checked_at": "2026-12-04T13:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 248
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/LGRS.2025.3541895",
+      "identity_tokens": [
+        "DOI:10.1109/LGRS.2025.3541895",
+        "https://doi.org/10.1109/LGRS.2025.3541895"
+      ],
+      "title": "MBSSNet: A Mamba-Based Joint Semantic Segmentation Network for Optical and SAR Images",
+      "reason": "光学画像とSAR画像の統合セマンティックセグメンテーション向けに、2D選択的スキャンを用いたMambaベースネットワークMBSSNetを提案するリモートセンシング応用の研究である。線形計算量の特徴抽出は扱うが、対象は土地利用分類の精度向上でありLLM推論システムとは無関係なため対象外とした。",
+      "source_url": "https://doi.org/10.1109/LGRS.2025.3541895",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:45:00+09:00",
+      "last_checked_at": "2026-12-04T13:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 251
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2311.11482",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2311.11482",
+        "https://doi.org/10.48550/arXiv.2311.11482"
+      ],
+      "title": "Meta Prompting for AGI Systems",
+      "reason": "タスクの形式構造を強調するプロンプティング枠組みMeta Promptingを圏論で定式化し、再帰的拡張や数学問題での精度を報告する研究である。プロンプト設計によるモデル能力の活用が主題であり、推論コストの削減やサービング機構への貢献は示されていないため対象外とした。",
+      "source_url": "https://doi.org/10.48550/arXiv.2311.11482",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:45:00+09:00",
+      "last_checked_at": "2026-12-04T13:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 252
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2304.01005",
+      "identity_tokens": [
+        "arXiv:2304.01005",
+        "https://arxiv.org/abs/2304.01005"
+      ],
+      "title": "Federated Learning Based Multilingual Emoji Prediction In Clean and Attack Scenarios",
+      "reason": "クリーンデータおよびラベル反転攻撃下での多言語絵文字予測を連合学習で行う手法の研究である。分散学習とNLP応用タスクの組み合わせであり、推論システムの効率化を目的とするものではないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2304.01005",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:45:00+09:00",
+      "last_checked_at": "2026-12-04T13:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 253
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2407.09553",
+      "identity_tokens": [
+        "arXiv:2407.09553",
+        "https://arxiv.org/abs/2407.09553"
+      ],
+      "title": "DPEC: Dual-Path Error Compensation Method for Enhanced Low-Light Image Clarity",
+      "reason": "低照度画像強調のための二経路誤差補償手法DPECを提案し、ノイズ増幅や色歪みを抑えつつ明るさと質感を復元する画像処理研究である。画像強調という応用タスクが目的であり、推論システムへの貢献はないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2407.09553",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:45:00+09:00",
+      "last_checked_at": "2026-12-04T13:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 254
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2412.09202",
+      "identity_tokens": [
+        "arXiv:2412.09202",
+        "https://arxiv.org/abs/2412.09202"
+      ],
+      "title": "Temporal Action Localization with Cross Layer Task Decoupling and Refinement",
+      "reason": "特徴ピラミッドの層間情報を用いて分類と局在化を分離・洗練する時間的行動局在化手法CLTDRの提案である。ビデオ理解タスクの精度向上が目的であり、LLM推論やサービングとは無関係なため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2412.09202",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:45:00+09:00",
+      "last_checked_at": "2026-12-04T13:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 255
+    }
+  ],
+  "parent_run_key": "muse-20261204-w09-r01",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 27
+}

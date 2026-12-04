@@ -1,0 +1,126 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261204-w09-r01::chunk-0002-of-0002",
+  "reference_main_sha": "8a8045077ad077367814cad269ae31534e88e378",
+  "record_count": 7,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.17101",
+      "identity_tokens": [
+        "arXiv:2505.17101",
+        "https://arxiv.org/abs/2505.17101"
+      ],
+      "title": "A quantitative analysis of semantic information in deep representations of text and images",
+      "reason": "異なるモデルの内部表現間に意味情報がどう分布するかをInformation Imbalanceという指標で定量分析した研究で、DeepSeek-V3やLlama3-8bの層別・言語別の表現予測可能性を調べている。表現の解釈可能性に関する分析であり、推論効率化の機構は提案されていないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2505.17101",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:45:00+09:00",
+      "last_checked_at": "2026-12-04T13:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 257
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.21406",
+      "identity_tokens": [
+        "arXiv:2506.21406",
+        "https://arxiv.org/abs/2506.21406"
+      ],
+      "title": "Flowcut Switching: High-Performance Adaptive Routing With In-Order Delivery Guarantees",
+      "reason": "スーパーコンピュータのネットワークにおいて、同一フローのパケットを複数経路へ適応的に流しても到着順序を保証するflowcut switchingというルーティングアルゴリズムの提案である。対象はHPC相互接続網とTCP/RoCE等の転送であり、LLM推論の分散実行やスケジューリングとは結びついていないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2506.21406",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:45:00+09:00",
+      "last_checked_at": "2026-12-04T13:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 258
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.23122",
+      "identity_tokens": [
+        "arXiv:2509.23122",
+        "https://arxiv.org/abs/2509.23122"
+      ],
+      "title": "Stochastic Interpolants via Conditional Dependent Coupling",
+      "reason": "確率的補間子の形式化のもとで条件付き依存結合を用いる多段階生成フレームワークを提案し、VAEベースやピクセル空間生成の計算と忠実度のトレードオフを学習面から扱う研究である。生成モデルの学習・分布学習の枠組みが中心で、推論時の効率化機構は具体的に示されていないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2509.23122",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:45:00+09:00",
+      "last_checked_at": "2026-12-04T13:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 259
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.05562",
+      "identity_tokens": [
+        "arXiv:2511.05562",
+        "https://arxiv.org/abs/2511.05562"
+      ],
+      "title": "Effective Test-Time Scaling of Discrete Diffusion through Iterative Refinement",
+      "reason": "離散拡散モデルに対するテスト時スケーリング手法として、報酬ガイド付きのノイジング・デノイジング遷移で中間状態をその場で洗練するIterRefを提案し、低計算予算での生成品質向上を報告している。推論時計算の使い方に触れるものの、目的は報酬への整合という生成品質であり、スループットやメモリ等の推論効率指標への貢献は示されていないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2511.05562",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:45:00+09:00",
+      "last_checked_at": "2026-12-04T13:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 260
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2511.18262",
+      "identity_tokens": [
+        "arXiv:2511.18262",
+        "https://arxiv.org/abs/2511.18262"
+      ],
+      "title": "MammothModa2: A Unified AR-Diffusion Framework for Multimodal Understanding and Generation",
+      "reason": "自己回帰の意味計画と拡散デコーダによる画像合成を単一枠組みで統合するマルチモーダルモデルMammothModa2のアーキテクチャと学習手法の提案である。パラメータ・データ効率への言及はあるが、生成・理解の能力と品質が主目的であり推論時の効率化機構は示されていないため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2511.18262",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:45:00+09:00",
+      "last_checked_at": "2026-12-04T13:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 261
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.24243",
+      "identity_tokens": [
+        "arXiv:2512.24243",
+        "https://arxiv.org/abs/2512.24243"
+      ],
+      "title": "MambaSeg: Harnessing Mamba for Accurate and Efficient Image-Event Semantic Segmentation",
+      "reason": "RGB画像とイベントストリームを並列Mambaエンコーダで融合する画像―イベントセマンティックセグメンテーション手法MambaSegの提案である。自動運転やロボティクス向けの知覚タスクの精度と効率を扱うもので、LLM推論システムとは無関係なため対象外とした。",
+      "source_url": "https://arxiv.org/abs/2512.24243",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:45:00+09:00",
+      "last_checked_at": "2026-12-04T13:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 262
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/s11704-024-40300-5",
+      "identity_tokens": [
+        "DOI:10.1007/s11704-024-40300-5",
+        "https://doi.org/10.1007/s11704-024-40300-5"
+      ],
+      "title": "A survey and benchmark evaluation for neural-network-based lossless universal compressors toward multi-source data",
+      "reason": "ニューラルネットワークベースの可逆なユニバーサルデータ圧縮手法について、分類・19指標の統一評価・17手法のベンチマークを行うサーベイである。扱う圧縮はテキストや画像等のデータそのものの蓄積・伝送向けであり、LLM推論のためのモデル圧縮や量子化とは対象が異なるため対象外とした。",
+      "source_url": "https://doi.org/10.1007/s11704-024-40300-5",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T13:45:00+09:00",
+      "last_checked_at": "2026-12-04T13:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 263
+    }
+  ],
+  "parent_run_key": "muse-20261204-w09-r01",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 27
+}
