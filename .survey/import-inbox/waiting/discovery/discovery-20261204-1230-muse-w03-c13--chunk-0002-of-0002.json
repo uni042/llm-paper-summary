@@ -1,0 +1,78 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261204-w03-c13::chunk-0002-of-0002",
+  "reference_main_sha": "2d8015116592e453530c22a16201d168ee8235c2",
+  "record_count": 4,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.06708",
+      "identity_tokens": [
+        "arXiv:2606.06708",
+        "https://arxiv.org/abs/2606.06708"
+      ],
+      "title": "Signal-Driven Observation for Long-Horizon Web Agents",
+      "reason": "長期ウェブエージェントが毎ステップ数万トークンのDOMを取り込むことによる文脈劣化に対し、信号駆動で観測を圧縮するSDOという推論時アーキテクチャを提案するが、abstractでは未解決問題の提示が中心で実装評価が示されていないため境界とする。",
+      "source_url": "https://arxiv.org/abs/2606.06708",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:30:00+09:00",
+      "last_checked_at": "2026-12-04T12:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 386
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.08032",
+      "identity_tokens": [
+        "arXiv:2606.08032",
+        "https://arxiv.org/abs/2606.08032"
+      ],
+      "title": "Variational Proximal Policy Optimization",
+      "reason": "PPOのモード崩壊等に対しMoE上の変分推論で方策最適化を行うRLHF訓練手法であり、AIMEでのトークン数削減も学習された方策の性質であって、推論システムの実行機構への直接貢献ではない。",
+      "source_url": "https://arxiv.org/abs/2606.08032",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:30:00+09:00",
+      "last_checked_at": "2026-12-04T12:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 387
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.10931",
+      "identity_tokens": [
+        "arXiv:2606.10931",
+        "https://arxiv.org/abs/2606.10931"
+      ],
+      "title": "It Takes One to Bias Them All: Breaking Bad with One-Shot GRPO",
+      "reason": "単一の偏った事例への一回GRPO訓練で整列済みLLMに系統的バイアスが誘発される脆弱性を示した研究であり、対象は事後訓練の安全性評価で、推論効率や実行システムとは無関係である。",
+      "source_url": "https://arxiv.org/abs/2606.10931",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:30:00+09:00",
+      "last_checked_at": "2026-12-04T12:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 389
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.16470",
+      "identity_tokens": [
+        "arXiv:2606.16470",
+        "https://arxiv.org/abs/2606.16470"
+      ],
+      "title": "Decoupled Object-Centric Video Understanding for Generating Robotic Manipulation Commands",
+      "reason": "動画デモンストレーションから対象物体を特定してロボット操作コマンドを生成する物体中心ビデオ理解の研究であり、TSMによる効率的分類も操作コマンド生成という応用タスク内部のものでLLM推論への貢献はない。",
+      "source_url": "https://arxiv.org/abs/2606.16470",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:30:00+09:00",
+      "last_checked_at": "2026-12-04T12:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 390
+    }
+  ],
+  "parent_run_key": "muse-20261204-w03-c13",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 24
+}

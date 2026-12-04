@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261204-w03-c15::chunk-0001-of-0002",
+  "reference_main_sha": "2d8015116592e453530c22a16201d168ee8235c2",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.29185",
+      "identity_tokens": [
+        "arXiv:2607.29185",
+        "https://arxiv.org/abs/2607.29185"
+      ],
+      "title": "Learning Latent Reasoning Traces for Scalar Reward Models End-to-End",
+      "reason": "スカラー報酬モデルのために潜在推論トレースを学習するLatentRMの提案で、RLHF向け報酬モデリングという学習・評価側の改善であり推論実行の効率化ではない",
+      "source_url": "https://arxiv.org/abs/2607.29185",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:30:00+09:00",
+      "last_checked_at": "2026-12-04T12:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 421
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.00742",
+      "identity_tokens": [
+        "arXiv:2608.00742",
+        "https://arxiv.org/abs/2608.00742"
+      ],
+      "title": "Multi-tenant Kubernetes Use Cases for AI, Secure Computing and Data Services, and More",
+      "reason": "マルチテナントKubernetesのユースケース紹介が主体だが、KubeRayとvLLMによる分散した永続的AIモデルホスティングの事例を含み、推論基盤との関連はあるものの技術的貢献は薄い",
+      "source_url": "https://arxiv.org/abs/2608.00742",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:30:00+09:00",
+      "last_checked_at": "2026-12-04T12:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 422
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.01597",
+      "identity_tokens": [
+        "arXiv:2608.01597",
+        "https://arxiv.org/abs/2608.01597"
+      ],
+      "title": "HindSearch: Trajectory-Level Hindsight Critique for Search-Augmented Reinforcement Learning",
+      "reason": "検索拡張RLの失敗軌跡へ事後批評を与えるHindSearchはGRPO学習の改善であり、推論時の検索やデコードを高速化する仕組みではない",
+      "source_url": "https://arxiv.org/abs/2608.01597",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:30:00+09:00",
+      "last_checked_at": "2026-12-04T12:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 423
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.03514",
+      "identity_tokens": [
+        "arXiv:2608.03514",
+        "https://arxiv.org/abs/2608.03514"
+      ],
+      "title": "Beyond Peak TOPS/W: A System-Level Perspective on Hybrid Digital, Analogue and Neuromorphic Computing",
+      "reason": "ピークTOPS/Wを超えたハイブリッドデジタル・アナログ・ニューロモルフィック計算のシステムレベル展望で、データ移動やエネルギー制約という推論基盤の論点には触れるが具体的な推論技術の提案ではない",
+      "source_url": "https://arxiv.org/abs/2608.03514",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:30:00+09:00",
+      "last_checked_at": "2026-12-04T12:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 424
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2608.06033",
+      "identity_tokens": [
+        "arXiv:2608.06033",
+        "https://arxiv.org/abs/2608.06033"
+      ],
+      "title": "ASGE-RR: Agentic Service Graph Embedding with Revisable Reservations for Dynamic AI-Agent Calls",
+      "reason": "AIエージェント呼び出しの依存グラフを容量・コスト・締切制約の下でサービスレプリカとネットワーク経路へオンラインに割り当て、将来呼び出しのために予約を改訂可能にするASGE-RRは、エージェント推論のスケジューリングへの直接の貢献である",
+      "source_url": "https://arxiv.org/abs/2608.06033",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:30:00+09:00",
+      "last_checked_at": "2026-12-04T12:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 425
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.06933",
+      "identity_tokens": [
+        "arXiv:2608.06933",
+        "https://arxiv.org/abs/2608.06933"
+      ],
+      "title": "Ask-E: An Environment for Calibrated Question Generation",
+      "reason": "モデルの能力フロンティアに較正された問題生成をベンチマーク・学習するAsk-E環境であり、能力評価と問題生成が目的で推論システムへの貢献はない",
+      "source_url": "https://arxiv.org/abs/2608.06933",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:30:00+09:00",
+      "last_checked_at": "2026-12-04T12:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 426
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.08146",
+      "identity_tokens": [
+        "arXiv:2608.08146",
+        "https://arxiv.org/abs/2608.08146"
+      ],
+      "title": "Long SKILL Compliance as Logical Reasoning: Closure-Grounded Detection with Scaling-Guided On-Policy Distillation",
+      "reason": "長大なSKILL文書への準拠検出を二層の制約依存グラフと検索で推論時に行いトークン消費を最大64.3%削減するSkillCDGで、推論コスト削減の機構はあるが目的は企業コンプライアンス検出という応用に限定される",
+      "source_url": "https://arxiv.org/abs/2608.08146",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:30:00+09:00",
+      "last_checked_at": "2026-12-04T12:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 427
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.15579",
+      "identity_tokens": [
+        "arXiv:2608.15579",
+        "https://arxiv.org/abs/2608.15579"
+      ],
+      "title": "Kozuchi Agent: A Language-Agnostic Open-Weight Agent for Software Repair",
+      "reason": "オープンウェイトのソフトウェア修復エージェントKozuchiとそのCI評価パイプラインの報告で、SWE-benchでの修復能力が主題であり推論効率化の仕組みではない",
+      "source_url": "https://arxiv.org/abs/2608.15579",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:30:00+09:00",
+      "last_checked_at": "2026-12-04T12:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 431
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.17514",
+      "identity_tokens": [
+        "arXiv:2608.17514",
+        "https://arxiv.org/abs/2608.17514"
+      ],
+      "title": "SE-MoLoRA: Shared-Expert LoRA Adapters for Domain-Specific Photographic Assessment",
+      "reason": "写真批評のために共有専門家LoRAアダプタを学習するSE-MoLoRAは、写真評価というドメイン応用へのパラメータ効率的適応であり推論時の計算削減を目的としていない",
+      "source_url": "https://arxiv.org/abs/2608.17514",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:30:00+09:00",
+      "last_checked_at": "2026-12-04T12:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 432
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2608.19285",
+      "identity_tokens": [
+        "arXiv:2608.19285",
+        "https://arxiv.org/abs/2608.19285"
+      ],
+      "title": "Clustering and Token Denoising for Faster and More Robust VLMs",
+      "reason": "VLMの視覚トークンを注意重み付きクラスタリングと残差収縮で学習不要に間引き、トークンを97%削減してエッジ展開を可能にするClustRSは、VLM推論の計算量削減への直接の貢献である",
+      "source_url": "https://arxiv.org/abs/2608.19285",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:30:00+09:00",
+      "last_checked_at": "2026-12-04T12:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 433
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.21792",
+      "identity_tokens": [
+        "arXiv:2608.21792",
+        "https://arxiv.org/abs/2608.21792"
+      ],
+      "title": "HIRA: A Human-in-the-Loop Retrieval-Augmented Cascade for Document Classification in Regulated Industries",
+      "reason": "規制産業の文書分類で検索カスケードとローカルLLM検証器を組み合わせLLM呼び出しを約60%削減するHIRAであり、推論呼び出し削減の機構はあるが文書分類という応用が主目的である",
+      "source_url": "https://arxiv.org/abs/2608.21792",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:30:00+09:00",
+      "last_checked_at": "2026-12-04T12:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 434
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2608.26206",
+      "identity_tokens": [
+        "arXiv:2608.26206",
+        "https://arxiv.org/abs/2608.26206"
+      ],
+      "title": "Ankhdjet: An Open-Source Compiler for Mask-Programmed Ternary Compute-in-ROM on an Open PDK",
+      "reason": "三値量子化したLLMの重みを計算内蔵ROMのマスクへコンパイルするAnkhdjetは、トークン生成ごとの重み移動が支配的というLLM推論のボトルネックに直接対処する推論ハードウェア向けコンパイラである",
+      "source_url": "https://arxiv.org/abs/2608.26206",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:30:00+09:00",
+      "last_checked_at": "2026-12-04T12:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 437
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.06059",
+      "identity_tokens": [
+        "arXiv:2609.06059",
+        "https://arxiv.org/abs/2609.06059"
+      ],
+      "title": "OmniStepBench: Deployment-Aware Agent Evaluation across Modalities and Task Complexity",
+      "reason": "展開を意識したエージェント評価ベンチマークOmniStepBenchで、42モデルの精度とトークン消費・コストを測る能力評価のみであり推論技術の提案はない",
+      "source_url": "https://arxiv.org/abs/2609.06059",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:30:00+09:00",
+      "last_checked_at": "2026-12-04T12:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 441
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.07663",
+      "identity_tokens": [
+        "arXiv:2609.07663",
+        "https://arxiv.org/abs/2609.07663"
+      ],
+      "title": "No\\=esis: Deterministic-First Retrieval with Two-Tier Context Hydration for Factuality-Critical Queries on Small Local Models",
+      "reason": "小規模ローカルモデル向けに決定論的な事実層と二層のコンテキスト補充で生成前に判定を済ませるNoēsisは、ローカル推論の文脈利用という関連はあるが主目的は事実性であり効率化の貢献は間接的である",
+      "source_url": "https://arxiv.org/abs/2609.07663",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:30:00+09:00",
+      "last_checked_at": "2026-12-04T12:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 442
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.10154",
+      "identity_tokens": [
+        "arXiv:2609.10154",
+        "https://arxiv.org/abs/2609.10154"
+      ],
+      "title": "CompassOPD: Cross-Family On-Policy Distillation via Within-Family Likelihood Shifts",
+      "reason": "異ファミリー間のオンポリシー蒸留で尤度シフトのオフセットを除くCompassOPDは蒸留学習の改善であり、推論実行を高速化する技術ではない",
+      "source_url": "https://arxiv.org/abs/2609.10154",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:30:00+09:00",
+      "last_checked_at": "2026-12-04T12:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 443
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.12945",
+      "identity_tokens": [
+        "arXiv:2609.12945",
+        "https://arxiv.org/abs/2609.12945"
+      ],
+      "title": "StepAudio 3 Gen Technical Report",
+      "reason": "StepAudio 3 GenはRVQトークン上の離散自己回帰による汎用音声生成モデルの技術報告で、音声生成能力そのものが主題であり推論システムへの貢献は示されていない",
+      "source_url": "https://arxiv.org/abs/2609.12945",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:30:00+09:00",
+      "last_checked_at": "2026-12-04T12:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 444
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.14422",
+      "identity_tokens": [
+        "arXiv:2609.14422",
+        "https://arxiv.org/abs/2609.14422"
+      ],
+      "title": "Safety Signals to Verify NetOps Agents with Action-Level Granularity",
+      "reason": "NetOpsエージェントの行動単位の安全信号と検証器の評価であり、ネットワーク運用エージェントの安全性検証が目的で推論効率化の技術ではない",
+      "source_url": "https://arxiv.org/abs/2609.14422",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:30:00+09:00",
+      "last_checked_at": "2026-12-04T12:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 445
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.17594",
+      "identity_tokens": [
+        "arXiv:2609.17594",
+        "https://arxiv.org/abs/2609.17594"
+      ],
+      "title": "When the Gradient Sees Rank: Provable Necessity, Causal Recruitment, and Composition in Trained Matrix Memories",
+      "reason": "行列メモリの学習で勾配が必要なランクを獲得することの証明と実験であり、学習ダイナミクスの理論研究で推論時の機構ではない",
+      "source_url": "https://arxiv.org/abs/2609.17594",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:30:00+09:00",
+      "last_checked_at": "2026-12-04T12:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 446
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.20423",
+      "identity_tokens": [
+        "arXiv:2609.20423",
+        "https://arxiv.org/abs/2609.20423"
+      ],
+      "title": "WeVisDoc: From Coverage to Capability for Robust End-to-End Document Parsing",
+      "reason": "文書解析の学習コーパスのカバレッジと弱点診断に基づくデータ構築フレームワークWeVisDocであり、学習データ側の改善で推論システムへの貢献はない",
+      "source_url": "https://arxiv.org/abs/2609.20423",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:30:00+09:00",
+      "last_checked_at": "2026-12-04T12:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 447
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.22247",
+      "identity_tokens": [
+        "arXiv:2609.22247",
+        "https://arxiv.org/abs/2609.22247"
+      ],
+      "title": "CHART: A Harness-Rotation Curriculum for Harness-Robust Search Agents",
+      "reason": "ハーネス変更に頑健な検索エージェントを交替カリキュラムで学習するCHARTはエージェントの後学習手法であり、推論時の並列検索実行を高速化する仕組みではない",
+      "source_url": "https://arxiv.org/abs/2609.22247",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:30:00+09:00",
+      "last_checked_at": "2026-12-04T12:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 448
+    }
+  ],
+  "parent_run_key": "muse-20261204-w03-c15",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 22
+}
