@@ -1,0 +1,26 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261205-latest-title-screen-b01",
+ "origin": "discovery_latest_search",
+ "reference_main_sha": "8fde320996fe3fb90e45600f4c16868c03ce09a6",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2612.04759",
+   "identity_tokens": [
+    "arXiv:2612.04759"
+   ],
+   "title": "Nostos: Towards Place Permanence in Interactive World Generation",
+   "reason": "タイトル自体が対話型ワールド生成における場所の永続性を扱う研究であることを明示しており、対象はビデオ生成モデルの世界生成応用であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2612.04759",
+   "body_check": "title_screen_only; abstract_not_read; body_not_read",
+   "first_checked_at": "2026-12-05T07:19:45+09:00",
+   "last_checked_at": "2026-12-05T07:19:45+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  }
+ ]
+}
