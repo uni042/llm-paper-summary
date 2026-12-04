@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-71d58b566873c156-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2601.18350",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2601.18350",
+    "identity_tokens": [
+      "arXiv:2601.18350"
+    ],
+    "reason": "2段階微調整後のアダプタマージで潜在的推論トレースが再出現する現象を医療LLMで機構分析し診断と補正を示すが、推論高速化ではなくマージの安全性分析である。",
+    "first_checked_at": "2026-12-04T04:23:19+00:00",
+    "last_checked_at": "2026-12-04T04:23:19+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Adapter Merging Reactivates Latent Reasoning Traces: A Mechanism Analysis"
+  },
+  "processed_at": "2026-12-04T04:23:19+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-71d58b566873",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

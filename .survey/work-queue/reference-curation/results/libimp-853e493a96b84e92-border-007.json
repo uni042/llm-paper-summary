@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-853e493a96b84e92-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:ec8a3baa68d0f7de674edcc83d4ccd182879df6d",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:ec8a3baa68d0f7de674edcc83d4ccd182879df6d",
+    "identity_tokens": [
+      "SemanticScholar:ec8a3baa68d0f7de674edcc83d4ccd182879df6d",
+      "https://www.semanticscholar.org/paper/ec8a3baa68d0f7de674edcc83d4ccd182879df6d"
+    ],
+    "reason": "prefill時の内部活性化を用いてクエリごとに最適なLLMを選択するルータSharedTrunkNetの提案であり、推論コスト削減効果は示されるが、主眼はモデル選択の精度予測でありサービング機構そのものへの貢献は間接的である。",
+    "first_checked_at": "2026-12-03T08:44:00+00:00",
+    "last_checked_at": "2026-12-04T04:23:20+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "LLM Router: Prefill is All You Need"
+  },
+  "processed_at": "2026-12-04T04:23:20+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-853e493a96b8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

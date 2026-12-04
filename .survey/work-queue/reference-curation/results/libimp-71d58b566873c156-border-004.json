@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-71d58b566873c156-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2506.08572",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2506.08572",
+    "identity_tokens": [
+      "arXiv:2506.08572"
+    ],
+    "reason": "推論時アクティベーションで正答を線形分類できる『真実の幾何』がタスク間で直交し転移しないことを示す分析で、推論時の信頼性には関連するが効率化手法の提案はない。",
+    "first_checked_at": "2026-12-04T04:23:19+00:00",
+    "last_checked_at": "2026-12-04T04:23:19+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "The Geometries of Truth Are Orthogonal Across Tasks"
+  },
+  "processed_at": "2026-12-04T04:23:19+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-71d58b566873",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

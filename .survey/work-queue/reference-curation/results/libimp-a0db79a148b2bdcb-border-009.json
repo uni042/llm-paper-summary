@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a0db79a148b2bdcb-border-009",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.11473",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.11473",
+    "identity_tokens": [
+      "arXiv:2604.11473"
+    ],
+    "reason": "予測エントロピーでノードごとに専門家予算を動的配分するMoEルーティングは推論時の計算配分に関連するが、対象がグラフノード分類GNNでありLLM推論への直接の貢献は薄い。",
+    "first_checked_at": "2026-12-04T04:23:20+00:00",
+    "last_checked_at": "2026-12-04T04:23:20+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Learning How Much to Think: Difficulty-Aware Dynamic MoEs for Graph Node Classification"
+  },
+  "processed_at": "2026-12-04T04:23:20+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a0db79a148b2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
