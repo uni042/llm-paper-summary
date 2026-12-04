@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261204-w20-e06::chunk-0001-of-0002",
+  "reference_main_sha": "bd80dd711204876d2bfb6508a2b4c83c36bc27a6",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.20183",
+      "identity_tokens": [
+        "arXiv:2502.20183",
+        "https://arxiv.org/abs/2502.20183"
+      ],
+      "title": "Mixture of Experts-Augmented Deep Unfolding for Activity Detection in IRS-Aided Systems",
+      "reason": "IRS支援のマッシブ機械型通信における活動検出が対象で、深層展開した射影勾配法へ3種の専門家設計を自動選択するMoEを組み合わせチャネル種別不明でも検出性能を上げる無線通信応用のため、LLM推論システムとは無関係。",
+      "source_url": "https://arxiv.org/abs/2502.20183",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:55:00+09:00",
+      "last_checked_at": "2026-12-04T21:55:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 178
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.03213",
+      "identity_tokens": [
+        "arXiv:2503.03213",
+        "https://arxiv.org/abs/2503.03213"
+      ],
+      "title": "Convergence Rates for Softmax Gating Mixture of Experts",
+      "reason": "softmaxゲーティングMoEのパラメータ推定・専門家推定の収束率と強識別可能性を統計理論で解析した学習理論論文で、推論時のサービングや計算機構への貢献は要旨にないため対象外。",
+      "source_url": "https://arxiv.org/abs/2503.03213",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:55:00+09:00",
+      "last_checked_at": "2026-12-04T21:55:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 178
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.06059",
+      "identity_tokens": [
+        "arXiv:2503.06059",
+        "https://arxiv.org/abs/2503.06059"
+      ],
+      "title": "MANDARIN: Mixture-of-Experts Framework for Dynamic Delirium and Coma Prediction in ICU Patients: Development and Validation of an Acute Brain Dysfunction Prediction Model",
+      "reason": "ICU患者のせん妄・昏睡など急性脳機能障害を時系列・静的データから12〜72時間先まで予測する1.5MパラメータMoE医療予測モデルの開発・検証であり、LLM推論とは無関係。",
+      "source_url": "https://arxiv.org/abs/2503.06059",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:55:00+09:00",
+      "last_checked_at": "2026-12-04T21:55:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 179
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/CLEI.2017.8226425",
+      "identity_tokens": [
+        "DOI:10.1109/CLEI.2017.8226425",
+        "https://doi.org/10.1109/CLEI.2017.8226425"
+      ],
+      "title": "A proposal for mixture of experts with entropic regularization",
+      "reason": "ゲートネットワークのエントロピーを正則化する古典的MoE変種を分類問題一般へ提案するもので、対象はパターン認識の学習機構でありLLM推論システムへの貢献は確認できないため対象外。",
+      "source_url": "https://doi.org/10.1109/CLEI.2017.8226425",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:55:00+09:00",
+      "last_checked_at": "2026-12-04T21:55:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 179
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/IJCNN64981.2025.11228795",
+      "identity_tokens": [
+        "DOI:10.1109/IJCNN64981.2025.11228795",
+        "https://doi.org/10.1109/IJCNN64981.2025.11228795"
+      ],
+      "title": "MoEFuse: Degradation-Aware Fusion of Infrared and Visible Images Using Mixture of Experts",
+      "reason": "雨・霧・低照度で劣化した赤外・可視画像の融合が目的で、劣化特性に応じて専門家を選ぶProfessional/Simple MoEによる画像融合応用のため、LLM推論とは無関係。",
+      "source_url": "https://doi.org/10.1109/IJCNN64981.2025.11228795",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:55:00+09:00",
+      "last_checked_at": "2026-12-04T21:55:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 179
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1557/s43577-024-00805-7",
+      "identity_tokens": [
+        "DOI:10.1557/s43577-024-00805-7",
+        "https://doi.org/10.1557/s43577-024-00805-7"
+      ],
+      "title": "Exploring structure–property relationships in sparse data environments using mixture-of-experts models",
+      "reason": "材料科学の疎データ環境で金属ハライドペロブスカイトの弾性定数や無機結晶の硬度・破壊靭性をMoEで予測し構造‐物性マップを作る材料応用のため対象外。",
+      "source_url": "https://doi.org/10.1557/s43577-024-00805-7",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:55:00+09:00",
+      "last_checked_at": "2026-12-04T21:55:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 180
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.20213",
+      "identity_tokens": [
+        "arXiv:2502.20213",
+        "https://arxiv.org/abs/2502.20213"
+      ],
+      "title": "Mixture of Experts for Recognizing Depression from Interview and Reading Tasks",
+      "reason": "面接と朗読の音声からうつ病を認識するタスクで、log-MelスペクトログラムをAlexNetで処理し疎ゲートMoEで融合する医療音声応用のため、LLM推論とは無関係。",
+      "source_url": "https://arxiv.org/abs/2502.20213",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:55:00+09:00",
+      "last_checked_at": "2026-12-04T21:55:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 180
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.13808",
+      "identity_tokens": [
+        "arXiv:2503.13808",
+        "https://arxiv.org/abs/2503.13808"
+      ],
+      "title": "SNAKE: A Sustainable and Multi-functional Traffic Analysis System utilizing Specialized Large-Scale Models with a Mixture of Experts Architecture",
+      "reason": "ネットワークトラフィックの多属性分類と知識拡張を多ゲートMoEとTowerネットワークで行うトラフィック解析システムSNAKEであり、大規模モデルと称してもLLM推論機構の研究ではないため対象外。",
+      "source_url": "https://arxiv.org/abs/2503.13808",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:55:00+09:00",
+      "last_checked_at": "2026-12-04T21:55:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 180
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ACAIT63902.2024.11021904",
+      "identity_tokens": [
+        "DOI:10.1109/ACAIT63902.2024.11021904",
+        "https://doi.org/10.1109/ACAIT63902.2024.11021904"
+      ],
+      "title": "MambaMoE: Mamba with Mixture of Experts for Remaining Useful Life Prediction of Batteries",
+      "reason": "電池の残存有用寿命予測が目的で、Mambaで特徴抽出しMoEで処理するMambaMoEの精度改善を扱う電池応用のため、LLM推論とは無関係。",
+      "source_url": "https://doi.org/10.1109/ACAIT63902.2024.11021904",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:55:00+09:00",
+      "last_checked_at": "2026-12-04T21:55:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 181
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ACCESS.2023.3253128",
+      "identity_tokens": [
+        "DOI:10.1109/ACCESS.2023.3253128",
+        "https://doi.org/10.1109/ACCESS.2023.3253128"
+      ],
+      "title": "Multiple POS Dependency-Aware Mixture of Experts for Frame Identification",
+      "reason": "文中の対象語のフレーム同定というフレーム意味解析タスクへ、品詞依存情報とPropBank役割をMoEで統合する分類モデルのため、LLM推論システムではない。",
+      "source_url": "https://doi.org/10.1109/ACCESS.2023.3253128",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:55:00+09:00",
+      "last_checked_at": "2026-12-04T21:55:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 181
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/AIIoT65859.2025.11105282",
+      "identity_tokens": [
+        "DOI:10.1109/AIIoT65859.2025.11105282",
+        "https://doi.org/10.1109/AIIoT65859.2025.11105282"
+      ],
+      "title": "MoExSOC: A Mixture of Experts Approach for Enhanced Battery State of Charge Estimation",
+      "reason": "電気自動車BMSの充電状態推定へ2つの単純なフィードフォワード専門家を適応したMoExSOCであり、電池管理応用のためLLM推論とは無関係。",
+      "source_url": "https://doi.org/10.1109/AIIoT65859.2025.11105282",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:55:00+09:00",
+      "last_checked_at": "2026-12-04T21:55:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 181
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICCCAS65806.2025.11102749",
+      "identity_tokens": [
+        "DOI:10.1109/ICCCAS65806.2025.11102749",
+        "https://doi.org/10.1109/ICCCAS65806.2025.11102749"
+      ],
+      "title": "Underwater Acoustic Target Recognition Via Dualmodal Mixture-of-Experts Network: a Hierarchical Auditory-Visual Fusion Approach",
+      "reason": "艦船放射雑音の水中音響目標認識を、事前学習済み音響・視覚基盤モデルの二重モーダルMoE融合で行う音響認識応用のため対象外。",
+      "source_url": "https://doi.org/10.1109/ICCCAS65806.2025.11102749",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:55:00+09:00",
+      "last_checked_at": "2026-12-04T21:55:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 182
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3746027.3754699",
+      "identity_tokens": [
+        "DOI:10.1145/3746027.3754699",
+        "https://doi.org/10.1145/3746027.3754699"
+      ],
+      "title": "Query-Focused Multimodal Summarization with Gate-Guided Mixture-of-Experts",
+      "reason": "動画とテキストのクエリ焦点型マルチモーダル要約が目的で、映像・テキスト・共有の3専門家をゲート誘導MoEで編成する要約応用のため、LLM推論機構の研究ではない。",
+      "source_url": "https://doi.org/10.1145/3746027.3754699",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:55:00+09:00",
+      "last_checked_at": "2026-12-04T21:55:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 182
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:4fcc26c520744c20d13dabfb2396b4defaeebcbf",
+      "identity_tokens": [
+        "SemanticScholar:4fcc26c520744c20d13dabfb2396b4defaeebcbf",
+        "https://www.semanticscholar.org/paper/4fcc26c520744c20d13dabfb2396b4defaeebcbf"
+      ],
+      "title": "Globally Consistent Algorithms for Mixture of Experts",
+      "reason": "MoEの専門家パラメータを入出力間のクロスモーメントテンソルで直接推定し大域的一致性を保証する学習アルゴリズムの理論研究（arXiv:1802.07417と同一系統）で、推論サービングへの貢献はないため対象外。",
+      "source_url": "https://www.semanticscholar.org/paper/4fcc26c520744c20d13dabfb2396b4defaeebcbf",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:55:00+09:00",
+      "last_checked_at": "2026-12-04T21:55:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 182
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.11523",
+      "identity_tokens": [
+        "arXiv:2505.11523",
+        "https://arxiv.org/abs/2505.11523"
+      ],
+      "title": "PRIME: Physics-Related Intelligent Mixture of Experts for Transistor Characteristics Prediction",
+      "reason": "回路設計・製造におけるトランジスタ特性の非線形電流応答予測へ、物理知識とゲーティングの動的重み付けを組み合わせたPRIMEを用いる半導体応用のため対象外。",
+      "source_url": "https://arxiv.org/abs/2505.11523",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:55:00+09:00",
+      "last_checked_at": "2026-12-04T21:55:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 183
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2508.09974",
+      "identity_tokens": [
+        "arXiv:2508.09974",
+        "https://arxiv.org/abs/2508.09974"
+      ],
+      "title": "Dynamic Mixture-of-Experts for Incremental Graph Learning",
+      "reason": "グラフ増分学習の破滅的忘却対策として、新規データブロック専用の専門家を動的に追加するDyMoE GNN層を提案する学習パラダイム研究で、LLM推論とは無関係。",
+      "source_url": "https://arxiv.org/abs/2508.09974",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:55:00+09:00",
+      "last_checked_at": "2026-12-04T21:55:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 183
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.01651",
+      "identity_tokens": [
+        "arXiv:2510.01651",
+        "https://arxiv.org/abs/2510.01651"
+      ],
+      "title": "LadderMoE: Ladder-Side Mixture of Experts Adapters for Bronze Inscription Recognition",
+      "reason": "青銅器銘文の写真・拓本等からの文字認識へ、CLIPエンコーダへはしご型MoEアダプタを付けたLadderMoEを用いる古文字認識応用のため対象外。",
+      "source_url": "https://arxiv.org/abs/2510.01651",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:55:00+09:00",
+      "last_checked_at": "2026-12-04T21:55:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 183
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.25091",
+      "identity_tokens": [
+        "arXiv:2510.25091",
+        "https://arxiv.org/abs/2510.25091"
+      ],
+      "title": "H3M-SSMoEs: Hypergraph-based Multimodal Learning with LLM Reasoning and Style-Structured Mixture of Experts",
+      "reason": "株価変動予測が目的で、ハイパーグラフと凍結LLMの軽量アダプタによる推論モジュール、市場スタイル別MoEを組み合わせる金融応用であり、LLM推論システムへの貢献はないため対象外。",
+      "source_url": "https://arxiv.org/abs/2510.25091",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:55:00+09:00",
+      "last_checked_at": "2026-12-04T21:55:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 184
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.26014",
+      "identity_tokens": [
+        "arXiv:2510.26014",
+        "https://arxiv.org/abs/2510.26014"
+      ],
+      "title": "Dual Mixture-of-Experts Framework for Discrete-Time Survival Analysis",
+      "reason": "離散時間生存分析へ特徴エンコーダMoEとハザードMoEを組み合わせ、乳がんデータで患者異質性と時間動態をモデル化する医療統計応用のため対象外。",
+      "source_url": "https://arxiv.org/abs/2510.26014",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:55:00+09:00",
+      "last_checked_at": "2026-12-04T21:55:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 184
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2511.16986",
+      "identity_tokens": [
+        "arXiv:2511.16986",
+        "https://arxiv.org/abs/2511.16986"
+      ],
+      "title": "RadioKMoE: Knowledge-Guided Radiomap Estimation With Kolmogorov–Arnold Networks and Mixture-of-Experts",
+      "reason": "無線ネットワーク管理のためのラジオマップ推定へ、KANで粗いカバレッジマップを作り環境情報で駆動するMoEで精緻化するRadioKMoEであり、無線応用のため対象外。",
+      "source_url": "https://arxiv.org/abs/2511.16986",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:55:00+09:00",
+      "last_checked_at": "2026-12-04T21:55:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 184
+    }
+  ],
+  "parent_run_key": "muse-20261204-w20-e06",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 29
+}
