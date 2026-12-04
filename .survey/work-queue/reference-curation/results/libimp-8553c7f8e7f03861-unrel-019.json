@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8553c7f8e7f03861-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2505.09965",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2505.09965",
+    "identity_tokens": [
+      "arXiv:2505.09965"
+    ],
+    "reason": "拡散モデルによる疾患軌跡予測向け解剖グラフ強化Mamba ControlNetで、タイトル自体が疾患予測という医療生成応用を明示し、LLM推論システムではない。",
+    "first_checked_at": "2026-12-04T12:39:46+00:00",
+    "last_checked_at": "2026-12-04T12:39:46+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "MambaControl: Anatomy Graph-Enhanced Mamba ControlNet with Fourier Refinement for Diffusion-Based Disease Trajectory Prediction"
+  },
+  "processed_at": "2026-12-04T12:39:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8553c7f8e7f0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

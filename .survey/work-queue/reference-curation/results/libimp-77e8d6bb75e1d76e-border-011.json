@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-77e8d6bb75e1d76e-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2502.15381",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2502.15381",
+    "identity_tokens": [
+      "arXiv:2502.15381"
+    ],
+    "reason": "複数の事前学習済み視覚エンコーダへ入力を自動ルーティングするMOVEをマルチモーダル言語モデルへ適用しChartQA等の精度を競う研究で、LLMとの結合はあるが主目的はドメイン特化タスクの精度であり、推論効率やサービング機構の提案ではないためborderlineとする。",
+    "first_checked_at": "2026-12-04T12:39:46+00:00",
+    "last_checked_at": "2026-12-04T12:39:46+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "MOVE: A Mixture-of-Vision-Encoders Approach for Domain-Focused Vision-Language Processing"
+  },
+  "processed_at": "2026-12-04T12:39:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-77e8d6bb75e1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

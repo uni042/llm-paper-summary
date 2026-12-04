@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-77e8d6bb75e1d76e-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2211.15927",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2211.15927",
+    "identity_tokens": [
+      "arXiv:2211.15927"
+    ],
+    "reason": "Qualtricsの体験管理向け12言語テキスト分類で、モデル圧縮と蒸留により推論レイテンシとハードウェアコストを下げ15.61倍の高速化を示すが、対象はXLM-RやmBERT等の小型エンコーダ分類の業務事例であり、LLM推論システムへの直接貢献とは言い難いためborderlineとする。",
+    "first_checked_at": "2026-12-04T12:39:46+00:00",
+    "last_checked_at": "2026-12-04T12:39:46+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Compressing Cross-Lingual Multi-Task Models at Qualtrics"
+  },
+  "processed_at": "2026-12-04T12:39:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-77e8d6bb75e1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

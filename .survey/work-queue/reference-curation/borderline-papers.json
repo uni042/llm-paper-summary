@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-04T12:35:21+00:00",
-  "record_count": 12898,
+  "updated_at": "2026-12-04T12:39:48+00:00",
+  "record_count": 12917,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -208672,6 +208672,428 @@
       ],
       "borderline_recheck_count": 0,
       "title": "From Edge Transformer to IoT Decisions: Offloaded Embeddings for Lightweight Intrusion Detection"
+    },
+    "arXiv:2505.23105": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.23105",
+      "identity_tokens": [
+        "arXiv:2505.23105"
+      ],
+      "reason": "プログラマブル光ファブリックで障害GPUを予備GPUへ約1秒で切り替えるLUMIONはMLジョブ一般の障害回復基盤であり、推論ジョブにも触れるものの評価の中心はLlama 3.2のファインチューニング継続で、LLM推論専用の機構ではないため関連は薄い。",
+      "first_checked_at": "2026-12-04T12:39:45+00:00",
+      "last_checked_at": "2026-12-04T12:39:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LUMION: Fast Fault Recovery for ML Jobs Using Programmable Optical Fabrics"
+    },
+    "arXiv:2506.22210": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.22210",
+      "identity_tokens": [
+        "arXiv:2506.22210"
+      ],
+      "reason": "LiveRAG向けに情報ナゲット抽出・クラスタリングを中心とするモジュラーRAGパイプラインを提案する共有タスク参加システムであり、パイプライン効率への言及はあるものの主目的は事実性と回答完全性で、推論システムとしての具体機構は示されていない。",
+      "first_checked_at": "2026-12-04T12:39:45+00:00",
+      "last_checked_at": "2026-12-04T12:39:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "UiS-IAI@LiveRAG: Retrieval-Augmented Information Nugget-Based Generation of Responses"
+    },
+    "arXiv:2509.19681": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.19681",
+      "identity_tokens": [
+        "arXiv:2509.19681"
+      ],
+      "reason": "best-of-nや自己反省といったテスト時戦略向けに較正済み信頼度を出す説明型検証器をGRPOで学習する研究であり、テスト時計算の効率改善には関わるが主眼は検証器の精度と較正で、推論サービング機構そのものへの貢献は限定的である。",
+      "first_checked_at": "2026-12-04T12:39:45+00:00",
+      "last_checked_at": "2026-12-04T12:39:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Calibrated Reasoning: An Explanatory Verifier for Dynamic and Efficient Problem-Solving"
+    },
+    "arXiv:2510.20278": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.20278",
+      "identity_tokens": [
+        "arXiv:2510.20278"
+      ],
+      "reason": "KANベースの小モデルが大モデルを補助する大・小モデル協調KCMで計算資源削減を狙うが、要旨では協調が推論時にどう実行されるかの機構が不明瞭で、言語・視覚・マルチモーダルの精度評価が中心のため推論システムへの直接貢献は確認しきれない。",
+      "first_checked_at": "2026-12-04T12:39:45+00:00",
+      "last_checked_at": "2026-12-04T12:39:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "KCM: KAN-based Collaboration Models Enhance Pretrained Large Models"
+    },
+    "DOI:10.1109/acit68900.2025.11510574": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/acit68900.2025.11510574",
+      "identity_tokens": [
+        "DOI:10.1109/acit68900.2025.11510574"
+      ],
+      "reason": "プログラミング試験の自動採点でコンテキストウィンドウ溢れを避けるため提出ごとに分割して採点するツールを提案する教育応用であり、コンテキスト管理という推論関連の工夫は含むものの主目的は採点精度で汎用の推論システム機構ではない。",
+      "first_checked_at": "2026-12-04T12:39:45+00:00",
+      "last_checked_at": "2026-12-04T12:39:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Improving Automated Assessment of Programming Exams via Context Window Management"
+    },
+    "DOI:10.1109/cdc57313.2025.11312523": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/cdc57313.2025.11312523",
+      "identity_tokens": [
+        "DOI:10.1109/cdc57313.2025.11312523"
+      ],
+      "reason": "データセンターのサーバ電力配分を近接勾配法でスケーラブルに最適化する研究で、計算基盤の運用と隣接するものの、LLM推論の実行・スケジューリング固有の機構は要旨で確認できないため保留寄りの関連薄とする。",
+      "first_checked_at": "2026-12-04T12:39:46+00:00",
+      "last_checked_at": "2026-12-04T12:39:46+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Scalable Power Management of Data Centers via Proximal Gradient Optimization"
+    },
+    "DOI:10.1109/eucnc/6gsummit63408.2025.11037160": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/eucnc/6gsummit63408.2025.11037160",
+      "identity_tokens": [
+        "DOI:10.1109/eucnc/6gsummit63408.2025.11037160"
+      ],
+      "reason": "Phi-2とSpeculativeRAGを基に3GPP通信文書向けに複数候補応答を検証するTelcoRAGで、RAG推論時の検証機構は含むが主目的は通信分野QA応用であり、推論システムへの直接貢献は限定的なためborderlineとする。",
+      "first_checked_at": "2026-12-04T12:39:46+00:00",
+      "last_checked_at": "2026-12-04T12:39:46+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Verified Telcorag: A Verified Local-Rag for Telecommunication Uses"
+    },
+    "DOI:10.1109/icairc64177.2024.10900091": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icairc64177.2024.10900091",
+      "identity_tokens": [
+        "DOI:10.1109/icairc64177.2024.10900091"
+      ],
+      "reason": "大規模インテリジェントコンピューティングセンターのアラーム因果グラフによる障害根本原因分析ASeqRCAで、計算クラスタ基盤運用と関連するが、実証はAIモデル学習障害事例でありLLM推論基盤への直接貢献は不明瞭なためborderlineとする。",
+      "first_checked_at": "2026-12-04T12:39:46+00:00",
+      "last_checked_at": "2026-12-04T12:39:46+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Root Cause Analysis Framework for Intelligent Computing Center"
+    },
+    "DOI:10.1109/iccs62517.2024.10846441": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iccs62517.2024.10846441",
+      "identity_tokens": [
+        "DOI:10.1109/iccs62517.2024.10846441"
+      ],
+      "reason": "指数演算の底変換とGoldschmidt近似でsoftmax演算回路の面積・電力を削減するハードウェアアーキテクチャで、注意機構の構成要素と関連するが検証対象はVision TransformerのImageNet分類でありLLM推論への適用は要旨で示されないためborderlineとする。",
+      "first_checked_at": "2026-12-04T12:39:46+00:00",
+      "last_checked_at": "2026-12-04T12:39:46+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A High-Performance Approximate Softmax Architecture"
+    },
+    "SemanticScholar:26569b9dfce6403f1da60eae01bde3539a53f2f1": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:26569b9dfce6403f1da60eae01bde3539a53f2f1",
+      "identity_tokens": [
+        "SemanticScholar:26569b9dfce6403f1da60eae01bde3539a53f2f1",
+        "https://www.semanticscholar.org/paper/26569b9dfce6403f1da60eae01bde3539a53f2f1"
+      ],
+      "reason": "企業向けRAGワークフローをSystem 2の複合AIシステムとして再構成する展望論文で、専門エージェントへのタスク割り当てによる検索・生成性能の最適化を論じるが、サービングやKVキャッシュ等の推論機構の具体的な提案は要旨にないためborderlineとする。",
+      "first_checked_at": "2026-12-04T12:39:46+00:00",
+      "last_checked_at": "2026-12-04T12:39:46+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Retrieval Augmented Generation in the Wild: A System 2 Perspective"
+    },
+    "SemanticScholar:7406c59f692a7a213766ff7172f9bd1acff8ff0c": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:7406c59f692a7a213766ff7172f9bd1acff8ff0c",
+      "identity_tokens": [
+        "SemanticScholar:7406c59f692a7a213766ff7172f9bd1acff8ff0c",
+        "https://www.semanticscholar.org/paper/7406c59f692a7a213766ff7172f9bd1acff8ff0c"
+      ],
+      "reason": "MLLM向けにタイリングなしで視覚トークンを72%以上削減する解像度非依存エンコーダとTemporal Fiber Fusionを提案するが、主目的は時間知覚と映像言語精度の向上であり、視覚トークン削減の推論効率への寄与は付随的でサービング機構ではないためborderlineとする。",
+      "first_checked_at": "2026-12-04T12:39:46+00:00",
+      "last_checked_at": "2026-12-04T12:39:46+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "TempFlex: Advancing MLLMs with Temporal Perception and Natively Scalable Resolution Encoding"
+    },
+    "SemanticScholar:925b95ccd211357fe2eef180f07ee05ad297e1b6": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:925b95ccd211357fe2eef180f07ee05ad297e1b6",
+      "identity_tokens": [
+        "SemanticScholar:925b95ccd211357fe2eef180f07ee05ad297e1b6",
+        "https://www.semanticscholar.org/paper/925b95ccd211357fe2eef180f07ee05ad297e1b6"
+      ],
+      "reason": "汎用テンソル代数アクセラレータSAMをTransformerやGNN等のスパースMLへ拡張する際のカーネル融合・データフロー順序・スパース構造活用という課題を整理する問題提起論文で、関連はあるが具体的なLLM推論システムの実装や評価を要旨が示さないためborderlineとする。",
+      "first_checked_at": "2026-12-04T12:39:46+00:00",
+      "last_checked_at": "2026-12-04T12:39:46+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Challenges with Hardware-Software Co-design for Sparse Machine Learning on Streaming Dataflow"
+    },
+    "arXiv:2211.15927": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2211.15927",
+      "identity_tokens": [
+        "arXiv:2211.15927"
+      ],
+      "reason": "Qualtricsの体験管理向け12言語テキスト分類で、モデル圧縮と蒸留により推論レイテンシとハードウェアコストを下げ15.61倍の高速化を示すが、対象はXLM-RやmBERT等の小型エンコーダ分類の業務事例であり、LLM推論システムへの直接貢献とは言い難いためborderlineとする。",
+      "first_checked_at": "2026-12-04T12:39:46+00:00",
+      "last_checked_at": "2026-12-04T12:39:46+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Compressing Cross-Lingual Multi-Task Models at Qualtrics"
+    },
+    "arXiv:2502.15381": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2502.15381",
+      "identity_tokens": [
+        "arXiv:2502.15381"
+      ],
+      "reason": "複数の事前学習済み視覚エンコーダへ入力を自動ルーティングするMOVEをマルチモーダル言語モデルへ適用しChartQA等の精度を競う研究で、LLMとの結合はあるが主目的はドメイン特化タスクの精度であり、推論効率やサービング機構の提案ではないためborderlineとする。",
+      "first_checked_at": "2026-12-04T12:39:46+00:00",
+      "last_checked_at": "2026-12-04T12:39:46+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MOVE: A Mixture-of-Vision-Encoders Approach for Domain-Focused Vision-Language Processing"
+    },
+    "DOI:10.1145/3722212.3724493": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3722212.3724493",
+      "identity_tokens": [
+        "DOI:10.1145/3722212.3724493"
+      ],
+      "reason": "AIとデータ管理の交点を扱うNOVASワークショップの紹介で、大規模コンテキスト推論のスケーラビリティや資源制約といった課題には触れるが、具体的なサービング機構の提案ではなくワークショップ概要にとどまる",
+      "first_checked_at": "2026-12-04T12:39:47+00:00",
+      "last_checked_at": "2026-12-04T12:39:47+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "First Workshop on Novel Optimizations for Visionary AI Systems (NOVAS)"
+    },
+    "DOI:10.18653/v1/2024.findings-naacl.21": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2024.findings-naacl.21",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2024.findings-naacl.21"
+      ],
+      "reason": "多言語LM（XLM-R）内で言語特化サブネットワークのモジュール性が自然に生じるかを訓練データ帰属で分析した研究で、スパースなモジュール構造はMoE等と関連するが推論高速化やサービングへの機構的貢献は要旨にない",
+      "first_checked_at": "2026-12-04T12:39:47+00:00",
+      "last_checked_at": "2026-12-04T12:39:47+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Examining Modularity in Multilingual LMs via Language-Specialized Subnetworks"
+    },
+    "DOI:10.32604/cmc.2026.083113": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.32604/cmc.2026.083113",
+      "identity_tokens": [
+        "DOI:10.32604/cmc.2026.083113"
+      ],
+      "reason": "顔・音声のマルチモーダル生体認証を対話システムのセキュリティ境界とするCloud-Fog-Edge型Closed-Loop Edge Intelligence枠組みで、エッジ配置は含むが主目的はコンプライアンス環境での認証でありLLM推論基盤への貢献は薄い",
+      "first_checked_at": "2026-12-04T12:39:47+00:00",
+      "last_checked_at": "2026-12-04T12:39:47+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Closed-Loop Edge Intelligence: A Self-Adaptive Multimodal Authentication Framework for Conversational Systems"
+    },
+    "DOI:10.7488/era/533": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.7488/era/533",
+      "identity_tokens": [
+        "DOI:10.7488/era/533"
+      ],
+      "reason": "ニューラル機械翻訳を近似する博士論文で、勾配圧縮は並列学習の通信削減、パラメータ圧縮はメモリ削減を狙うが、主題はNMTの近似学習とクライアント配布でありLLM推論システムへの直接貢献は要旨では限定的である",
+      "first_checked_at": "2026-12-04T12:39:47+00:00",
+      "last_checked_at": "2026-12-04T12:39:47+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Approximating neural machine translation for efficiency"
+    },
+    "SemanticScholar:0c897ad56f2fa5a88ea8bdf52e6d37826874c33f": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:0c897ad56f2fa5a88ea8bdf52e6d37826874c33f",
+      "identity_tokens": [
+        "SemanticScholar:0c897ad56f2fa5a88ea8bdf52e6d37826874c33f",
+        "https://www.semanticscholar.org/paper/0c897ad56f2fa5a88ea8bdf52e6d37826874c33f"
+      ],
+      "reason": "有害コーパスで学習したLoRA専門家にunsafe知識を隔離し、推論時に軽量ゲーティングで動的に編成して安全で有益な応答を生成するSafeMoEアラインメント枠組みで、MoEルーティングは使うが目的は安全性でありサービング効率への貢献ではない",
+      "first_checked_at": "2026-12-04T12:39:47+00:00",
+      "last_checked_at": "2026-12-04T12:39:47+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "M O E: L EVERAGING U NSAFE D ATA TO T RAIN"
     }
   }
 }

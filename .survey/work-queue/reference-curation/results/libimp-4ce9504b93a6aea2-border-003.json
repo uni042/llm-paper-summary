@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4ce9504b93a6aea2-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2506.22210",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2506.22210",
+    "identity_tokens": [
+      "arXiv:2506.22210"
+    ],
+    "reason": "LiveRAG向けに情報ナゲット抽出・クラスタリングを中心とするモジュラーRAGパイプラインを提案する共有タスク参加システムであり、パイプライン効率への言及はあるものの主目的は事実性と回答完全性で、推論システムとしての具体機構は示されていない。",
+    "first_checked_at": "2026-12-04T12:39:45+00:00",
+    "last_checked_at": "2026-12-04T12:39:45+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "UiS-IAI@LiveRAG: Retrieval-Augmented Information Nugget-Based Generation of Responses"
+  },
+  "processed_at": "2026-12-04T12:39:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4ce9504b93a6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-13fb95e24c131094-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1007/s00371-025-04212-0",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1007/s00371-025-04212-0",
+    "identity_tokens": [
+      "DOI:10.1007/s00371-025-04212-0"
+    ],
+    "reason": "タイトル自体が3次元人体姿勢推定向けの時空間双方向Mambaネットワークという姿勢推定応用を明示しており、LLM推論システムとは無関係であるためタイトルで対象外と判定した。",
+    "first_checked_at": "2026-12-04T12:39:44+00:00",
+    "last_checked_at": "2026-12-04T12:39:44+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "A spatiotemporal bidirectional mamba network with global–local skeletal enhancement for 3D human pose estimation"
+  },
+  "processed_at": "2026-12-04T12:39:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-13fb95e24c13",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

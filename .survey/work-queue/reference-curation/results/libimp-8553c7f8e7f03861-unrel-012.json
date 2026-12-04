@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8553c7f8e7f03861-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2312.07859",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2312.07859",
+    "identity_tokens": [
+      "arXiv:2312.07859"
+    ],
+    "reason": "きめ細かいグラフ合理化の研究で、タイトル自体がグラフニューラルネットの説明・合理化という異分野手法を明示しており、LLM推論との接点がない。",
+    "first_checked_at": "2026-12-04T12:39:46+00:00",
+    "last_checked_at": "2026-12-04T12:39:46+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Fine-Grained Graph Rationalization"
+  },
+  "processed_at": "2026-12-04T12:39:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8553c7f8e7f0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8553c7f8e7f03861-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:0992ac9f0a03e07bc704cbcc8424c5871d69922f",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:0992ac9f0a03e07bc704cbcc8424c5871d69922f",
+    "identity_tokens": [
+      "SemanticScholar:0992ac9f0a03e07bc704cbcc8424c5871d69922f",
+      "https://www.semanticscholar.org/paper/0992ac9f0a03e07bc704cbcc8424c5871d69922f"
+    ],
+    "reason": "オープンサイエンス向け機械翻訳MaTOSの研究で、タイトル自体が学術翻訳サービスという応用を明示しており、LLMのサービングやデコード高速化ではない。",
+    "first_checked_at": "2026-12-04T12:39:46+00:00",
+    "last_checked_at": "2026-12-04T12:39:46+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "MaTOS: Traduction automatique pour la science ouverte"
+  },
+  "processed_at": "2026-12-04T12:39:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8553c7f8e7f0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6b68d931df293ad8-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/iccs62517.2024.10846441",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/iccs62517.2024.10846441",
+    "identity_tokens": [
+      "DOI:10.1109/iccs62517.2024.10846441"
+    ],
+    "reason": "指数演算の底変換とGoldschmidt近似でsoftmax演算回路の面積・電力を削減するハードウェアアーキテクチャで、注意機構の構成要素と関連するが検証対象はVision TransformerのImageNet分類でありLLM推論への適用は要旨で示されないためborderlineとする。",
+    "first_checked_at": "2026-12-04T12:39:46+00:00",
+    "last_checked_at": "2026-12-04T12:39:46+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "A High-Performance Approximate Softmax Architecture"
+  },
+  "processed_at": "2026-12-04T12:39:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6b68d931df29",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

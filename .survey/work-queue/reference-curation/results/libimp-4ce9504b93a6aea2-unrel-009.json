@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4ce9504b93a6aea2-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2511.19343",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2511.19343",
+    "identity_tokens": [
+      "arXiv:2511.19343"
+    ],
+    "reason": "MLLMの知覚推論向けGRPO学習で多様な応答を引き出す訓練データをオンライン合成するSyn-GRPOであり、データサーバの非同期化も学習データ生成のためで、推論サービングの高速化ではない。",
+    "first_checked_at": "2026-12-04T12:39:45+00:00",
+    "last_checked_at": "2026-12-04T12:39:45+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Syn-GRPO: Self-Evolving Data Synthesis for MLLM Perception Reasoning"
+  },
+  "processed_at": "2026-12-04T12:39:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4ce9504b93a6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

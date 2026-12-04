@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-77e8d6bb75e1d76e-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:7406c59f692a7a213766ff7172f9bd1acff8ff0c",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:7406c59f692a7a213766ff7172f9bd1acff8ff0c",
+    "identity_tokens": [
+      "SemanticScholar:7406c59f692a7a213766ff7172f9bd1acff8ff0c",
+      "https://www.semanticscholar.org/paper/7406c59f692a7a213766ff7172f9bd1acff8ff0c"
+    ],
+    "reason": "MLLM向けにタイリングなしで視覚トークンを72%以上削減する解像度非依存エンコーダとTemporal Fiber Fusionを提案するが、主目的は時間知覚と映像言語精度の向上であり、視覚トークン削減の推論効率への寄与は付随的でサービング機構ではないためborderlineとする。",
+    "first_checked_at": "2026-12-04T12:39:46+00:00",
+    "last_checked_at": "2026-12-04T12:39:46+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "TempFlex: Advancing MLLMs with Temporal Perception and Natively Scalable Resolution Encoding"
+  },
+  "processed_at": "2026-12-04T12:39:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-77e8d6bb75e1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

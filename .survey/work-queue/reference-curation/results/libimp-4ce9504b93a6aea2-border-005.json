@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4ce9504b93a6aea2-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2509.19681",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2509.19681",
+    "identity_tokens": [
+      "arXiv:2509.19681"
+    ],
+    "reason": "best-of-nや自己反省といったテスト時戦略向けに較正済み信頼度を出す説明型検証器をGRPOで学習する研究であり、テスト時計算の効率改善には関わるが主眼は検証器の精度と較正で、推論サービング機構そのものへの貢献は限定的である。",
+    "first_checked_at": "2026-12-04T12:39:45+00:00",
+    "last_checked_at": "2026-12-04T12:39:45+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Calibrated Reasoning: An Explanatory Verifier for Dynamic and Efficient Problem-Solving"
+  },
+  "processed_at": "2026-12-04T12:39:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4ce9504b93a6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
