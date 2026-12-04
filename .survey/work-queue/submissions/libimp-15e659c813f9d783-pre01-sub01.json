@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "The Hidden Bloat in Machine Learning Systems",
+      "source_url": "https://arxiv.org/abs/2503.14226",
+      "year": 2025,
+      "published": "2025-03-18",
+      "venue": "Conference on Machine Learning and Systems",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Software bloat refers to code and features that is not used by a software during runtime. For Machine Learning (ML) systems, bloat is a major contributor to their technical debt leading to decreased performance and resource wastage. In this work, we present, Negativa-ML, a novel tool to identify and remove bloat in ML frameworks by analyzing their shared libraries. Our approach includes novel techniques to detect and locate unnecessary code within device code - a key area overlooked by existing research, which focuses primarily on host code. We evaluate Negativa-ML using four popular ML frameworks across ten workloads over 300 shared libraries. The results demonstrate that the ML frameworks are highly bloated on both the device and host code side. On average, Negativa-ML reduces the device code size in these frameworks by up to 75% and the host code by up to 72%, resulting in total file size reductions of up to 55%. The device code is a primary source of bloat within ML frameworks. Through debloating, we achieve reductions in peak host memory usage, peak GPU memory usage, and execution time by up to 74.6%, 69.6%, and 44.6%, respectively.",
+      "identifiers": [
+        "SemanticScholar:11bb0aa73e5fad3efdf62febf984097dcd3ccc24"
+      ],
+      "semantic_scholar_id": "11bb0aa73e5fad3efdf62febf984097dcd3ccc24",
+      "canonical_id": "arXiv:2503.14226",
+      "arxiv_id": "2503.14226",
+      "doi": "10.48550/arXiv.2503.14226",
+      "authors": [
+        "Huai-Feng Zhang",
+        "A. Alieldin"
+      ],
+      "priority": 12,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 12,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 626,
+        "matched_prestigious_venue": "Machine Learning and Systems"
+      },
+      "reason": "MLフレームワークの共有ライブラリを解析して未使用のデバイスコードとホストコードを除去するNegativa-MLを提案し、ファイルサイズ削減に加えてピークメモリと実行時間を最大で大幅に削減したことを複数フレームワークとワークロードで示しており、MLシステム実行基盤の効率化への直接の技術的貢献が具体的に確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-15e659c813f9",
+    "round": "libimp-15e659c813f9d783-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-15e659c813f9d783-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-15e659c813f9d783-pre01.json",
+    "receipt": "sha256:dd5782ea50e9f8d546e23ad5a150429ba32b8857a7c6ec1e1ce7c7b5c27079f4"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-15e659c813f9",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

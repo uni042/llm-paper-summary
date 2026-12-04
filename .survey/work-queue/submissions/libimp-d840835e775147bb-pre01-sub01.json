@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "CAE2-CRC: Risk-Aware Early Exit with Calibrated Reliability Control",
+      "source_url": "https://doi.org/10.1109/CVIDL70130.2026.11638023",
+      "year": 2026,
+      "published": "2026-05-01",
+      "venue": "2026 7th International Conference on Computer Vision, Image and Deep Learning (CVIDL)",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Early-exit networks reduce inference cost but lack risk-aware decision-making and reliable confidence estimation. We propose CAE2-CRC, a framework that reformulates early exiting as a sequential risk-adaptive decision process. It introduces a formally defined Calibration-Aware Reliability Score (CARS) whose two constituent terms-predictive certainty and confidence trustworthiness-are derived from first principles and jointly optimized via a Joint Calibration and Reliability (JCR) loss. A Bayesian Multi-Armed Bandit policy using Thompson Sampling enables dynamic threshold selection under both stationary and non-stationary reward conditions via a windowed posterior mechanism. Experiments on GLUE, T5, and BLIP-2 tasks show competitive accuracy with the highest speedup (1.85× on BERT-large), superior robustness, and statistically significant ECE reductions of up to 3.89 absolute points at shallow layers, which we formally link to improved final prediction accuracy via the JCR Reliability Alignment term.",
+      "identifiers": [
+        "SemanticScholar:cdd9cf9f79cc195f9dd5113ed70d24ef007a3f45"
+      ],
+      "semantic_scholar_id": "cdd9cf9f79cc195f9dd5113ed70d24ef007a3f45",
+      "doi": "10.1109/CVIDL70130.2026.11638023",
+      "canonical_id": "DOI:10.1109/CVIDL70130.2026.11638023",
+      "authors": [
+        "Yi-Xuan Li",
+        "Arlo Octavia"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 217,
+        "matched_prestigious_venue": null
+      },
+      "reason": "早期終了（early-exit）ネットワークの推論コスト削減を、較正を意識した信頼性スコアとベイズ多腕バンディットによる動的閾値選択でリスク適応的に行う枠組みであり、BERT-largeで1.85倍の高速化など推論時計算削減の具体的効果がabstractで確認できるため対象内である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "STAR: Smart Network-Aware AI-for-RAN Routing",
+      "source_url": "https://doi.org/10.1109/INFOCOM59046.2026.11571263",
+      "year": 2026,
+      "published": "2026-05-18",
+      "venue": "IEEE Conference on Computer Communications",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Next-generation radio access networks (RANs) increasingly deploy multiple AI models across edge and cloud infrastructures to support diverse RAN intelligence tasks. In current systems, model selection at inference time is often decoupled from the available network and compute resources. This disconnect can lead to avoidable inference failures, higher operational costs, and degraded performance during periods of congestion or node overload. This paper introduces a smart network-aware AI-for-RAN routing (STAR) framework that treats inference as a routing problem over a mixture of heterogeneous expert models. STAR dynamically selects and activates experts distributed across RAN based on sample complexity, real-time network state, compute load and inference cost thereby aligning model selection with deployment constraints. By integrating network awareness directly into the mixture-of-experts gating mechanism, STAR enables reliable and cost-efficient inference in distributed RAN deployments. Extensive simulations on four datasets, covering secondary carrier prediction and mmWave beam selection, show consistent performance gains over network-agnostic baselines while significantly reducing inference costs.",
+      "identifiers": [
+        "SemanticScholar:85124d962ec4df4a3d0daa6d9c0f58b2c84f8217"
+      ],
+      "semantic_scholar_id": "85124d962ec4df4a3d0daa6d9c0f58b2c84f8217",
+      "doi": "10.1109/INFOCOM59046.2026.11571263",
+      "canonical_id": "DOI:10.1109/INFOCOM59046.2026.11571263",
+      "authors": [
+        "Hasan Farooq",
+        "Julien Forgeat",
+        "K. Čyras",
+        "Shruti Bothe",
+        "Md Moin Uddin Chowdhury"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 200,
+        "matched_prestigious_venue": null
+      },
+      "reason": "次世代RANに分散配置された異種AIモデル群に対し、推論をルーティング問題として捉え、サンプル複雑度・ネットワーク状態・計算負荷・推論コストに応じてMoEゲーティングでエキスパートを動的に選択・活性化する枠組みであり、分散推論のスケジューリングへの直接的貢献がabstractで具体的に確認できるため対象内である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-d840835e7751",
+    "round": "libimp-d840835e775147bb-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-d840835e775147bb-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-d840835e775147bb-pre01.json",
+    "receipt": "sha256:fa37c585444ef7bfaf5e4d368403f5bf3d2b7ca3c26ad76fa8700c603ef7dd21"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-d840835e7751",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
