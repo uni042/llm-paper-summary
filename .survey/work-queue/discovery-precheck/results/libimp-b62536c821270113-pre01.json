@@ -1,0 +1,142 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-b62536c821270113-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-b62536c82127",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/icpads67057.2025.11322876"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 1,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "7163421e886ef74334b0bbe210904cf21eddc030",
+  "raw_search_result_count": 1,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 1,
+  "provider_progress": {
+    "requested_count": 1,
+    "status_counts": {
+      "allowed": 1,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-04T12:59:53.795135+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/icpads67057.2025.11322876",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "An Efficient Online AlltoAll Scheduling Framework for Mixture-of-Experts",
+      "source_url": "https://doi.org/10.1109/ICPADS67057.2025.11322876",
+      "year": 2025,
+      "published": "2025-12-14",
+      "venue": "International Conference on Parallel and Distributed Systems",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "AlltoAll communication in online Mixture-of-Experts inference inherently produces severe incast that can overwhelm transport, inflate switch queues, and raise tail latency. We present a lightweight, deployable online AlltoAll scheduler that aims to mitigate incast and return the system to a congestion-control-manageable regime, rather than pursuing global optimality. Our design integrates: (i) expert-load prediction; (ii) max-matching-based scheduling; and (iii) congestion-aware rescheduling. Preliminary experiments show our approach reduces AlltoAll completion time by up to 15.6%.",
+      "identifiers": [
+        "SemanticScholar:93030d6cb11b9a37df89862842fcc38527a5d2aa"
+      ],
+      "semantic_scholar_id": "93030d6cb11b9a37df89862842fcc38527a5d2aa",
+      "doi": "10.1109/ICPADS67057.2025.11322876",
+      "canonical_id": "DOI:10.1109/ICPADS67057.2025.11322876",
+      "authors": [
+        "Junkai Huang",
+        "Yi-Ling Yang"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 355,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.1109/icpads67057.2025.11322876",
+      "identity_tokens": [
+        "id:DOI:10.1109/icpads67057.2025.11322876",
+        "id:SemanticScholar:93030d6cb11b9a37df89862842fcc38527a5d2aa",
+        "title:an efficient online alltoall scheduling framework for mixtureofexperts",
+        "url:https://doi.org/10.1109/ICPADS67057.2025.11322876"
+      ],
+      "record": {
+        "title": "An Efficient Online AlltoAll Scheduling Framework for Mixture-of-Experts",
+        "source_url": "https://doi.org/10.1109/ICPADS67057.2025.11322876",
+        "year": 2025,
+        "published": "2025-12-14",
+        "venue": "International Conference on Parallel and Distributed Systems",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "AlltoAll communication in online Mixture-of-Experts inference inherently produces severe incast that can overwhelm transport, inflate switch queues, and raise tail latency. We present a lightweight, deployable online AlltoAll scheduler that aims to mitigate incast and return the system to a congestion-control-manageable regime, rather than pursuing global optimality. Our design integrates: (i) expert-load prediction; (ii) max-matching-based scheduling; and (iii) congestion-aware rescheduling. Preliminary experiments show our approach reduces AlltoAll completion time by up to 15.6%.",
+        "identifiers": [
+          "SemanticScholar:93030d6cb11b9a37df89862842fcc38527a5d2aa"
+        ],
+        "semantic_scholar_id": "93030d6cb11b9a37df89862842fcc38527a5d2aa",
+        "doi": "10.1109/ICPADS67057.2025.11322876",
+        "canonical_id": "DOI:10.1109/ICPADS67057.2025.11322876",
+        "authors": [
+          "Junkai Huang",
+          "Yi-Ling Yang"
+        ],
+        "priority": 0,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 0,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 355,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:1d7d6de4ad97908d08f42417bda1ef5231c1155d9e9968042b77ae8b6f021578",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

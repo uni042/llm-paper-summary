@@ -1,0 +1,755 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-10b156d95f693cea-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-10b156d95f69",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/eecct71142.2026.11746543",
+    "DOI:10.1109/iccd65941.2025.00047",
+    "DOI:10.1109/tc.2026.3731999",
+    "DOI:10.1145/3748173.3779572",
+    "DOI:10.1145/3770743.3804337",
+    "DOI:10.1145/3815789.3827960",
+    "DOI:10.1609/aaai.v40i25.39187",
+    "arXiv:2611.20565"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 8,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "7163421e886ef74334b0bbe210904cf21eddc030",
+  "raw_search_result_count": 8,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 8,
+  "provider_progress": {
+    "requested_count": 8,
+    "status_counts": {
+      "allowed": 8,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-04T12:59:25.598523+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/eecct71142.2026.11746543",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1109/iccd65941.2025.00047",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1109/tc.2026.3731999",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1145/3748173.3779572",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1145/3770743.3804337",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1145/3815789.3827960",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1609/aaai.v40i25.39187",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.20565",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Pipelined KV Cache Migration for Disaggregated LLM Serving on Heterogeneous Edge-Cloud Testbeds",
+      "source_url": "https://doi.org/10.1109/EECCT71142.2026.11746543",
+      "year": 2026,
+      "published": "2026-09-01",
+      "venue": "2026 International Conference on Electronic Engineering, Communications and Computer Technology (EECCT)",
+      "citation_count": 6,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Serving large language models (LLMs) across edgecloud deployments forces a tension between strict latency service-level objectives (SLOs) and the scarce, heterogeneous hardware available outside the datacenter. When the compute-heavy prefill phase and the memory-bound decode phase are split across nodes to avoid mutual interference, the migration of the key-value (KV) cache over a constrained edge-cloud link becomes the dominant bottleneck, an effect that prior datacenter-oriented disaggregation systems largely ignore. We build PiKV-Serve, a working edge-cloud serving system whose central mechanism is a pipelined KV cache migration protocol that streams cache tensors layer by layer and overlaps their transfer with the start of decode, so that the link cost is hidden rather than merely accounted for. A lightweight placement controller, driven by measured per-node prefill and decode profiles, GPU memory headroom, and observed link bandwidth, decides where each prefill and decode task runs. On a physical four-node cluster pairing A100 cloud GPUs with consumer RTX edge GPUs, and replaying real conversational traces with Llama-2-7B and Qwen-7B, PiKV-Serve raises sustained throughput by up to $\\mathbf{1. 3 4} \\times$ and cuts the SLO violation rate by 40-53% against Cloud-Only and vLLM-Default baselines under moderate-to-high load, with the pipelined migration alone accounting for a large share of the latency improvement.",
+      "identifiers": [
+        "SemanticScholar:f9439a45d774ef9bf47c22c69aec10885603927b"
+      ],
+      "semantic_scholar_id": "f9439a45d774ef9bf47c22c69aec10885603927b",
+      "doi": "10.1109/EECCT71142.2026.11746543",
+      "canonical_id": "DOI:10.1109/EECCT71142.2026.11746543",
+      "authors": [
+        "Bo Zhang",
+        "Si-Rui Wang",
+        "Chuan He",
+        "Yu-Ruo Gong"
+      ],
+      "priority": 106,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 6,
+        "citation_count": 6,
+        "total": 106,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 94,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "DesireKV: Decoupling Sensitivity and Importance for Reasoning-Aware KV Cache Compression",
+      "source_url": "https://doi.org/10.1609/aaai.v40i25.39187",
+      "year": 2026,
+      "published": "2026-03-14",
+      "venue": "AAAI Conference on Artificial Intelligence",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models performing chain-of-thought (CoT) reasoning generate extensive intermediate sequences that consume substantial memory through key-value (KV) cache storage. Unlike conventional text generation, reasoning sequences exhibit unique characteristics, including repetitive logic patterns and low information density, making existing KV cache compression methods suboptimal. We propose DesireKV, a novel compression framework that first constructs a two-dimensional coordinate system based on attention-derived importance and outlier-based quantization sensitivity. It then applies a dedicated protection mechanism for tokens critical to the reasoning process itself. Our approach makes differentiated compression decisions: retaining important and sensitive tokens, quantizing important but insensitive tokens, and evicting unimportant tokens. Through comprehensive evaluation on reasoning benchmarks, we demonstrate that DesireKV achieves up to 2.93× throughput improvement while maintaining nearly 99% of original reasoning accuracy.",
+      "identifiers": [
+        "SemanticScholar:b13bbfa65d7ada0b1a915c336ebb189aec62318f"
+      ],
+      "semantic_scholar_id": "b13bbfa65d7ada0b1a915c336ebb189aec62318f",
+      "doi": "10.1609/aaai.v40i25.39187",
+      "canonical_id": "DOI:10.1609/aaai.v40i25.39187",
+      "authors": [
+        "Peng-Yu Cheng",
+        "Jia-Chen T. Wang",
+        "Tian-Le Chen",
+        "Bei-Song Liu",
+        "Xiao-Feng Hou",
+        "Jia-Cheng Liu"
+      ],
+      "priority": 104,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 104,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 265,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "FARE: A Fine-grained Pipelined Reconfigurable FlashAttention Kernel",
+      "source_url": "https://doi.org/10.1145/3748173.3779572",
+      "year": 2026,
+      "published": "2026-02-21",
+      "venue": "Symposium on Field Programmable Gate Arrays",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Transformer algorithm-based large machine learning (ML) models are widely used in various application domains [3]. We observe that the attention operation of a transformer algorithm consumes a significant amount of execution time when executed on a GPU, affecting real-time latency for inference. While other major operations in the transformer algorithm (e.g., feed-forward operation) consist of weight stationary matrix multiplications, attention consists of non-linear operations and a sequence of matrix multiplications. This sequence of operations in attention results in memory access bottlenecks in GPUs, directly affecting the latency. While there exists an implementation of an attention kernel to minimize memory access bottlenecks -- FlashAttention [1] -- it lacks reconfigurability. Moreover, GPUs provide limited knobs for customizing the attention datapath. There exist application-specific accelerators for ML models with transformer algorithms, but they too lack reconfigurability [2]. FPGAs, in contrast, enable application-specific dataflows, giving us full control over the design. Therefore, in this work, we propose a fine-grained pipelined reconfigurable flash-attention kernel targeting FPGA platforms. The fine-grained pipelining allows us to execute different stages of the attention mechanism in parallel. It carefully constructs different stages of a flash-attention kernel to reduce resource usage as well as improve the performance. As ML models scale and energy demands increase, this makes FPGA-based attention the sustainable choice. Experimental evaluation on Xilinx Zedboard (Zynq 7000) with different parameters of the attention kernel shows that our proposed design improves the performance by up to 2.9× while reducing the resource usage by up to 16.50× over state-of-the-art [4].",
+      "identifiers": [
+        "SemanticScholar:d82f1d2274e59ae636a11962bded5a39d71caa72"
+      ],
+      "semantic_scholar_id": "d82f1d2274e59ae636a11962bded5a39d71caa72",
+      "doi": "10.1145/3748173.3779572",
+      "canonical_id": "DOI:10.1145/3748173.3779572",
+      "authors": [
+        "Kaushikkumar S. Rathva",
+        "A. Alam",
+        "S. Srinivasan",
+        "Sumit K. Mandal"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 286,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "HBSpec: A Hybrid-Bonding-based Heterogeneous Accelerator for Efficient Tree-Structured Speculative Decoding",
+      "source_url": "https://doi.org/10.1145/3770743.3804337",
+      "year": 2026,
+      "published": "2026-07-26",
+      "venue": "Design Automation Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Emerging tree-structured speculative decoding has been proposed as a promising alternative to conventional sequence-structured speculative decoding, offering a higher verification success rate and reduced inference latency while exhibiting characteristics of higher computational intensity. However, existing near-memory processing (NMP)-enabled heterogeneous accelerators for large language models (LLMs) typically place processing elements (PEs) on DRAM dies, resulting in limited computation capability, which prevents them from fully accelerating tree-structured speculative decoding. In response, we propose a hybrid-bonding (HB)-based heterogeneous accelerator for tree-structured speculative decoding, called HBSpec, which customizes PEs on the incorporated logic die to enhance NMP computation capacity. HBSpec features a communication-optimized data mapping policy to minimize cross-bank data access overhead inherent in the distributed-memory design adopted in HB. Furthermore, an arithmetic intensity-aware operator scheduler is designed to dynamically assign operators to the most suitable hardware units, while a Tree-KV pool management scheme is introduced to eliminate memory fragmentation caused by discarded speculative branches. Experimental results demonstrate that HBSpec achieves average throughput improvements of 15.56×, 2.36×, and 2.13× over the state-of-the-art NPU-only, NPU+LPDDR, and NPU+HB baselines, respectively.",
+      "identifiers": [
+        "SemanticScholar:1ee492330f2293bf509f5f7a38287d7d93e96b40"
+      ],
+      "semantic_scholar_id": "1ee492330f2293bf509f5f7a38287d7d93e96b40",
+      "doi": "10.1145/3770743.3804337",
+      "canonical_id": "DOI:10.1145/3770743.3804337",
+      "authors": [
+        "Run-Ze Wang",
+        "Qing-Gang Wang",
+        "Hai-Feng Liu",
+        "Xin-Yu Zhu",
+        "Cheng-Gang Duan",
+        "Long Zheng",
+        "Xiao-Fei Liao",
+        "Hai Jin",
+        "Jing-Ling Xue"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 131,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Memory-Efficient Speculative Decoding with Quantized Draft KV Cache",
+      "source_url": "https://arxiv.org/abs/2611.20565",
+      "year": 2026,
+      "published": "2026-11-16",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Speculative decoding reduces generation cost, but it stores two KV caches: one for the target model and one for the draft model. We reduce this extra memory by quantizing the draft cache. The target cache and verifier remain in BF16, so that compression cannot change the target model's final correction rule. We first study how to divide precision between keys and values. A naive per-token quantizer makes keys appear much more sensitive: splitting a 12-bit budget, K8V4 beats K4V8 in acceptance by 10.87pp. However, with grouped per-channel keys, the gap becomes -0.25pp. A controlled Qwen test confirms that changing only the key quantizer can erase or reverse the preferred bit split. Hence, following KIVI, we propose K4V4 quantization with per-channel keys and per-token values. Across six model pairs, our method reduces draft cache memory by 66.20%, and combined memory across both caches by 23.95%. Mean acceptance drops from 57.93% to 57.14%, only 1.36% relative. Overall, quantized draft caches can make speculative decoding more memory efficient; as a predictive principle for efficient AI design, key and value precision must be co-designed with the quantizer layout.",
+      "identifiers": [
+        "SemanticScholar:f714afffd4d614ea654f1845fb568235531f291c"
+      ],
+      "semantic_scholar_id": "f714afffd4d614ea654f1845fb568235531f291c",
+      "canonical_id": "arXiv:2611.20565",
+      "arxiv_id": "2611.20565",
+      "authors": [
+        "Saksham Gupta",
+        "Michael Li"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 18,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "MosaicKV: SLO-Aware KV-Cache Virtualization for Multi-Tenant LLM Serving in the Cloud",
+      "source_url": "https://doi.org/10.1145/3815789.3827960",
+      "year": 2026,
+      "published": "2026-11-17",
+      "venue": "Proceedings of the 2026 ACM Symposium on Cloud Computing Volume 1",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language model (LLM) serving has become a first-class cloud workload. The dominant cost driver is no longer compute alone. The key-value (KV) cache consumes tens of gigabytes per replica. It forces providers to either over-provision GPU memory or reject long-context requests. Existing high-throughput engines largely optimize within a single server. They assume KV stays resident in GPU HBM. Under multi-tenancy, HBM is routinely oversubscribed. Naive offloading (e.g., CUDA Unified Memory paging) then creates severe p99 TTFT spikes. These spikes break service-level objectives (SLOs). This paper presents MosaicKV, a KV-cache virtualization layer for multi-tenant LLM inference on shared GPU servers. MosaicKV exposes KV as a schedulable and migratable resource. It jointly optimizes GPU-memory partitioning across tenants. It decides which KV pages stay on HBM versus spill to host DRAM. It also times prefetch and micro-batching to hide PCIe DMA transfer latency. The key insight is that decoding has a predictable layer-by-layer access pattern. By co-designing page layout with a slack-aware scheduler, MosaicKV turns KV offload from reactive paging into a planned pipeline. On an 8-GPU server (8 × H100 SXM 80 GB) serving Llama-3.1-70B, Qwen2.5-32B, and Mixtral-8x7B under a 64-tenant mixed workload, MosaicKV improves goodput-under-SLO by 1.93–2.31 × under the same SLO contract (p99 TTFT ≤ 400 ms for interactive tenants; p99 completion ≤ 2 s for best-effort tenants) while reducing peak HBM KV footprint by 38%. Under flash-crowd bursts, MosaicKV keeps interactive-tenant p99 TTFT at 378–386 ms (within SLO). Unified Memory spikes to 1,055 ms (∼ 2.6 × SLO). MosaicKV achieves these gains without model changes. Runtime overhead remains modest (2.9–6.2%). This enables operators to safely run long-context and bursty tenants on shared GPU fleets.",
+      "identifiers": [
+        "SemanticScholar:4758e3aa60bc2bc4fd3fe0920ad2bd60272773a4"
+      ],
+      "semantic_scholar_id": "4758e3aa60bc2bc4fd3fe0920ad2bd60272773a4",
+      "doi": "10.1145/3815789.3827960",
+      "canonical_id": "DOI:10.1145/3815789.3827960",
+      "authors": [
+        "Rui Li",
+        "Shuang Cao"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 17,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "LevelKV: Hierarchical KV Cache Pruning for Efficient and Reliable LLM Inference",
+      "source_url": "https://doi.org/10.1109/TC.2026.3731999",
+      "year": 2026,
+      "published": "2026-12-01",
+      "venue": "IEEE transactions on computers",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The performance and functionality of large language model (LLM)-based applications heavily depend on their contextual inputs. As applications become more sophisticated, their contexts grow increasingly complex, leading to two critical challenges: (i) excessive computational and memory overhead—particularly from the key-value (KV) cache—and (ii) heightened security risks arising from heterogeneous and unverified context sources. Existing approaches fail to address both issues simultaneously: context compression methods often discard crucial information, undermining instruction fidelity, while security-oriented defenses typically introduce additional computational costs. We present LevelKV, a hierarchical KV cache pruning framework that achieves efficient and reliable LLM inference. LevelKV employs a holistic metric to jointly identify critical activations in both Key and Value caches, and introduces a hierarchy-preserving mechanism that structurally prioritizes high-privilege prompts during pruning to maintain reliability. Evaluations on LongBench and SysBench demonstrate that LevelKV achieves state-of-the-art trade-offs between memory efficiency and instruction compliance. Remarkably, it maintains superior Instruction Hierarchy reliability even when retaining only 1/10 of the KV cache, enabling robust and efficient LLM deployment on memory-constrained devices.",
+      "identifiers": [
+        "SemanticScholar:17d5a08c75db1fdd5ec82bf65e939348d32e9076"
+      ],
+      "semantic_scholar_id": "17d5a08c75db1fdd5ec82bf65e939348d32e9076",
+      "doi": "10.1109/TC.2026.3731999",
+      "canonical_id": "DOI:10.1109/TC.2026.3731999",
+      "authors": [
+        "Yi-Zhen Yuan",
+        "Rui Kong",
+        "Bo-Lin Xian",
+        "Yuan-Chun Li",
+        "Ting Cao",
+        "Xian-Yuan Zhan",
+        "Ya-Qin Zhang",
+        "Yun-Xin Liu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Taming Sparse Giants: Deploying Mixture-of-Experts on 3D Heterogeneous Compute-in-Memory Systems",
+      "source_url": "https://doi.org/10.1109/ICCD65941.2025.00047",
+      "year": 2025,
+      "published": "2025-11-10",
+      "venue": "ICCD",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The deployment of large Mixture-of-Experts (MoE) models on 3D heterogeneous integrated (3D-HI) Compute-in-Memory (CiM) architectures presents unique challenges, requiring joint optimization of area, energy, latency, and perplexity (PPL). We first introduce a detailed 3D-stacked CiM architecture model, incorporating both SRAM and ReRAM tiers with thermal and device-level considerations. Building on this foundation, we present OPTIMEX, a multi-objective optimization framework that efficiently maps MoE expert projections onto heterogeneous tiers. Our evaluation demonstrates substantial benefits: up to $\\text{6 0. 9 \\%}$ area and $\\text{5 4. 7 \\%}$ energy reduction versus an all-SRAM baseline, while lowering PPL by as much as 98.4% compared to all-ReRAM configurations. Furthermore, OPTIMEX outperforms common heuristics, delivering improvements of up to 73.1% in area, 67.0% in energy, 96.1% in PPL, and 74.9% in latency. Together, these contributions highlight a path toward scalable, energy-efficient, and reliable MoE deployment on advanced CiM platforms.",
+      "identifiers": [
+        "SemanticScholar:34d3b93b944189550396b5bd53ba235933927d1d"
+      ],
+      "semantic_scholar_id": "34d3b93b944189550396b5bd53ba235933927d1d",
+      "doi": "10.1109/ICCD65941.2025.00047",
+      "canonical_id": "DOI:10.1109/ICCD65941.2025.00047",
+      "authors": [
+        "Pragya Sharma",
+        "Ashish Reddy Bommana",
+        "Farshad Firouzi",
+        "K. Chakrabarty"
+      ],
+      "priority": 4,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 4,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 389,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.1109/eecct71142.2026.11746543",
+      "identity_tokens": [
+        "id:DOI:10.1109/eecct71142.2026.11746543",
+        "id:SemanticScholar:f9439a45d774ef9bf47c22c69aec10885603927b",
+        "title:pipelined kv cache migration for disaggregated llm serving on heterogeneous edgecloud testbeds",
+        "url:https://doi.org/10.1109/EECCT71142.2026.11746543"
+      ],
+      "record": {
+        "title": "Pipelined KV Cache Migration for Disaggregated LLM Serving on Heterogeneous Edge-Cloud Testbeds",
+        "source_url": "https://doi.org/10.1109/EECCT71142.2026.11746543",
+        "year": 2026,
+        "published": "2026-09-01",
+        "venue": "2026 International Conference on Electronic Engineering, Communications and Computer Technology (EECCT)",
+        "citation_count": 6,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Serving large language models (LLMs) across edgecloud deployments forces a tension between strict latency service-level objectives (SLOs) and the scarce, heterogeneous hardware available outside the datacenter. When the compute-heavy prefill phase and the memory-bound decode phase are split across nodes to avoid mutual interference, the migration of the key-value (KV) cache over a constrained edge-cloud link becomes the dominant bottleneck, an effect that prior datacenter-oriented disaggregation systems largely ignore. We build PiKV-Serve, a working edge-cloud serving system whose central mechanism is a pipelined KV cache migration protocol that streams cache tensors layer by layer and overlaps their transfer with the start of decode, so that the link cost is hidden rather than merely accounted for. A lightweight placement controller, driven by measured per-node prefill and decode profiles, GPU memory headroom, and observed link bandwidth, decides where each prefill and decode task runs. On a physical four-node cluster pairing A100 cloud GPUs with consumer RTX edge GPUs, and replaying real conversational traces with Llama-2-7B and Qwen-7B, PiKV-Serve raises sustained throughput by up to $\\mathbf{1. 3 4} \\times$ and cuts the SLO violation rate by 40-53% against Cloud-Only and vLLM-Default baselines under moderate-to-high load, with the pipelined migration alone accounting for a large share of the latency improvement.",
+        "identifiers": [
+          "SemanticScholar:f9439a45d774ef9bf47c22c69aec10885603927b"
+        ],
+        "semantic_scholar_id": "f9439a45d774ef9bf47c22c69aec10885603927b",
+        "doi": "10.1109/EECCT71142.2026.11746543",
+        "canonical_id": "DOI:10.1109/EECCT71142.2026.11746543",
+        "authors": [
+          "Bo Zhang",
+          "Si-Rui Wang",
+          "Chuan He",
+          "Yu-Ruo Gong"
+        ],
+        "priority": 106,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 6,
+          "citation_count": 6,
+          "total": 106,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 94,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1609/aaai.v40i25.39187",
+      "identity_tokens": [
+        "id:DOI:10.1609/aaai.v40i25.39187",
+        "id:SemanticScholar:b13bbfa65d7ada0b1a915c336ebb189aec62318f",
+        "title:desirekv decoupling sensitivity and importance for reasoningaware kv cache compression",
+        "url:https://doi.org/10.1609/aaai.v40i25.39187"
+      ],
+      "record": {
+        "title": "DesireKV: Decoupling Sensitivity and Importance for Reasoning-Aware KV Cache Compression",
+        "source_url": "https://doi.org/10.1609/aaai.v40i25.39187",
+        "year": 2026,
+        "published": "2026-03-14",
+        "venue": "AAAI Conference on Artificial Intelligence",
+        "citation_count": 4,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large language models performing chain-of-thought (CoT) reasoning generate extensive intermediate sequences that consume substantial memory through key-value (KV) cache storage. Unlike conventional text generation, reasoning sequences exhibit unique characteristics, including repetitive logic patterns and low information density, making existing KV cache compression methods suboptimal. We propose DesireKV, a novel compression framework that first constructs a two-dimensional coordinate system based on attention-derived importance and outlier-based quantization sensitivity. It then applies a dedicated protection mechanism for tokens critical to the reasoning process itself. Our approach makes differentiated compression decisions: retaining important and sensitive tokens, quantizing important but insensitive tokens, and evicting unimportant tokens. Through comprehensive evaluation on reasoning benchmarks, we demonstrate that DesireKV achieves up to 2.93× throughput improvement while maintaining nearly 99% of original reasoning accuracy.",
+        "identifiers": [
+          "SemanticScholar:b13bbfa65d7ada0b1a915c336ebb189aec62318f"
+        ],
+        "semantic_scholar_id": "b13bbfa65d7ada0b1a915c336ebb189aec62318f",
+        "doi": "10.1609/aaai.v40i25.39187",
+        "canonical_id": "DOI:10.1609/aaai.v40i25.39187",
+        "authors": [
+          "Peng-Yu Cheng",
+          "Jia-Chen T. Wang",
+          "Tian-Le Chen",
+          "Bei-Song Liu",
+          "Xiao-Feng Hou",
+          "Jia-Cheng Liu"
+        ],
+        "priority": 104,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 4,
+          "citation_count": 4,
+          "total": 104,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 265,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1145/3748173.3779572",
+      "identity_tokens": [
+        "id:DOI:10.1145/3748173.3779572",
+        "id:SemanticScholar:d82f1d2274e59ae636a11962bded5a39d71caa72",
+        "title:fare a finegrained pipelined reconfigurable flashattention kernel",
+        "url:https://doi.org/10.1145/3748173.3779572"
+      ],
+      "record": {
+        "title": "FARE: A Fine-grained Pipelined Reconfigurable FlashAttention Kernel",
+        "source_url": "https://doi.org/10.1145/3748173.3779572",
+        "year": 2026,
+        "published": "2026-02-21",
+        "venue": "Symposium on Field Programmable Gate Arrays",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Transformer algorithm-based large machine learning (ML) models are widely used in various application domains [3]. We observe that the attention operation of a transformer algorithm consumes a significant amount of execution time when executed on a GPU, affecting real-time latency for inference. While other major operations in the transformer algorithm (e.g., feed-forward operation) consist of weight stationary matrix multiplications, attention consists of non-linear operations and a sequence of matrix multiplications. This sequence of operations in attention results in memory access bottlenecks in GPUs, directly affecting the latency. While there exists an implementation of an attention kernel to minimize memory access bottlenecks -- FlashAttention [1] -- it lacks reconfigurability. Moreover, GPUs provide limited knobs for customizing the attention datapath. There exist application-specific accelerators for ML models with transformer algorithms, but they too lack reconfigurability [2]. FPGAs, in contrast, enable application-specific dataflows, giving us full control over the design. Therefore, in this work, we propose a fine-grained pipelined reconfigurable flash-attention kernel targeting FPGA platforms. The fine-grained pipelining allows us to execute different stages of the attention mechanism in parallel. It carefully constructs different stages of a flash-attention kernel to reduce resource usage as well as improve the performance. As ML models scale and energy demands increase, this makes FPGA-based attention the sustainable choice. Experimental evaluation on Xilinx Zedboard (Zynq 7000) with different parameters of the attention kernel shows that our proposed design improves the performance by up to 2.9× while reducing the resource usage by up to 16.50× over state-of-the-art [4].",
+        "identifiers": [
+          "SemanticScholar:d82f1d2274e59ae636a11962bded5a39d71caa72"
+        ],
+        "semantic_scholar_id": "d82f1d2274e59ae636a11962bded5a39d71caa72",
+        "doi": "10.1145/3748173.3779572",
+        "canonical_id": "DOI:10.1145/3748173.3779572",
+        "authors": [
+          "Kaushikkumar S. Rathva",
+          "A. Alam",
+          "S. Srinivasan",
+          "Sumit K. Mandal"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 286,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1145/3770743.3804337",
+      "identity_tokens": [
+        "id:DOI:10.1145/3770743.3804337",
+        "id:SemanticScholar:1ee492330f2293bf509f5f7a38287d7d93e96b40",
+        "title:hbspec a hybridbondingbased heterogeneous accelerator for efficient treestructured speculative decoding",
+        "url:https://doi.org/10.1145/3770743.3804337"
+      ],
+      "record": {
+        "title": "HBSpec: A Hybrid-Bonding-based Heterogeneous Accelerator for Efficient Tree-Structured Speculative Decoding",
+        "source_url": "https://doi.org/10.1145/3770743.3804337",
+        "year": 2026,
+        "published": "2026-07-26",
+        "venue": "Design Automation Conference",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Emerging tree-structured speculative decoding has been proposed as a promising alternative to conventional sequence-structured speculative decoding, offering a higher verification success rate and reduced inference latency while exhibiting characteristics of higher computational intensity. However, existing near-memory processing (NMP)-enabled heterogeneous accelerators for large language models (LLMs) typically place processing elements (PEs) on DRAM dies, resulting in limited computation capability, which prevents them from fully accelerating tree-structured speculative decoding. In response, we propose a hybrid-bonding (HB)-based heterogeneous accelerator for tree-structured speculative decoding, called HBSpec, which customizes PEs on the incorporated logic die to enhance NMP computation capacity. HBSpec features a communication-optimized data mapping policy to minimize cross-bank data access overhead inherent in the distributed-memory design adopted in HB. Furthermore, an arithmetic intensity-aware operator scheduler is designed to dynamically assign operators to the most suitable hardware units, while a Tree-KV pool management scheme is introduced to eliminate memory fragmentation caused by discarded speculative branches. Experimental results demonstrate that HBSpec achieves average throughput improvements of 15.56×, 2.36×, and 2.13× over the state-of-the-art NPU-only, NPU+LPDDR, and NPU+HB baselines, respectively.",
+        "identifiers": [
+          "SemanticScholar:1ee492330f2293bf509f5f7a38287d7d93e96b40"
+        ],
+        "semantic_scholar_id": "1ee492330f2293bf509f5f7a38287d7d93e96b40",
+        "doi": "10.1145/3770743.3804337",
+        "canonical_id": "DOI:10.1145/3770743.3804337",
+        "authors": [
+          "Run-Ze Wang",
+          "Qing-Gang Wang",
+          "Hai-Feng Liu",
+          "Xin-Yu Zhu",
+          "Cheng-Gang Duan",
+          "Long Zheng",
+          "Xiao-Fei Liao",
+          "Hai Jin",
+          "Jing-Ling Xue"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 131,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.20565",
+      "identity_tokens": [
+        "id:SemanticScholar:f714afffd4d614ea654f1845fb568235531f291c",
+        "id:arXiv:2611.20565",
+        "title:memoryefficient speculative decoding with quantized draft kv cache",
+        "url:https://arxiv.org/abs/2611.20565"
+      ],
+      "record": {
+        "title": "Memory-Efficient Speculative Decoding with Quantized Draft KV Cache",
+        "source_url": "https://arxiv.org/abs/2611.20565",
+        "year": 2026,
+        "published": "2026-11-16",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Speculative decoding reduces generation cost, but it stores two KV caches: one for the target model and one for the draft model. We reduce this extra memory by quantizing the draft cache. The target cache and verifier remain in BF16, so that compression cannot change the target model's final correction rule. We first study how to divide precision between keys and values. A naive per-token quantizer makes keys appear much more sensitive: splitting a 12-bit budget, K8V4 beats K4V8 in acceptance by 10.87pp. However, with grouped per-channel keys, the gap becomes -0.25pp. A controlled Qwen test confirms that changing only the key quantizer can erase or reverse the preferred bit split. Hence, following KIVI, we propose K4V4 quantization with per-channel keys and per-token values. Across six model pairs, our method reduces draft cache memory by 66.20%, and combined memory across both caches by 23.95%. Mean acceptance drops from 57.93% to 57.14%, only 1.36% relative. Overall, quantized draft caches can make speculative decoding more memory efficient; as a predictive principle for efficient AI design, key and value precision must be co-designed with the quantizer layout.",
+        "identifiers": [
+          "SemanticScholar:f714afffd4d614ea654f1845fb568235531f291c"
+        ],
+        "semantic_scholar_id": "f714afffd4d614ea654f1845fb568235531f291c",
+        "canonical_id": "arXiv:2611.20565",
+        "arxiv_id": "2611.20565",
+        "authors": [
+          "Saksham Gupta",
+          "Michael Li"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 18,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1145/3815789.3827960",
+      "identity_tokens": [
+        "id:DOI:10.1145/3815789.3827960",
+        "id:SemanticScholar:4758e3aa60bc2bc4fd3fe0920ad2bd60272773a4",
+        "title:mosaickv sloaware kvcache virtualization for multitenant llm serving in the cloud",
+        "url:https://doi.org/10.1145/3815789.3827960"
+      ],
+      "record": {
+        "title": "MosaicKV: SLO-Aware KV-Cache Virtualization for Multi-Tenant LLM Serving in the Cloud",
+        "source_url": "https://doi.org/10.1145/3815789.3827960",
+        "year": 2026,
+        "published": "2026-11-17",
+        "venue": "Proceedings of the 2026 ACM Symposium on Cloud Computing Volume 1",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large language model (LLM) serving has become a first-class cloud workload. The dominant cost driver is no longer compute alone. The key-value (KV) cache consumes tens of gigabytes per replica. It forces providers to either over-provision GPU memory or reject long-context requests. Existing high-throughput engines largely optimize within a single server. They assume KV stays resident in GPU HBM. Under multi-tenancy, HBM is routinely oversubscribed. Naive offloading (e.g., CUDA Unified Memory paging) then creates severe p99 TTFT spikes. These spikes break service-level objectives (SLOs). This paper presents MosaicKV, a KV-cache virtualization layer for multi-tenant LLM inference on shared GPU servers. MosaicKV exposes KV as a schedulable and migratable resource. It jointly optimizes GPU-memory partitioning across tenants. It decides which KV pages stay on HBM versus spill to host DRAM. It also times prefetch and micro-batching to hide PCIe DMA transfer latency. The key insight is that decoding has a predictable layer-by-layer access pattern. By co-designing page layout with a slack-aware scheduler, MosaicKV turns KV offload from reactive paging into a planned pipeline. On an 8-GPU server (8 × H100 SXM 80 GB) serving Llama-3.1-70B, Qwen2.5-32B, and Mixtral-8x7B under a 64-tenant mixed workload, MosaicKV improves goodput-under-SLO by 1.93–2.31 × under the same SLO contract (p99 TTFT ≤ 400 ms for interactive tenants; p99 completion ≤ 2 s for best-effort tenants) while reducing peak HBM KV footprint by 38%. Under flash-crowd bursts, MosaicKV keeps interactive-tenant p99 TTFT at 378–386 ms (within SLO). Unified Memory spikes to 1,055 ms (∼ 2.6 × SLO). MosaicKV achieves these gains without model changes. Runtime overhead remains modest (2.9–6.2%). This enables operators to safely run long-context and bursty tenants on shared GPU fleets.",
+        "identifiers": [
+          "SemanticScholar:4758e3aa60bc2bc4fd3fe0920ad2bd60272773a4"
+        ],
+        "semantic_scholar_id": "4758e3aa60bc2bc4fd3fe0920ad2bd60272773a4",
+        "doi": "10.1145/3815789.3827960",
+        "canonical_id": "DOI:10.1145/3815789.3827960",
+        "authors": [
+          "Rui Li",
+          "Shuang Cao"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 17,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/tc.2026.3731999",
+      "identity_tokens": [
+        "id:DOI:10.1109/tc.2026.3731999",
+        "id:SemanticScholar:17d5a08c75db1fdd5ec82bf65e939348d32e9076",
+        "title:levelkv hierarchical kv cache pruning for efficient and reliable llm inference",
+        "url:https://doi.org/10.1109/TC.2026.3731999"
+      ],
+      "record": {
+        "title": "LevelKV: Hierarchical KV Cache Pruning for Efficient and Reliable LLM Inference",
+        "source_url": "https://doi.org/10.1109/TC.2026.3731999",
+        "year": 2026,
+        "published": "2026-12-01",
+        "venue": "IEEE transactions on computers",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "The performance and functionality of large language model (LLM)-based applications heavily depend on their contextual inputs. As applications become more sophisticated, their contexts grow increasingly complex, leading to two critical challenges: (i) excessive computational and memory overhead—particularly from the key-value (KV) cache—and (ii) heightened security risks arising from heterogeneous and unverified context sources. Existing approaches fail to address both issues simultaneously: context compression methods often discard crucial information, undermining instruction fidelity, while security-oriented defenses typically introduce additional computational costs. We present LevelKV, a hierarchical KV cache pruning framework that achieves efficient and reliable LLM inference. LevelKV employs a holistic metric to jointly identify critical activations in both Key and Value caches, and introduces a hierarchy-preserving mechanism that structurally prioritizes high-privilege prompts during pruning to maintain reliability. Evaluations on LongBench and SysBench demonstrate that LevelKV achieves state-of-the-art trade-offs between memory efficiency and instruction compliance. Remarkably, it maintains superior Instruction Hierarchy reliability even when retaining only 1/10 of the KV cache, enabling robust and efficient LLM deployment on memory-constrained devices.",
+        "identifiers": [
+          "SemanticScholar:17d5a08c75db1fdd5ec82bf65e939348d32e9076"
+        ],
+        "semantic_scholar_id": "17d5a08c75db1fdd5ec82bf65e939348d32e9076",
+        "doi": "10.1109/TC.2026.3731999",
+        "canonical_id": "DOI:10.1109/TC.2026.3731999",
+        "authors": [
+          "Yi-Zhen Yuan",
+          "Rui Kong",
+          "Bo-Lin Xian",
+          "Yuan-Chun Li",
+          "Ting Cao",
+          "Xian-Yuan Zhan",
+          "Ya-Qin Zhang",
+          "Yun-Xin Liu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/iccd65941.2025.00047",
+      "identity_tokens": [
+        "id:DOI:10.1109/iccd65941.2025.00047",
+        "id:SemanticScholar:34d3b93b944189550396b5bd53ba235933927d1d",
+        "title:taming sparse giants deploying mixtureofexperts on 3d heterogeneous computeinmemory systems",
+        "url:https://doi.org/10.1109/ICCD65941.2025.00047"
+      ],
+      "record": {
+        "title": "Taming Sparse Giants: Deploying Mixture-of-Experts on 3D Heterogeneous Compute-in-Memory Systems",
+        "source_url": "https://doi.org/10.1109/ICCD65941.2025.00047",
+        "year": 2025,
+        "published": "2025-11-10",
+        "venue": "ICCD",
+        "citation_count": 4,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "The deployment of large Mixture-of-Experts (MoE) models on 3D heterogeneous integrated (3D-HI) Compute-in-Memory (CiM) architectures presents unique challenges, requiring joint optimization of area, energy, latency, and perplexity (PPL). We first introduce a detailed 3D-stacked CiM architecture model, incorporating both SRAM and ReRAM tiers with thermal and device-level considerations. Building on this foundation, we present OPTIMEX, a multi-objective optimization framework that efficiently maps MoE expert projections onto heterogeneous tiers. Our evaluation demonstrates substantial benefits: up to $\\text{6 0. 9 \\%}$ area and $\\text{5 4. 7 \\%}$ energy reduction versus an all-SRAM baseline, while lowering PPL by as much as 98.4% compared to all-ReRAM configurations. Furthermore, OPTIMEX outperforms common heuristics, delivering improvements of up to 73.1% in area, 67.0% in energy, 96.1% in PPL, and 74.9% in latency. Together, these contributions highlight a path toward scalable, energy-efficient, and reliable MoE deployment on advanced CiM platforms.",
+        "identifiers": [
+          "SemanticScholar:34d3b93b944189550396b5bd53ba235933927d1d"
+        ],
+        "semantic_scholar_id": "34d3b93b944189550396b5bd53ba235933927d1d",
+        "doi": "10.1109/ICCD65941.2025.00047",
+        "canonical_id": "DOI:10.1109/ICCD65941.2025.00047",
+        "authors": [
+          "Pragya Sharma",
+          "Ashish Reddy Bommana",
+          "Farshad Firouzi",
+          "K. Chakrabarty"
+        ],
+        "priority": 4,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 4,
+          "citation_count": 4,
+          "total": 4,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 389,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:8495094b07c02e3e036964b2b58206562dba8bb236d5c40d78780744ef2d017f",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
