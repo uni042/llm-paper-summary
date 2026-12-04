@@ -1,0 +1,142 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "reference_main_sha": "27aefabea29631fd95f96b4396e708b8010a3ddb",
+  "run_key": "muse-20261204-w08-c50::chunk-0002-of-0002",
+  "record_count": 8,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2610.25525",
+      "identity_tokens": [
+        "arXiv:2610.25525",
+        "https://arxiv.org/abs/2610.25525"
+      ],
+      "title": "StopLoss: Teaching Agents to Predict Failure and Stop Early",
+      "reason": "StopLossはコーディングエージェントの実行軌跡から失敗を予測する小規模な外部モニタを単一フォワードパスで動かし、成功実行の99%を保ちながら保持解あたりコストをSWE-bench Verifiedで4.5%、Proサブセットで最大31%下げ、汎用審査モデルより1〜2桁安い検査コストを実現する。失敗見込み実行の早期停止による推論計算の節約という直接貢献が具体的に確認できるためaccept。",
+      "source_url": "https://arxiv.org/abs/2610.25525",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 492
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.26297",
+      "identity_tokens": [
+        "arXiv:2610.26297",
+        "https://arxiv.org/abs/2610.26297"
+      ],
+      "title": "Mobile Embodied Agent Network (MEAN): Integrated Framework, Enabling Technologies, and Task-Driven Deployment",
+      "reason": "モバイル身体性エージェントネットワークMEANという、知覚・通信・計算・意思決定をタスク指向に統合する将来モバイルネットワークの枠組みを論じるサーベイであり、トークン通信や強化学習への言及はあるがLLM推論システムの具体的な技術的貢献を提示するものではないためunrelated。",
+      "source_url": "https://arxiv.org/abs/2610.26297",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 493
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.28543",
+      "identity_tokens": [
+        "arXiv:2610.28543",
+        "https://arxiv.org/abs/2610.28543"
+      ],
+      "title": "Binary Discrete Diffusion: Candidate-Set Diffusion for Logic and Planning Tasks",
+      "reason": "候補集合を二値メンバーシップベクトルで表すBinary Discrete Diffusionは、論理・計画課題や言語モデリング向けの離散拡散生成モデル自体の提案であり、学習・サンプリング予算を統制した精度比較が中心である。既存生成の推論高速化やデコード効率の改善を示すものではないためunrelated。",
+      "source_url": "https://arxiv.org/abs/2610.28543",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 494
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.30168",
+      "identity_tokens": [
+        "arXiv:2610.30168",
+        "https://arxiv.org/abs/2610.30168"
+      ],
+      "title": "Finitely Verifiable Segmentation: Decidability for Every Tokenizer with a Finite-State Verifier",
+      "reason": "トークナイザの分割ポリシーが有限状態検証器で検証可能であるクラスの決定可能性やパイプライン合成に対する閉包性を論じる理論研究であり、BPEやWordPieceも対象に含むためLLM推論の前処理要素とは関連する。しかし提示されるのは形式的な判定手続きと正規性に関する結果で、トークン化や推論実行の性能改善は示されていないためborderline。",
+      "source_url": "https://arxiv.org/abs/2610.30168",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 495
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.30679",
+      "identity_tokens": [
+        "arXiv:2610.30679",
+        "https://arxiv.org/abs/2610.30679"
+      ],
+      "title": "AgentDreamer: Agentic 3D Motion Reasoning for Text-Controllable Physics Simulation",
+      "reason": "AgentDreamerはテキスト指示を3D運動の意味的事前分布へ変換し微分可能なMPMシミュレータを最適化して物理シミュレーションのテキスト整合を高める応用枠組みである。物理シミュレーションという異分野応用が目的であり、LLM推論基盤への貢献は確認できないためunrelated。",
+      "source_url": "https://arxiv.org/abs/2610.30679",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 496
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.31522",
+      "identity_tokens": [
+        "arXiv:2610.31522",
+        "https://arxiv.org/abs/2610.31522"
+      ],
+      "title": "Beyond Causal Masks: Auditing and Localizing Hidden Future-Token Leakage in Adaptive Sequence Models",
+      "reason": "適応的系列モデルにおける未来トークン漏洩を、接頭辞不変性監査とLeakScore等の診断で検出・局所化する研究であり、teacher-forced評価の見かけの利得が生成時に崩れる問題を扱う。正確性の監査が目的で、キャッシュ整合性への言及も診断の範囲にとどまり推論効率の改善手法ではないためunrelated。",
+      "source_url": "https://arxiv.org/abs/2610.31522",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 497
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2610.31931",
+      "identity_tokens": [
+        "arXiv:2610.31931",
+        "https://arxiv.org/abs/2610.31931"
+      ],
+      "title": "Every Weight Is a Path of Shared Discrete Decisions",
+      "reason": "TWIGはニューラルネットの各重みを符号・2の冪シフト・ゼロゲート・共有テーブル索引といった共有離散決定の経路として表す重み表現で、量子化・プルーニング・低ランク分解・コードブックを単一の対象として扱える。LLMの重み行列でGPTQと同等の層誤差において加算回数を9〜15%（外れ値の強い行列では20〜55%）削減しており、推論向け圧縮表現への直接貢献が確認できるためaccept。",
+      "source_url": "https://arxiv.org/abs/2610.31931",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 498
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.34737",
+      "identity_tokens": [
+        "arXiv:2610.34737",
+        "https://arxiv.org/abs/2610.34737"
+      ],
+      "title": "LADDER: Diagnosing Domain-Level Self-Assessment Under Noisy Feedback",
+      "reason": "ノイズのあるフィードバックの下で言語モデルが自らの領域別能力を自己評価できるかを診断するLADDERの実証研究であり、自己知識の限界と将来性能の予測可能性の分析が中心である。能力評価のみの研究で推論システムへの技術的貢献はないためunrelated。",
+      "source_url": "https://arxiv.org/abs/2610.34737",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 500
+    }
+  ],
+  "parent_run_key": "muse-20261204-w08-c50",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 28
+}

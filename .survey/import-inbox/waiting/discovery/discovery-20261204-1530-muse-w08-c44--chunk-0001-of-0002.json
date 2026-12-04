@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261204-w08-c44::chunk-0001-of-0002",
+  "reference_main_sha": "27aefabea29631fd95f96b4396e708b8010a3ddb",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3389/fnins.2026.1772632",
+      "identity_tokens": [
+        "DOI:10.3389/fnins.2026.1772632",
+        "https://doi.org/10.3389/fnins.2026.1772632"
+      ],
+      "title": "MambaSSM: efficient segmentation of brain structures in anisotropic 3D EM images via state-space models",
+      "reason": "異方性3D電子顕微鏡画像における脳構造セグメンテーション専用のMamba適応であり、対象は医用・生物画像解析である。メモリ削減は当該セグメンテーション網内での比較に留まり、LLM推論・サービングへの技術的貢献はabstractに示されていない。",
+      "source_url": "https://doi.org/10.3389/fnins.2026.1772632",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 291
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/app16104849",
+      "identity_tokens": [
+        "DOI:10.3390/app16104849",
+        "https://doi.org/10.3390/app16104849"
+      ],
+      "title": "SES-RAG: An Adaptive Framework with ModernBERT Segmentation and Generative-Alignment Expansion",
+      "reason": "長文RAG向けにModernBERTによる意味分割、生成整合クエリ拡張、情報密度に基づくコンテキスト切捨てを組み合わせ、軽量と称するが、主目的は長文QAの精度向上である。コンテキスト選択は推論時入力削減と関連するものの、推論スループットやレイテンシの計測・サービング機構の提案はないため貢献は薄い。",
+      "source_url": "https://doi.org/10.3390/app16104849",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 293
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3390/electronics15091846",
+      "identity_tokens": [
+        "DOI:10.3390/electronics15091846",
+        "https://doi.org/10.3390/electronics15091846"
+      ],
+      "title": "Cross-Modal Semantic Alignment and Dynamic Routing Enhancement for Inspection and Supervision Scenarios",
+      "reason": "電力網の点検・監督業務向けにテキスト・表・画像を統合検索し違反検出を行うクロスモーダル応用である。動的ルーティングはモダリティ重要度の割当てであり、MoE推論やLLMサービングのルーティングではなく、推論効率化への貢献は確認できない。",
+      "source_url": "https://doi.org/10.3390/electronics15091846",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 294
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3390/eng7100563",
+      "identity_tokens": [
+        "DOI:10.3390/eng7100563",
+        "https://doi.org/10.3390/eng7100563"
+      ],
+      "title": "PAHT: Process-Aware History Tracking for Fast Read Retry in High-Capacity 3D NAND SSDs",
+      "reason": "3D NAND SSDの読み出しリトライにおいて最適読み出し電圧の履歴を再利用し不要な反復を省くストレージ信頼性技術である。対象はフラッシュデバイスの読み出し性能であり、LLM推論のオフロードや階層メモリへの適用はabstractに示されていない。",
+      "source_url": "https://doi.org/10.3390/eng7100563",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 295
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/info17040388",
+      "identity_tokens": [
+        "DOI:10.3390/info17040388",
+        "https://doi.org/10.3390/info17040388"
+      ],
+      "title": "AdaptiveNet: A Novel Architecture for Reducing Computation Complexity to Fake Review Classification",
+      "reason": "偽レビュー分類という応用タスク向けに、動的注意スケーリングやパラメータ共有で計算量を65%削減したと述べる軽量分類網である。効率化の仕組み自体は推論計算削減と関連するが、対象モデルはレビュー分類専用でLLM推論システムへの転用可能性や汎用性はabstractからは不明瞭である。",
+      "source_url": "https://doi.org/10.3390/info17040388",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 296
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3390/s26123764",
+      "identity_tokens": [
+        "DOI:10.3390/s26123764",
+        "https://doi.org/10.3390/s26123764"
+      ],
+      "title": "A Dual-Channel Enhanced Mamba Model for Fault Detection in Grid-Connected Photovoltaic Systems",
+      "reason": "系統連系太陽光発電システムの故障検出のためにシミュレーションデータ生成と二チャネルMamba分類モデルを提案する産業応用であり、評価軸も故障分類精度である。LLM推論や汎用推論システムへの貢献は示されていない。",
+      "source_url": "https://doi.org/10.3390/s26123764",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 297
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3390/s26165048",
+      "identity_tokens": [
+        "DOI:10.3390/s26165048",
+        "https://doi.org/10.3390/s26165048"
+      ],
+      "title": "SWIFT-Mamba: A Lightweight State Space Model Toward In Situ Verification of Airborne Wavefront Sensing Signals",
+      "reason": "UAV搭載レーザ波面センシング信号のノイズ除去と現場検証を目的とする軽量時系列モデルであり、エッジ実装は当該信号処理の概念実証に留まる。LLMのオンデバイス推論や推論基盤への技術的貢献はabstractに確認できない。",
+      "source_url": "https://doi.org/10.3390/s26165048",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 298
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arXiv.2507.02652",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2507.02652",
+        "https://doi.org/10.48550/arXiv.2507.02652"
+      ],
+      "title": "Decoupled Planning and Execution: A Hierarchical Reasoning Framework for Deep Search",
+      "reason": "深層検索向けに計画と実行を分離し専門エージェントへサブタスクを割り当てる階層推論フレームワークHiRAであり、単一モデル処理の非効率を動機に掲げる。ただし主たる成果は検索ベンチマークでの回答品質であり、推論コスト・レイテンシ削減の定量的な仕組みはabstractでは具体化されていない。",
+      "source_url": "https://doi.org/10.48550/arXiv.2507.02652",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 299
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2602.19571",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2602.19571",
+        "https://doi.org/10.48550/arXiv.2602.19571"
+      ],
+      "title": "HOCA-Bench: Beyond Semantic Perception to Predictive World Modeling via Hegelian Ontological-Causal Anomalies",
+      "reason": "動画内の物理的異常推論を診断するVideo-HOCAベンチマークの提案とVideo-LLMの能力評価であり、評価のみの研究である。推論システムの高速化や効率化の技術的提案は含まれていない。",
+      "source_url": "https://doi.org/10.48550/arXiv.2602.19571",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 300
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arXiv.2604.12196",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2604.12196",
+        "https://doi.org/10.48550/arXiv.2604.12196"
+      ],
+      "title": "Beyond Majority Voting: Efficient Best-Of-N with Radial Consensus Score",
+      "reason": "best-of-N選択において多数決に代えて埋め込みの意味的中心からの距離で候補を順位付けるRadial Consensus Scoreを提案し、学習不要で効率的とされる推論時選択手法である。ただし生成自体の計算削減やサービング機構ではなく、追加の埋め込み計算を伴う選択アルゴリズムに留まるため推論システムへの貢献は限定的である。",
+      "source_url": "https://doi.org/10.48550/arXiv.2604.12196",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 301
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2605.31378",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2605.31378",
+        "https://doi.org/10.48550/arXiv.2605.31378"
+      ],
+      "title": "Unlocking Fine-Grained Translation Quality Estimation in LRMs through Synergistically Evolving Implicit and Explicit Reasoning",
+      "reason": "翻訳品質推定タスク向けに暗黙的・明示的推論を二段階学習で相互に高めるRIEQEという学習フレームワークであり、成果はWMTでの推定性能である。推論効率化ではなくタスク学習の改善が目的である。",
+      "source_url": "https://doi.org/10.48550/arXiv.2605.31378",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 302
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.52202/085713-2818",
+      "identity_tokens": [
+        "DOI:10.52202/085713-2818",
+        "https://doi.org/10.52202/085713-2818"
+      ],
+      "title": "DUO: No Compromise to Accuracy Degradation",
+      "reason": "分散学習における勾配同期の通信量を勾配圧縮で削減するDUOに関する研究であり、対象は学習時の通信オーバーヘッドである。分散推論の通信ではなく学習単独の高速化に当たるため対象外とする。",
+      "source_url": "https://doi.org/10.52202/085713-2818",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 303
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.54097/dfh9nx76",
+      "identity_tokens": [
+        "DOI:10.54097/dfh9nx76",
+        "https://doi.org/10.54097/dfh9nx76"
+      ],
+      "title": "ConformalSafe-Routing: Uncertainty-Aware Safe Deep Reinforcement Learning for Adaptive Routing Convergence",
+      "reason": "通信ネットワークの適応ルーティング収束を対象に、深層強化学習へconformal較正による安全層を加える制御研究である。ここでのルーティングはネットワーク経路制御であり、LLM推論のモデルルーティングやリクエストスケジューリングとは無関係である。",
+      "source_url": "https://doi.org/10.54097/dfh9nx76",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 305
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.70670/sra.v4i1.2668",
+      "identity_tokens": [
+        "DOI:10.70670/sra.v4i1.2668",
+        "https://doi.org/10.70670/sra.v4i1.2668"
+      ],
+      "title": "Privacy-Preserving Artificial Intelligence and Data Protection Compliance Under Emerging Global Digital Privacy Laws",
+      "reason": "プライバシー保護AIと各国のデータ保護法制への準拠を、連合学習や差分プライバシー等の技術と規制の対応から論じるレビューである。推論システムの効率化に関する具体的な技術的貢献は示されていない。",
+      "source_url": "https://doi.org/10.70670/sra.v4i1.2668",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 307
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:792fd55d79d120173e0a944ce6bfe4787239c1d2",
+      "identity_tokens": [
+        "SemanticScholar:792fd55d79d120173e0a944ce6bfe4787239c1d2",
+        "https://www.semanticscholar.org/paper/792fd55d79d120173e0a944ce6bfe4787239c1d2"
+      ],
+      "title": "MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework",
+      "reason": "LLMマルチエージェントに人間の標準作業手順をプロンプト列として組み込み、ソフトウェア開発タスクの協調を改善するMetaGPTのフレームワークである。主眼はエージェント協調の品質であり、推論サービングや推論効率のシステム的改善はabstractにない。",
+      "source_url": "https://www.semanticscholar.org/paper/792fd55d79d120173e0a944ce6bfe4787239c1d2",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 309
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2311.01468",
+      "identity_tokens": [
+        "arXiv:2311.01468",
+        "https://arxiv.org/abs/2311.01468"
+      ],
+      "title": "Remember what you did so you know what to do next",
+      "reason": "ScienceWorldのテキストゲームでロボット計画をLLMに生成させる際、過去ステップを入力に含める効果を検証した研究であり、エージェントの計画能力評価が中心である。推論システムの効率化技術の提案ではない。",
+      "source_url": "https://arxiv.org/abs/2311.01468",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 310
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2403.18426",
+      "identity_tokens": [
+        "arXiv:2403.18426",
+        "https://arxiv.org/abs/2403.18426"
+      ],
+      "title": "TriviaHG: A Dataset for Automatic Hint Generation from Factoid Questions",
+      "reason": "事実型質問へのヒント生成データセットTriviaHGの構築とヒント品質の自動評価法の提案であり、データセット・評価研究である。LLM推論の効率化やサービングへの貢献は含まれていない。",
+      "source_url": "https://arxiv.org/abs/2403.18426",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 311
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2406.15131",
+      "identity_tokens": [
+        "arXiv:2406.15131",
+        "https://arxiv.org/abs/2406.15131"
+      ],
+      "title": "KalMamba: Towards Efficient Probabilistic State Space Models for RL under Uncertainty",
+      "reason": "不確実性下の強化学習向けに、Mambaで潜在線形ガウス状態空間モデルの力学パラメータを学ぶKalMambaを提案しRL表現学習の効率を高める研究である。対象はRLの世界モデル学習であり、LLM推論システムではない。",
+      "source_url": "https://arxiv.org/abs/2406.15131",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 312
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2502.04580",
+      "identity_tokens": [
+        "arXiv:2502.04580",
+        "https://arxiv.org/abs/2502.04580"
+      ],
+      "title": "Technical Debt in In-Context Learning: Diminishing Efficiency in Long Context",
+      "reason": "長文コンテキストにおけるin-context learningのサンプル効率がベイズ最適推定に比べ劣化することを情報理論的に分析した研究であり、長文推論の効率特性に関わる知見を提供する。ただし分析・理論が中心で、推論システムへ直接適用できる高速化機構の提案はabstractに示されていない。",
+      "source_url": "https://arxiv.org/abs/2502.04580",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 313
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.12996",
+      "identity_tokens": [
+        "arXiv:2502.12996",
+        "https://arxiv.org/abs/2502.12996"
+      ],
+      "title": "Eager Updates For Overlapped Communication and Computation in DiLoCo",
+      "reason": "分散最適化DiLoCoにおいて外側最適化の通信を内側計算と重ね合わせるeager updatesの提案であり、対象はデータセンター間での大規模モデル学習である。学習時の通信隠蔽であり推論ではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2502.12996",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 314
+    }
+  ],
+  "parent_run_key": "muse-20261204-w08-c44",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 26
+}

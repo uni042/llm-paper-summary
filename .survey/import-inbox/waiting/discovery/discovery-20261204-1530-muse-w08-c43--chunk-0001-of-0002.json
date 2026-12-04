@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261204-w08-c43::chunk-0001-of-0002",
+  "reference_main_sha": "27aefabea29631fd95f96b4396e708b8010a3ddb",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/TCSVT.2025.3636885",
+      "identity_tokens": [
+        "DOI:10.1109/TCSVT.2025.3636885",
+        "https://doi.org/10.1109/TCSVT.2025.3636885"
+      ],
+      "title": "MultiGS: Multi-Dimensional Information-Aware Gradient Sparsification",
+      "reason": "勾配スパース化MultiGSは分散学習における通信量削減と学習の3倍高速化を目的とし、検証対象もResNetやViT等の学習過程である。推論時の処理効率ではなく学習単独の高速化に閉じており、対象範囲外である。",
+      "source_url": "https://doi.org/10.1109/TCSVT.2025.3636885",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 262
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/TCSVT.2026.3721402",
+      "identity_tokens": [
+        "DOI:10.1109/TCSVT.2026.3721402",
+        "https://doi.org/10.1109/TCSVT.2026.3721402"
+      ],
+      "title": "Seamless Lecture Navigation Starts Here: The EDU-V Benchmark for Concept-Centric Video Understanding",
+      "reason": "EDU-Vは講義動画の知識概念定位のための1万件超のベンチマーク構築と、付随するマルチモーダル手法COREの精度評価が主題である。LLMの推論コストやサービング機構への技術的貢献はabstractに示されていない。",
+      "source_url": "https://doi.org/10.1109/TCSVT.2026.3721402",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 263
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/icassp55912.2026.11460952",
+      "identity_tokens": [
+        "DOI:10.1109/icassp55912.2026.11460952",
+        "https://doi.org/10.1109/icassp55912.2026.11460952"
+      ],
+      "title": "A Dual-Stream Cognitive Enhancement Dialogue System For The Icassp 2026 Humdial Challenge",
+      "reason": "HumDialチャレンジ向けの二流認知強化対話システムは、感情軌跡検出・感情推論・共感評価という対話能力の課題成績を目的とし、順位の報告が中心である。推論レイテンシやトークン効率を改善する機構はabstractに具体化されていない。",
+      "source_url": "https://doi.org/10.1109/icassp55912.2026.11460952",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 266
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/icassp55912.2026.11462331",
+      "identity_tokens": [
+        "DOI:10.1109/icassp55912.2026.11462331",
+        "https://doi.org/10.1109/icassp55912.2026.11462331"
+      ],
+      "title": "Human-Machine Full-Duplex Dialogue System with Left-Right Brain Division of Labor and Collaboration",
+      "reason": "左右脳分業を模した全二重対話システムは、割り込みや発話競合への対応といった人間らしい音声対話の実現とチャレンジでの1位獲得が主題である。リアルタイム性は対話挙動の要件であり、推論処理そのものを効率化する技術的貢献は確認できない。",
+      "source_url": "https://doi.org/10.1109/icassp55912.2026.11462331",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 267
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icassp55912.2026.11462644",
+      "identity_tokens": [
+        "DOI:10.1109/icassp55912.2026.11462644",
+        "https://doi.org/10.1109/icassp55912.2026.11462644"
+      ],
+      "title": "Cross-Architecture Knowledge Distillation of WavLM for Lightweight Speaker Verification",
+      "reason": "WavLM教師からMixer生徒への異種アーキテクチャ知識蒸留により、話者照合モデルを軽量化し計算コストと精度のバランスを取る点はモデル圧縮として推論効率化に関連する。ただし対象は話者照合という音声応用であり、LLM推論システムへの直接の貢献ではないためborderlineとする。",
+      "source_url": "https://doi.org/10.1109/icassp55912.2026.11462644",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 268
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icassp55912.2026.11464679",
+      "identity_tokens": [
+        "DOI:10.1109/icassp55912.2026.11464679",
+        "https://doi.org/10.1109/icassp55912.2026.11464679"
+      ],
+      "title": "Lightweight Chromatic-Aware White Balance via State-Space Modeling",
+      "reason": "状態空間モデルによる軽量なホワイトバランス補正は、モデルサイズと推論レイテンシの削減をabstractで明示しており効率的な推論モデルの設計として関連性はある。しかし主目的は画像信号処理の色補正精度であり、LLM推論への直接貢献ではないためborderlineとする。",
+      "source_url": "https://doi.org/10.1109/icassp55912.2026.11464679",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 270
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1117/1.JEI.35.4.043002",
+      "identity_tokens": [
+        "DOI:10.1117/1.JEI.35.4.043002",
+        "https://doi.org/10.1117/1.JEI.35.4.043002"
+      ],
+      "title": "TSR-SSM: temporal scale-robust state-space models for efficient event optical flow",
+      "reason": "TSR-SSMはイベントベース光フロー推定において時間区間に応じた状態空間離散化で精度を保ちつつ37.46 FPSのリアルタイム推論速度を達成しており、効率的なシーケンスモデル推論という観点では関連がある。ただし対象は光フロー推定という視覚応用であり、LLM推論システムの技術ではないためborderlineとする。",
+      "source_url": "https://doi.org/10.1117/1.JEI.35.4.043002",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 272
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3472883.3486989",
+      "identity_tokens": [
+        "DOI:10.1145/3472883.3486989",
+        "https://doi.org/10.1145/3472883.3486989"
+      ],
+      "title": "Elastic Hyperparameter Tuning on the Cloud",
+      "reason": "SEERはクラウドの弾力的なクラスタ規模を前提に、時間と金額の予算内でハイパーパラメータ探索の精度を最大化する学習支援アルゴリズムである。対象はモデルの学習・調整過程であり、デプロイ後の推論処理の効率化ではない。",
+      "source_url": "https://doi.org/10.1145/3472883.3486989",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 273
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3767308.3836414",
+      "identity_tokens": [
+        "DOI:10.1145/3767308.3836414",
+        "https://doi.org/10.1145/3767308.3836414"
+      ],
+      "title": "FoveaUI: Foveated On-demand Visual Evidence Acquisition for GUI Grounding",
+      "reason": "FoveaUIはGUIグラウンディングを行う大規模視覚言語モデルについて、低解像度の全体像で推論し必要な場合のみ高解像度クロップを追加取得するオンデマンド予算配分、領域・粒度選択、局所性優先の注意マスキングを組み合わせ、高解像度視覚トークンのコストを大幅に削減しながら性能を維持する。VLM推論時の視覚トークン処理量を直接削減する具体的な機構がabstractで確認できる。",
+      "source_url": "https://doi.org/10.1145/3767308.3836414",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 274
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3770855.3817990",
+      "identity_tokens": [
+        "DOI:10.1145/3770855.3817990",
+        "https://doi.org/10.1145/3770855.3817990"
+      ],
+      "title": "Distribution-Value Coevolution for Adaptive RLHF Data Scheduling",
+      "reason": "RLHFの学習データスケジューリングを、データ価値とモデル能力の共進化に基づいて適応化する枠組みであり、改善指標も学習後の推論能力の向上である。学習データ配分の最適化に閉じており、推論システムの効率化技術ではない。",
+      "source_url": "https://doi.org/10.1145/3770855.3817990",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 275
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3789240.3829154",
+      "identity_tokens": [
+        "DOI:10.1145/3789240.3829154",
+        "https://doi.org/10.1145/3789240.3829154"
+      ],
+      "title": "Spillway: Orchestrating DPU and Host into a Unified vSwitching Fabric",
+      "reason": "SpillwayはDPU飽和時にホストCPUへ仮想スイッチング処理を溢れさせるクラウドネットワーク基盤の提案であり、接続処理容量の改善が主題である。LLM推論の分散実行やスケジューリングではなく、ネットワーク仮想化の領域である。",
+      "source_url": "https://doi.org/10.1145/3789240.3829154",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 276
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3799429",
+      "identity_tokens": [
+        "DOI:10.1145/3799429",
+        "https://doi.org/10.1145/3799429"
+      ],
+      "title": "Transition-aware Path and Direction Variation Modeling for Gaze Target Detection in Video",
+      "reason": "視線目標検出TGMは、動画中の視線遷移に伴う経路変化と方向変化をTransformerとクロスアテンションでモデル化し検出精度を上げる視覚タスクの手法である。推論効率に関する機構や評価はabstractに現れず、異分野応用である。",
+      "source_url": "https://doi.org/10.1145/3799429",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 277
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3805622.3810844",
+      "identity_tokens": [
+        "DOI:10.1145/3805622.3810844",
+        "https://doi.org/10.1145/3805622.3810844"
+      ],
+      "title": "HSS-Net: Hybrid State Space Modeling for Efficient Unified Adverse Weather Restoration",
+      "reason": "HSS-NetはMamba系状態空間モデルの線形計算量を活かし12.1Mパラメータで悪天候画像復元を行い、低レイテンシ推論とエッジ展開を掲げる点で効率的推論モデルとして関連性がある。ただし主目的は画像復元品質と後段検出精度であり、LLM推論への直接貢献ではないためborderlineとする。",
+      "source_url": "https://doi.org/10.1145/3805622.3810844",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 278
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3805712.3809666",
+      "identity_tokens": [
+        "DOI:10.1145/3805712.3809666",
+        "https://doi.org/10.1145/3805712.3809666"
+      ],
+      "title": "HiRA: Decoupling Planning and Execution with Hierarchical Reasoning in Deep Search",
+      "reason": "HiRAは深層検索において単一モデルが計画と実行を兼ねる非効率を、階層的な計画・実行分離と専門エージェントへの subtask 割当てで解消しようとするLLMエージェント枠組みであり、推論構成の効率化に関連はある。しかしabstractで示される成果は検索ベンチマークの精度が中心で、トークン量やレイテンシの削減が定量的に確認できないためborderlineとする。",
+      "source_url": "https://doi.org/10.1145/3805712.3809666",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 279
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1162/tacl.a.802",
+      "identity_tokens": [
+        "DOI:10.1162/tacl.a.802",
+        "https://doi.org/10.1162/tacl.a.802"
+      ],
+      "title": "Vertical Routing: A Cost-Efficient Collaboration Routing Framework",
+      "reason": "Vertical RoutingはLLMとSLMの協調において、クエリ単位の難易度予測に頼らずタスクを段階分解し重要段階だけに大モデルを配分する段階単位ルーティングを提案し、トークン使用量48.9%削減と大モデル出力割合41.7%削減を実測している。推論コストを直接削減するルーティング機構がabstractで具体的に確認できる。",
+      "source_url": "https://doi.org/10.1162/tacl.a.802",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 282
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.14778/3811243.3811250",
+      "identity_tokens": [
+        "DOI:10.14778/3811243.3811250",
+        "https://doi.org/10.14778/3811243.3811250"
+      ],
+      "title": "LakeHelm: Zero-Shot Lakehouse Advisor for Joint Engine-Format Selection and Configuration",
+      "reason": "LakeHelmはレイクハウスの実行エンジンとテーブル形式の組合せと設定をゼロショットで推薦するデータベース調整支援であり、MoEはその推薦モデルの構成である。対象は分析データ基盤の実行時間最適化で、LLM推論システムとは無関係である。",
+      "source_url": "https://doi.org/10.14778/3811243.3811250",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 283
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.18653/v1/2025.fever-1.15",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2025.fever-1.15",
+        "https://doi.org/10.18653/v1/2025.fever-1.15"
+      ],
+      "title": "The 2nd Automated Verification of Textual Claims (AVeriTeC) Shared Task: Open-weights, Reproducible and Efficient Systems",
+      "reason": "AVeriTeC共有タスクの報告は、ウェブ証拠に基づく主張検証システムのコンペティション概要であり、単一GPU・1分以内という制約は参加条件に過ぎない。推論効率化の新たな機構を提案する論文ではなく、能力評価の枠組みの記述が中心である。",
+      "source_url": "https://doi.org/10.18653/v1/2025.fever-1.15",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 284
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.18653/v1/2026.acl-industry.30",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.acl-industry.30",
+        "https://doi.org/10.18653/v1/2026.acl-industry.30"
+      ],
+      "title": "Reason-Code: Reliable Code Generation via Test-Driven Monte Carlo Tree Search",
+      "reason": "Reason-Codeはコード生成の多サンプル推論のコスト増大に対し、実行フィードバックで導くMCTS探索と、貪欲生成が失敗した場合のみ探索を起動する条件付き予算配分を組み合わせ、Best-of-10相当の信頼性をより低いトークンコストで達成する推論時フレームワークである。レイテンシ制約下で推論時計算量を制御する具体的な機構がabstractで確認できる。",
+      "source_url": "https://doi.org/10.18653/v1/2026.acl-industry.30",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 285
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2026.acl-srw.82",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.acl-srw.82",
+        "https://doi.org/10.18653/v1/2026.acl-srw.82"
+      ],
+      "title": "What Moves the Pareto Frontier in Tool-Using Agents? A Compute-Aware Study of ReAct Variants",
+      "reason": "ReAct系ツール利用エージェントの多サンプル集約・自己修正・事後改訂を、累積精度対トークン予算のパレート分析で比較する計算量配慮型の評価研究であり、推論コストと精度のトレードオフ計測として関連性がある。ただし新たな推論高速化機構の提案ではなく評価プロトコルと設計指針が成果の中心であるためborderlineとする。",
+      "source_url": "https://doi.org/10.18653/v1/2026.acl-srw.82",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 286
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.18653/v1/2026.findings-acl.305",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.findings-acl.305",
+        "https://doi.org/10.18653/v1/2026.findings-acl.305"
+      ],
+      "title": "NeuroSym-Cal: Bridging the Reasoning-Execution Gap in Code Generation via Hierarchical Calibration",
+      "reason": "NeuroSym-Calはコード生成におけるCoTの過信を、記号的出力の合意と潜在推論の感度を融合して校正する不確実性推定の枠組みであり、ECE改善が主題である。推論の計算量や速度を削減する機構はabstractに示されていない。",
+      "source_url": "https://doi.org/10.18653/v1/2026.findings-acl.305",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 287
+    }
+  ],
+  "parent_run_key": "muse-20261204-w08-c43",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 22
+}
