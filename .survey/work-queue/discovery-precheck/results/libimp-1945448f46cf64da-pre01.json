@@ -1,0 +1,149 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-1945448f46cf64da-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-1945448f46cf",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2001.04686"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 1,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "28ef460a625ee90974b0b0da8245c5d6dd231de0",
+  "raw_search_result_count": 1,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 1,
+  "provider_progress": {
+    "requested_count": 1,
+    "status_counts": {
+      "allowed": 1,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-04T10:10:20.536544+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2001.04686",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Block-wise Dynamic Sparseness",
+      "source_url": "https://arxiv.org/abs/2001.04686",
+      "year": 2020,
+      "published": "2020-01-14",
+      "venue": "Pattern Recognition Letters",
+      "citation_count": 3,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Neural networks have achieved state of the art performance across a wide variety of machine learning tasks, often with large and computation-heavy models. Inducing sparseness as a way to reduce the memory and computation footprint of these models has seen significant research attention in recent years. In this paper, we present a new method for \\emph{dynamic sparseness}, whereby part of the computations are omitted dynamically, based on the input. For efficiency, we combined the idea of dynamic sparseness with block-wise matrix-vector multiplications. In contrast to static sparseness, which permanently zeroes out selected positions in weight matrices, our method preserves the full network capabilities by potentially accessing any trained weights. Yet, matrix vector multiplications are accelerated by omitting a pre-defined fraction of weight blocks from the matrix, based on the input. Experimental results on the task of language modeling, using recurrent and quasi-recurrent models, show that the proposed method can outperform a magnitude-based static sparseness baseline. In addition, our method achieves similar language modeling perplexities as the dense baseline, at half the computational cost at inference time.",
+      "identifiers": [
+        "SemanticScholar:a608f8250a15f31a2d2865c150a7ee06d938269a"
+      ],
+      "semantic_scholar_id": "a608f8250a15f31a2d2865c150a7ee06d938269a",
+      "canonical_id": "arXiv:2001.04686",
+      "arxiv_id": "2001.04686",
+      "doi": "10.1016/j.patrec.2021.08.013",
+      "authors": [
+        "Amir Hadifar",
+        "Johannes Deleu",
+        "Chris Develder",
+        "Thomas Demeester"
+      ],
+      "priority": 3,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 3,
+        "citation_count": 3,
+        "total": 3,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 2516,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2001.04686",
+      "identity_tokens": [
+        "id:DOI:10.1016/j.patrec.2021.08.013",
+        "id:SemanticScholar:a608f8250a15f31a2d2865c150a7ee06d938269a",
+        "id:arXiv:2001.04686",
+        "title:blockwise dynamic sparseness",
+        "url:https://arxiv.org/abs/2001.04686"
+      ],
+      "record": {
+        "title": "Block-wise Dynamic Sparseness",
+        "source_url": "https://arxiv.org/abs/2001.04686",
+        "year": 2020,
+        "published": "2020-01-14",
+        "venue": "Pattern Recognition Letters",
+        "citation_count": 3,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Neural networks have achieved state of the art performance across a wide variety of machine learning tasks, often with large and computation-heavy models. Inducing sparseness as a way to reduce the memory and computation footprint of these models has seen significant research attention in recent years. In this paper, we present a new method for \\emph{dynamic sparseness}, whereby part of the computations are omitted dynamically, based on the input. For efficiency, we combined the idea of dynamic sparseness with block-wise matrix-vector multiplications. In contrast to static sparseness, which permanently zeroes out selected positions in weight matrices, our method preserves the full network capabilities by potentially accessing any trained weights. Yet, matrix vector multiplications are accelerated by omitting a pre-defined fraction of weight blocks from the matrix, based on the input. Experimental results on the task of language modeling, using recurrent and quasi-recurrent models, show that the proposed method can outperform a magnitude-based static sparseness baseline. In addition, our method achieves similar language modeling perplexities as the dense baseline, at half the computational cost at inference time.",
+        "identifiers": [
+          "SemanticScholar:a608f8250a15f31a2d2865c150a7ee06d938269a"
+        ],
+        "semantic_scholar_id": "a608f8250a15f31a2d2865c150a7ee06d938269a",
+        "canonical_id": "arXiv:2001.04686",
+        "arxiv_id": "2001.04686",
+        "doi": "10.1016/j.patrec.2021.08.013",
+        "authors": [
+          "Amir Hadifar",
+          "Johannes Deleu",
+          "Chris Develder",
+          "Thomas Demeester"
+        ],
+        "priority": 3,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 3,
+          "citation_count": 3,
+          "total": 3,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 2516,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:64ffab7b9c4ec5f1cb84f95f7c8c9295c7898bb16700c540c7f2ae6b584c7fb8",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

@@ -1,0 +1,144 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-4cba17c1bad3b35d-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-4cba17c1bad3",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/flta67013.2025.11336447"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 1,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "28ef460a625ee90974b0b0da8245c5d6dd231de0",
+  "raw_search_result_count": 1,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 1,
+  "provider_progress": {
+    "requested_count": 1,
+    "status_counts": {
+      "allowed": 1,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-04T10:10:20.537151+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/flta67013.2025.11336447",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "FedLoRASwitch: Efficient Federated Learning via LoRA Expert Hotswapping and Routing",
+      "source_url": "https://doi.org/10.1109/FLTA67013.2025.11336447",
+      "year": 2025,
+      "published": "2025-10-14",
+      "venue": "2025 3rd International Conference on Federated Learning Technologies and Applications (FLTA)",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Adapting large language models (LLMs) to diverse tasks in federated settings is hindered by communication over-head, privacy constraints, and client heterogeneity. We introduce FedLoRASwitch, a framework that trains multiple specialised Low-Rank Adaptation (LoRA) experts on distributed clients without sharing raw data. A lightweight Transformer router selects the single most relevant expert from five categories (including a general category and a web-search augmented category) based on the highest confidence score per query, with a routing step latency of approximately 35 ms on a single A5000 GPU. The selected expert's LoRA weights (quantized to 4-bit, payload approx. 25 MB) are then loaded on-the-fly into a frozen 0.5 B -parameter base model. A retrieval-augmented web search capability is included, ensuring access to newly published knowledge. Experiments on CodeAlpaca (code generation), GSM8K (mathematics), IndianHistory, and MuskumPillerum (general Q&A) show that four exemplar experts boost performance from 1.97 % to 16.22 % exact-match on GSM8K, while reducing communicated bytes per client per round by approximately $40 \\times$ compared with sending full 16-bit model parameters. Beyond accuracy, FedLoRASwitch enables cost-effective personalisation: institutions can host private, domain-specific LoRAs instead of repeatedly training full models. Previous work has validated federated learning, LoRA, and Mixture-of-Experts principles individually; FedLoRASwitch is, to our knowledge, the first system that combines these concepts to train multiple distinct LoRA experts in a federated manner and dynamically select one for inference. The framework offers a pragmatic path to high-performance, privacy-preserving, and resource-efficient multi-expert LLM adaptation.",
+      "identifiers": [
+        "SemanticScholar:4e7b58ba727e624d1ab7e509b8b4c65ff3428f2f"
+      ],
+      "semantic_scholar_id": "4e7b58ba727e624d1ab7e509b8b4c65ff3428f2f",
+      "doi": "10.1109/FLTA67013.2025.11336447",
+      "canonical_id": "DOI:10.1109/FLTA67013.2025.11336447",
+      "authors": [
+        "Joakim Flink",
+        "Bostan Khan",
+        "M. Daneshtalab"
+      ],
+      "priority": 2,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 2,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 416,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.1109/flta67013.2025.11336447",
+      "identity_tokens": [
+        "id:DOI:10.1109/flta67013.2025.11336447",
+        "id:SemanticScholar:4e7b58ba727e624d1ab7e509b8b4c65ff3428f2f",
+        "title:fedloraswitch efficient federated learning via lora expert hotswapping and routing",
+        "url:https://doi.org/10.1109/FLTA67013.2025.11336447"
+      ],
+      "record": {
+        "title": "FedLoRASwitch: Efficient Federated Learning via LoRA Expert Hotswapping and Routing",
+        "source_url": "https://doi.org/10.1109/FLTA67013.2025.11336447",
+        "year": 2025,
+        "published": "2025-10-14",
+        "venue": "2025 3rd International Conference on Federated Learning Technologies and Applications (FLTA)",
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Adapting large language models (LLMs) to diverse tasks in federated settings is hindered by communication over-head, privacy constraints, and client heterogeneity. We introduce FedLoRASwitch, a framework that trains multiple specialised Low-Rank Adaptation (LoRA) experts on distributed clients without sharing raw data. A lightweight Transformer router selects the single most relevant expert from five categories (including a general category and a web-search augmented category) based on the highest confidence score per query, with a routing step latency of approximately 35 ms on a single A5000 GPU. The selected expert's LoRA weights (quantized to 4-bit, payload approx. 25 MB) are then loaded on-the-fly into a frozen 0.5 B -parameter base model. A retrieval-augmented web search capability is included, ensuring access to newly published knowledge. Experiments on CodeAlpaca (code generation), GSM8K (mathematics), IndianHistory, and MuskumPillerum (general Q&A) show that four exemplar experts boost performance from 1.97 % to 16.22 % exact-match on GSM8K, while reducing communicated bytes per client per round by approximately $40 \\times$ compared with sending full 16-bit model parameters. Beyond accuracy, FedLoRASwitch enables cost-effective personalisation: institutions can host private, domain-specific LoRAs instead of repeatedly training full models. Previous work has validated federated learning, LoRA, and Mixture-of-Experts principles individually; FedLoRASwitch is, to our knowledge, the first system that combines these concepts to train multiple distinct LoRA experts in a federated manner and dynamically select one for inference. The framework offers a pragmatic path to high-performance, privacy-preserving, and resource-efficient multi-expert LLM adaptation.",
+        "identifiers": [
+          "SemanticScholar:4e7b58ba727e624d1ab7e509b8b4c65ff3428f2f"
+        ],
+        "semantic_scholar_id": "4e7b58ba727e624d1ab7e509b8b4c65ff3428f2f",
+        "doi": "10.1109/FLTA67013.2025.11336447",
+        "canonical_id": "DOI:10.1109/FLTA67013.2025.11336447",
+        "authors": [
+          "Joakim Flink",
+          "Bostan Khan",
+          "M. Daneshtalab"
+        ],
+        "priority": 2,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 2,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 416,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:33cb38ff257890f5673d91c4e66cbdca43fda97b31e1dc0c1365a8d3f744586d",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
