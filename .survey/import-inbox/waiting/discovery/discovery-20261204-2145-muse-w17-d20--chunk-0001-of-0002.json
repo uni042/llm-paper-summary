@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261204-w17-d20::chunk-0001-of-0002",
+  "reference_main_sha": "1e864829558ac2c0c4b6d39545a08ca64defd639",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.21621",
+      "identity_tokens": [
+        "arXiv:2608.21621",
+        "https://arxiv.org/abs/2608.21621"
+      ],
+      "title": "FrugalSOT - Frugal Search Over the Models",
+      "reason": "Raspberry Pi 5上のオンデバイスNLP推論でリクエスト複雑度に応じ小モデルから大モデルへ段階的に回すモデル選択機構だが、対象は汎用NLPタスクのモデル選択でありLLMサービング機構自体の提案ではない",
+      "source_url": "https://arxiv.org/abs/2608.21621",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 404
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/ICCWAMTIP72078.2026.11769217",
+      "identity_tokens": [
+        "DOI:10.1109/ICCWAMTIP72078.2026.11769217",
+        "https://doi.org/10.1109/ICCWAMTIP72078.2026.11769217"
+      ],
+      "title": "A Survey of KV Cache Quantization for Efficient Long-Context Large Language Model Inference",
+      "reason": "長文脈LLM推論でボトルネックとなるKVキャッシュの量子化文献を、ビット幅・K/V粒度・RoPE配慮・誤差補償・適応混合精度・ベクトル量子化・サービング融合の観点で体系化した直接のサーベイ",
+      "source_url": "https://doi.org/10.1109/ICCWAMTIP72078.2026.11769217",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 405
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3799682.3841041",
+      "identity_tokens": [
+        "DOI:10.1145/3799682.3841041",
+        "https://doi.org/10.1145/3799682.3841041"
+      ],
+      "title": "LSH-KV: Efficient KV Cache Retrieval for Long-Context LLM Inference via Locality-Sensitive Hashing",
+      "reason": "LSHによる粗い分割と積量子化による近似類似度推定、正確な再ランキングを組み合わせ、長文脈LLM推論のKVキャッシュ検索の計算とメモリアクセスを削減する",
+      "source_url": "https://doi.org/10.1145/3799682.3841041",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 406
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.06138",
+      "identity_tokens": [
+        "arXiv:2611.06138",
+        "https://arxiv.org/abs/2611.06138"
+      ],
+      "title": "KVGuard: A KV Cache Safety Checker for LLM Serving Systems",
+      "reason": "PagedAttention型LLMサービングのKVブロック管理に生じる二重解放や未初期化読み等のメモリ安全性バグを、物理ブロックごとのシャドウメタデータで検査するKVGuardを提案する",
+      "source_url": "https://arxiv.org/abs/2611.06138",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 407
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.06225",
+      "identity_tokens": [
+        "arXiv:2605.06225",
+        "https://arxiv.org/abs/2605.06225"
+      ],
+      "title": "Memory Inception: Latent-Space KV Cache Manipulation for Steering LLMs",
+      "reason": "テキスト由来のKVバンクを選定層だけに潜在空間へ注入してLLMの人格や行動を操舵する手法であり、KV操作の目的は制御であって推論効率やサービング改善ではない",
+      "source_url": "https://arxiv.org/abs/2605.06225",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 408
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3843179.3858056",
+      "identity_tokens": [
+        "DOI:10.1145/3843179.3858056",
+        "https://doi.org/10.1145/3843179.3858056"
+      ],
+      "title": "PRISM: Predictive KV Cache Discovery for Agentic LLM Serving at Internet Scale",
+      "reason": "エージェント型LLMワークフローの共有プレフィックスに対し、分散キャッシュ発見・ワークフロー予測・コスト配慮型の事前準備と転送でKVキャッシュ再利用を高めP99 TTFTを削減するPRISM",
+      "source_url": "https://doi.org/10.1145/3843179.3858056",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 409
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.32996/jcsts.2025.7.4.39",
+      "identity_tokens": [
+        "DOI:10.32996/jcsts.2025.7.4.39",
+        "https://doi.org/10.32996/jcsts.2025.7.4.39"
+      ],
+      "title": "Scaling AI Infrastructure: From Recommendation Engines to LLM Deployment with PagedAttention",
+      "reason": "推薦システムからLLM配置へのAI基盤の変遷を概説しvLLMのPagedAttentionを紹介する実装ガイド的論考であり、新規のサービング機構の提案ではない",
+      "source_url": "https://doi.org/10.32996/jcsts.2025.7.4.39",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 410
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/CVIDL70130.2026.11637972",
+      "identity_tokens": [
+        "DOI:10.1109/CVIDL70130.2026.11637972",
+        "https://doi.org/10.1109/CVIDL70130.2026.11637972"
+      ],
+      "title": "Asynchronous Speculative Decoding for Low-Latency Vision-Language Navigation",
+      "reason": "視覚言語ナビゲーション向けに軽量モデルの高頻度反応探索と大規模モデルの低頻度計画を非同期投機的デコードで分離するが、主目的はロボット航行応用である",
+      "source_url": "https://doi.org/10.1109/CVIDL70130.2026.11637972",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 411
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3770743.3803947",
+      "identity_tokens": [
+        "DOI:10.1145/3770743.3803947",
+        "https://doi.org/10.1145/3770743.3803947"
+      ],
+      "title": "Throughput-Oriented Speculative Decoding via Intra-Device Parallelism",
+      "reason": "ドラフトとターゲットへ同一並列構成で非対称に計算資源を割り当て、ドラフト品質に応じて次ステップのパラメータと配分比を動的調整しLLMサービングのスループットを最大化するSmoothSpec",
+      "source_url": "https://doi.org/10.1145/3770743.3803947",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 412
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.18653/2026.findings-emnlp.1793",
+      "identity_tokens": [
+        "DOI:10.18653/2026.findings-emnlp.1793",
+        "https://doi.org/10.18653/2026.findings-emnlp.1793"
+      ],
+      "title": "ConsistKV: Layer Adaptive KV Cache Compression via Cross Layer Consensus",
+      "reason": "層間で共有されるトークン重要度の合意と層固有の残差重要度を用い、層ごとのキャッシュ需要に応じて予算を適応配分するKVキャッシュ圧縮ConsistKV",
+      "source_url": "https://doi.org/10.18653/2026.findings-emnlp.1793",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 413
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.05894",
+      "identity_tokens": [
+        "arXiv:2611.05894",
+        "https://arxiv.org/abs/2611.05894"
+      ],
+      "title": "RECAP: Context-Aware Prediction Recycling with Request-Local and Persistent Memories for Multimodal Speculative Decoding",
+      "reason": "対象モデル自身の予測をリクエスト内文脈メモリと永続トークンメモリに再利用し、エントロピー信頼度で融合して候補木を構築・検証する、学習不要のマルチモーダル投機的デコードRECAP",
+      "source_url": "https://arxiv.org/abs/2611.05894",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 414
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.18076",
+      "identity_tokens": [
+        "arXiv:2503.18076",
+        "https://arxiv.org/abs/2503.18076"
+      ],
+      "title": "A Multi-Model Adaptation of Speculative Decoding for Classification",
+      "reason": "生成向け投機的デコードを分類タスクへ転用し、軽量ワーカー群の多数決が一致すれば高コストなジャッジモデルを省略する枠組みであり、対象は生成サービングではない",
+      "source_url": "https://arxiv.org/abs/2503.18076",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 415
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.13188",
+      "identity_tokens": [
+        "arXiv:2611.13188",
+        "https://arxiv.org/abs/2611.13188"
+      ],
+      "title": "One-Sided Expert-Parallel All-to-All for Mixture-of-Experts Inference over NVLink",
+      "reason": "NVLinkドメイン内でメタデータ交換なしに片側通信でトークンを直接書き込み、その場でグループGEMMが読む専門家並列all-to-allによりMoE推論のディスパッチと結合を高速化する",
+      "source_url": "https://arxiv.org/abs/2611.13188",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 416
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:2e68a8dd652706bfc3d26b5449dd2350836db8be",
+      "identity_tokens": [
+        "SemanticScholar:2e68a8dd652706bfc3d26b5449dd2350836db8be",
+        "https://www.semanticscholar.org/paper/2e68a8dd652706bfc3d26b5449dd2350836db8be"
+      ],
+      "title": "PIX-TAB: Efficient PIXel-Precise TABle Structure Recognition Approach with Speculative Decoding and Region-Based Image Segmentation",
+      "reason": "表構造認識モデル向けに表の行規則性を利用する解析的投機的デコードで高速化するが、主目的は文書画像の表認識応用であり汎用LLMデコード機構ではない",
+      "source_url": "https://www.semanticscholar.org/paper/2e68a8dd652706bfc3d26b5449dd2350836db8be",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 417
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/TCE.2025.3649039",
+      "identity_tokens": [
+        "DOI:10.1109/TCE.2025.3649039",
+        "https://doi.org/10.1109/TCE.2025.3649039"
+      ],
+      "title": "SMOES: A Sparse Mixture of Experts System With Temporal Attention for Human-Like Car-Following Policy Learning in Vehicular Consumer Electronics",
+      "reason": "車間追従ポリシー学習のために時間畳み込み等を用いるスパースMoEシステムであり、対象は車両制御の模倣学習応用である",
+      "source_url": "https://doi.org/10.1109/TCE.2025.3649039",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 418
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ICMLA58977.2023.00151",
+      "identity_tokens": [
+        "DOI:10.1109/ICMLA58977.2023.00151",
+        "https://doi.org/10.1109/ICMLA58977.2023.00151"
+      ],
+      "title": "MoEAtt: A Deep Mixture of Experts Model using Attention-based Routing Gate",
+      "reason": "注意機構をルーティングゲートに使う汎用深層MoEアーキテクチャMoEAttの学習と汎用データセット評価であり、LLM推論や推論時効率への貢献は要旨で確認できない",
+      "source_url": "https://doi.org/10.1109/ICMLA58977.2023.00151",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 419
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/CAI68641.2026.11536310",
+      "identity_tokens": [
+        "DOI:10.1109/CAI68641.2026.11536310",
+        "https://doi.org/10.1109/CAI68641.2026.11536310"
+      ],
+      "title": "Election-Based Task Pruning in Mixture-of-Experts for Scalable Multi-Task Learning",
+      "reason": "密接な多タスク学習で関連タスクだけを残すプルーニングをMoE上で行うSEEMであり、対象は科学データのマルチタスク学習そのもので推論ではない",
+      "source_url": "https://doi.org/10.1109/CAI68641.2026.11536310",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 420
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/SIU71813.2026.11636714",
+      "identity_tokens": [
+        "DOI:10.1109/SIU71813.2026.11636714",
+        "https://doi.org/10.1109/SIU71813.2026.11636714"
+      ],
+      "title": "MoAUXNet: An Attention-Enhanced Mixture-of-Experts Approach for Low-SNR Modulation Classification",
+      "reason": "低SNR変調分類のためにLSTM・GRU専門家と畳み込み注意専門家をゲーティングするMoAUXNetであり、無線信号分類応用である",
+      "source_url": "https://doi.org/10.1109/SIU71813.2026.11636714",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 421
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3770743.3807700",
+      "identity_tokens": [
+        "DOI:10.1145/3770743.3807700",
+        "https://doi.org/10.1145/3770743.3807700"
+      ],
+      "title": "Late Breaking Results: Efficient MoE-ViT Gating on Edge Accelerator via Dynamic Expert Routing and Quantized Router",
+      "reason": "入力難易度に応じた動的専門家ルーティングと乗算器なし量子化ルーターでMoE-ViTの専門家FFN計算と遅延をZCU102上で削減するが、対象はViTのエッジ推論でありLLMではない",
+      "source_url": "https://doi.org/10.1145/3770743.3807700",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 422
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.07222",
+      "identity_tokens": [
+        "arXiv:2609.07222",
+        "https://arxiv.org/abs/2609.07222"
+      ],
+      "title": "Distance-Aware Attention and Wall-Distance Expert Routing for Transformer-Based 3D Flow Prediction",
+      "reason": "3D流れ予測のTransformerサロゲートで壁距離に応じた距離配慮注意と専門家ルーティングを行う手法であり、産業流れ場予測応用である",
+      "source_url": "https://arxiv.org/abs/2609.07222",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 423
+    }
+  ],
+  "parent_run_key": "muse-20261204-w17-d20",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 26
+}

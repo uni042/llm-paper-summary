@@ -1,0 +1,174 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261204-w17-d22::chunk-0002-of-0002",
+  "reference_main_sha": "1e864829558ac2c0c4b6d39545a08ca64defd639",
+  "record_count": 10,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1117/12.3112123",
+      "identity_tokens": [
+        "DOI:10.1117/12.3112123",
+        "https://doi.org/10.1117/12.3112123"
+      ],
+      "title": "Enhance spectral similarity scoring of DIA data using a neural network classifier based on a mixture of experts",
+      "reason": "DIA質量分析のスペクトル類似度スコアリングが対象で、双方向リカレント符号化と注意機構を持つMoE分類器でペプチド同定精度を高める研究であり、プロテオミクス解析応用であってLLM推論システムではないため対象外。",
+      "source_url": "https://doi.org/10.1117/12.3112123",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 482
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2026.acl-long.1331",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.acl-long.1331",
+        "https://doi.org/10.18653/v1/2026.acl-long.1331"
+      ],
+      "title": "AEA: Adaptive Expert Allocation Improves Sentence Embeddings from Mixture-of-Experts LLM",
+      "reason": "MoE LLMから文埋め込みを抽出する際の専門家配分が対象で、層ごとの専門家同質性とトークン寄与の不均衡に応じ層別・トークン別に専門家予算を動的配分するAEAを提案し追加の時間オーバーヘッドなしとされるが、主目的は埋め込み品質の改善であり推論高速化やサービングへの直接貢献は要旨で確認できないため関連が薄い。",
+      "source_url": "https://doi.org/10.18653/v1/2026.acl-long.1331",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 483
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3389/ffutr.2026.1644979",
+      "identity_tokens": [
+        "DOI:10.3389/ffutr.2026.1644979",
+        "https://doi.org/10.3389/ffutr.2026.1644979"
+      ],
+      "title": "Deep heterogeneity learning for cross-city transit forecasting: a differentially private federated framework with mixture-of-experts and seasonal decomposition",
+      "reason": "都市間交通量予測が対象で、差分プライバシー付き連合学習にMoEと季節分解を組み合わせたX-FedFormerの予測精度研究であり、交通予測応用であってLLM推論システムではないため対象外。",
+      "source_url": "https://doi.org/10.3389/ffutr.2026.1644979",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 484
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3390/rs18162701",
+      "identity_tokens": [
+        "DOI:10.3390/rs18162701",
+        "https://doi.org/10.3390/rs18162701"
+      ],
+      "title": "Fine-Grained Urban Vegetation Segmentation Under Two Imaging Views Based on Scale-Aware Mixture of Experts and Scene-Specific Optimization",
+      "reason": "都市植生の細粒度セグメンテーションが対象で、スケール対応MoE（SA-MoE）の空間ゲーティングと異種専門家群で視点の異なる画像の分割精度を狙う研究であり、リモートセンシング画像解析応用であってLLM推論システムではないため対象外。",
+      "source_url": "https://doi.org/10.3390/rs18162701",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 485
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.52202/085713-4763",
+      "identity_tokens": [
+        "DOI:10.52202/085713-4763",
+        "https://doi.org/10.52202/085713-4763"
+      ],
+      "title": "HiMoLE: Towards OOD-Robust LoRA via Hierarchical Mixture of Experts",
+      "reason": "LoRAの分布外頑健性が対象で、階層型LoRA専門家と階層ルーティングを導入するHiMoLEはパラメータ効率的ファインチューニングの学習手法であり、推論実行方式への貢献ではないため対象外。",
+      "source_url": "https://doi.org/10.52202/085713-4763",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 486
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.19244",
+      "identity_tokens": [
+        "arXiv:2602.19244",
+        "https://arxiv.org/abs/2602.19244"
+      ],
+      "title": "Robust Exploration in Directed Controller Synthesis via Reinforcement Learning with Soft Mixture-of-Experts",
+      "reason": "有向コントローラ合成における探索方策の強化学習が対象で、複数のRL専門家を事前信頼度ゲーティングで統合するSoft-MoEにより解けるパラメータ空間を広げる研究であり、形式合成・強化学習の手法であってLLM推論システムではないため対象外。",
+      "source_url": "https://arxiv.org/abs/2602.19244",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 487
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.22779",
+      "identity_tokens": [
+        "arXiv:2605.22779",
+        "https://arxiv.org/abs/2605.22779"
+      ],
+      "title": "FAME: Failure-Aware Mixture-of-Experts for Message-Level Log Anomaly Detection",
+      "reason": "本番システムのログ異常検知が対象で、LLMをオフラインで一度だけ使いテンプレートを障害ドメインへ分割し軽量ルータと専門家を学習させるFAMEの提案であり、ログ解析応用であってLLM推論システムではないため対象外。",
+      "source_url": "https://arxiv.org/abs/2605.22779",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 488
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.14639",
+      "identity_tokens": [
+        "arXiv:2606.14639",
+        "https://arxiv.org/abs/2606.14639"
+      ],
+      "title": "From Self-Supervised Speech Models to Mixture-of-Experts for Robust Anti-Spoofing",
+      "reason": "音声なりすまし検知が対象で、自己教師あり音声モデルのFFNブロックを層別ゲーティングのMoEへ置換し未見の合成手法への汎化を高める研究であり、音声セキュリティ応用であってLLM推論システムではないため対象外。",
+      "source_url": "https://arxiv.org/abs/2606.14639",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 489
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.20761",
+      "identity_tokens": [
+        "arXiv:2608.20761",
+        "https://arxiv.org/abs/2608.20761"
+      ],
+      "title": "Fuzzy-MoE: Interpretable Regime-Conditioned Expert Routing for Non-Stationary Multivariate Time Series Forecasting",
+      "reason": "非定常多変量時系列予測が対象で、ファジー論理に基づくIF-THENルールで専門家選択を解釈可能にするFuzzy-MoEの予測精度・解釈性研究であり、時系列予測応用であってLLM推論システムではないため対象外。",
+      "source_url": "https://arxiv.org/abs/2608.20761",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 490
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.05221",
+      "identity_tokens": [
+        "arXiv:2609.05221",
+        "https://arxiv.org/abs/2609.05221"
+      ],
+      "title": "A Verifier-Guided Explainable Reasoning Framework with Gold-Anchored QLoRA, Task-Aware Mixture-of-Experts, and Group-Relative RLVR",
+      "reason": "教育用質問応答の説明可能推論が対象で、Gold-Anchored QLoRAとタスク対応MoEルーティング、グループ相対RLVRを組み合わせ説明の検証可能性を高める枠組みであり、学習と推論品質の応用研究であって推論システムの実行効率への貢献ではないため対象外。",
+      "source_url": "https://arxiv.org/abs/2609.05221",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 491
+    }
+  ],
+  "parent_run_key": "muse-20261204-w17-d22",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 30
+}

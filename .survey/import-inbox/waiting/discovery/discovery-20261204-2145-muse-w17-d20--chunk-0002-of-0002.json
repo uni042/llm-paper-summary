@@ -1,0 +1,110 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261204-w17-d20::chunk-0002-of-0002",
+  "reference_main_sha": "1e864829558ac2c0c4b6d39545a08ca64defd639",
+  "record_count": 6,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.08741",
+      "identity_tokens": [
+        "arXiv:2611.08741",
+        "https://arxiv.org/abs/2611.08741"
+      ],
+      "title": "AlterNet: Adaptive-Depth Mixture-of-Experts with Learned Halting for Elastic Inference",
+      "reason": "浅い専門家と学習された停止機構で前方計算の深さを動的に変え、再学習なしに推論コストを調整できるLLMアーキテクチャAlterNetだが、初期ベンチマーク段階の提案である",
+      "source_url": "https://arxiv.org/abs/2611.08741",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 424
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2007.14147",
+      "identity_tokens": [
+        "arXiv:2007.14147",
+        "https://arxiv.org/abs/2007.14147"
+      ],
+      "title": "Team Deep Mixture of Experts for Distributed Power Control",
+      "reason": "無線ネットワークの分散電力制御ポリシーを共同学習する深層MoEであり、通信制御応用であってLLM推論ではない",
+      "source_url": "https://arxiv.org/abs/2007.14147",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 425
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/APSIPAASC65261.2025.11249087",
+      "identity_tokens": [
+        "DOI:10.1109/APSIPAASC65261.2025.11249087",
+        "https://doi.org/10.1109/APSIPAASC65261.2025.11249087"
+      ],
+      "title": "HIPA-MoE: A Parameter-Efficient Fine-Tuning Architecture with Hierarchical Adapter-Based Mixture-Of-Experts for Multilingual ASR",
+      "reason": "多言語ASRの微調整のために階層型アダプタを専門家とするパラメータ効率アーキテクチャHIPA-MoEであり、音声認識のファインチューニングが主題である",
+      "source_url": "https://doi.org/10.1109/APSIPAASC65261.2025.11249087",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 426
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/978-3-032-09156-7_19",
+      "identity_tokens": [
+        "DOI:10.1007/978-3-032-09156-7_19",
+        "https://doi.org/10.1007/978-3-032-09156-7_19"
+      ],
+      "title": "SchedulExpert: Graph Attention Meets Mixture-of-Experts for JSSP",
+      "reason": "ジョブショップスケジューリング問題に対しグラフ注意エンコーダと注意ルーティング付きMoE、自己教師学習を組み合わせたSchedulExpertであり、組合せ最適化応用である",
+      "source_url": "https://doi.org/10.1007/978-3-032-09156-7_19",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 428
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.5220/0014807800004015",
+      "identity_tokens": [
+        "DOI:10.5220/0014807800004015",
+        "https://doi.org/10.5220/0014807800004015"
+      ],
+      "title": "Decoding Refactoring from Commit Messages: A Multi-View Mixture-of-Experts Approach",
+      "reason": "コミットメッセージからリファクタリング種別を分類するために意味・字句・構文ビューを統合する多視点MoEであり、ソフトウェア保守の分類応用である",
+      "source_url": "https://doi.org/10.5220/0014807800004015",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 429
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/s26020356",
+      "identity_tokens": [
+        "DOI:10.3390/s26020356",
+        "https://doi.org/10.3390/s26020356"
+      ],
+      "title": "From Edge Transformer to IoT Decisions: Offloaded Embeddings for Lightweight Intrusion Detection",
+      "reason": "IoT侵入検知向けに微調整BERTの埋め込みを協調オフロードするSEEDを提案するが、主目的はセキュリティ検知応用でありLLMサービングのオフロード機構ではない",
+      "source_url": "https://doi.org/10.3390/s26020356",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:45:00+09:00",
+      "last_checked_at": "2026-12-04T21:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 430
+    }
+  ],
+  "parent_run_key": "muse-20261204-w17-d20",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 26
+}
