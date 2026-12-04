@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-05 05:00:14 JST**
+> 自動生成: **2026-12-05 07:25:35 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -15,7 +15,7 @@
 | 未claim Research job | **2364** |
 | 直近24hのResearch処理完了 | **17** |
 | 最終Research処理完了 | **12-05 02:51:00 JST** |
-| 最終Discovery探索完了 | **12-05 02:34:11 JST** |
+| 最終Discovery探索完了 | **12-05 07:22:22 JST** |
 | 整合性異常 | **0** |
 
 ## 16KB未満論文サマリーの再監査
@@ -51,13 +51,13 @@
 
 | 指標 | 件数 |
 |---|---:|
-| 探索候補総数 | **157286** |
-| 処理済み | **46019** |
+| 探索候補総数 | **157288** |
+| 処理済み | **46021** |
 | 未処理Discovery候補 | **111267** |
 | 収録済み | **6052** |
 | Research / Audit候補へ昇格済み | **678** |
 | 無関係として除外 | **26588** |
-| 微妙として除外 | **12701** |
+| 微妙として除外 | **12703** |
 
 ### 探索候補の事前フィルタリング（可逆）
 
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-04 20:44:42 JST（8時間15分前）** |
+| 最終maintenance完了 | **12-04 20:44:42 JST（10時間40分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
@@ -137,18 +137,18 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 | 指標 | 現在値 |
 |---|---:|
 | 直近6hのResearch完了 | **17** |
-| 直近6hのDiscovery run | **1** |
-| 直近6hのDiscovery本文確認・分類 | **20** |
+| 直近6hのDiscovery run | **3** |
+| 直近6hのDiscovery本文確認・分類 | **33** |
 | 最終Research完了 | **12-05 02:51:00 JST** |
-| 最終Discovery完了 | **12-05 02:34:11 JST** |
+| 最終Discovery完了 | **12-05 07:22:22 JST** |
 
 ### 最新Library-first run
 
 - Research: **12-05 02:51:00 JST** / worker — / run antigravity-20261205-0251-r01 / 成果 **1件**
   - evidence: .survey/import-inbox/results/research/2026-2605.24914-mvr-cache-optimizing-semantic-caching-via-multi-vector-retrieval-and-lea.json
-- Discovery: **12-05 02:34:11 JST** / worker antigravity-local / run antigravity-20261205-0232-r01::chunk-0003-of-0003
-  - 本文確認・分類 **20件** / accept **0件** / unrelated+borderline **20件**
-  - evidence: .survey/import-inbox/results/discovery/discovery-20261205-0232-antigravity-r01--chunk-0003-of-0003.json
+- Discovery: **12-05 07:22:22 JST** / worker muse / run muse-20261205-latest-title-screen-b01
+  - 本文確認・分類 **1件** / accept **0件** / unrelated+borderline **1件**
+  - evidence: .survey/import-inbox/results/discovery/discovery-20261205-latest-muse-title-screen-b01.json
 
 ### Codex探索成果の反映状況
 
