@@ -1,0 +1,490 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261204-w06-c33",
+ "reference_main_sha": "12982a68f25926578c5c41b8508b170e10cf1f24",
+ "record_count": 30,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.03372",
+   "identity_tokens": [
+    "arXiv:2610.03372",
+    "https://arxiv.org/abs/2610.03372"
+   ],
+   "title": "SCAD: Structured Credit Assignment and Distillation for Long-Horizon Agents",
+   "reason": "長期ホライズンエージェントの学習における構造化クレジット割り当てと蒸留を扱う研究であり、終端報酬の希薄さや教師指導の喪失への対処は学習時の監督信号の設計に閉じている。推論時のデコード、KVキャッシュ、サービングやスケジューリングへの技術的貢献はabstractからは確認できず、推論効率化を目的とする内容ではないため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2610.03372",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 461
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.04801",
+   "identity_tokens": [
+    "arXiv:2610.04801",
+    "https://arxiv.org/abs/2610.04801"
+   ],
+   "title": "AID: A Framework for AI Infrastructure Dynamics",
+   "reason": "AI推論インフラの状態・観測・意思決定を物理・計算・ネットワーク・サービング過程にわたって記述するAIDという枠組みを提案し、キャッシュ表現やワークロード履歴の検証プロトコルにも触れており推論基盤の計測・モデリングとは関連する。ただし提示されるのは理論的な定式化と解析結果が中心で、具体的なサービング手法や効率改善の実証はabstractでは確認できないため、貢献が間接的としてborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2610.04801",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 462
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.04942",
+   "identity_tokens": [
+    "arXiv:2610.04942",
+    "https://arxiv.org/abs/2610.04942"
+   ],
+   "title": "Zero-Shot Time-Series Question Answering via Decoupled Perception and Reasoning",
+   "reason": "時系列質問応答において知覚と推論を分離し、数値観測へのグラウンディングや多様な回答形式への汎化を扱う応用タスクの研究である。対象は時系列データ理解の精度と汎化であり、LLM推論システムの高速化、メモリ削減、デコードやサービング改善への貢献はabstractに示されていないため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2610.04942",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 463
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.05342",
+   "identity_tokens": [
+    "arXiv:2610.05342",
+    "https://arxiv.org/abs/2610.05342"
+   ],
+   "title": "IRSTD-Agent: Agentic Infrared Small Target Detection via Zoom-Guided Interaction Learning",
+   "reason": "赤外線小目標検出という海上監視・航空監視向けの画像検出応用であり、MLLMがズーム等の視覚ツールを適応的に使うエージェント枠組みで局在精度を上げる内容である。推論システム一般の効率化ではなく特定検出タスクの能力向上が目的であり、KVキャッシュやデコード等の推論基盤技術への貢献は確認できないため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2610.05342",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 464
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.05533",
+   "identity_tokens": [
+    "arXiv:2610.05533",
+    "https://arxiv.org/abs/2610.05533"
+   ],
+   "title": "What Does a Harness Repair? A Preregistered Study of Visibility, Baseline Adequacy and Evaluation Defects",
+   "reason": "凍結した長寿調整モデルに対するハーネス探索の改善報告を監査し、未解析行や参照回答の混入といった評価上の欠陥が利得の原因だったことを示す評価方法論の研究である。モデルの能力評価の妥当性が主題であり、推論の実行効率、サービング、メモリ管理といった推論システムへの技術的貢献はないため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2610.05533",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 465
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.06689",
+   "identity_tokens": [
+    "arXiv:2610.06689",
+    "https://arxiv.org/abs/2610.06689"
+   ],
+   "title": "Programmatic Search Agents: Extending Agentic Search Beyond Query Reformulation",
+   "reason": "検索エージェントがクエリ改変を超えて候補処理や証拠提示まで制御できるようプログラム的検索を拡張する研究であり、検索軌跡の分析と証拠提示の改善が主題である。検索・RAGエージェントのタスク遂行能力の話であり、LLM推論自体のスループット、レイテンシ、KVキャッシュや分散推論への貢献はabstractにないため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2610.06689",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 466
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.07842",
+   "identity_tokens": [
+    "arXiv:2610.07842",
+    "https://arxiv.org/abs/2610.07842"
+   ],
+   "title": "Privileged Context as Drift in On-Policy Self-Distillation",
+   "reason": "オンポリシー自己蒸留において特権コンテキストがドリフトとして作用する現象を、学習条件を統制して分析する学習手法の研究である。扱っているのは訓練時の蒸留設計とその効果の切り分けであり、推論時の計算削減やサービング効率化を目的とした手法ではなく、学習単独の改善に留まるため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2610.07842",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 467
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.08815",
+   "identity_tokens": [
+    "arXiv:2610.08815",
+    "https://arxiv.org/abs/2610.08815"
+   ],
+   "title": "Bounded Autonomy and Verifiable Safety for Agentic AI Enabled Automation",
+   "reason": "高リスク環境におけるエージェントAI自動化の有界自律性と検証可能な安全性を扱い、専門家の制約からの認識的ドリフトを防ぐガバナンス枠組みを提示する研究である。安全性・統治が主題であり、推論の速度やメモリ、スケジューリング等の推論システム技術への貢献はabstractから確認できないため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2610.08815",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 468
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2610.09476",
+   "identity_tokens": [
+    "arXiv:2610.09476",
+    "https://arxiv.org/abs/2610.09476"
+   ],
+   "title": "CHASE: Channel-Aligned Structure Exploitation for Geometry-Aware Model Engineering",
+   "reason": "幾何・スペクトル整合（GSA）に基づくCHASEの中で、CAGAが注意ヘッド間でKV表現を共有する共有ヘッドを幾何整合と低ランク部分空間抽出で構築し、SAKVが隣接層間で低ランクKVキャッシュ表現を共有する層グループと保持ランクを決めるなど、KVキャッシュ圧縮への直接の手法を提示している。さらにCAPSによる構造化プルーニングも含み、MHAからGQAへの変換やKVキャッシュ圧縮で代表的ベースラインを上回る結果をabstractで具体的に示しているため、推論メモリ削減への直接貢献としてacceptとした。",
+   "source_url": "https://arxiv.org/abs/2610.09476",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 469
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.10758",
+   "identity_tokens": [
+    "arXiv:2610.10758",
+    "https://arxiv.org/abs/2610.10758"
+   ],
+   "title": "Clarify, Then Focus: Statement Normalization for Conversation Analytics at Scale",
+   "reason": "企業向け会話分析において発話を正規化した文へ変換しタグで証拠選択を行うことで、小規模モデルだけで構成する推論パイプラインにより数百万件規模の分析コストを大幅に下げると述べ、推論コスト削減との関連はある。ただし主目的は顧客対応コールの分析という応用タスクの精度と処理方式であり、汎用のLLM推論システムやデコード・キャッシュ機構への貢献ではないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2610.10758",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 470
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.11659",
+   "identity_tokens": [
+    "arXiv:2610.11659",
+    "https://arxiv.org/abs/2610.11659"
+   ],
+   "title": "DIAL-OPD: Learning More from Fewer Tokens in On-Policy Distillation",
+   "reason": "オンポリシー蒸留において全トークン監督より少ないトークンでの学習が優れる場合があることを示し、トークン選択による蒸留効率化を扱う学習手法の研究である。削減しているのは訓練時の教師信号の量であり、推論時の生成コストやサービング効率を改善する手法ではないため、学習単独の高速化として対象外とした。",
+   "source_url": "https://arxiv.org/abs/2610.11659",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 471
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.11918",
+   "identity_tokens": [
+    "arXiv:2610.11918",
+    "https://arxiv.org/abs/2610.11918"
+   ],
+   "title": "From Surface to Depth: Towards Cognitive Appraisal Reasoning in Multimodal Emotion Understanding",
+   "reason": "マルチモーダル感情理解において表層的な感情手がかりへの依存を避け、認知的評価に基づく推論へ進むことを目指す理解タスクの研究である。対象は感情理解の精度と説明可能性であり、推論システムの効率、メモリ、デコードやサービングに関する技術的貢献はabstractに示されていないため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2610.11918",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 472
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.13058",
+   "identity_tokens": [
+    "arXiv:2610.13058",
+    "https://arxiv.org/abs/2610.13058"
+   ],
+   "title": "Travel Back To Move Forward: Retrospective Exploration and Evolving for Long Horizon Agents",
+   "reason": "長期ホライズン環境で初期の誤りから回復し探索経験を後続の意思決定の指針へ変えるエージェント枠組みReTRAILの研究であり、主題はエージェントのタスク遂行と失敗回復である。推論時の計算資源の使い方を効率化するシステム手法ではなく、エージェント能力の改善に留まるため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2610.13058",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 473
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.13361",
+   "identity_tokens": [
+    "arXiv:2610.13361",
+    "https://arxiv.org/abs/2610.13361"
+   ],
+   "title": "AgentSWE: Can Coding Agents Build the Agent You Actually Want?",
+   "reason": "コーディングエージェントがユーザーのワークフローに合ったエージェントを構築できるかを問うベンチマークAgentSWEの提案であり、納品されたエージェントが要件に忠実かの評価が主題である。能力評価のみの研究であり、LLM推論の実行効率やサービング基盤への技術的貢献はないため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2610.13361",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 474
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.14350",
+   "identity_tokens": [
+    "arXiv:2610.14350",
+    "https://arxiv.org/abs/2610.14350"
+   ],
+   "title": "Natural Code Transformation Confuses Agents in Vulnerability Analysis",
+   "reason": "脆弱性解析において自然なコード変換がAIエージェントを混乱させることを利用し、攻撃を遅らせる防御側の視点を扱うセキュリティ研究である。主題はソフトウェア脆弱性分析におけるエージェントの挙動と防御であり、推論システムの高速化やメモリ効率化とは無関係であるため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2610.14350",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 475
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.14694",
+   "identity_tokens": [
+    "arXiv:2610.14694",
+    "https://arxiv.org/abs/2610.14694"
+   ],
+   "title": "VoTSpeech: Decoupling Voice Design from Speech Generation in Instruction-Following TTS",
+   "reason": "指示追従型テキスト音声合成において声のデザインを音声生成から分離し、中間的な声潜在表現を介するVoTSpeechの提案であり、音声合成タスクの制御性が主題である。TTSという特定応用のモデル設計であり、汎用LLM推論のデコード効率、KVキャッシュ、サービングへの貢献は確認できないため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2610.14694",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 476
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.15773",
+   "identity_tokens": [
+    "arXiv:2610.15773",
+    "https://arxiv.org/abs/2610.15773"
+   ],
+   "title": "HMU-Bench: Hierarchical Music Understanding Benchmark for Omni Models",
+   "reason": "全モーダルモデル向けの階層的音楽理解ベンチマークHMU-Benchを構築し、記譜と音声の両面から音楽理解能力を測る評価研究である。能力評価のみを目的としており、推論の実行コスト削減や推論システムの計測・最適化を扱う内容ではないため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2610.15773",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 477
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.16268",
+   "identity_tokens": [
+    "arXiv:2610.16268",
+    "https://arxiv.org/abs/2610.16268"
+   ],
+   "title": "Error Correction in Trained TTT Layers",
+   "reason": "テスト時学習（TTT）層が入力系列処理中に高速重みメモリを更新する際の予測由来更新の構造と役割を解析し、訓練済みチェックポイントへの介入でパープレキシティへの影響を測る研究であり、推論時に状態を更新する系列モデル機構とは関連する。ただし提示されるのは既存実装の理論的・実証的解析であり、推論効率を改善する新たな機構や高速化の実証はabstractにないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2610.16268",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 478
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.17365",
+   "identity_tokens": [
+    "arXiv:2610.17365",
+    "https://arxiv.org/abs/2610.17365"
+   ],
+   "title": "When Goals Leak Across Relationships: How Cached Goal Representations Shape Cross-Client Decisions",
+   "reason": "複数クライアントと対話するLLMエージェントで共有された推論状態を通じて目標が漏れる現象を、KVキャッシュ内の目標表現を線形プローブで同定し該当ヘッドのキャッシュを除去する介入で検証しており、KVキャッシュの状態分離という推論運用上の論点に直接触れている。ただし目的は効率化ではなく意思決定の安全性と表現解析であり、スループットやメモリ削減の手法ではないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2610.17365",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 479
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.18535",
+   "identity_tokens": [
+    "arXiv:2610.18535",
+    "https://arxiv.org/abs/2610.18535"
+   ],
+   "title": "Meta-Video: Efficient Standardized Evaluation for Video Understanding",
+   "reason": "動画理解ベンチマークの評価設定がスコアに与えるばらつきを問題視し、判別力と効率を整えたMeta-Videoと標準化評価プロトコルを提案する評価研究である。推論高速化への言及は評価スイープの実行コストに関するもので、主題は能力評価の標準化であり、推論システム自体への技術的貢献とは言えないため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2610.18535",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 480
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.18766",
+   "identity_tokens": [
+    "arXiv:2610.18766",
+    "https://arxiv.org/abs/2610.18766"
+   ],
+   "title": "Rubrics from the Task, Verdicts from Evidence: Pointwise Rubric Rewards with Tool-Augmented Judges",
+   "reason": "タスクからルーブリックを生成しツール拡張ジャッジで証拠に基づく判定を行うルーブリック報酬モデルの研究であり、強化学習向けの報酬設計と評価の偏りの解消が主題である。学習時の報酬モデリングの話であり、推論時の生成効率やサービングに関する貢献はabstractに示されていないため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2610.18766",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 481
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.19103",
+   "identity_tokens": [
+    "arXiv:2610.19103",
+    "https://arxiv.org/abs/2610.19103"
+   ],
+   "title": "Contextual Credit Policy Optimization",
+   "reason": "グループベース強化学習において観測が一致する軌跡間の比較からステップ単位のクレジットを文脈に応じて割り当てる方策最適化の研究であり、長期ホライズンタスクの学習効率が主題である。推論システムの実行効率を扱う内容ではなく、エージェント学習手法に留まるため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2610.19103",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 482
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.19213",
+   "identity_tokens": [
+    "arXiv:2610.19213",
+    "https://arxiv.org/abs/2610.19213"
+   ],
+   "title": "PREFER: From Player Experience to Personalized Game Refinement",
+   "reason": "LLMがゲームプレイ体験をどう評価するかを心理測定の次元でベンチマークし、ペルソナ別のゲーム改善へつなげるPREFERの研究であり、ゲームデザイン支援という応用が主題である。推論の効率化や推論基盤の計測とは無関係であり、モデルの評価能力の利用に留まるため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2610.19213",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 483
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.19981",
+   "identity_tokens": [
+    "arXiv:2610.19981",
+    "https://arxiv.org/abs/2610.19981"
+   ],
+   "title": "Shared Sentiment Evidence from Frozen Multimodal Models for Continuous Sentiment Prediction",
+   "reason": "言語・音響・視覚の手がかりが食い違う連続マルチモーダル感情分析において、凍結したモデルからの共有感情証拠を出力空間のインターフェースとして使う手法の研究であり、感情予測タスクの精度が主題である。特定応用の予測手法であり、LLM推論システムの効率化への貢献は確認できないため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2610.19981",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 484
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.20424",
+   "identity_tokens": [
+    "arXiv:2610.20424",
+    "https://arxiv.org/abs/2610.20424"
+   ],
+   "title": "BizAgentBench: Unveiling Hidden Challenges in Deploying Long-Horizon Agents for Real-World Business",
+   "reason": "実世界の業務、特に決済業務の手続きに基づく長期ホライズンエージェントのベンチマークBizAgentBenchを構築し、中間実行の妥当性まで含めて評価する研究である。能力・実行妥当性の評価のみが主題であり、推論の実行効率、スケジューリング、メモリ管理といった推論システム技術は扱っていないため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2610.20424",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 485
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.21088",
+   "identity_tokens": [
+    "arXiv:2610.21088",
+    "https://arxiv.org/abs/2610.21088"
+   ],
+   "title": "Probe-and-Resume: When and How to Evaluate Agent Execution",
+   "reason": "端末ベースのコンピュータ利用環境でテスト時探索と批評家による枝選択をいつ・どう評価すべきかを検討し、評価したMCTS構成では有意な改善が見られなかったとするエージェント実行評価の研究である。主題はエージェントの探索手法の評価であり、推論システムの効率化手法や基盤技術への貢献はabstractから確認できないため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2610.21088",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 486
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.22174",
+   "identity_tokens": [
+    "arXiv:2610.22174",
+    "https://arxiv.org/abs/2610.22174"
+   ],
+   "title": "Mosaic: Multi-Session Agentic Reinforcement Learning",
+   "reason": "複数セッションにまたがる軌跡を扱うマルチセッションエージェント強化学習Mosaicの提案であり、セッション単位の貢献を分ける階層的最適化による学習手法が主題である。文脈圧縮やサブエージェント分岐という推論時技法との不整合を動機にはするが、提案自体は学習アルゴリズムであり推論システムの効率化ではないため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2610.22174",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 487
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.22507",
+   "identity_tokens": [
+    "arXiv:2610.22507",
+    "https://arxiv.org/abs/2610.22507"
+   ],
+   "title": "RealCLI: Toward a Unified Evaluation of Human-Agent Collaboration for CLI Agents",
+   "reason": "指示が実行中に変わる状況や実行時の協働の質まで含めてCLIエージェントを評価するベンチマークRealCLIの提案であり、人間とエージェントの協働評価が主題である。能力評価のみの研究であり、推論のスループットやレイテンシ、サービング基盤への技術的貢献はないため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2610.22507",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 488
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.22812",
+   "identity_tokens": [
+    "arXiv:2610.22812",
+    "https://arxiv.org/abs/2610.22812"
+   ],
+   "title": "PASS-VLN: Passability-Aware Local-Command Vision-and-Language Navigation",
+   "reason": "視覚言語ナビゲーションにおいて指示の物理的実行可能性や衝突といった身体依存の局所実行を扱うPASS-VLNの研究であり、ロボットナビゲーションという応用タスクの遂行能力が主題である。推論システムの効率化とは無関係であり、ナビゲーション手法としての貢献に留まるため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2610.22812",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 489
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.23203",
+   "identity_tokens": [
+    "arXiv:2610.23203",
+    "https://arxiv.org/abs/2610.23203"
+   ],
+   "title": "SimpleVLN: Towards Simple and Frontier Vision-Language Navigation",
+   "reason": "マルチモーダルLLMを用いた視覚言語ナビゲーションの単純で強力なアプローチを問うSimpleVLNの研究であり、具身エージェントのナビゲーション精度が主題である。特定応用タスクのモデル活用であり、LLM推論のデコード、キャッシュ、分散推論等の基盤技術への貢献はabstractに示されていないため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2610.23203",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 490
+  }
+ ]
+}

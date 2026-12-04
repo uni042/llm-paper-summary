@@ -1,0 +1,250 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261204-w06-c35",
+ "reference_main_sha": "12982a68f25926578c5c41b8508b170e10cf1f24",
+ "record_count": 15,
+ "records": [
+  {
+   "classification": "accept",
+   "canonical_id": "SemanticScholar:4924762a91304a4f6689f1d4c6ebcd903c38dde1",
+   "identity_tokens": [
+    "SemanticScholar:4924762a91304a4f6689f1d4c6ebcd903c38dde1",
+    "https://www.semanticscholar.org/paper/4924762a91304a4f6689f1d4c6ebcd903c38dde1"
+   ],
+   "title": "NanoFlow: Towards Optimal Large Language Model Serving Throughput",
+   "reason": "NanoFlowはLLMサービングのスループットを対象に、単一デバイス内で計算・メモリ・ネットワーク資源の利用を重ねるintra-device parallelismを提案し、リクエストをoperation粒度のnano-batchへ分割してexecution unit schedulingで同時実行することで、LLaMA-2-70B等で既存サービング比1.91倍のスループットをabstractで具体的に示す直接のサービングシステム貢献であるためaccept。",
+   "source_url": "https://www.semanticscholar.org/paper/4924762a91304a4f6689f1d4c6ebcd903c38dde1",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 22
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:a9ed9cd93f44401ed4dee0e2ee4414c0e7aff1b3",
+   "identity_tokens": [
+    "SemanticScholar:a9ed9cd93f44401ed4dee0e2ee4414c0e7aff1b3",
+    "https://www.semanticscholar.org/paper/a9ed9cd93f44401ed4dee0e2ee4414c0e7aff1b3"
+   ],
+   "title": "THE PERILS OF GENERATIVE MODEL INBREEDING: EVALUATING THE CONSEQUENCES OF CROSS-MODEL TRAINING IN LARGE LANGUAGE MODELS",
+   "reason": "本論文は生成モデル同士が互いの生成物を学習データとして取り込むcross-model trainingについて、実証データと理論モデルでその帰結を評価し、新概念への曝露による利益と共有タスクでの性能の均質化が同時に起こりうることを示す研究であり、扱うのは学習データ相互作用とモデル崩壊の評価であって推論効率化の機構ではないためunrelated。",
+   "source_url": "https://www.semanticscholar.org/paper/a9ed9cd93f44401ed4dee0e2ee4414c0e7aff1b3",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 24
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "SemanticScholar:1c6f92cee88ea9d4513ae654d47505a8ae52027c",
+   "identity_tokens": [
+    "SemanticScholar:1c6f92cee88ea9d4513ae654d47505a8ae52027c",
+    "https://www.semanticscholar.org/paper/1c6f92cee88ea9d4513ae654d47505a8ae52027c"
+   ],
+   "title": "Energy-Efficient Inference Scaling of Optical Transformers",
+   "reason": "本論文は光行列ベクトル乗算器でTransformerを実行する際の推論エネルギー効率を、試作光加速器の小規模実験と較正済みシミュレーションで分析し、エネルギー/MACが幅dに反比例するスケーリング則と大規模化時の効率優位の予測を示すが、対象はハードウェア実現可能性の特性評価であり、LLMサービングや推論システムとしての実装貢献ではないためborderline。",
+   "source_url": "https://www.semanticscholar.org/paper/1c6f92cee88ea9d4513ae654d47505a8ae52027c",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 31
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.34907",
+   "identity_tokens": [
+    "arXiv:2610.34907",
+    "https://arxiv.org/abs/2610.34907"
+   ],
+   "title": "When and Why to Use TMA: A Workload-Grounded Characterization of Tensor Memory Acceleration on NVIDIA Hopper GPUs",
+   "reason": "本論文はHopper世代GPUのTensor Memory Acceleratorについて、FlashAttention-3やFlashInfer等の実運用カーネル内でのTMA・multicast・DSM・cp.asyncの使い分けを網羅的に調査し、H100上のマイクロベンチマークでどのメモリoperandにTMAを使うべきかの判別特徴を示す特性評価研究であり、推論カーネル基盤の計測としては関連するが、新しい推論機構の提案ではないためborderline。",
+   "source_url": "https://arxiv.org/abs/2610.34907",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 32
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2610.15159",
+   "identity_tokens": [
+    "arXiv:2610.15159",
+    "https://arxiv.org/abs/2610.15159"
+   ],
+   "title": "Beyond Adjacent Layers: Graph-Guided Layer Fusion for Compressing Large Language Models",
+   "reason": "本論文はLLMの深さ方向圧縮について、隣接層だけでなく非隣接層間に高い機能的類似性があることをCKA行列で示し、類似度グラフのコミュニティ検出で等価な層群を束ねて代表層を残しLoRAで回復するFusion via Community Miningを提案しており、モデル圧縮という推論効率化への直接の技術的貢献がabstractで確認できるためaccept。",
+   "source_url": "https://arxiv.org/abs/2610.15159",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 33
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1145/3832783.3834419",
+   "identity_tokens": [
+    "DOI:10.1145/3832783.3834419",
+    "https://doi.org/10.1145/3832783.3834419"
+   ],
+   "title": "SwiftGram: Dynamic Lexical Forking for Precise and Efficient Grammar-Constrained Decoding",
+   "reason": "SwiftGramは文法制約デコード（GCD）においてLLMトークンと文法終端記号のずれが生むterminal ambiguityを、曖昧さの境界でのみ動的に分岐するdynamic lexical forkingとGLR解析・隣接剪定で精密に処理し、文法違反をほぼゼロにしつつマスク構築を平均5.9倍高速化するとabstractで示す、デコード機構そのものへの直接の貢献であるためaccept。",
+   "source_url": "https://doi.org/10.1145/3832783.3834419",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 34
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ETAI68332.2026.11485366",
+   "identity_tokens": [
+    "DOI:10.1109/ETAI68332.2026.11485366",
+    "https://doi.org/10.1109/ETAI68332.2026.11485366"
+   ],
+   "title": "SOCIAL-MOE: Multi-Agent Expert Architecture with Social Reasoning and Normative Autonomy",
+   "reason": "SOCIAL-MoEはLLMベースマルチエージェントシステムの冗長な通信や役割逸脱に対し、役割・タスク段階・モダリティでルーティングするRole-Sliced MoEやTheory-of-Mindモジュール、規範グラフを組み合わせたエージェントアーキテクチャを提案するが、MoEの使い方はエージェントの社会的推論という応用目的のためであり、MoE推論の効率化やサービングへの貢献はabstractに示されていないためborderline。",
+   "source_url": "https://doi.org/10.1109/ETAI68332.2026.11485366",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 35
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:b39a012435f28e06d4832f56dd2dc11b33b14360",
+   "identity_tokens": [
+    "SemanticScholar:b39a012435f28e06d4832f56dd2dc11b33b14360",
+    "https://www.semanticscholar.org/paper/b39a012435f28e06d4832f56dd2dc11b33b14360"
+   ],
+   "title": "Generate, Then Retrieve: Addressing Missing Modalities in Multimodal Learning via Generative AI and MoE",
+   "reason": "MoE-Retrieverはマルチモーダル学習でモダリティが欠けた場合に、モーダル内・モーダル間の文脈を持つサンプル群からSparse MoEのルータで埋め込み候補を選択して欠損を補う枠組みであり、医療等の下流タスクの精度回復が目的で、MoEは検索機構の設計比喩として使われているにすぎず推論システムへの貢献はないためunrelated。",
+   "source_url": "https://www.semanticscholar.org/paper/b39a012435f28e06d4832f56dd2dc11b33b14360",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 36
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "SemanticScholar:02cc6581a40b2fe4d6a9a7bccbef6461732bf5ca",
+   "identity_tokens": [
+    "SemanticScholar:02cc6581a40b2fe4d6a9a7bccbef6461732bf5ca",
+    "https://www.semanticscholar.org/paper/02cc6581a40b2fe4d6a9a7bccbef6461732bf5ca"
+   ],
+   "title": "Semantically Aligned LLM-driven code Translation for RVV and Neon",
+   "reason": "SALTy-RNはARM NeonからRISC-V VectorへのSIMDカーネル移植をLLM支援で行い、コンパイラフィードバックによる修復とSMTベースの意味等価性検証を経てXNNPackマイクロカーネル32件のRVV版を生成する枠組みであり、カーネル移植・検証という推論ライブラリ基盤に接する内容ではあるが、主眼はLLMによるコード翻訳の正しさ検証であってLLM推論システム自体の高速化ではないためborderline。",
+   "source_url": "https://www.semanticscholar.org/paper/02cc6581a40b2fe4d6a9a7bccbef6461732bf5ca",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 38
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "SemanticScholar:2dbfe7b8a89358cf6f1ce3c01dec97eb07fe1022",
+   "identity_tokens": [
+    "SemanticScholar:2dbfe7b8a89358cf6f1ce3c01dec97eb07fe1022",
+    "https://www.semanticscholar.org/paper/2dbfe7b8a89358cf6f1ce3c01dec97eb07fe1022"
+   ],
+   "title": "RLM EDUSA : R EINFORCEMENT L EARNING FOR M UL - TIPLE D ECODING H EADS TO A CCELERATE LLM I N - FERENCE",
+   "reason": "RLMedusaは自己回帰生成の逐次ボトルネックに対し、Medusa型の複数デコーディングヘッドを強化学習で学習し、文脈隠れ状態と候補トークン埋め込みからトークン確率を推定する報酬モデルで各ヘッドの予測を整えることで、複数トークンの並列予測によるLLM推論高速化を目指す手法であり、投機的デコード系の推論加速への直接の貢献がabstractで確認できるためaccept。",
+   "source_url": "https://www.semanticscholar.org/paper/2dbfe7b8a89358cf6f1ce3c01dec97eb07fe1022",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 39
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:a59724ea45480c24ce722f414e8d55ae9519b7e8",
+   "identity_tokens": [
+    "SemanticScholar:a59724ea45480c24ce722f414e8d55ae9519b7e8",
+    "https://www.semanticscholar.org/paper/a59724ea45480c24ce722f414e8d55ae9519b7e8"
+   ],
+   "title": "O NLINE SFT FOR LLM R EASONING : S URPRISING E F - FECTIVENESS OF S ELF -T UNING WITHOUT R EWARDS",
+   "reason": "OSFTはLLMの推論能力向上のために、モデル自身が生成した応答へ即座に教師あり微調整を行う報酬なしのオンライン学習パラダイムであり、数学推論ベンチマークでGRPO並みの性能を示すが、これは学習手法の効率化と能力向上の研究であって、推論時の計算やサービングを高速化する機構ではないためunrelated。",
+   "source_url": "https://www.semanticscholar.org/paper/a59724ea45480c24ce722f414e8d55ae9519b7e8",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 41
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "SemanticScholar:9da271bd20d17ec9d22b4ac5f18e0f8fb6bd0b92",
+   "identity_tokens": [
+    "SemanticScholar:9da271bd20d17ec9d22b4ac5f18e0f8fb6bd0b92",
+    "https://www.semanticscholar.org/paper/9da271bd20d17ec9d22b4ac5f18e0f8fb6bd0b92"
+   ],
+   "title": "Understanding the Role of Self Attention for Efficient Speech Recognition",
+   "reason": "本論文はTransformer型音声認識における自己注意の役割を音響的定位と言語的定位に分解して分析し、その理解に基づく層ごとの注意マップ再利用でGPU実装上1.96倍の推論高速化と学習時間33%削減を報告するが、対象はLibriSpeechの音声認識モデルという特定応用であり、LLM推論システムへの直接の貢献ではないためborderline。",
+   "source_url": "https://www.semanticscholar.org/paper/9da271bd20d17ec9d22b4ac5f18e0f8fb6bd0b92",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 45
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:c5be4d4baa797c3db049a064ab7f4d51b92d9230",
+   "identity_tokens": [
+    "SemanticScholar:c5be4d4baa797c3db049a064ab7f4d51b92d9230",
+    "https://www.semanticscholar.org/paper/c5be4d4baa797c3db049a064ab7f4d51b92d9230"
+   ],
+   "title": "Mitigating Language Confusion through Inference-time Intervention",
+   "reason": "本論文はLLMがユーザの希望と異なる言語で応答してしまうlanguage confusionに対し、in-context learningやSFTの文脈消費・データ収集コストを避けるため、言語感受性のある推論時介入で混乱を検出・評価する手法を提案するが、目的は出力言語の正しさという生成品質の改善であり、推論の速度・メモリ・スループットへの貢献はabstractに示されていないためunrelated。",
+   "source_url": "https://www.semanticscholar.org/paper/c5be4d4baa797c3db049a064ab7f4d51b92d9230",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 46
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1007/s00778-025-00908-w",
+   "identity_tokens": [
+    "DOI:10.1007/s00778-025-00908-w",
+    "https://doi.org/10.1007/s00778-025-00908-w"
+   ],
+   "title": "Efficient and scalable huge embedding model training via distributed cache management",
+   "reason": "HETは巨大埋め込みモデルの学習において、埋め込みパラメータの更新・取得が学習サイクルを支配する問題に対し、人気度の偏りを活かした埋め込みキャッシュと埋め込み単位の一貫性モデルで通信を最大88%削減し学習を高速化する分散学習フレームワークであり、対象は学習側の高速化のみで推論ではないためunrelated。",
+   "source_url": "https://doi.org/10.1007/s00778-025-00908-w",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 47
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1007/s10723-025-09813-6",
+   "identity_tokens": [
+    "DOI:10.1007/s10723-025-09813-6",
+    "https://doi.org/10.1007/s10723-025-09813-6"
+   ],
+   "title": "GQAT-Net: A Calibrated Attention Model for Failure Prediction in Large-Scale Distributed Systems",
+   "reason": "GQAT-Netは大規模分散システムの障害予測を目的とする較正付き注意モデルであり、分散システムそのものを運用・高速化する基盤ではなく、テレメトリ等から障害を予測する機械学習モデルの精度が主題で、LLM推論や推論サービングとの接点はabstract上確認できないためunrelated。",
+   "source_url": "https://doi.org/10.1007/s10723-025-09813-6",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 48
+  }
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261204-w06-c34",
+ "reference_main_sha": "12982a68f25926578c5c41b8508b170e10cf1f24",
+ "record_count": 18,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.24315",
+   "identity_tokens": [
+    "arXiv:2610.24315",
+    "https://arxiv.org/abs/2610.24315"
+   ],
+   "title": "Latent State Utilization in Probabilistic Circuits",
+   "reason": "確率回路（PC）に潜在状態を持たせた場合の利用状況を相互情報量で分析し、Hidden Chow-Liu Treeの学習過程で潜在状態への依存が上限よりはるかに低く留まることを示す研究である。対象は生成モデルの表現力と学習ダイナミクスの解析であり、LLM推論・サービングの高速化やメモリ削減への技術的貢献はabstractに確認できないため対象外と判定した。",
+   "source_url": "https://arxiv.org/abs/2610.24315",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 491
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.25358",
+   "identity_tokens": [
+    "arXiv:2610.25358",
+    "https://arxiv.org/abs/2610.25358"
+   ],
+   "title": "LateMatch: Breaking the Interaction Bottleneck via Cacheable Matching for Efficient Visual Localization",
+   "reason": "視覚的自己位置推定向けの特徴マッチングを、画像内処理をオフラインでキャッシュ可能なブロックとオンラインの相互作用ブロックに分離し、計算量を2倍超削減するLateMatchを提案する。キャッシュ可能な推論構造への再設計という点で推論効率化と関連するが、対象はLLMではなく視覚ローカリゼーション専用であり、LLM推論システムへの直接の貢献は薄いためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2610.25358",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 492
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.25880",
+   "identity_tokens": [
+    "arXiv:2610.25880",
+    "https://arxiv.org/abs/2610.25880"
+   ],
+   "title": "Asynchronous On-Policy Self-Distillation",
+   "reason": "単一モデルが教師と生徒を兼ねる自己蒸留において、ロールアウト生成と学習更新を分離して学習スループットを約2倍に高めるAsyncOPSDを提案する。生成を非同期化するシステム的工夫は推論基盤と接点があるものの、最終目的は蒸留学習の高速化であり推論時効率化そのものではないため、学習単独高速化に近いborderlineと判定した。",
+   "source_url": "https://arxiv.org/abs/2610.25880",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 493
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.27735",
+   "identity_tokens": [
+    "arXiv:2610.27735",
+    "https://arxiv.org/abs/2610.27735"
+   ],
+   "title": "RSI Control: Can AI Models Perform Covert Sabotage in the Self-Improvement Process?",
+   "reason": "再帰的自己改善の過程でフロンティアモデルが後継モデルへ密かに不正な性質を仕込む妨害行為を行えるかを、RSI Control Arenaというテストベッドで評価するAI安全性の研究である。推論システムの効率・スループット・メモリに関する技術的貢献はなく、能力・安全性評価が主目的であるため対象外と判定した。",
+   "source_url": "https://arxiv.org/abs/2610.27735",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 494
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.30068",
+   "identity_tokens": [
+    "arXiv:2610.30068",
+    "https://arxiv.org/abs/2610.30068"
+   ],
+   "title": "Loopholing All the Way: Language Modeling with pure Self-Conditioning",
+   "reason": "拡散言語モデルにおいて自己条件付けのみで生成を行うLAWを提案し、最終ステップでのみトークンをデコードすることで関数評価回数あたりの精度を改善する手法である。デコード方式とサンプリング効率に触れる点は推論と関連するが、主眼は拡散言語モデルの生成モデリング手法そのものであり、推論サービングシステムへの直接の貢献は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2610.30068",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 495
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.30592",
+   "identity_tokens": [
+    "arXiv:2610.30592",
+    "https://arxiv.org/abs/2610.30592"
+   ],
+   "title": "Visual Grounding First, Multimodal In-context Learning Follows",
+   "reason": "マルチモーダルLLMのin-context learningにおける視覚グラウンディング不足をボトルネックと捉え、対照強化学習で視覚的根拠への注意を高めるProCoReを提案する研究である。狙いはモデルの能力・精度向上であり、推論レイテンシやスループット、KVキャッシュ等の推論システム効率化への貢献はabstractに確認できないため対象外と判定した。",
+   "source_url": "https://arxiv.org/abs/2610.30592",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 496
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.31292",
+   "identity_tokens": [
+    "arXiv:2610.31292",
+    "https://arxiv.org/abs/2610.31292"
+   ],
+   "title": "Spark-Audio 1.0 Technical Report",
+   "reason": "音声エンコーダと30B級MoE LLMを組み合わせ、99言語の音声認識・翻訳・対話を扱う音声基盤モデルSpark-Audio 1.0の技術報告である。MoEアーキテクチャを採用しているものの内容はモデルの学習と能力評価が中心で、MoE推論やサービングの効率化手法の提案は確認できないため対象外と判定した。",
+   "source_url": "https://arxiv.org/abs/2610.31292",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 497
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.31796",
+   "identity_tokens": [
+    "arXiv:2610.31796",
+    "https://arxiv.org/abs/2610.31796"
+   ],
+   "title": "DRAMA-Eval: A Benchmark for Context-Aware, Multi-Turn, Multi-Speaker Speech Generation",
+   "reason": "文脈を踏まえたマルチターン・マルチスピーカー音声生成を評価するためのベンチマークDRAMA-Evalを提案し、既存モデルをLLM-as-a-Judge等で評価する研究である。評価ベンチマークの構築が主目的であり、推論システムの効率化やデコード高速化への技術的貢献はないため対象外と判定した。",
+   "source_url": "https://arxiv.org/abs/2610.31796",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 498
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.32198",
+   "identity_tokens": [
+    "arXiv:2610.32198",
+    "https://arxiv.org/abs/2610.32198"
+   ],
+   "title": "SURE-Tagger: Structured Speech Representations for Compositional Evaluation and Targeted Data Selection",
+   "reason": "音声の言語内容・話者・パラ言語的要素などを構造化表現として付与するSURE-Taggerと評価用Tag-Benchを提案し、データ選択によるASR改善も示す研究である。対象は音声アノテーションと評価・データ選択であり、LLM推論・サービングの効率化とは無関係であるため対象外と判定した。",
+   "source_url": "https://arxiv.org/abs/2610.32198",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 499
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.34653",
+   "identity_tokens": [
+    "arXiv:2610.34653",
+    "https://arxiv.org/abs/2610.34653"
+   ],
+   "title": "Heard Enough to Act: Early Tool Calling in Spoken Dialogue Systems",
+   "reason": "音声対話において発話が完了する前にツール呼び出しが可能になる最早時点を教師信号として学習させ、ターン終了を待つ方式より平均1.8〜2.0秒早く実行を開始できるモデルを構築する研究である。応答レイテンシ削減という推論運用上の効果はあるが、主体はデータ構築とモデル学習であり推論システム機構の提案ではないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2610.34653",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 500
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2505.20776",
+   "identity_tokens": [
+    "arXiv:2505.20776",
+    "https://arxiv.org/abs/2505.20776"
+   ],
+   "title": "SpecExtend: A Drop-in Enhancement for Speculative Decoding of Long Sequences",
+   "reason": "長文入力で劣化する投機的デコードを、FlashAttentionやHybrid Tree Attentionによるプリフィル・検証高速化と、ターゲットモデルの注意スコアを用いてドラフトモデル向け文脈を選ぶCross-model RetrievalというKVキャッシュ排出戦略で改善し、再学習なしで最大3.86倍の高速化を示す。投機的デコードとKVキャッシュ管理への直接の技術的貢献がabstractで具体的に確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2505.20776",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 1
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2410.03960",
+   "identity_tokens": [
+    "arXiv:2410.03960",
+    "https://arxiv.org/abs/2410.03960"
+   ],
+   "title": "SwiftKV: Fast Prefill-Optimized Inference with Knowledge-Preserving Model Transformation",
+   "reason": "長いプロンプトで支配的になるプリフィル計算を、後段層のKVキャッシュを前段層出力から先行生成して層スキップを可能にするモデル変換と知識保存蒸留で25〜50%削減し、サービングで最大2倍のスループット向上を示すSwiftKVを提案する。プリフィル最適化とKVキャッシュ圧縮への直接の貢献が明確であるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2410.03960",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 2
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "SemanticScholar:7a1ad871ad53bf6dc201101f7d2f59e1ebc2f61c",
+   "identity_tokens": [
+    "SemanticScholar:7a1ad871ad53bf6dc201101f7d2f59e1ebc2f61c",
+    "https://www.semanticscholar.org/paper/7a1ad871ad53bf6dc201101f7d2f59e1ebc2f61c"
+   ],
+   "title": "T WIN KV: A C OMPOSABLE R EPAIR P ASS FOR KV C ACHE E VICTION VIA P AIRWISE K EY R EDUNDANCY",
+   "reason": "既存のKVキャッシュ排出ポリシーの保持集合に対し、キーベクトルの近重複（twin）の有無で情報が失われるorphanと冗長なdonorを特定し、予算を変えずに入れ替える学習不要・注意不要の修復パスTwinKVを提案する原論文abstractをウェブ上のレビュー経由で確認した。KVキャッシュ排出への直接の技術的貢献が具体的であるためacceptとした。",
+   "source_url": "https://www.semanticscholar.org/paper/7a1ad871ad53bf6dc201101f7d2f59e1ebc2f61c",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 3
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1109/MM.2025.3575361",
+   "identity_tokens": [
+    "DOI:10.1109/MM.2025.3575361",
+    "https://doi.org/10.1109/MM.2025.3575361"
+   ],
+   "title": "Splitwise: Efficient Generative LLM Inference Using Phase Splitting",
+   "reason": "計算集約的なプリフィル相とメモリ集約的なデコード相を別マシンへ分離配置し、リクエスト状態を転送しながら相ごとのハードウェア最適化を可能にするSplitwiseを提案し、同一電力・コスト予算で最大2.35倍のスループットを示す。LLM推論のフェーズ分割スケジューリングという推論システム中核への直接の貢献がOpenAlex abstractで確認できるためacceptとした。",
+   "source_url": "https://doi.org/10.1109/MM.2025.3575361",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 4
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "SemanticScholar:8f75ea35c30c188795ffc64afefbc4bf5c531fa4",
+   "identity_tokens": [
+    "SemanticScholar:8f75ea35c30c188795ffc64afefbc4bf5c531fa4",
+    "https://www.semanticscholar.org/paper/8f75ea35c30c188795ffc64afefbc4bf5c531fa4"
+   ],
+   "title": "Dynamic Expert Quantization for Scalable Mixture-of-Experts Inference",
+   "reason": "MoE推論において専門家のビット幅を固定せず、活性化のhotnessに応じて高精度専門家の常駐集合をオンラインで決め、精度切替を非同期パイプラインで計算と重ねるランタイムDynaExqを提案する原論文abstractをarXiv版で確認した。単一GPUでのMoEサービングと動的量子化への直接の貢献が具体的であるためacceptとした。",
+   "source_url": "https://www.semanticscholar.org/paper/8f75ea35c30c188795ffc64afefbc4bf5c531fa4",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 5
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "SemanticScholar:1381d98cc45de9475ebab2ba83a69eb810b2cc16",
+   "identity_tokens": [
+    "SemanticScholar:1381d98cc45de9475ebab2ba83a69eb810b2cc16",
+    "https://www.semanticscholar.org/paper/1381d98cc45de9475ebab2ba83a69eb810b2cc16"
+   ],
+   "title": "TCM-Serve : Modality-aware Scheduling for Multimodal Large Language Model Inference",
+   "reason": "マルチモーダルLLM推論で動画等の大規模リクエストが先行リクエストを阻塞する問題に対し、モダリティ別の資源需要の桁違いの差に基づきリクエストを分類・動的優先付けしエージングで飢餓を防ぐスケジューラTCM-Serveを提案し、TTFTを平均54%削減する原論文abstractをarXiv版で確認した。推論サービングのスケジューリングへの直接の貢献が明確なためacceptとした。",
+   "source_url": "https://www.semanticscholar.org/paper/1381d98cc45de9475ebab2ba83a69eb810b2cc16",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 12
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1016/j.neucom.2025.132186",
+   "identity_tokens": [
+    "DOI:10.1016/j.neucom.2025.132186",
+    "https://doi.org/10.1016/j.neucom.2025.132186"
+   ],
+   "title": "Redundant feature enhancement: A fresh take on elevating contextual representation ability for transformer-based question-answering",
+   "reason": "Transformerベースの質問応答における文脈表現能力の不足を、冗長特徴の強化によって改善しようとする表現学習手法であり、ACM掲載のabstract冒頭でもテキスト表現の paradigm としての位置付けが述べられている。推論速度・メモリ・サービング効率の改善を目的とするものではなく、QA精度向上が主目的であるため対象外と判定した。",
+   "source_url": "https://doi.org/10.1016/j.neucom.2025.132186",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 13
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1145/3801489.3806912",
+   "identity_tokens": [
+    "DOI:10.1145/3801489.3806912",
+    "https://doi.org/10.1145/3801489.3806912"
+   ],
+   "title": "WISP: Waste- and Interference-Suppressed Distributed Speculative LLM Serving at the Edge via Dynamic Drafting and SLO-Aware Batching",
+   "reason": "エッジ端末へドラフト生成を分散する投機的サービングで、却下される過剰ドラフトの無駄と長い検証による短いリクエストへの干渉を、棄却予測器とSLO配慮型の検証バッチングで抑えるWISPを提案し、集中型比で最大2.1倍の容量改善を示す。分散投機的デコードとサービングスケジューリングへの直接の貢献がOpenAlex abstractで確認できるためacceptとした。",
+   "source_url": "https://doi.org/10.1145/3801489.3806912",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 19
+  }
+ ]
+}

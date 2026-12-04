@@ -1,0 +1,45 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261204-w06-c35-title",
+ "origin": "discovery_worklist_title_sweep",
+ "reference_main_sha": "12982a68f25926578c5c41b8508b170e10cf1f24",
+ "record_count": 2,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1007/s00371-025-04288-8",
+   "identity_tokens": [
+    "DOI:10.1007/s00371-025-04288-8",
+    "https://doi.org/10.1007/s00371-025-04288-8"
+   ],
+   "title": "Kernel-aware dual-domain adaptive network: enhancing blind super-resolution performance",
+   "reason": "タイトル自体がカーネル配慮型のブラインド超解像（画像のsuper-resolution）性能向上を主題として明示しており、LLM推論・サービングとは無関係な画像処理応用であることがタイトルから明白なため、title-screenでunrelated。",
+   "source_url": "https://doi.org/10.1007/s00371-025-04288-8",
+   "body_check": "title_screen_only; abstract_not_read; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 49,
+   "origin": "discovery_worklist_title_sweep"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:383e74f94a0a12165a1a12dcc110289884041dd3",
+   "identity_tokens": [
+    "SemanticScholar:383e74f94a0a12165a1a12dcc110289884041dd3",
+    "https://www.semanticscholar.org/paper/383e74f94a0a12165a1a12dcc110289884041dd3"
+   ],
+   "title": "RaRaMi at MultiClinSum-2: Cross-Backbone QLoRA Fine-Tuning for Romanian Clinical Case-Report Summarization",
+   "reason": "タイトル自体がルーマニア語臨床症例レポート要約のためのQLoRA微調整という医療文書応用を明示しており、推論システムではなく臨床テキスト要約タスクへの適応が主題であることがタイトルから明白なため、title-screenでunrelated。",
+   "source_url": "https://www.semanticscholar.org/paper/383e74f94a0a12165a1a12dcc110289884041dd3",
+   "body_check": "title_screen_only; abstract_not_read; body_not_read",
+   "first_checked_at": "2026-12-04T14:00:00+09:00",
+   "last_checked_at": "2026-12-04T14:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 50,
+   "origin": "discovery_worklist_title_sweep"
+  }
+ ]
+}
