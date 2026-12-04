@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-04 19:11:12 JST**
+> 自動生成: **2026-12-04 19:19:41 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -15,7 +15,7 @@
 | 未claim Research job | **2270** |
 | 直近24hのResearch処理完了 | **1** |
 | 最終Research処理完了 | **12-03 20:00:00 JST** |
-| 最終Discovery探索完了 | **12-04 19:07:35 JST** |
+| 最終Discovery探索完了 | **12-04 19:12:00 JST** |
 | 整合性異常 | **0** |
 
 ## 16KB未満論文サマリーの再監査
@@ -52,29 +52,29 @@
 | 指標 | 件数 |
 |---|---:|
 | 探索候補総数 | **157239** |
-| 処理済み | **44690** |
-| 未処理Discovery候補 | **112549** |
+| 処理済み | **44732** |
+| 未処理Discovery候補 | **112507** |
 | 収録済み | **6035** |
 | Research / Audit候補へ昇格済み | **586** |
-| 無関係として除外 | **25624** |
-| 微妙として除外 | **12445** |
+| 無関係として除外 | **25650** |
+| 微妙として除外 | **12461** |
 
 ### 探索候補の事前フィルタリング（可逆）
 
 | 判定段階 | 件数 |
 |---|---:|
-| 未処理候補（フィルタ前） | **112549** |
+| 未処理候補（フィルタ前） | **112507** |
 | 機械規則による暫定隔離 | **2226** |
 | 拡張機械規則による追加隔離 | **1436** |
-| 機械規則通過後 | **108887** |
-| 系統内前方引用スコアによる選抜保留 | **27221** |
-| 暫定隔離合計 | **30883** |
-| **読解可能候補（隔離後）** | **81666** |
+| 機械規則通過後 | **108845** |
+| 系統内前方引用スコアによる選抜保留 | **27211** |
+| 暫定隔離合計 | **30873** |
+| **読解可能候補（隔離後）** | **81634** |
 | 前方引用が同一系統で2本以上の候補 | **410** |
 | 前方引用が同一系統で3本以上の候補 | **78** |
 
 - 選抜順: **同一系統の前方引用本数（最多系統）→系統内引用合計→技術的関連語→従来の優先度**。
-- 可逆選抜: **quarantine** / 機械規則通過候補から **75.0%** / 目標 **81666件**（監査復活枠なし）。
+- 可逆選抜: **quarantine** / 機械規則通過候補から **75.0%** / 目標 **81634件**（監査復活枠なし）。
 
 ### 拡張規則の判定と適用状況
 
@@ -89,7 +89,7 @@
 
 - 消化率: **28.4%**
 - 現在の生在庫: 後方references **64993件** / 前方引用 **51202件**。後方候補を優先し、前方プールは後方プールに存在する同一identityを保持しません。
-- 前方・後方を統合してidentity重複を除いた未処理面は **113618件**。そこから既にResearch / Audit候補へ昇格したidentityを除いた値が上表の未処理Discovery候補です。
+- 前方・後方を統合してidentity重複を除いた未処理面は **113576件**。そこから既にResearch / Audit候補へ昇格したidentityを除いた値が上表の未処理Discovery候補です。
 - 処理済み = 収録済み + Research / Audit候補へ昇格済み + 無関係 + 微妙。前方引用・後方referencesの出自は区別せず、DOI/arXiv/title aliasを統合して数えます。
 - STATUS生成時にpaper実体、Research/Audit job、relevance台帳、現在の前方/後方候補からゼロベースで再計算します。
 
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-04 07:24:52 JST（11時間46分前）** |
+| 最終maintenance完了 | **12-04 07:24:52 JST（11時間54分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
@@ -137,18 +137,18 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 | 指標 | 現在値 |
 |---|---:|
 | 直近6hのResearch完了 | **0** |
-| 直近6hのDiscovery run | **119** |
-| 直近6hのDiscovery本文確認・分類 | **1198** |
+| 直近6hのDiscovery run | **121** |
+| 直近6hのDiscovery本文確認・分類 | **1225** |
 | 最終Research完了 | **12-03 20:00:00 JST** |
-| 最終Discovery完了 | **12-04 19:07:35 JST** |
+| 最終Discovery完了 | **12-04 19:12:00 JST** |
 
 ### 最新Library-first run
 
 - Research: **12-03 20:00:00 JST** / worker — / run muse-20261203-reaudit-ojbkq / 成果 **1件**
   - evidence: .survey/import-inbox/results/research/2026-2602.08376-ojbkq-objective-joint-babai-klein-quantization.json
-- Discovery: **12-04 19:07:35 JST** / worker muse / run muse-20261204-w12-r24-title
-  - 本文確認・分類 **10件** / accept **0件** / unrelated+borderline **10件**
-  - evidence: .survey/import-inbox/results/discovery/discovery-20261204-1935-muse-w12-r24-title-screen.json
+- Discovery: **12-04 19:12:00 JST** / worker muse / run muse-20261204-w13-r25
+  - 本文確認・分類 **16件** / accept **0件** / unrelated+borderline **16件**
+  - evidence: .survey/import-inbox/results/discovery/discovery-20261204-2005-muse-w13-r25.json
 
 ### Codex探索成果の反映状況
 
@@ -316,11 +316,11 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 件数 |
 |---|---:|
-| 成功result未照合のimmutable submission | **340** |
+| 成功result未照合のimmutable submission | **352** |
 | └ Research | **71** |
 | └ Audit | **2** |
 | └ Discovery | **143** |
-| └ Other/Unknown | **124** |
+| └ Other/Unknown | **136** |
 
 ### 厳格検証が未成立のcompleted job
 
