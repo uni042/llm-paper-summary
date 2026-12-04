@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2b0f58621290a5b6-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2505.14880",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2505.14880",
+    "identity_tokens": [
+      "arXiv:2505.14880"
+    ],
+    "reason": "Big-O_tokはプロンプティング戦略の性能とトークン使用量を併せて評価する理論枠組みとToken Cost指標を提案するが、対象はプロンプト設計の評価でありサービングやデコード等の推論システム機構そのものの改善ではないためborderline。",
+    "first_checked_at": "2026-12-04T10:32:18+00:00",
+    "last_checked_at": "2026-12-04T10:32:18+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Incorporating Token Usage into Prompting Strategy Evaluation"
+  },
+  "processed_at": "2026-12-04T10:32:18+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2b0f58621290",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

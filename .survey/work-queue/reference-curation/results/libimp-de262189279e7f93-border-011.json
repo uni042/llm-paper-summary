@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-de262189279e7f93-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/tmc.2025.3561778",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/tmc.2025.3561778",
+    "identity_tokens": [
+      "DOI:10.1109/tmc.2025.3561778"
+    ],
+    "reason": "マイコン上のDNN推論に向け、弱い分類器群へのセレクタ型ルーティングとネットワークスライシングでメモリ削減を図る枠組みだが、対象はHAR・キーワード検出等の小規模モデルでLLM推論ではない。",
+    "first_checked_at": "2026-12-04T10:32:22+00:00",
+    "last_checked_at": "2026-12-04T10:32:22+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Toward Diverse Tiny-Model Selection for Microcontrollers"
+  },
+  "processed_at": "2026-12-04T10:32:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-de262189279e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

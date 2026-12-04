@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b3046f36051c1c5f-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1145/3737904.3768532",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1145/3737904.3768532",
+    "identity_tokens": [
+      "DOI:10.1145/3737904.3768532"
+    ],
+    "reason": "モバイルAIのモデル更新時に再推論が必要なサンプルだけをFiltering Routerで選別し全件再推論の冗長計算を避ける提案で、エッジ推論の効率化には関わるが対象はLLMではなく画像系オンデバイスアプリの更新処理である。",
+    "first_checked_at": "2026-12-04T10:32:21+00:00",
+    "last_checked_at": "2026-12-04T10:32:21+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Don't Recompute It All: Taming Model Update Overheads in Mobile AI Systems"
+  },
+  "processed_at": "2026-12-04T10:32:21+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b3046f36051c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

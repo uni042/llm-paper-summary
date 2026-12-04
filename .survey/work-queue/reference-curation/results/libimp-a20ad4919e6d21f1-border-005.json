@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a20ad4919e6d21f1-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2406.16168",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2406.16168",
+    "identity_tokens": [
+      "arXiv:2406.16168"
+    ],
+    "reason": "全MLPのCausal Relation Networkで自己回帰系列モデリングとコピー課題を扱い、KVキャッシュに似た無限に増えるメモリプールや線形時間化に触れるが、主眼はアーキテクチャの表現能力の検証であり推論システムとしての実装・高速化の具体策は示されていないため。",
+    "first_checked_at": "2026-12-04T10:32:20+00:00",
+    "last_checked_at": "2026-12-04T10:32:20+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "An All-MLP Sequence Modeling Architecture That Excels at Copying"
+  },
+  "processed_at": "2026-12-04T10:32:20+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a20ad4919e6d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

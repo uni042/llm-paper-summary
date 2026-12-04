@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2b0f58621290a5b6-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2511.00126",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2511.00126",
+    "identity_tokens": [
+      "arXiv:2511.00126"
+    ],
+    "reason": "本論文は自動運転の軌跡予測で物理ベースLSTMやTransformer等の専門モデルをサンプルごとに動的選択するゲーティング枠組みであり、応用先は軌跡予測であってLLM推論システムへの直接貢献は確認できないためunrelated。",
+    "first_checked_at": "2026-12-04T10:32:18+00:00",
+    "last_checked_at": "2026-12-04T10:32:18+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Dynamic Model Selection for Trajectory Prediction via Pairwise Ranking and Meta-Features"
+  },
+  "processed_at": "2026-12-04T10:32:18+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2b0f58621290",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

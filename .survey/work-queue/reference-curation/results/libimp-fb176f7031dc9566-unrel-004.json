@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-fb176f7031dc9566-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.11144",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.11144",
+    "identity_tokens": [
+      "arXiv:2510.11144"
+    ],
+    "reason": "Minecraft環境でLLMエージェントがHow-to質問の回答を蓄積・再利用する記憶フレームワークであり、推論効率やデコード機構の改善ではない。",
+    "first_checked_at": "2026-12-04T10:32:22+00:00",
+    "last_checked_at": "2026-12-04T10:32:22+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "How2: How to learn from procedural How-to questions"
+  },
+  "processed_at": "2026-12-04T10:32:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-fb176f7031dc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

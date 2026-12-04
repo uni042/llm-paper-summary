@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-843ec9ad47a396ba-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.63317/2wg8jc3ui8ck",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.63317/2wg8jc3ui8ck",
+    "identity_tokens": [
+      "DOI:10.63317/2wg8jc3ui8ck"
+    ],
+    "reason": "個別化感情分類のための知識拡張・パラメータ効率的Layer Normalization（E2LN）の提案であり、Transformer内の正規化工夫でレビュー modeling の効率化を狙うが、対象は感情表現学習という応用タスクでLLM推論・サービングへの直接貢献は薄い。",
+    "first_checked_at": "2026-12-04T10:32:20+00:00",
+    "last_checked_at": "2026-12-04T10:32:20+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Improving Personalized Sentiment Representation with Knowledge-enhanced and Parameter-efficient Layer Normalization"
+  },
+  "processed_at": "2026-12-04T10:32:20+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-843ec9ad47a3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

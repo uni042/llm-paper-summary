@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-59113b5823990376-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.48550/arxiv.2410.15633",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.48550/arxiv.2410.15633",
+    "identity_tokens": [
+      "DOI:10.48550/arxiv.2410.15633",
+      "arXiv:2410.15633"
+    ],
+    "reason": "長文脈アライメントのための影響力の大きい学習サンプルを同族モデルの誘導で選別するGATEAUの提案で、対象はLLMの学習データ選別であり、長文脈推論の機構やKV管理など推論システムへの直接の貢献はない。",
+    "first_checked_at": "2026-12-04T10:32:19+00:00",
+    "last_checked_at": "2026-12-04T10:32:19+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Selecting Influential Samples for Long Context Alignment via Homologous Models' Guidance and Contextual Awareness Measurement"
+  },
+  "processed_at": "2026-12-04T10:32:19+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-59113b582399",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

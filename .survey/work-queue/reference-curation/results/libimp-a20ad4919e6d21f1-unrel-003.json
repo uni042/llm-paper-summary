@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a20ad4919e6d21f1-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2311.10177",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2311.10177",
+    "identity_tokens": [
+      "arXiv:2311.10177"
+    ],
+    "reason": "画像分類の共通汚損への頑健性をクラス別エキスパートの混合で高める研究で、LLMのMoE推論や分散推論とは異なり、推論システムへの直接貢献はabstractに示されていないため。",
+    "first_checked_at": "2026-12-04T10:32:20+00:00",
+    "last_checked_at": "2026-12-04T10:32:20+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Towards Improving Robustness Against Common Corruptions using Mixture of Class Specific Experts"
+  },
+  "processed_at": "2026-12-04T10:32:20+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a20ad4919e6d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

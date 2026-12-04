@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-06937ea625413eed-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:77ebf1a69dc484d4827d9270f2cc54da15635b1a",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:77ebf1a69dc484d4827d9270f2cc54da15635b1a",
+    "identity_tokens": [
+      "SemanticScholar:77ebf1a69dc484d4827d9270f2cc54da15635b1a",
+      "https://www.semanticscholar.org/paper/77ebf1a69dc484d4827d9270f2cc54da15635b1a"
+    ],
+    "reason": "医療自然言語理解という医療応用が主目的で、タイトルにLLM推論の技術要素を含まず、推論システムへの直接貢献は示されていないため。",
+    "first_checked_at": "2026-12-04T10:32:16+00:00",
+    "last_checked_at": "2026-12-04T10:32:16+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "A Progressive Learning Strategy for Medical Natural Language Understanding"
+  },
+  "processed_at": "2026-12-04T10:32:17+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-06937ea62541",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

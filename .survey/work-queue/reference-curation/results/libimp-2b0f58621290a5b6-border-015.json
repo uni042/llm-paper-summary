@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2b0f58621290a5b6-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2510.01009",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2510.01009",
+    "identity_tokens": [
+      "arXiv:2510.01009"
+    ],
+    "reason": "POVQAは長尺動画質問応答で各秒をプールした画像へ圧縮し固定トークン予算内で時間的カバレッジを保つ手法とSFT・DPO学習を組み合わせるが、主貢献は動画QAのデータ効率と精度であり視覚トークン圧縮も推論システム機構としては限定的なためborderline。",
+    "first_checked_at": "2026-12-04T10:32:18+00:00",
+    "last_checked_at": "2026-12-04T10:32:18+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "POVQA: Preference-Optimized Video Question Answering with Rationales for Data Efficiency"
+  },
+  "processed_at": "2026-12-04T10:32:18+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2b0f58621290",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

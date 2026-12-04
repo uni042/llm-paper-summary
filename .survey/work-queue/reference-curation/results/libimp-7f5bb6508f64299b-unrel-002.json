@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7f5bb6508f64299b-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2508.06228",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2508.06228",
+    "identity_tokens": [
+      "arXiv:2508.06228"
+    ],
+    "reason": "多様なぼけ劣化をMoEデコーダで振り分ける統合画像デブラーリング手法であり、画像復元タスク自体が目的で推論システムへの貢献がないため。",
+    "first_checked_at": "2026-12-04T10:32:19+00:00",
+    "last_checked_at": "2026-12-04T10:32:19+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Towards Unified Image Deblurring using a Mixture-of-Experts Decoder"
+  },
+  "processed_at": "2026-12-04T10:32:19+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7f5bb6508f64",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

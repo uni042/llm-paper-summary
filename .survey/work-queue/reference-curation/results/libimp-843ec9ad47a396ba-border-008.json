@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-843ec9ad47a396ba-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2412.00722",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2412.00722",
+    "identity_tokens": [
+      "arXiv:2412.00722"
+    ],
+    "reason": "言語エージェントがタスク構造に応じて機構（mechanism）を適応的に活性化するALAMA／UniActの枠組みだが、最適化対象はエージェントのタスク遂行方策であり、推論・デコード・サービングの技術要素は具体化されていない。",
+    "first_checked_at": "2026-12-04T10:32:20+00:00",
+    "last_checked_at": "2026-12-04T10:32:20+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Towards Adaptive Mechanism Activation in Language Agent"
+  },
+  "processed_at": "2026-12-04T10:32:20+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-843ec9ad47a3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-fb176f7031dc9566-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/access.2026.3733522",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/access.2026.3733522",
+    "identity_tokens": [
+      "DOI:10.1109/access.2026.3733522"
+    ],
+    "reason": "学習可能フィルタとMamba・KANを組み合わせた乳児の泣き声前兆分類モデルであり、生体音響信号の分類応用であってLLM推論システムではない。",
+    "first_checked_at": "2026-12-04T10:32:22+00:00",
+    "last_checked_at": "2026-12-04T10:32:22+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Sinc-Mamba-KAN: A Hybrid Learnable-Filter, Selective State-Space, and Kolmogorov–Arnold Network for Interpretable Infant Pre-Cry Classification"
+  },
+  "processed_at": "2026-12-04T10:32:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-fb176f7031dc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

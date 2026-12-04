@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ea755e0ae3e917ec-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2508.00454",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2508.00454",
+    "identity_tokens": [
+      "arXiv:2508.00454"
+    ],
+    "reason": "複数LLMジャッジの選好知識を単一モデルへ集約し対話評価の推論コストを大幅に下げるが、対象は評価器という特定用途の蒸留であり、汎用的なLLM推論システムの機構ではないためborderlineとした。",
+    "first_checked_at": "2026-12-04T10:32:22+00:00",
+    "last_checked_at": "2026-12-04T10:32:22+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Learning an Efficient Multi-Turn Dialogue Evaluator from Multiple Judges"
+  },
+  "processed_at": "2026-12-04T10:32:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ea755e0ae3e9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

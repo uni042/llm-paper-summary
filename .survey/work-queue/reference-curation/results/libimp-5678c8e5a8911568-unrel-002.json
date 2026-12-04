@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5678c8e5a8911568-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2509.06409",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2509.06409",
+    "identity_tokens": [
+      "arXiv:2509.06409"
+    ],
+    "reason": "放射線レポート誘導のChain-of-Thought学習でVLMに段階的診断推論を教えるDiagCoTであり、対象は医療画像診断という応用で、LLM推論システムへの技術的貢献はない。",
+    "first_checked_at": "2026-12-04T10:32:19+00:00",
+    "last_checked_at": "2026-12-04T10:32:19+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Teaching AI Stepwise Diagnostic Reasoning with Report-Guided Chain-of-Thought Learning"
+  },
+  "processed_at": "2026-12-04T10:32:19+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5678c8e5a891",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

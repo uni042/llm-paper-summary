@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-843ec9ad47a396ba-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2504.12972",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2504.12972",
+    "identity_tokens": [
+      "arXiv:2504.12972"
+    ],
+    "reason": "検索拡張による複数文書要約で、検索器・要約器・データセットに応じた最適な検索コンテキスト長を推定する手法であり、LLMのコンテキスト長と推論コストのトレードオフに触れるが、主目的は要約品質の最適化で推論機構への直接貢献は薄い。",
+    "first_checked_at": "2026-12-04T10:32:20+00:00",
+    "last_checked_at": "2026-12-04T10:32:20+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Estimating Optimal Context Length for Hybrid Retrieval-augmented Multi-document Summarization"
+  },
+  "processed_at": "2026-12-04T10:32:20+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-843ec9ad47a3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

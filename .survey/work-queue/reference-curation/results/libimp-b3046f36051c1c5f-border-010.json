@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b3046f36051c1c5f-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.48550/arxiv.2606.21140",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.48550/arxiv.2606.21140",
+    "identity_tokens": [
+      "DOI:10.48550/arxiv.2606.21140",
+      "arXiv:2606.21140"
+    ],
+    "reason": "CLIベースLLMエージェントとモデルの適合を品質・コスト・効率の新指標AMSで評価するベンチマークであり、LLM利用の効率評価には関わるが推論システムの高速化技術そのものではない。",
+    "first_checked_at": "2026-12-04T10:32:21+00:00",
+    "last_checked_at": "2026-12-04T10:32:21+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "AgentMeter: Evaluating Model-CLI Matching for CLI-Based Local Task-Solving Agents"
+  },
+  "processed_at": "2026-12-04T10:32:21+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b3046f36051c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
