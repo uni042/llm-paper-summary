@@ -1,0 +1,758 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-48515fd314dafe6e-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-48515fd314da",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/globecom59602.2025.11432267",
+    "DOI:10.1109/lca.2026.3678312",
+    "DOI:10.1109/tc.2026.3733643",
+    "DOI:10.1145/3805802",
+    "arXiv:2601.16032",
+    "arXiv:2611.05903",
+    "arXiv:2611.11857",
+    "arXiv:2611.15842"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 8,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "d9e2e091639731dd85e10508f44ee419d46486a2",
+  "raw_search_result_count": 8,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 8,
+  "provider_progress": {
+    "requested_count": 8,
+    "status_counts": {
+      "allowed": 8,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-04T10:35:23.749840+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/globecom59602.2025.11432267",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1109/lca.2026.3678312",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1109/tc.2026.3733643",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1145/3805802",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2601.16032",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.05903",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.11857",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.15842",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Sawtooth Wavefront Reordering: Enhanced CuTile FlashAttention on NVIDIA GB10",
+      "source_url": "https://arxiv.org/abs/2601.16032",
+      "year": 2026,
+      "published": "2026-01-22",
+      "venue": "GPGPU@ASPLOS",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "High-performance attention kernels are essential for Large Language Models. This paper presents analysis of CuTile-based Flash Attention memory behavior and a technique to improve its cache performance. In particular, our analysis on the NVIDIA GB10 (Grace Blackwell) identifies the main cause of L2 cache miss. Leveraging this insight, we introduce a new programming technique called Sawtooth Wavefront Reordering that reduces L2 misses. We validate it in both CUDA and CuTile, observing 50% or greater reduction in L2 misses and up to 60% increase in throughput on GB10.",
+      "identifiers": [
+        "SemanticScholar:ce6699f744e3d03eb7d7f169aae99389bcb1c5c5"
+      ],
+      "semantic_scholar_id": "ce6699f744e3d03eb7d7f169aae99389bcb1c5c5",
+      "canonical_id": "arXiv:2601.16032",
+      "arxiv_id": "2601.16032",
+      "doi": "10.1145/3818671.3818672",
+      "authors": [
+        "Yifan Zhu",
+        "Yekai Pan",
+        "Chen Ding"
+      ],
+      "priority": 112,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 10,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 112,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 316,
+        "matched_prestigious_venue": "ASPLOS"
+      }
+    },
+    {
+      "title": "PctoDL: Adaptive GPU Throughput Optimization for Deep Learning Inference with Power Constraints",
+      "source_url": "https://doi.org/10.1145/3805802",
+      "year": 2026,
+      "published": "2026-04-13",
+      "venue": "ACM Transactions on Architecture and Code Optimization (TACO)",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The proliferation of deep learning inference services in power-constrained environments necessitates GPU management strategies that maximize throughput within strict power envelopes. Existing approaches often treat frequency scaling and resource partitioning as orthogonal problems or rely on static hardware assumptions, leading to suboptimal energy efficiency. This article presents PctoDL, a power-aware scheduling system that maximizes aggregate inference throughput by jointly optimizing spatial resource partitioning, batch size, and SM/memory frequency settings. To address the throughput–power tradeoff in power-constrained multi-tenant inference, PctoDL couples resource partitioning with coordinated frequency control under a fixed power cap. It combines a physics-informed iterative greedy partitioning algorithm, a thermodynamic model-predictive controller for runtime frequency regulation, and an online joint optimization mechanism for adaptive refinement. On the NVIDIA RTX 3080 Ti platform, PctoDL improves average throughput over BatchDVFS by 108.41%, with a peak gain of 262.74%. On the NVIDIA A100 platform, it delivers an average gain of 19.74% and a maximum gain of 57.03%. Compared with Morak’s coarse-grained partitioning approach, PctoDL achieves average/peak gains of 79.05%/137.93% on the RTX 3080 Ti and 26.33%/70.21% on the A100.",
+      "identifiers": [
+        "SemanticScholar:4b1ca0560b182546ff7d0b45c120119fd06cc0f3"
+      ],
+      "semantic_scholar_id": "4b1ca0560b182546ff7d0b45c120119fd06cc0f3",
+      "doi": "10.1145/3805802",
+      "canonical_id": "DOI:10.1145/3805802",
+      "authors": [
+        "Meng Hao",
+        "Zikun Wu",
+        "Xue-Yang Tian",
+        "Siyu Yang",
+        "Guotong Guo",
+        "Hong-Wei Yang",
+        "Hui He",
+        "Yi-Ming Wang",
+        "Farui Wang",
+        "De-Sheng Wang",
+        "Wei-Zhe Zhang"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 235,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "FlowFlash: An Efficient Dataflow Strategy for FlashAttention Execution on Systolic Arrays",
+      "source_url": "https://doi.org/10.1109/LCA.2026.3678312",
+      "year": 2026,
+      "published": "2026-01-01",
+      "venue": "IEEE computer architecture letters",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "To tackle the severe underutilization of systolic arrays in FlashAttention, we propose FlowFlash, a dataflow strategy employing Inter-Block Overlap and Unroll techniques. By fusing three consecutive blocks into a single hardware loop to eliminate pipeline stalls, FlowFlash achieves 85.8% FLOPs/s utilization. This represents a 2.10x–10.14x improvement over state-of-the-art systolic array-based accelerators, while maintaining high area and power efficiency.",
+      "identifiers": [
+        "SemanticScholar:54936697e3fa0d39169e9f79923cd72d5b5c60e5"
+      ],
+      "semantic_scholar_id": "54936697e3fa0d39169e9f79923cd72d5b5c60e5",
+      "doi": "10.1109/LCA.2026.3678312",
+      "canonical_id": "DOI:10.1109/LCA.2026.3678312",
+      "authors": [
+        "Bao-Sen Wang",
+        "Jun-Jie Wang",
+        "Siyu Xiao",
+        "Yang Liu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 337,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "EchoKV: Self-Corrective KV Cache Eviction via Iterative Query Feedback",
+      "source_url": "https://arxiv.org/abs/2611.05903",
+      "year": 2026,
+      "published": "2026-11-04",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "KV cache eviction is not merely a token-ranking problem: the workspace retained for generating eviction queries also determines the quality of those queries. Consequently, an early workspace error can distort later query observations and reinforce an incorrect final eviction decision, particularly when evidence is dispersed across a long context. We present EchoKV, which discovers and addresses this failure mode with iterative correction. It initializes a feedback-compatible bootstrap workspace using proposals at future decode positions, then uses early decode-generated queries to recover the workspace before the remaining lookahead steps. It uses the same number of workspace forward passes as LAQ while adding a tensor re-scoring operation for workspace repair. On LongBench (16 tasks, Mistral-7B-Instruct-v0.2 and Qwen2.5-7B-Instruct), EchoKV shows notable improvements over LAQ on several tasks requiring dispersed evidence, including multi-hop cross-document QA and long single-document comprehension. Across budgets and backbones, EchoKV selectively improves evidence-intensive tasks while maintaining comparable performance on the remaining LongBench subsets. These results identify query--workspace coupling as a practical failure mode of query-driven KV eviction.",
+      "identifiers": [
+        "SemanticScholar:ea9a0bc6ecf5ad2ce8fd20d3960ca02a3c9b6b3e"
+      ],
+      "semantic_scholar_id": "ea9a0bc6ecf5ad2ce8fd20d3960ca02a3c9b6b3e",
+      "canonical_id": "arXiv:2611.05903",
+      "arxiv_id": "2611.05903",
+      "authors": [
+        "Jian-Kun Zou",
+        "Tong-Tong Yuan"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 30,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "OverlapAdvisor: Modeling and Adapting Computation-Communication Overlap for Distributed MoE Serving",
+      "source_url": "https://arxiv.org/abs/2611.11857",
+      "year": 2026,
+      "published": "2026-11-09",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Mixture-of-Experts (MoE) inference with expert parallelism (EP) relies on All-to-All communication, making computation-communication overlap strategies critical for achieving high performance. However, no strategy is universally optimal. Across 103 production configurations, varying input lengths, and four hardware platforms, we observe that the fastest strategy shifts based on model shape, EP degree, input length, and hardware. Since no strategy dominates more than 80.6% of configurations, configuration-aware selection is necessary. In this work, we propose OverlapAdvisor, which models overlap stages using two granularities to capture computation-communication dependencies. OverlapAdvisor builds a unified performance model, accounting for deviations from peak compute, memory, and communication performance across workloads and hardware. This model enables launch-time, configuration-aware strategy selection within two serving engines. We conduct experiments on four MoE models (30B-235B) against three baselines, utilizing SGLang and vLLM. At the kernel level, OverlapAdvisor achieves 1.16x average and 1.59x maximum speedups, with a prediction MAPE of 3.3%-15.9%. In SGLang and vLLM, it improves end-to-end throughput up to 31.7%. Its granularity-guided optimizations further achieve median speedups of 1.10x for DeepEP-v1 and 1.22x for FlashMoE.",
+      "identifiers": [
+        "SemanticScholar:dc56f7f52552d75fd79d771aefc4fccb6061c93d"
+      ],
+      "semantic_scholar_id": "dc56f7f52552d75fd79d771aefc4fccb6061c93d",
+      "canonical_id": "arXiv:2611.11857",
+      "arxiv_id": "2611.11857",
+      "authors": [
+        "Chu-Tong Ding",
+        "Kai-Xuan Zhang",
+        "Lu-Ping Wang",
+        "Shi-You Qian",
+        "Jian Cao",
+        "Cheng-Huan Huang",
+        "Guo-Dong Yang",
+        "Li-Ping Zhang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 25,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Fewer Expert Transfers Without Changing Routing: Expert Eviction for MoE Offloading",
+      "source_url": "https://arxiv.org/abs/2611.15842",
+      "year": 2026,
+      "published": "2026-11-11",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "A mixture-of-experts (MoE) language model uses only a few experts per token, so a server can keep most expert weights in CPU memory and copy an expert to the GPU when the router requests it. Recent methods train the router to keep the same experts for several tokens, and treat fewer routing switches as a proxy for fewer copies. We measure the trade-off directly, in a harness that performs and times real CPU-to-GPU copies for OLMoE-1B-7B. On an L40S GPU, every tested policy that holds an expert set fixed and decodes faster than the least-recently-used (LRU) cache increases next-token loss by at least 0.067 nats. A change that leaves every routing decision intact does better: when the cache must evict an expert, evict the one whose next use lies farthest in the future. This rule copies 2.1x fewer experts than LRU at no loss in quality and is within 3.5% of the fewest copies possible. It needs future requests; the next sixteen tokens of demand recover 96% of its reduction, whereas a rule based on counts of past requests recovers 27%.",
+      "identifiers": [
+        "SemanticScholar:a3928717815c9644dcebdd4ca52586334b254855"
+      ],
+      "semantic_scholar_id": "a3928717815c9644dcebdd4ca52586334b254855",
+      "canonical_id": "arXiv:2611.15842",
+      "arxiv_id": "2611.15842",
+      "authors": [
+        "Pierre-Luc Bacon",
+        "Diego Calanzone",
+        "Jean-Maxime Larouche"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 23,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Enabling Distributed Cooperative Full-Size LLM Inference With Tensor Parallelism Across Heterogeneous Edge Devices",
+      "source_url": "https://doi.org/10.1109/TC.2026.3733643",
+      "year": 2026,
+      "published": "2026-12-01",
+      "venue": "IEEE transactions on computers",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models (LLMs) are increasingly penetrating various fields, enhancing a wide range of tasks and services. Enabling edge devices for LLM inference can benefit real-time applications for end users. However, resource limitations and heterogeneity over edge devices hinder the deployment of the full-size LLM. In this paper, we propose a novel LLM inference system in edge environments, facilitating cooperative inference across low-profile edge devices. The system incorporates tensor parallelism technologies across heterogeneous devices, addressing challenges related to limited resources and asynchronous operations in such scenarios. We formulate the problem as a convex integer optimization problem to determine optimal partition strategies. We propose solutions with theoretical bounds on the optimal value. We conduct extensive experiments with real edge devices and large-scale numerical simulations to assess the performance of the proposed solutions. Results from experiments and simulations demonstrate that our approach achieves efficient model partitioning and up to 0.65 seconds per token for full-size model inference performance in edge environments.",
+      "identifiers": [
+        "SemanticScholar:45793a25922ee51dfaa37e87e95ae5a7eb64bf75"
+      ],
+      "semantic_scholar_id": "45793a25922ee51dfaa37e87e95ae5a7eb64bf75",
+      "doi": "10.1109/TC.2026.3733643",
+      "canonical_id": "DOI:10.1109/TC.2026.3733643",
+      "authors": [
+        "Yao-Dong Huang",
+        "Wei-Xuan Peng",
+        "Yi Guo",
+        "Lin Zhu",
+        "Lai-Zhong Cui"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Latency-Aware LLM Deployment over Edge Networks",
+      "source_url": "https://doi.org/10.1109/GLOBECOM59602.2025.11432267",
+      "year": 2025,
+      "published": "2025-12-08",
+      "venue": "Global Communications Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The growing size and complexity of Large Language Models (LLMs) pose major challenges for deployment in edge environments with limited computational and communication resources. To address this, we propose a novel distributed framework for allocating LLM layers across heterogeneous edge nodes. By modeling the problem as a two-sided matching game, where layers and nodes rank each other based on processing delay and inter-node transmission latency, our approach achieves stable and low-latency allocations without centralized coordination. In particular, we first design a lightweight matching algorithm that accounts for pipeline dependencies and mitigates idle periods during sequential inference. We then extend the proposed framework to support multi-tenant scenarios, where multiple LLMs compete for shared edge resources. Extensive simulations show that our approach achieves up to a 10% reduction in inference latency compared to the Kolkata Game baseline. We also validate the proposed framework with a real-world testbed based on LLaMA-7B under realistic conditions.",
+      "identifiers": [
+        "SemanticScholar:9978c81977ec7a21654ad0b25746df4b765751d9"
+      ],
+      "semantic_scholar_id": "9978c81977ec7a21654ad0b25746df4b765751d9",
+      "doi": "10.1109/GLOBECOM59602.2025.11432267",
+      "canonical_id": "DOI:10.1109/GLOBECOM59602.2025.11432267",
+      "authors": [
+        "Benedetta Picano",
+        "D. Hoang",
+        "Diep N. Nguyen"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 361,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2601.16032",
+      "identity_tokens": [
+        "id:DOI:10.1145/3818671.3818672",
+        "id:SemanticScholar:ce6699f744e3d03eb7d7f169aae99389bcb1c5c5",
+        "id:arXiv:2601.16032",
+        "title:sawtooth wavefront reordering enhanced cutile flashattention on nvidia gb10",
+        "url:https://arxiv.org/abs/2601.16032"
+      ],
+      "record": {
+        "title": "Sawtooth Wavefront Reordering: Enhanced CuTile FlashAttention on NVIDIA GB10",
+        "source_url": "https://arxiv.org/abs/2601.16032",
+        "year": 2026,
+        "published": "2026-01-22",
+        "venue": "GPGPU@ASPLOS",
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "High-performance attention kernels are essential for Large Language Models. This paper presents analysis of CuTile-based Flash Attention memory behavior and a technique to improve its cache performance. In particular, our analysis on the NVIDIA GB10 (Grace Blackwell) identifies the main cause of L2 cache miss. Leveraging this insight, we introduce a new programming technique called Sawtooth Wavefront Reordering that reduces L2 misses. We validate it in both CUDA and CuTile, observing 50% or greater reduction in L2 misses and up to 60% increase in throughput on GB10.",
+        "identifiers": [
+          "SemanticScholar:ce6699f744e3d03eb7d7f169aae99389bcb1c5c5"
+        ],
+        "semantic_scholar_id": "ce6699f744e3d03eb7d7f169aae99389bcb1c5c5",
+        "canonical_id": "arXiv:2601.16032",
+        "arxiv_id": "2601.16032",
+        "doi": "10.1145/3818671.3818672",
+        "authors": [
+          "Yifan Zhu",
+          "Yekai Pan",
+          "Chen Ding"
+        ],
+        "priority": 112,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 10,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 112,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 316,
+          "matched_prestigious_venue": "ASPLOS"
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1145/3805802",
+      "identity_tokens": [
+        "id:DOI:10.1145/3805802",
+        "id:SemanticScholar:4b1ca0560b182546ff7d0b45c120119fd06cc0f3",
+        "title:pctodl adaptive gpu throughput optimization for deep learning inference with power constraints",
+        "url:https://doi.org/10.1145/3805802"
+      ],
+      "record": {
+        "title": "PctoDL: Adaptive GPU Throughput Optimization for Deep Learning Inference with Power Constraints",
+        "source_url": "https://doi.org/10.1145/3805802",
+        "year": 2026,
+        "published": "2026-04-13",
+        "venue": "ACM Transactions on Architecture and Code Optimization (TACO)",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "The proliferation of deep learning inference services in power-constrained environments necessitates GPU management strategies that maximize throughput within strict power envelopes. Existing approaches often treat frequency scaling and resource partitioning as orthogonal problems or rely on static hardware assumptions, leading to suboptimal energy efficiency. This article presents PctoDL, a power-aware scheduling system that maximizes aggregate inference throughput by jointly optimizing spatial resource partitioning, batch size, and SM/memory frequency settings. To address the throughput–power tradeoff in power-constrained multi-tenant inference, PctoDL couples resource partitioning with coordinated frequency control under a fixed power cap. It combines a physics-informed iterative greedy partitioning algorithm, a thermodynamic model-predictive controller for runtime frequency regulation, and an online joint optimization mechanism for adaptive refinement. On the NVIDIA RTX 3080 Ti platform, PctoDL improves average throughput over BatchDVFS by 108.41%, with a peak gain of 262.74%. On the NVIDIA A100 platform, it delivers an average gain of 19.74% and a maximum gain of 57.03%. Compared with Morak’s coarse-grained partitioning approach, PctoDL achieves average/peak gains of 79.05%/137.93% on the RTX 3080 Ti and 26.33%/70.21% on the A100.",
+        "identifiers": [
+          "SemanticScholar:4b1ca0560b182546ff7d0b45c120119fd06cc0f3"
+        ],
+        "semantic_scholar_id": "4b1ca0560b182546ff7d0b45c120119fd06cc0f3",
+        "doi": "10.1145/3805802",
+        "canonical_id": "DOI:10.1145/3805802",
+        "authors": [
+          "Meng Hao",
+          "Zikun Wu",
+          "Xue-Yang Tian",
+          "Siyu Yang",
+          "Guotong Guo",
+          "Hong-Wei Yang",
+          "Hui He",
+          "Yi-Ming Wang",
+          "Farui Wang",
+          "De-Sheng Wang",
+          "Wei-Zhe Zhang"
+        ],
+        "priority": 101,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 101,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 235,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/lca.2026.3678312",
+      "identity_tokens": [
+        "id:DOI:10.1109/lca.2026.3678312",
+        "id:SemanticScholar:54936697e3fa0d39169e9f79923cd72d5b5c60e5",
+        "title:flowflash an efficient dataflow strategy for flashattention execution on systolic arrays",
+        "url:https://doi.org/10.1109/LCA.2026.3678312"
+      ],
+      "record": {
+        "title": "FlowFlash: An Efficient Dataflow Strategy for FlashAttention Execution on Systolic Arrays",
+        "source_url": "https://doi.org/10.1109/LCA.2026.3678312",
+        "year": 2026,
+        "published": "2026-01-01",
+        "venue": "IEEE computer architecture letters",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "To tackle the severe underutilization of systolic arrays in FlashAttention, we propose FlowFlash, a dataflow strategy employing Inter-Block Overlap and Unroll techniques. By fusing three consecutive blocks into a single hardware loop to eliminate pipeline stalls, FlowFlash achieves 85.8% FLOPs/s utilization. This represents a 2.10x–10.14x improvement over state-of-the-art systolic array-based accelerators, while maintaining high area and power efficiency.",
+        "identifiers": [
+          "SemanticScholar:54936697e3fa0d39169e9f79923cd72d5b5c60e5"
+        ],
+        "semantic_scholar_id": "54936697e3fa0d39169e9f79923cd72d5b5c60e5",
+        "doi": "10.1109/LCA.2026.3678312",
+        "canonical_id": "DOI:10.1109/LCA.2026.3678312",
+        "authors": [
+          "Bao-Sen Wang",
+          "Jun-Jie Wang",
+          "Siyu Xiao",
+          "Yang Liu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 337,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.05903",
+      "identity_tokens": [
+        "id:SemanticScholar:ea9a0bc6ecf5ad2ce8fd20d3960ca02a3c9b6b3e",
+        "id:arXiv:2611.05903",
+        "title:echokv selfcorrective kv cache eviction via iterative query feedback",
+        "url:https://arxiv.org/abs/2611.05903"
+      ],
+      "record": {
+        "title": "EchoKV: Self-Corrective KV Cache Eviction via Iterative Query Feedback",
+        "source_url": "https://arxiv.org/abs/2611.05903",
+        "year": 2026,
+        "published": "2026-11-04",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "KV cache eviction is not merely a token-ranking problem: the workspace retained for generating eviction queries also determines the quality of those queries. Consequently, an early workspace error can distort later query observations and reinforce an incorrect final eviction decision, particularly when evidence is dispersed across a long context. We present EchoKV, which discovers and addresses this failure mode with iterative correction. It initializes a feedback-compatible bootstrap workspace using proposals at future decode positions, then uses early decode-generated queries to recover the workspace before the remaining lookahead steps. It uses the same number of workspace forward passes as LAQ while adding a tensor re-scoring operation for workspace repair. On LongBench (16 tasks, Mistral-7B-Instruct-v0.2 and Qwen2.5-7B-Instruct), EchoKV shows notable improvements over LAQ on several tasks requiring dispersed evidence, including multi-hop cross-document QA and long single-document comprehension. Across budgets and backbones, EchoKV selectively improves evidence-intensive tasks while maintaining comparable performance on the remaining LongBench subsets. These results identify query--workspace coupling as a practical failure mode of query-driven KV eviction.",
+        "identifiers": [
+          "SemanticScholar:ea9a0bc6ecf5ad2ce8fd20d3960ca02a3c9b6b3e"
+        ],
+        "semantic_scholar_id": "ea9a0bc6ecf5ad2ce8fd20d3960ca02a3c9b6b3e",
+        "canonical_id": "arXiv:2611.05903",
+        "arxiv_id": "2611.05903",
+        "authors": [
+          "Jian-Kun Zou",
+          "Tong-Tong Yuan"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 30,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.11857",
+      "identity_tokens": [
+        "id:SemanticScholar:dc56f7f52552d75fd79d771aefc4fccb6061c93d",
+        "id:arXiv:2611.11857",
+        "title:overlapadvisor modeling and adapting computationcommunication overlap for distributed moe serving",
+        "url:https://arxiv.org/abs/2611.11857"
+      ],
+      "record": {
+        "title": "OverlapAdvisor: Modeling and Adapting Computation-Communication Overlap for Distributed MoE Serving",
+        "source_url": "https://arxiv.org/abs/2611.11857",
+        "year": 2026,
+        "published": "2026-11-09",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Mixture-of-Experts (MoE) inference with expert parallelism (EP) relies on All-to-All communication, making computation-communication overlap strategies critical for achieving high performance. However, no strategy is universally optimal. Across 103 production configurations, varying input lengths, and four hardware platforms, we observe that the fastest strategy shifts based on model shape, EP degree, input length, and hardware. Since no strategy dominates more than 80.6% of configurations, configuration-aware selection is necessary. In this work, we propose OverlapAdvisor, which models overlap stages using two granularities to capture computation-communication dependencies. OverlapAdvisor builds a unified performance model, accounting for deviations from peak compute, memory, and communication performance across workloads and hardware. This model enables launch-time, configuration-aware strategy selection within two serving engines. We conduct experiments on four MoE models (30B-235B) against three baselines, utilizing SGLang and vLLM. At the kernel level, OverlapAdvisor achieves 1.16x average and 1.59x maximum speedups, with a prediction MAPE of 3.3%-15.9%. In SGLang and vLLM, it improves end-to-end throughput up to 31.7%. Its granularity-guided optimizations further achieve median speedups of 1.10x for DeepEP-v1 and 1.22x for FlashMoE.",
+        "identifiers": [
+          "SemanticScholar:dc56f7f52552d75fd79d771aefc4fccb6061c93d"
+        ],
+        "semantic_scholar_id": "dc56f7f52552d75fd79d771aefc4fccb6061c93d",
+        "canonical_id": "arXiv:2611.11857",
+        "arxiv_id": "2611.11857",
+        "authors": [
+          "Chu-Tong Ding",
+          "Kai-Xuan Zhang",
+          "Lu-Ping Wang",
+          "Shi-You Qian",
+          "Jian Cao",
+          "Cheng-Huan Huang",
+          "Guo-Dong Yang",
+          "Li-Ping Zhang"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 25,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.15842",
+      "identity_tokens": [
+        "id:SemanticScholar:a3928717815c9644dcebdd4ca52586334b254855",
+        "id:arXiv:2611.15842",
+        "title:fewer expert transfers without changing routing expert eviction for moe offloading",
+        "url:https://arxiv.org/abs/2611.15842"
+      ],
+      "record": {
+        "title": "Fewer Expert Transfers Without Changing Routing: Expert Eviction for MoE Offloading",
+        "source_url": "https://arxiv.org/abs/2611.15842",
+        "year": 2026,
+        "published": "2026-11-11",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "A mixture-of-experts (MoE) language model uses only a few experts per token, so a server can keep most expert weights in CPU memory and copy an expert to the GPU when the router requests it. Recent methods train the router to keep the same experts for several tokens, and treat fewer routing switches as a proxy for fewer copies. We measure the trade-off directly, in a harness that performs and times real CPU-to-GPU copies for OLMoE-1B-7B. On an L40S GPU, every tested policy that holds an expert set fixed and decodes faster than the least-recently-used (LRU) cache increases next-token loss by at least 0.067 nats. A change that leaves every routing decision intact does better: when the cache must evict an expert, evict the one whose next use lies farthest in the future. This rule copies 2.1x fewer experts than LRU at no loss in quality and is within 3.5% of the fewest copies possible. It needs future requests; the next sixteen tokens of demand recover 96% of its reduction, whereas a rule based on counts of past requests recovers 27%.",
+        "identifiers": [
+          "SemanticScholar:a3928717815c9644dcebdd4ca52586334b254855"
+        ],
+        "semantic_scholar_id": "a3928717815c9644dcebdd4ca52586334b254855",
+        "canonical_id": "arXiv:2611.15842",
+        "arxiv_id": "2611.15842",
+        "authors": [
+          "Pierre-Luc Bacon",
+          "Diego Calanzone",
+          "Jean-Maxime Larouche"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 23,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/tc.2026.3733643",
+      "identity_tokens": [
+        "id:DOI:10.1109/tc.2026.3733643",
+        "id:SemanticScholar:45793a25922ee51dfaa37e87e95ae5a7eb64bf75",
+        "title:enabling distributed cooperative fullsize llm inference with tensor parallelism across heterogeneous edge devices",
+        "url:https://doi.org/10.1109/TC.2026.3733643"
+      ],
+      "record": {
+        "title": "Enabling Distributed Cooperative Full-Size LLM Inference With Tensor Parallelism Across Heterogeneous Edge Devices",
+        "source_url": "https://doi.org/10.1109/TC.2026.3733643",
+        "year": 2026,
+        "published": "2026-12-01",
+        "venue": "IEEE transactions on computers",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large language models (LLMs) are increasingly penetrating various fields, enhancing a wide range of tasks and services. Enabling edge devices for LLM inference can benefit real-time applications for end users. However, resource limitations and heterogeneity over edge devices hinder the deployment of the full-size LLM. In this paper, we propose a novel LLM inference system in edge environments, facilitating cooperative inference across low-profile edge devices. The system incorporates tensor parallelism technologies across heterogeneous devices, addressing challenges related to limited resources and asynchronous operations in such scenarios. We formulate the problem as a convex integer optimization problem to determine optimal partition strategies. We propose solutions with theoretical bounds on the optimal value. We conduct extensive experiments with real edge devices and large-scale numerical simulations to assess the performance of the proposed solutions. Results from experiments and simulations demonstrate that our approach achieves efficient model partitioning and up to 0.65 seconds per token for full-size model inference performance in edge environments.",
+        "identifiers": [
+          "SemanticScholar:45793a25922ee51dfaa37e87e95ae5a7eb64bf75"
+        ],
+        "semantic_scholar_id": "45793a25922ee51dfaa37e87e95ae5a7eb64bf75",
+        "doi": "10.1109/TC.2026.3733643",
+        "canonical_id": "DOI:10.1109/TC.2026.3733643",
+        "authors": [
+          "Yao-Dong Huang",
+          "Wei-Xuan Peng",
+          "Yi Guo",
+          "Lin Zhu",
+          "Lai-Zhong Cui"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/globecom59602.2025.11432267",
+      "identity_tokens": [
+        "id:DOI:10.1109/globecom59602.2025.11432267",
+        "id:SemanticScholar:9978c81977ec7a21654ad0b25746df4b765751d9",
+        "title:latencyaware llm deployment over edge networks",
+        "url:https://doi.org/10.1109/GLOBECOM59602.2025.11432267"
+      ],
+      "record": {
+        "title": "Latency-Aware LLM Deployment over Edge Networks",
+        "source_url": "https://doi.org/10.1109/GLOBECOM59602.2025.11432267",
+        "year": 2025,
+        "published": "2025-12-08",
+        "venue": "Global Communications Conference",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "The growing size and complexity of Large Language Models (LLMs) pose major challenges for deployment in edge environments with limited computational and communication resources. To address this, we propose a novel distributed framework for allocating LLM layers across heterogeneous edge nodes. By modeling the problem as a two-sided matching game, where layers and nodes rank each other based on processing delay and inter-node transmission latency, our approach achieves stable and low-latency allocations without centralized coordination. In particular, we first design a lightweight matching algorithm that accounts for pipeline dependencies and mitigates idle periods during sequential inference. We then extend the proposed framework to support multi-tenant scenarios, where multiple LLMs compete for shared edge resources. Extensive simulations show that our approach achieves up to a 10% reduction in inference latency compared to the Kolkata Game baseline. We also validate the proposed framework with a real-world testbed based on LLaMA-7B under realistic conditions.",
+        "identifiers": [
+          "SemanticScholar:9978c81977ec7a21654ad0b25746df4b765751d9"
+        ],
+        "semantic_scholar_id": "9978c81977ec7a21654ad0b25746df4b765751d9",
+        "doi": "10.1109/GLOBECOM59602.2025.11432267",
+        "canonical_id": "DOI:10.1109/GLOBECOM59602.2025.11432267",
+        "authors": [
+          "Benedetta Picano",
+          "D. Hoang",
+          "Diep N. Nguyen"
+        ],
+        "priority": 0,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 0,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 361,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:4952c731dcc8fdc099cfecb6698234f18d03e8ef14472b0c8efb9c70f783e543",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

@@ -1,0 +1,869 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-23255e9f6dcf5bdc-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-23255e9f6dcf",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/mm.2025.3592570",
+    "DOI:10.1145/3767308.3835410",
+    "DOI:10.1145/3767308.3835781",
+    "DOI:10.1145/3770743.3804140",
+    "DOI:10.1145/3828523.3857042",
+    "arXiv:2608.16947",
+    "arXiv:2610.03741",
+    "arXiv:2610.23861",
+    "arXiv:2611.18459"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 9,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "d9e2e091639731dd85e10508f44ee419d46486a2",
+  "raw_search_result_count": 9,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 9,
+  "provider_progress": {
+    "requested_count": 9,
+    "status_counts": {
+      "allowed": 9,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-04T10:35:21.766037+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/mm.2025.3592570",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1145/3767308.3835410",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1145/3767308.3835781",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1145/3770743.3804140",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1145/3828523.3857042",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2608.16947",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2610.03741",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2610.23861",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.18459",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Speculative Decoding on the SN40L Reconfigurable Dataflow Unit",
+      "source_url": "https://doi.org/10.1109/MM.2025.3592570",
+      "year": 2025,
+      "published": "2025-09-01",
+      "venue": "IEEE Micro",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Speculative decoding has emerged as a promising optimization strategy to accelerate generative artificial intelligence (AI) inference. This technique enhances the autoregressive decoding phase by using a smaller draft model to generate a few tokens, which are then validated by a larger model. However, synchronization overheads on both GPUs and hosts limit the performance gains. This article explores the implementation and optimization potential of batched speculative decoding within SambaNova’s SN40L reconfigurable dataflow unit. We achieve more than 75% of the theoretical maximum performance for speculative decoding and delivering a 6× speedup compared to the baseline model. Furthermore, we demonstrate that a single SN40L rack, containing 16 sockets and offering high bandwidth memory bandwidth comparable to the DGX H100, outperforms the latter by up to 1.7×. The techniques and models discussed are deployed in SambaNova’s production AI inference cloud, cloud.sambanova.ai, showcasing their tangible impact on large-scale AI applications.",
+      "identifiers": [
+        "SemanticScholar:ea58dc4085eb24bf00000cca4916ee2fadbf3824"
+      ],
+      "semantic_scholar_id": "ea58dc4085eb24bf00000cca4916ee2fadbf3824",
+      "doi": "10.1109/MM.2025.3592570",
+      "canonical_id": "DOI:10.1109/MM.2025.3592570",
+      "authors": [
+        "Darshan Gandhi",
+        "Pushkar Nandkar",
+        "Nasim Farahini",
+        "Håkan Zeffer",
+        "John Long",
+        "Samuel Rydh",
+        "Matheen Musaddiq",
+        "Tuo-Wen Zhao",
+        "Joshua Brot",
+        "Reid Goodbar",
+        "Yun Du",
+        "Mingran Wang",
+        "Raghu Prabhakar"
+      ],
+      "priority": 12,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 12,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 459,
+        "matched_prestigious_venue": "MICRO"
+      }
+    },
+    {
+      "title": "Marlin: I/O-Efficient Prefix KV Cache Retrieval for Long-Prefix LLM Serving",
+      "source_url": "https://doi.org/10.1145/3770743.3804140",
+      "year": 2026,
+      "published": "2026-07-26",
+      "venue": "Design Automation Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "As large language models (LLMs) are often deployed with long, context-rich prefixes, the prefix KV cache frequently exceeds GPU memory capacity. Although offloading the prefix KV cache to host memory or storage alleviates capacity pressure, it introduces severe I/O stalls that increase Time-to-First-Token (TTFT) latency. To address this challenge, we present Marlin, an I/O-efficient prefix KV cache retrieval system for long-prefix LLM inference. Marlin employs a dispersion-based token selector to precompute a compact, query-agnostic subset of important prefix tokens, and a sensitivity-guided head classifier that assigns different KV retrieval policies to classify prefix-sensitive and query-sensitive heads. An overlap-optimized attention pipeline further hides offload latency by overlapping head-specific KV transfers with attention computation. Experimental results demonstrate that Marlin significantly reduces TTFT compared to state-of-the-art methods while maintaining comparable model accuracy.",
+      "identifiers": [
+        "SemanticScholar:aa9c975bf616cc5ceb1a0ca6531d53d698b856f2"
+      ],
+      "semantic_scholar_id": "aa9c975bf616cc5ceb1a0ca6531d53d698b856f2",
+      "doi": "10.1145/3770743.3804140",
+      "canonical_id": "DOI:10.1145/3770743.3804140",
+      "authors": [
+        "Gui-Feng Wang",
+        "Shen-Gan Zheng",
+        "Jing-Xuan Fang",
+        "Yu-Cheng Li",
+        "Shi Shu",
+        "Wei-Han Kong",
+        "Cong Zhou",
+        "Kai-Jiang Deng",
+        "Lin-Peng Huang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 131,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "PolyGraph: Plan-Buffered CUDA Graphs for Adaptive Speculative Decoding",
+      "source_url": "https://arxiv.org/abs/2610.23861",
+      "year": 2026,
+      "published": "2026-08-14",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Adaptive speculative decoding changes the active batch size B and draft length d from one decode step to the next, whereas a CUDA Graph replays a fixed launch configuration. The resulting verification width M = B d forces serving systems to pre-capture many shapes, capture new ones on the serving path, or pad every step to the largest draft. We present PolyGraph, a plan-buffer mechanism for custom Triton kernels that avoids this choice. PolyGraph captures one maximum-grid graph and writes the active shape to GPU memory before each replay. Kernels skip tiles beyond that shape, while graph topology, allocations, layouts, pointers, and launch grids remain fixed; the update transfers only 28 bytes. On one NVIDIA H800, a trace-driven prototype with Qwen2.5-3B dimensions replaces 64 shape-specific graphs with one, matches the warmed baseline in observed step latency (17.7 vs. 17.8 ms P50), and reduces measured pre-serving graph-build time from 3,915 to 93 ms. Fixed-draft controls show that the benefit comes from avoiding padded payload: the P99 difference from MaxPad is negligible at zero padding waste but reaches an 18.7% reduction at 100% waste. Our evidence establishes a bounded work-shape mechanism for custom kernels, not a production serving system, and is limited to synthetic traces on one GPU.",
+      "identifiers": [
+        "SemanticScholar:71a3b3ac7b6737faa20326358a82ddfefe160484"
+      ],
+      "semantic_scholar_id": "71a3b3ac7b6737faa20326358a82ddfefe160484",
+      "canonical_id": "arXiv:2610.23861",
+      "arxiv_id": "2610.23861",
+      "authors": [
+        "Jun Yang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 112,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "A Deterministic Constant-Competitive Algorithm for Dynamic Mixture-of-Experts Serving",
+      "source_url": "https://arxiv.org/abs/2608.16947",
+      "year": 2026,
+      "published": "2026-08-15",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Dynamic Mixture-of-Experts Serving allocates k replica GPUs among m experts as workloads change. At each round, the online algorithm sees the current workload, chooses integral replica counts, and pays bottleneck service cost plus replica movement. It does not know future workloads. Huang, Lou, and Xiao gave an O(sqrt(log k))-competitive randomized algorithm for this problem. We prove a deterministic O(1)-competitive algorithm. For every number of experts and every k>=1, the algorithm satisfies ALG_det<= 10 C_PB OPT + (5 C_PB + 8) k + 16, where C_PB is the absolute constant from Chasing Positive Bodies at resource augmentation one and covering sparsity two. Consequently, CR_det(k)<=10 C_PB for every k>=1, so CR_det(k)=Theta(1). The multiplicative factor does not depend on the number of experts, replica budget, horizon, or workload values. Thus randomization is not needed for the asymptotic guarantee. The proof has two layers. A finite tangent envelope, summable positive resets, and a nonexpansive balanced projection reduce reciprocal-max service costs to a deterministic exact-budget fractional path. A new deterministic rounding theorem converts every such path to integral allocations with service distortion three and movement bounded by the fractional movement plus 6k. The complete reduction, rounding theorem, causal composition, and quantified main theorem are machine-checked in Lean 4 relative to the positive-body result as the sole scientific source premise. The theorem concerns the allocation model above. It does not include network topology, shared-edge congestion, or routing decisions.",
+      "identifiers": [
+        "SemanticScholar:f3d11f82d34215f97d49b3b2ddabb66f2a8ab253"
+      ],
+      "semantic_scholar_id": "f3d11f82d34215f97d49b3b2ddabb66f2a8ab253",
+      "canonical_id": "arXiv:2608.16947",
+      "arxiv_id": "2608.16947",
+      "doi": "10.48550/arXiv.2608.16947",
+      "authors": [
+        "Ian D'Ambrosio"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 111,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Logit-Aware MIMO AirComp for Distributed Mixture-of-Experts LLM Inference over Wireless Edge Networks",
+      "source_url": "https://arxiv.org/abs/2610.03741",
+      "year": 2026,
+      "published": "2026-09-22",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Distributed mixture-of-experts (MoE) inference is a promising architecture for deploying large language models (LLMs) at wireless edge networks because sparse experts can be placed across coordinated base stations (BSs), while the anchor node and user equipment (UE) can offload LLM inference tasks to BSs. The communication bottleneck is the MoE aggregation, where the anchor BS must recover a weighted sum of selected expert outputs before each decoding step. Over-the-air computation (AirComp) is well matched to this operation because the wireless multiple-access channel naturally superposes simultaneous transmissions. However, conventional AirComp minimizes communication distortion, whereas MoE aggregation errors have unequal impact on LLM outputs. We propose a logit-aware MIMO AirComp framework that estimates local logit sensitivity as block-level weights and jointly optimizes receive combiners and BS precoders under per-BS power constraints. We also develop an alternating algorithm that protects decoding decisions from aggregation perturbations. Using OpenCompass, we evaluate Qwen3-30B-A3B-Instruct-2507-FP8 on GSM8K and ARC-Challenge. At 30 dB aggregation SNR, perturbed Qwen3 retains 99.3% of clean GSM8K accuracy and 94.8% of clean ARC-Challenge accuracy. In a direct ARC-Challenge closed-loop audit over 295 examples, SW-AirComp achieves 43.73% accuracy at 30 dB and 26.78% at 20 dB, outperforming unweighted, matched-filter, and zero-forcing AirComp. In the wireless simulator, SW-AirComp reduces decision-relevant aggregation distortion; at 20 dB, its final weighted-sum mean-squared error is 53.5% lower than unweighted AirComp under the same channels, samples, and sensitivity weights. Logit-RMSE and logit-gap diagnostics further show that the gain comes from reducing output-logit perturbation and lowering the risk of top-token changes.",
+      "identifiers": [
+        "SemanticScholar:2b9f603139692c23f84a88a805c770a755657b26"
+      ],
+      "semantic_scholar_id": "2b9f603139692c23f84a88a805c770a755657b26",
+      "canonical_id": "arXiv:2610.03741",
+      "arxiv_id": "2610.03741",
+      "authors": [
+        "Lyutianyang Zhang",
+        "Yun-Jian Jia",
+        "Liu Cao",
+        "Deng-Ke Wang",
+        "Jin-Ke Ren",
+        "Shu-Guang Cui"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 73,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Rank-Preserving KV Cache Compression for Large Vision-Language Models",
+      "source_url": "https://doi.org/10.1145/3767308.3835410",
+      "year": 2026,
+      "published": "2026-11-09",
+      "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Advancement of Large Vision-Language Models (LVLMs) has enabled comprehension of long and high-resolution multi-modal contexts, but this capability introduces a significant Key-Value (KV) cache memory bottleneck during autoregressive generation. Existing KV cache compression methods typically rely on greedy top-k eviction driven by attention-based importance scores. However, this approach tends to redundantly sample highly similar visual tokens, thereby potentially overlooking the long-tail semantic information. To address this issue, we propose RankKV, an approach that reformulates KV cache compression as a Constrained Column Subset Selection Problem. Rather than heuristically scoring isolated tokens, our approach identifies a compact, mutually complementary subset of original physical tokens that better spans the feature space. RankKV first applies CountSketch-based randomized sketching together with observation-guided attention signals to build a candidate set, and then uses deterministic Pivoted QR factorization to remove redundancy and retain informative tokens. In addition, RankKV dynamically allocates cache budgets across attention heads according to their information capacity. Experiments on six LVLMs across seven benchmarks covering general image understanding, multimodal long-context reasoning, and video understanding show that RankKV achieves competitive performance on long-context tasks and maintains robust multimodal reasoning even under an extreme 1% token retention budget, improving generation quality while maintaining comparable efficiency.",
+      "identifiers": [
+        "SemanticScholar:cd1f8a9ecc00a61bc4652422c27822ea8ea09f59"
+      ],
+      "semantic_scholar_id": "cd1f8a9ecc00a61bc4652422c27822ea8ea09f59",
+      "doi": "10.1145/3767308.3835410",
+      "canonical_id": "DOI:10.1145/3767308.3835410",
+      "authors": [
+        "Chu-Ming Shen",
+        "Wei Wei",
+        "Kai-He Xu",
+        "Yuan-Yuan Fu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 25,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "VertiKV: Vertical-Integrity KV Cache Compression for Efficient Multimodal Long-Context Inference",
+      "source_url": "https://doi.org/10.1145/3767308.3835781",
+      "year": 2026,
+      "published": "2026-11-09",
+      "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "As multimodal large language models (MLLMs) are increasingly applied in scenarios with long textual contexts and high-resolution images, KV cache memory footprint during inference has grown substantially. To optimize inference efficiency, existing compression methods mostly rely on scoring-based strategies, which estimate token importance from localized attention weights and perform retention independently at each head. As a result, the distribution of retained tokens may exhibit irregular sparsity across layers. Drawing inspiration from structured pruning in model compression, we investigate how unstructured token retention affects model inference performance. Our observations reveal that the irregular sparsity introduced by unstructured retention breaks the vertical integrity of critical token refinement, hindering the accumulation of token information across layers and leading to severe performance degradation. Motivated by these findings, we propose VertiKV, a structured KV cache compression strategy that: (1) enforces vertical token consistency via Vertical-Aligned Structural Eviction (VASE), which partitions adjacent layers into minimal structural units (i.e., chunks) with adjustable depths and executes a token-level union within each chunk to align with the inherent vertical refinement process of token representations; and (2) enhances semantic consistency via Top-Down Information Enhancement (TDIE), which exploits the aggregated semantics of evicted tokens encoded in retained tokens and performs similarity-guided merging from upper aligned retained tokens within each chunk to fully utilize residual context. Extensive experiments on representative MLLMs across challenging multimodal long-context benchmarks demonstrate that our method achieves 1.2–1.9× decoding speedup and reduces KV cache memory by 80–95% while maintaining task performance.",
+      "identifiers": [
+        "SemanticScholar:1c9b1c2e5c202aa48f643cbdd009489436c2b05d"
+      ],
+      "semantic_scholar_id": "1c9b1c2e5c202aa48f643cbdd009489436c2b05d",
+      "doi": "10.1145/3767308.3835781",
+      "canonical_id": "DOI:10.1145/3767308.3835781",
+      "authors": [
+        "Yu-Fang Xiong",
+        "Kun-Xi Li",
+        "Si-Hao Liu",
+        "Zhong-Hua Jiang",
+        "Zhao-De Wang",
+        "Cheng-Fei Lv",
+        "Sheng-Yu Zhang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 25,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Callo: Serving Cache-Miss Requests with Speculative Decoding on Invalidated KV under Prefill-Decode Disaggregation",
+      "source_url": "https://arxiv.org/abs/2611.18459",
+      "year": 2026,
+      "published": "2026-11-13",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Agent sessions may involve frequent context edits, which effectively invalidate cached KV state and force requests to wait for re-prefill before decoding. We present Callo, a disaggregated serving system that leverages invalidated KV for speculative drafts to reduce this latency, while verifying drafts against the exact KV after prefill before committing tokens. Callo makes effective use of decode resources by scheduling speculations during periods of underutilization and preempting speculations when drafts are likely to not be accepted. We evaluated Callo on a two-GPU testbed using SWE-agent sessions across three model families, observing all-request speedups of 1.05-1.19x over vLLM at moderate load. We demonstrate that these gains are also realized at scale through cluster-level simulations driven by real-world traces.",
+      "identifiers": [
+        "SemanticScholar:4b9387849143f3d0046588787d948ac2def3a2a1"
+      ],
+      "semantic_scholar_id": "4b9387849143f3d0046588787d948ac2def3a2a1",
+      "canonical_id": "arXiv:2611.18459",
+      "arxiv_id": "2611.18459",
+      "authors": [
+        "Jian-Jun Ou",
+        "M. Lentz"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 21,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "DittoCache: From CPU-Orchestrated to GPU-Centric KVCache for Efficient LLM Decoding",
+      "source_url": "https://doi.org/10.1145/3828523.3857042",
+      "year": 2026,
+      "published": "2026-11-14",
+      "venue": "Proceedings of the 2026 ACM SIGOPS Annual Technical Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "To cope with the growing memory capacity and bandwidth demands of autoregressive decoding, LLM frameworks offload the KVCache to host memory and retrieve only top-k KV data to GPU HBM at each step. However, existing designs remain largely CPU driven, creating coupled tradeoffs among cache management overhead, GPU cache hit ratio, miss transfer cost, retrieval granularity, accuracy, and fragmented GPU execution precluding whole-step CUDA Graphs. We present DittoCache, a GPU-centric KVCache subsystem for efficient LLM decoding. DittoCache stores offloaded KV states at token granularity to preserve top-k sparse attention semantics, while managing the on-GPU cache at KV head granularity. It reuses cached top-k KV states across adjacent decoding steps using query similarity, lightweight GPU-side metadata, and head-specific policies that improve cache hit ratio without accuracy loss. For cache misses, DittoCache devises a multi-threaded transfer engine with CPU accessible GPU buffers to efficiently move token-level KV data over PCIe, and hides miss latency with layer wise prefetching. By moving cache management and transfer control to GPU, DittoCache enables whole step CUDA Graph execution and removes CPU-induced launch bubbles. DittoCache is implemented atop SGLang and open-sourced. Evaluated on Llama3 8B and Qwen2.5 14B across Hopper GPU with 800 TFLOPS and A40 GPUs, DittoCache achieves up to 2.87 × higher offline decoding throughput on Hopper GPU and 1.59 × on A40 over three KVCache subsystems. It supports 1M and 512K token decoding on Hopper GPU and A40, respectively, where all baselines fail. For online serving with high concurrency, Hopper GPU improves decoding throughput by up to 3.94 × over full attention.",
+      "identifiers": [
+        "SemanticScholar:70baa036b50eb8e02c8c218041868194aa4645a8"
+      ],
+      "semantic_scholar_id": "70baa036b50eb8e02c8c218041868194aa4645a8",
+      "doi": "10.1145/3828523.3857042",
+      "canonical_id": "DOI:10.1145/3828523.3857042",
+      "authors": [
+        "Jia He",
+        "You-Hui Bai",
+        "Jia-Wei Yi",
+        "Ping Gong",
+        "Ze-Wen Jin",
+        "Shannon Wang",
+        "Jia-Qi Ruan",
+        "Ji-Aan Zhu",
+        "Peng-Cheng Wang",
+        "Hai-Bo Wang",
+        "Wei-Guang Wang",
+        "Xia Zhu",
+        "Cheng Li"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 20,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.1109/mm.2025.3592570",
+      "identity_tokens": [
+        "id:DOI:10.1109/mm.2025.3592570",
+        "id:SemanticScholar:ea58dc4085eb24bf00000cca4916ee2fadbf3824",
+        "title:speculative decoding on the sn40l reconfigurable dataflow unit",
+        "url:https://doi.org/10.1109/MM.2025.3592570"
+      ],
+      "record": {
+        "title": "Speculative Decoding on the SN40L Reconfigurable Dataflow Unit",
+        "source_url": "https://doi.org/10.1109/MM.2025.3592570",
+        "year": 2025,
+        "published": "2025-09-01",
+        "venue": "IEEE Micro",
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Speculative decoding has emerged as a promising optimization strategy to accelerate generative artificial intelligence (AI) inference. This technique enhances the autoregressive decoding phase by using a smaller draft model to generate a few tokens, which are then validated by a larger model. However, synchronization overheads on both GPUs and hosts limit the performance gains. This article explores the implementation and optimization potential of batched speculative decoding within SambaNova’s SN40L reconfigurable dataflow unit. We achieve more than 75% of the theoretical maximum performance for speculative decoding and delivering a 6× speedup compared to the baseline model. Furthermore, we demonstrate that a single SN40L rack, containing 16 sockets and offering high bandwidth memory bandwidth comparable to the DGX H100, outperforms the latter by up to 1.7×. The techniques and models discussed are deployed in SambaNova’s production AI inference cloud, cloud.sambanova.ai, showcasing their tangible impact on large-scale AI applications.",
+        "identifiers": [
+          "SemanticScholar:ea58dc4085eb24bf00000cca4916ee2fadbf3824"
+        ],
+        "semantic_scholar_id": "ea58dc4085eb24bf00000cca4916ee2fadbf3824",
+        "doi": "10.1109/MM.2025.3592570",
+        "canonical_id": "DOI:10.1109/MM.2025.3592570",
+        "authors": [
+          "Darshan Gandhi",
+          "Pushkar Nandkar",
+          "Nasim Farahini",
+          "Håkan Zeffer",
+          "John Long",
+          "Samuel Rydh",
+          "Matheen Musaddiq",
+          "Tuo-Wen Zhao",
+          "Joshua Brot",
+          "Reid Goodbar",
+          "Yun Du",
+          "Mingran Wang",
+          "Raghu Prabhakar"
+        ],
+        "priority": 12,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 10,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 12,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 459,
+          "matched_prestigious_venue": "MICRO"
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1145/3770743.3804140",
+      "identity_tokens": [
+        "id:DOI:10.1145/3770743.3804140",
+        "id:SemanticScholar:aa9c975bf616cc5ceb1a0ca6531d53d698b856f2",
+        "title:marlin ioefficient prefix kv cache retrieval for longprefix llm serving",
+        "url:https://doi.org/10.1145/3770743.3804140"
+      ],
+      "record": {
+        "title": "Marlin: I/O-Efficient Prefix KV Cache Retrieval for Long-Prefix LLM Serving",
+        "source_url": "https://doi.org/10.1145/3770743.3804140",
+        "year": 2026,
+        "published": "2026-07-26",
+        "venue": "Design Automation Conference",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "As large language models (LLMs) are often deployed with long, context-rich prefixes, the prefix KV cache frequently exceeds GPU memory capacity. Although offloading the prefix KV cache to host memory or storage alleviates capacity pressure, it introduces severe I/O stalls that increase Time-to-First-Token (TTFT) latency. To address this challenge, we present Marlin, an I/O-efficient prefix KV cache retrieval system for long-prefix LLM inference. Marlin employs a dispersion-based token selector to precompute a compact, query-agnostic subset of important prefix tokens, and a sensitivity-guided head classifier that assigns different KV retrieval policies to classify prefix-sensitive and query-sensitive heads. An overlap-optimized attention pipeline further hides offload latency by overlapping head-specific KV transfers with attention computation. Experimental results demonstrate that Marlin significantly reduces TTFT compared to state-of-the-art methods while maintaining comparable model accuracy.",
+        "identifiers": [
+          "SemanticScholar:aa9c975bf616cc5ceb1a0ca6531d53d698b856f2"
+        ],
+        "semantic_scholar_id": "aa9c975bf616cc5ceb1a0ca6531d53d698b856f2",
+        "doi": "10.1145/3770743.3804140",
+        "canonical_id": "DOI:10.1145/3770743.3804140",
+        "authors": [
+          "Gui-Feng Wang",
+          "Shen-Gan Zheng",
+          "Jing-Xuan Fang",
+          "Yu-Cheng Li",
+          "Shi Shu",
+          "Wei-Han Kong",
+          "Cong Zhou",
+          "Kai-Jiang Deng",
+          "Lin-Peng Huang"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 131,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2610.23861",
+      "identity_tokens": [
+        "id:SemanticScholar:71a3b3ac7b6737faa20326358a82ddfefe160484",
+        "id:arXiv:2610.23861",
+        "title:polygraph planbuffered cuda graphs for adaptive speculative decoding",
+        "url:https://arxiv.org/abs/2610.23861"
+      ],
+      "record": {
+        "title": "PolyGraph: Plan-Buffered CUDA Graphs for Adaptive Speculative Decoding",
+        "source_url": "https://arxiv.org/abs/2610.23861",
+        "year": 2026,
+        "published": "2026-08-14",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Adaptive speculative decoding changes the active batch size B and draft length d from one decode step to the next, whereas a CUDA Graph replays a fixed launch configuration. The resulting verification width M = B d forces serving systems to pre-capture many shapes, capture new ones on the serving path, or pad every step to the largest draft. We present PolyGraph, a plan-buffer mechanism for custom Triton kernels that avoids this choice. PolyGraph captures one maximum-grid graph and writes the active shape to GPU memory before each replay. Kernels skip tiles beyond that shape, while graph topology, allocations, layouts, pointers, and launch grids remain fixed; the update transfers only 28 bytes. On one NVIDIA H800, a trace-driven prototype with Qwen2.5-3B dimensions replaces 64 shape-specific graphs with one, matches the warmed baseline in observed step latency (17.7 vs. 17.8 ms P50), and reduces measured pre-serving graph-build time from 3,915 to 93 ms. Fixed-draft controls show that the benefit comes from avoiding padded payload: the P99 difference from MaxPad is negligible at zero padding waste but reaches an 18.7% reduction at 100% waste. Our evidence establishes a bounded work-shape mechanism for custom kernels, not a production serving system, and is limited to synthetic traces on one GPU.",
+        "identifiers": [
+          "SemanticScholar:71a3b3ac7b6737faa20326358a82ddfefe160484"
+        ],
+        "semantic_scholar_id": "71a3b3ac7b6737faa20326358a82ddfefe160484",
+        "canonical_id": "arXiv:2610.23861",
+        "arxiv_id": "2610.23861",
+        "authors": [
+          "Jun Yang"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 112,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2608.16947",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2608.16947",
+        "id:SemanticScholar:f3d11f82d34215f97d49b3b2ddabb66f2a8ab253",
+        "id:arXiv:2608.16947",
+        "title:a deterministic constantcompetitive algorithm for dynamic mixtureofexperts serving",
+        "url:https://arxiv.org/abs/2608.16947"
+      ],
+      "record": {
+        "title": "A Deterministic Constant-Competitive Algorithm for Dynamic Mixture-of-Experts Serving",
+        "source_url": "https://arxiv.org/abs/2608.16947",
+        "year": 2026,
+        "published": "2026-08-15",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Dynamic Mixture-of-Experts Serving allocates k replica GPUs among m experts as workloads change. At each round, the online algorithm sees the current workload, chooses integral replica counts, and pays bottleneck service cost plus replica movement. It does not know future workloads. Huang, Lou, and Xiao gave an O(sqrt(log k))-competitive randomized algorithm for this problem. We prove a deterministic O(1)-competitive algorithm. For every number of experts and every k>=1, the algorithm satisfies ALG_det<= 10 C_PB OPT + (5 C_PB + 8) k + 16, where C_PB is the absolute constant from Chasing Positive Bodies at resource augmentation one and covering sparsity two. Consequently, CR_det(k)<=10 C_PB for every k>=1, so CR_det(k)=Theta(1). The multiplicative factor does not depend on the number of experts, replica budget, horizon, or workload values. Thus randomization is not needed for the asymptotic guarantee. The proof has two layers. A finite tangent envelope, summable positive resets, and a nonexpansive balanced projection reduce reciprocal-max service costs to a deterministic exact-budget fractional path. A new deterministic rounding theorem converts every such path to integral allocations with service distortion three and movement bounded by the fractional movement plus 6k. The complete reduction, rounding theorem, causal composition, and quantified main theorem are machine-checked in Lean 4 relative to the positive-body result as the sole scientific source premise. The theorem concerns the allocation model above. It does not include network topology, shared-edge congestion, or routing decisions.",
+        "identifiers": [
+          "SemanticScholar:f3d11f82d34215f97d49b3b2ddabb66f2a8ab253"
+        ],
+        "semantic_scholar_id": "f3d11f82d34215f97d49b3b2ddabb66f2a8ab253",
+        "canonical_id": "arXiv:2608.16947",
+        "arxiv_id": "2608.16947",
+        "doi": "10.48550/arXiv.2608.16947",
+        "authors": [
+          "Ian D'Ambrosio"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 111,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2610.03741",
+      "identity_tokens": [
+        "id:SemanticScholar:2b9f603139692c23f84a88a805c770a755657b26",
+        "id:arXiv:2610.03741",
+        "title:logitaware mimo aircomp for distributed mixtureofexperts llm inference over wireless edge networks",
+        "url:https://arxiv.org/abs/2610.03741"
+      ],
+      "record": {
+        "title": "Logit-Aware MIMO AirComp for Distributed Mixture-of-Experts LLM Inference over Wireless Edge Networks",
+        "source_url": "https://arxiv.org/abs/2610.03741",
+        "year": 2026,
+        "published": "2026-09-22",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Distributed mixture-of-experts (MoE) inference is a promising architecture for deploying large language models (LLMs) at wireless edge networks because sparse experts can be placed across coordinated base stations (BSs), while the anchor node and user equipment (UE) can offload LLM inference tasks to BSs. The communication bottleneck is the MoE aggregation, where the anchor BS must recover a weighted sum of selected expert outputs before each decoding step. Over-the-air computation (AirComp) is well matched to this operation because the wireless multiple-access channel naturally superposes simultaneous transmissions. However, conventional AirComp minimizes communication distortion, whereas MoE aggregation errors have unequal impact on LLM outputs. We propose a logit-aware MIMO AirComp framework that estimates local logit sensitivity as block-level weights and jointly optimizes receive combiners and BS precoders under per-BS power constraints. We also develop an alternating algorithm that protects decoding decisions from aggregation perturbations. Using OpenCompass, we evaluate Qwen3-30B-A3B-Instruct-2507-FP8 on GSM8K and ARC-Challenge. At 30 dB aggregation SNR, perturbed Qwen3 retains 99.3% of clean GSM8K accuracy and 94.8% of clean ARC-Challenge accuracy. In a direct ARC-Challenge closed-loop audit over 295 examples, SW-AirComp achieves 43.73% accuracy at 30 dB and 26.78% at 20 dB, outperforming unweighted, matched-filter, and zero-forcing AirComp. In the wireless simulator, SW-AirComp reduces decision-relevant aggregation distortion; at 20 dB, its final weighted-sum mean-squared error is 53.5% lower than unweighted AirComp under the same channels, samples, and sensitivity weights. Logit-RMSE and logit-gap diagnostics further show that the gain comes from reducing output-logit perturbation and lowering the risk of top-token changes.",
+        "identifiers": [
+          "SemanticScholar:2b9f603139692c23f84a88a805c770a755657b26"
+        ],
+        "semantic_scholar_id": "2b9f603139692c23f84a88a805c770a755657b26",
+        "canonical_id": "arXiv:2610.03741",
+        "arxiv_id": "2610.03741",
+        "authors": [
+          "Lyutianyang Zhang",
+          "Yun-Jian Jia",
+          "Liu Cao",
+          "Deng-Ke Wang",
+          "Jin-Ke Ren",
+          "Shu-Guang Cui"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 73,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1145/3767308.3835410",
+      "identity_tokens": [
+        "id:DOI:10.1145/3767308.3835410",
+        "id:SemanticScholar:cd1f8a9ecc00a61bc4652422c27822ea8ea09f59",
+        "title:rankpreserving kv cache compression for large visionlanguage models",
+        "url:https://doi.org/10.1145/3767308.3835410"
+      ],
+      "record": {
+        "title": "Rank-Preserving KV Cache Compression for Large Vision-Language Models",
+        "source_url": "https://doi.org/10.1145/3767308.3835410",
+        "year": 2026,
+        "published": "2026-11-09",
+        "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Advancement of Large Vision-Language Models (LVLMs) has enabled comprehension of long and high-resolution multi-modal contexts, but this capability introduces a significant Key-Value (KV) cache memory bottleneck during autoregressive generation. Existing KV cache compression methods typically rely on greedy top-k eviction driven by attention-based importance scores. However, this approach tends to redundantly sample highly similar visual tokens, thereby potentially overlooking the long-tail semantic information. To address this issue, we propose RankKV, an approach that reformulates KV cache compression as a Constrained Column Subset Selection Problem. Rather than heuristically scoring isolated tokens, our approach identifies a compact, mutually complementary subset of original physical tokens that better spans the feature space. RankKV first applies CountSketch-based randomized sketching together with observation-guided attention signals to build a candidate set, and then uses deterministic Pivoted QR factorization to remove redundancy and retain informative tokens. In addition, RankKV dynamically allocates cache budgets across attention heads according to their information capacity. Experiments on six LVLMs across seven benchmarks covering general image understanding, multimodal long-context reasoning, and video understanding show that RankKV achieves competitive performance on long-context tasks and maintains robust multimodal reasoning even under an extreme 1% token retention budget, improving generation quality while maintaining comparable efficiency.",
+        "identifiers": [
+          "SemanticScholar:cd1f8a9ecc00a61bc4652422c27822ea8ea09f59"
+        ],
+        "semantic_scholar_id": "cd1f8a9ecc00a61bc4652422c27822ea8ea09f59",
+        "doi": "10.1145/3767308.3835410",
+        "canonical_id": "DOI:10.1145/3767308.3835410",
+        "authors": [
+          "Chu-Ming Shen",
+          "Wei Wei",
+          "Kai-He Xu",
+          "Yuan-Yuan Fu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 25,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1145/3767308.3835781",
+      "identity_tokens": [
+        "id:DOI:10.1145/3767308.3835781",
+        "id:SemanticScholar:1c9b1c2e5c202aa48f643cbdd009489436c2b05d",
+        "title:vertikv verticalintegrity kv cache compression for efficient multimodal longcontext inference",
+        "url:https://doi.org/10.1145/3767308.3835781"
+      ],
+      "record": {
+        "title": "VertiKV: Vertical-Integrity KV Cache Compression for Efficient Multimodal Long-Context Inference",
+        "source_url": "https://doi.org/10.1145/3767308.3835781",
+        "year": 2026,
+        "published": "2026-11-09",
+        "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "As multimodal large language models (MLLMs) are increasingly applied in scenarios with long textual contexts and high-resolution images, KV cache memory footprint during inference has grown substantially. To optimize inference efficiency, existing compression methods mostly rely on scoring-based strategies, which estimate token importance from localized attention weights and perform retention independently at each head. As a result, the distribution of retained tokens may exhibit irregular sparsity across layers. Drawing inspiration from structured pruning in model compression, we investigate how unstructured token retention affects model inference performance. Our observations reveal that the irregular sparsity introduced by unstructured retention breaks the vertical integrity of critical token refinement, hindering the accumulation of token information across layers and leading to severe performance degradation. Motivated by these findings, we propose VertiKV, a structured KV cache compression strategy that: (1) enforces vertical token consistency via Vertical-Aligned Structural Eviction (VASE), which partitions adjacent layers into minimal structural units (i.e., chunks) with adjustable depths and executes a token-level union within each chunk to align with the inherent vertical refinement process of token representations; and (2) enhances semantic consistency via Top-Down Information Enhancement (TDIE), which exploits the aggregated semantics of evicted tokens encoded in retained tokens and performs similarity-guided merging from upper aligned retained tokens within each chunk to fully utilize residual context. Extensive experiments on representative MLLMs across challenging multimodal long-context benchmarks demonstrate that our method achieves 1.2–1.9× decoding speedup and reduces KV cache memory by 80–95% while maintaining task performance.",
+        "identifiers": [
+          "SemanticScholar:1c9b1c2e5c202aa48f643cbdd009489436c2b05d"
+        ],
+        "semantic_scholar_id": "1c9b1c2e5c202aa48f643cbdd009489436c2b05d",
+        "doi": "10.1145/3767308.3835781",
+        "canonical_id": "DOI:10.1145/3767308.3835781",
+        "authors": [
+          "Yu-Fang Xiong",
+          "Kun-Xi Li",
+          "Si-Hao Liu",
+          "Zhong-Hua Jiang",
+          "Zhao-De Wang",
+          "Cheng-Fei Lv",
+          "Sheng-Yu Zhang"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 25,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.18459",
+      "identity_tokens": [
+        "id:SemanticScholar:4b9387849143f3d0046588787d948ac2def3a2a1",
+        "id:arXiv:2611.18459",
+        "title:callo serving cachemiss requests with speculative decoding on invalidated kv under prefilldecode disaggregation",
+        "url:https://arxiv.org/abs/2611.18459"
+      ],
+      "record": {
+        "title": "Callo: Serving Cache-Miss Requests with Speculative Decoding on Invalidated KV under Prefill-Decode Disaggregation",
+        "source_url": "https://arxiv.org/abs/2611.18459",
+        "year": 2026,
+        "published": "2026-11-13",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Agent sessions may involve frequent context edits, which effectively invalidate cached KV state and force requests to wait for re-prefill before decoding. We present Callo, a disaggregated serving system that leverages invalidated KV for speculative drafts to reduce this latency, while verifying drafts against the exact KV after prefill before committing tokens. Callo makes effective use of decode resources by scheduling speculations during periods of underutilization and preempting speculations when drafts are likely to not be accepted. We evaluated Callo on a two-GPU testbed using SWE-agent sessions across three model families, observing all-request speedups of 1.05-1.19x over vLLM at moderate load. We demonstrate that these gains are also realized at scale through cluster-level simulations driven by real-world traces.",
+        "identifiers": [
+          "SemanticScholar:4b9387849143f3d0046588787d948ac2def3a2a1"
+        ],
+        "semantic_scholar_id": "4b9387849143f3d0046588787d948ac2def3a2a1",
+        "canonical_id": "arXiv:2611.18459",
+        "arxiv_id": "2611.18459",
+        "authors": [
+          "Jian-Jun Ou",
+          "M. Lentz"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 21,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1145/3828523.3857042",
+      "identity_tokens": [
+        "id:DOI:10.1145/3828523.3857042",
+        "id:SemanticScholar:70baa036b50eb8e02c8c218041868194aa4645a8",
+        "title:dittocache from cpuorchestrated to gpucentric kvcache for efficient llm decoding",
+        "url:https://doi.org/10.1145/3828523.3857042"
+      ],
+      "record": {
+        "title": "DittoCache: From CPU-Orchestrated to GPU-Centric KVCache for Efficient LLM Decoding",
+        "source_url": "https://doi.org/10.1145/3828523.3857042",
+        "year": 2026,
+        "published": "2026-11-14",
+        "venue": "Proceedings of the 2026 ACM SIGOPS Annual Technical Conference",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "To cope with the growing memory capacity and bandwidth demands of autoregressive decoding, LLM frameworks offload the KVCache to host memory and retrieve only top-k KV data to GPU HBM at each step. However, existing designs remain largely CPU driven, creating coupled tradeoffs among cache management overhead, GPU cache hit ratio, miss transfer cost, retrieval granularity, accuracy, and fragmented GPU execution precluding whole-step CUDA Graphs. We present DittoCache, a GPU-centric KVCache subsystem for efficient LLM decoding. DittoCache stores offloaded KV states at token granularity to preserve top-k sparse attention semantics, while managing the on-GPU cache at KV head granularity. It reuses cached top-k KV states across adjacent decoding steps using query similarity, lightweight GPU-side metadata, and head-specific policies that improve cache hit ratio without accuracy loss. For cache misses, DittoCache devises a multi-threaded transfer engine with CPU accessible GPU buffers to efficiently move token-level KV data over PCIe, and hides miss latency with layer wise prefetching. By moving cache management and transfer control to GPU, DittoCache enables whole step CUDA Graph execution and removes CPU-induced launch bubbles. DittoCache is implemented atop SGLang and open-sourced. Evaluated on Llama3 8B and Qwen2.5 14B across Hopper GPU with 800 TFLOPS and A40 GPUs, DittoCache achieves up to 2.87 × higher offline decoding throughput on Hopper GPU and 1.59 × on A40 over three KVCache subsystems. It supports 1M and 512K token decoding on Hopper GPU and A40, respectively, where all baselines fail. For online serving with high concurrency, Hopper GPU improves decoding throughput by up to 3.94 × over full attention.",
+        "identifiers": [
+          "SemanticScholar:70baa036b50eb8e02c8c218041868194aa4645a8"
+        ],
+        "semantic_scholar_id": "70baa036b50eb8e02c8c218041868194aa4645a8",
+        "doi": "10.1145/3828523.3857042",
+        "canonical_id": "DOI:10.1145/3828523.3857042",
+        "authors": [
+          "Jia He",
+          "You-Hui Bai",
+          "Jia-Wei Yi",
+          "Ping Gong",
+          "Ze-Wen Jin",
+          "Shannon Wang",
+          "Jia-Qi Ruan",
+          "Ji-Aan Zhu",
+          "Peng-Cheng Wang",
+          "Hai-Bo Wang",
+          "Wei-Guang Wang",
+          "Xia Zhu",
+          "Cheng Li"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 20,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:5e97d34c78393b581814ffb8a158aa2c1d1968804ffe292877e0bbf480d50d1a",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
