@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-57c61057e868b51f-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.04985",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.04985",
+    "identity_tokens": [
+      "arXiv:2612.04985"
+    ],
+    "reason": "要旨を確認した結果、本論文はLLM量子化を表現・最適化・システムの3観点で統一的に整理するサーベイであり、システム観点では低ビット表現のデプロイ統合やカーネル実装やハードウェア支援まで扱うものの、新規の推論機構や実装の提案ではなく既存手法の体系化が中心であるため、関連性は高いがborderlineとした。",
+    "first_checked_at": "2026-12-04T22:22:15+00:00",
+    "last_checked_at": "2026-12-04T22:22:15+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "A Survey of Large Language Model Quantization: Representation, Optimization, System, Evaluation, Application and Frontier"
+  },
+  "processed_at": "2026-12-04T22:22:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-57c61057e868",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

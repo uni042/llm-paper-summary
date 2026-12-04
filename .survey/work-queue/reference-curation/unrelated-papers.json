@@ -2,7 +2,7 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-04T17:34:05+00:00",
+  "updated_at": "2026-12-04T22:22:16+00:00",
   "record_count": 26791,
   "records": {
     "arXiv:2303.08774": {
@@ -413602,9 +413602,9 @@
         "id:arXiv:2612.04759",
         "url:https://arxiv.org/abs/2612.04759"
       ],
-      "reason": "Nostosは対話型動画世界生成DiTで視点復帰時の一貫性を保つ3D投影メモリとNullスロット交差注意を提案しており、LLM推論・学習システムではなく3D動画生成が主題のため対象外。",
+      "reason": "タイトル自体が対話型ワールド生成における場所の永続性を扱う研究であることを明示しており、対象はビデオ生成モデルの世界生成応用であってLLM推論・サービングのシステム機構ではないことがタイトルから明白なため、タイトルscreenでunrelatedとした。",
       "first_checked_at": "2026-12-04T17:34:04+00:00",
-      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-04T22:22:14+00:00",
       "linked_from": [],
       "title": "Nostos: Towards Place Permanence in Interactive World Generation"
     },
@@ -413616,9 +413616,9 @@
         "id:arXiv:2612.05507",
         "url:https://arxiv.org/abs/2612.05507"
       ],
-      "reason": "VAI-1.3はNemotron 3 Super 120Bをベースにしたベトナム語LLMのCPT/SFT/RLVR/OPD学習レシピ報告であり、言語特化モデル構築が主目的でシステム研究ではないため対象外。",
+      "reason": "要旨を確認した結果、本論文はベトナム語向けソブリンLLMであるVAI-1.3の継続事前学習・教師あり微調整・強化学習・蒸留からなるポストトレーニング pipeline の報告であり、投機的デコーディングへの言及は多トークン予測ヘッドの再調整という末尾の付随要素に留まり、LLM推論システム機構への貢献ではないためunrelatedとした。",
       "first_checked_at": "2026-12-04T17:34:04+00:00",
-      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-04T22:22:15+00:00",
       "linked_from": [],
       "title": "VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training"
     },
@@ -413902,9 +413902,9 @@
         "id:arXiv:2612.04824",
         "url:https://arxiv.org/abs/2612.04824"
       ],
-      "reason": "Causal Claim-to-Trust Graphは長期LLMエージェントにおけるサブエージェントへの信頼度較正と反実仮想ベンチマークを扱う研究であり、推論・学習システム効率とは無関係。",
+      "reason": "要旨を確認した結果、本論文は長期稼働するLLMエージェント系で推薦棄却の失敗原因を因果グラフとして保持し監督者の信頼較正を改善するCausal Claim-to-Trust Graphの提案であり、扱う対象はエージェントの監督・委譲判断であって推論・サービングの実行機構ではないためunrelatedとした。",
       "first_checked_at": "2026-12-04T17:34:04+00:00",
-      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-04T22:22:15+00:00",
       "linked_from": [],
       "title": "Causal Claim-to-Trust Graph: Calibrating Long-Horizon Trust from Claim-Level Failure Provenance"
     }
