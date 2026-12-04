@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e743c3d89f5afbfe-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2512.21867",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2512.21867",
+    "identity_tokens": [
+      "arXiv:2512.21867"
+    ],
+    "reason": "自己回帰画像生成でエントロピーに基づきトークンを動的にパッチ化し注意計算とFLOPsを減らすが、対象は画像生成でありLLMテキスト推論への直接適用は示されていない。",
+    "first_checked_at": "2026-12-04T10:01:58+00:00",
+    "last_checked_at": "2026-12-04T10:01:58+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "DPAR: Dynamic Patchification for Efficient Autoregressive Visual Generation"
+  },
+  "processed_at": "2026-12-04T10:01:58+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e743c3d89f5a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e3f3c0f172787ad0-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:1810.09028",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:1810.09028",
+    "identity_tokens": [
+      "arXiv:1810.09028"
+    ],
+    "reason": "深層強化学習タスクの計算グラフ構築・分散実行ライブラリであり、LLM推論の対象外である",
+    "first_checked_at": "2026-12-04T10:01:58+00:00",
+    "last_checked_at": "2026-12-04T10:01:58+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "RLgraph: Flexible Computation Graphs for Deep Reinforcement Learning"
+  },
+  "processed_at": "2026-12-04T10:01:58+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e3f3c0f17278",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

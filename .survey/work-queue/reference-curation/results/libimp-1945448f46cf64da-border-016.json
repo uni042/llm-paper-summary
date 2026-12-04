@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1945448f46cf64da-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2406.11238",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2406.11238",
+    "identity_tokens": [
+      "arXiv:2406.11238"
+    ],
+    "reason": "長文コンテキストでどのトークン種が遠方テキストから恩恵を受けるかを確率変化で分析した研究で、長文推論の理解には資するが具体的な推論システム機構の提案はないため",
+    "first_checked_at": "2026-12-04T10:01:56+00:00",
+    "last_checked_at": "2026-12-04T10:01:56+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "What Kinds of Tokens Benefit from Distant Text? An Analysis on Long Context Language Modeling"
+  },
+  "processed_at": "2026-12-04T10:01:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1945448f46cf",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

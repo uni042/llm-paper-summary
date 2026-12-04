@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b83f881e8b301e1c-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2509.12777",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2509.12777",
+    "identity_tokens": [
+      "arXiv:2509.12777"
+    ],
+    "reason": "タイトルが多相CECTによる膵腫瘍サブタイプ分類という疾病診断応用を明示し、LLM推論の技術要素を含まない。",
+    "first_checked_at": "2026-12-04T10:01:57+00:00",
+    "last_checked_at": "2026-12-04T10:01:57+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "CECT-Mamba: A Hierarchical Contrast-Enhanced-Aware Model for Pancreatic Tumor Subtyping from Multi-Phase CECT"
+  },
+  "processed_at": "2026-12-04T10:01:57+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b83f881e8b30",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

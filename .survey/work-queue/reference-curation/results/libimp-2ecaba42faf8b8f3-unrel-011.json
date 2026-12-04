@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2ecaba42faf8b8f3-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2506.10833",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2506.10833",
+    "identity_tokens": [
+      "arXiv:2506.10833"
+    ],
+    "reason": "LLMのソフトウェア工学テキスト理解タスク22種のベンチマークと評価結果の提示であり、推論システムへの技術的貢献はない。",
+    "first_checked_at": "2026-12-04T10:01:56+00:00",
+    "last_checked_at": "2026-12-04T10:01:56+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "SELU: A Software Engineering Language Understanding Benchmark"
+  },
+  "processed_at": "2026-12-04T10:01:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2ecaba42faf8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e3f3c0f172787ad0-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2503.02862",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2503.02862",
+    "identity_tokens": [
+      "arXiv:2503.02862"
+    ],
+    "reason": "プライバシー保証を考慮したモデル重複排除を提案し、モデルサービングの推論遅延・資源消費削減に関わるが、主眼はプライバシーコスト管理で推論機構自体の貢献は限定的である",
+    "first_checked_at": "2026-12-04T10:01:58+00:00",
+    "last_checked_at": "2026-12-04T10:01:58+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Privacy and Accuracy-Aware AI/ML Model Deduplication"
+  },
+  "processed_at": "2026-12-04T10:01:58+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e3f3c0f17278",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4cba17c1bad3b35d-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2508.02840",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2508.02840",
+    "identity_tokens": [
+      "arXiv:2508.02840"
+    ],
+    "reason": "知識蒸留と粒子群最適化で脆弱性評価モデルを99.4%小型化する圧縮手法だが、対象はセキュリティ評価専用モデルで、LLM推論システムへの汎用的な貢献は限定的である。",
+    "first_checked_at": "2026-12-04T10:01:56+00:00",
+    "last_checked_at": "2026-12-04T10:01:56+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Resource-efficient automatic software vulnerability assessment via knowledge distillation and particle swarm optimization"
+  },
+  "processed_at": "2026-12-04T10:01:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4cba17c1bad3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

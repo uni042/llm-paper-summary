@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c8787343e069606d-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2406.19018",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2406.19018",
+    "identity_tokens": [
+      "arXiv:2406.19018"
+    ],
+    "reason": "講座推薦の再ランキングにRankT5を用い量子化でランキングモデルを小型化して推論を40%高速化したと述べるが、主目的は推薦応用で量子化自体は既存手法の適用にとどまる",
+    "first_checked_at": "2026-12-04T10:01:57+00:00",
+    "last_checked_at": "2026-12-04T10:01:57+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Efficient course recommendations with T5-based ranking and summarization"
+  },
+  "processed_at": "2026-12-04T10:01:57+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c8787343e069",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

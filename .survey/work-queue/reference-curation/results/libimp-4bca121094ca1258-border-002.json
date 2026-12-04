@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4bca121094ca1258-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.12911",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.12911",
+    "identity_tokens": [
+      "arXiv:2609.12911"
+    ],
+    "reason": "ハイブリッドFHE推論の置換ベース機密性が線形層を完全復元可能だと示す攻撃研究だが、実証対象はResNetやViT等の非LLMモデルでありLLM推論への直接性は限られる。",
+    "first_checked_at": "2026-12-04T10:01:56+00:00",
+    "last_checked_at": "2026-12-04T10:01:56+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Shuffling is Not Enough: Breaking Permutation-Based Model Confidentiality in Hybrid FHE Inference"
+  },
+  "processed_at": "2026-12-04T10:01:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4bca121094ca",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
