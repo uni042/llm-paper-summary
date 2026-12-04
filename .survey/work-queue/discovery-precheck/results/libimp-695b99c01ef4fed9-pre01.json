@@ -1,0 +1,251 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-695b99c01ef4fed9-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-695b99c01ef4",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2605.24259",
+    "arXiv:2606.07383"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 2,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "8dc581ae4e097e21b68d9727fafe2984ffa4d2c2",
+  "raw_search_result_count": 2,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 2,
+  "provider_progress": {
+    "requested_count": 2,
+    "status_counts": {
+      "allowed": 2,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-04T04:25:53.948617+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2605.24259",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2606.07383",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Resident KV Claims: A Conformance Contract for Future Reuse under Active KV Pressure",
+      "source_url": "https://arxiv.org/abs/2605.24259",
+      "year": 2026,
+      "published": "2026-05-22",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "KV-cache reuse mechanisms increasingly expose priority, duration, offload, routing hints, scheduler modes, and event streams. These mechanisms help preserve reusable prefixes, but they do not by themselves define a portable contract for accepted future-reuse state when resident KV and active live KV cannot both fit. We introduce resident KV claims, a conformance contract that binds future-reuse intent to a materialization predicate, lifecycle state, active/resident feasibility outcome, and claim-level telemetry. In controlled vLLM allocator probes, a 60-block resident claim and a 70-block active prefill exceed an 80-block usable KV pool. Write no-admit prevents the active request from becoming future reusable state, but it still allows active allocation to evict residents from the shared pool. A minimal vLLM prototype shows that hard protected resident claims convert this failure mode into scheduler-visible active refusal with direct blocking-claim attribution. The result is not a production speedup or a new cache-replacement algorithm. It is a runtime contract that turns unreported resident loss into reconstructable active/resident arbitration. A companion MicroRuntime and vLLM litmus suite distinguish ordinary eviction, soft priority, write no-admit, accepted hard claims, materialization failure, demotion, expiry, active refusal, and trace-level outcome reconstruction.",
+      "identifiers": [
+        "SemanticScholar:3130540f69f2124575f95eb981c899eb6a62e87a"
+      ],
+      "semantic_scholar_id": "3130540f69f2124575f95eb981c899eb6a62e87a",
+      "canonical_id": "arXiv:2605.24259",
+      "arxiv_id": "2605.24259",
+      "doi": "10.48550/arXiv.2605.24259",
+      "authors": [
+        "Lukáš Štěpánek"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 196,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "RhinoVLA Technical Report",
+      "source_url": "https://arxiv.org/abs/2606.07383",
+      "year": 2026,
+      "published": "2026-06-05",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Vision-Language-Action (VLA) models have shown strong potential for robotic manipulation, but real-time deployment on edge hardware remains challenging. In this work, we identify VLM visual and context tokens as a major source of deployment latency: for GEMM-dominated projection operators, computation grows linearly with the number of input tokens when model dimensions are fixed. Motivated by this observation, we propose RhinoVLA, a deployment-oriented VLA model co-designed with the Huixi R1 edge SoC. RhinoVLA adopts a token-efficient Qwen3-VL backbone and a continuous Action Expert, reducing the VLM-side token and computation burden while preserving pretrained multimodal capability. To support cross-robot learning, RhinoVLA further introduces a unified interface that combines View Registry, 72D physical state-action slot space, and robotinstance LoRA, allowing heterogeneous robot observations and action schemas to be aligned under a shared policy. On the deployment side, RhinoVLA is optimized through hardware-aware compilation, mixed-precision execution, and parallel visual encoding. Experiments show that RhinoVLA achieves downstream performance comparable to {\\pi}0.5 at a similar parameter scale, while reaching 11.69 Hz end-to-end inference on Huixi R1, meeting the 10 Hz real-time closedloop control target. The project will be open-sourced at https://github.com/HuixiAI/RhinoVLA.",
+      "identifiers": [
+        "SemanticScholar:0a9d6def7a9cfdb72d1f6dd4389f64476081d0fe"
+      ],
+      "semantic_scholar_id": "0a9d6def7a9cfdb72d1f6dd4389f64476081d0fe",
+      "canonical_id": "arXiv:2606.07383",
+      "arxiv_id": "2606.07383",
+      "doi": "10.48550/arXiv.2606.07383",
+      "authors": [
+        "Chen Zhang",
+        "Chen-Yang Zhou",
+        "Guanglei Ding",
+        "Guang-Hui He",
+        "Hai-Bing Gao",
+        "Jiajian Chen",
+        "Jian-Yong Zhang",
+        "Lian-Yi Yu",
+        "Ning-Yi Xu",
+        "Pingbo Xu",
+        "Qingcheng Li",
+        "Ying-Jun Hu",
+        "Yijian Zhang",
+        "Yu-Xi Liu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 182,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2605.24259",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2605.24259",
+        "id:SemanticScholar:3130540f69f2124575f95eb981c899eb6a62e87a",
+        "id:arXiv:2605.24259",
+        "title:resident kv claims a conformance contract for future reuse under active kv pressure",
+        "url:https://arxiv.org/abs/2605.24259"
+      ],
+      "record": {
+        "title": "Resident KV Claims: A Conformance Contract for Future Reuse under Active KV Pressure",
+        "source_url": "https://arxiv.org/abs/2605.24259",
+        "year": 2026,
+        "published": "2026-05-22",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "KV-cache reuse mechanisms increasingly expose priority, duration, offload, routing hints, scheduler modes, and event streams. These mechanisms help preserve reusable prefixes, but they do not by themselves define a portable contract for accepted future-reuse state when resident KV and active live KV cannot both fit. We introduce resident KV claims, a conformance contract that binds future-reuse intent to a materialization predicate, lifecycle state, active/resident feasibility outcome, and claim-level telemetry. In controlled vLLM allocator probes, a 60-block resident claim and a 70-block active prefill exceed an 80-block usable KV pool. Write no-admit prevents the active request from becoming future reusable state, but it still allows active allocation to evict residents from the shared pool. A minimal vLLM prototype shows that hard protected resident claims convert this failure mode into scheduler-visible active refusal with direct blocking-claim attribution. The result is not a production speedup or a new cache-replacement algorithm. It is a runtime contract that turns unreported resident loss into reconstructable active/resident arbitration. A companion MicroRuntime and vLLM litmus suite distinguish ordinary eviction, soft priority, write no-admit, accepted hard claims, materialization failure, demotion, expiry, active refusal, and trace-level outcome reconstruction.",
+        "identifiers": [
+          "SemanticScholar:3130540f69f2124575f95eb981c899eb6a62e87a"
+        ],
+        "semantic_scholar_id": "3130540f69f2124575f95eb981c899eb6a62e87a",
+        "canonical_id": "arXiv:2605.24259",
+        "arxiv_id": "2605.24259",
+        "doi": "10.48550/arXiv.2605.24259",
+        "authors": [
+          "Lukáš Štěpánek"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 196,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2606.07383",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2606.07383",
+        "id:SemanticScholar:0a9d6def7a9cfdb72d1f6dd4389f64476081d0fe",
+        "id:arXiv:2606.07383",
+        "title:rhinovla technical report",
+        "url:https://arxiv.org/abs/2606.07383"
+      ],
+      "record": {
+        "title": "RhinoVLA Technical Report",
+        "source_url": "https://arxiv.org/abs/2606.07383",
+        "year": 2026,
+        "published": "2026-06-05",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Vision-Language-Action (VLA) models have shown strong potential for robotic manipulation, but real-time deployment on edge hardware remains challenging. In this work, we identify VLM visual and context tokens as a major source of deployment latency: for GEMM-dominated projection operators, computation grows linearly with the number of input tokens when model dimensions are fixed. Motivated by this observation, we propose RhinoVLA, a deployment-oriented VLA model co-designed with the Huixi R1 edge SoC. RhinoVLA adopts a token-efficient Qwen3-VL backbone and a continuous Action Expert, reducing the VLM-side token and computation burden while preserving pretrained multimodal capability. To support cross-robot learning, RhinoVLA further introduces a unified interface that combines View Registry, 72D physical state-action slot space, and robotinstance LoRA, allowing heterogeneous robot observations and action schemas to be aligned under a shared policy. On the deployment side, RhinoVLA is optimized through hardware-aware compilation, mixed-precision execution, and parallel visual encoding. Experiments show that RhinoVLA achieves downstream performance comparable to {\\pi}0.5 at a similar parameter scale, while reaching 11.69 Hz end-to-end inference on Huixi R1, meeting the 10 Hz real-time closedloop control target. The project will be open-sourced at https://github.com/HuixiAI/RhinoVLA.",
+        "identifiers": [
+          "SemanticScholar:0a9d6def7a9cfdb72d1f6dd4389f64476081d0fe"
+        ],
+        "semantic_scholar_id": "0a9d6def7a9cfdb72d1f6dd4389f64476081d0fe",
+        "canonical_id": "arXiv:2606.07383",
+        "arxiv_id": "2606.07383",
+        "doi": "10.48550/arXiv.2606.07383",
+        "authors": [
+          "Chen Zhang",
+          "Chen-Yang Zhou",
+          "Guanglei Ding",
+          "Guang-Hui He",
+          "Hai-Bing Gao",
+          "Jiajian Chen",
+          "Jian-Yong Zhang",
+          "Lian-Yi Yu",
+          "Ning-Yi Xu",
+          "Pingbo Xu",
+          "Qingcheng Li",
+          "Ying-Jun Hu",
+          "Yijian Zhang",
+          "Yu-Xi Liu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 182,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:8258d6bcb5bc50eb33a70bc5b83a4d7f9cfb39cab90c120ad377850a4fbe8256",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

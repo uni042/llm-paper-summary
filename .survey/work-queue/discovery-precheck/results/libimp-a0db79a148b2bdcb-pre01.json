@@ -1,0 +1,315 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-a0db79a148b2bdcb-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-a0db79a148b2",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2603.16367",
+    "arXiv:2604.23647",
+    "arXiv:2605.04894"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 3,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "8dc581ae4e097e21b68d9727fafe2984ffa4d2c2",
+  "raw_search_result_count": 3,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 3,
+  "provider_progress": {
+    "requested_count": 3,
+    "status_counts": {
+      "allowed": 3,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-04T04:25:39.804452+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2603.16367",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2604.23647",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2605.04894",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "SynConfRoute: Syntax-Aware Routing for Efficient Code Completion with Small CodeLLMs",
+      "source_url": "https://arxiv.org/abs/2605.04894",
+      "year": 2026,
+      "published": "2026-05-06",
+      "venue": "arXiv.org",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Enterprises want AI code completion that is both high-quality and private, but they face a tension: proprietary models yield better results yet risk exposing proprietary code, while self-hosting large models is expensive and hard to maintain. As a lighter alternative, small CodeLLMs (1B-3B) can run on a developer's workstation accelerator with code never leaving the machine, but they fail on harder tasks. A practical solution is to use the small model for most requests and selectively route difficult ones to a larger self-hosted model. In this study, we evaluate 29 code specialized LLMs (0.5B-480B) from 12 families on execution-based fill-in-the-middle (FIM) code completion benchmarks across Python, Java, and C++, and find that model family and code specialized training matter more than size: a 3B model matches a 32B model despite being 10x smaller. Analyzing the 3B model's failures, we discover that 46% of its incorrect completions are not valid code. To enable efficient code completion, we propose SynConfRoute, a training-free method that combines token confidence with syntax validation to automatically decide per-request whether to keep the local completion or escalate to a larger self-hosted model. SynConfRoute improves pass@1 by 6.4% over confidence only routing on routine completions and by up to 31% on harder multi-language tasks, and the resulting pipeline achieves 78.9% on routine completions, 7.4% higher than always using the 480B model alone, while reducing accelerator usage by 58%. SynConfRoute generalizes across Python, Java, and C++, improving over confidence only routing on all three languages without ever rejecting a correct local completion. The pipeline uses off-the-shelf models with no custom training, making it immediately deployable in practice.",
+      "identifiers": [
+        "SemanticScholar:06a98adfcf2c97c14f3ed1fad20838a45b26347f"
+      ],
+      "semantic_scholar_id": "06a98adfcf2c97c14f3ed1fad20838a45b26347f",
+      "canonical_id": "arXiv:2605.04894",
+      "arxiv_id": "2605.04894",
+      "doi": "10.48550/arXiv.2605.04894",
+      "authors": [
+        "Kishanthan Thangarajah",
+        "Bo-Yuan Chen",
+        "Ahmed E. Hassan"
+      ],
+      "priority": 102,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 102,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 212,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Hardware-Efficient Softmax and Layer Normalization with Guaranteed Normalization for Edge Devices",
+      "source_url": "https://arxiv.org/abs/2604.23647",
+      "year": 2026,
+      "published": "2026-04-26",
+      "venue": "International Symposium on Circuits and Systems",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "In Transformer models, non-GEMM (non-General Matrix Multiplication) operations—especially Softmax and Layer Normalization (LayerNorm)—often dominate hardware cost due to their nonlinear nature. To address this, previous approximation studies mainly target rank-oriented tasks, which is acceptable for classification. However, edge Natural Language Processing (NLP) applications and edge generative AI are largely evaluated based on score-oriented tasks, so normalization-guaranteed nonGEMM operations are essential. We propose a hardware-efficient Softmax and LayerNorm with Guaranteed Normalization for Edge devices. Our design employs hardware-efficient approximation methods while preserving the normalization (Softmax: Σp=1, LayerNorm: σ =1). Our architecture is described in Verilog HDL and synthesized using the Samsung 28nm CMOS process. In accuracy evaluation, we achieve high accuracy with minimal degradation; GLUE +0.07%, SQuAD -0.01%, perplexity -0.09%. Implementation results show that our architecture is small; 942µm2 for Softmax, 1199µm2 for LayerNorm. Compared to the state of the art, we achieve up to 11x and 14x reduction in area, respectively.",
+      "identifiers": [
+        "SemanticScholar:d49b665ff6ee6ba9092d5b0fe6fdec6435f8c0a7"
+      ],
+      "semantic_scholar_id": "d49b665ff6ee6ba9092d5b0fe6fdec6435f8c0a7",
+      "canonical_id": "arXiv:2604.23647",
+      "arxiv_id": "2604.23647",
+      "doi": "10.1109/ISCAS66217.2026.11562304",
+      "authors": [
+        "Dawon Choi",
+        "Hana Kim",
+        "Ji-Hoon Kim"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 222,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "DynamicGate MLP Conditional Computation via Learned Structural Dropout and Input Dependent Gating for Functional Plasticity",
+      "source_url": "https://arxiv.org/abs/2603.16367",
+      "year": 2026,
+      "published": "2026-03-17",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Dropout is a representative regularization technique that stochastically deactivates hidden units during training to mitigate overfitting. In contrast, standard inference executes the full network with dense computation, so its goal and mechanism differ from conditional computation, where the executed operations depend on the input. This paper organizes DynamicGate-MLP into a single framework that simultaneously satisfies both the regularization view and the conditional-computation view. Instead of a random mask, the proposed model learns gates that decide whether to use each unit (or block), suppressing unnecessary computation while implementing sample-dependent execution that concentrates computation on the parts needed for each input. To this end, we define continuous gate probabilities and, at inference time, generate a discrete execution mask from them to select an execution path. Training controls the compute budget via a penalty on expected gate usage and uses a Straight-Through Estimator (STE) to optimize the discrete mask. We evaluate DynamicGate-MLP on MNIST, CIFAR-10, Tiny-ImageNet, Speech Commands, and PBMC3k, and compare it with various MLP baselines and MoE-style variants. Compute efficiency is compared under a consistent criterion using gate activation ratios and a layerweighted relative MAC metric, rather than wall-clock latency that depends on hardware and backend kernels.",
+      "identifiers": [
+        "SemanticScholar:bf82bc8c798e78473f7c32f88d93eb373c9f18d8"
+      ],
+      "semantic_scholar_id": "bf82bc8c798e78473f7c32f88d93eb373c9f18d8",
+      "canonical_id": "arXiv:2603.16367",
+      "arxiv_id": "2603.16367",
+      "doi": "10.48550/arXiv.2603.16367",
+      "authors": [
+        "Yongseok Choi"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 262,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2605.04894",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2605.04894",
+        "id:SemanticScholar:06a98adfcf2c97c14f3ed1fad20838a45b26347f",
+        "id:arXiv:2605.04894",
+        "title:synconfroute syntaxaware routing for efficient code completion with small codellms",
+        "url:https://arxiv.org/abs/2605.04894"
+      ],
+      "record": {
+        "title": "SynConfRoute: Syntax-Aware Routing for Efficient Code Completion with Small CodeLLMs",
+        "source_url": "https://arxiv.org/abs/2605.04894",
+        "year": 2026,
+        "published": "2026-05-06",
+        "venue": "arXiv.org",
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Enterprises want AI code completion that is both high-quality and private, but they face a tension: proprietary models yield better results yet risk exposing proprietary code, while self-hosting large models is expensive and hard to maintain. As a lighter alternative, small CodeLLMs (1B-3B) can run on a developer's workstation accelerator with code never leaving the machine, but they fail on harder tasks. A practical solution is to use the small model for most requests and selectively route difficult ones to a larger self-hosted model. In this study, we evaluate 29 code specialized LLMs (0.5B-480B) from 12 families on execution-based fill-in-the-middle (FIM) code completion benchmarks across Python, Java, and C++, and find that model family and code specialized training matter more than size: a 3B model matches a 32B model despite being 10x smaller. Analyzing the 3B model's failures, we discover that 46% of its incorrect completions are not valid code. To enable efficient code completion, we propose SynConfRoute, a training-free method that combines token confidence with syntax validation to automatically decide per-request whether to keep the local completion or escalate to a larger self-hosted model. SynConfRoute improves pass@1 by 6.4% over confidence only routing on routine completions and by up to 31% on harder multi-language tasks, and the resulting pipeline achieves 78.9% on routine completions, 7.4% higher than always using the 480B model alone, while reducing accelerator usage by 58%. SynConfRoute generalizes across Python, Java, and C++, improving over confidence only routing on all three languages without ever rejecting a correct local completion. The pipeline uses off-the-shelf models with no custom training, making it immediately deployable in practice.",
+        "identifiers": [
+          "SemanticScholar:06a98adfcf2c97c14f3ed1fad20838a45b26347f"
+        ],
+        "semantic_scholar_id": "06a98adfcf2c97c14f3ed1fad20838a45b26347f",
+        "canonical_id": "arXiv:2605.04894",
+        "arxiv_id": "2605.04894",
+        "doi": "10.48550/arXiv.2605.04894",
+        "authors": [
+          "Kishanthan Thangarajah",
+          "Bo-Yuan Chen",
+          "Ahmed E. Hassan"
+        ],
+        "priority": 102,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 102,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 212,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2604.23647",
+      "identity_tokens": [
+        "id:DOI:10.1109/iscas66217.2026.11562304",
+        "id:SemanticScholar:d49b665ff6ee6ba9092d5b0fe6fdec6435f8c0a7",
+        "id:arXiv:2604.23647",
+        "title:hardwareefficient softmax and layer normalization with guaranteed normalization for edge devices",
+        "url:https://arxiv.org/abs/2604.23647"
+      ],
+      "record": {
+        "title": "Hardware-Efficient Softmax and Layer Normalization with Guaranteed Normalization for Edge Devices",
+        "source_url": "https://arxiv.org/abs/2604.23647",
+        "year": 2026,
+        "published": "2026-04-26",
+        "venue": "International Symposium on Circuits and Systems",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "In Transformer models, non-GEMM (non-General Matrix Multiplication) operations—especially Softmax and Layer Normalization (LayerNorm)—often dominate hardware cost due to their nonlinear nature. To address this, previous approximation studies mainly target rank-oriented tasks, which is acceptable for classification. However, edge Natural Language Processing (NLP) applications and edge generative AI are largely evaluated based on score-oriented tasks, so normalization-guaranteed nonGEMM operations are essential. We propose a hardware-efficient Softmax and LayerNorm with Guaranteed Normalization for Edge devices. Our design employs hardware-efficient approximation methods while preserving the normalization (Softmax: Σp=1, LayerNorm: σ =1). Our architecture is described in Verilog HDL and synthesized using the Samsung 28nm CMOS process. In accuracy evaluation, we achieve high accuracy with minimal degradation; GLUE +0.07%, SQuAD -0.01%, perplexity -0.09%. Implementation results show that our architecture is small; 942µm2 for Softmax, 1199µm2 for LayerNorm. Compared to the state of the art, we achieve up to 11x and 14x reduction in area, respectively.",
+        "identifiers": [
+          "SemanticScholar:d49b665ff6ee6ba9092d5b0fe6fdec6435f8c0a7"
+        ],
+        "semantic_scholar_id": "d49b665ff6ee6ba9092d5b0fe6fdec6435f8c0a7",
+        "canonical_id": "arXiv:2604.23647",
+        "arxiv_id": "2604.23647",
+        "doi": "10.1109/ISCAS66217.2026.11562304",
+        "authors": [
+          "Dawon Choi",
+          "Hana Kim",
+          "Ji-Hoon Kim"
+        ],
+        "priority": 101,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 101,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 222,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2603.16367",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2603.16367",
+        "id:SemanticScholar:bf82bc8c798e78473f7c32f88d93eb373c9f18d8",
+        "id:arXiv:2603.16367",
+        "title:dynamicgate mlp conditional computation via learned structural dropout and input dependent gating for functional plasticity",
+        "url:https://arxiv.org/abs/2603.16367"
+      ],
+      "record": {
+        "title": "DynamicGate MLP Conditional Computation via Learned Structural Dropout and Input Dependent Gating for Functional Plasticity",
+        "source_url": "https://arxiv.org/abs/2603.16367",
+        "year": 2026,
+        "published": "2026-03-17",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Dropout is a representative regularization technique that stochastically deactivates hidden units during training to mitigate overfitting. In contrast, standard inference executes the full network with dense computation, so its goal and mechanism differ from conditional computation, where the executed operations depend on the input. This paper organizes DynamicGate-MLP into a single framework that simultaneously satisfies both the regularization view and the conditional-computation view. Instead of a random mask, the proposed model learns gates that decide whether to use each unit (or block), suppressing unnecessary computation while implementing sample-dependent execution that concentrates computation on the parts needed for each input. To this end, we define continuous gate probabilities and, at inference time, generate a discrete execution mask from them to select an execution path. Training controls the compute budget via a penalty on expected gate usage and uses a Straight-Through Estimator (STE) to optimize the discrete mask. We evaluate DynamicGate-MLP on MNIST, CIFAR-10, Tiny-ImageNet, Speech Commands, and PBMC3k, and compare it with various MLP baselines and MoE-style variants. Compute efficiency is compared under a consistent criterion using gate activation ratios and a layerweighted relative MAC metric, rather than wall-clock latency that depends on hardware and backend kernels.",
+        "identifiers": [
+          "SemanticScholar:bf82bc8c798e78473f7c32f88d93eb373c9f18d8"
+        ],
+        "semantic_scholar_id": "bf82bc8c798e78473f7c32f88d93eb373c9f18d8",
+        "canonical_id": "arXiv:2603.16367",
+        "arxiv_id": "2603.16367",
+        "doi": "10.48550/arXiv.2603.16367",
+        "authors": [
+          "Yongseok Choi"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 262,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:9e24491a93e37a2c7a4e75e068d2f4d98517f60ed3018975c435f95a0db9ea74",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
