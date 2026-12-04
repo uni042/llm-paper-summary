@@ -1,0 +1,298 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261204-w12-r24",
+ "reference_main_sha": "05699c06ac044b18df95184d638b53fa70d64c96",
+ "record_count": 18,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.16830",
+   "identity_tokens": [
+    "arXiv:2509.16830",
+    "https://arxiv.org/abs/2509.16830"
+   ],
+   "title": "Factorizing Diffusion Policies for Observation Modality Prioritization",
+   "reason": "拡散ポリシーによるロボット技能学習で、観測モダリティごとに拡散過程への条件付けを因数分解して優先度を持たせる政策学習の研究であり、LLM推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2509.16830",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 380
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2510.01152",
+   "identity_tokens": [
+    "arXiv:2510.01152",
+    "https://arxiv.org/abs/2510.01152"
+   ],
+   "title": "MASH: Modeling Abstention via Selective Help-Seeking",
+   "reason": "LLMが知識境界外の質問で検索ツールの利用を棄却の代理指標とする強化学習フレームワークであり、LLMの振る舞い調整が主眼で推論効率やサービング機構への直接貢献は確認できない。",
+   "source_url": "https://arxiv.org/abs/2510.01152",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 381
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.10478",
+   "identity_tokens": [
+    "arXiv:2510.10478",
+    "https://arxiv.org/abs/2510.10478"
+   ],
+   "title": "MSF-Mamba: Motion-Aware State Fusion Mamba for Efficient Micro-Gesture Recognition",
+   "reason": "マイクロジェスチャ認識向けにMambaの状態更新へ局所時空間情報を融合する視覚認識モデルの研究であり、LLM推論とは無関係の応用である。",
+   "source_url": "https://arxiv.org/abs/2510.10478",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 382
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2511.00505",
+   "identity_tokens": [
+    "arXiv:2511.00505",
+    "https://arxiv.org/abs/2511.00505"
+   ],
+   "title": "Zero-RAG: towards retrieval-augmented generation with zero redundant knowledge",
+   "reason": "RAGコーパス内の冗長知識をMastery-Scoreで剪定しクエリルータ等で検索負荷と性能劣化を抑える提案だが、対象はRAGコーパス管理でありLLM推論・サービング機構そのものへの貢献は間接的である。",
+   "source_url": "https://arxiv.org/abs/2511.00505",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 383
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2512.06657",
+   "identity_tokens": [
+    "arXiv:2512.06657",
+    "https://arxiv.org/abs/2512.06657"
+   ],
+   "title": "TextMamba: Scene Text Detector with Mamba",
+   "reason": "Mambaと注意層を組み合わせたシーン文字検出器の研究であり、画像内テキスト検出という視覚応用が目的でLLM推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2512.06657",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 384
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/CAIN66642.2025.00015",
+   "identity_tokens": [
+    "DOI:10.1109/CAIN66642.2025.00015",
+    "https://doi.org/10.1109/CAIN66642.2025.00015"
+   ],
+   "title": "RAGProbe: Breaking RAG Pipelines with Evaluation Scenarios",
+   "reason": "RAGパイプラインの弱点を露わにする評価シナリオ生成手法であり、LLM応用の評価支援に留まり推論システムへの技術的貢献は薄い。",
+   "source_url": "https://doi.org/10.1109/CAIN66642.2025.00015",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 387
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ISCAS58744.2024.10558116",
+   "identity_tokens": [
+    "DOI:10.1109/ISCAS58744.2024.10558116",
+    "https://doi.org/10.1109/ISCAS58744.2024.10558116"
+   ],
+   "title": "Automatic Personality Recognition via XLNet with Refined Highway and Switching Module for Chatbot",
+   "reason": "XLNetに改良ハイウェイ・スイッチングモジュールを組み合わせた性格認識モデルをチャットボットへ応用する研究であり、LLM推論とは無関係である。",
+   "source_url": "https://doi.org/10.1109/ISCAS58744.2024.10558116",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 390
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/MECO66322.2025.11049257",
+   "identity_tokens": [
+    "DOI:10.1109/MECO66322.2025.11049257",
+    "https://doi.org/10.1109/MECO66322.2025.11049257"
+   ],
+   "title": "Tuning DeepSeek-Coder-V2-Lite-Base for C# Code Smell Detection: Advancing Towards Task Versatility in Software Maintenance",
+   "reason": "DeepSeek-Coder-V2-Lite-BaseをLoRA/QLoRAとRAGでファインチューニングしC#コードスメル検出に応用する研究で、LLM利用の応用が主目的であり推論システムへの貢献は確認できない。",
+   "source_url": "https://doi.org/10.1109/MECO66322.2025.11049257",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 391
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2402.08583",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2402.08583",
+    "https://doi.org/10.48550/arXiv.2402.08583"
+   ],
+   "title": "Mixture of Link Predictors",
+   "reason": "グラフのリンク予測向けに複数のGNNを専門家とするLink-MoEの研究であり、対象はグラフ機械学習であってLLM推論のMoE実行機構とは無関係である。",
+   "source_url": "https://doi.org/10.48550/arXiv.2402.08583",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 397
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.48550/arXiv.2406.12429",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2406.12429",
+    "https://doi.org/10.48550/arXiv.2406.12429"
+   ],
+   "title": "Adaptive Selection for Homogeneous Tools: An Instantiation in the RAG Scenario",
+   "reason": "同種ツール間で性能とコストを予測してクエリを割り当てるルーティングをRAG場面で検証する研究だが、LLMサービングのスケジューリング機構への直接貢献は限定的である。",
+   "source_url": "https://doi.org/10.48550/arXiv.2406.12429",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 398
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2506.03270",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2506.03270",
+    "https://doi.org/10.48550/arXiv.2506.03270"
+   ],
+   "title": "Grounded Vision-Language Interpreter for Integrated Task and Motion Planning",
+   "reason": "視覚言語モデルでPDDL仕様を生成し両腕ロボットのタスク・モーション計画を行う枠組みであり、ロボット計画の応用でLLM推論システムへの貢献はない。",
+   "source_url": "https://doi.org/10.48550/arXiv.2506.03270",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 399
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2512.23020",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2512.23020",
+    "https://doi.org/10.48550/arXiv.2512.23020"
+   ],
+   "title": "OpenGround: Active Cognition-based Reasoning for Open-World 3D Visual Grounding",
+   "reason": "VLMを参照するゼロショット3D視覚グラウンディングの枠組みとデータセットの研究であり、3Dシーン理解の応用でLLM推論とは無関係である。",
+   "source_url": "https://doi.org/10.48550/arXiv.2512.23020",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 400
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2202.12831",
+   "identity_tokens": [
+    "arXiv:2202.12831",
+    "https://arxiv.org/abs/2202.12831"
+   ],
+   "title": "Benchmark Assessment for DeepSpeed Optimization Library",
+   "reason": "DeepSpeed最適化ライブラリをCNNやViTの分類タスクでベンチマーク評価した報告であり、推論基盤に近い対象だが新規の推論技術の提案ではなく評価に留まる。",
+   "source_url": "https://arxiv.org/abs/2202.12831",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 403
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2205.05965",
+   "identity_tokens": [
+    "arXiv:2205.05965",
+    "https://arxiv.org/abs/2205.05965"
+   ],
+   "title": "FPSRS: a fusion approach for paper submission recommendation system",
+   "reason": "DistilBERT等を用いた論文投稿先推薦システムの研究であり、推薦応用であってLLM推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2205.05965",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 404
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2401.04403",
+   "identity_tokens": [
+    "arXiv:2401.04403",
+    "https://arxiv.org/abs/2401.04403"
+   ],
+   "title": "MST: Adaptive Multi-Scale Tokens Guided Interactive Segmentation",
+   "reason": "マルチスケールトークンの適応選択による対話型画像セグメンテーションの研究であり、視覚タスクの応用でLLM推論とは無関係である。",
+   "source_url": "https://arxiv.org/abs/2401.04403",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 405
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2406.18699",
+   "identity_tokens": [
+    "arXiv:2406.18699",
+    "https://arxiv.org/abs/2406.18699"
+   ],
+   "title": "From Pixels to Torques with Linear Feedback",
+   "reason": "カメラ画像からロボットのトルクを線形フィードバックで直接制御する学習制御の研究であり、ロボット制御が対象でLLM推論への貢献はない。",
+   "source_url": "https://arxiv.org/abs/2406.18699",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 407
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2409.02227",
+   "identity_tokens": [
+    "arXiv:2409.02227",
+    "https://arxiv.org/abs/2409.02227"
+   ],
+   "title": "Global Optimizations & Lightweight Dynamic Logic for Concurrency",
+   "reason": "GPU上で並行実行されるGEMMカーネルの資源競合を全体的最適化と動的ロジックで緩和する提案であり、カーネル実行の最適化だがLLM推論に特化した機構ではなく汎用GPU計算が対象である。",
+   "source_url": "https://arxiv.org/abs/2409.02227",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 408
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2410.04751",
+   "identity_tokens": [
+    "arXiv:2410.04751",
+    "https://arxiv.org/abs/2410.04751"
+   ],
+   "title": "Intriguing Properties of Large Language and Vision Models",
+   "reason": "大規模言語視覚モデルの知覚特性をベンチマークで分析した実証研究であり、推論システムへの技術的貢献は確認できない。",
+   "source_url": "https://arxiv.org/abs/2410.04751",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 409
+  }
+ ]
+}

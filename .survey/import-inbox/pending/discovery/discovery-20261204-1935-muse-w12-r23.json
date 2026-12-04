@@ -1,0 +1,330 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261204-w12-r23",
+ "reference_main_sha": "05699c06ac044b18df95184d638b53fa70d64c96",
+ "record_count": 20,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ASE63991.2025.00021",
+   "identity_tokens": [
+    "DOI:10.1109/ASE63991.2025.00021",
+    "https://doi.org/10.1109/ASE63991.2025.00021"
+   ],
+   "title": "Code-DiTing: Automatic Evaluation of Code Generation without References or Test Cases",
+   "reason": "LLM-as-Judgeによるコード生成評価手法の実証研究であり、評価の柔軟性や説明可能性を論じるもので、LLM推論・サービングへの技術的貢献はabstractに示されていない。",
+   "source_url": "https://doi.org/10.1109/ASE63991.2025.00021",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 351
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/TITS.2024.3487962",
+   "identity_tokens": [
+    "DOI:10.1109/TITS.2024.3487962",
+    "https://doi.org/10.1109/TITS.2024.3487962"
+   ],
+   "title": "Uni-EPM: A Unified Extensible Perception Model Without Labeling Everything",
+   "reason": "自動運転向けマルチタスク知覚モデルUni-EPMの学習フレームワークであり、交通標識や信号の認識が目的で、LLM推論システムとは対象が異なる。",
+   "source_url": "https://doi.org/10.1109/TITS.2024.3487962",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 355
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.14778/3476311.3476376",
+   "identity_tokens": [
+    "DOI:10.14778/3476311.3476376",
+    "https://doi.org/10.14778/3476311.3476376"
+   ],
+   "title": "Fangorn: Adaptive Execution Framework for Heterogeneous Workloads on Shared Clusters",
+   "reason": "共有クラスタ上の異種ワークロード向け適応実行フレームワークFangornで、遅延と資源効率の調整を扱うが、対象はAlibabaのデータ探索基盤でありLLM推論のスケジューリングへの直接の貢献は確認できない。",
+   "source_url": "https://doi.org/10.14778/3476311.3476376",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 358
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.48550/arXiv.2211.05528",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2211.05528",
+    "https://doi.org/10.48550/arXiv.2211.05528"
+   ],
+   "title": "Cherry Hypothesis: Identifying the Cherry on the Cake for Dynamic Networks",
+   "reason": "動的ネットワークの冗長な動的パラメータを静的に変換するPAD-Netを提案しMoE等にも言及するが、LLM推論での実証はなくデプロイコスト削減の一般論に留まる。",
+   "source_url": "https://doi.org/10.48550/arXiv.2211.05528",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 359
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.48550/arXiv.2410.03103",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2410.03103",
+    "https://doi.org/10.48550/arXiv.2410.03103"
+   ],
+   "title": "Horizon-Length Prediction: Advancing Fill-in-the-Middle Capabilities for Code Generation with Lookahead Planning",
+   "reason": "コード言語モデルのFill-in-the-Middle向けに残りトークン数を予測させる学習目的HLPを提案するが、先読み計画は学習側の工夫であり推論システムやデコード高速化の機構ではない。",
+   "source_url": "https://doi.org/10.48550/arXiv.2410.03103",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 360
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2107.10932",
+   "identity_tokens": [
+    "arXiv:2107.10932",
+    "https://arxiv.org/abs/2107.10932"
+   ],
+   "title": "FNetAR: Mixing Tokens with Autoregressive Fourier Transforms",
+   "reason": "自己注意をフーリエ変換ベースの混合に置き換えたFNetARで注意層を半減しつつ言語モデリング性能を維持するが、推論速度やメモリの実測はなく注意代替の可能性提示に留まる。",
+   "source_url": "https://arxiv.org/abs/2107.10932",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 363
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2208.07232",
+   "identity_tokens": [
+    "arXiv:2208.07232",
+    "https://arxiv.org/abs/2208.07232"
+   ],
+   "title": "Distributional Correlation-Aware Knowledge Distillation for Stock Trading Volume Prediction",
+   "reason": "株式取引量予測という回帰課題向けに分布レベルの知識蒸留で軽量な学生モデルを学習させる研究であり、蒸留の対象は株価予測モデルでLLM推論の圧縮ではない。",
+   "source_url": "https://arxiv.org/abs/2208.07232",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 364
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2401.11268",
+   "identity_tokens": [
+    "arXiv:2401.11268",
+    "https://arxiv.org/abs/2401.11268"
+   ],
+   "title": "Word-Level ASR Quality Estimation for Efficient Corpus Sampling and Post-Editing Through Analyzing Attentions of a Reference-Free Metric",
+   "reason": "参照なし指標のattention分析による単語レベルASR品質推定の研究であり、音声認識の後編集・コーパス構築支援が目的でLLM推論への貢献はない。",
+   "source_url": "https://arxiv.org/abs/2401.11268",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 365
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2406.06874",
+   "identity_tokens": [
+    "arXiv:2406.06874",
+    "https://arxiv.org/abs/2406.06874"
+   ],
+   "title": "Learning Reward and Policy Jointly from Demonstration and Preference Improves Alignment",
+   "reason": "人間のフィードバックによる報酬モデルと方策を単一ステージで同時学習するAIHFというアライメント学習法であり、推論時の処理やサービングに関する機構は扱っていない。",
+   "source_url": "https://arxiv.org/abs/2406.06874",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 366
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2406.20041",
+   "identity_tokens": [
+    "arXiv:2406.20041",
+    "https://arxiv.org/abs/2406.20041"
+   ],
+   "title": "BMW Agents - A Framework For Task Automation Through Multi-Agent Collaboration",
+   "reason": "LLM駆動のマルチエージェント協調による業務自動化フレームワークBMW Agentsの構想・事例紹介であり、推論基盤やデコードに関する具体的な技術機構がabstractから読み取れない。",
+   "source_url": "https://arxiv.org/abs/2406.20041",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 367
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2410.04703",
+   "identity_tokens": [
+    "arXiv:2410.04703",
+    "https://arxiv.org/abs/2410.04703"
+   ],
+   "title": "Neural Fourier Modelling: A Highly Compact Approach to Time-Series Analysis",
+   "reason": "時系列データをフーリエ領域で直接モデル化するNeural Fourier Modellingの提案であり、対象は時系列解析一般でLLM推論とは無関係である。",
+   "source_url": "https://arxiv.org/abs/2410.04703",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 369
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2502.16961",
+   "identity_tokens": [
+    "arXiv:2502.16961",
+    "https://arxiv.org/abs/2502.16961"
+   ],
+   "title": "UrduLLaMA 1.0: Dataset Curation, Preprocessing, and Evaluation in Low-Resource Settings",
+   "reason": "Llama-3.1-8Bをウルドゥー語で継続事前学習しLoRAで適応させたUrduLLaMAの報告であり、言語適応が主目的で推論効率やサービングへの技術的貢献は示されていない。",
+   "source_url": "https://arxiv.org/abs/2502.16961",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 370
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2504.05607",
+   "identity_tokens": [
+    "arXiv:2504.05607",
+    "https://arxiv.org/abs/2504.05607"
+   ],
+   "title": "Towards Reliable Long-Context Reasoning: Detecting Unanswerable Questions via FactGuard",
+   "reason": "長文脈（最大128K）で回答不能な質問を検出するためのFACTGUARDベンチマークとデータ生成ワークフローの研究であり、長文脈LLMの信頼性評価が中心で推論システム自体の機構ではない。",
+   "source_url": "https://arxiv.org/abs/2504.05607",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 371
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2504.14917",
+   "identity_tokens": [
+    "arXiv:2504.14917",
+    "https://arxiv.org/abs/2504.14917"
+   ],
+   "title": "POLYRAG: Integrating Polyviews into Retrieval-Augmented Generation for Medical Applications",
+   "reason": "医療応用向けに検索文書の鮮度・権威性・共通性を考慮するPOLYRAGというRAG拡張を提案するが、医療応用が主目的であり推論・サービング基盤への貢献は限定的である。",
+   "source_url": "https://arxiv.org/abs/2504.14917",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 372
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2505.12910",
+   "identity_tokens": [
+    "arXiv:2505.12910",
+    "https://arxiv.org/abs/2505.12910"
+   ],
+   "title": "SourceDetMamba: A Graph-aware State Space Model for Source Detection in Sequential Hypergraphs",
+   "reason": "逐次ハイパーグラフ上で噂の発生源を検出するためにMambaを用いるSourceDetMambaの研究であり、ソーシャルネットワーク分析の応用でLLM推論とは無関係である。",
+   "source_url": "https://arxiv.org/abs/2505.12910",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 373
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2506.11274",
+   "identity_tokens": [
+    "arXiv:2506.11274",
+    "https://arxiv.org/abs/2506.11274"
+   ],
+   "title": "Learning a Continue-Thinking Token for Enhanced Test-Time Scaling",
+   "reason": "推論時に学習済みの継続思考トークンで推論ステップの延長を誘発し、モデル本体を凍結したままテスト時スケーリングの精度を固定トークンのbudget forcingより改善しており、テスト時計算量の制御という推論技術への直接の貢献が確認できる。",
+   "source_url": "https://arxiv.org/abs/2506.11274",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 374
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2507.04879",
+   "identity_tokens": [
+    "arXiv:2507.04879",
+    "https://arxiv.org/abs/2507.04879"
+   ],
+   "title": "Adaptive Slimming for Scalable and Efficient Speech Enhancement",
+   "reason": "音声強調モデルDEMUCSに入力適応的な動的スリミングを導入しルータが利用率を選んで資源を節約する機構は適応的推論に通じるが、対象は音声強調モデルでありLLM推論への適用は示されていない。",
+   "source_url": "https://arxiv.org/abs/2507.04879",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 376
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2507.13390",
+   "identity_tokens": [
+    "arXiv:2507.13390",
+    "https://arxiv.org/abs/2507.13390"
+   ],
+   "title": "PARAM-1 BharatGen 2.9B Model",
+   "reason": "インドの言語多様性に向け2.9Bパラメータのデコーダ専用LLMをゼロから学習したPARAM-1のモデル開発報告であり、トークナイザの公平性等が主題で推論・サービング技術への貢献はabstractにない。",
+   "source_url": "https://arxiv.org/abs/2507.13390",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 377
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2508.07180",
+   "identity_tokens": [
+    "arXiv:2508.07180",
+    "https://arxiv.org/abs/2508.07180"
+   ],
+   "title": "Code2Bench: Scaling Source and Rigor for Dynamic Benchmark Construction",
+   "reason": "実世界のコードリポジトリから動的に問題を生成しプロパティベーステストで厳密性を担保するコード生成LLM評価ベンチマークCODE2BENCHの構築研究であり、推論技術の提案ではない。",
+   "source_url": "https://arxiv.org/abs/2508.07180",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 378
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2509.04422",
+   "identity_tokens": [
+    "arXiv:2509.04422",
+    "https://arxiv.org/abs/2509.04422"
+   ],
+   "title": "Echo State Networks as State-Space Models: A Systems Perspective",
+   "reason": "エコー状態ネットワークを状態空間モデルとして再定式化し安定性条件や線形化を理論的に整理する研究であり、SSM一般の理論ではあるがLLM推論への適用や実証は含まれていない。",
+   "source_url": "https://arxiv.org/abs/2509.04422",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:35:00+09:00",
+   "last_checked_at": "2026-12-04T19:35:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 379
+  }
+ ]
+}
