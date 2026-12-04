@@ -1,0 +1,378 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261204-w21-e11",
+ "reference_main_sha": "2db63bf20113820bf39e7bf9062743ce99bca09b",
+ "record_count": 23,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2512.02646",
+   "identity_tokens": [
+    "arXiv:2512.02646",
+    "https://arxiv.org/abs/2512.02646"
+   ],
+   "title": "Offloading artificial intelligence workloads across the computing continuum by means of active storage systems",
+   "reason": "active storageに計算を埋め込みcomputing continuumへAIワークロードを分散するアーキテクチャだが、評価軸は学習時間・メモリ効率が中心でLLM推論サービングへの直接機構は示されず関連が薄いためborderline。",
+   "source_url": "https://arxiv.org/abs/2512.02646",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:10:00+09:00",
+   "last_checked_at": "2026-12-04T22:10:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 228
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1002/ett.4706",
+   "identity_tokens": [
+    "DOI:10.1002/ett.4706",
+    "https://doi.org/10.1002/ett.4706"
+   ],
+   "title": "EdgeMesh: A hybrid distributed training mechanism for heterogeneous edge devices",
+   "reason": "EdgeMeshはMesh-TensorFlow上の適応的メッシュ化と畳み込み分割による異種エッジデバイス向けDNN分散学習の高速化であり、推論ではなく学習単独の仕組みのためunrelated。",
+   "source_url": "https://doi.org/10.1002/ett.4706",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:10:00+09:00",
+   "last_checked_at": "2026-12-04T22:10:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 228
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ICCT62411.2024.10946583",
+   "identity_tokens": [
+    "DOI:10.1109/ICCT62411.2024.10946583",
+    "https://doi.org/10.1109/ICCT62411.2024.10946583"
+   ],
+   "title": "Accelerating Communication for Distributed Training with Collaborative In-network Aggregation",
+   "reason": "CINAはプログラマブルスイッチとサーバで勾配集約を協調するin-network aggregationにより分散学習の通信を最適化するもので、対象は学習時の勾配集約のみのためunrelated。",
+   "source_url": "https://doi.org/10.1109/ICCT62411.2024.10946583",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:10:00+09:00",
+   "last_checked_at": "2026-12-04T22:10:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 229
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ICPADS60453.2023.00259",
+   "identity_tokens": [
+    "DOI:10.1109/ICPADS60453.2023.00259",
+    "https://doi.org/10.1109/ICPADS60453.2023.00259"
+   ],
+   "title": "SmartPipe: Intelligently Freezing Layers in Pipeline Parallelism for Distributed DNN Training",
+   "reason": "SmartPipeは転移学習で初期層を凍結してパイプライン並列DNN学習の計算・通信を削減する手法であり、学習高速化単独で推論貢献はないためunrelated。",
+   "source_url": "https://doi.org/10.1109/ICPADS60453.2023.00259",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:10:00+09:00",
+   "last_checked_at": "2026-12-04T22:10:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 229
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3635035.3635045",
+   "identity_tokens": [
+    "DOI:10.1145/3635035.3635045",
+    "https://doi.org/10.1145/3635035.3635045"
+   ],
+   "title": "AshPipe: Asynchronous Hybrid Pipeline Parallel for DNN Training",
+   "reason": "AshPipeは1F1Bスケジュールとデータ並列を組み合わせSwitch Parallelismで精度劣化を抑える非同期ハイブリッドパイプライン学習フレームワークであり、学習専用のためunrelated。",
+   "source_url": "https://doi.org/10.1145/3635035.3635045",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:10:00+09:00",
+   "last_checked_at": "2026-12-04T22:10:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 230
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1145/3673038.3673122",
+   "identity_tokens": [
+    "DOI:10.1145/3673038.3673122",
+    "https://doi.org/10.1145/3673038.3673122"
+   ],
+   "title": "GMM: An Efficient GPU Memory Management-based Model Serving System for Multiple DNN Inference Models",
+   "reason": "GMMはGPUメモリを大テンソルとして初期化し未使用領域へのパラメータ上書きキャッシュでGPUメモリ総量を超える複数DNN推論モデルを単一GPUで並行サービングするモデルサービングシステムであり、推論システムへの直接貢献が確認できるためaccept。",
+   "source_url": "https://doi.org/10.1145/3673038.3673122",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:10:00+09:00",
+   "last_checked_at": "2026-12-04T22:10:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 230
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2011.05383",
+   "identity_tokens": [
+    "arXiv:2011.05383",
+    "https://arxiv.org/abs/2011.05383"
+   ],
+   "title": "PACSET (Packed Serialized Trees): Reducing Inference Latency for Tree Ensemble Deployment",
+   "reason": "PACSETはメモリ外の木アンサンブルについて相関ノードのインターリーブ配置でI/Oあたり有用データを増やし分類遅延を下げるが、対象はLLMではなく木モデルのシリアライズであり関連が薄いためborderline。",
+   "source_url": "https://arxiv.org/abs/2011.05383",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:10:00+09:00",
+   "last_checked_at": "2026-12-04T22:10:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 231
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2507.07114",
+   "identity_tokens": [
+    "arXiv:2507.07114",
+    "https://arxiv.org/abs/2507.07114"
+   ],
+   "title": "Distributed Training under Packet Loss",
+   "reason": "パケットロス下で不偏な勾配集約と有界なパラメータドリフトによりLlama2-7Bの分散学習を信頼性の低い接続で成立させる枠組みであり、学習通信の研究で推論ではないためunrelated。",
+   "source_url": "https://arxiv.org/abs/2507.07114",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:10:00+09:00",
+   "last_checked_at": "2026-12-04T22:10:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 231
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/Cloud-Summit61220.2024.00009",
+   "identity_tokens": [
+    "DOI:10.1109/Cloud-Summit61220.2024.00009",
+    "https://doi.org/10.1109/Cloud-Summit61220.2024.00009"
+   ],
+   "title": "Inference Serving System for Stable Diffusion as a Service",
+   "reason": "Stable Diffusion as a Service向けにCLIPスコアと遅延のSLOから推論ステップ数を予測し最短ジョブ優先で回すサービング枠組みだが、対象は拡散モデル画像生成でありLLM推論への直接適用は示されないためborderline。",
+   "source_url": "https://doi.org/10.1109/Cloud-Summit61220.2024.00009",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:10:00+09:00",
+   "last_checked_at": "2026-12-04T22:10:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 232
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ICFTIC64248.2024.10912960",
+   "identity_tokens": [
+    "DOI:10.1109/ICFTIC64248.2024.10912960",
+    "https://doi.org/10.1109/ICFTIC64248.2024.10912960"
+   ],
+   "title": "Adaptive DNN Partitioning Method for Pipeline Parallel Training with Time-Varying Resources",
+   "reason": "ARPipeは時変資源下で実行時間モデルと再分配コストを共同最適化しパイプライン学習のモデル分割を動的調整する手法であり、学習分割のみのためunrelated。",
+   "source_url": "https://doi.org/10.1109/ICFTIC64248.2024.10912960",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:10:00+09:00",
+   "last_checked_at": "2026-12-04T22:10:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 232
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/MoNeTec60984.2024.10768125",
+   "identity_tokens": [
+    "DOI:10.1109/MoNeTec60984.2024.10768125",
+    "https://doi.org/10.1109/MoNeTec60984.2024.10768125"
+   ],
+   "title": "How Useful is Communication Scheduling for Distributed Training?",
+   "reason": "分散学習における通信スケジューリングの改善上限が3倍であることを数理モデルで解析し計算・通信比との関係を示す評価・解析研究であり、学習対象で推論システム貢献はないためunrelated。",
+   "source_url": "https://doi.org/10.1109/MoNeTec60984.2024.10768125",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:10:00+09:00",
+   "last_checked_at": "2026-12-04T22:10:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 233
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/TON.2025.3635222",
+   "identity_tokens": [
+    "DOI:10.1109/TON.2025.3635222",
+    "https://doi.org/10.1109/TON.2025.3635222"
+   ],
+   "title": "Resource-Aware Distributed Training Job Placement for GPU Cluster Defragmentation",
+   "reason": "Titanは分散学習ジョブ配置と断片化ジョブの移行によるGPUクラスタのデフラグで学習コストと利用率を改善する配置方式であり、対象は学習ジョブ配置のためunrelated。",
+   "source_url": "https://doi.org/10.1109/TON.2025.3635222",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:10:00+09:00",
+   "last_checked_at": "2026-12-04T22:10:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 233
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1145/3447548.3467368",
+   "identity_tokens": [
+    "DOI:10.1145/3447548.3467368",
+    "https://doi.org/10.1145/3447548.3467368"
+   ],
+   "title": "BLOCKSET (Block-Aligned Serialized Trees): Reducing Inference Latency for Tree ensemble Deployment",
+   "reason": "BLOCKSETは勾配ブースティング木とランダムフォレストで推論に必要な部分だけをブロック整列シリアライズから選択的に読み込むことで遅延を下げるが、LLMではなく木アンサンブル専用で関連が薄いためborderline。",
+   "source_url": "https://doi.org/10.1145/3447548.3467368",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:10:00+09:00",
+   "last_checked_at": "2026-12-04T22:10:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 233
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2503.16815",
+   "identity_tokens": [
+    "arXiv:2503.16815",
+    "https://arxiv.org/abs/2503.16815"
+   ],
+   "title": "DeFT: Mitigating Data Dependencies for Flexible Communication Scheduling in Distributed Training",
+   "reason": "DeFTは遅延更新でハードなデータ依存を解消しナップサック問題化して分散データ並列学習の通信スケジューリングを柔軟化する手法であり、学習高速化単独のためunrelated。",
+   "source_url": "https://arxiv.org/abs/2503.16815",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:10:00+09:00",
+   "last_checked_at": "2026-12-04T22:10:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 234
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2509.12207",
+   "identity_tokens": [
+    "arXiv:2509.12207",
+    "https://arxiv.org/abs/2509.12207"
+   ],
+   "title": "UrgenGo: Urgency-Aware Transparent GPU Kernel Launching for Autonomous Driving",
+   "reason": "UrgenGoはストリーム束縛とカーネル起動遅延・一括同期で自動運転タスクのGPU締切ミスを減らす緊急度対応スケジューラだが、主目的は自動運転のリアルタイム性でありLLM推論への機構は示されないためborderline。",
+   "source_url": "https://arxiv.org/abs/2509.12207",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:10:00+09:00",
+   "last_checked_at": "2026-12-04T22:10:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 235
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.05112",
+   "identity_tokens": [
+    "arXiv:2510.05112",
+    "https://arxiv.org/abs/2510.05112"
+   ],
+   "title": "A Flexible Programmable Pipeline Parallelism Framework for Efficient DNN Training",
+   "reason": "FlexPipeはDSLと自動スケジューラでDNN学習のパイプラインスケジュールを探索・カスタマイズするプログラマブル並列フレームワークであり、学習専用のためunrelated。",
+   "source_url": "https://arxiv.org/abs/2510.05112",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:10:00+09:00",
+   "last_checked_at": "2026-12-04T22:10:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 235
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1002/ett.70250",
+   "identity_tokens": [
+    "DOI:10.1002/ett.70250",
+    "https://doi.org/10.1002/ett.70250"
+   ],
+   "title": "Heterogeneous Task Edge Offloading and Resource Optimization Strategy for Intelligent Scenarios",
+   "reason": "知的交通や都市知覚などMEC上の異種タスクについて資源占有・解放の変動下でオフロードと資源最適化を行う汎用エッジ方式であり、LLM推論サービング固有の機構はないためunrelated。",
+   "source_url": "https://doi.org/10.1002/ett.70250",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:10:00+09:00",
+   "last_checked_at": "2026-12-04T22:10:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 235
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/CINTI67731.2025.11311811",
+   "identity_tokens": [
+    "DOI:10.1109/CINTI67731.2025.11311811",
+    "https://doi.org/10.1109/CINTI67731.2025.11311811"
+   ],
+   "title": "AI inference speed: the race between CPU, MPS and CUDA backends",
+   "reason": "YOLOv5sのリアルタイム物体検出をCPU・Apple M1・MPS・CUDAの4バックエンドで速度比較するベンチマーク評価のみであり、新たな推論システム機構の提案はないためunrelated。",
+   "source_url": "https://doi.org/10.1109/CINTI67731.2025.11311811",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:10:00+09:00",
+   "last_checked_at": "2026-12-04T22:10:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 236
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/HPCC-DSS-SmartCity-DependSys60770.2023.00103",
+   "identity_tokens": [
+    "DOI:10.1109/HPCC-DSS-SmartCity-DependSys60770.2023.00103",
+    "https://doi.org/10.1109/HPCC-DSS-SmartCity-DependSys60770.2023.00103"
+   ],
+   "title": "Efficient Large Models Fine-tuning on Commodity Servers via Memory-balanced Pipeline Parallelism",
+   "reason": "NVLink接続GPU間のPCIe経由CPUオフロードで大規模モデルのファインチューニング時のパイプライン段間メモリを均衡させる手法であり、学習・微調整単独のためunrelated。",
+   "source_url": "https://doi.org/10.1109/HPCC-DSS-SmartCity-DependSys60770.2023.00103",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:10:00+09:00",
+   "last_checked_at": "2026-12-04T22:10:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 236
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1109/ICBDA65366.2025.11211291",
+   "identity_tokens": [
+    "DOI:10.1109/ICBDA65366.2025.11211291",
+    "https://doi.org/10.1109/ICBDA65366.2025.11211291"
+   ],
+   "title": "Divide and Compute: Distributed Model Offloading for Computation",
+   "reason": "LLMと深層学習モデルを異種エッジデバイス群へ層単位のパイプライン並列で分割配置し、集約計算力で資源制約環境でもリアルタイム推論を可能にする分散推論オフロード方式であり、LLM推論システムへの直接貢献が確認できるためaccept。",
+   "source_url": "https://doi.org/10.1109/ICBDA65366.2025.11211291",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:10:00+09:00",
+   "last_checked_at": "2026-12-04T22:10:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 237
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ICCEA65460.2025.11102353",
+   "identity_tokens": [
+    "DOI:10.1109/ICCEA65460.2025.11102353",
+    "https://doi.org/10.1109/ICCEA65460.2025.11102353"
+   ],
+   "title": "Efficient GPU Memory Resource Scheduling Algorithm for Vehicle Detection Tasks in High Concurrent Scenarios",
+   "reason": "EV充電ステーションの高並行車両検出向けにGPUメモリプーリングと貪欲配分で動的スケジューリングする手法だが、応用場面固有の配分でありLLM推論への一般機構は不明瞭なためborderline。",
+   "source_url": "https://doi.org/10.1109/ICCEA65460.2025.11102353",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:10:00+09:00",
+   "last_checked_at": "2026-12-04T22:10:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 237
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ICRMS65480.2025.00036",
+   "identity_tokens": [
+    "DOI:10.1109/ICRMS65480.2025.00036",
+    "https://doi.org/10.1109/ICRMS65480.2025.00036"
+   ],
+   "title": "Distributed Training Networks",
+   "reason": "分散学習ネットワークの故障モードを接続・性能・業務層で分析しマルチエージェントシミュレーションで信頼性を評価する研究であり、学習基盤の評価のみで推論貢献はないためunrelated。",
+   "source_url": "https://doi.org/10.1109/ICRMS65480.2025.00036",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:10:00+09:00",
+   "last_checked_at": "2026-12-04T22:10:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 237
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ICTC55196.2022.9952886",
+   "identity_tokens": [
+    "DOI:10.1109/ICTC55196.2022.9952886",
+    "https://doi.org/10.1109/ICTC55196.2022.9952886"
+   ],
+   "title": "Design of Distributed Computational Offloading using Ray Framework",
+   "reason": "Ray上のマルチエージェント深層強化学習で各UEが処理ビット数と消費エネルギーの効用を最大化するMEC計算オフロードの設計であり、モデル推論サービングの機構ではないためunrelated。",
+   "source_url": "https://doi.org/10.1109/ICTC55196.2022.9952886",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:10:00+09:00",
+   "last_checked_at": "2026-12-04T22:10:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 238
+  }
+ ]
+}
