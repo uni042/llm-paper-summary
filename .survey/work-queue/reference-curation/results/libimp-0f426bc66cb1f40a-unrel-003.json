@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0f426bc66cb1f40a-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2605.16639",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2605.16639",
+    "identity_tokens": [
+      "arXiv:2605.16639"
+    ],
+    "reason": "タイトルがマルチモーダル医療診断のためのモダリティ内専門家融合MedMIXを明示しており、医療診断という異分野応用が主目的で、専門家の融合も診断モデル内部の構成に過ぎずLLM推論への適用は示されていないため対象外とする。",
+    "first_checked_at": "2026-12-04T03:39:22+00:00",
+    "last_checked_at": "2026-12-04T03:39:22+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "MedMIX: Modality-Internal Expert Fusion for Multimodal Medical Diagnosis"
+  },
+  "processed_at": "2026-12-04T03:39:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0f426bc66cb1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

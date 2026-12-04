@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-223d923006673d0e-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2607.12681",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2607.12681",
+    "identity_tokens": [
+      "arXiv:2607.12681"
+    ],
+    "reason": "YOLO26の注意ブロックをMambaへ置換しパラメータ・FLOPs削減とCPU推論スループット向上を示すが、対象は物体検出モデルでありLLM推論・サービングへの直接適用は示されていない。",
+    "first_checked_at": "2026-12-04T03:39:22+00:00",
+    "last_checked_at": "2026-12-04T03:39:22+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "MambaPSA: A Mamba-based Replacement for C2PSA in YOLO26"
+  },
+  "processed_at": "2026-12-04T03:39:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-223d92300667",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

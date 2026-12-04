@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-03T22:46:17+00:00",
-  "record_count": 12393,
+  "updated_at": "2026-12-04T03:39:24+00:00",
+  "record_count": 12428,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -197523,6 +197523,777 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Model Routing as a Trust Problem: Route Receipts for Adaptive AI Systems"
+    },
+    "arXiv:2606.18075": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.18075",
+      "identity_tokens": [
+        "arXiv:2606.18075"
+      ],
+      "reason": "階層グラフRAGで文脈・関係を統合した要約と検索を行うが、abstractの中心は知識融合と検索品質であり、推論サービングやデコード効率への直接貢献は示されていない。",
+      "first_checked_at": "2026-12-04T03:39:22+00:00",
+      "last_checked_at": "2026-12-04T03:39:22+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Unified Framework for Context-Aware and Relation-Aware Graph Retrieval-Augmented Generation"
+    },
+    "arXiv:2606.19927": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.19927",
+      "identity_tokens": [
+        "arXiv:2606.19927"
+      ],
+      "reason": "Video-MLLMの推論長を能力に応じて調整する報酬整形だが、手法はGRPO学習過程に組み込まれ推論時オーバーヘッドなしとされ、推論システム自体の高速化機構は提示されていない。",
+      "first_checked_at": "2026-12-04T03:39:22+00:00",
+      "last_checked_at": "2026-12-04T03:39:22+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CARE: Competence-Aware Reward Shaping for Adaptive Reasoning Length in Video-MLLMs"
+    },
+    "arXiv:2606.30339": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.30339",
+      "identity_tokens": [
+        "arXiv:2606.30339"
+      ],
+      "reason": "報酬分解によるテスト時選好再整合をbest-of-Nや木探索と組み合わせる推論時手法だが、主目的は選好アライメントであり推論コスト削減やサービング機構の改善ではない。",
+      "first_checked_at": "2026-12-04T03:39:22+00:00",
+      "last_checked_at": "2026-12-04T03:39:22+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "REAR: Test-time Preference Realignment through Reward Decomposition"
+    },
+    "arXiv:2607.12681": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.12681",
+      "identity_tokens": [
+        "arXiv:2607.12681"
+      ],
+      "reason": "YOLO26の注意ブロックをMambaへ置換しパラメータ・FLOPs削減とCPU推論スループット向上を示すが、対象は物体検出モデルでありLLM推論・サービングへの直接適用は示されていない。",
+      "first_checked_at": "2026-12-04T03:39:22+00:00",
+      "last_checked_at": "2026-12-04T03:39:22+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MambaPSA: A Mamba-based Replacement for C2PSA in YOLO26"
+    },
+    "arXiv:2607.14049": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.14049",
+      "identity_tokens": [
+        "arXiv:2607.14049"
+      ],
+      "reason": "推論モデルの誤り箇所を直接編集して再生成トークンを約40%削減する対話手法だが、提案の中心は人間-AIインタラクション手順であり推論エンジンやデコード機構の改良ではない。",
+      "first_checked_at": "2026-12-04T03:39:22+00:00",
+      "last_checked_at": "2026-12-04T03:39:22+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Deep Interaction: An Efficient Human-AI Interaction Method for Large Reasoning Models"
+    },
+    "arXiv:2607.21797": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.21797",
+      "identity_tokens": [
+        "arXiv:2607.21797"
+      ],
+      "reason": "Lustreのクロック計算を拡張しMLモデルのデータフロー表現とリアルタイムスケジューリングを扱うが、対象は組込みリアクティブ応用と学習アルゴリズム表現でありLLM推論基盤への直接貢献は限定的である。",
+      "first_checked_at": "2026-12-04T03:39:22+00:00",
+      "last_checked_at": "2026-12-04T03:39:22+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Relaxed activation analysis of dataflow networks - A clock calculus for machine learning and real-time scheduling"
+    },
+    "DOI:10.1109/icoin68469.2026.11480489": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icoin68469.2026.11480489",
+      "identity_tokens": [
+        "DOI:10.1109/icoin68469.2026.11480489"
+      ],
+      "reason": "エッジLLM推論のメモリ効率アーキテクチャや推論オーケストレーションを整理するサーベイであり、対象範囲の技術を扱うものの、論文自体は新規の推論機構ではなく展望整理にとどまる。",
+      "first_checked_at": "2026-12-04T03:39:22+00:00",
+      "last_checked_at": "2026-12-04T03:39:22+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Survey on LLM Edge-Intelligence: Recent Advances and Open Challenges"
+    },
+    "DOI:10.1109/akgec68790.2026.11485836": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/akgec68790.2026.11485836",
+      "identity_tokens": [
+        "DOI:10.1109/akgec68790.2026.11485836"
+      ],
+      "reason": "低ランク専門家へのゲーティングでFFNを置換しGFLOPsを半減させるGLoMは推論コスト削減を狙うモデル構造の提案だが、検証はIMDb感情分析とDistilBERT規模にとどまり、推論システムとしての機構やサービング効果の確認は薄い。",
+      "first_checked_at": "2026-12-04T03:39:22+00:00",
+      "last_checked_at": "2026-12-04T03:39:22+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "GLoM: Gated Low-Rank Mixture of Experts for Efficient Transformer FFNs"
+    },
+    "SemanticScholar:cb1ec0805dd3c7d6e9c4de07e0b227d2e7e18a85": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:cb1ec0805dd3c7d6e9c4de07e0b227d2e7e18a85",
+      "identity_tokens": [
+        "SemanticScholar:cb1ec0805dd3c7d6e9c4de07e0b227d2e7e18a85",
+        "https://www.semanticscholar.org/paper/cb1ec0805dd3c7d6e9c4de07e0b227d2e7e18a85"
+      ],
+      "reason": "GPU共有時の断片化を遺伝的アルゴリズムで学習したポリシーで抑えるスケジューラGFGDはGPUスケジューリングの効率化だが、対象は汎用GPUジョブ配置でありLLM推論サービング固有の機構ではない。",
+      "first_checked_at": "2026-12-04T03:39:22+00:00",
+      "last_checked_at": "2026-12-04T03:39:22+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Pack Smart, Schedule Fair: Unifying Heterogeneity and Fragmentation Awareness in GPU Scheduling"
+    },
+    "DOI:10.1109/icicdt69693.2026.11669168": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icicdt69693.2026.11669168",
+      "identity_tokens": [
+        "DOI:10.1109/icicdt69693.2026.11669168"
+      ],
+      "reason": "HBMスタックを統合するアクティブインターポーザのDTCO検討で、LLM推論ワークロードの帯域モデルにより推論性能向上を見積もるが、内容はパッケージング設計解析であり推論システム機構そのものの提案ではない。",
+      "first_checked_at": "2026-12-04T03:39:22+00:00",
+      "last_checked_at": "2026-12-04T03:39:22+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "DTCO study for in-package memory scaling with Active Interposers"
+    },
+    "arXiv:2610.13276": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.13276",
+      "identity_tokens": [
+        "arXiv:2610.13276"
+      ],
+      "reason": "モデル失敗の依存構造を考慮して推論呼び出し回数を抑えつつ全滅リスクを制御する集合型ルーティングCopRouteは推論コストに関わるが、主眼は正答カバレッジとリスク保証であり、レイテンシやスループット等の推論効率の機構ではない。",
+      "first_checked_at": "2026-12-04T03:39:22+00:00",
+      "last_checked_at": "2026-12-04T03:39:22+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CopRoute: Dependence-Aware Conformal Routing for Language Models"
+    },
+    "arXiv:2303.16100": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2303.16100",
+      "identity_tokens": [
+        "arXiv:2303.16100"
+      ],
+      "reason": "複数タスク間でパラメータを再利用するadapter-ALBERTと異種オンチップメモリへのマッピングでエッジNLP推論のメモリコストを下げる提案だが、対象は小型モデルのタスク適応が中心で、推論基盤としての汎用性や実機検証は限定的である。",
+      "first_checked_at": "2026-12-04T03:39:22+00:00",
+      "last_checked_at": "2026-12-04T03:39:22+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Energy-efficient Task Adaptation for NLP Edge Inference Leveraging Heterogeneous Memory Architectures"
+    },
+    "arXiv:2608.00742": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.00742",
+      "identity_tokens": [
+        "arXiv:2608.00742"
+      ],
+      "reason": "マルチテナントKubernetesのユースケース紹介が主体だが、KubeRayとvLLMによる分散した永続的AIモデルホスティングの事例を含み、推論基盤との関連はあるものの技術的貢献は薄い",
+      "first_checked_at": "2026-12-04T03:39:22+00:00",
+      "last_checked_at": "2026-12-04T03:39:22+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Multi-tenant Kubernetes Use Cases for AI, Secure Computing and Data Services, and More"
+    },
+    "arXiv:2608.03514": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.03514",
+      "identity_tokens": [
+        "arXiv:2608.03514"
+      ],
+      "reason": "ピークTOPS/Wを超えたハイブリッドデジタル・アナログ・ニューロモルフィック計算のシステムレベル展望で、データ移動やエネルギー制約という推論基盤の論点には触れるが具体的な推論技術の提案ではない",
+      "first_checked_at": "2026-12-04T03:39:22+00:00",
+      "last_checked_at": "2026-12-04T03:39:22+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Beyond Peak TOPS/W: A System-Level Perspective on Hybrid Digital, Analogue and Neuromorphic Computing"
+    },
+    "arXiv:2608.08146": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.08146",
+      "identity_tokens": [
+        "arXiv:2608.08146"
+      ],
+      "reason": "長大なSKILL文書への準拠検出を二層の制約依存グラフと検索で推論時に行いトークン消費を最大64.3%削減するSkillCDGで、推論コスト削減の機構はあるが目的は企業コンプライアンス検出という応用に限定される",
+      "first_checked_at": "2026-12-04T03:39:22+00:00",
+      "last_checked_at": "2026-12-04T03:39:22+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Long SKILL Compliance as Logical Reasoning: Closure-Grounded Detection with Scaling-Guided On-Policy Distillation"
+    },
+    "arXiv:2608.21792": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.21792",
+      "identity_tokens": [
+        "arXiv:2608.21792"
+      ],
+      "reason": "規制産業の文書分類で検索カスケードとローカルLLM検証器を組み合わせLLM呼び出しを約60%削減するHIRAであり、推論呼び出し削減の機構はあるが文書分類という応用が主目的である",
+      "first_checked_at": "2026-12-04T03:39:22+00:00",
+      "last_checked_at": "2026-12-04T03:39:22+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "HIRA: A Human-in-the-Loop Retrieval-Augmented Cascade for Document Classification in Regulated Industries"
+    },
+    "arXiv:2609.07663": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.07663",
+      "identity_tokens": [
+        "arXiv:2609.07663"
+      ],
+      "reason": "小規模ローカルモデル向けに決定論的な事実層と二層のコンテキスト補充で生成前に判定を済ませるNoēsisは、ローカル推論の文脈利用という関連はあるが主目的は事実性であり効率化の貢献は間接的である",
+      "first_checked_at": "2026-12-04T03:39:22+00:00",
+      "last_checked_at": "2026-12-04T03:39:22+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "No\\=esis: Deterministic-First Retrieval with Two-Tier Context Hydration for Factuality-Critical Queries on Small Local Models"
+    },
+    "arXiv:2609.25299": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.25299",
+      "identity_tokens": [
+        "arXiv:2609.25299"
+      ],
+      "reason": "反復タスクでエージェントの実行履歴から決定的なスキルを形成し、計画の再導出を避けてトークンを14〜56%削減する提案で、生成回避による効率化の側面はあるが主眼はエージェントの一貫性である",
+      "first_checked_at": "2026-12-04T03:39:23+00:00",
+      "last_checked_at": "2026-12-04T03:39:23+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Making Agents More Consistent: Skills Should Form Habits for Repeat Tasks"
+    },
+    "arXiv:2609.27688": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.27688",
+      "identity_tokens": [
+        "arXiv:2609.27688"
+      ],
+      "reason": "視覚文書検索で再ランキングのフィードバックをクエリ側の低ランク残差へ変換し、キャッシュ済み埋め込みのまま適応するQ-REACTであり、推論オーバーヘッドは小さいとされるが対象は検索精度の適応でLLM推論への貢献は薄い",
+      "first_checked_at": "2026-12-04T03:39:23+00:00",
+      "last_checked_at": "2026-12-04T03:39:23+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Test-Time Adaptation with Query-Dependent Residuals for Visual Document Retrieval"
+    },
+    "arXiv:2610.19189": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.19189",
+      "identity_tokens": [
+        "arXiv:2610.19189"
+      ],
+      "reason": "疎な領域だけを高解像度で処理する適応的スパース計算とconformal認証で科学画像推論を2.5〜72倍高速化するが、対象は医用・天文画像解析という応用ドメインでありLLM推論への直接適用は示されていない。",
+      "first_checked_at": "2026-12-04T03:39:23+00:00",
+      "last_checked_at": "2026-12-04T03:39:23+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Adaptive Computation with Conformal Certification"
+    },
+    "arXiv:2610.23969": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.23969",
+      "identity_tokens": [
+        "arXiv:2610.23969"
+      ],
+      "reason": "密なフレーム追加や大規模VLMへのルーティングを利益予測に基づいて選ぶ予算配分を行うが、主題はVideoQAの回答信頼性推定であり、推論コスト配分はその手段に留まる。",
+      "first_checked_at": "2026-12-04T03:39:23+00:00",
+      "last_checked_at": "2026-12-04T03:39:23+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Learning When to Trust and Reobserve Sparse-Frame VideoQA from Temporal Sampling Perturbations"
+    },
+    "arXiv:2610.25076": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.25076",
+      "identity_tokens": [
+        "arXiv:2610.25076"
+      ],
+      "reason": "前トークンの深い表現を再利用してデコードの追加コストほぼなしに実効深度を増やす機構だが、目的は推論効率化ではなく数学推論能力の向上であり、効率化は副次的効果に留まる。",
+      "first_checked_at": "2026-12-04T03:39:23+00:00",
+      "last_checked_at": "2026-12-04T03:39:23+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "P2N: Reusing Deep Representations for Greater Effective Depth"
+    },
+    "arXiv:2610.30284": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.30284",
+      "identity_tokens": [
+        "arXiv:2610.30284"
+      ],
+      "reason": "候補サンプリングと検証を選択的に発動してコーディングエージェントの推論コストを抑える軽量検証器であり、エージェント運用の効率化には寄与するが汎用推論基盤の機構ではない。",
+      "first_checked_at": "2026-12-04T03:39:23+00:00",
+      "last_checked_at": "2026-12-04T03:39:23+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SWE-VERIFIER: Selective Verification for Cost-Efficient Coding Agents"
+    },
+    "arXiv:2609.31045": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.31045",
+      "identity_tokens": [
+        "arXiv:2609.31045"
+      ],
+      "reason": "行動アイテム表現を再利用・圧縮して推論とストレージのオーバーヘッドを削減する大規模嗜好モデリングシステムだが、主対象は広告・推薦の嗜好理解でありLLM推論基盤への貢献は間接的である。",
+      "first_checked_at": "2026-12-04T03:39:23+00:00",
+      "last_checked_at": "2026-12-04T03:39:23+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "KuaFu: Compressing Long User Behavior into Understanding at Billion Scale"
+    },
+    "arXiv:2610.05185": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.05185",
+      "identity_tokens": [
+        "arXiv:2610.05185"
+      ],
+      "reason": "外部視覚ツールとの多ラウンド対話を単一ラウンド内の潜在視覚探索に置き換えるGUIグラウンディング手法で対話コスト削減の要素はあるが、主たる貢献はグラウンディング精度であり推論機構の効率化は副次的である。",
+      "first_checked_at": "2026-12-04T03:39:23+00:00",
+      "last_checked_at": "2026-12-04T03:39:23+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Recurrent Latent Visual Search for GUI Grounding"
+    },
+    "arXiv:2610.05488": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.05488",
+      "identity_tokens": [
+        "arXiv:2610.05488"
+      ],
+      "reason": "低精度推論のダイナミックレンジを広げるアテンションシンク除去演算子Softpickの初期化時失敗を正規化の問題として分析するが、中心は演算子の訓練時挙動であり推論時量子化への効果は直接示されていない。",
+      "first_checked_at": "2026-12-04T03:39:23+00:00",
+      "last_checked_at": "2026-12-04T03:39:23+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Underscoring the Problem: Why Softpick Fails at Initialization"
+    },
+    "arXiv:2610.06399": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.06399",
+      "identity_tokens": [
+        "arXiv:2610.06399"
+      ],
+      "reason": "推論時に重要層を特定して視覚的介入と注意再配分を行う学習不要の枠組みだが、目的は幾何図形理解の精度向上であり推論コストやスループットの改善ではないため貢献は薄い。",
+      "first_checked_at": "2026-12-04T03:39:23+00:00",
+      "last_checked_at": "2026-12-04T03:39:23+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CVIF: A Criticality-Driven Visual Intervention Framework for Geometric Diagram Understanding in MLLMs"
+    },
+    "arXiv:2610.10368": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.10368",
+      "identity_tokens": [
+        "arXiv:2610.10368"
+      ],
+      "reason": "層スキップ等の層プログラムによる適応計算のオラクル余地を入力盲目対照と比較する分析で、推論時の適応実行に関連はするが実用的な選択器や高速化機構の提案はない。",
+      "first_checked_at": "2026-12-04T03:39:23+00:00",
+      "last_checked_at": "2026-12-04T03:39:23+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Input-Blind Controls Produce Substantial Oracle Headroom for Layer Programs in Multiple-Choice Evaluation"
+    },
+    "arXiv:2606.06708": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.06708",
+      "identity_tokens": [
+        "arXiv:2606.06708"
+      ],
+      "reason": "長期ウェブエージェントが毎ステップ数万トークンのDOMを取り込むことによる文脈劣化に対し、信号駆動で観測を圧縮するSDOという推論時アーキテクチャを提案するが、abstractでは未解決問題の提示が中心で実装評価が示されていないため境界とする。",
+      "first_checked_at": "2026-12-04T03:39:24+00:00",
+      "last_checked_at": "2026-12-04T03:39:24+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Signal-Driven Observation for Long-Horizon Web Agents"
+    },
+    "arXiv:2610.16171": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.16171",
+      "identity_tokens": [
+        "arXiv:2610.16171"
+      ],
+      "reason": "知識アドレス可能な再帰型言語モデリングの概念モデルDeepThinkを定式化し条件付き計算やモジュール選択に触れるが、概念提示と理論的構成にとどまり実装による推論効率の実証がない。",
+      "first_checked_at": "2026-12-04T03:39:24+00:00",
+      "last_checked_at": "2026-12-04T03:39:24+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "DeepThink: A Conceptual Model for Knowledge-Addressable Recurrent Language Modeling"
+    },
+    "arXiv:2605.10991": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.10991",
+      "identity_tokens": [
+        "arXiv:2605.10991"
+      ],
+      "reason": "推論時にN個の候補をサンプリングして個別化報酬モデルで選ぶBest-of-N型のテスト時スケーリングを扱い推論時計算の使い方には関係するが、提案の中心は個別化報酬モデルの確率的修正であり、推論システムの効率化機構そのものではないため境界とする。",
+      "first_checked_at": "2026-12-04T03:39:24+00:00",
+      "last_checked_at": "2026-12-04T03:39:24+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Test-Time Personalization: A Diagnostic Framework and Probabilistic Fix for Scaling Failures"
+    },
+    "arXiv:2605.18556": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.18556",
+      "identity_tokens": [
+        "arXiv:2605.18556"
+      ],
+      "reason": "言語知識を外部メモリへ分離し決定論的ハッシュ参照（O(1)）で取得して推論時にホストメモリへ配置できる条件付きメモリ機構は推論時のメモリ配置と関連するが、目的は身体性操作タスクの接地と転移であり推論効率の実測もないため境界とする。",
+      "first_checked_at": "2026-12-04T03:39:24+00:00",
+      "last_checked_at": "2026-12-04T03:39:24+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Key-Gram: Extensible World Knowledge for Embodied Manipulation"
+    },
+    "arXiv:2605.22208": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.22208",
+      "identity_tokens": [
+        "arXiv:2605.22208"
+      ],
+      "reason": "MLLM駆動の画像復元エージェントについて階層的経験プールで試行錯誤の推論時オーバーヘッドを減らし61%の効率改善を主張するが、主目的は画像復元という応用タスクであり、汎用的なLLM推論機構としての貢献は限定的なため境界とする。",
+      "first_checked_at": "2026-12-04T03:39:24+00:00",
+      "last_checked_at": "2026-12-04T03:39:24+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "EvoIR-Agent: Self-Evolving Image Restoration Agentic System via Experience-Driven Learning"
+    },
+    "arXiv:2605.26902": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.26902",
+      "identity_tokens": [
+        "arXiv:2605.26902"
+      ],
+      "reason": "新規文書を推論時の文脈内証拠として与えることで再訓練なしに生成型検索を拡張するICICLEは、文脈利用とルーティング較正という推論時機構に関係するが、主目的は検索精度と保持であり推論効率の改善ではないため境界とする。",
+      "first_checked_at": "2026-12-04T03:39:24+00:00",
+      "last_checked_at": "2026-12-04T03:39:24+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ICICLE: Expanding Retrieval with In-Context Documents"
+    },
+    "arXiv:2606.00771": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.00771",
+      "identity_tokens": [
+        "arXiv:2606.00771"
+      ],
+      "reason": "アンサンブル推論の展開コストを動機に教師・生徒表現を射影整合させるロジット蒸留とLoRAで生徒の訓練可能パラメータを1%未満に抑えるが、主眼は音声認識のWER改善と訓練側の圧縮であり推論時の実測効率は示されていないため境界とする。",
+      "first_checked_at": "2026-12-04T03:39:24+00:00",
+      "last_checked_at": "2026-12-04T03:39:24+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Logit Distillation on Manifolds: Mapping by Learning"
     }
   }
 }

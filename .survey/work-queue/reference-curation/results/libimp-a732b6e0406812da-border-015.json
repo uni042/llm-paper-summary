@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a732b6e0406812da-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.06399",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.06399",
+    "identity_tokens": [
+      "arXiv:2610.06399"
+    ],
+    "reason": "推論時に重要層を特定して視覚的介入と注意再配分を行う学習不要の枠組みだが、目的は幾何図形理解の精度向上であり推論コストやスループットの改善ではないため貢献は薄い。",
+    "first_checked_at": "2026-12-04T03:39:23+00:00",
+    "last_checked_at": "2026-12-04T03:39:23+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "CVIF: A Criticality-Driven Visual Intervention Framework for Geometric Diagram Understanding in MLLMs"
+  },
+  "processed_at": "2026-12-04T03:39:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a732b6e04068",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

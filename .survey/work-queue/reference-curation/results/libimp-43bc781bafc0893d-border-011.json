@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-43bc781bafc0893d-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.07663",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.07663",
+    "identity_tokens": [
+      "arXiv:2609.07663"
+    ],
+    "reason": "小規模ローカルモデル向けに決定論的な事実層と二層のコンテキスト補充で生成前に判定を済ませるNoēsisは、ローカル推論の文脈利用という関連はあるが主目的は事実性であり効率化の貢献は間接的である",
+    "first_checked_at": "2026-12-04T03:39:22+00:00",
+    "last_checked_at": "2026-12-04T03:39:22+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "No\\=esis: Deterministic-First Retrieval with Two-Tier Context Hydration for Factuality-Critical Queries on Small Local Models"
+  },
+  "processed_at": "2026-12-04T03:39:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-43bc781bafc0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

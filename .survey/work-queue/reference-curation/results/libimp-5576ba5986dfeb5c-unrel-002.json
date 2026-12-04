@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5576ba5986dfeb5c-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2607.23860",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2607.23860",
+    "identity_tokens": [
+      "arXiv:2607.23860"
+    ],
+    "reason": "正規化ベース暗黙アンサンブルで多様性を温度により制御し不確実性推定を改善する研究で、推論コスト削減を目的としたLLM手法ではない。",
+    "first_checked_at": "2026-12-04T03:39:23+00:00",
+    "last_checked_at": "2026-12-04T03:39:23+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Controllable Diversity in Normalization-Based Implicit Ensembles via Softmax-Temperature Modulation"
+  },
+  "processed_at": "2026-12-04T03:39:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5576ba5986df",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

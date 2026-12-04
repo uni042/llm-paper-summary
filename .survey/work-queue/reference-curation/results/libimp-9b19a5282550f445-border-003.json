@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9b19a5282550f445-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.19189",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.19189",
+    "identity_tokens": [
+      "arXiv:2610.19189"
+    ],
+    "reason": "疎な領域だけを高解像度で処理する適応的スパース計算とconformal認証で科学画像推論を2.5〜72倍高速化するが、対象は医用・天文画像解析という応用ドメインでありLLM推論への直接適用は示されていない。",
+    "first_checked_at": "2026-12-04T03:39:23+00:00",
+    "last_checked_at": "2026-12-04T03:39:23+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Adaptive Computation with Conformal Certification"
+  },
+  "processed_at": "2026-12-04T03:39:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9b19a5282550",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

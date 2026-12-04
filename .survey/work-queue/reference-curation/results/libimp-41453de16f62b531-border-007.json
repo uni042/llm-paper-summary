@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-41453de16f62b531-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.13276",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.13276",
+    "identity_tokens": [
+      "arXiv:2610.13276"
+    ],
+    "reason": "モデル失敗の依存構造を考慮して推論呼び出し回数を抑えつつ全滅リスクを制御する集合型ルーティングCopRouteは推論コストに関わるが、主眼は正答カバレッジとリスク保証であり、レイテンシやスループット等の推論効率の機構ではない。",
+    "first_checked_at": "2026-12-04T03:39:22+00:00",
+    "last_checked_at": "2026-12-04T03:39:22+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "CopRoute: Dependence-Aware Conformal Routing for Language Models"
+  },
+  "processed_at": "2026-12-04T03:39:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-41453de16f62",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f2fcae64e6ffc4e9-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.18556",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.18556",
+    "identity_tokens": [
+      "arXiv:2605.18556"
+    ],
+    "reason": "言語知識を外部メモリへ分離し決定論的ハッシュ参照（O(1)）で取得して推論時にホストメモリへ配置できる条件付きメモリ機構は推論時のメモリ配置と関連するが、目的は身体性操作タスクの接地と転移であり推論効率の実測もないため境界とする。",
+    "first_checked_at": "2026-12-04T03:39:24+00:00",
+    "last_checked_at": "2026-12-04T03:39:24+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Key-Gram: Extensible World Knowledge for Embodied Manipulation"
+  },
+  "processed_at": "2026-12-04T03:39:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f2fcae64e6ff",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

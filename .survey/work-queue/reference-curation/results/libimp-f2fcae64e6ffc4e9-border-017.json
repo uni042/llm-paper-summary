@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f2fcae64e6ffc4e9-border-017",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.00771",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.00771",
+    "identity_tokens": [
+      "arXiv:2606.00771"
+    ],
+    "reason": "アンサンブル推論の展開コストを動機に教師・生徒表現を射影整合させるロジット蒸留とLoRAで生徒の訓練可能パラメータを1%未満に抑えるが、主眼は音声認識のWER改善と訓練側の圧縮であり推論時の実測効率は示されていないため境界とする。",
+    "first_checked_at": "2026-12-04T03:39:24+00:00",
+    "last_checked_at": "2026-12-04T03:39:24+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Logit Distillation on Manifolds: Mapping by Learning"
+  },
+  "processed_at": "2026-12-04T03:39:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f2fcae64e6ff",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

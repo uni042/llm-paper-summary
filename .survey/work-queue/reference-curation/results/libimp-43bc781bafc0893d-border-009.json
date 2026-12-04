@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-43bc781bafc0893d-border-009",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.21792",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.21792",
+    "identity_tokens": [
+      "arXiv:2608.21792"
+    ],
+    "reason": "規制産業の文書分類で検索カスケードとローカルLLM検証器を組み合わせLLM呼び出しを約60%削減するHIRAであり、推論呼び出し削減の機構はあるが文書分類という応用が主目的である",
+    "first_checked_at": "2026-12-04T03:39:22+00:00",
+    "last_checked_at": "2026-12-04T03:39:22+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "HIRA: A Human-in-the-Loop Retrieval-Augmented Cascade for Document Classification in Regulated Industries"
+  },
+  "processed_at": "2026-12-04T03:39:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-43bc781bafc0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

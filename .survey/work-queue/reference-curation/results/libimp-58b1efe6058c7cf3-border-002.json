@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-58b1efe6058c7cf3-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.27688",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.27688",
+    "identity_tokens": [
+      "arXiv:2609.27688"
+    ],
+    "reason": "視覚文書検索で再ランキングのフィードバックをクエリ側の低ランク残差へ変換し、キャッシュ済み埋め込みのまま適応するQ-REACTであり、推論オーバーヘッドは小さいとされるが対象は検索精度の適応でLLM推論への貢献は薄い",
+    "first_checked_at": "2026-12-04T03:39:23+00:00",
+    "last_checked_at": "2026-12-04T03:39:23+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Test-Time Adaptation with Query-Dependent Residuals for Visual Document Retrieval"
+  },
+  "processed_at": "2026-12-04T03:39:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-58b1efe6058c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

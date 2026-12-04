@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9b19a5282550f445-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.30284",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.30284",
+    "identity_tokens": [
+      "arXiv:2610.30284"
+    ],
+    "reason": "候補サンプリングと検証を選択的に発動してコーディングエージェントの推論コストを抑える軽量検証器であり、エージェント運用の効率化には寄与するが汎用推論基盤の機構ではない。",
+    "first_checked_at": "2026-12-04T03:39:23+00:00",
+    "last_checked_at": "2026-12-04T03:39:23+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "SWE-VERIFIER: Selective Verification for Cost-Efficient Coding Agents"
+  },
+  "processed_at": "2026-12-04T03:39:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9b19a5282550",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f2fcae64e6ffc4e9-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.10991",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.10991",
+    "identity_tokens": [
+      "arXiv:2605.10991"
+    ],
+    "reason": "推論時にN個の候補をサンプリングして個別化報酬モデルで選ぶBest-of-N型のテスト時スケーリングを扱い推論時計算の使い方には関係するが、提案の中心は個別化報酬モデルの確率的修正であり、推論システムの効率化機構そのものではないため境界とする。",
+    "first_checked_at": "2026-12-04T03:39:24+00:00",
+    "last_checked_at": "2026-12-04T03:39:24+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Test-Time Personalization: A Diagnostic Framework and Probabilistic Fix for Scaling Failures"
+  },
+  "processed_at": "2026-12-04T03:39:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f2fcae64e6ff",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
