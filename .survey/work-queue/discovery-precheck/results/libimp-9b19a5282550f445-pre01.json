@@ -1,0 +1,235 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-9b19a5282550f445-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-9b19a5282550",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2610.32065",
+    "arXiv:2610.34310"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 2,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "6d5225c6be92aa6ba001d1b5eaa0cbffded60d35",
+  "raw_search_result_count": 2,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 2,
+  "provider_progress": {
+    "requested_count": 2,
+    "status_counts": {
+      "allowed": 2,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-04T03:41:38.282282+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2610.32065",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2610.34310",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "SPA: Structure-Preserving Approximation of Gated Activations under FHE",
+      "source_url": "https://arxiv.org/abs/2610.32065",
+      "year": 2026,
+      "published": "2026-10-23",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Nonlinear activation evaluation remains a major bottleneck in neural inference under fully homomorphic encryption (FHE). FHE supports efficient addition and multiplication, but lacks native operations for exponential functions, reciprocals, and value-dependent selection. High-degree polynomial approximations on fixed intervals are therefore commonly used to replace nonlinear activations. They can achieve small errors but often incur substantial multiplicative depth and latency. We observe that several widely used nonlinear activations share the algebraic structure $A(x)=xg(x)$ with $g(-x)=1-g(x)$. This class includes GELU, SiLU, fixed-parameter Swish, and the scalar nonlinear branches of GEGLU/SwiGLU. We propose \\SPA{} (\\emph{Structure-Preserving Approximation}) to exploit this shared structure. \\SPA{} retains the exact odd component $x/2$ and approximates only the even residual as a polynomial in $x^2$, yielding a comparison-free arithmetic kernel. This construction removes redundant odd degrees of freedom and enables lower-cost polynomial evaluation at a given error target. Plaintext experiments with Gemma-4-E2B and Llama-3.2-3B show that SPA largely preserves downstream task performance without weight updates. Fixed-interval CKKS benchmarks show favorable error--latency trade-offs. On $[-5,5]$, \\SPA{}-balanced achieves a $3.25\\times$ speedup over MOAI (ICLR'~26) for erf-GELU with comparable error. On the same interval, \\SPA{}-accurate achieves $79.22\\%$ lower root mean squared error (RMSE) and a $10.40\\times$ speedup over Euston (S\\&P'~26) for QuickGELU. For SiLU, \\SPA{}-accurate achieves $19.02\\%$ lower RMSE and a $2.06\\times$ speedup over THOR (CCS'~25).",
+      "identifiers": [
+        "SemanticScholar:058d0d8a194ce7597893cc44e1a37be85bd560e4"
+      ],
+      "semantic_scholar_id": "058d0d8a194ce7597893cc44e1a37be85bd560e4",
+      "canonical_id": "arXiv:2610.32065",
+      "arxiv_id": "2610.32065",
+      "authors": [
+        "Rui Li",
+        "Wen-Yuan Wu",
+        "Wei-Jie Miao"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 42,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Birth, Death and Diff: Insertion-Based Sequence Generation with Corrections",
+      "source_url": "https://arxiv.org/abs/2610.34310",
+      "year": 2026,
+      "published": "2026-10-25",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Insertion-based masked diffusion models enable flexible-length, parallel generation by interleaving mask insertion with token unmasking. However, because their generation decisions are irreversible, aggressive parallel decoding can introduce errors that subsequent steps cannot correct, necessitating conservative decoding with more forward passes (NFEs). Moreover, they exhibit higher entropy than standard MDMs because they marginalize over multiple alignments during training and therefore require even more conservative decoding in the absence of a correction mechanism. To address this limitation, we introduce ${\\delta}$MDM, which makes intermediate generations revisable by equipping an insertion-based model with substitution and deletion operations. During training, we expose the model to errors caused by aggressive unmasking and insertion, teaching it to correct its own mistakes. At inference time, we interleave insertion and unmasking with correction steps that can revise previously unmasked tokens and remove unnecessary masks. This mechanism makes aggressive decoding practical, improving both generation speed and quality. ${\\delta}$MDM Pareto-dominates FlexMDM, a vanilla insertion-based MDM, on the speed--quality trade-off. On high-diversity unconditional text generation on OpenWebText, it halves the generative perplexity relative to FlexMDM at the highest inference budget. It also achieves lower generative perplexity at all inference budgets compared to MDM trained from scratch with variable-length padded sequences. On low-diversity conditional text generation on TinyGSM, it matches FlexMDM accuracy with half as many NFEs.",
+      "identifiers": [
+        "SemanticScholar:515f8bc20785d00a29dae7d22c36e1300e2d803c"
+      ],
+      "semantic_scholar_id": "515f8bc20785d00a29dae7d22c36e1300e2d803c",
+      "canonical_id": "arXiv:2610.34310",
+      "arxiv_id": "2610.34310",
+      "authors": [
+        "Durga Prasad Maram",
+        "Dhruvesh Patel",
+        "Tahira Naseem",
+        "Benjamin Rozonoyer",
+        "Gaurav Pandey",
+        "R. Astudillo",
+        "A. Mccallum"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 40,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2610.32065",
+      "identity_tokens": [
+        "id:SemanticScholar:058d0d8a194ce7597893cc44e1a37be85bd560e4",
+        "id:arXiv:2610.32065",
+        "title:spa structurepreserving approximation of gated activations under fhe",
+        "url:https://arxiv.org/abs/2610.32065"
+      ],
+      "record": {
+        "title": "SPA: Structure-Preserving Approximation of Gated Activations under FHE",
+        "source_url": "https://arxiv.org/abs/2610.32065",
+        "year": 2026,
+        "published": "2026-10-23",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Nonlinear activation evaluation remains a major bottleneck in neural inference under fully homomorphic encryption (FHE). FHE supports efficient addition and multiplication, but lacks native operations for exponential functions, reciprocals, and value-dependent selection. High-degree polynomial approximations on fixed intervals are therefore commonly used to replace nonlinear activations. They can achieve small errors but often incur substantial multiplicative depth and latency. We observe that several widely used nonlinear activations share the algebraic structure $A(x)=xg(x)$ with $g(-x)=1-g(x)$. This class includes GELU, SiLU, fixed-parameter Swish, and the scalar nonlinear branches of GEGLU/SwiGLU. We propose \\SPA{} (\\emph{Structure-Preserving Approximation}) to exploit this shared structure. \\SPA{} retains the exact odd component $x/2$ and approximates only the even residual as a polynomial in $x^2$, yielding a comparison-free arithmetic kernel. This construction removes redundant odd degrees of freedom and enables lower-cost polynomial evaluation at a given error target. Plaintext experiments with Gemma-4-E2B and Llama-3.2-3B show that SPA largely preserves downstream task performance without weight updates. Fixed-interval CKKS benchmarks show favorable error--latency trade-offs. On $[-5,5]$, \\SPA{}-balanced achieves a $3.25\\times$ speedup over MOAI (ICLR'~26) for erf-GELU with comparable error. On the same interval, \\SPA{}-accurate achieves $79.22\\%$ lower root mean squared error (RMSE) and a $10.40\\times$ speedup over Euston (S\\&P'~26) for QuickGELU. For SiLU, \\SPA{}-accurate achieves $19.02\\%$ lower RMSE and a $2.06\\times$ speedup over THOR (CCS'~25).",
+        "identifiers": [
+          "SemanticScholar:058d0d8a194ce7597893cc44e1a37be85bd560e4"
+        ],
+        "semantic_scholar_id": "058d0d8a194ce7597893cc44e1a37be85bd560e4",
+        "canonical_id": "arXiv:2610.32065",
+        "arxiv_id": "2610.32065",
+        "authors": [
+          "Rui Li",
+          "Wen-Yuan Wu",
+          "Wei-Jie Miao"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 42,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2610.34310",
+      "identity_tokens": [
+        "id:SemanticScholar:515f8bc20785d00a29dae7d22c36e1300e2d803c",
+        "id:arXiv:2610.34310",
+        "title:birth death and diff insertionbased sequence generation with corrections",
+        "url:https://arxiv.org/abs/2610.34310"
+      ],
+      "record": {
+        "title": "Birth, Death and Diff: Insertion-Based Sequence Generation with Corrections",
+        "source_url": "https://arxiv.org/abs/2610.34310",
+        "year": 2026,
+        "published": "2026-10-25",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Insertion-based masked diffusion models enable flexible-length, parallel generation by interleaving mask insertion with token unmasking. However, because their generation decisions are irreversible, aggressive parallel decoding can introduce errors that subsequent steps cannot correct, necessitating conservative decoding with more forward passes (NFEs). Moreover, they exhibit higher entropy than standard MDMs because they marginalize over multiple alignments during training and therefore require even more conservative decoding in the absence of a correction mechanism. To address this limitation, we introduce ${\\delta}$MDM, which makes intermediate generations revisable by equipping an insertion-based model with substitution and deletion operations. During training, we expose the model to errors caused by aggressive unmasking and insertion, teaching it to correct its own mistakes. At inference time, we interleave insertion and unmasking with correction steps that can revise previously unmasked tokens and remove unnecessary masks. This mechanism makes aggressive decoding practical, improving both generation speed and quality. ${\\delta}$MDM Pareto-dominates FlexMDM, a vanilla insertion-based MDM, on the speed--quality trade-off. On high-diversity unconditional text generation on OpenWebText, it halves the generative perplexity relative to FlexMDM at the highest inference budget. It also achieves lower generative perplexity at all inference budgets compared to MDM trained from scratch with variable-length padded sequences. On low-diversity conditional text generation on TinyGSM, it matches FlexMDM accuracy with half as many NFEs.",
+        "identifiers": [
+          "SemanticScholar:515f8bc20785d00a29dae7d22c36e1300e2d803c"
+        ],
+        "semantic_scholar_id": "515f8bc20785d00a29dae7d22c36e1300e2d803c",
+        "canonical_id": "arXiv:2610.34310",
+        "arxiv_id": "2610.34310",
+        "authors": [
+          "Durga Prasad Maram",
+          "Dhruvesh Patel",
+          "Tahira Naseem",
+          "Benjamin Rozonoyer",
+          "Gaurav Pandey",
+          "R. Astudillo",
+          "A. Mccallum"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 40,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:f3121dbf072e50149d99b1d357a61d66198a7d66c50194de20675bb4bf999cb2",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
