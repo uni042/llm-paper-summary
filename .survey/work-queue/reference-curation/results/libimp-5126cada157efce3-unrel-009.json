@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5126cada157efce3-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2311.04830",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2311.04830",
+    "identity_tokens": [
+      "arXiv:2311.04830"
+    ],
+    "reason": "部分観測環境での強化学習を生物学的に妥当なオンライン微分とTD学習で解く学習アルゴリズムの研究であり、リアルタイム性は学習更新の即時性を指す。推論サービングの遅延削減やモデル実行基盤とは無関係なため対象外である。",
+    "first_checked_at": "2026-12-04T04:52:43+00:00",
+    "last_checked_at": "2026-12-04T04:52:43+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Real-Time Recurrent Reinforcement Learning"
+  },
+  "processed_at": "2026-12-04T04:52:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5126cada157e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

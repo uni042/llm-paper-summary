@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-faf7aaab054c9fe5-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.36477",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.36477",
+    "identity_tokens": [
+      "arXiv:2610.36477"
+    ],
+    "reason": "オンポリシー蒸留において学生モデル自身のサンプル軌跡が教師とのミスマッチを生む問題を指摘し、教師誘導の混合提案分布でロールアウトを改善するMPOPDを提案する学習手法の研究である。推論時挙動との整合を動機とするが、貢献は事後学習の質の改善にあり、推論システムの効率化ではないためunrelatedとする。",
+    "first_checked_at": "2026-12-04T04:52:48+00:00",
+    "last_checked_at": "2026-12-04T04:52:48+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Proposing Better Rollouts for On-Policy Distillation"
+  },
+  "processed_at": "2026-12-04T04:52:48+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-faf7aaab054c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

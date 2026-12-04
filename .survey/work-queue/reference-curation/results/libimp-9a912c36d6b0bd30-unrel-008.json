@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9a912c36d6b0bd30-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2511.07148",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2511.07148",
+    "identity_tokens": [
+      "arXiv:2511.07148"
+    ],
+    "reason": "abstractを確認すると、伝統中国医学の国家試験等から構築した専門家レベルベンチマークTCM-Evalと学習コーパス、専用LLMの開発を報告する研究であり、内容は能力評価とドメイン特化学習である。推論システムへの技術的貢献はなく対象外とした。",
+    "first_checked_at": "2026-12-04T04:52:45+00:00",
+    "last_checked_at": "2026-12-04T04:52:45+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "TCM-Eval: An Expert-Level Dynamic and Extensible Benchmark for Traditional Chinese Medicine"
+  },
+  "processed_at": "2026-12-04T04:52:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9a912c36d6b0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

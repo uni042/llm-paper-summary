@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-faf7aaab054c9fe5-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/icc59461.2026.11587047",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/icc59461.2026.11587047",
+    "identity_tokens": [
+      "DOI:10.1109/icc59461.2026.11587047"
+    ],
+    "reason": "UAVを用いた低高度エッジIoTネットワークで、LLMをキャッシュ配置と通信資源配分の共同最適化器として使い、データ取得遅延の削減とキャッシュヒット率向上を狙う内容である。エッジキャッシュ自体は推論基盤と隣接するが、対象はコンテンツ配信の最適化であり、LLM推論・サービングそのものの高速化やメモリ削減への技術的貢献はabstractからは確認できないためborderlineとする。",
+    "first_checked_at": "2026-12-04T04:52:48+00:00",
+    "last_checked_at": "2026-12-04T04:52:48+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Joint Caching and Communication Resource Allocation Using Large Language Models in Low-Altitude Edge IoT Networks"
+  },
+  "processed_at": "2026-12-04T04:52:48+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-faf7aaab054c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

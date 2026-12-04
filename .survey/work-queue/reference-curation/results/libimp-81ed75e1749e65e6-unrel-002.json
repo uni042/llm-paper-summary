@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-81ed75e1749e65e6-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/cvpr52734.2025.00326",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/cvpr52734.2025.00326",
+    "identity_tokens": [
+      "DOI:10.1109/cvpr52734.2025.00326"
+    ],
+    "reason": "拡散Mambaによる長期的で密な行動予測（action anticipation）という動画予測応用をタイトル自体が明示しており、効率性はその応用モデルの性質に過ぎず、LLM推論・サービングの技術ではないためタイトル段階で対象外とする。",
+    "first_checked_at": "2026-12-04T04:52:44+00:00",
+    "last_checked_at": "2026-12-04T04:52:44+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "MANTA: Diffusion Mamba for Efficient and Effective Stochastic Long-Term Dense Action Anticipation"
+  },
+  "processed_at": "2026-12-04T04:52:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-81ed75e1749e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-faf7aaab054c9fe5-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.38366",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.38366",
+    "identity_tokens": [
+      "arXiv:2610.38366"
+    ],
+    "reason": "時間知識グラフ質問応答のために、時間的因果連鎖で誘導して簡潔で十分な因果知識だけを検索するTCC-RAGを提案する研究である。RAGの検索量削減は推論時の入力削減と関連し得るが、主たる貢献は時間推論の精度向上であり、LLM推論システムとしてのスループットや遅延の改善はabstractで具体化されていないためborderlineとする。",
+    "first_checked_at": "2026-12-04T04:52:48+00:00",
+    "last_checked_at": "2026-12-04T04:52:48+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "TCC-RAG: Temporal Causal Chain-Guided RAG for Temporal Knowledge Graph Question Answering"
+  },
+  "processed_at": "2026-12-04T04:52:48+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-faf7aaab054c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

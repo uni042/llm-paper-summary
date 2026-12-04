@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-faf7aaab054c9fe5-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.01467",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.01467",
+    "identity_tokens": [
+      "arXiv:2611.01467"
+    ],
+    "reason": "視覚言語モデルの回答をperception・reasoning・useの段階へ分解して失敗箇所を診断し、失敗した段階へテスト時計算を振り向けるプロトコルを提案する研究である。テスト時計算の配分は推論時計算量の使い方と関連するが、主たる貢献は診断手法であり、配分による計算効率の系統的な改善がabstractの中心ではないためborderlineとする。",
+    "first_checked_at": "2026-12-04T04:52:48+00:00",
+    "last_checked_at": "2026-12-04T04:52:48+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "See, Think, Use: Diagnosing Perception and Reasoning Failures in VLMs"
+  },
+  "processed_at": "2026-12-04T04:52:48+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-faf7aaab054c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

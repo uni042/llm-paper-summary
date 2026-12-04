@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5126cada157efce3-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2107.02859",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2107.02859",
+    "identity_tokens": [
+      "arXiv:2107.02859"
+    ],
+    "reason": "非局所ブロックの二次計算量を、多項式関数の特殊ケースとして再定式化し要素積で置換することで線形計算量へ落とす手法であり、注意機構に相当する演算の推論コスト削減に直結する発想を含む。ただし対象はCNNの画像処理ブロックであり、LLMの注意・KVキャッシュ等の推論システム文脈での検証はabstractにないためborderlineとする。",
+    "first_checked_at": "2026-12-04T04:52:43+00:00",
+    "last_checked_at": "2026-12-04T04:52:43+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Poly-NL: Linear Complexity Non-local Layers with Polynomials"
+  },
+  "processed_at": "2026-12-04T04:52:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5126cada157e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

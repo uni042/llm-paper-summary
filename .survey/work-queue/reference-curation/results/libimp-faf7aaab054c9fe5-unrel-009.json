@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-faf7aaab054c9fe5-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.41841",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.41841",
+    "identity_tokens": [
+      "arXiv:2610.41841"
+    ],
+    "reason": "オープンウェイトMLLMが昆虫の合成画像で体部位の大小比較に失敗する現象を、認識駆動のグラウンディング失敗として分析した能力評価研究である。生物画像分析への応用可能性を背景とするモデルの知覚能力の診断であり、推論効率や推論システムへの技術的貢献は含まれないためunrelatedとする。",
+    "first_checked_at": "2026-12-04T04:52:48+00:00",
+    "last_checked_at": "2026-12-04T04:52:48+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Open-Weight MLLMs Cannot Compare What They Cannot Name"
+  },
+  "processed_at": "2026-12-04T04:52:48+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-faf7aaab054c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

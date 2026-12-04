@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3b8c1e6dc5559d92-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/ainit65432.2025.11035032",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/ainit65432.2025.11035032",
+    "identity_tokens": [
+      "DOI:10.1109/ainit65432.2025.11035032"
+    ],
+    "reason": "タイトルがポリープセグメンテーションという内視鏡医用画像応用を明示しており、Mambaの利用も当該タスクの詳細強調が目的であるため、推論システム対象外としてタイトル段階で除外した。",
+    "first_checked_at": "2026-12-04T04:52:43+00:00",
+    "last_checked_at": "2026-12-04T04:52:43+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Improved Detail Enhancement Based on Mamba and Edge-Guided Polyp Segmentation Model"
+  },
+  "processed_at": "2026-12-04T04:52:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3b8c1e6dc555",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-756a57fd66bc9281-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/icceic67916.2025.11309198",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/icceic67916.2025.11309198",
+    "identity_tokens": [
+      "DOI:10.1109/icceic67916.2025.11309198"
+    ],
+    "reason": "要旨によれば本研究はマルチモーダルLLMの計算非効率と解釈可能性の不足に対し、推論・生成・検索のサブモジュール分離と強化学習による動的ルーティングからなるMCP三層フレームワークを提案し推論効率40%向上を主張するが、評価はGLUEやCOCO等の汎用ベンチマーク中心で機構の具体性が乏しく、LLMサービングへの直接の貢献は不明確である。",
+    "first_checked_at": "2026-12-04T04:52:44+00:00",
+    "last_checked_at": "2026-12-04T04:52:44+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "A Control-Theoretic MCP Framework for MLLMs’ Efficiency and Interpretability"
+  },
+  "processed_at": "2026-12-04T04:52:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-756a57fd66bc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

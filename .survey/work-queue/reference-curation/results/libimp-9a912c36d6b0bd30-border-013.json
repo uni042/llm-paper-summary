@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9a912c36d6b0bd30-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1007/s10586-025-05284-2",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1007/s10586-025-05284-2",
+    "identity_tokens": [
+      "DOI:10.1007/s10586-025-05284-2"
+    ],
+    "reason": "abstract（OpenAlex）を確認すると、軽量HPCアプリや小規模言語モデル向けにGPU分割を動的に再構成して断片化を抑え、スループットを最大14.7%改善・メイクスパンを39%削減するスケジューリング枠組みDyna-Pを提案している。GPU資源共有とスケジューリングは推論基盤と関係するが、対象ワークロードは軽量アプリ全般が中心でLLM推論専用の機構ではないためborderlineとした。",
+    "first_checked_at": "2026-12-04T04:52:45+00:00",
+    "last_checked_at": "2026-12-04T04:52:45+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Dyna-P: placement-aware dynamic partitioning for lightweight applications with modern GPUs"
+  },
+  "processed_at": "2026-12-04T04:52:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9a912c36d6b0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

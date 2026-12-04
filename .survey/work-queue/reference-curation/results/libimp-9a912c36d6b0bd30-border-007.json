@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9a912c36d6b0bd30-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2510.06502",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2510.06502",
+    "identity_tokens": [
+      "arXiv:2510.06502"
+    ],
+    "reason": "abstractを確認すると、蒸留において生徒モデルを教師のパラメータ空間（埋め込み）に一致させるGUIDEを提案し、教師・生徒間の品質ギャップを25〜26%縮小したとしている。サービングコストを増やさず品質を上げる文脈はあるが、主眼は学習時の蒸留手法とモデル品質であり、より小さいモデルによる推論効率化の機構や測定はabstractに示されていないためborderlineとした。",
+    "first_checked_at": "2026-12-04T04:52:45+00:00",
+    "last_checked_at": "2026-12-04T04:52:45+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "GUIDE: Guided Initialization and Distillation of Embeddings"
+  },
+  "processed_at": "2026-12-04T04:52:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9a912c36d6b0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

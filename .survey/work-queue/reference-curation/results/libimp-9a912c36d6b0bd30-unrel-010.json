@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9a912c36d6b0bd30-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2511.23262",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2511.23262",
+    "identity_tokens": [
+      "arXiv:2511.23262"
+    ],
+    "reason": "abstractを確認すると、VLMがテスト時にメタ認知的な記憶更新で新規タスクへ適応する枠組みMCTRを提案しており、目的はテスト時適応の能力向上である。テスト時計算の利用ではあるが推論効率化ではなく適応性能が主題であり、効率機構の具体性もないため対象外とした。",
+    "first_checked_at": "2026-12-04T04:52:45+00:00",
+    "last_checked_at": "2026-12-04T04:52:45+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Adapting Like Humans: A Metacognitive Agent with Test-time Reasoning"
+  },
+  "processed_at": "2026-12-04T04:52:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9a912c36d6b0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

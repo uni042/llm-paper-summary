@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9b8d4053ad699326-border-020",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2505.19928",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2505.19928",
+    "identity_tokens": [
+      "arXiv:2505.19928"
+    ],
+    "reason": "エッジデバイスでの動画行動認識向けに、線形計算量の注意機構を持つ畳み込みモデルCA3Dと、学習・推論の効率を高める新しい量子化機構を提案している。推論向け量子化という対象範囲の要素は含むものの、貢献は特定タスク（行動認識）モデルの中での工夫であり、汎用のLLM推論技術としての位置づけは弱い。",
+    "first_checked_at": "2026-12-04T04:52:45+00:00",
+    "last_checked_at": "2026-12-04T04:52:45+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "CA3D: Convolutional-Attentional 3D Nets for Efficient Video Activity Recognition on the Edge"
+  },
+  "processed_at": "2026-12-04T04:52:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9b8d4053ad69",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

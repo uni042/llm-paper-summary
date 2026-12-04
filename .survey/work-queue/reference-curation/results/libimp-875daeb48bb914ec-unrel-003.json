@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-875daeb48bb914ec-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2505.05397",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2505.05397",
+    "identity_tokens": [
+      "arXiv:2505.05397"
+    ],
+    "reason": "要旨によれば本研究は路側設置センサの点群による3D物体検出のために、Mamba（状態空間モデル）を柱状表現へ導入し局所・大域文脈を捉えるPillarMambaを提案するもので、V2X路側知覚という自動運転応用の検出精度が目的であり、LLM推論システムへの貢献はない。",
+    "first_checked_at": "2026-12-04T04:52:45+00:00",
+    "last_checked_at": "2026-12-04T04:52:45+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "PillarMamba: Learning Local-Global Context for Roadside Point Cloud via Hybrid State Space Model"
+  },
+  "processed_at": "2026-12-04T04:52:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-875daeb48bb9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

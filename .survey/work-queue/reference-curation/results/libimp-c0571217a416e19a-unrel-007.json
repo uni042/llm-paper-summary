@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c0571217a416e19a-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2408.08055",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2408.08055",
+    "identity_tokens": [
+      "arXiv:2408.08055"
+    ],
+    "reason": "不規則時系列向けNeural ODEの安定化を積分時間ホライズンのスケーリングと負帰還で実現するモデリング研究であり、対象は時系列モデルの表現力と頑健性である。推論サービングや実行効率の機構とは無関係なため対象外である。",
+    "first_checked_at": "2026-12-04T04:52:46+00:00",
+    "last_checked_at": "2026-12-04T04:52:46+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "DeNOTS: Stable Deep Neural ODEs for Time Series"
+  },
+  "processed_at": "2026-12-04T04:52:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c0571217a416",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

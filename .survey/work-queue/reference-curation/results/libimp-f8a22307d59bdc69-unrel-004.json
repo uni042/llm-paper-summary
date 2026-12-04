@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f8a22307d59bdc69-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2511.12449",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2511.12449",
+    "identity_tokens": [
+      "arXiv:2511.12449"
+    ],
+    "reason": "EC商品理解のために、モダリティ駆動MoEと二段階アライメント、画像テキスト共拡張を組み合わせたマルチモーダル表現学習MOON2.0とそのベンチマークを提案する研究である。MoEを含むがそれは表現学習の学習手法としての利用であり、MoE推論の効率化や推論システムへの貢献ではないためunrelatedとする。",
+    "first_checked_at": "2026-12-04T04:52:47+00:00",
+    "last_checked_at": "2026-12-04T04:52:47+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "MOON2.0: Dynamic Modality-balanced Multimodal Representation Learning for E-commerce Product Understanding"
+  },
+  "processed_at": "2026-12-04T04:52:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f8a22307d59b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

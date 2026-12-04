@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-875daeb48bb914ec-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2503.14813",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2503.14813",
+    "identity_tokens": [
+      "arXiv:2503.14813"
+    ],
+    "reason": "要旨によれば本研究はSNSレコメンダにおけるCTR予測モデルの過学習対策として、教師信号の帯域を広げることが暗黙のLipschitz正則化として働くことを理論・実験で示す学習手法であり、対象は推薦モデルの学習安定性であって、LLM推論の実行・デコード・サービング効率への貢献はない。",
+    "first_checked_at": "2026-12-04T04:52:45+00:00",
+    "last_checked_at": "2026-12-04T04:52:45+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Scaled Supervision is an Implicit Lipschitz Regularizer"
+  },
+  "processed_at": "2026-12-04T04:52:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-875daeb48bb9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

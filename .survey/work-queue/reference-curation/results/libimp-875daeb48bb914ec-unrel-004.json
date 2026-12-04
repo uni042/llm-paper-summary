@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-875daeb48bb914ec-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2506.07878",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2506.07878",
+    "identity_tokens": [
+      "arXiv:2506.07878"
+    ],
+    "reason": "要旨によれば本研究はイベントカメラのオプティカルフロー推定のために時空間状態空間モジュールSTSSMを構築し、TMA比4.5倍の推論高速化などを示すが、対象はイベントベース視覚処理という特定応用のネットワーク設計であり、LLMの推論・サービング技術への直接の貢献は確認できない。",
+    "first_checked_at": "2026-12-04T04:52:45+00:00",
+    "last_checked_at": "2026-12-04T04:52:45+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Spatio-Temporal State Space Model for Efficient Event-Based Optical Flow"
+  },
+  "processed_at": "2026-12-04T04:52:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-875daeb48bb9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

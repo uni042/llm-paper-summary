@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-faf7aaab054c9fe5-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.10337",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.10337",
+    "identity_tokens": [
+      "arXiv:2611.10337"
+    ],
+    "reason": "ストリーミング動画理解のために、各時刻をタイムスタンプ付き構造化キャプションとしてTime Dictionaryに蓄え、クエリの時間的意図に応じて過去想起・現在読解・将来待機を選ぶTimeTravelerを提案する研究である。明示的な証拠メモリは推論時の文脈管理と関連するが、主目的は動画QAの精度であり、推論コストや遅延の削減効果はabstractで中心的に示されていないためborderlineとする。",
+    "first_checked_at": "2026-12-04T04:52:48+00:00",
+    "last_checked_at": "2026-12-04T04:52:48+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "TimeTraveler: Temporal Strategy Planning with Time Dictionary for Streaming Video Understanding"
+  },
+  "processed_at": "2026-12-04T04:52:48+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-faf7aaab054c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

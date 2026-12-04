@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5126cada157efce3-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2509.21963",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2509.21963",
+    "identity_tokens": [
+      "arXiv:2509.21963"
+    ],
+    "reason": "小さいスケッチを再利用してランク適応的なCUR低ランク近似を反復構築する数値線形代数のアルゴリズムであり、適用先は機械学習や不確実性定量化一般とされる。モデルの圧縮や推論高速化への適用がabstractで具体化されておらず、推論システムへの直接の貢献は確認できないため対象外である。",
+    "first_checked_at": "2026-12-04T04:52:44+00:00",
+    "last_checked_at": "2026-12-04T04:52:44+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "IterativeCUR: Large Rank-Adaptive Approximation From a Small Recycled Sketch"
+  },
+  "processed_at": "2026-12-04T04:52:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5126cada157e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5126cada157efce3-border-017",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2507.14897",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2507.14897",
+    "identity_tokens": [
+      "arXiv:2507.14897"
+    ],
+    "reason": "エージェント強化学習のロールアウトを律速するサンドボックスやモデルサービス等の異種資源を、型付き資源として単一エンジンでスケジューリングし再利用と非同期背圧を扱う基盤である。推論サービスを含む資源管理の仕組みはサービングにも通じるが、最終目的はagentic RLの学習スケーリングであり推論効率化そのものではないためborderlineとする。",
+    "first_checked_at": "2026-12-04T04:52:43+00:00",
+    "last_checked_at": "2026-12-04T04:52:43+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "AgentFly: Scaling Agentic Reinforcement Learning with Unified Resource System"
+  },
+  "processed_at": "2026-12-04T04:52:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5126cada157e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

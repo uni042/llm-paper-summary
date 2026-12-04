@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9a912c36d6b0bd30-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2512.18605",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2512.18605",
+    "identity_tokens": [
+      "arXiv:2512.18605"
+    ],
+    "reason": "abstractを確認すると、信頼度が閾値を下回った推論軌跡を早期停止で捨てる代わりに、反省プロンプトで誤りを分析して生成を続けるreflective confidenceを提案し、同等の計算コストで早期停止ベースラインを上回る精度を示している。デコード過程の制御として推論時計算の使い方に関わるが、主眼は推論の正確性修正であり効率改善の主張は副次的なためborderlineとした。",
+    "first_checked_at": "2026-12-04T04:52:45+00:00",
+    "last_checked_at": "2026-12-04T04:52:45+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Reflective Confidence: Correcting Reasoning Flaws via Online Self-Correction"
+  },
+  "processed_at": "2026-12-04T04:52:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9a912c36d6b0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

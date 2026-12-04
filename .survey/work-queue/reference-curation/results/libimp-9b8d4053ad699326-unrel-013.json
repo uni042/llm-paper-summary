@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9b8d4053ad699326-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2402.05624",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2402.05624",
+    "identity_tokens": [
+      "arXiv:2402.05624"
+    ],
+    "reason": "テキスト中のヘイト・虐待・冒涜表現（HAP）を検出するモデル群の構築と、LLMの出力を穏当にするための使い方を述べる研究である。タイトルにEfficientとあるがabstractの主題はコンテンツモデレーションの検出器そのものであり、推論の高速化や省リソース化といった推論システムへの技術的貢献は示されていない。",
+    "first_checked_at": "2026-12-04T04:52:46+00:00",
+    "last_checked_at": "2026-12-04T04:52:46+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Efficient Models for the Detection of Hate, Abuse and Profanity"
+  },
+  "processed_at": "2026-12-04T04:52:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9b8d4053ad69",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

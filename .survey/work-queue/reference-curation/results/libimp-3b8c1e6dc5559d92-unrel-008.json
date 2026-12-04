@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3b8c1e6dc5559d92-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/cisp-bmei68103.2025.11259280",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/cisp-bmei68103.2025.11259280",
+    "identity_tokens": [
+      "DOI:10.1109/cisp-bmei68103.2025.11259280"
+    ],
+    "reason": "タイトルが超音波画像のノイズ除去という医用画像処理応用を明示しており、空間・周波数協調学習も画質改善が目的で推論効率化の対象範囲外であるためタイトル段階で除外した。",
+    "first_checked_at": "2026-12-04T04:52:43+00:00",
+    "last_checked_at": "2026-12-04T04:52:43+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Ultrasound Image Denoising via Spatial-Frequency Collaborative Learning"
+  },
+  "processed_at": "2026-12-04T04:52:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3b8c1e6dc555",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

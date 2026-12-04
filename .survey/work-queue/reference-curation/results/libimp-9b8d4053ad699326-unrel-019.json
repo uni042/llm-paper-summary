@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9b8d4053ad699326-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2504.21063",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2504.21063",
+    "identity_tokens": [
+      "arXiv:2504.21063"
+    ],
+    "reason": "連合ドメイン汎化において、画像レベルの粗い専門家割当てとルータの通信コストの問題に対し、トークン単位のプロンプト混合とパラメータフリーなルーティングを行うTRIPの提案である。MoE的な構造は用いるが目的は分散学習における汎化性能の向上であり、推論サービングの効率化ではない。",
+    "first_checked_at": "2026-12-04T04:52:46+00:00",
+    "last_checked_at": "2026-12-04T04:52:46+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Token-Level Prompt Mixture With Parameter-Free Routing for Federated Domain Generalization"
+  },
+  "processed_at": "2026-12-04T04:52:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9b8d4053ad69",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

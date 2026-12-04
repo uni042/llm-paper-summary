@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9b8d4053ad699326-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2307.14354",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2307.14354",
+    "identity_tokens": [
+      "arXiv:2307.14354"
+    ],
+    "reason": "点群処理の近傍演算のスケーラビリティ問題に対し、学習可能なgridificationで点群を規則格子へ変換してからConv3D等を適用する手法の提案である。メモリ・時間の改善は3D点群ネットワークという特定ドメインの処理効率化であり、LLM推論システムへの貢献はabstractに確認できない。",
+    "first_checked_at": "2026-12-04T04:52:46+00:00",
+    "last_checked_at": "2026-12-04T04:52:46+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Learned Gridification for Efficient Point Cloud Processing"
+  },
+  "processed_at": "2026-12-04T04:52:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9b8d4053ad69",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

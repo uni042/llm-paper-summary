@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f8a22307d59bdc69-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2509.25020",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2509.25020",
+    "identity_tokens": [
+      "arXiv:2509.25020"
+    ],
+    "reason": "トークンごとの離散サンプリングを介さず連続的な思考表現のまま多段推論を行うMarCosを提案し、数学タスクで10倍超の高速化の可能性を示した研究である。推論の高速化を狙う点は対象範囲と重なるが、abstract自身が予備的結果と位置づける新規モデル構造の提案であり、既存LLM推論システムへの適用可能な機構として確立しているか不明瞭なためborderlineとする。",
+    "first_checked_at": "2026-12-04T04:52:47+00:00",
+    "last_checked_at": "2026-12-04T04:52:47+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "MARCOS: Deep Thinking by Markov Chain of Continuous Thoughts"
+  },
+  "processed_at": "2026-12-04T04:52:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f8a22307d59b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

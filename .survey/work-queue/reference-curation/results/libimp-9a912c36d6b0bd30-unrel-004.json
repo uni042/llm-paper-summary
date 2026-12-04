@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9a912c36d6b0bd30-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2509.11601",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2509.11601",
+    "identity_tokens": [
+      "arXiv:2509.11601"
+    ],
+    "reason": "abstractでは、ネットワーク状態分類のために周期解析・変数間相関・時間特徴の3専門家をゲーティングで融合するMoEアーキテクチャDAPNetを提案しているが、目的はトラフィック分類の精度であり、MoE推論の効率化やLLMサービングへの貢献はabstractに確認できないため、異分野応用として対象外とした。",
+    "first_checked_at": "2026-12-04T04:52:45+00:00",
+    "last_checked_at": "2026-12-04T04:52:45+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Dynamic Adaptive Parsing of Temporal and Cross-Variable Patterns for Network State Classification"
+  },
+  "processed_at": "2026-12-04T04:52:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9a912c36d6b0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

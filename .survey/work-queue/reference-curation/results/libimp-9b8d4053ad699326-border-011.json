@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9b8d4053ad699326-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2206.00244",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2206.00244",
+    "identity_tokens": [
+      "arXiv:2206.00244"
+    ],
+    "reason": "自己注意の二次計算量を緩和する各種efficient attentionを、注意演算だけを差し替えて同一条件でImageNet分類により公平比較した計測研究である。注意機構の効率に関する実測比較は推論効率化と関連が強いものの、新規な注意・カーネル手法の提案ではなく、学習を伴う画像分類タスク上での評価にとどまる。",
+    "first_checked_at": "2026-12-04T04:52:45+00:00",
+    "last_checked_at": "2026-12-04T04:52:45+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Fair Comparison between Efficient Attentions"
+  },
+  "processed_at": "2026-12-04T04:52:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9b8d4053ad69",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

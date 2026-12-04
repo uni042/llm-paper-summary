@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0fe442d54394d5cf-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2507.05609",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2507.05609",
+    "identity_tokens": [
+      "arXiv:2507.05609"
+    ],
+    "reason": "スマートグラス上でWhisperを動かす際の側方発話（side talk）干渉に対し、Tri-Mambaによるマルチマイク融合とフレーム単位の抑制層でWERを下げる音声認識の研究である。対象は特定デバイス上の音響処理タスクの精度であり、LLM推論システムへの技術的貢献はabstractに確認できない。",
+    "first_checked_at": "2026-12-04T04:52:42+00:00",
+    "last_checked_at": "2026-12-04T04:52:42+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "MMW: Side Talk Rejection Multi-Microphone Whisper On Smart Glasses"
+  },
+  "processed_at": "2026-12-04T04:52:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0fe442d54394",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

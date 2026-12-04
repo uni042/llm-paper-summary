@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-faf7aaab054c9fe5-border-017",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2504.10222",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2504.10222",
+    "identity_tokens": [
+      "arXiv:2504.10222"
+    ],
+    "reason": "プロセス報酬モデルで誘導するビーム探索において、文脈の蓄積に応じてビーム幅を広くから狭くへ動的に調整するPRM-BASを提案し、多モーダル推論の性能と効率のバランスを狙った研究である。推論時の探索幅制御はデコード計算量と関わるが、abstractの主たる成果は推論精度の向上であり、計算量削減の定量的な貢献は限定的なためborderlineとする。",
+    "first_checked_at": "2026-12-04T04:52:48+00:00",
+    "last_checked_at": "2026-12-04T04:52:48+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "PRM-BAS: Enhancing Multimodal Reasoning through PRM-guided Beam Annealing Search"
+  },
+  "processed_at": "2026-12-04T04:52:48+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-faf7aaab054c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

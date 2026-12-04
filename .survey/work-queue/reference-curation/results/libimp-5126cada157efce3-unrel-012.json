@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5126cada157efce3-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2412.18217",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2412.18217",
+    "identity_tokens": [
+      "arXiv:2412.18217"
+    ],
+    "reason": "雑音・残響下の音声分離向けにMambaとU-Netを組み合わせた軽量モデルで、低計算コストをうたうものの主題は音声分離の精度と再現コストの削減という応用モデル設計である。推論システム一般に転用できる機構の提示はabstractからは読み取れず、特定応用のモデル効率化にとどまるため対象外寄りと判断した。",
+    "first_checked_at": "2026-12-04T04:52:43+00:00",
+    "last_checked_at": "2026-12-04T04:52:43+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "U-Mamba-Net: A highly efficient Mamba-based U-net style network for noisy and reverberant speech separation"
+  },
+  "processed_at": "2026-12-04T04:52:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5126cada157e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

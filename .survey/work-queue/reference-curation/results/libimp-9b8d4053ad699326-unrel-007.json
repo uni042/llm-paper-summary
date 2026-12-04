@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9b8d4053ad699326-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.48550/arxiv.2509.07829",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.48550/arxiv.2509.07829",
+    "identity_tokens": [
+      "DOI:10.48550/arxiv.2509.07829",
+      "arXiv:2509.07829"
+    ],
+    "reason": "低リソース言語（ルーマニア語）への文学翻訳で、12Bのオープンモデルをファインチューニングし大規模商用モデルに迫る品質を低コストで得たと評価する研究である。アダプタ圧縮による効率的デプロイへの言及はあるものの、中心は翻訳タスクの能力評価とデータ生成パイプラインであり、推論システムへの新規な技術的貢献は確認できない。",
+    "first_checked_at": "2026-12-04T04:52:46+00:00",
+    "last_checked_at": "2026-12-04T04:52:46+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Small Open Models Achieve Near Parity with Large Models in Low Resource Literary Translation at a Fraction of the Cost"
+  },
+  "processed_at": "2026-12-04T04:52:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9b8d4053ad69",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
