@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "CurveK: Throughput-Curve Estimation for Batched Speculative Decoding",
+      "source_url": "https://arxiv.org/abs/2612.05252",
+      "year": 2026,
+      "published": "2026-12-03",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Speculative decoding accelerates large language model inference by drafting multiple tokens and verifying them simultaneously, but its efficiency critically depends on selecting an appropriate draft length $k$. This choice is particularly challenging in batched serving environments, where diverse requests share a common draft length but exhibit different acceptance patterns. Existing methods dynamically adjust $k$ using arm-level rewards, draft-side statistics, or acceptance estimates. However, we theoretically show that these signals remain coarse: they do not directly represent how acceptance changes across draft positions in the current batch. This position-specific view defines a throughput curve over candidate draft lengths, whose maximum gives the draft length selected by our objective. Motivated by this insight, we formulate dynamic draft-length selection as estimating the batch throughput curve and choosing its peak. We propose CurveK, a lightweight and easy-to-implement method that estimates this curve from accepted-token depths already returned by the verifier. Importantly, CurveK requires neither additional training nor changes to the verification process. Experiments with 8B and 70B models in vLLM show throughput improvements over baselines across diverse workloads, including mixed-workload settings. Ablation studies validate the design of CurveK, and further analysis shows that its curve estimates consistently select high-throughput draft lengths.",
+      "identifiers": [
+        "SemanticScholar:ea90a930924ac050be0c6e36e8c31ad87256776a"
+      ],
+      "semantic_scholar_id": "ea90a930924ac050be0c6e36e8c31ad87256776a",
+      "canonical_id": "arXiv:2612.05252",
+      "arxiv_id": "2612.05252",
+      "authors": [
+        "Guang-Hui Wang",
+        "Ting Ma",
+        "Zhi-Yong Yang",
+        "Zi-Tai Wang",
+        "Mei-Zhen Liu",
+        "Jin-Feng Li",
+        "Long-Tao Huang",
+        "Hui Xue",
+        "Hai-Wen Hong",
+        "Qian-Qian Xu",
+        "Qing-Ming Huang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "CurveKはバッチ化投機的デコードで検証器が返す受理トークン深度からバッチスループット曲線をオンライン推定し最適ドラフト長kを動的決定する軽量制御手法。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "Layer-first Prefix KV Cache Loading for Low-latency Inference on Huawei CloudMatrix",
+      "source_url": "https://arxiv.org/abs/2612.05370",
+      "year": 2026,
+      "published": "2026-12-03",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "KV cache management is critical for efficient LLM serving, enabling computational reduction and request-level reuse in autoregressive decoding. However, as context lengths and model sizes increase, host-to-device KV cache transfer has emerged as a latency-critical bottleneck. Conventional systems adopt token-first layout optimized for bulk RDMA transfers in scale-out networks, requiring all layers to arrive before inference can begin, substantially increasing time-to-first-token (TTFT). We address this limitation by exploiting the high-bandwidth UnifiedBus (UB) interconnects available in scale-up architectures like Huawei CloudMatrix384. We propose two key methods: redesigning KV cache into a layer-first layout to enable independent fetching of each layer, and replacing bulk SDMA transfers with fine-grained AIV load/store operations, which provide significantly lower latency for small transfers. This design enables efficient prefetching of early-layer KV data while overlapping subsequent layer transfers with computation. Evaluated on an 8-NPU CloudMatrix instance serving Qwen3-32B with a 6,912-token prefix, our approach reduces P50 warm-start TTFT by 11.4\\% compared to conventional bulk SDMA, demonstrating the effectiveness of co-designing cache layouts and transfer mechanisms for scale-up LLM serving architectures.",
+      "identifiers": [
+        "SemanticScholar:8864f24a1adbeaff414ae04fc4ea5b02ee2f5d0a"
+      ],
+      "semantic_scholar_id": "8864f24a1adbeaff414ae04fc4ea5b02ee2f5d0a",
+      "canonical_id": "arXiv:2612.05370",
+      "arxiv_id": "2612.05370",
+      "authors": [
+        "Ruo-Zhuo Gan",
+        "Yue-Dong Xu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "CloudMatrix384のUnifiedBus上でKVキャッシュをtoken-firstからlayer-first配置へ改め、細粒度AIVロードで先読みと計算を重畳しTTFTを11.4%削減するシステム研究。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-3acb75aaf15a",
+    "round": "libimp-3acb75aaf15a149b-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 7,
+    "round_submission_count": 2,
+    "round_submission_index": 2,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-3acb75aaf15a149b-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-3acb75aaf15a149b-pre01.json",
+    "receipt": "sha256:94f7c0026cc38181b2f2a3293c00a21aae6f1b32442479ad98bbce8fe734647d"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-3acb75aaf15a",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
