@@ -1,0 +1,257 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-e995e624698a50c8-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-e995e624698a",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2511.22973",
+    "arXiv:2512.23379"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 2,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "9e35bc95f429e0162e423a6a0bfb9b7872fe26ea",
+  "raw_search_result_count": 2,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 2,
+  "provider_progress": {
+    "requested_count": 2,
+    "status_counts": {
+      "allowed": 2,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-04T04:09:41.538925+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2511.22973",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2512.23379",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "SoulX-FlashTalk: Real-Time Infinite Streaming of Audio-Driven Avatars via Self-Correcting Bidirectional Distillation",
+      "source_url": "https://arxiv.org/abs/2512.23379",
+      "year": 2025,
+      "published": "2025-12-29",
+      "venue": "arXiv.org",
+      "citation_count": 15,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Deploying massive diffusion models for real-time, infinite-duration, audio-driven avatar generation presents a significant engineering challenge, primarily due to the conflict between computational load and strict latency constraints. Existing approaches often compromise visual fidelity by enforcing strictly unidirectional attention mechanisms or reducing model capacity. To address this problem, we introduce \\textbf{SoulX-FlashTalk}, a 14B-parameter framework optimized for high-fidelity real-time streaming. Diverging from conventional unidirectional paradigms, we use a \\textbf{Self-correcting Bidirectional Distillation} strategy that retains bidirectional attention within video chunks. This design preserves critical spatiotemporal correlations, significantly enhancing motion coherence and visual detail. To ensure stability during infinite generation, we incorporate a \\textbf{Multi-step Retrospective Self-Correction Mechanism}, enabling the model to autonomously recover from accumulated errors and preventing collapse. Furthermore, we engineered a full-stack inference acceleration suite incorporating hybrid sequence parallelism, Parallel VAE, and kernel-level optimizations. Extensive evaluations confirm that SoulX-FlashTalk is the first 14B-scale system to achieve a \\textbf{sub-second start-up latency (0.87s)} while reaching a real-time throughput of \\textbf{32 FPS}, setting a new standard for high-fidelity interactive digital human synthesis.",
+      "identifiers": [
+        "SemanticScholar:732e679df92010d8cdeaaab9a23dd94e6390caeb"
+      ],
+      "semantic_scholar_id": "732e679df92010d8cdeaaab9a23dd94e6390caeb",
+      "canonical_id": "arXiv:2512.23379",
+      "arxiv_id": "2512.23379",
+      "doi": "10.48550/arXiv.2512.23379",
+      "authors": [
+        "Le Shen",
+        "Qian Qiao",
+        "Tan Yu",
+        "Ke Zhou",
+        "Tian-Hang Yu",
+        "Yu Zhan",
+        "Zhenjie Wang",
+        "Ming Tao",
+        "Shun-Shun Yin",
+        "Siyuan Liu"
+      ],
+      "priority": 15,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 15,
+        "citation_count": 15,
+        "total": 15,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 340,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "BIFE: Better Interaction, Fewer Errors for Minute-Long Video Generation",
+      "source_url": "https://arxiv.org/abs/2511.22973",
+      "year": 2025,
+      "published": "2025-11-28",
+      "venue": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+      "citation_count": 8,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Long video generation is a critical step toward building realistic world models, requiring both high visual fidelity and long-range interaction consistency. Recent autoregressive diffusion models enable long-horizon generation via KV cache reuse, yet suffer from two fundamental challenges: failure to preserve long-range interactions caused by sliding-window KV cache and error accumulation that progressively degrades generation quality over time. To address these issues, we propose BIFE, a framework that introduces a semantic sparse KV cache for retrieval-based long-range conditioning and a Block Forcing training strategy to enforce cross-block consistency. Together, these designs preserve historical interactions while mitigating drift, enabling stable and coherent minute-long video generation. We also introduce InterVBench, a minute-long video benchmark with fine-grained block-level annotations and Video Drift Error metrics. Extensive experiments on InterVBench and VBench-Long demonstrate that BIFE achieves state-of-the-art performance, including a 22.2% improvement on VDE-Subject and a 19.4% improvement on VDE-Clarity over baselines.",
+      "identifiers": [
+        "SemanticScholar:b435436a7c87fe4ea735195d9e4795007807ed33"
+      ],
+      "semantic_scholar_id": "b435436a7c87fe4ea735195d9e4795007807ed33",
+      "canonical_id": "arXiv:2511.22973",
+      "arxiv_id": "2511.22973",
+      "doi": "10.1145/3829339.3847836",
+      "authors": [
+        "Ze-Yu Zhang",
+        "Jin-Yuan Mao",
+        "Shu-Ning Chang",
+        "Yuan-Yu He",
+        "Yi-Zeng Han",
+        "Jia-Sheng Tang",
+        "Fan Wang",
+        "Bo-Han Zhuang"
+      ],
+      "priority": 8,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 8,
+        "citation_count": 8,
+        "total": 8,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 371,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2512.23379",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2512.23379",
+        "id:SemanticScholar:732e679df92010d8cdeaaab9a23dd94e6390caeb",
+        "id:arXiv:2512.23379",
+        "title:soulxflashtalk realtime infinite streaming of audiodriven avatars via selfcorrecting bidirectional distillation",
+        "url:https://arxiv.org/abs/2512.23379"
+      ],
+      "record": {
+        "title": "SoulX-FlashTalk: Real-Time Infinite Streaming of Audio-Driven Avatars via Self-Correcting Bidirectional Distillation",
+        "source_url": "https://arxiv.org/abs/2512.23379",
+        "year": 2025,
+        "published": "2025-12-29",
+        "venue": "arXiv.org",
+        "citation_count": 15,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Deploying massive diffusion models for real-time, infinite-duration, audio-driven avatar generation presents a significant engineering challenge, primarily due to the conflict between computational load and strict latency constraints. Existing approaches often compromise visual fidelity by enforcing strictly unidirectional attention mechanisms or reducing model capacity. To address this problem, we introduce \\textbf{SoulX-FlashTalk}, a 14B-parameter framework optimized for high-fidelity real-time streaming. Diverging from conventional unidirectional paradigms, we use a \\textbf{Self-correcting Bidirectional Distillation} strategy that retains bidirectional attention within video chunks. This design preserves critical spatiotemporal correlations, significantly enhancing motion coherence and visual detail. To ensure stability during infinite generation, we incorporate a \\textbf{Multi-step Retrospective Self-Correction Mechanism}, enabling the model to autonomously recover from accumulated errors and preventing collapse. Furthermore, we engineered a full-stack inference acceleration suite incorporating hybrid sequence parallelism, Parallel VAE, and kernel-level optimizations. Extensive evaluations confirm that SoulX-FlashTalk is the first 14B-scale system to achieve a \\textbf{sub-second start-up latency (0.87s)} while reaching a real-time throughput of \\textbf{32 FPS}, setting a new standard for high-fidelity interactive digital human synthesis.",
+        "identifiers": [
+          "SemanticScholar:732e679df92010d8cdeaaab9a23dd94e6390caeb"
+        ],
+        "semantic_scholar_id": "732e679df92010d8cdeaaab9a23dd94e6390caeb",
+        "canonical_id": "arXiv:2512.23379",
+        "arxiv_id": "2512.23379",
+        "doi": "10.48550/arXiv.2512.23379",
+        "authors": [
+          "Le Shen",
+          "Qian Qiao",
+          "Tan Yu",
+          "Ke Zhou",
+          "Tian-Hang Yu",
+          "Yu Zhan",
+          "Zhenjie Wang",
+          "Ming Tao",
+          "Shun-Shun Yin",
+          "Siyuan Liu"
+        ],
+        "priority": 15,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 15,
+          "citation_count": 15,
+          "total": 15,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 340,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2511.22973",
+      "identity_tokens": [
+        "id:DOI:10.1145/3829339.3847836",
+        "id:SemanticScholar:b435436a7c87fe4ea735195d9e4795007807ed33",
+        "id:arXiv:2511.22973",
+        "title:bife better interaction fewer errors for minutelong video generation",
+        "url:https://arxiv.org/abs/2511.22973"
+      ],
+      "record": {
+        "title": "BIFE: Better Interaction, Fewer Errors for Minute-Long Video Generation",
+        "source_url": "https://arxiv.org/abs/2511.22973",
+        "year": 2025,
+        "published": "2025-11-28",
+        "venue": "Proceedings of the SIGGRAPH Asia 2026 Art Gallery",
+        "citation_count": 8,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Long video generation is a critical step toward building realistic world models, requiring both high visual fidelity and long-range interaction consistency. Recent autoregressive diffusion models enable long-horizon generation via KV cache reuse, yet suffer from two fundamental challenges: failure to preserve long-range interactions caused by sliding-window KV cache and error accumulation that progressively degrades generation quality over time. To address these issues, we propose BIFE, a framework that introduces a semantic sparse KV cache for retrieval-based long-range conditioning and a Block Forcing training strategy to enforce cross-block consistency. Together, these designs preserve historical interactions while mitigating drift, enabling stable and coherent minute-long video generation. We also introduce InterVBench, a minute-long video benchmark with fine-grained block-level annotations and Video Drift Error metrics. Extensive experiments on InterVBench and VBench-Long demonstrate that BIFE achieves state-of-the-art performance, including a 22.2% improvement on VDE-Subject and a 19.4% improvement on VDE-Clarity over baselines.",
+        "identifiers": [
+          "SemanticScholar:b435436a7c87fe4ea735195d9e4795007807ed33"
+        ],
+        "semantic_scholar_id": "b435436a7c87fe4ea735195d9e4795007807ed33",
+        "canonical_id": "arXiv:2511.22973",
+        "arxiv_id": "2511.22973",
+        "doi": "10.1145/3829339.3847836",
+        "authors": [
+          "Ze-Yu Zhang",
+          "Jin-Yuan Mao",
+          "Shu-Ning Chang",
+          "Yuan-Yu He",
+          "Yi-Zeng Han",
+          "Jia-Sheng Tang",
+          "Fan Wang",
+          "Bo-Han Zhuang"
+        ],
+        "priority": 8,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 8,
+          "citation_count": 8,
+          "total": 8,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 371,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:96c469b7d437df69323b2bc09e9266fac64e250541f2a3321197b4011b8814c4",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

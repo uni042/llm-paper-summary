@@ -1,0 +1,151 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-e98e64b619074c54-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-e98e64b61907",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2507.20454"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 1,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "9e35bc95f429e0162e423a6a0bfb9b7872fe26ea",
+  "raw_search_result_count": 1,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 1,
+  "provider_progress": {
+    "requested_count": 1,
+    "status_counts": {
+      "allowed": 1,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-04T04:09:39.289546+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2507.20454",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Frequency-Aware Autoregressive Modeling for Efficient High-Resolution Image Synthesis",
+      "source_url": "https://arxiv.org/abs/2507.20454",
+      "year": 2025,
+      "published": "2025-07-28",
+      "venue": "IEEE International Conference on Computer Vision",
+      "citation_count": 17,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Visual autoregressive modeling, based on the next-scale prediction paradigm, exhibits notable advantages in image quality and model scalability over traditional autoregressive and diffusion models. It generates images by progressively refining resolution across multiple stages. However, the computational overhead in high-resolution stages remains a critical challenge due to the substantial number of tokens involved. In this paper, we introduce SparseVAR, a plug-and-play acceleration framework for next-scale prediction that dynamically excludes low-frequency tokens during inference without requiring additional training. Our approach is motivated by the observation that tokens in low-frequency regions have a negligible impact on image quality in high-resolution stages and exhibit strong similarity with neighboring tokens. Additionally, we observe that different blocks in the next-scale prediction model focus on distinct regions, with some concentrating on high-frequency areas. SparseVAR leverages these insights by employing lightweight MSE-based metrics to identify low-frequency tokens while preserving the fidelity of excluded regions through a small set of uniformly sampled anchor tokens. By significantly reducing the computational cost while maintaining high image generation quality, SparseVAR achieves notable acceleration in both HART and Infinity. Specifically, SparseVAR achieves up to a $2 \\times$ speedup with minimal quality degradation in Infinity-2B. Code is available at https://github.com/Caesarhhh/SparseVAR.",
+      "identifiers": [
+        "SemanticScholar:92c650616b37246325dcb7ccb22be62d435a201f"
+      ],
+      "semantic_scholar_id": "92c650616b37246325dcb7ccb22be62d435a201f",
+      "canonical_id": "arXiv:2507.20454",
+      "arxiv_id": "2507.20454",
+      "doi": "10.1109/ICCV51701.2025.01592",
+      "authors": [
+        "Zhuo-Kun Chen",
+        "Ju-Gang Fan",
+        "Zhuowei Yu",
+        "Bo-Han Zhuang",
+        "Mingkui Tan"
+      ],
+      "priority": 17,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 17,
+        "citation_count": 17,
+        "total": 17,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 494,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2507.20454",
+      "identity_tokens": [
+        "id:DOI:10.1109/iccv51701.2025.01592",
+        "id:SemanticScholar:92c650616b37246325dcb7ccb22be62d435a201f",
+        "id:arXiv:2507.20454",
+        "title:frequencyaware autoregressive modeling for efficient highresolution image synthesis",
+        "url:https://arxiv.org/abs/2507.20454"
+      ],
+      "record": {
+        "title": "Frequency-Aware Autoregressive Modeling for Efficient High-Resolution Image Synthesis",
+        "source_url": "https://arxiv.org/abs/2507.20454",
+        "year": 2025,
+        "published": "2025-07-28",
+        "venue": "IEEE International Conference on Computer Vision",
+        "citation_count": 17,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Visual autoregressive modeling, based on the next-scale prediction paradigm, exhibits notable advantages in image quality and model scalability over traditional autoregressive and diffusion models. It generates images by progressively refining resolution across multiple stages. However, the computational overhead in high-resolution stages remains a critical challenge due to the substantial number of tokens involved. In this paper, we introduce SparseVAR, a plug-and-play acceleration framework for next-scale prediction that dynamically excludes low-frequency tokens during inference without requiring additional training. Our approach is motivated by the observation that tokens in low-frequency regions have a negligible impact on image quality in high-resolution stages and exhibit strong similarity with neighboring tokens. Additionally, we observe that different blocks in the next-scale prediction model focus on distinct regions, with some concentrating on high-frequency areas. SparseVAR leverages these insights by employing lightweight MSE-based metrics to identify low-frequency tokens while preserving the fidelity of excluded regions through a small set of uniformly sampled anchor tokens. By significantly reducing the computational cost while maintaining high image generation quality, SparseVAR achieves notable acceleration in both HART and Infinity. Specifically, SparseVAR achieves up to a $2 \\times$ speedup with minimal quality degradation in Infinity-2B. Code is available at https://github.com/Caesarhhh/SparseVAR.",
+        "identifiers": [
+          "SemanticScholar:92c650616b37246325dcb7ccb22be62d435a201f"
+        ],
+        "semantic_scholar_id": "92c650616b37246325dcb7ccb22be62d435a201f",
+        "canonical_id": "arXiv:2507.20454",
+        "arxiv_id": "2507.20454",
+        "doi": "10.1109/ICCV51701.2025.01592",
+        "authors": [
+          "Zhuo-Kun Chen",
+          "Ju-Gang Fan",
+          "Zhuowei Yu",
+          "Bo-Han Zhuang",
+          "Mingkui Tan"
+        ],
+        "priority": 17,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 17,
+          "citation_count": 17,
+          "total": 17,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 494,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:ea7b6ca684a1bb693597400fdee7737cf8d363e247bfce0ec19a4499063087e9",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
