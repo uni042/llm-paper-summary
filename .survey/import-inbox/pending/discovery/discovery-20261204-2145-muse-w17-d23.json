@@ -1,0 +1,154 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261204-w17-d23",
+ "reference_main_sha": "1e864829558ac2c0c4b6d39545a08ca64defd639",
+ "record_count": 9,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2406.18021",
+   "identity_tokens": [
+    "arXiv:2406.18021",
+    "https://arxiv.org/abs/2406.18021"
+   ],
+   "title": "SC-MoE: Switch Conformer Mixture of Experts for Unified Streaming and Non-streaming Code-Switching ASR",
+   "reason": "SC-MoEはコードスイッチングASR向けにSwitch-Conformerのエンコーダ・デコーダへ言語別エキスパートとLIDルータを入れる音声認識モデルであり、LLM推論システムへの貢献は要旨で確認できないためunrelated。",
+   "source_url": "https://arxiv.org/abs/2406.18021",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:45:00+09:00",
+   "last_checked_at": "2026-12-04T21:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 492
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1371/journal.pcbi.1011950",
+   "identity_tokens": [
+    "DOI:10.1371/journal.pcbi.1011950",
+    "https://doi.org/10.1371/journal.pcbi.1011950"
+   ],
+   "title": "Active reinforcement learning versus action bias and hysteresis: control with a mixture of experts and nonexperts",
+   "reason": "人間の逐次選択行動を能動的強化学習と行動バイアス・ヒステリシスで説明する計算論的神経科学研究で、mixture of expertsは行動モデルのモジュール比喩でありLLM推論とは無関係なためunrelated。",
+   "source_url": "https://doi.org/10.1371/journal.pcbi.1011950",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:45:00+09:00",
+   "last_checked_at": "2026-12-04T21:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 493
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2403.17404",
+   "identity_tokens": [
+    "arXiv:2403.17404",
+    "https://arxiv.org/abs/2403.17404"
+   ],
+   "title": "Generalization Error Analysis for Sparse Mixture-of-Experts: A Preliminary Study",
+   "reason": "Sparse MoEの汎化誤差をサンプル数・エキスパート数・ルーティング複雑性で理論解析する研究で、MoEのスパース化自体は推論コストと関わるが要旨の主目的は学習理論であり推論システムへの直接貢献は示されないためborderline。",
+   "source_url": "https://arxiv.org/abs/2403.17404",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:45:00+09:00",
+   "last_checked_at": "2026-12-04T21:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 494
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2509.21391",
+   "identity_tokens": [
+    "arXiv:2509.21391",
+    "https://arxiv.org/abs/2509.21391"
+   ],
+   "title": "MixRAG : Mixture-of-Experts Retrieval-Augmented Generation for Textual Graph Understanding and Question Answering",
+   "reason": "MixRAGはテキストグラフQA向けに複数の専門グラフ検索器と動的ルーティングでGraph-RAGを構成する応用研究で、推論時に外部知識を使うもののLLMサービングやデコード機構への貢献は要旨で確認できないためborderline。",
+   "source_url": "https://arxiv.org/abs/2509.21391",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:45:00+09:00",
+   "last_checked_at": "2026-12-04T21:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 495
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2508.07838",
+   "identity_tokens": [
+    "arXiv:2508.07838",
+    "https://arxiv.org/abs/2508.07838"
+   ],
+   "title": "CBDES MoE: Hierarchically Decoupled Mixture-of-Experts for Functional Modules in Autonomous Driving",
+   "reason": "CBDES MoEは自動運転のマルチセンサBEV知覚を機能モジュール単位のエキスパートと自己注意ルータで構成しnuScenesの3D物体検出を改善する研究であり、LLM推論システムが対象ではないためunrelated。",
+   "source_url": "https://arxiv.org/abs/2508.07838",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:45:00+09:00",
+   "last_checked_at": "2026-12-04T21:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 496
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/BSN66969.2025.11337519",
+   "identity_tokens": [
+    "DOI:10.1109/BSN66969.2025.11337519",
+    "https://doi.org/10.1109/BSN66969.2025.11337519"
+   ],
+   "title": "FoodAgent: A Multi-Modal Mixture of Experts Reasoning Agent for Divide-and-Conquer Food Nutrition Estimation",
+   "reason": "FoodAgentは食品画像からの栄養推定を体積推定・RAG・LLM推論の3エキスパートへ振り分けるマルチモーダル応用であり、対象は食事栄養推定でLLM推論基盤への貢献はないためunrelated。",
+   "source_url": "https://doi.org/10.1109/BSN66969.2025.11337519",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:45:00+09:00",
+   "last_checked_at": "2026-12-04T21:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 497
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/WI-IAT55865.2022.00047",
+   "identity_tokens": [
+    "DOI:10.1109/WI-IAT55865.2022.00047",
+    "https://doi.org/10.1109/WI-IAT55865.2022.00047"
+   ],
+   "title": "An Entire Space Multi-gate Mixture-of-Experts Model for Recommender Systems",
+   "reason": "ES-MMOEは淘宝網の広告推薦でCTRとCVRを全体空間マルチタスク学習する推薦モデルであり、MoEは推薦精度のための構造でLLM推論とは無関係なためunrelated。",
+   "source_url": "https://doi.org/10.1109/WI-IAT55865.2022.00047",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:45:00+09:00",
+   "last_checked_at": "2026-12-04T21:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 498
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2402.18787",
+   "identity_tokens": [
+    "arXiv:2402.18787",
+    "https://arxiv.org/abs/2402.18787"
+   ],
+   "title": "Enhancing the \"Immunity\" of Mixture-of-Experts Networks for Adversarial Defense",
+   "reason": "ImmunityはMoEのランダムスイッチゲートと相互情報量損失でDNNの敵対的頑健性を高める防御手法であり、対象は画像分類等の敵対的防御でLLM推論システムではないためunrelated。",
+   "source_url": "https://arxiv.org/abs/2402.18787",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:45:00+09:00",
+   "last_checked_at": "2026-12-04T21:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 499
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2510.20519",
+   "identity_tokens": [
+    "arXiv:2510.20519",
+    "https://arxiv.org/abs/2510.20519"
+   ],
+   "title": "Metis-HOME: Hybrid Optimized Mixture-of-Experts for Multimodal Reasoning",
+   "reason": "Metis-HOMEはQwen2.5-VL-7Bをthinking／non-thinkingの2エキスパートへ分け軽量ルータで高速な直接推論も担わせるマルチモーダル推論モデルで、推論効率への言及はあるが主目的は推論能力と汎用理解の両立でありサービング機構の貢献は限定的なためborderline。",
+   "source_url": "https://arxiv.org/abs/2510.20519",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:45:00+09:00",
+   "last_checked_at": "2026-12-04T21:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 500
+  }
+ ]
+}
