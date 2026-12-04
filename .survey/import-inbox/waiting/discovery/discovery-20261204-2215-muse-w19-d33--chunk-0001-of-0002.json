@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261204-w19-d33::chunk-0001-of-0002",
+  "reference_main_sha": "180807fbf5eaf4dd7a424fc32fd981578b8c4798",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1007/s11554-025-01670-6",
+      "identity_tokens": [
+        "DOI:10.1007/s11554-025-01670-6",
+        "https://doi.org/10.1007/s11554-025-01670-6"
+      ],
+      "title": "Efficient NPU–GPU scheduling for real-time deep learning inference on mobile devices",
+      "reason": "モバイル端末上の汎用DNN推論を対象に、NPUの精度低下を補うNPU–GPU協調スケジューリングを提案するが、LLM推論に特化した機構ではなく対象は一般DNNのオンデバイス実行に留まるため保留寄り。",
+      "source_url": "https://doi.org/10.1007/s11554-025-01670-6",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 455
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.60087/jaigs.v10i01.489",
+      "identity_tokens": [
+        "DOI:10.60087/jaigs.v10i01.489",
+        "https://doi.org/10.60087/jaigs.v10i01.489"
+      ],
+      "title": "Risk-Aware LLM Serving with Multi-Horizon Demand Forecasting, Admission Control, and Capacity Explanation Cards",
+      "reason": "BurstGPTトレース142万件超を用い、LLMサービングの需要を複数ホライズンで予測し不確実性を校正して容量選択・アドミッション制御と運用者向け説明カードへつなげる、LLMサービング運用への直接貢献が要旨で確認できるため採用。",
+      "source_url": "https://doi.org/10.60087/jaigs.v10i01.489",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 456
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:b74574da37b775bf813bd9a28a72ba13ea6d47b3",
+      "identity_tokens": [
+        "SemanticScholar:b74574da37b775bf813bd9a28a72ba13ea6d47b3",
+        "https://www.semanticscholar.org/paper/b74574da37b775bf813bd9a28a72ba13ea6d47b3"
+      ],
+      "title": "Analysis and Comparison of Distributed Training Techniques for Deep Neural Networks in a Dynamic Environment",
+      "reason": "動的環境におけるDNNの分散学習手法の通信オーバーヘッドを比較した修士論文で、対象は学習の分散化のみでありLLM推論ではないため対象外。",
+      "source_url": "https://www.semanticscholar.org/paper/b74574da37b775bf813bd9a28a72ba13ea6d47b3",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 457
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/s11390-025-4788-2",
+      "identity_tokens": [
+        "DOI:10.1007/s11390-025-4788-2",
+        "https://doi.org/10.1007/s11390-025-4788-2"
+      ],
+      "title": "vTensor-Based GPU Memory Management for Edge Deep Learning Training",
+      "reason": "エッジでの深層学習学習を対象に、粗粒度テンソルを細粒度vTensorへ仮想化してGPU–CPU間スワップ量を実需要に合わせ学習スループットを上げる研究で、推論ではなく学習単独の高速化のため対象外。",
+      "source_url": "https://doi.org/10.1007/s11390-025-4788-2",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 458
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/ISEDA65950.2025.11101057",
+      "identity_tokens": [
+        "DOI:10.1109/ISEDA65950.2025.11101057",
+        "https://doi.org/10.1109/ISEDA65950.2025.11101057"
+      ],
+      "title": "Enabling High-Throughput Inference of Transformers on Near-Data Processing Architectures",
+      "reason": "メモリ律速なTransformer推論を対象に、従来のvon Neumann向けコンパイラでは活かせないNear-Data Processingアーキテクチャの分散性と細粒度並列性を引き出すコンパイル方式を扱い、高スループットTransformer推論への直接貢献が確認できるため採用。",
+      "source_url": "https://doi.org/10.1109/ISEDA65950.2025.11101057",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 459
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/IJCNN64981.2025.11228317",
+      "identity_tokens": [
+        "DOI:10.1109/IJCNN64981.2025.11228317",
+        "https://doi.org/10.1109/IJCNN64981.2025.11228317"
+      ],
+      "title": "LLMs at the Edge: Performance and Efficiency Evaluation with Ollama on Diverse Hardware",
+      "reason": "Ollamaを用いてQwen2.5やLlama3を多様なハードウェアで動かし性能とエネルギー効率を測る評価研究のみで、推論システムの新しい機構の提案がないため対象外。",
+      "source_url": "https://doi.org/10.1109/IJCNN64981.2025.11228317",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 460
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.03716",
+      "identity_tokens": [
+        "arXiv:2605.03716",
+        "https://arxiv.org/abs/2605.03716"
+      ],
+      "title": "Unified Multimodal Visual Tracking with Dual Mixture-of-Experts",
+      "reason": "RGBやRGB+X等のモダリティを統一的に扱うマルチモーダル視覚物体追跡OneTrackerV2とDual MoEによる融合が対象で、視覚追跡という応用タスクのモデル提案でありLLM推論ではないため対象外。",
+      "source_url": "https://arxiv.org/abs/2605.03716",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 461
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.34582",
+      "identity_tokens": [
+        "arXiv:2610.34582",
+        "https://arxiv.org/abs/2610.34582"
+      ],
+      "title": "HobbyLM: A Sparse Mixture-of-Experts Model Family on a Hobby Budget",
+      "reason": "数百〜数千ドルで学習した小規模スパースMoEモデル族HobbyLMが主題で、ラップトップCPU向けのRust推論エンジン実装も含むものの、主貢献はモデル学習とアーキテクチャ選定であり推論システムへの寄与は付随的なため保留寄り。",
+      "source_url": "https://arxiv.org/abs/2610.34582",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 462
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.08719",
+      "identity_tokens": [
+        "arXiv:2505.08719",
+        "https://arxiv.org/abs/2505.08719"
+      ],
+      "title": "PWC-MoE: Privacy-Aware Wireless Collaborative Mixture of Experts",
+      "reason": "クラウドLLMのプライバシーと帯域制約に対し、ローカルSLMと協調するプライバシー配慮型ワイヤレス協調MoE枠組みPWC-MoEを提案するが、主眼は無線通信とプライバシーであり推論配置やサービング機構の具体性が薄いため保留寄り。",
+      "source_url": "https://arxiv.org/abs/2505.08719",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 463
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2405.06088",
+      "identity_tokens": [
+        "arXiv:2405.06088",
+        "https://arxiv.org/abs/2405.06088"
+      ],
+      "title": "A Mixture of Experts Approach to 3D Human Motion Prediction",
+      "reason": "自動運転等に向けた3次元人体動作予測で時空間Transformer等の既存アーキテクチャを再現・評価するプロジェクトであり、MoEの利用も動作予測応用に閉じるためLLM推論とは対象外。",
+      "source_url": "https://arxiv.org/abs/2405.06088",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 464
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ISSCC49663.2026.11409294",
+      "identity_tokens": [
+        "DOI:10.1109/ISSCC49663.2026.11409294",
+        "https://doi.org/10.1109/ISSCC49663.2026.11409294"
+      ],
+      "title": "MADiC: A 3nm 7.4TOPS/mm2, 17.4TOPS/W Generative Diffusion Accelerator Enabled by Hardware-Compiler Co-Optimization of Memory Hierarchy and Operator Parallelism",
+      "reason": "3nmプロセスの生成拡散アクセラレータMADiCとしてメモリ階層と演算子並列性をハードウェア–コンパイラ協調最適化するチップだが、対象はエッジでの拡散画像編集でありLLM推論アクセラレータではないため保留寄り。",
+      "source_url": "https://doi.org/10.1109/ISSCC49663.2026.11409294",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 465
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.05367",
+      "identity_tokens": [
+        "arXiv:2510.05367",
+        "https://arxiv.org/abs/2510.05367"
+      ],
+      "title": "LightCache: Memory-Efficient, Training-Free Acceleration for Video Generation",
+      "reason": "拡散モデルによる動画生成推論を対象に、符号化・ノイズ除去・復号の段階別にキャッシュ由来のメモリ急増を抑えるLightCacheを提案するが、対象は動画生成でありLLM推論のキャッシュ機構ではないため保留寄り。",
+      "source_url": "https://arxiv.org/abs/2510.05367",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 466
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.67231/kytb0e28",
+      "identity_tokens": [
+        "DOI:10.67231/kytb0e28",
+        "https://doi.org/10.67231/kytb0e28"
+      ],
+      "title": "A Unified Multi-Modal Mixture-of-Experts Model for Integrated Representation Learning in Pharmaceutical Sciences",
+      "reason": "医薬科学向けに生体テキスト・DNA・タンパク質・分子構造を統合表現学習するマルチモーダルMoEモデルSciMindの提案で、製薬応用が主目的でありLLM推論ではないため対象外。",
+      "source_url": "https://doi.org/10.67231/kytb0e28",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 467
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.01511",
+      "identity_tokens": [
+        "arXiv:2603.01511",
+        "https://arxiv.org/abs/2603.01511"
+      ],
+      "title": "Multimodal Mixture-of-Experts with Retrieval Augmentation for Protein Active Site Identification",
+      "reason": "タンパク質活性部位同定を対象に、階層的なエキスパート検索と信頼性配慮融合を行う検索拡張マルチモーダルMoE（MERA）の提案で、創薬・タンパク質解析応用に閉じるため対象外。",
+      "source_url": "https://arxiv.org/abs/2603.01511",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 468
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.10544",
+      "identity_tokens": [
+        "arXiv:2604.10544",
+        "https://arxiv.org/abs/2604.10544"
+      ],
+      "title": "WaveMoE: A Wavelet-Enhanced Mixture-of-Experts Foundation Model for Time Series Forecasting",
+      "reason": "時系列基盤モデル向けにウェーブレットトークンと時系列トークンを共有エキスパートルーティングで統合するWaveMoEの提案で、対象は時系列予測応用でありLLM推論ではないため対象外。",
+      "source_url": "https://arxiv.org/abs/2604.10544",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 469
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2207.13880",
+      "identity_tokens": [
+        "arXiv:2207.13880",
+        "https://arxiv.org/abs/2207.13880"
+      ],
+      "title": "Towards overcoming data scarcity in materials science: unifying models and datasets with a mixture of experts framework",
+      "reason": "データ不足な材料物性予測を対象に、複数モデル・データセットの情報をMoE枠組みで自動統合し転移学習を上回る精度を示す研究で、材料科学応用に閉じるため対象外。",
+      "source_url": "https://arxiv.org/abs/2207.13880",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 470
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.08564",
+      "identity_tokens": [
+        "arXiv:2503.08564",
+        "https://arxiv.org/abs/2503.08564"
+      ],
+      "title": "MoE-Loco: Mixture of Experts for Multitask Locomotion",
+      "reason": "脚式ロボットの多タスク歩行を対象に、MoEでマルチタスク強化学習の勾配競合を緩和し地形や歩容ごとにエキスパートを特化させるMoE-Locoの提案で、ロボット制御応用であり対象外。",
+      "source_url": "https://arxiv.org/abs/2503.08564",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 471
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.16894",
+      "identity_tokens": [
+        "arXiv:2502.16894",
+        "https://arxiv.org/abs/2502.16894"
+      ],
+      "title": "Make LoRA Great Again: Boosting LoRA with Adaptive Singular Values and Mixture-of-Experts Optimization Alignment",
+      "reason": "LLMのLoRA微調整を対象に、SVD構造のMoEで事前知識を適応統合し全量微調整MoEに合わせる理論的スケーリングを導くGOATの提案で、学習・適応手法のみであり推論機構ではないため対象外。",
+      "source_url": "https://arxiv.org/abs/2502.16894",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 472
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:1802.07417",
+      "identity_tokens": [
+        "arXiv:1802.07417",
+        "https://arxiv.org/abs/1802.07417"
+      ],
+      "title": "Breaking the gridlock in Mixture-of-Experts: Consistent and Efficient Algorithms",
+      "reason": "MoEのパラメータ学習についてEM法や勾配法が局所最適に陥る問題に対し、一致性と効率性を証明可能な初の学習アルゴリズムを与える理論研究で、推論システムではなく学習理論のため対象外。",
+      "source_url": "https://arxiv.org/abs/1802.07417",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 473
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:1910.07763",
+      "identity_tokens": [
+        "arXiv:1910.07763",
+        "https://arxiv.org/abs/1910.07763"
+      ],
+      "title": "Mixture-of-Experts Variational Autoencoder for clustering and generating from similarity-based representations",
+      "reason": "類似度ベース表現のクラスタリングと生成を対象に、VAEへMoEを組み込んだMoE-Sim-VAEという生成クラスタリングモデルの提案で、画像・生物データ応用に閉じLLM推論ではないため対象外。",
+      "source_url": "https://arxiv.org/abs/1910.07763",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 474
+    }
+  ],
+  "parent_run_key": "muse-20261204-w19-d33",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 30
+}

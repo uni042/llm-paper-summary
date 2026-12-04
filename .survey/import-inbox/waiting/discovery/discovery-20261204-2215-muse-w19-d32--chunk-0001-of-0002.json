@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261204-w19-d32::chunk-0001-of-0002",
+  "reference_main_sha": "180807fbf5eaf4dd7a424fc32fd981578b8c4798",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2507.05685",
+      "identity_tokens": [
+        "arXiv:2507.05685",
+        "https://arxiv.org/abs/2507.05685"
+      ],
+      "title": "Efficient Training of Large-Scale AI Models Through Federated Mixture-of-Experts: A System-Level Approach",
+      "reason": "連邦学習とMoEを組み合わせた大規模AIモデルの学習が対象で、クライアントとエキスパートの動的整合という学習時の概念設計に留まり、LLM推論サービングへの貢献ではないため対象外。",
+      "source_url": "https://arxiv.org/abs/2507.05685",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 425
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/TELFOR67910.2025.11314365",
+      "identity_tokens": [
+        "DOI:10.1109/TELFOR67910.2025.11314365",
+        "https://doi.org/10.1109/TELFOR67910.2025.11314365"
+      ],
+      "title": "Small Prompts, Big Energy and CO2 Impact: Benchmarking Ollama LLMs on CPU and GPU",
+      "reason": "Ollama上の31モデルをCPU/GPUで実行し電力とCO2を測るベンチマーク評価のみで、推論システムの新しい機構や最適化の提案がないため対象外。",
+      "source_url": "https://doi.org/10.1109/TELFOR67910.2025.11314365",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 426
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3770743.3804242",
+      "identity_tokens": [
+        "DOI:10.1145/3770743.3804242",
+        "https://doi.org/10.1145/3770743.3804242"
+      ],
+      "title": "Pegasus: Personalized and Communication-Efficient Mixture-of-Experts System for Distributed Edge LLM Inference",
+      "reason": "Pegasusは分散エッジLLM推論向けMoEシステムで、意味類似度に基づくエキスパート配置、ノード別ゲーティング、適応バッチングによるスケジューリングで推論遅延を下げる直接的なサービング貢献がある。",
+      "source_url": "https://doi.org/10.1145/3770743.3804242",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 427
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.21437/interspeech.2019-2799",
+      "identity_tokens": [
+        "DOI:10.21437/interspeech.2019-2799",
+        "https://doi.org/10.21437/interspeech.2019-2799"
+      ],
+      "title": "Predicting Group-Level Skin Attention to Short Movies from Audio-Based LSTM-Mixture of Experts Models",
+      "reason": "短編映画に対する観客の皮膚電気活動による注意水準を音声LSTM-MoEで予測する生理・映像応用の分類研究で、LLM推論とは無関係なため対象外。",
+      "source_url": "https://doi.org/10.21437/interspeech.2019-2799",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 428
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:d3c0c7ecc8cf088e7a69e9810835788796c1b0f5",
+      "identity_tokens": [
+        "SemanticScholar:d3c0c7ecc8cf088e7a69e9810835788796c1b0f5",
+        "https://www.semanticscholar.org/paper/d3c0c7ecc8cf088e7a69e9810835788796c1b0f5"
+      ],
+      "title": "Comparing Mixture of Experts and Domain Adversarial Training with Data Augmentation in Out-of-Domain Question Answering",
+      "reason": "ドメイン外質問応答の汎化を目的に、専門モデルアンサンブルとしてのMoEとドメイン敵対的学習を比較するNLP応用研究で、MoE推論システムの機構ではないため対象外。",
+      "source_url": "https://www.semanticscholar.org/paper/d3c0c7ecc8cf088e7a69e9810835788796c1b0f5",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 429
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/CCSB71176.2026.11716474",
+      "identity_tokens": [
+        "DOI:10.1109/CCSB71176.2026.11716474",
+        "https://doi.org/10.1109/CCSB71176.2026.11716474"
+      ],
+      "title": "FlowCache: Workflow-Aware Intermediate-State Reuse for Multi-Tool LLM Serving",
+      "reason": "FlowCacheは複数ツールを使うLLMサービング向けに、計画・ツール結果・Prefix-KVを束ねたワークフロー単位の中間状態再利用をvLLM上のミドルウェアとして実装し、端末間遅延とツール呼び出しを削減する。",
+      "source_url": "https://doi.org/10.1109/CCSB71176.2026.11716474",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 430
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2312.10636",
+      "identity_tokens": [
+        "arXiv:2312.10636",
+        "https://arxiv.org/abs/2312.10636"
+      ],
+      "title": "Graft: Efficient Inference Serving for Hybrid Deep Learning With SLO Guarantees via DNN Re-Alignment",
+      "reason": "Graftはモバイルとサーバに分割された一般DNN断片を再整列してバッチングする推論サービングで機構は具体的だが、対象がLLMではなくハイブリッド深層学習一般に留まるため関連は薄い。",
+      "source_url": "https://arxiv.org/abs/2312.10636",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 431
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/TC.2022.3180991",
+      "identity_tokens": [
+        "DOI:10.1109/TC.2022.3180991",
+        "https://doi.org/10.1109/TC.2022.3180991"
+      ],
+      "title": "HOME: A Holistic GPU Memory Management Framework for Deep Learning",
+      "reason": "HOMEはGPUメモリ不足下のDNN学習を対象にテンソルのスワップと再計算の配置を最適化する学習用メモリ管理であり、推論サービングではないため対象外。",
+      "source_url": "https://doi.org/10.1109/TC.2022.3180991",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 432
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/AIS69919.2026.11621081",
+      "identity_tokens": [
+        "DOI:10.1109/AIS69919.2026.11621081",
+        "https://doi.org/10.1109/AIS69919.2026.11621081"
+      ],
+      "title": "Sealed Tokens, Open Throughput: LLM Serving Performance under Hopper-Class GPU Enclaves",
+      "reason": "Hopper級GPUエンクレーブ下のvLLM性能を系列長とバッチ方針で定量化した機密推論のオーバーヘッド計測のみで、新しいサービング機構の提案がないため対象外。",
+      "source_url": "https://doi.org/10.1109/AIS69919.2026.11621081",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 433
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3799682.3841146",
+      "identity_tokens": [
+        "DOI:10.1145/3799682.3841146",
+        "https://doi.org/10.1145/3799682.3841146"
+      ],
+      "title": "AegisKV: Runtime Headroom Control for Online LLM Serving via Adaptive Attention Offloading",
+      "reason": "AegisKVはオンラインLLMサービング向けに、実行時のKV圧力に応じてデコード注意とKVキャッシュを補助GPUへ選択的にオフロードし、異種GPU間のKV管理と転送・実行の重ね合わせでヘッドルームを制御する。",
+      "source_url": "https://doi.org/10.1145/3799682.3841146",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 434
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3828523.3857102",
+      "identity_tokens": [
+        "DOI:10.1145/3828523.3857102",
+        "https://doi.org/10.1145/3828523.3857102"
+      ],
+      "title": "IgniteServe: Accelerating LLM Serving Engine Cold Starts via Fine-Grained Parallelization",
+      "reason": "IgniteServeはLLMサービングエンジンのコールドスタートを対象に、コンパイルやCUDAグラフ捕捉を含む初期化を状態認識型の実行グラフとして細粒度に並列化し、vLLMの起動遅延を削減する。",
+      "source_url": "https://doi.org/10.1145/3828523.3857102",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 435
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.25375",
+      "identity_tokens": [
+        "arXiv:2605.25375",
+        "https://arxiv.org/abs/2605.25375"
+      ],
+      "title": "Bandwidth-Aware and Cost-Efficient Pipeline Parallel Scheduling in Geo-Distributed LLM Training",
+      "reason": "地理的に分散したLLM学習のパイプライン並列スケジューリングを帯域と電力価格で最適化する学習専用の研究で、推論処理ではないため対象外。",
+      "source_url": "https://arxiv.org/abs/2605.25375",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 436
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.09715",
+      "identity_tokens": [
+        "arXiv:2611.09715",
+        "https://arxiv.org/abs/2611.09715"
+      ],
+      "title": "Intent-Aware Caching for Efficient LLM Serving",
+      "reason": "Intent-Aware Cachingは複数ターンのLLMサービング向けに、利用意図ごとの継続確率と再開間隔から再利用統計を学び、プレフィックスKVキャッシュの追い出し方針を制御してヒット率と遅延を改善する。",
+      "source_url": "https://arxiv.org/abs/2611.09715",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 437
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.20106",
+      "identity_tokens": [
+        "arXiv:2611.20106",
+        "https://arxiv.org/abs/2611.20106"
+      ],
+      "title": "Making Preemption Productive in Long-Output LLM Serving",
+      "reason": "長出力LLMサービングのプリエンプションを対象に、固定長KVスナップショットをCPUプールへ退避し融合カーネルで移送するStintにより、KVスラッシングを抑え再開後のデコードを保証するサービング機構を提案する。",
+      "source_url": "https://arxiv.org/abs/2611.20106",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 438
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.17559/tv-20231218001216",
+      "identity_tokens": [
+        "DOI:10.17559/tv-20231218001216",
+        "https://doi.org/10.17559/tv-20231218001216"
+      ],
+      "title": "Tokenization and Memory Optimization for Reducing GPU Load in NLP Deep Learning Models",
+      "reason": "トークン化とテキスト長管理によるNLPモデルのGPUメモリ削減を論じるが、対象はNLPモデル一般で、LLM推論時の具体的なメモリ機構やサービング効果の確認が不明瞭なため関連は薄い。",
+      "source_url": "https://doi.org/10.17559/tv-20231218001216",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 439
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2508.02001",
+      "identity_tokens": [
+        "arXiv:2508.02001",
+        "https://arxiv.org/abs/2508.02001"
+      ],
+      "title": "Versatile yet Efficient Network Traffic Analysis: Offloading Network Foundation Model to SmartNIC",
+      "reason": "ネットワーク基盤モデルをSmartNICへオフロードするトラフィック解析システムNepcoはセキュリティ向けネットワーク応用が主目的で、LLM推論基盤の研究ではないため対象外。",
+      "source_url": "https://arxiv.org/abs/2508.02001",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 440
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/CCGrid57682.2023.00031",
+      "identity_tokens": [
+        "DOI:10.1109/CCGrid57682.2023.00031",
+        "https://doi.org/10.1109/CCGrid57682.2023.00031"
+      ],
+      "title": "A Deep Learning Pipeline Parallel Optimization Method",
+      "reason": "重みバッファやテンソル圧縮によるパイプライン並列の提案は大規模モデルの学習高速化が目的で、推論サービングへの貢献ではないため対象外。",
+      "source_url": "https://doi.org/10.1109/CCGrid57682.2023.00031",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 441
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3712031.3712325",
+      "identity_tokens": [
+        "DOI:10.1145/3712031.3712325",
+        "https://doi.org/10.1145/3712031.3712325"
+      ],
+      "title": "Libra: A Python-Level Tensor Re-Materialization Strategy for Reducing Deep Learning GPU Memory Usage",
+      "reason": "Libraはスワップと再計算を組み合わせたテンソル再実体化でDNN学習時のピークGPUメモリを下げる学習専用フレームワークであり、推論ではないため対象外。",
+      "source_url": "https://doi.org/10.1145/3712031.3712325",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 442
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/ASICON66040.2025.11326298",
+      "identity_tokens": [
+        "DOI:10.1109/ASICON66040.2025.11326298",
+        "https://doi.org/10.1109/ASICON66040.2025.11326298"
+      ],
+      "title": "A 16×16 High-Utilization Systolic Array Hardware Accelerator for Long-Sequence Flash-Attention Computation in Transformer",
+      "reason": "長系列Transformer向けFlash-Attention計算を16×16シストリックアレイで実行するFPGAアクセラレータを設計し、量子化併用とオンチップメモリ最適化で注意カーネル自体を高速化するハードウェア貢献がある。",
+      "source_url": "https://doi.org/10.1109/ASICON66040.2025.11326298",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 443
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3368926.3369690",
+      "identity_tokens": [
+        "DOI:10.1145/3368926.3369690",
+        "https://doi.org/10.1145/3368926.3369690"
+      ],
+      "title": "BK.Synapse: A scalable distributed training framework for deep learning",
+      "reason": "BK.Synapseは物体検出モデルの学習を複数ノードへ分散する学習フレームワークで、推論処理の高速化やサービング機構ではないため対象外。",
+      "source_url": "https://doi.org/10.1145/3368926.3369690",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:15:00+09:00",
+      "last_checked_at": "2026-12-04T22:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 444
+    }
+  ],
+  "parent_run_key": "muse-20261204-w19-d32",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 30
+}
