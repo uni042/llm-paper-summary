@@ -1,0 +1,255 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-0fe442d54394d5cf-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-0fe442d54394",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2505.23337",
+    "arXiv:2506.20094"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 2,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "e4070cda5d2bcd71ea43b6b2c67897bc386cdefd",
+  "raw_search_result_count": 2,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 2,
+  "provider_progress": {
+    "requested_count": 2,
+    "status_counts": {
+      "allowed": 2,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-04T04:56:16.452953+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2505.23337",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2506.20094",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Matryoshka Model Learning for Improved Elastic Student Models",
+      "source_url": "https://arxiv.org/abs/2505.23337",
+      "year": 2025,
+      "published": "2025-05-29",
+      "venue": "Knowledge Discovery and Data Mining",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Industry-grade ML models are carefully designed to meet rapidly evolving serving constraints, which requires significant resources for model development. In this paper, we propose MatTA, a framework for training multiple accurate Student models using a novel Teacher-TA-Student recipe. TA models are larger versions of the Student models with higher capacity, and thus allow Student models to better relate to the Teacher model and also bring in more domain-specific expertise. Furthermore, multiple accurate Student models can be extracted from the TA model. Therefore, despite only one training run, our methodology provides multiple servable options to trade off accuracy for lower serving cost. We demonstrate the proposed method, MatTA, on proprietary datasets and models. Its practical efficacy is underscored by live A/B tests within a production ML system, demonstrating 20% improvement on a key metric. We also demonstrate our method on GPT-2 Medium, a public model, and achieve relative improvements of over 24% on SAT Math and over 10% on the LAMBADA benchmark.",
+      "identifiers": [
+        "SemanticScholar:03d69d7ae83ef8a800cdf8f1b004d5f1870a66d5"
+      ],
+      "semantic_scholar_id": "03d69d7ae83ef8a800cdf8f1b004d5f1870a66d5",
+      "canonical_id": "arXiv:2505.23337",
+      "arxiv_id": "2505.23337",
+      "doi": "10.1145/3711896.3737245",
+      "authors": [
+        "C. Verma",
+        "A. Timmaraju",
+        "Cho-Jui Hsieh",
+        "Suyash Damle",
+        "N. Bui",
+        "Yang Zhang",
+        "Wen Chen",
+        "Xin Liu",
+        "Prateek Jain",
+        "I. Dhillon"
+      ],
+      "priority": 2,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 2,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 554,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "MEL: Multi-level Ensemble Learning for Resource-Constrained Environments",
+      "source_url": "https://arxiv.org/abs/2506.20094",
+      "year": 2025,
+      "published": "2025-06-24",
+      "venue": "arXiv.org",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "AI inference at the edge is becoming increasingly common for low-latency services. However, edge environments are power- and resource-constrained, and susceptible to failures. Conventional failure resilience approaches, such as cloud failover or compressed backups, often compromise latency or accuracy, limiting their effectiveness for critical edge inference services. In this paper, we propose Multi-Level Ensemble Learning (MEL), a new framework for resilient edge inference that simultaneously trains multiple lightweight backup models capable of operating collaboratively, refining each other when multiple servers are available, and independently under failures while maintaining good accuracy. Specifically, we formulate our approach as a multi-objective optimization problem with a loss formulation that inherently encourages diversity among individual models to promote mutually refining representations, while ensuring each model maintains good standalone performance. Empirical evaluations across vision, language, and audio datasets show that MEL provides performance comparable to original architectures while also providing fault tolerance and deployment flexibility across edge platforms. Our results show that our ensemble model, sized at 40\\% of the original model, achieves similar performance, while preserving 95.6\\% of ensemble accuracy in the case of failures when trained using MEL.",
+      "identifiers": [
+        "SemanticScholar:785b850f3c8bf81d7afbfcc99e6305f9784796c6"
+      ],
+      "semantic_scholar_id": "785b850f3c8bf81d7afbfcc99e6305f9784796c6",
+      "canonical_id": "arXiv:2506.20094",
+      "arxiv_id": "2506.20094",
+      "doi": "10.48550/arXiv.2506.20094",
+      "authors": [
+        "Krishna Praneet Gudipaty",
+        "Walid A. Hanafy",
+        "Kaan Ozkara",
+        "Qian-Lin Liang",
+        "Jesse Milzman",
+        "Prashant J. Shenoy",
+        "S. Diggavi"
+      ],
+      "priority": 2,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 2,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 528,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2505.23337",
+      "identity_tokens": [
+        "id:DOI:10.1145/3711896.3737245",
+        "id:SemanticScholar:03d69d7ae83ef8a800cdf8f1b004d5f1870a66d5",
+        "id:arXiv:2505.23337",
+        "title:matryoshka model learning for improved elastic student models",
+        "url:https://arxiv.org/abs/2505.23337"
+      ],
+      "record": {
+        "title": "Matryoshka Model Learning for Improved Elastic Student Models",
+        "source_url": "https://arxiv.org/abs/2505.23337",
+        "year": 2025,
+        "published": "2025-05-29",
+        "venue": "Knowledge Discovery and Data Mining",
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Industry-grade ML models are carefully designed to meet rapidly evolving serving constraints, which requires significant resources for model development. In this paper, we propose MatTA, a framework for training multiple accurate Student models using a novel Teacher-TA-Student recipe. TA models are larger versions of the Student models with higher capacity, and thus allow Student models to better relate to the Teacher model and also bring in more domain-specific expertise. Furthermore, multiple accurate Student models can be extracted from the TA model. Therefore, despite only one training run, our methodology provides multiple servable options to trade off accuracy for lower serving cost. We demonstrate the proposed method, MatTA, on proprietary datasets and models. Its practical efficacy is underscored by live A/B tests within a production ML system, demonstrating 20% improvement on a key metric. We also demonstrate our method on GPT-2 Medium, a public model, and achieve relative improvements of over 24% on SAT Math and over 10% on the LAMBADA benchmark.",
+        "identifiers": [
+          "SemanticScholar:03d69d7ae83ef8a800cdf8f1b004d5f1870a66d5"
+        ],
+        "semantic_scholar_id": "03d69d7ae83ef8a800cdf8f1b004d5f1870a66d5",
+        "canonical_id": "arXiv:2505.23337",
+        "arxiv_id": "2505.23337",
+        "doi": "10.1145/3711896.3737245",
+        "authors": [
+          "C. Verma",
+          "A. Timmaraju",
+          "Cho-Jui Hsieh",
+          "Suyash Damle",
+          "N. Bui",
+          "Yang Zhang",
+          "Wen Chen",
+          "Xin Liu",
+          "Prateek Jain",
+          "I. Dhillon"
+        ],
+        "priority": 2,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 2,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 554,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2506.20094",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2506.20094",
+        "id:SemanticScholar:785b850f3c8bf81d7afbfcc99e6305f9784796c6",
+        "id:arXiv:2506.20094",
+        "title:mel multilevel ensemble learning for resourceconstrained environments",
+        "url:https://arxiv.org/abs/2506.20094"
+      ],
+      "record": {
+        "title": "MEL: Multi-level Ensemble Learning for Resource-Constrained Environments",
+        "source_url": "https://arxiv.org/abs/2506.20094",
+        "year": 2025,
+        "published": "2025-06-24",
+        "venue": "arXiv.org",
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "AI inference at the edge is becoming increasingly common for low-latency services. However, edge environments are power- and resource-constrained, and susceptible to failures. Conventional failure resilience approaches, such as cloud failover or compressed backups, often compromise latency or accuracy, limiting their effectiveness for critical edge inference services. In this paper, we propose Multi-Level Ensemble Learning (MEL), a new framework for resilient edge inference that simultaneously trains multiple lightweight backup models capable of operating collaboratively, refining each other when multiple servers are available, and independently under failures while maintaining good accuracy. Specifically, we formulate our approach as a multi-objective optimization problem with a loss formulation that inherently encourages diversity among individual models to promote mutually refining representations, while ensuring each model maintains good standalone performance. Empirical evaluations across vision, language, and audio datasets show that MEL provides performance comparable to original architectures while also providing fault tolerance and deployment flexibility across edge platforms. Our results show that our ensemble model, sized at 40\\% of the original model, achieves similar performance, while preserving 95.6\\% of ensemble accuracy in the case of failures when trained using MEL.",
+        "identifiers": [
+          "SemanticScholar:785b850f3c8bf81d7afbfcc99e6305f9784796c6"
+        ],
+        "semantic_scholar_id": "785b850f3c8bf81d7afbfcc99e6305f9784796c6",
+        "canonical_id": "arXiv:2506.20094",
+        "arxiv_id": "2506.20094",
+        "doi": "10.48550/arXiv.2506.20094",
+        "authors": [
+          "Krishna Praneet Gudipaty",
+          "Walid A. Hanafy",
+          "Kaan Ozkara",
+          "Qian-Lin Liang",
+          "Jesse Milzman",
+          "Prashant J. Shenoy",
+          "S. Diggavi"
+        ],
+        "priority": 2,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 2,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 528,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:44ab175e4a1c8583a047ba043fe84d6a5ac4495ac9d05e9a6964c60586f67253",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

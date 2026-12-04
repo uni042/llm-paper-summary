@@ -1,0 +1,324 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-9a912c36d6b0bd30-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-9a912c36d6b0",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/ojcoms.2026.3755816",
+    "arXiv:2509.25136",
+    "arXiv:2510.14913"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 3,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "e4070cda5d2bcd71ea43b6b2c67897bc386cdefd",
+  "raw_search_result_count": 3,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 3,
+  "provider_progress": {
+    "requested_count": 3,
+    "status_counts": {
+      "allowed": 3,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-04T04:55:52.130380+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/ojcoms.2026.3755816",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2509.25136",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2510.14913",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "BALF: Budgeted Activation-Aware Low-Rank Factorization for Fine-Tuning-Free Model Compression",
+      "source_url": "https://arxiv.org/abs/2509.25136",
+      "year": 2025,
+      "published": "2025-09-29",
+      "venue": "arXiv.org",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Activation-aware low-rank factorization techniques yield strong compression results, but they are generally confined to linear layers, and existing whitening-based theory typically makes an implicit full-rank assumption on layer activations. We introduce a layer representation framework that allows us to understand and extend low-rank factorization beyond linear layers, including standard and grouped convolutions. Within this framework, we provide a broader characterization of whitening-based activation-aware factorization that naturally covers rank-deficient activations, and show that the resulting projection is optimal in terms of layer output distortion. We then use output distortion as a proxy to allocate per-layer ranks under explicit FLOP or parameter count budgets, with negligible overhead via a Lagrangian relaxation of the allocation problem. Together, these components form BALF, an end-to-end, fine-tuning-free pipeline for model compression. Across CNNs and vision transformers on CIFAR-10 and ImageNet-1K, BALF generally achieves higher accuracy than SVD-based factorization baselines at matched FLOP or parameter count targets, and remains competitive with other fine-tuning-free compression techniques.",
+      "identifiers": [
+        "SemanticScholar:6c6e45ff3b77d6a2d4b9cf86b5756b91d6e98915"
+      ],
+      "semantic_scholar_id": "6c6e45ff3b77d6a2d4b9cf86b5756b91d6e98915",
+      "canonical_id": "arXiv:2509.25136",
+      "arxiv_id": "2509.25136",
+      "doi": "10.48550/arXiv.2509.25136",
+      "authors": [
+        "David González-Martínez"
+      ],
+      "priority": 2,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 2,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 431,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Budget-aware Test-time Scaling via Discriminative Verification",
+      "source_url": "https://arxiv.org/abs/2510.14913",
+      "year": 2025,
+      "published": "2025-10-16",
+      "venue": "arXiv.org",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Test-time scaling is a powerful strategy for boosting the performance of large language models on complex reasoning tasks. While state-of-the-art approaches often employ generative verifiers to select the best solution from a pool of candidates, this method incurs prohibitive computational costs, limiting its practicality. In this work, we shift the focus to a more budget-aware paradigm: discriminative verification. We conduct a thorough empirical analysis and demonstrate that while discriminative verifiers may underperform in isolation, combining them with self-consistency in a hybrid approach creates a powerful and efficient test-time scaling mechanism. Notably, under a fixed compute budget, this hybrid approach surpasses state-of-the-art generative verification by a significant margin: achieving up to 15.3\\% higher accuracy on AIME2025. Our findings establish that for practical, real-world applications, budget-aware scaling with discriminative verifiers is not only a\"free\"upgrade over self-consistency, but also a more effective and efficient alternative to costly generative techniques. Code is available at https://github.com/wang-research-lab/verification.",
+      "identifiers": [
+        "SemanticScholar:228993999e935caf402c661c8cce8944fefe9e26"
+      ],
+      "semantic_scholar_id": "228993999e935caf402c661c8cce8944fefe9e26",
+      "canonical_id": "arXiv:2510.14913",
+      "arxiv_id": "2510.14913",
+      "doi": "10.48550/arXiv.2510.14913",
+      "authors": [
+        "Kyle Montgomery",
+        "Si-Jun Tan",
+        "Yuqi Chen",
+        "Si-Yuan Zhuang",
+        "Tianjun Zhang",
+        "R. Popa",
+        "Chen-Guang Wang"
+      ],
+      "priority": 2,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 2,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 414,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Token-Streaming-Aware Proactive Millimeter-Wave Link Selection for Mobile Distributed LLM Inference",
+      "source_url": "https://doi.org/10.1109/OJCOMS.2026.3755816",
+      "year": 2026,
+      "published": null,
+      "venue": "IEEE Open Journal of the Communications Society",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Distributed inference of large language models (LLMs) partitions a model across nearby peers, enabling edge devices that cannot individually hold a large LLM to serve it cooperatively. Millimeter-wave (mmWave) communication is promising for mobile deployments because it provides tens to hundreds of Mbit/s for per-token exchange between edge devices. However, blockage and device motion cause severe fluctuations that directly throttle token generation and interrupt streamed text because the wireless link lies inside the token-generation loop. This article proposes a mmWave multi-link selection framework that combines cross-layer prediction of each link’s token-arrival rate with a switching policy aware of the token consumer’s buffer, redirecting inference before quality-of-experience (QoE) degradation. A machine-learning model predicts token arrivals over the next half second, while a consumer-buffer QoE model anchored to reading and speaking rates triggers a switch only when the projected buffer approaches depletion and the predicted gain exceeds the buffer consumption during the switching pause. We constructed two IEEE 802.11ad-compliant 60 GHz mobile robot testbeds and ran gpt-oss-120b and Qwen3-235B-A22B across two devices, providing, to the best of our knowledge, the first demonstration of distributed LLM inference with live path switching over real, dynamic mmWave networks. Across three datasets, our proposed method reduced the stall ratio, i.e., consumer starvation time, by 52–59% and the switching rate by 51–69% relative to a baseline using neither prediction nor buffer awareness. On the three-link dataset with the deepest link degradation, it achieved a 2.9% stall ratio, 84% below the best fixed link and 66% below a 3GPP A3-style handover policy.",
+      "identifiers": [
+        "SemanticScholar:e2fb672e32b3737726aff023f743c7e48961f6f6"
+      ],
+      "semantic_scholar_id": "e2fb672e32b3737726aff023f743c7e48961f6f6",
+      "doi": "10.1109/OJCOMS.2026.3755816",
+      "canonical_id": "DOI:10.1109/OJCOMS.2026.3755816",
+      "authors": [
+        "Shoki Ohta",
+        "T. Kageyama",
+        "Hisashi Nagata",
+        "Takayuki Yamada",
+        "Takayuki Nishio"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 156,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2509.25136",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2509.25136",
+        "id:SemanticScholar:6c6e45ff3b77d6a2d4b9cf86b5756b91d6e98915",
+        "id:arXiv:2509.25136",
+        "title:balf budgeted activationaware lowrank factorization for finetuningfree model compression",
+        "url:https://arxiv.org/abs/2509.25136"
+      ],
+      "record": {
+        "title": "BALF: Budgeted Activation-Aware Low-Rank Factorization for Fine-Tuning-Free Model Compression",
+        "source_url": "https://arxiv.org/abs/2509.25136",
+        "year": 2025,
+        "published": "2025-09-29",
+        "venue": "arXiv.org",
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Activation-aware low-rank factorization techniques yield strong compression results, but they are generally confined to linear layers, and existing whitening-based theory typically makes an implicit full-rank assumption on layer activations. We introduce a layer representation framework that allows us to understand and extend low-rank factorization beyond linear layers, including standard and grouped convolutions. Within this framework, we provide a broader characterization of whitening-based activation-aware factorization that naturally covers rank-deficient activations, and show that the resulting projection is optimal in terms of layer output distortion. We then use output distortion as a proxy to allocate per-layer ranks under explicit FLOP or parameter count budgets, with negligible overhead via a Lagrangian relaxation of the allocation problem. Together, these components form BALF, an end-to-end, fine-tuning-free pipeline for model compression. Across CNNs and vision transformers on CIFAR-10 and ImageNet-1K, BALF generally achieves higher accuracy than SVD-based factorization baselines at matched FLOP or parameter count targets, and remains competitive with other fine-tuning-free compression techniques.",
+        "identifiers": [
+          "SemanticScholar:6c6e45ff3b77d6a2d4b9cf86b5756b91d6e98915"
+        ],
+        "semantic_scholar_id": "6c6e45ff3b77d6a2d4b9cf86b5756b91d6e98915",
+        "canonical_id": "arXiv:2509.25136",
+        "arxiv_id": "2509.25136",
+        "doi": "10.48550/arXiv.2509.25136",
+        "authors": [
+          "David González-Martínez"
+        ],
+        "priority": 2,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 2,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 431,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2510.14913",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2510.14913",
+        "id:SemanticScholar:228993999e935caf402c661c8cce8944fefe9e26",
+        "id:arXiv:2510.14913",
+        "title:budgetaware testtime scaling via discriminative verification",
+        "url:https://arxiv.org/abs/2510.14913"
+      ],
+      "record": {
+        "title": "Budget-aware Test-time Scaling via Discriminative Verification",
+        "source_url": "https://arxiv.org/abs/2510.14913",
+        "year": 2025,
+        "published": "2025-10-16",
+        "venue": "arXiv.org",
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Test-time scaling is a powerful strategy for boosting the performance of large language models on complex reasoning tasks. While state-of-the-art approaches often employ generative verifiers to select the best solution from a pool of candidates, this method incurs prohibitive computational costs, limiting its practicality. In this work, we shift the focus to a more budget-aware paradigm: discriminative verification. We conduct a thorough empirical analysis and demonstrate that while discriminative verifiers may underperform in isolation, combining them with self-consistency in a hybrid approach creates a powerful and efficient test-time scaling mechanism. Notably, under a fixed compute budget, this hybrid approach surpasses state-of-the-art generative verification by a significant margin: achieving up to 15.3\\% higher accuracy on AIME2025. Our findings establish that for practical, real-world applications, budget-aware scaling with discriminative verifiers is not only a\"free\"upgrade over self-consistency, but also a more effective and efficient alternative to costly generative techniques. Code is available at https://github.com/wang-research-lab/verification.",
+        "identifiers": [
+          "SemanticScholar:228993999e935caf402c661c8cce8944fefe9e26"
+        ],
+        "semantic_scholar_id": "228993999e935caf402c661c8cce8944fefe9e26",
+        "canonical_id": "arXiv:2510.14913",
+        "arxiv_id": "2510.14913",
+        "doi": "10.48550/arXiv.2510.14913",
+        "authors": [
+          "Kyle Montgomery",
+          "Si-Jun Tan",
+          "Yuqi Chen",
+          "Si-Yuan Zhuang",
+          "Tianjun Zhang",
+          "R. Popa",
+          "Chen-Guang Wang"
+        ],
+        "priority": 2,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 2,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 414,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/ojcoms.2026.3755816",
+      "identity_tokens": [
+        "id:DOI:10.1109/ojcoms.2026.3755816",
+        "id:SemanticScholar:e2fb672e32b3737726aff023f743c7e48961f6f6",
+        "title:tokenstreamingaware proactive millimeterwave link selection for mobile distributed llm inference",
+        "url:https://doi.org/10.1109/OJCOMS.2026.3755816"
+      ],
+      "record": {
+        "title": "Token-Streaming-Aware Proactive Millimeter-Wave Link Selection for Mobile Distributed LLM Inference",
+        "source_url": "https://doi.org/10.1109/OJCOMS.2026.3755816",
+        "year": 2026,
+        "published": null,
+        "venue": "IEEE Open Journal of the Communications Society",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Distributed inference of large language models (LLMs) partitions a model across nearby peers, enabling edge devices that cannot individually hold a large LLM to serve it cooperatively. Millimeter-wave (mmWave) communication is promising for mobile deployments because it provides tens to hundreds of Mbit/s for per-token exchange between edge devices. However, blockage and device motion cause severe fluctuations that directly throttle token generation and interrupt streamed text because the wireless link lies inside the token-generation loop. This article proposes a mmWave multi-link selection framework that combines cross-layer prediction of each link’s token-arrival rate with a switching policy aware of the token consumer’s buffer, redirecting inference before quality-of-experience (QoE) degradation. A machine-learning model predicts token arrivals over the next half second, while a consumer-buffer QoE model anchored to reading and speaking rates triggers a switch only when the projected buffer approaches depletion and the predicted gain exceeds the buffer consumption during the switching pause. We constructed two IEEE 802.11ad-compliant 60 GHz mobile robot testbeds and ran gpt-oss-120b and Qwen3-235B-A22B across two devices, providing, to the best of our knowledge, the first demonstration of distributed LLM inference with live path switching over real, dynamic mmWave networks. Across three datasets, our proposed method reduced the stall ratio, i.e., consumer starvation time, by 52–59% and the switching rate by 51–69% relative to a baseline using neither prediction nor buffer awareness. On the three-link dataset with the deepest link degradation, it achieved a 2.9% stall ratio, 84% below the best fixed link and 66% below a 3GPP A3-style handover policy.",
+        "identifiers": [
+          "SemanticScholar:e2fb672e32b3737726aff023f743c7e48961f6f6"
+        ],
+        "semantic_scholar_id": "e2fb672e32b3737726aff023f743c7e48961f6f6",
+        "doi": "10.1109/OJCOMS.2026.3755816",
+        "canonical_id": "DOI:10.1109/OJCOMS.2026.3755816",
+        "authors": [
+          "Shoki Ohta",
+          "T. Kageyama",
+          "Hisashi Nagata",
+          "Takayuki Yamada",
+          "Takayuki Nishio"
+        ],
+        "priority": 0,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 0,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 156,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:9c5ff0b5f02f6ecb0c642111d7793c00984595d28d137fd240904acd15f505c7",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
