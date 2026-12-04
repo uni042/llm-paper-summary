@@ -35,10 +35,15 @@
   "selection_reason": "要旨を確認した結果、本論文はキャッシュ融合RAGでチャンク間の相互作用を取りこぼす問題に対し、タスク認識のチャンクペア再計算と位置認識KVスケーリングを行うCARVEを提案し、CacheBlend比でF1を平均4.1点改善しTTFTを8.71〜62.31倍高速化しており、KVキャッシュ再利用システムへ直接貢献するためacceptとした。",
   "semantic_scholar_id": "8e9c9e9a0fb74cbf14a477423ba029c6e3fcfa91",
   "source_url": "https://arxiv.org/abs/2612.01288",
-  "status": "ready",
+  "status": "superseded",
   "title": "CARVE: Efficient Cache-Fused RAG with Task-Aware Recomputation and KV-Scaling",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-04T22:35:51+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/07-kv-cache-optimization-compression/2026-2612.01288-carve-efficient-cache-fused-rag-with-task-aware-recomputation-and-kv-sca.md",
+  "represented_canonical_id": "arXiv:2612.01288",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

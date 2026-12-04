@@ -24,7 +24,7 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - [02-adaptive-expert-computation-compression](../02-adaptive-expert-computation-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（89本）
+## 自動生成の論文一覧（90本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/12-moe-parallelism-communication/)
 
@@ -118,6 +118,10 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - **2026-11 · [Breaking Routing And Inter-device Dependencies in Mixture-of-Experts](2026-2611.32572-breaking-routing-and-inter-device-dependencies-in-mixture-of-experts.md)**  
   実装：[✓](https://github.com/j-zarka/braid-moe/) ・ リポジトリ内被引用：0  
   MoEのはしご型残差接続と早期ルーティングで通信と計算の依存を緩め、結合と送信を連続させてアテンションと重ねることで、Qwen3-30B-A3Bの推論をプリフィル最大1.29倍、デコード最大1.37倍に高速化し、検証損失の増加を約1%以内に抑えたアーキテクチャ変更。
+
+- **2026-11 · [A Per-Step Load-Balancing Engine for Expert-Parallel MoE Serving](2026-2611.11402-a-per-step-load-balancing-engine-for-expert-parallel-moe-serving.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  MoEのエキスパート並列提供でステップごとに変わる負荷偏りを、線形計画ではなく負荷差の半分を整数で移す双方向緩和を数パス回して毎ステップ追い直すことで、厳密解法が起動できない64GPU規模でも最適分割の99.5%前後の実効利用率を保ち、静的配置から最大37.3ポイント回復した。
 
 - **2026-10 · [RankLane: Efficient MoE Prefill on Accelerators with Ranked Expert Capacities](2026-2611.00421-ranklane-efficient-moe-prefill-on-accelerators-with-ranked-expert-capaci.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

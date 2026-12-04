@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "ad68131d2f02ee76f372615ca781f8ebcdb62901",
+  "base_commit": "1adc3c2705933a2586943c331b1f8f8426d2c092",
   "last_full_scan_at": "2026-12-03T22:40:09+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -140,6 +140,7 @@
     "2021-a15e1294d14f-tprune.json",
     "2022-04cb6c841249-pame-precision-aware-multi-exit-dnn-serving-for-reducing-latencies-of-batched-inferences.json",
     "2022-2201.06268-continual-transformers-redundancy-free-attention-for-online-inference.json",
+    "2022-2202.13481-paris-and-elsa-an-elastic-scheduling-algorithm-for-reconfigurable-multi-gpu-inference-servers.json",
     "2022-2203.00748-e-lang-energy-based-joint-inferencing-of-super-and-swift-language-models.json",
     "2022-2204.02030-glat-glancing-at-latent-variables-for-parallel-text-generation.json",
     "2022-2206.11062-answer-fast-accelerating-bert-on-the-tensor-streaming-processor.json",
@@ -2083,6 +2084,7 @@
     "2026-2611.05611-hybrid-spark-adaptive-speculative-decoding-that-lets-the-content-choose-the-drafter.json",
     "2026-2611.05724-give-the-drafter-a-second-chance-to-guess-parallel-reconsideration-for-speculative-decoding.json",
     "2026-2611.05804-matching-the-training-time-weight-rule-in-inference-time-expert-deactivation.json",
+    "2026-2611.05991-a-controlled-experimental-evaluation-of-configuration-and-cache-architecture-in-llm-serving-engines.json",
     "2026-2611.06047-ri-prune-relation-and-information-aware-visual-token-pruning-for-multi-image-vision-language-models.json",
     "2026-2611.06057-vexpert-virtualizing-expert-storage-for-adaptive-load-balancing-in-distributed-moe-inference.json",
     "2026-2611.06084-shallow-encoding-emits-deep-memories.json",
@@ -2128,6 +2130,7 @@
     "2026-2611.10848-multiturnroute-a-platform-for-building-and-evaluating-multi-turn-llm-routers.json",
     "2026-2611.11036-when-is-high-bandwidth-flash-cost-effective-for-llm-inference.json",
     "2026-2611.11223-sga-sparse-training-native-swiglu-gates-for-activation-sparse-and-low-bit-llms.json",
+    "2026-2611.11402-a-per-step-load-balancing-engine-for-expert-parallel-moe-serving.json",
     "2026-2611.11696-direct-gpu-energy-measurements-of-batch-level-sharing-in-mixture-of-experts-and-recurrent-models.json",
     "2026-2611.12062-translating-kv-caches-between-hybrid-attention-language-models-mla-latents-linear-attention-states-and-sparse-attention.json",
     "2026-2611.12240-prune-don-t-merge-expert-compression-of-mixture-of-experts-llms-on-multilingual-production-tasks.json",
@@ -2145,6 +2148,7 @@
     "2026-2611.16384-beyond-compressing-everything-contrastive-memory-learning-for-selective-context-compression.json",
     "2026-2611.18482-mmflash-faster-speculative-decoding-for-vision-language-models.json",
     "2026-2611.20006-glance-then-select-evidence-tempered-visual-token-selection-for-extremely-compressed-multimodal-llms.json",
+    "2026-2611.20106-making-preemption-productive-in-long-output-llm-serving.json",
     "2026-2611.21917-lost-in-a-few-heads-diagnosing-and-repairing-block-selection-in-sparse-attention.json",
     "2026-2611.22019-computed-permutation-trellis-coding-near-optimal-quantization-from-two-multiplications-and-a-64-byte-table.json",
     "2026-2611.22086-hycoinfer-cloud-edge-collaborative-inference-for-large-language-models-on-heterogeneous-gpu-fpga-architectures.json",
@@ -2264,6 +2268,11 @@
     "2026-2611.37561-dmtp-a-better-first-token-for-block-drafting-via-mtp.json",
     "2026-2611.37708-servecast-predicting-llm-serving-throughput-and-latency-across-models-from-microbenchmarks.json",
     "2026-2611.37738-scaling-engram-inference-with-tiered-cxl-memory-and-cross-block-execution.json",
+    "2026-2612.00644-specrouter-reusable-payoff-prediction-for-cost-aware-speculative-decoding.json",
+    "2026-2612.01288-carve-efficient-cache-fused-rag-with-task-aware-recomputation-and-kv-scaling.json",
+    "2026-2612.03576-far-not-just-long-what-limits-long-context-speculative-decoding.json",
+    "2026-2612.04814-dstreamer-acceptance-aligned-diffusion-streaming-for-high-throughput-serving-and-online-rlvr.json",
+    "2026-2612.05145-xinfer-elastic-parallelism-and-load-balancing-for-long-tail-offline-llm-inference.json",
     "2026-2b611e85a822-layer-wise-heterogeneity-guided-heterogeneous-pruning-an-llm-compression-method.json",
     "2026-2bee00e318cb-lodar-layered-optimization-for-distributed-adaptive-llm-routing.json",
     "2026-2f321a2441b0-streamlining-long-chain-reasoning-via-differentiable-hierarchical-fusion.json",
@@ -60637,6 +60646,87 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2202.13481": {
+      "order": [
+        "2026-12-04T22:32:36+00:00",
+        "2022-2202.13481-paris-and-elsa-an-elastic-scheduling-algorithm-for-reconfigurable-multi-gpu-inference-servers.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.05991": {
+      "order": [
+        "2026-12-04T22:32:39+00:00",
+        "2026-2611.05991-a-controlled-experimental-evaluation-of-configuration-and-cache-architecture-in-llm-serving-engines.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.11402": {
+      "order": [
+        "2026-12-04T22:32:42+00:00",
+        "2026-2611.11402-a-per-step-load-balancing-engine-for-expert-parallel-moe-serving.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.20106": {
+      "order": [
+        "2026-12-04T22:32:45+00:00",
+        "2026-2611.20106-making-preemption-productive-in-long-output-llm-serving.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.00644": {
+      "order": [
+        "2026-12-04T22:32:49+00:00",
+        "2026-2612.00644-specrouter-reusable-payoff-prediction-for-cost-aware-speculative-decoding.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.01288": {
+      "order": [
+        "2026-12-04T22:32:52+00:00",
+        "2026-2612.01288-carve-efficient-cache-fused-rag-with-task-aware-recomputation-and-kv-scaling.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.03576": {
+      "order": [
+        "2026-12-04T22:32:55+00:00",
+        "2026-2612.03576-far-not-just-long-what-limits-long-context-speculative-decoding.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.04814": {
+      "order": [
+        "2026-12-04T22:32:58+00:00",
+        "2026-2612.04814-dstreamer-acceptance-aligned-diffusion-streaming-for-high-throughput-serving-and-online-rlvr.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.05145": {
+      "order": [
+        "2026-12-04T22:33:01+00:00",
+        "2026-2612.05145-xinfer-elastic-parallelism-and-load-balancing-for-long-tail-offline-llm-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -75876,6 +75966,33 @@
     "arxiv:2611.34954": [
       "papers/inference/14-agentic-inference-serving-runtime/2026-2611.34954-tool-relevance-aware-cache-eviction-with-conformal-guarantees-for-agenti.md",
       "papers/inference/14-agentic-inference-serving-runtime/2026-2611.34954-tool-relevance-aware-cache-eviction-with-conformal-guarantees-for-agenti.md"
+    ],
+    "arxiv:2202.13481": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2022-2202.13481-paris-and-elsa-an-elastic-scheduling-algorithm-for-reconfigurable-multi-.md"
+    ],
+    "arxiv:2611.05991": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2611.05991-a-controlled-experimental-evaluation-of-configuration-and-cache-architec.md"
+    ],
+    "arxiv:2611.11402": [
+      "papers/inference/12-moe-parallelism-communication/2026-2611.11402-a-per-step-load-balancing-engine-for-expert-parallel-moe-serving.md"
+    ],
+    "arxiv:2611.20106": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2611.20106-making-preemption-productive-in-long-output-llm-serving.md"
+    ],
+    "arxiv:2612.00644": [
+      "papers/inference/05-speculative-decoding-moe/2026-2612.00644-specrouter-reusable-payoff-prediction-for-cost-aware-speculative-decodin.md"
+    ],
+    "arxiv:2612.01288": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2612.01288-carve-efficient-cache-fused-rag-with-task-aware-recomputation-and-kv-sca.md"
+    ],
+    "arxiv:2612.03576": [
+      "papers/inference/05-speculative-decoding-moe/2026-2612.03576-far-not-just-long-what-limits-long-context-speculative-decoding.md"
+    ],
+    "arxiv:2612.04814": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.04814-dstreamer-acceptance-aligned-diffusion-streaming-for-high-throughput-ser.md"
+    ],
+    "arxiv:2612.05145": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.05145-xinfer-elastic-parallelism-and-load-balancing-for-long-tail-offline-llm-.md"
     ]
   }
 }
