@@ -1,0 +1,202 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261204-w14-d02",
+ "reference_main_sha": "f170eb8608283fad49e8b89c751c3486a165741b",
+ "record_count": 12,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/EECSI67060.2025.11290133",
+   "identity_tokens": [
+    "DOI:10.1109/EECSI67060.2025.11290133",
+    "https://doi.org/10.1109/EECSI67060.2025.11290133"
+   ],
+   "title": "CombiBERT: Choosing the Best Layers Combination in Sentence-BERT Model Variant to Reduce Losses in Knowledge Distillation",
+   "reason": "Sentence-BERTのエンコーダ層を総当たり組合せで選別し知識蒸留の損失を抑えて層削減する手法で、モデル圧縮による配備効率化には関わるが、対象は文埋め込み用BERTでありLLMの生成推論やサービングへの直接の技術的貢献は薄い。",
+   "source_url": "https://doi.org/10.1109/EECSI67060.2025.11290133",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:15:00+09:00",
+   "last_checked_at": "2026-12-04T20:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 199
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/FIE61694.2024.10892816",
+   "identity_tokens": [
+    "DOI:10.1109/FIE61694.2024.10892816",
+    "https://doi.org/10.1109/FIE61694.2024.10892816"
+   ],
+   "title": "Exploring the Potential of Locally Run Large Language (AI) Models for Automated Grading in Introductory Computer Science Courses",
+   "reason": "自己ホストしたLLMをCS入門コースのコード自動採点に応用する実践報告で、ローカル実行という運用形態は推論利用に触れるものの、主目的は教育応用であり推論システム自体への技術的貢献は示されていない。",
+   "source_url": "https://doi.org/10.1109/FIE61694.2024.10892816",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:15:00+09:00",
+   "last_checked_at": "2026-12-04T20:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 200
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ICASSP49357.2023.10095330",
+   "identity_tokens": [
+    "DOI:10.1109/ICASSP49357.2023.10095330",
+    "https://doi.org/10.1109/ICASSP49357.2023.10095330"
+   ],
+   "title": "Self-Convolution for Automatic Speech Recognition",
+   "reason": "自己注意と畳み込みを組み合わせた自己畳み込みモジュールを自動音声認識モデル向けに提案するもので、計算効率の動機はあるが対象はASRのアーキテクチャでありLLM推論への直接の貢献は確認できない。",
+   "source_url": "https://doi.org/10.1109/ICASSP49357.2023.10095330",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:15:00+09:00",
+   "last_checked_at": "2026-12-04T20:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 201
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ICCE63647.2025.10929895",
+   "identity_tokens": [
+    "DOI:10.1109/ICCE63647.2025.10929895",
+    "https://doi.org/10.1109/ICCE63647.2025.10929895"
+   ],
+   "title": "A Cycle-Accurate Simulation Platform for NPU-DRAM Integrated Systems",
+   "reason": "NPUとDRAMを統合したシステムのサイクル精度シミュレーションプラットフォームで、ニューラルネット処理ハードウェアの性能評価基盤として推論ハードウェアと関連するが、LLM推論に特化した機構やサービングへの貢献は具体的でない。",
+   "source_url": "https://doi.org/10.1109/ICCE63647.2025.10929895",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:15:00+09:00",
+   "last_checked_at": "2026-12-04T20:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 202
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ICCV51701.2025.01604",
+   "identity_tokens": [
+    "DOI:10.1109/ICCV51701.2025.01604",
+    "https://doi.org/10.1109/ICCV51701.2025.01604"
+   ],
+   "title": "X-Prompt: Generalizable Auto-Regressive Visual Learning with In-Context Prompting",
+   "reason": "視覚・テキストプロンプトを文脈とする自己回帰型の大規模視覚言語モデルで、プロンプトトークン融合によるトークン長削減という効率面の工夫はあるものの、主目的は汎用視覚学習でありLLM推論システムへの貢献は薄い。",
+   "source_url": "https://doi.org/10.1109/ICCV51701.2025.01604",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:15:00+09:00",
+   "last_checked_at": "2026-12-04T20:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 203
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/IICAIET62352.2024.10730185",
+   "identity_tokens": [
+    "DOI:10.1109/IICAIET62352.2024.10730185",
+    "https://doi.org/10.1109/IICAIET62352.2024.10730185"
+   ],
+   "title": "Bridging Visual Representation and Efficiency for Resource-Constrained Devices",
+   "reason": "CLIP系の視覚表現学習をモバイル向けに効率化するCLIP-Mobileの提案で、対照学習のバッチサイズ削減など学習過程の効率化が中心であり、LLM推論やサービングの機構への直接の貢献はない。",
+   "source_url": "https://doi.org/10.1109/IICAIET62352.2024.10730185",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:15:00+09:00",
+   "last_checked_at": "2026-12-04T20:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 205
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/IJCNN64981.2025.11227767",
+   "identity_tokens": [
+    "DOI:10.1109/IJCNN64981.2025.11227767",
+    "https://doi.org/10.1109/IJCNN64981.2025.11227767"
+   ],
+   "title": "HITS: Hierarchical Interpretable Time Series Classification via Multiple Instance Learning",
+   "reason": "多変量時系列分類の解釈可能性を複数インスタンス学習で高めるHITSの提案で、対象は時系列分類とその説明性であり、LLM推論システムとの直接の関連は確認できない。",
+   "source_url": "https://doi.org/10.1109/IJCNN64981.2025.11227767",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:15:00+09:00",
+   "last_checked_at": "2026-12-04T20:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 206
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1155/2021/9915130",
+   "identity_tokens": [
+    "DOI:10.1155/2021/9915130",
+    "https://doi.org/10.1155/2021/9915130"
+   ],
+   "title": "Leveraging Multimodal Out-of-Domain Information to Improve Low-Resource Speech Translation",
+   "reason": "低リソース音声翻訳においてマルチモーダルなドメイン外情報を活用して学習データを補う手法で、対象は音声翻訳モデルの学習であり推論機構やサービングへの貢献はない。",
+   "source_url": "https://doi.org/10.1155/2021/9915130",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:15:00+09:00",
+   "last_checked_at": "2026-12-04T20:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 218
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.18653/v1/2025.findings-ijcnlp.70",
+   "identity_tokens": [
+    "DOI:10.18653/v1/2025.findings-ijcnlp.70",
+    "https://doi.org/10.18653/v1/2025.findings-ijcnlp.70"
+   ],
+   "title": "Formalizing Test-Time Compute for Function-Level Code Generation",
+   "reason": "関数レベルコード生成におけるテスト時計算を、生成とリランキングをMinimum Bayes Riskデコードの枠組みで統一して定式化する研究で、デコード戦略の解析には関わるが、推論システムの実装や効率改善の具体的貢献ではなく理論的整理が中心である。",
+   "source_url": "https://doi.org/10.18653/v1/2025.findings-ijcnlp.70",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:15:00+09:00",
+   "last_checked_at": "2026-12-04T20:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 219
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.3233/JIFS-219383",
+   "identity_tokens": [
+    "DOI:10.3233/JIFS-219383",
+    "https://doi.org/10.3233/JIFS-219383"
+   ],
+   "title": "RETRACTED: KasNAT: Non-autoregressive machine translation for Kashmiri to English using knowledge distillation",
+   "reason": "カシミール語から英語への機械翻訳に知識蒸留を用いる非自己回帰翻訳の研究で、並列トークン予測による翻訳高速化というデコード方式には関連するが、貢献は特定言語対の翻訳モデル学習への適用であり、しかも撤回済み論文である。",
+   "source_url": "https://doi.org/10.3233/JIFS-219383",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:15:00+09:00",
+   "last_checked_at": "2026-12-04T20:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 220
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2410.15633",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2410.15633",
+    "https://doi.org/10.48550/arXiv.2410.15633"
+   ],
+   "title": "Selecting Influential Samples for Long Context Alignment via Homologous Models' Guidance and Contextual Awareness Measurement",
+   "reason": "長文脈アライメントのための影響力の大きい学習サンプルを同族モデルの誘導で選別するGATEAUの提案で、対象はLLMの学習データ選別であり、長文脈推論の機構やKV管理など推論システムへの直接の貢献はない。",
+   "source_url": "https://doi.org/10.48550/arXiv.2410.15633",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:15:00+09:00",
+   "last_checked_at": "2026-12-04T20:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 222
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2510.03896",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2510.03896",
+    "https://doi.org/10.48550/arXiv.2510.03896"
+   ],
+   "title": "Bridge Thinking and Acting: Unleashing Physical Potential of VLM with Generalizable Action Expert",
+   "reason": "視覚言語モデルの物理的行動能力を引き出すために疎な3Dウェイポイントからロボット行動軌跡を生成するGAEの提案で、対象はロボット制御でありLLM推論システムへの直接の貢献は確認できない。",
+   "source_url": "https://doi.org/10.48550/arXiv.2510.03896",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:15:00+09:00",
+   "last_checked_at": "2026-12-04T20:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 223
+  }
+ ]
+}

@@ -1,0 +1,378 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261204-w14-d04",
+ "reference_main_sha": "f170eb8608283fad49e8b89c751c3486a165741b",
+ "record_count": 23,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2509.21764",
+   "identity_tokens": [
+    "arXiv:2509.21764",
+    "https://arxiv.org/abs/2509.21764"
+   ],
+   "title": "CubistMerge: Spatial-Preserving Token Merging For Diverse ViT Backbones",
+   "reason": "ViT向けトークンマージで空間構造を保ちSAM-Hで1.25倍の高速化を示すが、対象は視覚バックボーンのトークン削減でありLLM推論・サービングへの直接適用は示されていない。",
+   "source_url": "https://arxiv.org/abs/2509.21764",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:15:00+09:00",
+   "last_checked_at": "2026-12-04T20:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 254
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.06274",
+   "identity_tokens": [
+    "arXiv:2510.06274",
+    "https://arxiv.org/abs/2510.06274"
+   ],
+   "title": "Bridging Reasoning to Learning: Unmasking Illusions using Complexity Out of Distribution Generalization",
+   "reason": "LLMの推論能力をKolmogorov複雑度に基づくComplexity OoD汎化として定義・評価する枠組みの提案であり、推論の高速化やサービング機構への技術的貢献はない。",
+   "source_url": "https://arxiv.org/abs/2510.06274",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:15:00+09:00",
+   "last_checked_at": "2026-12-04T20:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 255
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.09767",
+   "identity_tokens": [
+    "arXiv:2510.09767",
+    "https://arxiv.org/abs/2510.09767"
+   ],
+   "title": "HeSRN: Representation Learning On Heterogeneous Graphs via Slot-Aware Retentive Network",
+   "reason": "異種グラフ表現学習向けにスロット分離とリテンションで線形時間化するHeSRNの提案であり、対象はグラフ学習であってLLM推論システムではない。",
+   "source_url": "https://arxiv.org/abs/2510.09767",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:15:00+09:00",
+   "last_checked_at": "2026-12-04T20:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 256
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.11144",
+   "identity_tokens": [
+    "arXiv:2510.11144",
+    "https://arxiv.org/abs/2510.11144"
+   ],
+   "title": "How2: How to learn from procedural How-to questions",
+   "reason": "Minecraft環境でLLMエージェントがHow-to質問の回答を蓄積・再利用する記憶フレームワークであり、推論効率やデコード機構の改善ではない。",
+   "source_url": "https://arxiv.org/abs/2510.11144",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:15:00+09:00",
+   "last_checked_at": "2026-12-04T20:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 257
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2511.00085",
+   "identity_tokens": [
+    "arXiv:2511.00085",
+    "https://arxiv.org/abs/2511.00085"
+   ],
+   "title": "MaGNet: A Mamba Dual-Hypergraph Network for Stock Prediction via Temporal-Causal and Global Relational Learning",
+   "reason": "双方向MambaとMoE・ハイパーグラフを組み合わせた株価動向予測モデルであり、金融時系列への応用が主目的でLLM推論への貢献はない。",
+   "source_url": "https://arxiv.org/abs/2511.00085",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:15:00+09:00",
+   "last_checked_at": "2026-12-04T20:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 258
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2511.06067",
+   "identity_tokens": [
+    "arXiv:2511.06067",
+    "https://arxiv.org/abs/2511.06067"
+   ],
+   "title": "Automating Hardware Design and Verification from Architectural Papers via a Neural-Symbolic Graph Framework",
+   "reason": "アーキテクチャ論文から検証可能なVerilog/RTLを生成するArchCraftとそのベンチマークの提案であり、ハードウェア設計自動化が対象でLLM推論システムではない。",
+   "source_url": "https://arxiv.org/abs/2511.06067",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:15:00+09:00",
+   "last_checked_at": "2026-12-04T20:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 259
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2511.21191",
+   "identity_tokens": [
+    "arXiv:2511.21191",
+    "https://arxiv.org/abs/2511.21191"
+   ],
+   "title": "Scenes as Tokens: Multi-Scale Normal Distributions Transform Tokenizer for General 3D Vision-Language Understanding",
+   "reason": "3D点群をNDT表現でトークン化しLLMへ渡す3D視覚言語モデルのアーキテクチャ提案であり、推論コスト削減やサービング機構の検証は含まれない。",
+   "source_url": "https://arxiv.org/abs/2511.21191",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:15:00+09:00",
+   "last_checked_at": "2026-12-04T20:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 260
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2512.09907",
+   "identity_tokens": [
+    "arXiv:2512.09907",
+    "https://arxiv.org/abs/2512.09907"
+   ],
+   "title": "VisualActBench: Can VLMs See and Act like a Human?",
+   "reason": "VLMの視覚的行動推論能力を測るVisualActBenchという評価ベンチマークであり、推論システムの技術的改善を提案するものではない。",
+   "source_url": "https://arxiv.org/abs/2512.09907",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:15:00+09:00",
+   "last_checked_at": "2026-12-04T20:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 261
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2512.18965",
+   "identity_tokens": [
+    "arXiv:2512.18965",
+    "https://arxiv.org/abs/2512.18965"
+   ],
+   "title": "Lag Operator SSMs: A Geometric Framework for Structured State Space Modeling",
+   "reason": "ラグ作用素から離散時間SSMを構成する理論的枠組みでMamba系アーキテクチャの基礎に関連するが、推論時の効率や実装上の貢献は示されていない。",
+   "source_url": "https://arxiv.org/abs/2512.18965",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:15:00+09:00",
+   "last_checked_at": "2026-12-04T20:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 262
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2601.08748",
+   "identity_tokens": [
+    "arXiv:2601.08748",
+    "https://arxiv.org/abs/2601.08748"
+   ],
+   "title": "UR-Bench: A Benchmark for Multi-Hop Reasoning over Ultra-High-Resolution Images",
+   "reason": "超高解像度画像に対するMLLMの多段推論を評価するUR-Benchベンチマークとツール呼び出し型エージェントの提案であり、LLMサービングや推論高速化の機構ではない。",
+   "source_url": "https://arxiv.org/abs/2601.08748",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:15:00+09:00",
+   "last_checked_at": "2026-12-04T20:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 263
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ACCESS.2025.3629164",
+   "identity_tokens": [
+    "DOI:10.1109/ACCESS.2025.3629164",
+    "https://doi.org/10.1109/ACCESS.2025.3629164"
+   ],
+   "title": "Symbiotic Tuning: A Simple Approach for Enhancing Task Performance of Side-Tuning",
+   "reason": "凍結したLLM本体に軽量サイドネットワークを併せるSymTuneで微調整時のメモリ削減を図るが、対象は学習時のファインチューニングであり推論実行の効率化ではない。",
+   "source_url": "https://doi.org/10.1109/ACCESS.2025.3629164",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:15:00+09:00",
+   "last_checked_at": "2026-12-04T20:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 270
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ACCESS.2026.3670753",
+   "identity_tokens": [
+    "DOI:10.1109/ACCESS.2026.3670753",
+    "https://doi.org/10.1109/ACCESS.2026.3670753"
+   ],
+   "title": "RESOLVE: Reasoning in Hyperdimensional Spaces With Relational and Object Level Features Using Vector Symbolic Processing",
+   "reason": "超次元空間で動作する注意機構により低遅延・低メモリを謳う神経記号アーキテクチャだが、対象は関係推論タスク用の独自モデルでLLM推論への適用検証はない。",
+   "source_url": "https://doi.org/10.1109/ACCESS.2026.3670753",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:15:00+09:00",
+   "last_checked_at": "2026-12-04T20:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 271
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ACCESS.2026.3699584",
+   "identity_tokens": [
+    "DOI:10.1109/ACCESS.2026.3699584",
+    "https://doi.org/10.1109/ACCESS.2026.3699584"
+   ],
+   "title": "DTM-VMamba: A Robust Ordinal Severity Ranking Framework for Diabetic Retinopathy Screening in Resource-Constrained Primary Care",
+   "reason": "視覚状態空間モデルと順序回帰で糖尿病網膜症の重症度スクリーニングを行う医療画像モデルであり、疾患診断への応用が主目的でLLM推論とは無関係。",
+   "source_url": "https://doi.org/10.1109/ACCESS.2026.3699584",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:15:00+09:00",
+   "last_checked_at": "2026-12-04T20:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 272
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ACCESS.2026.3733522",
+   "identity_tokens": [
+    "DOI:10.1109/ACCESS.2026.3733522",
+    "https://doi.org/10.1109/ACCESS.2026.3733522"
+   ],
+   "title": "Sinc-Mamba-KAN: A Hybrid Learnable-Filter, Selective State-Space, and Kolmogorov–Arnold Network for Interpretable Infant Pre-Cry Classification",
+   "reason": "学習可能フィルタとMamba・KANを組み合わせた乳児の泣き声前兆分類モデルであり、生体音響信号の分類応用であってLLM推論システムではない。",
+   "source_url": "https://doi.org/10.1109/ACCESS.2026.3733522",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:15:00+09:00",
+   "last_checked_at": "2026-12-04T20:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 273
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ACP66871.2025.11350911",
+   "identity_tokens": [
+    "DOI:10.1109/ACP66871.2025.11350911",
+    "https://doi.org/10.1109/ACP66871.2025.11350911"
+   ],
+   "title": "A Mamba-Based Model Using Serialized Data Structure for Fast Quality of Transmission Estimation in Optical Networks",
+   "reason": "光ネットワークの伝送品質（QoT）推定にMambaを用いTransformer比でFLOPsを削減するが、通信ネットワーク向けの推定モデルでありLLM推論への貢献はない。",
+   "source_url": "https://doi.org/10.1109/ACP66871.2025.11350911",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:15:00+09:00",
+   "last_checked_at": "2026-12-04T20:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 274
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/AIxMHC65380.2025.00037",
+   "identity_tokens": [
+    "DOI:10.1109/AIxMHC65380.2025.00037",
+    "https://doi.org/10.1109/AIxMHC65380.2025.00037"
+   ],
+   "title": "A Comparative Analysis of HPS and MMoE Models for Multi-Task Learning: Empirical Evaluation on Office-31 and NYUv2 Datasets.",
+   "reason": "Office-31とNYUv2でHPSとMMoE等のマルチタスク学習方式を比較した実証研究であり、推論時の効率やサービングに関する提案はない。",
+   "source_url": "https://doi.org/10.1109/AIxMHC65380.2025.00037",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:15:00+09:00",
+   "last_checked_at": "2026-12-04T20:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 275
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/AVSS65446.2025.11149940",
+   "identity_tokens": [
+    "DOI:10.1109/AVSS65446.2025.11149940",
+    "https://doi.org/10.1109/AVSS65446.2025.11149940"
+   ],
+   "title": "Hierarchical Action Understanding : Fine-to-Coarse Reasoning Framework for Video Interpretation",
+   "reason": "細粒度ラベル列から粗粒度の行動ラベルを推定する階層的動画理解フレームワークであり、映像解釈タスクが対象でLLM推論とは無関係。",
+   "source_url": "https://doi.org/10.1109/AVSS65446.2025.11149940",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:15:00+09:00",
+   "last_checked_at": "2026-12-04T20:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 276
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/BIBM66473.2025.11355984",
+   "identity_tokens": [
+    "DOI:10.1109/BIBM66473.2025.11355984",
+    "https://doi.org/10.1109/BIBM66473.2025.11355984"
+   ],
+   "title": "ResiKG-Mamba: Knowledge-Guided Hypergraph-Mamba with Residue-Level Pretrained Embeddings for TCR-Epitope Recognition",
+   "reason": "残基レベル埋め込みとハイパーグラフMambaでTCR-エピトープ認識を予測する生体分子モデルであり、免疫学への応用が主目的でLLM推論とは無関係。",
+   "source_url": "https://doi.org/10.1109/BIBM66473.2025.11355984",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:15:00+09:00",
+   "last_checked_at": "2026-12-04T20:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 277
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/BigData66926.2025.11402173",
+   "identity_tokens": [
+    "DOI:10.1109/BigData66926.2025.11402173",
+    "https://doi.org/10.1109/BigData66926.2025.11402173"
+   ],
+   "title": "Survey of Generative Artificial Intelligence Powered Human-Data Interfaces in Big Data Systems",
+   "reason": "ビッグデータシステムにおける生成AIベースのヒューマンデータインターフェースのサーベイであり、LLM推論・サービング機構そのものの技術的整理ではない。",
+   "source_url": "https://doi.org/10.1109/BigData66926.2025.11402173",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:15:00+09:00",
+   "last_checked_at": "2026-12-04T20:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 278
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/CAIBDA65784.2025.11182636",
+   "identity_tokens": [
+    "DOI:10.1109/CAIBDA65784.2025.11182636",
+    "https://doi.org/10.1109/CAIBDA65784.2025.11182636"
+   ],
+   "title": "ContextualGPT: Lightweight GPT-2 with Dynamic Routing Architecture for Multi-Turn Dialogue Contextual Optimization",
+   "reason": "MoE着想の二分岐動的ルーティングでGPT-2を軽量化しローカル配備の効率を謳うが、主眼は多ターン対話の文脈理解であり推論スループット等の具体的な検証がない。",
+   "source_url": "https://doi.org/10.1109/CAIBDA65784.2025.11182636",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:15:00+09:00",
+   "last_checked_at": "2026-12-04T20:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 279
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/CVAA66438.2025.11193297",
+   "identity_tokens": [
+    "DOI:10.1109/CVAA66438.2025.11193297",
+    "https://doi.org/10.1109/CVAA66438.2025.11193297"
+   ],
+   "title": "Integrated Mamba Block with Spatially-Aware Feature Fusion",
+   "reason": "双方向Mambaと深さ方向畳み込みを融合した視覚向け軽量ブロックをCIFAR-100で評価する画像モデルであり、LLM推論システムではない。",
+   "source_url": "https://doi.org/10.1109/CVAA66438.2025.11193297",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:15:00+09:00",
+   "last_checked_at": "2026-12-04T20:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 281
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/CyberSciTech68397.2025.00076",
+   "identity_tokens": [
+    "DOI:10.1109/CyberSciTech68397.2025.00076",
+    "https://doi.org/10.1109/CyberSciTech68397.2025.00076"
+   ],
+   "title": "MedViMamba: A Hybrid State Space and Convolutional Network for Multi-Modal MRI-Based IDH Mutation Status Classification in Gliomas",
+   "reason": "MRI画像からグリオーマのIDH変異ステータスを分類するSSM視覚バックボーンであり、医療画像診断への応用が主目的でLLM推論とは無関係。",
+   "source_url": "https://doi.org/10.1109/CyberSciTech68397.2025.00076",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:15:00+09:00",
+   "last_checked_at": "2026-12-04T20:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 282
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/EIECT68017.2025.11331608",
+   "identity_tokens": [
+    "DOI:10.1109/EIECT68017.2025.11331608",
+    "https://doi.org/10.1109/EIECT68017.2025.11331608"
+   ],
+   "title": "Instruction-Based Spatial Information Enhancement in Lightweight Vision-Language-Action Models",
+   "reason": "軽量VLAモデルへ空間情報を指示文に埋め込むことでロボット操作精度を上げる手法であり、推論機構の改善ではなく指示側の拡張が貢献の中心。",
+   "source_url": "https://doi.org/10.1109/EIECT68017.2025.11331608",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:15:00+09:00",
+   "last_checked_at": "2026-12-04T20:15:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 283
+  }
+ ]
+}
