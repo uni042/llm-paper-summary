@@ -1,0 +1,394 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261204-w10-r08",
+ "reference_main_sha": "43a262dfaa32abfe9a9f74e304fe40950f417d4e",
+ "record_count": 24,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/TGRS.2025.3623144",
+   "identity_tokens": [
+    "DOI:10.1109/TGRS.2025.3623144",
+    "https://doi.org/10.1109/TGRS.2025.3623144"
+   ],
+   "title": "CMNet: A CNN–Mamba Network for Change Detection With Similarity Orientation and Difference Perception",
+   "reason": "リモートセンシング画像の変化検出（CD）専用にCNNとMambaを相互学習させるCMNetの提案であり、対象は高解像度RS画像における変化領域の検出精度である。Mambaは長距離依存を捉える特徴抽出器として使われているに過ぎず、LLM推論・サービングの効率化への技術的貢献はabstractに示されていない。",
+   "source_url": "https://doi.org/10.1109/TGRS.2025.3623144",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:50:00+09:00",
+   "last_checked_at": "2026-12-04T13:50:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 445
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/VTC2024-Fall63153.2024.10757649",
+   "identity_tokens": [
+    "DOI:10.1109/VTC2024-Fall63153.2024.10757649",
+    "https://doi.org/10.1109/VTC2024-Fall63153.2024.10757649"
+   ],
+   "title": "Low Complexity CSI Feedback Method Using Reformer",
+   "reason": "Massive MIMOのFDD方式における下りCSIフィードバックの圧縮にReformerのLSHアテンションを適用し、Transformer方式比で計算量を約12%削減したという無線通信信号処理の応用研究である。対象は通信システムのチャネル推定精度とフィードバック overhead であり、LLM推論システムの文脈とは異なる。",
+   "source_url": "https://doi.org/10.1109/VTC2024-Fall63153.2024.10757649",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:50:00+09:00",
+   "last_checked_at": "2026-12-04T13:50:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 446
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3725213",
+   "identity_tokens": [
+    "DOI:10.1145/3725213",
+    "https://doi.org/10.1145/3725213"
+   ],
+   "title": "Wenwang: Toward Effectively Generating Code Beyond Standalone Functions via Generative Pre-trained Models",
+   "reason": "事前学習済みコード生成モデルPanGu-Coderを、ユーザ定義関数やサードパーティライブラリを呼ぶ非スタンドアロン関数の生成向けにファインチューニングするWenwangの研究である。貢献はデータセット構築とコード生成能力の向上にあり、推論の高速化・省メモリ化といった推論システムへの寄与はabstractに確認できない。",
+   "source_url": "https://doi.org/10.1145/3725213",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:50:00+09:00",
+   "last_checked_at": "2026-12-04T13:50:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 448
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1145/3731599.3767568",
+   "identity_tokens": [
+    "DOI:10.1145/3731599.3767568",
+    "https://doi.org/10.1145/3731599.3767568"
+   ],
+   "title": "EAS-Sim: A Framework and its Methodology for the Co-Design of Multi-Objective, Energy-Aware Schedulers for AI Clusters",
+   "reason": "HPCデータセンタ向けに多目的・エネルギー考慮型のDLジョブスケジューラを共同設計する手法論とシミュレーションフレームワークEAS-Simを提案し、Pollux比でスループットを落とさずエネルギー消費を8〜10%削減する政策等を示している。クラスタスケジューリングと推論基盤シミュレーションに通じる枠組みではあるが、対象ワークロードはLLM推論サービングではなくDL学習ジョブであり、推論への直接の貢献は薄い。",
+   "source_url": "https://doi.org/10.1145/3731599.3767568",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:50:00+09:00",
+   "last_checked_at": "2026-12-04T13:50:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 449
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.3390/s25082464",
+   "identity_tokens": [
+    "DOI:10.3390/s25082464",
+    "https://doi.org/10.3390/s25082464"
+   ],
+   "title": "A Mamba U-Net Model for Reconstruction of Extremely Dark RGGB Images",
+   "reason": "極端に暗いRGGB画像の復元を目的に、状態空間モデルの計算効率を活かしたMamba U-Netで画像強調を行う研究である。PSNR/SSIMの改善と学習資源の削減が主題の画像復元タスク専用モデルであり、LLM推論や汎用推論システムへの技術的貢献はabstractに見られない。",
+   "source_url": "https://doi.org/10.3390/s25082464",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:50:00+09:00",
+   "last_checked_at": "2026-12-04T13:50:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 451
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2408.11869",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2408.11869",
+    "https://doi.org/10.48550/arXiv.2408.11869"
+   ],
+   "title": "Enhance Lifelong Model Editing with Continuous Data-Adapter Association",
+   "reason": "LLMの知識編集を逐次的に行うlifelong editingにおいて、複数のLoRAをルータネットワークで連続的にデータと対応付けるELDERを提案する研究である。主題は編集の頑健性と汎化性能であり、推論時の計算効率やサービング性能の改善を目的とした手法ではない。",
+   "source_url": "https://doi.org/10.48550/arXiv.2408.11869",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:50:00+09:00",
+   "last_checked_at": "2026-12-04T13:50:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 453
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2509.07829",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2509.07829",
+    "https://doi.org/10.48550/arXiv.2509.07829"
+   ],
+   "title": "Small Open Models Achieve Near Parity with Large Models in Low Resource Literary Translation at a Fraction of the Cost",
+   "reason": "低リソース言語（ルーマニア語）への文学翻訳で、12Bのオープンモデルをファインチューニングし大規模商用モデルに迫る品質を低コストで得たと評価する研究である。アダプタ圧縮による効率的デプロイへの言及はあるものの、中心は翻訳タスクの能力評価とデータ生成パイプラインであり、推論システムへの新規な技術的貢献は確認できない。",
+   "source_url": "https://doi.org/10.48550/arXiv.2509.07829",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:50:00+09:00",
+   "last_checked_at": "2026-12-04T13:50:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 454
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "SemanticScholar:0176d39e92b46a5aecfdc38198cf641e5885ec43",
+   "identity_tokens": [
+    "SemanticScholar:0176d39e92b46a5aecfdc38198cf641e5885ec43",
+    "https://www.semanticscholar.org/paper/0176d39e92b46a5aecfdc38198cf641e5885ec43"
+   ],
+   "title": "Knowledge Distillation for Swedish NER models: A Search for Performance and Efficiency",
+   "reason": "スウェーデン語NERモデルに対する知識蒸留の効果を、性能と計算コストの両面から実証的に調査した研究である。デプロイ効率を意識したモデル圧縮の評価として推論効率化と関連はあるが、新しい蒸留・推論手法の提案ではなく、特定タスク・特定言語での既存手法の適用可否の検証にとどまる。",
+   "source_url": "https://www.semanticscholar.org/paper/0176d39e92b46a5aecfdc38198cf641e5885ec43",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:50:00+09:00",
+   "last_checked_at": "2026-12-04T13:50:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 455
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:0747fabc1f6093814a3705528595d6ba1ac09ae5",
+   "identity_tokens": [
+    "SemanticScholar:0747fabc1f6093814a3705528595d6ba1ac09ae5",
+    "https://www.semanticscholar.org/paper/0747fabc1f6093814a3705528595d6ba1ac09ae5"
+   ],
+   "title": "Architecting the AI-Powered Agentic Data Cloud",
+   "reason": "Google Cloudのデータ管理サービス群にLLMを組み込み、AI関数や自然言語インターフェース、統合メタデータカタログからなるAgentic Data Cloudのアーキテクチャを描く展望論文である。主題はデータ基盤の統合とエージェント向けデータサービスであり、LLM推論の実行効率・サービング機構に関する技術的貢献はabstractに示されていない。",
+   "source_url": "https://www.semanticscholar.org/paper/0747fabc1f6093814a3705528595d6ba1ac09ae5",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:50:00+09:00",
+   "last_checked_at": "2026-12-04T13:50:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 456
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:352a17fef6ba7984bde64f6c0bcc2a329e4cf88f",
+   "identity_tokens": [
+    "SemanticScholar:352a17fef6ba7984bde64f6c0bcc2a329e4cf88f",
+    "https://www.semanticscholar.org/paper/352a17fef6ba7984bde64f6c0bcc2a329e4cf88f"
+   ],
+   "title": "How Contextualized Word Embeddings Represent Word Senses",
+   "reason": "ELMoやBERTなど11種の事前学習済みモデルが作る単語ベクトル空間を分析し、語義（word sense）が表現にどう含まれるかを2つのタスクで評価した言語学的分析研究である。表現の解釈可能性の検証が目的であり、推論計算の効率化や推論システムへの貢献はない。",
+   "source_url": "https://www.semanticscholar.org/paper/352a17fef6ba7984bde64f6c0bcc2a329e4cf88f",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:50:00+09:00",
+   "last_checked_at": "2026-12-04T13:50:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 457
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2206.00244",
+   "identity_tokens": [
+    "arXiv:2206.00244",
+    "https://arxiv.org/abs/2206.00244"
+   ],
+   "title": "Fair Comparison between Efficient Attentions",
+   "reason": "自己注意の二次計算量を緩和する各種efficient attentionを、注意演算だけを差し替えて同一条件でImageNet分類により公平比較した計測研究である。注意機構の効率に関する実測比較は推論効率化と関連が強いものの、新規な注意・カーネル手法の提案ではなく、学習を伴う画像分類タスク上での評価にとどまる。",
+   "source_url": "https://arxiv.org/abs/2206.00244",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:50:00+09:00",
+   "last_checked_at": "2026-12-04T13:50:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 459
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2307.14354",
+   "identity_tokens": [
+    "arXiv:2307.14354",
+    "https://arxiv.org/abs/2307.14354"
+   ],
+   "title": "Learned Gridification for Efficient Point Cloud Processing",
+   "reason": "点群処理の近傍演算のスケーラビリティ問題に対し、学習可能なgridificationで点群を規則格子へ変換してからConv3D等を適用する手法の提案である。メモリ・時間の改善は3D点群ネットワークという特定ドメインの処理効率化であり、LLM推論システムへの貢献はabstractに確認できない。",
+   "source_url": "https://arxiv.org/abs/2307.14354",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:50:00+09:00",
+   "last_checked_at": "2026-12-04T13:50:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 460
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2402.05624",
+   "identity_tokens": [
+    "arXiv:2402.05624",
+    "https://arxiv.org/abs/2402.05624"
+   ],
+   "title": "Efficient Models for the Detection of Hate, Abuse and Profanity",
+   "reason": "テキスト中のヘイト・虐待・冒涜表現（HAP）を検出するモデル群の構築と、LLMの出力を穏当にするための使い方を述べる研究である。タイトルにEfficientとあるがabstractの主題はコンテンツモデレーションの検出器そのものであり、推論の高速化や省リソース化といった推論システムへの技術的貢献は示されていない。",
+   "source_url": "https://arxiv.org/abs/2402.05624",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:50:00+09:00",
+   "last_checked_at": "2026-12-04T13:50:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 462
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2407.02060",
+   "identity_tokens": [
+    "arXiv:2407.02060",
+    "https://arxiv.org/abs/2407.02060"
+   ],
+   "title": "Terminating Differentiable Tree Experts",
+   "reason": "ニューロシンボリックなDifferentiable Tree MachineにMixture of Expertsを導入して計算ステップ数に対するパラメータ増加を定数化し、終了判定アルゴリズムでステップ数を自動選択させる研究である。MoEは木操作学習モデルの表現力と学習のための仕組みであり、LLM推論の効率化を目的としたものではない。",
+   "source_url": "https://arxiv.org/abs/2407.02060",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:50:00+09:00",
+   "last_checked_at": "2026-12-04T13:50:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 463
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2411.14855",
+   "identity_tokens": [
+    "arXiv:2411.14855",
+    "https://arxiv.org/abs/2411.14855"
+   ],
+   "title": "Applications of fractional calculus in learned optimization",
+   "reason": "分数階勾配降下法の次数パラメータをニューラルネットワークに予測させるlearned optimizationの研究である。対象は学習用オプティマイザの調整であり、推論時の計算効率やサービングに関する貢献はabstractに確認できない。",
+   "source_url": "https://arxiv.org/abs/2411.14855",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:50:00+09:00",
+   "last_checked_at": "2026-12-04T13:50:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 464
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2501.15283",
+   "identity_tokens": [
+    "arXiv:2501.15283",
+    "https://arxiv.org/abs/2501.15283"
+   ],
+   "title": "Are Human Interactions Replicable by Generative Agents? A Case Study on Pronoun Usage in Hierarchical Interactions",
+   "reason": "階層的な対話場面でリーダーと非リーダーの代名詞使用の差がLLMエージェント同士の相互作用で再現されるかを検証した社会シミュレーションの評価研究である。エージェントの能力・振る舞いの分析が目的であり、推論システムの効率化への貢献はない。",
+   "source_url": "https://arxiv.org/abs/2501.15283",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:50:00+09:00",
+   "last_checked_at": "2026-12-04T13:50:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 465
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2502.15746",
+   "identity_tokens": [
+    "arXiv:2502.15746",
+    "https://arxiv.org/abs/2502.15746"
+   ],
+   "title": "CacheMamba: Popularity Prediction for Mobile Edge Caching Networks via Selective State Spaces",
+   "reason": "モバイルエッジキャッシングにおけるコンテンツ人気予測をランキング課題として定式化し、MambaベースのCacheMambaでキャッシュヒット率等を改善する研究である。ここでのキャッシュはコンテンツ配信のエッジキャッシュであり、LLM推論のKVキャッシュや推論機構とは無関係な応用である。",
+   "source_url": "https://arxiv.org/abs/2502.15746",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:50:00+09:00",
+   "last_checked_at": "2026-12-04T13:50:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 466
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2503.07660",
+   "identity_tokens": [
+    "arXiv:2503.07660",
+    "https://arxiv.org/abs/2503.07660"
+   ],
+   "title": "Research Superalignment Should Advance Now with Alternating Competence and Conformity Optimization",
+   "reason": "AGI/ASI時代のsuperalignment研究を、能力（competence）と価値適合（conformity）の交互最適化によって今すぐ進めるべきだと主張するポジションペーパーである。アライメントの概念的枠組みの提唱であり、推論システムの技術的貢献は含まれない。",
+   "source_url": "https://arxiv.org/abs/2503.07660",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:50:00+09:00",
+   "last_checked_at": "2026-12-04T13:50:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 467
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2504.21063",
+   "identity_tokens": [
+    "arXiv:2504.21063",
+    "https://arxiv.org/abs/2504.21063"
+   ],
+   "title": "Token-Level Prompt Mixture With Parameter-Free Routing for Federated Domain Generalization",
+   "reason": "連合ドメイン汎化において、画像レベルの粗い専門家割当てとルータの通信コストの問題に対し、トークン単位のプロンプト混合とパラメータフリーなルーティングを行うTRIPの提案である。MoE的な構造は用いるが目的は分散学習における汎化性能の向上であり、推論サービングの効率化ではない。",
+   "source_url": "https://arxiv.org/abs/2504.21063",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:50:00+09:00",
+   "last_checked_at": "2026-12-04T13:50:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 468
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2505.19928",
+   "identity_tokens": [
+    "arXiv:2505.19928",
+    "https://arxiv.org/abs/2505.19928"
+   ],
+   "title": "CA3D: Convolutional-Attentional 3D Nets for Efficient Video Activity Recognition on the Edge",
+   "reason": "エッジデバイスでの動画行動認識向けに、線形計算量の注意機構を持つ畳み込みモデルCA3Dと、学習・推論の効率を高める新しい量子化機構を提案している。推論向け量子化という対象範囲の要素は含むものの、貢献は特定タスク（行動認識）モデルの中での工夫であり、汎用のLLM推論技術としての位置づけは弱い。",
+   "source_url": "https://arxiv.org/abs/2505.19928",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:50:00+09:00",
+   "last_checked_at": "2026-12-04T13:50:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 469
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2505.23337",
+   "identity_tokens": [
+    "arXiv:2505.23337",
+    "https://arxiv.org/abs/2505.23337"
+   ],
+   "title": "Matryoshka Model Learning for Improved Elastic Student Models",
+   "reason": "サービング制約の変化に対応するため、Teacher-TA-Studentレシピにより1回の学習で精度とサービングコストのトレードオフが異なる複数のStudentモデルを抽出できるMatTAフレームワークを提案し、本番MLシステムのA/Bテストで有効性を示している。デプロイ可能な弾力的モデル群を生成して推論コストを下げることが主目的であり、推論向けモデル圧縮・提供形態への直接の貢献がabstractで確認できる。",
+   "source_url": "https://arxiv.org/abs/2505.23337",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:50:00+09:00",
+   "last_checked_at": "2026-12-04T13:50:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 470
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2506.09954",
+   "identity_tokens": [
+    "arXiv:2506.09954",
+    "https://arxiv.org/abs/2506.09954"
+   ],
+   "title": "Vision Generalist Model: A Survey",
+   "reason": "NLPの汎化モデルの成功を受けて、コンピュータビジョン分野のvision generalist modelの枠組み・データセット・性能向上技術を概観するサーベイである。視覚タスク全般の能力整理が主題であり、推論効率化や推論システムに特化した内容はabstractに示されていない。",
+   "source_url": "https://arxiv.org/abs/2506.09954",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:50:00+09:00",
+   "last_checked_at": "2026-12-04T13:50:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 471
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2506.20094",
+   "identity_tokens": [
+    "arXiv:2506.20094",
+    "https://arxiv.org/abs/2506.20094"
+   ],
+   "title": "MEL: Multi-level Ensemble Learning for Resource-Constrained Environments",
+   "reason": "エッジ推論サービスの障害耐性のため、複数サーバで相互に補正し合い単独でも動作できる軽量なバックアップモデル群を同時学習するMulti-Level Ensemble Learning（MEL）を提案し、元モデルの40%のサイズで同等の性能と障害時の精度維持を示している。リソース制約下のエッジ推論の提供形態そのものを扱う直接の推論システム貢献である。",
+   "source_url": "https://arxiv.org/abs/2506.20094",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:50:00+09:00",
+   "last_checked_at": "2026-12-04T13:50:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 472
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2507.05609",
+   "identity_tokens": [
+    "arXiv:2507.05609",
+    "https://arxiv.org/abs/2507.05609"
+   ],
+   "title": "MMW: Side Talk Rejection Multi-Microphone Whisper On Smart Glasses",
+   "reason": "スマートグラス上でWhisperを動かす際の側方発話（side talk）干渉に対し、Tri-Mambaによるマルチマイク融合とフレーム単位の抑制層でWERを下げる音声認識の研究である。対象は特定デバイス上の音響処理タスクの精度であり、LLM推論システムへの技術的貢献はabstractに確認できない。",
+   "source_url": "https://arxiv.org/abs/2507.05609",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:50:00+09:00",
+   "last_checked_at": "2026-12-04T13:50:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 473
+  }
+ ]
+}
