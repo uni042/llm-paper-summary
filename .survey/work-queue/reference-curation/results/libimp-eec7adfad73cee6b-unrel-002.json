@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-eec7adfad73cee6b-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2407.19248",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2407.19248",
+    "identity_tokens": [
+      "arXiv:2407.19248"
+    ],
+    "reason": "水中画像形成モデルに基づく物理モデル制約とMamba in Convolutionブロックで水中画像強調のPSNR/SSIMを改善する研究であり、目的は画像復元の品質である。線形複雑度のSSMを使うものの、LLM推論システムやサービング効率への貢献ではなく、異分野の画像応用にあたる。",
+    "first_checked_at": "2026-12-04T04:37:50+00:00",
+    "last_checked_at": "2026-12-04T04:37:50+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Mamba-UIE: Enhancing Underwater Images with Physical Model Constraint"
+  },
+  "processed_at": "2026-12-04T04:37:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-eec7adfad73c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

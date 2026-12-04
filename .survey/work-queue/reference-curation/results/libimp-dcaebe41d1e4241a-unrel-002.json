@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-dcaebe41d1e4241a-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/iscait69154.2026.11477210",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/iscait69154.2026.11477210",
+    "identity_tokens": [
+      "DOI:10.1109/iscait69154.2026.11477210"
+    ],
+    "reason": "MRI画像からの脳腫瘍分類という疾病診断応用がタイトル自体に明示されており、軽量ハイブリッドアーキテクチャの記述も当該分類タスク専用のもので、LLM推論システムの対象範囲外であることが明白なためタイトルスクリーニングで除外する。",
+    "first_checked_at": "2026-12-04T04:37:50+00:00",
+    "last_checked_at": "2026-12-04T04:37:50+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "MHDMC-Net: A Lightweight Hybrid Architecture with Multi-Head Dynamic Convolution and Adaptive Gating for Accurate Brain Tumor Classification"
+  },
+  "processed_at": "2026-12-04T04:37:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-dcaebe41d1e4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

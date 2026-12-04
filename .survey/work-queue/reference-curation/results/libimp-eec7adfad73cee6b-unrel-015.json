@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-eec7adfad73cee6b-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1007/s11760-026-05311-8",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1007/s11760-026-05311-8",
+    "identity_tokens": [
+      "DOI:10.1007/s11760-026-05311-8"
+    ],
+    "reason": "出版社ページの説明で、腎病理の顕微鏡画像における糸球体構造の精密なセグメンテーションのためにマルチスケールMambaと動的アップサンプリングを組み込んだU-Netを提案する研究と確認した。医用画像分割の精度向上が目的であり、LLM推論・サービングへの技術的貢献はない。",
+    "first_checked_at": "2026-12-04T04:37:50+00:00",
+    "last_checked_at": "2026-12-04T04:37:50+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "MambaDS U-Net: A multi-scale mamba and dynamic upsampling enhanced U-Net for glomeruli segmentation"
+  },
+  "processed_at": "2026-12-04T04:37:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-eec7adfad73c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

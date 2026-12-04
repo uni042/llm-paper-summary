@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-eec7adfad73cee6b-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2502.04499",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2502.04499",
+    "identity_tokens": [
+      "arXiv:2502.04499"
+    ],
+    "reason": "知識蒸留の中間層マッチングにおける層選択戦略（逆順マッチングでも性能が大きく落ちない等）を再検証した分析研究である。蒸留は小型モデルへの圧縮経路として推論と関連するが、本論文自体は学習側の設計指針の検証であり、推論時の速度・メモリ・サービングへの直接の技術的貢献はabstractからは確認できない。",
+    "first_checked_at": "2026-12-04T04:37:50+00:00",
+    "last_checked_at": "2026-12-04T04:37:50+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Revisiting Intermediate-Layer Matching in Knowledge Distillation: Layer-Selection Strategy Doesn't Matter (Much)"
+  },
+  "processed_at": "2026-12-04T04:37:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-eec7adfad73c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

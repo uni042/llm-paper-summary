@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-04T04:36:16+00:00",
-  "record_count": 25052,
+  "updated_at": "2026-12-04T04:37:51+00:00",
+  "record_count": 25112,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -377351,6 +377351,1267 @@
         "w"
       ],
       "title": "M-Mamba: multi-resolution Mamba for long-term time series forecasting"
+    },
+    "DOI:10.1002/joc.70414": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1002/joc.70414",
+      "identity_tokens": [
+        "DOI:10.1002/joc.70414"
+      ],
+      "reason": "タイトル自体が海洋熱波の時空間早期警戒という気象・海洋分野の応用を明示しており、推論システム関連の技術要素語も含まないため、タイトル走査で対象外と判定した。",
+      "first_checked_at": "2026-12-04T04:37:47+00:00",
+      "last_checked_at": "2026-12-04T04:37:47+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Data‐Driven Spatiotemporal Early‐Warning Framework for Marine Heatwaves Based on Intensity–Duration Schemes"
+    },
+    "DOI:10.1007/s10489-025-06562-7": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/s10489-025-06562-7",
+      "identity_tokens": [
+        "DOI:10.1007/s10489-025-06562-7"
+      ],
+      "reason": "タイトル自体が多変量長期時系列予測という異分野応用を明示しており、対象範囲の推論技術要素（KVキャッシュ、投機的デコード等）を含まないため、タイトル走査で対象外と判定した。",
+      "first_checked_at": "2026-12-04T04:37:47+00:00",
+      "last_checked_at": "2026-12-04T04:37:47+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "TFP-mixer: A lightweight time and frequency combining model for multivariate long-term time series forecasting"
+    },
+    "DOI:10.1007/s11192-026-05627-9": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/s11192-026-05627-9",
+      "identity_tokens": [
+        "DOI:10.1007/s11192-026-05627-9"
+      ],
+      "reason": "タイトル自体が学術引用関係の分類と推薦という計量書誌学分野の応用を明示しており、LLM推論システム関連の技術要素語を含まないため、タイトル走査で対象外と判定した。",
+      "first_checked_at": "2026-12-04T04:37:47+00:00",
+      "last_checked_at": "2026-12-04T04:37:47+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Local citation relationship classification for recommendation: a SciBERT-based DualFocusNet approach"
+    },
+    "DOI:10.1016/j.jelechem.2026.120660": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1016/j.jelechem.2026.120660",
+      "identity_tokens": [
+        "DOI:10.1016/j.jelechem.2026.120660"
+      ],
+      "reason": "タイトル自体がリチウムイオン電池の健全度予測という電気化学分野の応用を明示しており、LLM推論関連の技術要素語を含まないため、タイトル走査で対象外と判定した。",
+      "first_checked_at": "2026-12-04T04:37:47+00:00",
+      "last_checked_at": "2026-12-04T04:37:47+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "State-of-health prediction of lithium-ion batteries: A 1DCNN-iFNetformer framework with DRT feature engineering and learnable Fourier filtering"
+    },
+    "DOI:10.1016/j.softx.2026.102703": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1016/j.softx.2026.102703",
+      "identity_tokens": [
+        "DOI:10.1016/j.softx.2026.102703"
+      ],
+      "reason": "タイトル自体がテキストデータの仮名化ツールというソフトウェア紹介であり、LLM推論・サービング関連の主題を一切含まないため、タイトル走査で対象外と判定した。",
+      "first_checked_at": "2026-12-04T04:37:47+00:00",
+      "last_checked_at": "2026-12-04T04:37:47+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "mailcom: Pseudonymization tool for textual data"
+    },
+    "arXiv:2510.17305": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.17305",
+      "identity_tokens": [
+        "arXiv:2510.17305"
+      ],
+      "reason": "長尺の人間中心動画理解について視覚・音声・テキストを統合した約1000本規模のベンチマークを構築しオムニモーダルモデルの能力を評価する研究であり、推論の高速化やメモリ削減といったシステム技術の提案はabstractに確認できないため対象外である。",
+      "first_checked_at": "2026-12-04T04:37:47+00:00",
+      "last_checked_at": "2026-12-04T04:37:47+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "LongInsightBench: A Comprehensive Benchmark for Evaluating Omni-Modal Models on Human-Centric Long-Video Understanding"
+    },
+    "DOI:10.1038/s41467-026-74466-2": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1038/s41467-026-74466-2",
+      "identity_tokens": [
+        "DOI:10.1038/s41467-026-74466-2"
+      ],
+      "reason": "階層的モジュール構造を持つリカレントリザバーをニューロモルフィックな観点で生成し記憶容量やマルチタスク性能を調べる研究であり、LLM推論・サービングの効率化ではなく神経回路モデルの計算特性の分析が主目的であるため対象外である。",
+      "first_checked_at": "2026-12-04T04:37:47+00:00",
+      "last_checked_at": "2026-12-04T04:37:47+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Neuromorphic hierarchical modular reservoirs"
+    },
+    "DOI:10.1145/3715326": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3715326",
+      "identity_tokens": [
+        "DOI:10.1145/3715326"
+      ],
+      "reason": "EDA向けに分類と検索強化でLLMの知識獲得を高めるRAGフレームワークを助手として組み込みRTL生成を事例に示す応用研究であり、推論処理そのもののスループットやコストを下げるシステム技術はabstractに示されていないため対象外である。",
+      "first_checked_at": "2026-12-04T04:37:47+00:00",
+      "last_checked_at": "2026-12-04T04:37:47+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "EDA-Copilot: A RAG-Powered Intelligent Assistant for EDA Tools"
+    },
+    "DOI:10.48550/arxiv.2505.22888": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arxiv.2505.22888",
+      "identity_tokens": [
+        "DOI:10.48550/arxiv.2505.22888",
+        "arXiv:2505.22888"
+      ],
+      "reason": "大規模推論モデルが利用者の言語で思考トレースを出す能力をXReasoningで評価し、言語を強制すると精度が下がるトレードオフと少量の事後学習による緩和を示す研究であり、推論システムの効率化技術ではなく能力評価と制御の分析であるため対象外である。",
+      "first_checked_at": "2026-12-04T04:37:47+00:00",
+      "last_checked_at": "2026-12-04T04:37:47+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "When Models Reason in Your Language: Controlling Thinking Trace Language Comes at the Cost of Accuracy"
+    },
+    "arXiv:2209.13139": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2209.13139",
+      "identity_tokens": [
+        "arXiv:2209.13139"
+      ],
+      "reason": "文字認識ネットワーク向けに空間モデルと系列モデルの探索空間を設計し二段階のニューラルアーキテクチャ探索で特徴抽出器を探す研究であり、遅延制約は探索の副条件に過ぎずLLM推論システムの効率化を扱っていないため対象外である。",
+      "first_checked_at": "2026-12-04T04:37:47+00:00",
+      "last_checked_at": "2026-12-04T04:37:47+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Searching a High Performance Feature Extractor for Text Recognition Network"
+    },
+    "arXiv:2407.13887": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2407.13887",
+      "identity_tokens": [
+        "arXiv:2407.13887"
+      ],
+      "reason": "言語報酬モデルについて選好軌跡に沿った将来状態の表現類似度を高める目標条件付き対照学習で報酬モデルの精度を上げる研究であり、RLHFの学習手法であって推論時の計算効率化やサービング技術ではないため対象外である。",
+      "first_checked_at": "2026-12-04T04:37:47+00:00",
+      "last_checked_at": "2026-12-04T04:37:47+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Learning Goal-Conditioned Representations for Language Reward Models"
+    },
+    "arXiv:2410.12289": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2410.12289",
+      "identity_tokens": [
+        "arXiv:2410.12289"
+      ],
+      "reason": "部分的にしか知られていない動力学での状態推定を対象に、深層ネットワークとカルマンフィルタ型手法を融合する設計手法を概説する信号処理分野のチュートリアルであり、LLM推論システムとは無関係であるため対象外である。",
+      "first_checked_at": "2026-12-04T04:37:47+00:00",
+      "last_checked_at": "2026-12-04T04:37:47+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "AI-Aided Kalman Filters"
+    },
+    "arXiv:2502.11137": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.11137",
+      "identity_tokens": [
+        "arXiv:2502.11137"
+      ],
+      "reason": "中国語文脈におけるDeepSeekモデルの有害プロンプトへの攻撃成功率など安全性の欠陥を評価する研究であり、能力・安全性評価のみで推論の高速化や資源削減といったシステム技術の提案はabstractにないため対象外である。",
+      "first_checked_at": "2026-12-04T04:37:47+00:00",
+      "last_checked_at": "2026-12-04T04:37:47+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Safety Evaluation of DeepSeek Models in Chinese Contexts"
+    },
+    "arXiv:2505.15259": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.15259",
+      "identity_tokens": [
+        "arXiv:2505.15259"
+      ],
+      "reason": "マルチモーダルLLMのGUIグラウンディングを自己生成推論と空間的批判によるオンライン強化学習でデータ効率よく学習させる研究であり、対象はエージェントの画面要素位置特定の精度向上であって推論システムの効率化ではないため対象外である。",
+      "first_checked_at": "2026-12-04T04:37:47+00:00",
+      "last_checked_at": "2026-12-04T04:37:47+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "ReGUIDE: Data Efficient GUI Grounding via Spatial Reasoning and Search"
+    },
+    "arXiv:2507.05362": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2507.05362",
+      "identity_tokens": [
+        "arXiv:2507.05362"
+      ],
+      "reason": "層状グラフの最短路課題を制御設定として、非効率な跡を含む訓練データで学習した次トークン予測器の方が汎化するという推論の偏りを分析する研究であり、推論計算量を削減する手法の提案ではなく学習データと推論様式の分析であるため対象外である。",
+      "first_checked_at": "2026-12-04T04:37:47+00:00",
+      "last_checked_at": "2026-12-04T04:37:47+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "On the Bias of Next-Token Predictors Toward Systematically Inefficient Reasoning: A Shortest-Path Case Study"
+    },
+    "arXiv:2512.18906": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.18906",
+      "identity_tokens": [
+        "arXiv:2512.18906"
+      ],
+      "reason": "誤り注釈なしで機械翻訳の評価を行うために選好データから強化学習で段階的分析とスコアを生成する評価指標を学習させる研究であり、翻訳評価という応用タスクが主目的で推論システムの効率化には寄与しないため対象外である。",
+      "first_checked_at": "2026-12-04T04:37:47+00:00",
+      "last_checked_at": "2026-12-04T04:37:47+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Remedy-R: Generative Reasoning for Machine Translation Evaluation without Error Annotations"
+    },
+    "DOI:10.1109/cvpr52734.2025.02572": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/cvpr52734.2025.02572",
+      "identity_tokens": [
+        "DOI:10.1109/cvpr52734.2025.02572"
+      ],
+      "reason": "人間物体相互作用画像からアフォーダンス領域を弱教師ありで特定する課題に対しハイパーグラフで領域関係を捉えるMamba枠組みを提案する視覚研究であり、Mambaは画像理解モデルの構成要素であって推論基盤の効率化技術ではないため対象外である。",
+      "first_checked_at": "2026-12-04T04:37:47+00:00",
+      "last_checked_at": "2026-12-04T04:37:47+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Reasoning Mamba: Hypergraph-Guided Region Relation Calculating for Weakly Supervised Affordance Grounding"
+    },
+    "DOI:10.18653/v1/2025.acl-long.1059": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.18653/v1/2025.acl-long.1059",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2025.acl-long.1059"
+      ],
+      "reason": "形態論指標に基づくMixture of Expertsで入力をルーティングしバントゥー諸語の名詞クラス認識など多言語適応の精度を上げる研究であり、MoEは言語類型への適応のために使われており推論コストやスループットの改善を目的としていないため対象外である。",
+      "first_checked_at": "2026-12-04T04:37:47+00:00",
+      "last_checked_at": "2026-12-04T04:37:47+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Typology-Guided Adaptation in Multilingual Models"
+    },
+    "DOI:10.1038/s41598-024-72066-y": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1038/s41598-024-72066-y",
+      "identity_tokens": [
+        "DOI:10.1038/s41598-024-72066-y"
+      ],
+      "reason": "顔スケッチから写真を合成するタスクのためにCNNとSSMを組み合わせたFaceMambaを提案し、同一性保持と画質のバランスを評価する画像生成研究である。犯罪捜査等の応用を想定したスケッチ・写真変換が目的であり、LLM推論システムとは無関係である。",
+      "first_checked_at": "2026-12-04T04:37:49+00:00",
+      "last_checked_at": "2026-12-04T04:37:49+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Toward identity preserving in face sketch-photo synthesis using a hybrid CNN-Mamba framework"
+    },
+    "DOI:10.1109/iwqos70441.2026.11661050": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/iwqos70441.2026.11661050",
+      "identity_tokens": [
+        "DOI:10.1109/iwqos70441.2026.11661050"
+      ],
+      "reason": "自然言語の意図からネットワークエミュレーション環境を構築するLLMエージェント枠組みであり、適応的LLMルーティングによるコスト削減はエミュレーション構築タスク内部の工夫であって、対象はネットワーク研究支援応用であり推論基盤そのものではないため対象外とした。",
+      "first_checked_at": "2026-12-04T04:37:49+00:00",
+      "last_checked_at": "2026-12-04T04:37:49+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Speak Your Network: Automated Network Emulation Construction with Cost-Efficient Multi-Agent Orchestration"
+    },
+    "DOI:10.1109/jiot.2026.3664033": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/jiot.2026.3664033",
+      "identity_tokens": [
+        "DOI:10.1109/jiot.2026.3664033"
+      ],
+      "reason": "6Gエッジにおける依存関係を持つ汎用関数の配置・スケジューリングを、基地局中継や配置再利用で資源コスト最小化する研究であり、対象はサーバレス的な関数実行基盤であってML推論のスケジューリングではないため対象外である。",
+      "first_checked_at": "2026-12-04T04:37:49+00:00",
+      "last_checked_at": "2026-12-04T04:37:49+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Scheduling Dependent Functions at the Network Edge"
+    },
+    "DOI:10.1109/jlt.2026.3654271": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/jlt.2026.3654271",
+      "identity_tokens": [
+        "DOI:10.1109/jlt.2026.3654271"
+      ],
+      "reason": "Φ-OTDR振動イベントの知的分類のためにResNetと双方向Mamba2を組み合わせた軽量時空間ネットワークの提案であり、光ファイバセンシングの分類応用が目的で推論システムへの貢献は確認できないため対象外である。",
+      "first_checked_at": "2026-12-04T04:37:49+00:00",
+      "last_checked_at": "2026-12-04T04:37:49+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Spatiotemporal-Mamba: A Lightweight Dual-Branch Spatiotemporal Network for Intelligent Classification of Vibration Events in $\\bm {\\Phi }$-OTDR Systems"
+    },
+    "DOI:10.1109/jsen.2026.3691354": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/jsen.2026.3691354",
+      "identity_tokens": [
+        "DOI:10.1109/jsen.2026.3691354"
+      ],
+      "reason": "非同期・不規則サンプリングのマルチモーダルセンサ融合によるUAVロータ故障診断を連続時間状態空間モデルで扱う研究であり、航空機の故障診断応用が目的であって推論効率化の研究ではないため対象外である。",
+      "first_checked_at": "2026-12-04T04:37:49+00:00",
+      "last_checked_at": "2026-12-04T04:37:49+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Learning From Irregularity: Continuous-Time State Space Models for Asynchronous Multimodal UAV Sensor Fusion"
+    },
+    "DOI:10.1109/nnice68970.2026.11466226": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/nnice68970.2026.11466226",
+      "identity_tokens": [
+        "DOI:10.1109/nnice68970.2026.11466226"
+      ],
+      "reason": "複数チャネルの音声分離のために階層的Mambaと空間Mambaを組み合わせたニューラルビームフォーミングの研究であり、線形複雑性の利点も音声分離モデル内部の話で、対象は音響信号処理応用であるため対象外である。",
+      "first_checked_at": "2026-12-04T04:37:49+00:00",
+      "last_checked_at": "2026-12-04T04:37:49+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "HierMamba: Multi-stage State-space Modeling for Multi-channel Speech Separation"
+    },
+    "DOI:10.1109/percomworkshops68308.2026.11585233": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/percomworkshops68308.2026.11585233",
+      "identity_tokens": [
+        "DOI:10.1109/percomworkshops68308.2026.11585233"
+      ],
+      "reason": "PatchCore系の視覚異常検出へ四方向状態空間伝播をパラメータフリーで導入し長距離文脈を拡散させる研究であり、推論オーバーヘッドを増やさない旨はあるものの主目的は産業検査の異常検出精度であり推論システムへの貢献とは言えないため対象外である。",
+      "first_checked_at": "2026-12-04T04:37:49+00:00",
+      "last_checked_at": "2026-12-04T04:37:49+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "QSSM-PatchCore: Quad-Directional State Space Propagation for Visual Anomaly Detection"
+    },
+    "DOI:10.1007/s00122-025-04973-1": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/s00122-025-04973-1",
+      "identity_tokens": [
+        "DOI:10.1007/s00122-025-04973-1"
+      ],
+      "reason": "タイトル自体が精密植物育種における変異効果予測という植物・農業分野の応用を明示しており、LLM推論システムと無関係であることがタイトルだけで明白なため、タイトルスクリーニングで対象外とした。",
+      "first_checked_at": "2026-12-04T04:37:49+00:00",
+      "last_checked_at": "2026-12-04T04:37:49+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "In silico prediction of variant effects: promises and limitations for precision plant breeding"
+    },
+    "DOI:10.1088/1361-6501/ae8c65": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1088/1361-6501/ae8c65",
+      "identity_tokens": [
+        "DOI:10.1088/1361-6501/ae8c65"
+      ],
+      "reason": "送電線碍子の欠陥検出という電力設備点検応用が目的であり、Semantic-Grouped Mambaバックボーンや多粒度特徴強調はいずれも検出精度と定位信頼性の向上のための画像検出アーキテクチャである。LLM推論・サービングの効率化への技術的貢献はabstractから確認できないため対象外である。",
+      "first_checked_at": "2026-12-04T04:37:50+00:00",
+      "last_checked_at": "2026-12-04T04:37:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Semantic-grouped mamba and pyramidal multi-granularity feature enhancement in an end-to-end DEIM real-time insulator defect detection model"
+    },
+    "DOI:10.1088/2631-8695/ae698c": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1088/2631-8695/ae698c",
+      "identity_tokens": [
+        "DOI:10.1088/2631-8695/ae698c"
+      ],
+      "reason": "産業予知保全向け時系列予測モデルの提案であり、MA-Fourier二分岐の軽量予測アーキテクチャは予測精度と計算効率の両立を狙うものの、対象は予測タスク自体であってLLM等の推論システムの実行効率化ではないため対象外である。",
+      "first_checked_at": "2026-12-04T04:37:50+00:00",
+      "last_checked_at": "2026-12-04T04:37:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Hybrid signal-neural processing: MA-Fourier dual-branch forecasting for efficient time series prediction"
+    },
+    "DOI:10.1108/ftsig-03-2026-140": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1108/ftsig-03-2026-140",
+      "identity_tokens": [
+        "DOI:10.1108/ftsig-03-2026-140"
+      ],
+      "reason": "スコアベース生成モデルによる音声生成の設計原則を扱うサーベイであり、拡散モデルの学習・サンプリング手順と音声応用の条件付けを概観する内容で、推論サービングやデコード高速化への具体的な技術的貢献は示されていないため対象外である。",
+      "first_checked_at": "2026-12-04T04:37:50+00:00",
+      "last_checked_at": "2026-12-04T04:37:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Audio generation through score-based generative modeling: design principles and implementation"
+    },
+    "DOI:10.1109/aic65131.2026.11633836": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/aic65131.2026.11633836",
+      "identity_tokens": [
+        "DOI:10.1109/aic65131.2026.11633836"
+      ],
+      "reason": "マルチモーダル感情分析へのLoRA適応における勾配不均衡を診断し、融合エキスパートの混合で対処するパラメータ効率的ファインチューニングの研究であり、目的は感情分析タスクの学習適応であって推論効率化ではないため対象外である。",
+      "first_checked_at": "2026-12-04T04:37:50+00:00",
+      "last_checked_at": "2026-12-04T04:37:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Gradient-Informed Mixture of Fusion Experts for Parameter-Efficient Multimodal Sentiment Analysis"
+    },
+    "DOI:10.1109/ccgridw69005.2026.00047": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ccgridw69005.2026.00047",
+      "identity_tokens": [
+        "DOI:10.1109/ccgridw69005.2026.00047"
+      ],
+      "reason": "スポットインスタンスのプリエンプション下で連合学習の学習コストと信頼性のトレードオフを最適化する枠組みであり、対象は分散学習の訓練基盤であって推論処理ではないため対象外である。",
+      "first_checked_at": "2026-12-04T04:37:50+00:00",
+      "last_checked_at": "2026-12-04T04:37:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "SpotFed: Cost-Efficient Federated Learning with Spot Instance Compensation"
+    },
+    "DOI:10.1109/compsac69091.2026.00114": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/compsac69091.2026.00114",
+      "identity_tokens": [
+        "DOI:10.1109/compsac69091.2026.00114"
+      ],
+      "reason": "多変量時系列予測向けMambaの学習効率を、隠れ状態を全結合層で生成するFEDAにより改善する提案であり、学習時間短縮が主目的で予測応用が対象のため、推論効率化の範囲には入らない。",
+      "first_checked_at": "2026-12-04T04:37:50+00:00",
+      "last_checked_at": "2026-12-04T04:37:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "FEDA: Fast Exponential Decay Approach for Multivariate Time Series Forecasting"
+    },
+    "DOI:10.1109/etaact69135.2026.11542009": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/etaact69135.2026.11542009",
+      "identity_tokens": [
+        "DOI:10.1109/etaact69135.2026.11542009"
+      ],
+      "reason": "インド系言語のコードミックス文に対する言語識別・機械翻訳・感情分析・固有表現認識を統合した分析枠組みであり、社会メディアテキスト処理の応用研究であって推論システムの効率化とは無関係なため対象外である。",
+      "first_checked_at": "2026-12-04T04:37:50+00:00",
+      "last_checked_at": "2026-12-04T04:37:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Cross-Multilingual Code-mix Analysis & Translation"
+    },
+    "DOI:10.1109/icc59461.2026.11587635": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/icc59461.2026.11587635",
+      "identity_tokens": [
+        "DOI:10.1109/icc59461.2026.11587635"
+      ],
+      "reason": "凍結済み事前学習エンコーダを用い複数タスク受信機へ単一表現を送る意味通信システムであり、MoE型受信機も無線伝送の復号のためのもので、対象は通信方式であってLLM推論基盤ではないため対象外である。",
+      "first_checked_at": "2026-12-04T04:37:50+00:00",
+      "last_checked_at": "2026-12-04T04:37:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "SemCast: One Representation Semantic Communication for Multi-task Receivers"
+    },
+    "DOI:10.1109/icccs69761.2026.11613488": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/icccs69761.2026.11613488",
+      "identity_tokens": [
+        "DOI:10.1109/icccs69761.2026.11613488"
+      ],
+      "reason": "マルウェアのバイト列を位相認識スキャンと状態空間モデルで分類するMalMambaの提案であり、セキュリティ分野の分類応用が目的で、線形複雑性の記述も分類器内部の特徴抽出に関するものにとどまるため対象外である。",
+      "first_checked_at": "2026-12-04T04:37:50+00:00",
+      "last_checked_at": "2026-12-04T04:37:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "MalMamba: A Malicious Software Classification Framework Based on Topology Aware Scanning and State Space Model"
+    },
+    "DOI:10.1109/icde65706.2026.00223": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/icde65706.2026.00223",
+      "identity_tokens": [
+        "DOI:10.1109/icde65706.2026.00223"
+      ],
+      "reason": "事前学習言語モデルの固定入力長による記述切断の問題に対し、関係認識型セグメント符号化と階層的クロスアテンションで知識グラフ補完の精度を高める研究であり、対象タスクはKGCであって推論効率化への貢献は確認できないため対象外である。",
+      "first_checked_at": "2026-12-04T04:37:50+00:00",
+      "last_checked_at": "2026-12-04T04:37:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "RaSE-KGC: A Relation-Aware Segment Encoding Approach for Knowledge Graph Completion"
+    },
+    "DOI:10.1109/icscst70031.2026.11709801": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/icscst70031.2026.11709801",
+      "identity_tokens": [
+        "DOI:10.1109/icscst70031.2026.11709801"
+      ],
+      "reason": "Hyena演算子と減衰コサインカーネルによる二分岐アーキテクチャでフィッシングURLを検出するセキュリティ応用の研究であり、部分二次コストの記述も検出器の特徴処理に関するもので推論システムへの貢献ではないため対象外である。",
+      "first_checked_at": "2026-12-04T04:37:50+00:00",
+      "last_checked_at": "2026-12-04T04:37:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "WaveHyena-PhishNet: A Dual-Pathway Deep Architecture for Robust Phishing URL Detection"
+    },
+    "DOI:10.1109/eei70303.2026.11640488": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/eei70303.2026.11640488",
+      "identity_tokens": [
+        "DOI:10.1109/eei70303.2026.11640488"
+      ],
+      "reason": "生体信号（表面筋電図）に基づく体幹筋運動意図の早期予測という医療・リハビリ応用がタイトル自体に明示されており、LLM推論システムの対象範囲外であることがタイトルのみで明白なためタイトルスクリーニングで除外する。",
+      "first_checked_at": "2026-12-04T04:37:50+00:00",
+      "last_checked_at": "2026-12-04T04:37:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "A Multimodal Biosignal-Based Early Prediction Framework for Trunk Muscle Motion Intentions"
+    },
+    "DOI:10.1109/iscait69154.2026.11477210": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/iscait69154.2026.11477210",
+      "identity_tokens": [
+        "DOI:10.1109/iscait69154.2026.11477210"
+      ],
+      "reason": "MRI画像からの脳腫瘍分類という疾病診断応用がタイトル自体に明示されており、軽量ハイブリッドアーキテクチャの記述も当該分類タスク専用のもので、LLM推論システムの対象範囲外であることが明白なためタイトルスクリーニングで除外する。",
+      "first_checked_at": "2026-12-04T04:37:50+00:00",
+      "last_checked_at": "2026-12-04T04:37:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "MHDMC-Net: A Lightweight Hybrid Architecture with Multi-Head Dynamic Convolution and Adaptive Gating for Accurate Brain Tumor Classification"
+    },
+    "DOI:10.1007/s11069-025-07172-9": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/s11069-025-07172-9",
+      "identity_tokens": [
+        "DOI:10.1007/s11069-025-07172-9"
+      ],
+      "reason": "タイトル自体が地すべり変位予測という地盤災害分野の応用を明示しており、VMD-Mambaはその時系列予測手法として使われているだけで、LLM推論・サービング効率化への技術的貢献はタイトルから読み取れないため対象外である。",
+      "first_checked_at": "2026-12-04T04:37:50+00:00",
+      "last_checked_at": "2026-12-04T04:37:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Step-type landslide displacement prediction method based on VMD-Mamba algorithm"
+    },
+    "DOI:10.1109/tgrs.2025.3566088": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/tgrs.2025.3566088",
+      "identity_tokens": [
+        "DOI:10.1109/tgrs.2025.3566088"
+      ],
+      "reason": "タイトルがSAR支援による光学画像の厚い雲除去というリモートセンシング画像処理応用を明示しており、Mambaは雲除去ネットワークの構成要素に過ぎず、推論システムの効率化を目的とした研究ではないため対象外である。",
+      "first_checked_at": "2026-12-04T04:37:50+00:00",
+      "last_checked_at": "2026-12-04T04:37:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "M3-CR: Multiscale Multibranch Mamba for SAR-Assisted Optical Image Thick Cloud Removal"
+    },
+    "DOI:10.1016/j.neucom.2025.129980": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1016/j.neucom.2025.129980",
+      "identity_tokens": [
+        "DOI:10.1016/j.neucom.2025.129980"
+      ],
+      "reason": "タイトルが低照度画像強調という画像処理応用を明示しており、二経路誤差補償はその画質改善手法であるため、LLM推論やモデルサービングの効率化とは無関係な異分野応用として対象外である。",
+      "first_checked_at": "2026-12-04T04:37:50+00:00",
+      "last_checked_at": "2026-12-04T04:37:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "DPEC: Dual-Path Error Compensation for low-light image enhancement"
+    },
+    "DOI:10.1109/tcsvt.2025.3528981": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/tcsvt.2025.3528981",
+      "identity_tokens": [
+        "DOI:10.1109/tcsvt.2025.3528981"
+      ],
+      "reason": "タイトルがガドリニウム造影脳MR画像の合成という医用画像生成応用を明示しており、クロスモーダルネットワークは医療画像変換のためのもので、推論基盤の効率化への貢献は示されていないため対象外である。",
+      "first_checked_at": "2026-12-04T04:37:50+00:00",
+      "last_checked_at": "2026-12-04T04:37:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Disentangle and Then Fuse: A Cross-Modal Network for Synthesizing Gadolinium-Enhanced Brain MR Images"
+    },
+    "DOI:10.1145/3746027.3755431": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3746027.3755431",
+      "identity_tokens": [
+        "DOI:10.1145/3746027.3755431"
+      ],
+      "reason": "タイトルがミリ波4D点群の強調というレーダ知覚応用を明示しており、状態空間モデルは点群品質改善に用いられているだけで、LLM推論システムの高速化や省メモリ化を扱う研究ではないため対象外である。",
+      "first_checked_at": "2026-12-04T04:37:50+00:00",
+      "last_checked_at": "2026-12-04T04:37:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Radar-Mamba: 4D Millimeter-Wave Point Cloud Enhancement via State Space Models"
+    },
+    "DOI:10.3390/s24144639": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3390/s24144639",
+      "identity_tokens": [
+        "DOI:10.3390/s24144639"
+      ],
+      "reason": "タイトルがマルチモーダル物体再同定というコンピュータビジョン応用を明示しており、Vision Mambaは再同定の特徴抽出器として使われているに過ぎず、推論サービング効率化への直接の貢献はないため対象外である。",
+      "first_checked_at": "2026-12-04T04:37:50+00:00",
+      "last_checked_at": "2026-12-04T04:37:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "MambaReID: Exploiting Vision Mamba for Multi-Modal Object Re-Identification"
+    },
+    "arXiv:2404.13884": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2404.13884",
+      "identity_tokens": [
+        "arXiv:2404.13884"
+      ],
+      "reason": "水中画像強調（UIE）専用のMamba系モデルであり、VSSブロックやDynamic Interaction Blockで水中の光吸収・散乱による画質劣化の復元精度とFLOPs削減を狙う画像処理応用である。効率化の対象は画像強調ネットワーク自体で、LLM推論・サービング・デコードへの技術的貢献はabstractに確認できない。",
+      "first_checked_at": "2026-12-04T04:37:50+00:00",
+      "last_checked_at": "2026-12-04T04:37:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "MambaUIE&SR: Unraveling the Ocean's Secrets with Only 2.8 FLOPs"
+    },
+    "arXiv:2407.19248": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2407.19248",
+      "identity_tokens": [
+        "arXiv:2407.19248"
+      ],
+      "reason": "水中画像形成モデルに基づく物理モデル制約とMamba in Convolutionブロックで水中画像強調のPSNR/SSIMを改善する研究であり、目的は画像復元の品質である。線形複雑度のSSMを使うものの、LLM推論システムやサービング効率への貢献ではなく、異分野の画像応用にあたる。",
+      "first_checked_at": "2026-12-04T04:37:50+00:00",
+      "last_checked_at": "2026-12-04T04:37:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Mamba-UIE: Enhancing Underwater Images with Physical Model Constraint"
+    },
+    "arXiv:2412.14087": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2412.14087",
+      "identity_tokens": [
+        "arXiv:2412.14087"
+      ],
+      "reason": "DeBERTaとBiLSTMにMixture-of-Expertsを組み合わせて文書キーワード抽出の精度と専門家の解釈性を高める教師あり抽出手法である。MoEはタスク精度のためのモデル構造として使われており、MoE推論のルーティング効率・サービング・メモリ削減といった推論システムへの貢献はabstractに示されていない。",
+      "first_checked_at": "2026-12-04T04:37:50+00:00",
+      "last_checked_at": "2026-12-04T04:37:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "SEKE: Specialised Experts for Keyword Extraction"
+    },
+    "arXiv:2505.18357": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.18357",
+      "identity_tokens": [
+        "arXiv:2505.18357"
+      ],
+      "reason": "電力グリッドの炭素強度や価格信号に応答して、弾性的なバッチジョブ向けクラウドクラスタの容量プロビジョニングとスケジューリングを協調させる資源管理システムである。対象は汎用バッチ計算のエネルギー・コスト最適化であり、LLM推論サービングや分散推論のスケジューリングではない。",
+      "first_checked_at": "2026-12-04T04:37:50+00:00",
+      "last_checked_at": "2026-12-04T04:37:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Flex: Grid-Responsive Provisioning and Scheduling for Elastic Cloud Clusters"
+    },
+    "arXiv:2508.07342": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2508.07342",
+      "identity_tokens": [
+        "arXiv:2508.07342"
+      ],
+      "reason": "検索したユーザープロファイルに対して明示的に推論するようLLMを対照報酬で強化学習する、パーソナライズドRAGの生成品質向上手法である。RAGを扱うものの目的は個人化された応答の整合性であり、検索・生成の推論効率やサービング機構への貢献はabstractにない。",
+      "first_checked_at": "2026-12-04T04:37:50+00:00",
+      "last_checked_at": "2026-12-04T04:37:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "PrLM: Learning Explicit Reasoning for Personalized RAG via Contrastive Reward Optimization"
+    },
+    "arXiv:2509.01684": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.01684",
+      "identity_tokens": [
+        "arXiv:2509.01684"
+      ],
+      "reason": "MLエンジニアリングエージェントを強化学習で改善する研究で、可変時間アクションへのduration-aware勾配更新や環境計装による部分クレジットを提案しMLEBenchで評価している。エージェントの学習手法が主題であり、LLM推論システムの効率化とは無関係である。",
+      "first_checked_at": "2026-12-04T04:37:50+00:00",
+      "last_checked_at": "2026-12-04T04:37:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Reinforcement Learning for Machine Learning Engineering Agents"
+    },
+    "arXiv:2509.21113": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.21113",
+      "identity_tokens": [
+        "arXiv:2509.21113"
+      ],
+      "reason": "DTWベースのプロセス報酬による強化学習でマルチモーダルLLMの動画時間推論の一貫性を高め、新規ベンチマークMOSS-Videoで評価する研究である。動画理解モデルの能力・推論過程の質が主題で、推論コストやサービング効率への貢献はabstractに示されていない。",
+      "first_checked_at": "2026-12-04T04:37:50+00:00",
+      "last_checked_at": "2026-12-04T04:37:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "MOSS-ChatV: Reinforcement Learning with Process Reasoning Reward for Video Temporal Reasoning"
+    },
+    "arXiv:2510.27462": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.27462",
+      "identity_tokens": [
+        "arXiv:2510.27462"
+      ],
+      "reason": "長文CoT軌跡への教師あり微調整でトークンごとの寄与の不均一性を扱うため、分散制御付きの最適化ベース重み付けで教師信号を再配分する学習手法である。数学・コーディングベンチマークでの汎化改善が目的であり、推論時の計算効率化ではなく学習単独の改善にあたる。",
+      "first_checked_at": "2026-12-04T04:37:50+00:00",
+      "last_checked_at": "2026-12-04T04:37:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "VCORE: Variance-Controlled Optimization-based Reweighting for Chain-of-Thought Supervision"
+    },
+    "DOI:10.1002/aesr.202500355": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1002/aesr.202500355",
+      "identity_tokens": [
+        "DOI:10.1002/aesr.202500355"
+      ],
+      "reason": "太陽光発電のリアルタイム管理に向けたゼロショット跨周波数予測の研究で、時間解像度ごとに得意な予測モデルをMixture-of-Experts枠組みで動的に組み合わせる。MoEは予測モデルのアンサンブル選択に使われているだけで、対象は再生可能エネルギーの時系列予測という異分野応用であり、LLMのMoE推論とは無関係である。",
+      "first_checked_at": "2026-12-04T04:37:50+00:00",
+      "last_checked_at": "2026-12-04T04:37:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "From Empirical Analysis to Mixture‐of‐Experts Modeling: Zero‐Shot Cross‐Frequency Forecasting in Real‐Time Photovoltaic Management"
+    },
+    "DOI:10.1007/978-3-031-72114-4_39": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/978-3-031-72114-4_39",
+      "identity_tokens": [
+        "DOI:10.1007/978-3-031-72114-4_39"
+      ],
+      "reason": "全身PET-CTの病変セグメンテーションのために二重モダリティアノテーションとLatent Mamba U-Net、解剖学的強調モジュールを提案する医用画像研究である。Mambaは長距離依存のモデル化に使われるが目的は臨床診断支援の分割精度であり、LLM推論システムへの貢献はない。",
+      "first_checked_at": "2026-12-04T04:37:50+00:00",
+      "last_checked_at": "2026-12-04T04:37:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "LM-UNet: Whole-Body PET-CT Lesion Segmentation with Dual-Modality-Based Annotations Driven by Latent Mamba U-Net"
+    },
+    "DOI:10.1007/s00530-026-02225-w": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/s00530-026-02225-w",
+      "identity_tokens": [
+        "DOI:10.1007/s00530-026-02225-w"
+      ],
+      "reason": "出版社ページの説明で、胸部X線画像への複数病理ラベルの割り当てという多ラベル医用画像分類のために階層的Mamba-CNN融合ネットワークを提案する研究と確認した。疾患分類の精度が目的の医用画像応用であり、Mambaの利用も当該タスクの特徴抽出に限られ、LLM推論への貢献はない。",
+      "first_checked_at": "2026-12-04T04:37:50+00:00",
+      "last_checked_at": "2026-12-04T04:37:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "HMCFNet: hierarchical Mamba-CNN fusion network for multi-label chest X-ray classification"
+    },
+    "DOI:10.1007/s10515-026-00643-8": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/s10515-026-00643-8",
+      "identity_tokens": [
+        "DOI:10.1007/s10515-026-00643-8"
+      ],
+      "reason": "出版社ページの説明で、コードのテキスト意味と構造的依存を捉える多次元状態空間モデリングと自己教師あり対照学習によりソフトウェア脆弱性検出を行う研究と確認した。Transformerの二次複雑度への言及はあるが目的は脆弱性検出精度であり、LLM推論システムの効率化ではない。",
+      "first_checked_at": "2026-12-04T04:37:50+00:00",
+      "last_checked_at": "2026-12-04T04:37:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "VulMamba: multi-dimensional state space modeling for software vulnerability detection via self-supervised contrastive learning"
+    },
+    "DOI:10.1007/s11760-026-05311-8": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/s11760-026-05311-8",
+      "identity_tokens": [
+        "DOI:10.1007/s11760-026-05311-8"
+      ],
+      "reason": "出版社ページの説明で、腎病理の顕微鏡画像における糸球体構造の精密なセグメンテーションのためにマルチスケールMambaと動的アップサンプリングを組み込んだU-Netを提案する研究と確認した。医用画像分割の精度向上が目的であり、LLM推論・サービングへの技術的貢献はない。",
+      "first_checked_at": "2026-12-04T04:37:50+00:00",
+      "last_checked_at": "2026-12-04T04:37:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "MambaDS U-Net: A multi-scale mamba and dynamic upsampling enhanced U-Net for glomeruli segmentation"
+    },
+    "DOI:10.1007/s44443-026-00791-7": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/s44443-026-00791-7",
+      "identity_tokens": [
+        "DOI:10.1007/s44443-026-00791-7"
+      ],
+      "reason": "高解像度リモートセンシング画像の地表水セグメンテーションのために、方向適応型の視覚状態空間エンコーディングと接続性考慮のマスク精緻化を行うGC-MambaWaterを提案し、GFLOPs削減も報告している。しかし対象は衛星画像の水域抽出という応用タスクであり、LLM推論システムへの貢献ではない。",
+      "first_checked_at": "2026-12-04T04:37:50+00:00",
+      "last_checked_at": "2026-12-04T04:37:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Direction adaptive visual state-space encoding with connectivity aware dense mask refinement for high-resolution surface-water segmentation"
+    },
+    "DOI:10.1016/j.neunet.2026.108824": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1016/j.neunet.2026.108824",
+      "identity_tokens": [
+        "DOI:10.1016/j.neunet.2026.108824"
+      ],
+      "reason": "Transformerの二次複雑度を避ける線形複雑度の基盤トラッカーで長系列モデリング（長時間系列・大解像度）を探る視覚物体追跡の研究である。効率化の文脈は動画追跡パイプライン内のもので、LLM推論・デコード・サービングへの貢献ではなく、視覚タスク応用にあたる。",
+      "first_checked_at": "2026-12-04T04:37:50+00:00",
+      "last_checked_at": "2026-12-04T04:37:50+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "LoongTrack: Exploring long-sequence modeling for visual tracking"
     }
   }
 }

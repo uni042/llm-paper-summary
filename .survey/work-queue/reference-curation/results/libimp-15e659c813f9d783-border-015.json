@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-15e659c813f9d783-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2510.14943",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2510.14943",
+    "identity_tokens": [
+      "arXiv:2510.14943"
+    ],
+    "reason": "検証可能報酬による強化学習に自己検証を統合する際の二重生成による非効率を、最終トークンの自己報酬スコアで真の報酬を表せるという理論結果で置き換える手法であり、生成回数の削減にはつながり得るが主目的は推論モデルの学習でありサービング効率化ではないため保留寄りである。",
+    "first_checked_at": "2026-12-04T04:37:47+00:00",
+    "last_checked_at": "2026-12-04T04:37:47+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "LaSeR: Reinforcement Learning with Last-Token Self-Rewarding"
+  },
+  "processed_at": "2026-12-04T04:37:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-15e659c813f9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

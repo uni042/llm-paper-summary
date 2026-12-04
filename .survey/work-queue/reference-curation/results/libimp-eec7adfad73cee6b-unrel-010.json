@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-eec7adfad73cee6b-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.27462",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.27462",
+    "identity_tokens": [
+      "arXiv:2510.27462"
+    ],
+    "reason": "長文CoT軌跡への教師あり微調整でトークンごとの寄与の不均一性を扱うため、分散制御付きの最適化ベース重み付けで教師信号を再配分する学習手法である。数学・コーディングベンチマークでの汎化改善が目的であり、推論時の計算効率化ではなく学習単独の改善にあたる。",
+    "first_checked_at": "2026-12-04T04:37:50+00:00",
+    "last_checked_at": "2026-12-04T04:37:50+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "VCORE: Variance-Controlled Optimization-based Reweighting for Chain-of-Thought Supervision"
+  },
+  "processed_at": "2026-12-04T04:37:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-eec7adfad73c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

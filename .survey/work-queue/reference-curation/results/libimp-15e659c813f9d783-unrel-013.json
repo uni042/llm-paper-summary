@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-15e659c813f9d783-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2507.05362",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2507.05362",
+    "identity_tokens": [
+      "arXiv:2507.05362"
+    ],
+    "reason": "層状グラフの最短路課題を制御設定として、非効率な跡を含む訓練データで学習した次トークン予測器の方が汎化するという推論の偏りを分析する研究であり、推論計算量を削減する手法の提案ではなく学習データと推論様式の分析であるため対象外である。",
+    "first_checked_at": "2026-12-04T04:37:47+00:00",
+    "last_checked_at": "2026-12-04T04:37:47+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "On the Bias of Next-Token Predictors Toward Systematically Inefficient Reasoning: A Shortest-Path Case Study"
+  },
+  "processed_at": "2026-12-04T04:37:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-15e659c813f9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

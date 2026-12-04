@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-eec7adfad73cee6b-border-017",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1016/j.engappai.2025.113539",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1016/j.engappai.2025.113539",
+    "identity_tokens": [
+      "DOI:10.1016/j.engappai.2025.113539"
+    ],
+    "reason": "ベイズ的方策蒸留により強化学習のポリシーネットワークを約98%圧縮し、組み込み環境で推論を高速化する手法で、著者らの公開実装ページでも圧縮率と推論時間短縮の主要結果が示されている。モデル圧縮と推論高速化の技術要素は推論向け圧縮と関連するが、対象はLLMではなく制御用ポリシーネットワークであり、LLM推論への直接の貢献は薄い。",
+    "first_checked_at": "2026-12-04T04:37:50+00:00",
+    "last_checked_at": "2026-12-04T04:37:50+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Bayesian policy distillation: Towards lightweight and fast neural policy networks"
+  },
+  "processed_at": "2026-12-04T04:37:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-eec7adfad73c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

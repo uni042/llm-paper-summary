@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-eec7adfad73cee6b-border-009",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2510.20356",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2510.20356",
+    "identity_tokens": [
+      "arXiv:2510.20356"
+    ],
+    "reason": "文を原子単位として任意の文の組み合わせを柔軟に検索できるRAG向けチャンキング枠組みで、意味境界検出の計算オーバーヘッド回避と検索性能・時間効率の改善をLongBench V2で示している。RAGの前処理効率には関わるが、LLMのデコード・KVキャッシュ・サービングといった推論システム中核への貢献は限定的である。",
+    "first_checked_at": "2026-12-04T04:37:50+00:00",
+    "last_checked_at": "2026-12-04T04:37:50+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "FreeChunker: A Cross-Granularity Chunking Framework"
+  },
+  "processed_at": "2026-12-04T04:37:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-eec7adfad73c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

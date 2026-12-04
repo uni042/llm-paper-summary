@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-15e659c813f9d783-border-019",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.18653/v1/2026.findings-acl.420",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.18653/v1/2026.findings-acl.420",
+    "identity_tokens": [
+      "DOI:10.18653/v1/2026.findings-acl.420"
+    ],
+    "reason": "マルチモーダル文書RAGで視覚文書表現の圧縮やテキストと視覚の埋め込み整列により検索効率を高め、粗から細への視覚知覚行動で複雑な視覚推論を行う枠組みだが、強化学習によるRAGの精度向上が主目的であり推論システムとしての効率化の具体性は限られるため保留寄りである。",
+    "first_checked_at": "2026-12-04T04:37:47+00:00",
+    "last_checked_at": "2026-12-04T04:37:47+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "MDocRAG-RL: Empowering Multi-Modal Document RAG via Complex Visual Reasoning with Reinforcement Learning"
+  },
+  "processed_at": "2026-12-04T04:37:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-15e659c813f9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

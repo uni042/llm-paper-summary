@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-eec7adfad73cee6b-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1007/s10515-026-00643-8",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1007/s10515-026-00643-8",
+    "identity_tokens": [
+      "DOI:10.1007/s10515-026-00643-8"
+    ],
+    "reason": "出版社ページの説明で、コードのテキスト意味と構造的依存を捉える多次元状態空間モデリングと自己教師あり対照学習によりソフトウェア脆弱性検出を行う研究と確認した。Transformerの二次複雑度への言及はあるが目的は脆弱性検出精度であり、LLM推論システムの効率化ではない。",
+    "first_checked_at": "2026-12-04T04:37:50+00:00",
+    "last_checked_at": "2026-12-04T04:37:50+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "VulMamba: multi-dimensional state space modeling for software vulnerability detection via self-supervised contrastive learning"
+  },
+  "processed_at": "2026-12-04T04:37:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-eec7adfad73c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

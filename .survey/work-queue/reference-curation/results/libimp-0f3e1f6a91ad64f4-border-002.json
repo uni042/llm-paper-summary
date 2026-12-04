@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0f3e1f6a91ad64f4-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:2d3b4b37eae432b1226beab50e2cfdff98f091a3",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:2d3b4b37eae432b1226beab50e2cfdff98f091a3",
+    "identity_tokens": [
+      "SemanticScholar:2d3b4b37eae432b1226beab50e2cfdff98f091a3",
+      "https://www.semanticscholar.org/paper/2d3b4b37eae432b1226beab50e2cfdff98f091a3"
+    ],
+    "reason": "分類タスクの出力層の非効率に着目し課題を言語モデリングへ統一して言語モデルヘッドを再利用するplugin-tuningでパラメータ効率手法よりさらに約50%のパラメータ削減を示すが、対象は学習と保存のパラメータ効率であり推論サービングの高速化ではないため保留寄りである。",
+    "first_checked_at": "2026-12-04T04:37:47+00:00",
+    "last_checked_at": "2026-12-04T04:37:47+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Making Parameter-efficient Tuning More Efficient: A Unified Framework for Classification Tasks"
+  },
+  "processed_at": "2026-12-04T04:37:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0f3e1f6a91ad",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

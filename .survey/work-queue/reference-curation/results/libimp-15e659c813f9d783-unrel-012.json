@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-15e659c813f9d783-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2505.15259",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2505.15259",
+    "identity_tokens": [
+      "arXiv:2505.15259"
+    ],
+    "reason": "マルチモーダルLLMのGUIグラウンディングを自己生成推論と空間的批判によるオンライン強化学習でデータ効率よく学習させる研究であり、対象はエージェントの画面要素位置特定の精度向上であって推論システムの効率化ではないため対象外である。",
+    "first_checked_at": "2026-12-04T04:37:47+00:00",
+    "last_checked_at": "2026-12-04T04:37:47+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "ReGUIDE: Data Efficient GUI Grounding via Spatial Reasoning and Search"
+  },
+  "processed_at": "2026-12-04T04:37:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-15e659c813f9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

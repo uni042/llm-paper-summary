@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-15e659c813f9d783-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2402.13088",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2402.13088",
+    "identity_tokens": [
+      "arXiv:2402.13088"
+    ],
+    "reason": "CLIPの密な動画トークンをSlowFast型スロットへ適応的に集約し物体中心と事象中心の代表トークンとしてLLMへ渡すことで動画質問応答を行う枠組みであり、トークン削減によるLLM入力の軽量化は推論効率と関連するが主眼は理解精度の向上にあるため保留寄りである。",
+    "first_checked_at": "2026-12-04T04:37:47+00:00",
+    "last_checked_at": "2026-12-04T04:37:47+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Slot-VLM: SlowFast Slots for Video-Language Modeling"
+  },
+  "processed_at": "2026-12-04T04:37:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-15e659c813f9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
