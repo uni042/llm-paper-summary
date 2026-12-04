@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9ea43a8d271380fc-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.31522",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.31522",
+    "identity_tokens": [
+      "arXiv:2610.31522"
+    ],
+    "reason": "適応的系列モデルにおける未来トークン漏洩を、接頭辞不変性監査とLeakScore等の診断で検出・局所化する研究であり、teacher-forced評価の見かけの利得が生成時に崩れる問題を扱う。正確性の監査が目的で、キャッシュ整合性への言及も診断の範囲にとどまり推論効率の改善手法ではないためunrelated。",
+    "first_checked_at": "2026-12-04T05:15:33+00:00",
+    "last_checked_at": "2026-12-04T05:15:33+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Beyond Causal Masks: Auditing and Localizing Hidden Future-Token Leakage in Adaptive Sequence Models"
+  },
+  "processed_at": "2026-12-04T05:15:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9ea43a8d2713",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

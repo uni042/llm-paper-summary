@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-04T05:08:04+00:00",
-  "record_count": 12680,
+  "updated_at": "2026-12-04T05:15:34+00:00",
+  "record_count": 12685,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -203859,6 +203859,116 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Slot2Text: Object-Centric Visual Tokenization for Efficient and Spatially Traceable Surgical MLLMs"
+    },
+    "arXiv:2610.30168": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.30168",
+      "identity_tokens": [
+        "arXiv:2610.30168"
+      ],
+      "reason": "トークナイザの分割ポリシーが有限状態検証器で検証可能であるクラスの決定可能性やパイプライン合成に対する閉包性を論じる理論研究であり、BPEやWordPieceも対象に含むためLLM推論の前処理要素とは関連する。しかし提示されるのは形式的な判定手続きと正規性に関する結果で、トークン化や推論実行の性能改善は示されていないためborderline。",
+      "first_checked_at": "2026-12-04T05:15:33+00:00",
+      "last_checked_at": "2026-12-04T05:15:33+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Finitely Verifiable Segmentation: Decidability for Every Tokenizer with a Finite-State Verifier"
+    },
+    "arXiv:2610.13075": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.13075",
+      "identity_tokens": [
+        "arXiv:2610.13075"
+      ],
+      "reason": "LongHarnessは100Mトークン規模コーパスに対するエージェント推論で、証拠と結論の共進化と証拠ライフサイクル管理により相互作用履歴の肥大と証拠状態のドリフトを抑える枠組みであり、長文脈のコンテキスト管理とは関連する。しかしabstractで示される成果はOfficeQA等の正答率改善が中心で、トークン削減量や推論コストの定量評価がなく、推論システムへの貢献は間接的なためborderline。",
+      "first_checked_at": "2026-12-04T05:15:33+00:00",
+      "last_checked_at": "2026-12-04T05:15:33+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LongHarness: Advancing Agentic Reasoning over 100M-Token Corpora via Stateful Evidence Management"
+    },
+    "arXiv:2610.14413": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.14413",
+      "identity_tokens": [
+        "arXiv:2610.14413"
+      ],
+      "reason": "再帰的エキスパート計算の粗視化を、後続計算込みの品質と総実行コストで評価するcontinuation-relativeな枠組みと、スキップしたブロックを安価なモジュールで置換する試行を提示しており、推論計算の置換・削減とは関連する。ただし凍結済み言語モデルでの実験では入力のみのセレクタが品質・コストの共同基準を満たせず、直接訓練した対照にも劣るなど実効性が確立していないためborderline。",
+      "first_checked_at": "2026-12-04T05:15:33+00:00",
+      "last_checked_at": "2026-12-04T05:15:33+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Coarse-Graining Recursive Expert Computation: Continuation-Relative Interfaces and Failure Modes"
+    },
+    "arXiv:2610.19419": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.19419",
+      "identity_tokens": [
+        "arXiv:2610.19419"
+      ],
+      "reason": "WinARDetは視覚言語グラウンディングの自己回帰生成で、過去ウィンドウを固定数の潜在トークンへ圧縮し現ウィンドウ内だけ完全なトークンレベル自己回帰を行うCompressed Window Auto-Regressionを提案し、座標繰り返しループを減らす。これは履歴圧縮を伴うデコード機構として関連するが、主目的は密な場面での検出精度と冗長率の改善であり、推論の計算量や速度の定量的な改善はabstractに示されていないためborderline。",
+      "first_checked_at": "2026-12-04T05:15:33+00:00",
+      "last_checked_at": "2026-12-04T05:15:33+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "WinARDet: Compressed Window Auto-Regression for Long-Horizon Vision-Language Grounding"
+    },
+    "arXiv:2610.24346": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.24346",
+      "identity_tokens": [
+        "arXiv:2610.24346"
+      ],
+      "reason": "低精度エージェントが選択した判断でのみBF16モデルをフォールバックとして呼ぶ精度ルータを、復元状態からの対分岐実験で救済と損害の差として測定する研究であり、量子化モデルの精度アップグレード運用とは関連する。しかし4ビットとBF16の追加価値は未解決で推定が負になる設定もあり、効率化機構そのものの有効性は確立していないためborderline。",
+      "first_checked_at": "2026-12-04T05:15:33+00:00",
+      "last_checked_at": "2026-12-04T05:15:33+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Measuring the Task Value of Precision Upgrades in Closed-Loop Agents"
     }
   }
 }

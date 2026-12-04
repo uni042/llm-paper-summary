@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bc7d325aac71981d-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.14877",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.14877",
+    "identity_tokens": [
+      "arXiv:2610.14877"
+    ],
+    "reason": "TQG-Expは軌跡品質損失を用いてLLMエージェントの経験学習を最終成果だけでなく実行過程のフィードバックで最適化する学習手法であり、ALFWorld等のタスク成功率改善が成果である。推論実行そのものの高速化や資源削減の仕組みではないためunrelated。",
+    "first_checked_at": "2026-12-04T05:15:33+00:00",
+    "last_checked_at": "2026-12-04T05:15:33+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Beyond Outcome Feedback: Trajectory-Quality-Guided Experience-based Learning"
+  },
+  "processed_at": "2026-12-04T05:15:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bc7d325aac71",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

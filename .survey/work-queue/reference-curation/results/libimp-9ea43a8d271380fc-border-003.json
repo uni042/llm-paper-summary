@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9ea43a8d271380fc-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.30168",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.30168",
+    "identity_tokens": [
+      "arXiv:2610.30168"
+    ],
+    "reason": "トークナイザの分割ポリシーが有限状態検証器で検証可能であるクラスの決定可能性やパイプライン合成に対する閉包性を論じる理論研究であり、BPEやWordPieceも対象に含むためLLM推論の前処理要素とは関連する。しかし提示されるのは形式的な判定手続きと正規性に関する結果で、トークン化や推論実行の性能改善は示されていないためborderline。",
+    "first_checked_at": "2026-12-04T05:15:33+00:00",
+    "last_checked_at": "2026-12-04T05:15:33+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Finitely Verifiable Segmentation: Decidability for Every Tokenizer with a Finite-State Verifier"
+  },
+  "processed_at": "2026-12-04T05:15:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9ea43a8d2713",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

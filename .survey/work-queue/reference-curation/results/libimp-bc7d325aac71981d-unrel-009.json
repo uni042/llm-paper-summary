@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bc7d325aac71981d-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.19157",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.19157",
+    "identity_tokens": [
+      "arXiv:2610.19157"
+    ],
+    "reason": "コード生成モデルのアルゴリズム的多様性を測るDivAlgoベンチマークと軽量類似度指標を構築し、24モデルで人間解法との多様性の差を評価した研究である。コード生成の推論実行効率やデコード基盤への貢献は示されていないためunrelated。",
+    "first_checked_at": "2026-12-04T05:15:33+00:00",
+    "last_checked_at": "2026-12-04T05:15:33+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "DivAlgo: A systematic evaluation of algorithmic diversity for code generation models"
+  },
+  "processed_at": "2026-12-04T05:15:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bc7d325aac71",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

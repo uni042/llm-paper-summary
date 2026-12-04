@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bc7d325aac71981d-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.18613",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.18613",
+    "identity_tokens": [
+      "arXiv:2610.18613"
+    ],
+    "reason": "自己蒸留が推論能力を改善するかをSDPOとOPSDについてコード・科学・数学等で再検証し、報告された利得が未見問題へ一般化せず過学習で説明できると結論する評価・分析研究である。推論システムの効率化手法の提案ではないためunrelated。",
+    "first_checked_at": "2026-12-04T05:15:33+00:00",
+    "last_checked_at": "2026-12-04T05:15:33+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Does self-distillation improve reasoning?"
+  },
+  "processed_at": "2026-12-04T05:15:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bc7d325aac71",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

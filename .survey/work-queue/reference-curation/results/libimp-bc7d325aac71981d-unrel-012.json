@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bc7d325aac71981d-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.20461",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.20461",
+    "identity_tokens": [
+      "arXiv:2610.20461"
+    ],
+    "reason": "OCRと視覚言語モデルの評価指標CERに対し、編集の深刻度をLLM審査で重み付けするsemCERを提案し読者評価との一致を検証した指標研究である。OCRという応用の評価方法にとどまり、推論基盤の効率化とは無関係なためunrelated。",
+    "first_checked_at": "2026-12-04T05:15:33+00:00",
+    "last_checked_at": "2026-12-04T05:15:33+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Equal CER, Unequal Damage: Severity-Weighted Character Error Rate for OCR"
+  },
+  "processed_at": "2026-12-04T05:15:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bc7d325aac71",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

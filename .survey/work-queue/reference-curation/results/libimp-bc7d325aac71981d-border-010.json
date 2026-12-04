@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bc7d325aac71981d-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.19419",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.19419",
+    "identity_tokens": [
+      "arXiv:2610.19419"
+    ],
+    "reason": "WinARDetは視覚言語グラウンディングの自己回帰生成で、過去ウィンドウを固定数の潜在トークンへ圧縮し現ウィンドウ内だけ完全なトークンレベル自己回帰を行うCompressed Window Auto-Regressionを提案し、座標繰り返しループを減らす。これは履歴圧縮を伴うデコード機構として関連するが、主目的は密な場面での検出精度と冗長率の改善であり、推論の計算量や速度の定量的な改善はabstractに示されていないためborderline。",
+    "first_checked_at": "2026-12-04T05:15:33+00:00",
+    "last_checked_at": "2026-12-04T05:15:33+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "WinARDet: Compressed Window Auto-Regression for Long-Horizon Vision-Language Grounding"
+  },
+  "processed_at": "2026-12-04T05:15:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bc7d325aac71",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
