@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5ca4ebaac49f33a0-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2012.11943",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2012.11943",
+    "identity_tokens": [
+      "arXiv:2012.11943"
+    ],
+    "reason": "行列積演算子によるLSTMネットワーク圧縮でパラメータと計算非効率に取り組むが、対象はLSTMでありLLM推論への直接適用はabstractで示されないため境界とした",
+    "first_checked_at": "2026-12-04T10:05:17+00:00",
+    "last_checked_at": "2026-12-04T10:05:17+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Compressing LSTM Networks by Matrix Product Operators"
+  },
+  "processed_at": "2026-12-04T10:05:17+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5ca4ebaac49f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

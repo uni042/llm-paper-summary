@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e96da8913e1c8937-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2509.07604",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2509.07604",
+    "identity_tokens": [
+      "arXiv:2509.07604"
+    ],
+    "reason": "32B推論システムK2-Thinkは投機的デコードやテスト時計算を含むが、主体は事後学習レシピとシステム報告であり推論機構の新規貢献は限定的である。",
+    "first_checked_at": "2026-12-04T10:05:20+00:00",
+    "last_checked_at": "2026-12-04T10:05:20+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "K2-Think: A Parameter-Efficient Reasoning System"
+  },
+  "processed_at": "2026-12-04T10:05:20+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e96da8913e1c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f775d7880f29faab-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2512.21338",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2512.21338",
+    "identity_tokens": [
+      "arXiv:2512.21338"
+    ],
+    "reason": "拡散モデルによる高解像度動画生成について、低解像度でのノイズ除去と特徴キャッシュ、固定サイズのアンカーキャッシュによるチャンク単位ストリーミング、タイムステップ圧縮で最大107.5倍の高速化を示すが、対象はLLMではなく動画拡散モデルの推論であり、本サーベイの中心対象からは外れる。",
+    "first_checked_at": "2026-12-04T10:05:20+00:00",
+    "last_checked_at": "2026-12-04T10:05:20+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "HiStream: Efficient High-Resolution Video Generation via Redundancy-Eliminated Streaming"
+  },
+  "processed_at": "2026-12-04T10:05:20+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f775d7880f29",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

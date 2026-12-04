@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c9a80ada4e26ec71-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2411.01958",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2411.01958",
+    "identity_tokens": [
+      "arXiv:2411.01958"
+    ],
+    "reason": "Transformerへn-gram誘導ヘッドを組み込み文脈内強化学習のデータ量と安定性を改善する研究であり、対象はRLエージェントの学習効率で、LLM推論時の計算・メモリやサービングへの貢献はabstractに示されていない。",
+    "first_checked_at": "2026-12-04T10:05:19+00:00",
+    "last_checked_at": "2026-12-04T10:05:19+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "N-Gram Induction Heads for In-Context RL: Improving Stability and Reducing Data Needs"
+  },
+  "processed_at": "2026-12-04T10:05:19+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c9a80ada4e26",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

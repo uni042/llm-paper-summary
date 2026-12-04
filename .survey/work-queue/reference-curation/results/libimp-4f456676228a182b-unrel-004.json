@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4f456676228a182b-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.48550/arxiv.2406.18950",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.48550/arxiv.2406.18950",
+    "identity_tokens": [
+      "DOI:10.48550/arxiv.2406.18950",
+      "arXiv:2406.18950"
+    ],
+    "reason": "マルチコントラストMRI再構成にMambaと空間・周波数情報融合を用いる医用画像応用であり、タイトル自体が医用画像再構成を示し、LLM推論の技術要素を含まない。",
+    "first_checked_at": "2026-12-04T10:05:17+00:00",
+    "last_checked_at": "2026-12-04T10:05:17+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "MMR-Mamba: Multi-Contrast MRI Reconstruction with Mamba and Spatial-Frequency Information Fusion"
+  },
+  "processed_at": "2026-12-04T10:05:17+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4f456676228a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

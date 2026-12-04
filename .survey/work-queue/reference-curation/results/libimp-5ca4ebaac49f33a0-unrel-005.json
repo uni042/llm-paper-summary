@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5ca4ebaac49f33a0-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.48550/arxiv.2410.05448",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.48550/arxiv.2410.05448",
+    "identity_tokens": [
+      "DOI:10.48550/arxiv.2410.05448",
+      "arXiv:2410.05448"
+    ],
+    "reason": "多様なICLタスクで同時学習すると損失プラトーが短くなるという学習ダイナミクスの研究であり、推論時の実行効率やサービングは扱わない",
+    "first_checked_at": "2026-12-04T10:05:17+00:00",
+    "last_checked_at": "2026-12-04T10:05:17+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Task Diversity Shortens the ICL Plateau"
+  },
+  "processed_at": "2026-12-04T10:05:17+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5ca4ebaac49f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

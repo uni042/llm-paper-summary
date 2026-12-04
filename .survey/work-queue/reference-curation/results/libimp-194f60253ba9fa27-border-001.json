@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-194f60253ba9fa27-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1609/aaai.v40i25.39225",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1609/aaai.v40i25.39225",
+    "identity_tokens": [
+      "DOI:10.1609/aaai.v40i25.39225"
+    ],
+    "reason": "Vision Transformer向けearly-exit推論の高速化であり推論効率化の手法自体は関連するが、対象が画像分類ViTでLLM推論への直接適用や検証は示されていない。",
+    "first_checked_at": "2026-12-04T10:05:15+00:00",
+    "last_checked_at": "2026-12-04T10:05:15+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "EnViT: Enhancing the Performance of Early-Exit Vision Transformers via Exit-Aware Structured Dropout-Enabled Self-Distillation"
+  },
+  "processed_at": "2026-12-04T10:05:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-194f60253ba9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

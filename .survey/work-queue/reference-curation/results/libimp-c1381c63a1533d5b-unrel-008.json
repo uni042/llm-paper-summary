@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c1381c63a1533d5b-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2401.11268",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2401.11268",
+    "identity_tokens": [
+      "arXiv:2401.11268"
+    ],
+    "reason": "参照なし指標のattention分析による単語レベルASR品質推定の研究であり、音声認識の後編集・コーパス構築支援が目的でLLM推論への貢献はない。",
+    "first_checked_at": "2026-12-04T10:05:19+00:00",
+    "last_checked_at": "2026-12-04T10:05:19+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Word-Level ASR Quality Estimation for Efficient Corpus Sampling and Post-Editing Through Analyzing Attentions of a Reference-Free Metric"
+  },
+  "processed_at": "2026-12-04T10:05:19+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c1381c63a153",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

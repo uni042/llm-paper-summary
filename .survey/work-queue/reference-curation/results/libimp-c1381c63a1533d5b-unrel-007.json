@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c1381c63a1533d5b-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2208.07232",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2208.07232",
+    "identity_tokens": [
+      "arXiv:2208.07232"
+    ],
+    "reason": "株式取引量予測という回帰課題向けに分布レベルの知識蒸留で軽量な学生モデルを学習させる研究であり、蒸留の対象は株価予測モデルでLLM推論の圧縮ではない。",
+    "first_checked_at": "2026-12-04T10:05:19+00:00",
+    "last_checked_at": "2026-12-04T10:05:19+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Distributional Correlation-Aware Knowledge Distillation for Stock Trading Volume Prediction"
+  },
+  "processed_at": "2026-12-04T10:05:19+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c1381c63a153",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
