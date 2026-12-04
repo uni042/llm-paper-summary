@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261204-w14-d03::chunk-0001-of-0002",
+  "reference_main_sha": "f170eb8608283fad49e8b89c751c3486a165741b",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.63317/2wg8jc3ui8ck",
+      "identity_tokens": [
+        "DOI:10.63317/2wg8jc3ui8ck",
+        "https://doi.org/10.63317/2wg8jc3ui8ck"
+      ],
+      "title": "Improving Personalized Sentiment Representation with Knowledge-enhanced and Parameter-efficient Layer Normalization",
+      "reason": "個別化感情分類のための知識拡張・パラメータ効率的Layer Normalization（E2LN）の提案であり、Transformer内の正規化工夫でレビュー modeling の効率化を狙うが、対象は感情表現学習という応用タスクでLLM推論・サービングへの直接貢献は薄い。",
+      "source_url": "https://doi.org/10.63317/2wg8jc3ui8ck",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:15:00+09:00",
+      "last_checked_at": "2026-12-04T20:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 224
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2206.07264",
+      "identity_tokens": [
+        "arXiv:2206.07264",
+        "https://arxiv.org/abs/2206.07264"
+      ],
+      "title": "Born for Auto-Tagging: Faster and better with new objective functions",
+      "reason": "キーワード抽出による自動タグ付けモデルBATの学習目的関数と収束速度の改善であり、対象はSEO・広告向けテキストマイニング応用で、LLM推論システムへの技術的貢献は確認できない。",
+      "source_url": "https://arxiv.org/abs/2206.07264",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:15:00+09:00",
+      "last_checked_at": "2026-12-04T20:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 231
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2212.01543",
+      "identity_tokens": [
+        "arXiv:2212.01543",
+        "https://arxiv.org/abs/2212.01543"
+      ],
+      "title": "The RoyalFlush System for the WMT 2022 Efficiency Task",
+      "reason": "WMT 2022効率タスク向けに、自己回帰生成と非自己回帰生成を組み合わせたHybrid Regression Translationで翻訳推論速度を80%改善し、深いエンコーダ・浅いデコーダ配分等の工夫と併せて速度と品質のトレードオフを調整可能にした、デコード方式そのものへの直接貢献である。",
+      "source_url": "https://arxiv.org/abs/2212.01543",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:15:00+09:00",
+      "last_checked_at": "2026-12-04T20:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 232
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2303.07991",
+      "identity_tokens": [
+        "arXiv:2303.07991",
+        "https://arxiv.org/abs/2303.07991"
+      ],
+      "title": "Finding the Needle in a Haystack: Unsupervised Rationale Extraction from Long Text Classifiers",
+      "reason": "長文分類器からの教師なし根拠抽出手法であり、文単位の構成的soft attentionでLongformer系ベースラインより実行時間が短いことも示されるが、主眼は根拠抽出の品質であり推論システムへの貢献は副次的である。",
+      "source_url": "https://arxiv.org/abs/2303.07991",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:15:00+09:00",
+      "last_checked_at": "2026-12-04T20:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 233
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2312.12430",
+      "identity_tokens": [
+        "arXiv:2312.12430",
+        "https://arxiv.org/abs/2312.12430"
+      ],
+      "title": "Efficient Title Reranker for Fast and Improved Knowledge-Intense NLP",
+      "reason": "RAG向けタイトル再ランキングで、クエリ符号化をブロードキャストする方式により通常のパッセージ再ランカー比20〜40倍の高速化を達成した、検索パイプラインの推論コスト削減への直接の技術的貢献である。",
+      "source_url": "https://arxiv.org/abs/2312.12430",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:15:00+09:00",
+      "last_checked_at": "2026-12-04T20:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 234
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2402.17934",
+      "identity_tokens": [
+        "arXiv:2402.17934",
+        "https://arxiv.org/abs/2402.17934"
+      ],
+      "title": "Inducing Generalization across Languages and Tasks using Featurized Low-Rank Mixtures",
+      "reason": "多言語・多タスク適応のためのパラメータ効率的ファインチューニング手法FLix（特徴量付き低ランク混合）の提案であり、対象は学習・適応コストであってLLM推論やサービングの効率化ではない。",
+      "source_url": "https://arxiv.org/abs/2402.17934",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:15:00+09:00",
+      "last_checked_at": "2026-12-04T20:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 235
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2405.18165",
+      "identity_tokens": [
+        "arXiv:2405.18165",
+        "https://arxiv.org/abs/2405.18165"
+      ],
+      "title": "Time Series Representation Models",
+      "reason": "時系列予測・補完のための自己教師あり事前学習による時系列表現モデル（TSRM）のアーキテクチャ提案であり、対象は時系列解析であってLLM推論システムとは無関係である。",
+      "source_url": "https://arxiv.org/abs/2405.18165",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:15:00+09:00",
+      "last_checked_at": "2026-12-04T20:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 236
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2409.16934",
+      "identity_tokens": [
+        "arXiv:2409.16934",
+        "https://arxiv.org/abs/2409.16934"
+      ],
+      "title": "Investigating OCR-Sensitive Neurons to Improve Entity Recognition in Historical Documents",
+      "reason": "歴史文書の固有表現認識におけるOCRノイズ感受性ニューロンを同定・中和するモデル解析研究であり、対象は文書認識の頑健性で、LLM推論効率への貢献はない。",
+      "source_url": "https://arxiv.org/abs/2409.16934",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:15:00+09:00",
+      "last_checked_at": "2026-12-04T20:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 237
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2411.11770",
+      "identity_tokens": [
+        "arXiv:2411.11770",
+        "https://arxiv.org/abs/2411.11770"
+      ],
+      "title": "CNMBERT: A Model for Converting Hanyu Pinyin Abbreviations to Chinese Characters",
+      "reason": "ピンイン略語から漢字への変換をマスク充填タスクとして解くCNMBERTでMoE層を導入しているが、MoEは中国語スペル訂正系タスクの精度向上が目的であり、LLM推論におけるMoEの効率化機構への貢献は確認できない。",
+      "source_url": "https://arxiv.org/abs/2411.11770",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:15:00+09:00",
+      "last_checked_at": "2026-12-04T20:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 238
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2412.00722",
+      "identity_tokens": [
+        "arXiv:2412.00722",
+        "https://arxiv.org/abs/2412.00722"
+      ],
+      "title": "Towards Adaptive Mechanism Activation in Language Agent",
+      "reason": "言語エージェントがタスク構造に応じて機構（mechanism）を適応的に活性化するALAMA／UniActの枠組みだが、最適化対象はエージェントのタスク遂行方策であり、推論・デコード・サービングの技術要素は具体化されていない。",
+      "source_url": "https://arxiv.org/abs/2412.00722",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:15:00+09:00",
+      "last_checked_at": "2026-12-04T20:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 239
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.16454",
+      "identity_tokens": [
+        "arXiv:2502.16454",
+        "https://arxiv.org/abs/2502.16454"
+      ],
+      "title": "MAPN: Enhancing Heterogeneous Sparse Graph Representation by Mamba-based Asynchronous Aggregation",
+      "reason": "異種疎グラフ表現学習にMambaベースの非同期伝播を導入するMAPNの提案であり、対象はグラフニューラルネットワークの表現学習であってLLM推論システムではない。",
+      "source_url": "https://arxiv.org/abs/2502.16454",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:15:00+09:00",
+      "last_checked_at": "2026-12-04T20:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 240
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.06897",
+      "identity_tokens": [
+        "arXiv:2503.06897",
+        "https://arxiv.org/abs/2503.06897"
+      ],
+      "title": "Multi-granular body modeling with Redundancy-Free Spatiotemporal Fusion for Text-Driven Motion Generation",
+      "reason": "テキスト駆動モーション生成のための線形時間Mamba枠組み（HiSTF Mamba）であり、対象は身体モーション生成というグラフィクス応用で、LLM推論への貢献はない。",
+      "source_url": "https://arxiv.org/abs/2503.06897",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:15:00+09:00",
+      "last_checked_at": "2026-12-04T20:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 242
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2504.12972",
+      "identity_tokens": [
+        "arXiv:2504.12972",
+        "https://arxiv.org/abs/2504.12972"
+      ],
+      "title": "Estimating Optimal Context Length for Hybrid Retrieval-augmented Multi-document Summarization",
+      "reason": "検索拡張による複数文書要約で、検索器・要約器・データセットに応じた最適な検索コンテキスト長を推定する手法であり、LLMのコンテキスト長と推論コストのトレードオフに触れるが、主目的は要約品質の最適化で推論機構への直接貢献は薄い。",
+      "source_url": "https://arxiv.org/abs/2504.12972",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:15:00+09:00",
+      "last_checked_at": "2026-12-04T20:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 243
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.03261",
+      "identity_tokens": [
+        "arXiv:2505.03261",
+        "https://arxiv.org/abs/2505.03261"
+      ],
+      "title": "DiffVQA: Video Quality Assessment Using Diffusion Feature Extractor",
+      "reason": "拡散モデルの特徴抽出器を用いる動画品質評価フレームワークDiffVQAであり、対象は知覚的動画品質の推定であってLLM推論システムとは無関係である。",
+      "source_url": "https://arxiv.org/abs/2505.03261",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:15:00+09:00",
+      "last_checked_at": "2026-12-04T20:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 244
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.11099",
+      "identity_tokens": [
+        "arXiv:2505.11099",
+        "https://arxiv.org/abs/2505.11099"
+      ],
+      "title": "SM3D: Mitigating Spectral Bias and Semantic Dilution in Point Cloud State Space Models",
+      "reason": "点群理解向け状態空間モデルSM3Dのスペクトルバイアスと意味希釈への対処であり、対象は3次元点群処理であってLLM推論への貢献はない。",
+      "source_url": "https://arxiv.org/abs/2505.11099",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:15:00+09:00",
+      "last_checked_at": "2026-12-04T20:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 245
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.14227",
+      "identity_tokens": [
+        "arXiv:2505.14227",
+        "https://arxiv.org/abs/2505.14227"
+      ],
+      "title": "VoQA: Visual-Only Question Answering",
+      "reason": "画像内に埋め込まれた質問を視覚のみで解くVisual-only QAベンチマークVoQAの提案であり、対象は視覚理解の評価課題設定で、推論システム技術ではない。",
+      "source_url": "https://arxiv.org/abs/2505.14227",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:15:00+09:00",
+      "last_checked_at": "2026-12-04T20:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 246
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2506.00189",
+      "identity_tokens": [
+        "arXiv:2506.00189",
+        "https://arxiv.org/abs/2506.00189"
+      ],
+      "title": "Control-R: Towards controllable test-time scaling",
+      "reason": "大規模推論モデルのテスト時スケーリングにおける過少・過剰思考を抑えるため、推論制御フィールド（RCF）を注入してテスト時に推論量を条件に応じて調整する手法と条件付き蒸留ファインチューニングを提案しており、推論時計算の制御への直接貢献である。",
+      "source_url": "https://arxiv.org/abs/2506.00189",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:15:00+09:00",
+      "last_checked_at": "2026-12-04T20:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 247
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.14121",
+      "identity_tokens": [
+        "arXiv:2506.14121",
+        "https://arxiv.org/abs/2506.14121"
+      ],
+      "title": "FADPNet: Frequency-Aware Dual-Path Network for Face Super-Resolution",
+      "reason": "顔画像超解像のための周波数認識デュアルパスネットワークFADPNetであり、計算予算への言及はあるが対象は画像復元タスクであってLLM推論システムではない。",
+      "source_url": "https://arxiv.org/abs/2506.14121",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:15:00+09:00",
+      "last_checked_at": "2026-12-04T20:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 248
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.19296",
+      "identity_tokens": [
+        "arXiv:2506.19296",
+        "https://arxiv.org/abs/2506.19296"
+      ],
+      "title": "The Effect of Depth on the Expressivity of Deep Linear State-Space Models",
+      "reason": "深い線形状態空間モデルの表現力を深さと幅・パラメータノルム制約の観点から解析する理論研究であり、LLM推論システムの実装・効率化への具体的な貢献は示されていない。",
+      "source_url": "https://arxiv.org/abs/2506.19296",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:15:00+09:00",
+      "last_checked_at": "2026-12-04T20:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 249
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2507.17202",
+      "identity_tokens": [
+        "arXiv:2507.17202",
+        "https://arxiv.org/abs/2507.17202"
+      ],
+      "title": "DesignLab: Designing Slides Through Iterative Detection and Correction",
+      "reason": "プレゼンテーションスライド設計をレビュアーと修正者の反復ループで自動化するDesignLabであり、LLMのファインチューニングは設計支援応用のためで、推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2507.17202",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:15:00+09:00",
+      "last_checked_at": "2026-12-04T20:15:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 250
+    }
+  ],
+  "parent_run_key": "muse-20261204-w14-d03",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 23
+}

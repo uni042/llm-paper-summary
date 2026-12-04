@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261204-w15-d10::chunk-0001-of-0002",
+  "reference_main_sha": "8a954368eeb00a12cfbd1fca5119b6832f94e3b3",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/TC.2026.3733643",
+      "identity_tokens": [
+        "DOI:10.1109/TC.2026.3733643",
+        "https://doi.org/10.1109/TC.2026.3733643"
+      ],
+      "title": "Enabling Distributed Cooperative Full-Size LLM Inference With Tensor Parallelism Across Heterogeneous Edge Devices",
+      "reason": "異種エッジデバイス群にテンソル並列を適用しフルサイズLLMの協調推論を実現するシステムで、分割戦略を凸整数最適化として定式化し理論的上限と実機評価（0.65秒/token）を示しており、分散LLM推論への直接貢献が確認できる",
+      "source_url": "https://doi.org/10.1109/TC.2026.3733643",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:45:00+09:00",
+      "last_checked_at": "2026-12-04T20:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 434
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3805802",
+      "identity_tokens": [
+        "DOI:10.1145/3805802",
+        "https://doi.org/10.1145/3805802"
+      ],
+      "title": "PctoDL: Adaptive GPU Throughput Optimization for Deep Learning Inference with Power Constraints",
+      "reason": "電力上限の下でGPUの空間分割・バッチサイズ・SM/メモリ周波数を統合最適化し、マルチテナント深層学習推論サービスの総スループットを最大化するスケジューリングシステムPctoDLを提案し、A100等で実測評価している",
+      "source_url": "https://doi.org/10.1145/3805802",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:45:00+09:00",
+      "last_checked_at": "2026-12-04T20:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 435
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3832783.3837433",
+      "identity_tokens": [
+        "DOI:10.1145/3832783.3837433",
+        "https://doi.org/10.1145/3832783.3837433"
+      ],
+      "title": "AlphaCu: A Transformation-Driven Synthesis Framework for LLM-Based GPU Kernel Generation",
+      "reason": "LLMを用いてGPUカーネルを生成する変換駆動型合成フレームワークであり、生成対象は汎用演算子カーネルで、LLM推論そのものの高速化機構ではないため推論システムへの関連は間接的",
+      "source_url": "https://doi.org/10.1145/3832783.3837433",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:45:00+09:00",
+      "last_checked_at": "2026-12-04T20:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 436
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.26651",
+      "identity_tokens": [
+        "arXiv:2608.26651",
+        "https://arxiv.org/abs/2608.26651"
+      ],
+      "title": "Beyond Vector Hiding: Breaking and Mitigating Shared-Direction Weight Obfuscation in TEE-Offloaded Large Language Models",
+      "reason": "TEEへオフロードするオンデバイスLLM推論の重み難読化に対する攻撃（SpectralLeak/LatticeLeak）と防御の研究で、主題は推論分割のセキュリティであり推論性能やサービング機構への貢献は限定的",
+      "source_url": "https://arxiv.org/abs/2608.26651",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:45:00+09:00",
+      "last_checked_at": "2026-12-04T20:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 437
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.11857",
+      "identity_tokens": [
+        "arXiv:2611.11857",
+        "https://arxiv.org/abs/2611.11857"
+      ],
+      "title": "OverlapAdvisor: Modeling and Adapting Computation-Communication Overlap for Distributed MoE Serving",
+      "reason": "専門家並列MoEサービングにおける計算・通信オーバーラップ戦略を性能モデルで起動時に選択するOverlapAdvisorをSGLangとvLLMに実装し、カーネル単位とエンドツーエンド双方でスループット改善を実測している",
+      "source_url": "https://arxiv.org/abs/2611.11857",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:45:00+09:00",
+      "last_checked_at": "2026-12-04T20:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 438
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.25166",
+      "identity_tokens": [
+        "arXiv:2510.25166",
+        "https://arxiv.org/abs/2510.25166"
+      ],
+      "title": "A Study on Inference Latency for Vision Transformers on Mobile Devices",
+      "reason": "モバイル端末上のVision Transformer推論レイテンシを実測し予測用データセットを構築した研究で、対象は画像モデルでありLLM推論への直接貢献はないが、オンデバイスTransformer推論の特性知見として関連する",
+      "source_url": "https://arxiv.org/abs/2510.25166",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:45:00+09:00",
+      "last_checked_at": "2026-12-04T20:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 440
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICORIS.2019.8874898",
+      "identity_tokens": [
+        "DOI:10.1109/ICORIS.2019.8874898",
+        "https://doi.org/10.1109/ICORIS.2019.8874898"
+      ],
+      "title": "Distributed Training for Multilingual Combined Tokenizer using Deep Learning Model and Simple Communication Protocol",
+      "reason": "多言語統合トークナイザの分散学習とMQTTによる学習通信プロトコルの研究であり、対象は学習とテキスト前処理でLLM推論への貢献はない",
+      "source_url": "https://doi.org/10.1109/ICORIS.2019.8874898",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:45:00+09:00",
+      "last_checked_at": "2026-12-04T20:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 441
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/HPCC-DSS-SmartCity-DependSys53884.2021.00361",
+      "identity_tokens": [
+        "DOI:10.1109/HPCC-DSS-SmartCity-DependSys53884.2021.00361",
+        "https://doi.org/10.1109/HPCC-DSS-SmartCity-DependSys53884.2021.00361"
+      ],
+      "title": "PipePrune: Pipeline Parallel Based on Convolutional Layer Pruning for Distributed Deep Learning",
+      "reason": "畳み込み層プルーニングでパイプライン並列学習のバブルを削減する学習高速化手法であり、対象はCNNの分散学習で推論ではない",
+      "source_url": "https://doi.org/10.1109/HPCC-DSS-SmartCity-DependSys53884.2021.00361",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:45:00+09:00",
+      "last_checked_at": "2026-12-04T20:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 442
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2012.09272",
+      "identity_tokens": [
+        "arXiv:2012.09272",
+        "https://arxiv.org/abs/2012.09272"
+      ],
+      "title": "Data optimization for large batch distributed training of deep neural networks",
+      "reason": "大バッチ分散学習向けに学習データを選別して損失地形を平滑化する手法であり、学習側の最適化であってLLM推論への貢献はない",
+      "source_url": "https://arxiv.org/abs/2012.09272",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:45:00+09:00",
+      "last_checked_at": "2026-12-04T20:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 443
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/GLOBECOM59602.2025.11432267",
+      "identity_tokens": [
+        "DOI:10.1109/GLOBECOM59602.2025.11432267",
+        "https://doi.org/10.1109/GLOBECOM59602.2025.11432267"
+      ],
+      "title": "Latency-Aware LLM Deployment over Edge Networks",
+      "reason": "LLMの層を異種エッジノードへ二側マッチングゲームで割り当て逐次推論の遊休期間を抑える分散配置フレームワークを提案し、LLaMA-7Bの実機テストベッドで検証している",
+      "source_url": "https://doi.org/10.1109/GLOBECOM59602.2025.11432267",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:45:00+09:00",
+      "last_checked_at": "2026-12-04T20:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 444
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2601.16032",
+      "identity_tokens": [
+        "arXiv:2601.16032",
+        "https://arxiv.org/abs/2601.16032"
+      ],
+      "title": "Sawtooth Wavefront Reordering: Enhanced CuTile FlashAttention on NVIDIA GB10",
+      "reason": "NVIDIA GB10上でCuTile版FlashAttentionのL2キャッシュミスの主因を特定し、波面リオーダリングによりミスを50%以上削減しスループットを最大60%向上させた注意カーネル最適化である",
+      "source_url": "https://arxiv.org/abs/2601.16032",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:45:00+09:00",
+      "last_checked_at": "2026-12-04T20:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 445
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/LCA.2026.3678312",
+      "identity_tokens": [
+        "DOI:10.1109/LCA.2026.3678312",
+        "https://doi.org/10.1109/LCA.2026.3678312"
+      ],
+      "title": "FlowFlash: An Efficient Dataflow Strategy for FlashAttention Execution on Systolic Arrays",
+      "reason": "シストリックアレイ上でのFlashAttention実行の低利用率に対し、ブロック間オーバーラップとアンロールを組み合わせたデータフローFlowFlashを提案し、85.8%のFLOPs利用率を報告している",
+      "source_url": "https://doi.org/10.1109/LCA.2026.3678312",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:45:00+09:00",
+      "last_checked_at": "2026-12-04T20:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 446
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.05903",
+      "identity_tokens": [
+        "arXiv:2611.05903",
+        "https://arxiv.org/abs/2611.05903"
+      ],
+      "title": "EchoKV: Self-Corrective KV Cache Eviction via Iterative Query Feedback",
+      "reason": "デコード中に生成されるクエリのフィードバックでKVキャッシュ退避用ワークスペースを反復修正するEchoKVを提案し、LongBenchの証拠分散型タスクで既存手法LAQを改善している",
+      "source_url": "https://arxiv.org/abs/2611.05903",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:45:00+09:00",
+      "last_checked_at": "2026-12-04T20:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 447
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2007.03970",
+      "identity_tokens": [
+        "arXiv:2007.03970",
+        "https://arxiv.org/abs/2007.03970"
+      ],
+      "title": "Distributed Training of Deep Learning Models: A Taxonomic Perspective",
+      "reason": "分散深層学習システムの技法を分類体系として整理したサーベイであり、対象は学習システムでLLM推論サービングへの貢献はない",
+      "source_url": "https://arxiv.org/abs/2007.03970",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:45:00+09:00",
+      "last_checked_at": "2026-12-04T20:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 448
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:1905.10395",
+      "identity_tokens": [
+        "arXiv:1905.10395",
+        "https://arxiv.org/abs/1905.10395"
+      ],
+      "title": "Leader Stochastic Gradient Descent for Distributed Training of Deep Learning Models",
+      "reason": "通信制約下の分散学習向けに最良ワーカー（リーダー）の勾配で補正する最適化アルゴリズムの研究であり、対象は学習で推論ではない",
+      "source_url": "https://arxiv.org/abs/1905.10395",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:45:00+09:00",
+      "last_checked_at": "2026-12-04T20:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 449
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/SmartIndustryCon68821.2026.11492850",
+      "identity_tokens": [
+        "DOI:10.1109/SmartIndustryCon68821.2026.11492850",
+        "https://doi.org/10.1109/SmartIndustryCon68821.2026.11492850"
+      ],
+      "title": "Method for Weight Quantization in the YOLOv8 Convolutional Neural Network",
+      "reason": "YOLOv8というCNN物体検出モデル専用に調整された重み量子化手法であり、対象は画像検出モデルのエッジ展開で、LLM推論への適用や貢献は示されていない",
+      "source_url": "https://doi.org/10.1109/SmartIndustryCon68821.2026.11492850",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:45:00+09:00",
+      "last_checked_at": "2026-12-04T20:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 450
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.19547",
+      "identity_tokens": [
+        "arXiv:2407.19547",
+        "https://arxiv.org/abs/2407.19547"
+      ],
+      "title": "Temporal Feature Matters: A Framework for Diffusion Model Quantization",
+      "reason": "拡散モデル向けの学習後量子化フレームワークで、時間ステップ特徴の保持に特化した再構成とキャリブレーションを提案する。量子化技術としては関連するが対象は画像生成モデルでありLLM推論ではない",
+      "source_url": "https://arxiv.org/abs/2407.19547",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:45:00+09:00",
+      "last_checked_at": "2026-12-04T20:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 451
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.15842",
+      "identity_tokens": [
+        "arXiv:2611.15842",
+        "https://arxiv.org/abs/2611.15842"
+      ],
+      "title": "Fewer Expert Transfers Without Changing Routing: Expert Eviction for MoE Offloading",
+      "reason": "MoEオフロード時のエキスパート転送について、ルーティングを変えず次回使用時刻に基づく退避規則でLRU比2.1倍の転送削減を、実コピーを計測するハーネスで品質劣化なく示した研究である",
+      "source_url": "https://arxiv.org/abs/2611.15842",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:45:00+09:00",
+      "last_checked_at": "2026-12-04T20:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 452
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.14427",
+      "identity_tokens": [
+        "arXiv:2505.14427",
+        "https://arxiv.org/abs/2505.14427"
+      ],
+      "title": "SkyMemory: A LEO Edge Cache for Transformer Inference Optimization and Scale Out",
+      "reason": "LEO衛星コンステレーションへKVキャッシュを分散配置するプロトコルSkyMemoryの提案で、LLM推論のキャッシュ機構に直接関係はするが、証拠はシミュレーションと小規模PoC中心で衛星環境という特殊設定に依存する",
+      "source_url": "https://arxiv.org/abs/2505.14427",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:45:00+09:00",
+      "last_checked_at": "2026-12-04T20:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 453
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/SCI68648.2025.11333851",
+      "identity_tokens": [
+        "DOI:10.1109/SCI68648.2025.11333851",
+        "https://doi.org/10.1109/SCI68648.2025.11333851"
+      ],
+      "title": "A Comparative Study of ML Models for Predicting LLM Inference Latency on Cloud Accelerators",
+      "reason": "クラウドアクセラレータ上のLLM推論レイテンシを回帰モデルで予測する枠組みの比較研究であり、サービング機構自体の改善ではなくレイテンシ計測・予測に留まる",
+      "source_url": "https://doi.org/10.1109/SCI68648.2025.11333851",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T20:45:00+09:00",
+      "last_checked_at": "2026-12-04T20:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 454
+    }
+  ],
+  "parent_run_key": "muse-20261204-w15-d10",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 25
+}
