@@ -1,0 +1,442 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "reference_main_sha": "2d8015116592e453530c22a16201d168ee8235c2",
+ "run_key": "muse-20261204-w03-c14",
+ "record_count": 27,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2606.18075",
+   "identity_tokens": [
+    "arXiv:2606.18075",
+    "https://arxiv.org/abs/2606.18075"
+   ],
+   "title": "A Unified Framework for Context-Aware and Relation-Aware Graph Retrieval-Augmented Generation",
+   "reason": "階層グラフRAGで文脈・関係を統合した要約と検索を行うが、abstractの中心は知識融合と検索品質であり、推論サービングやデコード効率への直接貢献は示されていない。",
+   "source_url": "https://arxiv.org/abs/2606.18075",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:30:00+09:00",
+   "last_checked_at": "2026-12-04T12:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 391
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2606.19927",
+   "identity_tokens": [
+    "arXiv:2606.19927",
+    "https://arxiv.org/abs/2606.19927"
+   ],
+   "title": "CARE: Competence-Aware Reward Shaping for Adaptive Reasoning Length in Video-MLLMs",
+   "reason": "Video-MLLMの推論長を能力に応じて調整する報酬整形だが、手法はGRPO学習過程に組み込まれ推論時オーバーヘッドなしとされ、推論システム自体の高速化機構は提示されていない。",
+   "source_url": "https://arxiv.org/abs/2606.19927",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:30:00+09:00",
+   "last_checked_at": "2026-12-04T12:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 392
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.21895",
+   "identity_tokens": [
+    "arXiv:2606.21895",
+    "https://arxiv.org/abs/2606.21895"
+   ],
+   "title": "Olfactory-Inspired Sparse Combinatorial Coding for Low-Resource Named Entity Recognition",
+   "reason": "低資源固有表現認識向けに嗅覚着想の疎な符号化ボトルネックをBiLSTM-CRFへ入れる研究で、LLM推論効率化とは無関係なNLPタスク固有の表現学習である。",
+   "source_url": "https://arxiv.org/abs/2606.21895",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:30:00+09:00",
+   "last_checked_at": "2026-12-04T12:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 393
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.22495",
+   "identity_tokens": [
+    "arXiv:2606.22495",
+    "https://arxiv.org/abs/2606.22495"
+   ],
+   "title": "Grounded Scaling: Why Agentic AI Needs Deterministic Environments",
+   "reason": "エージェントAIに決定論的環境が必要だと論じる立場表明で、形式結果も環境決定性の指標化に向けられ、推論実行・サービングの技術的機構は提案されていない。",
+   "source_url": "https://arxiv.org/abs/2606.22495",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:30:00+09:00",
+   "last_checked_at": "2026-12-04T12:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 394
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.25491",
+   "identity_tokens": [
+    "arXiv:2606.25491",
+    "https://arxiv.org/abs/2606.25491"
+   ],
+   "title": "HG-Bench: A Benchmark for Multi-Page Handwritten Answer-Region Grounding in Automated Homework Assessment",
+   "reason": "手書き宿題の答案領域グラウンディング用ベンチマークと評価プロトコルの提案であり、モデル能力の測定が目的で推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2606.25491",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:30:00+09:00",
+   "last_checked_at": "2026-12-04T12:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 396
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.27718",
+   "identity_tokens": [
+    "arXiv:2606.27718",
+    "https://arxiv.org/abs/2606.27718"
+   ],
+   "title": "MASS: Motion-Aligned Selective Scan for Refinement in Flow-Based Video Frame Interpolation",
+   "reason": "フローに基づく動画フレーム補間向けに動き整合型選択スキャンを提案する映像生成タスクの研究で、LLM推論とは対象も目的も異なる。",
+   "source_url": "https://arxiv.org/abs/2606.27718",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:30:00+09:00",
+   "last_checked_at": "2026-12-04T12:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 397
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2606.30339",
+   "identity_tokens": [
+    "arXiv:2606.30339",
+    "https://arxiv.org/abs/2606.30339"
+   ],
+   "title": "REAR: Test-time Preference Realignment through Reward Decomposition",
+   "reason": "報酬分解によるテスト時選好再整合をbest-of-Nや木探索と組み合わせる推論時手法だが、主目的は選好アライメントであり推論コスト削減やサービング機構の改善ではない。",
+   "source_url": "https://arxiv.org/abs/2606.30339",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:30:00+09:00",
+   "last_checked_at": "2026-12-04T12:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 398
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.02269",
+   "identity_tokens": [
+    "arXiv:2607.02269",
+    "https://arxiv.org/abs/2607.02269"
+   ],
+   "title": "AnyGroundBench: A Multi-Domain Adaptation Benchmark for Video Grounding in VLMs",
+   "reason": "VLMの動画グラウンディングにおけるドメイン適応ベンチマークであり、能力評価専用で推論効率化の手法は含まれない。",
+   "source_url": "https://arxiv.org/abs/2607.02269",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:30:00+09:00",
+   "last_checked_at": "2026-12-04T12:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 399
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.04219",
+   "identity_tokens": [
+    "arXiv:2607.04219",
+    "https://arxiv.org/abs/2607.04219"
+   ],
+   "title": "Agentic IoT: Architectures, Applications, and Challenges Toward the Internet of Agents",
+   "reason": "Agentic IoTのアーキテクチャ・応用・課題を概観するサーベイで、エッジ推論への言及はあるもののLLM推論システムの具体的な技術提案はない。",
+   "source_url": "https://arxiv.org/abs/2607.04219",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:30:00+09:00",
+   "last_checked_at": "2026-12-04T12:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 400
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.05056",
+   "identity_tokens": [
+    "arXiv:2607.05056",
+    "https://arxiv.org/abs/2607.05056"
+   ],
+   "title": "Consistent and Editable: A Balanced Framework for Text-Guided Video Editing",
+   "reason": "テキスト誘導動画編集で時間的一貫性と編集可能性の両立を図る拡散モデル手法であり、LLM推論システムの対象外である。",
+   "source_url": "https://arxiv.org/abs/2607.05056",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:30:00+09:00",
+   "last_checked_at": "2026-12-04T12:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 401
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.08317",
+   "identity_tokens": [
+    "arXiv:2607.08317",
+    "https://arxiv.org/abs/2607.08317"
+   ],
+   "title": "Blind-Spots-Bench: Evaluating Blind Spots in Multimodal Models",
+   "reason": "マルチモーダルモデルの盲点を測るベンチマークと自動採点パイプラインの提案で、能力評価のみであり推論効率への貢献はない。",
+   "source_url": "https://arxiv.org/abs/2607.08317",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:30:00+09:00",
+   "last_checked_at": "2026-12-04T12:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 402
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.10391",
+   "identity_tokens": [
+    "arXiv:2607.10391",
+    "https://arxiv.org/abs/2607.10391"
+   ],
+   "title": "Vertical Fusion: Condensing Internal Representations for Robust ViT Classification",
+   "reason": "ViT内部表現の垂直融合で分類の頑健性を高める手法であり、計算量削減ではなく精度・冗長性の利用が目的でLLM推論とは無関係である。",
+   "source_url": "https://arxiv.org/abs/2607.10391",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:30:00+09:00",
+   "last_checked_at": "2026-12-04T12:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 403
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.11353",
+   "identity_tokens": [
+    "arXiv:2607.11353",
+    "https://arxiv.org/abs/2607.11353"
+   ],
+   "title": "Characterising AI Models for Cataloguing",
+   "reason": "デジタルコレクションの目録作成へAIモデルを適用した評価と提言であり、推論システム技術ではなく図書館業務への応用評価である。",
+   "source_url": "https://arxiv.org/abs/2607.11353",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:30:00+09:00",
+   "last_checked_at": "2026-12-04T12:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 404
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2607.12681",
+   "identity_tokens": [
+    "arXiv:2607.12681",
+    "https://arxiv.org/abs/2607.12681"
+   ],
+   "title": "MambaPSA: A Mamba-based Replacement for C2PSA in YOLO26",
+   "reason": "YOLO26の注意ブロックをMambaへ置換しパラメータ・FLOPs削減とCPU推論スループット向上を示すが、対象は物体検出モデルでありLLM推論・サービングへの直接適用は示されていない。",
+   "source_url": "https://arxiv.org/abs/2607.12681",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:30:00+09:00",
+   "last_checked_at": "2026-12-04T12:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 405
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2607.14049",
+   "identity_tokens": [
+    "arXiv:2607.14049",
+    "https://arxiv.org/abs/2607.14049"
+   ],
+   "title": "Deep Interaction: An Efficient Human-AI Interaction Method for Large Reasoning Models",
+   "reason": "推論モデルの誤り箇所を直接編集して再生成トークンを約40%削減する対話手法だが、提案の中心は人間-AIインタラクション手順であり推論エンジンやデコード機構の改良ではない。",
+   "source_url": "https://arxiv.org/abs/2607.14049",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:30:00+09:00",
+   "last_checked_at": "2026-12-04T12:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 406
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.15531",
+   "identity_tokens": [
+    "arXiv:2607.15531",
+    "https://arxiv.org/abs/2607.15531"
+   ],
+   "title": "JetCoRD: Reliability-Aware Cross-Experiment Distillation of Jet Taggers with Adaptive Corrective Representation",
+   "reason": "粒子物理のジェットタガーについて凍結した教師2モデルの補正層を蒸留する研究で、物理実験向け分類器が対象でありLLM推論とは無関係である。",
+   "source_url": "https://arxiv.org/abs/2607.15531",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:30:00+09:00",
+   "last_checked_at": "2026-12-04T12:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 407
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.16169",
+   "identity_tokens": [
+    "arXiv:2607.16169",
+    "https://arxiv.org/abs/2607.16169"
+   ],
+   "title": "When Does Muon Help Agentic Reinforcement Learning?",
+   "reason": "エージェント強化学習の後学習でMuon最適化手法が有効な学習率域を調べる研究で、学習最適化が主題であり推論高速化への直接貢献はない。",
+   "source_url": "https://arxiv.org/abs/2607.16169",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:30:00+09:00",
+   "last_checked_at": "2026-12-04T12:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 408
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.18829",
+   "identity_tokens": [
+    "arXiv:2607.18829",
+    "https://arxiv.org/abs/2607.18829"
+   ],
+   "title": "Countercurrent Multiplier Networks: A Renal-Inspired Iterative Operator with Provably Bounded Fixed-Point Dynamics",
+   "reason": "腎臓の対向流増幅に着想した反復演算子を残差的精緻化の代替として定式化する基礎研究で、推論効率の実証やLLMへの適用はabstractにない。",
+   "source_url": "https://arxiv.org/abs/2607.18829",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:30:00+09:00",
+   "last_checked_at": "2026-12-04T12:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 409
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.21155",
+   "identity_tokens": [
+    "arXiv:2607.21155",
+    "https://arxiv.org/abs/2607.21155"
+   ],
+   "title": "CRAG-MM-Diagnostics: Enabling Stage-Wise Analysis of Knowledge-Intensive VQA",
+   "reason": "知識集約型VQAの段階別診断ベンチマークであり、検索と推論がボトルネックだと分析するが推論システムの効率化手法は提案していない。",
+   "source_url": "https://arxiv.org/abs/2607.21155",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:30:00+09:00",
+   "last_checked_at": "2026-12-04T12:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 412
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2607.21797",
+   "identity_tokens": [
+    "arXiv:2607.21797",
+    "https://arxiv.org/abs/2607.21797"
+   ],
+   "title": "Relaxed activation analysis of dataflow networks - A clock calculus for machine learning and real-time scheduling",
+   "reason": "Lustreのクロック計算を拡張しMLモデルのデータフロー表現とリアルタイムスケジューリングを扱うが、対象は組込みリアクティブ応用と学習アルゴリズム表現でありLLM推論基盤への直接貢献は限定的である。",
+   "source_url": "https://arxiv.org/abs/2607.21797",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:30:00+09:00",
+   "last_checked_at": "2026-12-04T12:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 413
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.23451",
+   "identity_tokens": [
+    "arXiv:2607.23451",
+    "https://arxiv.org/abs/2607.23451"
+   ],
+   "title": "Multi-Modal Object Re-Identification With Prompt-S6 and Semantic-Aware Knowledge Guidance",
+   "reason": "マルチモーダル物体再識別のためのPrompt-S6とトークン剪定を提案する検索タスク固有手法であり、LLM推論システムが対象ではない。",
+   "source_url": "https://arxiv.org/abs/2607.23451",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:30:00+09:00",
+   "last_checked_at": "2026-12-04T12:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 414
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.23860",
+   "identity_tokens": [
+    "arXiv:2607.23860",
+    "https://arxiv.org/abs/2607.23860"
+   ],
+   "title": "Controllable Diversity in Normalization-Based Implicit Ensembles via Softmax-Temperature Modulation",
+   "reason": "正規化ベース暗黙アンサンブルで多様性を温度により制御し不確実性推定を改善する研究で、推論コスト削減を目的としたLLM手法ではない。",
+   "source_url": "https://arxiv.org/abs/2607.23860",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:30:00+09:00",
+   "last_checked_at": "2026-12-04T12:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 415
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.24287",
+   "identity_tokens": [
+    "arXiv:2607.24287",
+    "https://arxiv.org/abs/2607.24287"
+   ],
+   "title": "The Semantic Least-Energy Principle: A Hypothesis for Intelligence",
+   "reason": "知能の意味的最小エネルギー原理という仮説を変分枠組みで提示する理論的論考であり、推論システムの実装や効率改善の具体策はない。",
+   "source_url": "https://arxiv.org/abs/2607.24287",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:30:00+09:00",
+   "last_checked_at": "2026-12-04T12:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 416
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2607.25915",
+   "identity_tokens": [
+    "arXiv:2607.25915",
+    "https://arxiv.org/abs/2607.25915"
+   ],
+   "title": "Penelope: Localized Latent Recurrence for Efficient Structured Reasoning",
+   "reason": "事前学習済みデコーダの一部区間に局所的な潜在再帰を閉じ込め、完全なデコーダ再実行や長いCoT生成なしに追加計算を割り当てる効率的構造化推論フレームワークであり、推論計算量の削減がabstractで具体的に示されている。",
+   "source_url": "https://arxiv.org/abs/2607.25915",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:30:00+09:00",
+   "last_checked_at": "2026-12-04T12:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 417
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.26393",
+   "identity_tokens": [
+    "arXiv:2607.26393",
+    "https://arxiv.org/abs/2607.26393"
+   ],
+   "title": "CaM-Wolf: Causal-Aware Multimodal Agents for Social Deduction Games",
+   "reason": "人狼型の社会的推論ゲーム向けに因果配慮型マルチモーダルエージェントを構築する応用研究であり、推論システムの効率化が目的ではない。",
+   "source_url": "https://arxiv.org/abs/2607.26393",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:30:00+09:00",
+   "last_checked_at": "2026-12-04T12:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 418
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2607.28457",
+   "identity_tokens": [
+    "arXiv:2607.28457",
+    "https://arxiv.org/abs/2607.28457"
+   ],
+   "title": "SVR: Self-Verifying Refinement via Joint Verdict-Confidence Reinforcement Learning for Adaptive Test-Time Compute",
+   "reason": "自己検証の判定と信頼度を計算制御方策として学習し、推論時に適応的停止を行うことで平均2.99ターンで推論を終える適応的テスト時計算手法であり、LLM推論の計算配分を直接扱っている。",
+   "source_url": "https://arxiv.org/abs/2607.28457",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:30:00+09:00",
+   "last_checked_at": "2026-12-04T12:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 419
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.28896",
+   "identity_tokens": [
+    "arXiv:2607.28896",
+    "https://arxiv.org/abs/2607.28896"
+   ],
+   "title": "TORUS: A Unified Closed-Loop Benchmark for Unified Audio Models",
+   "reason": "統合音声モデルの理解・生成一貫性を測る閉ループベンチマークであり、能力評価専用で推論効率化の技術提案はない。",
+   "source_url": "https://arxiv.org/abs/2607.28896",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:30:00+09:00",
+   "last_checked_at": "2026-12-04T12:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 420
+  }
+ ]
+}
