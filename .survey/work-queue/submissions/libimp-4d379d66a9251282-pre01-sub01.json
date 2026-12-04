@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "G ENE P RUNE : A UTOMATED P RUNING OF L ARGE L AN - GUAGE M ODELS FOR C ODE USING G ENETIC A LGO - RITHM",
+      "source_url": "https://www.semanticscholar.org/paper/70be9f69f89f461f69c22ddfd2dba6b5fe05239d",
+      "year": null,
+      "published": null,
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": null,
+      "identifiers": [
+        "SemanticScholar:70be9f69f89f461f69c22ddfd2dba6b5fe05239d"
+      ],
+      "semantic_scholar_id": "70be9f69f89f461f69c22ddfd2dba6b5fe05239d",
+      "canonical_id": "SemanticScholar:70be9f69f89f461f69c22ddfd2dba6b5fe05239d",
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": null,
+        "matched_prestigious_venue": null
+      },
+      "reason": "遺伝的アルゴリズムで再学習なしにCode LLMのプルーニングマスクを探索するGenePruneは、モデルサイズを削減し推論速度と資源制約環境へのデプロイ改善を目的とするLLM圧縮手法であり、推論向け圧縮への直接貢献が確認できるため採用。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "L ARGE L ANGUAGE M ODEL C ASCADES WITH M IX - TURE OF T HOUGHT R EPRESENTATIONS FOR C OST - E FFICIENT R EASONING",
+      "source_url": "https://www.semanticscholar.org/paper/999d47de9cf872b65420dddd0f2cebc85433e5ed",
+      "year": 2023,
+      "published": null,
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": null,
+      "identifiers": [
+        "SemanticScholar:999d47de9cf872b65420dddd0f2cebc85433e5ed"
+      ],
+      "semantic_scholar_id": "999d47de9cf872b65420dddd0f2cebc85433e5ed",
+      "canonical_id": "SemanticScholar:999d47de9cf872b65420dddd0f2cebc85433e5ed",
+      "authors": [
+        "Murong Yue",
+        "Jie Zhao",
+        "Min Zhang",
+        "Du Liang",
+        "Ziyu Yao"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1252,
+        "matched_prestigious_venue": null
+      },
+      "reason": "弱いLLMの回答一貫性を難易度信号として強いLLMへ振り分けるLLMカスケードにCoTとProgram-of-Thoughtの混合表現を組み合わせ、同等性能でGPT-4利用コストを約40%まで削減するルーティング機構であり、推論コスト最適化への直接貢献が確認できるため採用。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-4d379d66a925",
+    "round": "libimp-4d379d66a9251282-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-4d379d66a9251282-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-4d379d66a9251282-pre01.json",
+    "receipt": "sha256:37080ae46322c376571d67521d7865625bc002bad57e5fa6f35964dbe6ebf17b"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-4d379d66a925",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

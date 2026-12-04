@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Uncovering the Memory Hierarchy of Modern NVIDIA GPUs for Accurate Simulation",
+      "source_url": "https://arxiv.org/abs/2611.13860",
+      "year": 2026,
+      "published": "2026-11-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Emerging artificial intelligence workloads, particularly Large Language Models (LLMs), place unprecedented demands on GPU memory systems. Consequently, architectural innovations increasingly target the memory system to alleviate these bottlenecks. However, existing works still rely on outdated memory hierarchy models that fail to capture the complexities of modern hardware. This fidelity gap leads to inaccurate characterization and could misguide optimization strategies. To bridge this gap, we present GemAtlas, the first systematic reverse engineering of the memory hierarchy in modern NVIDIA GPUs. By developing fine-grained SASS-level benchmarking, we expose critical, previously undocumented micro-architectural details across different cache levels, including cache set associativity, slice-routing and set-indexing hash functions, replacement policies, coherence behavior, and interconnect topologies. We integrate these discovered micro-architecture details into the state-of-the-art GPU simulation framework. The final results demonstrate that GemAtlas reduces the mean absolute percentage error (MAPE) from 31.69% to 22.24% on average across four GPUs. Specifically, GemAtlas reduces the MAPE from 34.04% to 23.98% for real-world LLM operators.",
+      "identifiers": [
+        "SemanticScholar:1b19ea4b71676c56938441bb78acf555a9227d05"
+      ],
+      "semantic_scholar_id": "1b19ea4b71676c56938441bb78acf555a9227d05",
+      "canonical_id": "arXiv:2611.13860",
+      "arxiv_id": "2611.13860",
+      "authors": [
+        "Zi-Wen Wang",
+        "Jia-Peng Zhou",
+        "Chang-Xi Liu",
+        "Dong-Sheng Wang",
+        "Yun Chen"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 24,
+        "matched_prestigious_venue": null
+      },
+      "reason": "LLMワークロードがGPUメモリ系へ与える負荷を動機に、SASSレベルの細粒度ベンチマークで現代NVIDIA GPUのキャッシュ階層・置換方針・相互接続を体系的にリバースエンジニアリングしたGemAtlasをGPUシミュレータへ統合し、実LLM演算子で誤差を34.04%から23.98%へ下げており、LLM推論基盤の計測・シミュレーション精度への直接貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-ab1f232c3be9",
+    "round": "libimp-ab1f232c3be903d3-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-ab1f232c3be903d3-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-ab1f232c3be903d3-pre01.json",
+    "receipt": "sha256:444f9b798293c4264f43e0a5307c4369de1c787b76b5836accdb33fa48b407be"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-ab1f232c3be9",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

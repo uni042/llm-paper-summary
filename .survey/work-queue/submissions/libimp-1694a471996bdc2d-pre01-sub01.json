@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "SSpMM: Efficiently Scalable SpMM Kernels Across Multiple Generations of Tensor Cores",
+      "source_url": "https://doi.org/10.1109/TPDS.2025.3616981",
+      "year": 2025,
+      "published": "2025-12-01",
+      "venue": "IEEE Transactions on Parallel and Distributed Systems",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Sparse-Dense Matrix-Matrix Multiplication (SpMM) has emerged as a foundational primitive in HPC and AI. Recent advancements have aimed to accelerate SpMM by harnessing the powerful Tensor Cores found in modern GPUs. However, despite these efforts, existing methods frequently encounter performance degradation when ported across different Tensor Core architectures. Recognizing that scalable SpMM across multiple generations of Tensor Cores relies on the effective use of general-purpose instructions, we have meticulously developed a SpMM library named SSpMM. However, a significant conflict exists between granularity and performance in current Tensor Core instructions. To resolve this, we introduce the innovative Transpose Mapping Scheme, which elegantly implements fine-grained kernels using coarse-grained instructions. Additionally, we propose the Register Shuffle Method to further enhance performance. Finally, we introduce Sparse Vector Compression, a technique that ensures our kernels are scalable with both structured and unstructured sparsity. Our experimental results, conducted on four generations of Tensor Core GPUs using over 3,000 sparse matrices from well-established matrix collections, demonstrate that SSpMM achieves an average speedup of 2.04 ×, 2.81 ×, 2.07 ×, and 1.87 ×, respectively, over the state-of-the-art SpMM solution. Furthermore, we have integrated SSpMM into PyTorch, achieving a 1.81 × speedup in end-to-end Transformer inference compared to cuDNN.",
+      "identifiers": [
+        "SemanticScholar:4c925c33b8fce8e9f066299ee851efdec5fe2d8b"
+      ],
+      "semantic_scholar_id": "4c925c33b8fce8e9f066299ee851efdec5fe2d8b",
+      "doi": "10.1109/TPDS.2025.3616981",
+      "canonical_id": "DOI:10.1109/TPDS.2025.3616981",
+      "authors": [
+        "Zeyu Xue",
+        "Mei Wen",
+        "Jian-Chao Yang",
+        "Min-Jin Tang",
+        "Zhongdi Luo",
+        "Jing Feng",
+        "Yang Shi",
+        "Zhao-Yun Chen",
+        "Jun-Zhong Shen",
+        "Johannes Langguth"
+      ],
+      "priority": 2,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 2,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 368,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Tensor Core複数世代にわたるSpMMカーネルSSpMMが対象で、Transpose Mappingや疎ベクトル圧縮によりSpMMを高速化し、PyTorch統合でTransformer推論をcuDNN比1.81倍に高速化したと要旨で具体的に示され、推論カーネルへの直接貢献が確認できるためaccept。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-1694a471996b",
+    "round": "libimp-1694a471996bdc2d-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-1694a471996bdc2d-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-1694a471996bdc2d-pre01.json",
+    "receipt": "sha256:08fd0431e318814da362ce6da2100d73a850dfc8749a82145b09aa0aa4083013"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-1694a471996b",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

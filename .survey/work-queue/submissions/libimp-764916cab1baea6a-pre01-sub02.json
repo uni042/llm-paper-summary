@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "LSH-KV: Efficient KV Cache Retrieval for Long-Context LLM Inference via Locality-Sensitive Hashing",
+      "source_url": "https://doi.org/10.1145/3799682.3841041",
+      "year": 2026,
+      "published": "2026-11-06",
+      "venue": "Proceedings of the 35th ACM International Conference on Information and Knowledge Management",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "As large language models increasingly support long-context inference, the computation and memory access overhead of attention and KV caches have become critical bottlenecks for inference latency and system scalability. Existing approaches mitigate these costs through KV cache dropping, approximate attention, or system-level optimizations, but often incur non-trivial trade-offs between efficiency, accuracy, and implementation complexity. In this work, we propose LSH-KV, a coarse-to-fine KV retrieval framework for efficient long-context LLM inference. LSH-KV uses locality-sensitive hashing (LSH) as a lightweight, training-free coarse partitioning layer for similarity-preserving organization of global KV entries. Within each hash bucket, LSH-KV further uses product quantization with offline-precomputed codebooks for efficient approximate similarity estimation, followed by exact re-ranking to preserve attention accuracy. To further improve system efficiency, LSH-KV introduces a score-aware block-level cache management strategy that aligns KV movement between CPU and GPU with retrieval relevance. Experimental results on long-context benchmarks demonstrate that LSH-KV significantly reduces end-to-end inference latency while preserving generation quality, even when selective attention is performed using only a fraction of the input tokens. These results show that LSH-KV enables scalable, robust, and accurate inference under long-context settings. The code is available at https://github.com/HarryFunn/lsh-kv.",
+      "identifiers": [
+        "SemanticScholar:862e0f80a319cbf8319e2f0a24ed53e69305f7a5"
+      ],
+      "semantic_scholar_id": "862e0f80a319cbf8319e2f0a24ed53e69305f7a5",
+      "doi": "10.1145/3799682.3841041",
+      "canonical_id": "DOI:10.1145/3799682.3841041",
+      "authors": [
+        "Hao-Huan Feng",
+        "Shi-Yu Yang",
+        "Yuxuan Lu",
+        "Guo-Jie Ma",
+        "Dian Ouyang",
+        "Ya-Ping Liu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 28,
+        "matched_prestigious_venue": null
+      },
+      "reason": "LSHによる粗い分割と積量子化による近似類似度推定、正確な再ランキングを組み合わせ、長文脈LLM推論のKVキャッシュ検索の計算とメモリアクセスを削減する",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "One-Sided Expert-Parallel All-to-All for Mixture-of-Experts Inference over NVLink",
+      "source_url": "https://arxiv.org/abs/2611.13188",
+      "year": 2026,
+      "published": "2026-11-09",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Expert parallelism (EP) shards the experts of a Mixture-of-Experts (MoE) layer across GPUs, so every MoE layer requires two all-to-all communications, namely dispatch and combine. Compared with training, inference processes relatively few tokens per GPU at a time, and at small batch sizes fixed costs that do not grow with the number of tokens, rather than data movement, dominate the latency. We present NVLinkOneSided, a one-sided EP all-to-all for GPUs within a single NVLink domain. Each source rank pushes its tokens, without first exchanging metadata, into rank-major buffers on the target GPUs, and the grouped GEMMs read them in place instead of from a per-expert copy. We provide two protocols for the synchronization that the communication requires, namely Fence and Sentinel, for high-throughput and low-latency scenarios respectively. On Blackwell GPUs, NVLinkOneSided completes dispatch and combine 1.2-3.0$\\times$ faster than DeepEP, with the largest speedups at small batch sizes. The resulting MoE layer is up to 2.4$\\times$ faster than DeepEP with DeepGEMM. It even outperforms the fused DeepGEMM MegaMoE at up to 128 tokens per GPU, making it still competitive for decoding. We expose NVLinkOneSided through a modular interface, so that it is agnostic to the activation quantization format, decoupled from the MoE compute backend and easy to integrate into inference frameworks.",
+      "identifiers": [
+        "SemanticScholar:77915b86d095d084e706a35c65f32f8e257e67ce"
+      ],
+      "semantic_scholar_id": "77915b86d095d084e706a35c65f32f8e257e67ce",
+      "canonical_id": "arXiv:2611.13188",
+      "arxiv_id": "2611.13188",
+      "authors": [
+        "Bo-Qiang Li",
+        "Chuan Zhang",
+        "Or Biri",
+        "Anthony Chang",
+        "A. Korzh",
+        "Noam Duvdevani",
+        "Xing-Fei Xi",
+        "D. Stokes",
+        "Zheng Chen",
+        "Ludwig Schneider",
+        "Artem Polyakov",
+        "Julien Demouth",
+        "Chandler Zhou"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 25,
+        "matched_prestigious_venue": null
+      },
+      "reason": "NVLinkドメイン内でメタデータ交換なしに片側通信でトークンを直接書き込み、その場でグループGEMMが読む専門家並列all-to-allによりMoE推論のディスパッチと結合を高速化する",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "PRISM: Predictive KV Cache Discovery for Agentic LLM Serving at Internet Scale",
+      "source_url": "https://doi.org/10.1145/3843179.3858056",
+      "year": 2026,
+      "published": "2026-12-06",
+      "venue": "Proceedings of the ACM CoNEXT 2026 Student Workshop",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Agentic large language model (LLM) workflows share prompt pre-fixes, enabling key-value (KV) cache reuse to avoid repeated prefill. Eviction or execution away from existing state can limit reuse. PRISM combines distributed cache discovery, workflow prediction, and cost-aware preparation and forwarding to prepare prefixes before demand. Compared with the strongest evaluated baseline, PRISM reduces P99 time to first token by 43.8% on a three-region GPU testbed and 79.9% in a 16-region simulation.",
+      "identifiers": [
+        "SemanticScholar:04a4ea8b5f93c78a9abd6d7ce6fffa8fbf60df5c"
+      ],
+      "semantic_scholar_id": "04a4ea8b5f93c78a9abd6d7ce6fffa8fbf60df5c",
+      "doi": "10.1145/3843179.3858056",
+      "canonical_id": "DOI:10.1145/3843179.3858056",
+      "authors": [
+        "Adhvay Iyer",
+        "Naman Khurana",
+        "Claire Shao",
+        "Kathan Thai",
+        "Aarush Rachakonda",
+        "Shi-Yi Ling",
+        "Chen Qian"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": -2,
+        "matched_prestigious_venue": null
+      },
+      "reason": "エージェント型LLMワークフローの共有プレフィックスに対し、分散キャッシュ発見・ワークフロー予測・コスト配慮型の事前準備と転送でKVキャッシュ再利用を高めP99 TTFTを削減するPRISM",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-764916cab1ba",
+    "round": "libimp-764916cab1baea6a-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 8,
+    "round_submission_count": 2,
+    "round_submission_index": 2,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-764916cab1baea6a-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-764916cab1baea6a-pre01.json",
+    "receipt": "sha256:689697efdda740b994f3a00e536ac640e0eb4a7215e50208167aadc7708532d9"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-764916cab1ba",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
