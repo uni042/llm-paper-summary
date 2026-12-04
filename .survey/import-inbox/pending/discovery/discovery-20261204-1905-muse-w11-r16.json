@@ -1,0 +1,298 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261204-w11-r16",
+ "reference_main_sha": "05699c06ac044b18df95184d638b53fa70d64c96",
+ "record_count": 18,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2502.19209",
+   "identity_tokens": [
+    "arXiv:2502.19209",
+    "https://arxiv.org/abs/2502.19209"
+   ],
+   "title": "Bi'an: A Bilingual Benchmark and Model for Hallucination Detection in Retrieval-Augmented Generation",
+   "reason": "RAGの幻覚検出用に小型LLMを微調整した判定モデルと二言語ベンチマークの提案で、軽量な判定モデル自体は推論利用に近いが、推論・サービング機構への直接の技術的貢献は示されていない。",
+   "source_url": "https://arxiv.org/abs/2502.19209",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 414
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2503.18484",
+   "identity_tokens": [
+    "arXiv:2503.18484",
+    "https://arxiv.org/abs/2503.18484"
+   ],
+   "title": "Benchmarking and Boosting Multilingual Capabilities of LVLMs via OCR-Centric Reinforcement Learning",
+   "reason": "LVLMの多言語能力ベンチマークPM4BenchとOCR中心のGRPO学習による能力向上が主題で、学習・評価の研究でありLLM推論システムへの直接の貢献はない。",
+   "source_url": "https://arxiv.org/abs/2503.18484",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 415
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2505.15417",
+   "identity_tokens": [
+    "arXiv:2505.15417",
+    "https://arxiv.org/abs/2505.15417"
+   ],
+   "title": "Robust Multimodal Learning via Entropy-Gated Contrastive Fusion",
+   "reason": "欠落モダリティ下でのマルチモーダル融合層AECFによる頑健性と較正の改善が主題で、対象は画像・音声等の分類推論でありLLM推論システムの機構ではない。",
+   "source_url": "https://arxiv.org/abs/2505.15417",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 417
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2506.10242",
+   "identity_tokens": [
+    "arXiv:2506.10242",
+    "https://arxiv.org/abs/2506.10242"
+   ],
+   "title": "DySS: Dynamic Queries and State-Space Learning for Efficient 3D Object Detection from Multi-Camera Videos",
+   "reason": "状態空間モデルと動的クエリでマルチカメラ3D物体検出を33FPS化する自動運転知覚手法であり、LLMの推論・サービングとは対象が異なる。",
+   "source_url": "https://arxiv.org/abs/2506.10242",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 418
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2507.15212",
+   "identity_tokens": [
+    "arXiv:2507.15212",
+    "https://arxiv.org/abs/2507.15212"
+   ],
+   "title": "MeshMamba: State Space Models for Articulated 3D Mesh Generation and Reconstruction",
+   "reason": "Mamba状態空間モデルで1万頂点超の関節付き3D人体メッシュ生成・復元を行うMeshMambaの提案で、LLM推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2507.15212",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 419
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2508.02840",
+   "identity_tokens": [
+    "arXiv:2508.02840",
+    "https://arxiv.org/abs/2508.02840"
+   ],
+   "title": "Resource-efficient automatic software vulnerability assessment via knowledge distillation and particle swarm optimization",
+   "reason": "知識蒸留と粒子群最適化で脆弱性評価モデルを99.4%小型化する圧縮手法だが、対象はセキュリティ評価専用モデルで、LLM推論システムへの汎用的な貢献は限定的である。",
+   "source_url": "https://arxiv.org/abs/2508.02840",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 420
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2508.07264",
+   "identity_tokens": [
+    "arXiv:2508.07264",
+    "https://arxiv.org/abs/2508.07264"
+   ],
+   "title": "FLUID: Flow-Latent Unified Integration via Token Distillation for Expert Specialization in Multimodal Learning",
+   "reason": "トークン蒸留と予測時の負荷均衡MoEでマルチモーダル製品分類を行うFLUIDの提案で、トークン圧縮や専門化の機構は関連するものの、主目的は分類精度とノイズ頑健性でありLLM推論への貢献は薄い。",
+   "source_url": "https://arxiv.org/abs/2508.07264",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 421
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2508.12338",
+   "identity_tokens": [
+    "arXiv:2508.12338",
+    "https://arxiv.org/abs/2508.12338"
+   ],
+   "title": "Wisdom of the Crowd: Reinforcement Learning from Coevolutionary Collective Feedback",
+   "reason": "複数LLMの集合的一貫性を報酬とする共進化強化学習RLCCFによる推論能力の学習手法で、推論時の実行機構ではなく学習枠組みである。",
+   "source_url": "https://arxiv.org/abs/2508.12338",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 422
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.15397",
+   "identity_tokens": [
+    "arXiv:2509.15397",
+    "https://arxiv.org/abs/2509.15397"
+   ],
+   "title": "Analyzing and Mitigating Surface Bias in Code Evaluation Metrics",
+   "reason": "参照ベースコード評価指標の表層バイアスを分析し差分ファジングで構築した評価ベンチマークLoCaLを提案する研究で、LLM推論システムへの直接の貢献はない。",
+   "source_url": "https://arxiv.org/abs/2509.15397",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 424
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2510.06263",
+   "identity_tokens": [
+    "arXiv:2510.06263",
+    "https://arxiv.org/abs/2510.06263"
+   ],
+   "title": "Dual-stage and Lightweight Patient Chart Summarization for Emergency Physicians",
+   "reason": "Jetson Nano 2台に小型言語モデルを載せ検索と要約を分担するオフライン患者カルテ要約システムで、組み込みデバイス上のLLM実行構成は関連するが、主目的は救急医療向け要約応用であり推論機構の新規性は限定的である。",
+   "source_url": "https://arxiv.org/abs/2510.06263",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 425
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.24126",
+   "identity_tokens": [
+    "arXiv:2510.24126",
+    "https://arxiv.org/abs/2510.24126"
+   ],
+   "title": "Reinforcement Learning for Long-Horizon Multi-Turn Search Agents",
+   "reason": "長期多ターン探索エージェントを強化学習で学習し14Bモデルがフロンティアモデルを上回ることを示す研究で、対象はエージェント学習であり推論システムではない。",
+   "source_url": "https://arxiv.org/abs/2510.24126",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 427
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2511.11512",
+   "identity_tokens": [
+    "arXiv:2511.11512",
+    "https://arxiv.org/abs/2511.11512"
+   ],
+   "title": "Collaborative Representation Learning for Alignment of Tactile, Language, and Vision Modalities",
+   "reason": "触覚・言語・視覚モダリティのCLIP ベースの協調表現学習TLV-CoReによるロボット触覚表現の研究で、LLM推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2511.11512",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 428
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2511.17898",
+   "identity_tokens": [
+    "arXiv:2511.17898",
+    "https://arxiv.org/abs/2511.17898"
+   ],
+   "title": "L1 Sample Flow for Efficient Visuomotor Learning",
+   "reason": "L1回帰目的と2ステップサンプリングで視覚運動学習の拡散・フローモデルを高速化するロボティクス手法であり、LLM推論とは対象が異なる。",
+   "source_url": "https://arxiv.org/abs/2511.17898",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 429
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2512.03040",
+   "identity_tokens": [
+    "arXiv:2512.03040",
+    "https://arxiv.org/abs/2512.03040"
+   ],
+   "title": "Video4Spatial: Towards Visuospatial Intelligence with Context-Guided Video Generation",
+   "reason": "動画拡散モデルに場面文脈のみを与えてナビゲーションと物体グラウンディングを行う視空間知能の研究で、LLM推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2512.03040",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 430
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2512.23407",
+   "identity_tokens": [
+    "arXiv:2512.23407",
+    "https://arxiv.org/abs/2512.23407"
+   ],
+   "title": "Theoretical Foundations of Scaling Law in Familial Models",
+   "reason": "早期終了とリレー型推論で1つのバックボーンから複数サブモデルを展開するfamilialモデルのスケーリング則を理論・実証する研究で、デバイス-エッジ-クラウド推論展開に関連するが、具体的な推論システム機構の提案ではない。",
+   "source_url": "https://arxiv.org/abs/2512.23407",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 431
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ACCESS.2024.3394805",
+   "identity_tokens": [
+    "DOI:10.1109/ACCESS.2024.3394805",
+    "https://doi.org/10.1109/ACCESS.2024.3394805"
+   ],
+   "title": "Multi-Path Routing for Conditional Information Gain Trellis Using Cross-Entropy Search and Reinforcement Learning",
+   "reason": "条件付き情報利得トレリスにおけるCNNの条件付き計算の多経路ルーティングを交差エントロピー探索と強化学習で最適化する研究で、対象はCNNのエッジ推論でありLLM推論ではない。",
+   "source_url": "https://doi.org/10.1109/ACCESS.2024.3394805",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 435
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1109/FLTA67013.2025.11336447",
+   "identity_tokens": [
+    "DOI:10.1109/FLTA67013.2025.11336447",
+    "https://doi.org/10.1109/FLTA67013.2025.11336447"
+   ],
+   "title": "FedLoRASwitch: Efficient Federated Learning via LoRA Expert Hotswapping and Routing",
+   "reason": "連合学習下でTransformerルータがLoRA専門家を選択し、4ビット量子化した約25MBのLoRA重みを0.5Bベースモデルへ推論時にオンデマンドで差し替えるFedLoRASwitchを提案し、ルーティング遅延約35msと通信量約40分の1を実測しており、LLM推論時の専門家切替機構への直接の貢献が確認できる。",
+   "source_url": "https://doi.org/10.1109/FLTA67013.2025.11336447",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 438
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ICCV51701.2025.02444",
+   "identity_tokens": [
+    "DOI:10.1109/ICCV51701.2025.02444",
+    "https://doi.org/10.1109/ICCV51701.2025.02444"
+   ],
+   "title": "MS3D: High-Quality 3D Generation via Multi-Scale Representation Modeling",
+   "reason": "階層構造化潜在表現とマルチスケール特徴統合で疎視点画像から高品質テクスチャ付きメッシュを再構成する3D生成手法MS3Dであり、LLM推論システムへの貢献はない。",
+   "source_url": "https://doi.org/10.1109/ICCV51701.2025.02444",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 439
+  }
+ ]
+}

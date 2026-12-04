@@ -1,0 +1,330 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261204-w11-r14",
+ "reference_main_sha": "05699c06ac044b18df95184d638b53fa70d64c96",
+ "record_count": 20,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1145/3762641",
+   "identity_tokens": [
+    "DOI:10.1145/3762641",
+    "https://doi.org/10.1145/3762641"
+   ],
+   "title": "SideDRAM: Integrating SoftSIMD Datapaths near DRAM Banks for Energy-Efficient Variable Precision Computation",
+   "reason": "DRAMバンク近傍にSoftSIMDデータパスを置き異種量子化と可変精度計算を支える計算近傍メモリアーキテクチャで、推論ハードウェア一般には関係するがLLM推論専用の機構や評価はabstractで確認できない",
+   "source_url": "https://doi.org/10.1145/3762641",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 357
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1177/25152459251351285",
+   "identity_tokens": [
+    "DOI:10.1177/25152459251351285",
+    "https://doi.org/10.1177/25152459251351285"
+   ],
+   "title": "From Embeddings to Explainability: A Tutorial on Large-Language-Model-Based Text Analysis for Behavioral Scientists",
+   "reason": "行動科学者向けに埋め込み生成や分類のファインチューニング、説明可能性手法を案内するLLMテキスト分析のチュートリアルであり、推論システムへの技術的貢献はない",
+   "source_url": "https://doi.org/10.1177/25152459251351285",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 358
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.48550/arXiv.2307.02738",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2307.02738",
+    "https://doi.org/10.48550/arXiv.2307.02738"
+   ],
+   "title": "RecallM: An Architecture for Temporal Context Understanding and Question Answering",
+   "reason": "LLMへ時間理解と信念更新を備えた更新可能な長期記憶機構RecallMを提案し文脈窓の限界緩和を狙うが、サービングやKVキャッシュ等の推論システム実装としての貢献はabstractでは薄い",
+   "source_url": "https://doi.org/10.48550/arXiv.2307.02738",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 360
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2510.14260",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2510.14260",
+    "https://doi.org/10.48550/arXiv.2510.14260"
+   ],
+   "title": "MatchAttention: Matching the Relative Positions for High-Resolution Cross-View Matching",
+   "reason": "相対位置を学習可能なサンプリング中心とするMatchAttentionはステレオマッチング専用の制約を注意へ埋め込むもので、線形計算量でも対象は視差推定でありLLM推論への直接貢献はない",
+   "source_url": "https://doi.org/10.48550/arXiv.2510.14260",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 361
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2205.15544",
+   "identity_tokens": [
+    "arXiv:2205.15544",
+    "https://arxiv.org/abs/2205.15544"
+   ],
+   "title": "Refining Low-Resource Unsupervised Translation by Language Disentanglement of Multilingual Model",
+   "reason": "多言語教師なし翻訳モデルから対象言語を分離して低資源翻訳のBLEUを上げる改良手順であり、翻訳学習の精度向上が目的で推論効率への貢献はない",
+   "source_url": "https://arxiv.org/abs/2205.15544",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 364
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2312.01274",
+   "identity_tokens": [
+    "arXiv:2312.01274",
+    "https://arxiv.org/abs/2312.01274"
+   ],
+   "title": "Learning to Compose SuperWeights for Neural Parameter Allocation Search",
+   "reason": "固定パラメータ予算下で層重みをSuperWeightsの合成で生成するパラメータ割当探索を提案しモデル圧縮に隣接するが、推論速度やメモリ削減の実測はabstractに示されない",
+   "source_url": "https://arxiv.org/abs/2312.01274",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 365
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2404.00346",
+   "identity_tokens": [
+    "arXiv:2404.00346",
+    "https://arxiv.org/abs/2404.00346"
+   ],
+   "title": "Asymptotically Optimal Scheduling of Multiple Parallelizable Job Classes",
+   "reason": "並列化可能な複数ジョブクラスのサーバ割当スケジューリングについて漸近最適ポリシーを示す一般理論であり、LLMサービング固有の要求や実装への適用は確認できない",
+   "source_url": "https://arxiv.org/abs/2404.00346",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 366
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2406.19018",
+   "identity_tokens": [
+    "arXiv:2406.19018",
+    "https://arxiv.org/abs/2406.19018"
+   ],
+   "title": "Efficient course recommendations with T5-based ranking and summarization",
+   "reason": "講座推薦の再ランキングにRankT5を用い量子化でランキングモデルを小型化して推論を40%高速化したと述べるが、主目的は推薦応用で量子化自体は既存手法の適用にとどまる",
+   "source_url": "https://arxiv.org/abs/2406.19018",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 367
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2410.02133",
+   "identity_tokens": [
+    "arXiv:2410.02133",
+    "https://arxiv.org/abs/2410.02133"
+   ],
+   "title": "TrajGPT: Irregular Time-Series Representation Learning for Health Trajectory Analysis",
+   "reason": "不規則サンプリングの医療時系列向けに選択的再帰注意を持つTrajGPTを提案し疾患リスク軌跡の予測を行うもので、医療予測応用でありLLM推論システムへの貢献はない",
+   "source_url": "https://arxiv.org/abs/2410.02133",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 369
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2502.12033",
+   "identity_tokens": [
+    "arXiv:2502.12033",
+    "https://arxiv.org/abs/2502.12033"
+   ],
+   "title": "The geometry of BERT",
+   "reason": "BERTの自己注意行列のパターンや方向性、コーン指標などで内部機構を理論的に解析する解釈可能性の研究であり、推論の高速化や効率化の機構は提案していない",
+   "source_url": "https://arxiv.org/abs/2502.12033",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 370
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2502.20315",
+   "identity_tokens": [
+    "arXiv:2502.20315",
+    "https://arxiv.org/abs/2502.20315"
+   ],
+   "title": "LangProBe: a Language Programs Benchmark",
+   "reason": "言語モデルを多段プログラムに組む際のアーキテクチャと最適化戦略を品質とコストのトレードオフで測るベンチマークLangProBeで、LLM利用コストには関係するが推論システム自体の新機構ではない",
+   "source_url": "https://arxiv.org/abs/2502.20315",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 371
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2505.08977",
+   "identity_tokens": [
+    "arXiv:2505.08977",
+    "https://arxiv.org/abs/2505.08977"
+   ],
+   "title": "SaFARi: State-Space Models for Frame-Agnostic Representation",
+   "reason": "任意のフレームや基底で状態空間モデルを構成する一般化手法SaFARiを提示し長距離依存モデルの基盤に関わるが、LLM推論への具体的な効率貢献はabstractで確認できない",
+   "source_url": "https://arxiv.org/abs/2505.08977",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 373
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2506.02459",
+   "identity_tokens": [
+    "arXiv:2506.02459",
+    "https://arxiv.org/abs/2506.02459"
+   ],
+   "title": "ReSpace: Text-Driven Autoregressive 3D Indoor Scene Synthesis and Editing",
+   "reason": "構造化場面表現とnext-token予測でテキスト駆動の3次元室内場面合成と編集を行うReSpaceであり、3次元コンテンツ生成応用でLLM推論システムへの貢献はない",
+   "source_url": "https://arxiv.org/abs/2506.02459",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 374
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2506.16538",
+   "identity_tokens": [
+    "arXiv:2506.16538",
+    "https://arxiv.org/abs/2506.16538"
+   ],
+   "title": "Towards Bitrate-Efficient and Noise-Robust Speech Coding with Variable Bitrate RVQ",
+   "reason": "雑音環境下の音声符号化向けにフレームごとにビットレートを変える可変ビットレートRVQを提案するもので、対象は音声コーデックの圧縮でありLLMの量子化や推論とは別物である",
+   "source_url": "https://arxiv.org/abs/2506.16538",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 375
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2506.23929",
+   "identity_tokens": [
+    "arXiv:2506.23929",
+    "https://arxiv.org/abs/2506.23929"
+   ],
+   "title": "IMPACT: Inflectional Morphology Probes Across Complex Typologies",
+   "reason": "形態素屈折のプローブで多言語LLMの言語学的理解度を評価するベンチマークIMPACTであり、評価枠組みのみで推論システムへの技術的貢献はない",
+   "source_url": "https://arxiv.org/abs/2506.23929",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 376
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2508.03900",
+   "identity_tokens": [
+    "arXiv:2508.03900",
+    "https://arxiv.org/abs/2508.03900"
+   ],
+   "title": "TROOP: At-the-Roofline Performance for Vector Processors on Low Operational Intensity Workloads",
+   "reason": "低演算強度ワークロード向けにベクトルプロセッサのL1帯域活用を最適化しGEMV等のカーネルでルーフライン性能を狙うTROOPだが、ML汎用ハードウェアでありLLMデコード専用の検証はabstractにない",
+   "source_url": "https://arxiv.org/abs/2508.03900",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 378
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2508.16651",
+   "identity_tokens": [
+    "arXiv:2508.16651",
+    "https://arxiv.org/abs/2508.16651"
+   ],
+   "title": "HiCL: Hippocampal-Inspired Continual Learning",
+   "reason": "海馬に着想を得た二重記憶と専門化ゲート付きMoEで継続学習の壊滅的忘却を抑えるHiCLであり、対象は逐次学習であって推論サービングや推論効率ではない",
+   "source_url": "https://arxiv.org/abs/2508.16651",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 379
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2509.16476",
+   "identity_tokens": [
+    "arXiv:2509.16476",
+    "https://arxiv.org/abs/2509.16476"
+   ],
+   "title": "Eye Gaze Tells You Where to Compute: Gaze-Driven Efficient VLMs",
+   "reason": "視線誘導の関心領域表現で視覚トークンを最大84.2%削減しプリフィルFLOPsを最大92.8%減らして最大11.6倍のプリフィル高速化を示す、VLMの効率的推論への直接の貢献である",
+   "source_url": "https://arxiv.org/abs/2509.16476",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 380
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.21006",
+   "identity_tokens": [
+    "arXiv:2509.21006",
+    "https://arxiv.org/abs/2509.21006"
+   ],
+   "title": "AnywhereVLA: Language-Conditioned Exploration and Mobile Manipulation",
+   "reason": "自然言語指示をタスクグラフ化しSLAMや意味マッピングと小型VLA操作ヘッドを組み合わせた移動マニピュレーションシステムであり、ロボット応用が主目的でLLM推論機構の提案ではない",
+   "source_url": "https://arxiv.org/abs/2509.21006",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 381
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.07773",
+   "identity_tokens": [
+    "arXiv:2510.07773",
+    "https://arxiv.org/abs/2510.07773"
+   ],
+   "title": "Trajectory Conditioned Cross-embodiment Skill Transfer",
+   "reason": "人間の実演動画の光フロー軌跡を条件にロボットの操作動画生成と行動変換を行う embodiment 間スキル転移であり、ロボット学習応用でLLM推論への貢献はない",
+   "source_url": "https://arxiv.org/abs/2510.07773",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T19:05:00+09:00",
+   "last_checked_at": "2026-12-04T19:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 382
+  }
+ ]
+}
