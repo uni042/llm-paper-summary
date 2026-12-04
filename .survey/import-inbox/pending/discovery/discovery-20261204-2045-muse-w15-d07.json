@@ -1,0 +1,106 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261204-w15-d07",
+ "reference_main_sha": "8a954368eeb00a12cfbd1fca5119b6832f94e3b3",
+ "record_count": 6,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2012.02975",
+   "identity_tokens": [
+    "arXiv:2012.02975",
+    "https://arxiv.org/abs/2012.02975"
+   ],
+   "title": "Reciprocal Supervised Learning Improves Neural Machine Translation",
+   "reason": "機械翻訳の学習法として複数モデルの疑似並行データで相互に訓練する手法であり、abstractに推論高速化やサービング、KVキャッシュ等の推論システムへの貢献はなく、学習精度改善が主眼のため。",
+   "source_url": "https://arxiv.org/abs/2012.02975",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:45:00+09:00",
+   "last_checked_at": "2026-12-04T20:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 368
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2305.17273",
+   "identity_tokens": [
+    "arXiv:2305.17273",
+    "https://arxiv.org/abs/2305.17273"
+   ],
+   "title": "Slide, Constrain, Parse, Repeat: Synchronous SlidingWindows for Document AMR Parsing",
+   "reason": "Transformerの入力窓を超える文書AMR解析に同期スライディングウィンドウと制約付きデコードを導入しメモリ要件を抑える点は長文脈処理と関連するが、主目的はAMR解析タスクの精度であり推論システム自体への貢献は限定的なため。",
+   "source_url": "https://arxiv.org/abs/2305.17273",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:45:00+09:00",
+   "last_checked_at": "2026-12-04T20:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 369
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2311.10177",
+   "identity_tokens": [
+    "arXiv:2311.10177",
+    "https://arxiv.org/abs/2311.10177"
+   ],
+   "title": "Towards Improving Robustness Against Common Corruptions using Mixture of Class Specific Experts",
+   "reason": "画像分類の共通汚損への頑健性をクラス別エキスパートの混合で高める研究で、LLMのMoE推論や分散推論とは異なり、推論システムへの直接貢献はabstractに示されていないため。",
+   "source_url": "https://arxiv.org/abs/2311.10177",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:45:00+09:00",
+   "last_checked_at": "2026-12-04T20:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 370
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2405.15230",
+   "identity_tokens": [
+    "arXiv:2405.15230",
+    "https://arxiv.org/abs/2405.15230"
+   ],
+   "title": "iREPO: implicit Reward Pairwise Difference based Empirical Preference Optimization",
+   "reason": "LLMのアライメントのための選好最適化手法で、自己生成データと暗黙報酬の回帰により方策を改善する学習手法であり、推論・サービング効率への技術的貢献はabstractにないため。",
+   "source_url": "https://arxiv.org/abs/2405.15230",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:45:00+09:00",
+   "last_checked_at": "2026-12-04T20:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 371
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2406.16168",
+   "identity_tokens": [
+    "arXiv:2406.16168",
+    "https://arxiv.org/abs/2406.16168"
+   ],
+   "title": "An All-MLP Sequence Modeling Architecture That Excels at Copying",
+   "reason": "全MLPのCausal Relation Networkで自己回帰系列モデリングとコピー課題を扱い、KVキャッシュに似た無限に増えるメモリプールや線形時間化に触れるが、主眼はアーキテクチャの表現能力の検証であり推論システムとしての実装・高速化の具体策は示されていないため。",
+   "source_url": "https://arxiv.org/abs/2406.16168",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:45:00+09:00",
+   "last_checked_at": "2026-12-04T20:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 372
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2407.10419",
+   "identity_tokens": [
+    "arXiv:2407.10419",
+    "https://arxiv.org/abs/2407.10419"
+   ],
+   "title": "Omni-Dimensional Frequency Learner for General Time Series Analysis",
+   "reason": "周波数領域表現による汎用時系列解析モデルで、予測・補完・分類・異常検知が対象であり、LLM推論やサービングへの貢献はabstractに全くないため。",
+   "source_url": "https://arxiv.org/abs/2407.10419",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:45:00+09:00",
+   "last_checked_at": "2026-12-04T20:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 373
+  }
+ ]
+}
