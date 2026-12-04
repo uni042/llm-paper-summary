@@ -1,0 +1,959 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-5fa52beabb5815d9-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-5fa52beabb58",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2611.40668",
+    "arXiv:2612.00844",
+    "arXiv:2612.02036",
+    "arXiv:2612.02985",
+    "arXiv:2612.02987",
+    "arXiv:2612.03253",
+    "arXiv:2612.03418",
+    "arXiv:2612.03576",
+    "arXiv:2612.04175",
+    "arXiv:2612.04275",
+    "arXiv:2612.04294",
+    "arXiv:2612.04363",
+    "arXiv:2612.04608",
+    "arXiv:2612.05420",
+    "arXiv:2612.05714",
+    "arXiv:2612.05716"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 16,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": false,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "333d461191f0767b29f87ff1be34eb83a4aa35ab",
+  "raw_search_result_count": 14,
+  "retrieval_duplicate_filtered_count": 4,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 10,
+  "provider_progress": {
+    "requested_count": 16,
+    "status_counts": {
+      "allowed": 10,
+      "filtered_by_snapshot": 4,
+      "provider_unresolved": 2,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch",
+      "semantic_scholar_single"
+    ]
+  },
+  "progress_observed_at": "2026-12-04T17:38:46.832870+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2611.40668",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:b139d1452ed4ac85e0c68262deece4abaf36e97c"
+    },
+    {
+      "requested_id": "arXiv:2612.00844",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:933f52fddce464135cebb31a78605deb87105266"
+    },
+    {
+      "requested_id": "arXiv:2612.02036",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:68dfbed49d1f6cb54572ffd6721cb7e12dfbdb84"
+    },
+    {
+      "requested_id": "arXiv:2612.02985",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.02987",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.03253",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.03418",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.03576",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.04175",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.04275",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.04294",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:840ca160bfb58db85b171f20d57cb8a03ae522ca"
+    },
+    {
+      "requested_id": "arXiv:2612.04363",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.04608",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.05420",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.05714",
+      "status": "provider_unresolved",
+      "lookup_route": "semantic_scholar_single"
+    },
+    {
+      "requested_id": "arXiv:2612.05716",
+      "status": "provider_unresolved",
+      "lookup_route": "semantic_scholar_single"
+    }
+  ],
+  "results": [
+    {
+      "title": "SoftmaxPIM: An HBM-Based PIM Architecture for Accelerating GeMV–Softmax Execution Pipeline",
+      "source_url": "https://arxiv.org/abs/2612.04175",
+      "year": 2026,
+      "published": "2026-07-01",
+      "venue": "IEEE computer architecture letters",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "LLM inference is dominated by GeMV and softmax computations during attention. These computations impose substantial compute and memory bandwidth demands. Prior works have demonstrated that HBM-based PIM architectures effectively accelerate GeMV. However, softmax remains a critical bottleneck due to frequent data movement. In this work, we make the case for computing softmax operations in memory and integrate them with in-memory GeMV operations to provide a comprehensive in-memory LLM accelerator engine. We propose SoftmaxPIM, an in-HBM compute architecture that tightly integrates GeMV with a lightweight near-bank softmax unit. The proposed softmax unit employs an approximation-based softmax formulation that removes reduction operations, enabling the entire GeMV–softmax pipeline to execute within the HBM memory stack. By eliminating host-memory transfers, the proposed design significantly reduces softmax latency. Our simulation results demonstrate up to 42.7× speedup over a CPU and 2.64× over an RTX3090 GPU, as well as up to 1.45× improvement over the prior in-memory attention accelerator AttAcc.",
+      "identifiers": [
+        "SemanticScholar:3bbee23eee66d52798c8128f1b2ae57d99b5bae2"
+      ],
+      "semantic_scholar_id": "3bbee23eee66d52798c8128f1b2ae57d99b5bae2",
+      "canonical_id": "arXiv:2612.04175",
+      "arxiv_id": "2612.04175",
+      "doi": "10.1109/LCA.2026.3716671",
+      "authors": [
+        "Tae-Gyung Kang",
+        "Namhun Kim",
+        "Ji-Hun Lee",
+        "M. Annavaram",
+        "Gunjae Koo"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 156,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "LinearSpec: Drafting from the Target's Memory for Long-Context Speculative Decoding in Hybrid Vision-Language Models",
+      "source_url": "https://arxiv.org/abs/2612.02985",
+      "year": 2026,
+      "published": "2026-12-02",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Speculative decoding speeds up vision-language models (VLMs) without changing their outputs, but block drafters such as DFlash scale poorly with context: each keeps its own key-value (KV) cache of the prompt, which costs GPU memory and prefill, and its acceptance falls as documents grow. Hybrid VLMs already hold a memory of the context: the fixed-size states of their Gated DeltaNet (GDN) layers and the KV caches of a few full-attention layers. We propose LinearSpec, a drafter that reads this memory in place instead of building its own. Its four layers start from the target VLM's top four (three GDN layers and the last attention layer), continue the target's GDN states and attend to that attention layer's KV cache, so LinearSpec needs no KV cache or prefill of its own. An entry projection estimates the input to these layers, and a sequential GDN head conditions each draft on the earlier ones. Trained on the same data as DFlash and DSpark (DFlash's backbone with a sequential head) and run in SGLang on Qwen3.5-4B, LinearSpec matches DFlash on short prompts. On 128K-token documents given as page images, it decodes 17% faster than DFlash and 9% faster than DSpark. The gain holds for document questions about tables, charts and figures, and is small on videos without subtitles. Without a draft KV cache, more concurrent requests fit in GPU memory. The gains carry over to Qwen3.5-2B and 9B.",
+      "identifiers": [
+        "SemanticScholar:5406e360c32144ba1645b65c9a5e8c5921c97807"
+      ],
+      "semantic_scholar_id": "5406e360c32144ba1645b65c9a5e8c5921c97807",
+      "canonical_id": "arXiv:2612.02985",
+      "arxiv_id": "2612.02985",
+      "authors": [
+        "Hai-Yu Wang",
+        "Sai-Qian Zhang",
+        "Steven Li"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "PACER: Accelerating Mixture-of-Experts LLM Inference on High Bandwidth Flash Memory via Resource-Aware Expert Prefetching and Caching",
+      "source_url": "https://arxiv.org/abs/2612.02987",
+      "year": 2026,
+      "published": "2026-12-02",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The weights of frontier mixture-of-experts (MoE) large language models (LLMs) exceed the on-package memory capacity of modern accelerators. High bandwidth flash (HBF) addresses this capacity gap by stacking NAND flash dies in the form factor of high bandwidth memory (HBM). However, the sparse and dynamic expert selection of MoE models limits the performance of a demand-driven HBF controller. One possible solution is to prefetch experts ahead of time, as MoE offloading systems do. Our goal is to increase the decode throughput of MoE LLM inference on an HBF-equipped inference accelerator by efficiently prefetching experts from HBF into HBM. To this end, we propose PACER (Prefetching And Caching of Experts under Read disturb). The key idea of PACER is to make expert prefetching resource-aware, so that a prefetch uses only the HBM bandwidth that the inference accelerator leaves idle, the HBM capacity that the KV cache does not occupy, and the flash reads that storing experts in HBM saves. PACER leverages this key idea in software and in hardware. In software, the PACER runtime manages an HBM expert cache with a hint-protected replacement policy, which protects prefetched experts from eviction until the expert kernels of their layer finish. In hardware, the PACER controller comprises (i) a copy-preserving read unit, which serves demand reads from prefetched experts instead of reading these experts from HBF, (ii) an HBM write throttling engine, which throttles the HBM writes of prefetched experts, and (iii) a lifetime control engine, which limits the flash reads of useless prefetches to the flash reads that storing experts in HBM saves.",
+      "identifiers": [
+        "SemanticScholar:2f125155eacd877846ec3b7e9ffa42e38b5177a4"
+      ],
+      "semantic_scholar_id": "2f125155eacd877846ec3b7e9ffa42e38b5177a4",
+      "canonical_id": "arXiv:2612.02987",
+      "arxiv_id": "2612.02987",
+      "authors": [
+        "Geraldo F. Oliveira",
+        "A. C. Yüzügüler",
+        "Renzo Andri",
+        "Arash Tavakkol",
+        "Mohammad Sadrosadati",
+        "O. Mutlu",
+        "Lukas Cavigelli"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "WeaveLayer: A General-Purpose Inference Framework Designed to Be Built by Coding Agents",
+      "source_url": "https://arxiv.org/abs/2612.03253",
+      "year": 2026,
+      "published": "2026-12-02",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Traditional inference frameworks put a human reviewer on every change; existing purely agent-driven systems build a serving stack for one deployment at a time. WeaveLayer takes a path between the two: it is a general-purpose inference framework that one engineer develops by directing coding agents. It is not limited to one type of model: it serves LLM, vision-language, speech and video models, among others. No human routinely reviews its changes line by line, yet the engineer stays deeply involved, owning direction, architecture and code taste, and reviewing the modules they care about; agents write, independently review, debug and continuously refactor the code. Its development rules go with human nature instead of against it: code expands and then contracts, and users get fewer guarantees and are asked for more. In addition, testing is optimized as the new bottleneck, and inference know-how is distilled into skills tested by blind replay. The framework design serves this method: AI acts as the compiler and code is the IR; Ops are self-contained, the runtime is model-agnostic, and a model is just a weave of layers (Ops), so most work on a model stays in its own code. On DeepSeek-V4.1-Flash under InferenceX AgentX on GB300, two months after the model's release, WeaveLayer leads the official vLLM and SGLang results at equal interactivity: by a median of 144% and 70% in throughput per GPU in aggregated serving, and by 15% and 21% in disaggregated serving. With aggregated configurations of its own, WeaveLayer further extends the highest throughput by 80% and the highest interactivity by 21% beyond the best aggregated vLLM or SGLang result, at matched precision under the benchmark's rules.",
+      "identifiers": [
+        "SemanticScholar:351aba5669fbda404f5ab756bfb5dc6caaff940a"
+      ],
+      "semantic_scholar_id": "351aba5669fbda404f5ab756bfb5dc6caaff940a",
+      "canonical_id": "arXiv:2612.03253",
+      "arxiv_id": "2612.03253",
+      "authors": [
+        "Wei-Liang Liu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "LoopD: Diffusion Drafting for Looped Language Models",
+      "source_url": "https://arxiv.org/abs/2612.03418",
+      "year": 2026,
+      "published": "2026-12-02",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Looped Transformers achieve strong performance with compact parameter sizes by repeatedly applying a shared stack of Transformer blocks across recurrent depths. However, they incur higher decoding latency than standard Transformers of comparable parameter size, because every token must pass through all recurrent depths in sequence and the shared weights are accessed again at each depth. Recent pipelined self-speculative decoding methods reduce this latency by drafting tokens from early recurrent states and advancing tokens at different depths in the same batch, but they do not fully exploit shallow loops to draft multiple tokens in parallel, and still spend sequential steps on drafting that could overlap with verification. We therefore present LoopD, a self-speculative decoding framework in which a single shallow loop of the target model, adapted with lightweight low-rank parameters, serves as a diffusion drafter that proposes a block of future tokens in parallel. To keep drafting off the critical path, we embed it in a token-tree scheduler: each block is drafted in the same forward step that advances earlier tokens at deeper recurrent depths, and early-exit predictions from shallow loops are kept as fallback branches, so drafting costs no sequential step and a rejected draft need not stall the pipeline. Under greedy decoding on Ouro-1.4B across five reasoning and coding benchmarks, LoopD achieves up to 5.76$\\times$ decoding speedup over autoregressive decoding with bitwise-identical outputs, outperforming LoopSpec and LoopAhead on every benchmark, and reduces the number of sequential recurrence steps per token by up to 8.7$\\times$.",
+      "identifiers": [
+        "SemanticScholar:8318d634079ce86b9f11d6534ec840982c5a6e55"
+      ],
+      "semantic_scholar_id": "8318d634079ce86b9f11d6534ec840982c5a6e55",
+      "canonical_id": "arXiv:2612.03418",
+      "arxiv_id": "2612.03418",
+      "authors": [
+        "Wan-Qi Yang",
+        "Shi-Wei Liu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Far, Not Just Long: What Limits Long-Context Speculative Decoding",
+      "source_url": "https://arxiv.org/abs/2612.03576",
+      "year": 2026,
+      "published": "2026-12-02",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Speculative decoding speeds up large language models: a small drafter proposes several tokens, and the target model verifies them in one step. However, the acceptance of widely used drafters drops sharply on long inputs that the target handles well. We find that this drop comes mainly from distance: a drafter keeps its acceptance while the text it needs lies well within its effective range, the farthest distance it met in training and can attend to, and loses much of it once this text lies farther back. A longer input also lowers acceptance, but less. We observe this proximity law in EAGLE-3, DFlash and DSpark drafters of several targets, whether training or an attention window sets the range. It leads to a placement principle: a method restores much of the lost acceptance when it places the needed text within the effective range. As one way to apply this principle, we propose FreeLong, a training-free and lossless method that moves the needed text into the drafter's effective range. The target picks the needed sentences with its own attention, and the drafter reads only these sentences and the most recent tokens, in a 2K token working set. Across ten released drafters at 32K and 128K tokens, FreeLong raises acceptance to 1.8-2.6 times that of the original drafters on RULER and 1.2-2.6 times on AgentLongBench. In SGLang, it decodes 1.6-6.6 times faster than the target alone and 1.2-2.3 times faster than the original drafters.",
+      "identifiers": [
+        "SemanticScholar:d4ac353b7702cf05e64d045486546fabcc5ebb8b"
+      ],
+      "semantic_scholar_id": "d4ac353b7702cf05e64d045486546fabcc5ebb8b",
+      "canonical_id": "arXiv:2612.03576",
+      "arxiv_id": "2612.03576",
+      "authors": [
+        "Xiao-Lin Lin",
+        "Kai-Chiang Wu",
+        "F. Gabbay",
+        "Shao-Yi Huang",
+        "Bing Li",
+        "G. Zhang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Who Should Share a Scale? Correction-Aware Token Regrouping for Multimodal KV Cache Quantization",
+      "source_url": "https://arxiv.org/abs/2612.04275",
+      "year": 2026,
+      "published": "2026-12-02",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Deploying vision-language models (VLMs) on memory-constrained GPUs motivates extremely low-bit KV cache quantization. In block-wise quantization of cached keys, the tokens in a block share a scale, so a single token can enlarge the quantization step size of the entire block, and the same key is reconstructed more or less accurately depending on which tokens share its block. This raises a central question: who should share a scale? Grouping by sequence position or key similarity does not account for the attention bias correction applied after quantization. Since regrouping changes the shared scales, it affects both key reconstruction and this correction, so lower key reconstruction error does not necessarily imply lower attention-output error after correction. We therefore propose Correction-Aware Token Regrouping (CATR), which optimizes scale sharing through token exchanges between blocks, guided by their estimated effect on the attention-layer output error after Jensen correction. CATR requires no training or calibration data and leaves the quantization bitwidth and KV cache storage unchanged. On five multimodal benchmarks with Qwen3-VL-2B, Qwen3-VL-4B, and InternVL3.5-4B, CATR attains the lowest effective KV bitwidth among the compared methods, using 14.0-24.9% fewer bits with comparable or higher average accuracy. Under a matched 2-bit configuration, it achieves the highest average accuracy on all three models.",
+      "identifiers": [
+        "SemanticScholar:df65c2ffb4170943e10e95fd21b4648db03d799c"
+      ],
+      "semantic_scholar_id": "df65c2ffb4170943e10e95fd21b4648db03d799c",
+      "canonical_id": "arXiv:2612.04275",
+      "arxiv_id": "2612.04275",
+      "authors": [
+        "Yang Zhou",
+        "Yu-Hang Zhou",
+        "Li-Sha Ji",
+        "Zhi-Ping Wu",
+        "Wen-Bin Li"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Lightning Context Parallel",
+      "source_url": "https://arxiv.org/abs/2612.04363",
+      "year": 2026,
+      "published": "2026-12-02",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Context parallelism (CP) scales attention to long sequences by sharding the sequence across GPUs and exchanging queries, keys, values, or partial outputs between them. Existing implementations keep the attention kernel unchanged and exchange data through separate collectives and layout copies, which leaves the kernel waiting on transfers or competing with collectives for streaming multiprocessors when overlapped on another stream. We present Lightning Context Parallel (LCP), which fuses this communication into a single FlashAttention-4 kernel supporting Ulysses, K/V all-gather, pass-Q, and unified CP algorithms. In each thread block, a warp unused by FlashAttention-4 copies Q, K, and V over NVLink into peer GPUs in the layout attention expects, while the compute warps attend to blocks as they arrive. In algorithms where a GPU computes attention for another GPU's tokens, the kernel writes finished output tiles back to that peer's memory and merges partial outputs in-kernel. This eliminates separate collectives and intermediate layout copies while keeping all streaming multiprocessors dedicated to attention. Across bidirectional, streaming, causal prefill, and chunked prefill workloads on 2, 4, and 8 NVIDIA B200 GPUs, LCP achieves 1.12x, 1.23x, and 1.39x geometric-mean kernel speedups over the fastest of 13 open-source CP libraries. In vLLM-Omni, SGLang, and FastFrames, LCP reduces transformer forward-pass latency by up to 15% on bidirectional video, 28% on streaming video, 35% on image diffusion, and 4-17% on LLM prefill. Project Page: https://a-r-r-o-w.github.io/lightning-context-parallel/",
+      "identifiers": [
+        "SemanticScholar:ad91f5cc02a57596ae15e02f2dc571570ac31368"
+      ],
+      "semantic_scholar_id": "ad91f5cc02a57596ae15e02f2dc571570ac31368",
+      "canonical_id": "arXiv:2612.04363",
+      "arxiv_id": "2612.04363",
+      "authors": [
+        "S. AryanV",
+        "Guan-De He",
+        "Tian-Pei Gu",
+        "Nan Liu",
+        "C. Rockwell",
+        "Yan-Ke Song",
+        "Xun Huang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "When Does a Cheaper LLM Serving Benchmark Pick the Wrong Deployment? A Preregistered Test Across Models and Engines",
+      "source_url": "https://arxiv.org/abs/2612.04608",
+      "year": 2026,
+      "published": "2026-12-02",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "LLM serving benchmarks often flatten multi-call applications into independent requests. We distinguish score fidelity from deployment-selection quality, measuring tie-aware excess selection loss over a live-calibration baseline across latency deadlines. After exploratory analysis, we froze a confirmation protocol and evaluated fresh GSM8K test questions across eight configurations, two 7B models, and vLLM and SGLang on an RTX A6000. In all three model-engine blocks, dependency-preserving replay incurred no positive excess loss at any deadline; bootstrap upper bounds were at most 3.7 percentage points (pp). This is relative to live calibration, whose own loss reached 6.7 pp. Under worst-member tie loss, agreement with replay inherits this result by set containment, rather than providing independent evidence. Flattening's tie sets admitted Qwen deployments with excess losses up to 23.8 pp on vLLM and 30.8 pp on SGLang, both at 45.4 s. However, the preregistered hypothesis that mean harm over disagreement deadlines exceeds 5 pp failed on both engines, and Mistral showed no positive excess. The exploratory mean shrank from 11.9 to 4.2 pp. Post hoc analyses locate harm where latency compression saturates a slow configuration's benchmark score, creating false ties. Under uniform random or default-preferring tie-breaking, Qwen's peak excess was 6.1-11.0 pp and mean excess over disagreement deadlines was 1.9-2.4 pp. Replay required 5% more GPU wall time than flattening. The evidence is limited to one task family, one GPU type, and two repetitions; task-bootstrap bounds are conditional on measured runs. The study motivates evaluating serving benchmarks by selection loss across deadlines and confirming exploratory effects on fresh tasks.",
+      "identifiers": [
+        "SemanticScholar:ee34dac67a6f78753bd4e7b244dad60f23acf6a8"
+      ],
+      "semantic_scholar_id": "ee34dac67a6f78753bd4e7b244dad60f23acf6a8",
+      "canonical_id": "arXiv:2612.04608",
+      "arxiv_id": "2612.04608",
+      "authors": [
+        "P. Pathak"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Toward an Adaptive Optimizer for Generative Inference with Large Language Models",
+      "source_url": "https://arxiv.org/abs/2612.05420",
+      "year": 2026,
+      "published": "2026-12-03",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "LLM inference systems expose a growing set of optimizations for memory, compute, scheduling, and execution, making it increasingly difficult to hand-tune the systems for evolving generative workloads. We argue for introducing a logical--physical separation for generative execution. Our vision is to represent inference through logical state, operators, and constraints, and to map admissible logical plans to cost-optimized physical realizations. Because inference state and resource conditions evolve during generation, planning must be state-dependent and adaptive, with support for both physical and logical replanning. This abstraction aims to provide a common foundation for composing existing LLM serving optimizations and for building more autonomous and cost-aware inference systems.",
+      "identifiers": [
+        "SemanticScholar:92d25809a105de2941229f6e0eb559fbcc017a0d"
+      ],
+      "semantic_scholar_id": "92d25809a105de2941229f6e0eb559fbcc017a0d",
+      "canonical_id": "arXiv:2612.05420",
+      "arxiv_id": "2612.05420",
+      "authors": [
+        "R. Mayer",
+        "Niki Agrawal",
+        "Alisa Pogodaeva"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2612.04175",
+      "identity_tokens": [
+        "id:DOI:10.1109/lca.2026.3716671",
+        "id:SemanticScholar:3bbee23eee66d52798c8128f1b2ae57d99b5bae2",
+        "id:arXiv:2612.04175",
+        "title:softmaxpim an hbmbased pim architecture for accelerating gemvsoftmax execution pipeline",
+        "url:https://arxiv.org/abs/2612.04175"
+      ],
+      "record": {
+        "title": "SoftmaxPIM: An HBM-Based PIM Architecture for Accelerating GeMV–Softmax Execution Pipeline",
+        "source_url": "https://arxiv.org/abs/2612.04175",
+        "year": 2026,
+        "published": "2026-07-01",
+        "venue": "IEEE computer architecture letters",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "LLM inference is dominated by GeMV and softmax computations during attention. These computations impose substantial compute and memory bandwidth demands. Prior works have demonstrated that HBM-based PIM architectures effectively accelerate GeMV. However, softmax remains a critical bottleneck due to frequent data movement. In this work, we make the case for computing softmax operations in memory and integrate them with in-memory GeMV operations to provide a comprehensive in-memory LLM accelerator engine. We propose SoftmaxPIM, an in-HBM compute architecture that tightly integrates GeMV with a lightweight near-bank softmax unit. The proposed softmax unit employs an approximation-based softmax formulation that removes reduction operations, enabling the entire GeMV–softmax pipeline to execute within the HBM memory stack. By eliminating host-memory transfers, the proposed design significantly reduces softmax latency. Our simulation results demonstrate up to 42.7× speedup over a CPU and 2.64× over an RTX3090 GPU, as well as up to 1.45× improvement over the prior in-memory attention accelerator AttAcc.",
+        "identifiers": [
+          "SemanticScholar:3bbee23eee66d52798c8128f1b2ae57d99b5bae2"
+        ],
+        "semantic_scholar_id": "3bbee23eee66d52798c8128f1b2ae57d99b5bae2",
+        "canonical_id": "arXiv:2612.04175",
+        "arxiv_id": "2612.04175",
+        "doi": "10.1109/LCA.2026.3716671",
+        "authors": [
+          "Tae-Gyung Kang",
+          "Namhun Kim",
+          "Ji-Hun Lee",
+          "M. Annavaram",
+          "Gunjae Koo"
+        ],
+        "priority": 101,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 101,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 156,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.02985",
+      "identity_tokens": [
+        "id:SemanticScholar:5406e360c32144ba1645b65c9a5e8c5921c97807",
+        "id:arXiv:2612.02985",
+        "title:linearspec drafting from the targets memory for longcontext speculative decoding in hybrid visionlanguage models",
+        "url:https://arxiv.org/abs/2612.02985"
+      ],
+      "record": {
+        "title": "LinearSpec: Drafting from the Target's Memory for Long-Context Speculative Decoding in Hybrid Vision-Language Models",
+        "source_url": "https://arxiv.org/abs/2612.02985",
+        "year": 2026,
+        "published": "2026-12-02",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Speculative decoding speeds up vision-language models (VLMs) without changing their outputs, but block drafters such as DFlash scale poorly with context: each keeps its own key-value (KV) cache of the prompt, which costs GPU memory and prefill, and its acceptance falls as documents grow. Hybrid VLMs already hold a memory of the context: the fixed-size states of their Gated DeltaNet (GDN) layers and the KV caches of a few full-attention layers. We propose LinearSpec, a drafter that reads this memory in place instead of building its own. Its four layers start from the target VLM's top four (three GDN layers and the last attention layer), continue the target's GDN states and attend to that attention layer's KV cache, so LinearSpec needs no KV cache or prefill of its own. An entry projection estimates the input to these layers, and a sequential GDN head conditions each draft on the earlier ones. Trained on the same data as DFlash and DSpark (DFlash's backbone with a sequential head) and run in SGLang on Qwen3.5-4B, LinearSpec matches DFlash on short prompts. On 128K-token documents given as page images, it decodes 17% faster than DFlash and 9% faster than DSpark. The gain holds for document questions about tables, charts and figures, and is small on videos without subtitles. Without a draft KV cache, more concurrent requests fit in GPU memory. The gains carry over to Qwen3.5-2B and 9B.",
+        "identifiers": [
+          "SemanticScholar:5406e360c32144ba1645b65c9a5e8c5921c97807"
+        ],
+        "semantic_scholar_id": "5406e360c32144ba1645b65c9a5e8c5921c97807",
+        "canonical_id": "arXiv:2612.02985",
+        "arxiv_id": "2612.02985",
+        "authors": [
+          "Hai-Yu Wang",
+          "Sai-Qian Zhang",
+          "Steven Li"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 2,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.02987",
+      "identity_tokens": [
+        "id:SemanticScholar:2f125155eacd877846ec3b7e9ffa42e38b5177a4",
+        "id:arXiv:2612.02987",
+        "title:pacer accelerating mixtureofexperts llm inference on high bandwidth flash memory via resourceaware expert prefetching and caching",
+        "url:https://arxiv.org/abs/2612.02987"
+      ],
+      "record": {
+        "title": "PACER: Accelerating Mixture-of-Experts LLM Inference on High Bandwidth Flash Memory via Resource-Aware Expert Prefetching and Caching",
+        "source_url": "https://arxiv.org/abs/2612.02987",
+        "year": 2026,
+        "published": "2026-12-02",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "The weights of frontier mixture-of-experts (MoE) large language models (LLMs) exceed the on-package memory capacity of modern accelerators. High bandwidth flash (HBF) addresses this capacity gap by stacking NAND flash dies in the form factor of high bandwidth memory (HBM). However, the sparse and dynamic expert selection of MoE models limits the performance of a demand-driven HBF controller. One possible solution is to prefetch experts ahead of time, as MoE offloading systems do. Our goal is to increase the decode throughput of MoE LLM inference on an HBF-equipped inference accelerator by efficiently prefetching experts from HBF into HBM. To this end, we propose PACER (Prefetching And Caching of Experts under Read disturb). The key idea of PACER is to make expert prefetching resource-aware, so that a prefetch uses only the HBM bandwidth that the inference accelerator leaves idle, the HBM capacity that the KV cache does not occupy, and the flash reads that storing experts in HBM saves. PACER leverages this key idea in software and in hardware. In software, the PACER runtime manages an HBM expert cache with a hint-protected replacement policy, which protects prefetched experts from eviction until the expert kernels of their layer finish. In hardware, the PACER controller comprises (i) a copy-preserving read unit, which serves demand reads from prefetched experts instead of reading these experts from HBF, (ii) an HBM write throttling engine, which throttles the HBM writes of prefetched experts, and (iii) a lifetime control engine, which limits the flash reads of useless prefetches to the flash reads that storing experts in HBM saves.",
+        "identifiers": [
+          "SemanticScholar:2f125155eacd877846ec3b7e9ffa42e38b5177a4"
+        ],
+        "semantic_scholar_id": "2f125155eacd877846ec3b7e9ffa42e38b5177a4",
+        "canonical_id": "arXiv:2612.02987",
+        "arxiv_id": "2612.02987",
+        "authors": [
+          "Geraldo F. Oliveira",
+          "A. C. Yüzügüler",
+          "Renzo Andri",
+          "Arash Tavakkol",
+          "Mohammad Sadrosadati",
+          "O. Mutlu",
+          "Lukas Cavigelli"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 2,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.03253",
+      "identity_tokens": [
+        "id:SemanticScholar:351aba5669fbda404f5ab756bfb5dc6caaff940a",
+        "id:arXiv:2612.03253",
+        "title:weavelayer a generalpurpose inference framework designed to be built by coding agents",
+        "url:https://arxiv.org/abs/2612.03253"
+      ],
+      "record": {
+        "title": "WeaveLayer: A General-Purpose Inference Framework Designed to Be Built by Coding Agents",
+        "source_url": "https://arxiv.org/abs/2612.03253",
+        "year": 2026,
+        "published": "2026-12-02",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Traditional inference frameworks put a human reviewer on every change; existing purely agent-driven systems build a serving stack for one deployment at a time. WeaveLayer takes a path between the two: it is a general-purpose inference framework that one engineer develops by directing coding agents. It is not limited to one type of model: it serves LLM, vision-language, speech and video models, among others. No human routinely reviews its changes line by line, yet the engineer stays deeply involved, owning direction, architecture and code taste, and reviewing the modules they care about; agents write, independently review, debug and continuously refactor the code. Its development rules go with human nature instead of against it: code expands and then contracts, and users get fewer guarantees and are asked for more. In addition, testing is optimized as the new bottleneck, and inference know-how is distilled into skills tested by blind replay. The framework design serves this method: AI acts as the compiler and code is the IR; Ops are self-contained, the runtime is model-agnostic, and a model is just a weave of layers (Ops), so most work on a model stays in its own code. On DeepSeek-V4.1-Flash under InferenceX AgentX on GB300, two months after the model's release, WeaveLayer leads the official vLLM and SGLang results at equal interactivity: by a median of 144% and 70% in throughput per GPU in aggregated serving, and by 15% and 21% in disaggregated serving. With aggregated configurations of its own, WeaveLayer further extends the highest throughput by 80% and the highest interactivity by 21% beyond the best aggregated vLLM or SGLang result, at matched precision under the benchmark's rules.",
+        "identifiers": [
+          "SemanticScholar:351aba5669fbda404f5ab756bfb5dc6caaff940a"
+        ],
+        "semantic_scholar_id": "351aba5669fbda404f5ab756bfb5dc6caaff940a",
+        "canonical_id": "arXiv:2612.03253",
+        "arxiv_id": "2612.03253",
+        "authors": [
+          "Wei-Liang Liu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 2,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.03418",
+      "identity_tokens": [
+        "id:SemanticScholar:8318d634079ce86b9f11d6534ec840982c5a6e55",
+        "id:arXiv:2612.03418",
+        "title:loopd diffusion drafting for looped language models",
+        "url:https://arxiv.org/abs/2612.03418"
+      ],
+      "record": {
+        "title": "LoopD: Diffusion Drafting for Looped Language Models",
+        "source_url": "https://arxiv.org/abs/2612.03418",
+        "year": 2026,
+        "published": "2026-12-02",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Looped Transformers achieve strong performance with compact parameter sizes by repeatedly applying a shared stack of Transformer blocks across recurrent depths. However, they incur higher decoding latency than standard Transformers of comparable parameter size, because every token must pass through all recurrent depths in sequence and the shared weights are accessed again at each depth. Recent pipelined self-speculative decoding methods reduce this latency by drafting tokens from early recurrent states and advancing tokens at different depths in the same batch, but they do not fully exploit shallow loops to draft multiple tokens in parallel, and still spend sequential steps on drafting that could overlap with verification. We therefore present LoopD, a self-speculative decoding framework in which a single shallow loop of the target model, adapted with lightweight low-rank parameters, serves as a diffusion drafter that proposes a block of future tokens in parallel. To keep drafting off the critical path, we embed it in a token-tree scheduler: each block is drafted in the same forward step that advances earlier tokens at deeper recurrent depths, and early-exit predictions from shallow loops are kept as fallback branches, so drafting costs no sequential step and a rejected draft need not stall the pipeline. Under greedy decoding on Ouro-1.4B across five reasoning and coding benchmarks, LoopD achieves up to 5.76$\\times$ decoding speedup over autoregressive decoding with bitwise-identical outputs, outperforming LoopSpec and LoopAhead on every benchmark, and reduces the number of sequential recurrence steps per token by up to 8.7$\\times$.",
+        "identifiers": [
+          "SemanticScholar:8318d634079ce86b9f11d6534ec840982c5a6e55"
+        ],
+        "semantic_scholar_id": "8318d634079ce86b9f11d6534ec840982c5a6e55",
+        "canonical_id": "arXiv:2612.03418",
+        "arxiv_id": "2612.03418",
+        "authors": [
+          "Wan-Qi Yang",
+          "Shi-Wei Liu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 2,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.03576",
+      "identity_tokens": [
+        "id:SemanticScholar:d4ac353b7702cf05e64d045486546fabcc5ebb8b",
+        "id:arXiv:2612.03576",
+        "title:far not just long what limits longcontext speculative decoding",
+        "url:https://arxiv.org/abs/2612.03576"
+      ],
+      "record": {
+        "title": "Far, Not Just Long: What Limits Long-Context Speculative Decoding",
+        "source_url": "https://arxiv.org/abs/2612.03576",
+        "year": 2026,
+        "published": "2026-12-02",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Speculative decoding speeds up large language models: a small drafter proposes several tokens, and the target model verifies them in one step. However, the acceptance of widely used drafters drops sharply on long inputs that the target handles well. We find that this drop comes mainly from distance: a drafter keeps its acceptance while the text it needs lies well within its effective range, the farthest distance it met in training and can attend to, and loses much of it once this text lies farther back. A longer input also lowers acceptance, but less. We observe this proximity law in EAGLE-3, DFlash and DSpark drafters of several targets, whether training or an attention window sets the range. It leads to a placement principle: a method restores much of the lost acceptance when it places the needed text within the effective range. As one way to apply this principle, we propose FreeLong, a training-free and lossless method that moves the needed text into the drafter's effective range. The target picks the needed sentences with its own attention, and the drafter reads only these sentences and the most recent tokens, in a 2K token working set. Across ten released drafters at 32K and 128K tokens, FreeLong raises acceptance to 1.8-2.6 times that of the original drafters on RULER and 1.2-2.6 times on AgentLongBench. In SGLang, it decodes 1.6-6.6 times faster than the target alone and 1.2-2.3 times faster than the original drafters.",
+        "identifiers": [
+          "SemanticScholar:d4ac353b7702cf05e64d045486546fabcc5ebb8b"
+        ],
+        "semantic_scholar_id": "d4ac353b7702cf05e64d045486546fabcc5ebb8b",
+        "canonical_id": "arXiv:2612.03576",
+        "arxiv_id": "2612.03576",
+        "authors": [
+          "Xiao-Lin Lin",
+          "Kai-Chiang Wu",
+          "F. Gabbay",
+          "Shao-Yi Huang",
+          "Bing Li",
+          "G. Zhang"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 2,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.04275",
+      "identity_tokens": [
+        "id:SemanticScholar:df65c2ffb4170943e10e95fd21b4648db03d799c",
+        "id:arXiv:2612.04275",
+        "title:who should share a scale correctionaware token regrouping for multimodal kv cache quantization",
+        "url:https://arxiv.org/abs/2612.04275"
+      ],
+      "record": {
+        "title": "Who Should Share a Scale? Correction-Aware Token Regrouping for Multimodal KV Cache Quantization",
+        "source_url": "https://arxiv.org/abs/2612.04275",
+        "year": 2026,
+        "published": "2026-12-02",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Deploying vision-language models (VLMs) on memory-constrained GPUs motivates extremely low-bit KV cache quantization. In block-wise quantization of cached keys, the tokens in a block share a scale, so a single token can enlarge the quantization step size of the entire block, and the same key is reconstructed more or less accurately depending on which tokens share its block. This raises a central question: who should share a scale? Grouping by sequence position or key similarity does not account for the attention bias correction applied after quantization. Since regrouping changes the shared scales, it affects both key reconstruction and this correction, so lower key reconstruction error does not necessarily imply lower attention-output error after correction. We therefore propose Correction-Aware Token Regrouping (CATR), which optimizes scale sharing through token exchanges between blocks, guided by their estimated effect on the attention-layer output error after Jensen correction. CATR requires no training or calibration data and leaves the quantization bitwidth and KV cache storage unchanged. On five multimodal benchmarks with Qwen3-VL-2B, Qwen3-VL-4B, and InternVL3.5-4B, CATR attains the lowest effective KV bitwidth among the compared methods, using 14.0-24.9% fewer bits with comparable or higher average accuracy. Under a matched 2-bit configuration, it achieves the highest average accuracy on all three models.",
+        "identifiers": [
+          "SemanticScholar:df65c2ffb4170943e10e95fd21b4648db03d799c"
+        ],
+        "semantic_scholar_id": "df65c2ffb4170943e10e95fd21b4648db03d799c",
+        "canonical_id": "arXiv:2612.04275",
+        "arxiv_id": "2612.04275",
+        "authors": [
+          "Yang Zhou",
+          "Yu-Hang Zhou",
+          "Li-Sha Ji",
+          "Zhi-Ping Wu",
+          "Wen-Bin Li"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 2,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.04363",
+      "identity_tokens": [
+        "id:SemanticScholar:ad91f5cc02a57596ae15e02f2dc571570ac31368",
+        "id:arXiv:2612.04363",
+        "title:lightning context parallel",
+        "url:https://arxiv.org/abs/2612.04363"
+      ],
+      "record": {
+        "title": "Lightning Context Parallel",
+        "source_url": "https://arxiv.org/abs/2612.04363",
+        "year": 2026,
+        "published": "2026-12-02",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Context parallelism (CP) scales attention to long sequences by sharding the sequence across GPUs and exchanging queries, keys, values, or partial outputs between them. Existing implementations keep the attention kernel unchanged and exchange data through separate collectives and layout copies, which leaves the kernel waiting on transfers or competing with collectives for streaming multiprocessors when overlapped on another stream. We present Lightning Context Parallel (LCP), which fuses this communication into a single FlashAttention-4 kernel supporting Ulysses, K/V all-gather, pass-Q, and unified CP algorithms. In each thread block, a warp unused by FlashAttention-4 copies Q, K, and V over NVLink into peer GPUs in the layout attention expects, while the compute warps attend to blocks as they arrive. In algorithms where a GPU computes attention for another GPU's tokens, the kernel writes finished output tiles back to that peer's memory and merges partial outputs in-kernel. This eliminates separate collectives and intermediate layout copies while keeping all streaming multiprocessors dedicated to attention. Across bidirectional, streaming, causal prefill, and chunked prefill workloads on 2, 4, and 8 NVIDIA B200 GPUs, LCP achieves 1.12x, 1.23x, and 1.39x geometric-mean kernel speedups over the fastest of 13 open-source CP libraries. In vLLM-Omni, SGLang, and FastFrames, LCP reduces transformer forward-pass latency by up to 15% on bidirectional video, 28% on streaming video, 35% on image diffusion, and 4-17% on LLM prefill. Project Page: https://a-r-r-o-w.github.io/lightning-context-parallel/",
+        "identifiers": [
+          "SemanticScholar:ad91f5cc02a57596ae15e02f2dc571570ac31368"
+        ],
+        "semantic_scholar_id": "ad91f5cc02a57596ae15e02f2dc571570ac31368",
+        "canonical_id": "arXiv:2612.04363",
+        "arxiv_id": "2612.04363",
+        "authors": [
+          "S. AryanV",
+          "Guan-De He",
+          "Tian-Pei Gu",
+          "Nan Liu",
+          "C. Rockwell",
+          "Yan-Ke Song",
+          "Xun Huang"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 2,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.04608",
+      "identity_tokens": [
+        "id:SemanticScholar:ee34dac67a6f78753bd4e7b244dad60f23acf6a8",
+        "id:arXiv:2612.04608",
+        "title:when does a cheaper llm serving benchmark pick the wrong deployment a preregistered test across models and engines",
+        "url:https://arxiv.org/abs/2612.04608"
+      ],
+      "record": {
+        "title": "When Does a Cheaper LLM Serving Benchmark Pick the Wrong Deployment? A Preregistered Test Across Models and Engines",
+        "source_url": "https://arxiv.org/abs/2612.04608",
+        "year": 2026,
+        "published": "2026-12-02",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "LLM serving benchmarks often flatten multi-call applications into independent requests. We distinguish score fidelity from deployment-selection quality, measuring tie-aware excess selection loss over a live-calibration baseline across latency deadlines. After exploratory analysis, we froze a confirmation protocol and evaluated fresh GSM8K test questions across eight configurations, two 7B models, and vLLM and SGLang on an RTX A6000. In all three model-engine blocks, dependency-preserving replay incurred no positive excess loss at any deadline; bootstrap upper bounds were at most 3.7 percentage points (pp). This is relative to live calibration, whose own loss reached 6.7 pp. Under worst-member tie loss, agreement with replay inherits this result by set containment, rather than providing independent evidence. Flattening's tie sets admitted Qwen deployments with excess losses up to 23.8 pp on vLLM and 30.8 pp on SGLang, both at 45.4 s. However, the preregistered hypothesis that mean harm over disagreement deadlines exceeds 5 pp failed on both engines, and Mistral showed no positive excess. The exploratory mean shrank from 11.9 to 4.2 pp. Post hoc analyses locate harm where latency compression saturates a slow configuration's benchmark score, creating false ties. Under uniform random or default-preferring tie-breaking, Qwen's peak excess was 6.1-11.0 pp and mean excess over disagreement deadlines was 1.9-2.4 pp. Replay required 5% more GPU wall time than flattening. The evidence is limited to one task family, one GPU type, and two repetitions; task-bootstrap bounds are conditional on measured runs. The study motivates evaluating serving benchmarks by selection loss across deadlines and confirming exploratory effects on fresh tasks.",
+        "identifiers": [
+          "SemanticScholar:ee34dac67a6f78753bd4e7b244dad60f23acf6a8"
+        ],
+        "semantic_scholar_id": "ee34dac67a6f78753bd4e7b244dad60f23acf6a8",
+        "canonical_id": "arXiv:2612.04608",
+        "arxiv_id": "2612.04608",
+        "authors": [
+          "P. Pathak"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 2,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.05420",
+      "identity_tokens": [
+        "id:SemanticScholar:92d25809a105de2941229f6e0eb559fbcc017a0d",
+        "id:arXiv:2612.05420",
+        "title:toward an adaptive optimizer for generative inference with large language models",
+        "url:https://arxiv.org/abs/2612.05420"
+      ],
+      "record": {
+        "title": "Toward an Adaptive Optimizer for Generative Inference with Large Language Models",
+        "source_url": "https://arxiv.org/abs/2612.05420",
+        "year": 2026,
+        "published": "2026-12-03",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "LLM inference systems expose a growing set of optimizations for memory, compute, scheduling, and execution, making it increasingly difficult to hand-tune the systems for evolving generative workloads. We argue for introducing a logical--physical separation for generative execution. Our vision is to represent inference through logical state, operators, and constraints, and to map admissible logical plans to cost-optimized physical realizations. Because inference state and resource conditions evolve during generation, planning must be state-dependent and adaptive, with support for both physical and logical replanning. This abstraction aims to provide a common foundation for composing existing LLM serving optimizations and for building more autonomous and cost-aware inference systems.",
+        "identifiers": [
+          "SemanticScholar:92d25809a105de2941229f6e0eb559fbcc017a0d"
+        ],
+        "semantic_scholar_id": "92d25809a105de2941229f6e0eb559fbcc017a0d",
+        "canonical_id": "arXiv:2612.05420",
+        "arxiv_id": "2612.05420",
+        "authors": [
+          "R. Mayer",
+          "Niki Agrawal",
+          "Alisa Pogodaeva"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:ec656efa68a53f08125ab4939836191ba4c682e41aac2f55e4d529b04dcd08b5",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
