@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-05 02:47:23 JST**
+> 自動生成: **2026-12-05 02:55:50 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -11,8 +11,8 @@
 
 | 指標 | 現在値 |
 |---|---:|
-| 収録候補論文数 | **2360** |
-| 未claim Research job | **2360** |
+| 収録候補論文数 | **2377** |
+| 未claim Research job | **2377** |
 | 直近24hのResearch処理完了 | **4** |
 | 最終Research処理完了 | **12-05 02:35:00 JST** |
 | 最終Discovery探索完了 | **12-05 02:34:11 JST** |
@@ -41,9 +41,9 @@
 
 | 指標 | 件数 |
 |---|---:|
-| canonical_id確認済みの一意な候補論文 | **2360** |
+| canonical_id確認済みの一意な候補論文 | **2377** |
 | canonical_idなしの候補Research job | **0** |
-| 非終端Research job合計 | **2360** |
+| 非終端Research job合計 | **2377** |
 
 `canonical_id` がないjobは同一論文か別論文かを直接証明できないため、候補論文数へ推定加算しません。
 
@@ -51,11 +51,11 @@
 
 | 指標 | 件数 |
 |---|---:|
-| 探索候補総数 | **157253** |
-| 処理済み | **46004** |
+| 探索候補総数 | **157268** |
+| 処理済み | **46019** |
 | 未処理Discovery候補 | **111249** |
 | 収録済み | **6039** |
-| Research / Audit候補へ昇格済み | **676** |
+| Research / Audit候補へ昇格済み | **691** |
 | 無関係として除外 | **26588** |
 | 微妙として除外 | **12701** |
 
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-04 20:44:42 JST（6時間2分前）** |
+| 最終maintenance完了 | **12-04 20:44:42 JST（6時間11分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
@@ -137,8 +137,8 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 | 指標 | 現在値 |
 |---|---:|
 | 直近6hのResearch完了 | **4** |
-| 直近6hのDiscovery run | **80** |
-| 直近6hのDiscovery本文確認・分類 | **1003** |
+| 直近6hのDiscovery run | **78** |
+| 直近6hのDiscovery本文確認・分類 | **963** |
 | 最終Research完了 | **12-05 02:35:00 JST** |
 | 最終Discovery完了 | **12-05 02:34:11 JST** |
 
@@ -288,7 +288,7 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | status | 件数 |
 |---|---:|
-| ready | **2360** |
+| ready | **2377** |
 
 ### 候補の重複・識別情報欠損
 
