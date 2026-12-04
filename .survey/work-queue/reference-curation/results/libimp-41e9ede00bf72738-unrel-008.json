@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-41e9ede00bf72738-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2106.01342",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2106.01342",
+    "identity_tokens": [
+      "arXiv:2106.01342",
+      "id:arXiv:2106.01342",
+      "url:https://arxiv.org/abs/2106.01342"
+    ],
+    "reason": "SAINTは表形式データ向けの行・列注意機構と対照学習を提案するタブラー学習研究であり、対象外。",
+    "first_checked_at": "2026-12-04T17:34:04+00:00",
+    "last_checked_at": "2026-12-04T17:34:04+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2019-1904.10509-generating-long-sequences-with-sparse-transformers.md"
+    ],
+    "title": "SAINT: Improved Neural Networks for Tabular Data via Row Attention and Contrastive Pre-Training"
+  },
+  "processed_at": "2026-12-04T17:34:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-41e9ede00bf7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

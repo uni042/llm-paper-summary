@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-41e9ede00bf72738-border-019",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:1905.10988",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:1905.10988",
+    "identity_tokens": [
+      "arXiv:1905.10988",
+      "id:arXiv:1905.10988",
+      "url:https://arxiv.org/abs/1905.10988"
+    ],
+    "reason": "Natural Compressionは分散ディープラーニングの勾配・更新通信量を削減する非可逆圧縮手法であり、分散学習通信最適化に関連する古典手法だが汎用DL向けのため境界事例。",
+    "first_checked_at": "2026-12-04T17:34:04+00:00",
+    "last_checked_at": "2026-12-04T17:34:04+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2020-e4ac6d84ba9c-efficient-sparse-collective-communication-and-its-application-to-acceler.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Natural Compression for Distributed Deep Learning"
+  },
+  "processed_at": "2026-12-04T17:34:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-41e9ede00bf7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-04T13:20:47+00:00",
-  "record_count": 13009,
+  "updated_at": "2026-12-04T17:34:05+00:00",
+  "record_count": 13019,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -211124,6 +211124,162 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Cache-Driven Inference Offloading for Embodied Agents in Edge-Enabled IoT Networks"
+    },
+    "arXiv:2612.05322": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.05322",
+      "identity_tokens": [
+        "arXiv:2612.05322",
+        "id:arXiv:2612.05322",
+        "url:https://arxiv.org/abs/2612.05322"
+      ],
+      "reason": "低解像度VLM推論で質問条件付きズーム（second-look）を同一KVキャッシュへ追記し0.45倍時間で推論する研究だが、主に視覚領域選択と確信度検証が主題のため境界事例。",
+      "first_checked_at": "2026-12-04T17:34:03+00:00",
+      "last_checked_at": "2026-12-04T17:34:03+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Look Again, Then Trust: Question-Conditioned Zooming for Low-Resolution VLM Inference"
+    },
+    "arXiv:2612.05248": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.05248",
+      "identity_tokens": [
+        "arXiv:2612.05248",
+        "id:arXiv:2612.05248",
+        "url:https://arxiv.org/abs/2612.05248"
+      ],
+      "reason": "CoTACは動画コーデックの動きベクトルと符号量事前情報でフレーム選択・トークン選別・KV圧縮を行う訓練不要手法だが、動画エンコード固有前処理に依存するため境界事例。",
+      "first_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "CoTAC: Codec-Prior-Guided Token Triage and Compression for Streaming Video Understanding"
+    },
+    "arXiv:2612.04959": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.04959",
+      "identity_tokens": [
+        "arXiv:2612.04959",
+        "id:arXiv:2612.04959",
+        "url:https://arxiv.org/abs/2612.04959"
+      ],
+      "reason": "SedimentKVは自己回帰動画生成における中間KVキャッシュの保持方針を設計する研究で、KV保持機構を持つ一方ターゲットが動画生成品質の一貫性維持のため境界事例。",
+      "first_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "What to Cache for Consistent Autoregressive Video Generation"
+    },
+    "arXiv:2612.04928": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.04928",
+      "identity_tokens": [
+        "arXiv:2612.04928",
+        "id:arXiv:2612.04928",
+        "url:https://arxiv.org/abs/2612.04928"
+      ],
+      "reason": "MURLは強化学習でストリーミング動画理解用ハイブリッドVLMの視覚トークン保持・履歴更新方策を学習する研究で、動画理解応用寄りだがメモリ更新圧縮を扱う境界事例。",
+      "first_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Learning Memory Update Policies for Streaming Video Understanding through Reinforcement Learning"
+    },
+    "arXiv:2612.05210": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.05210",
+      "identity_tokens": [
+        "arXiv:2612.05210",
+        "id:arXiv:2612.05210",
+        "url:https://arxiv.org/abs/2612.05210"
+      ],
+      "reason": "SpecWAMはWorld Action Models向けにキャッシュ認識ドラフトとバッチ内修正を行う投機的手法だが、ロボティクス行動生成ドメインに特化しているため境界事例。",
+      "first_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding"
+    },
+    "arXiv:1807.06629": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:1807.06629",
+      "identity_tokens": [
+        "arXiv:1807.06629",
+        "id:arXiv:1807.06629",
+        "url:https://arxiv.org/abs/1807.06629"
+      ],
+      "reason": "Parallel Restarted SGDは分散ミニバッチ学習の通信削減と収束解析を扱う基礎最適化理論で、分散学習システムへの関連はあるがLLM特化でないため境界事例。",
+      "first_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Parallel Restarted SGD with Faster Convergence and Less Communication: Demystifying Why Model Averaging Works for Deep Learning"
+    },
+    "arXiv:2501.06848": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2501.06848",
+      "identity_tokens": [
+        "arXiv:2501.06848",
+        "id:arXiv:2501.06848",
+        "url:https://arxiv.org/abs/2501.06848"
+      ],
+      "reason": "Feynman-Kacステアリングは拡散モデルの推論時報酬誘導・スケーリング枠組みであり、推論時計算枠組みとして関連はあるが主対象が生成品質誘導のため境界事例。",
+      "first_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2401.17377-infini-gram-scaling-unbounded-n-gram-language-models-to-a-trillion-token.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A General Framework for Inference-time Scaling and Steering of Diffusion Models"
+    },
+    "arXiv:1905.10988": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:1905.10988",
+      "identity_tokens": [
+        "arXiv:1905.10988",
+        "id:arXiv:1905.10988",
+        "url:https://arxiv.org/abs/1905.10988"
+      ],
+      "reason": "Natural Compressionは分散ディープラーニングの勾配・更新通信量を削減する非可逆圧縮手法であり、分散学習通信最適化に関連する古典手法だが汎用DL向けのため境界事例。",
+      "first_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-e4ac6d84ba9c-efficient-sparse-collective-communication-and-its-application-to-acceler.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Natural Compression for Distributed Deep Learning"
+    },
+    "arXiv:2612.05260": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.05260",
+      "identity_tokens": [
+        "arXiv:2612.05260",
+        "id:arXiv:2612.05260",
+        "url:https://arxiv.org/abs/2612.05260"
+      ],
+      "reason": "SemMVはDB上のLLM意味クエリ処理においてマテリアライズドビューで過去判定結果を再利用しLLM呼出し回数を削減する研究で、推論基盤ではなくDBクエリ最適化寄りのため境界事例。",
+      "first_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "SemMV: Materialized Views for Semantic Query Processing over Evolving Data"
+    },
+    "arXiv:2612.05158": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.05158",
+      "identity_tokens": [
+        "arXiv:2612.05158",
+        "id:arXiv:2612.05158",
+        "url:https://arxiv.org/abs/2612.05158"
+      ],
+      "reason": "SemCurveは1次元意味曲線ソートとPaged Attentionカーネルで動画拡散モデルの疎注意を高速化する研究で、カーネル適合は関連するが動画拡散ドメインのため境界事例。",
+      "first_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Semantic Token Ordering for Faithful Video Diffusion Acceleration"
     }
   }
 }

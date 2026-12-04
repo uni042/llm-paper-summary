@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-41e9ede00bf72738-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:1807.06629",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:1807.06629",
+    "identity_tokens": [
+      "arXiv:1807.06629",
+      "id:arXiv:1807.06629",
+      "url:https://arxiv.org/abs/1807.06629"
+    ],
+    "reason": "Parallel Restarted SGDは分散ミニバッチ学習の通信削減と収束解析を扱う基礎最適化理論で、分散学習システムへの関連はあるがLLM特化でないため境界事例。",
+    "first_checked_at": "2026-12-04T17:34:04+00:00",
+    "last_checked_at": "2026-12-04T17:34:04+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Parallel Restarted SGD with Faster Convergence and Less Communication: Demystifying Why Model Averaging Works for Deep Learning"
+  },
+  "processed_at": "2026-12-04T17:34:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-41e9ede00bf7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-04T13:20:47+00:00",
-  "record_count": 26771,
+  "updated_at": "2026-12-04T17:34:05+00:00",
+  "record_count": 26791,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -325369,9 +325369,9 @@
         "id:arXiv:2612.01682",
         "url:https://arxiv.org/abs/2612.01682"
       ],
-      "reason": "37万パラメータの小型PyTorchデコーダTransformerをCPU上で動かしながら数式と実装を解説する入門教育記事であり、新規の推論・学習システム研究ではないためunrelated。",
+      "reason": "37万パラメータの小型デコーダTransformerをCPUで訓練・生成する教育的解説記事であり、新規の推論・学習システム研究や性能前進ではないため対象外。",
       "first_checked_at": "2026-12-02T22:44:31+00:00",
-      "last_checked_at": "2026-12-02T22:44:31+00:00",
+      "last_checked_at": "2026-12-04T17:34:04+00:00",
       "linked_from": [
         "latest_search arxiv_api"
       ],
@@ -413593,6 +413593,320 @@
         "w"
       ],
       "title": "Characterizing IP-Stride Prefetcher Performance Across Memory Technologies with Design Implications"
+    },
+    "arXiv:2612.04759": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.04759",
+      "identity_tokens": [
+        "arXiv:2612.04759",
+        "id:arXiv:2612.04759",
+        "url:https://arxiv.org/abs/2612.04759"
+      ],
+      "reason": "Nostosは対話型動画世界生成DiTで視点復帰時の一貫性を保つ3D投影メモリとNullスロット交差注意を提案しており、LLM推論・学習システムではなく3D動画生成が主題のため対象外。",
+      "first_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "linked_from": [],
+      "title": "Nostos: Towards Place Permanence in Interactive World Generation"
+    },
+    "arXiv:2612.05507": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.05507",
+      "identity_tokens": [
+        "arXiv:2612.05507",
+        "id:arXiv:2612.05507",
+        "url:https://arxiv.org/abs/2612.05507"
+      ],
+      "reason": "VAI-1.3はNemotron 3 Super 120Bをベースにしたベトナム語LLMのCPT/SFT/RLVR/OPD学習レシピ報告であり、言語特化モデル構築が主目的でシステム研究ではないため対象外。",
+      "first_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "linked_from": [],
+      "title": "VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training"
+    },
+    "arXiv:2012.07805": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2012.07805",
+      "identity_tokens": [
+        "arXiv:2012.07805",
+        "id:arXiv:2012.07805",
+        "url:https://arxiv.org/abs/2012.07805"
+      ],
+      "reason": "GPT-2等から訓練データを抽出するプライバシー攻撃の実証研究であり、LLM推論・学習のシステム効率や最適化を対象としていない。",
+      "first_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md"
+      ],
+      "title": "Extracting Training Data from Large Language Models"
+    },
+    "arXiv:2012.09838": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2012.09838",
+      "identity_tokens": [
+        "arXiv:2012.09838",
+        "id:arXiv:2012.09838",
+        "url:https://arxiv.org/abs/2012.09838"
+      ],
+      "reason": "ViTの分類根拠を可視化する関連性伝播・解釈可能性手法であり、モデル推論効率やシステム基盤とは無関係。",
+      "first_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1905.09418-analyzing-multi-head-self-attention-specialized-heads-do-the-heavy-lifti.md"
+      ],
+      "title": "Transformer Interpretability Beyond Attention Visualization"
+    },
+    "arXiv:2104.01136": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2104.01136",
+      "identity_tokens": [
+        "arXiv:2104.01136",
+        "id:arXiv:2104.01136",
+        "url:https://arxiv.org/abs/2104.01136"
+      ],
+      "reason": "LeViTは画像分類向けConvNet-ViTハイブリッド軽量アーキテクチャ設計であり、LLM推論・学習システムの範囲外。",
+      "first_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1904.10509-generating-long-sequences-with-sparse-transformers.md"
+      ],
+      "title": "LeViT: a Vision Transformer in ConvNet’s Clothing for Faster Inference"
+    },
+    "arXiv:2101.09258": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2101.09258",
+      "identity_tokens": [
+        "arXiv:2101.09258",
+        "id:arXiv:2101.09258",
+        "url:https://arxiv.org/abs/2101.09258"
+      ],
+      "reason": "スコアベース拡散モデルの最尤学習目的関数の理論導出であり、推論システムや分散学習システムではない。",
+      "first_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1904.10509-generating-long-sequences-with-sparse-transformers.md"
+      ],
+      "title": "Maximum Likelihood Training of Score-Based Diffusion Models"
+    },
+    "arXiv:2106.03893": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2106.03893",
+      "identity_tokens": [
+        "arXiv:2106.03893",
+        "id:arXiv:2106.03893",
+        "url:https://arxiv.org/abs/2106.03893"
+      ],
+      "reason": "グラフ構造データ向けラプラシアン固有値位置符号化を用いるGraph Transformer研究であり、LLMシステム対象外。",
+      "first_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2006.04862-o-n-connections-are-expressive-enough-universal-approximability-of-spars.md"
+      ],
+      "title": "Rethinking Graph Transformers with Spectral Attention"
+    },
+    "arXiv:2202.06335": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2202.06335",
+      "identity_tokens": [
+        "arXiv:2202.06335",
+        "id:arXiv:2202.06335",
+        "url:https://arxiv.org/abs/2202.06335"
+      ],
+      "reason": "ET-BERTは暗号化ネットワークトラフィック分類向けのドメイン特化事前学習モデルであり、LLMシステム効率とは無関係。",
+      "first_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2203.07814-competition-level-code-generation-with-alphacode.md"
+      ],
+      "title": "ET-BERT: A Contextualized Datagram Representation with Pre-training Transformers for Encrypted Traffic Classification"
+    },
+    "arXiv:2106.01342": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2106.01342",
+      "identity_tokens": [
+        "arXiv:2106.01342",
+        "id:arXiv:2106.01342",
+        "url:https://arxiv.org/abs/2106.01342"
+      ],
+      "reason": "SAINTは表形式データ向けの行・列注意機構と対照学習を提案するタブラー学習研究であり、対象外。",
+      "first_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1904.10509-generating-long-sequences-with-sparse-transformers.md"
+      ],
+      "title": "SAINT: Improved Neural Networks for Tabular Data via Row Attention and Contrastive Pre-Training"
+    },
+    "arXiv:2103.15679": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2103.15679",
+      "identity_tokens": [
+        "arXiv:2103.15679",
+        "id:arXiv:2103.15679",
+        "url:https://arxiv.org/abs/2103.15679"
+      ],
+      "reason": "マルチモーダル・エンコーダデコーダTransformerの交差注意解釈可視化手法であり、システム最適化ではない。",
+      "first_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1905.09418-analyzing-multi-head-self-attention-specialized-heads-do-the-heavy-lifti.md"
+      ],
+      "title": "Generic Attention-model Explainability for Interpreting Bi-Modal and Encoder-Decoder Transformers"
+    },
+    "arXiv:2104.09079": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2104.09079",
+      "identity_tokens": [
+        "arXiv:2104.09079",
+        "id:arXiv:2104.09079",
+        "url:https://arxiv.org/abs/2104.09079"
+      ],
+      "reason": "転がり軸受の故障診断へ時間周波数Transformerを適用する産業応用研究であり、対象外。",
+      "first_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "title": "A novel time–frequency Transformer based on self–attention mechanism and its application in fault diagnosis of rolling bearings"
+    },
+    "arXiv:2010.05337": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2010.05337",
+      "identity_tokens": [
+        "arXiv:2010.05337",
+        "id:arXiv:2010.05337",
+        "url:https://arxiv.org/abs/2010.05337"
+      ],
+      "reason": "DistDGLは数十億エッジ規模のグラフニューラルネットワーク分散学習システムであり、LLM推論・学習システムとは対象モデルが異なる。",
+      "first_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "title": "DistDGL: Distributed Graph Neural Network Training for Billion-Scale Graphs"
+    },
+    "arXiv:1708.06426": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:1708.06426",
+      "identity_tokens": [
+        "arXiv:1708.06426",
+        "id:arXiv:1708.06426",
+        "url:https://arxiv.org/abs/1708.06426"
+      ],
+      "reason": "Cold Fusionは音声認識Seq2Seqモデルの訓練時に事前学習済み言語モデルを結合する手法であり、システム最適化ではない。",
+      "first_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "title": "Cold Fusion: Training Seq2Seq Models Together with Language Models"
+    },
+    "arXiv:2311.08401": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2311.08401",
+      "identity_tokens": [
+        "arXiv:2311.08401",
+        "id:arXiv:2311.08401",
+        "url:https://arxiv.org/abs/2311.08401"
+      ],
+      "reason": "LLMの事実性向上と幻覚低減のための事後学習手法であり、推論・学習のシステム計算効率を対象としない。",
+      "first_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "title": "Fine-tuning Language Models for Factuality"
+    },
+    "arXiv:2303.15446": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2303.15446",
+      "identity_tokens": [
+        "arXiv:2303.15446",
+        "id:arXiv:2303.15446",
+        "url:https://arxiv.org/abs/2303.15446"
+      ],
+      "reason": "SwiftFormerはモバイル視覚認識向けの加算注意型Vision Transformer構造であり、LLMシステム対象外。",
+      "first_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md"
+      ],
+      "title": "SwiftFormer: Efficient Additive Attention for Transformer-based Real-time Mobile Vision Applications"
+    },
+    "arXiv:2006.13198": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2006.13198",
+      "identity_tokens": [
+        "arXiv:2006.13198",
+        "id:arXiv:2006.13198",
+        "url:https://arxiv.org/abs/2006.13198"
+      ],
+      "reason": "カーネル回帰と無限幅ニューラルネットワークのスペクトルバイアス理論研究であり、LLMシステムとは無関係。",
+      "first_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "linked_from": [
+        "papers/training/02-distributed-heterogeneous-moe-training/2020-2006.16668-gshard.md"
+      ],
+      "title": "Spectral bias and task-model alignment explain generalization in kernel regression and infinitely wide neural networks"
+    },
+    "arXiv:2402.19446": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2402.19446",
+      "identity_tokens": [
+        "arXiv:2402.19446",
+        "id:arXiv:2402.19446",
+        "url:https://arxiv.org/abs/2402.19446"
+      ],
+      "reason": "ArCHerはマルチターンLLMエージェントを訓練する階層的強化学習アルゴリズムであり、学習基盤や推論システム最適化が主題ではない。",
+      "first_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2203.07814-competition-level-code-generation-with-alphacode.md"
+      ],
+      "title": "ArCHer: Training Language Model Agents via Hierarchical Multi-Turn RL"
+    },
+    "arXiv:2107.04589": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2107.04589",
+      "identity_tokens": [
+        "arXiv:2107.04589",
+        "id:arXiv:2107.04589",
+        "url:https://arxiv.org/abs/2107.04589"
+      ],
+      "reason": "ViTGANはVision TransformerをGAN生成器・識別器へ組み込む画像生成安定化研究であり、対象外。",
+      "first_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2006.16362-multi-head-attention-collaborate-instead-of-concatenate.md"
+      ],
+      "title": "ViTGAN: Training GANs with Vision Transformers"
+    },
+    "arXiv:2407.07071": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2407.07071",
+      "identity_tokens": [
+        "arXiv:2407.07071",
+        "id:arXiv:2407.07071",
+        "url:https://arxiv.org/abs/2407.07071"
+      ],
+      "reason": "Lookback Lensは注意マップ比率から文脈的幻覚を検出・軽減する手法であり、システム計算効率やメモリ・通信最適化を扱わない。",
+      "first_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "title": "Lookback Lens: Detecting and Mitigating Contextual Hallucinations in Large Language Models Using Only Attention Maps"
+    },
+    "arXiv:2612.04824": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.04824",
+      "identity_tokens": [
+        "arXiv:2612.04824",
+        "id:arXiv:2612.04824",
+        "url:https://arxiv.org/abs/2612.04824"
+      ],
+      "reason": "Causal Claim-to-Trust Graphは長期LLMエージェントにおけるサブエージェントへの信頼度較正と反実仮想ベンチマークを扱う研究であり、推論・学習システム効率とは無関係。",
+      "first_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "linked_from": [],
+      "title": "Causal Claim-to-Trust Graph: Calibrating Long-Horizon Trust from Claim-Level Failure Provenance"
     }
   }
 }
