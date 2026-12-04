@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6ba7452a2a6fbbf4-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/access.2026.3748784",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/access.2026.3748784",
+    "identity_tokens": [
+      "DOI:10.1109/access.2026.3748784"
+    ],
+    "reason": "VLAモデルを知識蒸留で小型化しエージェント編成でロボットへ配備する枠組みはエッジ配備とモデル圧縮を含むが、対象はロボット操作ポリシーの実機展開であり、LLM推論システムとしての機構や計測は要旨に具体化されていないため貢献は薄い。",
+    "first_checked_at": "2026-12-04T12:31:53+00:00",
+    "last_checked_at": "2026-12-04T12:31:53+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Knowledge Distillation and Agent-Orchestrated Deployment of Vision-Language-Action Models for Robotics"
+  },
+  "processed_at": "2026-12-04T12:31:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6ba7452a2a6f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

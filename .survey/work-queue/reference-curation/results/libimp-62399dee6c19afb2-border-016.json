@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-62399dee6c19afb2-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2505.06496",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2505.06496",
+    "identity_tokens": [
+      "arXiv:2505.06496"
+    ],
+    "reason": "一次要旨は4B・9BのTransformerデコーダxGen-smallのデータ精選・事前学習・事後学習パイプラインを示す技術報告であり、128k長文脈対応などLLM自体には関連するが、推論・サービング機構の具体的貢献は要旨にないため境界とする。",
+    "first_checked_at": "2026-12-04T12:31:52+00:00",
+    "last_checked_at": "2026-12-04T12:31:52+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "xGen-small Technical Report"
+  },
+  "processed_at": "2026-12-04T12:31:52+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-62399dee6c19",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

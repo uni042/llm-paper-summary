@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4d379d66a9251282-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2311.11091",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2311.11091",
+    "identity_tokens": [
+      "arXiv:2311.11091"
+    ],
+    "reason": "クエリ・キー・値の縮約でn×nトークン行列を作らずに評価できるTensor Attention等のDeep Tensor Networkは、トークンあたりO(d^2)の要約状態で系列演算子を構成する注意代替の理論であり、LLM推論効率に関連するが実システムでの検証がないため保留寄りとする。",
+    "first_checked_at": "2026-12-04T12:31:52+00:00",
+    "last_checked_at": "2026-12-04T12:31:52+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Deep Tensor Network"
+  },
+  "processed_at": "2026-12-04T12:31:52+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4d379d66a925",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

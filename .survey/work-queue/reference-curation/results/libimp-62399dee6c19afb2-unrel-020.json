@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-62399dee6c19afb2-unrel-020",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2506.15702",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2506.15702",
+    "identity_tokens": [
+      "arXiv:2506.15702"
+    ],
+    "reason": "一次要旨は自己蒸留で低データ領域適応時の汎化性能低下を抑える微調整法Minifinetuningであり、学習・適応手法そのもので推論・サービング機構への貢献はない。",
+    "first_checked_at": "2026-12-04T12:31:53+00:00",
+    "last_checked_at": "2026-12-04T12:31:53+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Minifinetuning: Low-Data Generation Domain Adaptation through Corrective Self-Distillation"
+  },
+  "processed_at": "2026-12-04T12:31:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-62399dee6c19",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

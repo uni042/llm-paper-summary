@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4d379d66a9251282-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:4d5b96597ff6898b0d1451946fe93c48f6acf99f",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:4d5b96597ff6898b0d1451946fe93c48f6acf99f",
+    "identity_tokens": [
+      "SemanticScholar:4d5b96597ff6898b0d1451946fe93c48f6acf99f",
+      "https://www.semanticscholar.org/paper/4d5b96597ff6898b0d1451946fe93c48f6acf99f"
+    ],
+    "reason": "LLMが生成した台本を全二重会話モデルがリアルタイムに演じTTSで再描画する合成対話音声DuplexGenと患者・臨床医コーパス構築であり、音声合成データ生成が目的でLLM推論方式ではないため対象外。",
+    "first_checked_at": "2026-12-04T12:31:52+00:00",
+    "last_checked_at": "2026-12-04T12:31:52+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "DuplexGen: Decoupling Content, Timing, and Acoustics for Synthetic Dialogue Speech"
+  },
+  "processed_at": "2026-12-04T12:31:52+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4d379d66a925",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

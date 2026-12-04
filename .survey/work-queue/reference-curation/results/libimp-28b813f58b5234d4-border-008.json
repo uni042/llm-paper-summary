@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-28b813f58b5234d4-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.48550/arxiv.2510.08987",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.48550/arxiv.2510.08987",
+    "identity_tokens": [
+      "DOI:10.48550/arxiv.2510.08987",
+      "arXiv:2510.08987"
+    ],
+    "reason": "モデルマージAMMと長さ考慮RL（LIPO）で3Bの軽量マルチモーダル推論モデルTiny-R1Vを作り推論トークン削減と高速推論を謳うが、中心は推論能力を持つモデルの学習・マージ手法であり、サービングやデコード機構の貢献ではないためborderlineとする。",
+    "first_checked_at": "2026-12-04T12:31:51+00:00",
+    "last_checked_at": "2026-12-04T12:31:51+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Tiny-R1V: Lightweight Multimodal Unified Reasoning Model via Model Merging"
+  },
+  "processed_at": "2026-12-04T12:31:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-28b813f58b52",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

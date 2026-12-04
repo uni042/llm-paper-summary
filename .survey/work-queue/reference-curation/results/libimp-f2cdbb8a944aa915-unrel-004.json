@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f2cdbb8a944aa915-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:c31dee7598c60a7d09c37f9542c0a2408f1762e6",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:c31dee7598c60a7d09c37f9542c0a2408f1762e6",
+    "identity_tokens": [
+      "SemanticScholar:c31dee7598c60a7d09c37f9542c0a2408f1762e6",
+      "https://www.semanticscholar.org/paper/c31dee7598c60a7d09c37f9542c0a2408f1762e6"
+    ],
+    "reason": "タイトル自体がText-to-SQLの推論性能を報酬密度と優位スケーリングで高める学習手法を明示しており、SQL生成という応用タスクが目的でLLM推論システムの技術要素語を含まないためタイトル段階で対象外とする。",
+    "first_checked_at": "2026-12-04T12:31:55+00:00",
+    "last_checked_at": "2026-12-04T12:31:55+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Think2SQL: Blueprinting Reward Density and Advantage Scaling for Effective Text-to-SQL Reasoning"
+  },
+  "processed_at": "2026-12-04T12:31:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f2cdbb8a944a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-04T10:37:20+00:00",
-  "record_count": 12838,
+  "updated_at": "2026-12-04T12:31:55+00:00",
+  "record_count": 12861,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -207346,6 +207346,517 @@
       ],
       "borderline_recheck_count": 0,
       "title": "HiVe: Beyond Static Prompts for Multitask Learning via Hierarchy-based Vertical Mixture-of-Experts"
+    },
+    "DOI:10.1109/fccm60383.2024.00027": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/fccm60383.2024.00027",
+      "identity_tokens": [
+        "DOI:10.1109/fccm60383.2024.00027"
+      ],
+      "reason": "Samsung Aquabolt-XL HBM2-PIMの全16疑似チャネルへメモリ集約演算を並列オフロードするMPC-Wrapperはメモリ移動削減に関わるが、評価は汎用メモリ集約ベンチマークでLLM推論への具体的適用が要旨で示されず、推論システムへの貢献は限定的なためborderline。",
+      "first_checked_at": "2026-12-04T12:31:51+00:00",
+      "last_checked_at": "2026-12-04T12:31:51+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MPC-Wrapper: Fully Harnessing the Potential of Samsung Aquabolt-XL HBM2-PIM on FPGAs"
+    },
+    "DOI:10.1145/3638682.3638709": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3638682.3638709",
+      "identity_tokens": [
+        "DOI:10.1145/3638682.3638709"
+      ],
+      "reason": "チャネル方向畳み込みDeepPrismは生成モデルのパラメータを最大1000倍削減し学習・推論時間も減らすとするが、対象は潜在拡散等の画像生成モデルでLLM推論への具体的適用は要旨で示されず、推論システムへの貢献は間接的なためborderline。",
+      "first_checked_at": "2026-12-04T12:31:51+00:00",
+      "last_checked_at": "2026-12-04T12:31:51+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "DeepPrism: Channel Convolution for Lightweight Generative Models"
+    },
+    "DOI:10.1155/2022/4398839": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1155/2022/4398839",
+      "identity_tokens": [
+        "DOI:10.1155/2022/4398839"
+      ],
+      "reason": "Sparse-ReLUで重みと特徴マップの疎性を高めCNNとTransformerを協調させる軽量機械翻訳は、パラメータ23％削減と推論モデルの疎性向上を示すが、対象は機械翻訳モデルのハードウェア展開でLLMサービングへの適用は不明瞭なためborderline。",
+      "first_checked_at": "2026-12-04T12:31:51+00:00",
+      "last_checked_at": "2026-12-04T12:31:51+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Cooperative Lightweight Translation Algorithm Combined with Sparse-ReLU"
+    },
+    "DOI:10.4236/airr.2026.22004": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.4236/airr.2026.22004",
+      "identity_tokens": [
+        "DOI:10.4236/airr.2026.22004"
+      ],
+      "reason": "主権的・ローカルなAIシステムPrivata AIの概念枠組みで、ローカル推論を位置づけ1.58ビット三値量子化の parity scaling law に触れるが、中心は脅威分析・経済分析・形式定義であり推論機構の具体的貢献は薄いためborderlineとする。",
+      "first_checked_at": "2026-12-04T12:31:51+00:00",
+      "last_checked_at": "2026-12-04T12:31:51+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Intelligentia Artificialis Privata—A Framework for Sovereign, Localized Artificial Intelligence Systems"
+    },
+    "DOI:10.48550/arxiv.2510.08987": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arxiv.2510.08987",
+      "identity_tokens": [
+        "DOI:10.48550/arxiv.2510.08987",
+        "arXiv:2510.08987"
+      ],
+      "reason": "モデルマージAMMと長さ考慮RL（LIPO）で3Bの軽量マルチモーダル推論モデルTiny-R1Vを作り推論トークン削減と高速推論を謳うが、中心は推論能力を持つモデルの学習・マージ手法であり、サービングやデコード機構の貢献ではないためborderlineとする。",
+      "first_checked_at": "2026-12-04T12:31:51+00:00",
+      "last_checked_at": "2026-12-04T12:31:51+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Tiny-R1V: Lightweight Multimodal Unified Reasoning Model via Model Merging"
+    },
+    "SemanticScholar:23c78cc769c34020850d184ac681fa34c282f3f0": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:23c78cc769c34020850d184ac681fa34c282f3f0",
+      "identity_tokens": [
+        "SemanticScholar:23c78cc769c34020850d184ac681fa34c282f3f0",
+        "https://www.semanticscholar.org/paper/23c78cc769c34020850d184ac681fa34c282f3f0"
+      ],
+      "reason": "社会的エージェント向けに思考モードを文脈で切り替えるAML/AMPOにより推論チェーンを32.8%短縮する適応的思考の研究で、推論時トークン効率に触れるが、手法の本体は強化学習による学習と社会シミュレーション応用であるためborderlineとする。",
+      "first_checked_at": "2026-12-04T12:31:51+00:00",
+      "last_checked_at": "2026-12-04T12:31:51+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "T HINK ON YOUR F EET : A DAPTIVE T HINKING VIA R E - INFORCEMENT L EARNING FOR S OCIAL A GENTS"
+    },
+    "SemanticScholar:5a500fb46313bd160db1199dde6f82c7a9fdb6ca": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:5a500fb46313bd160db1199dde6f82c7a9fdb6ca",
+      "identity_tokens": [
+        "SemanticScholar:5a500fb46313bd160db1199dde6f82c7a9fdb6ca",
+        "https://www.semanticscholar.org/paper/5a500fb46313bd160db1199dde6f82c7a9fdb6ca"
+      ],
+      "reason": "現代RNNとTransformerの表現力ギャップをIsTree課題で示し、正規表現によるin-context retrievalでメモリ効率を保ちつつギャップを埋める理論研究であり、推論時メモリ効率に触れるが実装された推論システムではなく理論的表現力の分析が中心のため保留寄りとする。",
+      "first_checked_at": "2026-12-04T12:31:52+00:00",
+      "last_checked_at": "2026-12-04T12:31:52+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "O N THE R EPRESENTATION G AP B ETWEEN M ODERN RNN S AND T RANSFORMERS : T HE C URSE OF M EMORY E FFICIENCY AND THE F IX OF I N -C ONTEXT R ETRIEVAL"
+    },
+    "SemanticScholar:6653772c61df91c8b625b1f8aba552e5ae9cc8a1": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:6653772c61df91c8b625b1f8aba552e5ae9cc8a1",
+      "identity_tokens": [
+        "SemanticScholar:6653772c61df91c8b625b1f8aba552e5ae9cc8a1",
+        "https://www.semanticscholar.org/paper/6653772c61df91c8b625b1f8aba552e5ae9cc8a1"
+      ],
+      "reason": "ACE等の単一次元最適化を超え、メタコントローラが文脈工学・テスト時計算・階層検証・適応メモリ等へ計算予算を配分するMeta-ACEの枠組みだが、改善は投影値中心でエージェント最適化の概念提案に留まり、サービング機構の具体性が薄いため保留寄りとする。",
+      "first_checked_at": "2026-12-04T12:31:52+00:00",
+      "last_checked_at": "2026-12-04T12:31:52+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Meta-Adaptive Context Engineering: A Learned Framework for Optimizing Individual AI Agents Beyond Single-Dimension Approaches"
+    },
+    "arXiv:2311.11091": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2311.11091",
+      "identity_tokens": [
+        "arXiv:2311.11091"
+      ],
+      "reason": "クエリ・キー・値の縮約でn×nトークン行列を作らずに評価できるTensor Attention等のDeep Tensor Networkは、トークンあたりO(d^2)の要約状態で系列演算子を構成する注意代替の理論であり、LLM推論効率に関連するが実システムでの検証がないため保留寄りとする。",
+      "first_checked_at": "2026-12-04T12:31:52+00:00",
+      "last_checked_at": "2026-12-04T12:31:52+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Deep Tensor Network"
+    },
+    "SemanticScholar:9788de5f61bac42339c4b52cb2cd4463fc09cdb2": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:9788de5f61bac42339c4b52cb2cd4463fc09cdb2",
+      "identity_tokens": [
+        "SemanticScholar:9788de5f61bac42339c4b52cb2cd4463fc09cdb2",
+        "https://www.semanticscholar.org/paper/9788de5f61bac42339c4b52cb2cd4463fc09cdb2"
+      ],
+      "reason": "一次要旨は拡散型軌道プランナのデノイザ出力を不確実性予算に基づきキャッシュ再利用して最大4.6倍高速化するMuninnであり、推論高速化のキャッシュ機構としては関連するが、対象はロボットの拡散モデルでありLLM推論ではないため境界とする。",
+      "first_checked_at": "2026-12-04T12:31:52+00:00",
+      "last_checked_at": "2026-12-04T12:31:52+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Muninn: Your Trajectory Di ! usion Model But Faster"
+    },
+    "arXiv:2307.04995": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2307.04995",
+      "identity_tokens": [
+        "arXiv:2307.04995"
+      ],
+      "reason": "一次要旨はデータ移動を明示記述する命令レベルグラフIRによりメモリ律速演算子向け高性能コードを生成するテンソルコンパイラであり、DNN実行最適化として関連するが、LLM推論に特化した機構ではなく汎用DNN対象のため境界とする。",
+      "first_checked_at": "2026-12-04T12:31:52+00:00",
+      "last_checked_at": "2026-12-04T12:31:52+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PowerFusion: A Tensor Compiler with Explicit Data Movement Description and Instruction-level Graph IR"
+    },
+    "arXiv:2411.17729": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2411.17729",
+      "identity_tokens": [
+        "arXiv:2411.17729"
+      ],
+      "reason": "一次要旨は固有値が1に近い状態行列を持つ線形時不変系・SSMの伝達関数適用を無条件安定に行う高速畳み込みアルゴリズムであり、SSM計算核として関連するが、LLM推論・サービングへの適用や機構は要旨で確認できないため境界とする。",
+      "first_checked_at": "2026-12-04T12:31:52+00:00",
+      "last_checked_at": "2026-12-04T12:31:52+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Fast convolution algorithm for state space models"
+    },
+    "arXiv:2502.20854": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2502.20854",
+      "identity_tokens": [
+        "arXiv:2502.20854"
+      ],
+      "reason": "一次要旨は知識グラフを用いるRAG手法6種を9データセットで再実装・比較した実証研究であり、RAG構成とLLM推論利用には関連するが、提示されるのは精度面の適用条件分析で推論システムの機構的貢献は薄いため境界とする。",
+      "first_checked_at": "2026-12-04T12:31:52+00:00",
+      "last_checked_at": "2026-12-04T12:31:52+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Pilot Empirical Study on When and How to Use Knowledge Graphs as Retrieval Augmented Generation"
+    },
+    "arXiv:2505.06496": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.06496",
+      "identity_tokens": [
+        "arXiv:2505.06496"
+      ],
+      "reason": "一次要旨は4B・9BのTransformerデコーダxGen-smallのデータ精選・事前学習・事後学習パイプラインを示す技術報告であり、128k長文脈対応などLLM自体には関連するが、推論・サービング機構の具体的貢献は要旨にないため境界とする。",
+      "first_checked_at": "2026-12-04T12:31:52+00:00",
+      "last_checked_at": "2026-12-04T12:31:52+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "xGen-small Technical Report"
+    },
+    "arXiv:2505.12161": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.12161",
+      "identity_tokens": [
+        "arXiv:2505.12161"
+      ],
+      "reason": "一次要旨はDaubechiesウェーブレットからSaFARi枠組みでSSMを構築するWaLRUSであり、長距離依存モデリングのSSM構成法として関連するが、推論実行やサービングへの機構的貢献は要旨で確認できないため境界とする。",
+      "first_checked_at": "2026-12-04T12:31:52+00:00",
+      "last_checked_at": "2026-12-04T12:31:52+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "WaLRUS: Wavelets for Long-range Representation Using SSMs"
+    },
+    "arXiv:2510.09770": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.09770",
+      "identity_tokens": [
+        "arXiv:2510.09770"
+      ],
+      "reason": "長文コンテキストのneedle-in-haystack推論で文書順序を推論時に能動的に並べ替えるGOLD PANNINGは推論時コンテキスト操作の枠組みだが、狙いは位置バイアス緩和による正答率向上であり、計算量やサービング効率への貢献は示されていないため関連は薄い。",
+      "first_checked_at": "2026-12-04T12:31:53+00:00",
+      "last_checked_at": "2026-12-04T12:31:53+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "GOLD PANNING: Strategic Context Shuffling for Needle-in-Haystack Reasoning"
+    },
+    "arXiv:2512.14465": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.14465",
+      "identity_tokens": [
+        "arXiv:2512.14465"
+      ],
+      "reason": "長文QAで必要十分な証拠部分集合を選ぶContext-Pickerはコンテキスト量を絞る機構を持つが、強化学習ポリシーの目的は検索証拠の精度とQA正答率であり、推論コストやスループットへの効果は要旨で定量化されていないため貢献は薄い。",
+      "first_checked_at": "2026-12-04T12:31:53+00:00",
+      "last_checked_at": "2026-12-04T12:31:53+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Context-Picker: Dynamic context selection using multi-stage reinforcement learning"
+    },
+    "DOI:10.1109/access.2026.3720265": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/access.2026.3720265",
+      "identity_tokens": [
+        "DOI:10.1109/access.2026.3720265"
+      ],
+      "reason": "3D質問応答で密な映像や点群をそのままVideo LLMへ入れず、クエリ関連の視覚証拠だけを構築して渡すOpti3Dは入力削減による計算オーバーヘッド低減を掲げるが、主目的は3D QAの精度と幻覚抑制であり、推論効率の定量評価が要旨の中心ではないため関連は薄い。",
+      "first_checked_at": "2026-12-04T12:31:53+00:00",
+      "last_checked_at": "2026-12-04T12:31:53+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Query-Driven Evidence Retrieval for Efficient 3-D Question Answering"
+    },
+    "DOI:10.1109/access.2026.3748784": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/access.2026.3748784",
+      "identity_tokens": [
+        "DOI:10.1109/access.2026.3748784"
+      ],
+      "reason": "VLAモデルを知識蒸留で小型化しエージェント編成でロボットへ配備する枠組みはエッジ配備とモデル圧縮を含むが、対象はロボット操作ポリシーの実機展開であり、LLM推論システムとしての機構や計測は要旨に具体化されていないため貢献は薄い。",
+      "first_checked_at": "2026-12-04T12:31:53+00:00",
+      "last_checked_at": "2026-12-04T12:31:53+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Knowledge Distillation and Agent-Orchestrated Deployment of Vision-Language-Action Models for Robotics"
+    },
+    "DOI:10.1109/apsipaasc58517.2023.10317372": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/apsipaasc58517.2023.10317372",
+      "identity_tokens": [
+        "DOI:10.1109/apsipaasc58517.2023.10317372"
+      ],
+      "reason": "Transformerの相対位置埋め込みの計算負荷増を、位置コヒーレンスを保つ関係認識型位置埋め込みで抑える提案は注意機構周辺の計算量に関わるが、評価は機械翻訳の精度と汎化が中心で、LLM推論時の実行効率への適用や計測は示されていないため貢献は薄い。",
+      "first_checked_at": "2026-12-04T12:31:53+00:00",
+      "last_checked_at": "2026-12-04T12:31:53+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Learning to Enhance the Position Embedding and Coherence"
+    },
+    "arXiv:2509.03918": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.03918",
+      "identity_tokens": [
+        "arXiv:2509.03918"
+      ],
+      "reason": "一次要旨はChain/Tree of Thoughtの冗長性を列セル通信で減らすMatrix of ThoughtというLLM推論構造を提案するものであり、推論時の思考生成には関連するが、対象は推論能力の向上でありサービングや実行効率のシステム機構は確認できないため境界とする。",
+      "first_checked_at": "2026-12-04T12:31:53+00:00",
+      "last_checked_at": "2026-12-04T12:31:53+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Chain or tree? Re-evaluating complex reasoning from the perspective of a matrix of thought"
+    },
+    "DOI:10.1109/iccea65460.2025.11102325": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iccea65460.2025.11102325",
+      "identity_tokens": [
+        "DOI:10.1109/iccea65460.2025.11102325"
+      ],
+      "reason": "視覚障害者支援QA向けにLLaVAへGemmaを統合して言語モデルを小型化し、FFNをハイブリッド専門家層で疎化、視覚トークンを知覚重みで置換して推論を軽量化するが、主目的は支援応用であり推論効率化の機構自体の新規性・汎用性は薄い。",
+      "first_checked_at": "2026-12-04T12:31:53+00:00",
+      "last_checked_at": "2026-12-04T12:31:53+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Blind-Assisted Question Answering Optimization Model Based on Llava"
+    },
+    "DOI:10.1109/ojcoms.2026.3724461": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ojcoms.2026.3724461",
+      "identity_tokens": [
+        "DOI:10.1109/ojcoms.2026.3724461"
+      ],
+      "reason": "6G車両エッジ向けにデジタルツインを制御状態とする連合型MoE（専門家のルーティング・更新・配置・移行とリアルタイム推論の二重時間スケール編成）を提案しMoE推論編成には関わるが、対象は車両デジタルツインと連合学習が主目的でLLM推論への直接の貢献は限定的である。",
+      "first_checked_at": "2026-12-04T12:31:53+00:00",
+      "last_checked_at": "2026-12-04T12:31:53+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "AoI-Aware Agentic Federated Mixture-of-Digital-Twin Experts for 6G Vehicular Edge Intelligence"
     }
   }
 }

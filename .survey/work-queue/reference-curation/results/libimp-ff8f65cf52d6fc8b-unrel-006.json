@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ff8f65cf52d6fc8b-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:eb40748e8e546b9eb99fd2fa6151e2dc8234a723",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:eb40748e8e546b9eb99fd2fa6151e2dc8234a723",
+    "identity_tokens": [
+      "SemanticScholar:eb40748e8e546b9eb99fd2fa6151e2dc8234a723",
+      "https://www.semanticscholar.org/paper/eb40748e8e546b9eb99fd2fa6151e2dc8234a723"
+    ],
+    "reason": "明視野画像からの細胞周期段階の連続予測という生物医学イメージング応用をタイトル自体が明示し、画像処理応用であってLLM推論とは無関係のため対象外。",
+    "first_checked_at": "2026-12-04T12:31:55+00:00",
+    "last_checked_at": "2026-12-04T12:31:55+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Machine Learning for Biomedical Imaging Sequence models for continuous cell cycle stage prediction from brightfield images"
+  },
+  "processed_at": "2026-12-04T12:31:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ff8f65cf52d6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

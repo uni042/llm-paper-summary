@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6ba7452a2a6fbbf4-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2511.16233",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2511.16233",
+    "identity_tokens": [
+      "arXiv:2511.16233"
+    ],
+    "reason": "VLAモデルの学習データを因果帰属で選別し生成的に蒸留するFT-NCFMで、効果は学習時間と学習データ量の削減にあり、対象は学習側のデータ効率化であってVLA推論の実行機構ではない。",
+    "first_checked_at": "2026-12-04T12:31:53+00:00",
+    "last_checked_at": "2026-12-04T12:31:53+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "FT-NCFM: An Influence-Aware Data Distillation Framework for Efficient VLA Models"
+  },
+  "processed_at": "2026-12-04T12:31:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6ba7452a2a6f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

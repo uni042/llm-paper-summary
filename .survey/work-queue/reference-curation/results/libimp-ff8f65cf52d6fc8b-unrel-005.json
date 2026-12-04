@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ff8f65cf52d6fc8b-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:d5742b0b6dfa3b566086309a5eb1b9dd55d8ec1e",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:d5742b0b6dfa3b566086309a5eb1b9dd55d8ec1e",
+    "identity_tokens": [
+      "SemanticScholar:d5742b0b6dfa3b566086309a5eb1b9dd55d8ec1e",
+      "https://www.semanticscholar.org/paper/d5742b0b6dfa3b566086309a5eb1b9dd55d8ec1e"
+    ],
+    "reason": "日常生活・料理・家庭活動という生活記録的な主題のみをタイトルが示し、モデルや推論システムに関する技術要素が一切示されていないため対象外。",
+    "first_checked_at": "2026-12-04T12:31:55+00:00",
+    "last_checked_at": "2026-12-04T12:31:55+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Daily life Cooking Home activities"
+  },
+  "processed_at": "2026-12-04T12:31:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ff8f65cf52d6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
