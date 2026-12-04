@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261204-w16-d14::chunk-0001-of-0002",
+  "reference_main_sha": "83a276fd9b13f48ff1eea9152111c3a8293af6a1",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2512.12989",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2512.12989",
+        "https://doi.org/10.48550/arXiv.2512.12989"
+      ],
+      "title": "Quantigence: A Multi-Agent AI Framework for Quantum Security Research",
+      "reason": "一次要旨はRSAからML-DSA-44への移行タスクでコーディングエージェントを評価する量子耐性暗号の研究であり、文脈長による完了率低下の言及もエージェント評価の条件に過ぎず、LLM推論システムへの技術的貢献はない。",
+      "source_url": "https://doi.org/10.48550/arXiv.2512.12989",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:30:00+09:00",
+      "last_checked_at": "2026-12-04T21:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 223
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:17d7c12033df0659125a11adab1f2d3b12e2ec0c",
+      "identity_tokens": [
+        "SemanticScholar:17d7c12033df0659125a11adab1f2d3b12e2ec0c",
+        "https://www.semanticscholar.org/paper/17d7c12033df0659125a11adab1f2d3b12e2ec0c"
+      ],
+      "title": "Let VLMs Grade Their Own Thoughts: A Self-Quantification Approach to Reasoning-Aware Reward Modeling",
+      "reason": "一次要旨はVLM自身の回答トークン確率から報酬を作るVideo-RAISEという強化学習による事後学習法で、対象は動画理解の推論能力向上であり、推論・サービングのシステム機構ではない。",
+      "source_url": "https://www.semanticscholar.org/paper/17d7c12033df0659125a11adab1f2d3b12e2ec0c",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:30:00+09:00",
+      "last_checked_at": "2026-12-04T21:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 225
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:921727e4233e9abc6757754e509f1f348b4625b5",
+      "identity_tokens": [
+        "SemanticScholar:921727e4233e9abc6757754e509f1f348b4625b5",
+        "https://www.semanticscholar.org/paper/921727e4233e9abc6757754e509f1f348b4625b5"
+      ],
+      "title": "GL-GAN: Perceiving and Integrating Global and Local Styles for Handwritten Text Generation with Mamba",
+      "reason": "一次要旨はSSMと畳み込みを組み合わせたハイブリッドスタイルエンコーダで手書き文字生成のスタイル再現を行うGL-GANであり、手書き画像生成という応用タスク自体が目的でLLM推論への貢献はない。",
+      "source_url": "https://www.semanticscholar.org/paper/921727e4233e9abc6757754e509f1f348b4625b5",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:30:00+09:00",
+      "last_checked_at": "2026-12-04T21:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 227
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:9788de5f61bac42339c4b52cb2cd4463fc09cdb2",
+      "identity_tokens": [
+        "SemanticScholar:9788de5f61bac42339c4b52cb2cd4463fc09cdb2",
+        "https://www.semanticscholar.org/paper/9788de5f61bac42339c4b52cb2cd4463fc09cdb2"
+      ],
+      "title": "Muninn: Your Trajectory Di ! usion Model But Faster",
+      "reason": "一次要旨は拡散型軌道プランナのデノイザ出力を不確実性予算に基づきキャッシュ再利用して最大4.6倍高速化するMuninnであり、推論高速化のキャッシュ機構としては関連するが、対象はロボットの拡散モデルでありLLM推論ではないため境界とする。",
+      "source_url": "https://www.semanticscholar.org/paper/9788de5f61bac42339c4b52cb2cd4463fc09cdb2",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:30:00+09:00",
+      "last_checked_at": "2026-12-04T21:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 228
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2108.08891",
+      "identity_tokens": [
+        "arXiv:2108.08891",
+        "https://arxiv.org/abs/2108.08891"
+      ],
+      "title": "Neural TMDlayer: Modeling Instantaneous flow of features via SDE Generators",
+      "reason": "一次要旨はSDE生成子に基づくプラグイン層TMDlayerをfew-shot学習や点群Transformer等の視覚タスクへ組み込む研究であり、視覚表現の改良が目的でLLM推論システムとは無関係である。",
+      "source_url": "https://arxiv.org/abs/2108.08891",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:30:00+09:00",
+      "last_checked_at": "2026-12-04T21:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 230
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2210.02445",
+      "identity_tokens": [
+        "arXiv:2210.02445",
+        "https://arxiv.org/abs/2210.02445"
+      ],
+      "title": "Localizing Anatomical Landmarks in Ocular Images Using Zoom-In Attentive Networks",
+      "reason": "一次要旨は眼底画像の中心窩や強膜岬といった眼科解剖学的ランドマークをzoom-in注意融合で定位するZIANであり、医療画像解析応用そのものでLLM推論への貢献はない。",
+      "source_url": "https://arxiv.org/abs/2210.02445",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:30:00+09:00",
+      "last_checked_at": "2026-12-04T21:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 231
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2307.04995",
+      "identity_tokens": [
+        "arXiv:2307.04995",
+        "https://arxiv.org/abs/2307.04995"
+      ],
+      "title": "PowerFusion: A Tensor Compiler with Explicit Data Movement Description and Instruction-level Graph IR",
+      "reason": "一次要旨はデータ移動を明示記述する命令レベルグラフIRによりメモリ律速演算子向け高性能コードを生成するテンソルコンパイラであり、DNN実行最適化として関連するが、LLM推論に特化した機構ではなく汎用DNN対象のため境界とする。",
+      "source_url": "https://arxiv.org/abs/2307.04995",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:30:00+09:00",
+      "last_checked_at": "2026-12-04T21:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 233
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2312.14400",
+      "identity_tokens": [
+        "arXiv:2312.14400",
+        "https://arxiv.org/abs/2312.14400"
+      ],
+      "title": "Unveiling Backbone Effects in CLIP: Exploring Representational Synergies and Variances",
+      "reason": "一次要旨はCLIP学習におけるViTやResNet等のバックボーン差が表現と分類性能へ与える影響を分析し予測統合を提案する研究であり、表現学習の分析であって推論システムの機構ではない。",
+      "source_url": "https://arxiv.org/abs/2312.14400",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:30:00+09:00",
+      "last_checked_at": "2026-12-04T21:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 234
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2404.13844",
+      "identity_tokens": [
+        "arXiv:2404.13844",
+        "https://arxiv.org/abs/2404.13844"
+      ],
+      "title": "ColA: Collaborative Adaptation with Gradient Learning",
+      "reason": "一次要旨は隠れ表現勾配の計算を低コストデバイスへ分離するパラメータ不要な微調整法ColAであり、対象はFine-Tuning as a Serviceの学習コスト削減で、推論ではなく学習側の高速化である。",
+      "source_url": "https://arxiv.org/abs/2404.13844",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:30:00+09:00",
+      "last_checked_at": "2026-12-04T21:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 235
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2409.18538",
+      "identity_tokens": [
+        "arXiv:2409.18538",
+        "https://arxiv.org/abs/2409.18538"
+      ],
+      "title": "A Survey on Complex Tasks for Goal-Directed Interactive Agents",
+      "reason": "一次要旨は目標指向インタラクティブエージェントを評価する複雑タスクと環境を課題次元で整理したサーベイであり、エージェント能力評価の分類が目的で推論・サービング機構への貢献はない。",
+      "source_url": "https://arxiv.org/abs/2409.18538",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:30:00+09:00",
+      "last_checked_at": "2026-12-04T21:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 237
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2411.17729",
+      "identity_tokens": [
+        "arXiv:2411.17729",
+        "https://arxiv.org/abs/2411.17729"
+      ],
+      "title": "Fast convolution algorithm for state space models",
+      "reason": "一次要旨は固有値が1に近い状態行列を持つ線形時不変系・SSMの伝達関数適用を無条件安定に行う高速畳み込みアルゴリズムであり、SSM計算核として関連するが、LLM推論・サービングへの適用や機構は要旨で確認できないため境界とする。",
+      "source_url": "https://arxiv.org/abs/2411.17729",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:30:00+09:00",
+      "last_checked_at": "2026-12-04T21:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 238
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.13825",
+      "identity_tokens": [
+        "arXiv:2502.13825",
+        "https://arxiv.org/abs/2502.13825"
+      ],
+      "title": "Mixup Regularization: A Probabilistic Perspective",
+      "reason": "一次要旨は条件付き密度推定向けに確率的融合で定式化したMixup正則化の理論と汎化性能の研究であり、学習時の正則化手法であって推論システムとは無関係である。",
+      "source_url": "https://arxiv.org/abs/2502.13825",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:30:00+09:00",
+      "last_checked_at": "2026-12-04T21:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 239
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2502.20854",
+      "identity_tokens": [
+        "arXiv:2502.20854",
+        "https://arxiv.org/abs/2502.20854"
+      ],
+      "title": "A Pilot Empirical Study on When and How to Use Knowledge Graphs as Retrieval Augmented Generation",
+      "reason": "一次要旨は知識グラフを用いるRAG手法6種を9データセットで再実装・比較した実証研究であり、RAG構成とLLM推論利用には関連するが、提示されるのは精度面の適用条件分析で推論システムの機構的貢献は薄いため境界とする。",
+      "source_url": "https://arxiv.org/abs/2502.20854",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:30:00+09:00",
+      "last_checked_at": "2026-12-04T21:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 240
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.01264",
+      "identity_tokens": [
+        "arXiv:2503.01264",
+        "https://arxiv.org/abs/2503.01264"
+      ],
+      "title": "DCAMamba: Mamba-based Rapid Response DC Arc Fault Detection",
+      "reason": "一次要旨はMambaを改良し特徴増幅を加えて直流アーク故障を検出するDCAMambaであり、電気設備の故障検出という異分野応用が目的で、1.87msの推論時間もその検出器の応答指標に過ぎずLLM推論とは無関係である。",
+      "source_url": "https://arxiv.org/abs/2503.01264",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:30:00+09:00",
+      "last_checked_at": "2026-12-04T21:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 241
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.23687",
+      "identity_tokens": [
+        "arXiv:2503.23687",
+        "https://arxiv.org/abs/2503.23687"
+      ],
+      "title": "MKA: Leveraging Cross-Lingual Consensus for Model Abstention",
+      "reason": "一次要旨は多言語間の一貫性をLLMの信頼度較正に使い回答か棄却かを決めるMKAであり、対象は事実性と棄却判定の信頼性向上であって、推論・サービングのシステム機構ではない。",
+      "source_url": "https://arxiv.org/abs/2503.23687",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:30:00+09:00",
+      "last_checked_at": "2026-12-04T21:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 242
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.06496",
+      "identity_tokens": [
+        "arXiv:2505.06496",
+        "https://arxiv.org/abs/2505.06496"
+      ],
+      "title": "xGen-small Technical Report",
+      "reason": "一次要旨は4B・9BのTransformerデコーダxGen-smallのデータ精選・事前学習・事後学習パイプラインを示す技術報告であり、128k長文脈対応などLLM自体には関連するが、推論・サービング機構の具体的貢献は要旨にないため境界とする。",
+      "source_url": "https://arxiv.org/abs/2505.06496",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:30:00+09:00",
+      "last_checked_at": "2026-12-04T21:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 244
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.12161",
+      "identity_tokens": [
+        "arXiv:2505.12161",
+        "https://arxiv.org/abs/2505.12161"
+      ],
+      "title": "WaLRUS: Wavelets for Long-range Representation Using SSMs",
+      "reason": "一次要旨はDaubechiesウェーブレットからSaFARi枠組みでSSMを構築するWaLRUSであり、長距離依存モデリングのSSM構成法として関連するが、推論実行やサービングへの機構的貢献は要旨で確認できないため境界とする。",
+      "source_url": "https://arxiv.org/abs/2505.12161",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:30:00+09:00",
+      "last_checked_at": "2026-12-04T21:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 245
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.17387",
+      "identity_tokens": [
+        "arXiv:2505.17387",
+        "https://arxiv.org/abs/2505.17387"
+      ],
+      "title": "WiNGPT-3.0 Technical Report",
+      "reason": "一次要旨は医療推論向け32BモデルWiNGPT-3.0のSFTと強化学習による多段階学習とMedQA等の成績を示す技術報告であり、医療LLMの学習が主目的で推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2505.17387",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:30:00+09:00",
+      "last_checked_at": "2026-12-04T21:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 246
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.10315",
+      "identity_tokens": [
+        "arXiv:2506.10315",
+        "https://arxiv.org/abs/2506.10315"
+      ],
+      "title": "PyLO: Towards Accessible Learned Optimizers in PyTorch",
+      "reason": "一次要旨は学習済みオプティマイザをPyTorchで使えるようにしCUDA実装で学習スループットを上げるライブラリPyLOであり、対象は学習最適化の高速化であって推論ではない。",
+      "source_url": "https://arxiv.org/abs/2506.10315",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:30:00+09:00",
+      "last_checked_at": "2026-12-04T21:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 247
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.15702",
+      "identity_tokens": [
+        "arXiv:2506.15702",
+        "https://arxiv.org/abs/2506.15702"
+      ],
+      "title": "Minifinetuning: Low-Data Generation Domain Adaptation through Corrective Self-Distillation",
+      "reason": "一次要旨は自己蒸留で低データ領域適応時の汎化性能低下を抑える微調整法Minifinetuningであり、学習・適応手法そのもので推論・サービング機構への貢献はない。",
+      "source_url": "https://arxiv.org/abs/2506.15702",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T21:30:00+09:00",
+      "last_checked_at": "2026-12-04T21:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 248
+    }
+  ],
+  "parent_run_key": "muse-20261204-w16-d14",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 21
+}
