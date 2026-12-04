@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261204-w21-e08::chunk-0001-of-0002",
+  "reference_main_sha": "2db63bf20113820bf39e7bf9062743ce99bca09b",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3801093",
+      "identity_tokens": [
+        "DOI:10.1145/3801093",
+        "https://doi.org/10.1145/3801093"
+      ],
+      "title": "IceEdge: Thermal-Aware Machine Learning Inference Serving for Emerging Edge Applications",
+      "reason": "IceEdgeはCPU-GPUエッジサーバ向けML推論サービング基盤で、コンテナ分離と期限・熱配慮スケジューラによりフレーム落ちと温度上昇を抑えるが、対象はスマートシティ等の一般MLワークロードでLLM推論への直接貢献は確認できないため保留。",
+      "source_url": "https://doi.org/10.1145/3801093",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 198
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.18139",
+      "identity_tokens": [
+        "arXiv:2610.18139",
+        "https://arxiv.org/abs/2610.18139"
+      ],
+      "title": "Revisiting Error Feedback for Model Quantization",
+      "reason": "GPTQ/LDLQ系の因果誤差フィードバック係数を設計変数とするモデル量子化の理論解析で、Jacobian配慮の設計や言語モデル実験はあるものの、トレース最適性が有限レベル量子化の性能改善に直結しないことが示され、推論向け量子化としての実効が不明瞭なため保留。",
+      "source_url": "https://arxiv.org/abs/2610.18139",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 199
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/HPCA47549.2020.00056",
+      "identity_tokens": [
+        "DOI:10.1109/HPCA47549.2020.00056",
+        "https://doi.org/10.1109/HPCA47549.2020.00056"
+      ],
+      "title": "EFLOPS: Algorithm and System Co-Design for a High Performance Distributed Training Platform",
+      "reason": "EFLOPSはサーバ内外のトラフィック輻輳を解消する分散学習プラットフォームのアルゴリズム・システム協調設計であり、対象はDNN学習のスケーラビリティで推論ではないため対象外。",
+      "source_url": "https://doi.org/10.1109/HPCA47549.2020.00056",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 199
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/TITS.2023.3239599",
+      "identity_tokens": [
+        "DOI:10.1109/TITS.2023.3239599",
+        "https://doi.org/10.1109/TITS.2023.3239599"
+      ],
+      "title": "Edge Computation Offloading With Content Caching in 6G-Enabled IoV",
+      "reason": "6G対応IoV向けに需要予測STGNNとTD3強化学習で計算オフロードとコンテンツキャッシュを決める手法で、車両向けエッジ計算の遅延削減が目的の異分野応用でありLLM推論機構ではないため対象外。",
+      "source_url": "https://doi.org/10.1109/TITS.2023.3239599",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 199
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2004.09910",
+      "identity_tokens": [
+        "arXiv:2004.09910",
+        "https://arxiv.org/abs/2004.09910"
+      ],
+      "title": "torchgpipe: On-the-fly Pipeline Parallelism for Training Giant Models",
+      "reason": "torchgpipeはGPipeのマイクロバッチ・パイプラインパラレリズムとチェックポイントをPyTorchのeager実行で使えるようにする学習用ライブラリで、巨大モデルの学習高速化が目的であり推論ではないため対象外。",
+      "source_url": "https://arxiv.org/abs/2004.09910",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 200
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2408.02549",
+      "identity_tokens": [
+        "arXiv:2408.02549",
+        "https://arxiv.org/abs/2408.02549"
+      ],
+      "title": "Generative AI as a Service in 6G Edge-Cloud: Generation Task Offloading by In-Context Learning",
+      "reason": "6Gエッジ-クラウドに基盤モデルを配置し、LLM推論遅延モデルに基づき生成タスクのオフロード先と無線資源をin-context学習で決める提案だが、主貢献は通信資源割当とオフロード決定でありLLMサービング機構そのものではないため保留。",
+      "source_url": "https://arxiv.org/abs/2408.02549",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 200
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/JIOT.2022.3228246",
+      "identity_tokens": [
+        "DOI:10.1109/JIOT.2022.3228246",
+        "https://doi.org/10.1109/JIOT.2022.3228246"
+      ],
+      "title": "Fast Adaptive Task Offloading and Resource Allocation via Multiagent Reinforcement Learning in Heterogeneous Vehicular Fog Computing",
+      "reason": "車両フォグコンピューティング向けにTransformer予測とマルチエージェント強化学習で汎用タスクのオフロード先を適応的に決める手法で、車載エッジの負荷対策が目的でありLLM推論とは無関係なため対象外。",
+      "source_url": "https://doi.org/10.1109/JIOT.2022.3228246",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 200
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2311.16136",
+      "identity_tokens": [
+        "arXiv:2311.16136",
+        "https://arxiv.org/abs/2311.16136"
+      ],
+      "title": "ERASER: Machine Unlearning in MLaaS via an Inference Serving-Aware Approach",
+      "reason": "ERASERはMLaaSにおける機械アンラーニングを推論サービングと協調させ、学習データ削除時の推論サービス陳腐化と情報露出を防ぐ枠組みだが、主目的は忘却権対応とプライバシーであり推論性能への貢献ではないため保留。",
+      "source_url": "https://arxiv.org/abs/2311.16136",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 201
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2104.08542",
+      "identity_tokens": [
+        "arXiv:2104.08542",
+        "https://arxiv.org/abs/2104.08542"
+      ],
+      "title": "ScaleFreeCTR: MixCache-based Distributed Training System for CTR Models with Huge Embedding Table",
+      "reason": "ScaleFreeCTRは巨大埋め込みテーブルを持つCTRモデルの学習をMixCacheで分散化する学習システムで、推薦モデルの学習スループット改善が目的であり推論ではないため対象外。",
+      "source_url": "https://arxiv.org/abs/2104.08542",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 201
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2004.03072",
+      "identity_tokens": [
+        "arXiv:2004.03072",
+        "https://arxiv.org/abs/2004.03072"
+      ],
+      "title": "Characterizing and Modeling Distributed Training with Transient Cloud GPU Servers",
+      "reason": "一時的（preemptible）クラウドGPUサーバ上での分散学習の性能をCM-DAREで計測・モデル化しクラスタ構成選択に役立てる研究で、対象はCNN等の学習性能であり推論基盤の計測ではないため対象外。",
+      "source_url": "https://arxiv.org/abs/2004.03072",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 201
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/INFOCOM53939.2023.10228956",
+      "identity_tokens": [
+        "DOI:10.1109/INFOCOM53939.2023.10228956",
+        "https://doi.org/10.1109/INFOCOM53939.2023.10228956"
+      ],
+      "title": "Enabling Switch Memory Management for Distributed Training with In-Network Aggregation",
+      "reason": "INAllocはin-network aggregationを使う分散学習ジョブ向けにスイッチメモリを管理・割当するシステムで、共有クラスタでの学習ジョブ完了時間と期限ミス削減が目的であり推論ではないため対象外。",
+      "source_url": "https://doi.org/10.1109/INFOCOM53939.2023.10228956",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 202
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3582016.3582044",
+      "identity_tokens": [
+        "DOI:10.1145/3582016.3582044",
+        "https://doi.org/10.1145/3582016.3582044"
+      ],
+      "title": "DrGPUM: Guiding Memory Optimization for GPU-Accelerated Applications",
+      "reason": "DrGPUMはGPUアプリケーションのメモリ非効率をオブジェクト単位で特定するプロファイラで、ピークメモリ削減の指針を与えるが、対象は汎用GPUアプリでLLM推論に特化した機構ではないため保留。",
+      "source_url": "https://doi.org/10.1145/3582016.3582044",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 202
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2107.00961",
+      "identity_tokens": [
+        "arXiv:2107.00961",
+        "https://arxiv.org/abs/2107.00961"
+      ],
+      "title": "ResIST: Layer-Wise Decomposition of ResNets for Distributed Training",
+      "reason": "ResISTはResNetを浅いサブネットへランダム分解して分散学習し通信・メモリ量を減らす学習プロトコルで、画像分類モデルの学習効率化が目的であり推論ではないため対象外。",
+      "source_url": "https://arxiv.org/abs/2107.00961",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 202
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2404.00704",
+      "identity_tokens": [
+        "arXiv:2404.00704",
+        "https://arxiv.org/abs/2404.00704"
+      ],
+      "title": "Sponge: Inference Serving with Dynamic SLOs Using In-Place Vertical Scaling",
+      "reason": "Spongeは動的SLOを持つ深層学習推論サービングで、in-place垂直スケーリング・動的バッチング・リクエスト並べ替えにより資源効率を上げるが、対象はモバイル/IoT向け一般DL推論でLLMサービングへの直接適用は示されていないため保留。",
+      "source_url": "https://arxiv.org/abs/2404.00704",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 203
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:1904.01831",
+      "identity_tokens": [
+        "arXiv:1904.01831",
+        "https://arxiv.org/abs/1904.01831"
+      ],
+      "title": "Model Slicing for Supporting Complex Analytics with Elastic Inference Cost and Resource Constraints",
+      "reason": "Model Slicingは各層のニューロン群を動的に切り替えて計算予算内で予測する弾力的推論の学習方式だが、LLMではなく一般DL分析モデルの推論コスト調整であり、サービング機構への貢献も限定的なため対象外。",
+      "source_url": "https://arxiv.org/abs/1904.01831",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 203
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ISCA66397.2026.00108",
+      "identity_tokens": [
+        "DOI:10.1109/ISCA66397.2026.00108",
+        "https://doi.org/10.1109/ISCA66397.2026.00108"
+      ],
+      "title": "Observability-Aided Gpu Memory Oversubscription",
+      "reason": "ObservUVMはUVMによるGPUメモリオーバーサブスクリプション向けにハードウェアカウンタでHBMアクセス観測を行い退避・プリフェッチ方策を探索する基盤だが、対象は汎用GPUアプリでLLM推論のオフロード機構として評価されていないため対象外。",
+      "source_url": "https://doi.org/10.1109/ISCA66397.2026.00108",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 203
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/IWQoS57198.2023.10188783",
+      "identity_tokens": [
+        "DOI:10.1109/IWQoS57198.2023.10188783",
+        "https://doi.org/10.1109/IWQoS57198.2023.10188783"
+      ],
+      "title": "GOAT: Gradient Scheduling with Collaborative In-Network Aggregation for Distributed Training",
+      "reason": "GOATは分散学習のin-network aggregationで非同期到着する勾配をサブモデル分割とスイッチ割当で効率よく集約する勾配スケジューリングであり、学習通信の最適化で推論ではないため対象外。",
+      "source_url": "https://doi.org/10.1109/IWQoS57198.2023.10188783",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 204
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/TNET.2024.3414853",
+      "identity_tokens": [
+        "DOI:10.1109/TNET.2024.3414853",
+        "https://doi.org/10.1109/TNET.2024.3414853"
+      ],
+      "title": "PARING: Joint Task Placement and Routing for Distributed Training With In-Network Aggregation",
+      "reason": "PARINGは分散学習向けin-network aggregationのタスク配置とルーティングをSteiner木近似で共同最適化する手法で、学習通信時間の削減が目的であり推論ではないため対象外。",
+      "source_url": "https://doi.org/10.1109/TNET.2024.3414853",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 204
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.01099",
+      "identity_tokens": [
+        "arXiv:2505.01099",
+        "https://arxiv.org/abs/2505.01099"
+      ],
+      "title": "Nesterov Method for Asynchronous Pipeline Parallel Optimization",
+      "reason": "非同期パイプラインパラレル学習の古い勾配問題に対しNesterov加速勾配のlook-aheadを改変し収束を示す最適化手法で、対象は言語モデリングを含む学習過程であり推論ではないため対象外。",
+      "source_url": "https://arxiv.org/abs/2505.01099",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 204
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2208.10842",
+      "identity_tokens": [
+        "arXiv:2208.10842",
+        "https://arxiv.org/abs/2208.10842"
+      ],
+      "title": "Lottery Pools: Winning More by Interpolating Tickets without Increasing Training or Inference Cost",
+      "reason": "Lottery Poolsは反復枝刈りで得たスパースサブネットワーク同士の重み補間で精度を上げる手法で、学習・推論コストを増やさないことが前提のモデル精度研究であり推論システムへの貢献はないため対象外。",
+      "source_url": "https://arxiv.org/abs/2208.10842",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 205
+    }
+  ],
+  "parent_run_key": "muse-20261204-w21-e08",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 29
+}

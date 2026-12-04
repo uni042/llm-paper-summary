@@ -1,0 +1,126 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "reference_main_sha": "2db63bf20113820bf39e7bf9062743ce99bca09b",
+  "run_key": "muse-20261204-w21-e07::chunk-0002-of-0002",
+  "record_count": 7,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.13413",
+      "identity_tokens": [
+        "arXiv:2611.13413",
+        "https://arxiv.org/abs/2611.13413"
+      ],
+      "title": "Placing LLM Lookup Tables by Per-Layer Prefetch Deadlines",
+      "reason": "DeepSeek系のEngram n-gramテーブル（203GB）がホストDRAMを占有する問題に対し、層ごとのプリフェッチ期限とセッション再利用をモデル化し、SGLang内にデコードCUDAグラフとビット正確に動作するSlackTierを実装してNVMe／RDMA配置でTPOT悪化1.4%以内にホストメモリを212GiBから34GiBへ削減しており、LLMサービングのオフロードへの直接貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2611.13413",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 196
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2508.16684",
+      "identity_tokens": [
+        "arXiv:2508.16684",
+        "https://arxiv.org/abs/2508.16684"
+      ],
+      "title": "Democratizing AI Development: Local LLM Deployment for India's Developer Ecosystem in the Era of Tokenized APIs",
+      "reason": "インドの開発者を対象にOllamaによるローカルLLM導入を商用APIと比較しコスト33%削減や実験回数・学習成果を混合法で評価した実証研究であり、対象は開発者エコシステムへのアクセス性で推論システム自体の提案・計測ではない。",
+      "source_url": "https://arxiv.org/abs/2508.16684",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 196
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/GLOBECOM59602.2025.11431921",
+      "identity_tokens": [
+        "DOI:10.1109/GLOBECOM59602.2025.11431921",
+        "https://doi.org/10.1109/GLOBECOM59602.2025.11431921"
+      ],
+      "title": "Edge and Private Blockchain-based Medical LLM Deployment Platform for Scalable and Secure Patient Support Systems",
+      "reason": "医療患者支援向けにエッジ配置とプライベートブロックチェーンを組み合わせた医療LLMデプロイ基盤を提案し応答性で実現可能性を示した研究であり、LLM配置に関わるが主目的は医療IoTのセキュリティ・スケーラビリティで推論機構の具体性は薄い。",
+      "source_url": "https://doi.org/10.1109/GLOBECOM59602.2025.11431921",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 196
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ISCA66397.2026.00085",
+      "identity_tokens": [
+        "DOI:10.1109/ISCA66397.2026.00085",
+        "https://doi.org/10.1109/ISCA66397.2026.00085"
+      ],
+      "title": "MTIA 300: Meta's First Training Chip Featuring Built-in NICs and Collective Offloading Engines",
+      "reason": "推薦モデル（DLRM）の学習向けにNICチップレット内蔵とcollective offloadingエンジン、ニアメモリ計算を備えたMetaの学習チップMTIA 300であり、対象は学習ハードウェアでLLM推論ではない。",
+      "source_url": "https://doi.org/10.1109/ISCA66397.2026.00085",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 197
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/TMC.2025.3620438",
+      "identity_tokens": [
+        "DOI:10.1109/TMC.2025.3620438",
+        "https://doi.org/10.1109/TMC.2025.3620438"
+      ],
+      "title": "MobiSplit: Mobility-Aware Inference Partitioning and Offloading for Efficient Edge Intelligence",
+      "reason": "資源制約デバイスとエッジサーバ間で推論モデルを分割する際、デバイス移動・ネットワーク変動に応じて分割とオフロードをオークション型アルゴリズムで動的決定するMobiSplitであり、推論分割・オフロードの機構は関連するが対象はLLMではなく汎用エッジインテリジェンスである。",
+      "source_url": "https://doi.org/10.1109/TMC.2025.3620438",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 197
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.23831",
+      "identity_tokens": [
+        "arXiv:2608.23831",
+        "https://arxiv.org/abs/2608.23831"
+      ],
+      "title": "Learning to Act While Waiting: RL Finetuning of Generalist Robot Policies Under Inference Latency",
+      "reason": "VLA等の汎用ロボット方策の推論遅延がマルコフ性を壊す問題に対し、確定済み行動と推論途中観測による状態拡張で非同期RLを可能にするARLIであり、推論遅延への対処を含むが主貢献はロボット方策のRL微調整枠組みである。",
+      "source_url": "https://arxiv.org/abs/2608.23831",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 197
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.12110",
+      "identity_tokens": [
+        "arXiv:2604.12110",
+        "https://arxiv.org/abs/2604.12110"
+      ],
+      "title": "SOLARIS:Speculative Offloading of Latent-bAsed Representation for Inference Scaling",
+      "reason": "推薦基盤モデルの表現を投機的デコーディング着想で将来リクエストのユーザ‐アイテム対を予測して事前計算し、レイテンシ criticalなサービング経路から基盤モデル推論を分離するSOLARISをMeta広告で実運用した研究であり、投機的オフロードのサービング機構は関連するが対象はLLMではなく推薦モデルである。",
+      "source_url": "https://arxiv.org/abs/2604.12110",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 198
+    }
+  ],
+  "parent_run_key": "muse-20261204-w21-e07",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 27
+}

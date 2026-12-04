@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261204-w21-e09::chunk-0001-of-0002",
+  "reference_main_sha": "2db63bf20113820bf39e7bf9062743ce99bca09b",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICDE65706.2026.00016",
+      "identity_tokens": [
+        "DOI:10.1109/ICDE65706.2026.00016",
+        "https://doi.org/10.1109/ICDE65706.2026.00016"
+      ],
+      "title": "CSD-CoKV: Host-CSD Collaborative Offloading for High-Performance LSM-Tree Based KV Stores",
+      "reason": "LSM-tree型キーバリューストアのバックグラウンドコンパクションを計算型ストレージデバイス（CSD）へ選択的にオフロードするDBストレージ基盤の研究であり、対象のKVはLLMのKVキャッシュではなくデータベースのキーバリューであり、推論サービングへの貢献は確認できないためunrelated。",
+      "source_url": "https://doi.org/10.1109/ICDE65706.2026.00016",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 208
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/INFOCOM59046.2026.11571551",
+      "identity_tokens": [
+        "DOI:10.1109/INFOCOM59046.2026.11571551",
+        "https://doi.org/10.1109/INFOCOM59046.2026.11571551"
+      ],
+      "title": "Achieving Precise Host Congestion Mitigation by DPU Offloading",
+      "reason": "データセンターのホスト輻輳をNICとCPUのメモリ帯域競合として捉え、輻輳緩和ロジックの一部をDPUへオフロードしてパケットロスとテールレイテンシを抑えるネットワーク輻輳制御の研究であり、LLM推論のサービングやデコード機構を対象としていないためunrelated。",
+      "source_url": "https://doi.org/10.1109/INFOCOM59046.2026.11571551",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 208
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/JIOT.2026.3725405",
+      "identity_tokens": [
+        "DOI:10.1109/JIOT.2026.3725405",
+        "https://doi.org/10.1109/JIOT.2026.3725405"
+      ],
+      "title": "Hybrid Stackelberg Game and Diffusion-Based Auction for Two-Tier Agentic AI Task Offloading in Internet of Agents",
+      "reason": "Internet of AgentsにおけるエージェントAIタスクの二層オフロードをStackelbergゲームと拡散モデルベースオークションで配分する枠組みで、推論集約タスクの遅延・メモリ占有にも触れるが、主眼はエージェント間の資源配分・経済機構であり推論システム自体の機構が不明瞭なためborderline。",
+      "source_url": "https://doi.org/10.1109/JIOT.2026.3725405",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 209
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/LCA.2026.3680453",
+      "identity_tokens": [
+        "DOI:10.1109/LCA.2026.3680453",
+        "https://doi.org/10.1109/LCA.2026.3680453"
+      ],
+      "title": "Characterizing System-Level Trade-Offs of Intel DSA for User-Space IPC Offloading",
+      "reason": "Intel DSAによるユーザ空間IPCのデータ移動オフロードを体系的に特性評価しコピーエンジン利用のトレードオフを示す計測研究で、データ移動は推論基盤にも関わるが、対象は汎用IPCでありLLM推論ワークロードでの検証や推論機構への直接貢献は確認できないためborderline。",
+      "source_url": "https://doi.org/10.1109/LCA.2026.3680453",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 209
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/LCA.2026.3696219",
+      "identity_tokens": [
+        "DOI:10.1109/LCA.2026.3696219",
+        "https://doi.org/10.1109/LCA.2026.3696219"
+      ],
+      "title": "Wafer-Scale GPU Memory Pool With In-Package Optics for Enhanced Capacity and Bandwidth",
+      "reason": "インパッケージ光接続でGPUとメモリを分離するウェーハスケールGPUメモリプールを解析モデルHBM-poolで評価するハードウェア構想であり、メモリ容量・帯域はLLM推論の制約要因だが、対象は汎用AI向けメモリ基盤の解析的検討にとどまり推論システム機構は示されないためborderline。",
+      "source_url": "https://doi.org/10.1109/LCA.2026.3696219",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 209
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/TCAD.2025.3610065",
+      "identity_tokens": [
+        "DOI:10.1109/TCAD.2025.3610065",
+        "https://doi.org/10.1109/TCAD.2025.3610065"
+      ],
+      "title": "HIVE+: An Enhanced High-Priority Victim Cache to Accelerate GPU Memory Accesses",
+      "reason": "GPUのL1データキャッシュから追い出されたラインの再利用性に着目した高優先度ビクティムキャッシュHIVE+によるGPUメモリアクセス高速化であり、推論実行のメモリ階層にも関わり得るが、対象は汎用GPUアーキテクチャで推論特化の機構ではないためborderline。",
+      "source_url": "https://doi.org/10.1109/TCAD.2025.3610065",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 210
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/TPDS.2026.3728847",
+      "identity_tokens": [
+        "DOI:10.1109/TPDS.2026.3728847",
+        "https://doi.org/10.1109/TPDS.2026.3728847"
+      ],
+      "title": "Collaborative Large Model Caching and Inference Offloading With Parameter Sharing in MEC",
+      "reason": "MEC環境で基盤モデルとその微調整派生モデルのパラメータ共有を活かした協調キャッシングと推論オフロードを扱い、クラウドレットへの大規模モデル配置と推論遅延削減というエッジ推論サービングへの直接貢献が要旨で具体的に確認できるためaccept。",
+      "source_url": "https://doi.org/10.1109/TPDS.2026.3728847",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 210
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/VLSID68508.2026.00074",
+      "identity_tokens": [
+        "DOI:10.1109/VLSID68508.2026.00074",
+        "https://doi.org/10.1109/VLSID68508.2026.00074"
+      ],
+      "title": "Energy and Performance Optimized Computation Offloading for Near-Memory Computing",
+      "reason": "ニアメモリコンピューティング向けに予備試行なしの推定ベース動的オフロードEP-Offでエネルギーと性能を両立させる手法だが、対象は汎用のデータ集約型アプリケーションであり、LLM推論のオフロード機構として具体化されていないためborderline。",
+      "source_url": "https://doi.org/10.1109/VLSID68508.2026.00074",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 210
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3784828.3785255",
+      "identity_tokens": [
+        "DOI:10.1145/3784828.3785255",
+        "https://doi.org/10.1145/3784828.3785255"
+      ],
+      "title": "Hybrid Inference Optimization for AI-Enhanced Turbulent Boundary Layer Simulation on Heterogeneous Systems",
+      "reason": "乱流境界層の能動的抗力低減という流体シミュレーション（CFD）応用にAI推論を組み合わせる異分野応用の研究であり、推論対象はLLMではなく翼周り流れの制御パラメータ推定で、推論システムへの貢献は確認できないためunrelated。",
+      "source_url": "https://doi.org/10.1145/3784828.3785255",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 211
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3832810.3832895",
+      "identity_tokens": [
+        "DOI:10.1145/3832810.3832895",
+        "https://doi.org/10.1145/3832810.3832895"
+      ],
+      "title": "Chameleon: Adaptive Bidirectional Pipeline Parallelism for Edge Collaborative Training",
+      "reason": "動的で異種なエッジ環境での深層学習の協調学習を対象に、双方向パイプライン並列を適応化するChameleonを提案する学習システムの研究であり、推論サービングではなく学習スループット高速化が目的のためunrelated。",
+      "source_url": "https://doi.org/10.1145/3832810.3832895",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 211
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2105.07829",
+      "identity_tokens": [
+        "arXiv:2105.07829",
+        "https://arxiv.org/abs/2105.07829"
+      ],
+      "title": "Compressed Communication for Distributed Training: Adaptive Methods and System",
+      "reason": "分散学習の通信ボトルネックに対し適応的勾配法への勾配圧縮とBytePS-Compシステムで対処する研究であり、圧縮対象は学習時の勾配通信で、推論向け量子化・圧縮や推論通信ではないためunrelated。",
+      "source_url": "https://arxiv.org/abs/2105.07829",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 211
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2407.14843",
+      "identity_tokens": [
+        "arXiv:2407.14843",
+        "https://arxiv.org/abs/2407.14843"
+      ],
+      "title": "A Tale of Two Scales: Reconciling Horizontal and Vertical Scaling for Inference Serving Systems",
+      "reason": "機械学習推論サービングにおける水平スケーリングと垂直スケーリングの長短（コールドスタート、管理複雑性、応答速度）を reconciling する推論サービングシステムの資源管理研究であり、推論基盤への直接貢献が要旨で確認できるためaccept。",
+      "source_url": "https://arxiv.org/abs/2407.14843",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 212
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.21206",
+      "identity_tokens": [
+        "arXiv:2503.21206",
+        "https://arxiv.org/abs/2503.21206"
+      ],
+      "title": "PilotANN: Memory-Bounded GPU Acceleration for Vector Search",
+      "reason": "グラフ型近似最近傍探索をCPU RAMとGPUを併用するPilotANNでメモリ制約下で高速化するベクトル検索システムであり、生成モデル応用にも言及するが、対象は検索基盤そのものでLLM推論サービングの機構ではないためborderline。",
+      "source_url": "https://arxiv.org/abs/2503.21206",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 212
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.21760",
+      "identity_tokens": [
+        "arXiv:2602.21760",
+        "https://arxiv.org/abs/2602.21760"
+      ],
+      "title": "Accelerating Diffusion via Hybrid Data-Pipeline Parallelism Based on Conditional Guidance Scheduling",
+      "reason": "条件付き拡散モデルの生成推論を、条件ベースのデータ分割と適応的パイプライン切替を組み合わせたハイブリッド並列で低遅延化する分散推論研究だが、対象は拡散モデルでありLLM推論システムへの直接貢献とは言い切れないためborderline。",
+      "source_url": "https://arxiv.org/abs/2602.21760",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 212
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.01607",
+      "identity_tokens": [
+        "arXiv:2604.01607",
+        "https://arxiv.org/abs/2604.01607"
+      ],
+      "title": "ModTrans: Translating Real-world Models for Distributed Training Simulator",
+      "reason": "実世界モデルをASTRA-sim形式へ変換するModTransにより分散学習シミュレータの利用障壁を下げる研究であり、対象は学習シミュレーションの入力変換で、推論システムとは無関係のためunrelated。",
+      "source_url": "https://arxiv.org/abs/2604.01607",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 213
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.16145",
+      "identity_tokens": [
+        "arXiv:2604.16145",
+        "https://arxiv.org/abs/2604.16145"
+      ],
+      "title": "Training Time Prediction for Mixed Precision-based Distributed Training",
+      "reason": "混合精度設定による学習時間変動を捉えた分散深層学習の学習時間予測手法であり、資源配分やジョブスケジューリングの対象が学習ジョブであって推論リクエストではないためunrelated。",
+      "source_url": "https://arxiv.org/abs/2604.16145",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 213
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.25432",
+      "identity_tokens": [
+        "arXiv:2606.25432",
+        "https://arxiv.org/abs/2606.25432"
+      ],
+      "title": "Brevity is the Soul of Inference Efficiency: Inducing Concision in VLMs via Data Curation",
+      "reason": "VLMの出力トークン数に着目し、簡潔で正しい事前学習データのキュレーションでCost-of-Passを下げる推論効率の主張だが、手段は学習データ整備であり推論時のサービング・デコード機構を提案するものではないためborderline。",
+      "source_url": "https://arxiv.org/abs/2606.25432",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 213
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2607.02518",
+      "identity_tokens": [
+        "arXiv:2607.02518",
+        "https://arxiv.org/abs/2607.02518"
+      ],
+      "title": "GLM-5 Serving Parameter Tuning for OpenClaw: Single-Deployment MaaS Inference Optimization for Long-Context Agent Workloads",
+      "reason": "OpenClawの長文コンテキストなエージェントワークロードに対し、GLM-5の単一デプロイメントでチャンク化プリフィル、テンソル／パイプライン並列、リクエスト同時実行数などのサービングパラメータを調整しTTFT・テールレイテンシを最適化するLLMサービング最適化であり、直接貢献が具体的に確認できるためaccept。",
+      "source_url": "https://arxiv.org/abs/2607.02518",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 214
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.09045",
+      "identity_tokens": [
+        "arXiv:2607.09045",
+        "https://arxiv.org/abs/2607.09045"
+      ],
+      "title": "Can the Cloud Drive? Infrastructure Feasibility of Offloading Autonomous Driving Across 5G and 6G",
+      "reason": "自動運転のVLAモデル推論を5G／6G越しにクラウドへオフロードする実現可能性を通信・GPUサービス・コストの解析枠組みで評価する異分野応用の研究であり、対象は車両の閉ループ制御で汎用推論システム機構の提案ではないためunrelated。",
+      "source_url": "https://arxiv.org/abs/2607.09045",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 214
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2608.02378",
+      "identity_tokens": [
+        "arXiv:2608.02378",
+        "https://arxiv.org/abs/2608.02378"
+      ],
+      "title": "Gecko: Fast Private Inference via Secure Public Encoder Offloading",
+      "reason": "公開エンコーダを保護境界外へオフロードし小さな私的予測器のみを暗号的に評価するプライベート推論Geckoを、特徴空間ショートカットによる抽出攻撃リスクを抑えつつ高速化する設計として提案しており、セキュア推論実行への直接貢献が要旨で確認できるためaccept。",
+      "source_url": "https://arxiv.org/abs/2608.02378",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T22:10:00+09:00",
+      "last_checked_at": "2026-12-04T22:10:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 214
+    }
+  ],
+  "parent_run_key": "muse-20261204-w21-e09",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 30
+}
