@@ -1,0 +1,298 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "reference_main_sha": "8a8045077ad077367814cad269ae31534e88e378",
+ "run_key": "muse-20261204-w09-r06",
+ "record_count": 18,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2511.09783",
+   "identity_tokens": [
+    "arXiv:2511.09783",
+    "https://arxiv.org/abs/2511.09783"
+   ],
+   "title": "Koopman Invariants as Drivers of Emergent Time-Series Clustering in Joint-Embedding Predictive Architectures",
+   "reason": "JEPAが時系列を力学レジームごとにクラスタリングする現象を、Koopman作用素の不変部分空間で理論的に説明する表現学習の研究で、合成データでの検証が中心である。推論の高速化やメモリ削減といった推論システムへの技術的貢献はabstractに示されていないためunrelated。",
+   "source_url": "https://arxiv.org/abs/2511.09783",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 384
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2512.21430",
+   "identity_tokens": [
+    "arXiv:2512.21430",
+    "https://arxiv.org/abs/2512.21430"
+   ],
+   "title": "EVE: A Generator-Verifier System for Generative Policies",
+   "reason": "凍結した生成方策にVLM検証器群を組み合わせ、テスト時に候補行動を精錬するgenerator-verifier枠組みで、追加学習なしにロボットタスクの成功率を上げる。推論時計算の使い方には関連するが、目的は制御性能の向上で推論効率の改善ではなく、対象もLLMサービングではないためborderline。",
+   "source_url": "https://arxiv.org/abs/2512.21430",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 385
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/CVPR52734.2025.00274",
+   "identity_tokens": [
+    "DOI:10.1109/CVPR52734.2025.00274",
+    "https://doi.org/10.1109/CVPR52734.2025.00274"
+   ],
+   "title": "CoSER: Towards Consistent Dense Multiview Text-To-Image Generator for 3D Creation",
+   "reason": "テキストから密な多視点画像を一貫性高く生成して3D資産を作るCoSERの会議版で、隣接視点の相互作用や全視点走査による内容ドリフト抑制が中心である。軽量計算への言及はあるが主目的は生成品質と一貫性であり、LLM推論システムへの直接の貢献ではないためunrelated。",
+   "source_url": "https://doi.org/10.1109/CVPR52734.2025.00274",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 388
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ICDM58522.2023.00136",
+   "identity_tokens": [
+    "DOI:10.1109/ICDM58522.2023.00136",
+    "https://doi.org/10.1109/ICDM58522.2023.00136"
+   ],
+   "title": "GAFNO: Gated Adaptive Fourier Neural Operator for Task-Agnostic Time Series Modeling",
+   "reason": "フーリエ領域で大域畳み込みを行うGated Adaptive Fourier Neural Operatorを時系列解析の汎用バックボーンとして提案し、5種の時系列タスクで精度を競う研究である。効率的な畳み込みは予測モデル内部の工夫にとどまり、LLM推論システムを対象としていないためunrelated。",
+   "source_url": "https://doi.org/10.1109/ICDM58522.2023.00136",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 390
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/IWQoS65803.2025.11143417",
+   "identity_tokens": [
+    "DOI:10.1109/IWQoS65803.2025.11143417",
+    "https://doi.org/10.1109/IWQoS65803.2025.11143417"
+   ],
+   "title": "MOTA: Mixture of Traffic Agents for Robust Network Traffic Classification",
+   "reason": "暗号化やTorでノイズが混ざるネットワークトラフィック分類に、複数LLMエージェントのMixture of Agentsを適用し分類精度と頑健性を上げる研究である。ミリ秒級レイテンシへの言及はあるが主目的は分類応用であり、LLM推論基盤への技術的貢献とは言えないためunrelated。",
+   "source_url": "https://doi.org/10.1109/IWQoS65803.2025.11143417",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 391
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3731120.3744624",
+   "identity_tokens": [
+    "DOI:10.1145/3731120.3744624",
+    "https://doi.org/10.1145/3731120.3744624"
+   ],
+   "title": "A Substring Extraction-Based RAG Method for Minimising Hallucinations in Aircraft Maintenance Question Answering",
+   "reason": "航空機整備ドキュメントに対するRAGで、検索文書からの部分文字列抽出ツールを使い生成文の忠実性ハルシネーションを抑える応用研究である。精度は従来RAGより下がる点も明記され、推論の速度やメモリ効率への貢献は示されていないためunrelated。",
+   "source_url": "https://doi.org/10.1145/3731120.3744624",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 394
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.3390/app13179530",
+   "identity_tokens": [
+    "DOI:10.3390/app13179530",
+    "https://doi.org/10.3390/app13179530"
+   ],
+   "title": "F-ALBERT: A Distilled Model from a Two-Time Distillation System for Reduced Computational Complexity in ALBERT Model",
+   "reason": "ALBERTのパラメータ再利用回数を二段階蒸留で減らすF-ALBERTを提案し、計算負荷を約半分にしながらGLUEで元モデルの約98%の性能を回復したとabstractが具体的に示す。モデル圧縮による計算量削減として推論効率に関連するが、サービングやデコード機構の研究ではないためborderline。",
+   "source_url": "https://doi.org/10.3390/app13179530",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 396
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2501.05017",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2501.05017",
+    "https://doi.org/10.48550/arXiv.2501.05017"
+   ],
+   "title": "Continuous Knowledge-Preserving Decomposition for Few-Shot Continual Learning",
+   "reason": "少数ショット継続学習で重み行列を凍結部分空間と学習可能部分空間に分解し、適応層を選ぶことで破滅的忘却と可塑性の両立を図る学習手法である。推論オーバーヘッドゼロは学習後の副次的な性質で、主目的は継続学習の精度であり推論システムの研究ではないためunrelated。",
+   "source_url": "https://doi.org/10.48550/arXiv.2501.05017",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 399
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.48550/arXiv.2510.24652",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2510.24652",
+    "https://doi.org/10.48550/arXiv.2510.24652"
+   ],
+   "title": "Optimizing Retrieval for RAG via Reinforced Contrastive Learning",
+   "reason": "RAG向け検索器を強化学習で環境適応させ、RAG性能を5.2%改善するR3を提案する研究で、検索が生成の前段として推論パイプラインに関わる点は関連性がある。しかし改善対象は検索関連性の質であり、レイテンシやスループットなど推論効率の具体的貢献は示されていないためborderline。",
+   "source_url": "https://doi.org/10.48550/arXiv.2510.24652",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 400
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.5753/eniac.2025.14516",
+   "identity_tokens": [
+    "DOI:10.5753/eniac.2025.14516",
+    "https://doi.org/10.5753/eniac.2025.14516"
+   ],
+   "title": "ModBERTBr: A ModernBERT-based Model for Brazilian Portuguese",
+   "reason": "ModernBERTアーキテクチャをブラジルポルトガル語に適応した事前学習モデルModBERTBrの構築と内外評価を報告する研究である。効率性は元アーキテクチャの一般的な特性への言及にとどまり、推論システムへの新たな技術的貢献はabstractに示されていないためunrelated。",
+   "source_url": "https://doi.org/10.5753/eniac.2025.14516",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 401
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:d150d7fc7ae2ef5bd3b3ab52c9abbce9e1e254fa",
+   "identity_tokens": [
+    "SemanticScholar:d150d7fc7ae2ef5bd3b3ab52c9abbce9e1e254fa",
+    "https://www.semanticscholar.org/paper/d150d7fc7ae2ef5bd3b3ab52c9abbce9e1e254fa"
+   ],
+   "title": "StoryQA : Story Grounded Question Answering Dataset",
+   "reason": "イソップ寓話を文脈とする抽出型・Yes/No・抽象型の多様な質問応答を集めたStoryQAデータセットと統一QAモデルの評価を提示する研究である。データセット構築と能力評価が中心で、推論の速度・メモリ・スループットへの技術的貢献はないためunrelated。",
+   "source_url": "https://www.semanticscholar.org/paper/d150d7fc7ae2ef5bd3b3ab52c9abbce9e1e254fa",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 403
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2209.14745",
+   "identity_tokens": [
+    "arXiv:2209.14745",
+    "https://arxiv.org/abs/2209.14745"
+   ],
+   "title": "A Multi-Agent Framework for the Asynchronous and Collaborative Extension of Multitask ML Systems",
+   "reason": "多数の貢献者が共有する大規模マルチタスクMLシステムを、モジュール化表現と多エージェント枠組みで非同期・協調的に拡張する開発方法論の提案である。システムの実行や推論効率そのものを改善する機構はabstractに示されておらず、LLM推論システムの対象外であるためunrelated。",
+   "source_url": "https://arxiv.org/abs/2209.14745",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 405
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2402.01416",
+   "identity_tokens": [
+    "arXiv:2402.01416",
+    "https://arxiv.org/abs/2402.01416"
+   ],
+   "title": "Sequence Shortening for Context-Aware Machine Translation",
+   "reason": "文脈認識機械翻訳で前文の潜在表現をキャッシュして再利用し、潜在表現へのSequence Shorteningで文脈拡大に伴うメモリ増加を抑える手法を検討する研究である。キャッシュ再利用と短縮は推論メモリに関連するが、対象は翻訳モデルの潜在表現でKVキャッシュやサービング機構ではなく、品質維持が主眼のためborderline。",
+   "source_url": "https://arxiv.org/abs/2402.01416",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 406
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2408.13149",
+   "identity_tokens": [
+    "arXiv:2408.13149",
+    "https://arxiv.org/abs/2408.13149"
+   ],
+   "title": "Focus on Neighbors and Know the Whole: Towards Consistent Dense Multiview Text-to-Image Generator for 3D Creation",
+   "reason": "テキストから密な多視点画像を生成して3D作成に使うCoSERのarXiv版で、隣接視点の一貫性学習と螺旋状双方向走査による全体把握、注意と選択的状態空間モデルの統合が中心である。主目的は生成画像の忠実度と一貫性であり、LLM推論システムへの直接の貢献ではないためunrelated。",
+   "source_url": "https://arxiv.org/abs/2408.13149",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 408
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2410.01724",
+   "identity_tokens": [
+    "arXiv:2410.01724",
+    "https://arxiv.org/abs/2410.01724"
+   ],
+   "title": "Auto-Demo Prompting: Leveraging Generated Outputs as Demonstrations for Enhanced Batch Prompting",
+   "reason": "複数入力をまとめて処理するバッチプロンプティングで、前の質問と生成出力のペアを後続のデモンストレーションに再利用し、長文脈化による性能劣化をトークン使用量の微増で抑える手法である。LLM利用時の処理方式には関わるが、サービング側のバッチングやスループット改善ではなくプロンプト設計の工夫のためborderline。",
+   "source_url": "https://arxiv.org/abs/2410.01724",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 409
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2410.11702",
+   "identity_tokens": [
+    "arXiv:2410.11702",
+    "https://arxiv.org/abs/2410.11702"
+   ],
+   "title": "It’s Just Another Day: Unique Video Captioning by Discriminitive Prompting",
+   "reason": "繰り返し場面の多い長尺動画で同一キャプションのクリップを区別できる一意なキャプションを、識別的プロンプティングで生成する動画キャプション応用の研究である。検索R@1の改善もキャプションの識別性によるもので、推論システムの効率化とは関係しないためunrelated。",
+   "source_url": "https://arxiv.org/abs/2410.11702",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 410
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2412.13464",
+   "identity_tokens": [
+    "arXiv:2412.13464",
+    "https://arxiv.org/abs/2412.13464"
+   ],
+   "title": "GenX: Mastering Code and Test Generation with Execution Feedback",
+   "reason": "コード生成モデルとテスト生成モデルを実行フィードバックで同時学習し、APPSで正解コードの合成や順位付けを改善するGenXの研究である。学習とデータ増強による生成能力の向上が中心で、推論時の計算効率やサービングへの技術的貢献は示されていないためunrelated。",
+   "source_url": "https://arxiv.org/abs/2412.13464",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 412
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2501.11949",
+   "identity_tokens": [
+    "arXiv:2501.11949",
+    "https://arxiv.org/abs/2501.11949"
+   ],
+   "title": "GLAM: Global-Local Variation Awareness in Mamba-based World Model",
+   "reason": "モデルベース強化学習のワールドモデルとして、状態間の全域的・局所的変化を捉える二つのMambaモジュールGLAMを提案しAtari 100kのスコアを競う研究である。ここでの推論は環境ダイナミクスの想像を指し、LLM推論システムの効率化とは無関係なためunrelated。",
+   "source_url": "https://arxiv.org/abs/2501.11949",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 413
+  }
+ ]
+}

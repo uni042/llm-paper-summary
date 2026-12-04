@@ -1,0 +1,394 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261204-w09-r02",
+ "reference_main_sha": "8a8045077ad077367814cad269ae31534e88e378",
+ "record_count": 24,
+ "records": [
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1145/3719276.3725173",
+   "identity_tokens": [
+    "DOI:10.1145/3719276.3725173",
+    "https://doi.org/10.1145/3719276.3725173"
+   ],
+   "title": "FastSpMM: Leveraging Tensor Cores for Sparse Matrix Multiplication",
+   "reason": "疎密行列積SpMMをテンソルコアで高速化するカーネル論文で、新規のCompressed Sparse Tile形式による形式変換オーバーヘッド削減、仮想行ベースのマージによるテンソルコアブロック生成、負荷を意識したブロック配置、ソフトウェアパイプライン等の実行時最適化をabstractが具体的に示し、GNNやSuiteSparse行列で既存実装比1.75〜1.88倍の幾何平均高速化を報告している。深層学習推論でも中核となる疎行列演算カーネルへの直接の技術的貢献である。",
+   "source_url": "https://doi.org/10.1145/3719276.3725173",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 266
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3746059.3747753",
+   "identity_tokens": [
+    "DOI:10.1145/3746059.3747753",
+    "https://doi.org/10.1145/3746059.3747753"
+   ],
+   "title": "InterQuest: A Mixed-Initiative Framework for Dynamic User Interest Modeling in Conversational Search",
+   "reason": "LLMベースの対話検索エージェントだが、貢献はユーザ中心知識による暗黙的関心の推定と不確実性に基づく質問生成という利用者モデリング・対話設計であり、18名のユーザスタディで関心推定精度や体験を評価している。推論の速度・メモリ・スループット等への技術的貢献はabstractに示されておらず、対話検索応用そのものが主題である。",
+   "source_url": "https://doi.org/10.1145/3746059.3747753",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 267
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.3390/info16040314",
+   "identity_tokens": [
+    "DOI:10.3390/info16040314",
+    "https://doi.org/10.3390/info16040314"
+   ],
+   "title": "ET-Mamba: A Mamba Model for Encrypted Traffic Classification",
+   "reason": "Mambaを基にパラメータ数を抑えたモデルを提案しているが、目的は暗号化トラフィックの分類精度であり、WGANによる再サンプリングや事前学習・微調整、SmoothLossといった分類モデル側の工夫が中心である。推論システムやサービング効率への貢献ではなく、ネットワークトラフィック分類という異分野応用である。",
+   "source_url": "https://doi.org/10.3390/info16040314",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 268
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:4056bd4bf88fca1f0abd089ecdca961b5f4b6716",
+   "identity_tokens": [
+    "SemanticScholar:4056bd4bf88fca1f0abd089ecdca961b5f4b6716",
+    "https://www.semanticscholar.org/paper/4056bd4bf88fca1f0abd089ecdca961b5f4b6716"
+   ],
+   "title": "MosaicBERT: How to Train BERT with a Lunch Money Budget",
+   "reason": "FlashAttentionやALiBi、動的アンパディング、低精度LayerNorm等を取り入れたBERT系エンコーダだが、abstractが掲げる目的は事前学習の高速化そのもので、C4での事前学習を8基のA100で1.13時間・約20ドルで終える学習レシピの提示である。推論時の効率化ではなく学習単独の高速化に当たり、対象範囲外である。",
+   "source_url": "https://www.semanticscholar.org/paper/4056bd4bf88fca1f0abd089ecdca961b5f4b6716",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 269
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:f15214d13ceb493197a1952dd677f9729619ef5c",
+   "identity_tokens": [
+    "SemanticScholar:f15214d13ceb493197a1952dd677f9729619ef5c",
+    "https://www.semanticscholar.org/paper/f15214d13ceb493197a1952dd677f9729619ef5c"
+   ],
+   "title": "Liquid Adaptive AI: A Theoretical Framework for Continuously Self-Improving Artificial Intelligence",
+   "reason": "エントロピー誘導型の超次元知識グラフや階層ベイズ最適化による実行時アーキテクチャ変更等を定式化した自己改善AIの理論的枠組みであり、著者自身が即時実装には大規模学習施設級の計算基盤が必要と述べる概念研究である。推論効率化の具体的な機構や実測はなく、推論システムへの貢献は確認できない。",
+   "source_url": "https://www.semanticscholar.org/paper/f15214d13ceb493197a1952dd677f9729619ef5c",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 270
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2205.13359",
+   "identity_tokens": [
+    "arXiv:2205.13359",
+    "https://arxiv.org/abs/2205.13359"
+   ],
+   "title": "Feature Forgetting in Continual Representation Learning",
+   "reason": "継続学習における表現の特徴忘却を評価プロトコルと合成データで分析し、ゲーティングアダプタによる緩和を提案する学習理論寄りの研究である。推論時の計算・メモリ効率やサービングに関する機構は扱われておらず、対象範囲外である。",
+   "source_url": "https://arxiv.org/abs/2205.13359",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 271
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2310.07438",
+   "identity_tokens": [
+    "arXiv:2310.07438",
+    "https://arxiv.org/abs/2310.07438"
+   ],
+   "title": "DESTINE: Dynamic Goal Queries with Temporal Transductive Alignment for Trajectory Prediction",
+   "reason": "道路利用者の将来軌跡をArgoverseベンチマークで予測する手法で、動的ゴールクエリや粗密な軌跡生成、マスク付き注意による時間的整合が貢献である。自動運転の軌跡予測という応用タスクの精度向上が目的であり、推論システムの効率化とは無関係である。",
+   "source_url": "https://arxiv.org/abs/2310.07438",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 272
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2407.03250",
+   "identity_tokens": [
+    "arXiv:2407.03250",
+    "https://arxiv.org/abs/2407.03250"
+   ],
+   "title": "When big data actually are low-rank, or entrywise approximation of certain function-generated matrices",
+   "reason": "関数生成行列の低ランク近似に関する理論論文で、内積・距離・シフト不変カーネルの3クラスについてランクの上限を与え、文脈としてTransformerの注意への応用にも触れている。ただし提示されるのは数学的な近似保証であり、注意機構の実装や推論高速化の実測はなく、推論システムへの貢献は間接的で薄い。",
+   "source_url": "https://arxiv.org/abs/2407.03250",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 273
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2408.04194",
+   "identity_tokens": [
+    "arXiv:2408.04194",
+    "https://arxiv.org/abs/2408.04194"
+   ],
+   "title": "FDI: Attack Neural Code Generation Systems through User Feedback Channel",
+   "reason": "ニューラルコード生成サービスのフィードバック経路を悪用するフィードバックデータ注入攻撃の脆弱性分析と、プロンプト注入・バックドアの概念実証を示すセキュリティ研究である。推論効率やサービング機構への貢献はなく、対象範囲外である。",
+   "source_url": "https://arxiv.org/abs/2408.04194",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 274
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2410.01870",
+   "identity_tokens": [
+    "arXiv:2410.01870",
+    "https://arxiv.org/abs/2410.01870"
+   ],
+   "title": "PEANuT: Parameter-Efficient Adaptation with Weight-aware Neural Tweakers",
+   "reason": "凍結した事前学習重みを条件に更新を生成するニューラルツイーカーによるパラメータ効率的微調整（PEFT）手法で、NLP・視覚タスクでの適応性能と表現力を論じている。対象は下流タスクへの学習的適応であり、推論時の効率化機構ではない。",
+   "source_url": "https://arxiv.org/abs/2410.01870",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 275
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2503.12345",
+   "identity_tokens": [
+    "arXiv:2503.12345",
+    "https://arxiv.org/abs/2503.12345"
+   ],
+   "title": "General Table Question Answering via Answer-Formula Joint Generation",
+   "reason": "スプレッドシート数式を表質問応答の実行表現として用い、答えと数式を単一LLMで同時デコードするTabAFとデータセットFromulaQAを提案する応用研究である。WikiTableQuestions等でのQA精度が成果であり、推論システムの効率化への貢献はない。",
+   "source_url": "https://arxiv.org/abs/2503.12345",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 277
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2504.04787",
+   "identity_tokens": [
+    "arXiv:2504.04787",
+    "https://arxiv.org/abs/2504.04787"
+   ],
+   "title": "Dynamic Vision Mamba",
+   "reason": "Vision Mambaの推論効率化を直接の目的とし、トークン冗長性に対してはMamba構造に合わせたトークン剪定（剪定後系列の再配置で学習・推論の不整合や余分な計算を回避）、ブロック冗長性に対しては画像ごとにSSMブロック数を動的に選ぶ機構を提案し、Vim-Sで精度低下1.7%に抑えつつFLOPsを35.2%削減したとabstractが具体的に示す。推論時の計算削減手法として直接の技術的貢献がある。",
+   "source_url": "https://arxiv.org/abs/2504.04787",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 278
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2504.20458",
+   "identity_tokens": [
+    "arXiv:2504.20458",
+    "https://arxiv.org/abs/2504.20458"
+   ],
+   "title": "Search-Based Interaction For Conversation Recommendation via Generative Reward Model Based Simulated User",
+   "reason": "生成報酬モデル型の模擬ユーザと対話推薦システムを自動対話させ、ビームサーチや候補ランキングで推薦精度を高める枠組みである。効率への言及は対話過程のバランス論に留まり、主目的は推薦応用における嗜好理解であり、推論システムへの技術的貢献はない。",
+   "source_url": "https://arxiv.org/abs/2504.20458",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 279
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.12434",
+   "identity_tokens": [
+    "arXiv:2509.12434",
+    "https://arxiv.org/abs/2509.12434"
+   ],
+   "title": "Building Coding Agents via Entropy-Enhanced Multi-Turn Preference Optimization",
+   "reason": "多ターン・ツール使用型コーディングエージェント向けにエントロピーを保持する選好最適化EntroPOで微調整し、SWE-benchでの性能を競う学習手法の研究である。テスト時スケーリングは出力多様性の文脈で触れられるのみで、貢献の本体は学習アルゴリズムであり推論システムの効率化ではない。",
+   "source_url": "https://arxiv.org/abs/2509.12434",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 281
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2511.06256",
+   "identity_tokens": [
+    "arXiv:2511.06256",
+    "https://arxiv.org/abs/2511.06256"
+   ],
+   "title": "VLDrive: Vision-Augmented Lightweight MLLMs for Efficient Language-Grounded Autonomous Driving",
+   "reason": "循環一貫した動的視覚プルーニングやメモリ強化特徴集約で視覚トークンを圧縮し、パラメータを7Bから1.3Bへ81%削減した軽量MLLMを提案する点は推論効率化と関連する。しかし評価と目的の中心はCARLAでの閉ループ運転スコアであり、主目的は言語接地型自動運転という応用であるため、推論システムへの貢献は限定的である。",
+   "source_url": "https://arxiv.org/abs/2511.06256",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 282
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ACIT62805.2024.10877117",
+   "identity_tokens": [
+    "DOI:10.1109/ACIT62805.2024.10877117",
+    "https://doi.org/10.1109/ACIT62805.2024.10877117"
+   ],
+   "title": "TKG-RAG: A Retrieval-Augmented Generation Framework with Text-chunk Knowledge Graph",
+   "reason": "テキストチャンク知識グラフによるRAG枠組みで、サブグラフの再構成・マージとフィルタモデルの微調整により生成段階のトークン消費を46%削減したとabstractが述べ、推論コスト削減との接点は具体的である。一方で貢献の中心はチャンク間関係のグラフ化による検索・後処理の精度向上（NQ・HotpotQA等でのAccuracy/F1）であり、推論エンジンやサービング機構そのものへの貢献ではないため、関連はあるが主目的が応用品質にあるものとしてborderlineとする。",
+   "source_url": "https://doi.org/10.1109/ACIT62805.2024.10877117",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 284
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/TBDATA.2025.3536927",
+   "identity_tokens": [
+    "DOI:10.1109/TBDATA.2025.3536927",
+    "https://doi.org/10.1109/TBDATA.2025.3536927"
+   ],
+   "title": "Use of Transfer Learning for Affordable In-Context Fake Review Generation",
+   "reason": "T5やBARTの転移学習で文脈付きの偽レビューを生成する実現可能性を、人手検出率や生成多様性で分析した研究である。対象はコンテンツ生成応用そのものであり、推論効率化やサービングへの貢献はない。",
+   "source_url": "https://doi.org/10.1109/TBDATA.2025.3536927",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 285
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3664647.3680686",
+   "identity_tokens": [
+    "DOI:10.1145/3664647.3680686",
+    "https://doi.org/10.1145/3664647.3680686"
+   ],
+   "title": "MoS2: Mixture of Scale and Shift Experts for Text-Only Video Captioning",
+   "reason": "合成テキストのみで動画キャプション生成モデルを適応させる手法で、スケール・シフト専門家の混合による軽量な適応と分布シフト緩和が貢献である。専門家混合はキャプション生成タスクの適応機構であり、MoE推論の高速化やサービングを目的としたものではなく、応用タスクが主題である。",
+   "source_url": "https://doi.org/10.1145/3664647.3680686",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 286
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.3389/frai.2025.1660912",
+   "identity_tokens": [
+    "DOI:10.3389/frai.2025.1660912",
+    "https://doi.org/10.3389/frai.2025.1660912"
+   ],
+   "title": "Blueprint2Code: a multi-agent pipeline for reliable code generation via blueprint planning and repair",
+   "reason": "設計図計画と修復を行う4エージェントのパイプラインでコード生成のpass@1を高める応用フレームワークであり、HumanEvalやMBPP等での生成正確性が成果である。推論の速度・コスト・メモリに関する機構は示されておらず、対象範囲外である。",
+   "source_url": "https://doi.org/10.3389/frai.2025.1660912",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 287
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2508.04026",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2508.04026",
+    "https://doi.org/10.48550/arXiv.2508.04026"
+   ],
+   "title": "VeriGUI: Verifiable Long-Chain GUI Dataset",
+   "reason": "同一arXiv論文の現行版abstractでは、長連鎖のウェブ情報探索タスクを検証可能なサブタスクに分解したベンチマーク（302タスク）の構築と、各種LLMエージェントの性能差の測定が内容である。能力評価・ベンチマークのみであり、推論システムへの技術的貢献はない。",
+   "source_url": "https://doi.org/10.48550/arXiv.2508.04026",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 288
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2405.00293",
+   "identity_tokens": [
+    "arXiv:2405.00293",
+    "https://arxiv.org/abs/2405.00293"
+   ],
+   "title": "Mopeft: A Mixture-of-Pefts for the Segment Anything Model",
+   "reason": "Segment Anything Modelのドメイン適応のため、複数のPEFT手法を専門家として動的に有効化するMixture-of-PEFTsを提案しMESSベンチマークで微調整性能を比較した研究である。専門家混合は学習時の適応手法選択の仕組みであり、推論高速化を目的とするMoE推論とは異なり対象範囲外である。",
+   "source_url": "https://arxiv.org/abs/2405.00293",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 290
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2407.13078",
+   "identity_tokens": [
+    "arXiv:2407.13078",
+    "https://arxiv.org/abs/2407.13078"
+   ],
+   "title": "Enhancing Temporal Action Localization: Advanced S6 Modeling with Recurrent Mechanism",
+   "reason": "S6（選択的状態空間モデル）と再帰機構で動画の時間的行動局在化のmAPを高めるタスクモデルであり、THUMOS-14等での検出精度が成果である。パラメータ複雑度を増やさない工夫はあるが目的は動画解析タスクの精度であり、推論システムの効率化ではない。",
+   "source_url": "https://arxiv.org/abs/2407.13078",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 291
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2410.02115",
+   "identity_tokens": [
+    "arXiv:2410.02115",
+    "https://arxiv.org/abs/2410.02115"
+   ],
+   "title": "L-CiteEval: Do Long-Context Models Truly Leverage Context for Responding?",
+   "reason": "長文脈モデルの引用付き応答の忠実性を測る11タスクのベンチマークL-CiteEvalを構築し、11モデルの評価とRAGの効果測定を行った評価研究である。長文脈という主題は近いが、提示されるのは能力評価の枠組みのみで、推論機構への技術的貢献はない。",
+   "source_url": "https://arxiv.org/abs/2410.02115",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 292
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2411.02207",
+   "identity_tokens": [
+    "arXiv:2411.02207",
+    "https://arxiv.org/abs/2411.02207"
+   ],
+   "title": "Collective Model Intelligence Requires Compatible Specialization",
+   "reason": "微調整で特化した複数モデルの特徴平均によるマージの限界をCKAで分析し、層をまたぐルーティング型のマージ戦略を検討した研究で、モデル統合や動的ルーティングという推論構成と接点のある主題を扱う。ただし成果は表現の非互換性に関する分析と課題提起が中心で、推論効率やサービング性能の具体的機構・実測は示されておらず、貢献は間接的である。",
+   "source_url": "https://arxiv.org/abs/2411.02207",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T13:45:00+09:00",
+   "last_checked_at": "2026-12-04T13:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 293
+  }
+ ]
+}
