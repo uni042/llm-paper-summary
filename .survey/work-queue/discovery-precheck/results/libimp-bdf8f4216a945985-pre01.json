@@ -1,0 +1,172 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-bdf8f4216a945985-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-bdf8f4216a94",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2611.21274"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 1,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "74d8c13d92f9b4ed226d25b76c5d49eb6977febc",
+  "raw_search_result_count": 1,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 1,
+  "provider_progress": {
+    "requested_count": 1,
+    "status_counts": {
+      "allowed": 1,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-04T13:23:49.950135+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2611.21274",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "SURMA: Efficient Fine-Grained Communication Offload for SuperPOD",
+      "source_url": "https://arxiv.org/abs/2611.21274",
+      "year": 2026,
+      "published": "2026-11-16",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "GPU SuperPODs underpin large language model (LLM) serving, but growing bandwidth and round-trip times make inter-GPU communication consume increasing compute resources. SM-driven remote memory access occupies shared memory or registers for in-flight data and competes for SM-to-NoC bandwidth. Dedicated engines can free these resources, but must handle fine-grained transfers, down to a 576\\,B KV-cache entry. NVIDIA's CopyEngine uses less than 1\\% of NVLink bandwidth at 7\\,KB granularity. We present SURMA, an on-die Scale-Up Remote Memory Access engine. Adapting RDMA requires overcoming slow doorbell submission, excessive per-application connection state, head-of-line blocking of completion notifications on shared connections, and costly ordering for multipath transfers. SURMA uses a credit-based shared send queue to reduce submission latency from 1.2\\,$\\mu$s to 400\\,ns; fused write-with-atomic semantics to share connections while independently notifying each transaction; and Network Per Path Ordering to ensure data arrives before the completion flag without Sender or Receiver Ordering. We implement SURMA in RTL on a two-FPGA prototype and evaluate it with two 8-GPU NVLink servers. At 512\\,B granularity, SURMA saturates attainable bandwidth with a single SM, whereas NVLink needs over 14\\% of the SMs. SURMA occupies under 0.5\\% of GPU area and accelerates inference on four models by 1.05--1.26$\\times$ over NVLink.",
+      "identifiers": [
+        "SemanticScholar:42ce7425d77a42caba35be5c2354ec859a5d3f28"
+      ],
+      "semantic_scholar_id": "42ce7425d77a42caba35be5c2354ec859a5d3f28",
+      "canonical_id": "arXiv:2611.21274",
+      "arxiv_id": "2611.21274",
+      "authors": [
+        "Hao-Ran Shang",
+        "Wei-Feng Zhang",
+        "Meng-Zhu Li",
+        "Hui-Zheng Wang",
+        "Si-Han Guan",
+        "Xin-Yang Huang",
+        "Bo-Wen Liu",
+        "Ran Shu",
+        "Xin-Ru Tang",
+        "Ruo-Yu Wu",
+        "Yin-Ben Xia",
+        "Xiang Li",
+        "Ze-Kun He",
+        "Ya-Chen Wang",
+        "Xian-Neng Zou",
+        "Jin-Yi Deng",
+        "Yang Hu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 18,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2611.21274",
+      "identity_tokens": [
+        "id:SemanticScholar:42ce7425d77a42caba35be5c2354ec859a5d3f28",
+        "id:arXiv:2611.21274",
+        "title:surma efficient finegrained communication offload for superpod",
+        "url:https://arxiv.org/abs/2611.21274"
+      ],
+      "record": {
+        "title": "SURMA: Efficient Fine-Grained Communication Offload for SuperPOD",
+        "source_url": "https://arxiv.org/abs/2611.21274",
+        "year": 2026,
+        "published": "2026-11-16",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "GPU SuperPODs underpin large language model (LLM) serving, but growing bandwidth and round-trip times make inter-GPU communication consume increasing compute resources. SM-driven remote memory access occupies shared memory or registers for in-flight data and competes for SM-to-NoC bandwidth. Dedicated engines can free these resources, but must handle fine-grained transfers, down to a 576\\,B KV-cache entry. NVIDIA's CopyEngine uses less than 1\\% of NVLink bandwidth at 7\\,KB granularity. We present SURMA, an on-die Scale-Up Remote Memory Access engine. Adapting RDMA requires overcoming slow doorbell submission, excessive per-application connection state, head-of-line blocking of completion notifications on shared connections, and costly ordering for multipath transfers. SURMA uses a credit-based shared send queue to reduce submission latency from 1.2\\,$\\mu$s to 400\\,ns; fused write-with-atomic semantics to share connections while independently notifying each transaction; and Network Per Path Ordering to ensure data arrives before the completion flag without Sender or Receiver Ordering. We implement SURMA in RTL on a two-FPGA prototype and evaluate it with two 8-GPU NVLink servers. At 512\\,B granularity, SURMA saturates attainable bandwidth with a single SM, whereas NVLink needs over 14\\% of the SMs. SURMA occupies under 0.5\\% of GPU area and accelerates inference on four models by 1.05--1.26$\\times$ over NVLink.",
+        "identifiers": [
+          "SemanticScholar:42ce7425d77a42caba35be5c2354ec859a5d3f28"
+        ],
+        "semantic_scholar_id": "42ce7425d77a42caba35be5c2354ec859a5d3f28",
+        "canonical_id": "arXiv:2611.21274",
+        "arxiv_id": "2611.21274",
+        "authors": [
+          "Hao-Ran Shang",
+          "Wei-Feng Zhang",
+          "Meng-Zhu Li",
+          "Hui-Zheng Wang",
+          "Si-Han Guan",
+          "Xin-Yang Huang",
+          "Bo-Wen Liu",
+          "Ran Shu",
+          "Xin-Ru Tang",
+          "Ruo-Yu Wu",
+          "Yin-Ben Xia",
+          "Xiang Li",
+          "Ze-Kun He",
+          "Ya-Chen Wang",
+          "Xian-Neng Zou",
+          "Jin-Yi Deng",
+          "Yang Hu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 18,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:3a913a62fa26651ab0df1e89ebf95a4f8b4be76268e3f057122eea6541f0a886",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

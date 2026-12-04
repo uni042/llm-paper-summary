@@ -1,0 +1,229 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-5d8950a5e7a120e6-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-5d8950a5e7a1",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/icbda65366.2025.11211291",
+    "DOI:10.1145/3673038.3673122"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 2,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "74d8c13d92f9b4ed226d25b76c5d49eb6977febc",
+  "raw_search_result_count": 2,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 2,
+  "provider_progress": {
+    "requested_count": 2,
+    "status_counts": {
+      "allowed": 2,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-04T13:23:43.707024+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/icbda65366.2025.11211291",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1145/3673038.3673122",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "GMM: An Efficient GPU Memory Management-based Model Serving System for Multiple DNN Inference Models",
+      "source_url": "https://doi.org/10.1145/3673038.3673122",
+      "year": 2024,
+      "published": "2024-08-12",
+      "venue": "International Conference on Parallel Processing",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Recent DNN model serving systems have begun to use multi-GPUs and distributed systems to serve a variety of inference models as services to users. However, modern GPU-based model serving systems cannot execute multiple inference models beyond the GPU memory size. This is because inference models occupy and execute on their own pre-allocated GPU memory that cannot be shared with other inference models. As a result, more GPUs or large systems are required as the demand for more inference models increases. This paper proposes an efficient GPU Memory Management-based model serving system, called GMM, to serve multiple inference models beyond the GPU memory limit. The GMM initializes the GPU memory space as a large tensor to allow all models to cache anywhere in the GPU memory without any constraints. Then to ensure that inference models can execute on the GPU without any conflicts, the GMM finds unused GPU memory space and uses the memory overwriting method to cache model’s parameters for execution. The proposed system allows for more inference models to be executed parallel on a single GPU than previous systems, resulting in higher throughput and in some cases, shorter inference time.",
+      "identifiers": [
+        "SemanticScholar:031e762cca93e0de4a225b92753f71bdafab1cf5"
+      ],
+      "semantic_scholar_id": "031e762cca93e0de4a225b92753f71bdafab1cf5",
+      "doi": "10.1145/3673038.3673122",
+      "canonical_id": "DOI:10.1145/3673038.3673122",
+      "authors": [
+        "Xin-Yu Piao",
+        "Jong-Kook Kim"
+      ],
+      "priority": 2,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 2,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 844,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Divide and Compute: Distributed Model Offloading for Computation",
+      "source_url": "https://doi.org/10.1109/ICBDA65366.2025.11211291",
+      "year": 2025,
+      "published": "2025-03-13",
+      "venue": "Journées Bases de Données Avancées",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models (LLMs) and deep learning models generally demand high computational resources, particularly GPUs, which are expensive and energy-intensive. This reliance on specialized hardware restricts the availability and scalability of these models for real-time applications, especially in resource constrained environments. In this paper, we present a novel approach that distributes the inference of LLMs and deep learning models across a cluster of heterogeneous edge devices. By partitioning and deploying models onto edge devices, it utilizes the aggregate computing power to do inference in an efficient manner. Pipeline parallelism is utilized to split the models layerwise, hence ensuring optimal assignment of computational tasks among the edge devices. It thereby enables inference of complex models in locations where conventional hardware configurations cannot be afforded, thereby reducing cost expenditure without sacrificing the inference accuracy. This approach shows how edge computing can democratize access to powerful models in real time, on demand AI inference at any location. which allows for the deployment of powerful models at any place with minimum infrastructures.",
+      "identifiers": [
+        "SemanticScholar:f72826637310acde9bd60ea0e5911e0b870969b2"
+      ],
+      "semantic_scholar_id": "f72826637310acde9bd60ea0e5911e0b870969b2",
+      "doi": "10.1109/ICBDA65366.2025.11211291",
+      "canonical_id": "DOI:10.1109/ICBDA65366.2025.11211291",
+      "authors": [
+        "Akhilesh M K",
+        "Abhinav R. Bharadwaj",
+        "Nandan N Prabhu",
+        "A. A",
+        "P. Auradkar"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 631,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.1145/3673038.3673122",
+      "identity_tokens": [
+        "id:DOI:10.1145/3673038.3673122",
+        "id:SemanticScholar:031e762cca93e0de4a225b92753f71bdafab1cf5",
+        "title:gmm an efficient gpu memory managementbased model serving system for multiple dnn inference models",
+        "url:https://doi.org/10.1145/3673038.3673122"
+      ],
+      "record": {
+        "title": "GMM: An Efficient GPU Memory Management-based Model Serving System for Multiple DNN Inference Models",
+        "source_url": "https://doi.org/10.1145/3673038.3673122",
+        "year": 2024,
+        "published": "2024-08-12",
+        "venue": "International Conference on Parallel Processing",
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Recent DNN model serving systems have begun to use multi-GPUs and distributed systems to serve a variety of inference models as services to users. However, modern GPU-based model serving systems cannot execute multiple inference models beyond the GPU memory size. This is because inference models occupy and execute on their own pre-allocated GPU memory that cannot be shared with other inference models. As a result, more GPUs or large systems are required as the demand for more inference models increases. This paper proposes an efficient GPU Memory Management-based model serving system, called GMM, to serve multiple inference models beyond the GPU memory limit. The GMM initializes the GPU memory space as a large tensor to allow all models to cache anywhere in the GPU memory without any constraints. Then to ensure that inference models can execute on the GPU without any conflicts, the GMM finds unused GPU memory space and uses the memory overwriting method to cache model’s parameters for execution. The proposed system allows for more inference models to be executed parallel on a single GPU than previous systems, resulting in higher throughput and in some cases, shorter inference time.",
+        "identifiers": [
+          "SemanticScholar:031e762cca93e0de4a225b92753f71bdafab1cf5"
+        ],
+        "semantic_scholar_id": "031e762cca93e0de4a225b92753f71bdafab1cf5",
+        "doi": "10.1145/3673038.3673122",
+        "canonical_id": "DOI:10.1145/3673038.3673122",
+        "authors": [
+          "Xin-Yu Piao",
+          "Jong-Kook Kim"
+        ],
+        "priority": 2,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 2,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 844,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/icbda65366.2025.11211291",
+      "identity_tokens": [
+        "id:DOI:10.1109/icbda65366.2025.11211291",
+        "id:SemanticScholar:f72826637310acde9bd60ea0e5911e0b870969b2",
+        "title:divide and compute distributed model offloading for computation",
+        "url:https://doi.org/10.1109/ICBDA65366.2025.11211291"
+      ],
+      "record": {
+        "title": "Divide and Compute: Distributed Model Offloading for Computation",
+        "source_url": "https://doi.org/10.1109/ICBDA65366.2025.11211291",
+        "year": 2025,
+        "published": "2025-03-13",
+        "venue": "Journées Bases de Données Avancées",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large language models (LLMs) and deep learning models generally demand high computational resources, particularly GPUs, which are expensive and energy-intensive. This reliance on specialized hardware restricts the availability and scalability of these models for real-time applications, especially in resource constrained environments. In this paper, we present a novel approach that distributes the inference of LLMs and deep learning models across a cluster of heterogeneous edge devices. By partitioning and deploying models onto edge devices, it utilizes the aggregate computing power to do inference in an efficient manner. Pipeline parallelism is utilized to split the models layerwise, hence ensuring optimal assignment of computational tasks among the edge devices. It thereby enables inference of complex models in locations where conventional hardware configurations cannot be afforded, thereby reducing cost expenditure without sacrificing the inference accuracy. This approach shows how edge computing can democratize access to powerful models in real time, on demand AI inference at any location. which allows for the deployment of powerful models at any place with minimum infrastructures.",
+        "identifiers": [
+          "SemanticScholar:f72826637310acde9bd60ea0e5911e0b870969b2"
+        ],
+        "semantic_scholar_id": "f72826637310acde9bd60ea0e5911e0b870969b2",
+        "doi": "10.1109/ICBDA65366.2025.11211291",
+        "canonical_id": "DOI:10.1109/ICBDA65366.2025.11211291",
+        "authors": [
+          "Akhilesh M K",
+          "Abhinav R. Bharadwaj",
+          "Nandan N Prabhu",
+          "A. A",
+          "P. Auradkar"
+        ],
+        "priority": 0,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 0,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 631,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:c7a640ec44863faf657aa4f04a3f8dd7c96a7224fb3424f47e507bff4f018fb2",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
