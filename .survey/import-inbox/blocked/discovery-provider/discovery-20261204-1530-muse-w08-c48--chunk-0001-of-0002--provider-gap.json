@@ -1,0 +1,34 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261204-w08-c48::provider-gap",
+  "reference_main_sha": "27aefabea29631fd95f96b4396e708b8010a3ddb",
+  "record_count": 1,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2608.06912",
+      "identity_tokens": [
+        "arXiv:2608.06912",
+        "https://arxiv.org/abs/2608.06912"
+      ],
+      "title": "Fast LapSum: Exact Differentiable Top-$k$ at Million Scale",
+      "reason": "Fast LapSumは微分可能な LapSum soft top-k の大規模ソルバであり、確率的ブラケティングでソート範囲を閾値周辺の狭い帯域に限定し、認証パスで正確な選択質量 k を保証することで百万規模でも高速に動作する。abstract がエキスパート活性化、トークンルーティング、注意のプルーニングへの適用を明示しており、推論時にも使われるスパース化演算そのものの高速化として直接の技術的貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2608.06912",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 425
+    }
+  ],
+  "parent_run_key": "muse-20261204-w08-c48",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 26,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261204-1530-muse-w08-c48--chunk-0001-of-0002.json",
+  "provider_gap_ids": [
+    "arXiv:2608.06912"
+  ]
+}

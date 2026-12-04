@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Toward a Small ML Runtime Stack for Raspberry Pi 5 QPUs",
+      "source_url": "https://arxiv.org/abs/2606.09905",
+      "year": 2026,
+      "published": "2026-06-06",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "We present a QPU-first ML runtime stack for Raspberry Pi 5's VideoCore VII QPU, built on top of the py-videocore7 assembly library. The system comprises reusable tiled matrix-multiplication substrate, GEMM-backed convolution, a single-head attention-style core, persistent executors, and integer execution based on smul24 instructions. For dense integer kernels, packed INT16-input with INT32 accumulation achieves nearly two orders of magnitude higher throughput over NumPy. Across operations (min/max, pooling, convolution, attention), we report improved performance over both PyTorch and NumPy. Our preliminary results indicate that Raspberry QPUs can serve as a practical execution substrate towards accelerating AI model execution at the edge.",
+      "identifiers": [
+        "SemanticScholar:3d3c0769ad3da35c893ccdfba28250db5a18ccb7"
+      ],
+      "semantic_scholar_id": "3d3c0769ad3da35c893ccdfba28250db5a18ccb7",
+      "canonical_id": "arXiv:2606.09905",
+      "arxiv_id": "2606.09905",
+      "doi": "10.48550/arXiv.2606.09905",
+      "authors": [
+        "Yiannis Hadjiyianni",
+        "Panagiotis Michelakis",
+        "Dimitrios Stamoulis"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 181,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Raspberry Pi 5 の VideoCore VII QPU 向けに、タイル化行列積基盤、GEMMベース畳み込み、単一ヘッド注意コア、永続エグゼキュータ、smul24 による整数実行からなる小規模MLランタイムスタックを実装し、PyTorch/NumPy を上回る性能を示している。オンデバイス推論の実行基盤そのものへの直接貢献が abstract で具体的に確認できるため accept とした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Arbor: How Search Policy Shapes Agent Behavior in System Optimization",
+      "source_url": "https://arxiv.org/abs/2606.12563",
+      "year": 2026,
+      "published": "2026-06-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Achieving peak performance on modern accelerators requires coordinated optimization across kernels, operator fusion, KV-cache management, quantization, scheduling, and communication overlap, a process that demands weeks of expert effort per model and hardware platform. We present Arbor, a system that gives autonomous agents an explicit optimization tree to reason over, backtrack through, and deepen with experience, with pluggable search policies, scored bandit traversal, parallel agent swarms, and depth-first sweep, sharing a common harness of containerized isolation, automatic rollback, and end-to-end validation. Arbor generalizes across domains: +40% to +193% on six production inference models across two GPU generations, +42.8% on LLM training, and +41% on recommendation training, where agents autonomously wrote kernel-level and framework-level optimizations spanning thousands of lines of code. In controlled ablations where every search policy receives the same agent, tree, and tools, we find that search structure shapes both the magnitude and the nature of the optimizations. The bandit achieves +30.1% through targeted framework fixes, the sweep +26.4% through deep kernel rewrites, and the swarm +33.4% by compounding independent changes. An agent-driven loop that receives the same harness, tools, and information, but selects its own targets reaches +14%, writing 4x more code per percentage point of improvement than Arbor's structured search policies. We additionally introduce an evaluation framework for autonomous loop-based agents spanning efficiency, grounding, robustness, and depth, designed to characterize agent search behavior across long-running optimization campaigns.",
+      "identifiers": [
+        "SemanticScholar:151115eb912c8294baaa194832bd452e9ebea12f"
+      ],
+      "semantic_scholar_id": "151115eb912c8294baaa194832bd452e9ebea12f",
+      "canonical_id": "arXiv:2606.12563",
+      "arxiv_id": "2606.12563",
+      "authors": [
+        "Neha Prakriya",
+        "Chao-Jun Hou",
+        "Zheng Gong",
+        "Hua-Sha Zhao",
+        "Yan-Yuan Qin",
+        "Chris Cai",
+        "Xi Zhao",
+        "Zhen-Yu Gu",
+        "Emad Barsoum"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 177,
+        "matched_prestigious_venue": null
+      },
+      "reason": "カーネル、演算子融合、KVキャッシュ管理、量子化、スケジューリング、通信オーバーラップにまたがるアクセラレータ最適化を自律エージェントが探索木で進める Arbor を提案し、本番推論モデル6種で40〜193%の改善を報告している。推論システム最適化を直接扱い、探索ポリシーの違いが最適化の質に与える影響まで検証しているため accept とした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-354e160309ad",
+    "round": "libimp-354e160309ad5ea4-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-354e160309ad5ea4-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-354e160309ad5ea4-pre01.json",
+    "receipt": "sha256:d95659a50c47dc08cbe2fe6dbd18fb20bee1aa269e15b333ad0fb62c793c63b9"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-354e160309ad",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
