@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-04 12:42:33 JST**
+> 自動生成: **2026-12-04 12:52:39 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -15,7 +15,7 @@
 | 未claim Research job | **2204** |
 | 直近24hのResearch処理完了 | **1** |
 | 最終Research処理完了 | **12-03 20:00:00 JST** |
-| 最終Discovery探索完了 | **12-04 12:39:30 JST** |
+| 最終Discovery探索完了 | **12-04 12:43:20 JST** |
 | 整合性異常 | **0** |
 
 ## 16KB未満論文サマリーの再監査
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-04 07:24:52 JST（5時間17分前）** |
+| 最終maintenance完了 | **12-04 07:24:52 JST（5時間27分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
@@ -140,15 +140,15 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 | 直近6hのDiscovery run | **47** |
 | 直近6hのDiscovery本文確認・分類 | **531** |
 | 最終Research完了 | **12-03 20:00:00 JST** |
-| 最終Discovery完了 | **12-04 12:39:30 JST** |
+| 最終Discovery完了 | **12-04 12:43:20 JST** |
 
 ### 最新Library-first run
 
 - Research: **12-03 20:00:00 JST** / worker — / run muse-20261203-reaudit-ojbkq / 成果 **1件**
   - evidence: .survey/import-inbox/results/research/2026-2602.08376-ojbkq-objective-joint-babai-klein-quantization.json
-- Discovery: **12-04 12:39:30 JST** / worker muse / run muse-20261204-w03-c13::chunk-0002-of-0002
-  - 本文確認・分類 **4件** / accept **0件** / unrelated+borderline **4件**
-  - evidence: .survey/import-inbox/results/discovery/discovery-20261204-1230-muse-w03-c13--chunk-0002-of-0002.json
+- Discovery: **12-04 12:43:20 JST** / worker muse / run muse-20261204-w03-c17::chunk-0002-of-0002
+  - 本文確認・分類 **5件** / accept **5件** / unrelated+borderline **0件**
+  - evidence: .survey/import-inbox/results/discovery/discovery-20261204-1230-muse-w03-c17--chunk-0002-of-0002.json
 
 ### Codex探索成果の反映状況
 
@@ -316,11 +316,11 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 件数 |
 |---|---:|
-| 成功result未照合のimmutable submission | **305** |
+| 成功result未照合のimmutable submission | **312** |
 | └ Research | **71** |
 | └ Audit | **2** |
 | └ Discovery | **143** |
-| └ Other/Unknown | **89** |
+| └ Other/Unknown | **96** |
 
 ### 厳格検証が未成立のcompleted job
 
